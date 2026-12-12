@@ -1,24 +1,24 @@
-// Module ID: 13426
-// Function ID: 13427
+// Module ID: 13442
+// Function ID: 13443
 // Name: EmojiSuggestionChatButton
-// Dependencies: [32, 19, 17, 1193, 5088, 1229, 21, 5242, 575, 1381, 5753, 13419, 13427, 1659, 5773, 1712, 11701, 13428, 7023, 13160, 6865, 1113, 5958, 5249, 7633, 7634, 11119, 1188, 2]
+// Dependencies: [32, 19, 17, 1193, 5090, 1229, 21, 5244, 575, 1381, 5753, 13435, 13443, 1659, 5773, 1712, 11714, 13444, 7024, 13175, 6866, 1113, 5958, 5251, 7634, 7635, 11132, 1188, 2]
 // Exports: EmojiSuggestionChatButton
 
-// Module 13426 (EmojiSuggestionChatButton)
+// Module 13442 (EmojiSuggestionChatButton)
 import nativeDefault from "native" /* 575 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import spring_spring from "spring/spring" /* 5773 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13419 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13435 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let gesture, set, set2, tmp;

@@ -1,22 +1,22 @@
-// Module ID: 13329
-// Function ID: 13330
+// Module ID: 13344
+// Function ID: 13345
 // Name: Tracking
-// Dependencies: [5091, 5274, 13322, 9105, 1071, 13330, 13315, 5621, 5116, 13333, 13334, 1271, 5066, 13335, 2]
+// Dependencies: [5093, 5276, 13337, 9110, 1071, 13345, 13330, 5621, 5118, 13349, 13350, 1271, 5068, 13351, 2]
 
-// Module 13329 (Tracking)
+// Module 13344 (Tracking)
 import v1 from "v1" /* 1271 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import TrackingConstants from "TrackingConstants" /* 9105 */;
-import SearchUtils from "SearchUtils" /* 13315 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13330 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13333 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13334 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13335 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import SearchQueryStore from "SearchQueryStore" /* 13322 */;
+import TrackingConstants from "TrackingConstants" /* 9110 */;
+import SearchUtils from "SearchUtils" /* 13330 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13345 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13349 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13350 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13351 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import SearchQueryStore from "SearchQueryStore" /* 13337 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

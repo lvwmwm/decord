@@ -1,9 +1,9 @@
-// Module ID: 12394
-// Function ID: 12395
+// Module ID: 12409
+// Function ID: 12410
 // Name: DevToolsExperimentsScreen
-// Dependencies: [32, 19, 17, 5660, 502, 5113, 5661, 21, 5242, 575, 11888, 11889, 7352, 7419, 12395, 12, 1188, 11547, 7420, 7425, 5867, 5664, 5671, 6856, 5762, 1256, 12392, 6947, 5865, 7700, 5953, 7652, 7651, 2]
+// Dependencies: [32, 19, 17, 5660, 502, 5115, 5661, 21, 5244, 575, 11901, 11902, 7353, 7420, 12410, 12, 1188, 11562, 7421, 7426, 5867, 5664, 5671, 6857, 5762, 1256, 12407, 6948, 5865, 7701, 5953, 7653, 7652, 2]
 
-// Module 12394 (DevToolsExperimentsScreen)
+// Module 12409 (DevToolsExperimentsScreen)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,18 +11,18 @@ import native from "native" /* 1188 */;
 import FingerprintUtils from "FingerprintUtils" /* 1256 */;
 import ExperimentManager from "ExperimentManager" /* 5664 */;
 import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5867 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12392 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12407 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import ExperimentConstants from "ExperimentConstants" /* 5661 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -91,10 +91,10 @@ function UserExperimentDebugView(id) {
     }
   }
   const obj5 = { style: tmp.debugContainer, children: items };
-  const TableRowGroup = tmp8(6947).TableRowGroup;
+  const TableRowGroup = tmp8(6948).TableRowGroup;
   const obj6 = { label: str, subLabel: str4 };
   str4 = undefined;
-  const TableRow = tmp8(6856).TableRow;
+  const TableRow = tmp8(6857).TableRow;
   const tmp15 = authStore2;
   const tmp16 = View;
   if (null == experimentServerAssignment) {
@@ -104,10 +104,10 @@ function UserExperimentDebugView(id) {
   const obj7 = { title: "Overview", hasIcons: false, children: unpackModuleId(TableRow, obj6) };
   items[0] = unpackModuleId(TableRowGroup, obj7);
   items[1] = unpackModuleId(native.Spacer, { size: 16 });
-  const TableRowGroup2 = tmp8(6947).TableRowGroup;
+  const TableRowGroup2 = tmp8(6948).TableRowGroup;
   let str5 = "None";
   let str6 = "None";
-  const TableRow2 = tmp8(6856).TableRow;
+  const TableRow2 = tmp8(6857).TableRow;
   if (null != experimentServerAssignment) {
     const _JSON = JSON;
     str6 = JSON.stringify(experimentServerAssignment, undefined, 2);
@@ -115,9 +115,9 @@ function UserExperimentDebugView(id) {
   const obj8 = { title: "Server Descriptor", hasIcons: false, children: unpackModuleId(TableRow2, { label: str6 }) };
   items[2] = unpackModuleId(TableRowGroup2, obj8);
   items[3] = unpackModuleId(native.Spacer, { size: 16 });
-  const TableRowGroup3 = tmp8(6947).TableRowGroup;
+  const TableRowGroup3 = tmp8(6948).TableRowGroup;
   let json = str5;
-  const TableRow3 = tmp8(6856).TableRow;
+  const TableRow3 = tmp8(6857).TableRow;
   if (null != override) {
     const _JSON2 = JSON;
     json = JSON.stringify(override.originalDescriptor, undefined, 2);
@@ -125,8 +125,8 @@ function UserExperimentDebugView(id) {
   const obj9 = { title: "Override Descriptor", hasIcons: false, children: unpackModuleId(TableRow3, { label: json }) };
   items[4] = unpackModuleId(TableRowGroup3, obj9);
   items[5] = unpackModuleId(native.Spacer, { size: 16 });
-  const TableRowGroup4 = tmp8(6947).TableRowGroup;
-  const TableRow4 = tmp8(6856).TableRow;
+  const TableRowGroup4 = tmp8(6948).TableRowGroup;
+  const TableRow4 = tmp8(6857).TableRow;
   if (0 !== mapped.length) {
     str5 = mapped.join("\n");
   }
@@ -193,9 +193,9 @@ function GuildExperimentDebugView(arg0) {
   const mapped2 = sorted.map((item) => "" + obj3[item] + " guilds are in bucket " + item);
   const obj5 = { style: tmp.debugContainer, children: items1 };
   const joined = mapped2.join(", ");
-  const TableRowGroup = obj3(6947).TableRowGroup;
+  const TableRowGroup = obj3(6948).TableRowGroup;
   const obj6 = { label: "Current Assignments: " + joined, subLabel: str };
-  const TableRow = obj3(6856).TableRow;
+  const TableRow = obj3(6857).TableRow;
   str = null;
   const tmp17 = closure_12;
   const tmp18 = View;
@@ -207,15 +207,15 @@ function GuildExperimentDebugView(arg0) {
   items1[0] = closure_11(TableRowGroup, obj7);
   items1[1] = closure_11(obj3(1188).Spacer, { size: 16 });
   const obj8 = { title: "Guild Assignments", hasIcons: false, children: closure_11(TableRow2, obj9) };
-  const TableRowGroup2 = tmp20(6947).TableRowGroup;
+  const TableRowGroup2 = tmp20(6948).TableRowGroup;
   obj9 = { label: items.join("\n") };
-  TableRow2 = tmp20(6856).TableRow;
+  TableRow2 = tmp20(6857).TableRow;
   items1[2] = closure_11(TableRowGroup2, obj8);
   items1[3] = closure_11(obj3(1188).Spacer, { size: 16 });
-  const TableRowGroup3 = tmp20(6947).TableRowGroup;
+  const TableRowGroup3 = tmp20(6948).TableRowGroup;
   let str2 = "None";
   let str3 = "None";
-  const TableRow3 = tmp20(6856).TableRow;
+  const TableRow3 = tmp20(6857).TableRow;
   if (null != loadedGuildExperiment) {
     const _JSON = JSON;
     str3 = JSON.stringify(loadedGuildExperiment, undefined, 2);
@@ -223,8 +223,8 @@ function GuildExperimentDebugView(arg0) {
   const obj10 = { title: "Server Descriptor", hasIcons: false, children: closure_11(TableRow3, { label: str3 }) };
   items1[4] = closure_11(TableRowGroup3, obj10);
   items1[5] = closure_11(obj3(1188).Spacer, { size: 16 });
-  const TableRowGroup4 = tmp20(6947).TableRowGroup;
-  const TableRow4 = tmp20(6856).TableRow;
+  const TableRowGroup4 = tmp20(6948).TableRowGroup;
+  const TableRow4 = tmp20(6857).TableRow;
   if (null != override) {
     const _JSON2 = JSON;
     str2 = JSON.stringify(override, undefined, 2);
@@ -232,9 +232,9 @@ function GuildExperimentDebugView(arg0) {
   const obj11 = { title: "Override Descriptor", hasIcons: false, children: closure_11(TableRow4, { label: str2 }) };
   items1[6] = closure_11(TableRowGroup4, obj11);
   items1[7] = closure_11(obj3(1188).Spacer, { size: 16 });
-  const TableRowGroup5 = tmp20(6947).TableRowGroup;
+  const TableRowGroup5 = tmp20(6948).TableRowGroup;
   if (0 === mapped.length) {
-    mapped3 = tmp19(tmp20(6856).TableRow, { label: "none" });
+    mapped3 = tmp19(tmp20(6857).TableRow, { label: "none" });
   } else {
     mapped3 = mapped.map((label) => {
       const obj = { label, labelLineClamp: 1 };
@@ -290,11 +290,11 @@ class ExperimentDetails {
         return tmp(TableRow, { variant, label, onPress }, index);
       })
     };
-    const TableRowGroup = onCopyLink(6947).TableRowGroup;
+    const TableRowGroup = onCopyLink(6948).TableRowGroup;
     items1 = [closure_11(TableRowGroup, obj4), , ];
     const obj5 = { style: tmp.copyExperimentLink, children: closure_11(TableRowGroup2, obj6) };
-    obj6 = { title: "Share", hasIcons: false, children: closure_11(onCopyLink(6856).TableRow, { label: "Copy Link", subLabel: uRLForExperiment, onPress: callback }) };
-    TableRowGroup2 = onCopyLink(6947).TableRowGroup;
+    obj6 = { title: "Share", hasIcons: false, children: closure_11(onCopyLink(6857).TableRow, { label: "Copy Link", subLabel: uRLForExperiment, onPress: callback }) };
+    TableRowGroup2 = onCopyLink(6948).TableRowGroup;
     items1[1] = closure_11(View, obj5);
     const tmp4 = closure_12;
     const tmp5 = View;

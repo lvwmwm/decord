@@ -1,15 +1,15 @@
 // Module ID: 6053
 // Function ID: 6054
 // Name: MobileTrialUtils
-// Dependencies: [1391, 6054, 5273, 5074, 2180, 1113, 2]
+// Dependencies: [1391, 6054, 5275, 5076, 2180, 1113, 2]
 // Exports: useNitroTrialCtaOverride, usePremiumTrialOfferPremiumType, useShouldShowPremiumTrialUserSettingsAvatarBadge
 
 // Module 6053 (MobileTrialUtils)
 import intl2 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6054 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 7835
-// Function ID: 7836
+// Module ID: 7837
+// Function ID: 7838
 // Name: withTraceGrant
-// Dependencies: [7836, 7837, 2]
+// Dependencies: [7838, 7839, 2]
 // Exports: withTraceGrant
 
-// Module 7835 (withTraceGrant)
-import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7837 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7836 */;
+// Module 7837 (withTraceGrant)
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7839 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
 import size from "module_2" /* 2 */;
 
 const TRACE_GRANT_PARAM = FrameTraceGrantConstants.TRACE_GRANT_PARAM;

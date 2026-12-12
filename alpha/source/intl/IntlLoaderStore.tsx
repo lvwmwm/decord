@@ -1,13 +1,13 @@
 // Module ID: 2197
 // Function ID: 2198
 // Name: IntlLoaderStore
-// Dependencies: [5, 2032, 1260, 1113, 2198, 1153, 4991, 5022, 2175, 1244, 2]
+// Dependencies: [5, 2032, 1260, 1113, 2198, 1153, 4993, 5024, 2175, 1244, 2]
 // Exports: setAppLocale, subscribeToIntlLoadingSuccess, useLocaleData
 
 // Module 2197 (IntlLoaderStore)
 import intl2 from "intl" /* 1113 */;
-import formatjs from "formatjs" /* 4991 */;
-import moment from "moment" /* 5022 */;
+import formatjs from "formatjs" /* 4993 */;
+import moment from "moment" /* 5024 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_2032 from "module_2032" /* 2032 */;
 import module_1260 from "module_1260" /* 1260 */;
@@ -47,7 +47,7 @@ let obj = function _setAppLocale() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -81,7 +81,7 @@ let obj = function _setAppLocale() {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -126,7 +126,7 @@ let obj = function _setAppLocale() {
                       return obj;
                     } else {
                       c2 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp10) {
                     c2 = 3;
@@ -156,7 +156,7 @@ let obj = function _setAppLocale() {
           } else {
             state.setLoadingSucceeded(closure_0);
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           c3 = 3;
@@ -179,7 +179,7 @@ obj = function _loadDateFnsLocale() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -193,7 +193,7 @@ obj = function _loadDateFnsLocale() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp3) {
         c0 = 3;
@@ -216,7 +216,7 @@ obj = function _loadFormatJsLocale() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -247,7 +247,7 @@ obj = function _loadFormatJsLocale() {
           return obj;
         }
         c1 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         c1 = 3;
         throw tmp9;
@@ -270,7 +270,7 @@ obj = function _setMomentLocale() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -321,7 +321,7 @@ obj = function _setMomentLocale() {
         const obj2 = closure_130_0(closure_130_1[8]);
         obj2.locale(closure_1);
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp25) {
         c4 = 3;
         throw tmp25;
@@ -337,14 +337,14 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
     isLoading: false,
     inProgressLocale: "y",
     error: "backgroundColor",
-    localeData: "has",
+    localeData: "indexOf",
     setLoadingStarted(inProgressLocale) {
       obj = { isLoading: true, inProgressLocale };
       return closure_0(obj);
     },
     setLoadingSucceeded(arg0) {
       if (closure_1().inProgressLocale === arg0) {
-        closure_0({ isLoading: false, inProgressLocale: "fileBytes", error: "AnalyticEvents" });
+        closure_0({ isLoading: false, inProgressLocale: "fileFinishedImporting", error: "AnalyticEvents" });
       }
     },
     setLoadingFailed(error, arg1) {

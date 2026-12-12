@@ -1,15 +1,15 @@
-// Module ID: 12265
-// Function ID: 12266
+// Module ID: 12281
+// Function ID: 12282
 // Name: fetchDetectableGames
-// Dependencies: [5, 2165, 12266, 572, 5914, 1266, 5103, 1287, 2]
+// Dependencies: [5, 2165, 12282, 572, 5914, 1266, 5105, 1287, 2]
 // Exports: default
 
-// Module 12265 (fetchDetectableGames)
+// Module 12281 (fetchDetectableGames)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
-import Constants from "Constants" /* 12266 */;
+import Constants from "Constants" /* 12282 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DetectableGameStore from "DetectableGameStore" /* 2165 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ let obj = function _fetchDetectableGames() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -112,7 +112,7 @@ let obj = function _fetchDetectableGames() {
           obj.dispatch(obj15);
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp34) {
         status = tmp34;
         if (0 === c3) {

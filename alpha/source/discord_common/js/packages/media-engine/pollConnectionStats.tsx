@@ -1,10 +1,10 @@
-// Module ID: 5484
-// Function ID: 5485
+// Module ID: 5482
+// Function ID: 5483
 // Name: pollConnectionStats
-// Dependencies: [5, 5483, 5485, 2]
+// Dependencies: [5, 5481, 5483, 2]
 // Exports: default
 
-// Module 5484 (pollConnectionStats)
+// Module 5482 (pollConnectionStats)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ export default function pollConnectionStats(on) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         while (true) {
@@ -63,7 +63,7 @@ export default function pollConnectionStats(on) {
                 closure_0 = items[Symbol.iterator]();
               }
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (1 === tmp5) {
             let c5 = 0;

@@ -1,11 +1,11 @@
-// Module ID: 19584
-// Function ID: 19585
+// Module ID: 19624
+// Function ID: 19625
 // Name: MarkupSearchResultLinkPreviewReactRules
-// Dependencies: [10953, 2]
+// Dependencies: [10966, 2]
 // Exports: createSearchResultLinkPreviewReactRules
 
-// Module 19584 (MarkupSearchResultLinkPreviewReactRules)
-import MarkupMessagePreviewReactRules from "MarkupMessagePreviewReactRules" /* 10953 */;
+// Module 19624 (MarkupSearchResultLinkPreviewReactRules)
+import MarkupMessagePreviewReactRules from "MarkupMessagePreviewReactRules" /* 10966 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/native/MarkupSearchResultLinkPreviewReactRules.tsx");

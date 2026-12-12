@@ -1,26 +1,26 @@
-// Module ID: 16945
-// Function ID: 16946
+// Module ID: 16974
+// Function ID: 16975
 // Name: FamilyCenterActivityPurchaseRow
-// Dependencies: [19, 17, 21, 5242, 575, 8724, 16946, 6030, 16947, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 8729, 16975, 6030, 16976, 5762, 2]
 // Exports: default
 
-// Module 16945 (FamilyCenterActivityPurchaseRow)
+// Module 16974 (FamilyCenterActivityPurchaseRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8724 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16946 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8729 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16975 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp2;
-const FamilyCenterActivityItemPreviewDefault = tmp2(16947);
+const FamilyCenterActivityItemPreviewDefault = tmp2(16976);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let obj = { container: obj2, textContainer: { display: "flex", flexDirection: "column", flexShrink: 1 } };

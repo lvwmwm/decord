@@ -1,10 +1,10 @@
-// Module ID: 8568
-// Function ID: 8569
+// Module ID: 8573
+// Function ID: 8574
 // Name: SyntaxHighlighter
 // Dependencies: [5, 2]
 // Exports: segment
 
-// Module 8568 (SyntaxHighlighter)
+// Module 8573 (SyntaxHighlighter)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ class SyntaxHighlighter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

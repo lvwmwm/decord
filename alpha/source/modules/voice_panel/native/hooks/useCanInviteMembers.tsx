@@ -1,13 +1,13 @@
-// Module ID: 18750
-// Function ID: 18751
+// Module ID: 18790
+// Function ID: 18791
 // Name: useCanInviteMembers
-// Dependencies: [5091, 5174, 1082, 563, 2]
+// Dependencies: [5093, 5176, 1082, 563, 2]
 // Exports: useCanInviteMembers
 
-// Module 18750 (useCanInviteMembers)
+// Module 18790 (useCanInviteMembers)
 import Constants from "Constants" /* 1082 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

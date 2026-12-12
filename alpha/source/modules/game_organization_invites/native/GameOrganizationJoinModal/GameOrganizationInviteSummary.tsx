@@ -1,22 +1,22 @@
-// Module ID: 12346
-// Function ID: 12347
+// Module ID: 12361
+// Function ID: 12362
 // Name: GameOrganizationInviteSummary
-// Dependencies: [19, 21, 5242, 12341, 12190, 5761, 575, 12194, 5762, 1113, 2685, 12191, 6813, 2]
+// Dependencies: [19, 21, 5244, 12356, 12206, 5761, 575, 12210, 5762, 1113, 2685, 12207, 6814, 2]
 // Exports: default
 
-// Module 12346 (GameOrganizationInviteSummary)
+// Module 12361 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12190 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12191 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12194 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12341 */;
+import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12206 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12207 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12210 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12356 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -78,7 +78,7 @@ export default function GameOrganizationInviteSummary(invite) {
     const obj8 = { spacing: nativeDefault.space.PX_4, direction: "horizontal", align: "center", justify: "center", children: items2 };
     const Stack3 = tmp7(5761).Stack;
     const obj9 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const GroupIcon = tmp7(6813).GroupIcon;
+    const GroupIcon = tmp7(6814).GroupIcon;
     items2 = [_false(GroupIcon, obj9), ];
     const obj10 = { variant: "heading-sm/medium", color: "text-subtle", children: intl3.formatToPlainString(_modDef2685.VuENGl, obj11) };
     const Text2 = tmp7(5762).Text;

@@ -1,11 +1,11 @@
-// Module ID: 13494
-// Function ID: 13495
+// Module ID: 13510
+// Function ID: 13511
 // Name: GameServerMocks
-// Dependencies: [8522, 13495, 2]
+// Dependencies: [8527, 13511, 2]
 
-// Module 13494 (GameServerMocks)
-import GameServerProviderType from "GameServerProviderType" /* 8522 */;
-import GameServerStatus from "GameServerStatus" /* 13495 */;
+// Module 13510 (GameServerMocks)
+import GameServerProviderType from "GameServerProviderType" /* 8527 */;
+import GameServerStatus from "GameServerStatus" /* 13511 */;
 import size from "module_2" /* 2 */;
 
 let items;
@@ -23,7 +23,7 @@ let items6;
 let items7;
 let items8;
 let items9;
-const f106069 = (cost) => cost.cost;
+const f106348 = (cost) => cost.cost;
 const obj = { id: "1", name: "GameServer #1", cost: 3, specifications: items };
 items = [{ title: "2", description: "GB" }, { title: "1", description: "vCPU" }, { title: "25", description: "GB" }];
 const items1 = [obj, , ];
@@ -34,40 +34,40 @@ const obj3 = { id: "3", name: "GameServer #3", cost: 12, specifications: items3 
 items3 = [{ title: "2", description: "GB" }, { title: "1", description: "vCPU" }, { title: "25", description: "GB" }];
 items1[2] = obj3;
 const obj4 = { id: "1", name: "GameServer Test #1", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items4), gameId: "1" };
-items4 = [...items1.map(f106069)];
+items4 = [...items1.map(f106348)];
 const items5 = [obj4, , , , , , , , , , , ];
 const obj5 = { id: "2", name: "GameServer Test #2", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items6), gameId: "1" };
-items6 = [...items1.map(f106069)];
+items6 = [...items1.map(f106348)];
 items5[1] = obj5;
 const obj6 = { id: "3", name: "GameServer Test #3", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items7), gameId: "1" };
-items7 = [...items1.map(f106069)];
+items7 = [...items1.map(f106348)];
 items5[2] = obj6;
 const obj7 = { id: "4", name: "GameServer Test #4", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items8), gameId: "1" };
-items8 = [...items1.map(f106069)];
+items8 = [...items1.map(f106348)];
 items5[3] = obj7;
 const obj8 = { id: "5", name: "GameServer Test #5", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items9), gameId: "1" };
-items9 = [...items1.map(f106069)];
+items9 = [...items1.map(f106348)];
 items5[4] = obj8;
 const obj9 = { id: "6", name: "GameServer Test #6", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items10), gameId: "1" };
-items10 = [...items1.map(f106069)];
+items10 = [...items1.map(f106348)];
 items5[5] = obj9;
 const obj10 = { id: "7", name: "GameServer Test #7", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items11), gameId: "1" };
-items11 = [...items1.map(f106069)];
+items11 = [...items1.map(f106348)];
 items5[6] = obj10;
 const obj11 = { id: "8", name: "GameServer Test #8", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items12), gameId: "1" };
-items12 = [...items1.map(f106069)];
+items12 = [...items1.map(f106348)];
 items5[7] = obj11;
 const obj12 = { id: "9", name: "GameServer Test #9", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items13), gameId: "1" };
-items13 = [...items1.map(f106069)];
+items13 = [...items1.map(f106348)];
 items5[8] = obj12;
 const obj13 = { id: "10", name: "GameServer Test #10", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items14), gameId: "1" };
-items14 = [...items1.map(f106069)];
+items14 = [...items1.map(f106348)];
 items5[9] = obj13;
 const obj14 = { id: "11", name: "GameServer Test #11", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items15), gameId: "1" };
-items15 = [...items1.map(f106069)];
+items15 = [...items1.map(f106348)];
 items5[10] = obj14;
 const obj15 = { id: "12", name: "GameServer Test #12", provider: GameServerProviderType.GameServerProviderType.SHOCKBYTE, plans: items1, baseCost: Math.min.apply(items16), gameId: "1" };
-items16 = [...items1.map(f106069)];
+items16 = [...items1.map(f106348)];
 items5[11] = obj15;
 const items17 = [{ id: "1", gameId: "1", name: "GameServer Test #1", port: "25565", regionId: "us-east", regionName: "US East", planId: items1[1].id, planName: items1[1].name, onlineConnectionsCount: 0, maxConnectionsCount: 10, status: GameServerStatus.GameServerStatus.ONLINE, serverIP: "127.0.0.1", gameServerPanelUrl: "https://google.com", entitlementId: "1" }, , , , , ];
 ({ id: "1", gameId: "1", name: "GameServer Test #1", port: "25565", regionId: "us-east", regionName: "US East", planId: items1[1].id, planName: items1[1].name, onlineConnectionsCount: 0, maxConnectionsCount: 10, status: GameServerStatus.GameServerStatus.ONLINE, serverIP: "127.0.0.1", gameServerPanelUrl: "https://google.com", entitlementId: "1" });

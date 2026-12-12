@@ -1,14 +1,14 @@
-// Module ID: 19215
-// Function ID: 19216
+// Module ID: 19262
+// Function ID: 19263
 // Name: useConjureRemixNotice
-// Dependencies: [19, 7870, 504, 10818, 1113, 4381, 2]
+// Dependencies: [19, 7875, 504, 10826, 1113, 4381, 2]
 // Exports: default, useConjureRemixStartedAt
 
-// Module 19215 (useConjureRemixNotice)
+// Module 19262 (useConjureRemixNotice)
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 10818 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 10826 */;
 import react from "react" /* 19 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7870 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7875 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

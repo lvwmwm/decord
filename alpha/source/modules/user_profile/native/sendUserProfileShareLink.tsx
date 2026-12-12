@@ -1,16 +1,16 @@
-// Module ID: 15762
-// Function ID: 15763
+// Module ID: 15789
+// Function ID: 15790
 // Name: sendUserProfileShareLink
-// Dependencies: [5, 5091, 5247, 9024, 6063, 8644, 2]
+// Dependencies: [5, 5093, 5249, 9029, 6063, 8649, 2]
 // Exports: default, resolveUserProfileShareDestinations
 
-// Module 15762 (sendUserProfileShareLink)
-import MessageConstants from "MessageConstants" /* 5247 */;
+// Module 15789 (sendUserProfileShareLink)
+import MessageConstants from "MessageConstants" /* 5249 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import MessageParserDefault from "MessageParser" /* 8644 */;
-import formatResults from "formatResults" /* 9024 */;
+import MessageParserDefault from "MessageParser" /* 8649 */;
+import formatResults from "formatResults" /* 9029 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 let channel;
@@ -54,7 +54,7 @@ obj = function _sendToChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

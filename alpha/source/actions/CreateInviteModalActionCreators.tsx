@@ -1,13 +1,13 @@
-// Module ID: 10726
-// Function ID: 10727
+// Module ID: 10734
+// Function ID: 10735
 // Name: CreateInviteModalActionCreators
-// Dependencies: [10721, 1071, 572, 1258, 7983, 1113, 2]
+// Dependencies: [10729, 1071, 572, 1258, 7988, 1113, 2]
 
-// Module 10726 (CreateInviteModalActionCreators)
+// Module 10734 (CreateInviteModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10721 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10729 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -78,7 +78,7 @@ let obj = {
         }
       }
       let obj2 = { temporary, validate: code, max_age: maxAge, max_uses: maxUses, target_type: targetType, target_user_id: targetUserId, target_application_id: targetApplicationId, flags, role_ids: roleIds };
-      const tmp6Result = tmp6(7983);
+      const tmp6Result = tmp6(7988);
       const invite1 = tmp6Result.createInvite(channelId, obj2, arg0);
       invite1.then(() => {
         const obj = DispatcherDefault;

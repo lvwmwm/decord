@@ -1,11 +1,11 @@
-// Module ID: 11062
-// Function ID: 11063
+// Module ID: 11075
+// Function ID: 11076
 // Name: getPreCompressionFileSize
-// Dependencies: [5, 6580, 2]
+// Dependencies: [5, 6581, 2]
 // Exports: getPreCompressionFileSize
 
-// Module 11062 (getPreCompressionFileSize)
-import utils_UploadUtils from "utils/UploadUtils" /* 6580 */;
+// Module 11075 (getPreCompressionFileSize)
+import utils_UploadUtils from "utils/UploadUtils" /* 6581 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let obj = function _getPreCompressionFileSize() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

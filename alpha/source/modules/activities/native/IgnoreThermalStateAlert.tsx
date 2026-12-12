@@ -1,15 +1,15 @@
-// Module ID: 9962
-// Function ID: 9963
+// Module ID: 9969
+// Function ID: 9970
 // Name: IgnoreThermalStateAlert
-// Dependencies: [19, 21, 5242, 5794, 1113, 9963, 5762, 2]
+// Dependencies: [19, 21, 5244, 5794, 1113, 9970, 5762, 2]
 // Exports: IgnoreThermalStateAlert
 
-// Module 9962 (IgnoreThermalStateAlert)
+// Module 9969 (IgnoreThermalStateAlert)
 import AlertDefault from "Alert" /* 5794 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9963 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9970 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;

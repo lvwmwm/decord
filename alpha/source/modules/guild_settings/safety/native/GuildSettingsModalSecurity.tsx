@@ -1,21 +1,21 @@
-// Module ID: 20702
-// Function ID: 20703
+// Module ID: 20747
+// Function ID: 20748
 // Name: GuildSettingsModalSecurity
-// Dependencies: [19, 17, 5109, 5113, 1389, 9247, 1071, 21, 5242, 575, 504, 9246, 5762, 1113, 5776, 5958, 16798, 7409, 2]
+// Dependencies: [19, 17, 5111, 5115, 1389, 9252, 1071, 21, 5244, 575, 504, 9251, 5762, 1113, 5776, 5958, 16827, 7410, 2]
 // Exports: default
 
-// Module 20702 (GuildSettingsModalSecurity)
+// Module 20747 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -127,7 +127,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   items4[2] = tmp18Result;
   items5 = [closure_13(closure_4, obj4), ];
   const obj10 = { style: tmp.center, children: items6 };
-  const obj11 = { source: stateFromStores(16798), style: tmp.image, resizeMode: "contain" };
+  const obj11 = { source: stateFromStores(16827), style: tmp.image, resizeMode: "contain" };
   const tmp23 = stateFromStores(5958);
   items6 = [closure_12(tmp23, obj11), ];
   const obj12 = { style: tmp.infoWrapper, children: closure_12(Text3, obj13) };
@@ -136,6 +136,6 @@ export default function GuildSettingsModalSecurity(guildId) {
   intl4 = tmp2(1113).intl;
   items6[1] = closure_12(closure_4, obj12);
   items5[1] = closure_13(closure_4, obj10);
-  items7 = [closure_13(tmp16, obj3), closure_12(tmp2(7409).NavScrim, {})];
+  items7 = [closure_13(tmp16, obj3), closure_12(tmp2(7410).NavScrim, {})];
   return closure_13(tmp15, obj9);
 };

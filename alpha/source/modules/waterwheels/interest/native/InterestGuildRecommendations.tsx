@@ -1,10 +1,10 @@
-// Module ID: 20432
-// Function ID: 20433
+// Module ID: 20479
+// Function ID: 20480
 // Name: InterestGuildRecommendations
-// Dependencies: [32, 19, 17, 5093, 1071, 21, 6884, 5242, 575, 5762, 1113, 18591, 5753, 1416, 6865, 2689, 5671, 18555, 8837, 6707, 5761, 9389, 5105, 7719, 18558, 504, 18585, 18586, 1258, 6890, 7624, 9084, 18559, 1659, 20433, 5776, 2]
+// Dependencies: [32, 19, 17, 5095, 1071, 21, 6885, 5244, 575, 5762, 1113, 18631, 5753, 1416, 6866, 2689, 5671, 18595, 8842, 6708, 5761, 9394, 5107, 7720, 18598, 504, 18625, 18626, 1258, 6891, 7625, 9089, 18599, 1659, 20480, 5776, 2]
 // Exports: default
 
-// Module 20432 (InterestGuildRecommendations)
+// Module 20479 (InterestGuildRecommendations)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -12,20 +12,20 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2689 from "module_2689" /* 2689 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
-import ClipViewDefault from "ClipView" /* 8837 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9389 */;
-import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 18555 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18558 */;
-import InterestGuildActions from "InterestGuildActions" /* 18559 */;
-import InterestGhostDefault from "InterestGhost" /* 18591 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
+import ClipViewDefault from "ClipView" /* 8842 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9394 */;
+import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 18595 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18598 */;
+import InterestGuildActions from "InterestGuildActions" /* 18599 */;
+import InterestGhostDefault from "InterestGhost" /* 18631 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5093 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5095 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import createStyles from "createStyles" /* 5242 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -231,7 +231,7 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
     style: tmp.row,
     children: items6
   };
-  const PressableHighlight = guild(6865).PressableHighlight;
+  const PressableHighlight = guild(6866).PressableHighlight;
   intl = guild(1113).intl;
   const obj7 = { style: tmp.rowHeader, children: items5 };
   const obj8 = { style: tmp.profile, children: items1 };
@@ -240,7 +240,7 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
   const obj10 = { borderRadius: token * nativeDefault.space.PX_40 / token1 };
   items[1] = obj10;
   const tmp11 = ClipViewDefault;
-  obj11 = { icon: guildIconURL, value: guild.name, size: guild(6707).GuildIconSizes.NORMAL, selected: false, style: tmp.guildIconImage };
+  obj11 = { icon: guildIconURL, value: guild.name, size: guild(6708).GuildIconSizes.NORMAL, selected: false, style: tmp.guildIconImage };
   tmp12 = GuildIconDefault;
   items1 = [closure_9(tmp11, obj9), ];
   const obj12 = { style: tmp.details, spacing: nativeDefault.space.PX_0, children: items3 };
@@ -264,13 +264,13 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
     const self = this;
     const self2 = this;
     const tmp4Result = GuildBadgeV2Default;
-    constructFromPartialGuildRecord = tmp2(5105).constructFromPartialGuildRecord;
-    tmp2(5105);
+    constructFromPartialGuildRecord = tmp2(5107).constructFromPartialGuildRecord;
+    tmp2(5107);
     set = new Set(guild.features);
     hasItem = tmp10(tmp4Result, obj15);
   }
   items2[1] = hasItem;
-  items2[2] = closure_9(tmp2(7719).ChevronSmallRightIcon, { size: "xxs", accessible: false });
+  items2[2] = closure_9(tmp2(7720).ChevronSmallRightIcon, { size: "xxs", accessible: false });
   items3 = [closure_10(View, obj13), ];
   const obj18 = { style: tmp.online, children: items4 };
   items4 = [, ];

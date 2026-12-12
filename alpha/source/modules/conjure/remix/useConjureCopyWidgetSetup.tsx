@@ -1,17 +1,17 @@
-// Module ID: 10833
-// Function ID: 10834
+// Module ID: 10842
+// Function ID: 10843
 // Name: useConjureCopyWidgetSetup
-// Dependencies: [5, 19, 502, 5425, 7870, 5426, 572, 504, 5361, 10834, 2]
+// Dependencies: [5, 19, 502, 5423, 7875, 5424, 572, 504, 5363, 7845, 2]
 // Exports: default, hasProfileWidget
 
-// Module 10833 (useConjureCopyWidgetSetup)
+// Module 10842 (useConjureCopyWidgetSetup)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7870 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7875 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,7 +86,7 @@ export default function useConjureCopyWidgetSetup(arg0, arg1, arg2, arg3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -125,7 +125,7 @@ export default function useConjureCopyWidgetSetup(arg0, arg1, arg2, arg3) {
                 c3();
               }
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp19) {
             c4 = 3;

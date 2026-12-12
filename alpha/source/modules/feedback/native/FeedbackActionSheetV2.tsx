@@ -1,10 +1,10 @@
-// Module ID: 20335
-// Function ID: 20336
+// Module ID: 20382
+// Function ID: 20383
 // Name: FeedbackActionSheetV2
-// Dependencies: [32, 19, 17, 12046, 21, 5242, 575, 5671, 12, 5902, 5771, 5809, 12068, 2125, 1113, 5762, 12050, 6855, 6947, 6856, 5776, 1634, 7652, 7651, 7709, 6995, 2]
+// Dependencies: [32, 19, 17, 12062, 21, 5244, 575, 5671, 12, 5902, 5771, 5809, 12084, 2125, 1113, 5762, 12066, 6856, 6948, 6857, 5776, 1634, 7653, 7652, 7710, 6996, 2]
 // Exports: default
 
-// Module 20335 (FeedbackActionSheetV2)
+// Module 20382 (FeedbackActionSheetV2)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,11 +13,11 @@ import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import usePreviousDefault from "usePrevious" /* 5902 */;
-import Constants from "Constants" /* 12046 */;
+import Constants from "Constants" /* 12062 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let onPress;
@@ -30,7 +30,7 @@ let obj3;
 let tmp3;
 const useSafeAreaInsetsDefault = tmp3(1634);
 const useMountEffectDefault = tmp3(5771);
-const RatingSelectorDefault = tmp3(12050);
+const RatingSelectorDefault = tmp3(12066);
 function closeActionSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
@@ -81,7 +81,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
   let tmp33Result;
   let tmp40Result;
   let tmp41;
-  const f121917 = (problemOptions) => {
+  const f122261 = (problemOptions) => {
     let concat;
     let freeformConfig;
     const obj = { problemOptions: concat(freeformConfig) };
@@ -125,14 +125,14 @@ export default function FeedbackActionSheetV2(optionsTree) {
   let closure_5 = tmp5;
   const useState = ref.useState;
   let obj2 = _modDef12;
-  [first, closure_7] = useState(obj2.shuffle(optionsTree.map(f121917)));
+  [first, closure_7] = useState(obj2.shuffle(optionsTree.map(f122261)));
   const items = [optionsTree, tmp5];
   const effect = ref.useEffect(() => {
     let obj = _modDef12;
     const arr = optionsTree;
     if (!obj.isEqual(closure_5, optionsTree)) {
       const tmpResult = _modDef12;
-      closure_7(tmpResult.shuffle(arr.map(f121917)));
+      closure_7(tmpResult.shuffle(arr.map(f122261)));
     }
   }, items);
   [first1, closure_9] = ref.useState(false);
@@ -169,7 +169,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
       const obj2 = { rating: first2, category: value, reason: first5, dontShowAgain: first1 };
       value = undefined;
       ModalActionCreatorsDefault;
-      const tmp13 = asyncRequire(12068, dependencyMap.paths);
+      const tmp13 = asyncRequire(12084, dependencyMap.paths);
       if (first4 != null) {
         value = iter.value;
       }
@@ -279,7 +279,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
               return closure_9(!first1);
             }
       };
-      const TableCheckboxRow = tmp20(6855).TableCheckboxRow;
+      const TableCheckboxRow = tmp20(6856).TableCheckboxRow;
       intl3 = tmp20(1113).intl;
       tmp37Result = tmp37(TableCheckboxRow, obj6);
     }
@@ -306,7 +306,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
                   return closure_7(optionsTree(dependencyMap[19]).TableRow, obj, index);
                 })
         };
-        TableRowGroup2 = tmp20(6947).TableRowGroup;
+        TableRowGroup2 = tmp20(6948).TableRowGroup;
         items3 = [closure_7(closure_5, obj9), ];
         const obj11 = {
           variant: "secondary",
@@ -344,7 +344,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
             })
       };
       problemOptions = first4.problemOptions;
-      TableRowGroup = tmp20(6947).TableRowGroup;
+      TableRowGroup = tmp20(6948).TableRowGroup;
       items4 = [closure_7(closure_5, obj13), ];
       const obj15 = {
         variant: "secondary",
@@ -372,18 +372,18 @@ export default function FeedbackActionSheetV2(optionsTree) {
     num = 0;
   }
   const sum = 232 + num + bottom;
-  const obj16 = { scrollable: true, ref, startHeight: sum, maxHeight: tmp41, header: closure_7(BottomSheetTitleHeader, obj17), children: closure_7(optionsTree(6995).BottomSheetScrollView, obj19) };
+  const obj16 = { scrollable: true, ref, startHeight: sum, maxHeight: tmp41, header: closure_7(BottomSheetTitleHeader, obj17), children: closure_7(optionsTree(6996).BottomSheetScrollView, obj19) };
   tmp41 = undefined;
-  const BottomSheet = tmp20(7652).BottomSheet;
+  const BottomSheet = tmp20(7653).BottomSheet;
   if (null == first2) {
     tmp41 = sum;
   }
   obj17 = { title: problemsHeader, trailing: tmp40Result };
   tmp40Result = null;
-  BottomSheetTitleHeader = tmp20(7651).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = tmp20(7652).BottomSheetTitleHeader;
   if (showHeaderCloseButton) {
     const obj18 = { onPress };
-    tmp40Result = tmp40(tmp20(7709).ActionSheetCloseButton, obj18);
+    tmp40Result = tmp40(tmp20(7710).ActionSheetCloseButton, obj18);
   }
   obj19 = { contentContainerStyle: items5, children: tmp33Result };
   items5 = [tmp.container, { paddingBottom: tmp.container.padding + bottom }];

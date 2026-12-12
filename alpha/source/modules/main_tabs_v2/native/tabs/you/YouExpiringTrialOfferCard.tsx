@@ -1,10 +1,10 @@
-// Module ID: 19729
-// Function ID: 19730
+// Module ID: 19776
+// Function ID: 19777
 // Name: YouExpiringTrialOfferCard
-// Dependencies: [19, 17, 15679, 1071, 6043, 1391, 21, 1088, 5242, 575, 19730, 1258, 1113, 2175, 563, 6054, 6051, 19728, 2195, 5762, 2180, 6865, 1188, 8759, 5789, 7717, 2]
+// Dependencies: [19, 17, 15706, 1071, 6043, 1391, 21, 1088, 5244, 575, 19777, 1258, 1113, 2175, 563, 6054, 6051, 19775, 2195, 5762, 2180, 6866, 1188, 8764, 5789, 7718, 2]
 // Exports: default
 
-// Module 19729 (YouExpiringTrialOfferCard)
+// Module 19776 (YouExpiringTrialOfferCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -14,12 +14,12 @@ import _modDef2175 from "module_2175" /* 2175 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import ColorConstants from "ColorConstants" /* 6043 */;
 import useCountdownDefault from "useCountdown" /* 6051 */;
-import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19730 */;
+import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19777 */;
 import react from "react" /* 19 */;
-import NoticeStore from "NoticeStore" /* 15679 */;
+import NoticeStore from "NoticeStore" /* 15706 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -35,7 +35,7 @@ let obj2;
 let obj3;
 let tmp;
 const HelpdeskUtilsDefault = tmp(2195);
-const UserProfileCardDefault = tmp(7717);
+const UserProfileCardDefault = tmp(7718);
 const View = react_native.View;
 ({ AnalyticEvents: metroRequire, HelpdeskArticles: metroImportDefault, HorizontalGradient: metroImportAll, NoticeTypes: c9 } = Constants);
 const Gradients = ColorConstants.Gradients;
@@ -87,7 +87,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
     }
   }
   const time = tmp7(num, closure_15);
-  const tmp4Result = tmp4(19728);
+  const tmp4Result = tmp4(19775);
   shouldShowExpiringTrialOfferCard = tmp4Result.useShouldShowExpiringTrialOfferCard();
   const items1 = [stateFromStores, shouldShowExpiringTrialOfferCard, premiumTrialOffer];
   const effect = stateFromStores.useEffect(() => {
@@ -165,7 +165,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
                 },
           children: closure_12(tmp4(1188).CloseIcon, size)
         };
-        const PressableOpacity = tmp4(6865).PressableOpacity;
+        const PressableOpacity = tmp4(6866).PressableOpacity;
         intl4 = tmp4(1113).intl;
         size = { width: 16, height: 16, color: tmp3.closeIcon.color };
         items2[1] = closure_12(PressableOpacity, obj11);

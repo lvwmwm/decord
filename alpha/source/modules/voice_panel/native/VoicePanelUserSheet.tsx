@@ -1,23 +1,23 @@
-// Module ID: 20104
-// Function ID: 20105
+// Module ID: 20151
+// Function ID: 20152
 // Name: VoicePanelUserSheet
-// Dependencies: [5, 19, 17, 5091, 5184, 1389, 1071, 21, 5242, 575, 7666, 7693, 15750, 8899, 504, 12913, 5066, 15748, 5813, 1113, 15764, 8012, 5952, 1659, 10045, 7908, 5857, 15820, 20103, 8864, 7652, 1188, 5958, 5762, 15775, 15823, 2]
+// Dependencies: [5, 19, 17, 5093, 5186, 1389, 1071, 21, 5244, 575, 7667, 7694, 15777, 8904, 504, 12928, 5068, 15775, 5813, 1113, 15791, 8017, 5952, 1659, 10052, 7913, 5857, 15847, 20150, 8869, 7653, 1188, 5958, 5762, 15802, 15850, 2]
 // Exports: default
 
-// Module 20104 (VoicePanelUserSheet)
+// Module 20151 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import UserProfileActivity from "UserProfileActivity" /* 15775 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20103 */;
+import UserProfileActivity from "UserProfileActivity" /* 15802 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20150 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap;
@@ -146,7 +146,7 @@ function OverflowMenu(userId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -190,7 +190,7 @@ function OverflowMenu(userId) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp19) {
           analyticsLocations = tmp19;
@@ -269,7 +269,7 @@ export default function VoicePanelUserSheet(userId) {
   const stateFromStores2 = obj4.useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj5 = channelId(5857);
   const name = obj5.useName(guildId, channelId, stateFromStores);
-  const live = userId(15820)(userId).live;
+  const live = userId(15847)(userId).live;
   let closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -286,14 +286,14 @@ export default function VoicePanelUserSheet(userId) {
         let tmp11Result;
         const avatarURL = stateFromStores.getAvatarURL(guildId, 48, false);
         if (null != avatarURL) {
-          const tmp2Result = channelId(8864);
+          const tmp2Result = channelId(8869);
           cachedSourceFromURI = tmp2Result.getCachedSourceFromURI(avatarURL);
         }
         const avatarDecoration = stateFromStores.avatarDecoration;
         const obj2 = { style: tmp.wrapper, children: items6 };
         const obj6 = { style: tmp.header, children: items5 };
         const obj7 = { style: tmp.user, children: items4 };
-        const BottomSheet = tmp2(7652).BottomSheet;
+        const BottomSheet = tmp2(7653).BottomSheet;
         if (null != avatarDecoration) {
           const obj8 = { source: cachedSourceFromURI, size: channelId(1188).AvatarSizes.LARGE_48, avatarDecoration };
           const Avatar = tmp2(1188).Avatar;
@@ -325,7 +325,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_11(userId(15823), obj12);
+        items6[2] = closure_11(userId(15850), obj12);
         return closure_11(BottomSheet, obj9);
       }
     }

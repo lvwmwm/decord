@@ -1,10 +1,10 @@
-// Module ID: 9990
-// Function ID: 9991
+// Module ID: 9997
+// Function ID: 9998
 // Name: EclairExperiment
 // Dependencies: [1453, 2]
 // Exports: getIsEclairEnabled
 
-// Module 9990 (EclairExperiment)
+// Module 9997 (EclairExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

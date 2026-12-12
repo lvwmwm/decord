@@ -1,11 +1,11 @@
-// Module ID: 20688
-// Function ID: 20689
+// Module ID: 20733
+// Function ID: 20734
 // Name: fuzzysearch
-// Dependencies: [6631, 2]
+// Dependencies: [6632, 2]
 // Exports: filterPermissionSearchItems
 
-// Module 20688 (fuzzysearch)
-import fuzzysearchDefault from "fuzzysearch" /* 6631 */;
+// Module 20733 (fuzzysearch)
+import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/IntegrationPermissionSearchUtils.tsx");

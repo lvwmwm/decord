@@ -659,7 +659,7 @@ class Filter$Type extends MessageType3 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { filter: { oneofKind: "fileFinishedImporting" }, negate: false };
+    obj = { filter: { oneofKind: "fill" }, negate: false };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
@@ -1736,7 +1736,7 @@ class ClientLocation_Location$Type extends MessageType13 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { location: { oneofKind: "fileFinishedImporting" } };
+    obj = { location: { oneofKind: "fill" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);

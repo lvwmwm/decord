@@ -1,25 +1,25 @@
-// Module ID: 19937
-// Function ID: 19938
+// Module ID: 19984
+// Function ID: 19985
 // Name: useMainViewTooltipActionSheetEligibilityMap
-// Dependencies: [32, 1248, 6059, 19886, 9629, 1233, 5084, 7670, 1391, 1081, 1088, 504, 19938, 1631, 8622, 19939, 8618, 6054, 19940, 10413, 9633, 17880, 10492, 10497, 5273, 5074, 19941, 19942, 19943, 19884, 19944, 17503, 19945, 19924, 7673, 7672, 2]
+// Dependencies: [32, 1248, 6059, 19933, 9634, 1233, 5086, 7671, 1391, 1081, 1088, 504, 19985, 1631, 8627, 19986, 8623, 6054, 19987, 10420, 9638, 17918, 10500, 10505, 5275, 5076, 19988, 19989, 19990, 19931, 19991, 17541, 19992, 19971, 7674, 7673, 2]
 // Exports: useMainViewTooltipActionSheetMap
 
-// Module 19937 (useMainViewTooltipActionSheetEligibilityMap)
+// Module 19984 (useMainViewTooltipActionSheetEligibilityMap)
 import get_initialized from "get initialized" /* 504 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7670 */;
-import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 19938 */;
-import RecurringReferralReminderExperiment2 from "RecurringReferralReminderExperiment" /* 19939 */;
-import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 19941 */;
-import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 19944 */;
+import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7671 */;
+import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 19985 */;
+import RecurringReferralReminderExperiment2 from "RecurringReferralReminderExperiment" /* 19986 */;
+import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 19988 */;
+import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 19991 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19886 */;
-import PromotionsStore from "PromotionsStore" /* 9629 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19933 */;
+import PromotionsStore from "PromotionsStore" /* 9634 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5084 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -28,28 +28,29 @@ let PREMIUM_TIER_2_HFU_TWO_WEEK_TRIAL_ID;
 let PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID;
 let PREMIUM_TIER_2_REACTIVATION_TRIAL_ID;
 let tmp;
+let unpackModuleId;
 const MetaQuestUtils = tmp(1631);
-const dismissible_content = tmp(5074);
-const DismissibleContentUnsafeUtils = tmp(5273);
+const dismissible_content = tmp(5076);
+const DismissibleContentUnsafeUtils = tmp(5275);
 const usePremiumTrialOffer = tmp(6054);
-const useGetOrFetchApplications = tmp(7672);
-const useAuthorizedAppsToken = tmp(7673);
-const useIsEligibleSenderForReferralProgram = tmp(8618);
-const usePremiumDiscountOffer = tmp(8622);
-const MarketingSurfaceType = tmp(9633);
-const usePromotionMarketingSurface = tmp(10413);
-const GiftPromotionReminderExperiment2 = tmp(10492);
-const GiftingBadgesUtils = tmp(10497);
-const CustomTypingIndicatorNewPresetsExperiment = tmp(17503);
-const MobileBottomSheetCopy = tmp(17880);
-const RobloxConnectionCoachmark = tmp(19884);
-const bloonsTDBattlesUpsellExperiment2 = tmp(19924);
-const PremiumTrialOfferActionSheetKillSwitchExperiment2 = tmp(19940);
-const useNitroFileUploadMarketingEligible = tmp(19942);
-const useEclairMarketingEligible = tmp(19943);
-const useHexagonCampaignExpirySheetEligibility = tmp(19945);
+const useGetOrFetchApplications = tmp(7673);
+const useAuthorizedAppsToken = tmp(7674);
+const useIsEligibleSenderForReferralProgram = tmp(8623);
+const usePremiumDiscountOffer = tmp(8627);
+const MarketingSurfaceType = tmp(9638);
+const usePromotionMarketingSurface = tmp(10420);
+const GiftPromotionReminderExperiment2 = tmp(10500);
+const GiftingBadgesUtils = tmp(10505);
+const CustomTypingIndicatorNewPresetsExperiment = tmp(17541);
+const MobileBottomSheetCopy = tmp(17918);
+const RobloxConnectionCoachmark = tmp(19931);
+const bloonsTDBattlesUpsellExperiment2 = tmp(19971);
+const PremiumTrialOfferActionSheetKillSwitchExperiment2 = tmp(19987);
+const useNitroFileUploadMarketingEligible = tmp(19989);
+const useEclairMarketingEligible = tmp(19990);
+const useHexagonCampaignExpirySheetEligibility = tmp(19992);
 let closure_10 = ApplicationAccountLinkingConstants.ApplicationAccountLinkingConstants;
-({ PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_HFU_TWO_WEEK_TRIAL_ID, PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_REACTIVATION_TRIAL_ID } = PremiumConstants);
+({ SubscriptionTrials: unpackModuleId, PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_HFU_TWO_WEEK_TRIAL_ID, PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_REACTIVATION_TRIAL_ID } = PremiumConstants);
 const UserSettingsTypes = UserSettingsConstants.UserSettingsTypes;
 const MainViewTooltipActionSheets = "MainViewTooltipActionSheets";
 let cooldownConfig = { cooldownDurationMs: DurationsDefault.Millis.DAY };
@@ -94,12 +95,12 @@ export function useMainViewTooltipActionSheetMap() {
   let tmp8;
   let tmp9;
   let token;
-  const f120865 = () => {
+  const f121208 = () => {
     const items = [, ];
     ({ shouldShowGooglePlayPriceChange: arr[0], priceChangeRecord: arr[1] } = GooglePlayPriceChangeStore);
     return items;
   };
-  const f120867 = () => {
+  const f121210 = () => {
     const items = [ReferralTrialStore.getReferralsRemaining({ bypassFetch: true }), ReferralTrialStore.getRecurringReminderStateId()];
     return items;
   };
@@ -124,8 +125,8 @@ export function useMainViewTooltipActionSheetMap() {
   }
   const items2 = [GooglePlayPriceChangeStore];
   const tmpResult24 = get_initialized;
-  [tmp8, tmp9] = tmpResult24.useStateFromStoresArray(items2, f120865);
-  _slicedToArray(tmpResult24.useStateFromStoresArray(items2, f120865), 2);
+  [tmp8, tmp9] = tmpResult24.useStateFromStoresArray(items2, f121208);
+  _slicedToArray(tmpResult24.useStateFromStoresArray(items2, f121208), 2);
   const tmpResult25 = usePremiumDiscountOffer;
   const premiumDiscountOffer = tmpResult25.usePremiumDiscountOffer();
   const items3 = [ApexExperimentStore];
@@ -139,8 +140,8 @@ export function useMainViewTooltipActionSheetMap() {
   const isEligibleSenderForReferralProgram = tmpResult27.useIsEligibleSenderForReferralProgram(!stateFromStores2);
   const items4 = [ReferralTrialStore];
   const tmpResult28 = get_initialized;
-  [tmp14, tmp15] = tmpResult28.useStateFromStoresArray(items4, f120867);
-  _slicedToArray(tmpResult28.useStateFromStoresArray(items4, f120867), 2);
+  [tmp14, tmp15] = tmpResult28.useStateFromStoresArray(items4, f121210);
+  _slicedToArray(tmpResult28.useStateFromStoresArray(items4, f121210), 2);
   const tmpResult29 = usePremiumTrialOffer;
   const premiumTrialOffer = tmpResult29.usePremiumTrialOffer();
   const PremiumTrialOfferActionSheetKillSwitchExperiment = PremiumTrialOfferActionSheetKillSwitchExperiment2.PremiumTrialOfferActionSheetKillSwitchExperiment;
@@ -259,18 +260,23 @@ export function useMainViewTooltipActionSheetMap() {
       obj10 = {};
     }
     obj6[DISCOUNT_OFFER_ACTION_SHEET] = obj8;
-    let hasItem = null != premiumTrialOffer;
+    let tmp42 = null != premiumTrialOffer;
     const MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET = dismissible_content.DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET;
-    if (hasItem) {
-      hasItem = null == premiumTrialOffer.expiresAt;
+    if (tmp42) {
+      tmp42 = null == premiumTrialOffer.expiresAt;
     }
-    if (hasItem) {
-      hasItem = !enabled;
+    if (tmp42) {
+      tmp42 = !enabled;
     }
-    if (hasItem) {
-      hasItem = set.has(premiumTrialOffer.trialId);
+    if (tmp42) {
+      let hasItem = set.has(premiumTrialOffer.trialId);
+      if (!hasItem) {
+        const isGeneric = premiumTrialOffer.isGeneric && !(premiumTrialOffer.trialId in unpackModuleId);
+        hasItem = isGeneric;
+      }
+      tmp42 = hasItem;
     }
-    const obj11 = { isEligible: hasItem, newSnowflakeId: id1, actionSheetProperties: obj13 };
+    const obj11 = { isEligible: tmp42, newSnowflakeId: id1, actionSheetProperties: obj13 };
     id1 = undefined;
     if (premiumTrialOffer != null) {
       id1 = premiumTrialOffer.id;
@@ -282,16 +288,16 @@ export function useMainViewTooltipActionSheetMap() {
       obj13 = {};
     }
     obj6[MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET] = obj11;
-    let tmp45 = null != mobileBottomSheetCopy;
+    let tmp47 = null != mobileBottomSheetCopy;
     const PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL = dismissible_content.DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL;
-    if (tmp45) {
+    if (tmp47) {
       let dismissibleContent;
       if (surface != null) {
         dismissibleContent = surface.dismissibleContent;
       }
-      tmp45 = dismissibleContent === dismissible_content.DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL;
+      tmp47 = dismissibleContent === dismissible_content.DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL;
     }
-    const obj14 = { isEligible: tmp45, newSnowflakeId: promotionId, actionSheetProperties: obj15 };
+    const obj14 = { isEligible: tmp47, newSnowflakeId: promotionId, actionSheetProperties: obj15 };
     promotionId = undefined;
     if (promotionMarketingSurface != null) {
       promotionId = promotionMarketingSurface.promotionId;
@@ -310,16 +316,16 @@ export function useMainViewTooltipActionSheetMap() {
       promotionId1 = promotionMarketingSurface.promotionId;
     }
     obj6[PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL] = obj14;
-    let tmp51 = null != mobileBottomSheetCopy;
+    let tmp53 = null != mobileBottomSheetCopy;
     const PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL = dismissible_content.DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL;
-    if (tmp51) {
+    if (tmp53) {
       let dismissibleContent1;
       if (surface != null) {
         dismissibleContent1 = surface.dismissibleContent;
       }
-      tmp51 = dismissibleContent1 === dismissible_content.DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL;
+      tmp53 = dismissibleContent1 === dismissible_content.DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL;
     }
-    const obj16 = { isEligible: tmp51, newSnowflakeId: promotionId2, actionSheetProperties: obj17 };
+    const obj16 = { isEligible: tmp53, newSnowflakeId: promotionId2, actionSheetProperties: obj17 };
     promotionId2 = undefined;
     if (promotionMarketingSurface != null) {
       promotionId2 = promotionMarketingSurface.promotionId;
@@ -338,38 +344,38 @@ export function useMainViewTooltipActionSheetMap() {
       promotionId3 = promotionMarketingSurface.promotionId;
     }
     obj6[PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL] = obj16;
-    let tmp57 = tmp37;
+    let tmp59 = tmp37;
     const GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET = dismissible_content.DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET;
     if (null != stateFromStores4) {
-      tmp57 = isGiftCoachmarkAssetReady;
+      tmp59 = isGiftCoachmarkAssetReady;
     }
-    const obj18 = { isEligible: tmp57, newSnowflakeId: stateFromStores3, actionSheetProperties: obj19 };
+    const obj18 = { isEligible: tmp59, newSnowflakeId: stateFromStores3, actionSheetProperties: obj19 };
     obj19 = { coachmarkComponent: stateFromStores4 };
     obj6[GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET] = obj18;
-    let tmp58 = !tmp37;
+    let tmp60 = !tmp37;
     const GIFTING_PROMOTION_REMINDER = dismissible_content.DismissibleContent.GIFTING_PROMOTION_REMINDER;
     if (null != stateFromStores4) {
-      tmp58 = null == stateFromStores5;
+      tmp60 = null == stateFromStores5;
     }
-    let tmp59 = !tmp58;
-    if (tmp59) {
-      let tmp60 = null != stateFromStores3;
-      if (tmp60) {
-        let tmp61 = isDismissed;
-        if (tmp61) {
+    let tmp61 = !tmp60;
+    if (tmp61) {
+      let tmp62 = null != stateFromStores3;
+      if (tmp62) {
+        let tmp63 = isDismissed;
+        if (tmp63) {
           if (enabled2) {
             enabled2 = null != stateFromStores5;
           }
           if (enabled2) {
             enabled2 = isGiftReminderAssetReady;
           }
-          tmp61 = enabled2;
+          tmp63 = enabled2;
         }
-        tmp60 = tmp61;
+        tmp62 = tmp63;
       }
-      tmp59 = tmp60;
+      tmp61 = tmp62;
     }
-    const obj20 = { isEligible: tmp59, newSnowflakeId: stateFromStores3, actionSheetProperties: obj21 };
+    const obj20 = { isEligible: tmp61, newSnowflakeId: stateFromStores3, actionSheetProperties: obj21 };
     obj21 = { coachmarkComponent: stateFromStores5 };
     obj6[GIFTING_PROMOTION_REMINDER] = obj20;
     const obj22 = { isEligible: isEligibleToShowGiftingBadgeCoachmark, actionSheetProperties: {} };
@@ -410,20 +416,20 @@ export function useMainViewTooltipActionSheetMap() {
     }
     const obj34 = { isEligible: stateFromStores2, newSnowflakeId: tmp15, actionSheetProperties: {} };
     obj6[MOBILE_REFERRAL_PROGRAM_BOTTOM_SHEET_ENTRYPOINT] = obj34;
-    let tmp62 = enabled4;
+    let tmp64 = enabled4;
     const BLOONS_TD_BATTLES_ACCOUNT_LINK_UPSELL = dismissible_content.DismissibleContent.BLOONS_TD_BATTLES_ACCOUNT_LINK_UPSELL;
-    if (tmp62) {
-      let tmp63 = null != tmp36;
-      if (tmp63) {
-        let tmp64 = !fetched;
+    if (tmp64) {
+      let tmp65 = null != tmp36;
+      if (tmp65) {
+        let tmp66 = !fetched;
         if (fetched) {
-          tmp64 = null != token;
+          tmp66 = null != token;
         }
-        tmp63 = !tmp64;
+        tmp65 = !tmp66;
       }
-      tmp62 = tmp63;
+      tmp64 = tmp65;
     }
-    const obj35 = { isEligible: tmp62, actionSheetProperties: {} };
+    const obj35 = { isEligible: tmp64, actionSheetProperties: {} };
     obj6[BLOONS_TD_BATTLES_ACCOUNT_LINK_UPSELL] = obj35;
     const obj36 = { isEligible: isExpiredEligible, actionSheetProperties: {} };
     obj6[dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET] = obj36;

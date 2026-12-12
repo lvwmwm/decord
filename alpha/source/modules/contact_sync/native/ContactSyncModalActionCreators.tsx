@@ -1,26 +1,26 @@
-// Module ID: 13693
-// Function ID: 13694
+// Module ID: 13709
+// Function ID: 13710
 // Name: ContactSyncModalActionCreators
-// Dependencies: [5, 7475, 1389, 13694, 13696, 13695, 1071, 6581, 13697, 13699, 1258, 13701, 1113, 5670, 5953, 7415, 5915, 5809, 13702, 2125, 10720, 1091, 13722, 2]
+// Dependencies: [5, 7476, 1389, 13710, 13712, 13711, 1071, 6582, 13713, 13715, 1258, 13717, 1113, 5670, 5953, 7416, 5915, 5809, 13718, 2125, 10728, 1091, 13738, 2]
 // Exports: bulkAddFriendSuggestions, goBackToLanding, handlePhoneVerificationComplete, openContactSyncModal, openContactSyncModalDeeplink, openContactSyncModalOnboarding, refreshContactSyncPermissionStatus, startContactSync, submitPhone, upsellDismissed, verifyPhone, verifyPhoneWithPassword
 
-// Module 13693 (ContactSyncModalActionCreators)
+// Module 13709 (ContactSyncModalActionCreators)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7415 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10720 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13697 */;
-import ContactSyncAnalyticsUtils from "ContactSyncAnalyticsUtils" /* 13699 */;
-import NUFActionCreators from "NUFActionCreators" /* 13722 */;
+import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7416 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13713 */;
+import ContactSyncAnalyticsUtils from "ContactSyncAnalyticsUtils" /* 13715 */;
+import NUFActionCreators from "NUFActionCreators" /* 13738 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import UserStore from "UserStore" /* 1389 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13694 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13696 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13695 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13710 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13712 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13711 */;
 import Constants from "Constants" /* 1071 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6581 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f106405 = (result) => {
+const f106684 = (result) => {
   closure_1_7(result);
 };
 function handleNameInputScreenOrSuggestions() {
@@ -72,7 +72,7 @@ let obj = function _handleNameInputScreenOrSuggestions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp77;
@@ -243,7 +243,7 @@ let obj = function _handleNameInputScreenOrSuggestions() {
               c6 = 0;
             }
             c8 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp77) {
           if (0 === c6) {
@@ -272,7 +272,7 @@ obj = function _handlePhoneVerificationComplete() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -300,7 +300,7 @@ obj = function _handlePhoneVerificationComplete() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp7) {
         c2 = 3;
@@ -324,7 +324,7 @@ obj = function _startContactSync() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -367,7 +367,7 @@ obj = function _startContactSync() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c1 = 3;
@@ -405,7 +405,7 @@ obj = function _bulkAddFriendSuggestions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -503,7 +503,7 @@ obj = function _bulkAddFriendSuggestions() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp64) {
           tmp65 = c4;
           if (0 === c4) {
@@ -532,7 +532,7 @@ obj = function _verifyPhone() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -626,7 +626,7 @@ function closeContactSyncModal(skip) {
     }
     let obj2 = { num_contacts_found: friendsFound, num_contacts_added: friendsAdded };
     const tmp16 = closure_15();
-    const obj3 = flag2(13699);
+    const obj3 = flag2(13715);
     obj3.trackFlowEnd(flag, obj2);
     if (tmp16) {
       onComplete(flag);
@@ -649,7 +649,7 @@ function closeContactSyncModal(skip) {
     const tmp2 = closure_15();
     dependencyMap = tmp2;
     if (!back) {
-      obj = flag2(13699);
+      obj = flag2(13715);
       const obj4 = { num_contacts_found: friendsFound, num_contacts_added: friendsAdded };
       obj.trackFlowEnd(flag2, obj4);
     }
@@ -729,7 +729,7 @@ export function upsellDismissed() {
 export function openContactSyncModal(initialRoutes, FRIENDS_ADD_FRIENDS_MODAL, arg2) {
   obj = ContactSyncUtils;
   const result = obj.checkContactPermissions();
-  result.then(f106405);
+  result.then(f106684);
   const tmp2 = dependencyMap;
   if (null == initialRoutes.initialRoutes) {
     gesture(map1.NORMAL);
@@ -742,7 +742,7 @@ export function openContactSyncModal(initialRoutes, FRIENDS_ADD_FRIENDS_MODAL, a
   }
   const obj3 = { initialRoutes: initialRoutes.initialRoutes, openSettingsSheet: initialRoutes.openSettings, customLandingPage: initialRoutes.customLandingPage };
   const obj4 = ModalActionCreatorsDefault;
-  const pushLazyResult = obj4.pushLazy(asyncRequire(13702, tmp2.paths), obj3, closure_20);
+  const pushLazyResult = obj4.pushLazy(asyncRequire(13718, tmp2.paths), obj3, closure_20);
   pushLazyResult.then(arg2);
 }
 export function openContactSyncModalOnboarding() {
@@ -778,7 +778,7 @@ export function openContactSyncModalDeeplink() {
   obj = {};
   const obj2 = ContactSyncUtils;
   const result = obj2.checkContactPermissions();
-  result.then(f106405);
+  result.then(f106684);
   const tmp2 = dependencyMap;
   if (null == obj.initialRoutes) {
     gesture(map1.NORMAL);
@@ -787,12 +787,12 @@ export function openContactSyncModalDeeplink() {
   tmpResult.trackFlowStart({ location: { page: "Deep Link" } });
   const obj3 = { initialRoutes: obj.initialRoutes, openSettingsSheet: obj.openSettings, customLandingPage: obj.customLandingPage };
   const obj4 = ModalActionCreatorsDefault;
-  const pushLazyResult = obj4.pushLazy(asyncRequire(13702, tmp2.paths), obj3, closure_20);
+  const pushLazyResult = obj4.pushLazy(asyncRequire(13718, tmp2.paths), obj3, closure_20);
   pushLazyResult.then(undefined);
 }
 export function refreshContactSyncPermissionStatus() {
   obj = ContactSyncUtils;
   const result = obj.checkContactPermissions();
-  result.then(f106405);
+  result.then(f106684);
 }
 export { closeContactSyncModal };

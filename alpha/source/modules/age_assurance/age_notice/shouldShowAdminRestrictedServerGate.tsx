@@ -1,16 +1,16 @@
 // Module ID: 5930
 // Function ID: 5931
 // Name: shouldShowAdminRestrictedServerGate
-// Dependencies: [5095, 5109, 5174, 5907, 1071, 5931, 5908, 2]
+// Dependencies: [5097, 5111, 5176, 5907, 1071, 5931, 5908, 2]
 // Exports: getAdminRestrictedServerGateAgeGroup, isAdminRestrictedServerGateChannel, shouldReplaceAgeGateModalWithAdminRestrictedServerGate, shouldShowAdminRestrictedServerGate
 
 // Module 5930 (shouldShowAdminRestrictedServerGate)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 5907 */;
 import AgeGroup from "AgeGroup" /* 5931 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

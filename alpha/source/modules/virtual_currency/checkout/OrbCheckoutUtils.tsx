@@ -1,12 +1,12 @@
-// Module ID: 7759
-// Function ID: 7760
+// Module ID: 7760
+// Function ID: 7761
 // Name: OrbCheckoutUtils
 // Dependencies: [1071, 1073, 1113, 5917, 6037, 2]
 // Exports: getOrbCheckoutDisclaimerMessage, getOrbPriceFromPrices, resolveOrbCheckoutErrorMessage
 
-// Module 7759 (OrbCheckoutUtils)
+// Module 7760 (OrbCheckoutUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import intl6 from "intl" /* 1113 */;
+import intl7 from "intl" /* 1113 */;
 import BillingError from "BillingError" /* 5917 */;
 import payments_OrderActionCreators from "payments/OrderActionCreators" /* 6037 */;
 import Constants from "Constants" /* 1071 */;
@@ -47,15 +47,15 @@ export function getOrbPriceFromPrices(prices, isPremiumResult) {
 }
 export function getOrbCheckoutDisclaimerMessage(skuId) {
   let intl2;
-  const intl = intl6.intl;
+  const intl = intl7.intl;
   const format = intl.format;
-  const obj = { buyButtonLabel: intl2.string(intl6.t["zLch/S"]), paidServiceTermURL: null, virtualGoodsURL: null };
-  const v5qdUrO = intl6.t["5qdUrO"];
-  intl2 = intl6.intl;
+  const obj = { buyButtonLabel: intl2.string(intl7.t["zLch/S"]), paidServiceTermURL: null, virtualGoodsURL: null };
+  const v5qdUrO = intl7.t["5qdUrO"];
+  intl2 = intl7.intl;
   ({ PAID_TERMS: obj.paidServiceTermURL, PAID_TERMS_VIRTUAL_GOODS: obj.virtualGoodsURL } = _false);
   const formatResult = format(v5qdUrO, obj);
-  const intl3 = intl6.intl;
-  let stringResult = intl3.string(intl6.t["Sxed/G"]);
+  const intl3 = intl7.intl;
+  let stringResult = intl3.string(intl7.t["Sxed/G"]);
   if (skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const intl5 = tmp(1113).intl;
     stringResult = intl5.string(tmp(1113).t.APcKRo);
@@ -66,35 +66,39 @@ export function getOrbCheckoutDisclaimerMessage(skuId) {
   const items = [formatResult, " ", stringResult];
   return items;
 }
-export function resolveOrbCheckoutErrorMessage(orbRedemptionError, reason_code) {
-  if (null == orbRedemptionError) {
-    return null;
-  } else if (orbRedemptionError.code === BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION) {
-    return orbRedemptionError.message;
-  } else {
-    let stringResult;
-    if (orbRedemptionError instanceof payments_OrderActionCreators.OrderSigningFailedWithConstraintsError) {
-      const orbCheckoutErrorMessage = orbRedemptionError.getOrbCheckoutErrorMessage(reason_code);
-      if (null != orbCheckoutErrorMessage) {
-        return orbCheckoutErrorMessage;
+export function resolveOrbCheckoutErrorMessage(orbRedemptionError, blockingConstraintMessage) {
+  let intl6;
+  let tmp = null;
+  if (null != orbRedemptionError) {
+    let message;
+    if (orbRedemptionError.code === BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION) {
+      message = orbRedemptionError.message;
+    } else if (orbRedemptionError instanceof payments_OrderActionCreators.OrderSigningFailedWithConstraintsError) {
+      let userFacingMessage = blockingConstraintMessage;
+      if (null == blockingConstraintMessage) {
+        const getUserFacingMessage = orbRedemptionError.getUserFacingMessage;
+        const obj = { fallbackMessage: intl6.string(intl7.t.fqJZ11) };
+        intl6 = tmp2(1113).intl;
+        userFacingMessage = getUserFacingMessage(obj);
       }
-    }
-    if (orbRedemptionError instanceof payments_OrderActionCreators.OrderProcessingPendingError) {
-      const intl5 = tmp4(1113).intl;
-      stringResult = intl5.string(tmp4(1113).t["ZF+8W4"]);
+      message = userFacingMessage;
+    } else if (orbRedemptionError instanceof payments_OrderActionCreators.OrderProcessingPendingError) {
+      const intl5 = tmp2(1113).intl;
+      message = intl5.string(tmp2(1113).t["ZF+8W4"]);
     } else if (orbRedemptionError.code === BillingError.ErrorCodes.VIRTUAL_CURRENCY_INSUFFICIENT_BALANCE) {
-      const intl4 = tmp4(1113).intl;
-      stringResult = intl4.string(tmp4(1113).t.keFvXM);
+      const intl4 = tmp2(1113).intl;
+      message = intl4.string(tmp2(1113).t.keFvXM);
     } else if (orbRedemptionError.code === BillingError.ErrorCodes.ALREADY_PURCHASED) {
-      const intl3 = tmp4(1113).intl;
-      stringResult = intl3.string(tmp4(1113).t.m371Mx);
+      const intl3 = tmp2(1113).intl;
+      message = intl3.string(tmp2(1113).t.m371Mx);
     } else if (orbRedemptionError.code === BillingError.ErrorCodes.BILLING_ORDER_NOT_SIGNABLE) {
-      const intl2 = tmp4(1113).intl;
-      stringResult = intl2.string(tmp4(1113).t.ZHgEG7);
+      const intl2 = tmp2(1113).intl;
+      message = intl2.string(tmp2(1113).t.ZHgEG7);
     } else {
-      const intl = tmp4(1113).intl;
-      stringResult = intl.string(tmp4(1113).t.fqJZ11);
+      const intl = tmp2(1113).intl;
+      message = intl.string(tmp2(1113).t.fqJZ11);
     }
-    return stringResult;
+    tmp = message;
   }
+  return tmp;
 }

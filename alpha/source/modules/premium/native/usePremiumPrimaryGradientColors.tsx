@@ -1,10 +1,10 @@
-// Module ID: 10412
-// Function ID: 10413
+// Module ID: 10419
+// Function ID: 10420
 // Name: usePremiumPrimaryGradientColors
 // Dependencies: [5753, 575, 2]
 // Exports: default
 
-// Module 10412 (usePremiumPrimaryGradientColors)
+// Module 10419 (usePremiumPrimaryGradientColors)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5753 */;
 import size from "module_2" /* 2 */;

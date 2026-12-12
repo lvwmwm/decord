@@ -1,25 +1,25 @@
-// Module ID: 19397
-// Function ID: 19398
+// Module ID: 19440
+// Function ID: 19441
 // Name: ConjureClarificationEntityPicker
-// Dependencies: [19, 5172, 5113, 21, 19142, 6947, 6856, 19219, 6707, 5671, 10832, 19236, 19398, 19093, 19399, 504, 7736, 11641, 1113, 4381, 19118, 2]
+// Dependencies: [19, 5174, 5115, 21, 19189, 6948, 6857, 19266, 6708, 5671, 10841, 19283, 19441, 19135, 19442, 504, 7737, 10881, 1113, 4381, 19165, 2]
 // Exports: default
 
-// Module 19397 (ConjureClarificationEntityPicker)
+// Module 19440 (ConjureClarificationEntityPicker)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import TableRow2 from "TableRow" /* 6856 */;
-import TableRowGroup2 from "TableRowGroup" /* 6947 */;
-import ConjureUtils from "ConjureUtils" /* 7736 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10832 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11641 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19118 */;
-import ConjureClarification from "ConjureClarification" /* 19219 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19236 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import TableRowGroup2 from "TableRowGroup" /* 6948 */;
+import ConjureUtils from "ConjureUtils" /* 7737 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10841 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10881 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19165 */;
+import ConjureClarification from "ConjureClarification" /* 19266 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19283 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -90,7 +90,7 @@ function ProjectPicker(arg0) {
       name = first.name;
     }
     if (name == null) {
-      const tmp4Result = tmp4(19219);
+      const tmp4Result = tmp4(19266);
       name = tmp4Result.clarificationPickerPlaceholder("project", false);
     }
     let obj = { hasIcons: false, children: null };

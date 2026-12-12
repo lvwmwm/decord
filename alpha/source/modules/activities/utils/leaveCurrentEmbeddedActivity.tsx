@@ -1,12 +1,12 @@
-// Module ID: 9909
-// Function ID: 9910
+// Module ID: 9916
+// Function ID: 9917
 // Name: leaveCurrentEmbeddedActivity
-// Dependencies: [5090, 9910, 2]
+// Dependencies: [5092, 9917, 2]
 // Exports: leaveCurrentEmbeddedActivity
 
-// Module 9909 (leaveCurrentEmbeddedActivity)
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9910 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+// Module 9916 (leaveCurrentEmbeddedActivity)
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9917 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/activities/utils/leaveCurrentEmbeddedActivity.tsx");

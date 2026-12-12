@@ -1,17 +1,17 @@
-// Module ID: 19812
-// Function ID: 19813
+// Module ID: 19859
+// Function ID: 19860
 // Name: MessageRequestPreview
-// Dependencies: [19, 17, 5184, 1071, 21, 5242, 5846, 575, 13610, 504, 1258, 1113, 8587, 6555, 1188, 2]
+// Dependencies: [19, 17, 5186, 1071, 21, 5244, 5846, 575, 13626, 504, 1258, 1113, 8592, 6555, 1188, 2]
 
-// Module 19812 (MessageRequestPreview)
+// Module 19859 (MessageRequestPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import TextStyles_mod from "TextStyles" /* 5846 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
   channel = channel.channel;
   const style = channel.style;
   const tmp = closure_9();
-  let obj = channel(13610);
+  let obj = channel(13626);
   const messageRequestPreview = obj.useMessageRequestPreview(channel);
   const message = messageRequestPreview.message;
   ({ loaded, error } = messageRequestPreview);
@@ -91,7 +91,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
       }
       if (null != content) {
         if ("" !== message.content) {
-          const content1 = message(8587)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
+          const content1 = message(8592)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
           const _Array = Array;
           if (!Array.isArray(content1)) {
             flag = true;

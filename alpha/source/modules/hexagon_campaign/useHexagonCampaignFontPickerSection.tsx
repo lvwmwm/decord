@@ -1,13 +1,13 @@
-// Module ID: 17483
-// Function ID: 17484
+// Module ID: 17521
+// Function ID: 17522
 // Name: useHexagonCampaignFontPickerSection
-// Dependencies: [19, 5267, 1398, 17480, 5271, 16565, 6109, 2]
+// Dependencies: [19, 5269, 1398, 17518, 5273, 16594, 6109, 2]
 // Exports: useHexagonCampaignFontPickerSection
 
-// Module 17483 (useHexagonCampaignFontPickerSection)
+// Module 17521 (useHexagonCampaignFontPickerSection)
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
 import react from "react" /* 19 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5267 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -27,9 +27,9 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
     flag = false;
   }
   let visibleFontOrder;
-  const obj2 = visibleFontOrder(17480);
+  const obj2 = visibleFontOrder(17518);
   visibleFontOrder = obj2.useVisibleFontOrder({ includeCampaignFonts: true });
-  const obj4 = visibleFontOrder(5271);
+  const obj4 = visibleFontOrder(5273);
   const hexagonCampaignPerkAvailability = obj4.useHexagonCampaignPerkAvailability(constants.DISPLAY_NAME_STYLE, DisplayNameStylesFontPickerSheet);
   let hasItem = hexagonCampaignPerkAvailability === constants2.SELECTABLE;
   if (!hasItem) {
@@ -44,11 +44,11 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
   if (hasItem) {
     hasItem = visibleFontOrder.includes(closure_3);
   }
-  const useTrackHexagonCampaignContentViewed = visibleFontOrder(16565).useTrackHexagonCampaignContentViewed;
-  visibleFontOrder(16565);
+  const useTrackHexagonCampaignContentViewed = visibleFontOrder(16594).useTrackHexagonCampaignContentViewed;
+  visibleFontOrder(16594);
   const DISPLAY_NAME_STYLES_SETTINGS = tmp(6109).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
   let tmp8 = hasItem;
-  const FONT_PICKER = tmp(16565).HexagonCampaignContentSurface.FONT_PICKER;
+  const FONT_PICKER = tmp(16594).HexagonCampaignContentSurface.FONT_PICKER;
   if (hasItem) {
     tmp8 = !isTryItOut;
   }

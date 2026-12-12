@@ -1,10 +1,10 @@
-// Module ID: 19828
-// Function ID: 19829
+// Module ID: 19875
+// Function ID: 19876
 // Name: SpamMessageList
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 1113, 13456, 5953, 5802, 5809, 13448, 1258, 6865, 19810, 1188, 14916, 16972, 8247, 1634, 19819, 19829, 19817, 5771, 5998, 6003, 19820, 7626, 1381, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1113, 13472, 5953, 5802, 5809, 13464, 1258, 6866, 19857, 1188, 14935, 17003, 8252, 1634, 19866, 19876, 19864, 5771, 5998, 6003, 19867, 7627, 1381, 5762, 2]
 // Exports: default
 
-// Module 19828 (SpamMessageList)
+// Module 19875 (SpamMessageList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -15,7 +15,7 @@ import MetricEvents from "MetricEvents" /* 6003 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,21 +1,21 @@
-// Module ID: 17502
-// Function ID: 17503
+// Module ID: 17540
+// Function ID: 17541
 // Name: TypingIndicatorSetting
-// Dependencies: [19, 1071, 21, 17503, 16754, 5074, 16753, 5071, 11869, 1113, 4383, 17504, 17506, 2]
+// Dependencies: [19, 1071, 21, 17541, 16783, 5076, 16782, 5073, 11882, 1113, 4383, 17542, 17544, 2]
 
-// Module 17502 (TypingIndicatorSetting)
+// Module 17540 (TypingIndicatorSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4383 from "module_4383" /* 4383 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5071 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16753 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17503 */;
-import ChatDotsIcon from "ChatDotsIcon" /* 17504 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16782 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17541 */;
+import ChatDotsIcon from "ChatDotsIcon" /* 17542 */;
 import react from "react" /* 19 */;
-import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16754 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16783 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,7 +50,7 @@ let obj = {
   usePreNavigationAction() {
     let closure_2;
     let enabled;
-    let obj = enabled(17503);
+    let obj = enabled(17541);
     enabled = obj.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
     const tmp = closure_5();
     let closure_1 = tmp;

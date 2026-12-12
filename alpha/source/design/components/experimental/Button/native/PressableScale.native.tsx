@@ -1,10 +1,10 @@
-// Module ID: 9168
-// Function ID: 9169
+// Module ID: 9173
+// Function ID: 9174
 // Name: PressableScale
 // Dependencies: [109, 19, 17, 21, 1659, 5782, 2]
 // Exports: PressableScale
 
-// Module 9168 (PressableScale)
+// Module 9173 (PressableScale)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;

@@ -1,12 +1,12 @@
 // Module ID: 5564
 // Function ID: 5565
 // Name: GoLiveQualityManager
-// Dependencies: [5477, 3, 5085, 2]
+// Dependencies: [5475, 3, 5087, 2]
 
 // Module 5564 (GoLiveQualityManager)
 import LoggerDefault from "Logger" /* 3 */;
-import Timers from "Timers" /* 5085 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5477 */;
+import Timers from "Timers" /* 5087 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5475 */;
 import size from "module_2" /* 2 */;
 
 let logger;

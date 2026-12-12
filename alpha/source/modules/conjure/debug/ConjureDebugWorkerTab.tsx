@@ -1,15 +1,15 @@
-// Module ID: 19490
-// Function ID: 19491
+// Module ID: 19533
+// Function ID: 19534
 // Name: ConjureDebugWorkerTab
-// Dependencies: [19, 21, 19491, 1113, 4381, 19486, 19487, 19492, 2]
+// Dependencies: [19, 21, 19534, 1113, 4381, 19529, 19530, 19535, 2]
 // Exports: default
 
-// Module 19490 (ConjureDebugWorkerTab)
+// Module 19533 (ConjureDebugWorkerTab)
 import intl16 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19486 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19487 */;
-import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19491 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19529 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19530 */;
+import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19534 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ function EnvSection(title) {
   const DebugSection = debug_ConjureDebugPrimitives.DebugSection;
   if (items.length <= 0) {
     const obj4 = { children: intl.string(_modDef4381.umcjif) };
-    const DebugNote = tmp8(19491).DebugNote;
+    const DebugNote = tmp8(19534).DebugNote;
     intl = tmp8(1113).intl;
     items = tmp7(DebugNote, obj4);
   }
@@ -98,7 +98,7 @@ function BotEnvBlock(arg0) {
     }
     const items = [React3(DebugStatRow2, obj3), , , , ];
     const obj7 = { label: intl3.string(_modDef4381["z1dh+F"]), value: tmp9Result.formatCount(bot.events_received), hint: combined };
-    const DebugStatRow3 = tmp9(19491).DebugStatRow;
+    const DebugStatRow3 = tmp9(19534).DebugStatRow;
     intl3 = tmp9(1113).intl;
     combined = undefined;
     tmp9Result = ConjureDebugFormat;
@@ -112,12 +112,12 @@ function BotEnvBlock(arg0) {
     }
     items[1] = React3(DebugStatRow3, obj7);
     const obj8 = { label: intl4.string(_modDef4381.Iz5GnJ), value: tmp9Result7.formatCount(bot.guild_count) };
-    const DebugStatRow4 = tmp9(19491).DebugStatRow;
+    const DebugStatRow4 = tmp9(19534).DebugStatRow;
     intl4 = tmp9(1113).intl;
     tmp9Result7 = ConjureDebugFormat;
     items[2] = React3(DebugStatRow4, obj8);
     const obj9 = { label: intl5.string(_modDef4381["7UqtNv"]), value: tmp9Result8.formatCount(bot.reconnects), hint: formatToPlainString2Result };
-    const DebugStatRow5 = tmp9(19491).DebugStatRow;
+    const DebugStatRow5 = tmp9(19534).DebugStatRow;
     intl5 = tmp9(1113).intl;
     formatToPlainString2Result = undefined;
     tmp9Result8 = ConjureDebugFormat;
@@ -135,7 +135,7 @@ function BotEnvBlock(arg0) {
     let tmp8Result = null;
     if (bot.dispatch_errors > 0) {
       const obj11 = { label: intl7.string(_modDef4381["x3+JXJ"]), value: tmp9Result10.formatCount(bot.dispatch_errors), critical: true };
-      const DebugStatRow6 = tmp9(19491).DebugStatRow;
+      const DebugStatRow6 = tmp9(19534).DebugStatRow;
       intl7 = tmp9(1113).intl;
       tmp9Result10 = ConjureDebugFormat;
       tmp8Result = tmp8(DebugStatRow6, obj11);
@@ -208,13 +208,13 @@ function RuntimeEnvBlock(env) {
   const runtime = env.runtime;
   let obj = { children: items };
   let obj2 = { label: formatToPlainString(v92gVTm, obj3), value: obj5.formatCount(runtime.connections) };
-  let DebugStatRow = env(19491).DebugStatRow;
+  let DebugStatRow = env(19534).DebugStatRow;
   let intl = env(1113).intl;
   formatToPlainString = intl.formatToPlainString;
   obj3 = { env: obj4.debugEnvLabel(env) };
   v92gVTm = _modDef4381["92gVTm"];
-  obj4 = env(19486);
-  obj5 = env(19487);
+  obj4 = env(19529);
+  obj5 = env(19530);
   items = [closure_4(DebugStatRow, obj2), ];
   const schedules = runtime.schedules;
   items[1] = schedules.map((id) => {
@@ -333,11 +333,11 @@ function EnvMetricsSection(arg0) {
       if (metrics.cpu_ms_total > 0) {
         const obj6 = { children: items1 };
         const obj7 = { label: intl4.string(_modDef4381.LEJ5r3), used: metrics.cpu_ms_max, max: limits.cpu_ms_per_request, formatValue: ConjureDebugFormat.formatMs };
-        const DebugMeter = tmp10(19491).DebugMeter;
+        const DebugMeter = tmp10(19534).DebugMeter;
         intl4 = tmp10(1113).intl;
         items1 = [React3(DebugMeter, obj7), ];
         const obj8 = { label: intl5.string(_modDef4381.mSKImM), value: tmp10Result.formatMs(metrics.cpu_ms_total / metrics.requests), hint: formatToPlainString(JqMU05, obj9) };
-        const DebugStatRow2 = tmp10(19491).DebugStatRow;
+        const DebugStatRow2 = tmp10(19534).DebugStatRow;
         intl5 = tmp10(1113).intl;
         tmp10Result = ConjureDebugFormat;
         const intl6 = tmp10(1113).intl;
@@ -350,7 +350,7 @@ function EnvMetricsSection(arg0) {
         tmp = tmp9(hasOwnProperty, obj6);
       } else {
         const obj = { label: intl.string(_modDef4381.LEJ5r3), value: intl2.string(_modDef4381["2Ekb2b"]), hint: intl3.string(_modDef4381.G0aq7i) };
-        const DebugStatRow = tmp10(19491).DebugStatRow;
+        const DebugStatRow = tmp10(19534).DebugStatRow;
         intl = tmp10(1113).intl;
         intl2 = tmp10(1113).intl;
         intl3 = tmp10(1113).intl;
@@ -362,7 +362,7 @@ function EnvMetricsSection(arg0) {
         tmp12Result = null;
         if (metrics.wall_ms_total > 0) {
           const obj10 = { label: intl7.string(_modDef4381.xvmL1D), value: tmp10Result9.formatMs(metrics.wall_ms_total) };
-          const DebugStatRow3 = tmp10(19491).DebugStatRow;
+          const DebugStatRow3 = tmp10(19534).DebugStatRow;
           intl7 = tmp10(1113).intl;
           tmp10Result9 = ConjureDebugFormat;
           tmp12Result = tmp12(DebugStatRow3, obj10);
@@ -372,14 +372,14 @@ function EnvMetricsSection(arg0) {
       let tmp12Result3 = null;
       if (metrics.exceeded_cpu > 0) {
         const obj11 = { label: intl8.string(_modDef4381["4sQYwH"]), value: tmp10Result10.formatCount(metrics.exceeded_cpu), critical: true };
-        const DebugStatRow4 = tmp10(19491).DebugStatRow;
+        const DebugStatRow4 = tmp10(19534).DebugStatRow;
         intl8 = tmp10(1113).intl;
         tmp10Result10 = ConjureDebugFormat;
         tmp12Result3 = tmp12(DebugStatRow4, obj11);
       }
       items[4] = tmp12Result3;
       const obj12 = { label: intl9.string(_modDef4381.bQenOy), value: tmp10Result11.formatCount(metrics.exceeded_memory), critical: metrics.exceeded_memory > 0, hint: formatToPlainString2(v5jIZwv, obj13) };
-      const DebugStatRow5 = tmp10(19491).DebugStatRow;
+      const DebugStatRow5 = tmp10(19534).DebugStatRow;
       intl9 = tmp10(1113).intl;
       tmp10Result11 = ConjureDebugFormat;
       const intl10 = tmp10(1113).intl;
@@ -391,7 +391,7 @@ function EnvMetricsSection(arg0) {
       let tmp12Result4 = null;
       if (null != metrics.build) {
         const obj14 = { label: intl11.string(_modDef4381.xgpn4Y), value: tmp10Result12.shortBuildLabel(metrics.build) };
-        const DebugStatRow6 = tmp10(19491).DebugStatRow;
+        const DebugStatRow6 = tmp10(19534).DebugStatRow;
         intl11 = tmp10(1113).intl;
         tmp10Result12 = ConjureDebugFormat;
         tmp12Result4 = tmp12(DebugStatRow6, obj14);
@@ -427,10 +427,10 @@ function StorageSection(status) {
     items1 = items;
   } else {
     let obj = { key: "preview", label: obj2.debugEnvLabel("preview"), metrics: tmp };
-    obj2 = limits(19486);
+    obj2 = limits(19529);
     items1 = [obj, ];
     let obj5 = { key: "stable", label: obj4.debugEnvLabel("stable"), metrics: stable };
-    obj4 = limits(19486);
+    obj4 = limits(19529);
     items1[1] = obj5;
     tmp4 = limits;
   }
@@ -486,7 +486,7 @@ function StorageSection(status) {
       return tmp18Result;
     })
   };
-  const DebugSection = tmp4(19491).DebugSection;
+  const DebugSection = tmp4(19534).DebugSection;
   intl2 = tmp4(1113).intl;
   return closure_4(DebugSection, obj6);
 }
@@ -594,14 +594,14 @@ export default function ConjureDebugWorkerTab(status) {
     let tmp4Result8 = null;
     if (null != status.analytics) {
       const obj8 = { analytics: status.analytics };
-      tmp4Result8 = tmp4(tmp2(19492).ConjureDebugWorkerAnalyticsSection, obj8);
+      tmp4Result8 = tmp4(tmp2(19535).ConjureDebugWorkerAnalyticsSection, obj8);
     }
     items1[7] = tmp4Result8;
     const obj9 = { title: intl7.string(_modDef4381.fQMpFp), children: items2 };
-    const DebugSection = tmp2(19491).DebugSection;
+    const DebugSection = tmp2(19534).DebugSection;
     intl7 = tmp2(1113).intl;
     const obj10 = { label: tmp2Result.debugEnvLabel("preview"), value: str3 };
-    const DebugStatRow = tmp2(19491).DebugStatRow;
+    const DebugStatRow = tmp2(19534).DebugStatRow;
     let str2 = "\u2014";
     str3 = "\u2014";
     tmp2Result = ConjureDebugLabels;
@@ -611,7 +611,7 @@ export default function ConjureDebugWorkerTab(status) {
     }
     items2 = [React3(DebugStatRow, obj10), ];
     const obj11 = { label: tmp2Result5.debugEnvLabel("stable"), value: str2 };
-    const DebugStatRow2 = tmp2(19491).DebugStatRow;
+    const DebugStatRow2 = tmp2(19534).DebugStatRow;
     tmp2Result5 = ConjureDebugLabels;
     if (null != status.deployments.stable_build) {
       const tmp2Result6 = ConjureDebugFormat;

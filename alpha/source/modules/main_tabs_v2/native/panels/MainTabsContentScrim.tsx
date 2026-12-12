@@ -1,15 +1,15 @@
-// Module ID: 18960
-// Function ID: 18961
+// Module ID: 19000
+// Function ID: 19001
 // Name: MainTabsContentScrim
-// Dependencies: [17, 21, 5242, 575, 1659, 2]
+// Dependencies: [17, 21, 5244, 575, 1659, 2]
 // Exports: MainTabsContentScrim
 
-// Module 18960 (MainTabsContentScrim)
+// Module 19000 (MainTabsContentScrim)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

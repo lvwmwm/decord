@@ -1,19 +1,19 @@
-// Module ID: 18460
-// Function ID: 18461
+// Module ID: 18500
+// Function ID: 18501
 // Name: DirectoryChannel
-// Dependencies: [19, 5091, 5172, 5799, 6101, 21, 5242, 575, 563, 1099, 10674, 18373, 9257, 2]
+// Dependencies: [19, 5093, 5174, 5799, 6101, 21, 5244, 575, 563, 1099, 10682, 18411, 9262, 2]
 
-// Module 18460 (DirectoryChannel)
+// Module 18500 (DirectoryChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10674 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import createStyles from "createStyles" /* 5242 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -54,9 +54,9 @@ const memoResult = react.memo(function DirectoryChannel(guildId) {
   let tmp7 = null;
   if (null != stateFromStores) {
     const obj3 = { channel: stateFromStores };
-    id(18373);
+    id(18411);
     const obj4 = { selected };
-    tmp7 = <tmp10 onPress={callback} onLongPress={tmp6} style={tmp.container} accessible accessibilityRole="button" accessibilityLabel={id(9257)(obj3)} accessibilityState={obj4} channel={stateFromStores} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
+    tmp7 = <tmp10 onPress={callback} onLongPress={tmp6} style={tmp.container} accessible accessibilityRole="button" accessibilityLabel={id(9262)(obj3)} accessibilityState={obj4} channel={stateFromStores} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
   }
   return tmp7;
 });

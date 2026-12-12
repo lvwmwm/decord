@@ -1,25 +1,25 @@
-// Module ID: 17726
-// Function ID: 17727
+// Module ID: 17764
+// Function ID: 17765
 // Name: CacheActionsSetting
-// Dependencies: [5, 32, 19, 5816, 21, 5671, 5953, 5975, 1113, 504, 5066, 17727, 7708, 7651, 6947, 6856, 12436, 17731, 17728, 10964, 6701, 17732, 5982, 11869, 2]
+// Dependencies: [5, 32, 19, 5816, 21, 5671, 5953, 5975, 1113, 504, 5068, 17765, 7709, 7652, 6948, 6857, 12451, 17769, 17766, 10977, 6702, 17770, 5982, 11882, 2]
 
-// Module 17726 (CacheActionsSetting)
+// Module 17764 (CacheActionsSetting)
 import react from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
 import BrowserManager from "BrowserManager" /* 5982 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17727 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 17728 */;
-import CacheActionCreators from "CacheActionCreators" /* 17731 */;
-import FileWarningIcon from "FileWarningIcon" /* 17732 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17765 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 17766 */;
+import CacheActionCreators from "CacheActionCreators" /* 17769 */;
+import FileWarningIcon from "FileWarningIcon" /* 17770 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -29,14 +29,14 @@ let metroImportDefault;
 let tmp;
 let tmp10;
 const intl6 = tmp(1113);
-const ActivityIndicator_ActivityIndicator = tmp(6701);
-const TableRow4 = tmp(6856);
-const TableRowGroup2 = tmp(6947);
-const BottomSheetTitleHeader2 = tmp(7651);
-const ActionSheet2 = tmp(7708);
-const FileIcon = tmp(10964);
-const FileUpIcon = tmp(12436);
-const CacheActionsDiskUsageSectionDefault = tmp10(17727);
+const ActivityIndicator_ActivityIndicator = tmp(6702);
+const TableRow4 = tmp(6857);
+const TableRowGroup2 = tmp(6948);
+const BottomSheetTitleHeader2 = tmp(7652);
+const ActionSheet2 = tmp(7709);
+const FileIcon = tmp(10977);
+const FileUpIcon = tmp(12451);
+const CacheActionsDiskUsageSectionDefault = tmp10(17765);
 function handleCacheActionPress(text) {
   const obj = ToastActionCreatorsDefault;
   const obj2 = { text, icon: CircleInformationIcon.CircleInformationIcon };
@@ -92,7 +92,7 @@ function CacheActionsActionSheet() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -124,7 +124,7 @@ function CacheActionsActionSheet() {
             const intl = closure_128_0(closure_128_2[8]).intl;
             closure_128_10(intl.string(closure_128_0(closure_128_2[8]).t.GgUIfl));
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp14) {
           c2 = 3;
@@ -170,7 +170,7 @@ function CacheActionsActionSheet() {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -206,7 +206,7 @@ function CacheActionsActionSheet() {
             const intl = closure_128_0(closure_128_2[8]).intl;
             closure_128_10(intl.string(closure_128_0(closure_128_2[8]).t["23xR5w"]));
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           c2 = 3;

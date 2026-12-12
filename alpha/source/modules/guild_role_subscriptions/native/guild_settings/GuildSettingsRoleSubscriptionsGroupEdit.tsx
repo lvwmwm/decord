@@ -1,14 +1,14 @@
-// Module ID: 20875
-// Function ID: 20876
+// Module ID: 20920
+// Function ID: 20921
 // Name: GuildSettingsRoleSubscriptionsGroupEdit
-// Dependencies: [5, 32, 19, 17, 1366, 21, 1506, 17349, 20876, 20809, 7352, 20877, 12, 6884, 7914, 1113, 5952, 575, 20879, 20883, 20888, 2]
+// Dependencies: [5, 32, 19, 17, 1366, 21, 1506, 17386, 20921, 20854, 7353, 20922, 12, 6885, 7919, 1113, 5952, 575, 20924, 20928, 20933, 2]
 // Exports: default
 
-// Module 20875 (GuildSettingsRoleSubscriptionsGroupEdit)
+// Module 20920 (GuildSettingsRoleSubscriptionsGroupEdit)
 import react_native from "react-native" /* 17 */;
 import ApplicationConstants from "ApplicationConstants" /* 1366 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20888 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20933 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -110,7 +110,7 @@ function GuildSettingsRoleSubscriptionsGroupEditInner(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -165,7 +165,7 @@ function GuildSettingsRoleSubscriptionsGroupEditInner(guildId) {
           closure_128_5(null);
         }
         c2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp16) {
         c2 = 3;
         throw tmp16;

@@ -1,18 +1,18 @@
-// Module ID: 19805
-// Function ID: 19806
+// Module ID: 19852
+// Function ID: 19853
 // Name: modal/ModalScreen
-// Dependencies: [109, 19, 17, 1071, 21, 5242, 575, 7325, 5199, 19806, 11981, 5809, 5769, 1266, 9753, 16528, 1381, 19203, 2]
+// Dependencies: [109, 19, 17, 1071, 21, 5244, 575, 7326, 5201, 19853, 11997, 5809, 5769, 1266, 9759, 16557, 1381, 19250, 2]
 // Exports: default
 
-// Module 19805 (modal/ModalScreen)
+// Module 19852 (modal/ModalScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7325 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -24,7 +24,7 @@ let metroRequire;
 let tmp;
 const useTrackImpressionDefault = tmp(5769);
 const ModalActionCreatorsDefault = tmp(5809);
-const useAppFrameDefault = tmp(11981);
+const useAppFrameDefault = tmp(11997);
 let closure_3 = ["impressionName", "impressionProperties"];
 ({ View: metroRequire, StyleSheet: metroImportDefault } = react_native);
 const NOOP = Constants.NOOP;
@@ -55,14 +55,14 @@ export default function Modal(route) {
   const presentation = params.presentation;
   let isIpadOSResult = useIsWindowLargeDefault();
   if (isIpadOSResult) {
-    let obj = modal(5199);
+    let obj = modal(5201);
     isIpadOSResult = obj.isIpadOS();
   }
   if (isIpadOSResult) {
     isIpadOSResult = "modal" === presentation;
   }
   if (!isIpadOSResult) {
-    const obj2 = modal(19806);
+    const obj2 = modal(19853);
     isIpadOSResult = obj2.shouldExcludeSafeAreaForModalKey(modal.key);
   }
   const obj3 = { enabled: !isIpadOSResult };
@@ -130,7 +130,7 @@ export default function Modal(route) {
   items1 = [tmp7.content, styles.content];
   const obj8 = { style: items2, collapsable: null == styles.container, children: null };
   items2 = [tmp7.content, styles.body];
-  SafeAreaProvider = tmp12(16528).SafeAreaProvider;
+  SafeAreaProvider = tmp12(16557).SafeAreaProvider;
   const createElement = obj5.createElement;
   const modal2 = modal.modal;
   const merged = Object.assign(tmp9);
@@ -143,7 +143,7 @@ export default function Modal(route) {
   items3[1] = tmp18Result;
   items4 = [closure_10(closure_6, obj7), ];
   const tmp12Result = modal(1381);
-  items4[1] = tmp12Result.isIOS() && closure_9(modal(19203).PortalKeyboardRenderer, { portal: false });
-  tmp12Result.isIOS() && closure_9(modal(19203).PortalKeyboardRenderer, { portal: false });
+  items4[1] = tmp12Result.isIOS() && closure_9(modal(19250).PortalKeyboardRenderer, { portal: false });
+  tmp12Result.isIOS() && closure_9(modal(19250).PortalKeyboardRenderer, { portal: false });
   return closure_9(closure_6, obj6);
 };

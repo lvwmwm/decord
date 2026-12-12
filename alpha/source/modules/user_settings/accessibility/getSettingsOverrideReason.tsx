@@ -1,14 +1,14 @@
-// Module ID: 17474
-// Function ID: 17475
+// Module ID: 17512
+// Function ID: 17513
 // Name: getSettingsOverrideReason
-// Dependencies: [5067, 1081, 1113, 4543, 504, 2]
+// Dependencies: [5069, 1081, 1113, 4543, 504, 2]
 // Exports: default, useIsSettingLockedByOverride, useSettingsOverrideReason
 
-// Module 17474 (getSettingsOverrideReason)
+// Module 17512 (getSettingsOverrideReason)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef4543 from "module_4543" /* 4543 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5067 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5069 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

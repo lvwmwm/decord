@@ -1,22 +1,22 @@
-// Module ID: 15633
-// Function ID: 15634
+// Module ID: 15655
+// Function ID: 15656
 // Name: ContentInventoryActivityStore
-// Dependencies: [5091, 5623, 5447, 8982, 8696, 8700, 9001, 5624, 8809, 8808, 12, 504, 572, 2]
+// Dependencies: [5093, 5623, 5445, 8987, 8701, 8705, 9006, 5624, 8814, 8813, 12, 504, 572, 2]
 
-// Module 15633 (ContentInventoryActivityStore)
+// Module 15655 (ContentInventoryActivityStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8696 */;
-import utils from "utils" /* 8700 */;
-import matchUtils from "matchUtils" /* 8808 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8809 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9001 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8701 */;
+import utils from "utils" /* 8705 */;
+import matchUtils from "matchUtils" /* 8813 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8814 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9006 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8982 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 8987 */;
 import size from "module_2" /* 2 */;
 
 let _require;
@@ -30,10 +30,10 @@ function getMatchingActivity(author_type) {
   let tmp3 = null;
   const obj = require("utils");
   if (!obj.isEntryExpired(author_type)) {
-    let tmpResult = tmp(8700);
+    let tmpResult = tmp(8705);
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(9001).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(9006).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           let result;

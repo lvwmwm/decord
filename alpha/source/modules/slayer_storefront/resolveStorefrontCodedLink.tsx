@@ -1,13 +1,13 @@
-// Module ID: 20391
-// Function ID: 20392
+// Module ID: 20438
+// Function ID: 20439
 // Name: resolveStorefrontCodedLink
-// Dependencies: [32, 5, 6628, 13048, 5883, 5863, 11904, 11905, 10420, 572, 10421, 2]
+// Dependencies: [32, 5, 6629, 13063, 5883, 5863, 11917, 11918, 10427, 572, 10428, 2]
 // Exports: default
 
-// Module 20391 (resolveStorefrontCodedLink)
+// Module 20438 (resolveStorefrontCodedLink)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SKUStore from "SKUStore" /* 6628 */;
+import SKUStore from "SKUStore" /* 6629 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2;
@@ -17,7 +17,7 @@ let result = size.fileFinishedImporting("modules/slayer_storefront/resolveStoref
 
 export default function resolveStorefrontCodedLink(arg0, code) {
   let obj3;
-  const f122071 = function*(arg0, value) {
+  const f122415 = function*(arg0, value) {
     if (c4 === 2) {
       c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -28,7 +28,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -67,7 +67,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
           c3 = 0;
           set.delete(closure_128_0);
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp20) {
         closure_2 = tmp20;
@@ -93,9 +93,9 @@ export default function resolveStorefrontCodedLink(arg0, code) {
       obj3 = { type: "guild", guildId: result.scopeId };
     }
     if (result.skuIds.length > 1) {
-      const tmpResult = tmp(11904);
+      const tmpResult = tmp(11917);
       if (tmpResult.getIsEligibleForSocialLayerStorefrontMobileEmbed({ location: "resolveStorefrontCodedLink" })) {
-        const tmpResult5 = tmp(11905);
+        const tmpResult5 = tmp(11918);
         if (tmpResult5.getIsEligibleForSocialLayerStorefrontMobileMultiSkuEmbed({ location: "resolveStorefrontCodedLink" })) {
           const _HermesInternal = HermesInternal;
           const combined = "" + arg0 + ":" + result.scopeId;
@@ -112,7 +112,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -157,7 +157,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     return obj;
                   }
                   obj3 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp8) {
                 obj3 = 3;
@@ -168,8 +168,8 @@ export default function resolveStorefrontCodedLink(arg0, code) {
           const obj10 = set;
           if (!set.has(combined)) {
             obj10.add(combined);
-            const tmpResult6 = tmp(13048);
-            const result1 = tmpResult6.queueMessageLinkFetch(tmp14(f122071));
+            const tmpResult6 = tmp(13063);
+            const result1 = tmpResult6.queueMessageLinkFetch(tmp14(f122415));
           }
         }
       }
@@ -178,7 +178,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
       const tmp4 = null != SKUStore.get(skuId) || obj12.isFetching(skuId) || obj12.didFetchingSkuFail(skuId);
       if (!tmp4) {
         const tmp6 = skuId(572);
-        let obj4 = { type: "STORE_LISTINGS_FETCH_START", skuId, withGoogleSkuIds: skuId(10421)().withGoogleSkuIds };
+        let obj4 = { type: "STORE_LISTINGS_FETCH_START", skuId, withGoogleSkuIds: skuId(10428)().withGoogleSkuIds };
         const dispatch = tmp6.dispatch;
         dispatch(obj4);
         const items = [skuId];
@@ -197,7 +197,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -245,7 +245,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   return obj;
                 }
                 obj3 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp8) {
               obj3 = 3;
@@ -257,8 +257,8 @@ export default function resolveStorefrontCodedLink(arg0, code) {
         const tmp9 = _asyncToGenerator;
         if (!set.has(storefrontCodedLink)) {
           obj6.add(storefrontCodedLink);
-          const tmpResult8 = tmp(13048);
-          const result2 = tmpResult8.queueMessageLinkFetch(tmp9(f122071));
+          const tmpResult8 = tmp(13063);
+          const result2 = tmpResult8.queueMessageLinkFetch(tmp9(f122415));
         }
       }
     }

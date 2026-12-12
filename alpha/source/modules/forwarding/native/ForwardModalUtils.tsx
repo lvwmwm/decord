@@ -1,16 +1,16 @@
-// Module ID: 9018
-// Function ID: 9019
+// Module ID: 9023
+// Function ID: 9024
 // Name: ForwardModalUtils
-// Dependencies: [19, 21, 9019, 9020, 9021, 2125, 5809, 14754, 5684, 2]
+// Dependencies: [19, 21, 9024, 9025, 9026, 2125, 5809, 14773, 5684, 2]
 // Exports: closeForwardModal, openForwardModal, showForwardFailedAlertModal
 
-// Module 9018 (ForwardModalUtils)
+// Module 9023 (ForwardModalUtils)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9019 */;
-import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9020 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9024 */;
+import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9025 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ export function openForwardModal(arg0) {
   const obj = ForwardingAnalyticsUtils;
   obj.trackForwardStart(message.channel_id, message.id, source);
   const tmp2 = showSearchableDestinationListModalDefault;
-  tmp2(asyncRequire(9021, dependencyMap.paths), { message, initialSelectedDestinations, forwardOptions, source, customSendHandler }, c5);
+  tmp2(asyncRequire(9026, dependencyMap.paths), { message, initialSelectedDestinations, forwardOptions, source, customSendHandler }, c5);
 }
 export function closeForwardModal() {
   const obj = ModalActionCreatorsDefault;

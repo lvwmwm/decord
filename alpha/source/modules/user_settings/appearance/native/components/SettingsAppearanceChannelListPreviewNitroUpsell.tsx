@@ -1,26 +1,26 @@
-// Module ID: 17446
-// Function ID: 17447
+// Module ID: 17484
+// Function ID: 17485
 // Name: SettingsAppearanceChannelListPreviewNitroUpsell
-// Dependencies: [19, 17, 5243, 1071, 21, 1659, 5789, 5773, 5779, 5242, 575, 7666, 7693, 10245, 10122, 5776, 1113, 1188, 504, 8756, 2]
+// Dependencies: [19, 17, 5245, 1071, 21, 1659, 5789, 5773, 5779, 5244, 575, 7667, 7694, 10252, 10129, 5776, 1113, 1188, 504, 8761, 2]
 
-// Module 17446 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 17484 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import springPresets from "springPresets" /* 5779 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8756 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8761 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1659 from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;

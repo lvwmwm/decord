@@ -1,10 +1,10 @@
-// Module ID: 5111
-// Function ID: 5112
+// Module ID: 5113
+// Function ID: 5114
 // Name: guildIncidentsSerialization
 // Dependencies: [2]
 // Exports: fromServerGuildIncidentsData, toServerGuildIncidentsData
 
-// Module 5111 (guildIncidentsSerialization)
+// Module 5113 (guildIncidentsSerialization)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_antiraid/guildIncidentsSerialization.tsx");

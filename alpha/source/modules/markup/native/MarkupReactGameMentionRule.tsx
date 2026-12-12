@@ -1,19 +1,19 @@
-// Module ID: 10954
-// Function ID: 10955
+// Module ID: 10967
+// Function ID: 10968
 // Name: MarkupReactGameMentionRule
-// Dependencies: [19, 17, 5799, 21, 575, 5242, 5762, 5800, 6831, 10955, 5783, 2158, 1113, 6852, 5761, 2159, 8217, 5958, 9403, 9408, 9374, 2]
+// Dependencies: [19, 17, 5799, 21, 575, 5244, 5762, 5800, 6832, 10968, 5783, 2158, 1113, 6853, 5761, 2159, 8222, 5958, 9408, 9413, 9379, 2]
 // Exports: createFetchingGameMentionRule
 
-// Module 10954 (MarkupReactGameMentionRule)
+// Module 10967 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
-import useGame from "useGame" /* 9374 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9403 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9408 */;
+import useGame from "useGame" /* 9379 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9408 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -40,9 +40,9 @@ class MarkupGameMention {
     }
     const gameId = node.gameId;
     const muted = state.muted;
-    let obj = state(6831);
+    let obj = state(6832);
     const gameMentionData = obj.useGameMentionData(gameId);
-    let obj2 = state(10955);
+    let obj2 = state(10968);
     const previewMentionLayout = obj2.usePreviewMentionLayout();
     let variant;
     const obj3 = state(5783);
@@ -96,7 +96,7 @@ class MarkupGameMention {
     if (mentionPillOffsetY == null) {
       let prop1;
       if (true === state.noStyleAndInteraction) {
-        prop1 = tmp(6852).MENTION_PILL_OFFSET_Y;
+        prop1 = tmp(6853).MENTION_PILL_OFFSET_Y;
       }
       mentionPillOffsetY = prop1;
     }
@@ -129,7 +129,7 @@ class MarkupGameMention {
     const tmpResult2 = state(2159);
     if (tmpResult2.isNullOrEmpty(tmp13Result)) {
       const obj8 = { size: "custom", color: str, style: tmp11.icon, accessible: false };
-      tmp21Result = tmp21(tmp(8217).UnknownGameIcon, obj8);
+      tmp21Result = tmp21(tmp(8222).UnknownGameIcon, obj8);
       tmp23 = tmp21;
     } else {
       const obj9 = { source: obj10, resizeMode: "contain", style: tmp11.icon, accessible: false };

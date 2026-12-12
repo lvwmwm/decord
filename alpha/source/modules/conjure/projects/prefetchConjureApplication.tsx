@@ -1,98 +1,109 @@
-// Module ID: 11805
-// Function ID: 11806
+// Module ID: 11818
+// Function ID: 11819
 // Name: prefetchConjureApplication
-// Dependencies: [5, 2171, 7667, 2]
+// Dependencies: [5, 2171, 7668, 572, 2]
 // Exports: default
 
-// Module 11805 (prefetchConjureApplication)
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
+// Module 11818 (prefetchConjureApplication)
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;
 
-let c1, c2;
+let closure_1, closure_2;
 
 function fetchBatch() {
   return obj(...arguments);
 }
 let obj = function _fetchBatch() {
-  obj = _asyncToGenerator(async (arg0, value) => {
-    let obj2;
-    let closure_0 = arg0;
-    if (c1 === 2) {
-      c1 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp2 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+  obj = _asyncToGenerator(async (applicationIds) => {
+    let c4 = 0;
+    let c5 = 0;
+    let c3 = 0;
+    return (async (arg0, value) => {
+      let obj4;
+      if (c5 === 2) {
+        c5 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
-      }
-    } else {
-      let c3;
-      try {
-        c1 = 2;
-        if (0 === c2) {
-          if (arg0 === 1) {
-            c1 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c1 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+        try {
+          c5 = 2;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = tmp;
+              closure_1 = tmp4;
+              c3 = 1;
+              c4 = 2;
+              c5 = 1;
+              const obj6 = { value: obj4.fetchApplications(applicationIds, false), done: false };
+              obj4 = ApplicationActionCreatorsDefault;
+              return obj6;
+            }
           } else {
-            c3 = 1;
-            c2 = 2;
-            c1 = 1;
-            const obj5 = { value: obj2.fetchApplications(closure_0, false), done: false };
-            obj2 = ApplicationActionCreatorsDefault;
-            return obj5;
+            if (1 === c4) {
+              c3 = 0;
+              const obj7 = { type: "APPLICATIONS_FETCH_FAIL", applicationIds, isTransient: true };
+              const obj2 = closure_130_0(closure_130_1[3]);
+              obj2.dispatch(obj7);
+            } else if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              c5 = 3;
+              return { value, done: true };
+            } else {
+              c3 = 0;
+            }
+            c5 = 3;
+            return { value: "JSON", done: "JSON" };
           }
-        } else {
-          if (1 === tmp3) {
-            c3 = 0;
-          } else if (arg0 === 1) {
-            c1 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 0;
-            c1 = 3;
-            obj = { value, done: true };
-            return obj;
+        } catch (tmp14) {
+          if (0 === c3) {
+            c5 = 3;
+            throw tmp14;
           } else {
-            c3 = 0;
+            c4 = 1;
           }
-          c1 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
-        }
-      } catch (tmp7) {
-        if (0 === c3) {
-          c1 = 3;
-          throw tmp7;
-        } else {
-          c2 = 1;
         }
       }
-    }
+    })();
   });
   return obj(...arguments);
 };
+function shouldFetch(application_id) {
+  const isHydratedResult = ApplicationStore.isHydrated(application_id);
+  const tmp2 = !isHydratedResult && !ApplicationStore.isFetchingApplication(application_id) && !ApplicationStore.didFetchingApplicationFail(application_id);
+  return tmp2;
+}
 function flush() {
   let length;
   let sum;
   closure_5 = null;
   const items = [...set];
   let num = 0;
+  const found = items.filter(shouldFetch);
   set.clear();
-  if (0 < items.length) {
+  if (0 < found.length) {
     do {
       sum = num + 50;
-      let tmp4 = fetchBatch(items.slice(num, sum));
+      let tmp4 = fetchBatch(found.slice(num, sum));
       num = sum;
-      length = items.length;
+      length = found.length;
     } while (sum < length);
   }
 }
@@ -102,8 +113,13 @@ const result = size.fileFinishedImporting("modules/conjure/projects/prefetchConj
 
 export default function prefetchConjureApplication(application_id) {
   let timeout;
-  const isHydratedResult = null == application_id || ApplicationStore.isHydrated(application_id) || ApplicationStore.isFetchingApplication(application_id) || ApplicationStore.didFetchingApplicationFail(application_id);
-  if (!isHydratedResult) {
+  let tmp = null != application_id;
+  if (tmp) {
+    const isHydratedResult = ApplicationStore.isHydrated(application_id);
+    tmp = !isHydratedResult && !ApplicationStore.isFetchingApplication(application_id) && !ApplicationStore.didFetchingApplicationFail(application_id);
+    !isHydratedResult && !ApplicationStore.isFetchingApplication(application_id) && !ApplicationStore.didFetchingApplicationFail(application_id);
+  }
+  if (tmp) {
     set.add(application_id);
     if (timeout == null) {
       const _setTimeout = setTimeout;

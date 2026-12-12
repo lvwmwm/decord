@@ -1,16 +1,16 @@
-// Module ID: 9019
-// Function ID: 9020
+// Module ID: 9024
+// Function ID: 9025
 // Name: ForwardingAnalyticsUtils
-// Dependencies: [19, 5091, 1071, 1258, 5621, 12, 2]
+// Dependencies: [19, 5093, 1071, 1258, 5621, 12, 2]
 // Exports: trackForwardCancel, trackForwardCopyLink, trackForwardSent, trackForwardStart, useTrackForwardAddRecipientOnce, useTrackForwardEditContextMessageOnce, useTrackForwardEditSearchOnce
 
-// Module 9019 (ForwardingAnalyticsUtils)
+// Module 9024 (ForwardingAnalyticsUtils)
 import _mod12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

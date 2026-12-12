@@ -1,16 +1,16 @@
-// Module ID: 8251
-// Function ID: 8252
+// Module ID: 8256
+// Function ID: 8257
 // Name: BackgroundBlurFill
-// Dependencies: [19, 17, 21, 575, 5239, 5302, 5748, 5753, 5747, 1659, 5773, 5779, 2]
+// Dependencies: [19, 17, 21, 575, 5241, 5304, 5748, 5753, 5747, 1659, 5773, 5779, 2]
 // Exports: BackgroundBlurFill, BackgroundBlurFillAnimated, BackgroundBlurFillWithPress
 
-// Module 8251 (BackgroundBlurFill)
+// Module 8256 (BackgroundBlurFill)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import VisualEffectView from "VisualEffectView" /* 5748 */;
 import react from "react" /* 19 */;
-import ColorUtils_mod from "ColorUtils" /* 5239 */;
+import ColorUtils_mod from "ColorUtils" /* 5241 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
@@ -43,7 +43,7 @@ export function BackgroundBlurFill(arg0) {
   let tintColor;
   ({ blurTheme, blurStyle, tintColor, android_fallbackColor } = arg0);
   ({ style, blurAmount, android_blurTargetViewNativeId } = arg0);
-  const obj = blurTheme(5302);
+  const obj = blurTheme(5304);
   if (blurTheme == null) {
     blurTheme = obj.useThemeContext().theme;
   }
@@ -88,7 +88,7 @@ export function BackgroundBlurFillAnimated(arg0) {
   let tintColor;
   ({ blurTheme, blurStyle, tintColor, android_fallbackColor, animatedProps } = arg0);
   ({ style, blurAmount, android_blurTargetViewNativeId } = arg0);
-  let obj = blurTheme(5302);
+  let obj = blurTheme(5304);
   if (blurTheme == null) {
     blurTheme = obj.useThemeContext().theme;
   }
@@ -152,7 +152,7 @@ export function BackgroundBlurFillWithPress(style) {
   ({ blurTheme, pressed } = style);
   style = style.style;
   const merged = Object.assign(style, Object.assign({ style: 0, blurTheme: 0, pressed: 0 }));
-  let obj = blurTheme(5302);
+  let obj = blurTheme(5304);
   if (blurTheme == null) {
     blurTheme = obj.useThemeContext().theme;
   }

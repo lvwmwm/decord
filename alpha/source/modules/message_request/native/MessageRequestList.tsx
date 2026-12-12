@@ -1,10 +1,10 @@
-// Module ID: 19809
-// Function ID: 19810
+// Module ID: 19856
+// Function ID: 19857
 // Name: MessageRequestList
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 1113, 5953, 5802, 5809, 13448, 1258, 6865, 19810, 1188, 14916, 16972, 8247, 1634, 19815, 19817, 13447, 19820, 7626, 1381, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1113, 5953, 5802, 5809, 13464, 1258, 6866, 19857, 1188, 14935, 17003, 8252, 1634, 19862, 19864, 13463, 19867, 7627, 1381, 5762, 2]
 // Exports: default
 
-// Module 19809 (MessageRequestList)
+// Module 19856 (MessageRequestList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -13,7 +13,7 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -217,19 +217,19 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   const tmp3 = dependencyMap;
   let tmp2 = data;
   const bottom = data(1634)().bottom;
-  data = data(19815)();
-  let obj = goToMessageRequestPreview(19817);
+  data = data(19862)();
+  let obj = goToMessageRequestPreview(19864);
   dependencyMap = obj.useListHasSingleMessageRequest();
-  const obj2 = goToMessageRequestPreview(13447);
+  const obj2 = goToMessageRequestPreview(13463);
   const isRestricted = obj2.useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: intl2.string(goToMessageRequestPreview(1113).t.SXrqTf) };
-    const tmp2Result = tmp2(19820);
+    const tmp2Result = tmp2(19867);
     intl2 = tmp4(1113).intl;
     tmp9Result = closure_7(tmp2Result, obj3);
   } else {
     const items = [tmp.list, ];
-    const FlashList = tmp4(7626).FlashList;
+    const FlashList = tmp4(7627).FlashList;
     let num = 0;
     const tmp4Result = goToMessageRequestPreview(1381);
     if (tmp4Result.isAndroid()) {

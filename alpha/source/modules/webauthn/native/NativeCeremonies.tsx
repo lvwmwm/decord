@@ -1,9 +1,9 @@
-// Module ID: 7329
-// Function ID: 7330
+// Module ID: 7330
+// Function ID: 7331
 // Name: NativeCeremonies
-// Dependencies: [5, 3, 5929, 5925, 1113, 1381, 7330, 7331, 1631, 2]
+// Dependencies: [5, 3, 5929, 5925, 1113, 1381, 7331, 7332, 1631, 2]
 
-// Module 7329 (NativeCeremonies)
+// Module 7330 (NativeCeremonies)
 import LoggerDefault from "Logger" /* 3 */;
 import intl2 from "intl" /* 1113 */;
 import react_nativeDefault from "react-native" /* 5929 */;
@@ -27,7 +27,7 @@ let obj = function _promptForRegisterCredential() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -56,7 +56,7 @@ let obj = function _promptForRegisterCredential() {
             challenge = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "format", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -135,7 +135,7 @@ obj = {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -151,7 +151,7 @@ obj = {
                 closure_2 = tmp;
                 c5 = 1;
                 c6 = 1;
-                return { value: "format", done: null };
+                return { value: "formatToPlainString", done: true };
               }
             } else {
               let self;

@@ -1,9 +1,9 @@
-// Module ID: 15970
-// Function ID: 15971
+// Module ID: 15998
+// Function ID: 15999
 // Name: OverlaySupported
 // Dependencies: [1381, 2]
 
-// Module 15970 (OverlaySupported)
+// Module 15998 (OverlaySupported)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

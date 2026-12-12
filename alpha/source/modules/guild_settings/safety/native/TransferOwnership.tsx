@@ -1,23 +1,23 @@
-// Module ID: 12519
-// Function ID: 12520
+// Module ID: 12534
+// Function ID: 12535
 // Name: TransferOwnership
-// Dependencies: [5, 32, 19, 17, 1389, 12518, 1071, 21, 5242, 575, 5753, 1506, 504, 38, 9246, 12516, 5952, 5857, 6707, 5762, 5958, 12520, 1188, 1113, 5297, 6947, 6855, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 12533, 1071, 21, 5244, 575, 5753, 1506, 504, 38, 9251, 12531, 5952, 5857, 6708, 5762, 5958, 12535, 1188, 1113, 5299, 6948, 6856, 5776, 2]
 // Exports: default
 
-// Module 12519 (TransferOwnership)
+// Module 12534 (TransferOwnership)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12518 */;
+import TransferOwnershipConstants from "TransferOwnershipConstants" /* 12533 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -87,7 +87,7 @@ export default function TransferOwnership(guild) {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -140,7 +140,7 @@ export default function TransferOwnership(guild) {
             closure_128_2.push(constants.CONFIRM_EMAIL_CODE);
           }
           c2 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp22) {
           c2 = 3;
           throw tmp22;
@@ -194,7 +194,7 @@ export default function TransferOwnership(guild) {
   let obj5 = { style: tmp5.background, keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: null };
   const obj6 = { style: { paddingTop: toUser(575).space.PX_16, paddingHorizontal: token }, children: null };
   const obj8 = { style: tmp5.header, children: null };
-  const obj9 = { source: toUser(12520), style: tmp5.arrow };
+  const obj9 = { source: toUser(12535), style: tmp5.arrow };
   ({ paddingTop: toUser(575).space.PX_16, paddingHorizontal: token });
   let tmp15 = toUser(5958);
   const items1 = [closure_12(tmp15, obj9), , , ];
@@ -217,7 +217,7 @@ export default function TransferOwnership(guild) {
       const format = intl.format;
       const obj15 = { GuildHook: GuildWithSmallIcon, user: tmp3Result.getUserTag(toUser) };
       const v2XLnG0 = tmp(1113).t["2XLnG0"];
-      tmp3Result = tmp3(5297);
+      tmp3Result = tmp3(5299);
       formatResult = format(v2XLnG0, obj15);
     }
     let str = "transfer-ownership-details";
@@ -226,7 +226,7 @@ export default function TransferOwnership(guild) {
     obj8.children = items1;
     const items3 = [tmp13(tmp14, obj8), , ];
     const obj17 = { title: null, hasIcons: false, children: closure_12(TableCheckboxRow, obj18) };
-    const TableRowGroup = tmp(6947).TableRowGroup;
+    const TableRowGroup = tmp(6948).TableRowGroup;
     const string = tmp(1113).intl.string;
     class GuildWithSmallIcon {
       constructor() {
@@ -256,12 +256,12 @@ export default function TransferOwnership(guild) {
           _undefined(arg0);
         }
     };
-    TableCheckboxRow = tmp(6855).TableCheckboxRow;
+    TableCheckboxRow = tmp(6856).TableCheckboxRow;
     const intl3 = tmp(1113).intl;
     format3 = intl3.format;
     obj19 = { username: tmp3Result3.getUserTag(toUser) };
     xm6ACJ = tmp(1113).t.xm6ACJ;
-    tmp3Result3 = tmp3(5297);
+    tmp3Result3 = tmp3(5299);
     items3[1] = closure_12(TableRowGroup, obj17);
     const obj20 = {
       onPress: function handleTransfer() {
@@ -308,6 +308,6 @@ export default function TransferOwnership(guild) {
     }
   };
   const E90vgp = tmp(1113).t.E90vgp;
-  tmp3Result4 = tmp3(5297);
+  tmp3Result4 = tmp3(5299);
   formatResult = format2(E90vgp, obj21);
 };

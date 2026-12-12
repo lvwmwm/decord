@@ -1,20 +1,20 @@
-// Module ID: 20700
-// Function ID: 20701
+// Module ID: 20745
+// Function ID: 20746
 // Name: GuildSettingsModalIntegrationCommand
-// Dependencies: [5, 32, 19, 5154, 20672, 21, 5242, 575, 1506, 504, 20673, 20675, 20674, 5916, 6884, 20676, 7914, 1113, 8247, 5761, 5958, 1416, 2123, 5762, 8309, 8097, 20678, 7409, 20669, 2]
+// Dependencies: [5, 32, 19, 5156, 20717, 21, 5244, 575, 1506, 504, 20718, 20720, 20719, 5916, 6885, 20721, 7919, 1113, 8252, 5761, 5958, 1416, 2123, 5762, 8314, 8102, 20723, 7410, 20714, 2]
 // Exports: default
 
-// Module 20700 (GuildSettingsModalIntegrationCommand)
+// Module 20745 (GuildSettingsModalIntegrationCommand)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20669 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20714 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20672 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20717 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, navigation;
@@ -107,7 +107,7 @@ function CommandPermissions(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -156,7 +156,7 @@ function CommandPermissions(guildId) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp21) {
         if (0 === c3) {

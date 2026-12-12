@@ -1,10 +1,10 @@
-// Module ID: 15281
-// Function ID: 15282
+// Module ID: 15301
+// Function ID: 15302
 // Name: ClipAnalyticsUtils
-// Dependencies: [5641, 5822, 5451, 5818, 2144, 6574, 1071, 5823, 5651, 1412, 1258, 2]
+// Dependencies: [5641, 5822, 5449, 5818, 2144, 6574, 1071, 5823, 5651, 1412, 1258, 2]
 // Exports: getClipBaseProperties, getClipContextProperties, getClipSaveFailureAnalytics, getClipSavedAnalytics, getClipType, getPreSaveClipAnalytics, trackClipEdited
 
-// Module 15281 (ClipAnalyticsUtils)
+// Module 15301 (ClipAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import isEqualDefault from "isEqual" /* 1412 */;
@@ -12,7 +12,7 @@ import VideoQualityStats from "VideoQualityStats" /* 5651 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 import ClipsStore from "ClipsStore" /* 2144 */;
 import ClipsConstants from "ClipsConstants" /* 6574 */;

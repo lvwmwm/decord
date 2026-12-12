@@ -1,10 +1,10 @@
-// Module ID: 17995
-// Function ID: 17996
+// Module ID: 18033
+// Function ID: 18034
 // Name: UserSettingsDesignSystemSheets
-// Dependencies: [32, 19, 17, 1071, 21, 5242, 7708, 7651, 9181, 7709, 5761, 6969, 7710, 5671, 5776, 1113, 10800, 17996, 6858, 5762, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 7709, 7652, 9186, 7710, 5761, 6970, 7711, 5671, 5776, 1113, 10808, 18034, 6859, 5762, 2]
 // Exports: default
 
-// Module 17995 (UserSettingsDesignSystemSheets)
+// Module 18033 (UserSettingsDesignSystemSheets)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
@@ -12,17 +12,17 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import Card_Card from "Card/Card" /* 6858 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6969 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
-import ActionSheet2 from "ActionSheet" /* 7708 */;
-import ActionSheetRow from "ActionSheetRow" /* 7710 */;
-import PromoSheet2 from "PromoSheet" /* 10800 */;
-import _modDef17996 from "module_17996" /* 17996 */;
+import Card_Card from "Card/Card" /* 6859 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6970 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
+import ActionSheet2 from "ActionSheet" /* 7709 */;
+import ActionSheetRow from "ActionSheetRow" /* 7711 */;
+import PromoSheet2 from "PromoSheet" /* 10808 */;
+import _modDef18034 from "module_18034" /* 18034 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -66,12 +66,12 @@ function DemoActionSheet() {
   tmp16Result = first;
   if (tmp16Result) {
     const obj2 = { onPress: NOOP, label: tmp14 };
-    tmp16Result = tmp16(tmp17(9181).ActionSheetHeaderPressableText, obj2);
+    tmp16Result = tmp16(tmp17(9186).ActionSheetHeaderPressableText, obj2);
   }
   tmp16Result2 = tmp2;
   if (tmp16Result2) {
     const obj3 = { onPress: NOOP };
-    tmp16Result2 = tmp16(tmp17(7709).ActionSheetCloseButton, obj3);
+    tmp16Result2 = tmp16(tmp17(7710).ActionSheetCloseButton, obj3);
   }
   const obj4 = { header: metroImportDefault(BottomSheetTitleHeader, obj), children: metroImportAll(Stack, obj5) };
   obj5 = { spacing: 24, children: items1 };
@@ -92,7 +92,7 @@ function DemoActionSheet() {
   items[1] = metroImportDefault(TextInput_TextInput.TextInput, obj7);
   items1 = [metroImportAll(Stack2, obj6), , ];
   const obj8 = { hasIcons: false, children: items2 };
-  const Group = tmp17(7710).ActionSheetRow.Group;
+  const Group = tmp17(7711).ActionSheetRow.Group;
   items2 = [metroImportDefault(ActionSheetRow.ActionSheetSwitchRow, { value: first, onValueChange: tmp6, label: "Show Leading" }), metroImportDefault(ActionSheetRow.ActionSheetSwitchRow, { value: tmp2, onValueChange: tmp3, label: "Show Trailing" })];
   items1[1] = metroImportAll(Group, obj8);
   const obj9 = {
@@ -129,7 +129,7 @@ function DemoPromoSheet() {
   intl = intl2.intl;
   const obj2 = { graphic: obj3, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: tmp };
   obj3 = { type: "image", src: obj4, aspectRatio: "16/9" };
-  obj4 = { uri: _modDef17996 };
+  obj4 = { uri: _modDef18034 };
   tmp = metroImportDefault(Button, obj);
   const PromoSheet = PromoSheet2.PromoSheet;
   return metroImportDefault(PromoSheet, obj2);

@@ -1,12 +1,12 @@
-// Module ID: 7807
-// Function ID: 7808
+// Module ID: 7808
+// Function ID: 7809
 // Name: conjureChatTurns
-// Dependencies: [7808, 7809, 2]
+// Dependencies: [7809, 7810, 2]
 // Exports: findTurnSegment, hasOpenTurn, hasShownMessages, isCopyMarker, isOutsideTurn, isSegmentOfTurn, isStrandedSegment, replaceAt, resolveTurnIndex, stoppable, turnSettled
 
-// Module 7807 (conjureChatTurns)
-import conjureStepTimeline from "conjureStepTimeline" /* 7808 */;
-import conjureChatHistory from "conjureChatHistory" /* 7809 */;
+// Module 7808 (conjureChatTurns)
+import conjureStepTimeline from "conjureStepTimeline" /* 7809 */;
+import conjureChatHistory from "conjureChatHistory" /* 7810 */;
 import size from "module_2" /* 2 */;
 
 function findOpenTurn(messages) {
@@ -127,18 +127,18 @@ export function isSegmentOfTurn(value, turnId) {
   }
   return tmp;
 }
-export function findTurnSegment(arr3, activeTurnId) {
-  if (null == activeTurnId) {
+export function findTurnSegment(value, turnId) {
+  if (null == turnId) {
     return -1;
   } else {
-    let diff = arr3.length - 1;
+    let diff = value.length - 1;
     if (0 <= diff) {
       while (true) {
-        let tmp4 = arr3[diff];
-        let tmp5 = tmp4.turn_id === activeTurnId;
+        let tmp4 = value[diff];
+        let tmp5 = tmp4.turn_id === turnId;
         if (!tmp5) {
           let _HermesInternal = HermesInternal;
-          tmp5 = tmp4.id === "" + conjureChatHistory.TURN_ENTRY_PREFIX + activeTurnId;
+          tmp5 = tmp4.id === "" + conjureChatHistory.TURN_ENTRY_PREFIX + turnId;
         }
         if (tmp5) {
           break;
@@ -203,13 +203,13 @@ export function resolveTurnIndex(value, activeTurnId) {
     return -1;
   }
 }
-export function replaceAt(value, findIndexResult, arg2) {
+export function replaceAt(value, diff, arg2) {
   const substr = value.slice();
-  substr[findIndexResult] = arg2;
+  substr[diff] = arg2;
   return substr;
 }
-export function isOutsideTurn(value) {
-  return "side_reply" === value.kind || "publish_notice" === value.kind || "project_event" === value.kind;
+export function isOutsideTurn(value2) {
+  return "side_reply" === value2.kind || "publish_notice" === value2.kind || "project_event" === value2.kind;
 }
 export function stoppable(role) {
   let tmp = "assistant" === role.role;

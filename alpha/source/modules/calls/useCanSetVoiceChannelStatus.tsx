@@ -1,12 +1,12 @@
-// Module ID: 18767
-// Function ID: 18768
+// Module ID: 18807
+// Function ID: 18808
 // Name: useCanSetVoiceChannelStatus
-// Dependencies: [5174, 1082, 5179, 504, 2]
+// Dependencies: [5176, 1082, 5181, 504, 2]
 // Exports: _canSetVoiceChannelStatus, canSetVoiceChannelStatus, default
 
-// Module 18767 (useCanSetVoiceChannelStatus)
+// Module 18807 (useCanSetVoiceChannelStatus)
 import Constants from "Constants" /* 1082 */;
-import PermissionStore_mod from "PermissionStore" /* 5174 */;
+import PermissionStore_mod from "PermissionStore" /* 5176 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

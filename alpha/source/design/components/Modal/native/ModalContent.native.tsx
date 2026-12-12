@@ -1,14 +1,14 @@
-// Module ID: 8044
-// Function ID: 8045
+// Module ID: 8049
+// Function ID: 8050
 // Name: ModalContent
-// Dependencies: [19, 17, 21, 5242, 2]
+// Dependencies: [19, 17, 21, 5244, 2]
 // Exports: ModalContent
 
-// Module 8044 (ModalContent)
+// Module 8049 (ModalContent)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const ScrollView = react_native.ScrollView;

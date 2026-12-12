@@ -1,13 +1,13 @@
-// Module ID: 13899
-// Function ID: 13900
+// Module ID: 13916
+// Function ID: 13917
 // Name: useConjureSharingMode
-// Dependencies: [5, 32, 19, 5425, 1113, 4381, 504, 13900, 13901, 7813, 2]
+// Dependencies: [5, 32, 19, 5423, 1113, 4381, 504, 13917, 13918, 7814, 2]
 // Exports: conjureSharingOptions, default
 
-// Module 13899 (useConjureSharingMode)
+// Module 13916 (useConjureSharingMode)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -66,7 +66,7 @@ export default function useConjureSharingMode(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

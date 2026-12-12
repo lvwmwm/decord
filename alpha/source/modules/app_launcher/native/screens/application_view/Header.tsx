@@ -1,25 +1,25 @@
-// Module ID: 13109
-// Function ID: 13110
+// Module ID: 13124
+// Function ID: 13125
 // Name: Header
-// Dependencies: [19, 17, 1389, 12254, 1505, 1071, 21, 575, 5242, 1659, 504, 13021, 5753, 8697, 13026, 12253, 2157, 5438, 13110, 5762, 1188, 8100, 5968, 1258, 7700, 13111, 5952, 1113, 13112, 2]
+// Dependencies: [19, 17, 1389, 12270, 1505, 1071, 21, 575, 5244, 1659, 504, 13036, 5753, 8702, 13041, 12269, 2157, 5436, 13125, 5762, 1188, 8105, 5968, 1258, 7701, 13126, 5952, 1113, 13127, 2]
 // Exports: default
 
-// Module 13109 (Header)
+// Module 13124 (Header)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8697 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12253 */;
-import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13111 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8702 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12269 */;
+import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13126 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import AppLauncherStore from "AppLauncherStore" /* 12254 */;
+import AppLauncherStore from "AppLauncherStore" /* 12270 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -35,9 +35,9 @@ let size;
 let tmp5;
 const _modDef1659 = tmp5(1659);
 const AssetRegistryDefault = tmp5(5968);
-const EntityBorderAppIconDefault = tmp5(13026);
-const AppLauncherBackButtonDefault = tmp5(13110);
-const AppDetailsOverflowMenuDefault = tmp5(13112);
+const EntityBorderAppIconDefault = tmp5(13041);
+const AppLauncherBackButtonDefault = tmp5(13125);
+const AppDetailsOverflowMenuDefault = tmp5(13127);
 let View = react_native.View;
 ({ DEFAULT_CONTENT_PADDING, SCREEN_BACKGROUND_COLOR } = AppLauncherNativeConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -103,7 +103,7 @@ export default function Header(application) {
   const tmp3 = closure_11();
   let appLauncherIconSource = null;
   if (null != application) {
-    const tmpResult = application(13021);
+    const tmpResult = application(13036);
     appLauncherIconSource = tmpResult.getAppLauncherIconSource(application);
   }
   const tmpResult9 = application(5753);
@@ -239,13 +239,13 @@ export default function Header(application) {
   let str2 = "";
   const animatedStyle4 = useAnimatedStyle4(HeaderTsx4);
   if (null != application) {
-    const tmpResult14 = application(12253);
+    const tmpResult14 = application(12269);
     str2 = tmpResult14.getSectionName(application);
   }
   let result = null != application && "flags" in application;
   if (result) {
     const tmpResult15 = application(2157);
-    result = tmpResult15.supportsEmbeddedSurface(application, tmp(5438).EmbeddedSurfaceType.MAIN);
+    result = tmpResult15.supportsEmbeddedSurface(application, tmp(5436).EmbeddedSurfaceType.MAIN);
   }
   dependencyMap = result;
   id = UserStore.getCurrentUser();
@@ -271,7 +271,7 @@ export default function Header(application) {
   const tmp43 = id;
   if (null != application) {
     tmp42Result = null;
-    const tmpResult16 = application(12253);
+    const tmpResult16 = application(12269);
     if (tmpResult16.isRealApplication(application)) {
       const obj10 = { style: tmp3.actionsWrapper, children: items15 };
       const obj11 = {
@@ -308,7 +308,7 @@ export default function Header(application) {
         accessibilityLabel: intl.string(application(1113).t.XWDihq),
         maxFontSizeMultiplier: 1.5
       };
-      const IconButton = tmp(8100).IconButton;
+      const IconButton = tmp(8105).IconButton;
       intl = tmp(1113).intl;
       items15 = [tmp13(IconButton, obj11), ];
       const obj12 = { application, onAddAppMenuClick };

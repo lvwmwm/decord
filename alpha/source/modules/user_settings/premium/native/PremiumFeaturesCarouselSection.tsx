@@ -1,10 +1,10 @@
-// Module ID: 14114
-// Function ID: 14115
+// Module ID: 14131
+// Function ID: 14132
 // Name: PremiumFeaturesCarouselSection
-// Dependencies: [32, 19, 17, 1071, 6043, 1391, 21, 575, 5242, 5789, 1091, 5762, 1113, 14115, 14118, 14121, 14124, 5745, 1631, 10507, 1188, 7666, 8872, 1500, 1258, 2]
+// Dependencies: [32, 19, 17, 1071, 6043, 1391, 21, 575, 5244, 5789, 1091, 5762, 1113, 14132, 14135, 14138, 14141, 5745, 1631, 10515, 1188, 7667, 8877, 1500, 1258, 2]
 // Exports: default
 
-// Module 14114 (PremiumFeaturesCarouselSection)
+// Module 14131 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -17,7 +17,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -161,7 +161,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp5[1]
       };
-      tmp19 = closure_10(currentIndex(10507), obj3);
+      tmp19 = closure_10(currentIndex(10515), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };
@@ -210,11 +210,11 @@ export default function PremiumFeaturesCarouselSection(style) {
   dependencyMap = undefined;
   style = style.style;
   let tmp = closure_14();
-  const analyticsLocations = first(7666)().analyticsLocations;
+  const analyticsLocations = first(7667)().analyticsLocations;
   let obj = react;
   [first, dependencyMap] = react.useState(false);
-  ({ width, ref, onLayout } = first(8872)());
-  const tmp5 = first(8872)();
+  ({ width, ref, onLayout } = first(8877)());
+  const tmp5 = first(8877)();
   if (undefined === width) {
     let obj2 = analyticsLocations(1500);
     width = obj2.getWindowDimensions().width;

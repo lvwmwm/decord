@@ -1,7 +1,7 @@
 // Module ID: 6060
 // Function ID: 6061
 // Name: ReferralTrialActionCreators
-// Dependencies: [5, 6061, 1408, 5145, 1071, 1287, 559, 1088, 572, 1244, 6063, 2]
+// Dependencies: [5, 6061, 1408, 5147, 1071, 1287, 559, 1088, 572, 1244, 6063, 2]
 // Exports: createReferralTrial, createReferralTrials, fetchReferralEligibleUsers, fetchReferralsRemaining, maybeFetchRecipientEligibility, resolveReferralTrialOffer
 
 // Module 6060 (ReferralTrialActionCreators)
@@ -11,7 +11,7 @@ import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6061 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import Constants from "Constants" /* 1071 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
@@ -80,7 +80,7 @@ obj = function _maybeFetchRecipientEligibility() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -137,7 +137,7 @@ obj = function _maybeFetchRecipientEligibility() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp23) {
           if (0 === c3) {
             c5 = 3;
@@ -167,7 +167,7 @@ obj = function _createReferralTrials() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         while (true) {
@@ -278,7 +278,7 @@ obj = function _createReferralTrial() {
         obj7.sendClydeError(currentlySelectedChannelId, tmp40.body.code);
       }
     }
-    closure_0 = await "IconComponent";
+    closure_0 = await "JSON";
     let fromServer = null;
     if (null != closure_0.body) {
       fromServer = closure_130_4.createFromServer(closure_0.body);
@@ -309,7 +309,7 @@ obj = function _resolveReferralTrialOffer() {
       const obj7 = { type: "BILLING_REFERRAL_RESOLVE_FAIL", userTrialOfferId };
       const obj5 = closure_131_1(closure_131_2[8]);
       obj5.dispatch(obj7);
-      userTrialOffer = await "IconComponent";
+      userTrialOffer = await "JSON";
       let fromServer = null;
       if (null != userTrialOffer.body) {
         fromServer = closure_131_4.createFromServer(userTrialOffer.body);

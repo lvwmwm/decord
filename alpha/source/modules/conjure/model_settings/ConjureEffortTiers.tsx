@@ -1,13 +1,13 @@
-// Module ID: 19136
-// Function ID: 19137
+// Module ID: 19183
+// Function ID: 19184
 // Name: ConjureEffortTiers
-// Dependencies: [109, 19137, 1113, 4381, 19138, 2]
+// Dependencies: [109, 19184, 1113, 4381, 19185, 2]
 // Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierAvailable, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureTierStopLabel, conjureWithTier
 
-// Module 19136 (ConjureEffortTiers)
+// Module 19183 (ConjureEffortTiers)
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 19137 */;
-import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19138 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 19184 */;
+import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19185 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
@@ -38,9 +38,9 @@ export function conjureTierLabel(value) {
   }
   return stringResult;
 }
-export function conjureTierDescription(tier) {
+export function conjureTierDescription(value) {
   const intl = intl3.intl;
-  return intl.string(obj[tier]);
+  return intl.string(obj[value]);
 }
 export function conjureTierModel(settings, tiers, tier) {
   const models = settings.models;

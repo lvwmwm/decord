@@ -1,12 +1,12 @@
-// Module ID: 7324
-// Function ID: 7325
+// Module ID: 7325
+// Function ID: 7326
 // Name: useWideAuthView
-// Dependencies: [7325, 1631, 2]
+// Dependencies: [7326, 1631, 2]
 // Exports: default
 
-// Module 7324 (useWideAuthView)
+// Module 7325 (useWideAuthView)
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7325 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/useWideAuthView.tsx");

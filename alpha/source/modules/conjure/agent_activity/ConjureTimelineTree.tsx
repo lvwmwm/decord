@@ -1,10 +1,10 @@
-// Module ID: 19222
-// Function ID: 19223
+// Module ID: 19269
+// Function ID: 19270
 // Name: ConjureTimelineTree
 // Dependencies: [32, 4381, 1113, 2]
-// Exports: currentStep, describeNode, endsWithStreamedMessage, latestTodos, streamedContent, streamedMessages, turnLifecycle, turnSegments
+// Exports: currentStepLine, describeNode, endsWithStreamedMessage, latestTodos, streamedContent, streamedMessages, turnLifecycle, turnSegments
 
-// Module 19222 (ConjureTimelineTree)
+// Module 19269 (ConjureTimelineTree)
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -23,6 +23,7 @@ function buildTimelineTree(steps, arg1) {
   let _undefined;
   let c11;
   let c12;
+  let closure_9;
   let obj4;
   let tmp4;
   function cancelledLaneIds(steps) {
@@ -91,6 +92,7 @@ function buildTimelineTree(steps, arg1) {
     flag = true;
   }
   let task;
+  scanTurnColumn = undefined;
   c11 = undefined;
   c12 = undefined;
   function ensure(taskId, id, arg2, segment) {
@@ -151,8 +153,8 @@ function buildTimelineTree(steps, arg1) {
   let sum1 = 0;
   const map2 = new Map();
   const map3 = new Map();
-  const segmentOf = ensure(steps).segmentOf;
-  let closure_9 = cancelledLaneIds(steps);
+  const segmentOf = scanTurnColumn(steps).segmentOf;
+  scanTurnColumn = cancelledLaneIds(steps);
   let closure_10 = legacyControlLineIds(steps);
   function _loop() {
     let append_detail;
@@ -444,6 +446,22 @@ function unkeyed(append_detail, append_detail_error, detail_driven_by) {
     return obj;
   });
 }
+function currentStep(steps) {
+  let tmp;
+  const iter = steps[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp5 = null == tmp;
+    if (!tmp5) {
+      tmp5 = tmp3.touched > tmp.touched;
+    }
+    if (tmp5) {
+      tmp = nextResult;
+    }
+    continue;
+  }
+  return tmp;
+}
 function scanTurnColumn(arr) {
   let tmp20;
   let tmp8;
@@ -629,27 +647,65 @@ export function describeNode(currentStepResult) {
   return string(t8skVB);
 }
 export { buildTimelineTree };
-export function currentStep(steps) {
-  let tmp;
-  const iter = steps[Symbol.iterator]();
-  const nextResult = iter.next();
-  while (iter !== undefined) {
-    let tmp5 = null == tmp;
-    if (!tmp5) {
-      tmp5 = tmp3.touched > tmp.touched;
-    }
-    if (tmp5) {
-      tmp = nextResult;
-    }
-    continue;
-  }
-  return tmp;
-}
+export { currentStep };
 export function streamedContent(steps) {
   return scanTurnColumn(steps).items;
 }
 export { segmentDurations };
 export { sharedTimelineTree };
+export function currentStepLine(steps) {
+  let groupLabel;
+  let value = weakMap1.get(steps);
+  if (null == value) {
+    const obj2 = {};
+    const result = obj.set(steps, obj2);
+    value = obj2;
+  }
+  let active = value.active;
+  if (active == null) {
+    const tmp4 = buildTimelineTree(steps, { turnActive: true });
+    value.active = tmp4;
+    active = tmp4;
+  }
+  const tmp5 = currentStep(active.steps);
+  if (null != tmp5) {
+    let labelText;
+    if ("running" === tmp5.status) {
+      if (null != tmp5.currentAction) {
+        if ("" !== tmp5.currentAction) {
+          labelText = tmp5.currentAction;
+        }
+        groupLabel = labelText;
+      }
+    }
+    if (null != tmp5.labelText) {
+      if ("" !== tmp5.labelText) {
+        labelText = tmp5.labelText;
+      }
+    }
+    let t8skVB;
+    if (null != tmp5.labelKey) {
+      t8skVB = obj[tmp5.labelKey];
+    }
+    const intl = intl2.intl;
+    const string = intl.string;
+    if (t8skVB == null) {
+      t8skVB = _modDef4381.t8skVB;
+    }
+    labelText = string(t8skVB);
+  } else {
+    const tasks = active.tasks;
+    const found = tasks.find((task) => null != task.task.groupLabel);
+    groupLabel = undefined;
+    if (found != null) {
+      groupLabel = found.task.groupLabel;
+    }
+    if (groupLabel == null) {
+      groupLabel = null;
+    }
+  }
+  return groupLabel;
+}
 export function turnSegments(steps, arg1) {
   let items4;
   let num2;

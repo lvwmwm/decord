@@ -1,7 +1,7 @@
 // Module ID: 6073
 // Function ID: 6074
 // Name: IdleStore
-// Dependencies: [502, 1071, 5453, 1381, 5066, 1088, 572, 5052, 6074, 551, 504, 2]
+// Dependencies: [502, 1071, 5451, 1381, 5068, 1088, 572, 5054, 6074, 551, 504, 2]
 
 // Module 6073 (IdleStore)
 import _mod2 from "module_2" /* 2 */;
@@ -10,9 +10,9 @@ import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DiscordNativeDefault from "DiscordNative" /* 5052 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import Constants2 from "Constants" /* 5453 */;
+import DiscordNativeDefault from "DiscordNative" /* 5054 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import Constants2 from "Constants" /* 5451 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
@@ -103,7 +103,7 @@ if (PlatformUtils.isPlatformEmbedded) {
         }
       }
       if (null != getSystemIdleTimeMs) {
-        const powerMonitor2 = tmp(5052).powerMonitor;
+        const powerMonitor2 = tmp(5054).powerMonitor;
         const systemIdleTimeMs = powerMonitor2.getSystemIdleTimeMs();
         if (systemIdleTimeMs instanceof Promise) {
           systemIdleTimeMs.then(function handleIdleTime(result) {

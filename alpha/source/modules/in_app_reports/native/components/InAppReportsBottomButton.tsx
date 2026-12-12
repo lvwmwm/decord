@@ -1,10 +1,10 @@
-// Module ID: 15121
-// Function ID: 15122
+// Module ID: 15140
+// Function ID: 15141
 // Name: InAppReportsBottomButton
-// Dependencies: [19, 17, 1082, 21, 5242, 575, 1113, 3085, 5762, 5776, 1188, 2]
+// Dependencies: [19, 17, 1082, 21, 5244, 575, 1113, 3085, 5762, 5776, 1188, 2]
 // Exports: default
 
-// Module 15121 (InAppReportsBottomButton)
+// Module 15140 (InAppReportsBottomButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -13,7 +13,7 @@ import _modDef3085 from "module_3085" /* 3085 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -33,45 +33,53 @@ const result = size.fileFinishedImporting("modules/in_app_reports/native/compone
 
 export default function InAppReportsBottomButton(button) {
   let closure_129_1;
+  let description;
   let disabled;
   let hasError;
   let isModeratorReport;
   let items;
   let items1;
   button = button.button;
-  ({ onPress: closure_129_1, isModeratorReport } = button);
+  ({ onPress: closure_129_1, isModeratorReport, description } = button);
   ({ disabled, hasError } = button);
   let tmp = closure_6();
   if (null == button) {
     return null;
   } else {
     let str2;
+    let tmp2;
     let stringResult2;
     let string2Result;
     const string3 = intl6.intl.string;
     if ("submit" === button.type) {
       let stringResult;
+      let formatResult;
       const intl2 = tmp15(1113).intl;
       const string = intl2.string;
       if (isModeratorReport) {
         stringResult = string(_modDef3085.ZUyreS);
+        formatResult = description;
       } else {
         const stringResult1 = string(intl6.t["G+vU89"]);
         const intl3 = tmp15(1113).intl;
+        formatResult = intl3.format(tmp15(1113).t.Q0tSKT, {});
         stringResult = stringResult1;
-        intl3.format(intl6.t.Q0tSKT, {});
       }
       str2 = "destructive";
+      tmp2 = formatResult;
       stringResult2 = stringResult;
     } else if ("next" === button.type) {
       const intl = tmp15(1113).intl;
       stringResult2 = intl.string(tmp15(1113).t.PDTjLN);
+      tmp2 = description;
     } else {
+      tmp2 = description;
       stringResult2 = tmp17;
       if ("cancel" === button.type) {
         const intl5 = tmp15(1113).intl;
         stringResult2 = intl5.string(tmp15(1113).t["ETE/oC"]);
         str2 = "secondary";
+        tmp2 = description;
       }
     }
     const intl4 = tmp15(1113).intl;
@@ -86,8 +94,8 @@ export default function InAppReportsBottomButton(button) {
     items = [React3(View, obj2), ];
     let tmp12Result = null;
     const obj3 = { style: tmp.paddingHorizontal, children: items1 };
-    if (null != tmp3) {
-      const obj4 = { style: tmp.descriptionText, variant: "body-xs/medium", color: "text-default", children: tmp3 };
+    if (null != tmp2) {
+      const obj4 = { style: tmp.descriptionText, variant: "body-xs/medium", color: "text-default", children: tmp2 };
       tmp12Result = tmp12(tmp15(5762).Text, obj4);
     }
     items1 = [tmp12Result, , ];

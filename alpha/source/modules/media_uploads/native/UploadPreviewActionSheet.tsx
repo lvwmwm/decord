@@ -1,53 +1,52 @@
-// Module ID: 11470
-// Function ID: 11471
+// Module ID: 11486
+// Function ID: 11487
 // Name: UploadPreviewActionSheet
-// Dependencies: [32, 19, 17, 8276, 1071, 7653, 21, 5242, 575, 38, 6570, 1500, 1634, 5771, 5671, 6582, 11471, 1258, 5953, 6580, 11498, 11499, 7652, 6995, 5761, 5762, 1381, 8948, 11487, 6947, 6856, 11500, 11502, 1113, 6855, 11507, 9981, 6811, 11509, 5776, 5978, 2]
+// Dependencies: [32, 19, 17, 1071, 7654, 21, 5244, 575, 38, 6570, 1500, 1634, 5771, 11487, 5671, 6583, 11488, 1381, 1258, 5953, 6581, 7653, 6996, 5761, 5762, 8953, 11504, 6948, 6857, 11515, 1113, 6856, 11517, 6812, 11519, 5776, 5978, 2]
 // Exports: default
 
-// Module 11470 (UploadPreviewActionSheet)
+// Module 11486 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6580 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
-import DraftStore from "DraftStore" /* 8276 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9981 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11471 */;
-import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11502 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6581 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11487 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11488 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let cropRect;
 
 let c10;
+let c9;
 let hasOwnProperty;
 let metroRequire;
 let obj2;
 let obj3;
-let unpackModuleId;
+let tmp2;
+const PlatformUtils = tmp2(1381);
 ({ Image: hasOwnProperty, View: metroRequire } = react_native);
-const DraftType = DraftStore.DraftType;
 const AnalyticEvents = Constants.AnalyticEvents;
 const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;
-({ jsx: c10, jsxs: unpackModuleId } = Fragment);
+({ jsx: c9, jsxs: c10 } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { contentContainer: { padding: 16 }, imageWrap: obj2, imageContainer: obj3 };
 obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md, width: "100%" };
 createStyles = createStyles.createStyles;
 obj3 = { overflow: "hidden", alignSelf: "center", borderRadius: nativeDefault.radii.md - nativeDefault.space.PX_4 };
-let closure_12 = createStyles(obj);
+let closure_11 = createStyles(obj);
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/media_uploads/native/UploadPreviewActionSheet.tsx");
 
 export default function UploadPreviewActionSheet(onAdd) {
   let _undefined;
-  let c11;
-  let disableAddDescription;
+  let c14;
   let intl;
   let intl2;
   let intl3;
@@ -59,44 +58,57 @@ export default function UploadPreviewActionSheet(onAdd) {
   let items6;
   let obj10;
   let obj4;
+  let onSetThumbnail;
   let size1;
+  let spoiler;
   let tmp18;
   onAdd = onAdd.onAdd;
   const onEdit = onAdd.onEdit;
   const onRemove = onAdd.onRemove;
-  const channelId = onAdd.channelId;
-  ({ onClose: react, disableAddDescription } = onAdd);
-  if (disableAddDescription === undefined) {
-    disableAddDescription = false;
+  ({ onUpdate: _slicedToArray, onSetThumbnail, onClose: react, spoiler } = onAdd);
+  let flag = onAdd.disableAddDescription;
+  const onAddDescription = onAdd.onAddDescription;
+  if (flag === undefined) {
+    flag = false;
   }
   const upload = onAdd.upload;
-  c11 = undefined;
+  const source = onAdd.source;
+  let item;
+  let width;
+  c14 = undefined;
   const disableSpoiler = onAdd.disableSpoiler;
-  const tmp = closure_12();
-  let closure_5 = tmp;
+  let tmp = item();
+  let closure_8 = tmp;
   const id = upload.id;
   const isVideo = upload.isVideo;
   ({ isImage, isThumbnail } = upload);
   let tmp2 = undefined !== isThumbnail && isThumbnail;
-  const item = upload.item;
-  const spoiler = upload.spoiler;
-  let tmp3 = onEdit;
-  let tmp4 = onRemove;
-  const tmp5 = onEdit(onRemove[9]);
-  tmp5(item.platform === onAdd(onRemove[10]).UploadPlatform.REACT_NATIVE, "Upload must be a React Native upload item.");
-  let width = onEdit(onRemove[11])().width;
-  const bottom = onEdit(onRemove[12])().bottom;
-  let tmp8 = onEdit(onRemove[13])(() => () => {
-    if (closure_1_4 != null) {
-      tmp();
-    }
+  item = upload.item;
+  let mimeType;
+  if ("" !== upload.mimeType) {
+    mimeType = upload.mimeType;
+  }
+  let tmp4 = onEdit;
+  let tmp7 = onAdd;
+  let tmp6 = onEdit(onRemove[8]);
+  tmp6(item.platform === onAdd(onRemove[9]).UploadPlatform.REACT_NATIVE, "Upload must be a React Native upload item.");
+  width = onEdit(onRemove[10])().width;
+  const bottom = onEdit(onRemove[11])().bottom;
+  const tmp9 = onEdit(onRemove[12])(() => {
+    const obj = trackMediaDraftActionsOpened;
+    const result = obj.trackMediaDraftActionsOpened(upload, source);
+    return () => {
+      if (closure_1_4 != null) {
+        tmp();
+      }
+    };
   });
   let obj = react;
   const items = [width, item, tmp];
   size = react.useMemo(() => {
     let height;
     ({ height, width } = item);
-    const width1 = Math.min(width, ACTION_SHEET_MAX_WIDTH) - 2 * closure_5.contentContainer.padding - 2 * closure_5.imageWrap.padding;
+    const width1 = Math.min(width, ACTION_SHEET_MAX_WIDTH) - 2 * closure_8.contentContainer.padding - 2 * closure_8.imageWrap.padding;
     if (null != height) {
       if (null != width) {
         if (0 !== height) {
@@ -121,7 +133,7 @@ export default function UploadPreviewActionSheet(onAdd) {
       tmp2(id);
     }
   }, items1);
-  const items3 = [onEdit, item];
+  const items3 = [onEdit, item, mimeType];
   const callback1 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
@@ -131,53 +143,103 @@ export default function UploadPreviewActionSheet(onAdd) {
   }, items2);
   const items4 = [isVideo, item];
   const callback2 = react.useCallback(() => {
-    let tmp3;
-    let tmp4;
+    let tmp6;
+    let tmp7;
+    let tmp = onEdit;
+    let tmp2 = onRemove;
     let obj = onEdit(onRemove[14]);
     obj.hideActionSheet();
     width = item.width;
     const height = item.height;
+    let tmp4 = null != width;
     const uri = item.uri;
-    size = { uri, freeStyleCropEnabled: true, width: tmp3, height: tmp4 };
-    tmp3 = undefined;
-    const launchCropper = onEdit(onRemove[15]).launchCropper;
-    const tmp2 = onEdit(onRemove[15]);
-    if (0 !== width) {
-      tmp3 = width;
+    if (tmp4) {
+      tmp4 = null != height;
     }
-    tmp4 = undefined;
-    if (0 !== height) {
-      tmp4 = height;
+    if (tmp4) {
+      tmp4 = width > 0;
+    }
+    if (tmp4) {
+      tmp4 = height > 0;
+    }
+    let closure_2 = tmp4;
+    let c3 = false;
+    let closure_4 = Date.now();
+    size = { uri, freeStyleCropEnabled: true, width: tmp6, height: tmp7 };
+    tmp6 = undefined;
+    const launchCropper = tmp(tmp2[15]).launchCropper;
+    tmp(tmp2[15]);
+    if (null != width) {
+      if (width > 0) {
+        tmp6 = width;
+      }
+    }
+    tmp7 = undefined;
+    if (null != height) {
+      if (height > 0) {
+        tmp7 = height;
+      }
     }
     const launchCropperResult = launchCropper(size);
     const nextPromise = launchCropperResult.then((cropRect) => {
-      if (onEdit != null) {
-        const obj = MediaKeyboardUtils;
-        tmp(obj.cropResultToUploadItem(cropRect));
-      }
-      if (null != width) {
-        if (null != height) {
-          cropRect = cropRect.cropRect;
-          let tmp7 = tmp5 !== tmp14;
-          if (tmp7) {
+      const diff = Date.now() - closure_4;
+      let tmp6;
+      let tmp7;
+      const obj = MediaKeyboardUtils;
+      const result = obj.cropResultToUploadItem(cropRect);
+      if (closure_2) {
+        cropRect = cropRect.cropRect;
+        let tmp8;
+        const tmp2Result = PlatformUtils;
+        if (tmp2Result.isIOS()) {
+          let tmp11 = width !== height;
+          if (tmp11) {
             const _Math = Math;
-            tmp7 = Math.abs(tmp5 / tmp14 - cropRect.height / cropRect.width) <= 0.1;
+            tmp11 = Math.abs(tmp9 / tmp10 - cropRect.height / cropRect.width) <= 0.1;
           }
-          let tmp8 = !tmp7 && null != cropRect;
-          if (tmp8) {
-            tmp8 = width - cropRect.width > 3 || height - cropRect.height > 3;
-          }
-          const obj3 = { cropped: tmp8, rotated: tmp7 };
-          const obj2 = AnalyticsUtilsDefault;
-          obj2.track(AnalyticEvents.MEDIA_DRAFT_EDITED, obj3);
+          tmp8 = tmp11;
         }
+        let tmp12 = !tmp8 && null != cropRect;
+        if (tmp12) {
+          tmp12 = width - cropRect.width > 3 || height - cropRect.height > 3;
+          const tmp15 = width - cropRect.width > 3 || height - cropRect.height > 3;
+        }
+        tmp7 = tmp12;
+        tmp6 = tmp8;
+      }
+      const obj2 = { outcome: "saved", cropped: tmp7, rotated: tmp6, mime_type: mimeType, duration_ms: diff };
+      const obj3 = AnalyticsUtilsDefault;
+      obj3.track(AnalyticEvents.MEDIA_DRAFT_EDITOR_SESSION_COMPLETED, obj2);
+      c3 = true;
+      const tmp18 = AnalyticEvents;
+      const tmp19 = mimeType;
+      if (onEdit != null) {
+        onEdit(result);
+      }
+      if (closure_2) {
+        const obj4 = { cropped: tmp7, rotated: tmp6, mime_type: tmp19 };
+        const tmp17Result = AnalyticsUtilsDefault;
+        tmp17Result.track(tmp18.MEDIA_DRAFT_EDITED, obj4);
       }
     });
     nextPromise.catch((error) => {
+      const tmp = c3;
+      if (!tmp) {
+        let str = "error";
+        const track = AnalyticsUtilsDefault.track;
+        const MEDIA_DRAFT_EDITOR_SESSION_COMPLETED = AnalyticEvents.MEDIA_DRAFT_EDITOR_SESSION_COMPLETED;
+        AnalyticsUtilsDefault;
+        if ("E_PICKER_CANCELLED" === error.code) {
+          str = "canceled";
+        }
+        const _Date = Date;
+        const obj = { outcome: str, mime_type: mimeType, duration_ms: Date.now() - closure_4 };
+        track(MEDIA_DRAFT_EDITOR_SESSION_COMPLETED, obj);
+      }
       if ("E_PICKER_CANCELLED" !== error.code) {
-        const obj2 = { text: error.message, variant: "critical" };
-        const obj = height(onRemove[18]);
-        obj.open("CROP_ERROR", obj2);
+        const obj3 = { text: error.message, variant: "critical" };
+        const obj2 = ToastActionCreatorsDefault;
+        obj2.open("CROP_ERROR", obj3);
       }
     });
   }, items3);
@@ -187,25 +249,24 @@ export default function UploadPreviewActionSheet(onAdd) {
     const obj = utils_UploadUtils;
     return getCaptionLabel(obj.getType(item.uri), isVideo, item);
   }, items4);
-  const tmp14 = !tmp2 && !disableSpoiler;
-  let tmp22Result11 = tmp3(tmp4[20])(channelId, upload);
-  const tmp16 = tmp3(tmp4[21])(channelId, upload);
-  [tmp18, c11] = channelId(obj.useState(undefined), 2);
+  let tmp15 = !tmp2 && !disableSpoiler;
+  let tmp22Result11 = null != onSetThumbnail;
+  let tmp17 = _slicedToArray(obj.useState(undefined), 2);
+  [tmp18, c14] = tmp17;
   let sum2;
-  channelId(obj.useState(undefined), 2);
   if (null != tmp18) {
     const sum = tmp18 + bottom;
-    const sum1 = sum + tmp3(tmp4[8]).space.PX_32;
-    sum2 = sum1 + tmp3(tmp4[8]).space.PX_16;
+    const sum1 = sum + tmp4(tmp5[7]).space.PX_32;
+    sum2 = sum1 + tmp4(tmp5[7]).space.PX_16;
   }
   if (isImage) {
     isImage = null != onEdit;
   }
   let obj2 = { scrollable: true, startHeight: sum2, children: null };
-  const BottomSheet = tmp6(tmp4[22]).BottomSheet;
+  const BottomSheet = tmp7(tmp5[21]).BottomSheet;
   let obj3 = { contentContainerStyle: obj4, children: null };
-  obj4 = { padding: tmp3(tmp4[8]).space.PX_16, paddingBottom: bottom };
-  const BottomSheetScrollView = tmp6(tmp4[23]).BottomSheetScrollView;
+  obj4 = { padding: tmp4(tmp5[7]).space.PX_16, paddingBottom: bottom };
+  const BottomSheetScrollView = tmp7(tmp5[22]).BottomSheetScrollView;
   const obj5 = {
     spacing: 16,
     onLayout(nativeEvent) {
@@ -213,37 +274,38 @@ export default function UploadPreviewActionSheet(onAdd) {
     },
     children: null
   };
-  const Stack = tmp6(tmp4[24]).Stack;
+  const Stack = tmp7(tmp5[23]).Stack;
   const items5 = [, , , ];
   const obj6 = { variant: "body-md/semibold", children: item.filename };
-  items5[0] = width(onAdd(tmp4[25]).Text, obj6);
+  items5[0] = id(tmp7(onRemove[24]).Text, obj6);
   const obj7 = { style: tmp.imageWrap, children: null };
   const obj8 = { style: items6, children: null };
   items6 = [tmp.imageContainer, { width: size.width, height: size.height }];
-  const tmp6Result = onAdd(tmp4[26]);
-  if (tmp6Result.isIOS()) {
+  const tmp7Result = tmp7(onRemove[17]);
+  if (tmp7Result.isIOS()) {
     if (isVideo) {
       let tmp22Result;
       let uri = item.uri;
+      let str = "file://";
       if (uri.startsWith("file://")) {
         const obj9 = { style: size1, source: obj10, muted: true, paused: true, preventsDisplaySleepDuringVideoPlayback: false };
         size1 = { width: null, height: null };
         ({ width: obj12.width, height: obj12.height } = size);
         obj10 = { uri: item.uri };
-        tmp22Result = tmp22(tmp6(tmp4[27]).VideoComponent, obj9);
+        tmp22Result = tmp22(tmp7(tmp5[25]).VideoComponent, obj9);
       }
       const items7 = [tmp22Result, ];
       let tmp22Result7 = null != memo && "" !== memo;
       if (tmp22Result7) {
         const obj11 = { label: memo };
-        tmp22Result7 = tmp22(tmp6(tmp4[28]).Caption, obj11);
+        tmp22Result7 = tmp22(tmp7(tmp5[26]).Caption, obj11);
       }
       items7[1] = tmp22Result7;
       obj8.children = items7;
-      obj7.children = c11(id, obj8);
-      items5[1] = width(id, obj7);
-      if (!(isImage && !disableAddDescription)) {
-        if (!tmp14) {
+      obj7.children = isVideo(upload, obj8);
+      items5[1] = id(upload, obj7);
+      if (!(isImage && !flag)) {
+        if (!tmp15) {
           let tmp23Result;
           let tmp22Result8;
           if (!tmp22Result11) {
@@ -251,75 +313,65 @@ export default function UploadPreviewActionSheet(onAdd) {
           }
           items5[2] = tmp23Result;
           if (null != onRemove) {
-            const obj13 = { icon: width(onAdd(tmp4[40]).TrashIcon, { size: "sm", color: "control-primary-text-default" }), text: intl6.string(onAdd(tmp4[33]).t["40jBO/"]), onPress: callback, variant: "destructive" };
-            const Button2 = tmp6(tmp4[39]).Button;
-            intl6 = tmp6(tmp4[33]).intl;
+            const obj13 = { icon: id(tmp7(onRemove[36]).TrashIcon, { size: "sm", color: "control-primary-text-default" }), text: intl6.string(tmp7(onRemove[30]).t["40jBO/"]), onPress: callback, variant: "destructive" };
+            const Button2 = tmp7(tmp5[35]).Button;
+            intl6 = tmp7(tmp5[30]).intl;
             tmp22Result8 = tmp22(Button2, obj13);
           } else {
             tmp22Result8 = null;
             if (null != onAdd) {
-              const obj14 = { icon: width(onAdd(tmp4[31]).ImageFileIcon, { size: "sm", color: "control-primary-text-default" }), text: intl5.string(onAdd(tmp4[33]).t.s7oPyG), onPress: callback1 };
-              const Button = tmp6(tmp4[39]).Button;
-              intl5 = tmp6(tmp4[33]).intl;
+              const obj14 = { icon: id(tmp7(onRemove[29]).ImageFileIcon, { size: "sm", color: "control-primary-text-default" }), text: intl5.string(tmp7(onRemove[30]).t.s7oPyG), onPress: callback1 };
+              const Button = tmp7(tmp5[35]).Button;
+              intl5 = tmp7(tmp5[30]).intl;
               tmp22Result8 = tmp22(Button, obj14);
             }
           }
           items5[3] = tmp22Result8;
           obj5.children = items5;
-          obj3.children = c11(Stack, obj5);
-          obj2.children = width(BottomSheetScrollView, obj3);
-          return width(BottomSheet, obj2);
+          obj3.children = isVideo(Stack, obj5);
+          obj2.children = id(BottomSheetScrollView, obj3);
+          return id(BottomSheet, obj2);
         }
       }
       let tmp22Result9 = null;
-      const TableRowGroup = tmp6(tmp4[29]).TableRowGroup;
-      if (isImage && !disableAddDescription) {
-        const obj15 = {
-          icon: width(onAdd(tmp4[31]).ImageFileIcon, {}),
-          onPress() {
-                  const obj = AddImageDescriptionModalActionCreatorsDefault;
-                  const obj2 = { source: item, channelId, id };
-                  return obj.open(obj2);
-                },
-          label: intl.string(onAdd(tmp4[33]).t["5S2AK+"]),
-          arrow: true
-        };
-        const TableRow = tmp6(tmp4[30]).TableRow;
-        intl = tmp6(tmp4[33]).intl;
+      const TableRowGroup = tmp7(tmp5[27]).TableRowGroup;
+      if (isImage && !flag) {
+        const obj15 = { icon: id(tmp7(onRemove[29]).ImageFileIcon, {}), onPress: onAddDescription, label: intl.string(tmp7(onRemove[30]).t["5S2AK+"]), arrow: true };
+        const TableRow = tmp7(tmp5[28]).TableRow;
+        intl = tmp7(tmp5[30]).intl;
         tmp22Result9 = tmp22(TableRow, obj15);
       }
       const items8 = [tmp22Result9, , , ];
       let tmp22Result10 = null;
-      if (tmp14) {
+      if (tmp15) {
         const obj16 = {
-          icon: width(onAdd(tmp4[35]).SpoilerIcon, {}),
+          icon: id(tmp7(onRemove[32]).SpoilerIcon, {}),
           onPress: function markSpoiler() {
                   const obj = ActionSheetActionCreatorsDefault;
                   obj.hideActionSheet();
-                  const obj2 = UploadAttachmentActionCreatorsDefault;
-                  const obj3 = { spoiler: !spoiler };
-                  obj2.update(channelId, id, DraftType.ChannelMessage, obj3);
+                  const obj2 = { spoiler: !spoiler };
+                  _slicedToArray(obj2);
                 },
-          label: intl2.string(onAdd(tmp4[33]).t["gsI+xC"]),
+          label: intl2.string(tmp7(onRemove[30]).t["gsI+xC"]),
           checked: spoiler
         };
-        const TableCheckboxRow = tmp6(tmp4[34]).TableCheckboxRow;
-        intl2 = tmp6(tmp4[33]).intl;
+        const TableCheckboxRow = tmp7(tmp5[31]).TableCheckboxRow;
+        intl2 = tmp7(tmp5[30]).intl;
         tmp22Result10 = tmp22(TableCheckboxRow, obj16);
       }
       items8[1] = tmp22Result10;
       if (tmp22Result11) {
-        const obj17 = { icon: width(onAdd(tmp4[37]).ImageIcon, {}), label: intl3.string(onAdd(tmp4[33]).t.ews2pj), onPress: tmp16, checked: tmp2 };
-        const TableCheckboxRow2 = tmp6(tmp4[34]).TableCheckboxRow;
-        intl3 = tmp6(tmp4[33]).intl;
+        const obj17 = { icon: id(tmp7(onRemove[33]).ImageIcon, {}), label: intl3.string(tmp7(onRemove[30]).t.ews2pj), onPress: onSetThumbnail, checked: tmp2 };
+        const TableCheckboxRow2 = tmp7(tmp5[31]).TableCheckboxRow;
+        intl3 = tmp7(tmp5[30]).intl;
         tmp22Result11 = tmp22(TableCheckboxRow2, obj17);
       }
       items8[2] = tmp22Result11;
       let tmp22Result12 = null;
       if (isImage) {
-        const obj18 = { icon: width(onAdd(tmp4[38]).PencilSparkleIcon, {}), onPress: callback2, label: intl4.string(onAdd(tmp4[33]).t.b0y3DL), arrow: true };
-        const TableRow2 = tmp6(tmp4[30]).TableRow;
-        intl4 = tmp6(tmp4[33]).intl;
+        const obj18 = { icon: id(tmp7(onRemove[34]).PencilSparkleIcon, {}), onPress: callback2, label: intl4.string(tmp7(onRemove[30]).t.b0y3DL), arrow: true };
+        const TableRow2 = tmp7(tmp5[28]).TableRow;
+        intl4 = tmp7(tmp5[30]).intl;
         tmp22Result12 = tmp22(TableRow2, obj18);
       }
       const obj19 = { hasIcons: true, children: items8 };
@@ -328,5 +380,5 @@ export default function UploadPreviewActionSheet(onAdd) {
     }
   }
   const obj20 = { style: { width: size.width, height: size.height }, source: { uri: item.uri } };
-  tmp22Result = tmp22(closure_5, obj20);
+  tmp22Result = tmp22(spoiler, obj20);
 };

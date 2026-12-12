@@ -1,12 +1,12 @@
-// Module ID: 8982
-// Function ID: 8983
+// Module ID: 8987
+// Function ID: 8988
 // Name: ContentInventoryStore
-// Dependencies: [504, 8808, 572, 2]
+// Dependencies: [504, 8813, 572, 2]
 
-// Module 8982 (ContentInventoryStore)
+// Module 8987 (ContentInventoryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import matchUtils from "matchUtils" /* 8808 */;
+import matchUtils from "matchUtils" /* 8813 */;
 import size from "module_2" /* 2 */;
 
 let set;

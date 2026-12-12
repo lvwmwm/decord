@@ -1,14 +1,14 @@
-// Module ID: 8332
-// Function ID: 8333
+// Module ID: 8337
+// Function ID: 8338
 // Name: IarSettingsUpsellsConfigDmSpamFilter
-// Dependencies: [1113, 8318, 1092, 5066, 1197, 2]
+// Dependencies: [1113, 8323, 1092, 5068, 1197, 2]
 
-// Module 8332 (IarSettingsUpsellsConfigDmSpamFilter)
+// Module 8337 (IarSettingsUpsellsConfigDmSpamFilter)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import intl2 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import MenuTypes from "MenuTypes" /* 8318 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import MenuTypes from "MenuTypes" /* 8323 */;
 import size from "module_2" /* 2 */;
 
 let items;

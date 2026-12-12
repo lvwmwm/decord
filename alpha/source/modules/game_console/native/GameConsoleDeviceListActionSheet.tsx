@@ -1,27 +1,27 @@
-// Module ID: 14500
-// Function ID: 14501
+// Module ID: 14517
+// Function ID: 14518
 // Name: GameConsoleDeviceListActionSheet
-// Dependencies: [5, 32, 19, 17, 5445, 1071, 21, 5242, 575, 7624, 5776, 1113, 14501, 5958, 5762, 14502, 504, 14491, 38, 14493, 5671, 1108, 1188, 11854, 7652, 7651, 6995, 2]
+// Dependencies: [5, 32, 19, 17, 5443, 1071, 21, 5244, 575, 7625, 5776, 1113, 14518, 5958, 5762, 14519, 504, 14508, 38, 14510, 5671, 1108, 1188, 11867, 7653, 7652, 6996, 2]
 // Exports: default
 
-// Module 14500 (GameConsoleDeviceListActionSheet)
+// Module 14517 (GameConsoleDeviceListActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14491 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14501 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14502 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14508 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14518 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14519 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -137,7 +137,7 @@ export default function GameConsoleListActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -173,7 +173,7 @@ export default function GameConsoleListActionSheet(arg0) {
             const ComponentDispatch = tmp3(c2[21]).ComponentDispatch;
             ComponentDispatch.dispatch(constants.TOGGLE_CALL_CONTROL_DRAWER);
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp12) {
           c2 = 3;

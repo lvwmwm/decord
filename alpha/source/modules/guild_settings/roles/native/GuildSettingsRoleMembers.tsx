@@ -1,10 +1,10 @@
-// Module ID: 20736
-// Function ID: 20737
+// Module ID: 20781
+// Function ID: 20782
 // Name: GuildSettingsRoleMembers
-// Dependencies: [32, 19, 17, 7630, 1071, 21, 5242, 575, 5953, 1113, 20714, 12474, 504, 5669, 9246, 1188, 1258, 5671, 20715, 2125, 10715, 8100, 6979, 7420, 5975, 5762, 6856, 13114, 2]
+// Dependencies: [32, 19, 17, 7631, 1071, 21, 5244, 575, 5953, 1113, 20759, 12489, 504, 5669, 9251, 1188, 1258, 5671, 20760, 2125, 10723, 8105, 6980, 7421, 5975, 5762, 6857, 13129, 2]
 // Exports: default
 
-// Module 20736 (GuildSettingsRoleMembers)
+// Module 20781 (GuildSettingsRoleMembers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,12 +13,12 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7630 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7631 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let item;
@@ -147,7 +147,7 @@ export default function GuildSettingsRoleMembers(guild) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj2 = { guild, role };
-    const tmp3 = asyncRequire(20715, dependencyMap.paths);
+    const tmp3 = asyncRequire(20760, dependencyMap.paths);
     openLazy(tmp3, "role-add-members-" + guild.id + "-" + role.id, obj2);
   }, items3);
   closure_6 = found.useCallback((item) => {

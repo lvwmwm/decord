@@ -1,17 +1,17 @@
-// Module ID: 6868
-// Function ID: 6869
+// Module ID: 6869
+// Function ID: 6870
 // Name: TableRowIcon
-// Dependencies: [109, 19, 17, 21, 5242, 575, 5778, 2]
+// Dependencies: [109, 19, 17, 21, 5244, 575, 5778, 2]
 // Exports: TableRowIcon
 
-// Module 6868 (TableRowIcon)
+// Module 6869 (TableRowIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Icon from "Icon" /* 5778 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const IconDefault = Icon;

@@ -1,10 +1,10 @@
-// Module ID: 14212
-// Function ID: 14213
+// Module ID: 14229
+// Function ID: 14230
 // Name: PremiumPlanSelectYearlyUpsellModal
-// Dependencies: [32, 19, 17, 2196, 6040, 14198, 1391, 1082, 21, 5242, 5846, 6103, 10141, 504, 2031, 5794, 5958, 14213, 1188, 1113, 2180, 5776, 2]
+// Dependencies: [32, 19, 17, 2196, 6040, 14215, 1391, 1082, 21, 5244, 5846, 6103, 10148, 504, 2031, 5794, 5958, 14230, 1188, 1113, 2180, 5776, 2]
 // Exports: default
 
-// Module 14212 (PremiumPlanSelectYearlyUpsellModal)
+// Module 14229 (PremiumPlanSelectYearlyUpsellModal)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -12,14 +12,14 @@ import AlertDefault from "Alert" /* 5794 */;
 import TextStylesDefault from "TextStyles" /* 5846 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import LegacyTokens from "LegacyTokens" /* 6103 */;
-import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14198 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14213 */;
+import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14215 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14230 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import IAPStore from "IAPStore" /* 6040 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -77,7 +77,7 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
   const tmp2 = usePremiumPlanSelectStore((isPurchasing) => isPurchasing.isPurchasing);
   [tmp4, c3] = _slicedToArray(react.useState(null), 2);
   const tmp3 = _slicedToArray(react.useState(null), 2);
-  const obj2 = productId(10141);
+  const obj2 = productId(10148);
   const premiumBundledItemsFromProductId = obj2.getPremiumBundledItemsFromProductId(productId);
   let items = [LocaleStore];
   const obj3 = productId(504);

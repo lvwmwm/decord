@@ -2179,7 +2179,7 @@ class VoiceAndVideoSettings$Type extends MessageType13 {
     return tmp2;
   }
   create(partialSettings) {
-    const obj = { videoBackgroundFilterDesktop: { oneofKind: "fileFinishedImporting" } };
+    const obj = { videoBackgroundFilterDesktop: { oneofKind: "fill" } };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
@@ -3445,7 +3445,7 @@ const textAndImagesSettingsType = new TextAndImagesSettings$Type();
 const MessageType19 = _mod1198.MessageType;
 class NotificationSettings$Type extends MessageType19 {
   constructor() {
-    let items = [, , , , , , , , , , , , , , , , , , , , , , , , , , ];
+    let items = [, , , , , , , , , , , , , , , , , , , , , , , , , , , ];
     const obj = {
       no: 1,
       name: "show_in_app_notifications",
@@ -3636,16 +3636,24 @@ class NotificationSettings$Type extends MessageType19 {
         return require("wrappers").BoolValue;
       }
     };
-    const obj2 = { no: 26, name: "notify_server_members_on_go_live", kind: "message", T };
+    items[25] = {
+      no: 26,
+      name: "notify_server_members_on_go_live",
+      kind: "message",
+      T() {
+        return require("wrappers").BoolValue;
+      }
+    };
+    const obj2 = { no: 27, name: "notify_friends_on_custom_status_update", kind: "message", T };
     class T {
       constructor() {
         return require("wrappers").BoolValue;
       }
     }
-    items[25] = obj2;
-    items[26] = {
-      no: 27,
-      name: "notify_friends_on_custom_status_update",
+    items[26] = obj2;
+    items[27] = {
+      no: 28,
+      name: "contextual_mention_badge_colors",
       kind: "message",
       T() {
         return require("wrappers").BoolValue;
@@ -3873,6 +3881,14 @@ class NotificationSettings$Type extends MessageType19 {
       const tagResult26 = tag.tag(27, _mod1198.WireType.LengthDelimited);
       const result12 = internalBinaryWrite22(notifyFriendsOnCustomStatusUpdate, tagResult26.fork(), writeUnknownFields);
       const joined21 = result12.join();
+    }
+    if (showInAppNotifications.contextualMentionBadgeColors) {
+      const BoolValue23 = wrappers.BoolValue;
+      internalBinaryWrite23 = BoolValue23.internalBinaryWrite;
+      const contextualMentionBadgeColors = showInAppNotifications.contextualMentionBadgeColors;
+      const tagResult27 = tag.tag(28, _mod1198.WireType.LengthDelimited);
+      const result13 = internalBinaryWrite23(contextualMentionBadgeColors, tagResult27.fork(), writeUnknownFields);
+      const joined22 = result13.join();
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {

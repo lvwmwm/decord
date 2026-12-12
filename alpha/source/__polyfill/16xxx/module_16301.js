@@ -1,19 +1,20 @@
 // Module ID: 16301
 // Function ID: 16302
-// Dependencies: [16253, 16260]
+// Dependencies: [16269, 16270, 16302]
 
 // Module 16301
-import _mod16253 from "module_16253" /* 16253 */;
-import _mod16260 from "module_16260" /* 16260 */;
+import _mod16270 from "module_16270" /* 16270 */;
+import _mod16302 from "module_16302" /* 16302 */;
+import getOwnPropertyDescriptor from "module_16269" /* 16269 */;
 
-let closure_2 = _mod16253("keys");
-
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = _mod16260(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
+const f68088 = () => {
+  const obj = {
+    get() {
+      return 7;
+    }
+  };
+  return 7 !== Object.defineProperty(_mod16302("div"), "a", obj).a;
 };
+!getOwnPropertyDescriptor && !_mod16270(f68088);
+
+export default !getOwnPropertyDescriptor && !_mod16270(f68088);

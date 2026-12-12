@@ -1,10 +1,10 @@
-// Module ID: 12924
-// Function ID: 12925
+// Module ID: 12939
+// Function ID: 12940
 // Name: FinalizeTraitPicker
-// Dependencies: [19, 17, 21, 5242, 12925, 575, 6541, 12927, 5762, 1113, 3599, 12926, 12934, 12935, 12930, 12936, 6218, 6219, 2]
+// Dependencies: [19, 17, 21, 5244, 12940, 575, 6541, 12942, 5762, 1113, 3599, 12941, 12949, 12950, 12945, 12951, 6218, 6219, 2]
 // Exports: default
 
-// Module 12924 (FinalizeTraitPicker)
+// Module 12939 (FinalizeTraitPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -12,16 +12,16 @@ import _modDef3599 from "module_3599" /* 3599 */;
 import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6218 */;
 import CheckpointTrait from "CheckpointTrait" /* 6219 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
-import TraitOptionList from "TraitOptionList" /* 12925 */;
-import TraitOptionItem from "TraitOptionItem" /* 12926 */;
-import TraitPicker from "TraitPicker" /* 12927 */;
-import useTraitPicker from "useTraitPicker" /* 12930 */;
-import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 12934 */;
-import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 12935 */;
-import FinalizeTraitTabs from "FinalizeTraitTabs" /* 12936 */;
+import TraitOptionList from "TraitOptionList" /* 12940 */;
+import TraitOptionItem from "TraitOptionItem" /* 12941 */;
+import TraitPicker from "TraitPicker" /* 12942 */;
+import useTraitPicker from "useTraitPicker" /* 12945 */;
+import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 12949 */;
+import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 12950 */;
+import FinalizeTraitTabs from "FinalizeTraitTabs" /* 12951 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

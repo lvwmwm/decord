@@ -1,18 +1,18 @@
-// Module ID: 8037
-// Function ID: 8038
+// Module ID: 8042
+// Function ID: 8043
 // Name: AgeVerificationIncodeMethodSelectScreen
-// Dependencies: [5, 32, 19, 1193, 5897, 8035, 21, 5242, 8038, 8042, 8044, 5761, 6701, 8045, 5762, 1113, 3603, 6947, 6856, 2]
+// Dependencies: [5, 32, 19, 1193, 5897, 8040, 21, 5244, 8043, 8047, 8049, 5761, 6702, 8050, 5762, 1113, 3603, 6948, 6857, 2]
 // Exports: default
 
-// Module 8037 (AgeVerificationIncodeMethodSelectScreen)
+// Module 8042 (AgeVerificationIncodeMethodSelectScreen)
 import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
-import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8035 */;
+import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8040 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, dependencyMap;
@@ -74,7 +74,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -133,7 +133,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
             c4 = 0;
             tmp(false);
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp32) {
           if (0 === c4) {
@@ -153,11 +153,11 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     return closure_0(...arguments);
   }, items);
   const obj = { children: null };
-  const ModalScreen = onMethodSelected(8042).ModalScreen;
-  const ModalContent = onMethodSelected(8044).ModalContent;
+  const ModalScreen = onMethodSelected(8047).ModalScreen;
+  const ModalContent = onMethodSelected(8049).ModalContent;
   const obj2 = { children: null };
   if (tmp2) {
-    let obj3 = { align: "center", justify: "center", spacing: 16, style: tmp5.loadingContainer, children: tmp6(tmp7(6701).ActivityIndicator, { size: "large" }) };
+    let obj3 = { align: "center", justify: "center", spacing: 16, style: tmp5.loadingContainer, children: tmp6(tmp7(6702).ActivityIndicator, { size: "large" }) };
     const Stack4 = tmp7(5761).Stack;
     obj2.children = closure_9(Stack4, obj3);
     obj.children = closure_9(ModalContent, obj2);
@@ -167,7 +167,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     const Stack = tmp7(5761).Stack;
     let obj5 = { align: "center", justify: "center", spacing: 16, children: items1 };
     const Stack2 = tmp7(5761).Stack;
-    items1 = [tmp6(tmp7(8045).ShieldSpotIllustration, { height: 100, width: 177 }), ];
+    items1 = [tmp6(tmp7(8050).ShieldSpotIllustration, { height: 100, width: 177 }), ];
     const obj6 = { align: "center", justify: "center", spacing: 8, children: items2 };
     const Stack3 = tmp7(5761).Stack;
     let obj7 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp5.header, children: intl.string(trustedOrigin(3603).eZvwAe) };
@@ -188,7 +188,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     }
     items3[1] = tmp6Result;
     const obj10 = { hasIcons: false, children: items4 };
-    const TableRowGroup = tmp7(6947).TableRowGroup;
+    const TableRowGroup = tmp7(6948).TableRowGroup;
     const obj11 = {
       arrow: true,
       label: intl4.string(trustedOrigin(3603).rgXXcW),
@@ -197,7 +197,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
           closure_4(VerificationMethod.FACIAL_AGE_ESTIMATION);
         }
     };
-    const TableRow = tmp7(6856).TableRow;
+    const TableRow = tmp7(6857).TableRow;
     intl4 = tmp7(1113).intl;
     intl5 = tmp7(1113).intl;
     items4 = [tmp6(TableRow, obj11), ];
@@ -209,7 +209,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
           closure_4(VerificationMethod.ID_VERIFICATION);
         }
     };
-    const TableRow2 = tmp7(6856).TableRow;
+    const TableRow2 = tmp7(6857).TableRow;
     intl6 = tmp7(1113).intl;
     intl7 = tmp7(1113).intl;
     items4[1] = closure_9(TableRow2, obj12);

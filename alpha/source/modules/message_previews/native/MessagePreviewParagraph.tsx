@@ -1,16 +1,16 @@
-// Module ID: 10960
-// Function ID: 10961
+// Module ID: 10973
+// Function ID: 10974
 // Name: MessagePreviewParagraph
-// Dependencies: [32, 19, 17, 21, 5242, 5800, 1381, 5783, 10955, 5762, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 5800, 1381, 5783, 10968, 5762, 2]
 // Exports: MessagePreviewParagraph
 
-// Module 10960 (MessagePreviewParagraph)
+// Module 10973 (MessagePreviewParagraph)
 import Text_Text from "Text/Text" /* 5762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -41,7 +41,7 @@ function MeasuredParagraph(leadingContent) {
   const tmp7 = closure_8();
   const tmp8 = fontScale(first);
   const memo = variant.useMemo(() => {
-    const f130788 = (node, index) => {
+    const f131145 = (node, index) => {
       let tmp15;
       let tmp16;
       const items = [node.node, ];
@@ -84,8 +84,8 @@ function MeasuredParagraph(leadingContent) {
       items[1] = tmp4;
       return items;
     };
-    let obj = { variant, maxFontSizeMultiplier, widths: new Map(mentions.map(f130788)) };
-    new Map(mentions.map(f130788));
+    let obj = { variant, maxFontSizeMultiplier, widths: new Map(mentions.map(f131145)) };
+    new Map(mentions.map(f131145));
     return obj;
   }, items);
   let tmp10 = closure_6;

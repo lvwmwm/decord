@@ -1,19 +1,19 @@
-// Module ID: 18394
-// Function ID: 18395
+// Module ID: 18432
+// Function ID: 18433
 // Name: useFavoritesGuildResetAction
-// Dependencies: [19, 5274, 1071, 5066, 5116, 1099, 10794, 1113, 3961, 2]
+// Dependencies: [19, 5276, 1071, 5068, 5118, 1099, 10802, 1113, 3961, 2]
 // Exports: default
 
-// Module 18394 (useFavoritesGuildResetAction)
+// Module 18432 (useFavoritesGuildResetAction)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef3961 from "module_3961" /* 3961 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10794 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10802 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

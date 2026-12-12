@@ -1,28 +1,28 @@
-// Module ID: 11757
-// Function ID: 11758
+// Module ID: 11770
+// Function ID: 11771
 // Name: SafetyToolsActionSheet
-// Dependencies: [19, 17, 5184, 11714, 21, 5242, 575, 11755, 11758, 11759, 504, 11727, 7719, 1113, 8782, 8781, 5671, 11763, 2125, 5950, 6986, 6984, 6985, 6983, 8015, 11766, 6979, 8010, 5670, 11753, 11173, 11172, 8317, 8658, 10635, 5809, 11767, 11772, 11773, 11774, 10874, 10873, 11775, 11764, 6947, 6856, 6868, 2]
+// Dependencies: [19, 17, 5186, 11727, 21, 5244, 575, 11768, 11771, 11772, 504, 11740, 7720, 1113, 8787, 8786, 5671, 11776, 2125, 5950, 6987, 6985, 6986, 6984, 8020, 11779, 6980, 8015, 5670, 11766, 11186, 11185, 8322, 8663, 10643, 5809, 11780, 11785, 11786, 11787, 10887, 10886, 11788, 11777, 6948, 6857, 6869, 2]
 // Exports: default
 
-// Module 11757 (SafetyToolsActionSheet)
+// Module 11770 (SafetyToolsActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl18 from "intl" /* 1113 */;
-import TableRowGroup2 from "TableRowGroup" /* 6947 */;
-import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7719 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8658 */;
-import HeartIcon from "HeartIcon" /* 8781 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8782 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10874 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11173 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11727 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 11766 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 11772 */;
+import TableRowGroup2 from "TableRowGroup" /* 6948 */;
+import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7720 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8663 */;
+import HeartIcon from "HeartIcon" /* 8786 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8787 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10887 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11186 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11740 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 11779 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 11785 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import Constants from "Constants" /* 11714 */;
-import createStyles from "createStyles" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import Constants from "Constants" /* 11727 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let buttons;
@@ -34,13 +34,13 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp;
-const CircleXIcon = tmp(6979);
-const EyeSlashIcon2 = tmp(6983);
-const EyeIcon = tmp(6985);
-const MusicIcon = tmp(10635);
-const ShieldIcon = tmp(10873);
-const FlagIcon = tmp(11172);
-const EducationIcon = tmp(11773);
+const CircleXIcon = tmp(6980);
+const EyeSlashIcon2 = tmp(6984);
+const EyeIcon = tmp(6986);
+const MusicIcon = tmp(10643);
+const ShieldIcon = tmp(10886);
+const FlagIcon = tmp(11185);
+const EducationIcon = tmp(11786);
 const View = react_native.View;
 ({ ACTION_SHEET_CONTEXT_MOBILE: metroRequire, getSafetyToolsActionSheetKey: metroImportDefault, THROUGHLINE_URL: metroImportAll, NOFILTR_URL: c9, VIBING_WUMPUS_MODAL_KEY: c10 } = Constants);
 const jsx = Fragment.jsx;
@@ -170,10 +170,10 @@ export default function SafetyToolsActionSheet(channelId) {
     } else {
       stringResult = string(t.B7ZT06);
     }
-    let obj5 = {
+    const obj5 = {
       label: stringResult,
       subLabel: stringResult1,
-      icon: tmp3(tmp5 ? 6986 : 6984),
+      icon: importDefault(stateFromStores1 ? 6987 : 6985),
       IconComponent: EyeSlashIcon,
       disabled: stateFromStores,
       onPress() {
@@ -215,13 +215,21 @@ export default function SafetyToolsActionSheet(channelId) {
       onPress() {
         if (stateFromStores) {
           let obj = { location: lastChannelMessage };
+          const obj2 = {
+            onSuccess() {
+                const obj = warningId(warningType[27]);
+                return obj.showUnblockSuccessToast(recipientId, channelId);
+              },
+            onError() {
+                const obj = warningId(warningType[27]);
+                return obj.showFailedToast();
+              }
+          };
           const tmpResult = warningId(warningType[24]);
-          tmpResult.unblockUser(recipientId, obj, closure_1_0);
-          const obj5 = warningId(warningType[27]);
-          const result = obj5.showUnblockSuccessToast(recipientId, closure_1_0);
+          tmpResult.unblockUser(recipientId, obj, closure_1_0, obj2);
           trackAnalyticsEvent(channelId(warningType[11]).CtaEventTypes.USER_SAFETY_TOOLS_UNBLOCK);
         } else {
-          const obj2 = {
+          const obj3 = {
             importer() {
                 let senderId;
                 const promise = channelId(warningType[18])(warningType[29], warningType.paths);
@@ -237,7 +245,7 @@ export default function SafetyToolsActionSheet(channelId) {
             isDismissable: false
           };
           const tmpResult2 = warningId(warningType[28]);
-          tmpResult2.openLazy(obj2);
+          tmpResult2.openLazy(obj3);
         }
       }
     };

@@ -1,26 +1,26 @@
-// Module ID: 16756
-// Function ID: 16757
+// Module ID: 16785
+// Function ID: 16786
 // Name: AgeNoticeAgeGroupHeader
-// Dependencies: [32, 19, 17, 5907, 5088, 21, 5242, 575, 5074, 5931, 3635, 8034, 16746, 9714, 5975, 5762, 1113, 6865, 6940, 16745, 16757, 5776, 2]
+// Dependencies: [32, 19, 17, 5907, 5090, 21, 5244, 575, 5076, 5931, 3635, 8039, 16775, 9720, 5975, 5762, 1113, 6866, 6941, 16774, 16786, 5776, 2]
 // Exports: AgeNoticeAgeGroupHeader
 
-// Module 16756 (AgeNoticeAgeGroupHeader)
+// Module 16785 (AgeNoticeAgeGroupHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef3635 from "module_3635" /* 3635 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 5907 */;
 import AgeGroup from "AgeGroup" /* 5931 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 16745 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16757 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 16774 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16786 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -61,7 +61,7 @@ function AccountStatusNotice(ageGroup) {
       obj6 = { handleOnBlogHook: handleOpenBlog };
       items[1] = closure_8(Text, obj5);
       const obj7 = { style: tmp.noticeDismiss, activeOpacity: 0.5, accessibilityRole: "button", accessibilityLabel: intl2.string(require("intl").t.WAI6xu), hitSlop: 12, onPress: tmp8, children: closure_8(require("XSmallIcon").XSmallIcon, { size: "sm", color: "icon-strong" }) };
-      const PressableOpacity = tmp2(6865).PressableOpacity;
+      const PressableOpacity = tmp2(6866).PressableOpacity;
       intl2 = tmp2(1113).intl;
       items[2] = closure_8(PressableOpacity, obj7);
       tmp9 = closure_9(View, obj3);

@@ -1,7 +1,7 @@
 // Module ID: 6083
 // Function ID: 6084
 // Name: useStageSpeakingForCurrentUser
-// Dependencies: [5091, 5174, 5145, 1082, 5888, 5901, 5900, 504, 2]
+// Dependencies: [5093, 5176, 5147, 1082, 5888, 5901, 5900, 504, 2]
 // Exports: isStageSpeakingDisabledForCurrentUser, shouldAgeVerifyToSpeakForCurrentUser, useIsStageSpeakingDisabledForCurrentUser, useShouldAgeVerifyToSpeakForCurrentUser, useShouldShowAgeVerificationForEvent, useShouldShowAgeVerificationPopover
 
 // Module 6083 (useStageSpeakingForCurrentUser)
@@ -9,9 +9,9 @@ import Constants from "Constants" /* 1082 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
 import AgeGatedFeature from "AgeGatedFeature" /* 5900 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

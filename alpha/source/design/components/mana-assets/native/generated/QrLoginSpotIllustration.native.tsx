@@ -1,26 +1,26 @@
-// Module ID: 15309
-// Function ID: 15310
+// Module ID: 15331
+// Function ID: 15332
 // Name: QrLoginSpotIllustration
-// Dependencies: [19, 21, 15310, 15311, 15312, 6956, 5958, 2]
+// Dependencies: [19, 21, 15332, 15333, 15334, 6957, 5958, 2]
 // Exports: QrLoginSpotIllustration
 
-// Module 15309 (QrLoginSpotIllustration)
+// Module 15331 (QrLoginSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6956 */;
-import _modDef15310 from "module_15310" /* 15310 */;
-import _modDef15311 from "module_15311" /* 15311 */;
-import _modDef15312 from "module_15312" /* 15312 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef15332 from "module_15332" /* 15332 */;
+import _modDef15333 from "module_15333" /* 15333 */;
+import _modDef15334 from "module_15334" /* 15334 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef15310 };
+let obj2 = { uri: _modDef15332 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef15311 };
+let obj3 = { uri: _modDef15333 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef15312 };
-({ uri: _modDef15312 });
+obj[3] = { uri: _modDef15334 };
+({ uri: _modDef15334 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/QrLoginSpotIllustration.native.tsx");
 

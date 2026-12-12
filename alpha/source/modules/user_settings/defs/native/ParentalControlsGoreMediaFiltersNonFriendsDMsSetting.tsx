@@ -1,20 +1,20 @@
-// Module ID: 18136
-// Function ID: 18137
+// Module ID: 18174
+// Function ID: 18175
 // Name: ParentalControlsGoreMediaFiltersNonFriendsDMsSetting
-// Dependencies: [8341, 8480, 16855, 8667, 16859, 16865, 1113, 1197, 11869, 2]
+// Dependencies: [8346, 8485, 16884, 8672, 16888, 16894, 1113, 1197, 11882, 2]
 // Exports: onGoreContentNonFriendsDmOnPress, useGoreContentNonFriendsDmSettingValue
 
-// Module 18136 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
+// Module 18174 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
 import intl3 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16855 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16859 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16884 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16888 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ExplicitMediaRedactionUtils = tmp(8667);
+const ExplicitMediaRedactionUtils = tmp(8672);
 function useGoreContentNonFriendsDmSettingValue() {
   const obj = useParentalControlSettings;
   const parentalControlledGoreContentSettings = obj.useParentalControlledGoreContentSettings();
@@ -35,7 +35,7 @@ function onGoreContentNonFriendsDmOnPress() {
   let items;
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
-    let obj = selectedTeenId(16859);
+    let obj = selectedTeenId(16888);
     const goreContentNonFriendDm = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentNonFriendDm;
     let obj2 = {
       title: intl.string(selectedTeenId(1113).t["16/3Bi"]),
@@ -48,8 +48,8 @@ function onGoreContentNonFriendsDmOnPress() {
       currentValue: goreContentNonFriendDm,
       excluded: items
     };
-    const handleSensitiveMediaFilterPress = selectedTeenId(16865).handleSensitiveMediaFilterPress;
-    selectedTeenId(16865);
+    const handleSensitiveMediaFilterPress = selectedTeenId(16894).handleSensitiveMediaFilterPress;
+    selectedTeenId(16894);
     intl = selectedTeenId(1113).intl;
     intl2 = selectedTeenId(1113).intl;
     items = [selectedTeenId(1197).ExplicitContentRedaction.SHOW];

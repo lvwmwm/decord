@@ -1,10 +1,10 @@
-// Module ID: 15306
-// Function ID: 15307
+// Module ID: 15328
+// Function ID: 15329
 // Name: OneTimeLoginModal
-// Dependencies: [5, 19, 17, 502, 1389, 1071, 1242, 21, 5242, 575, 1634, 1500, 1361, 1258, 5809, 5417, 1099, 5684, 5688, 6973, 1113, 5688, 5910, 10613, 5411, 5958, 15307, 5762, 7322, 2]
+// Dependencies: [5, 19, 17, 502, 1389, 1071, 1242, 21, 5244, 575, 1634, 1500, 1361, 1258, 5809, 5415, 1099, 5684, 5688, 6974, 1113, 5688, 5910, 10621, 5409, 5958, 15329, 5762, 7323, 2]
 // Exports: default
 
-// Module 15306 (OneTimeLoginModal)
+// Module 15328 (OneTimeLoginModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
@@ -15,8 +15,8 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import AlertModal2 from "AlertModal" /* 5688 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6973 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10613 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6974 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -24,7 +24,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let bottom, c4, c5, dependencyMap, importDefault;
@@ -183,7 +183,7 @@ export default function OneTimeLoginModal(token) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -258,7 +258,7 @@ export default function OneTimeLoginModal(token) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp41) {
         bottom = tmp41;
@@ -277,12 +277,12 @@ export default function OneTimeLoginModal(token) {
   }, items5);
   let obj = { style: memo, children: items6 };
   let obj2 = { absolute: true, wide: true, tall: true, gradientOverride: closure_11[5], mix: true, angleOverride: 0, mixAmount: obj3 };
-  obj3 = { dark: token(5411).OverlayOpacity.LEVEL_1 };
+  obj3 = { dark: token(5409).OverlayOpacity.LEVEL_1 };
   const tmp11 = ThemedGradientDefault;
   items6 = [closure_12(tmp11, obj2), ];
   let obj4 = { style: tmp.container, children: items9 };
   let obj5 = { style: tmp.centerContent, children: items7 };
-  let obj6 = { source: token(15307), style: tmp.logo };
+  let obj6 = { source: token(15329), style: tmp.logo };
   const tmp12 = FastImageDefault;
   items7 = [closure_12(tmp12, obj6), ];
   let obj7 = { style: tmp.loadingContainer, children: items8 };
@@ -299,7 +299,7 @@ export default function OneTimeLoginModal(token) {
   intl2 = token(1113).intl;
   items10 = [closure_12(Text2, obj10), ];
   let obj11 = { textColor: "text-default", text: intl3.string(token(1113).t.FIEwfG), variant: "body-sm/medium", onPress, textStyle: tmp.link };
-  const LinkButton = token(7322).LinkButton;
+  const LinkButton = token(7323).LinkButton;
   intl3 = token(1113).intl;
   items10[1] = closure_12(LinkButton, obj11);
   items9[1] = closure_13(callback1, obj9);

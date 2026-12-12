@@ -1,10 +1,10 @@
-// Module ID: 13066
-// Function ID: 13067
+// Module ID: 13081
+// Function ID: 13082
 // Name: ActivityShelfBadge
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 1188, 2123, 5762, 1113, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1188, 2123, 5762, 1113, 2]
 // Exports: default
 
-// Module 13066 (ActivityShelfBadge)
+// Module 13081 (ActivityShelfBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import Server from "Server" /* 2123 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import native_mod from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 

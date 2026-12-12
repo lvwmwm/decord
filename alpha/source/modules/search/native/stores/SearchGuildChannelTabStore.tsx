@@ -1,17 +1,17 @@
-// Module ID: 13338
-// Function ID: 13339
+// Module ID: 13354
+// Function ID: 13355
 // Name: SearchGuildChannelTabStore
-// Dependencies: [5172, 5434, 6629, 6104, 12, 11, 504, 572, 2]
+// Dependencies: [5174, 5432, 6630, 6104, 12, 11, 504, 572, 2]
 
-// Module 13338 (SearchGuildChannelTabStore)
+// Module 13354 (SearchGuildChannelTabStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AutocompleteUtils from "AutocompleteUtils" /* 6104 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6629 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6630 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import size from "module_2" /* 2 */;
 
 const AutocompleteUtilsDefault = AutocompleteUtils;

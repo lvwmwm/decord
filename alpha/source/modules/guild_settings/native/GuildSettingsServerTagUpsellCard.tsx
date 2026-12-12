@@ -1,21 +1,21 @@
-// Module ID: 20654
-// Function ID: 20655
+// Module ID: 20699
+// Function ID: 20700
 // Name: GuildSettingsServerTagUpsellCard
-// Dependencies: [19, 17, 8519, 1071, 21, 5242, 575, 504, 8439, 13528, 13498, 5302, 5789, 5761, 13531, 5762, 1113, 5776, 18471, 2]
+// Dependencies: [19, 17, 8524, 1071, 21, 5244, 575, 504, 8444, 13544, 13514, 5304, 5789, 5761, 13547, 5762, 1113, 5776, 18511, 2]
 // Exports: default
 
-// Module 20654 (GuildSettingsServerTagUpsellCard)
+// Module 20699 (GuildSettingsServerTagUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import Powerups from "Powerups" /* 8439 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13498 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13528 */;
+import Powerups from "Powerups" /* 8444 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13514 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13544 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8519 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -73,7 +73,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   }, items2);
   const obj2 = { theme: ThemeTypes.DARK, children: closure_8(closure_4, obj3) };
   obj3 = { style: tmp.card, children: items4 };
-  const ThemeContextProvider = guildId(5302).ThemeContextProvider;
+  const ThemeContextProvider = guildId(5304).ThemeContextProvider;
   const obj4 = { style: tmp.backgroundLayer, colors: items3, locations: [0, 0.7], start: { x: 0.5, y: 0 }, end: { x: 0.5, y: 1 }, pointerEvents: "none" };
   items3 = ["rgba(41, 41, 45, 0)", c13];
   items4 = [closure_7(LinearGradientDefault, obj4), , , ];
@@ -87,7 +87,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   tmp8Result = null != tmp6;
   if (tmp8Result) {
     const obj9 = { imageUrl: tmp6, style: tmp.powerupImage };
-    tmp8Result = tmp8(tmp5(13531), obj9);
+    tmp8Result = tmp8(tmp5(13547), obj9);
   }
   items5 = [closure_7(closure_4, obj8), , ];
   const obj10 = { spacing: nativeDefault.space.PX_8, style: tmp.textBlock, children: items6 };
@@ -103,7 +103,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   intl2 = tmp2(1113).intl;
   items6[1] = closure_7(Text2, obj12);
   items5[1] = closure_8(Stack2, obj10);
-  const obj13 = { variant: "primary", size: "lg", text: intl3.string(tmp2(1113).t.kMRDWs), icon: closure_7(tmp2(18471).BoostTier2Icon, { color: "white" }), iconPosition: "start", onPress: onUnlockPress };
+  const obj13 = { variant: "primary", size: "lg", text: intl3.string(tmp2(1113).t.kMRDWs), icon: closure_7(tmp2(18511).BoostTier2Icon, { color: "white" }), iconPosition: "start", onPress: onUnlockPress };
   const Button = tmp2(5776).Button;
   intl3 = tmp2(1113).intl;
   items5[2] = closure_7(Button, obj13);

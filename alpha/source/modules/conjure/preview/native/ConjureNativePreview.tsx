@@ -1,47 +1,47 @@
-// Module ID: 19189
-// Function ID: 19190
+// Module ID: 19236
+// Function ID: 19237
 // Name: ConjureNativePreview
-// Dependencies: [5, 32, 19, 17, 5436, 502, 5091, 5434, 2124, 19176, 5425, 7825, 1071, 5437, 21, 5242, 575, 6858, 5762, 19190, 15167, 504, 7828, 14699, 7889, 7667, 2157, 7813, 7845, 9906, 7352, 19191, 19192, 19193, 19195, 16464, 19197, 1113, 4381, 5776, 19200, 8880, 6050, 8789, 7851, 15084, 15029, 19201, 7887, 8012, 7611, 11659, 1381, 19203, 5426, 2]
+// Dependencies: [5, 32, 19, 17, 5434, 502, 5093, 5432, 2124, 19223, 5423, 7827, 1071, 5435, 21, 5244, 575, 6859, 5762, 19237, 15187, 504, 7830, 14716, 7894, 7668, 2157, 7814, 7850, 9913, 7353, 19238, 19239, 19240, 19242, 16492, 19244, 1113, 4381, 5776, 19247, 8885, 6050, 8794, 7856, 15103, 15048, 19248, 7892, 8017, 7612, 11672, 1381, 19250, 5424, 2]
 // Exports: default
 
-// Module 19189 (ConjureNativePreview)
+// Module 19236 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
-import FramesConstants from "FramesConstants" /* 5437 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+import FramesConstants from "FramesConstants" /* 5435 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import Card_Card from "Card/Card" /* 6858 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7611 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7828 */;
-import leaveFrame from "leaveFrame" /* 7845 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7851 */;
-import ConjurePlatformUtils from "ConjurePlatformUtils" /* 7889 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8880 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9906 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15029 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19190 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19191 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19200 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19201 */;
+import Card_Card from "Card/Card" /* 6859 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7612 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
+import leaveFrame from "leaveFrame" /* 7850 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7856 */;
+import ConjurePlatformUtils from "ConjurePlatformUtils" /* 7894 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8885 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15048 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19237 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19238 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19247 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19248 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FramesStore from "FramesStore" /* 5436 */;
+import FramesStore from "FramesStore" /* 5434 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19176 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19223 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3, dependencyMap;
@@ -231,7 +231,7 @@ class PreviewFrame {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -269,7 +269,7 @@ class PreviewFrame {
             }
             closure_128_16(false);
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           if (0 === frameSurface) {
@@ -423,7 +423,7 @@ function PreviewWidget(applicationId) {
   const tmp = closure_26();
   const tmp4 = UserProfileSharedStylesDefault();
   const tmp5 = useThemeDefault();
-  let obj = applicationId(8789);
+  let obj = applicationId(8794);
   const containerBackground = obj.useUserProfileColors({ theme: tmp5, primaryColor: null, secondaryColor: null }).containerBackground;
   const items = [AuthenticationStore];
   const obj2 = applicationId(504);
@@ -582,14 +582,14 @@ function PreviewBot(projectId) {
   } else {
     const obj6 = { style: tmp.dm, children: items8 };
     const obj7 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp19, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true };
-    items8 = [closure_24(previewApplicationId(11659), obj7, stateFromStores.id), ];
+    items8 = [closure_24(previewApplicationId(11672), obj7, stateFromStores.id), ];
     let tmp30Result = null;
     const tmp28 = closure_25;
     const tmp29 = stateFromStores1;
     const tmp30 = closure_24;
     const tmp7Result4 = projectId(1381);
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = tmp30(tmp7(19203).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = tmp30(tmp7(19250).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     tmp28Result = tmp28(tmp29, obj6);

@@ -1,15 +1,15 @@
-// Module ID: 7461
-// Function ID: 7462
+// Module ID: 7462
+// Function ID: 7463
 // Name: MemberVerificationAlertIncomplete
-// Dependencies: [19, 5275, 21, 563, 6684, 6640, 1113, 6650, 7462, 5776, 2]
+// Dependencies: [19, 5277, 21, 563, 6685, 6641, 1113, 6651, 7463, 5776, 2]
 // Exports: default
 
-// Module 7461 (MemberVerificationAlertIncomplete)
+// Module 7462 (MemberVerificationAlertIncomplete)
 import intl5 from "intl" /* 1113 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6640 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6684 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6641 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6685 */;
 import react from "react" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -66,8 +66,8 @@ export default function MemberVerificationAlertIncomplete(guildId) {
     let intl = tmp2(1113).intl;
     formatToPlainStringResult = intl.string(tmp2(1113).t["0sTyEb"]);
   }
-  const obj3 = { icon: guildId(7462).ListViewIcon, header: formatToPlainStringResult, buttons: closure_7(closure_6, obj4) };
-  const tmp9 = onClose(6650);
+  const obj3 = { icon: guildId(7463).ListViewIcon, header: formatToPlainStringResult, buttons: closure_7(closure_6, obj4) };
+  const tmp9 = onClose(6651);
   const merged1 = Object.assign(merged);
   obj4 = { children: items4 };
   const obj5 = { variant: "secondary", text: intl3.string(guildId(1113).t.h3aGmv), onPress: callback };

@@ -1,14 +1,14 @@
-// Module ID: 7354
-// Function ID: 7355
+// Module ID: 7355
+// Function ID: 7356
 // Name: verification/ChangeEmailUtils
-// Dependencies: [5, 6883, 7355, 7361, 1091, 2]
+// Dependencies: [5, 6884, 7356, 7362, 1091, 2]
 // Exports: finishChangeEmailFlow, finishVerifyEmailFlow, saveEmail
 
-// Module 7354 (verification/ChangeEmailUtils)
+// Module 7355 (verification/ChangeEmailUtils)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7355 */;
+import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7356 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6883 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6884 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
@@ -32,7 +32,7 @@ let obj = function _saveEmail() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

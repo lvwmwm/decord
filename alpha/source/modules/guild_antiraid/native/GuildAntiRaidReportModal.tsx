@@ -1,24 +1,24 @@
-// Module ID: 15431
-// Function ID: 15432
+// Module ID: 15453
+// Function ID: 15454
 // Name: GuildAntiRaidReportModal
-// Dependencies: [5, 32, 19, 17, 15432, 21, 5242, 575, 1634, 5762, 5950, 1113, 6947, 6855, 5776, 6884, 10698, 7344, 12501, 7368, 2]
+// Dependencies: [5, 32, 19, 17, 15454, 21, 5244, 575, 1634, 5762, 5950, 1113, 6948, 6856, 5776, 6885, 10706, 7345, 12516, 7369, 2]
 // Exports: default
 
-// Module 15431 (GuildAntiRaidReportModal)
+// Module 15453 (GuildAntiRaidReportModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import TableRowGroup2 from "TableRowGroup" /* 6947 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import TableRowGroup2 from "TableRowGroup" /* 6948 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildReportRaidModalConstants from "GuildReportRaidModalConstants" /* 15432 */;
+import GuildReportRaidModalConstants from "GuildReportRaidModalConstants" /* 15454 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1, dependencyMap;
@@ -133,7 +133,7 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -169,7 +169,7 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
           closure_128_0();
         }
         first = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp15) {
         first = 3;
         throw tmp15;

@@ -1,14 +1,14 @@
-// Module ID: 8458
-// Function ID: 8459
+// Module ID: 8463
+// Function ID: 8464
 // Name: GuildLeaderboardSystemMessageCopy
-// Dependencies: [5162, 2753, 1088, 1113, 2]
+// Dependencies: [5164, 2753, 1088, 1113, 2]
 // Exports: getLeaderboardSystemMessage, getMobileLeaderboardSystemMessage, resolveGuildSpaceLeaderboardMessage
 
-// Module 8458 (GuildLeaderboardSystemMessageCopy)
+// Module 8463 (GuildLeaderboardSystemMessageCopy)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2753 from "module_2753" /* 2753 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5162 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5164 */;
 import size from "module_2" /* 2 */;
 
 function getLeaderboardSystemMessageValues(secondaryValue, arg1) {

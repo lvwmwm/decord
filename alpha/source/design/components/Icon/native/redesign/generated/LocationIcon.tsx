@@ -1,14 +1,14 @@
-// Module ID: 9178
-// Function ID: 9179
+// Module ID: 9183
+// Function ID: 9184
 // Name: LocationIcon
-// Dependencies: [19, 21, 575, 5957, 9179, 2]
+// Dependencies: [19, 21, 575, 5957, 9184, 2]
 // Exports: LocationIcon
 
-// Module 9178 (LocationIcon)
+// Module 9183 (LocationIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 9179 */;
+import AssetRegistry from "AssetRegistry" /* 9184 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

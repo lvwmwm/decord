@@ -1,10 +1,10 @@
-// Module ID: 8061
-// Function ID: 8062
+// Module ID: 8066
+// Function ID: 8067
 // Name: AgeVerificationQuestUnsupportedAlertModal
 // Dependencies: [19, 21, 5688, 1113, 3603, 5688, 1266, 2]
 // Exports: default
 
-// Module 8061 (AgeVerificationQuestUnsupportedAlertModal)
+// Module 8066 (AgeVerificationQuestUnsupportedAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;

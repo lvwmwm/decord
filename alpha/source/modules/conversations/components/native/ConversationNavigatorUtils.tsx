@@ -1,11 +1,11 @@
-// Module ID: 11982
-// Function ID: 11983
+// Module ID: 11998
+// Function ID: 11999
 // Name: ConversationNavigatorUtils
-// Dependencies: [5418, 5802, 2]
+// Dependencies: [5416, 5802, 2]
 // Exports: closeConversationsAndJumpToMessage
 
-// Module 11982 (ConversationNavigatorUtils)
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+// Module 11998 (ConversationNavigatorUtils)
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

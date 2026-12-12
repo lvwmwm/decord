@@ -1,7 +1,7 @@
 // Module ID: 6168
 // Function ID: 6169
 // Name: MessageStore
-// Dependencies: [32, 5147, 6169, 2196, 502, 5091, 6556, 5172, 5154, 5113, 5174, 5184, 5145, 5274, 1389, 1071, 3, 11, 6557, 5816, 6170, 1407, 12, 6562, 6546, 5186, 6565, 6624, 504, 6625, 6177, 2123, 572, 2]
+// Dependencies: [32, 5149, 6169, 2196, 502, 5093, 6556, 5174, 5156, 5115, 5176, 5186, 5147, 5276, 1389, 1071, 3, 11, 6557, 5816, 6170, 1407, 12, 6562, 6546, 5188, 6565, 6625, 504, 6626, 6177, 2123, 572, 2]
 
 // Module 6168 (MessageStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -10,29 +10,29 @@ import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ReactionUtils from "ReactionUtils" /* 5186 */;
+import ReactionUtils from "ReactionUtils" /* 5188 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
 import InteractionTypes from "InteractionTypes" /* 6177 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6557 */;
 import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6562 */;
 import MessageQueue from "MessageQueue" /* 6565 */;
-import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6624 */;
-import canEditMessageDefault from "canEditMessage" /* 6625 */;
+import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6625 */;
+import canEditMessageDefault from "canEditMessage" /* 6626 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ImpersonateStore from "ImpersonateStore" /* 5147 */;
+import ImpersonateStore from "ImpersonateStore" /* 5149 */;
 import EphemeralMessageStore from "EphemeralMessageStore" /* 6169 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import DimensionStore from "DimensionStore" /* 6556 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -1,25 +1,25 @@
-// Module ID: 8486
-// Function ID: 8487
+// Module ID: 8491
+// Function ID: 8492
 // Name: CallSystemMessage
-// Dependencies: [5435, 502, 5447, 1071, 5449, 8487, 8488, 1113, 1418, 5063, 8470, 2]
+// Dependencies: [5433, 502, 5445, 1071, 5447, 8492, 8493, 1113, 1418, 5065, 8475, 2]
 // Exports: createCallSystemMessage
 
-// Module 8486 (CallSystemMessage)
+// Module 8491 (CallSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import DateUtils from "DateUtils" /* 5063 */;
-import CallConstants from "CallConstants" /* 5449 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8487 */;
-import useIsCallActive from "useIsCallActive" /* 8488 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import DateUtils from "DateUtils" /* 5065 */;
+import CallConstants from "CallConstants" /* 5447 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8492 */;
+import useIsCallActive from "useIsCallActive" /* 8493 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 
 let user;
 
 let tmp4;
-const createCommonMessageDefault = tmp4(8470);
+const createCommonMessageDefault = tmp4(8475);
 const ME = Constants.ME;
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/CallSystemMessage.tsx");

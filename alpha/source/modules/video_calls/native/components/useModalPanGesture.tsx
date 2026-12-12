@@ -1,14 +1,14 @@
-// Module ID: 14578
-// Function ID: 14579
+// Module ID: 14595
+// Function ID: 14596
 // Name: useModalPanGesture
-// Dependencies: [1659, 7023, 1712, 5773, 5809, 2]
+// Dependencies: [1659, 7024, 1712, 5773, 5809, 2]
 // Exports: default
 
-// Module 14578 (useModalPanGesture)
+// Module 14595 (useModalPanGesture)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import size from "module_2" /* 2 */;
 
 let _undefined;

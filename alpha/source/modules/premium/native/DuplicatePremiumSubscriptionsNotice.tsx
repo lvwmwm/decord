@@ -1,16 +1,16 @@
-// Module ID: 14151
-// Function ID: 14152
+// Module ID: 14168
+// Function ID: 14169
 // Name: DuplicatePremiumSubscriptionsNotice
-// Dependencies: [5, 19, 10339, 1071, 21, 10255, 5950, 2180, 7666, 7693, 14152, 14153, 504, 10338, 14154, 8097, 1113, 2195, 1361, 2]
+// Dependencies: [5, 19, 10346, 1071, 21, 10262, 5950, 2180, 7667, 7694, 14169, 14170, 504, 10345, 14171, 8102, 1113, 2195, 1361, 2]
 // Exports: default
 
-// Module 14151 (DuplicatePremiumSubscriptionsNotice)
+// Module 14168 (DuplicatePremiumSubscriptionsNotice)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import DuplicatePremiumSubscriptionsUtils from "DuplicatePremiumSubscriptionsUtils" /* 14153 */;
+import DuplicatePremiumSubscriptionsUtils from "DuplicatePremiumSubscriptionsUtils" /* 14170 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplePurchasesStore from "ApplePurchasesStore" /* 10339 */;
+import ApplePurchasesStore from "ApplePurchasesStore" /* 10346 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ let obj = function _openAppleSubscriptionManagement() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -74,7 +74,7 @@ let obj = function _openAppleSubscriptionManagement() {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           tmp18 = c3;

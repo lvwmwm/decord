@@ -1,18 +1,18 @@
-// Module ID: 14106
-// Function ID: 14107
+// Module ID: 14123
+// Function ID: 14124
 // Name: Header
-// Dependencies: [19, 17, 21, 5242, 6050, 5958, 1113, 5249, 14107, 14108, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 6050, 5958, 1113, 5251, 14124, 14125, 5762, 2]
 // Exports: default
 
-// Module 14106 (Header)
+// Module 14123 (Header)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1113 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -40,9 +40,9 @@ export default function Header(style) {
   const tmp5 = hasOwnProperty;
   const tmp6 = View;
   if (obj3.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(14107);
+    tmp2Result = tmp2(14124);
   } else {
-    tmp2Result = tmp2(14108);
+    tmp2Result = tmp2(14125);
   }
   items1 = [React3(tmp8, obj2), ];
   const obj4 = { style: tmp.headerText, variant: "body-md/medium", color: "mobile-text-heading-primary", children: intl2.string(intl3.t.SD5MJW) };

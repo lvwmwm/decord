@@ -1,16 +1,16 @@
-// Module ID: 17627
-// Function ID: 17628
+// Module ID: 17665
+// Function ID: 17666
 // Name: ClearWebBrowserDataSetting
-// Dependencies: [5, 8480, 5688, 1113, 5982, 5953, 11869, 1381, 1091, 2]
+// Dependencies: [5, 8485, 5688, 1113, 5982, 5953, 11882, 1381, 1091, 2]
 
-// Module 17627 (ClearWebBrowserDataSetting)
+// Module 17665 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import BrowserManager from "BrowserManager" /* 5982 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -90,7 +90,7 @@ let obj = {
             intl = tmp3(c2[3]).intl;
             open("web-browser-data-cleared", obj6);
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp6) {
           c2 = 3;

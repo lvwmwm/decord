@@ -1,10 +1,10 @@
-// Module ID: 8220
-// Function ID: 8221
+// Module ID: 8225
+// Function ID: 8226
 // Name: AppStoreAgeVerificationScreen
-// Dependencies: [5, 32, 19, 17, 21, 5998, 6003, 1506, 5888, 8221, 8238, 8042, 8044, 5761, 5762, 1113, 3603, 6092, 5776, 5898, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5998, 6003, 1506, 5888, 8226, 8243, 8047, 8049, 5761, 5762, 1113, 3603, 6092, 5776, 5898, 2]
 // Exports: default
 
-// Module 8220 (AppStoreAgeVerificationScreen)
+// Module 8225 (AppStoreAgeVerificationScreen)
 import react_native from "react-native" /* 17 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
@@ -76,7 +76,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -138,7 +138,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
             } else if ("accepted" === unknown_str.result) {
               c4 = 0;
               c6 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } else {
               const reason = unknown_str.reason;
               unknown_str = reason;
@@ -152,7 +152,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
             }
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp32) {
         status = tmp32;
@@ -192,8 +192,8 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
       clearTimeout(closure_1);
     };
   }, items2);
-  const ModalScreen = modalSessionId(8042).ModalScreen;
-  const ModalContent = modalSessionId(8044).ModalContent;
+  const ModalScreen = modalSessionId(8047).ModalScreen;
+  const ModalContent = modalSessionId(8049).ModalContent;
   const Stack = modalSessionId(5761).Stack;
   if ("loading" === tmp5.type) {
     let obj3 = { children: items3 };

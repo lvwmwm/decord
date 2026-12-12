@@ -1,23 +1,23 @@
-// Module ID: 8657
-// Function ID: 8658
+// Module ID: 8662
+// Function ID: 8663
 // Name: GuildSpaceMusicSystemMessage
-// Dependencies: [5091, 6085, 1389, 5242, 575, 8456, 8457, 5857, 8466, 1113, 8468, 8442, 8658, 8470, 2]
+// Dependencies: [5093, 6085, 1389, 5244, 575, 8461, 8462, 5857, 8471, 1113, 8473, 8447, 8663, 8475, 2]
 // Exports: createGuildSpaceMusicSystemMessage
 
-// Module 8657 (GuildSpaceMusicSystemMessage)
+// Module 8662 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8442 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8456 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8457 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8470 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8658 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8447 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8461 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8462 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8663 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6085 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_MUTED };

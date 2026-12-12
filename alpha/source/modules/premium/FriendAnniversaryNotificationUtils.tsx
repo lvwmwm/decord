@@ -1,14 +1,14 @@
-// Module ID: 17659
-// Function ID: 17660
+// Module ID: 17697
+// Function ID: 17698
 // Name: FriendAnniversaryNotificationUtils
-// Dependencies: [1071, 5187, 5066, 1258, 2]
+// Dependencies: [1071, 5189, 5068, 1258, 2]
 // Exports: onFriendAnniversaryNotificationSettingsChanged
 
-// Module 17659 (FriendAnniversaryNotificationUtils)
+// Module 17697 (FriendAnniversaryNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import NotificationConstants from "NotificationConstants" /* 5187 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import NotificationConstants from "NotificationConstants" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

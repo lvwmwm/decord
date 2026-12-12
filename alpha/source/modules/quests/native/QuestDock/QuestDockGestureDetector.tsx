@@ -1,20 +1,20 @@
-// Module ID: 17298
-// Function ID: 17299
+// Module ID: 17335
+// Function ID: 17336
 // Name: QuestDockGestureDetector
-// Dependencies: [19, 6106, 17204, 21, 17236, 17201, 17205, 11702, 17208, 17295, 1659, 17210, 17206, 7023, 17203, 1712, 5673, 2]
+// Dependencies: [19, 6106, 17235, 21, 17269, 17243, 17232, 17236, 11715, 17239, 17332, 1659, 17241, 17237, 7024, 17234, 1712, 5673, 2]
 
-// Module 17298 (QuestDockGestureDetector)
+// Module 17335 (QuestDockGestureDetector)
 import Fragment from "Fragment" /* 21 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import QuestDockUtils from "QuestDockUtils" /* 17203 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import QuestDockUtils from "QuestDockUtils" /* 17234 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 17204 */;
+import QuestDockConstants from "QuestDockConstants" /* 17235 */;
 import size from "module_2" /* 2 */;
 
-let SOFT_DISMISSED, _Math, _Math2, _Math3, _Math4, _Math5, absolute, absoluteX, bound, bound1, diff, diff1, first, flag, flag2, left, left2, merged, merged1, merged2, merged3, merged4, num, num2, num3, num4, num5, num6, num7, num8, obj1, obj10, obj11, obj12, obj13, obj4, result1, result2, result3, result4, result5, result6, right, right2, set, set2, set2Result, set3, set3Result, set4, set4Result, set5, set5Result, set6, set6Result, sum, tmp14, tmp25, tmp3, tmp52, tmp62, tmp63, tmp64, tmp66, tmp67, tmp69, tmp70, tmp71, tmp73, tmp74, tmp75, tmp76, tmp78, tmp79, value, width, width2, width3;
+let SOFT_DISMISSED, _Math, _Math2, _Math3, _Math4, _Math5, absolute, absoluteX, bound, bound1, diff, diff1, first, flag, flag2, left, left2, merged, merged1, merged2, merged3, merged4, num, num2, num3, num4, num5, num6, num7, num8, obj1, obj10, obj11, obj12, obj13, result1, result2, result3, result4, result5, result6, right, right2, set, set2, set2Result, set3, set3Result, set4, set4Result, set5, set5Result, set6, set6Result, sum, tmp14, tmp3, tmp52, tmp6, tmp63, tmp64, tmp66, tmp67, tmp69, tmp70, tmp71, tmp73, tmp74, tmp75, tmp76, tmp78, tmp79, value, width, width2, width3;
 
 let c10;
 let c9;
@@ -31,8 +31,8 @@ let unpackModuleId;
 function useQuestDockSwipeGesture() {
   let activeQuestDockMode;
   let constants;
-  let questDockExpandHandler;
-  let tmp17;
+  let questDockAdCreativeId;
+  let questDockWrapperSpecs;
   let tmp18;
   let tmp19;
   let tmp20;
@@ -40,43 +40,45 @@ function useQuestDockSwipeGesture() {
   let tmp22;
   let tmp23;
   let tmp24;
-  let windowDimensions;
-  const tmp = questDockExpandHandler;
-  let tmp2 = activeQuestDockMode;
-  let obj = questDockExpandHandler(activeQuestDockMode[4]);
+  let tmp25;
+  const tmp = questDockAdCreativeId;
+  let tmp2 = questDockWrapperSpecs;
+  let obj = questDockAdCreativeId(questDockWrapperSpecs[4]);
   const questDockCreative = obj.useQuestDockCreative();
-  let obj2 = questDockExpandHandler(activeQuestDockMode[5]);
-  questDockExpandHandler = obj2.useQuestDockExpandHandler(questDockCreative);
-  const context = windowDimensions.useContext(questDockExpandHandler(activeQuestDockMode[6]).QuestDockGestureContext);
-  const questDockWrapperSpecs = context.questDockWrapperSpecs;
+  let obj2 = questDockAdCreativeId(questDockWrapperSpecs[5]);
+  questDockAdCreativeId = obj2.getQuestDockAdCreativeId(questDockCreative);
+  let obj3 = questDockAdCreativeId(questDockWrapperSpecs[6]);
+  const questDockExpandHandler = obj3.useQuestDockExpandHandler(questDockCreative);
+  const context = activeQuestDockMode.useContext(questDockAdCreativeId(questDockWrapperSpecs[7]).QuestDockGestureContext);
+  questDockWrapperSpecs = context.questDockWrapperSpecs;
   activeQuestDockMode = context.activeQuestDockMode;
-  windowDimensions = context.windowDimensions;
+  const windowDimensions = context.windowDimensions;
   const minExpandedContentHeight = context.minExpandedContentHeight;
-  const tmp6 = questDockWrapperSpecs(activeQuestDockMode[7])();
-  let closure_5 = tmp6;
-  const context1 = windowDimensions.useContext(questDockExpandHandler(activeQuestDockMode[8]).QuestDockExternalCoordinationContext);
+  let tmp7 = questDockExpandHandler(questDockWrapperSpecs[8])();
+  let closure_6 = tmp7;
+  const context1 = activeQuestDockMode.useContext(questDockAdCreativeId(questDockWrapperSpecs[9]).QuestDockExternalCoordinationContext);
   const restingQuestDockMode = context1.restingQuestDockMode;
   const setRestingQuestDockMode = context1.setRestingQuestDockMode;
   const questDockOffset = context1.questDockOffset;
-  const isVisibleToUser = windowDimensions.useContext(questDockWrapperSpecs(activeQuestDockMode[9])).isVisibleToUser;
-  let obj3 = questDockExpandHandler(activeQuestDockMode[10]);
-  let point = { absoluteX: 0, absoluteY: 0, x: 0, y: 0, height: 0, isDrawer: restingQuestDockMode.get() === minExpandedContentHeight.EXPANDED, active: false };
-  let tmp8 = minExpandedContentHeight;
-  const sharedValue = obj3.useSharedValue(point);
-  let obj5 = questDockExpandHandler(activeQuestDockMode[10]);
-  const sharedValue1 = obj5.useSharedValue(0);
-  let obj6 = questDockExpandHandler(activeQuestDockMode[10]);
-  const sharedValue2 = obj6.useSharedValue(isVisibleToUser);
-  let obj7 = questDockExpandHandler(activeQuestDockMode[11]);
-  const youBarTotalHeight = obj7.useYouBarTotalHeight();
-  let obj8 = questDockExpandHandler(activeQuestDockMode[12]);
-  const youBarHorizontalMargin = obj8.useYouBarHorizontalMargin();
+  const isVisibleToUser = activeQuestDockMode.useContext(questDockExpandHandler(questDockWrapperSpecs[10])).isVisibleToUser;
+  const obj4 = questDockAdCreativeId(questDockWrapperSpecs[11]);
+  let point = { absoluteX: 0, absoluteY: 0, x: 0, y: 0, height: 0, isDrawer: restingQuestDockMode.get() === windowDimensions.EXPANDED, active: false };
+  let tmp9 = windowDimensions;
+  const sharedValue = obj4.useSharedValue(point);
+  let obj6 = questDockAdCreativeId(questDockWrapperSpecs[11]);
+  const sharedValue1 = obj6.useSharedValue(0);
+  let obj7 = questDockAdCreativeId(questDockWrapperSpecs[11]);
+  const sharedValue2 = obj7.useSharedValue(isVisibleToUser);
+  let obj8 = questDockAdCreativeId(questDockWrapperSpecs[12]);
+  const youBarTotalHeight = obj8.useYouBarTotalHeight();
+  let obj9 = questDockAdCreativeId(questDockWrapperSpecs[13]);
+  const youBarHorizontalMargin = obj9.useYouBarHorizontalMargin();
   let items = [isVisibleToUser, sharedValue2];
-  const effect = windowDimensions.useEffect(() => {
+  const effect = activeQuestDockMode.useEffect(() => {
     const result = sharedValue2.set(isVisibleToUser);
   }, items);
-  let items1 = [restingQuestDockMode, sharedValue, tmp6, sharedValue1, windowDimensions, questDockWrapperSpecs, setRestingQuestDockMode, activeQuestDockMode, minExpandedContentHeight, youBarTotalHeight, youBarHorizontalMargin, questDockOffset, questDockExpandHandler];
-  const memo = windowDimensions.useMemo(() => {
+  let items1 = [restingQuestDockMode, sharedValue, tmp7, sharedValue1, windowDimensions, questDockWrapperSpecs, setRestingQuestDockMode, questDockAdCreativeId, activeQuestDockMode, minExpandedContentHeight, youBarTotalHeight, youBarHorizontalMargin, questDockOffset, questDockExpandHandler];
+  const memo = activeQuestDockMode.useMemo(() => {
     let tmp10;
     let tmp11;
     let tmp12;
@@ -125,6 +127,7 @@ function useQuestDockSwipeGesture() {
     let tmp59;
     let tmp60;
     let tmp61;
+    let tmp62;
     let tmp8;
     let tmp9;
     const tmp2 = dependencyMap;
@@ -282,7 +285,7 @@ function useQuestDockSwipeGesture() {
     onTouchesMove(QuestDockGestureDetectorTsx2);
     items4[9] = QuestDockUtils.getQuestDockExpandedWidth;
     items4[10] = windowDimensions;
-    items4[11] = hasOwnProperty;
+    items4[11] = metroRequire;
     items4[12] = unpackModuleId;
     items4[13] = metroRequire;
     items4[14] = closure_15;
@@ -513,12 +516,13 @@ function useQuestDockSwipeGesture() {
     QuestDockGestureDetectorTsx3.__closure = items5;
     QuestDockGestureDetectorTsx3.__workletHash = 16327529222102;
     QuestDockGestureDetectorTsx3.__initData = tmp27;
-    const items6 = [constants, authStore2, tmp6, tmp7, tmp4, tmp26, , , ];
+    const items6 = [constants, authStore2, tmp6, tmp7, tmp4, tmp26, , , , ];
     const onEnd = onChange(QuestDockGestureDetectorTsx3).onEnd;
     onChange(QuestDockGestureDetectorTsx3);
     items6[6] = _mod1712.scheduleOnRN;
     items6[7] = questDockExpandHandler;
     items6[8] = setRestingQuestDockMode;
+    items6[9] = questDockAdCreativeId;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -527,7 +531,8 @@ function useQuestDockSwipeGesture() {
     c5 = undefined;
     c6 = undefined;
     c7 = undefined;
-    [tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61] = items6;
+    c8 = undefined;
+    [tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62] = items6;
     class QuestDockGestureDetectorTsx4 {
       constructor(arg0) {
         ({ velocityY, y } = arg0);
@@ -555,7 +560,8 @@ function useQuestDockSwipeGesture() {
             }
             tmp13 = closure_5;
             tmp14 = closure_7;
-            tmp15 = closure_5(closure_7, SOFT_DISMISSED);
+            tmp15 = closure_8;
+            tmp16 = closure_5(closure_7, SOFT_DISMISSED, closure_8);
             return;
           }
           obj = closure_1;
@@ -577,7 +583,7 @@ function useQuestDockSwipeGesture() {
             SOFT_DISMISSED = tmp5.COLLAPSED;
           } else {
             if (velocityY <= tmp3) {
-              tmp16 = closure_4;
+              tmp17 = closure_4;
             }
             SOFT_DISMISSED = tmp5.SOFT_DISMISSED;
           }
@@ -593,37 +599,37 @@ function useQuestDockSwipeGesture() {
         return;
       }
     }
-    const items7 = [tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61];
+    const items7 = [tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62];
     QuestDockGestureDetectorTsx4.__closure = items7;
-    QuestDockGestureDetectorTsx4.__workletHash = 4967970078788;
+    QuestDockGestureDetectorTsx4.__workletHash = 9703168343492;
     QuestDockGestureDetectorTsx4.__initData = tmp53;
     return onEnd(QuestDockGestureDetectorTsx4);
   }, items1);
-  const tmp16 = questDockExpandHandler(activeQuestDockMode[10]);
+  let tmp17 = questDockAdCreativeId(questDockWrapperSpecs[11]);
   let items2 = [closure_22, activeQuestDockMode, sharedValue2];
   let c0;
   let c1;
-  [tmp17, tmp18, tmp19] = items2;
+  [tmp18, tmp19, tmp20] = items2;
   class QuestDockGestureDetectorTsx5 {
     constructor() {
       const obj = { mode: _undefined.get(), isVisible: _undefined2.get() };
       return obj;
     }
   }
-  let items3 = [tmp18, tmp19];
+  let items3 = [tmp19, tmp20];
   QuestDockGestureDetectorTsx5.__closure = items3;
   QuestDockGestureDetectorTsx5.__workletHash = 4342354480469;
-  QuestDockGestureDetectorTsx5.__initData = tmp17;
-  let items4 = [closure_23, tmp8, , , ];
-  const useAnimatedReaction = tmp16.useAnimatedReaction;
-  items4[2] = tmp(tmp2[15]).scheduleOnRN;
-  items4[3] = tmp(tmp2[16]).triggerHapticFeedback;
-  items4[4] = tmp(tmp2[16]).HapticFeedbackTypes;
+  QuestDockGestureDetectorTsx5.__initData = tmp18;
+  let items4 = [closure_23, tmp9, , , ];
+  const useAnimatedReaction = tmp17.useAnimatedReaction;
+  items4[2] = tmp(tmp2[16]).scheduleOnRN;
+  items4[3] = tmp(tmp2[17]).triggerHapticFeedback;
+  items4[4] = tmp(tmp2[17]).HapticFeedbackTypes;
   c0 = undefined;
   c1 = undefined;
   let c2;
   let c3;
-  [tmp20, tmp21, tmp22, tmp23, tmp24] = items4;
+  [tmp21, tmp22, tmp23, tmp24, tmp25] = items4;
   class QuestDockGestureDetectorTsx6 {
     constructor(mode, mode2) {
       let mode1;
@@ -647,10 +653,10 @@ function useQuestDockSwipeGesture() {
       }
     }
   }
-  let items5 = [tmp21, tmp22, tmp23, tmp24];
+  let items5 = [tmp22, tmp23, tmp24, tmp25];
   QuestDockGestureDetectorTsx6.__closure = items5;
   QuestDockGestureDetectorTsx6.__workletHash = 6602612210534;
-  QuestDockGestureDetectorTsx6.__initData = tmp20;
+  QuestDockGestureDetectorTsx6.__initData = tmp21;
   const animatedReaction = useAnimatedReaction(QuestDockGestureDetectorTsx5, QuestDockGestureDetectorTsx6);
   return memo;
 }
@@ -660,7 +666,7 @@ const jsx = Fragment.jsx;
 let closure_18 = { code: "(function QuestDockGestureDetectorTsx1(event){let[touchMoveCount,initialGestureOffset,questDockWrapperSpecs,restingQuestDockMode,QuestDockMode]=this.__closure;touchMoveCount.set(0);initialGestureOffset.set({absoluteX:event.changedTouches[0].absoluteX,absoluteY:event.changedTouches[0].absoluteY,x:questDockWrapperSpecs.get().x,y:questDockWrapperSpecs.get().y,height:questDockWrapperSpecs.get().height,isDrawer:restingQuestDockMode.get()===QuestDockMode.EXPANDED,active:false});})" };
 let closure_19 = { code: "(function QuestDockGestureDetectorTsx2(event){let[State,initialGestureOffset,touchMoveCount,QUEST_DOCK_GESTURE_TOUCH_MOVE_COUNT_THRESHOLD,restingQuestDockMode,QuestDockMode,QUEST_DOCK_GESTURE_VERTICAL_DELTA_MINIMUM,QUEST_DOCK_GESTURE_CLOSED_VERTICAL_DELTA_MINIMUM,questDockWrapperSpecs]=this.__closure;if(event.state!==State.BEGAN||initialGestureOffset.get().active){return;}touchMoveCount.set(touchMoveCount.get()+1);const isDragging=touchMoveCount.get()<=QUEST_DOCK_GESTURE_TOUCH_MOVE_COUNT_THRESHOLD;const{absoluteY:absoluteY,absoluteX:absoluteX}=event.changedTouches[0];const computed=initialGestureOffset.get().absoluteY-absoluteY;const computedAbsolute=Math.abs(computed);if(restingQuestDockMode.get()===QuestDockMode.EXPANDED&&isDragging&&computed>=0){return;}if(restingQuestDockMode.get()===QuestDockMode.COLLAPSED&&computed>QUEST_DOCK_GESTURE_VERTICAL_DELTA_MINIMUM||restingQuestDockMode.get()===QuestDockMode.EXPANDED&&(computed<-QUEST_DOCK_GESTURE_VERTICAL_DELTA_MINIMUM||computed>QUEST_DOCK_GESTURE_VERTICAL_DELTA_MINIMUM)||restingQuestDockMode.get()===QuestDockMode.COLLAPSED&&computed<0&&computedAbsolute>QUEST_DOCK_GESTURE_CLOSED_VERTICAL_DELTA_MINIMUM||restingQuestDockMode.get()===QuestDockMode.CLOSED&&computed>0&&computed>QUEST_DOCK_GESTURE_CLOSED_VERTICAL_DELTA_MINIMUM||restingQuestDockMode.get()===QuestDockMode.CLOSED&&computed<0&&computedAbsolute>QUEST_DOCK_GESTURE_CLOSED_VERTICAL_DELTA_MINIMUM){initialGestureOffset.set({absoluteX:absoluteX,absoluteY:absoluteY,x:questDockWrapperSpecs.get().x,y:questDockWrapperSpecs.get().y,height:questDockWrapperSpecs.get().height,isDrawer:restingQuestDockMode.get()===QuestDockMode.EXPANDED,active:true});}})" };
 let closure_20 = { code: "(function QuestDockGestureDetectorTsx3(event){let[initialGestureOffset,minExpandedContentHeight,activeQuestDockMode,QuestDockMode,QUEST_DOCK_GESTURE_EXPANDED_EXCESS_HEIGHT_FACTOR,QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT,questDockWrapperSpecs,youBarHeight,getQuestDockExpandedWidth,windowDimensions,safeArea,QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT,QUEST_DOCK_CLOSED_HEIGHT,QUEST_DOCK_GESTURE_CLOSED_Y_OFFSET_FACTOR,getQuestDockClosedWidth,youBarHorizontalMargin,QUEST_DOCK_COLLAPSED_HEIGHT,QUEST_DOCK_GESTURE_COLLAPSED_Y_OFFSET_FACTOR,questDockOffset,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,getQuestDockCollapsedWidth]=this.__closure;const deltaY=event.absoluteY-initialGestureOffset.get().absoluteY;const expandedContentHeight=minExpandedContentHeight.get();let nextHeight=initialGestureOffset.get().height-deltaY;if(nextHeight>expandedContentHeight&&activeQuestDockMode.get()===QuestDockMode.EXPANDED){const overage=nextHeight-expandedContentHeight;const additionalHeight=overage*QUEST_DOCK_GESTURE_EXPANDED_EXCESS_HEIGHT_FACTOR;nextHeight=expandedContentHeight+additionalHeight;}const expandedModeTransitionHeight=minExpandedContentHeight.get()>0?Math.min(minExpandedContentHeight.get(),QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT):QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT;if(nextHeight>=expandedModeTransitionHeight){if(!initialGestureOffset.get().isDrawer){initialGestureOffset.set({...initialGestureOffset.get(),isDrawer:true});}questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:youBarHeight>0?youBarHeight:0,width:getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right),height:Math.min(nextHeight,windowDimensions.get().height),prevDeltaY:deltaY});activeQuestDockMode.set(QuestDockMode.EXPANDED);}else if(nextHeight<QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT){if(activeQuestDockMode.get()===QuestDockMode.CLOSED){const progress=1-Math.min(nextHeight,0)/QUEST_DOCK_CLOSED_HEIGHT;const newChange=progress*(QUEST_DOCK_CLOSED_HEIGHT-nextHeight);const nextY=newChange*QUEST_DOCK_GESTURE_CLOSED_Y_OFFSET_FACTOR;const isDraggingDown=newChange>0;questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:isDraggingDown?nextY:0,width:getQuestDockClosedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right,youBarHeight>0?youBarHorizontalMargin:0),height:isDraggingDown?QUEST_DOCK_CLOSED_HEIGHT:nextHeight,prevDeltaY:deltaY});activeQuestDockMode.set(QuestDockMode.CLOSED);}}else{const progress=nextHeight/QUEST_DOCK_GESTURE_MODE_TRANSITION_HEIGHT;const yOffset=(nextHeight-QUEST_DOCK_COLLAPSED_HEIGHT)*-1;const newChange=yOffset*(1-progress/QUEST_DOCK_GESTURE_COLLAPSED_Y_OFFSET_FACTOR);questDockOffset.set(youBarHeight>0?-Math.min(newChange,0):0);if(initialGestureOffset.get().isDrawer){initialGestureOffset.set({...initialGestureOffset.get(),isDrawer:false});}if(QUEST_DOCK_COLLAPSED_HEIGHT!==questDockWrapperSpecs.get().height&&activeQuestDockMode.get()!==QuestDockMode.EXPANDED){scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED*-1+(youBarHeight>0?Math.min(newChange,0):newChange),width:getQuestDockCollapsedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right,youBarHeight>0?youBarHorizontalMargin:0),height:QUEST_DOCK_COLLAPSED_HEIGHT,prevDeltaY:deltaY});activeQuestDockMode.set(QuestDockMode.COLLAPSED);}})" };
-let closure_21 = { code: "(function QuestDockGestureDetectorTsx4(event){let[QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY,restingQuestDockMode,QuestDockMode,initialGestureOffset,QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT,scheduleOnRN,onExpand,setRestingQuestDockMode]=this.__closure;const{velocityY:velocityY,y:y}=event;const absoluteVelocityY=Math.abs(velocityY);const absoluteY=Math.abs(y);let resultingDockMode;if(absoluteVelocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&velocityY<0){if(restingQuestDockMode.get()===QuestDockMode.EXPANDED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.EXPANDED;}}else if(absoluteVelocityY<QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&initialGestureOffset.get().isDrawer){if(restingQuestDockMode.get()===QuestDockMode.EXPANDED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.EXPANDED;}}else if(restingQuestDockMode.get()===QuestDockMode.COLLAPSED&&(velocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY||y>QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT)){resultingDockMode=QuestDockMode.SOFT_DISMISSED;}else if(velocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&restingQuestDockMode.get()!==QuestDockMode.COLLAPSED){resultingDockMode=QuestDockMode.COLLAPSED;}else if(velocityY<0&&absoluteVelocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&restingQuestDockMode.get()===QuestDockMode.CLOSED){resultingDockMode=QuestDockMode.COLLAPSED;}else{if(restingQuestDockMode.get()===QuestDockMode.COLLAPSED||restingQuestDockMode.get()===QuestDockMode.CLOSED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.COLLAPSED;}}if(restingQuestDockMode.get()===QuestDockMode.CLOSED&&resultingDockMode!==QuestDockMode.EXPANDED&&y<0&&absoluteY>QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT){resultingDockMode=QuestDockMode.COLLAPSED;}if(resultingDockMode===QuestDockMode.EXPANDED){scheduleOnRN(onExpand);}scheduleOnRN(setRestingQuestDockMode,resultingDockMode);})" };
+let closure_21 = { code: "(function QuestDockGestureDetectorTsx4(event){let[QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY,restingQuestDockMode,QuestDockMode,initialGestureOffset,QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT,scheduleOnRN,onExpand,setRestingQuestDockMode,creativeId]=this.__closure;const{velocityY:velocityY,y:y}=event;const absoluteVelocityY=Math.abs(velocityY);const absoluteY=Math.abs(y);let resultingDockMode;if(absoluteVelocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&velocityY<0){if(restingQuestDockMode.get()===QuestDockMode.EXPANDED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.EXPANDED;}}else if(absoluteVelocityY<QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&initialGestureOffset.get().isDrawer){if(restingQuestDockMode.get()===QuestDockMode.EXPANDED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.EXPANDED;}}else if(restingQuestDockMode.get()===QuestDockMode.COLLAPSED&&(velocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY||y>QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT)){resultingDockMode=QuestDockMode.SOFT_DISMISSED;}else if(velocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&restingQuestDockMode.get()!==QuestDockMode.COLLAPSED){resultingDockMode=QuestDockMode.COLLAPSED;}else if(velocityY<0&&absoluteVelocityY>QUEST_DOCK_GESTURE_MODE_TRANSITION_VELOCITY&&restingQuestDockMode.get()===QuestDockMode.CLOSED){resultingDockMode=QuestDockMode.COLLAPSED;}else{if(restingQuestDockMode.get()===QuestDockMode.COLLAPSED||restingQuestDockMode.get()===QuestDockMode.CLOSED){resultingDockMode=QuestDockMode.RESET_TO_PREVIOUS;}else{resultingDockMode=QuestDockMode.COLLAPSED;}}if(restingQuestDockMode.get()===QuestDockMode.CLOSED&&resultingDockMode!==QuestDockMode.EXPANDED&&y<0&&absoluteY>QUEST_DOCK_GESTURE_MODE_CLOSED_TRANSITION_HEIGHT){resultingDockMode=QuestDockMode.COLLAPSED;}if(resultingDockMode===QuestDockMode.EXPANDED){scheduleOnRN(onExpand);}scheduleOnRN(setRestingQuestDockMode,resultingDockMode,creativeId);})" };
 let closure_22 = { code: "(function QuestDockGestureDetectorTsx5(){let[activeQuestDockMode,isVisibleSharedValue]=this.__closure;return{mode:activeQuestDockMode.get(),isVisible:isVisibleSharedValue.get()};})" };
 let closure_23 = { code: "(function QuestDockGestureDetectorTsx6(current,previous){let[QuestDockMode,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;if(current.mode===(previous===null||previous===void 0?void 0:previous.mode)||current.mode===QuestDockMode.CLOSED||(previous===null||previous===void 0?void 0:previous.mode)===QuestDockMode.CLOSED||!current.isVisible){return;}scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);})" };
 const memoResult = react.memo(function QuestDockGestureDetector(children) {

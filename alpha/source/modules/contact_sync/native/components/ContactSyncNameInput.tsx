@@ -1,18 +1,18 @@
-// Module ID: 13715
-// Function ID: 13716
+// Module ID: 13731
+// Function ID: 13732
 // Name: ContactSyncNameInput
-// Dependencies: [32, 19, 17, 21, 5242, 575, 7352, 1113, 5762, 1188, 5776, 13712, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 7353, 1113, 5762, 1188, 5776, 13728, 2]
 // Exports: default
 
-// Module 13715 (ContactSyncNameInput)
+// Module 13731 (ContactSyncNameInput)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -20,7 +20,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp5;
-const ContactSyncErrorDefault = tmp5(13712);
+const ContactSyncErrorDefault = tmp5(13728);
 const View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;

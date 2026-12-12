@@ -1,32 +1,32 @@
-// Module ID: 8326
-// Function ID: 8327
+// Module ID: 8331
+// Function ID: 8332
 // Name: NodeView
-// Dependencies: [32, 19, 17, 5765, 5091, 5174, 8327, 8325, 1071, 1082, 21, 5242, 575, 6718, 5795, 5762, 5239, 5975, 504, 8328, 8329, 1506, 5745, 5755, 8322, 8318, 5621, 8331, 8339, 8340, 7624, 8406, 8407, 8408, 8409, 14964, 14965, 15098, 15099, 15100, 15101, 15102, 15105, 15106, 15107, 15111, 15112, 15113, 15114, 15115, 15109, 15116, 15117, 15118, 15121, 2]
+// Dependencies: [32, 19, 17, 5765, 5093, 5176, 8332, 8330, 1071, 1082, 21, 5244, 575, 6719, 5795, 5762, 5241, 5975, 504, 8333, 8334, 1506, 5745, 5755, 8327, 8323, 5621, 8336, 8344, 8345, 7625, 8411, 8412, 8413, 8414, 14983, 14984, 15117, 15118, 15119, 15120, 15121, 15124, 15125, 15126, 15130, 15131, 15132, 15133, 15134, 15128, 15135, 15136, 15137, 15140, 2]
 // Exports: default
 
-// Module 8326 (NodeView)
+// Module 8331 (NodeView)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
-import ColorUtils from "ColorUtils" /* 5239 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import CustomMarkupAll from "CustomMarkup" /* 5795 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import reactDefault from "react" /* 6718 */;
-import MenuTypes from "MenuTypes" /* 8318 */;
-import InAppReportsConstants from "InAppReportsConstants" /* 8325 */;
-import MenuConstants from "MenuConstants" /* 8327 */;
-import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8328 */;
-import ArrowDefault from "Arrow" /* 8329 */;
+import reactDefault from "react" /* 6719 */;
+import MenuTypes from "MenuTypes" /* 8323 */;
+import InAppReportsConstants from "InAppReportsConstants" /* 8330 */;
+import MenuConstants from "MenuConstants" /* 8332 */;
+import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8333 */;
+import ArrowDefault from "Arrow" /* 8334 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -185,6 +185,7 @@ let closure_18 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/in_app_reports/native/components/NodeView.tsx");
 
 export default function NodeView(node) {
+  let body;
   let closure_13;
   let closure_15;
   let closure_17;
@@ -459,7 +460,7 @@ export default function NodeView(node) {
     tmp34Result = tmp34(tmp35(tmp3[32]), obj6);
   }
   items8[3] = tmp34Result;
-  let tmp34Result18 = null != found2;
+  let tmp34Result18 = null != found2 && "voice_call" !== reportType.name;
   if (tmp34Result18) {
     const obj7 = { element: found2 };
     tmp34Result18 = tmp34(tmp35(tmp3[33]), obj7);
@@ -721,6 +722,7 @@ export default function NodeView(node) {
     isModeratorReport: hasItem,
     disabled: tmp14,
     button: node.button,
+    description: body,
     hasError: first2,
     onPress(type) {
       type = type.type;
@@ -760,6 +762,16 @@ export default function NodeView(node) {
     if (tmp71) {
       const _Object = Object;
       tmp71 = 0 === Object.keys(first1).length;
+    }
+  }
+  body = undefined;
+  if ("voice_call" === reportType.name) {
+    let is_localized;
+    if (found2 != null) {
+      is_localized = found2.data.is_localized;
+    }
+    if (is_localized) {
+      body = found2.data.body;
     }
   }
   items10[1] = first1(tmp35Result16, obj30);

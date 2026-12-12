@@ -1,14 +1,14 @@
 // Module ID: 5602
 // Function ID: 5603
 // Name: AudioActionCreators
-// Dependencies: [5, 5603, 5606, 5091, 2137, 5451, 5145, 1389, 1071, 5608, 5453, 3, 1258, 5609, 551, 572, 5610, 5566, 5614, 5640, 2]
+// Dependencies: [5, 5603, 5606, 5093, 2137, 5449, 5147, 1389, 1071, 5608, 5451, 3, 1258, 5609, 551, 572, 5610, 5566, 5614, 5640, 2]
 
 // Module 5602 (AudioActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 5453 */;
+import Constants2 from "Constants" /* 5451 */;
 import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5566 */;
 import Constants3 from "Constants" /* 5608 */;
 import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5609 */;
@@ -18,10 +18,10 @@ import StreamQualityUtils from "StreamQualityUtils" /* 5640 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SpatialAudioStore from "SpatialAudioStore" /* 5603 */;
 import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5606 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -696,7 +696,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -730,7 +730,7 @@ let obj2 = {
             obj = c1(c2[15]);
             obj.dispatch(obj6);
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c2 = 3;
@@ -786,7 +786,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -820,7 +820,7 @@ let obj2 = {
             obj = c1(c2[15]);
             obj.dispatch(obj6);
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c2 = 3;

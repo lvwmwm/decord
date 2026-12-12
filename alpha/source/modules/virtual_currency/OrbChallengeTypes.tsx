@@ -1,9 +1,9 @@
-// Module ID: 15699
-// Function ID: 15700
+// Module ID: 15726
+// Function ID: 15727
 // Name: OrbChallengeTypes
 // Dependencies: [2]
 
-// Module 15699 (OrbChallengeTypes)
+// Module 15726 (OrbChallengeTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/OrbChallengeTypes.tsx");

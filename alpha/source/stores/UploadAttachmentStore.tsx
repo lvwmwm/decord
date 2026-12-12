@@ -1,15 +1,15 @@
-// Module ID: 8283
-// Function ID: 8284
+// Module ID: 8288
+// Function ID: 8289
 // Name: UploadAttachmentStore
-// Dependencies: [8276, 1071, 5669, 1113, 12, 6568, 6578, 1258, 504, 572, 2]
+// Dependencies: [8281, 1071, 5669, 1113, 12, 6568, 6579, 1258, 504, 572, 2]
 
-// Module 8283 (UploadAttachmentStore)
+// Module 8288 (UploadAttachmentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import CloudUpload from "CloudUpload" /* 6568 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6578 */;
-import DraftStore from "DraftStore" /* 8276 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6579 */;
+import DraftStore from "DraftStore" /* 8281 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -250,6 +250,7 @@ let obj = {
       value3 = closure_7;
     }
     const mapped = value3.map((id) => {
+      let mimeType;
       let tmp4;
       if (id.id === require) {
         let tmp3;
@@ -267,8 +268,16 @@ let obj = {
         }
         const tmp5 = null == obj.spoilered && null == obj.has_alt_text;
         if (!tmp5) {
-          const obj2 = AnalyticsUtilsDefault;
-          obj2.track(isThumbnail.MEDIA_DRAFT_EDITED, obj);
+          const obj2 = { mime_type: mimeType };
+          const track = AnalyticsUtilsDefault.track;
+          const MEDIA_DRAFT_EDITED = isThumbnail.MEDIA_DRAFT_EDITED;
+          AnalyticsUtilsDefault;
+          const merged = Object.assign(obj);
+          mimeType = undefined;
+          if ("" !== id.mimeType) {
+            mimeType = id.mimeType;
+          }
+          track(MEDIA_DRAFT_EDITED, obj2);
         }
         if (null != importDefault) {
           id.filename = importDefault;

@@ -1,14 +1,14 @@
-// Module ID: 13648
-// Function ID: 13649
+// Module ID: 13664
+// Function ID: 13665
 // Name: ApplicationIconAndName
-// Dependencies: [21, 5242, 575, 1188, 5762, 2]
+// Dependencies: [21, 5244, 575, 1188, 5762, 2]
 // Exports: default
 
-// Module 13648 (ApplicationIconAndName)
+// Module 13664 (ApplicationIconAndName)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

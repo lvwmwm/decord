@@ -1,11 +1,11 @@
 // Module ID: 6183
 // Function ID: 6184
 // Name: CheckpointUtils
-// Dependencies: [5457, 6184, 1113, 6185, 6186, 6187, 6188, 6189, 6190, 6191, 6192, 6193, 6194, 2]
+// Dependencies: [5455, 6184, 1113, 6185, 6186, 6187, 6188, 6189, 6190, 6191, 6192, 6193, 6194, 2]
 // Exports: getAccessibleVoiceDurationString, getCardAssetUrl, getCheckpointPowerBarUnits, getVoiceDurationString
 
 // Module 6183 (CheckpointUtils)
-import TimeUtils from "TimeUtils" /* 5457 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
 import getTimestampString from "getTimestampString" /* 6184 */;
 import _modDef6185 from "module_6185" /* 6185 */;
 import _modDef6186 from "module_6186" /* 6186 */;

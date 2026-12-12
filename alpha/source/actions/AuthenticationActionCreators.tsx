@@ -1,7 +1,7 @@
 // Module ID: 5910
 // Function ID: 5911
 // Name: AuthenticationActionCreators
-// Dependencies: [5, 5911, 502, 5912, 1071, 5913, 3, 5248, 572, 5418, 1099, 5809, 5914, 1266, 1287, 5915, 5925, 5926, 5927, 510, 1098, 2]
+// Dependencies: [5, 5911, 502, 5912, 1071, 5913, 3, 5250, 572, 5416, 1099, 5809, 5914, 1266, 1287, 5915, 5925, 5926, 5927, 510, 1098, 2]
 
 // Module 5910 (AuthenticationActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
@@ -9,8 +9,8 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5248 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5250 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5911 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
@@ -32,7 +32,7 @@ let closure_14;
 let closure_15;
 let map1;
 let unpackModuleId;
-const f91047 = (error) => {
+const f91274 = (error) => {
   logger.error("Error while dispatching LOGOUT", error);
   if (DiscordErrors != null) {
     DiscordErrors.softCrash(error);
@@ -52,7 +52,7 @@ function handleLogout(source, CHANNELResult) {
   const merged = Object.assign(undefined);
   const tmp2Result = DispatcherDefault;
   const dispatchResult = tmp2Result.dispatch(obj2);
-  dispatchResult.catch(f91047);
+  dispatchResult.catch(f91274);
   if (null != DEFAULT_LOGGED_OUT) {
     const obj8 = RootNavigationRef;
     const rootNavigationRef = obj8.getRootNavigationRef();
@@ -168,7 +168,7 @@ let obj2 = {
             const merged = Object.assign({ isSwitchingAccount: true });
             const tmp21Result = DispatcherDefault;
             const dispatchResult = tmp21Result.dispatch(obj2);
-            dispatchResult.catch(f91047);
+            dispatchResult.catch(f91274);
           }
           const body3 = body.body;
           let suspended_user_token1;
@@ -295,7 +295,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -395,7 +395,7 @@ let obj2 = {
               } else {
                 credential = 0;
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } else if (arg0 === 1) {
               c5 = 3;
@@ -513,7 +513,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -623,7 +623,7 @@ let obj2 = {
     const merged = Object.assign(arg0);
     const tmpResult = DispatcherDefault;
     const dispatchResult = tmpResult.dispatch(obj2);
-    dispatchResult.catch(f91047);
+    dispatchResult.catch(f91274);
   },
   logout(logout_source) {
     let Storage;
@@ -686,7 +686,7 @@ let obj2 = {
     const merged = Object.assign(obj2);
     const tmp3Result = DispatcherDefault;
     const dispatchResult = tmp3Result.dispatch(obj4);
-    dispatchResult.catch(f91047);
+    dispatchResult.catch(f91274);
     const loginTokenResult = this.loginToken(token, true);
     return loginTokenResult.then(() => {
       const tmp = token === AuthenticationStore.getToken();
@@ -780,7 +780,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -950,7 +950,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

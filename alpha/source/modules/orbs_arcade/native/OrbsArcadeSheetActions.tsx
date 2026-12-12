@@ -1,58 +1,57 @@
-// Module ID: 17173
-// Function ID: 17174
+// Module ID: 17204
+// Function ID: 17205
 // Name: OrbsArcadeSheetActions
-// Dependencies: [19, 17154, 21, 5242, 1113, 5671, 17164, 504, 17155, 6092, 17174, 17177, 5776, 2]
+// Dependencies: [19, 21, 5244, 1113, 5671, 17195, 6092, 17205, 17208, 5776, 2]
 // Exports: default
 
-// Module 17173 (OrbsArcadeSheetActions)
+// Module 17204 (OrbsArcadeSheetActions)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17155 */;
-import OrbsArcadeClaimRewardButtonDefault from "OrbsArcadeClaimRewardButton" /* 17174 */;
-import OrbsArcadePlayButtonDefault from "OrbsArcadePlayButton" /* 17177 */;
+import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17195 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17154 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
+let c3;
 let closure_4;
-let hasOwnProperty;
-({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
-let closure_6 = createStyles.createStyles({ buttonGroup: { paddingVertical: 0 } });
+({ jsx: c3, jsxs: closure_4 } = Fragment);
+let closure_5 = createStyles.createStyles({ buttonGroup: { paddingVertical: 0 } });
 const OrbsArcadeSheetPrimaryAction = { PLAY: "PLAY", CLAIM: "CLAIM" };
 let obj2 = { CLOSE: "CLOSE", HOW_TO_PLAY: "HOW_TO_PLAY" };
-let result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeSheetActions.tsx");
+const result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeSheetActions.tsx");
 
-export default function OrbsArcadeSheetActions(game) {
+export default function OrbsArcadeSheetActions(sheetKey) {
   let _location;
   let direction;
+  let game;
   let intl;
   let intl2;
-  let items2;
+  let items;
+  let items1;
   let obj;
+  let primaryAction;
   let secondaryAction;
   let style;
   let surface;
-  let tmp16;
+  let tmp14;
   let tmp7;
-  game = game.game;
-  let PLAY = game.primaryAction;
-  const sheetKey = game.sheetKey;
-  if (PLAY === undefined) {
-    PLAY = obj.PLAY;
+  ({ game, primaryAction } = sheetKey);
+  sheetKey = sheetKey.sheetKey;
+  if (primaryAction === undefined) {
+    primaryAction = obj.PLAY;
   }
-  ({ secondaryAction, surface } = game);
-  ({ location: _location, direction, style } = game);
-  const tmp2 = closure_6();
+  ({ secondaryAction, surface } = sheetKey);
+  ({ location: _location, direction, style } = sheetKey);
+  const tmp2 = closure_5();
   if (obj2.CLOSE === secondaryAction) {
     obj2 = {
-      text: intl2.string(game(1113).t.cpT0Cq),
+      text: intl2.string(game(surface[3]).t.cpT0Cq),
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           return obj.hideActionSheet(sheetKey);
         }
     };
-    intl2 = game(1113).intl;
+    intl2 = game(surface[3]).intl;
     tmp7 = obj2;
   } else if (tmp3.HOW_TO_PLAY === secondaryAction) {
     let tmp4 = null;
@@ -60,54 +59,42 @@ export default function OrbsArcadeSheetActions(game) {
       tmp4 = null;
       if ("" !== game.instructions) {
         obj = {
-          text: intl.string(game(1113).t["uz4M/z"]),
+          text: intl.string(game(surface[3]).t["uz4M/z"]),
           onPress() {
-                  const obj = game(dependencyMap[6]);
+                  const obj = openOrbsArcadeSheets;
                   return obj.openOrbsArcadeInfoSheet(game.id, surface);
                 }
         };
-        intl = game(1113).intl;
+        intl = game(surface[3]).intl;
         tmp4 = obj;
       }
     }
     tmp7 = tmp4;
   }
-  const items = [OrbsArcadeStore];
-  const items1 = [game.id];
-  const obj3 = game(504);
-  const stateFromStores = obj3.useStateFromStores(items, () => {
-    const gameStateForGame = OrbsArcadeStore.getGameStateForGame(game.id);
-    let result = null != gameStateForGame;
-    if (result) {
-      const obj = OrbsArcadeRewardUtils;
-      result = obj.mustClaimOrbsArcadeRewardsToPlay(gameStateForGame);
-    }
-    return result;
-  }, items1);
-  const obj4 = { direction, size: "lg", style: items2, children: null };
-  items2 = [tmp2.buttonGroup, style];
-  const tmp10 = game;
-  const tmp13 = closure_5;
-  if (PLAY !== obj.CLAIM) {
-    if (PLAY === obj.PLAY) {
-      const items3 = [tmp16, ];
-      let tmp19 = null;
-      if (null != tmp7) {
-        const obj5 = { grow: true, size: "lg", variant: "secondary", text: null, onPress: null };
-        ({ text: obj6.text, onPress: obj6.onPress } = tmp7);
-        tmp19 = closure_4(tmp10(5776).Button, obj5);
-      }
-      items3[1] = tmp19;
-      obj4.children = items3;
-      return tmp13(tmp14, obj4);
-    }
-    tmp16 = null;
-    if (PLAY === obj.PLAY) {
-      const obj10 = { game, size: "lg", location: _location, surface };
-      tmp16 = closure_4(OrbsArcadePlayButtonDefault, obj10);
+  const obj3 = { direction, size: "lg", style: items, children: items1 };
+  items = [tmp2.buttonGroup, style];
+  const ButtonGroup = game(surface[6]).ButtonGroup;
+  const tmp10 = closure_4;
+  const tmp11 = game;
+  if (primaryAction === obj.CLAIM) {
+    const obj4 = { game, size: "lg" };
+    tmp14 = closure_3(sheetKey(tmp12[7]), obj4);
+  } else {
+    tmp14 = null;
+    if (primaryAction === tmp13.PLAY) {
+      const obj5 = { game, size: "lg", location: _location, surface };
+      tmp14 = closure_3(sheetKey(tmp12[8]), obj5);
     }
   }
-  tmp16 = closure_4(OrbsArcadeClaimRewardButtonDefault, { game, size: "lg" });
+  items1 = [tmp14, ];
+  let tmp19 = null;
+  if (null != tmp7) {
+    const obj11 = { grow: true, size: "lg", variant: "secondary", text: null, onPress: null };
+    ({ text: obj6.text, onPress: obj6.onPress } = tmp7);
+    tmp19 = closure_3(tmp11(tmp12[9]).Button, obj11);
+  }
+  items1[1] = tmp19;
+  return tmp10(ButtonGroup, obj3);
 };
 export { OrbsArcadeSheetPrimaryAction };
 export const OrbsArcadeSheetSecondaryAction = obj2;

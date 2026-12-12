@@ -1,10 +1,10 @@
-// Module ID: 8243
-// Function ID: 8244
+// Module ID: 8248
+// Function ID: 8249
 // Name: StageBlockedUsersActionSheet
-// Dependencies: [32, 19, 17, 5184, 6082, 6077, 21, 5242, 575, 504, 1113, 1188, 8244, 5762, 5671, 8245, 7624, 5776, 7652, 7442, 2]
+// Dependencies: [32, 19, 17, 5186, 6082, 6077, 21, 5244, 575, 504, 1113, 1188, 8249, 5762, 5671, 8250, 7625, 5776, 7653, 7443, 2]
 // Exports: default
 
-// Module 8243 (StageBlockedUsersActionSheet)
+// Module 8248 (StageBlockedUsersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,10 +15,10 @@ import Text_Text from "Text/Text" /* 5762 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -72,7 +72,7 @@ function RestrictedUser(guildId) {
   items2 = [closure_9(CutoutableAvatarImage, obj5), ];
   if (speaker) {
     const obj6 = { style: tmp.iconContainer, children: closure_9(Icon, obj7) };
-    obj7 = { style: tmp.icon, source: user(8244), color: user(575).unsafe_rawColors.WHITE };
+    obj7 = { style: tmp.icon, source: user(8249), color: user(575).unsafe_rawColors.WHITE };
     Icon = tmp2(1188).Icon;
     speaker = tmp11(tmp10, obj6);
   }
@@ -203,9 +203,9 @@ export default function StageBlockedUsersActionSheet(channel) {
   const tmp3 = items1(react.useState(0), 2);
   dependencyMap = tmp3[1];
   const first = tmp3[0];
-  let obj = channel(8245);
+  let obj = channel(8250);
   const stageBlockedUsers = obj.useStageBlockedUsers(channel.id);
-  const obj2 = channel(8245);
+  const obj2 = channel(8250);
   const stageIgnoredUsers = obj2.useStageIgnoredUsers(channel.id);
   const length = stageBlockedUsers.length;
   const length2 = stageIgnoredUsers.length;
@@ -213,7 +213,7 @@ export default function StageBlockedUsersActionSheet(channel) {
     closure_2(nativeEvent.nativeEvent.layout.height);
   }, []);
   const obj3 = { bottom: true, style: tmp2.buttons, onLayout: callback, children: items };
-  const SafeAreaPaddingView = channel(7624).SafeAreaPaddingView;
+  const SafeAreaPaddingView = channel(7625).SafeAreaPaddingView;
   const obj4 = {
     text: intl.string(channel(1113).t.mbD50D),
     onPress: function handleJoin() {
@@ -240,7 +240,7 @@ export default function StageBlockedUsersActionSheet(channel) {
   const tmp6 = closure_10(SafeAreaPaddingView, obj3);
   HermesBuiltin.arraySpread(items1, stageIgnoredUsers, HermesBuiltin.arraySpread(items1, stageBlockedUsers, 0));
   const obj6 = { scrollable: true, header: closure_9(StageBlockedUsersActionSheetHeader, { blockedUserCount: length, ignoredUserCount: length2 }), footer: tmp6, children: items3 };
-  const BottomSheet = channel(7652).BottomSheet;
+  const BottomSheet = channel(7653).BottomSheet;
   const obj7 = {
     inActionSheet: true,
     contentContainerStyle: tmp2.container,
@@ -254,7 +254,7 @@ export default function StageBlockedUsersActionSheet(channel) {
       return 48;
     }
   };
-  const tmp8 = onAccept(7442);
+  const tmp8 = onAccept(7443);
   intl3 = channel(1113).intl;
   items2 = [items1.length];
   items3 = [closure_9(tmp8, obj7), ];

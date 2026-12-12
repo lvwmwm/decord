@@ -1,17 +1,17 @@
-// Module ID: 10622
-// Function ID: 10623
+// Module ID: 10630
+// Function ID: 10631
 // Name: AcceptRequestConfirmationModal
-// Dependencies: [19, 17, 21, 5242, 575, 5794, 1113, 5669, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5794, 1113, 5669, 5762, 2]
 // Exports: default
 
-// Module 10622 (AcceptRequestConfirmationModal)
+// Module 10630 (AcceptRequestConfirmationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import AlertDefault from "Alert" /* 5794 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,18 +1,18 @@
-// Module ID: 19608
-// Function ID: 19609
+// Module ID: 19651
+// Function ID: 19652
 // Name: PeopleScreen
-// Dependencies: [5, 32, 19, 13340, 13322, 9106, 9105, 21, 13315, 504, 19551, 19547, 8012, 13329, 19609, 19542, 19555, 2]
+// Dependencies: [5, 32, 19, 13356, 13337, 9111, 9110, 21, 13330, 504, 19590, 19584, 8017, 13344, 19652, 19650, 19594, 2]
 
-// Module 19608 (PeopleScreen)
+// Module 19651 (PeopleScreen)
 import Fragment from "Fragment" /* 21 */;
-import TrackingConstants from "TrackingConstants" /* 9105 */;
-import TrackingDefault from "Tracking" /* 13329 */;
+import TrackingConstants from "TrackingConstants" /* 9110 */;
+import TrackingDefault from "Tracking" /* 13344 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13340 */;
-import SearchQueryStore from "SearchQueryStore" /* 13322 */;
-import SearchConstants from "SearchConstants" /* 9106 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13356 */;
+import SearchQueryStore from "SearchQueryStore" /* 13337 */;
+import SearchConstants from "SearchConstants" /* 9111 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -81,7 +81,7 @@ const memoResult = react.memo(function PeopleScreen(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ const memoResult = react.memo(function PeopleScreen(searchContext) {
             const result = obj6.trackSearchResultClicked(obj7);
             closure_1_6(userId, channelId);
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           c5 = 3;

@@ -1,19 +1,19 @@
-// Module ID: 13146
-// Function ID: 13147
+// Module ID: 13161
+// Function ID: 13162
 // Name: CommandOptionView
-// Dependencies: [19, 17, 5243, 21, 2123, 5242, 575, 504, 1659, 13147, 13148, 5762, 13149, 6973, 2]
+// Dependencies: [19, 17, 5245, 21, 2123, 5244, 575, 504, 1659, 13162, 13163, 5762, 13164, 6974, 2]
 // Exports: default
 
-// Module 13146 (CommandOptionView)
+// Module 13161 (CommandOptionView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import Server from "Server" /* 2123 */;
-import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13149 */;
+import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13164 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -58,7 +58,7 @@ export default function CommandOptionView(option) {
   const stateFromStores = obj.useStateFromStores(items, () => AccessibilityStore.useReducedMotion);
   const ReduceMotion = option(1659).ReduceMotion;
   const tmp5 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
-  const tmp2Result = option(13147);
+  const tmp2Result = option(13162);
   const optionEnteringAnimation = tmp2Result.useOptionEnteringAnimation();
   let fn = optionEnteringAnimation.registerAnimationCompleteCallback;
   const EnteringAnimation = optionEnteringAnimation.EnteringAnimation;
@@ -85,12 +85,12 @@ export default function CommandOptionView(option) {
     const obj3 = { skipEntering: option.required || isPreSelectedOption, children: closure_5(AwaitAnimationContext, obj4) };
     const LayoutAnimationConfig = tmp2(1659).LayoutAnimationConfig;
     obj4 = { handleQueuedCallback: fn, children: closure_5(View, obj5) };
-    AwaitAnimationContext = tmp2(13148).AwaitAnimationContext;
+    AwaitAnimationContext = tmp2(13163).AwaitAnimationContext;
     obj5 = {
       collapsable: false,
       entering: EnteringAnimation,
-      exiting: option(13147).ExitingAnimation,
-      layout: option(13147).LayoutAnimation,
+      exiting: option(13162).ExitingAnimation,
+      layout: option(13162).LayoutAnimation,
       onLayout(arg0) {
           importDefault(arg0, option);
         },
@@ -131,7 +131,7 @@ export default function CommandOptionView(option) {
     if (hasItem) {
       const obj10 = { collapsable: false, entering: reduceMotionResult1, exiting: reduceMotionResult, style: tmp.optionErrorContainer, children: items3 };
       const View2 = tmp19(1659).View;
-      items3 = [closure_5(option(6973).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
+      items3 = [closure_5(option(6974).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
       const obj11 = { variant: "body-xs/medium", color: "text-feedback-critical", children: optionValidationResults[option.name].error };
       items3[1] = closure_5(option(5762).Text, obj11);
       hasItem = tmp20(View2, obj10);

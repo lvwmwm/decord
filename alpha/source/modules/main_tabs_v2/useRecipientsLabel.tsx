@@ -1,10 +1,10 @@
-// Module ID: 10672
-// Function ID: 10673
+// Module ID: 10680
+// Function ID: 10681
 // Name: useRecipientsLabel
-// Dependencies: [19, 1389, 1113, 504, 1257, 5297, 2]
+// Dependencies: [19, 1389, 1113, 504, 1257, 5299, 2]
 // Exports: useRecipientsLabel
 
-// Module 10672 (useRecipientsLabel)
+// Module 10680 (useRecipientsLabel)
 import intl5 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import react from "react" /* 19 */;

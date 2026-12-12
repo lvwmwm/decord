@@ -1,19 +1,19 @@
-// Module ID: 14996
-// Function ID: 14997
+// Module ID: 15015
+// Function ID: 15016
 // Name: UserProfileWidgetRemoveGameButton
-// Dependencies: [19, 502, 8785, 21, 8100, 5978, 575, 1113, 14979, 5251, 8900, 2]
+// Dependencies: [19, 502, 8790, 21, 8105, 5978, 575, 1113, 14998, 5253, 8905, 2]
 // Exports: default
 
-// Module 14996 (UserProfileWidgetRemoveGameButton)
+// Module 15015 (UserProfileWidgetRemoveGameButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import TrashIcon2 from "TrashIcon" /* 5978 */;
-import IconButton2 from "IconButton" /* 8100 */;
-import Constants from "Constants" /* 8785 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8900 */;
-import WidgetUtils from "WidgetUtils" /* 14979 */;
+import IconButton2 from "IconButton" /* 8105 */;
+import Constants from "Constants" /* 8790 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
+import WidgetUtils from "WidgetUtils" /* 14998 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

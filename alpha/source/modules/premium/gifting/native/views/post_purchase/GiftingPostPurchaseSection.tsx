@@ -1,19 +1,19 @@
-// Module ID: 13973
-// Function ID: 13974
+// Module ID: 13990
+// Function ID: 13991
 // Name: GiftingPostPurchaseSection
-// Dependencies: [19, 17, 21, 5242, 575, 13605, 10498, 5980, 5762, 13775, 13974, 12938, 1659, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 13621, 10506, 5980, 5762, 13791, 13991, 12953, 1659, 2]
 // Exports: default
 
-// Module 13973 (GiftingPostPurchaseSection)
+// Module 13990 (GiftingPostPurchaseSection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ClockIcon2 from "ClockIcon" /* 5980 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13605 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13775 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13621 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13791 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,7 +29,7 @@ let obj6;
 let obj7;
 let size;
 let tmp5;
-const GiftingBadgeIconDefault = tmp5(10498);
+const GiftingBadgeIconDefault = tmp5(10506);
 function ProgressRing(iconUrl) {
   let items;
   let tmp4Result;
@@ -135,9 +135,9 @@ export default function GiftingPostPurchaseSection(id) {
   if (tmp14Result6) {
     let ChevronSmallDownIcon;
     if (isExpanded) {
-      ChevronSmallDownIcon = tmp15(13974).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp15(13991).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp15(12938).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp15(12953).ChevronSmallDownIcon;
     }
     const obj5 = { color: nativeDefault.colors.ICON_SUBTLE };
     tmp14Result6 = tmp14(ChevronSmallDownIcon, obj5);

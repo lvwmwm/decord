@@ -1,11 +1,11 @@
 // Module ID: 5754
 // Function ID: 5755
 // Name: VisualEffectViewAndroid
-// Dependencies: [5199, 5751, 5752, 2]
+// Dependencies: [5201, 5751, 5752, 2]
 
 // Module 5754 (VisualEffectViewAndroid)
 import VisualEffectViewNativeComponentDefault from "VisualEffectViewNativeComponent" /* 5752 */;
-import DeviceUtils from "DeviceUtils" /* 5199 */;
+import DeviceUtils from "DeviceUtils" /* 5201 */;
 import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5751 */;
 import size from "module_2" /* 2 */;
 

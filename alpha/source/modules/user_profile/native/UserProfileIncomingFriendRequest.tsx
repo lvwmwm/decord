@@ -1,17 +1,17 @@
-// Module ID: 15948
-// Function ID: 15949
+// Module ID: 15976
+// Function ID: 15977
 // Name: UserProfileIncomingFriendRequest
-// Dependencies: [19, 17, 21, 5242, 575, 8880, 8899, 7666, 15949, 5857, 7672, 5762, 1113, 1188, 1416, 15950, 5776, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 8885, 8904, 7667, 15977, 5857, 7673, 5762, 1113, 1188, 1416, 15978, 5776, 2]
 // Exports: default
 
-// Module 15948 (UserProfileIncomingFriendRequest)
+// Module 15976 (UserProfileIncomingFriendRequest)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

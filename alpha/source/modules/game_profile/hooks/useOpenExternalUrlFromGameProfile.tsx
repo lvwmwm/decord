@@ -1,11 +1,11 @@
-// Module ID: 9406
-// Function ID: 9407
+// Module ID: 9411
+// Function ID: 9412
 // Name: useOpenExternalUrlFromGameProfile
-// Dependencies: [32, 5, 19, 7781, 9407, 5946, 2]
+// Dependencies: [32, 5, 19, 7782, 9412, 5946, 2]
 // Exports: default
 
-// Module 9406 (useOpenExternalUrlFromGameProfile)
-import GameUtilsDefault from "GameUtils" /* 7781 */;
+// Module 9411 (useOpenExternalUrlFromGameProfile)
+import GameUtilsDefault from "GameUtils" /* 7782 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -29,7 +29,7 @@ let obj = function _getDeepLinkUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ export default function useOpenExternalUrlFromGameProfile(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -188,7 +188,7 @@ export default function useOpenExternalUrlFromGameProfile(arg0) {
         } else if (1 === c4) {
           c3 = 0;
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -214,7 +214,7 @@ export default function useOpenExternalUrlFromGameProfile(arg0) {
           }
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp35) {
         if (0 === c3) {
           c5 = 3;

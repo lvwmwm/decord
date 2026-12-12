@@ -1,17 +1,17 @@
-// Module ID: 20966
-// Function ID: 20967
+// Module ID: 21012
+// Function ID: 21013
 // Name: QuestFetchManager
-// Dependencies: [5, 9696, 1088, 7619, 9721, 1244, 9732, 1381, 9860, 20967, 2]
+// Dependencies: [5, 9702, 1088, 7620, 9727, 1244, 9738, 1381, 9867, 21013, 2]
 
-// Module 20966 (QuestFetchManager)
+// Module 21012 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import QuestsEligibility from "QuestsEligibility" /* 9721 */;
-import QuestActionCreators from "QuestActionCreators" /* 9732 */;
+import QuestsEligibility from "QuestsEligibility" /* 9727 */;
+import QuestActionCreators from "QuestActionCreators" /* 9738 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9696 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import QuestStore from "QuestStore" /* 9702 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let c0;
@@ -57,7 +57,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -76,7 +76,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
                 obj._fetch("post_connect_recurring");
               }
               c0 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp6) {
             c0 = 3;
@@ -159,7 +159,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
       const tmp6 = importDefault;
       const tmpResult2 = PlatformUtils;
       if (tmpResult2.isMac()) {
-        const tmp6Result = tmp6(9860);
+        const tmp6Result = tmp6(9867);
         const state = tmp6Result.getState();
       }
     }

@@ -1,12 +1,12 @@
-// Module ID: 17094
-// Function ID: 17095
+// Module ID: 17125
+// Function ID: 17126
 // Name: pickBountyVideoRendition
-// Dependencies: [9843, 38, 2]
+// Dependencies: [9850, 38, 2]
 // Exports: pickBountyPreviewUrl, pickBountyVideoRenditionWithFallback
 
-// Module 17094 (pickBountyVideoRendition)
+// Module 17125 (pickBountyVideoRendition)
 import _modDef38 from "module_38" /* 38 */;
-import BountyAspectRatio from "BountyAspectRatio" /* 9843 */;
+import BountyAspectRatio from "BountyAspectRatio" /* 9850 */;
 import size from "module_2" /* 2 */;
 
 let items;
@@ -75,8 +75,8 @@ export function pickBountyVideoRenditionWithFallback(videoRenditions, BOUNTY_MOB
     let tmp5 = null;
     const tmp3 = require;
     if (supported.includes(BountyAspectRatio.BountyAspectRatio.PORTRAIT)) {
-      tmp5 = { url: videoRenditions.videoHls, aspectRatio: tmp3(9843).BountyAspectRatio.PORTRAIT };
-      const obj = { url: videoRenditions.videoHls, aspectRatio: tmp3(9843).BountyAspectRatio.PORTRAIT };
+      tmp5 = { url: videoRenditions.videoHls, aspectRatio: tmp3(9850).BountyAspectRatio.PORTRAIT };
+      const obj = { url: videoRenditions.videoHls, aspectRatio: tmp3(9850).BountyAspectRatio.PORTRAIT };
     }
     tmp = tmp5;
   }

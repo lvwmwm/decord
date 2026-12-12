@@ -29,8 +29,8 @@ let _require, c0, c1, dependencyMap, importDefault;
 
 let AgeGateSource;
 let c10;
-const f91017 = () => authStore.getCurrentUser();
-const f91018 = () => {
+const f91244 = () => authStore.getCurrentUser();
+const f91245 = () => {
   currentUser = currentUser.getCurrentUser();
   let prop;
   if (currentUser != null) {
@@ -39,13 +39,13 @@ const f91018 = () => {
   const tmp5 = prop === require("Server").AgeVerificationStatusUkAndAusOnly.INFERRED_ADULT || prop === require("Server").AgeVerificationStatusUkAndAusOnly.INFERRED_TEEN;
   return tmp5;
 };
-const f91019 = () => authStore.getCurrentUser();
+const f91246 = () => authStore.getCurrentUser();
 function useShouldCallReactiveCheck() {
   let closure_0;
   let tmp = _require;
   const items = [UserStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f91019);
+  const stateFromStores = obj.useStateFromStores(items, f91246);
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -107,7 +107,7 @@ let current = function _maybePerformReactiveCheck() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -177,7 +177,7 @@ export function needsAgeVerification() {
 export function useNeedsAgeVerification() {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f91017);
+  const stateFromStores = obj.useStateFromStores(items, f91244);
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -223,7 +223,7 @@ export function isVerifiedAdult() {
 export function useIsVerifiedAdult() {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f91017);
+  const stateFromStores = obj.useStateFromStores(items, f91244);
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -243,12 +243,12 @@ export function isAssignedByDiscord() {
 export function useIsAssignedByDiscord() {
   const items = [UserStore];
   const obj = get_initialized;
-  return obj.useStateFromStores(items, f91018);
+  return obj.useStateFromStores(items, f91245);
 }
 export function useShowAssignedAgeGroupSettings() {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f91018);
+  const stateFromStores = obj.useStateFromStores(items, f91245);
   const obj2 = RegionalFeatureConfigUtils;
   const tmp2 = obj2.useIsFeatureAgeGated(AgeGatedFeature.AgeGatedFeature.REACTIVE_CHECK) && stateFromStores;
   return tmp2;
@@ -272,7 +272,7 @@ export function isAgeVerified() {
 export function useIsAgeVerified() {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f91019);
+  const stateFromStores = obj.useStateFromStores(items, f91246);
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -333,7 +333,7 @@ export function useOnAgeGroupChange(set) {
   const tmp3 = UserStore;
   const items = [UserStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f91019);
+  const stateFromStores = obj.useStateFromStores(items, f91246);
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -349,7 +349,7 @@ export function useOnAgeGroupChange(set) {
   const isAgeVerified = tmp6;
   const items1 = [tmp3];
   const tmpResult = tmp(504);
-  const stateFromStores1 = tmpResult.useStateFromStores(items1, f91017);
+  const stateFromStores1 = tmpResult.useStateFromStores(items1, f91244);
   let prop2;
   if (stateFromStores1 != null) {
     prop2 = stateFromStores1.ageVerificationStatus;

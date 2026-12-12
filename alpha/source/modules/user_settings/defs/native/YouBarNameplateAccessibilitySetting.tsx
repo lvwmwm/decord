@@ -1,15 +1,15 @@
-// Module ID: 17556
-// Function ID: 17557
+// Module ID: 17594
+// Function ID: 17595
 // Name: YouBarNameplateAccessibilitySetting
-// Dependencies: [5243, 8480, 11869, 1113, 504, 16346, 2]
+// Dependencies: [5245, 8485, 11882, 1113, 504, 16374, 2]
 
-// Module 17556 (YouBarNameplateAccessibilitySetting)
+// Module 17594 (YouBarNameplateAccessibilitySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16346 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16374 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

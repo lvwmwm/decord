@@ -1,0 +1,93 @@
+// Module ID: 9683
+// Function ID: 9684
+// Name: shop_gift_icon
+// Dependencies: [32, 1198, 2]
+
+// Module 9683 (shop_gift_icon)
+import _mod1198 from "module_1198" /* 1198 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import size from "module_2" /* 2 */;
+
+let tmp;
+const MessageType = _mod1198.MessageType;
+class ShopGiftIcon$Type extends MessageType {
+  constructor() {
+    const items = [{ no: 1, name: "trinket_animation", kind: "scalar", T: 9 }];
+    const tmp2 = new tmp("discord_protos.premium_marketing.v1.ShopGiftIcon", items, new.target);
+    return tmp2;
+  }
+  create(partialSettings) {
+    const obj = { trinketAnimation: "" };
+    const _Object = Object;
+    const obj2 = { enumerable: false, value: this };
+    _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
+    if (undefined !== partialSettings) {
+      const tmpResult = _mod1198;
+      const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
+    }
+    return obj;
+  }
+  internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+    let tmp5;
+    let tmp6;
+    const self = this;
+    let obj = arg3;
+    if (arg3 == null) {
+      obj = self.create();
+    }
+    const sum = pos.pos + arg1;
+    if (pos.pos < sum) {
+      do {
+        let tmp4 = _slicedToArray(pos.tag(), 2);
+        [tmp5, tmp6] = tmp4;
+        if (1 === tmp5) {
+          obj.trinketAnimation = pos.string();
+        } else {
+          let onRead = readUnknownField.readUnknownField;
+          if ("throw" === onRead) {
+            let tmp15 = globalThis;
+            let _globalThis = globalThis;
+            let _HermesInternal = HermesInternal;
+            let str = ") for ";
+            let str2 = " (wire type ";
+            let str3 = "Unknown field ";
+            let self2 = this;
+            let self3 = this;
+            let error = new Error("Unknown field " + tmp5 + " (wire type " + tmp6 + ") for " + self.typeName);
+            throw error;
+          } else {
+            let skipResult = pos.skip(tmp6);
+            if (false !== onRead) {
+              if (true === onRead) {
+                onRead = _mod1198.UnknownFieldHandler.onRead;
+              }
+              let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
+            }
+          }
+        }
+      } while (pos.pos < sum);
+    }
+    return obj;
+  }
+  internalBinaryWrite(trinketAnimation, tag, writeUnknownFields) {
+    if ("" !== trinketAnimation.trinketAnimation) {
+      const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
+      tagResult.string(trinketAnimation.trinketAnimation);
+    }
+    let onWrite = writeUnknownFields.writeUnknownFields;
+    if (false !== onWrite) {
+      if (1 == onWrite) {
+        onWrite = _mod1198.UnknownFieldHandler.onWrite;
+      }
+      const self = this;
+      onWrite(this.typeName, trinketAnimation, tag);
+    }
+    return tag;
+  }
+}
+const prototype = ShopGiftIcon$Type.prototype;
+let items = [{ no: 1, name: "trinket_animation", kind: "scalar", T: 9 }];
+const prototype1 = new prototype("discord_protos.premium_marketing.v1.ShopGiftIcon", items, tmp, ShopGiftIcon$Type, prototype, items, require);
+let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/premium_marketing/v1/shop_gift_icon.tsx");
+
+export const ShopGiftIcon = prototype1;

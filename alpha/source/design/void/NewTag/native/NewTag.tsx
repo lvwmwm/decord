@@ -1,10 +1,10 @@
-// Module ID: 16088
-// Function ID: 16089
+// Module ID: 16116
+// Function ID: 16117
 // Name: NewTag
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 5789, 5762, 1113, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 5789, 5762, 1113, 2]
 // Exports: default
 
-// Module 16088 (NewTag)
+// Module 16116 (NewTag)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let Platform;

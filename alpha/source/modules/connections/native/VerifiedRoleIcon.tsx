@@ -1,19 +1,19 @@
-// Module ID: 7714
-// Function ID: 7715
+// Module ID: 7715
+// Function ID: 7716
 // Name: VerifiedRoleIcon
-// Dependencies: [19, 17, 1071, 21, 575, 5242, 7715, 7698, 7716, 5967, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5244, 7716, 7699, 7717, 5967, 2]
 // Exports: default
 
-// Module 7714 (VerifiedRoleIcon)
+// Module 7715 (VerifiedRoleIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useRoleIconProps2 from "useRoleIconProps" /* 7698 */;
-import getHigherContrastColor from "getHigherContrastColor" /* 7715 */;
-import RoleIconDefault from "RoleIcon" /* 7716 */;
+import useRoleIconProps2 from "useRoleIconProps" /* 7699 */;
+import getHigherContrastColor from "getHigherContrastColor" /* 7716 */;
+import RoleIconDefault from "RoleIcon" /* 7717 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

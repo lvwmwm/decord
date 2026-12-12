@@ -1,13 +1,13 @@
-// Module ID: 15603
-// Function ID: 15604
+// Module ID: 15625
+// Function ID: 15626
 // Name: notification_settings
-// Dependencies: [32, 1198, 1228, 1226, 15604, 2]
+// Dependencies: [32, 1198, 1228, 1226, 15626, 2]
 
-// Module 15603 (notification_settings)
+// Module 15625 (notification_settings)
 import _mod1198 from "module_1198" /* 1198 */;
 import user_settings_shared from "user_settings_shared" /* 1226 */;
 import wrappers from "wrappers" /* 1228 */;
-import mute2 from "mute" /* 15604 */;
+import mute2 from "mute" /* 15626 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

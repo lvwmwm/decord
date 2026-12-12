@@ -1,19 +1,19 @@
-// Module ID: 13130
-// Function ID: 13131
+// Module ID: 13145
+// Function ID: 13146
 // Name: DetailsHeader
-// Dependencies: [32, 19, 17, 21, 5242, 575, 1659, 12253, 13131, 9959, 5902, 6709, 5762, 1113, 5788, 6695, 1712, 6924, 5789, 1091, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 12269, 13146, 9966, 5902, 6710, 5762, 1113, 5788, 6696, 1712, 6925, 5789, 1091, 2]
 
-// Module 13130 (DetailsHeader)
+// Module 13145 (DetailsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import timingPresets from "timingPresets" /* 6695 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13131 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13146 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set, set2;
@@ -91,7 +91,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
   let closure_18;
   viewContainerStyle = viewContainerStyle.viewContainerStyle;
   let tmp = ref2();
-  let obj = ref(12253);
+  let obj = ref(12269);
   const isPartnerApplicationResult = obj.isPartnerApplication(application);
   ref = react.useRef(null);
   let tmp7 = first1(react.useState(false), 2);
@@ -118,9 +118,9 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
   DetailsHeaderTsx1.__workletHash = 9372666213791;
   DetailsHeaderTsx1.__initData = tmp12;
   const animatedStyle = obj4.useAnimatedStyle(DetailsHeaderTsx1);
-  const tmp2Result = ref(12253);
+  const tmp2Result = ref(12269);
   const sectionName = tmp2Result.getSectionName(application);
-  const tmp2Result3 = ref(12253);
+  const tmp2Result3 = ref(12269);
   str = tmp2Result3.getSectionDescription(application);
   let tmp30Result5 = null != str;
   if (tmp30Result5) {
@@ -148,7 +148,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
     }
     return result;
   }, items2);
-  const tmp2Result4 = ref(9959);
+  const tmp2Result4 = ref(9966);
   isScreenLandscape = tmp2Result4.useIsScreenLandscape();
   const tmp25 = first;
   const tmp26 = first(5902)(isScreenLandscape);
@@ -162,7 +162,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
     }
   }, items3);
   let tmp29 = first;
-  first(6709)(ref);
+  first(6710)(ref);
   if (first) {
     tmp29 = !first1;
   }
@@ -254,7 +254,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
       accessibilityRole: "button",
       children: items12
     };
-    const tmp25Result = tmp25(6924);
+    const tmp25Result = tmp25(6925);
     if (tmp29) {
       const obj13 = { style: absoluteFill, children: items8 };
       obj12.style = tmp.maskFill;

@@ -1,10 +1,10 @@
-// Module ID: 18318
-// Function ID: 18319
+// Module ID: 18356
+// Function ID: 18357
 // Name: HappeningNowAnalytics
 // Dependencies: [32, 502, 11, 2]
 // Exports: getAffinityProperties
 
-// Module 18318 (HappeningNowAnalytics)
+// Module 18356 (HappeningNowAnalytics)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

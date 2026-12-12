@@ -204,9 +204,18 @@ class OrderRecord extends Record {
     }
     return google_offer_id;
   }
-  getBlockingConstraintReasonCode() {
+  getBlockingConstraint() {
     const obj = OrderConstraintUtils;
-    return obj.getBlockingConstraintReasonCode(this.status, this.unsatisfiedConstraints);
+    return obj.getBlockingConstraint(this.status, this.unsatisfiedConstraints);
+  }
+  getBlockingConstraintMessage(intl) {
+    const blockingConstraint = this.getBlockingConstraint();
+    let orderConstraintMessage = null;
+    if (null != blockingConstraint) {
+      const obj = OrderConstraintUtils;
+      orderConstraintMessage = obj.getOrderConstraintMessage(blockingConstraint, intl);
+    }
+    return orderConstraintMessage;
   }
   getMissingPreviewReasonCode() {
     const unsatisfiedConstraints = this.unsatisfiedConstraints;

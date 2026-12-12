@@ -1,9 +1,9 @@
-// Module ID: 18724
-// Function ID: 18725
+// Module ID: 18764
+// Function ID: 18765
 // Name: YouBarBackground
-// Dependencies: [19, 17, 17207, 21, 5242, 575, 6924, 5789, 671, 5753, 17297, 1659, 5773, 2]
+// Dependencies: [19, 17, 17238, 21, 5244, 575, 6925, 5789, 671, 5753, 17334, 1659, 5773, 2]
 
-// Module 18724 (YouBarBackground)
+// Module 18764 (YouBarBackground)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -11,12 +11,12 @@ import _mod1659 from "module_1659" /* 1659 */;
 import useToken2 from "useToken" /* 5753 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import _modDef6924 from "module_6924" /* 6924 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17297 */;
+import _modDef6925 from "module_6925" /* 6925 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17334 */;
 import react from "react" /* 19 */;
-import YouBarConstants from "YouBarConstants" /* 17207 */;
+import YouBarConstants from "YouBarConstants" /* 17238 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj1, tmp2;
@@ -46,7 +46,7 @@ function YouBarMaskedBackground(barWidth) {
   rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: YOU_BAR_HEIGHT / 2 - 1, backgroundColor: "black" };
   items = [, , ];
   const tmp = closure_8();
-  const tmp3 = _modDef6924;
+  const tmp3 = _modDef6925;
   items[0] = metroRequire(View, obj3);
   const obj4 = { style: { position: "absolute", top: YOU_BAR_HEIGHT / 2, left: diff - 1, right: 0, bottom: 0, backgroundColor: "black" } };
   items[1] = metroRequire(View, obj4);

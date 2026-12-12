@@ -1,13 +1,13 @@
 // Module ID: 7172
 // Function ID: 7173
 // Name: createHandler
-// Dependencies: [7050, 7048]
+// Dependencies: [7051, 7049]
 
 // Module 7172 (createHandler)
-import baseGestureHandlerProps from "baseGestureHandlerProps" /* 7048 */;
-import createHandler from "createHandler" /* 7050 */;
+import baseGestureHandlerProps from "baseGestureHandlerProps" /* 7049 */;
+import createHandler from "createHandler" /* 7051 */;
 
-const obj = { name: "RotationGestureHandler", allowedProps: baseGestureHandlerProps.baseGestureHandlerProps, config: {} };
+const obj = { name: "PinchGestureHandler", allowedProps: baseGestureHandlerProps.baseGestureHandlerProps, config: {} };
 
-export const rotationHandlerName = "RotationGestureHandler";
-export const RotationGestureHandler = createHandler(obj);
+export const pinchHandlerName = "PinchGestureHandler";
+export const PinchGestureHandler = createHandler(obj);

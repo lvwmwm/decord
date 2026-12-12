@@ -1,18 +1,18 @@
-// Module ID: 19415
-// Function ID: 19416
+// Module ID: 19458
+// Function ID: 19459
 // Name: useConjureDiscordAccessCard
-// Dependencies: [5, 32, 19, 7806, 5425, 1113, 4381, 504, 7813, 5249, 2]
+// Dependencies: [5, 32, 19, 7807, 5423, 1113, 4381, 504, 7814, 5251, 2]
 // Exports: default
 
-// Module 19415 (useConjureDiscordAccessCard)
+// Module 19458 (useConjureDiscordAccessCard)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import shared from "shared" /* 5249 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5425 */;
+import shared from "shared" /* 5251 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -133,7 +133,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -195,7 +195,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
           closure_129_2(intl3.string(tmp(c2[6]).Mt9ElY));
         }
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp30) {
         if (0 === c2) {
           c4 = 3;

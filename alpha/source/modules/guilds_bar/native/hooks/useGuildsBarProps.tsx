@@ -1,26 +1,26 @@
-// Module ID: 18628
-// Function ID: 18629
+// Module ID: 18668
+// Function ID: 18669
 // Name: useGuildsBarProps
-// Dependencies: [19, 5816, 5175, 5432, 5433, 15706, 6099, 5154, 5113, 15714, 5274, 6097, 18621, 18618, 21, 18629, 18643, 18644, 18646, 18649, 18673, 18676, 18678, 18679, 18680, 18682, 18683, 18684, 18685, 18686, 18688, 18689, 5753, 575, 1634, 17198, 17210, 8991, 17469, 12631, 504, 15972, 18691, 18692, 5745, 1500, 18694, 7442, 2]
+// Dependencies: [19, 5816, 5177, 5430, 5431, 15733, 6099, 5156, 5115, 15741, 5276, 6097, 18661, 18658, 21, 18669, 18683, 18684, 18686, 18689, 18713, 18716, 18718, 18719, 18720, 18722, 18723, 18724, 18725, 18726, 18728, 18729, 5753, 575, 1634, 17229, 17241, 8996, 17507, 12646, 504, 16000, 18731, 18732, 5745, 1500, 18734, 7443, 2]
 // Exports: default
 
-// Module 18628 (useGuildsBarProps)
+// Module 18668 (useGuildsBarProps)
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
 import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18682 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18722 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import LurkingStore from "LurkingStore" /* 5175 */;
-import MessageRequestStore from "MessageRequestStore" /* 5432 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5433 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15706 */;
+import LurkingStore from "LurkingStore" /* 5177 */;
+import MessageRequestStore from "MessageRequestStore" /* 5430 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15733 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15714 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18621 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18618 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15741 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18661 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18658 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

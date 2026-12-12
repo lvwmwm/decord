@@ -1,18 +1,18 @@
-// Module ID: 18104
-// Function ID: 18105
+// Module ID: 18142
+// Function ID: 18143
 // Name: SettingsPrivacyAndSafetyGuildSelectActionSheet
-// Dependencies: [32, 19, 5113, 6097, 18103, 21, 5242, 575, 6181, 5105, 1113, 504, 5671, 12412, 16720, 6707, 6104, 2]
+// Dependencies: [32, 19, 5115, 6097, 18141, 21, 5244, 575, 6181, 5107, 1113, 504, 5671, 12427, 16749, 6708, 6104, 2]
 // Exports: default
 
-// Module 18104 (SettingsPrivacyAndSafetyGuildSelectActionSheet)
+// Module 18142 (SettingsPrivacyAndSafetyGuildSelectActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18103 */;
-import createStyles from "createStyles" /* 5242 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18141 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let flattenedGuildIds, record;

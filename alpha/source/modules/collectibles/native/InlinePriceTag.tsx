@@ -1,10 +1,10 @@
-// Module ID: 14837
-// Function ID: 14838
+// Module ID: 14856
+// Function ID: 14857
 // Name: InlinePriceTag
-// Dependencies: [19, 17, 6040, 1071, 21, 5242, 5762, 2118, 8357, 8358, 8763, 1113, 8729, 2180, 9568, 9547, 9550, 504, 9561, 1381, 8869, 8759, 14838, 575, 2]
+// Dependencies: [19, 17, 6040, 1071, 21, 5244, 5762, 2118, 8362, 8363, 8768, 1113, 8734, 2180, 9573, 9552, 9555, 504, 9566, 1381, 8874, 8764, 14857, 575, 2]
 // Exports: default
 
-// Module 14837 (InlinePriceTag)
+// Module 14856 (InlinePriceTag)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,25 +14,25 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8357 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8358 */;
-import useCurrentUser from "useCurrentUser" /* 8729 */;
-import OrbsIcon from "OrbsIcon" /* 8763 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9547 */;
-import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9550 */;
-import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9561 */;
-import useProductDisableState from "useProductDisableState" /* 9568 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
+import useCurrentUser from "useCurrentUser" /* 8734 */;
+import OrbsIcon from "OrbsIcon" /* 8768 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
+import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9555 */;
+import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9566 */;
+import useProductDisableState from "useProductDisableState" /* 9573 */;
 import react from "react" /* 19 */;
 import IAPStore from "IAPStore" /* 6040 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp6;
-const ExpressiveNitroUpsellDefault = tmp6(14838);
+const ExpressiveNitroUpsellDefault = tmp6(14857);
 function PriceTag(color) {
   let icon;
   let items;
@@ -90,7 +90,7 @@ function OrbsPriceTag(arg0) {
     const productDiscount = tmp17Result2.getProductDiscount(product, eligibleForShopDiscount, CurrencyCodes.DISCORD_ORB);
     ({ original, discountPercentage } = productDiscount);
     if (result) {
-      result = discountPercentage >= tmp17(8358).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
+      result = discountPercentage >= tmp17(8363).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
     }
     const items = [tmp.priceTagRow, ];
     const canAfford = vcData.canAfford;
@@ -122,7 +122,7 @@ function OrbsPriceTag(arg0) {
     const tmp11 = PriceTag;
     if (!result) {
       const obj6 = { color: "interactive-text-active", size: "sm", style: tmp.orbsIcon };
-      tmp10Result = tmp10(tmp17(8763).OrbsIcon, obj6);
+      tmp10Result = tmp10(tmp17(8768).OrbsIcon, obj6);
     }
     const intl2 = tmp17(1113).intl;
     const formatToPlainString2 = intl2.formatToPlainString;
@@ -259,10 +259,10 @@ export default function InlinePriceTag(product) {
       }
       if (shopDiscountSource === CollectiblesUtils.ShopDiscountSource.THIRDPARTY) {
         const obj17 = { color: "interactive-text-active", style: tmp.nitroIcon };
-        tmp26Result5 = tmp26(tmp2(8869).TagIcon, obj17);
+        tmp26Result5 = tmp26(tmp2(8874).TagIcon, obj17);
       } else {
         const obj18 = { color: "interactive-text-active", style: tmp.nitroIcon };
-        tmp26Result5 = tmp26(tmp2(8759).NitroWheelIcon, obj18);
+        tmp26Result5 = tmp26(tmp2(8764).NitroWheelIcon, obj18);
       }
       tmp26Result6 = tmp26(tmp27, obj15);
     }

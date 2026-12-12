@@ -1,10 +1,10 @@
-// Module ID: 21036
-// Function ID: 21037
+// Module ID: 21082
+// Function ID: 21083
 // Name: AppStoreParentalRevocationScreen
-// Dependencies: [19, 17, 21, 5242, 575, 5950, 8042, 8044, 5761, 5762, 1113, 3247, 12349, 21021, 13871, 12487, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5950, 8047, 8049, 5761, 5762, 1113, 3247, 12364, 21067, 13887, 12502, 2]
 // Exports: default
 
-// Module 21036 (AppStoreParentalRevocationScreen)
+// Module 21082 (AppStoreParentalRevocationScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -12,15 +12,15 @@ import _modDef3247 from "module_3247" /* 3247 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import ModalScreen2 from "ModalScreen" /* 8042 */;
-import ModalContent2 from "ModalContent" /* 8044 */;
-import ModalFooter2 from "ModalFooter" /* 12349 */;
-import LinkExternalSmallIcon2 from "LinkExternalSmallIcon" /* 12487 */;
-import ModalActionButton2 from "ModalActionButton" /* 13871 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21021 */;
+import ModalScreen2 from "ModalScreen" /* 8047 */;
+import ModalContent2 from "ModalContent" /* 8049 */;
+import ModalFooter2 from "ModalFooter" /* 12364 */;
+import LinkExternalSmallIcon2 from "LinkExternalSmallIcon" /* 12502 */;
+import ModalActionButton2 from "ModalActionButton" /* 13887 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21067 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

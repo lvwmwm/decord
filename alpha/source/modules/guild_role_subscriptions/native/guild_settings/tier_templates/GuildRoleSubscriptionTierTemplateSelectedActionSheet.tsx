@@ -1,16 +1,16 @@
-// Module ID: 20928
-// Function ID: 20929
+// Module ID: 20973
+// Function ID: 20974
 // Name: GuildRoleSubscriptionTierTemplateSelectedActionSheet
-// Dependencies: [19, 17, 5088, 21, 5242, 575, 7652, 5761, 5762, 1113, 5776, 2]
+// Dependencies: [19, 17, 5090, 21, 5244, 575, 7653, 5761, 5762, 1113, 5776, 2]
 // Exports: default
 
-// Module 20928 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
+// Module 20973 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -40,7 +40,7 @@ export default function GuildRoleSubscriptionTierTemplateSelectedActionSheet(mar
     children: closure_6(View, obj2)
   };
   obj2 = { style: closure_7().content, children: items1 };
-  const BottomSheet = markAsDismissed(7652).BottomSheet;
+  const BottomSheet = markAsDismissed(7653).BottomSheet;
   const obj3 = { spacing: nativeDefault.space.PX_8, children: items };
   const Stack = markAsDismissed(5761).Stack;
   const obj4 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(markAsDismissed(1113).t.Y0PTc0) };

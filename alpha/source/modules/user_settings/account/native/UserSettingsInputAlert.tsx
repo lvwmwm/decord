@@ -1,9 +1,9 @@
-// Module ID: 16804
-// Function ID: 16805
+// Module ID: 16833
+// Function ID: 16834
 // Name: UserSettingsInputAlert
-// Dependencies: [19, 21, 1287, 5761, 5762, 6969, 5794, 6702, 2]
+// Dependencies: [19, 21, 1287, 5761, 5762, 6970, 5794, 6703, 2]
 
-// Module 16804 (UserSettingsInputAlert)
+// Module 16833 (UserSettingsInputAlert)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import AlertDefault from "Alert" /* 5794 */;
@@ -14,9 +14,9 @@ import size from "module_2" /* 2 */;
 let c3;
 let closure_4;
 let tmp2;
-const KeyboardAwareViewDefault = tmp2(6702);
+const KeyboardAwareViewDefault = tmp2(6703);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
-const hasOwnProperty = { input: "", error: "assign" };
+const hasOwnProperty = { input: "", error: "backgroundColor" };
 const PureComponent = react.PureComponent;
 class UserSettingsInputAlert extends PureComponent {
   constructor() {
@@ -113,7 +113,7 @@ class UserSettingsInputAlert extends PureComponent {
           }
       };
       str2 = undefined;
-      const TextInput = tmp4(6969).TextInput;
+      const TextInput = tmp4(6970).TextInput;
       const tmp8 = _false;
       if (secureTextEntry) {
         str2 = "current-password";

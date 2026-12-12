@@ -1,17 +1,17 @@
-// Module ID: 18866
-// Function ID: 18867
+// Module ID: 18906
+// Function ID: 18907
 // Name: ForYouRecentActivitySectionHeader
-// Dependencies: [19, 17, 21, 5242, 575, 5762, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 2]
 // Exports: ForYouRecentActivitySectionHeader
 
-// Module 18866 (ForYouRecentActivitySectionHeader)
+// Module 18906 (ForYouRecentActivitySectionHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

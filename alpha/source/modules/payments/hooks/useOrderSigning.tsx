@@ -1,10 +1,10 @@
-// Module ID: 9557
-// Function ID: 9558
+// Module ID: 9562
+// Function ID: 9563
 // Name: useOrderSigning
-// Dependencies: [5, 32, 19, 5988, 5995, 5917, 6037, 9558, 1113, 6038, 2]
+// Dependencies: [5, 32, 19, 5988, 5995, 5917, 6037, 9563, 1113, 6038, 2]
 // Exports: useOrderSigning
 
-// Module 9557 (useOrderSigning)
+// Module 9562 (useOrderSigning)
 import BillingErrorDefault from "BillingError" /* 5917 */;
 import PaymentConstants from "PaymentConstants" /* 5988 */;
 import ClientBillingError2 from "ClientBillingError" /* 5995 */;
@@ -101,7 +101,7 @@ export function useOrderSigning(order) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -134,7 +134,7 @@ export function useOrderSigning(order) {
                 orderSigningError = undefined;
                 c5 = 1;
                 c6 = 1;
-                return { value: "format", done: null };
+                return { value: "formatToPlainString", done: true };
               }
             } else if (1 === c5) {
               if (arg0 === 1) {

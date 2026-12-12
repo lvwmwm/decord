@@ -1,17 +1,17 @@
-// Module ID: 11932
-// Function ID: 11933
+// Module ID: 11948
+// Function ID: 11949
 // Name: handleMessagesTapChannel
-// Dependencies: [5, 5095, 5109, 5091, 5113, 5174, 1071, 9006, 6638, 7980, 6849, 11933, 7733, 5986, 11971, 5806, 9124, 6074, 2]
+// Dependencies: [5, 5097, 5111, 5093, 5115, 5176, 1071, 9011, 6639, 7985, 6850, 11949, 7734, 5986, 11987, 5806, 9129, 6074, 2]
 // Exports: handleMessagesTapChannel
 
-// Module 11932 (handleMessagesTapChannel)
-import ChannelRecord from "ChannelRecord" /* 5095 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9006 */;
+// Module 11948 (handleMessagesTapChannel)
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9011 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ let obj = function _maybeStartLurking() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c7;
@@ -121,7 +121,7 @@ obj = function _handleMessagesTapChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -162,7 +162,7 @@ obj = function _handleMessagesTapChannel() {
             conversationId = undefined;
             v3 = 1;
             c4 = 1;
-            return { value: "format", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === v3) {
@@ -193,7 +193,7 @@ obj = function _handleMessagesTapChannel() {
                     closure_130_1(closure_130_3[11])(obj6);
                   }
                   c4 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               }
               if (null != messageId) {
@@ -215,7 +215,7 @@ obj = function _handleMessagesTapChannel() {
                         if (channel.type === closure_130_10.GUILD_STAGE_VOICE) {
                           if (!closure_130_9.can(closure_130_12.CONNECT, channel)) {
                             c4 = 3;
-                            return { value: "IconComponent", done: "IconComponent" };
+                            return { value: "JSON", done: "JSON" };
                           }
                         }
                         if (v3 != null) {
@@ -282,7 +282,7 @@ obj = function _handleMessagesTapChannel() {
               return obj17;
             } else if (value) {
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (3 === v3) {
             if (arg0 === 1) {
@@ -321,7 +321,7 @@ obj = function _handleMessagesTapChannel() {
               return obj20;
             } else if (value) {
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -332,7 +332,7 @@ obj = function _handleMessagesTapChannel() {
             return obj21;
           } else if (value) {
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } else {
             if (tmp != null) {
               tmp6();

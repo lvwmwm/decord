@@ -1,14 +1,14 @@
-// Module ID: 13894
-// Function ID: 13895
+// Module ID: 13911
+// Function ID: 13912
 // Name: WindowTopIcon
-// Dependencies: [19, 21, 575, 5957, 13895, 2]
+// Dependencies: [19, 21, 575, 5957, 13912, 2]
 // Exports: WindowTopIcon
 
-// Module 13894 (WindowTopIcon)
+// Module 13911 (WindowTopIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 13895 */;
+import AssetRegistry from "AssetRegistry" /* 13912 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 14445
-// Function ID: 14446
+// Module ID: 14462
+// Function ID: 14463
 // Name: useIsVideoMode
-// Dependencies: [5822, 5091, 2137, 5145, 5447, 504, 2]
+// Dependencies: [5822, 5093, 2137, 5147, 5445, 504, 2]
 // Exports: default, isVideoMode
 
-// Module 14445 (useIsVideoMode)
+// Module 14462 (useIsVideoMode)
 import get_initialized from "get initialized" /* 504 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video_calls/native/useIsVideoMode.tsx");

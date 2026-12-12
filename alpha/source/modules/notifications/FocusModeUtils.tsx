@@ -1,16 +1,16 @@
-// Module ID: 10918
-// Function ID: 10919
+// Module ID: 10931
+// Function ID: 10932
 // Name: FocusModeUtils
-// Dependencies: [7801, 5187, 1071, 5066, 5071, 1228, 1258, 5669, 1113, 10919, 2]
+// Dependencies: [7802, 5189, 1071, 5068, 5073, 1228, 1258, 5669, 1113, 10932, 2]
 // Exports: getFocusModeEnabled, setFocusMode, useFocusModeEnabled
 
-// Module 10918 (FocusModeUtils)
+// Module 10931 (FocusModeUtils)
 import wrappers from "wrappers" /* 1228 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import NotificationConstants from "NotificationConstants" /* 5187 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import NotificationConstants from "NotificationConstants" /* 5189 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

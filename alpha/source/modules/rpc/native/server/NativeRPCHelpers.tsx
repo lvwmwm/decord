@@ -1,13 +1,13 @@
-// Module ID: 14340
-// Function ID: 14341
+// Module ID: 14357
+// Function ID: 14358
 // Name: NativeRPCHelpers
-// Dependencies: [5, 5920, 1071, 14341, 7790, 2]
+// Dependencies: [5, 5920, 1071, 14358, 7791, 2]
 // Exports: getDeprecatedVoiceSettings, getVoiceSettings, validateSocketClient
 
-// Module 14340 (NativeRPCHelpers)
+// Module 14357 (NativeRPCHelpers)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 5920 */;
-import RPCHelpers from "RPCHelpers" /* 14341 */;
+import RPCHelpers from "RPCHelpers" /* 14358 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let closure_0 = _asyncToGenerator(async function(arg0, value, arg2) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

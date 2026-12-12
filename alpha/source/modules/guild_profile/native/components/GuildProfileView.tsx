@@ -1,31 +1,31 @@
-// Module ID: 9382
-// Function ID: 9383
+// Module ID: 9387
+// Function ID: 9388
 // Name: GuildProfileView
-// Dependencies: [19, 17, 5113, 1071, 21, 5264, 5302, 5242, 575, 504, 5105, 1500, 1416, 9383, 5958, 6050, 5753, 9384, 5789, 9385, 5762, 9398, 14645, 2]
+// Dependencies: [19, 17, 5115, 1071, 21, 5266, 5304, 5244, 575, 504, 5107, 1500, 1416, 9388, 5958, 6050, 5753, 9389, 5789, 9390, 5762, 9403, 14662, 2]
 // Exports: default, getBackgroundForProfile
 
-// Module 9382 (GuildProfileView)
+// Module 9387 (GuildProfileView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
-import themes from "themes" /* 5264 */;
-import native from "native" /* 5302 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
+import themes from "themes" /* 5266 */;
+import native from "native" /* 5304 */;
 import useToken from "useToken" /* 5753 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9383 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9384 */;
-import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9385 */;
-import GuildProfileGamesDefault from "GuildProfileGames" /* 9398 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14645 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9388 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9389 */;
+import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9390 */;
+import GuildProfileGamesDefault from "GuildProfileGames" /* 9403 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14662 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;

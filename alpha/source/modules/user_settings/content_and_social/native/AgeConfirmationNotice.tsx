@@ -1,19 +1,19 @@
-// Module ID: 16861
-// Function ID: 16862
+// Module ID: 16890
+// Function ID: 16891
 // Name: AgeConfirmationNotice
-// Dependencies: [19, 17, 8005, 21, 8338, 16716, 5950, 2195, 8034, 5898, 575, 8097, 1113, 5762, 2]
+// Dependencies: [19, 17, 8010, 21, 8343, 16745, 5950, 2195, 8039, 5898, 575, 8102, 1113, 5762, 2]
 // Exports: default
 
-// Module 16861 (AgeConfirmationNotice)
+// Module 16890 (AgeConfirmationNotice)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 16716 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 16745 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 8005 */;
+import Constants from "Constants" /* 8010 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -32,7 +32,7 @@ export default function AgeConfirmationNotice() {
   let obj6;
   let onPress;
   let sensitiveContentFilterHelpArticle;
-  let obj = sensitiveContentFilterHelpArticle(8338);
+  let obj = sensitiveContentFilterHelpArticle(8343);
   sensitiveContentFilterHelpArticle = obj.useSensitiveContentFilterHelpArticle();
   const effect = react.useEffect(() => {
     const obj = sensitiveContentFilterHelpArticle(dependencyMap[5]);
@@ -56,7 +56,7 @@ export default function AgeConfirmationNotice() {
     const result1 = obj3.trackSafetySettingsNoticeAnalytics(constants2.AGE_CONFIRMATION_NOTICE, constants.CONFIRM_AGE);
   }, []);
   ({ type: "info", message: intl.format(sensitiveContentFilterHelpArticle(1113).t.mFgsfg, obj5), role: "status", action: obj6 });
-  const InlineNotice = sensitiveContentFilterHelpArticle(8097).InlineNotice;
+  const InlineNotice = sensitiveContentFilterHelpArticle(8102).InlineNotice;
   intl = sensitiveContentFilterHelpArticle(1113).intl;
   obj5 = {
     hook(children) {

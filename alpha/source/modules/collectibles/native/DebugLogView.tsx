@@ -1,18 +1,18 @@
-// Module ID: 18072
-// Function ID: 18073
+// Module ID: 18110
+// Function ID: 18111
 // Name: DebugLogView
-// Dependencies: [19, 17, 5765, 8360, 21, 5242, 575, 504, 5762, 2]
+// Dependencies: [19, 17, 5765, 8365, 21, 5244, 575, 504, 5762, 2]
 // Exports: default
 
-// Module 18072 (DebugLogView)
+// Module 18110 (DebugLogView)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
-import CollectiblesDebugStore from "CollectiblesDebugStore" /* 8360 */;
+import CollectiblesDebugStore from "CollectiblesDebugStore" /* 8365 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

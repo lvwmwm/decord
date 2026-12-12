@@ -1,10 +1,10 @@
-// Module ID: 12278
-// Function ID: 12279
+// Module ID: 12294
+// Function ID: 12295
 // Name: confirmExternalAppLaunchAlert
-// Dependencies: [19, 17, 2150, 21, 5242, 5958, 12279, 5762, 1113, 5776, 5950, 5669, 2]
+// Dependencies: [19, 17, 2150, 21, 5244, 5958, 12295, 5762, 1113, 5776, 5950, 5669, 2]
 // Exports: confirmExternalAppLaunchAlert
 
-// Module 12278 (confirmExternalAppLaunchAlert)
+// Module 12294 (confirmExternalAppLaunchAlert)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1113 */;
 import Constants from "Constants" /* 2150 */;
@@ -13,10 +13,10 @@ import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12279 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12295 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

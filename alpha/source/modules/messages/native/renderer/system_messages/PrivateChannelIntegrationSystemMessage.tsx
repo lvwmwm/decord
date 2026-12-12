@@ -1,18 +1,18 @@
-// Module ID: 8550
-// Function ID: 8551
+// Module ID: 8555
+// Function ID: 8556
 // Name: PrivateChannelIntegrationSystemMessage
-// Dependencies: [1071, 8466, 8468, 8499, 8470, 2]
+// Dependencies: [1071, 8471, 8473, 8504, 8475, 2]
 // Exports: createPrivateChannelIntegrationSystemMessage
 
-// Module 8550 (PrivateChannelIntegrationSystemMessage)
+// Module 8555 (PrivateChannelIntegrationSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8499 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8504 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const createCommonMessageDefault = tmp4(8470);
+const createCommonMessageDefault = tmp4(8475);
 const MessageTypes = Constants.MessageTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/PrivateChannelIntegrationSystemMessage.tsx");
 

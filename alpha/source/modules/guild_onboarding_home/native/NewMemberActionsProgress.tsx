@@ -1,21 +1,21 @@
-// Module ID: 18461
-// Function ID: 18462
+// Module ID: 18501
+// Function ID: 18502
 // Name: NewMemberActionsProgress
-// Dependencies: [19, 17, 5154, 7764, 8293, 5098, 5160, 21, 5242, 575, 5789, 563, 1407, 6865, 1099, 5762, 1113, 1188, 13478, 2]
+// Dependencies: [19, 17, 5156, 7765, 8298, 5100, 5162, 21, 5244, 575, 5789, 563, 1407, 6866, 1099, 5762, 1113, 1188, 13494, 2]
 // Exports: NewMemberActionsProgress
 
-// Module 18461 (NewMemberActionsProgress)
+// Module 18501 (NewMemberActionsProgress)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5160 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7764 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8293 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8298 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;

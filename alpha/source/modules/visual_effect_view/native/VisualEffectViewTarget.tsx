@@ -1,11 +1,11 @@
-// Module ID: 19713
-// Function ID: 19714
+// Module ID: 19760
+// Function ID: 19761
 // Name: VisualEffectViewTarget
-// Dependencies: [17, 1381, 19714, 2]
+// Dependencies: [17, 1381, 19761, 2]
 
-// Module 19713 (VisualEffectViewTarget)
+// Module 19760 (VisualEffectViewTarget)
 import react_native from "react-native" /* 17 */;
-import VisualEffectViewTargetAndroidNativeComponentDefault from "VisualEffectViewTargetAndroidNativeComponent" /* 19714 */;
+import VisualEffectViewTargetAndroidNativeComponentDefault from "VisualEffectViewTargetAndroidNativeComponent" /* 19761 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

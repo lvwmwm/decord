@@ -1,10 +1,10 @@
-// Module ID: 8509
-// Function ID: 8510
+// Module ID: 8514
+// Function ID: 8515
 // Name: GuildBoostingUtils
-// Dependencies: [32, 5113, 1389, 8510, 2185, 1071, 1392, 1391, 2194, 8511, 1113, 1257, 5921, 2195, 12, 2175, 8512, 3795, 2180, 1244, 8515, 8523, 2]
+// Dependencies: [32, 5115, 1389, 8515, 2185, 1071, 1392, 1391, 2194, 8516, 1113, 1257, 5921, 2195, 12, 2175, 8517, 3795, 2180, 1244, 8520, 8528, 2]
 // Exports: appliedGuildBoostsRequiredForPerks, boostedGuildTierToAnalyticsObjectType, generateBlockGuildSubscriptionPurchasesNode, getAppliedGuildBoostMonths, getAvailableGuildBoostSlots, getAvailableSoundboardSoundCount, getAvailableSoundboardSoundSlotCount, getAvailableStickerSlotCount, getGracePeriodEndingDate, getGuildBoostingProgressBarFillFactor, getGuildSoundboardTier, getIncrementalSoundboardSoundCountForTier, getIncrementalStickerCountForTier, getMaxEmojiSlots, getMaxSoundboardSlots, getNextGuildTierFromGuild, getNextPremiumTierForSubscriberCount, getNextTier, getNumberOfAppliedBoostsNeededForTier, getShortenedTierName, getTheoreticalPremiumTierForSubscriberCount, getTierName, getTiers, getTotalStickerCountForTier, getUserLevel, isAppliedGuildBoostActive, isGuildBoostSlotCanceled, isGuildBoostedAtLeast, isInGracePeriod, isTierUnlocked
 
-// Module 8509 (GuildBoostingUtils)
+// Module 8514 (GuildBoostingUtils)
 import intl52 from "intl" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -13,13 +13,13 @@ import PremiumUtilsAll from "PremiumUtils" /* 2180 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2194 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
-import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8511 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8512 */;
-import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8515 */;
+import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8516 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8517 */;
+import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8520 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8510 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8515 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
@@ -46,8 +46,8 @@ let closure_26;
 let map1;
 let tmp7;
 const _modDef3795 = tmp7(3795);
-const f95438 = (isAvailable) => isAvailable.isAvailable();
-const f95439 = (endsAt) => null != endsAt.endsAt;
+const f95702 = (isAvailable) => isAvailable.isAvailable();
+const f95703 = (endsAt) => null != endsAt.endsAt;
 function getTotalSoundboardSoundCountForTier(items, features) {
   let premiumTier;
   features = features.features;
@@ -525,7 +525,7 @@ export function isTierUnlocked(dependencyMap, arg1) {
 export function getAvailableGuildBoostSlots(boostSlots) {
   const obj = module_12;
   const values = obj.values(boostSlots);
-  return values.filter(f95438);
+  return values.filter(f95702);
 }
 export function generateBlockGuildSubscriptionPurchasesNode(fractionalState) {
   fractionalState = fractionalState.fractionalState;
@@ -541,7 +541,7 @@ export function generateBlockGuildSubscriptionPurchasesNode(fractionalState) {
   obj3 = module_12;
   const values = obj3.values(boostSlots);
   let prop;
-  const found = values.filter(f95438);
+  const found = values.filter(f95702);
   if (premiumTypeSubscription != null) {
     prop = premiumTypeSubscription.isPausedOrPausePending;
   }
@@ -645,7 +645,7 @@ export function isInGracePeriod(arr, arg1) {
     if (premiumTier == null) {
       premiumTier = BoostedGuildTiers.NONE;
     }
-    num = AppliedGuildBoostsRequiredForBoostedGuildTier[premiumTier] - (arr.length - arr.filter(f95439).length);
+    num = AppliedGuildBoostsRequiredForBoostedGuildTier[premiumTier] - (arr.length - arr.filter(f95703).length);
   }
   return num > 0;
 }
@@ -668,7 +668,7 @@ export function appliedGuildBoostsRequiredForPerks(arr, arg1) {
     if (premiumTier == null) {
       premiumTier = BoostedGuildTiers.NONE;
     }
-    return AppliedGuildBoostsRequiredForBoostedGuildTier[premiumTier] - (arr.length - arr.filter(f95439).length);
+    return AppliedGuildBoostsRequiredForBoostedGuildTier[premiumTier] - (arr.length - arr.filter(f95703).length);
   }
 }
 export const GuildTierSubscriptionsOrdered = items1;
@@ -691,7 +691,7 @@ export function getGracePeriodEndingDate(arr, arg1) {
     if (premiumTier == null) {
       premiumTier = BoostedGuildTiers.NONE;
     }
-    num = AppliedGuildBoostsRequiredForBoostedGuildTier[premiumTier] - (arr.length - arr.filter(f95439).length);
+    num = AppliedGuildBoostsRequiredForBoostedGuildTier[premiumTier] - (arr.length - arr.filter(f95703).length);
   }
   if (num > 0) {
     const sorted = arr.sort((endsAt, endsAt2) => {
@@ -872,7 +872,7 @@ export function getNextPremiumTierForSubscriberCount(arg0) {
 export const TierMarkerPositions = obj3;
 export function getGuildBoostingProgressBarFillFactor(guild) {
   let totalAvailableBoostsCount;
-  const obj = totalAvailableBoostsCount(8523);
+  const obj = totalAvailableBoostsCount(8528);
   totalAvailableBoostsCount = obj.getGuildPowerupBoostLevelProgress(guild.id);
   let NONE = reversed.find((item) => totalAvailableBoostsCount >= AppliedGuildBoostsRequiredForBoostedGuildTier[item]);
   if (NONE == null) {

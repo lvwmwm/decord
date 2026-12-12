@@ -1,25 +1,25 @@
-// Module ID: 19299
-// Function ID: 19300
+// Module ID: 10878
+// Function ID: 10879
 // Name: ConjurePublishNotesSheet
-// Dependencies: [5, 32, 19, 17, 5113, 5184, 1389, 21, 5242, 575, 19300, 5671, 11641, 1113, 4381, 7708, 7651, 7454, 5762, 5858, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 5115, 5186, 1389, 21, 5244, 575, 10879, 5671, 10881, 1113, 4381, 7709, 7652, 7455, 5762, 5858, 5776, 2]
 // Exports: default
 
-// Module 19299 (ConjurePublishNotesSheet)
+// Module 10878 (ConjurePublishNotesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11641 */;
-import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 19300 */;
+import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 10879 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10881 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, dependencyMap, importDefault;
@@ -136,7 +136,7 @@ export default function ConjurePublishNotesSheet(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -171,7 +171,7 @@ export default function ConjurePublishNotesSheet(guildId) {
             closure_128_2(true);
           }
           c2 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c2 = 3;
@@ -180,9 +180,9 @@ export default function ConjurePublishNotesSheet(guildId) {
     }
   }), items2);
   let obj = { startExpanded: true, header: closure_10(BottomSheetTitleHeader, obj2), children: tmp15(tmp16, obj3) };
-  const ActionSheet = guildId(7708).ActionSheet;
+  const ActionSheet = guildId(7709).ActionSheet;
   obj2 = { title: intl.formatToPlainString(_modDef4381.lsYQII, { projectName }) };
-  BottomSheetTitleHeader = guildId(7651).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = guildId(7652).BottomSheetTitleHeader;
   intl = guildId(1113).intl;
   obj3 = { style: tmp.container, children: items4 };
   let tmp15Result = null;
@@ -190,7 +190,7 @@ export default function ConjurePublishNotesSheet(guildId) {
     let combined;
     let obj4 = { style: tmp.notesSection, children: items3 };
     const obj5 = { label: intl2.string(_modDef4381.r4du8k), placeholder: string(drafting ? tmp6Result.aYQksU : tmp6Result["3hV1Gc"]), description: stringResult, errorMessage: stringResult1, maxLength: maxNotesLength, value: str, onChange: callback, disabled: sending };
-    const TextArea = tmp14(7454).TextArea;
+    const TextArea = tmp14(7455).TextArea;
     intl2 = tmp14(1113).intl;
     const intl3 = tmp14(1113).intl;
     string = intl3.string;

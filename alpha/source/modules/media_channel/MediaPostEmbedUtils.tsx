@@ -1,7 +1,7 @@
 // Module ID: 5852
 // Function ID: 5853
 // Name: MediaPostEmbedUtils
-// Dependencies: [5113, 5184, 1389, 1071, 5853, 1113, 5857, 1416, 1407, 5858, 5859, 5806, 2]
+// Dependencies: [5115, 5186, 1389, 1071, 5853, 1113, 5857, 1416, 1407, 5858, 5859, 5806, 2]
 // Exports: canUseMediaPostEmbed, getMediaPostEmbedChannelId, getMediaPostEmbedChannelPath, getMediaPostEmbedCommonData
 
 // Module 5852 (MediaPostEmbedUtils)
@@ -12,8 +12,8 @@ import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5853 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import findCodedLinks from "findCodedLinks" /* 5859 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

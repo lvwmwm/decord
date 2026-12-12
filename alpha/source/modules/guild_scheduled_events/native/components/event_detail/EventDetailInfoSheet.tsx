@@ -1,29 +1,29 @@
-// Module ID: 9284
-// Function ID: 9285
+// Module ID: 9289
+// Function ID: 9290
 // Name: EventDetailInfoSheet
-// Dependencies: [19, 17, 5243, 5154, 5113, 5451, 1389, 5097, 9149, 1082, 21, 5242, 575, 5846, 5671, 504, 9154, 9269, 9268, 9259, 9264, 5762, 1113, 1188, 5297, 8033, 6092, 9285, 2]
+// Dependencies: [19, 17, 5245, 5156, 5115, 5449, 1389, 5099, 9154, 1082, 21, 5244, 575, 5846, 5671, 504, 9159, 9274, 9273, 9264, 9269, 5762, 1113, 1188, 5299, 8038, 6092, 9290, 2]
 // Exports: closeGuildEventInfoActionSheet, default
 
-// Module 9284 (EventDetailInfoSheet)
+// Module 9289 (EventDetailInfoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 1188 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import StageChannelAgeVerificationNoticeDefault from "StageChannelAgeVerificationNotice" /* 8033 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9149 */;
-import useGuildScheduledEventUserCountDefault from "useGuildScheduledEventUserCount" /* 9268 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9269 */;
+import StageChannelAgeVerificationNoticeDefault from "StageChannelAgeVerificationNotice" /* 8038 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9154 */;
+import useGuildScheduledEventUserCountDefault from "useGuildScheduledEventUserCount" /* 9273 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9274 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import TextStyles_mod from "TextStyles" /* 5846 */;
 import size from "module_2" /* 2 */;
 
@@ -97,7 +97,7 @@ export default function EventDetailInfoSheet(guildEvent) {
     }
     return isConnectedResult;
   }, items2);
-  let obj3 = guildEvent(9154);
+  let obj3 = guildEvent(9159);
   const result = obj3.recurrenceRuleFromServer(guildEvent.recurrence_rule);
   const items3 = [, ];
   ({ guild_id: arr4[0], id: arr4[1] } = guildEvent);
@@ -134,16 +134,16 @@ export default function EventDetailInfoSheet(guildEvent) {
   const tmp13 = closure_12;
   items8 = [, , , , , , , , , ];
   const obj8 = { event: guildEvent, style: tmp.eventHeader, showUserCount: false, showEndDate: true, showCreator: false, recurrenceId };
-  items8[0] = closure_12(guildEvent(9259).GuildEventCardHeader, obj8);
+  items8[0] = closure_12(guildEvent(9264).GuildEventCardHeader, obj8);
   const obj9 = { event: guildEvent, textStyle: tmp.eventTitle, style: tmp.eventTitleContainer };
-  items8[1] = closure_12(guildEvent(9259).GuildEventCardTitle, obj9);
+  items8[1] = closure_12(guildEvent(9264).GuildEventCardTitle, obj9);
   const obj10 = { event: guildEvent, textStyle: tmp.guildTextStyle };
-  items8[2] = closure_12(guildEvent(9259).GuildEventCardSimpleGuildInfo, obj10);
-  items8[3] = closure_12(guildEvent(9259).GuildEventSimpleLocation, { event: guildEvent });
+  items8[2] = closure_12(guildEvent(9264).GuildEventCardSimpleGuildInfo, obj10);
+  items8[3] = closure_12(guildEvent(9264).GuildEventSimpleLocation, { event: guildEvent });
   const obj11 = { style: tmp.interestedContainer, children: items9 };
   items9 = [, ];
   const obj12 = { size: "sm", style: tmp.interestedIcon };
-  items9[0] = closure_12(guildEvent(9264).BellIcon, obj12);
+  items9[0] = closure_12(guildEvent(9269).BellIcon, obj12);
   const obj13 = { variant: "body-sm/medium", color: "text-default", children: intl.format(guildEvent(1113).t["+DLsD8"], { count: tmp8 }) };
   const Text = guildEvent(5762).Text;
   intl = guildEvent(1113).intl;
@@ -208,7 +208,7 @@ export default function EventDetailInfoSheet(guildEvent) {
   }
   items8[5] = tmp11Result;
   const obj18 = { event: guildEvent, style: tmp.eventDescriptionContainer };
-  items8[6] = tmp13(tmp2(9259).GuildEventCardDescription, obj18);
+  items8[6] = tmp13(tmp2(9264).GuildEventCardDescription, obj18);
   let hasItem = set.has(guildEvent.entity_type);
   if (hasItem) {
     const obj19 = {
@@ -223,8 +223,8 @@ export default function EventDetailInfoSheet(guildEvent) {
     };
     items11 = [, ];
     const tmp7Result = StageChannelAgeVerificationNoticeDefault;
-    items11[0] = tmp2(8033).DividerPosition.TOP;
-    items11[1] = tmp2(8033).DividerPosition.BOTTOM;
+    items11[0] = tmp2(8038).DividerPosition.TOP;
+    items11[1] = tmp2(8038).DividerPosition.BOTTOM;
     hasItem = tmp13(tmp7Result, obj19);
   }
   items8[7] = hasItem;
@@ -243,14 +243,14 @@ export default function EventDetailInfoSheet(guildEvent) {
     isConnected: stateFromStores,
     recurrenceId
   };
-  items12[0] = tmp13(tmp2(9259).GuildEventCardPrimaryAction, obj21);
+  items12[0] = tmp13(tmp2(9264).GuildEventCardPrimaryAction, obj21);
   let tmp13Result = null;
   if (stateFromStores1) {
     const obj22 = { event: guildEvent };
-    tmp13Result = tmp13(tmp2(9259).GuildEventShareAction, obj22);
+    tmp13Result = tmp13(tmp2(9264).GuildEventShareAction, obj22);
   }
   items12[1] = tmp13Result;
-  items12[2] = tmp13(tmp2(9259).GuildEventModeratorAction, { event: guildEvent, recurrenceId });
+  items12[2] = tmp13(tmp2(9264).GuildEventModeratorAction, { event: guildEvent, recurrenceId });
   items8[8] = tmp11(ButtonGroup, obj20);
   let tmp13Result2 = null != result;
   if (tmp13Result2) {
@@ -263,7 +263,7 @@ export default function EventDetailInfoSheet(guildEvent) {
         },
       activeRecurrenceId: recurrenceId
     };
-    tmp13Result2 = tmp13(tmp7(9285), obj23);
+    tmp13Result2 = tmp13(tmp7(9290), obj23);
   }
   items8[9] = tmp13Result2;
   return tmp11(creator, obj6);

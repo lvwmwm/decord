@@ -1,23 +1,23 @@
-// Module ID: 11076
-// Function ID: 11077
+// Module ID: 11089
+// Function ID: 11090
 // Name: ForumGuidelinesActionSheet
-// Dependencies: [32, 19, 17, 8288, 21, 5242, 575, 9115, 1634, 11077, 1381, 11078, 5671, 7624, 5777, 1113, 5280, 5806, 8271, 7652, 6995, 6865, 5762, 10044, 6723, 11076, 2125, 2]
+// Dependencies: [32, 19, 17, 8293, 21, 5244, 575, 9120, 1634, 11090, 1381, 11091, 5671, 7625, 5777, 1113, 5282, 5806, 8276, 7653, 6996, 6866, 5762, 10051, 6724, 11089, 2125, 2]
 // Exports: default, openForumGuidelinesActionSheet
 
-// Module 11076 (ForumGuidelinesActionSheet)
+// Module 11089 (ForumGuidelinesActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import LinkUtils from "LinkUtils" /* 5806 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8271 */;
-import ForumConstants from "ForumConstants" /* 8288 */;
-import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 11078 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8276 */;
+import ForumConstants from "ForumConstants" /* 8293 */;
+import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 11091 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -212,7 +212,7 @@ export function openForumGuidelinesActionSheet(arg0) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   const obj = {};
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(11076, dependencyMap.paths);
+  const tmp2 = asyncRequire(11089, dependencyMap.paths);
   const merged = Object.assign(arg0);
   openLazy(tmp2, closure_6, obj);
 }

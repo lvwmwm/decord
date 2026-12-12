@@ -1,16 +1,16 @@
-// Module ID: 20876
-// Function ID: 20877
+// Module ID: 20921
+// Function ID: 20922
 // Name: useRoleSubscriptionFormat
-// Dependencies: [19, 5149, 5148, 5113, 17342, 1071, 504, 2]
+// Dependencies: [19, 5151, 5150, 5115, 17379, 1071, 504, 2]
 // Exports: default
 
-// Module 20876 (useRoleSubscriptionFormat)
+// Module 20921 (useRoleSubscriptionFormat)
 import Constants from "Constants" /* 1071 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5149 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17342 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5151 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17379 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 14725
-// Function ID: 14726
+// Module ID: 14744
+// Function ID: 14745
 // Name: ChatLoadingIndicator
-// Dependencies: [32, 19, 17, 5243, 5816, 6168, 5145, 1389, 2124, 1071, 21, 5242, 575, 5670, 5794, 2125, 504, 5762, 14726, 1659, 5788, 1113, 6865, 2]
+// Dependencies: [32, 19, 17, 5245, 5816, 6168, 5147, 1389, 2124, 1071, 21, 5244, 575, 5670, 5794, 2125, 504, 5762, 14745, 1659, 5788, 1113, 6866, 2]
 // Exports: ChannelHeaderLoadingIndicator, useShouldChannelShowLoadingIndicator
 
-// Module 14725 (ChatLoadingIndicator)
+// Module 14744 (ChatLoadingIndicator)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,14 +16,14 @@ import Text_Text from "Text/Text" /* 5762 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import MessageStore from "MessageStore" /* 6168 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -324,7 +324,7 @@ export function ChannelHeaderLoadingIndicator() {
   const tmp14 = map1;
   if (stateFromStores1) {
     const obj6 = { onPress: openLoadingIndicatorDebugBody, children: tmp15 };
-    tmp14Result = tmp14(tmp2(6865).PressableOpacity, obj6);
+    tmp14Result = tmp14(tmp2(6866).PressableOpacity, obj6);
   }
   return tmp14Result;
 }

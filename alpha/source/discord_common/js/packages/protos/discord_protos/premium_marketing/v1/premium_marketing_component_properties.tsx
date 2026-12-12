@@ -1,46 +1,47 @@
-// Module ID: 9634
-// Function ID: 9635
+// Module ID: 9639
+// Function ID: 9640
 // Name: premium_marketing_component_properties
-// Dependencies: [32, 1198, 9635, 9639, 9642, 9643, 9644, 9645, 9647, 9648, 9649, 9650, 9651, 9652, 9653, 9654, 9655, 9656, 9657, 9658, 9659, 9660, 9661, 9662, 9663, 9664, 9665, 9666, 9667, 9668, 9669, 9670, 9671, 9672, 9673, 9675, 9676, 9677, 2]
+// Dependencies: [32, 1198, 9640, 9644, 9647, 9648, 9649, 9650, 9652, 9653, 9654, 9655, 9656, 9657, 9658, 9659, 9660, 9661, 9662, 9663, 9664, 9665, 9666, 9667, 9668, 9669, 9670, 9671, 9672, 9673, 9674, 9675, 9676, 9677, 9678, 9680, 9681, 9682, 9683, 2]
 
-// Module 9634 (premium_marketing_component_properties)
+// Module 9639 (premium_marketing_component_properties)
 import _mod1198 from "module_1198" /* 1198 */;
-import announcement_modal_variant_1_properties from "announcement_modal_variant_1_properties" /* 9635 */;
-import premium_tab from "premium_tab" /* 9639 */;
-import marketing_page_banner from "marketing_page_banner" /* 9642 */;
-import payment_modal_banner from "payment_modal_banner" /* 9643 */;
-import mobile_bottom_sheet from "mobile_bottom_sheet" /* 9644 */;
-import gift_icon from "gift_icon" /* 9645 */;
-import gift_icon_coachmark from "gift_icon_coachmark" /* 9647 */;
-import gift_plan_selection_card_banner from "gift_plan_selection_card_banner" /* 9648 */;
-import gift_customization_banner from "gift_customization_banner" /* 9649 */;
-import billing_settings_nitro_gift_banner from "billing_settings_nitro_gift_banner" /* 9650 */;
-import gift_reminder_nagbar from "gift_reminder_nagbar" /* 9651 */;
-import gift_reminder_coachmark from "gift_reminder_coachmark" /* 9652 */;
-import premium_tab_tooltip from "premium_tab_tooltip" /* 9653 */;
-import premium_tab_popover from "premium_tab_popover" /* 9654 */;
-import nagbar2 from "nagbar" /* 9655 */;
-import plan_select_card_banner from "plan_select_card_banner" /* 9656 */;
-import billing_settings_banner from "billing_settings_banner" /* 9657 */;
-import shop_nagbar from "shop_nagbar" /* 9658 */;
-import admin_editor_test_component from "admin_editor_test_component" /* 9659 */;
-import guild_header_coachmark from "guild_header_coachmark" /* 9660 */;
-import guild_boost_checkout_banner from "guild_boost_checkout_banner" /* 9661 */;
-import guild_boost_marketing_page_banner from "guild_boost_marketing_page_banner" /* 9662 */;
-import guild_boost_tab_banner from "guild_boost_tab_banner" /* 9663 */;
-import shop_tab_tooltip from "shop_tab_tooltip" /* 9664 */;
-import premium_home_perk_card from "premium_home_perk_card" /* 9665 */;
-import marketing_page_bento_box from "marketing_page_bento_box" /* 9666 */;
-import outbound_promotion_popover from "outbound_promotion_popover" /* 9667 */;
-import outbound_promotion_claim_modal_card from "outbound_promotion_claim_modal_card" /* 9668 */;
-import shop_coachmark from "shop_coachmark" /* 9669 */;
-import nitro_perk_card from "nitro_perk_card" /* 9670 */;
-import collection_page_marketing_block from "collection_page_marketing_block" /* 9671 */;
-import game_exit_panel from "game_exit_panel" /* 9672 */;
-import announcement_modal_video_led from "announcement_modal_video_led" /* 9673 */;
-import announcement_modal_two_panel from "announcement_modal_two_panel" /* 9675 */;
-import nitro_home_section_header from "nitro_home_section_header" /* 9676 */;
-import orbs_confirmation_modal from "orbs_confirmation_modal" /* 9677 */;
+import announcement_modal_variant_1_properties from "announcement_modal_variant_1_properties" /* 9640 */;
+import premium_tab from "premium_tab" /* 9644 */;
+import marketing_page_banner from "marketing_page_banner" /* 9647 */;
+import payment_modal_banner from "payment_modal_banner" /* 9648 */;
+import mobile_bottom_sheet from "mobile_bottom_sheet" /* 9649 */;
+import gift_icon from "gift_icon" /* 9650 */;
+import gift_icon_coachmark from "gift_icon_coachmark" /* 9652 */;
+import gift_plan_selection_card_banner from "gift_plan_selection_card_banner" /* 9653 */;
+import gift_customization_banner from "gift_customization_banner" /* 9654 */;
+import billing_settings_nitro_gift_banner from "billing_settings_nitro_gift_banner" /* 9655 */;
+import gift_reminder_nagbar from "gift_reminder_nagbar" /* 9656 */;
+import gift_reminder_coachmark from "gift_reminder_coachmark" /* 9657 */;
+import premium_tab_tooltip from "premium_tab_tooltip" /* 9658 */;
+import premium_tab_popover from "premium_tab_popover" /* 9659 */;
+import nagbar2 from "nagbar" /* 9660 */;
+import plan_select_card_banner from "plan_select_card_banner" /* 9661 */;
+import billing_settings_banner from "billing_settings_banner" /* 9662 */;
+import shop_nagbar from "shop_nagbar" /* 9663 */;
+import admin_editor_test_component from "admin_editor_test_component" /* 9664 */;
+import guild_header_coachmark from "guild_header_coachmark" /* 9665 */;
+import guild_boost_checkout_banner from "guild_boost_checkout_banner" /* 9666 */;
+import guild_boost_marketing_page_banner from "guild_boost_marketing_page_banner" /* 9667 */;
+import guild_boost_tab_banner from "guild_boost_tab_banner" /* 9668 */;
+import shop_tab_tooltip from "shop_tab_tooltip" /* 9669 */;
+import premium_home_perk_card from "premium_home_perk_card" /* 9670 */;
+import marketing_page_bento_box from "marketing_page_bento_box" /* 9671 */;
+import outbound_promotion_popover from "outbound_promotion_popover" /* 9672 */;
+import outbound_promotion_claim_modal_card from "outbound_promotion_claim_modal_card" /* 9673 */;
+import shop_coachmark from "shop_coachmark" /* 9674 */;
+import nitro_perk_card from "nitro_perk_card" /* 9675 */;
+import collection_page_marketing_block from "collection_page_marketing_block" /* 9676 */;
+import game_exit_panel from "game_exit_panel" /* 9677 */;
+import announcement_modal_video_led from "announcement_modal_video_led" /* 9678 */;
+import announcement_modal_two_panel from "announcement_modal_two_panel" /* 9680 */;
+import nitro_home_section_header from "nitro_home_section_header" /* 9681 */;
+import orbs_confirmation_modal from "orbs_confirmation_modal" /* 9682 */;
+import shop_gift_icon from "shop_gift_icon" /* 9683 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -358,34 +359,43 @@ class PremiumMarketingComponentProperties$Type extends MessageType {
           return require("announcement_modal_two_panel").AnnouncementModalTwoPanel;
         }
       },
+      {
+        no: 38,
+        name: "nitro_home_section_header",
+        kind: "message",
+        oneof: "properties",
+        T() {
+          return require("nitro_home_section_header").NitroHomeSectionHeader;
+        }
+      },
     ,
     ,
     ,
 
     ];
-    const obj = { no: 38, name: "nitro_home_section_header", kind: "message", oneof: "properties", T };
+    const obj = { no: 39, name: "orbs_confirmation_modal", kind: "message", oneof: "properties", T };
     class T {
       constructor() {
-        return require("nitro_home_section_header").NitroHomeSectionHeader;
+        return require("orbs_confirmation_modal").OrbsConfirmationModal;
       }
     }
-    items[35] = obj;
-    items[36] = {
-      no: 39,
-      name: "orbs_confirmation_modal",
+    items[36] = obj;
+    items[37] = {
+      no: 40,
+      name: "shop_gift_icon",
       kind: "message",
       oneof: "properties",
       T() {
-        return require("orbs_confirmation_modal").OrbsConfirmationModal;
+        return require("shop_gift_icon").ShopGiftIcon;
       }
     };
-    items[37] = { no: 3, name: "content_identifier", kind: "scalar", T: 9 };
-    items[38] = { no: 18, name: "is_default_base", kind: "scalar", T: 8 };
+    items[38] = { no: 3, name: "content_identifier", kind: "scalar", T: 9 };
+    items[39] = { no: 18, name: "is_default_base", kind: "scalar", T: 8 };
     const tmp2 = new tmp("discord_protos.premium_marketing.v1.PremiumMarketingComponentProperties", items, T);
     return tmp2;
   }
   create(partialSettings) {
-    const obj = { properties: { oneofKind: "fileFinishedImporting" }, contentIdentifier: "", isDefaultBase: false };
+    const obj = { properties: { oneofKind: "fill" }, contentIdentifier: "", isDefaultBase: false };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
@@ -700,13 +710,21 @@ class PremiumMarketingComponentProperties$Type extends MessageType {
       const result26 = internalBinaryWrite36(orbsConfirmationModal, tagResult36.fork(), writeUnknownFields);
       const joined35 = result26.join();
     }
+    if ("shopGiftIcon" === properties.properties.oneofKind) {
+      const ShopGiftIcon = shop_gift_icon.ShopGiftIcon;
+      const internalBinaryWrite37 = ShopGiftIcon.internalBinaryWrite;
+      const shopGiftIcon = properties.properties.shopGiftIcon;
+      const tagResult37 = tag.tag(40, _mod1198.WireType.LengthDelimited);
+      const result27 = internalBinaryWrite37(shopGiftIcon, tagResult37.fork(), writeUnknownFields);
+      const joined36 = result27.join();
+    }
     if ("" !== properties.contentIdentifier) {
-      const tagResult37 = tag.tag(3, _mod1198.WireType.LengthDelimited);
-      tagResult37.string(properties.contentIdentifier);
+      const tagResult38 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+      tagResult38.string(properties.contentIdentifier);
     }
     if (false !== properties.isDefaultBase) {
-      const tagResult38 = tag.tag(18, _mod1198.WireType.Varint);
-      tagResult38.bool(properties.isDefaultBase);
+      const tagResult39 = tag.tag(18, _mod1198.WireType.Varint);
+      tagResult39.bool(properties.isDefaultBase);
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {

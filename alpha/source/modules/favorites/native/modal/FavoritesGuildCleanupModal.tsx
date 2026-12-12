@@ -1,20 +1,20 @@
-// Module ID: 18395
-// Function ID: 18396
+// Module ID: 18433
+// Function ID: 18434
 // Name: FavoritesGuildCleanupModal
-// Dependencies: [19, 17, 5104, 21, 5242, 575, 5809, 1634, 18396, 5761, 6945, 1113, 3961, 6948, 5762, 5776, 6884, 12145, 2]
+// Dependencies: [19, 17, 5106, 21, 5244, 575, 5809, 1634, 18434, 5761, 6946, 1113, 3961, 6949, 5762, 5776, 6885, 12161, 2]
 // Exports: default
 
-// Module 18395 (FavoritesGuildCleanupModal)
+// Module 18433 (FavoritesGuildCleanupModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3961 from "module_3961" /* 3961 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import TableRadioRow7 from "TableRadioRow" /* 6948 */;
-import Modal from "Modal" /* 12145 */;
+import TableRadioRow7 from "TableRadioRow" /* 6949 */;
+import Modal from "Modal" /* 12161 */;
 import react from "react" /* 19 */;
-import FavoritesConstants from "FavoritesConstants" /* 5104 */;
+import FavoritesConstants from "FavoritesConstants" /* 5106 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ function CleanupScreen() {
   let tmp = loading;
   const tmp2 = dependencyMap;
   const tmp3 = closure_14(loading(1634)().bottom);
-  const tmp4 = loading(18396)(closeCleanup);
+  const tmp4 = loading(18434)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: items4 };
@@ -140,7 +140,7 @@ function CleanupScreen() {
   intl11 = require("intl").intl;
   items3 = [closure_12(TableRadioRow5, obj12), ];
   const obj13 = { label: intl12.string(tmp(3961)["gOUr+P"]), value: value4, disabled: loading || !tmp4.prune };
-  const TableRadioRow6 = tmp6(6948).TableRadioRow;
+  const TableRadioRow6 = tmp6(6949).TableRadioRow;
   intl12 = tmp6(1113).intl;
   items3[1] = closure_12(TableRadioRow6, obj13);
   items1[2] = closure_13(TableRadioGroup3, obj11);

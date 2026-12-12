@@ -1,19 +1,19 @@
-// Module ID: 13818
-// Function ID: 13819
+// Module ID: 13834
+// Function ID: 13835
 // Name: GuildDirectoryEmpty
-// Dependencies: [19, 17, 5172, 1071, 21, 5242, 575, 1634, 504, 13275, 5958, 13819, 1188, 1113, 5762, 8247, 13276, 13820, 10720, 13821, 2]
+// Dependencies: [19, 17, 5174, 1071, 21, 5244, 575, 1634, 504, 13290, 5958, 13835, 1188, 1113, 5762, 8252, 13291, 13836, 10728, 13837, 2]
 // Exports: default
 
-// Module 13818 (GuildDirectoryEmpty)
+// Module 13834 (GuildDirectoryEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10720 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13276 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13291 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -51,13 +51,13 @@ export default function GuildDirectoryEmpty(guild) {
   let obj = guild(504);
   const items = [GuildChannelStore];
   dependencyMap = obj.useStateFromStores(items, () => GuildChannelStore.getChannels(guild.id));
-  let obj2 = guild(13275);
+  let obj2 = guild(13290);
   const obj3 = { contentContainerStyle: items1, children: items2 };
   items1 = [tmp.container, ];
   const obj4 = { paddingBottom: bottom + 16 };
   items1[1] = obj4;
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
-  const obj5 = { source: channel(13819), style: tmp.header };
+  const obj5 = { source: channel(13835), style: tmp.header };
   const tmp9 = channel(5958);
   items2 = [closure_6(tmp9, obj5), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", children: intl.format(guild(1113).t.vyvrpC, obj7) };
@@ -80,10 +80,10 @@ export default function GuildDirectoryEmpty(guild) {
           const obj2 = { directoryGuildName: guild.name, directoryGuildId: guild.id, directoryChannelId: channel.id };
           return obj.open(obj2);
         },
-      iconSource: channel(13820),
+      iconSource: channel(13836),
       title: intl3.string(guild(1113).t.hyK15i)
     };
-    const FormCTA = tmp4(8247).FormCTA;
+    const FormCTA = tmp4(8252).FormCTA;
     intl3 = tmp4(1113).intl;
     tmp8Result = tmp8(FormCTA, obj9);
   }
@@ -94,10 +94,10 @@ export default function GuildDirectoryEmpty(guild) {
       const obj = instant_invite_InstantInviteUtils;
       return obj.handleOpenInviteActionsheet(guild, channel.id, closure_2, hasOwnProperty.HUB_EMPTY_STATE);
     },
-    iconSource: channel(13821),
+    iconSource: channel(13837),
     title: intl4.string(guild(1113).t.L4bwJ9)
   };
-  const FormCTA2 = tmp4(8247).FormCTA;
+  const FormCTA2 = tmp4(8252).FormCTA;
   intl4 = tmp4(1113).intl;
   items2[4] = closure_6(FormCTA2, obj10);
   return tmp6(tmp7, obj3);

@@ -1,28 +1,28 @@
-// Module ID: 14549
-// Function ID: 14550
+// Module ID: 14566
+// Function ID: 14567
 // Name: TouchableStreamPreview
-// Dependencies: [19, 17, 5445, 5822, 502, 5091, 5113, 5174, 5447, 1071, 21, 5242, 5239, 575, 5849, 504, 1113, 6074, 12007, 12036, 5805, 5823, 5771, 14550, 5762, 2]
+// Dependencies: [19, 17, 5443, 5822, 502, 5093, 5115, 5176, 5445, 1071, 21, 5244, 5241, 575, 5849, 504, 1113, 6074, 12023, 12052, 5805, 5823, 5771, 14567, 5762, 2]
 // Exports: default
 
-// Module 14549 (TouchableStreamPreview)
+// Module 14566 (TouchableStreamPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import StreamActionCreators from "StreamActionCreators" /* 12007 */;
-import transitionToStreamDefault from "transitionToStream" /* 12036 */;
+import StreamActionCreators from "StreamActionCreators" /* 12023 */;
+import transitionToStreamDefault from "transitionToStream" /* 12052 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
-import createStyles_mod from "createStyles" /* 5242 */;
-import ColorUtils_mod from "ColorUtils" /* 5239 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import createStyles_mod from "createStyles" /* 5244 */;
+import ColorUtils_mod from "ColorUtils" /* 5241 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

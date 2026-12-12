@@ -1,9 +1,9 @@
-// Module ID: 7791
-// Function ID: 7792
+// Module ID: 7792
+// Function ID: 7793
 // Name: shared/RPCError
 // Dependencies: [2]
 
-// Module 7791 (shared/RPCError)
+// Module 7792 (shared/RPCError)
 import size from "module_2" /* 2 */;
 
 class RPCError extends Error {

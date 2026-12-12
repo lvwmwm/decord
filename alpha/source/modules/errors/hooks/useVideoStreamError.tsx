@@ -1,14 +1,14 @@
-// Module ID: 14263
-// Function ID: 14264
+// Module ID: 14280
+// Function ID: 14281
 // Name: useVideoStreamError
-// Dependencies: [502, 14264, 5453, 504, 5648, 2]
+// Dependencies: [502, 14281, 5451, 504, 5648, 2]
 // Exports: default, useVideoStreamErrorContext
 
-// Module 14263 (useVideoStreamError)
-import Constants from "Constants" /* 5453 */;
+// Module 14280 (useVideoStreamError)
+import Constants from "Constants" /* 5451 */;
 import AVError from "AVError" /* 5648 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AVErrorStore from "AVErrorStore" /* 14264 */;
+import AVErrorStore from "AVErrorStore" /* 14281 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

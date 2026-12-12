@@ -1,18 +1,18 @@
-// Module ID: 10787
-// Function ID: 10788
+// Module ID: 10795
+// Function ID: 10796
 // Name: RolePill
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 5066, 7698, 7700, 5952, 6865, 7714, 7716, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 5068, 7699, 7701, 5952, 6866, 7715, 7717, 5762, 2]
 // Exports: default
 
-// Module 10787 (RolePill)
+// Module 10795 (RolePill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -49,9 +49,9 @@ export default function RolePill(role) {
   role = role.role;
   ({ guildId, color } = role);
   const disableInteraction = role.disableInteraction;
-  const DeveloperMode = role(5066).DeveloperMode;
+  const DeveloperMode = role(5068).DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  let obj = role(7698);
+  let obj = role(7699);
   let obj2 = { guildId, roleId: role.id, size: 12 };
   const roleIconProps = obj.useRoleIconProps(obj2);
   let name = role.name;
@@ -72,7 +72,7 @@ export default function RolePill(role) {
   }
   const tmp9 = closure_8();
   let tmp11 = !setting;
-  const PressableHighlight = tmp(6865).PressableHighlight;
+  const PressableHighlight = tmp(6866).PressableHighlight;
   if (setting) {
     tmp11 = disableInteraction;
   }
@@ -92,7 +92,7 @@ export default function RolePill(role) {
   tmp12 = closure_7;
   if (undefined !== guild_connections) {
     const obj5 = { style: tmp9.verifiedContainer, roleId: role.id, guildId, roleColor: color, size: 14, displayRoleIcon: false };
-    const tmp16 = combined(7714);
+    const tmp16 = combined(7715);
     if (guildId == null) {
       guildId = closure_4;
     }
@@ -115,7 +115,7 @@ export default function RolePill(role) {
   if (null != roleIconProps) {
     const obj9 = { style: tmp9.roleIcon, children: closure_6(tmp19, obj10) };
     obj10 = {};
-    tmp19 = combined(7716);
+    tmp19 = combined(7717);
     const merged = Object.assign(roleIconProps);
     tmp10Result2 = tmp10(tmp13, obj9);
   }

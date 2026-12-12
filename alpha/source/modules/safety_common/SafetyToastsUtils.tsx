@@ -1,20 +1,20 @@
-// Module ID: 8011
-// Function ID: 8012
+// Module ID: 8016
+// Function ID: 8017
 // Name: SafetyToastsUtils
-// Dependencies: [5091, 1389, 8005, 5857, 5297, 1113, 6682, 4989, 3603, 3085, 2881, 2]
+// Dependencies: [5093, 1389, 8010, 5857, 5299, 1113, 6683, 4989, 3603, 3085, 2881, 2]
 // Exports: getSafetyToastTypeContent
 
-// Module 8011 (SafetyToastsUtils)
+// Module 8016 (SafetyToastsUtils)
 import intl21 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import _modDef3085 from "module_3085" /* 3085 */;
 import _modDef3603 from "module_3603" /* 3603 */;
 import _modDef4989 from "module_4989" /* 4989 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
-import Constants from "Constants" /* 8005 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
+import Constants from "Constants" /* 8010 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

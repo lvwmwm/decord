@@ -1,19 +1,19 @@
-// Module ID: 14964
-// Function ID: 14965
+// Module ID: 14983
+// Function ID: 14984
 // Name: InAppReportsUserPreview
-// Dependencies: [19, 17, 21, 5242, 575, 5239, 5762, 1113, 1188, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5241, 5762, 1113, 1188, 2]
 // Exports: default
 
-// Module 14964 (InAppReportsUserPreview)
+// Module 14983 (InAppReportsUserPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import ColorUtils from "ColorUtils" /* 5239 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,10 +1,10 @@
-// Module ID: 8240
-// Function ID: 8241
+// Module ID: 8245
+// Function ID: 8246
 // Name: ManualReviewPendingAlertModal
 // Dependencies: [19, 21, 5688, 1113, 3699, 5688, 1266, 2]
 // Exports: default
 
-// Module 8240 (ManualReviewPendingAlertModal)
+// Module 8245 (ManualReviewPendingAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;

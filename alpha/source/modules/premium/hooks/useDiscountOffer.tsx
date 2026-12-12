@@ -1,12 +1,12 @@
-// Module ID: 8623
-// Function ID: 8624
+// Module ID: 8628
+// Function ID: 8629
 // Name: useDiscountOffer
-// Dependencies: [32, 19, 1389, 6057, 1391, 504, 2180, 5085, 2]
+// Dependencies: [32, 19, 1389, 6057, 1391, 504, 2180, 5087, 2]
 // Exports: default
 
-// Module 8623 (useDiscountOffer)
+// Module 8628 (useDiscountOffer)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import UserOfferStore from "UserOfferStore" /* 6057 */;
@@ -15,48 +15,54 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
+let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const CHURN_DISCOUNT_IDS = PremiumConstants.CHURN_DISCOUNT_IDS;
 const result = size.fileFinishedImporting("modules/premium/hooks/useDiscountOffer.tsx");
 
 export default function useDiscountOffer(arg0, arg1) {
   let closure_0;
+  let closure_2;
   let closure_3;
   let currentUser;
-  let first;
   let stateFromStores;
   _require = arg0;
   let tmp = _require;
-  const tmp2 = stateFromStores;
+  let tmp2 = stateFromStores;
   let obj = require("get initialized");
   const items = [UserOfferStore];
   stateFromStores = obj.useStateFromStores(items, () => UserOfferStore.getUserDiscountOffer(closure_0));
-  let flag;
+  let hasExpiredResult;
   const useState = react.useState;
   const obj3 = react;
   if (stateFromStores != null) {
-    flag = stateFromStores.hasExpired();
+    hasExpiredResult = stateFromStores.hasExpired();
   }
-  if (flag == null) {
-    flag = false;
+  let tmp4 = null;
+  if (true === hasExpiredResult) {
+    tmp4 = arg0;
   }
-  const tmp3 = first(useState(flag), 2);
-  first = tmp3[0];
-  react = tmp3[1];
+  const tmp5 = _slicedToArray(useState(tmp4), 2);
+  _slicedToArray = tmp5[1];
+  react = tmp6;
   const items1 = [UserStore];
+  let hasItem = null != arg0;
   const tmpResult = tmp(tmp2[5]);
   const stateFromStores1 = tmpResult.useStateFromStores(items1, () => {
     const obj = closure_0(stateFromStores[6]);
     return obj.isPremium(currentUser.getCurrentUser());
   });
-  const items2 = [first, stateFromStores];
-  const hasItem = CHURN_DISCOUNT_IDS.includes(arg0);
+  if (hasItem) {
+    hasItem = CHURN_DISCOUNT_IDS.includes(arg0);
+  }
+  const items2 = [null != arg0 && tmp5[0] === arg0, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f141406 = () => {
-      const tmp = first;
+    const f141780 = () => {
+      const tmp = closure_3;
       if (!tmp) {
+        const tmp2 = stateFromStores;
         if (stateFromStores.hasExpired()) {
-          closure_3(true);
+          closure_2(tmp2.discountId);
         }
       }
       let hasAcknowledgedResult;
@@ -73,7 +79,7 @@ export default function useDiscountOffer(arg0, arg1) {
         }
         const obj2 = timeout;
         if (timeout != null) {
-          obj2.start(num, f141406);
+          obj2.start(num, f141780);
         }
       }
     };
@@ -83,6 +89,7 @@ export default function useDiscountOffer(arg0, arg1) {
       hasAcknowledgedResult = obj.hasAcknowledged();
     }
     if (hasAcknowledgedResult) {
+      let tmp2 = closure_0;
       const self = this;
       const self2 = this;
       const timeout = new closure_0(stateFromStores[7]).Timeout();
@@ -98,20 +105,20 @@ export default function useDiscountOffer(arg0, arg1) {
           let time = expiresAt.getTime();
           num = time - Date.now();
         }
-        timeout.start(num, f141406);
+        timeout.start(num, f141780);
       }
       return () => timeout.stop();
     }
   }, items2);
-  let tmp8 = null;
-  if (!first) {
+  let tmp11 = null;
+  if (!(null != arg0 && tmp5[0] === arg0)) {
     if (stateFromStores1) {
-      const tmp9 = arg1;
-      if (!tmp9) {
-        tmp8 = null;
+      const tmp12 = arg1;
+      if (!tmp12) {
+        tmp11 = null;
       }
     }
-    tmp8 = stateFromStores;
+    tmp11 = stateFromStores;
   }
-  return tmp8;
+  return tmp11;
 };

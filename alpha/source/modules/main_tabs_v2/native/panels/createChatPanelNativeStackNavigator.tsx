@@ -1,13 +1,13 @@
-// Module ID: 18184
-// Function ID: 18185
+// Module ID: 18222
+// Function ID: 18223
 // Name: createChatPanelNativeStackNavigator
-// Dependencies: [19, 21, 1507, 5417, 15526, 10686, 2]
+// Dependencies: [19, 21, 1507, 5415, 15548, 10694, 2]
 // Exports: default
 
-// Module 18184 (createChatPanelNativeStackNavigator)
+// Module 18222 (createChatPanelNativeStackNavigator)
 import Fragment from "Fragment" /* 21 */;
 import Link from "Link" /* 1507 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

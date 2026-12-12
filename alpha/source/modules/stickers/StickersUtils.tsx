@@ -1,7 +1,7 @@
 // Module ID: 6555
 // Function ID: 6556
 // Name: StickersUtils
-// Dependencies: [1233, 5113, 5069, 1071, 6161, 1416, 2030, 1381, 1450, 2]
+// Dependencies: [1233, 5115, 5071, 1071, 6161, 1416, 2030, 1381, 1450, 2]
 // Exports: createStickerPackCategory, getFavoriteStickerIds, getFilenameForSticker, getMessageStickers, getStickerAssetUrl, getStickerFormatTypeFromFileType, getStickerPackBannerAssetUrl, getStickerPackPreviewSticker, getStickerTagForEmoji, isAvailableGuildSticker, isFavoriteSticker, isGuildSticker, isStandardSticker, isStickerAssetUrl, isStickerPackAnimated, shouldAnimateSticker
 
 // Module 6555 (StickersUtils)
@@ -11,8 +11,8 @@ import AvatarUtils from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import StickersTypes from "StickersTypes" /* 6161 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import StickersConstants from "StickersConstants" /* 5069 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import StickersConstants from "StickersConstants" /* 5071 */;
 import size_mod from "module_2" /* 2 */;
 
 let ASSET_ENDPOINT;
@@ -20,7 +20,7 @@ let c10;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f91825 = (id) => id.id === cover_sticker_id.cover_sticker_id;
+const f92058 = (id) => id.id === cover_sticker_id.cover_sticker_id;
 function getStickerExtensionFromFormatType(PNG) {
   if (StickersTypes.StickerFormat.PNG === PNG) {
     const SUPPORTS_WEBP = tmp(1416).SUPPORTS_WEBP;
@@ -59,7 +59,7 @@ export function getStickerPackPreviewSticker(cover_sticker_id) {
   let closure_0 = cover_sticker_id;
   if (null != cover_sticker_id.cover_sticker_id) {
     const stickers = cover_sticker_id.stickers;
-    const found = stickers.find(f91825);
+    const found = stickers.find(f92058);
     if (null != found) {
       return found;
     }
@@ -228,7 +228,7 @@ export function createStickerPackCategory(id) {
     first = id.stickers[0];
   } else {
     const stickers = id.stickers;
-    first = stickers.find(f91825);
+    first = stickers.find(f92058);
   }
   return obj;
 }

@@ -1,13 +1,13 @@
 // Module ID: 5917
 // Function ID: 5918
 // Name: BillingError
-// Dependencies: [1287, 5062, 1113, 2]
+// Dependencies: [1287, 5064, 1113, 2]
 // Exports: parseV8BillingAddressSkemaErrorToBillingError
 
 // Module 5917 (BillingError)
 import intl18 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import V6OrEarlierAPIError from "errors/V6OrEarlierAPIError" /* 5062 */;
+import V6OrEarlierAPIError from "errors/V6OrEarlierAPIError" /* 5064 */;
 import size from "module_2" /* 2 */;
 
 let errors;
@@ -79,26 +79,27 @@ class BillingError extends V6OrEarlierAPIError {
     } else if (429 === tmp48.status) {
       const intl3 = intl18.intl;
       tmp48.message = intl3.string(intl18.t.sUWxgR);
-    } else if (tmp48.code === obj.UNKNOWN) {
+    } else {
+      if (tmp48.code !== obj.UNKNOWN) {
+        const tmp10 = 400 === tmp48.status && null != tmp48.fields.captcha_key;
+        if (tmp10) {
+          const intl = intl18.intl;
+          tmp48.message = intl.string(intl18.t["3s/vDN"]);
+        }
+      }
       const intl2 = intl18.intl;
       tmp48.message = intl2.string(intl18.t["5mlOCW"]);
-    } else {
-      const tmp10 = 400 === tmp48.status && null != tmp48.fields.captcha_key;
-      if (tmp10) {
-        const intl = intl18.intl;
-        tmp48.message = intl.string(intl18.t["3s/vDN"]);
-      }
     }
-    for (const key10213 in tmp48.fields) {
-      let tmp46 = closure_3[key10213];
-      let tmp50 = key10213;
+    for (const key10215 in tmp48.fields) {
+      let tmp46 = closure_3[key10215];
+      let tmp50 = key10215;
       if (!tmp46) {
-        tmp46 = closure_4[key10213];
+        tmp46 = closure_4[key10215];
       }
       if (null == tmp46) {
         continue;
       } else {
-        let tmp47 = tmp48.fields[key10213];
+        let tmp47 = tmp48.fields[key10215];
         delete tmp7.fields[tmp50];
         tmp48.fields[tmp46] = tmp47;
         continue;

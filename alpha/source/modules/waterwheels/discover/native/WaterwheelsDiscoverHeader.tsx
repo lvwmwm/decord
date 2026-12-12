@@ -1,21 +1,21 @@
-// Module ID: 18573
-// Function ID: 18574
+// Module ID: 18613
+// Function ID: 18614
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 8994, 21, 575, 5242, 5673, 18574, 5411, 504, 14977, 8100, 1113, 2689, 7919, 5958, 5762, 2]
+// Dependencies: [19, 17, 8999, 21, 575, 5244, 5673, 18614, 5409, 504, 14996, 8105, 1113, 2689, 7924, 5958, 5762, 2]
 // Exports: default
 
-// Module 18573 (WaterwheelsDiscoverHeader)
+// Module 18613 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import GameControllerIcon2 from "GameControllerIcon" /* 7919 */;
-import useGameRecordsDefault from "useGameRecords" /* 14977 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18574 */;
+import GameControllerIcon2 from "GameControllerIcon" /* 7924 */;
+import useGameRecordsDefault from "useGameRecords" /* 14996 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18614 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8994 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8999 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -114,8 +114,8 @@ export default function WaterwheelsDiscoverHeader(status) {
     tmp14Result = closure_7(closure_5, obj3);
     tmp9 = closure_7;
   } else if (0 === stateFromStoresArray.length) {
-    let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2689.SCFT8N), icon: closure_7(tmp2(7919).GameControllerIcon, { size: "sm" }), onPress: openPicker };
-    const IconButton = tmp2(8100).IconButton;
+    let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2689.SCFT8N), icon: closure_7(tmp2(7924).GameControllerIcon, { size: "sm" }), onPress: openPicker };
+    const IconButton = tmp2(8105).IconButton;
     intl2 = tmp2(1113).intl;
     tmp14Result = closure_7(IconButton, obj4);
     tmp9 = closure_7;

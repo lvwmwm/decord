@@ -1,12 +1,12 @@
-// Module ID: 9932
-// Function ID: 9933
+// Module ID: 9939
+// Function ID: 9940
 // Name: useAvatarDecoration
-// Dependencies: [32, 5154, 563, 2]
+// Dependencies: [32, 5156, 563, 2]
 // Exports: getAvatarDecoration, useAvatarDecoration
 
-// Module 9932 (useAvatarDecoration)
+// Module 9939 (useAvatarDecoration)
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

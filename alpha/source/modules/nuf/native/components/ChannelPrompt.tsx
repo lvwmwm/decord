@@ -1,21 +1,21 @@
-// Module ID: 13809
-// Function ID: 13810
+// Module ID: 13825
+// Function ID: 13826
 // Name: ChannelPrompt
-// Dependencies: [5, 32, 19, 17, 5172, 5113, 21, 5242, 6942, 504, 1506, 6884, 1113, 8012, 5915, 7624, 6707, 1416, 5762, 6968, 5776, 7321, 2]
+// Dependencies: [5, 32, 19, 17, 5174, 5115, 21, 5244, 6943, 504, 1506, 6885, 1113, 8017, 5915, 7625, 6708, 1416, 5762, 6969, 5776, 7322, 2]
 // Exports: default
 
-// Module 13809 (ChannelPrompt)
+// Module 13825 (ChannelPrompt)
 import intl5 from "intl" /* 1113 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import NavigatorConstants from "NavigatorConstants" /* 6942 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import NavigatorConstants from "NavigatorConstants" /* 6943 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, navigation;
@@ -114,7 +114,7 @@ export default function ChannelPrompt(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -170,7 +170,7 @@ export default function ChannelPrompt(guildId) {
           }
           closure_129_6(false);
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp28) {
         hasSkip = tmp28;

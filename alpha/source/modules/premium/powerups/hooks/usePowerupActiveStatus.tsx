@@ -1,15 +1,15 @@
-// Module ID: 13525
-// Function ID: 13526
+// Module ID: 13541
+// Function ID: 13542
 // Name: usePowerupActiveStatus
-// Dependencies: [5113, 8519, 8520, 1071, 8521, 504, 2]
+// Dependencies: [5115, 8524, 8525, 1071, 8526, 504, 2]
 // Exports: default, isPowerupActiveStatusActive, usePowerupsActiveStatuses
 
-// Module 13525 (usePowerupActiveStatus)
+// Module 13541 (usePowerupActiveStatus)
 import Constants from "Constants" /* 1071 */;
-import GameServerConstants from "GameServerConstants" /* 8521 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8519 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8520 */;
+import GameServerConstants from "GameServerConstants" /* 8526 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8525 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,8 +19,8 @@ let closure_4;
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
-const f106130 = () => GuildStore.getGuild(closure_0);
-const f106131 = () => GuildPowerupsStore.getStateForGuild(closure_0);
+const f106409 = () => GuildStore.getGuild(closure_0);
+const f106410 = () => GuildPowerupsStore.getStateForGuild(closure_0);
 ({ GUILD_POWERUP_TIER_3_OVERRIDDEN_SKUS: closure_4, PowerupActiveStatusType: hasOwnProperty, POWERUPS_INCLUDED_IN_LEVEL: metroRequire, BOOSTING_TIER_TO_LEVEL_SKU_ID: metroImportDefault } = GuildPowerupsConstants);
 const GuildFeatures = Constants.GuildFeatures;
 let closure_9 = GameServerConstants.GAME_SERVER_POWERUP_SKU_ID;
@@ -41,10 +41,10 @@ export default function usePowerupActiveStatus(arg0, arg1) {
   _require = arg0;
   let obj = require("get initialized");
   const items1 = [unlockedPowerups];
-  stateFromStores = obj.useStateFromStores(items1, f106130);
+  stateFromStores = obj.useStateFromStores(items1, f106409);
   let obj2 = require("get initialized");
   const items2 = [flag];
-  unlockedPowerups = obj2.useStateFromStores(items2, f106131);
+  unlockedPowerups = obj2.useStateFromStores(items2, f106410);
   flag = undefined;
   if (stateFromStores != null) {
     let features = stateFromStores.features;
@@ -73,8 +73,8 @@ export default function usePowerupActiveStatus(arg0, arg1) {
         if (hasItem) {
           INACTIVE = hasOwnProperty.POWERUP_ACTIVATED;
         }
-        obj3 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "IconComponent" };
-        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "IconComponent" };
+        obj3 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
+        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
       }
       INACTIVE = hasOwnProperty.INACTIVE;
     } else {
@@ -83,7 +83,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
           let obj;
           if (null != unlockedPowerups) {
             if (null == metroRequire[skuId.skuId]) {
-              obj = { isActiveFromLevel: false, levelEntitlement: "fileBytes", levelPowerup: "AnalyticEvents" };
+              obj = { isActiveFromLevel: false, levelEntitlement: "fileFinishedImporting", levelPowerup: "AnalyticEvents" };
             } else {
               let tmp4;
               const tmp = tmp18.premiumTier >= metroRequire[skuId.skuId];
@@ -122,7 +122,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
           if (tmp10 == null) {
             tmp10 = null;
           }
-          obj3 = { type: hasOwnProperty.INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "IconComponent" };
+          obj3 = { type: hasOwnProperty.INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
           if (isActiveFromLevel) {
             obj3 = { type: hasOwnProperty.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };
             const obj4 = { type: hasOwnProperty.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };
@@ -135,12 +135,12 @@ export default function usePowerupActiveStatus(arg0, arg1) {
           }
         }
       }
-      obj = { isActiveFromLevel: false, levelEntitlement: "fileBytes", levelPowerup: "AnalyticEvents" };
+      obj = { isActiveFromLevel: false, levelEntitlement: "fileFinishedImporting", levelPowerup: "AnalyticEvents" };
     }
     return obj3;
   });
   if (mapped.length <= 0) {
-    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "IconComponent" };
+    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "JSON" };
     let tmp4 = constants;
     first = obj3;
   } else {
@@ -157,10 +157,10 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
   _require = guildId;
   const items = [closure_2];
   const obj = require("get initialized");
-  stateFromStores = obj.useStateFromStores(items, f106130);
+  stateFromStores = obj.useStateFromStores(items, f106409);
   const items1 = [flag];
   const obj2 = require("get initialized");
-  closure_2 = obj2.useStateFromStores(items1, f106131);
+  closure_2 = obj2.useStateFromStores(items1, f106410);
   flag = undefined;
   if (stateFromStores != null) {
     const features = stateFromStores.features;
@@ -189,8 +189,8 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
         if (hasItem) {
           INACTIVE = hasOwnProperty.POWERUP_ACTIVATED;
         }
-        obj3 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "IconComponent" };
-        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "IconComponent" };
+        obj3 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
+        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
       }
       INACTIVE = hasOwnProperty.INACTIVE;
     } else {
@@ -199,7 +199,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
           let obj;
           if (null != unlockedPowerups) {
             if (null == metroRequire[skuId.skuId]) {
-              obj = { isActiveFromLevel: false, levelEntitlement: "fileBytes", levelPowerup: "AnalyticEvents" };
+              obj = { isActiveFromLevel: false, levelEntitlement: "fileFinishedImporting", levelPowerup: "AnalyticEvents" };
             } else {
               let tmp4;
               const tmp = tmp18.premiumTier >= metroRequire[skuId.skuId];
@@ -238,7 +238,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
           if (tmp10 == null) {
             tmp10 = null;
           }
-          obj3 = { type: hasOwnProperty.INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "IconComponent" };
+          obj3 = { type: hasOwnProperty.INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
           if (isActiveFromLevel) {
             obj3 = { type: hasOwnProperty.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };
             const obj4 = { type: hasOwnProperty.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };
@@ -251,7 +251,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
           }
         }
       }
-      obj = { isActiveFromLevel: false, levelEntitlement: "fileBytes", levelPowerup: "AnalyticEvents" };
+      obj = { isActiveFromLevel: false, levelEntitlement: "fileFinishedImporting", levelPowerup: "AnalyticEvents" };
     }
     return obj3;
   });

@@ -1,38 +1,38 @@
-// Module ID: 18190
-// Function ID: 18191
+// Module ID: 18228
+// Function ID: 18229
 // Name: Welcome
-// Dependencies: [19, 17, 18191, 5660, 6066, 1408, 5860, 9514, 1071, 6067, 5873, 21, 5242, 575, 13682, 1113, 38, 1188, 5297, 5762, 5958, 14922, 7325, 15307, 1506, 1634, 504, 18192, 5771, 9753, 1258, 510, 5910, 6718, 18193, 18187, 1507, 6092, 5776, 5302, 6942, 12217, 2]
+// Dependencies: [19, 17, 18229, 5660, 6066, 1408, 5860, 9519, 1071, 6067, 5873, 21, 5244, 575, 13698, 1113, 38, 1188, 5299, 5762, 5958, 14941, 7326, 15329, 1506, 1634, 504, 18230, 5771, 9759, 1258, 510, 5910, 6719, 18231, 18225, 1507, 6092, 5776, 5304, 6943, 12233, 2]
 // Exports: default
 
-// Module 18190 (Welcome)
+// Module 18228 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Link from "Link" /* 1507 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import Constants2 from "Constants" /* 5873 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6067 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7325 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9753 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13682 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14922 */;
-import AssetRegistry from "AssetRegistry" /* 15307 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18187 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9759 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13698 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14941 */;
+import AssetRegistry from "AssetRegistry" /* 15329 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18225 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AgeGateStore from "AgeGateStore" /* 18191 */;
+import AgeGateStore from "AgeGateStore" /* 18229 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6066 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import InviteStore from "InviteStore" /* 5860 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9514 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9519 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

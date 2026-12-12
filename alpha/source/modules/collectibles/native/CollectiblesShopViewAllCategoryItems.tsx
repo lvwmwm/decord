@@ -1,25 +1,25 @@
-// Module ID: 18075
-// Function ID: 18076
+// Module ID: 18113
+// Function ID: 18114
 // Name: CollectiblesShopViewAllCategoryItems
-// Dependencies: [5, 32, 19, 17, 5765, 8774, 6040, 1073, 1071, 21, 5242, 575, 1506, 504, 18076, 2193, 9547, 10126, 7693, 9563, 18077, 1113, 5762, 5776, 18036, 10425, 7666, 1634, 17141, 1659, 5773, 5779, 1258, 8398, 8745, 10565, 18078, 18055, 18070, 2]
+// Dependencies: [5, 32, 19, 17, 5765, 8779, 6040, 1073, 1071, 21, 5244, 575, 1506, 504, 18114, 2193, 9552, 10133, 7694, 9568, 18115, 1113, 5762, 5776, 18074, 10432, 7667, 1634, 17172, 1659, 5773, 5779, 1258, 8403, 8750, 10573, 18116, 18093, 18108, 2]
 
-// Module 18075 (CollectiblesShopViewAllCategoryItems)
+// Module 18113 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import spring_spring from "spring/spring" /* 5773 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8398 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9547 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8403 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8774 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8779 */;
 import IAPStore from "IAPStore" /* 6040 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3, constants, set;
@@ -39,7 +39,7 @@ let obj4;
 let tmp;
 let tmp2;
 const springPresets = tmp2(5779);
-const AnalyticsLocationDefault = tmp(7693);
+const AnalyticsLocationDefault = tmp(7694);
 function CategoryItemsBySku(categorySkuId) {
   let _undefined;
   let _undefined2;
@@ -191,7 +191,7 @@ function CategoryItemsBySku(categorySkuId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -237,7 +237,7 @@ function CategoryItemsBySku(categorySkuId) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp17) {
             if (0 === c2) {

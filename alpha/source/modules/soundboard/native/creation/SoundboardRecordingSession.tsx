@@ -1,10 +1,10 @@
-// Module ID: 20650
-// Function ID: 20651
+// Module ID: 20695
+// Function ID: 20696
 // Name: SoundboardRecordingSession
-// Dependencies: [5, 12968, 2]
+// Dependencies: [5, 12983, 2]
 
-// Module 20650 (SoundboardRecordingSession)
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12968 */;
+// Module 20695 (SoundboardRecordingSession)
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12983 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ class SoundboardRecordingSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -75,7 +75,7 @@ class SoundboardRecordingSession {
             return obj;
           }
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp5) {
           c0 = 3;
           throw tmp5;
@@ -145,7 +145,7 @@ class SoundboardRecordingSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -181,7 +181,7 @@ class SoundboardRecordingSession {
             c2 = 0;
             if (c1 !== closure_129_0.takeId) {
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } else {
               closure_129_0.setStatus("idle");
               const listener3 = closure_129_0.listener;
@@ -229,7 +229,7 @@ class SoundboardRecordingSession {
               closure_129_0.startQueuedTake();
               if (c1 !== closure_129_0.takeId) {
                 c4 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               } else {
                 closure_129_0.setStatus("idle");
                 const listener2 = closure_129_0.listener;
@@ -269,7 +269,7 @@ class SoundboardRecordingSession {
               return obj;
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp65) {
           if (0 === c2) {
@@ -297,7 +297,7 @@ class SoundboardRecordingSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -345,7 +345,7 @@ class SoundboardRecordingSession {
             }
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp19) {
           c3 = 3;
           throw tmp19;

@@ -1,10 +1,10 @@
-// Module ID: 10844
-// Function ID: 10845
+// Module ID: 10851
+// Function ID: 10852
 // Name: conjureDevicePermissions
 // Dependencies: [1381, 1113, 4381, 2]
 // Exports: getConjureDevicePermissionLabel, getConjureDevicePermissionPromptTitle, isConjureDevicePermissionName, isConjureDevicePermissionSupported
 
-// Module 10844 (conjureDevicePermissions)
+// Module 10851 (conjureDevicePermissions)
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef4381 from "module_4381" /* 4381 */;

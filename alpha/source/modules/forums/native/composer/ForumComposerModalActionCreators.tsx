@@ -1,13 +1,13 @@
-// Module ID: 11043
-// Function ID: 11044
+// Module ID: 11056
+// Function ID: 11057
 // Name: ForumComposerModalActionCreators
-// Dependencies: [8275, 5809, 11044, 2125, 2]
+// Dependencies: [8280, 5809, 11057, 2125, 2]
 // Exports: closeCreateForumPostModal, openCreateForumPostModal
 
-// Module 11043 (ForumComposerModalActionCreators)
+// Module 11056 (ForumComposerModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import Tracking from "Tracking" /* 8275 */;
+import Tracking from "Tracking" /* 8280 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "create-forum-post";
@@ -26,7 +26,7 @@ export function openCreateForumPostModal(guildId) {
     const result1 = tmpResult.trackForumCreateNewPostStarted(obj3);
   }
   const obj5 = ModalActionCreatorsDefault;
-  obj5.pushLazy(asyncRequire(11044, tmp2.paths), guildId, c3);
+  obj5.pushLazy(asyncRequire(11057, tmp2.paths), guildId, c3);
 }
 export function closeCreateForumPostModal() {
   let flag = arg0;

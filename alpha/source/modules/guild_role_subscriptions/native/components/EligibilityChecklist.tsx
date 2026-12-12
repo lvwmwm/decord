@@ -1,15 +1,15 @@
-// Module ID: 20821
-// Function ID: 20822
+// Module ID: 20866
+// Function ID: 20867
 // Name: EligibilityChecklist
-// Dependencies: [19, 17, 21, 5242, 7682, 575, 6979, 5762, 5776, 17354, 2]
+// Dependencies: [19, 17, 21, 5244, 7683, 575, 6980, 5762, 5776, 17391, 2]
 // Exports: default
 
-// Module 20821 (EligibilityChecklist)
+// Module 20866 (EligibilityChecklist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -31,14 +31,14 @@ function EligibilityChecklistRow(item) {
   const tmp3 = metroRequire;
   if (item.checked) {
     const obj2 = { style: tmp.rowStatusIcon, size: "custom", color: nativeDefault.colors.CONTROL_PRIMARY_BACKGROUND_DEFAULT, secondaryColor: nativeDefault.colors.WHITE };
-    const CircleCheckIcon = tmp6(7682).CircleCheckIcon;
+    const CircleCheckIcon = tmp6(7683).CircleCheckIcon;
     tmp5Result = tmp5(CircleCheckIcon, obj2);
     tmp10 = tmp6;
     tmp12 = importDefault;
     tmp13 = tmp5;
   } else {
     const obj3 = { style: tmp.rowStatusIcon, size: "custom", color: nativeDefault.colors.CONTROL_CRITICAL_PRIMARY_BACKGROUND_DEFAULT, secondaryColor: nativeDefault.colors.WHITE };
-    const CircleXIcon = tmp6(6979).CircleXIcon;
+    const CircleXIcon = tmp6(6980).CircleXIcon;
     tmp5Result = tmp5(CircleXIcon, obj3);
     tmp10 = tmp6;
     tmp12 = importDefault;
@@ -70,7 +70,7 @@ function EligibilityChecklistRow(item) {
     tmp13Result2 = tmp13(tmp4, obj17);
   } else {
     obj17.style = tmp.divider;
-    tmp13Result2 = tmp13(tmp12(17354), obj17);
+    tmp13Result2 = tmp13(tmp12(17391), obj17);
   }
   children[1] = tmp13Result2;
   return hasOwnProperty(tmp3, { children });

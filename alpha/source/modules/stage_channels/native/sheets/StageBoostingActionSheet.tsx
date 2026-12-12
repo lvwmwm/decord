@@ -1,19 +1,19 @@
 // Module ID: 6089
 // Function ID: 6090
 // Name: StageBoostingActionSheet
-// Dependencies: [19, 5243, 5113, 5174, 6077, 1071, 1391, 21, 504, 5099, 1113, 5671, 1258, 6090, 6084, 5771, 6092, 5776, 6093, 10800, 15261, 5958, 15265, 2]
+// Dependencies: [19, 5245, 5115, 5176, 6077, 1071, 1391, 21, 504, 5101, 1113, 5671, 1258, 6090, 6084, 5771, 6092, 5776, 6093, 10808, 15281, 5958, 15285, 2]
 // Exports: default
 
 // Module 6089 (StageBoostingActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5099 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
 import BoostingActionCreators from "BoostingActionCreators" /* 6093 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
@@ -177,11 +177,11 @@ export default function StageBoostingActionSheet(channel) {
       tmp21Result = tmp21(Button, obj7);
     }
     const obj8 = { title: string3Result1, description: stringResult, illustration: tmp21Result2, actions: tmp21Result };
-    const PromoSheet = tmp(10800).PromoSheet;
+    const PromoSheet = tmp(10808).PromoSheet;
     if (tmp9) {
-      tmp21Result2 = tmp21(tmp(15261).HoldingGemSpotIllustration, { accessible: false });
+      tmp21Result2 = tmp21(tmp(15281).HoldingGemSpotIllustration, { accessible: false });
     } else {
-      const obj9 = { source: stateFromStores2(15265) };
+      const obj9 = { source: stateFromStores2(15285) };
       const tmp19Result = stateFromStores2(5958);
       tmp21Result2 = tmp21(tmp19Result, obj9);
     }

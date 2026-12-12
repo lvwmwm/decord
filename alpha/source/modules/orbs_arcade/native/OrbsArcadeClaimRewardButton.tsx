@@ -1,17 +1,17 @@
-// Module ID: 17174
-// Function ID: 17175
+// Module ID: 17205
+// Function ID: 17206
 // Name: OrbsArcadeClaimRewardButton
-// Dependencies: [5, 19, 17154, 21, 5953, 1113, 504, 17155, 17160, 17175, 5776, 2]
+// Dependencies: [5, 19, 17185, 21, 5953, 1113, 504, 17186, 17191, 17206, 5776, 2]
 // Exports: default
 
-// Module 17174 (OrbsArcadeClaimRewardButton)
+// Module 17205 (OrbsArcadeClaimRewardButton)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17155 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17186 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17154 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17185 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -61,7 +61,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -94,7 +94,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
           c2 = 0;
           showOrbsArcadeClaimRewardsError();
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -125,7 +125,7 @@ export default function OrbsArcadeClaimRewardButton(game) {
             }
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp20) {
         if (0 === c2) {

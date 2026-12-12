@@ -1,12 +1,12 @@
-// Module ID: 7834
-// Function ID: 7835
+// Module ID: 7836
+// Function ID: 7837
 // Name: EmbeddedAppCSPActionCreators
-// Dependencies: [5, 1287, 7835, 572, 1244, 2]
+// Dependencies: [5, 1287, 7837, 572, 1244, 2]
 // Exports: fetchEmbeddedAppCSP, isEmbeddedAppCSPReadInFlight
 
-// Module 7834 (EmbeddedAppCSPActionCreators)
+// Module 7836 (EmbeddedAppCSPActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import withTraceGrant from "withTraceGrant" /* 7835 */;
+import withTraceGrant from "withTraceGrant" /* 7837 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _readPolicy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -84,7 +84,7 @@ let obj = function _readPolicy() {
             c4 = 0;
             closure_130_4.delete(routerOrigin);
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp38) {
           closure_3 = tmp38;

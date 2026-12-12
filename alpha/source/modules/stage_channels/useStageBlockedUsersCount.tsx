@@ -1,10 +1,10 @@
-// Module ID: 8245
-// Function ID: 8246
+// Module ID: 8250
+// Function ID: 8251
 // Name: useStageBlockedUsersCount
 // Dependencies: [6080, 504, 6084, 2]
 // Exports: getStageBlockedUsersCount, getStageIgnoredUsersCount, useStageBlockedUsers, useStageBlockedUsersCount, useStageIgnoredUsers, useStageIgnoredUsersCount
 
-// Module 8245 (useStageBlockedUsersCount)
+// Module 8250 (useStageBlockedUsersCount)
 import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
 import size from "module_2" /* 2 */;

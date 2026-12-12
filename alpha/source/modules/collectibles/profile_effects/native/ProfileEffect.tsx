@@ -1,24 +1,24 @@
-// Module ID: 8826
-// Function ID: 8827
+// Module ID: 8831
+// Function ID: 8832
 // Name: ProfileEffect
-// Dependencies: [32, 19, 17, 5243, 2124, 21, 5242, 1500, 8827, 8828, 8829, 8831, 504, 1091, 8832, 8830, 5958, 8833, 2]
+// Dependencies: [32, 19, 17, 5245, 2124, 21, 5244, 1500, 8832, 8833, 8834, 8836, 504, 1091, 8837, 8835, 5958, 8838, 2]
 // Exports: default, usePreloadProfileEffect
 
-// Module 8826 (ProfileEffect)
+// Module 8831 (ProfileEffect)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import utils from "utils" /* 8827 */;
-import profile_effects_constants from "profile_effects/constants" /* 8828 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 8829 */;
-import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8832 */;
-import useProfileEffectDefault from "useProfileEffect" /* 8833 */;
+import utils from "utils" /* 8832 */;
+import profile_effects_constants from "profile_effects/constants" /* 8833 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 8834 */;
+import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8837 */;
+import useProfileEffectDefault from "useProfileEffect" /* 8838 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;

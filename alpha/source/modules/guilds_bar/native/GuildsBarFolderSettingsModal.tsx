@@ -1,23 +1,23 @@
-// Module ID: 18625
-// Function ID: 18626
+// Module ID: 18665
+// Function ID: 18666
 // Name: GuildsBarFolderSettingsModal
-// Dependencies: [32, 19, 17, 6097, 18626, 21, 5242, 5630, 7352, 5671, 18627, 2125, 575, 5761, 6969, 1113, 6947, 6856, 1089, 12492, 6884, 504, 18624, 7368, 2]
+// Dependencies: [32, 19, 17, 6097, 18666, 21, 5244, 5630, 7353, 5671, 18667, 2125, 575, 5761, 6970, 1113, 6948, 6857, 1089, 12507, 6885, 504, 18664, 7369, 2]
 // Exports: default
 
-// Module 18625 (GuildsBarFolderSettingsModal)
+// Module 18665 (GuildsBarFolderSettingsModal)
 import intl5 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5630 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 18624 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 18664 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 18626 */;
+import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 18666 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_2;
@@ -49,7 +49,7 @@ function GuildFolderSettingsScene(color) {
   let tmp3 = dependencyMap;
   const tmp2 = onColorChange;
   const items = [color, onColorChange];
-  const insets = onColorChange(7352)().insets;
+  const insets = onColorChange(7353)().insets;
   let obj = { style: tmp.scrollView, keyboardShouldPersistTaps: "always", contentInset: { top: 0 }, automaticallyAdjustContentInsets: false, contentContainerStyle: obj2, children: tmp7(Stack, obj3) };
   obj2 = { padding: onColorChange(575).space.PX_16, paddingBottom: 38 + insets.bottom };
   const callback = react.useCallback(() => {
@@ -57,7 +57,7 @@ function GuildFolderSettingsScene(color) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     let tmp4 = color;
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(18627, dependencyMap.paths);
+    const tmp3 = asyncRequire(18667, dependencyMap.paths);
     if (color == null) {
       tmp4 = metroImportAll;
     }
@@ -67,13 +67,13 @@ function GuildFolderSettingsScene(color) {
   obj3 = { spacing: onColorChange(575).space.PX_16, children: items1 };
   Stack = color(5761).Stack;
   const obj4 = { label: intl.string(color(1113).t.tGRbjA), placeholder: intl2.string(color(1113).t.xV9hVh), value: name, onChange: onNameChange, maxLength: 32, autoFocus: true, clearable: true };
-  const TextInput = color(6969).TextInput;
+  const TextInput = color(6970).TextInput;
   intl = color(1113).intl;
   intl2 = color(1113).intl;
   items1 = [closure_10(TextInput, obj4), ];
-  const TableRowGroup = color(6947).TableRowGroup;
+  const TableRowGroup = color(6948).TableRowGroup;
   const obj5 = { label: intl3.string(color(1113).t.xpurRF), subLabel: int2hexResult, onPress: callback, arrow: true, trailing: closure_10(tmp2Result, obj7) };
-  const TableRow = color(6856).TableRow;
+  const TableRow = color(6857).TableRow;
   intl3 = color(1113).intl;
   const tmp6 = closure_6;
   tmp7 = closure_11;
@@ -85,7 +85,7 @@ function GuildFolderSettingsScene(color) {
     int2hexResult = intl4.string(tmp8(1113).t.bBvAEH);
   }
   let tmp11 = color;
-  tmp2Result = tmp2(12492);
+  tmp2Result = tmp2(12507);
   if (color == null) {
     tmp11 = closure_8;
   }
@@ -209,5 +209,5 @@ export default function GuildFolderSettingsModal(folderId) {
     return { [tmp2]: obj2 };
   }, items3);
   let obj3 = { screens: memo, initialRouteName };
-  return closure_10(tmp(7368).Navigator, obj3);
+  return closure_10(tmp(7369).Navigator, obj3);
 };

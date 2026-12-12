@@ -1,10 +1,10 @@
-// Module ID: 14845
-// Function ID: 14846
+// Module ID: 14864
+// Function ID: 14865
 // Name: ProductDetailsActionSheetPurchaseSection
-// Dependencies: [32, 19, 17, 8362, 1073, 1071, 10433, 1391, 21, 5242, 575, 8100, 12599, 5671, 13928, 1113, 9550, 9568, 8866, 5782, 1506, 7666, 5809, 14846, 2125, 8345, 14853, 1074, 14854, 10423, 8763, 5762, 5777, 2118, 8729, 504, 14816, 2180, 8358, 8357, 9551, 10125, 8725, 14856, 9549, 10432, 14857, 14858, 1634, 5776, 14859, 1244, 1381, 5999, 5670, 2]
+// Dependencies: [32, 19, 17, 8367, 1073, 1071, 10440, 1391, 21, 5244, 575, 8105, 12614, 5671, 13945, 1113, 9555, 9573, 8871, 5782, 1506, 7667, 5809, 14865, 2125, 8350, 14872, 1074, 14873, 10430, 8768, 5762, 5777, 2118, 8734, 504, 14835, 2180, 8363, 8362, 9556, 10132, 8730, 14875, 9554, 10439, 14876, 14877, 1634, 5776, 14878, 1244, 1381, 5999, 5670, 2]
 // Exports: default
 
-// Module 14845 (ProductDetailsActionSheetPurchaseSection)
+// Module 14864 (ProductDetailsActionSheetPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
@@ -18,18 +18,18 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import Text_Text from "Text/Text" /* 5762 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5999 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import OrbsIcon from "OrbsIcon" /* 8763 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10423 */;
-import MainTabsConstants from "MainTabsConstants" /* 10433 */;
-import openGiftModal from "openGiftModal" /* 13928 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import OrbsIcon from "OrbsIcon" /* 8768 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10430 */;
+import MainTabsConstants from "MainTabsConstants" /* 10440 */;
+import openGiftModal from "openGiftModal" /* 13945 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8362 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8367 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, navigation;
@@ -111,12 +111,12 @@ function VCButton(balance) {
   const tmp = closure_17();
   react = tmp;
   const tmp2 = balance;
-  let obj = balance(9550);
+  let obj = balance(9555);
   const virtualCurrencyData = obj.useVirtualCurrencyData(product, flag);
   ({ price, canAfford } = virtualCurrencyData);
-  let obj2 = balance(9568);
+  let obj2 = balance(9573);
   let isDisabled = obj2.useProductDisableState(product.skuId).isDisabled;
-  let obj3 = balance(8866);
+  let obj3 = balance(8871);
   const isPartiallyOwnedBundle = obj3.useProductPurchaseState(product).isPartiallyOwnedBundle;
   if (!isDisabled) {
     isDisabled = !canAfford;
@@ -197,7 +197,7 @@ function VCButton(balance) {
         }
       }
     };
-    obj2.pushLazy(asyncRequire(14846, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
+    obj2.pushLazy(asyncRequire(14865, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
   }, items);
   if (null == price) {
     return null;
@@ -338,7 +338,7 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
   const result1 = obj7.isFreeCollectiblesProduct(product);
   const obj8 = require("CollectiblesProductUtils");
   const result2 = obj8.isOrbsExclusiveProduct(product);
-  const obj9 = require("module_9551");
+  const obj9 = require("module_9556");
   const balance = obj9.useFetchVirtualCurrencyBalance().balance;
   const obj10 = require("NativePaymentHooks");
   nativePaymentsConnected = obj10.useNativeIAPPayments().nativePaymentsConnected;

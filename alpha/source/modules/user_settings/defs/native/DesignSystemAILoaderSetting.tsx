@@ -1,12 +1,12 @@
-// Module ID: 18016
-// Function ID: 18017
+// Module ID: 18054
+// Function ID: 18055
 // Name: DesignSystemAILoaderSetting
-// Dependencies: [8480, 1071, 11869, 18017, 2]
+// Dependencies: [8485, 1071, 11882, 18055, 2]
 
-// Module 18016 (DesignSystemAILoaderSetting)
+// Module 18054 (DesignSystemAILoaderSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

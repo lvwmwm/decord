@@ -1,20 +1,20 @@
-// Module ID: 14378
-// Function ID: 14379
+// Module ID: 14395
+// Function ID: 14396
 // Name: StageViewWithPrompts
-// Dependencies: [19, 17, 21, 14379, 5242, 575, 1634, 14380, 14392, 5762, 2]
+// Dependencies: [19, 17, 21, 14396, 5244, 575, 1634, 14397, 14409, 5762, 2]
 // Exports: default
 
-// Module 14378 (StageViewWithPrompts)
+// Module 14395 (StageViewWithPrompts)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import StageChannelHeightHooks from "StageChannelHeightHooks" /* 14379 */;
-import FocusedControls from "FocusedControls" /* 14380 */;
-import MicrophoneSpotIllustration from "MicrophoneSpotIllustration" /* 14392 */;
+import StageChannelHeightHooks from "StageChannelHeightHooks" /* 14396 */;
+import FocusedControls from "FocusedControls" /* 14397 */;
+import MicrophoneSpotIllustration from "MicrophoneSpotIllustration" /* 14409 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;

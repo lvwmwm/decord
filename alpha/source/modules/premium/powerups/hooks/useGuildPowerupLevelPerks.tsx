@@ -1,15 +1,15 @@
-// Module ID: 13534
-// Function ID: 13535
+// Module ID: 13550
+// Function ID: 13551
 // Name: useGuildPowerupLevelPerks
-// Dependencies: [19, 1391, 8520, 1113, 2913, 1257, 2]
+// Dependencies: [19, 1391, 8525, 1113, 2913, 1257, 2]
 // Exports: default
 
-// Module 13534 (useGuildPowerupLevelPerks)
+// Module 13550 (useGuildPowerupLevelPerks)
 import intl4 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8520 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8525 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

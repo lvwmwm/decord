@@ -1,16 +1,16 @@
-// Module ID: 20373
-// Function ID: 20374
+// Module ID: 20420
+// Function ID: 20421
 // Name: IOSUserIdentifiersManager
-// Dependencies: [5, 17, 1389, 1071, 7619, 1381, 20374, 1287, 1244, 1258, 2]
+// Dependencies: [5, 17, 1389, 1071, 7620, 1381, 20421, 1287, 1244, 1258, 2]
 
-// Module 20373 (IOSUserIdentifiersManager)
+// Module 20420 (IOSUserIdentifiersManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let _self, c1, c4;
@@ -45,7 +45,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -89,7 +89,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
             return obj;
           }
           _self = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp8) {
           _self = 3;
           throw tmp8;
@@ -171,7 +171,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
         c3 = 0;
         closure_129_0.trackSync("synced", null, verified);
       }
-      await "IconComponent";
+      await "JSON";
       let closure_3 = tmp38;
       closure_129_0.trackSync(getNativeReason(closure_3), closure_3);
     })();

@@ -1,18 +1,17 @@
-// Module ID: 20974
-// Function ID: 20975
+// Module ID: 21020
+// Function ID: 21021
 // Name: UserSettingsNativeBridgeManager
-// Dependencies: [17, 1233, 7619, 1381, 2]
+// Dependencies: [1233, 7620, 1381, 9838, 2]
 
-// Module 20974 (UserSettingsNativeBridgeManager)
-import react_native from "react-native" /* 17 */;
+// Module 21020 (UserSettingsNativeBridgeManager)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
+import react_nativeDefault from "react-native" /* 9838 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
-let NSUserDefaultsBridge, settings;
+let settings;
 
-const NativeModules = react_native.NativeModules;
 class UserSettingsNativeBridgeManager extends AutomaticLifecycleManager {
   constructor() {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
@@ -26,10 +25,15 @@ class UserSettingsNativeBridgeManager extends AutomaticLifecycleManager {
           explicitContentSettings = textAndImages.explicitContentSettings;
         }
       }
-      NSUserDefaultsBridge = NSUserDefaultsBridge.NSUserDefaultsBridge;
-      if (NSUserDefaultsBridge != null) {
+      const tmp = react_nativeDefault;
+      if (tmp != null) {
         const _JSON = JSON;
-        const result = NSUserDefaultsBridge.setExplicitContentSettingsJSONString(JSON.stringify(explicitContentSettings));
+        const setExplicitContentSettingsJSONString = tmp.setExplicitContentSettingsJSONString;
+        let json = JSON.stringify(explicitContentSettings);
+        if (json == null) {
+          json = null;
+        }
+        const result = setExplicitContentSettingsJSONString(json);
       }
     }) : (() => {
 

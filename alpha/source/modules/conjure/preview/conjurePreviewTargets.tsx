@@ -1,15 +1,15 @@
-// Module ID: 19040
-// Function ID: 19041
+// Module ID: 19081
+// Function ID: 19082
 // Name: conjurePreviewTargets
-// Dependencies: [5438, 10838, 1113, 4381, 19041, 2]
+// Dependencies: [5436, 10845, 1113, 4381, 19082, 2]
 // Exports: activePreviewTarget, getPreviewTabLabel, previewTargetKey, previewTargets, selectPreviewTarget
 
-// Module 19040 (conjurePreviewTargets)
+// Module 19081 (conjurePreviewTargets)
 import intl5 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 10838 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19041 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 10845 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19082 */;
 import size from "module_2" /* 2 */;
 
 function getPreviewTargetLabel(mode) {

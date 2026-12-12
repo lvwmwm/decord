@@ -1,21 +1,21 @@
-// Module ID: 8753
-// Function ID: 8754
+// Module ID: 8758
+// Function ID: 8759
 // Name: Tooltip
-// Dependencies: [32, 19, 17, 21, 5242, 575, 1659, 5753, 8754, 5773, 5762, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 5753, 8759, 5773, 5762, 2]
 // Exports: Tooltip
 
-// Module 8753 (Tooltip)
+// Module 8758 (Tooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import useToken from "useToken" /* 5753 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import spring_spring from "spring/spring" /* 5773 */;
-import reactDefault from "react" /* 8754 */;
+import reactDefault from "react" /* 8759 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

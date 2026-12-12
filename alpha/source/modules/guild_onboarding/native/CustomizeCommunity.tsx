@@ -1,10 +1,10 @@
-// Module ID: 11936
-// Function ID: 11937
+// Module ID: 11952
+// Function ID: 11953
 // Name: CustomizeCommunity
-// Dependencies: [19, 17, 6118, 5113, 5434, 5274, 7468, 7469, 1071, 1392, 6101, 21, 5242, 575, 5846, 5264, 6050, 504, 5958, 11937, 11938, 1188, 1113, 5762, 7474, 7627, 7664, 7693, 1634, 11939, 7467, 7611, 7473, 7632, 1416, 1257, 5753, 1659, 5788, 11940, 5671, 7637, 2125, 6865, 7662, 7628, 2]
+// Dependencies: [19, 17, 6118, 5115, 5432, 5276, 7469, 7470, 1071, 1392, 6101, 21, 5244, 575, 5846, 5266, 6050, 504, 5958, 11953, 11954, 1188, 1113, 5762, 7475, 7628, 7665, 7694, 1634, 11955, 7468, 7612, 7474, 7633, 1416, 1257, 5753, 1659, 5788, 11956, 5671, 7638, 2125, 6866, 7663, 7629, 2]
 // Exports: default
 
-// Module 11936 (CustomizeCommunity)
+// Module 11952 (CustomizeCommunity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
@@ -14,21 +14,21 @@ import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7467 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7474 */;
-import EmojiDefault from "Emoji" /* 7632 */;
-import ConnectionCardDefault from "ConnectionCard" /* 7664 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7468 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7475 */;
+import EmojiDefault from "Emoji" /* 7633 */;
+import ConnectionCardDefault from "ConnectionCard" /* 7665 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7469 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7469 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7470 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import TextStyles from "TextStyles" /* 5846 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -67,14 +67,14 @@ function EmptyCustomizeCommunity(setTab) {
   setTab = setTab.setTab;
   importDefault = undefined;
   const tmp = closure_18();
-  const obj = setTab(5264);
+  const obj = setTab(5266);
   const items = [SelectedGuildStore];
   const isThemeDarkResult = obj.isThemeDark(useThemeDefault());
   const obj2 = setTab(504);
   const tmp4 = importDefault;
   importDefault = obj2.useStateFromStores(items, () => guildId.getGuildId());
   const obj3 = { style: tmp.emptyContainer, children: items1 };
-  const obj4 = { style: tmp.emptyContainerImage, source: tmp4(isThemeDarkResult ? 11937 : 11938) };
+  const obj4 = { style: tmp.emptyContainerImage, source: tmp4(isThemeDarkResult ? 11953 : 11954) };
   const tmp9 = FastImageDefault;
   items1 = [closure_15(tmp9, obj4), , ];
   const obj5 = { style: tmp.emptyContainerHeader, children: intl.string(setTab(1113).t.leKHQz) };
@@ -386,7 +386,7 @@ function DropdownPrompt(guildId) {
       canBeNew: !_prompt.isNew,
       returnToCustomize: true
     };
-    obj.openLazy(asyncRequire(7637, dependencyMap.paths), "DropdownOptions", obj2);
+    obj.openLazy(asyncRequire(7638, dependencyMap.paths), "DropdownOptions", obj2);
   }, items3);
   let obj3 = { style: items4, children: items5 };
   items4 = [tmp.promptContainer, animatedStyle];
@@ -607,7 +607,7 @@ export default function CustomizeCommunity(guildId) {
     }
     return prop;
   });
-  const tmp7 = stateFromStores(11939)(guildId);
+  const tmp7 = stateFromStores(11955)(guildId);
   ({ newOnboardingPrompts, onboardingPromptsWithNewAnswers, onboardingPrompts } = tmp7);
   const items2 = [guildId, stateFromStores, stateFromStores1];
   ({ onboardingPromptsRaw, newAnswersCount } = tmp7);

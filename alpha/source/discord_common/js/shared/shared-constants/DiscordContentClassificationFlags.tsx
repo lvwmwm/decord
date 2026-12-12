@@ -1,9 +1,9 @@
-// Module ID: 6840
-// Function ID: 6841
+// Module ID: 6841
+// Function ID: 6842
 // Name: DiscordContentClassificationFlags
 // Dependencies: [1083, 2]
 
-// Module 6840 (DiscordContentClassificationFlags)
+// Module 6841 (DiscordContentClassificationFlags)
 import "BigFlagUtils";
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 16556
-// Function ID: 16557
+// Module ID: 16585
+// Function ID: 16586
 // Name: EditIcon
-// Dependencies: [19, 17, 21, 5242, 575, 10044, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 10051, 2]
 // Exports: default
 
-// Module 16556 (EditIcon)
+// Module 16585 (EditIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import PencilIcon from "PencilIcon" /* 10044 */;
+import PencilIcon from "PencilIcon" /* 10051 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

@@ -1,28 +1,28 @@
-// Module ID: 19376
-// Function ID: 19377
+// Module ID: 19419
+// Function ID: 19420
 // Name: ConjurePlanExperiences
-// Dependencies: [19, 17, 21, 7919, 13894, 10678, 12125, 10873, 5242, 575, 5762, 6830, 19360, 1113, 4381, 19377, 19383, 19368, 2]
+// Dependencies: [19, 17, 21, 7924, 13911, 10686, 12141, 10886, 5244, 575, 5762, 6831, 19403, 1113, 4381, 19420, 19426, 19411, 2]
 // Exports: default
 
-// Module 19376 (ConjurePlanExperiences)
+// Module 19419 (ConjurePlanExperiences)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import AppsIcon2 from "AppsIcon" /* 6830 */;
-import GameControllerIcon from "GameControllerIcon" /* 7919 */;
-import UserCircleIcon from "UserCircleIcon" /* 10678 */;
-import ShieldIcon from "ShieldIcon" /* 10873 */;
-import RobotIcon from "RobotIcon" /* 12125 */;
-import WindowTopIcon from "WindowTopIcon" /* 13894 */;
-import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19360 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 19368 */;
-import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19377 */;
-import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19383 */;
+import AppsIcon2 from "AppsIcon" /* 6831 */;
+import GameControllerIcon from "GameControllerIcon" /* 7924 */;
+import UserCircleIcon from "UserCircleIcon" /* 10686 */;
+import ShieldIcon from "ShieldIcon" /* 10886 */;
+import RobotIcon from "RobotIcon" /* 12141 */;
+import WindowTopIcon from "WindowTopIcon" /* 13911 */;
+import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19403 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19411 */;
+import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19420 */;
+import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19426 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -258,7 +258,7 @@ function ComponentSection(arg0) {
   const tmp = closure_8();
   obj = conjurePlanExperienceSections;
   if (obj.conjurePlanExperienceIsApp(experience)) {
-    AppsIcon = tmp2(6830).AppsIcon;
+    AppsIcon = tmp2(6831).AppsIcon;
   } else {
     AppsIcon = obj[experience.kind];
   }

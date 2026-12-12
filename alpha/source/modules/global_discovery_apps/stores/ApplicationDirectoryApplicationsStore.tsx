@@ -1,9 +1,9 @@
-// Module ID: 7668
-// Function ID: 7669
+// Module ID: 7669
+// Function ID: 7670
 // Name: ApplicationDirectoryApplicationsStore
 // Dependencies: [2148, 504, 572, 2]
 
-// Module 7668 (ApplicationDirectoryApplicationsStore)
+// Module 7669 (ApplicationDirectoryApplicationsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;

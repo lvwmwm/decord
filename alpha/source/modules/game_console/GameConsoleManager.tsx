@@ -1,28 +1,28 @@
-// Module ID: 20349
-// Function ID: 20350
+// Module ID: 20396
+// Function ID: 20397
 // Name: GameConsoleManager
-// Dependencies: [5, 502, 2137, 5451, 5446, 5447, 5445, 7930, 5453, 3, 38, 5602, 14489, 7619, 5085, 14491, 1257, 5669, 1113, 20350, 14495, 2]
+// Dependencies: [5, 502, 2137, 5449, 5444, 5445, 5443, 7935, 5451, 3, 38, 5602, 14506, 7620, 5087, 14508, 1257, 5669, 1113, 20397, 14512, 2]
 
-// Module 20349 (GameConsoleManager)
+// Module 20396 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import intl3 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import Timers from "Timers" /* 5085 */;
-import Constants from "Constants" /* 5453 */;
+import Timers from "Timers" /* 5087 */;
+import Constants from "Constants" /* 5451 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14491 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14495 */;
-import _modDef20350 from "module_20350" /* 20350 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14508 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14512 */;
+import _modDef20397 from "module_20397" /* 20397 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import SessionsStore from "SessionsStore" /* 5446 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7930 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import SessionsStore from "SessionsStore" /* 5444 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7935 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, channelId, sessionById, sessionId;
@@ -47,7 +47,7 @@ let obj = function _syncLocalState() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ let obj = function _syncLocalState() {
           obj2.toggleSelfDeaf({ syncRemote: false });
         }
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp15) {
         c4 = 3;
         throw tmp15;
@@ -269,7 +269,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               str2 = "";
             }
             let device = getDevice(type, str2);
-            const tmp8 = _modDef20350;
+            const tmp8 = _modDef20397;
             if (device == null) {
               obj = { id: "id", platform: intl.string(intl3.t["UQMV/E"]), name: intl2.string(intl3.t["UQMV/E"]) };
               intl = intl3.intl;
@@ -281,7 +281,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               const obj4 = { title: null, body: null, errorCodeMessage: null, reconnectPlatformType: type1 };
               ({ title: obj2.title, body: obj2.body, errorCodeMessage: obj2.errorCodeMessage } = tmp8Result);
               type1 = undefined;
-              const showSelfDismissableAlert = tmp6(14495).showSelfDismissableAlert;
+              const showSelfDismissableAlert = tmp6(14512).showSelfDismissableAlert;
               GameConsoleAlertUtilsDefault;
               if (tmp8Result.isAccountLinkError) {
                 type1 = awaitingRemoteSessionInfo.type;

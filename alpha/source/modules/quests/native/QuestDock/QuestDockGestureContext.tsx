@@ -1,17 +1,17 @@
-// Module ID: 17205
-// Function ID: 17206
+// Module ID: 17236
+// Function ID: 17237
 // Name: QuestDockGestureContext
-// Dependencies: [19, 17202, 6106, 17204, 21, 7443, 1500, 1659, 17206, 1634, 17203, 13004, 2]
+// Dependencies: [19, 17233, 6106, 17235, 21, 7444, 1500, 1659, 17237, 1634, 17234, 13019, 2]
 
-// Module 17205 (QuestDockGestureContext)
+// Module 17236 (QuestDockGestureContext)
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13004 */;
-import QuestDockConstants from "QuestDockConstants" /* 17204 */;
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13019 */;
+import QuestDockConstants from "QuestDockConstants" /* 17235 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17202 */;
+import QuestDockStore from "QuestDockStore" /* 17233 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7443 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7444 */;
 import size_mod from "module_2" /* 2 */;
 
 let ReanimatedHelperTypes;
@@ -29,11 +29,12 @@ const memoResult = react.memo(function QuestDockGestureContextProviderInner(chil
   let sharedValue;
   let sharedValue2;
   let sharedValue3;
+  let creativeId = children.creativeId;
   const expandedHeight = children.expandedHeight;
   size = sharedValue3.useMemo(sharedValue(sharedValue2[6]).getWindowDimensions, []);
   const size1 = { width: size.width, height: size.height, landscape: size.width > size.height, maxContentHeight: size.height };
   const obj2 = sharedValue(sharedValue2[7]);
-  const tmp = sharedValue;
+  const tmp2 = sharedValue;
   sharedValue = obj2.useSharedValue(size1);
   const obj4 = sharedValue(sharedValue2[8]);
   const youBarHorizontalMargin = obj4.useYouBarHorizontalMargin();
@@ -47,11 +48,16 @@ const memoResult = react.memo(function QuestDockGestureContextProviderInner(chil
   const sharedValue1 = useSharedValue(size2);
   const useSharedValue2 = sharedValue(sharedValue2[7]).useSharedValue;
   sharedValue(sharedValue2[7]);
-  const obj8 = sharedValue(sharedValue2[10]);
-  const tmp2 = sharedValue2;
-  sharedValue2 = useSharedValue2(obj8.isSoftDismissed(QuestDockStore.questDockSoftDismissedAt) ? tmp9.SOFT_DISMISSED : tmp9.COLLAPSED);
-  const tmpResult = tmp(tmp2[7]);
-  sharedValue3 = tmpResult.useSharedValue(expandedHeight);
+  const isSoftDismissed = sharedValue(sharedValue2[10]).isSoftDismissed;
+  const getQuestDockSoftDismissedAt = QuestDockStore.getQuestDockSoftDismissedAt;
+  sharedValue(sharedValue2[10]);
+  const tmp3 = sharedValue2;
+  if (creativeId == null) {
+    creativeId = null;
+  }
+  sharedValue2 = useSharedValue2(isSoftDismissed(getQuestDockSoftDismissedAt(creativeId)) ? tmp12.SOFT_DISMISSED : tmp12.COLLAPSED);
+  const tmp2Result = tmp2(tmp3[7]);
+  sharedValue3 = tmp2Result.useSharedValue(expandedHeight);
   const items = [sharedValue];
   const effect = obj.useEffect(() => subscribeToWindowDimensionsDefault((arg0) => {
     let width;

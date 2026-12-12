@@ -1,19 +1,19 @@
-// Module ID: 20063
-// Function ID: 20064
+// Module ID: 20110
+// Function ID: 20111
 // Name: useControllerPIPState
-// Dependencies: [32, 19, 5090, 5436, 5091, 15701, 11671, 5439, 5437, 18831, 504, 5163, 12281, 9947, 1659, 20064, 20065, 20000, 20066, 20067, 2]
+// Dependencies: [32, 19, 5092, 5434, 5093, 15728, 11684, 5437, 5435, 18871, 504, 5165, 12297, 9954, 1659, 20111, 20112, 20047, 20113, 20114, 2]
 // Exports: useControllerPIPState
 
-// Module 20063 (useControllerPIPState)
-import FramesConstants from "FramesConstants" /* 5437 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5439 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11671 */;
+// Module 20110 (useControllerPIPState)
+import FramesConstants from "FramesConstants" /* 5435 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import FramesStore from "FramesStore" /* 5436 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15701 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import FramesStore from "FramesStore" /* 5434 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15728 */;
 import size from "module_2" /* 2 */;
 
 let channel, connectedActivityLocation, targetDimensions;
@@ -50,7 +50,7 @@ export function useControllerPIPState(channelId) {
   let tmp28;
   let tmp29;
   let windowDimensions;
-  const f121223 = () => layoutManager.getTargetDimensions(focusedId);
+  const f121566 = () => layoutManager.getTargetDimensions(focusedId);
   channelId = channelId.channelId;
   ({ connected, focusedId } = channelId);
   const layoutManager = channelId.layoutManager;
@@ -62,7 +62,7 @@ export function useControllerPIPState(channelId) {
   const useSharedValue = tmp3.useSharedValue;
   let obj = channelId(layoutManager[15]);
   const sharedValue = useSharedValue(obj.getVoicePanelPIPScaleCached());
-  const ref = react.useRef({ id: "fill", mode: "AnalyticEvents", width: false, height: null, containerHeight: "body-xs/medium", showSecondaryPIP: "text-default", scale: sharedValue });
+  const ref = react.useRef({ id: "find", mode: "AnalyticEvents", width: false, height: null, containerHeight: "body-xs/medium", showSecondaryPIP: "text-default", scale: sharedValue });
   let obj3 = channelId(layoutManager[10]);
   const items = [PIPSpeakerStore];
   const stateFromStores = obj3.useStateFromStores(items, () => PIPSpeakerStore.getSpeakerId(channelId));
@@ -120,8 +120,8 @@ export function useControllerPIPState(channelId) {
     }
   }, items2);
   let tmp10 = focusedId(layoutManager[16])(channelId);
-  [tmp12, c3] = _slicedToArray(react.useState(f121223), 2);
-  const tmp11 = _slicedToArray(react.useState(f121223), 2);
+  [tmp12, c3] = _slicedToArray(react.useState(f121566), 2);
+  const tmp11 = _slicedToArray(react.useState(f121566), 2);
   let obj5 = channelId(layoutManager[17]);
   const pIPMode = obj5.getPIPMode({ channelId, connected, manuallyFocusedId: focusedId, mode, selfHasVideo: tmp10 });
   const obj6 = { connected, mode, focusedId, participantTargetDimensions: tmp12, selfHasVideo: tmp10, showSecondaryPIP: stateFromStores1 };
@@ -182,7 +182,7 @@ export function useControllerPIPState(channelId) {
   const animatedReaction = useAnimatedReaction(useControllerPIPStateTsx1, useControllerPIPStateTsx2);
   const items7 = [focusedId, layoutManager, tmp12];
   const effect1 = obj2.useEffect(() => {
-    const f144100 = (safeAreaState) => {
+    const f144471 = (safeAreaState) => {
       targetDimensions = targetDimensions.getTargetDimensions(closure_1_1);
       const obj = channelId(layoutManager[13]);
       if (obj.cheapWorkletShallowEqual(safeAreaState, targetDimensions)) {
@@ -190,9 +190,9 @@ export function useControllerPIPState(channelId) {
       }
       return targetDimensions;
     };
-    _undefined(f144100);
+    _undefined(f144471);
     return layoutManager.subscribeFromItem(function updateParticipantDimensions() {
-      _undefined(f144100);
+      _undefined(f144471);
     });
   }, items7);
   tmp7(layoutManager[19])(channelId, layoutManager, pIPMode);

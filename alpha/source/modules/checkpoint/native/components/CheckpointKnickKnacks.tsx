@@ -1,16 +1,16 @@
-// Module ID: 12878
-// Function ID: 12879
+// Module ID: 12893
+// Function ID: 12894
 // Name: CheckpointKnickKnacks
-// Dependencies: [19, 17, 5243, 6173, 21, 5242, 504, 1381, 5308, 2]
+// Dependencies: [19, 17, 5245, 6173, 21, 5244, 504, 1381, 5310, 2]
 // Exports: default
 
-// Module 12878 (CheckpointKnickKnacks)
+// Module 12893 (CheckpointKnickKnacks)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import createStyles from "createStyles" /* 5242 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

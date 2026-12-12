@@ -1,12 +1,12 @@
-// Module ID: 9769
-// Function ID: 9770
+// Module ID: 9775
+// Function ID: 9776
 // Name: UserGuildSettings
-// Dependencies: [5, 6100, 3, 5120, 12, 2]
+// Dependencies: [5, 6100, 3, 5122, 12, 2]
 
-// Module 9769 (UserGuildSettings)
+// Module 9775 (UserGuildSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import size from "module_2" /* 2 */;
@@ -45,7 +45,7 @@ class UserGuildSettings {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

@@ -1,17 +1,17 @@
-// Module ID: 11974
-// Function ID: 11975
+// Module ID: 11990
+// Function ID: 11991
 // Name: ChannelConversationsStore
-// Dependencies: [32, 5091, 5145, 11894, 8434, 11893, 5807, 1457, 11, 1257, 572, 2]
+// Dependencies: [32, 5093, 5147, 11907, 8439, 11906, 5807, 1457, 11, 1257, 572, 2]
 
-// Module 11974 (ChannelConversationsStore)
+// Module 11990 (ChannelConversationsStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 11894 */;
-import ConversationStore from "ConversationStore" /* 8434 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11893 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11907 */;
+import ConversationStore from "ConversationStore" /* 8439 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11906 */;
 import ConversationConstants from "ConversationConstants" /* 5807 */;
 import size from "module_2" /* 2 */;
 

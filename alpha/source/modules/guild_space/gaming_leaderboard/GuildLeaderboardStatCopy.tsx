@@ -1,12 +1,12 @@
-// Module ID: 10657
-// Function ID: 10658
+// Module ID: 10665
+// Function ID: 10666
 // Name: GuildLeaderboardStatCopy
-// Dependencies: [5162, 1113, 2753, 2]
+// Dependencies: [5164, 1113, 2753, 2]
 // Exports: getStatName
 
-// Module 10657 (GuildLeaderboardStatCopy)
+// Module 10665 (GuildLeaderboardStatCopy)
 import _modDef2753 from "module_2753" /* 2753 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5162 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5164 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_space/gaming_leaderboard/GuildLeaderboardStatCopy.tsx");

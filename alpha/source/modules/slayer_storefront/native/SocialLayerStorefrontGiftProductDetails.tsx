@@ -1,18 +1,18 @@
-// Module ID: 13924
-// Function ID: 13925
+// Module ID: 13941
+// Function ID: 13942
 // Name: SocialLayerStorefrontGiftProductDetails
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 7672, 10551, 1416, 8863, 5958, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 7673, 10559, 1416, 8868, 5958, 5762, 2]
 // Exports: default
 
-// Module 13924 (SocialLayerStorefrontGiftProductDetails)
+// Module 13941 (SocialLayerStorefrontGiftProductDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8863 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8868 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -44,9 +44,9 @@ export default function SocialLayerStorefrontGiftProductDetails(sku) {
   sku = sku.sku;
   let getOrFetchApplication;
   let tmp = closure_8();
-  let obj = getOrFetchApplication(7672);
+  let obj = getOrFetchApplication(7673);
   getOrFetchApplication = obj.useGetOrFetchApplication(sku.applicationId);
-  const obj2 = getOrFetchApplication(10551);
+  const obj2 = getOrFetchApplication(10559);
   let obj3 = { sku, priceSetAssignmentPurchaseType: constants.GIFT };
   const userPrice = obj2.useFormattedSKUPrice(obj3).userPrice;
   const items = [getOrFetchApplication];

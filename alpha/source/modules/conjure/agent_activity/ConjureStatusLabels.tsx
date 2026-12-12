@@ -1,13 +1,13 @@
-// Module ID: 19241
-// Function ID: 19242
+// Module ID: 19288
+// Function ID: 19289
 // Name: ConjureStatusLabels
-// Dependencies: [4381, 1113, 7861, 2]
+// Dependencies: [4381, 1113, 7866, 2]
 // Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, runesUsedLabels, thinkingLine
 
-// Module 19241 (ConjureStatusLabels)
-import intl5 from "intl" /* 1113 */;
+// Module 19288 (ConjureStatusLabels)
+import intl9 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7861 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7866 */;
 import size from "module_2" /* 2 */;
 
 function thinkingLabel(saving) {
@@ -46,13 +46,19 @@ function thinkingLabel(saving) {
   if (flag7 === undefined) {
     flag7 = false;
   }
+  let flag8 = saving.publishAdds;
+  if (flag8 === undefined) {
+    flag8 = false;
+  }
   const tmp = null != activity && "end" !== activity.phase;
   if (flag5) {
     xnCAaP = _modDef4381["1jqaAc"];
   } else if (flag6) {
-    xnCAaP = _modDef4381.xCdlEF;
+    const tmp15 = _modDef4381;
+    xnCAaP = flag8 ? tmp15["igiq+L"] : tmp15.xCdlEF;
   } else if (flag7) {
-    xnCAaP = _modDef4381.Rhx0rn;
+    const tmp12 = _modDef4381;
+    xnCAaP = flag8 ? tmp12.ygxMYI : tmp12.Rhx0rn;
   } else if (flag2) {
     xnCAaP = _modDef4381.M4KI5F;
   } else if (flag3) {
@@ -78,46 +84,62 @@ export const INDICATOR_PASS_MS = 1000;
 export const INDICATOR_PASS_STAGGER_MS = 1800;
 export const RECALLING_LINES = items;
 export function isPublishLineSwitch(line, arg1) {
-  const intl = intl5.intl;
+  const intl = intl9.intl;
   let tmp4 = line === intl.string(_modDef4381.xCdlEF);
   if (!tmp4) {
     const intl2 = tmp(1113).intl;
-    tmp4 = line === intl2.string(tmp3(4381).Rhx0rn);
+    tmp4 = line === intl2.string(tmp3(4381)["igiq+L"]);
   }
-  const intl3 = tmp(1113).intl;
-  let tmp5 = arg1 === intl3.string(tmp3(4381).xCdlEF);
-  if (!tmp5) {
+  if (!tmp4) {
+    const intl3 = tmp(1113).intl;
+    tmp4 = line === intl3.string(tmp3(4381).Rhx0rn);
+  }
+  if (!tmp4) {
     const intl4 = tmp(1113).intl;
-    tmp5 = arg1 === intl4.string(tmp3(4381).Rhx0rn);
+    tmp4 = line === intl4.string(tmp3(4381).ygxMYI);
+  }
+  const intl5 = tmp(1113).intl;
+  let tmp5 = arg1 === intl5.string(tmp3(4381).xCdlEF);
+  if (!tmp5) {
+    const intl6 = tmp(1113).intl;
+    tmp5 = arg1 === intl6.string(tmp3(4381)["igiq+L"]);
+  }
+  if (!tmp5) {
+    const intl7 = tmp(1113).intl;
+    tmp5 = arg1 === intl7.string(tmp3(4381).Rhx0rn);
+  }
+  if (!tmp5) {
+    const intl8 = tmp(1113).intl;
+    tmp5 = arg1 === intl8.string(tmp3(4381).ygxMYI);
   }
   return tmp4 !== tmp5;
 }
 export function recallingLine(current) {
-  const intl = intl5.intl;
+  const intl = intl9.intl;
   return intl.string(items[current % items.length]);
 }
 export function isRecallingLine(current) {
   let closure_0 = current;
   return items.some((item) => {
-    const intl = intl5.intl;
+    const intl = intl9.intl;
     return intl.string(item) === current;
   });
 }
 export function connectionLabel(stateFromStores8) {
   if ("connecting" === stateFromStores8) {
-    const intl3 = intl5.intl;
+    const intl3 = intl9.intl;
     return intl3.string(_modDef4381["ECl+Dx"]);
   } else if ("closed" === stateFromStores8) {
-    const intl2 = intl5.intl;
+    const intl2 = intl9.intl;
     return intl2.string(_modDef4381.mQZSp1);
   } else if ("failed" === stateFromStores8) {
-    const intl = intl5.intl;
+    const intl = intl9.intl;
     return intl.string(_modDef4381.xzJSZ6);
   }
 }
 export { thinkingLabel };
 export function thinkingLine(saving) {
-  const intl = intl5.intl;
+  const intl = intl9.intl;
   return intl.string(thinkingLabel(saving));
 }
 export function runesUsedLabels(projectUsage) {
@@ -128,10 +150,10 @@ export function runesUsedLabels(projectUsage) {
   const obj = ConjureUsageTypes;
   const runesFromUsdResult = obj.runesFromUsd(projectUsage.cost_usd);
   const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4381.Z4LvGa, obj4) };
-  const intl = intl5.intl;
+  const intl = intl9.intl;
   formatToPlainString = intl.formatToPlainString;
-  obj3 = { runes: runesFromUsdResult.toLocaleString() };
+  obj3 = { mana: runesFromUsdResult.toLocaleString() };
   gMuw5d = _modDef4381.gMuw5d;
-  intl2 = intl5.intl;
+  intl2 = intl9.intl;
   return obj2;
 }

@@ -1,23 +1,23 @@
-// Module ID: 17828
-// Function ID: 17829
+// Module ID: 17866
+// Function ID: 17867
 // Name: MFAModal
-// Dependencies: [5, 19, 17, 21, 7331, 5809, 1113, 17829, 7914, 7915, 6884, 17830, 17831, 17836, 17839, 17840, 17841, 7368, 5670, 2]
+// Dependencies: [5, 19, 17, 21, 7332, 5809, 1113, 17867, 7919, 7920, 6885, 17868, 17869, 17874, 17877, 17878, 17879, 7369, 5670, 2]
 // Exports: openMFAModal
 
-// Module 17828 (MFAModal)
+// Module 17866 (MFAModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import MFAUtils from "MFAUtils" /* 7331 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 17829 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import MFAUtils from "MFAUtils" /* 7332 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 17867 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 
-let closure_2, data, mfaType;
+let data;
 
 let LogBox;
 let hasOwnProperty;
@@ -48,73 +48,21 @@ class MFAModal {
     }, items);
     const useCallback = flag.useCallback;
     let closure_0 = handleOnClose((mfaType) => {
+      let closure_2;
       let ticket;
       let c3 = 0;
       let c4 = 0;
-      const iter = (function*(arg0, value) {
+      const iter = (function*(arg0) {
         let c0;
         let c1;
-        if (c4 === 2) {
-          c4 = 3;
-          throw new TypeError("Generator functions may not be called on executing generators");
-        } else if (tmp3 === 3) {
-          if (arg0 === 1) {
-            throw value;
-          } else if (arg0 === 2) {
-            return { value, done: true };
-          } else {
-            return { value: "IconComponent", done: "IconComponent" };
-          }
-        } else {
-          try {
-            c4 = 2;
-            if (0 === c3) {
-              if (arg0 === 1) {
-                c4 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 3;
-                return { value, done: true };
-              } else {
-                closure_2 = tmp4;
-                mfaType = undefined;
-                data = undefined;
-                ({ mfaType: c0, data: c1 } = closure_0);
-                c3 = 1;
-                c4 = 1;
-                return { value: "format", done: null };
-              }
-            } else if (1 === c3) {
-              if (arg0 === 1) {
-                c4 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 3;
-                return { value, done: true };
-              } else {
-                c3 = 2;
-                c4 = 1;
-                const obj5 = { mfaType, data, ticket: ticket.ticket };
-                const obj6 = { value: data(obj5), done: false };
-                return obj6;
-              }
-            } else if (arg0 === 1) {
-              c4 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 3;
-              return { value, done: true };
-            } else {
-              const obj = finish(cancel[5]);
-              obj.popWithKey(callback1);
-              c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
-            }
-          } catch (tmp17) {
-            c4 = 3;
-            throw tmp17;
-          }
-        }
+        const obj5 = { mfaType, data, ticket: ticket.ticket };
+        yield data(obj5);
+        const obj = finish(cancel[5]);
+        obj.popWithKey(callback1);
+        yield "JSON";
+        data = tmp;
+        ({ mfaType: c0, data: c1 } = closure_0);
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;

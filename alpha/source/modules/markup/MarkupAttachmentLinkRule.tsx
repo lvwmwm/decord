@@ -1,12 +1,12 @@
-// Module ID: 6739
-// Function ID: 6740
+// Module ID: 6740
+// Function ID: 6741
 // Name: MarkupAttachmentLinkRule
-// Dependencies: [6740, 2074, 2]
+// Dependencies: [6741, 2074, 2]
 // Exports: matchAttachmentUrl
 
-// Module 6739 (MarkupAttachmentLinkRule)
+// Module 6740 (MarkupAttachmentLinkRule)
 import _modDef2074 from "module_2074" /* 2074 */;
-import AttachmentUrlConstants from "AttachmentUrlConstants" /* 6740 */;
+import AttachmentUrlConstants from "AttachmentUrlConstants" /* 6741 */;
 import size from "module_2" /* 2 */;
 
 function match(arg0) {

@@ -1,15 +1,15 @@
-// Module ID: 12069
-// Function ID: 12070
+// Module ID: 12085
+// Function ID: 12086
 // Name: showLongPressURLActionSheet
-// Dependencies: [5673, 1113, 5952, 7700, 5950, 5418, 5417, 9009, 12070, 7705, 2]
+// Dependencies: [5673, 1113, 5952, 7701, 5950, 5416, 5415, 9014, 12086, 7706, 2]
 // Exports: default
 
-// Module 12069 (showLongPressURLActionSheet)
+// Module 12085 (showLongPressURLActionSheet)
 import LinkingDefault from "Linking" /* 5950 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import showShareActionSheet from "showShareActionSheet" /* 9009 */;
-import handleContentLinkingDefault from "handleContentLinking" /* 12070 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import showShareActionSheet from "showShareActionSheet" /* 9014 */;
+import handleContentLinkingDefault from "handleContentLinking" /* 12086 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/links/native/showLongPressURLActionSheet.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 18065
-// Function ID: 18066
+// Module ID: 18103
+// Function ID: 18104
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1389, 1073, 1071, 6106, 8785, 21, 5242, 575, 13121, 5762, 1113, 504, 9552, 9721, 17041, 8345, 7693, 7635, 1258, 5671, 9726, 6109, 5809, 5813, 10441, 8100, 8781, 10045, 18066, 1506, 2]
+// Dependencies: [19, 17, 1389, 1073, 1071, 6106, 8790, 21, 5244, 575, 13136, 5762, 1113, 504, 9557, 9727, 17072, 8350, 7694, 7636, 1258, 5671, 9732, 6109, 5809, 5813, 10449, 8105, 8786, 10052, 18104, 1506, 2]
 // Exports: default
 
-// Module 18065 (useCollectiblesShopHeader)
+// Module 18103 (useCollectiblesShopHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -14,14 +14,14 @@ import Text_Text from "Text/Text" /* 5762 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import Constants2 from "Constants" /* 8785 */;
-import ShopIcon from "ShopIcon" /* 13121 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import Constants2 from "Constants" /* 8790 */;
+import ShopIcon from "ShopIcon" /* 13136 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -33,7 +33,7 @@ let obj2;
 let obj3;
 let tmp;
 let unpackModuleId;
-const CheckmarkSmallIcon3 = tmp(7635);
+const CheckmarkSmallIcon3 = tmp(7636);
 function CollectiblesShopHeaderTitle(currentScreen) {
   let items;
   let stringResult;

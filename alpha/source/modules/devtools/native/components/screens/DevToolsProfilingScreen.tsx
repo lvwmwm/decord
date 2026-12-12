@@ -1,23 +1,23 @@
-// Module ID: 17819
-// Function ID: 17820
+// Module ID: 17857
+// Function ID: 17858
 // Name: DevToolsProfilingScreen
-// Dependencies: [32, 19, 17, 1071, 21, 5242, 575, 11000, 5761, 6947, 6856, 5762, 17820, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 11013, 5761, 6948, 6857, 5762, 17858, 2]
 // Exports: default
 
-// Module 17819 (DevToolsProfilingScreen)
+// Module 17857 (DevToolsProfilingScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import TableRow2 from "TableRow" /* 6856 */;
-import TableRowGroup3 from "TableRowGroup" /* 6947 */;
-import ComponentProfiler from "ComponentProfiler" /* 11000 */;
-import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 17820 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import TableRowGroup3 from "TableRowGroup" /* 6948 */;
+import ComponentProfiler from "ComponentProfiler" /* 11013 */;
+import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 17858 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ export default function DevToolsProfilingScreen() {
   if (tmp7) {
     let obj3 = { children: items };
     let obj4 = { title: "Component Profiler", hasIcons: false, children: closure_5(TableRow2.TableRow, obj5) };
-    const TableRowGroup2 = tmp4(6947).TableRowGroup;
+    const TableRowGroup2 = tmp4(6948).TableRowGroup;
     obj5 = { variant: "danger", arrow: true, label: "Reset Stats", onPress: callback };
     items = [closure_5(TableRowGroup2, obj4), ];
     const _Object = Object;
@@ -110,9 +110,9 @@ export default function DevToolsProfilingScreen() {
     tmp8Result = tmp10(closure_6, obj3);
   } else {
     const obj6 = { title: "Component Profiler", hasIcons: false, children: closure_5(TableRow, obj7) };
-    let TableRowGroup = tmp4(6947).TableRowGroup;
+    let TableRowGroup = tmp4(6948).TableRowGroup;
     obj7 = { label: "No components rendered yet.", subLabel: closure_7(Text, obj8) };
-    TableRow = tmp4(6856).TableRow;
+    TableRow = tmp4(6857).TableRow;
     obj8 = { variant: "body-xs/medium", color: "text-subtle", children: items1 };
     Text = tmp4(5762).Text;
     const obj9 = { variant: "body-xs/semibold", style: tmp3.monospace, children: "<ComponentProfiler />" };

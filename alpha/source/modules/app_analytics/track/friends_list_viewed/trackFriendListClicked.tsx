@@ -1,13 +1,13 @@
-// Module ID: 19674
-// Function ID: 19675
+// Module ID: 19721
+// Function ID: 19722
 // Name: trackFriendListClicked
-// Dependencies: [1071, 19672, 1258, 2]
+// Dependencies: [1071, 19719, 1258, 2]
 // Exports: default
 
-// Module 19674 (trackFriendListClicked)
+// Module 19721 (trackFriendListClicked)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import getTrackFriendsListViewedDataDefault from "getTrackFriendsListViewedData" /* 19672 */;
+import getTrackFriendsListViewedDataDefault from "getTrackFriendsListViewedData" /* 19719 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

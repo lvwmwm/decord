@@ -1,29 +1,29 @@
-// Module ID: 10841
-// Function ID: 10842
+// Module ID: 10848
+// Function ID: 10849
 // Name: conjurePublishConnection
-// Dependencies: [5, 2171, 5425, 7825, 572, 10842, 7821, 10846, 10847, 2125, 10844, 10850, 7826, 10851, 10856, 2]
+// Dependencies: [5, 2171, 5423, 7827, 572, 10849, 7823, 10853, 10855, 2125, 10851, 10857, 7828, 10858, 10836, 2]
 // Exports: draftPatchNotes, failPendingSafetyRecheck, forgetClearedSafetyRecheck, isPublishPending, parseSafetyRecheck, preparePublish, publishProject, recordPatchNotesSent, rejectPendingPublish, requestConjureSafetyRecheck, requestPublishOptions
 
-// Module 10841 (conjurePublishConnection)
+// Module 10848 (conjurePublishConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7826 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10844 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10850 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10851 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10856 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7828 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10836 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10851 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10857 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10858 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, paths;
+let _require, c3, paths;
 
 let tmp;
-const requestConjureDevicePermissionsDefault = tmp(10842);
-const f100084 = () => {
+const requestConjureDevicePermissionsDefault = tmp(10849);
+const f100346 = () => {
   const safetyRecheck = ConjurePublishStatusStore.getSafetyRecheck(projectId);
   let status;
   if (safetyRecheck != null) {
@@ -38,7 +38,7 @@ const f100084 = () => {
     const obj4 = map;
     if ("pending" === obj2.status) {
       const _setTimeout = setTimeout;
-      const result = obj4.set(tmp, setTimeout(f100084, 180000));
+      const result = obj4.set(tmp, setTimeout(f100346, 180000));
     }
     const obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
     const obj = DispatcherDefault;
@@ -129,7 +129,7 @@ let obj2 = {
         }
         if ("pending" === status1) {
           const _setTimeout = setTimeout;
-          const result = obj6.set(projectId, setTimeout(f100084, 180000));
+          const result = obj6.set(projectId, setTimeout(f100346, 180000));
         }
         const obj10 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
         const obj3 = DispatcherDefault;
@@ -184,7 +184,7 @@ let obj2 = {
         const reject = value.reject;
         const _Error = Error;
         if (str == null) {
-          str = "Could not load publish destinations. Try again.";
+          str = "Could not load where to add your app. Try again.";
         }
         const self3 = this;
         const self4 = this;
@@ -198,64 +198,78 @@ let obj2 = {
     projectId = projectId.projectId;
     return (async (arg0, value) => {
       let c2;
-      let v1;
-      if (paths === 2) {
-        paths = 3;
+      let closure_1;
+      if (c3 === 2) {
+        c3 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
+      } else if (tmp4 === 3) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj3 = { value, done: true };
-          return obj3;
+          const obj2 = { value, done: true };
+          return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
-          paths = 2;
-          if (0 === projectId) {
+          let obj5;
+          c3 = 2;
+          if (0 === paths) {
             if (arg0 === 1) {
-              paths = 3;
+              c3 = 3;
               throw value;
             } else if (arg0 === 2) {
-              paths = 3;
+              c3 = 3;
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              const obj7 = tmp(paths[7]);
-              const tmp18 = tmp;
-              if (obj7.validPublishApproval(tmp.approval_url, tmp.approval_kind)) {
-                const tmp9 = projectId;
+              obj5 = undefined;
+              const obj8 = tmp(paths[7]);
+              const tmp24 = tmp;
+              if (obj8.validPublishApproval(tmp.approval_url, tmp.approval_kind)) {
+                const tmp12 = projectId;
                 if (publishApprovalUrl.getPublishApprovalUrl(projectId) === tmp.approval_url) {
-                  paths = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  c3 = 3;
+                  return { value: "JSON", done: "JSON" };
                 } else {
-                  const obj5 = { type: "CONJURE_PROJECT_PUBLISH_APPROVAL", projectId: tmp9, approvalUrl: tmp.approval_url };
-                  const obj2 = projectId(paths[4]);
-                  obj2.dispatch(obj5);
-                  projectId = 1;
+                  let approval_body;
+                  let approval_title;
+                  if (typeof tmp.approval_title === "string") {
+                    approval_title = tmp.approval_title;
+                  }
+                  if (typeof tmp.approval_body === "string") {
+                    approval_body = tmp.approval_body;
+                  }
+                  if (null != approval_title) {
+                    obj5 = { title: approval_title, body: approval_body };
+                  }
+                  obj5 = tmp16;
+                  const obj6 = { type: "CONJURE_PROJECT_PUBLISH_APPROVAL", projectId: tmp12, approvalUrl: tmp.approval_url, approvalCopy: tmp16 };
+                  const obj3 = tmp2(paths[4]);
+                  obj3.dispatch(obj6);
                   paths = 1;
-                  const obj6 = { value: tmp18(paths[9])(paths[8], paths.paths), done: false };
-                  return obj6;
+                  c3 = 1;
+                  const obj7 = { value: tmp24(paths[9])(paths[8], paths.paths), done: false };
+                  return obj7;
                 }
               }
             }
           } else if (arg0 === 1) {
-            paths = 3;
+            c3 = 3;
             throw value;
           } else if (arg0 === 2) {
-            paths = 3;
+            c3 = 3;
             const obj = { value, done: true };
             return obj;
           } else {
-            const result = value.promptPublishApproval(closure_128_0.approval_url);
+            const result = value.promptPublishApproval(closure_129_0.approval_url, obj5);
           }
-          paths = 3;
-          return { value: "IconComponent", done: "IconComponent" };
-        } catch (tmp14) {
-          paths = 3;
-          throw tmp14;
+          c3 = 3;
+          return { value: "JSON", done: "JSON" };
+        } catch (tmp20) {
+          c3 = 3;
+          throw tmp20;
         }
       }
     })();
@@ -308,10 +322,14 @@ let obj2 = {
     }
   },
   publish_status(publishState, projectId) {
+    let external_app;
+    let external_app_body;
+    let external_app_title;
     let flatMapResult;
     let found;
     let found1;
     let found2;
+    let found3;
     let obj2;
     let obj3;
     let published_at;
@@ -319,7 +337,7 @@ let obj2 = {
     let tmp3;
     projectId = projectId.projectId;
     const tmp2 = DispatcherDefault;
-    let obj = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId, publishState: publishState.publish_state, surface: tmp3, previewAppChannels: found, newAppChannels: found1, previewDevicePermissions: found2, publishedRevision: published_revision, publishedAt: published_at, publishing: true === publishState.publishing, patchNotesSent: flatMapResult, newUiUnpublished: true === publishState.new_ui_unpublished, safetyHold: true === publishState.safety_hold, voiceChannelPin: obj2.parseVoiceChannelPinOutcome(publishState.voice_channel_pin), views: obj3.parseConjureViewsStatus(publishState) };
+    let obj = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId, publishState: publishState.publish_state, surface: tmp3, previewAppChannels: found, newAppChannels: found1, previewDevicePermissions: found2, publishedRevision: published_revision, publishedAt: published_at, publishing: true === publishState.publishing, patchNotesSent: flatMapResult, newUiUnpublished: true === publishState.new_ui_unpublished, safetyHold: true === publishState.safety_hold, externalApp: external_app, externalAppDisabled: true === publishState.external_app_disabled, externalAppTitle: external_app_title, externalAppBody: external_app_body, voiceChannelPin: obj2.parseVoiceChannelPinOutcome(publishState.voice_channel_pin), views: obj3.parseConjureViewsStatus(publishState), pendingChangesSummary: found3, pendingChangesSummaryLoading: true === publishState.pending_changes_summary_loading };
     const surface = publishState.surface;
     tmp3 = null;
     const dispatch = tmp2.dispatch;
@@ -377,8 +395,26 @@ let obj2 = {
         }
       });
     }
+    external_app = null;
+    if (typeof publishState.external_app === "string") {
+      external_app = publishState.external_app;
+    }
+    external_app_title = null;
+    if (typeof publishState.external_app_title === "string") {
+      external_app_title = publishState.external_app_title;
+    }
+    external_app_body = null;
+    if (typeof publishState.external_app_body === "string") {
+      external_app_body = publishState.external_app_body;
+    }
     obj2 = conjureVoiceChannelPin;
     obj3 = conjureViewsStatus;
+    if (Array.isArray(publishState.pending_changes_summary)) {
+      const prop1 = publishState.pending_changes_summary;
+      found3 = prop1.filter((item) => typeof item === "string");
+    } else {
+      found3 = [];
+    }
     dispatch(obj);
   },
   publish_result(ok, projectId) {
@@ -503,7 +539,7 @@ export function failPendingSafetyRecheck(projectId) {
     const obj4 = map;
     if ("pending" === obj2.status) {
       const _setTimeout = setTimeout;
-      const result = obj4.set(projectId, setTimeout(f100084, 180000));
+      const result = obj4.set(projectId, setTimeout(f100346, 180000));
     }
     const obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
     const obj = DispatcherDefault;
@@ -542,7 +578,7 @@ export function requestConjureSafetyRecheck(projectId) {
     map.delete(projectId);
     if ("pending" === tmp3.status) {
       let _setTimeout = setTimeout;
-      let result = obj.set(projectId, setTimeout(f100084, 180000));
+      let result = obj.set(projectId, setTimeout(f100346, 180000));
     }
     let obj2 = DispatcherDefault;
     let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: tmp3 };
@@ -557,14 +593,19 @@ export function preparePublish(projectId) {
     conjureSocket.sendPreparePublish();
   }
 }
-export function publishProject(id, selected_destination_id, arg2) {
+export function publishProject(id, destinationId, arg2, arg3) {
   const projectId = id;
-  let closure_1 = selected_destination_id;
+  let closure_1 = destinationId;
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
   }
-  let c3 = false;
+  let obj2 = arg3;
+  if (arg3 === undefined) {
+    obj2 = {};
+  }
+  const adds = obj2.adds;
+  let c4 = false;
   const promise = new Promise(function(resolve, reject) {
     let error1;
     const tmp = dependencyMap;
@@ -576,12 +617,12 @@ export function publishProject(id, selected_destination_id, arg2) {
         const _Error4 = Error;
         const self5 = this;
         const self6 = this;
-        let error = new Error("Publish already in flight");
+        let error = new Error("Your app is already being added or updated");
         reject(error);
       } else {
         const _setTimeout = setTimeout;
         const timerId = setTimeout(function() {
-          obj = selected_destination_id(obj[4]);
+          obj = destinationId(obj[4]);
           const obj2 = { type: "CONJURE_PROJECT_PUBLISH_APPROVAL", projectId, approvalUrl: null };
           obj.dispatch(obj2);
           const value = map3.get(projectId);
@@ -594,7 +635,7 @@ export function publishProject(id, selected_destination_id, arg2) {
             const self = this;
             const self2 = this;
             const reject = value.reject;
-            const error = new Error("Publish timed out");
+            const error = new Error("Adding or updating your app timed out");
             reject(error);
           }
           const value2 = map1.get(tmp);
@@ -607,18 +648,18 @@ export function publishProject(id, selected_destination_id, arg2) {
             const self3 = this;
             const self4 = this;
             const reject2 = value2.reject;
-            const error1 = new Error("Publish timed out");
+            const error1 = new Error("Adding or updating your app timed out");
             reject2(error1);
           }
         }, 900000);
         let obj2 = { resolve, reject, timeout: timerId };
         const result = obj3.set(tmp2, obj2);
-        c3 = true;
-        let obj4 = { type: "CONJURE_PROJECT_PUBLISH_START", projectId };
+        c4 = true;
+        let obj4 = { type: "CONJURE_PROJECT_PUBLISH_START", projectId, adds };
         const obj5 = DispatcherDefault;
         obj5.dispatch(obj4);
         try {
-          conjureSocket.sendPublish(selected_destination_id, obj);
+          conjureSocket.sendPublish(destinationId, obj);
         } catch (error1) {
           obj3.delete(tmp2);
           let _clearTimeout = clearTimeout;
@@ -653,7 +694,7 @@ export function publishProject(id, selected_destination_id, arg2) {
     throw error;
   });
   return catchPromise.finally(() => {
-    const tmp = c3;
+    const tmp = c4;
     if (tmp) {
       const obj2 = { type: "CONJURE_PROJECT_PUBLISH_SETTLE", projectId };
       obj = DispatcherDefault;
@@ -791,7 +832,7 @@ export function requestPublishOptions(id) {
       let error = new Error("Not connected");
       return reject(error);
     } else if (conjureSocket.supportsPublishOptions) {
-      rejectPendingPublishOptions(tmp, "Superseded by a newer publish request");
+      rejectPendingPublishOptions(tmp, "Replaced by a newer request");
       const _Date = Date;
       const _Math = Math;
       const timestamp = Date.now();
@@ -815,7 +856,7 @@ export function requestPublishOptions(id) {
               const self = this;
               const self2 = this;
               const reject = value.reject;
-              const error = new Error("Could not load publish destinations. Try again.");
+              const error = new Error("Could not load where to add your app. Try again.");
               reject(error);
             }
           }, 15000),
@@ -826,7 +867,7 @@ export function requestPublishOptions(id) {
       try {
         conjureSocket.sendPublishOptions(combined);
       } catch (err) {
-        tmp3(tmp, "Could not load publish destinations. Try again.");
+        tmp3(tmp, "Could not load where to add your app. Try again.");
       }
     } else {
       const obj3 = { destinations: items, selected_destination_id: "conjuring" };

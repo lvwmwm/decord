@@ -1,23 +1,23 @@
-// Module ID: 13392
-// Function ID: 13393
+// Module ID: 13408
+// Function ID: 13409
 // Name: ApplicationCommandBar
-// Dependencies: [32, 19, 17, 5154, 21, 5242, 575, 6103, 6865, 1113, 1188, 504, 13204, 5958, 5762, 8247, 5902, 13393, 2]
+// Dependencies: [32, 19, 17, 5156, 21, 5244, 575, 6103, 6866, 1113, 1188, 504, 13219, 5958, 5762, 8252, 5902, 13409, 2]
 // Exports: default
 
-// Module 13392 (ApplicationCommandBar)
+// Module 13408 (ApplicationCommandBar)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import usePreviousDefault from "usePrevious" /* 5902 */;
 import LegacyTokens from "LegacyTokens" /* 6103 */;
-import Pressables from "Pressables" /* 6865 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13204 */;
+import Pressables from "Pressables" /* 6866 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13219 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -41,7 +41,7 @@ let size1;
 let tmp2;
 let tmp4;
 const native = tmp4(1188);
-const DescriptionEllipsisDefault = tmp2(13393);
+const DescriptionEllipsisDefault = tmp2(13409);
 function ApplicationCommandOptionItem(arg0) {
   let LegacyText;
   let intl;
@@ -417,9 +417,9 @@ export default function _default(command) {
   items5[3] = tmp19Result;
   items8 = [c10(tmp21, obj3), , , ];
   const obj9 = { style: tmp.applicationDescriptionDivider };
-  items8[1] = ref(command(8247).FormDivider, obj9);
+  items8[1] = ref(command(8252).FormDivider, obj9);
   items8[2] = ref(stateFromStores, { command, option: currentOption, optionState: tmp17 });
   const obj10 = { style: tmp.applicationDescriptionDivider };
-  items8[3] = ref(command(8247).FormDivider, obj10);
+  items8[3] = ref(command(8252).FormDivider, obj10);
   return c10(onPressOption, obj2);
 };

@@ -1,20 +1,20 @@
-// Module ID: 20355
-// Function ID: 20356
+// Module ID: 20402
+// Function ID: 20403
 // Name: GuildPowerupsManager
-// Dependencies: [5113, 5174, 5274, 8519, 7619, 5116, 7771, 13519, 18418, 5653, 13498, 8512, 2]
+// Dependencies: [5115, 5176, 5276, 8524, 7620, 5118, 7772, 13535, 18458, 5653, 13514, 8517, 2]
 
-// Module 20355 (GuildPowerupsManager)
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
+// Module 20402 (GuildPowerupsManager)
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8512 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13498 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13519 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18418 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8519 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8517 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13514 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13535 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18458 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -41,7 +41,7 @@ class GuildPowerupsManager extends AutomaticLifecycleManager {
       if (!obj6.isFavoritesGuildId(guildId)) {
         const guild = GuildStore.getGuild(guildId);
         if (null != guild) {
-          const GameServerExperiment = tmp7(7771).GameServerExperiment;
+          const GameServerExperiment = tmp7(7772).GameServerExperiment;
           const obj = { guildId: guild.id, location: "GuildPowerupsManager" };
           GameServerExperiment.trackExposure(obj);
           const tmp7Result = useHasAllocateBoostPermission;

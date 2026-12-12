@@ -1,10 +1,10 @@
-// Module ID: 10867
-// Function ID: 10868
+// Module ID: 10871
+// Function ID: 10872
 // Name: ConjureDuration
 // Dependencies: [1113, 4381, 2]
 // Exports: describeDuration, describeElapsedLabel, describeTurnDuration, formatElapsed
 
-// Module 10867 (ConjureDuration)
+// Module 10871 (ConjureDuration)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;

@@ -1,20 +1,20 @@
-// Module ID: 17108
-// Function ID: 17109
+// Module ID: 17139
+// Function ID: 17140
 // Name: BountiesScrollIndicatorOverlay
-// Dependencies: [32, 19, 17, 21, 6695, 5242, 575, 1659, 5788, 1712, 5789, 17109, 5762, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 6696, 5244, 575, 1659, 5788, 1712, 5789, 17140, 5762, 1113, 2]
 // Exports: default
 
-// Module 17108 (BountiesScrollIndicatorOverlay)
+// Module 17139 (BountiesScrollIndicatorOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import timingPresets from "timingPresets" /* 6695 */;
-import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17109 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17140 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -90,7 +90,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
   let items = [enabled];
   const effect = obj.useEffect(() => {
     let timeout;
-    const f145869 = () => {
+    const f146241 = () => {
       importDefault(closure_0);
       closure_0 = !closure_0;
       let num = 5000;
@@ -98,13 +98,13 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
       if (closure_0) {
         num = closure_2_9;
       }
-      enabled = _setTimeout(f145869, num);
+      enabled = _setTimeout(f146241, num);
     };
     const tmp = timeout;
     if (tmp) {
       let c0 = false;
       let _setTimeout = setTimeout;
-      timeout = setTimeout(f145869, closure_1_9);
+      timeout = setTimeout(f146241, closure_1_9);
       return () => clearTimeout(closure_0);
     }
   }, items);

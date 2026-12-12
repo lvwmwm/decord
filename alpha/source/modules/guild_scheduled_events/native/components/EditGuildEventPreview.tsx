@@ -1,22 +1,22 @@
-// Module ID: 9255
-// Function ID: 9256
+// Module ID: 9260
+// Function ID: 9261
 // Name: EditGuildEventPreview
-// Dependencies: [19, 17, 5091, 1071, 21, 5242, 575, 1381, 504, 5858, 9155, 9256, 5762, 1113, 9257, 1188, 9258, 9154, 7624, 9259, 5776, 9141, 5670, 9275, 2125, 2]
+// Dependencies: [19, 17, 5093, 1071, 21, 5244, 575, 1381, 504, 5858, 9160, 9261, 5762, 1113, 9262, 1188, 9263, 9159, 7625, 9264, 5776, 9146, 5670, 9280, 2125, 2]
 // Exports: default
 
-// Module 9255 (EditGuildEventPreview)
+// Module 9260 (EditGuildEventPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ScheduleUtils from "ScheduleUtils" /* 9141 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9154 */;
+import ScheduleUtils from "ScheduleUtils" /* 9146 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9159 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp9;
-const guildEventDetailsParser = tmp9(9258);
+const guildEventDetailsParser = tmp9(9263);
 function PreviewBody(event) {
   let channelContainer;
   let closure_2;
@@ -63,7 +63,7 @@ function PreviewBody(event) {
     tmp8 = locationFromEvent;
   }
   locationFromEvent = tmp8;
-  let tmp2Result = tmp2(9256);
+  let tmp2Result = tmp2(9261);
   eventLocationIconSource = tmp2Result.getEventLocationIconSource(event, stateFromStores, true);
   let obj3 = { style: tmp.header, children: items2 };
   let tmp9 = closure_7;
@@ -79,7 +79,7 @@ function PreviewBody(event) {
   if (null != stateFromStores) {
     const intl2 = tmp2(1113).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const obj6 = { channelName: tmp5(9257)(obj7) };
+    const obj6 = { channelName: tmp5(9262)(obj7) };
     const sxcQPE = tmp2(1113).t.sxcQPE;
     obj7 = { channel: stateFromStores };
     formatToPlainStringResult = formatToPlainString(sxcQPE, obj6);

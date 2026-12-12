@@ -1,18 +1,19 @@
-// Module ID: 15517
-// Function ID: 15518
+// Module ID: 15539
+// Function ID: 15540
 // Name: Toast
-// Dependencies: [19, 17, 21, 575, 7682, 6973, 5242, 15518, 15519, 15520, 5762, 2]
+// Dependencies: [19, 17, 1082, 21, 575, 7683, 6974, 5244, 15540, 15541, 15542, 5762, 2]
 // Exports: Toast
 
-// Module 15517 (Toast)
+// Module 15539 (Toast)
 import nativeDefault from "native" /* 575 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6973 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7682 */;
-import _mod15518 from "module_15518" /* 15518 */;
+import Constants from "Constants" /* 1082 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6974 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
+import _mod15540 from "module_15540" /* 15540 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -22,11 +23,12 @@ let metroRequire;
 let obj2;
 let obj3;
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
+const NOOP = Constants.NOOP;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let wrapper = { success: obj2, critical: obj3 };
 obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: CircleCheckIcon.CircleCheckIcon };
 obj3 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, icon: CircleErrorIcon.CircleErrorIcon };
-let closure_9 = createStyles.createStyles((arg0) => {
+let closure_10 = createStyles.createStyles((arg0) => {
   let BACKGROUND_BASE_LOW;
   let obj3;
   wrapper = { flexDirection: "row", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.md, justifyContent: "center", alignItems: "center", maxWidth: nativeDefault.modules.toast.MAX_WIDTH, backgroundColor: BACKGROUND_BASE_LOW };
@@ -58,8 +60,9 @@ export function Toast(variant) {
   ({ text, icon } = variant);
   const iconColor = variant.iconColor;
   const secondaryIconColor = variant.secondaryIconColor;
-  const tmp = closure_9(str);
+  const tmp = closure_10(str);
   icon = tmp;
+  let tmp2 = NOOP(text);
   const items = [icon, iconColor, secondaryIconColor, tmp.icon, str];
   let obj = { style: tmp.wrapper, children: items2 };
   let obj2 = { style: items1 };
@@ -67,12 +70,12 @@ export function Toast(variant) {
   const memo = secondaryIconColor.useMemo(() => {
     let obj;
     if (null == obj[str]) {
-      obj = _mod15518;
+      obj = _mod15540;
       const tmp2 = require;
       const tmp4 = icon;
       if (obj.isToastEntity(icon)) {
         const obj3 = { entity: tmp4 };
-        return metroRequire(tmp2(15519).ToastEntity, obj3);
+        return metroRequire(tmp2(15541).ToastEntity, obj3);
       }
     }
     icon = undefined;
@@ -81,7 +84,7 @@ export function Toast(variant) {
     }
     if (icon == null) {
       let tmp9;
-      const obj2 = _mod15518;
+      const obj2 = _mod15540;
       const tmp8 = icon;
       if (!obj2.isToastEntity(icon)) {
         tmp9 = tmp8;
@@ -110,18 +113,17 @@ export function Toast(variant) {
       return metroRequire(icon, obj5);
     }
   }, items);
-  let tmp4 = closure_5;
+  let tmp4 = closure_7;
   items2 = [closure_6(closure_5, obj2), memo, ];
-  let tmp5Result = !icon(iconColor[9])(text);
-  const tmp3 = closure_7;
-  const tmp5 = closure_6;
-  const tmp6 = iconColor;
-  const tmp7 = icon(iconColor[9])(text);
-  if (tmp5Result) {
-    let tmp9 = str;
+  let tmp8 = icon(iconColor[10])(text);
+  let tmp6Result = !tmp8;
+  const tmp5 = closure_5;
+  const tmp6 = closure_6;
+  const tmp7 = iconColor;
+  if (tmp6Result) {
     let obj3 = { variant: "body-md/normal", color: "text-strong", style: tmp.text, children: text };
-    tmp5Result = tmp5(str(tmp6[10]).Text, obj3);
+    tmp6Result = tmp6(str(tmp7[11]).Text, obj3);
   }
-  items2[2] = tmp5Result;
-  return tmp3(tmp4, obj);
+  items2[2] = tmp6Result;
+  return tmp4(tmp5, obj);
 }

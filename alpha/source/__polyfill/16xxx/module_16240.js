@@ -1,34 +1,74 @@
 // Module ID: 16240
 // Function ID: 16241
-// Dependencies: [16241, 16243, 16250, 16273, 16261, 16275, 16271, 16276]
+// Dependencies: [16241, 16242, 1160, 16243, 16244]
+// Exports: getCalendarPreferenceDataForRegion, getHourCyclesPreferenceDataForLocaleOrRegion, getTimeZonePreferenceForRegion, getWeekDataForRegion
 
 // Module 16240
-import _mod16241 from "module_16241" /* 16241 */;
-import _mod16243 from "module_16243" /* 16243 */;
-import _mod16250 from "module_16250" /* 16250 */;
-import _mod16261 from "module_16261" /* 16261 */;
-import _mod16271 from "module_16271" /* 16271 */;
-import _mod16273 from "module_16273" /* 16273 */;
-import _mod16275 from "module_16275" /* 16275 */;
-import propertyIsEnumerable from "propertyIsEnumerable" /* 16276 */;
+import _mod1160 from "module_1160" /* 1160 */;
+import calendars2 from "calendars" /* 16241 */;
+import hourCycles from "hourCycles" /* 16242 */;
+import timezones from "timezones" /* 16243 */;
+import weekData2 from "weekData" /* 16244 */;
 
-if (!_mod16241) {
-  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
-    const tmp3 = _mod16243(arg0);
-    const tmp4 = _mod16250(arg1);
-    if (!_mod16273) {
-      if (_mod16261(tmp3, tmp4)) {
-        const tmpResult = _mod16275;
-        const tmpResult2 = _mod16271;
-        return tmpResult(!tmpResult2(propertyIsEnumerable.f, tmp3, tmp4), tmp3[tmp4]);
+
+export function getCalendarPreferenceDataForRegion(region) {
+  let str = null;
+  if (region) {
+    str = region.toUpperCase();
+  }
+  const calendars = calendars2.calendars;
+  if (!str) {
+    str = "";
+  }
+  const arr = calendars[str] || calendars2.calendars["001"];
+  return arr.map((item) => {
+    let str = "gregory";
+    if ("gregorian" !== item) {
+      let str2 = "islamicc";
+      if ("islamic-civil" !== item) {
+        str2 = item;
       }
-    } else {
-      try {
-        return getOwnPropertyDescriptor(tmp3, tmp4);
-      } catch (err) {
-      }
+      str = str2;
     }
-  };
+    return str;
+  });
 }
-
-export const f = getOwnPropertyDescriptor;
+export function getHourCyclesPreferenceDataForLocaleOrRegion(locale, region) {
+  const formatted = locale.toLowerCase();
+  let str = "";
+  if (region) {
+    str = region.toUpperCase();
+  }
+  let v001 = hourCycles.hourCycles[formatted] || tmp2(16242).hourCycles[str];
+  if (!v001) {
+    const concat = "".concat;
+    v001 = tmp2(16242).hourCycles["".concat("", formatted, "-001")];
+  }
+  if (!v001) {
+    v001 = tmp2(16242).hourCycles["001"];
+  }
+  const tmp2Result = _mod1160;
+  return tmp2Result.__spreadArray([], v001, true);
+}
+export function getTimeZonePreferenceForRegion(region) {
+  const formatted = region.toLowerCase();
+  const items = [];
+  if (timezones.timezones[formatted]) {
+    const tmp2Result = _mod1160;
+    return tmp2Result.__spreadArray(items, timezones.timezones[formatted], true);
+  } else {
+    return items;
+  }
+}
+export function getWeekDataForRegion(region) {
+  let str = "";
+  if (region) {
+    str = region.toUpperCase();
+  }
+  const weekData = weekData2.weekData;
+  if (!str) {
+    str = "001";
+  }
+  const tmp3 = weekData[str] || weekData2.weekData["001"];
+  return tmp3;
+}

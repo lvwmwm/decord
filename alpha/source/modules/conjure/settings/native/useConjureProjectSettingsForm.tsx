@@ -1,25 +1,25 @@
-// Module ID: 19080
-// Function ID: 19081
+// Module ID: 19122
+// Function ID: 19123
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 32, 19, 17, 5148, 1071, 21, 5242, 575, 504, 5426, 5671, 1113, 4381, 7708, 5762, 7651, 9181, 7420, 6947, 6855, 19081, 19060, 19070, 19072, 6856, 13905, 2125, 13905, 19086, 15508, 19087, 19089, 2]
+// Dependencies: [5, 32, 19, 17, 5150, 1071, 21, 5244, 575, 504, 5424, 5671, 1113, 4381, 7709, 5762, 7652, 9186, 7421, 6948, 6856, 19123, 19102, 19112, 19114, 6857, 13922, 2125, 13922, 19128, 15530, 19129, 19131, 2]
 // Exports: default
 
-// Module 19080 (useConjureProjectSettingsForm)
+// Module 19122 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13905 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13922 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -374,7 +374,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -400,7 +400,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         } else if (1 === tmp4) {
           sharingOptions = 0;
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -430,11 +430,11 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
             showActionSheet(obj);
           } else {
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         }
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp20) {
         if (0 === sharingOptions) {
           c4 = 3;
@@ -473,7 +473,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
               const openLazy = ActionSheetActionCreatorsDefault.openLazy;
               ActionSheetActionCreatorsDefault;
               const obj = { options: sharingOptions, value, onChange };
-              const tmp2 = asyncRequire(13905, dependencyMap.paths);
+              const tmp2 = asyncRequire(13922, dependencyMap.paths);
               return openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
             }
       };

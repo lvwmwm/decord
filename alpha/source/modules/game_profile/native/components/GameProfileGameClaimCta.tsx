@@ -1,10 +1,10 @@
-// Module ID: 9606
-// Function ID: 9607
+// Module ID: 9611
+// Function ID: 9612
 // Name: GameProfileGameClaimCta
-// Dependencies: [5, 19, 1071, 21, 9408, 9607, 9611, 2123, 5776, 1113, 2]
+// Dependencies: [5, 19, 1071, 21, 9413, 9612, 9616, 2123, 5776, 1113, 2]
 // Exports: default
 
-// Module 9606 (GameProfileGameClaimCta)
+// Module 9611 (GameProfileGameClaimCta)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -38,7 +38,7 @@ export default function GameProfileGameClaimCta(trackAction) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -68,7 +68,7 @@ export default function GameProfileGameClaimCta(trackAction) {
           return obj;
         } else {
           trackAction = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp4) {
         trackAction = 3;

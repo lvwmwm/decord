@@ -1,17 +1,17 @@
-// Module ID: 17554
-// Function ID: 17555
+// Module ID: 17592
+// Function ID: 17593
 // Name: FloatingApplyButton
-// Dependencies: [19, 5243, 1630, 21, 504, 1634, 1659, 575, 5773, 5673, 5776, 2]
+// Dependencies: [19, 5245, 1630, 21, 504, 1634, 1659, 575, 5773, 5673, 5776, 2]
 // Exports: default
 
-// Module 17554 (FloatingApplyButton)
+// Module 17592 (FloatingApplyButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = MediaKeyboardConstants.MEDIA_PICKER_SEND_BUTTON_SPRING;

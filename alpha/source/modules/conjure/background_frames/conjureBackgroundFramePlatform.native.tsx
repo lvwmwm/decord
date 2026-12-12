@@ -1,17 +1,17 @@
-// Module ID: 16458
-// Function ID: 16459
+// Module ID: 16486
+// Function ID: 16487
 // Name: conjureBackgroundFramePlatform
-// Dependencies: [5436, 5439, 5437, 16459, 9906, 16460, 16462, 5438, 5802, 2]
+// Dependencies: [5434, 5437, 5435, 16487, 9913, 16488, 16490, 5436, 5802, 2]
 
-// Module 16458 (conjureBackgroundFramePlatform)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5439 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9906 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16459 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16460 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16462 */;
-import FramesStore from "FramesStore" /* 5436 */;
-import FramesConstants from "FramesConstants" /* 5437 */;
+// Module 16486 (conjureBackgroundFramePlatform)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16487 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16488 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16490 */;
+import FramesStore from "FramesStore" /* 5434 */;
+import FramesConstants from "FramesConstants" /* 5435 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

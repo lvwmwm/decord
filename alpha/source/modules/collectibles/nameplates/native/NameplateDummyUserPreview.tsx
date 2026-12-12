@@ -1,20 +1,20 @@
-// Module ID: 8841
-// Function ID: 8842
+// Module ID: 8846
+// Function ID: 8847
 // Name: NameplateDummyUserPreview
-// Dependencies: [19, 17, 1193, 21, 1188, 575, 5242, 504, 5264, 8842, 8844, 8845, 2]
+// Dependencies: [19, 17, 1193, 21, 1188, 575, 5244, 504, 5266, 8847, 8849, 8850, 2]
 // Exports: NameplateDummyUserPreview
 
-// Module 8841 (NameplateDummyUserPreview)
+// Module 8846 (NameplateDummyUserPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import themes from "themes" /* 5264 */;
-import NameplateDefault from "Nameplate" /* 8842 */;
+import themes from "themes" /* 5266 */;
+import NameplateDefault from "Nameplate" /* 8847 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -91,7 +91,7 @@ export function NameplateDummyUserPreview(hideAvatar) {
   const obj3 = { nameplate, fullOpacity: true, style: tmp3.nameplate, animate };
   items2[0] = hasOwnProperty(NameplateDefault, obj3);
   const obj4 = { style: tmp3.avatarContainer, children: hasOwnProperty(Avatar, obj5) };
-  obj5 = { source: importDefault(stateFromStores ? 8844 : 8845), size: NORMAL, "aria-hidden": true, style: tmp3.avatar };
+  obj5 = { source: importDefault(stateFromStores ? 8849 : 8850), size: NORMAL, "aria-hidden": true, style: tmp3.avatar };
   Avatar = native.Avatar;
   items2[1] = hasOwnProperty(View, obj4);
   const obj6 = { style: items3 };

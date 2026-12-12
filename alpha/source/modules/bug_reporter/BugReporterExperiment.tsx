@@ -1,9 +1,9 @@
-// Module ID: 11033
-// Function ID: 11034
+// Module ID: 11046
+// Function ID: 11047
 // Name: BugReporterExperiment
 // Dependencies: [1453, 2]
 
-// Module 11033 (BugReporterExperiment)
+// Module 11046 (BugReporterExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

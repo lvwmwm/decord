@@ -1,23 +1,26 @@
-// Module ID: 15656
-// Function ID: 15657
+// Module ID: 15678
+// Function ID: 15679
 // Name: GuildProductsStore
-// Dependencies: [1088, 11, 5169, 504, 572, 2]
+// Dependencies: [1088, 11, 5171, 504, 572, 2]
 
-// Module 15656 (GuildProductsStore)
+// Module 15678 (GuildProductsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5169 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5171 */;
 import size from "module_2" /* 2 */;
 
-let closure_3, closure_4, closure_5;
+let closure_3, closure_4, closure_5, closure_6, closure_8;
 
 const FetchState = { NOT_FETCHED: 0, [0]: "NOT_FETCHED", FETCHING: 1, [1]: "FETCHING", FETCHED: 2, [2]: "FETCHED" };
 const _false = {};
 const React3 = {};
 const hasOwnProperty = {};
-let closure_6 = 10 * DurationsDefault.Millis.MINUTE;
+const metroRequire = {};
+let metroImportDefault = 0;
+const metroImportAll = {};
+let closure_9 = 10 * DurationsDefault.Millis.MINUTE;
 const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap((guild_id) => {
   const items = ["guild:" + guild_id.guild_id];
   if (guild_id.published) {
@@ -36,7 +39,7 @@ const secondaryIndexMap = new SecondaryIndexMap.SecondaryIndexMap((guild_id) => 
   }
   return diff;
 });
-let closure_8 = [];
+let closure_11 = [];
 const Store = get_initializedDefault.Store;
 class GuildProductsStore extends Store {
   getGuildProductsForGuildFetchState(arg0) {
@@ -46,13 +49,23 @@ class GuildProductsStore extends Store {
     }
     return NOT_FETCHED;
   }
+  hasLoadedGuildProductsForGuild(arg0) {
+    return true === closure_6[arg0];
+  }
+  getGuildProductsRevision(arg0) {
+    let num = closure_8[arg0];
+    if (num == null) {
+      num = 0;
+    }
+    return num;
+  }
   getGuildProduct(arg0) {
     return secondaryIndexMap.get(arg0);
   }
   getGuildProductsForGuild(arg0, arg1) {
     let values2;
     if (null == arg0) {
-      values2 = closure_8;
+      values2 = closure_11;
     } else {
       let combined;
       const _HermesInternal = HermesInternal;
@@ -79,7 +92,7 @@ class GuildProductsStore extends Store {
     if (num == null) {
       num = 0;
     }
-    return timestamp - num > closure_6;
+    return timestamp - num > closure_9;
   }
 }
 const prototype = GuildProductsStore.prototype;
@@ -90,15 +103,20 @@ const obj2 = {
     closure_3 = {};
     closure_4 = {};
     closure_5 = {};
+    closure_6 = {};
+    closure_8 = {};
   },
   GUILD_PRODUCTS_FETCH: function handleFetchGuildProducts(guildId) {
     guildId = guildId.guildId;
     closure_3[guildId] = obj.FETCHING;
+    closure_6[guildId] = false;
     const values = secondaryIndexMap.values;
     const items = [...values("guild:" + guildId)];
     const item = items.forEach((id) => {
       set.delete(id.id);
     });
+    metroImportDefault = metroImportDefault + 1;
+    closure_8[guildId] = metroImportDefault;
   },
   GUILD_PRODUCTS_FETCH_SUCCESS: function handleFetchProductsSuccess(arg0) {
     let constants;
@@ -107,24 +125,39 @@ const obj2 = {
     ({ guildId, products } = arg0);
     closure_3[guildId] = obj.FETCHED;
     closure_5[guildId] = Date.now();
+    closure_6[guildId] = true;
     const item = products.forEach((id) => {
       const result = secondaryIndexMap.set(id.id, id);
       closure_1_4[id.id] = constants.FETCHED;
     });
+    metroImportDefault = metroImportDefault + 1;
+    closure_8[guildId] = metroImportDefault;
   },
   GUILD_PRODUCTS_FETCH_FAILURE: function handleFetchProductsFailure(guildId) {
-    closure_3[guildId.guildId] = obj.FETCHED;
+    guildId = guildId.guildId;
+    closure_3[guildId] = obj.FETCHED;
+    closure_6[guildId] = false;
   },
   GUILD_PRODUCT_CREATE: function handleCreateProduct(product) {
     product = product.product;
     const result = secondaryIndexMap.set(product.id, product);
+    metroImportDefault = metroImportDefault + 1;
+    closure_8[product.guild_id] = metroImportDefault;
   },
   GUILD_PRODUCT_UPDATE: function handleUpdateProduct(product) {
     product = product.product;
     const result = secondaryIndexMap.set(product.id, product);
+    metroImportDefault = metroImportDefault + 1;
+    closure_8[product.guild_id] = metroImportDefault;
   },
   GUILD_PRODUCT_DELETE: function handleDeleteProduct(productId) {
-    secondaryIndexMap.delete(productId.productId);
+    productId = productId.productId;
+    const value = secondaryIndexMap.get(productId);
+    secondaryIndexMap.delete(productId);
+    if (null != value) {
+      metroImportDefault = metroImportDefault + 1;
+      closure_8[value.guild_id] = metroImportDefault;
+    }
   },
   GUILD_PRODUCT_FETCH: function handleFetchGuildProduct(productId) {
     closure_4[productId.productId] = obj.FETCHING;
@@ -133,12 +166,19 @@ const obj2 = {
     product = product.product;
     closure_4[product.id] = obj.FETCHED;
     const result = secondaryIndexMap.set(product.id, product);
+    metroImportDefault = metroImportDefault + 1;
+    closure_8[product.guild_id] = metroImportDefault;
   },
   GUILD_PRODUCT_FETCH_FAILURE: function handleFetchProductFailure(productId) {
     productId = productId.productId;
     closure_4[productId] = obj.FETCHED;
     if (404 === productId.error.status) {
+      const value = secondaryIndexMap.get(productId);
       secondaryIndexMap.delete(productId);
+      if (null != value) {
+        metroImportDefault = metroImportDefault + 1;
+        closure_8[value.guild_id] = metroImportDefault;
+      }
     }
   }
 };

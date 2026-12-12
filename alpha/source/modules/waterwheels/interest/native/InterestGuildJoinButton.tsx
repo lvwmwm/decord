@@ -1,19 +1,19 @@
-// Module ID: 18558
-// Function ID: 18559
+// Module ID: 18598
+// Function ID: 18599
 // Name: InterestGuildJoinButton
-// Dependencies: [5, 32, 19, 17, 5093, 21, 5242, 575, 504, 6657, 5277, 8889, 18559, 1113, 2689, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 5095, 21, 5244, 575, 504, 6658, 5279, 8894, 18599, 1113, 2689, 5776, 2]
 // Exports: default
 
-// Module 18558 (InterestGuildJoinButton)
+// Module 18598 (InterestGuildJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import reactDefault from "react" /* 8889 */;
+import reactDefault from "react" /* 8894 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5093 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5095 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2;
@@ -64,7 +64,7 @@ export default function InterestGuildJoinButton(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -121,7 +121,7 @@ export default function InterestGuildJoinButton(guildId) {
             }
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp31) {
           closure_2 = tmp31;
           if (0 === c3) {
@@ -141,13 +141,13 @@ export default function InterestGuildJoinButton(guildId) {
   const items = [closure_7];
   const items1 = [guildId];
   let stateFromStores = obj.useStateFromStores(items, () => GuildMembershipStore.isMember(guildId), items1);
-  let obj2 = guildId(6657);
+  let obj2 = guildId(6658);
   const currentUserGuildJoinRequest = obj2.useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
-  const tmp7 = applicationStatus === guildId(5277).GuildJoinRequestApplicationStatuses.SUBMITTED;
+  const tmp7 = applicationStatus === guildId(5279).GuildJoinRequestApplicationStatuses.SUBMITTED;
   _slicedToArray = tmp7;
   [loading, closure_6] = loading.useState(false);
   closure_7 = reactDefault();

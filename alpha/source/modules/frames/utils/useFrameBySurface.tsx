@@ -1,11 +1,11 @@
-// Module ID: 14699
-// Function ID: 14700
+// Module ID: 14716
+// Function ID: 14717
 // Name: useFrameBySurface
-// Dependencies: [5436, 504, 2]
+// Dependencies: [5434, 504, 2]
 // Exports: default
 
-// Module 14699 (useFrameBySurface)
-import FramesStore from "FramesStore" /* 5436 */;
+// Module 14716 (useFrameBySurface)
+import FramesStore from "FramesStore" /* 5434 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

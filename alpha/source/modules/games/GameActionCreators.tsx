@@ -1,19 +1,19 @@
-// Module ID: 9375
-// Function ID: 9376
+// Module ID: 9380
+// Function ID: 9381
 // Name: GameActionCreators
-// Dependencies: [5, 2146, 1071, 1287, 572, 5085, 12, 2]
+// Dependencies: [5, 2146, 1071, 1287, 572, 5087, 12, 2]
 // Exports: fetchGamesWithSupplementalData
 
-// Module 9375 (GameActionCreators)
+// Module 9380 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Timers from "Timers" /* 5085 */;
+import Timers from "Timers" /* 5087 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameStore from "GameStore" /* 2146 */;
 import size from "module_2" /* 2 */;
 
-let c1, c2, closure_3;
+let c1;
 
 function requestGames() {
   return obj(...arguments);
@@ -33,7 +33,7 @@ let obj = function _requestGames() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -83,7 +83,7 @@ let obj = function _requestGames() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         if (0 === c3) {
@@ -99,78 +99,45 @@ let obj = function _requestGames() {
 };
 obj = function _fetchGamesWithSupplementalData() {
   obj = _asyncToGenerator(async (gameIds) => {
+    let c2;
+    let closure_3;
     let closure_1 = arg1;
     let c4 = 0;
     let c5 = 0;
     const iter = (async (arg0, value) => {
-      if (c5 === 2) {
-        c5 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp2 === 3) {
+      let flag;
+      if (1 === c4) {
         if (arg0 === 1) {
+          c5 = 3;
           throw value;
         } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "IconComponent", done: "IconComponent" };
-        }
-      } else {
-        try {
-          let flag;
-          c5 = 2;
-          if (0 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              return { value, done: true };
-            } else {
-              closure_3 = tmp3;
-              c2 = 0;
-              flag = closure_1;
-              if (closure_1 === undefined) {
-                flag = false;
-              }
-              c4 = 1;
-              c5 = 1;
-              return { value: "format", done: null };
-            }
-          } else {
-            if (1 === c4) {
-              if (arg0 === 1) {
-                c5 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c5 = 3;
-                return { value, done: true };
-              } else if (0 !== gameIds.length) {
-                const tmp5 = flag;
-                if (tmp5) {
-                  const obj6 = { type: "GAME_FETCH", gameIds, force: flag };
-                  const obj2 = closure_131_1(closure_131_2[4]);
-                  obj2.dispatch(obj6);
-                }
-                c4 = 2;
-                c5 = 1;
-                const obj7 = { value: closure_131_8.queue(gameIds), done: false };
-                return obj7;
-              }
-            } else if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              return { value, done: true };
-            }
-            c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
-          }
-        } catch (tmp17) {
           c5 = 3;
-          throw tmp17;
+          return { value, done: true };
+        } else if (0 !== gameIds.length) {
+          const tmp5 = flag;
+          if (tmp5) {
+            const obj6 = { type: "GAME_FETCH", gameIds, force: flag };
+            const obj2 = closure_131_1(closure_131_2[4]);
+            obj2.dispatch(obj6);
+          }
+          c4 = 2;
+          c5 = 1;
+          const obj7 = { value: closure_131_8.queue(gameIds), done: false };
+          return obj7;
         }
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 3;
+        return { value, done: true };
       }
+      await "JSON";
+      flag = closure_1;
+      if (closure_1 === undefined) {
+        flag = false;
+      }
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -193,7 +160,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -223,7 +190,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp9) {
       c1 = 3;

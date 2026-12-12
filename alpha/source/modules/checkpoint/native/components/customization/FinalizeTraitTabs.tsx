@@ -1,22 +1,22 @@
-// Module ID: 12936
-// Function ID: 12937
+// Module ID: 12951
+// Function ID: 12952
 // Name: FinalizeTraitTabs
-// Dependencies: [19, 17, 5243, 6173, 21, 575, 5671, 12937, 2125, 5242, 1381, 1113, 12870, 5762, 6541, 504, 5753, 12875, 3599, 12938, 2]
+// Dependencies: [19, 17, 5245, 6173, 21, 575, 5671, 12952, 2125, 5244, 1381, 1113, 12885, 5762, 6541, 504, 5753, 12890, 3599, 12953, 2]
 // Exports: FinalizeTraitTabs
 
-// Module 12936 (FinalizeTraitTabs)
+// Module 12951 (FinalizeTraitTabs)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import CheckpointPressable from "CheckpointPressable" /* 12870 */;
-import showNitroLockedToastDefault from "showNitroLockedToast" /* 12875 */;
+import CheckpointPressable from "CheckpointPressable" /* 12885 */;
+import showNitroLockedToastDefault from "showNitroLockedToast" /* 12890 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointPressableDefault = CheckpointPressable;
@@ -358,7 +358,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
           if (tmp3) {
             const obj = { selectedOption: activeCustomizationOption, onSelectOption: dependencyMap };
             const obj2 = ActionSheetActionCreatorsDefault;
-            obj2.openLazy(asyncRequire(12937, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
+            obj2.openLazy(asyncRequire(12952, dependencyMap.paths), "CheckpointFinalizeTraitPicker", obj);
           } else if (null != moreTabOption) {
             dependencyMap(tmp4);
           }
@@ -368,7 +368,7 @@ export function FinalizeTraitTabs(activeCustomizationOption) {
     onLayout(nativeEvent) {
       handleTabLayout("more", nativeEvent);
     },
-    trailing: str(tmp2(12938).ChevronSmallDownIcon, { color: token, size: "xs" })
+    trailing: str(tmp2(12953).ChevronSmallDownIcon, { color: token, size: "xs" })
   };
   const tmp20 = ref2;
   if (null != customizationOptionName) {

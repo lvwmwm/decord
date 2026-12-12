@@ -1,28 +1,28 @@
-// Module ID: 11958
-// Function ID: 11959
+// Module ID: 11974
+// Function ID: 11975
 // Name: GuildRoleConnectionsScreen
-// Dependencies: [32, 19, 17, 1408, 502, 5154, 5148, 1071, 21, 5242, 575, 1188, 6050, 504, 1258, 5621, 6634, 5671, 11959, 2125, 11948, 11956, 7477, 1416, 5249, 5762, 1113, 2195, 11954, 7714, 11960, 2]
+// Dependencies: [32, 19, 17, 1408, 502, 5156, 5150, 1071, 21, 5244, 575, 1188, 6050, 504, 1258, 5621, 6635, 5671, 11975, 2125, 11964, 11972, 7478, 1416, 5251, 5762, 1113, 2195, 11970, 7715, 11976, 2]
 // Exports: default
 
-// Module 11958 (GuildRoleConnectionsScreen)
+// Module 11974 (GuildRoleConnectionsScreen)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11956 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11972 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, id, role, set;
@@ -228,12 +228,12 @@ export default function GuildRoleConnectionsScreen(guildId) {
                       const result = obj2.unassignGuildRoleConnection(closure_1, id.id);
                     }
                 };
-                const tmp22 = asyncRequire(11959, dependencyMap.paths);
+                const tmp22 = asyncRequire(11975, dependencyMap.paths);
                 openLazy2(tmp22, "LeaveConnectionRoleActionSheet-" + role.id, obj2);
               } else {
                 const openLazy = ActionSheetActionCreatorsDefault.openLazy;
                 ActionSheetActionCreatorsDefault;
-                const tmp10 = asyncRequire(11948, dependencyMap.paths);
+                const tmp10 = asyncRequire(11964, dependencyMap.paths);
                 let obj = GuildRoleConnectionsModalActionCreators;
                 const obj3 = { role, guildId, onCloseModal };
                 openLazy(tmp10, obj.makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id), obj3);

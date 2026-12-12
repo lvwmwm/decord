@@ -1,28 +1,28 @@
-// Module ID: 18432
-// Function ID: 18433
+// Module ID: 18472
+// Function ID: 18473
 // Name: ChannelsUnreadBars
-// Dependencies: [32, 19, 17, 5243, 5176, 5091, 9087, 5434, 6100, 5799, 6101, 21, 5242, 9790, 5783, 7442, 17210, 551, 558, 504, 1659, 1712, 18387, 7325, 5673, 5674, 18433, 2]
+// Dependencies: [32, 19, 17, 5245, 5178, 5093, 9092, 5432, 6100, 5799, 6101, 21, 5244, 9796, 5783, 7443, 17241, 551, 558, 504, 1659, 1712, 18425, 7326, 5673, 5674, 18473, 2]
 
-// Module 18432 (ChannelsUnreadBars)
+// Module 18472 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
 import useFontScale from "useFontScale" /* 5783 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import FastList from "FastList" /* 7442 */;
-import ChannelListState from "ChannelListState" /* 9790 */;
+import FastList from "FastList" /* 7443 */;
+import ChannelListState from "ChannelListState" /* 9796 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -147,7 +147,7 @@ function findNearestUnreadItem(fastList, guildChannels, headerHeight, youBarTota
             if (-1 === section) {
               ({ section, item } = tmp13);
             }
-            if (tmp13.type !== tmp72(7442).FastListItemTypes.ITEM) {
+            if (tmp13.type !== tmp72(7443).FastListItemTypes.ITEM) {
               tmp9 = item10031;
             } else if (shouldSkipSection(tmp13.section)) {
               continue;

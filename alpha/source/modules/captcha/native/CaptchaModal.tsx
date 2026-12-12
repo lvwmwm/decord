@@ -1,25 +1,25 @@
-// Module ID: 20239
-// Function ID: 20240
+// Module ID: 20286
+// Function ID: 20287
 // Name: CaptchaModal
-// Dependencies: [19, 17, 18188, 18189, 21, 5242, 7324, 1507, 20240, 7652, 5761, 20241, 5762, 1113, 5776, 5996, 20245, 18195, 2]
+// Dependencies: [19, 17, 18226, 18227, 21, 5244, 7325, 1507, 20287, 7653, 5761, 20288, 5762, 1113, 5776, 5996, 20292, 18233, 2]
 // Exports: default
 
-// Module 20239 (CaptchaModal)
+// Module 20286 (CaptchaModal)
 import intl4 from "intl" /* 1113 */;
 import Link from "Link" /* 1507 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18188 */;
-import RegistrationUtils from "RegistrationUtils" /* 18195 */;
-import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20241 */;
-import CaptchaUtilsDefault from "CaptchaUtils" /* 20245 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18226 */;
+import RegistrationUtils from "RegistrationUtils" /* 18233 */;
+import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20288 */;
+import CaptchaUtilsDefault from "CaptchaUtils" /* 20292 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RegistrationConstants from "RegistrationConstants" /* 18189 */;
+import RegistrationConstants from "RegistrationConstants" /* 18227 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -57,7 +57,7 @@ export default function CaptchaModal(arg0) {
   ({ onCaptchaVerify: require, onReject } = arg0);
   ({ close: dependencyMap, sitekey: react, captchaService: closure_4, headerText, bodyText, rqdata: closure_5, rqtoken: closure_6, userflow: closure_7 } = arg0);
   let tmp = dependencyMap;
-  const tmp2 = closure_11(onReject(7324)());
+  const tmp2 = closure_11(onReject(7325)());
   let obj = Link;
   navigation = obj.useNavigation();
   const items = [navigation];
@@ -79,7 +79,7 @@ export default function CaptchaModal(arg0) {
     }
     return str;
   }, items);
-  let closure_9 = onReject(20240)({ onReject, analyticsType: memo });
+  let closure_9 = onReject(20287)({ onReject, analyticsType: memo });
   const effect = react.useEffect(() => {
     closure_4.dismiss();
   }, []);

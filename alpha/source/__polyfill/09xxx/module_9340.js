@@ -1,201 +1,490 @@
 // Module ID: 9340
 // Function ID: 9341
-// Dependencies: [41, 42, 93, 95, 98, 9335, 9341]
+// Dependencies: [41, 42, 5, 9341, 9342]
+// Exports: asyncLoop, byteSwap, byteSwap32, bytesToHex, checkOpts, concatBytes, createView, hexToBytes, isBytes, nextTick, randomBytes, rotl, rotr, toBytes, u32, u8, utf8ToBytes, wrapConstructor, wrapConstructorWithOpts, wrapXOFConstructorWithOpts
 
 // Module 9340
-import _mod9335 from "module_9335" /* 9335 */;
 import _mod9341 from "module_9341" /* 9341 */;
+import _mod9342 from "module_9342" /* 9342 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+const require = globalThis.__r;
+let c0, c5, c6;
 
-    }));
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
-  }
-}
-const uint32Array = new Uint32Array([1116352408, 1899447441, 3049323471, 3921009573, 961987163, 1508970993, 2453635748, 2870763221, 3624381080, 310598401, 607225278, 1426881987, 1925078388, 2162078206, 2614888103, 3248222580, 3835390401, 4022224774, 264347078, 604807628, 770255983, 1249150122, 1555081692, 1996064986, 2554220882, 2821834349, 2952996808, 3210313671, 3336571891, 3584528711, 113926993, 338241895, 666307205, 773529912, 1294757372, 1396182291, 1695183700, 1986661051, 2177026350, 2456956037, 2730485921, 2820302411, 3259730800, 3345764771, 3516065817, 3600352804, 4094571909, 275423344, 430227734, 506948616, 659060556, 883997877, 958139571, 1322822218, 1537002063, 1747873779, 1955562222, 2024104815, 2227730452, 2361852424, 2428436474, 2756734187, 3204031479, 3329325298]);
-const uint32Array1 = new Uint32Array([1779033703, 3144134277, 1013904242, 2773480762, 1359893119, 2600822924, 528734635, 1541459225]);
-const uint32Array2 = new Uint32Array(64);
-class SHA256 {
-  constructor() {
-    let constructResult;
-    const self = this;
-    _classCallCheck(this, SHA256);
-    const items = [64, 32, 8, false];
-    const obj = _getPrototypeOf(SHA256);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = c3;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, items, tmp2(self).constructor);
+let obj = function _asyncLoop() {
+  obj = _asyncToGenerator(async (arg0, value, arg2) => {
+    let closure_0 = arg0;
+    let closure_1 = value;
+    let closure_2 = arg2;
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp2 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
     } else {
-      constructResult = obj.apply(self, items);
+      try {
+        let closure_3;
+        let closure_4;
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let c4 = 1;
+            let c3 = 1;
+            closure_5 = undefined;
+            const _Date2 = Date;
+            closure_3 = Date.now();
+            closure_4 = 0;
+            if (closure_4 < closure_0) {
+              closure_2(closure_4);
+              const _Date = Date;
+              closure_5 = Date.now() - closure_3;
+              const tmp14 = closure_5 >= 0 && closure_5 < closure_1;
+              if (!tmp14) {
+                c5 = 1;
+                c6 = 1;
+                const obj4 = { value: closure_132_1.nextTick(), done: false };
+                return obj4;
+              }
+            }
+            c6 = 3;
+            return { value: "JSON", done: "JSON" };
+          }
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          obj = { value, done: true };
+          return obj;
+        } else {
+          closure_3 = closure_3 + closure_5;
+        }
+        closure_4 = closure_4 + 1;
+      } catch (tmp24) {
+        c6 = 3;
+        throw tmp24;
+      }
     }
-    const tmp3Result = tmp3(self, constructResult);
-    tmp3Result.A = uint32Array1[0] | 0;
-    tmp3Result.B = uint32Array1[1] | 0;
-    tmp3Result.C = uint32Array1[2] | 0;
-    tmp3Result.D = uint32Array1[3] | 0;
-    tmp3Result.E = uint32Array1[4] | 0;
-    tmp3Result.F = uint32Array1[5] | 0;
-    tmp3Result.G = uint32Array1[6] | 0;
-    tmp3Result.H = uint32Array1[7] | 0;
-    return tmp3Result;
+  });
+  return obj(...arguments);
+};
+let uint32Array = new Uint32Array([287454020]);
+let uint8Array = new Uint8Array(uint32Array.buffer);
+let closure_5 = Array.from({ length: 256 }, (arg0, arg1) => {
+  const str = require("checkEnv");
+  return str.padStart(2, "0");
+});
+const _0 = { _0: 48, _9: 57, _A: 65, _F: 70, _a: 97, _f: 102 };
+let closure_0 = _asyncToGenerator(async (arg0, value) => {
+  if (c0 === 2) {
+    c0 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp2 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c0 = 2;
+      if (arg0 === 1) {
+        c0 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c0 = 3;
+        obj = { value, done: true };
+        return obj;
+      } else {
+        c0 = 3;
+        return { value: "JSON", done: "JSON" };
+      }
+    } catch (tmp3) {
+      c0 = 3;
+      throw tmp3;
+    }
+  }
+});
+class Hash {
+  constructor() {
+    _classCallCheck(this, Hash);
   }
 }
-_inherits(SHA256, _mod9341.HashMD);
 const entry = {
-  key: "get",
-  value: function get() {
-    const items = [, , , , , , , ];
-    ({ A: arr[0], B: arr[1], C: arr[2], D: arr[3], E: arr[4], F: arr[5], G: arr[6], H: arr[7] } = this);
-    return items;
+  key: "clone",
+  value: function clone() {
+    return this._cloneInto();
   }
 };
-let items = [
-  entry,
-  {
-    key: "set",
-    value: function set(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7) {
+let items = [entry];
+const toString = {}.toString;
+const Hash_export = _createClass(Hash, items);
 
-    }
-  },
-  {
-    key: "process",
-    value: function process(getUint32, arg1) {
-      let A;
-      let B;
-      let C;
-      let D;
-      let E;
-      let F;
-      let G;
-      let H;
-      let num2;
-      let tmp22;
-      let tmp23;
-      let tmp24;
-      let tmp25;
-      let tmp26;
-      let tmp27;
-      let tmp28;
-      let tmp29;
-      let sum = arg1;
-      let num = 0;
-      do {
-        uint32Array2[num] = getUint32.getUint32(sum, false);
-        num = num + 1;
-        sum = sum + 4;
-        num2 = 16;
-      } while (num < 16);
-      do {
-        let tmp4 = uint32Array2[num2 - 15];
-        let tmp5 = uint32Array2[num2 - 2];
-        let rotrResult = _mod9335.rotr(tmp4, 7);
-        let tmp9 = rotrResult ^ _mod9335.rotr(tmp4, 18) ^ tmp4 >>> 3;
-        let rotrResult1 = _mod9335.rotr(tmp5, 17);
-        uint32Array2[num2] = (rotrResult1 ^ _mod9335.rotr(tmp5, 19) ^ tmp5 >>> 10) + uint32Array2[num2 - 7] + tmp9 + uint32Array2[num2 - 16] | 0;
-        num2 = num2 + 1;
-      } while (num2 < 64);
-      const self = this;
-      ({ A, B, C, D, E, F, G, H } = this);
-      let num3 = 0;
-      do {
-        let rotrResult2 = _mod9335.rotr(E, 6);
-        let tmp14 = rotrResult2 ^ _mod9335.rotr(E, 11);
-        let sum1 = H + (tmp14 ^ _mod9335.rotr(E, 25));
-        let tmp18 = sum1 + _mod9341.Chi(E, F, G) + uint32Array[num3] + uint32Array2[num3] | 0;
-        let rotrResult3 = _mod9335.rotr(A, 2);
-        let tmp20 = rotrResult3 ^ _mod9335.rotr(A, 13);
-        let tmp21 = tmp20 ^ _mod9335.rotr(A, 22);
-        tmp22 = D + tmp18 | 0;
-        tmp23 = tmp18 + (tmp21 + _mod9341.Maj(A, B, C) | 0) | 0;
-        num3 = num3 + 1;
-        H = G;
-        tmp24 = G;
-        G = F;
-        tmp25 = F;
-        F = E;
-        tmp26 = E;
-        E = tmp22;
-        D = C;
-        tmp27 = C;
-        C = B;
-        tmp28 = B;
-        B = A;
-        tmp29 = A;
-        A = tmp23;
-      } while (num3 < 64);
-      const result = self.set(tmp23 + self.A | 0, tmp29 + self.B | 0, tmp28 + self.C | 0, tmp27 + self.D | 0, tmp22 + self.E | 0, tmp26 + self.F | 0, tmp25 + self.G | 0, tmp24 + self.H | 0);
-    }
-  },
-  {
-    key: "roundClean",
-    value: function roundClean() {
-      uint32Array2.fill(0);
-    }
-  },
-  {
-    key: "destroy",
-    value: function destroy() {
-      const result = this.set(0, 0, 0, 0, 0, 0, 0, 0);
-      const buffer = this.buffer;
-      buffer.fill(0);
-    }
+export function isBytes(obj) {
+  let tmp = obj instanceof Uint8Array;
+  if (!tmp) {
+    tmp = null != obj && typeof obj === "object" && "Uint8Array" === obj.constructor.name;
+    const tmp3 = null != obj && typeof obj === "object" && "Uint8Array" === obj.constructor.name;
   }
-];
-const _moduleResult = _createClass(SHA256, items);
-let c9 = _moduleResult;
-class SHA224 {
-  constructor() {
-    let constructResult;
-    const self = this;
-    _classCallCheck(this, SHA224);
-    const obj = _getPrototypeOf(SHA224);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = c3;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, undefined);
-    }
-    const tmp3Result = tmp3(self, constructResult);
-    tmp3Result.A = -1056596264;
-    tmp3Result.B = 914150663;
-    tmp3Result.C = 812702999;
-    tmp3Result.D = -150054599;
-    tmp3Result.E = -4191439;
-    tmp3Result.F = 1750603025;
-    tmp3Result.G = 1694076839;
-    tmp3Result.H = -1090891868;
-    tmp3Result.outputLen = 28;
-    return tmp3Result;
+  return tmp;
+}
+export function byteSwap32(arg0) {
+  let length;
+  let num = 0;
+  if (0 < arg0.length) {
+    do {
+      arg0[num] = exports.byteSwap(arg0[num]);
+      num = num + 1;
+      length = arg0.length;
+    } while (num < length);
   }
 }
-_inherits(SHA224, _moduleResult);
-let closure_10 = _createClass(SHA224);
-const SHA256_export = _moduleResult;
-
-export { SHA256_export as SHA256 };
-export const sha256 = _mod9335.wrapConstructor(() => {
-  const tmp = new c9();
-  return tmp;
-});
-export const sha224 = _mod9335.wrapConstructor(() => {
-  const tmp = new closure_10();
-  return tmp;
-});
+export function bytesToHex(arg0) {
+  let length;
+  _mod9341.bytes(arg0);
+  let num = 0;
+  let str = "";
+  let str2 = "";
+  if (0 < arg0.length) {
+    do {
+      str = `${closure_5[arg0[num]]}`;
+      num = num + 1;
+      str2 = str;
+      length = arg0.length;
+    } while (num < length);
+  }
+  return str2;
+}
+export function hexToBytes(str) {
+  let sum;
+  if (typeof str !== "string") {
+    const _Error3 = Error;
+    const self7 = this;
+    const self8 = this;
+    const error = new Error("hex string expected, got " + typeof str);
+    throw error;
+  } else {
+    const result = length / 2;
+    if (str.length % 2) {
+      const _Error2 = Error;
+      const self5 = this;
+      const self6 = this;
+      const error1 = new Error("padded hex string expected, got unpadded hex of length " + length);
+      throw error1;
+    } else {
+      const _Uint8Array = Uint8Array;
+      const self = this;
+      const self2 = this;
+      const uint8Array = new Uint8Array(result);
+      let num = 0;
+      let num5 = 0;
+      if (0 < result) {
+        while (true) {
+          let diff;
+          let charCodeAtResult = str.charCodeAt(num);
+          let tmp5 = _0;
+          if (charCodeAtResult >= _0._0) {
+            if (charCodeAtResult <= tmp5._9) {
+              let diff1;
+              diff = charCodeAtResult - tmp5._0;
+              sum = num + 1;
+              let charCodeAtResult1 = str.charCodeAt(sum);
+              if (charCodeAtResult1 >= tmp5._0) {
+                if (charCodeAtResult1 <= tmp5._9) {
+                  diff1 = charCodeAtResult1 - tmp5._0;
+                  if (undefined === diff) {
+                    break;
+                  } else if (undefined === diff1) {
+                    break;
+                  } else {
+                    uint8Array[num5] = 16 * diff + diff1;
+                    num5 = num5 + 1;
+                    num = num + 2;
+                  }
+                }
+              }
+              if (charCodeAtResult1 >= tmp5._A) {
+                if (charCodeAtResult1 <= tmp5._F) {
+                  diff1 = charCodeAtResult1 - (tmp5._A - 10);
+                }
+              }
+              if (charCodeAtResult1 >= tmp5._a) {
+                if (charCodeAtResult1 <= tmp5._f) {
+                  diff1 = charCodeAtResult1 - (tmp5._a - 10);
+                }
+              }
+            }
+          }
+          if (charCodeAtResult >= tmp5._A) {
+            if (charCodeAtResult <= tmp5._F) {
+              diff = charCodeAtResult - (tmp5._A - 10);
+            }
+          }
+          if (charCodeAtResult >= tmp5._a) {
+            if (charCodeAtResult <= tmp5._f) {
+              diff = charCodeAtResult - (tmp5._a - 10);
+            }
+          }
+        }
+        const _Error = Error;
+        const self3 = this;
+        const self4 = this;
+        const error2 = new Error("hex string expected, got non-hex character \"" + (str[num] + str[sum]) + "\" at index " + num);
+        throw error2;
+      }
+      return uint8Array;
+    }
+  }
+}
+export function asyncLoop(arg0, arg1, arg2) {
+  return obj(...arguments);
+}
+export function utf8ToBytes(str) {
+  if (typeof str !== "string") {
+    const _Error = Error;
+    const self = this;
+    const self2 = this;
+    const error = new Error("utf8ToBytes expected string, got " + typeof str);
+    throw error;
+  } else {
+    const _Uint8Array = Uint8Array;
+    const _TextEncoder = TextEncoder;
+    const self3 = this;
+    const self4 = this;
+    const encoder = new TextEncoder();
+    const self5 = this;
+    const self6 = this;
+    const uint8Array = new Uint8Array(encoder.encode(str));
+    return uint8Array;
+  }
+}
+export function toBytes(str) {
+  let uint8Array = str;
+  if (typeof str === "string") {
+    if (typeof str !== "string") {
+      const _Error = Error;
+      const self = this;
+      const self2 = this;
+      const error = new Error("utf8ToBytes expected string, got " + typeof str);
+      throw error;
+    } else {
+      const _Uint8Array = Uint8Array;
+      const _TextEncoder = TextEncoder;
+      const self3 = this;
+      const self4 = this;
+      const encoder = new TextEncoder();
+      const self5 = this;
+      const self6 = this;
+      uint8Array = new Uint8Array(encoder.encode(str));
+    }
+  }
+  _mod9341.bytes(uint8Array);
+  return uint8Array;
+}
+export function concatBytes() {
+  let length;
+  let length2;
+  const items = [...arguments];
+  let num = 0;
+  let num2 = 0;
+  let num3 = 0;
+  if (0 < items.length) {
+    do {
+      let arr2 = items[num];
+      let bytesResult = _mod9341.bytes(arr2);
+      num2 = num2 + arr2.length;
+      num = num + 1;
+      num3 = num2;
+      length = items.length;
+    } while (num < length);
+  }
+  const uint8Array = new Uint8Array(num3);
+  let num4 = 0;
+  let num5 = 0;
+  if (0 < items.length) {
+    do {
+      let arr3 = items[num5];
+      let result = uint8Array.set(arr3, num4);
+      num4 = num4 + arr3.length;
+      num5 = num5 + 1;
+      length2 = items.length;
+    } while (num5 < length2);
+  }
+  return uint8Array;
+}
+export function checkOpts(arg0, arg1) {
+  if (undefined !== arg1) {
+    if ("[object Object]" !== toString.call(arg1)) {
+      const _Error = Error;
+      const self = this;
+      const self2 = this;
+      const error = new Error("Options should be object or undefined");
+      throw error;
+    }
+  }
+  return Object.assign(arg0, arg1);
+}
+export function wrapConstructor(fn) {
+  let closure_0 = fn;
+  function hashC(str) {
+    let uint8Array = str;
+    const update = fn().update;
+    fn();
+    if (typeof str === "string") {
+      if (typeof str !== "string") {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error("utf8ToBytes expected string, got " + typeof str);
+        throw error;
+      } else {
+        const _Uint8Array = Uint8Array;
+        const _TextEncoder = TextEncoder;
+        const self3 = this;
+        const self4 = this;
+        const encoder = new TextEncoder();
+        const self5 = this;
+        const self6 = this;
+        uint8Array = new Uint8Array(encoder.encode(str));
+      }
+    }
+    _mod9341.bytes(uint8Array);
+    const updateResult = update(uint8Array);
+    return updateResult.digest();
+  }
+  const tmp = fn();
+  ({ outputLen: hashC.outputLen, blockLen: hashC.blockLen } = tmp);
+  hashC.create = () => fn();
+  return hashC;
+}
+export function wrapConstructorWithOpts(fn) {
+  let closure_0 = fn;
+  function hashC(str, arg1) {
+    let uint8Array = str;
+    const update = fn(arg1).update;
+    fn(arg1);
+    if (typeof str === "string") {
+      if (typeof str !== "string") {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error("utf8ToBytes expected string, got " + typeof str);
+        throw error;
+      } else {
+        const _Uint8Array = Uint8Array;
+        const _TextEncoder = TextEncoder;
+        const self3 = this;
+        const self4 = this;
+        const encoder = new TextEncoder();
+        const self5 = this;
+        const self6 = this;
+        uint8Array = new Uint8Array(encoder.encode(str));
+      }
+    }
+    _mod9341.bytes(uint8Array);
+    const updateResult = update(uint8Array);
+    return updateResult.digest();
+  }
+  const tmp = fn({});
+  ({ outputLen: hashC.outputLen, blockLen: hashC.blockLen } = tmp);
+  hashC.create = (arg0) => fn(arg0);
+  return hashC;
+}
+export function wrapXOFConstructorWithOpts(fn) {
+  let closure_0 = fn;
+  function hashC(str, arg1) {
+    let uint8Array = str;
+    const update = fn(arg1).update;
+    fn(arg1);
+    if (typeof str === "string") {
+      if (typeof str !== "string") {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error("utf8ToBytes expected string, got " + typeof str);
+        throw error;
+      } else {
+        const _Uint8Array = Uint8Array;
+        const _TextEncoder = TextEncoder;
+        const self3 = this;
+        const self4 = this;
+        const encoder = new TextEncoder();
+        const self5 = this;
+        const self6 = this;
+        uint8Array = new Uint8Array(encoder.encode(str));
+      }
+    }
+    _mod9341.bytes(uint8Array);
+    const updateResult = update(uint8Array);
+    return updateResult.digest();
+  }
+  const tmp = fn({});
+  ({ outputLen: hashC.outputLen, blockLen: hashC.blockLen } = tmp);
+  hashC.create = (arg0) => fn(arg0);
+  return hashC;
+}
+export function randomBytes() {
+  let num = arg0;
+  if (arg0 === undefined) {
+    num = 32;
+  }
+  if (_mod9342.crypto) {
+    if (typeof _mod9342.crypto.getRandomValues === "function") {
+      const _crypto2 = tmp(9342).crypto;
+      const _Uint8Array = Uint8Array;
+      const self = this;
+      const self2 = this;
+      const getRandomValues = _crypto2.getRandomValues;
+      const uint8Array = new Uint8Array(num);
+      return getRandomValues(uint8Array);
+    }
+  }
+  if (_mod9342.crypto) {
+    if (typeof _mod9342.crypto.randomBytes === "function") {
+      const _crypto = tmp(9342).crypto;
+      return _crypto.randomBytes(num);
+    }
+  }
+  const error = new Error("crypto.getRandomValues must be defined");
+  throw error;
+}
+export const u8 = (buffer) => {
+  const uint8Array = new Uint8Array(buffer.buffer, buffer.byteOffset, buffer.byteLength);
+  return uint8Array;
+};
+export const u32 = (buffer) => {
+  const uint32Array = new Uint32Array(buffer.buffer, buffer.byteOffset, Math.floor(buffer.byteLength / 4));
+  return uint32Array;
+};
+export const createView = (buffer) => {
+  const dataView = new DataView(buffer.buffer, buffer.byteOffset, buffer.byteLength);
+  return dataView;
+};
+export const rotr = (arg0, arg1) => arg0 << 32 - arg1 | arg0 >>> arg1;
+export const rotl = (arg0, arg1) => arg0 << arg1 | arg0 >>> 32 - arg1 >>> 0;
+export const isLE = 68 === uint8Array[0];
+export const byteSwap = (arg0) => arg0 << 24 & 4278190080 | arg0 << 8 & 16711680 | arg0 >>> 8 & 65280 | arg0 >>> 24 & 255;
+export const byteSwapIfBE = exports.isLE ? ((arg0) => arg0) : ((arg0) => exports.byteSwap(arg0));
+export function nextTick() {
+  return closure_0(...arguments);
+}
+export { Hash_export as Hash };

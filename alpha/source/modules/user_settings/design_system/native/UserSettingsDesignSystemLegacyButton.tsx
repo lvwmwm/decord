@@ -1,20 +1,20 @@
-// Module ID: 17948
-// Function ID: 17949
+// Module ID: 17986
+// Function ID: 17987
 // Name: UserSettingsDesignSystemLegacyButton
-// Dependencies: [19, 17, 21, 1188, 5762, 5776, 5242, 575, 5761, 8247, 2]
+// Dependencies: [19, 17, 21, 1188, 5762, 5776, 5244, 575, 5761, 8252, 2]
 // Exports: default
 
-// Module 17948 (UserSettingsDesignSystemLegacyButton)
+// Module 17986 (UserSettingsDesignSystemLegacyButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import _mod8247 from "module_8247" /* 8247 */;
+import _mod8252 from "module_8252" /* 8252 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -326,7 +326,7 @@ export default function UserSettingsDesignSystemLegacyButton() {
         return closure_1_5(closure_1_8, obj, index);
       })
     };
-    const FormSection = _mod8247.FormSection;
+    const FormSection = _mod8252.FormSection;
     return closure_1_5(FormSection, obj, "cmp-" + tmp);
   });
   const obj4 = { spacing: 4, style: tmp.header, children: items2 };
@@ -345,7 +345,7 @@ export default function UserSettingsDesignSystemLegacyButton() {
         return closure_1_5(closure_1_9, obj, index);
       })
     };
-    const FormSection = _mod8247.FormSection;
+    const FormSection = _mod8252.FormSection;
     return closure_1_5(FormSection, obj, tmp);
   });
   return React3(React2, obj2);

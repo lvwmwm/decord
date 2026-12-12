@@ -1,26 +1,26 @@
-// Module ID: 15857
-// Function ID: 15858
+// Module ID: 15884
+// Function ID: 15885
 // Name: GameDiversityTier10LargeBadge
-// Dependencies: [19, 21, 15858, 15859, 15860, 6956, 5958, 2]
+// Dependencies: [19, 21, 15885, 15886, 15887, 6957, 5958, 2]
 // Exports: GameDiversityTier10LargeBadge
 
-// Module 15857 (GameDiversityTier10LargeBadge)
+// Module 15884 (GameDiversityTier10LargeBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6956 */;
-import _modDef15858 from "module_15858" /* 15858 */;
-import _modDef15859 from "module_15859" /* 15859 */;
-import _modDef15860 from "module_15860" /* 15860 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef15885 from "module_15885" /* 15885 */;
+import _modDef15886 from "module_15886" /* 15886 */;
+import _modDef15887 from "module_15887" /* 15887 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef15858 };
+let obj2 = { uri: _modDef15885 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef15859 };
+let obj3 = { uri: _modDef15886 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef15860 };
-({ uri: _modDef15860 });
+obj[3] = { uri: _modDef15887 };
+({ uri: _modDef15887 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GameDiversityTier10LargeBadge.native.tsx");
 

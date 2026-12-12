@@ -1,21 +1,22 @@
-// Module ID: 9628
-// Function ID: 9629
+// Module ID: 9633
+// Function ID: 9634
 // Name: PromotionsHooks
-// Dependencies: [19, 1389, 9629, 1391, 504, 9691, 2180, 9692, 2]
-// Exports: useHasActiveBogoPromotion, useIsInPromotion, useOutboundPromotions, useUnseenOutboundPromotions
+// Dependencies: [19, 1389, 9634, 1391, 504, 9697, 2180, 9698, 2]
+// Exports: useHasActiveBogoPromotion, useOutboundPromotions, useUnseenOutboundPromotions
 
-// Module 9628 (PromotionsHooks)
+// Module 9633 (PromotionsHooks)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PromotionUtils from "PromotionUtils" /* 9691 */;
-import PromotionsActionCreatorsDefault from "PromotionsActionCreators" /* 9692 */;
+import PromotionUtils from "PromotionUtils" /* 9697 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9698 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import PromotionsStore from "PromotionsStore" /* 9629 */;
+import PromotionsStore from "PromotionsStore" /* 9634 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, importDefault, promotion, set;
+const PromotionsActionCreatorsDefault = PromotionsActionCreators;
+let importDefault, promotion, set;
 
 function useEligibleActiveOutboundPromotions(arg0) {
   let obj = arg0;
@@ -53,7 +54,7 @@ function useEligibleActiveOutboundPromotions(arg0) {
         let result1 = obj.shouldShowOutboundPromotionOnPlatform(id);
         const tmp2 = require;
         if (result1) {
-          const tmp2Result = tmp2(9691);
+          const tmp2Result = tmp2(9697);
           const result = tmp2Result.isDedicatedSurfacePromotion(id);
           flag = !result;
           if (flag) {
@@ -186,16 +187,9 @@ export function useUnseenOutboundPromotions() {
     return obj.shouldShowOutboundPromotionOnPlatform(item);
   });
 }
-export function useIsInPromotion(arg0) {
-  let closure_0;
-  _require = arg0;
-  const items = [PromotionsStore];
-  const obj = require("get initialized");
-  return obj.useStateFromStores(items, () => PromotionsStore.hasPromotion(closure_0));
-}
 export function useHasActiveBogoPromotion() {
   const effect = react.useEffect(() => {
-    const obj = require("PromotionsActionCreators");
+    const obj = PromotionsActionCreators;
     const result = obj.maybeFetchActivePromotions();
   }, []);
   let obj = get_initialized;

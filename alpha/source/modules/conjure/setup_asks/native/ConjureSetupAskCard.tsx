@@ -1,20 +1,20 @@
-// Module ID: 19290
-// Function ID: 19291
+// Module ID: 19337
+// Function ID: 19338
 // Name: ConjureSetupAskCard
-// Dependencies: [5, 19, 17, 5243, 21, 5242, 575, 19291, 504, 1659, 5773, 5779, 15508, 7338, 19090, 5762, 7682, 5776, 1113, 19292, 19091, 19099, 19092, 4381, 2]
+// Dependencies: [5, 19, 17, 5245, 21, 5244, 575, 19338, 504, 1659, 5773, 5779, 15530, 7339, 19132, 5762, 7683, 5776, 1113, 19339, 19133, 19141, 19134, 4381, 2]
 // Exports: default
 
-// Module 19290 (ConjureSetupAskCard)
+// Module 19337 (ConjureSetupAskCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import springPresets from "springPresets" /* 5779 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19292 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19339 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ function InlineSettingsForm(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -75,7 +75,7 @@ function InlineSettingsForm(projectId) {
             return obj;
           }
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp4) {
           c0 = 3;
           throw tmp4;
@@ -86,7 +86,7 @@ function InlineSettingsForm(projectId) {
   };
   ({ onSaved, onInputFocusChange } = projectId);
   obj = { projectId: projectId.projectId, scopeKeys: projectId.form.request.keys, notifyAgent: true, onSaved, isPreview: true, onInputFocusChange };
-  const tmp = obj(19092)(obj);
+  const tmp = obj(19134)(obj);
   _require = tmp;
   const obj2 = { children: items };
   items = [tmp.fields, ];

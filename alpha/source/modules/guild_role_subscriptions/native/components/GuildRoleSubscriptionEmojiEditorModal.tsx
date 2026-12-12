@@ -1,10 +1,10 @@
-// Module ID: 20911
-// Function ID: 20912
+// Module ID: 20956
+// Function ID: 20957
 // Name: GuildRoleSubscriptionEmojiEditorModal
-// Dependencies: [5, 32, 19, 17, 5197, 21, 5242, 575, 20903, 504, 5958, 1416, 20909, 1113, 5669, 5794, 6855, 20899, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 5199, 21, 5244, 575, 20948, 504, 5958, 1416, 20954, 1113, 5669, 5794, 6856, 20944, 5762, 2]
 // Exports: default
 
-// Module 20911 (GuildRoleSubscriptionEmojiEditorModal)
+// Module 20956 (GuildRoleSubscriptionEmojiEditorModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
@@ -13,9 +13,9 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5197 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5199 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, roles, set;
@@ -71,7 +71,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -109,7 +109,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           let closure_2 = tmp11;

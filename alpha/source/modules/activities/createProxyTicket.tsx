@@ -1,16 +1,16 @@
-// Module ID: 7842
-// Function ID: 7843
+// Module ID: 7844
+// Function ID: 7845
 // Name: createProxyTicket
-// Dependencies: [5, 7836, 502, 1071, 7837, 1287, 5440, 5361, 7835, 2]
+// Dependencies: [5, 7838, 502, 1071, 7839, 1287, 5438, 5363, 7837, 2]
 // Exports: createProxyTicket, getProxyTicketURL, prefetchProxyTicket, rememberProxyTicket
 
-// Module 7842 (createProxyTicket)
+// Module 7844 (createProxyTicket)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5440 */;
-import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7837 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5438 */;
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7839 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7836 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -50,7 +50,7 @@ obj = function _takeProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -165,7 +165,7 @@ obj = function _prefetchProxyTicket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;

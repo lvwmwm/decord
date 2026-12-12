@@ -1,29 +1,29 @@
-// Module ID: 8015
-// Function ID: 8016
+// Module ID: 8020
+// Function ID: 8021
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 5184, 1389, 1071, 8016, 8005, 6665, 5669, 6636, 1113, 8017, 8018, 8019, 8020, 8027, 1287, 5297, 5249, 8011, 572, 8010, 2]
+// Dependencies: [32, 5, 5186, 1389, 1071, 8021, 8010, 6666, 5669, 6637, 1113, 8022, 8023, 8024, 8025, 8032, 1287, 5299, 5251, 8016, 572, 8015, 2]
 
-// Module 8015 (RelationshipActionCreators)
+// Module 8020 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl10 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import shared from "shared" /* 5249 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import shared from "shared" /* 5251 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6636 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6665 */;
-import Constants2 from "Constants" /* 8005 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8010 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 8011 */;
-import RelationshipConstants from "RelationshipConstants" /* 8016 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8017 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8018 */;
-import FriendsUtils from "FriendsUtils" /* 8019 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8020 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 8027 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6637 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6666 */;
+import Constants2 from "Constants" /* 8010 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8016 */;
+import RelationshipConstants from "RelationshipConstants" /* 8021 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8022 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8023 */;
+import FriendsUtils from "FriendsUtils" /* 8024 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8025 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 8032 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -158,7 +158,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -321,19 +321,33 @@ let obj2 = {
       announce(obj.getSafetyToastTypeContent(SafetyToastType.BLOCK_SUCCESS, id, channelId));
     });
   },
-  unblockUser(id, arg1, channelId) {
+  unblockUser(id, arg1, channelId, onError) {
     let closure_0 = id;
     let closure_1 = channelId;
-    return obj2.removeRelationship(id, arg1, function onSuccess() {
+    let closure_2 = onError;
+    onError = undefined;
+    const removeRelationship = obj2.removeRelationship;
+    if (onError != null) {
+      onError = onError.onError;
+    }
+    return removeRelationship(id, arg1, function onSuccess() {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       obj = SafetyToastsUtils;
       announce(obj.getSafetyToastTypeContent(SafetyToastType.UNBLOCK_SUCCESS, id, channelId));
-    });
+      const tmp2 = onError;
+      if (onError != null) {
+        const onSuccess = tmp2.onSuccess;
+        if (onSuccess != null) {
+          onSuccess();
+        }
+      }
+    }, onError);
   },
-  removeRelationship(userId, context, arg2) {
+  removeRelationship(userId, context, arg2, arg3) {
     let closure_0;
     _require = arg2;
+    let closure_1 = arg3;
     const HTTP = require("HTTPUtils").HTTP;
     const del = HTTP.del;
     obj = { url: closure_8.USER_RELATIONSHIP(userId), context, oldFormErrors: true, rejectWithError: obj2.rejectWithMigratedError() };
@@ -345,10 +359,13 @@ let obj2 = {
       }
     });
     return nextPromise.catch(() => {
-      const AccessibilityAnnouncer = closure_0(dependencyMap[18]).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
-      const intl = closure_0(dependencyMap[10]).intl;
-      announce(intl.string(closure_0(dependencyMap[10]).t.n6Jo3E));
+      const intl = intl10.intl;
+      announce(intl.string(intl10.t.n6Jo3E));
+      if (closure_1 != null) {
+        closure_1();
+      }
     });
   },
   updateRelationship(userId, c0) {

@@ -1,11 +1,11 @@
 // Module ID: 5593
 // Function ID: 5594
 // Name: SystemResponsiveness
-// Dependencies: [5581, 5474, 12, 2]
+// Dependencies: [5581, 5472, 12, 2]
 
 // Module 5593 (SystemResponsiveness)
 import _modDef12 from "module_12" /* 12 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5474 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/SystemResponsiveness.tsx");

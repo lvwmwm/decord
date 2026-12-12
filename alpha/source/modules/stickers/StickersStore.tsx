@@ -1,16 +1,16 @@
 // Module ID: 6159
 // Function ID: 6160
 // Name: StickersStore
-// Dependencies: [5, 5093, 5113, 6160, 6162, 5120, 5140, 10, 6163, 572, 504, 2]
+// Dependencies: [5, 5095, 5115, 6160, 6162, 5122, 5142, 10, 6163, 572, 504, 2]
 
 // Module 6159 (StickersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
-import TryLoad from "TryLoad" /* 5140 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
+import TryLoad from "TryLoad" /* 5142 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5095 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import GuildStickersStore from "GuildStickersStore" /* 6160 */;
 import StickersPackStore from "StickersPackStore" /* 6162 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ let obj = function _loadSavedGuildStickers() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -90,7 +90,7 @@ let obj = function _loadSavedGuildStickers() {
           }
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp14) {
         c3 = 3;
         throw tmp14;

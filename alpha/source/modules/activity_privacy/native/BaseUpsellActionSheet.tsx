@@ -1,20 +1,20 @@
-// Module ID: 16892
-// Function ID: 16893
+// Module ID: 16921
+// Function ID: 16922
 // Name: BaseUpsellActionSheet
-// Dependencies: [19, 17, 5113, 21, 5242, 575, 504, 6707, 16890, 1113, 5762, 13635, 13344, 5671, 5953, 7652, 5776, 2]
+// Dependencies: [19, 17, 5115, 21, 5244, 575, 504, 6708, 16919, 1113, 5762, 13651, 13360, 5671, 5953, 7653, 5776, 2]
 // Exports: default
 
-// Module 16892 (BaseUpsellActionSheet)
+// Module 16921 (BaseUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16890 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16919 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let guild;
@@ -36,7 +36,7 @@ function StoreGuildIcon(guildId) {
   const items = [GuildStore];
   const obj = guildId(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const obj2 = { guild: stateFromStores, size: guildId(6707).GuildIconSizes.XSMALL };
+  const obj2 = { guild: stateFromStores, size: guildId(6708).GuildIconSizes.XSMALL };
   const tmp2 = GuildIconDefault;
   return closure_7(tmp2, obj2);
 }
@@ -189,7 +189,7 @@ export default function BaseUpsellActionSheet(toastContent) {
   }, []);
   let obj = { startExpanded: true, children: closure_8(closure_5, obj2) };
   obj2 = { style: tmp.container, children: items1 };
-  const BottomSheet = toastContent(7652).BottomSheet;
+  const BottomSheet = toastContent(7653).BottomSheet;
   let obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "text-strong", children: title };
   items1 = [closure_7(toastContent(5762).Text, obj3), , , ];
   const obj4 = { style: tmp.description, variant: "body-md/medium", color: "text-default", children: subtitle };

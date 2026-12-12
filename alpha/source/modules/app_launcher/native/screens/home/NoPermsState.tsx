@@ -1,20 +1,20 @@
-// Module ID: 13092
-// Function ID: 13093
+// Module ID: 13107
+// Function ID: 13108
 // Name: NoPermsState
-// Dependencies: [19, 17, 21, 5242, 575, 5249, 6050, 13093, 13094, 13021, 12224, 5958, 5762, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5251, 6050, 13108, 13109, 13036, 12240, 5958, 5762, 1113, 2]
 // Exports: default
 
-// Module 13092 (NoPermsState)
+// Module 13107 (NoPermsState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13021 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13036 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -32,9 +32,9 @@ export default function EmptyState() {
   let items;
   const tmp = closure_6();
   const obj = shared;
-  const tmp4Result = importDefault(obj.isThemeLight(useThemeDefault()) ? 13093 : 13094);
+  const tmp4Result = importDefault(obj.isThemeLight(useThemeDefault()) ? 13108 : 13109);
   const tmp2Result = AppLauncherNativeUtils;
-  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(12224).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
+  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(12240).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
   const obj2 = { style: tmp.container, children: items };
   items = [, ];
   const obj3 = { style: tmp.image, resizeMode: "contain", source: tmp4Result };

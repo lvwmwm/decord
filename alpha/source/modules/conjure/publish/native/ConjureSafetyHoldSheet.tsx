@@ -1,18 +1,18 @@
-// Module ID: 19044
-// Function ID: 19045
+// Module ID: 19085
+// Function ID: 19086
 // Name: ConjureSafetyHoldSheet
-// Dependencies: [19, 17, 21, 5242, 575, 19045, 7708, 7651, 5762, 5776, 1113, 4381, 10841, 5671, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 19086, 7709, 7652, 5762, 5776, 1113, 4381, 10848, 5671, 2]
 // Exports: default
 
-// Module 19044 (ConjureSafetyHoldSheet)
+// Module 19085 (ConjureSafetyHoldSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import conjurePublishConnection from "conjurePublishConnection" /* 10841 */;
-import useConjureSafetyRecheckDefault from "useConjureSafetyRecheck" /* 19045 */;
+import conjurePublishConnection from "conjurePublishConnection" /* 10848 */;
+import useConjureSafetyRecheckDefault from "useConjureSafetyRecheck" /* 19086 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
@@ -35,16 +35,16 @@ function ConjureSafetyHoldSheet(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_8();
   const tmp4 = useConjureSafetyRecheckDefault(projectId);
-  let obj = projectId(19045);
+  let obj = projectId(19086);
   const conjureSafetyRecheckNotice = obj.getConjureSafetyRecheckNotice(tmp4);
-  const obj2 = projectId(19045);
+  const obj2 = projectId(19086);
   const conjureSafetyHoldCopy = obj2.getConjureSafetyHoldCopy(tmp4);
   let status;
   if (tmp4 != null) {
     status = tmp4.status;
   }
-  const obj3 = { header: closure_4(projectId(7651).BottomSheetTitleHeader, obj4), children: tmp10(tmp11, obj5) };
-  const ActionSheet = tmp5(7708).ActionSheet;
+  const obj3 = { header: closure_4(projectId(7652).BottomSheetTitleHeader, obj4), children: tmp10(tmp11, obj5) };
+  const ActionSheet = tmp5(7709).ActionSheet;
   obj5 = { style: tmp.content, children: items };
   items = [, , , ];
   obj4 = { title: conjureSafetyHoldCopy.title };

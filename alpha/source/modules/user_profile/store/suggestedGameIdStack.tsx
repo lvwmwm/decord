@@ -1,11 +1,11 @@
-// Module ID: 14984
-// Function ID: 14985
+// Module ID: 15003
+// Function ID: 15004
 // Name: suggestedGameIdStack
-// Dependencies: [9380, 12, 560, 7848, 2]
+// Dependencies: [9385, 12, 560, 7853, 2]
 
-// Module 14984 (suggestedGameIdStack)
-import WidgetType from "WidgetType" /* 7848 */;
-import GuildProfileConstants from "GuildProfileConstants" /* 9380 */;
+// Module 15003 (suggestedGameIdStack)
+import WidgetType from "WidgetType" /* 7853 */;
+import GuildProfileConstants from "GuildProfileConstants" /* 9385 */;
 import module_12 from "module_12" /* 12 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

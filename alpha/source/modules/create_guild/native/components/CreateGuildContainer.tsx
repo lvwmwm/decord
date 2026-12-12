@@ -1,19 +1,19 @@
-// Module ID: 13301
-// Function ID: 13302
+// Module ID: 13316
+// Function ID: 13317
 // Name: CreateGuildContainer
-// Dependencies: [5, 32, 19, 5172, 1389, 1071, 21, 5242, 6942, 6633, 6580, 13288, 6634, 5105, 10735, 7624, 13302, 2]
+// Dependencies: [5, 32, 19, 5174, 1389, 1071, 21, 5244, 6943, 6634, 6581, 13303, 6635, 5107, 10743, 7625, 13317, 2]
 // Exports: default
 
-// Module 13301 (CreateGuildContainer)
+// Module 13316 (CreateGuildContainer)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorConstants from "NavigatorConstants" /* 6942 */;
+import NavigatorConstants from "NavigatorConstants" /* 6943 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, currentUser, set;
@@ -86,7 +86,7 @@ export default function CreateGuildContainer(onCreate) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -123,7 +123,7 @@ export default function CreateGuildContainer(onCreate) {
             closure_129_6(base64);
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         c3 = 3;
@@ -146,7 +146,7 @@ export default function CreateGuildContainer(onCreate) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -258,7 +258,7 @@ export default function CreateGuildContainer(onCreate) {
         }
         closure_129_7(false);
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp36) {
         channel = tmp36;
         if (0 === c3) {

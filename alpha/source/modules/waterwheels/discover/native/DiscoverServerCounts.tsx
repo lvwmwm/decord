@@ -1,17 +1,17 @@
-// Module ID: 18564
-// Function ID: 18565
+// Module ID: 18604
+// Function ID: 18605
 // Name: DiscoverServerCounts
-// Dependencies: [19, 17, 21, 5242, 575, 1113, 5762, 2689, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1113, 5762, 2689, 2]
 // Exports: default
 
-// Module 18564 (DiscoverServerCounts)
+// Module 18604 (DiscoverServerCounts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef2689 from "module_2689" /* 2689 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

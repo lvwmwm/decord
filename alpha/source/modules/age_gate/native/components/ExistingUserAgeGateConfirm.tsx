@@ -1,10 +1,10 @@
-// Module ID: 20268
-// Function ID: 20269
+// Module ID: 20315
+// Function ID: 20316
 // Name: ExistingUserAgeGateConfirm
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5242, 1506, 7624, 5762, 1113, 2195, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5244, 1506, 7625, 5762, 1113, 2195, 5776, 2]
 // Exports: default
 
-// Module 20268 (ExistingUserAgeGateConfirm)
+// Module 20315 (ExistingUserAgeGateConfirm)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
@@ -12,7 +12,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, dependencyMap, importDefault;
@@ -53,7 +53,7 @@ export default function ExistingUserAgeGateConfirm(onConfirm) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -96,7 +96,7 @@ export default function ExistingUserAgeGateConfirm(onConfirm) {
             }
             closure_128_2(false);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           let closure_2 = tmp18;
@@ -118,7 +118,7 @@ export default function ExistingUserAgeGateConfirm(onConfirm) {
   [tmp3, c2] = _slicedToArray(react.useState(false), 2);
   let obj2 = { top: true, style: tmp.container, children: items };
   const tmp2 = _slicedToArray(react.useState(false), 2);
-  const SafeAreaPaddingView = onConfirm(7624).SafeAreaPaddingView;
+  const SafeAreaPaddingView = onConfirm(7625).SafeAreaPaddingView;
   let obj3 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.format(onConfirm(1113).t.wumolR, { age }) };
   const Heading = onConfirm(5762).Heading;
   intl = onConfirm(1113).intl;

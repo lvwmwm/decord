@@ -1,46 +1,46 @@
-// Module ID: 16611
-// Function ID: 16612
+// Module ID: 16640
+// Function ID: 16641
 // Name: CustomizeBadgesSheet
-// Dependencies: [19, 17, 8711, 1389, 8901, 1071, 7653, 1391, 21, 5242, 575, 5673, 10046, 16612, 10045, 1113, 6985, 6983, 5975, 6858, 14043, 5762, 14024, 9163, 7344, 1659, 5788, 6695, 15911, 1712, 10047, 7023, 5251, 1634, 504, 2180, 7666, 7693, 7655, 10245, 10122, 8900, 1258, 8906, 5953, 7652, 13063, 16613, 6701, 7651, 6995, 2]
+// Dependencies: [19, 17, 8716, 1389, 8906, 1071, 7654, 1391, 21, 5244, 575, 5673, 10053, 16641, 10052, 1113, 6986, 6984, 5975, 6859, 14009, 5762, 14011, 9168, 7345, 1659, 5788, 6696, 15938, 1712, 10054, 7024, 5253, 1634, 504, 2180, 7667, 7694, 7656, 10252, 10129, 8905, 1258, 8911, 5953, 7653, 13078, 16642, 6702, 7652, 6996, 2]
 // Exports: default
 
-// Module 16611 (CustomizeBadgesSheet)
+// Module 16640 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import CircleInformationIcon2 from "CircleInformationIcon" /* 5975 */;
-import timingPresets from "timingPresets" /* 6695 */;
-import Card_Card from "Card/Card" /* 6858 */;
-import EyeSlashIcon2 from "EyeSlashIcon" /* 6983 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8900 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8906 */;
-import native from "native" /* 9163 */;
-import ContextMenu2 from "ContextMenu" /* 10045 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10046 */;
-import ContextMenuState from "ContextMenuState" /* 10047 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
-import BadgeUtils from "BadgeUtils" /* 14024 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14043 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15911 */;
-import BadgeGrid from "BadgeGrid" /* 16612 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import Card_Card from "Card/Card" /* 6859 */;
+import EyeSlashIcon2 from "EyeSlashIcon" /* 6984 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8911 */;
+import native from "native" /* 9168 */;
+import ContextMenu2 from "ContextMenu" /* 10052 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
+import ContextMenuState from "ContextMenuState" /* 10054 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14009 */;
+import BadgeUtils from "BadgeUtils" /* 14011 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 15938 */;
+import BadgeGrid from "BadgeGrid" /* 16641 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8901 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let gesture, set, set2;
@@ -92,13 +92,13 @@ function BadgeVisibilityMenu(badge) {
   };
   const tmp = gesture;
   if (flag) {
-    EyeSlashIcon = tmp2(6985).EyeIcon;
+    EyeSlashIcon = tmp2(6986).EyeIcon;
   } else {
-    EyeSlashIcon = tmp2(6983).EyeSlashIcon;
+    EyeSlashIcon = tmp2(6984).EyeSlashIcon;
   }
   const obj2 = { items, align: str, disableGesture: true, triggerOnLongPress: true, children };
   items = [obj];
-  const result = index % tmp2(16612).BADGE_GRID_COLUMNS;
+  const result = index % tmp2(16641).BADGE_GRID_COLUMNS;
   str = "right";
   if (0 !== result) {
     let str2 = "above";
@@ -661,7 +661,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       handleChange.__closure = items3;
       handleChange.__workletHash = 3274388629829;
       handleChange.__initData = tmp27;
-      const items4 = [closure_29, tmp2, autoScrollSpeed, tmp7, orderShared, badge_id, getSlotOffset, slotOffset, tileSize, sharedValue2, tmp3(5788).withTiming, tmp3(6695).timingStandard, tmp6, sharedValue5, isDragActive, tmp3(1712).scheduleOnRN, tmp3(5673).triggerHapticFeedback, tmp3(5673).HapticFeedbackTypes, onCommitOrder];
+      const items4 = [closure_29, tmp2, autoScrollSpeed, tmp7, orderShared, badge_id, getSlotOffset, slotOffset, tileSize, sharedValue2, tmp3(5788).withTiming, tmp3(6696).timingStandard, tmp6, sharedValue5, isDragActive, tmp3(1712).scheduleOnRN, tmp3(5673).triggerHapticFeedback, tmp3(5673).HapticFeedbackTypes, onCommitOrder];
       let c1;
       let c2;
       let c3;
@@ -703,7 +703,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       handleFinalize.__closure = items5;
       handleFinalize.__workletHash = 3320936971344;
       handleFinalize.__initData = tmp36;
-      const Gesture = tmp3(7023).Gesture;
+      const Gesture = tmp3(7024).Gesture;
       const items6 = [closure_30, handleStart];
       let c0;
       [tmp55, tmp56] = items6;
@@ -817,7 +817,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
         if (result !== value) {
           const result1 = obj.set(result);
           onCommitOrder(result);
-          const AccessibilityAnnouncer = tmp4(5251).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = tmp4(5253).AccessibilityAnnouncer;
           const announce = AccessibilityAnnouncer.announce;
           const intl = tmp4(1113).intl;
           const obj2 = { from: index + slotOffset + 1, to: clampResult + slotOffset + 1 };

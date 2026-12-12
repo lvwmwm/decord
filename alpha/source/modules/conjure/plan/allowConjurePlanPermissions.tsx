@@ -1,15 +1,15 @@
-// Module ID: 19389
-// Function ID: 19390
+// Module ID: 19432
+// Function ID: 19433
 // Name: allowConjurePlanPermissions
-// Dependencies: [5, 5113, 5425, 1071, 4, 7815, 1083, 19368, 7846, 7813, 2]
+// Dependencies: [5, 5115, 5423, 1071, 4, 7817, 1083, 19411, 7851, 7814, 2]
 // Exports: default
 
-// Module 19389 (allowConjurePlanPermissions)
+// Module 19432 (allowConjurePlanPermissions)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, closure_1, closure_4, guild;
@@ -28,7 +28,7 @@ let obj = function _allowConjurePlanPermissions() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -147,7 +147,7 @@ let obj = function _allowConjurePlanPermissions() {
                       let obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else {
                     let c4;
@@ -185,7 +185,7 @@ let obj = function _allowConjurePlanPermissions() {
                             }
                           }
                           c6 = 3;
-                          return { value: "IconComponent", done: "IconComponent" };
+                          return { value: "JSON", done: "JSON" };
                         }
                       } else if (1 === tmp4) {
                         let tmp12 = closure_1;

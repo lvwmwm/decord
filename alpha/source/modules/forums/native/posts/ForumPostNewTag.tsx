@@ -1,15 +1,15 @@
-// Module ID: 12462
-// Function ID: 12463
+// Module ID: 12477
+// Function ID: 12478
 // Name: ForumPostNewTag
-// Dependencies: [19, 21, 5242, 575, 1188, 2]
+// Dependencies: [19, 21, 5244, 575, 1188, 2]
 // Exports: default
 
-// Module 12462 (ForumPostNewTag)
+// Module 12477 (ForumPostNewTag)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

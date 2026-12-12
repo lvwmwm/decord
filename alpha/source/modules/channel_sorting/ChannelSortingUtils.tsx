@@ -1,13 +1,13 @@
-// Module ID: 13877
-// Function ID: 13878
+// Module ID: 13893
+// Function ID: 13894
 // Name: ChannelSortingUtils
-// Dependencies: [5095, 1071, 13409, 7613, 2]
-// Exports: areTypesInSameSection, getChannelPlacementUpdates, getDropData, getSectionSiblings
+// Dependencies: [5097, 1071, 13425, 7614, 2]
+// Exports: areTypesInSameSection, getChannelMovePosition, getChannelPlacementUpdates, getChannelStepUpdates, getDropData, getReorderSiblings, getSectionSiblings
 
-// Module 13877 (ChannelSortingUtils)
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7613 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13409 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
+// Module 13893 (ChannelSortingUtils)
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7614 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13425 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -18,6 +18,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
+const f107147 = (channel) => channel.channel.id !== closure_1_6;
 function getFirstChannelOfType(arg0, arg1, arg2, arr) {
   let closure_0 = arg1;
   let c1 = -1;
@@ -872,18 +873,19 @@ export function getDropData(localChannel, arg1, localChannel2, to, channelList) 
 }
 export { getChannelMoveUpdates };
 export { getCategoryKey };
-export function getSectionSiblings(listChannel, categories) {
-  let parent_id = listChannel.parent_id;
+export function getSectionSiblings(parent_id, arg1) {
+  let closure_0 = parent_id;
+  parent_id = parent_id.parent_id;
   if (null == parent_id) {
     parent_id = closure_6;
   }
-  let items = categories[parent_id];
+  let items = arg1[parent_id];
   if (items == null) {
     items = [];
   }
   return items.filter((channel) => {
     const type = channel.channel.type;
-    const type2 = listChannel.type;
+    const type2 = localChannel.type;
     let tmp = null != type && null != type2;
     if (tmp) {
       let tmp2 = type === type2;
@@ -998,4 +1000,124 @@ export function getChannelPlacementUpdates(listChannel, categories, categoryKey,
       }
     }
   }
+}
+export function getReorderSiblings(listChannel, categories) {
+  let found;
+  if (listChannel.isCategory()) {
+    const _categories = categories._categories;
+    found = _categories.filter(f107147);
+  } else {
+    let closure_0 = listChannel;
+    const parent_id = listChannel.parent_id ?? closure_6;
+    let items = categories[parent_id];
+    if (items == null) {
+      items = [];
+    }
+    found = items.filter((channel) => {
+      const type = channel.channel.type;
+      const type2 = localChannel.type;
+      let tmp = null != type && null != type2;
+      if (tmp) {
+        let tmp2 = type === type2;
+        if (!tmp2) {
+          tmp2 = _false(type) && _false(type2);
+          _false(type) && _false(type2);
+        }
+        if (!tmp2) {
+          tmp2 = React3(type) && React3(type2);
+          React3(type) && React3(type2);
+        }
+        tmp = tmp2;
+      }
+      return tmp;
+    });
+  }
+  return found;
+}
+export function getChannelStepUpdates(localChannel, channels, arg2) {
+  let found;
+  let items1;
+  let closure_0 = localChannel;
+  if (localChannel.isCategory()) {
+    const _categories = channels._categories;
+    found = _categories.filter(f107147);
+  } else {
+    closure_0 = localChannel;
+    const parent_id = localChannel.parent_id ?? closure_6;
+    let items = channels[parent_id];
+    if (items == null) {
+      items = [];
+    }
+    found = items.filter((channel) => {
+      const type = channel.channel.type;
+      const type2 = localChannel.type;
+      let tmp = null != type && null != type2;
+      if (tmp) {
+        let tmp2 = type === type2;
+        if (!tmp2) {
+          tmp2 = _false(type) && _false(type2);
+          _false(type) && _false(type2);
+        }
+        if (!tmp2) {
+          tmp2 = React3(type) && React3(type2);
+          React3(type) && React3(type2);
+        }
+        tmp = tmp2;
+      }
+      return tmp;
+    });
+  }
+  const findIndexResult = found.findIndex((channel) => channel.channel.id === id.id);
+  let tmp3;
+  if (findIndexResult >= 0) {
+    tmp3 = found[findIndexResult + arg2];
+  }
+  if (null == tmp3) {
+    items1 = [];
+  } else {
+    items1 = getChannelMoveUpdates(localChannel, tmp3.channel, localChannel.parent_id, channels);
+  }
+  return items1;
+}
+export function getChannelMovePosition(localChannel, channels) {
+  let found;
+  let parent_id1;
+  if (localChannel.isCategory()) {
+    const _categories = channels._categories;
+    found = _categories.filter(f107147);
+  } else {
+    let parent_id = localChannel.parent_id;
+    let tmp = null;
+    if (null == parent_id) {
+      parent_id = closure_6;
+    }
+    let items = channels[parent_id];
+    if (items == null) {
+      items = [];
+    }
+    found = items.filter((channel) => {
+      const type = channel.channel.type;
+      const type2 = localChannel.type;
+      let tmp = null != type && null != type2;
+      if (tmp) {
+        let tmp2 = type === type2;
+        if (!tmp2) {
+          tmp2 = _false(type) && _false(type2);
+          _false(type) && _false(type2);
+        }
+        if (!tmp2) {
+          tmp2 = React3(type) && React3(type2);
+          React3(type) && React3(type2);
+        }
+        tmp = tmp2;
+      }
+      return tmp;
+    });
+  }
+  const obj = { position: found.findIndex((channel) => channel.channel.id === id.id) + 1, count: found.length, parentId: parent_id1 };
+  parent_id1 = localChannel.parent_id;
+  if (parent_id1 == null) {
+    parent_id1 = null;
+  }
+  return obj;
 }

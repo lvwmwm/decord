@@ -1,22 +1,22 @@
-// Module ID: 20445
-// Function ID: 20446
+// Module ID: 20492
+// Function ID: 20493
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 17, 13403, 1071, 21, 5242, 575, 1258, 13404, 5671, 7652, 5958, 20446, 5762, 1113, 6092, 5776, 2]
+// Dependencies: [19, 17, 13419, 1071, 21, 5244, 575, 1258, 13420, 5671, 7653, 5958, 20493, 5762, 1113, 6092, 5776, 2]
 // Exports: default
 
-// Module 20445 (NotificationReactivationActionSheet)
+// Module 20492 (NotificationReactivationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13403 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13404 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20446 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13419 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13420 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20493 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -68,7 +68,7 @@ export default function NotificationReactivationActionSheet(location) {
   }, items1);
   let obj = { children: closure_8(View, obj2) };
   obj2 = { style: tmp.container, children: items2 };
-  const BottomSheet = _location(7652).BottomSheet;
+  const BottomSheet = _location(7653).BottomSheet;
   let obj3 = { style: tmp.image, source: AssetRegistryDefault, resizeMode: "contain" };
   const tmp4 = FastImageDefault;
   items2 = [closure_7(tmp4, obj3), , , ];

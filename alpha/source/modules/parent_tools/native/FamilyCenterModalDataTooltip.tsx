@@ -1,10 +1,10 @@
-// Module ID: 16935
-// Function ID: 16936
+// Module ID: 16964
+// Function ID: 16965
 // Name: FamilyCenterModalDataTooltip
-// Dependencies: [19, 17, 8342, 21, 6795, 12597, 5956, 15220, 6797, 8085, 5980, 12599, 5242, 575, 5762, 12595, 1113, 2881, 12596, 8405, 8042, 8044, 12349, 5776, 5809, 6884, 12145, 2]
+// Dependencies: [19, 17, 8347, 21, 6796, 12612, 5956, 15240, 6798, 8090, 5980, 12614, 5244, 575, 5762, 12610, 1113, 2881, 12611, 8410, 8047, 8049, 12364, 5776, 5809, 6885, 12161, 2]
 // Exports: default
 
-// Module 16935 (FamilyCenterModalDataTooltip)
+// Module 16964 (FamilyCenterModalDataTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -13,18 +13,18 @@ import Text_Text from "Text/Text" /* 5762 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import FriendsIcon from "FriendsIcon" /* 5956 */;
 import ClockIcon from "ClockIcon" /* 5980 */;
-import ChatIcon from "ChatIcon" /* 6795 */;
-import ThreadIcon from "ThreadIcon" /* 6797 */;
-import CreditCardIcon from "CreditCardIcon" /* 8085 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
-import Modal2 from "Modal" /* 12145 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12596 */;
-import PhoneIcon from "PhoneIcon" /* 12597 */;
-import GiftIcon from "GiftIcon" /* 12599 */;
-import ServerGridIcon from "ServerGridIcon" /* 15220 */;
+import ChatIcon from "ChatIcon" /* 6796 */;
+import ThreadIcon from "ThreadIcon" /* 6798 */;
+import CreditCardIcon from "CreditCardIcon" /* 8090 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8347 */;
+import Modal2 from "Modal" /* 12161 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12611 */;
+import PhoneIcon from "PhoneIcon" /* 12612 */;
+import GiftIcon from "GiftIcon" /* 12614 */;
+import ServerGridIcon from "ServerGridIcon" /* 15240 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

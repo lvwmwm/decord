@@ -1,10 +1,10 @@
-// Module ID: 14245
-// Function ID: 14246
+// Module ID: 14262
+// Function ID: 14263
 // Name: GiftPurchaseButton
-// Dependencies: [5, 19, 17, 2185, 6040, 1391, 21, 5782, 5762, 504, 8615, 10255, 10124, 7666, 10488, 5670, 1113, 2180, 10470, 5777, 14246, 2]
+// Dependencies: [5, 19, 17, 2185, 6040, 1391, 21, 5782, 5762, 504, 8620, 10262, 10131, 7667, 10496, 5670, 1113, 2180, 10478, 5777, 14263, 2]
 // Exports: default
 
-// Module 14245 (GiftPurchaseButton)
+// Module 14262 (GiftPurchaseButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -77,7 +77,7 @@ export default function GiftPurchaseButton(variant) {
     const obj10 = { recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order };
     const obj9 = order(recipientUserId[18]);
     obj9.openGiftModal(obj10);
-    yield "IconComponent";
+    yield "JSON";
     const obj6 = { title: intl.string(order(recipientUserId[16]).t.R0RpRX), body: intl2.string(order(recipientUserId[16]).t.CKsXk3) };
     const show = tmp(recipientUserId[15]).show;
     const tmp8 = tmp(recipientUserId[15]);

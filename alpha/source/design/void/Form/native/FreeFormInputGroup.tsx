@@ -1,19 +1,19 @@
-// Module ID: 6968
-// Function ID: 6969
+// Module ID: 6969
+// Function ID: 6970
 // Name: FreeFormInputGroup
-// Dependencies: [19, 17, 21, 5242, 1381, 6946, 6969, 1188, 7318, 7319, 7321, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 1381, 6947, 6970, 1188, 7319, 7320, 7322, 5762, 2]
 // Exports: default
 
-// Module 6968 (FreeFormInputGroup)
+// Module 6969 (FreeFormInputGroup)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RedesignCompat from "RedesignCompat" /* 6946 */;
-import FreeFormLabelDefault from "FreeFormLabel" /* 7318 */;
-import FreeFormTextInputDefault from "FreeFormTextInput" /* 7319 */;
+import RedesignCompat from "RedesignCompat" /* 6947 */;
+import FreeFormLabelDefault from "FreeFormLabel" /* 7319 */;
+import FreeFormTextInputDefault from "FreeFormTextInput" /* 7320 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -67,7 +67,7 @@ export default (textStyle) => {
   if (context) {
     ({ placeholder, onChangeText, clearButtonVisibility } = merged);
     const obj3 = { containerStyle: style, value, label, errorMessage: error, description: hint, placeholder, onChange: onChangeText, clearable: clearButtonVisibility !== native.ClearButtonVisibility.WITH_CONTENT, keyboardType: str, secureTextEntry: isAndroidResult, autoCapitalize: merged.autoCapitalize };
-    const TextInput = tmp8(6969).TextInput;
+    const TextInput = tmp8(6970).TextInput;
     return hasOwnProperty(TextInput, obj3);
   } else {
     let tmp14 = null;
@@ -97,7 +97,7 @@ export default (textStyle) => {
     let tmp17Result = null;
     if (null != error) {
       const obj7 = { style: tmp2.error, children: error };
-      tmp17Result = tmp17(tmp18(7321), obj7);
+      tmp17Result = tmp17(tmp18(7322), obj7);
     }
     items[2] = tmp17Result;
     let tmp17Result2 = null;

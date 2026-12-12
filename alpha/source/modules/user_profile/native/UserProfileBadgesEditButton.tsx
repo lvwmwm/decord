@@ -1,22 +1,22 @@
-// Module ID: 16609
-// Function ID: 16610
+// Module ID: 16638
+// Function ID: 16639
 // Name: UserProfileBadgesEditButton
-// Dependencies: [32, 19, 17, 10438, 5088, 21, 5242, 575, 7666, 9714, 5074, 16610, 14039, 14040, 16614, 1113, 16607, 5762, 16608, 14024, 5958, 14043, 2]
+// Dependencies: [32, 19, 17, 10447, 5090, 21, 5244, 575, 7667, 9720, 5076, 16639, 14030, 14006, 16643, 1113, 16636, 5762, 16637, 14011, 5958, 14009, 2]
 // Exports: default
 
-// Module 16609 (UserProfileBadgesEditButton)
+// Module 16638 (UserProfileBadgesEditButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import BadgeUtils from "BadgeUtils" /* 14024 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14043 */;
-import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 16610 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14009 */;
+import BadgeUtils from "BadgeUtils" /* 14011 */;
+import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 16639 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10438 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10447 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

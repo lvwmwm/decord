@@ -1,8 +1,8 @@
-// Module ID: 10230
-// Function ID: 10231
+// Module ID: 10237
+// Function ID: 10238
 // Dependencies: [2]
 
-// Module 10230
+// Module 10237
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/backgrounds/img_nitro_subheader_mobile-2x.png.js");

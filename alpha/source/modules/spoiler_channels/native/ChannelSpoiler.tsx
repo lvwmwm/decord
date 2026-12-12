@@ -1,26 +1,26 @@
-// Module ID: 11668
-// Function ID: 11669
+// Module ID: 11681
+// Function ID: 11682
 // Name: ChannelSpoiler
-// Dependencies: [32, 19, 17, 5435, 5091, 5113, 11669, 21, 5242, 575, 504, 5858, 11670, 5805, 6634, 5418, 6754, 5762, 1113, 5761, 6723, 6865, 11667, 5898, 2]
+// Dependencies: [32, 19, 17, 5433, 5093, 5115, 11682, 21, 5244, 575, 504, 5858, 11683, 5805, 6635, 5416, 6755, 5762, 1113, 5761, 6724, 6866, 11680, 5898, 2]
 // Exports: default
 
-// Module 11668 (ChannelSpoiler)
+// Module 11681 (ChannelSpoiler)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6723 */;
-import GatedContentDefault from "GatedContent" /* 11667 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11669 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
+import GatedContentDefault from "GatedContent" /* 11680 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11682 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function ChannelSpoiler(channelId) {
     isVocalResult = stateFromStores1.isVocal();
   }
   dependencyMap = isVocalResult;
-  setControlsMode = obj4.useContext(tmp7(11670)).setControlsMode;
+  setControlsMode = obj4.useContext(tmp7(11683)).setControlsMode;
   const items2 = [, , , ];
   ({ guildId: arr3[0], channelId: arr3[1] } = channelId);
   items2[2] = setControlsMode;
@@ -108,7 +108,7 @@ export default function ChannelSpoiler(channelId) {
     }
   }, items3);
   if (null != stateFromStores1) {
-    const tmpResult = tmp(6754);
+    const tmpResult = tmp(6755);
     channelIconComponent = tmpResult.getChannelIconComponent(stateFromStores1);
   }
   if (null != channelIconComponent) {
@@ -148,7 +148,7 @@ export default function ChannelSpoiler(channelId) {
       const tmp26 = View;
       if (first) {
         const obj12 = { onPress: callback2, accessibilityRole: "button", children: closure_10(Text, obj13) };
-        const PressableHighlight = tmp(6865).PressableHighlight;
+        const PressableHighlight = tmp(6866).PressableHighlight;
         obj13 = { variant: "body-sm/medium", color: "text-brand", style: { textDecorationLine: "underline" }, children: intl2.string(tmp(1113).t["/QvRak"]) };
         Text = tmp(5762).Text;
         intl2 = tmp(1113).intl;

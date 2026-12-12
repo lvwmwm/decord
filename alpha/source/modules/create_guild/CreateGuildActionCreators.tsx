@@ -1,9 +1,9 @@
-// Module ID: 13288
-// Function ID: 13289
+// Module ID: 13303
+// Function ID: 13304
 // Name: create_guild/CreateGuildActionCreators
-// Dependencies: [5, 1071, 5914, 1266, 8020, 8027, 5915, 2]
+// Dependencies: [5, 1071, 5914, 1266, 8025, 8032, 5915, 2]
 
-// Module 13288 (create_guild/CreateGuildActionCreators)
+// Module 13303 (create_guild/CreateGuildActionCreators)
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
@@ -32,7 +32,7 @@ let obj = function _createGuildFromTemplate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

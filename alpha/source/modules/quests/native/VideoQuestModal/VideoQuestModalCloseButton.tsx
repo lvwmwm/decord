@@ -1,14 +1,14 @@
-// Module ID: 17262
-// Function ID: 17263
+// Module ID: 17295
+// Function ID: 17296
 // Name: VideoQuestModalCloseButton
-// Dependencies: [21, 575, 6865, 1113, 6940, 2]
+// Dependencies: [21, 575, 6866, 1113, 6941, 2]
 // Exports: default
 
-// Module 17262 (VideoQuestModalCloseButton)
+// Module 17295 (VideoQuestModalCloseButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Pressables from "Pressables" /* 6865 */;
+import Pressables from "Pressables" /* 6866 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

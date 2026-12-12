@@ -1,12 +1,12 @@
-// Module ID: 15399
-// Function ID: 15400
+// Module ID: 15421
+// Function ID: 15422
 // Name: GuildBadgeGoat
-// Dependencies: [19, 21, 15374, 8103, 2]
+// Dependencies: [19, 21, 15396, 8108, 2]
 // Exports: GuildBadgeGoat
 
-// Module 15399 (GuildBadgeGoat)
-import inlineStyles from "inlineStyles" /* 8103 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15374 */;
+// Module 15421 (GuildBadgeGoat)
+import inlineStyles from "inlineStyles" /* 8108 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15396 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

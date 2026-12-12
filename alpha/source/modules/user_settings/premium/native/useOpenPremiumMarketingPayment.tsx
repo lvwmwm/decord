@@ -1,10 +1,10 @@
-// Module ID: 14145
-// Function ID: 14146
+// Module ID: 14162
+// Function ID: 14163
 // Name: useOpenPremiumMarketingPayment
-// Dependencies: [19, 1071, 1391, 7666, 6054, 6053, 6024, 1113, 2180, 2]
+// Dependencies: [19, 1071, 1391, 7667, 6054, 6053, 6024, 1113, 2180, 2]
 // Exports: default
 
-// Module 14145 (useOpenPremiumMarketingPayment)
+// Module 14162 (useOpenPremiumMarketingPayment)
 import intl2 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;

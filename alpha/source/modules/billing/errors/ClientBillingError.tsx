@@ -1,13 +1,13 @@
 // Module ID: 5995
 // Function ID: 5996
 // Name: ClientBillingError
-// Dependencies: [32, 1082, 3, 5917, 5054, 1287, 5996, 1113, 2]
+// Dependencies: [32, 1082, 3, 5917, 5056, 1287, 5996, 1113, 2]
 
 // Module 5995 (ClientBillingError)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1113 */;
-import BillingUtils from "BillingUtils" /* 5054 */;
+import BillingUtils from "BillingUtils" /* 5056 */;
 import BillingErrorDefault from "BillingError" /* 5917 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -42,189 +42,195 @@ items2[3] = items5;
 class ClientBillingError extends Error {
   constructor(source, error) {
     const classifyResult = ClientBillingError.classify(error);
-    const tmp5 = new tmp(ClientBillingError.getMessage(classifyResult), tmp4, tmp3, tmp2, new.target, tmp, ClientBillingError, error);
+    const tmp5 = new tmp(ClientBillingError.getMessage(classifyResult), tmp4, tmp3, tmp2, new.target, ClientBillingError, classifyResult);
     tmp5.classification = classifyResult;
     tmp5.source = source;
     tmp5.key = ClientBillingError.getKeyFor(tmp5.classification);
     tmp5.shouldReport = tmp5.getShouldReport();
-    let tmp6;
-    if (error instanceof Error) {
-      tmp6 = error;
+    error = undefined;
+    if (classifyResult.error instanceof Error) {
+      error = classifyResult.error;
     }
-    tmp5.cause = tmp6;
+    tmp5.cause = error;
     tmp5.name = "" + closure_7[source.site] + "Error[" + tmp5.key + "]";
     return tmp5;
   }
-  static report(source, error, arg2) {
+  static report(source, cause, arg2) {
     if (typeof ClientBillingError === "function") {
       let obj5;
-      const classifyResult = ClientBillingError.classify(error);
+      const classifyResult = ClientBillingError.classify(cause);
       const self = this;
       const self2 = this;
-      const tmp8 = new tmp(ClientBillingError.getMessage(classifyResult), tmp5, tmp4, tmp3, tmp2, tmp, ClientBillingError);
-      tmp8.classification = classifyResult;
-      tmp8.source = source;
-      tmp8.key = ClientBillingError.getKeyFor(tmp8.classification);
-      tmp8.shouldReport = tmp8.getShouldReport();
+      const tmp9 = new tmp(ClientBillingError.getMessage(classifyResult), tmp6, tmp5, tmp4, tmp3, tmp2, ClientBillingError);
+      tmp9.classification = classifyResult;
+      tmp9.source = source;
+      tmp9.key = ClientBillingError.getKeyFor(tmp9.classification);
+      tmp9.shouldReport = tmp9.getShouldReport();
       const _Error = Error;
-      let tmp12;
-      if (error instanceof Error) {
-        tmp12 = error;
+      let error;
+      if (classifyResult.error instanceof Error) {
+        error = classifyResult.error;
       }
-      tmp8.cause = tmp12;
+      tmp9.cause = error;
       const _HermesInternal = HermesInternal;
-      tmp8.name = "" + closure_7[source.site] + "Error[" + tmp8.key + "]";
-      const sentryOptions = tmp8.getSentryOptions(arg2);
+      tmp9.name = "" + closure_7[source.site] + "Error[" + tmp9.key + "]";
+      const sentryOptions = tmp9.getSentryOptions(arg2);
       const obj2 = { fingerprint: null, tags: null };
       ({ fingerprint: obj3.fingerprint, tags: obj3.tags } = sentryOptions);
-      const tmp16 = closure_6;
-      if (tmp16) {
+      const tmp17 = closure_6;
+      if (tmp17) {
         obj5 = { extra: sentryOptions.extra };
         const obj4 = { extra: sentryOptions.extra };
       } else {
         obj5 = {};
       }
       const merged = Object.assign(obj5);
-      if (tmp8.shouldReport) {
-        logger.error("reporting error to Sentry:", tmp8.name, obj2);
+      if (tmp9.shouldReport) {
+        logger.error("reporting error to Sentry:", tmp9.name, obj2);
         const obj7 = BillingUtils;
-        const result = obj7.captureBillingException(tmp8, sentryOptions);
+        const result = obj7.captureBillingException(tmp9, sentryOptions);
       } else {
-        logger.info("skipping Sentry report:", tmp8.name, obj2);
+        logger.info("skipping Sentry report:", tmp9.name, obj2);
       }
-      return tmp8;
+      return tmp9;
     } else {
       throw new TypeError("Trying to call a non-function");
     }
   }
-  static classify(error) {
-    let tmp24;
-    if (error instanceof BillingErrorDefault) {
-      return { shape: "billing_error", error };
+  static classify(cause) {
+    let tmp25;
+    if (cause instanceof BillingErrorDefault) {
+      const _Error = Error;
+      if (cause.cause instanceof Error) {
+        return ClientBillingError.classify(cause.cause);
+      }
+    }
+    if (cause instanceof BillingErrorDefault) {
+      return { shape: "billing_error", error: cause };
     } else {
       obj = BillingUtils;
-      const tmp3 = require;
-      if (obj.isOfTypeStripeError(error)) {
-        return { shape: "stripe_error", error };
-      } else if (error instanceof tmp3(1287).HTTPResponseError) {
-        return { shape: "http_error", error };
+      const tmp4 = require;
+      if (obj.isOfTypeStripeError(cause)) {
+        return { shape: "stripe_error", error: cause };
+      } else if (cause instanceof tmp4(1287).HTTPResponseError) {
+        return { shape: "http_error", error: cause };
       } else {
-        let tmp4 = typeof error === "object";
-        if (typeof error === "object") {
-          tmp4 = null !== error;
+        let tmp5 = typeof cause === "object";
+        if (typeof cause === "object") {
+          tmp5 = null !== cause;
         }
-        if (tmp4) {
-          tmp4 = "body" in error && typeof error.status === "number";
+        if (tmp5) {
+          tmp5 = "body" in cause && typeof cause.status === "number";
         }
-        if (tmp4) {
+        if (tmp5) {
           const self = this;
           const self2 = this;
-          const obj5 = { shape: "billing_error", error: tmp24 };
-          tmp24 = new BillingErrorDefault(error);
+          const obj5 = { shape: "billing_error", error: tmp25 };
+          tmp25 = new BillingErrorDefault(cause);
           return obj5;
-        } else if (typeof error === "string") {
-          return { shape: "string", error };
+        } else if (typeof cause === "string") {
+          return { shape: "string", error: cause };
         } else {
           let obj10;
-          let tmp7 = null;
-          if (typeof error === "object") {
-            tmp7 = null;
-            if (null !== error) {
-              let code = error.code;
-              let tmp6 = null;
+          let tmp8 = null;
+          if (typeof cause === "object") {
+            tmp8 = null;
+            if (null !== cause) {
+              let code = cause.code;
+              let tmp7 = null;
               if (typeof code === "string") {
-                tmp6 = code;
+                tmp7 = code;
               }
-              tmp7 = tmp6;
+              tmp8 = tmp7;
             }
           }
-          code = tmp7;
-          if (null != tmp7) {
+          code = tmp8;
+          if (null != tmp8) {
             if (closure_10.some((item) => code.startsWith(item))) {
-              obj10 = { shape: "stripe_wallet_exception", error };
-              const obj7 = { shape: "stripe_wallet_exception", error };
+              obj10 = { shape: "stripe_wallet_exception", error: cause };
+              const obj7 = { shape: "stripe_wallet_exception", error: cause };
             }
             return obj10;
           }
-          if (null != tmp7) {
-            const _Error2 = Error;
-            let tmp14 = error instanceof Error;
-            if (!tmp14) {
-              let tmp9 = null;
-              if (typeof error === "object") {
-                tmp9 = null;
-                if (null !== error) {
-                  const name = error.name;
-                  let tmp10 = null;
+          if (null != tmp8) {
+            const _Error3 = Error;
+            let tmp15 = cause instanceof Error;
+            if (!tmp15) {
+              let tmp10 = null;
+              if (typeof cause === "object") {
+                tmp10 = null;
+                if (null !== cause) {
+                  const name = cause.name;
+                  let tmp11 = null;
                   if (typeof name === "string") {
-                    tmp10 = name;
+                    tmp11 = name;
                   }
-                  tmp9 = tmp10;
+                  tmp10 = tmp11;
                 }
               }
-              let tmp11 = null != tmp9;
-              if (tmp11) {
-                let tmp12 = null;
-                if (typeof error === "object") {
-                  tmp12 = null;
-                  if (null !== error) {
-                    const message = error.message;
-                    let tmp13 = null;
+              let tmp12 = null != tmp10;
+              if (tmp12) {
+                let tmp13 = null;
+                if (typeof cause === "object") {
+                  tmp13 = null;
+                  if (null !== cause) {
+                    const message = cause.message;
+                    let tmp14 = null;
                     if (typeof message === "string") {
-                      tmp13 = message;
+                      tmp14 = message;
                     }
-                    tmp12 = tmp13;
+                    tmp13 = tmp14;
                   }
                 }
-                tmp11 = null != tmp12;
+                tmp12 = null != tmp13;
               }
-              tmp14 = tmp11;
+              tmp15 = tmp12;
             }
-            if (tmp14) {
-              if (set3.has(error.name)) {
-                obj10 = { shape: "gateway_sdk_error", error };
-                const obj8 = { shape: "gateway_sdk_error", error };
+            if (tmp15) {
+              if (set3.has(cause.name)) {
+                obj10 = { shape: "gateway_sdk_error", error: cause };
+                const obj8 = { shape: "gateway_sdk_error", error: cause };
               }
             }
           }
-          const _Error = Error;
-          let tmp17 = error instanceof Error;
-          if (!tmp17) {
-            let tmp18 = null;
-            if (typeof error === "object") {
-              tmp18 = null;
-              if (null !== error) {
-                const name2 = error.name;
-                let tmp19 = null;
+          const _Error2 = Error;
+          let tmp18 = cause instanceof Error;
+          if (!tmp18) {
+            let tmp19 = null;
+            if (typeof cause === "object") {
+              tmp19 = null;
+              if (null !== cause) {
+                const name2 = cause.name;
+                let tmp20 = null;
                 if (typeof name2 === "string") {
-                  tmp19 = name2;
+                  tmp20 = name2;
                 }
-                tmp18 = tmp19;
+                tmp19 = tmp20;
               }
             }
-            let tmp20 = null != tmp18;
-            if (tmp20) {
-              let tmp21 = null;
-              if (typeof error === "object") {
-                tmp21 = null;
-                if (null !== error) {
-                  const message2 = error.message;
-                  let tmp22 = null;
+            let tmp21 = null != tmp19;
+            if (tmp21) {
+              let tmp22 = null;
+              if (typeof cause === "object") {
+                tmp22 = null;
+                if (null !== cause) {
+                  const message2 = cause.message;
+                  let tmp23 = null;
                   if (typeof message2 === "string") {
-                    tmp22 = message2;
+                    tmp23 = message2;
                   }
-                  tmp21 = tmp22;
+                  tmp22 = tmp23;
                 }
               }
-              tmp20 = null != tmp21;
+              tmp21 = null != tmp22;
             }
-            tmp17 = tmp20;
+            tmp18 = tmp21;
           }
-          if (tmp17) {
-            obj10 = { shape: "error", error };
-            const obj9 = { shape: "error", error };
+          if (tmp18) {
+            obj10 = { shape: "error", error: cause };
+            const obj9 = { shape: "error", error: cause };
           } else {
-            obj10 = { shape: "unknown", error };
+            obj10 = { shape: "unknown", error: cause };
           }
         }
       }
@@ -511,11 +517,11 @@ class ClientBillingError extends Error {
     let fromEntries6;
     let fromEntries7;
     let tmp3;
-    const f91157 = (item) => {
+    const f91384 = (item) => {
       let arr;
       let tmp;
       let tmp2;
-      const f91156 = (acc, item) => {
+      const f91383 = (acc, item) => {
         let tmp;
         [tmp, ] = item;
         return acc.replace(tmp, (str) => {
@@ -530,7 +536,7 @@ class ClientBillingError extends Error {
       };
       [tmp, arr] = item;
       if (typeof arr === "string") {
-        const items = [tmp, items2.reduce(f91156, arr)];
+        const items = [tmp, items2.reduce(f91383, arr)];
         tmp2 = items;
       } else {
         const _Array = Array;
@@ -539,7 +545,7 @@ class ClientBillingError extends Error {
           items1[1] = arr.map((item) => {
             let reduced = item;
             if (typeof item === "string") {
-              reduced = closure_1_14.reduce(f91156, item);
+              reduced = closure_1_14.reduce(f91383, item);
             }
             return reduced;
           });
@@ -554,7 +560,7 @@ class ClientBillingError extends Error {
     const classification = this.classification;
     const shape = classification.shape;
     if ("billing_error" === shape) {
-      obj = { raw_error: fromEntries7(entries.map(f91157)) };
+      obj = { raw_error: fromEntries7(entries.map(f91384)) };
       ({ code: obj14.code, status: obj14.status, message: obj14.message } = classification.error);
       const _Object14 = Object;
       const _Object15 = Object;
@@ -567,7 +573,7 @@ class ClientBillingError extends Error {
       ({ type: obj12.type, code: obj12.code, decline_code: obj12.decline_code, param: obj12.param, doc_url: obj12.doc_url, message: obj12.message } = classification.error);
       const _Object12 = Object;
       const _Object13 = Object;
-      const obj3 = { raw_error: fromEntries6(entries1.map(f91157)) };
+      const obj3 = { raw_error: fromEntries6(entries1.map(f91384)) };
       fromEntries6 = Object.fromEntries;
       entries1 = Object.entries(obj5);
       return obj3;
@@ -576,7 +582,7 @@ class ClientBillingError extends Error {
       ({ status: obj10.status, method: obj10.method, message: obj10.message } = classification.error);
       const _Object10 = Object;
       const _Object11 = Object;
-      const obj7 = { raw_error: fromEntries5(entries2.map(f91157)) };
+      const obj7 = { raw_error: fromEntries5(entries2.map(f91384)) };
       fromEntries5 = Object.fromEntries;
       entries2 = Object.entries(obj9);
       return obj7;
@@ -585,7 +591,7 @@ class ClientBillingError extends Error {
       ({ code: obj8.code, message: obj8.message } = classification.error);
       const _Object8 = Object;
       const _Object9 = Object;
-      const obj11 = { raw_error: fromEntries4(entries3.map(f91157)) };
+      const obj11 = { raw_error: fromEntries4(entries3.map(f91384)) };
       fromEntries4 = Object.fromEntries;
       entries3 = Object.entries(obj13);
       return obj11;
@@ -594,7 +600,7 @@ class ClientBillingError extends Error {
       ({ name: obj6.name, code: obj6.code, message: obj6.message } = classification.error);
       const _Object6 = Object;
       const _Object7 = Object;
-      const obj27 = { raw_error: fromEntries3(entries4.map(f91157)) };
+      const obj27 = { raw_error: fromEntries3(entries4.map(f91384)) };
       fromEntries3 = Object.fromEntries;
       entries4 = Object.entries(obj28);
       return obj27;
@@ -603,7 +609,7 @@ class ClientBillingError extends Error {
       ({ name: obj4.name, message: obj4.message } = classification.error);
       const _Object4 = Object;
       const _Object5 = Object;
-      const obj29 = { raw_error: fromEntries2(entries5.map(f91157)) };
+      const obj29 = { raw_error: fromEntries2(entries5.map(f91384)) };
       fromEntries2 = Object.fromEntries;
       entries5 = Object.entries(obj30);
       return obj29;
@@ -632,7 +638,7 @@ class ClientBillingError extends Error {
         const _Object2 = Object;
         const _Object3 = Object;
         const entries6 = Object.entries(obj31);
-        fromEntriesResult = fromEntries(entries6.map(f91157));
+        fromEntriesResult = fromEntries(entries6.map(f91384));
       } else {
         fromEntriesResult = {};
       }

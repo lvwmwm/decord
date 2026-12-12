@@ -1,14 +1,14 @@
-// Module ID: 9508
-// Function ID: 9509
+// Module ID: 9513
+// Function ID: 9514
 // Name: GameProfileSkeletonPulse
-// Dependencies: [19, 5243, 1659, 5788, 504, 2]
+// Dependencies: [19, 5245, 1659, 5788, 504, 2]
 // Exports: useSkeletonPulseStyle
 
-// Module 9508 (GameProfileSkeletonPulse)
+// Module 9513 (GameProfileSkeletonPulse)
 import get_initialized from "get initialized" /* 504 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import module_1659_mod from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 

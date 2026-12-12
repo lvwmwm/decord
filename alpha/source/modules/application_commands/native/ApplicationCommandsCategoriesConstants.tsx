@@ -1,9 +1,9 @@
-// Module ID: 13384
-// Function ID: 13385
+// Module ID: 13400
+// Function ID: 13401
 // Name: ApplicationCommandsCategoriesConstants
 // Dependencies: [2]
 
-// Module 13384 (ApplicationCommandsCategoriesConstants)
+// Module 13400 (ApplicationCommandsCategoriesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/native/ApplicationCommandsCategoriesConstants.tsx");

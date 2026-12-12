@@ -1,22 +1,22 @@
-// Module ID: 9879
-// Function ID: 9880
+// Module ID: 9886
+// Function ID: 9887
 // Name: AppStoreOverlayStatsCarousel
-// Dependencies: [19, 17, 21, 575, 5242, 9880, 1113, 9881, 5762, 1381, 7023, 9735, 9746, 2]
+// Dependencies: [19, 17, 21, 575, 5244, 9887, 1113, 9888, 5762, 1381, 7024, 9741, 9752, 2]
 // Exports: default
 
-// Module 9879 (AppStoreOverlayStatsCarousel)
+// Module 9886 (AppStoreOverlayStatsCarousel)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import AnalyticsActions from "AnalyticsActions" /* 9735 */;
-import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9880 */;
-import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9881 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import AnalyticsActions from "AnalyticsActions" /* 9741 */;
+import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9887 */;
+import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9888 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -193,9 +193,9 @@ export default function AppStoreOverlayStatsCarousel(arg0) {
         if (bound !== current) {
           const obj = { carouselType: AnalyticsActions.AppStoreOverlayCarouselTypes.STATS, scrollingDirection: LEFT, carouselPosition: bound, carouselSize: length };
           if (bound > current) {
-            LEFT = tmp2(9746).HorizontalScrollingDirection.RIGHT;
+            LEFT = tmp2(9752).HorizontalScrollingDirection.RIGHT;
           } else {
-            LEFT = tmp2(9746).HorizontalScrollingDirection.LEFT;
+            LEFT = tmp2(9752).HorizontalScrollingDirection.LEFT;
           }
           tmp(obj);
           tmp11.current = bound;

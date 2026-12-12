@@ -1,24 +1,24 @@
-// Module ID: 15357
-// Function ID: 15358
+// Module ID: 15379
+// Function ID: 15380
 // Name: AccountSwitcherListItem
-// Dependencies: [19, 17, 1408, 5298, 1389, 13406, 21, 5242, 504, 7682, 575, 5975, 5762, 1113, 6865, 5303, 1188, 5297, 2]
+// Dependencies: [19, 17, 1408, 5300, 1389, 13422, 21, 5244, 504, 7683, 575, 5975, 5762, 1113, 6866, 5305, 1188, 5299, 2]
 // Exports: default
 
-// Module 15357 (AccountSwitcherListItem)
+// Module 15379 (AccountSwitcherListItem)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import react_native from "react-native" /* 5303 */;
-import MultiAccountStore from "MultiAccountStore" /* 13406 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import react_native from "react-native" /* 5305 */;
+import MultiAccountStore from "MultiAccountStore" /* 13422 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import StreamerModeStore from "StreamerModeStore" /* 5298 */;
+import StreamerModeStore from "StreamerModeStore" /* 5300 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -40,7 +40,7 @@ class AccountStatusIcon {
     }
     if (id === id1) {
       const obj2 = { color: nativeDefault.colors.TEXT_BRAND };
-      const CircleCheckIcon = tmp(7682).CircleCheckIcon;
+      const CircleCheckIcon = tmp(7683).CircleCheckIcon;
       tmp6 = React4(CircleCheckIcon, obj2);
     } else {
       tmp6 = null;
@@ -108,7 +108,7 @@ export default function AccountSwitcherListItem(arg0) {
     if (null == onPressUser) {
       PressableOpacity = _false;
     } else {
-      PressableOpacity = tmp2(6865).PressableOpacity;
+      PressableOpacity = tmp2(6866).PressableOpacity;
     }
     const obj5 = { selected: id === id1 };
     const tmp2Result = react_native;

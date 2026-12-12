@@ -1,17 +1,17 @@
-// Module ID: 18695
-// Function ID: 18696
+// Module ID: 18735
+// Function ID: 18736
 // Name: GuildsBarDragPreview
-// Dependencies: [19, 6097, 18621, 18618, 21, 5242, 18279, 1659, 5773, 1712, 5302, 5753, 575, 18629, 18649, 5157, 2]
+// Dependencies: [19, 6097, 18661, 18658, 21, 5244, 18317, 1659, 5773, 1712, 5304, 5753, 575, 18669, 18689, 5159, 2]
 
-// Module 18695 (GuildsBarDragPreview)
+// Module 18735 (GuildsBarDragPreview)
 import Fragment from "Fragment" /* 21 */;
-import _slicedToArray from "_slicedToArray" /* 5157 */;
-import native from "native" /* 5302 */;
+import _slicedToArray from "_slicedToArray" /* 5159 */;
+import native from "native" /* 5304 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18618 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18658 */;
 import react from "react" /* 19 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18621 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18661 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let _undefined2, set, tmp3;
@@ -56,7 +56,7 @@ function PreviewItem(overState) {
   ({ dropComplete, gestureState, dropPosition } = overState);
   let tmp = closure_8();
   const tmp2 = overNode;
-  let obj = overNode(18279);
+  let obj = overNode(18317);
   const isHomeDrawerEnabled = obj.useIsHomeDrawerEnabled();
   let obj2 = overNode(1659);
   let items = [closure_11, scrollPosition, dragRegion, listInsets];
@@ -196,7 +196,7 @@ function PreviewItem(overState) {
     let items;
     if ("convert-after" === overState) {
       if (null != overNode) {
-        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "format", name: "t", color: "backgroundColor", expanded: true, children: items };
+        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "backgroundColor", expanded: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001690217475947183, children: items };
         items = [tmp2];
         return element;
       }
@@ -210,7 +210,7 @@ function PreviewItem(overState) {
   }
   items7[1] = dragPreviewHome;
   items7[2] = animatedStyle;
-  const TransitionGroup = tmp2(5302).TransitionGroup;
+  const TransitionGroup = tmp2(5304).TransitionGroup;
   if (null != memo) {
     draggedNode = memo;
   }
@@ -246,16 +246,16 @@ function AnimatedItemPreview(cleanUp) {
   let obj = transitionState(5753);
   const tmp4 = sharedValue;
   const tmp5 = closure_9(GUILD_ITEM_INSET_LEFT + obj.useToken(sharedValue(575).modules.mobile.GUILD_BAR_ITEM_SIZE) / 2);
-  let obj2 = transitionState(18279);
+  let obj2 = transitionState(18317);
   let isHomeDrawerEnabled = obj2.useIsHomeDrawerEnabled();
   const useSharedValue = transitionState(1659).useSharedValue;
   let num = 1;
   const tmp7 = transitionState(1659);
-  if (transitionState === transitionState(5302).TransitionStates.ENTERED) {
+  if (transitionState === transitionState(5304).TransitionStates.ENTERED) {
     num = 0;
   }
   sharedValue = useSharedValue(num);
-  const YEETED = tmp2(5302).TransitionStates.YEETED;
+  const YEETED = tmp2(5304).TransitionStates.YEETED;
   const tmp9 = GuildsNodeType;
   if (isHomeDrawerEnabled) {
     isHomeDrawerEnabled = !tmp10;
@@ -267,7 +267,7 @@ function AnimatedItemPreview(cleanUp) {
   items[4] = closure_10;
   items[5] = closure_18;
   items[6] = transitionState;
-  items[7] = tmp2(5302).TransitionStates;
+  items[7] = tmp2(5304).TransitionStates;
   items[8] = tmp2(1712).scheduleOnRN;
   items[9] = cleanUp;
   let c0;
@@ -388,11 +388,11 @@ function AnimatedItemPreview(cleanUp) {
   if (node.type === tmp9.FOLDER) {
     let obj4 = { id: null, expanded: null, color: null, name: null, childNodes: null, isDragPreview: true, hideExpandedChildren: !isHomeDrawerEnabled };
     ({ id: obj5.id, expanded: obj5.expanded, color: obj5.color, name: obj5.name, children: obj5.childNodes } = node);
-    tmp24Result = tmp24(tmp4(18629), obj4);
+    tmp24Result = tmp24(tmp4(18669), obj4);
   } else {
     const obj8 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: tmp27 };
     tmp27 = !isHomeDrawerEnabled;
-    const tmp4Result = tmp4(18649);
+    const tmp4Result = tmp4(18689);
     if (isHomeDrawerEnabled) {
       tmp27 = transitionState === YEETED;
     }

@@ -1,10 +1,10 @@
-// Module ID: 8043
-// Function ID: 8044
+// Module ID: 8048
+// Function ID: 8049
 // Name: ExpressiveGradient
 // Dependencies: [19, 17, 21, 575, 5753, 671, 5789, 2]
 // Exports: ExpressiveGradient
 
-// Module 8043 (ExpressiveGradient)
+// Module 8048 (ExpressiveGradient)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useToken from "useToken" /* 5753 */;

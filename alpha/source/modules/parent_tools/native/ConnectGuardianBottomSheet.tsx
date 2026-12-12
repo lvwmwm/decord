@@ -1,23 +1,23 @@
-// Module ID: 16923
-// Function ID: 16924
+// Module ID: 16952
+// Function ID: 16953
 // Name: ConnectGuardianBottomSheet
-// Dependencies: [19, 17, 8341, 8342, 21, 5242, 575, 563, 5671, 16924, 7652, 5762, 1113, 2881, 16925, 5776, 2]
+// Dependencies: [19, 17, 8346, 8347, 21, 5244, 575, 563, 5671, 16953, 7653, 5762, 1113, 2881, 16954, 5776, 2]
 // Exports: default
 
-// Module 16923 (ConnectGuardianBottomSheet)
+// Module 16952 (ConnectGuardianBottomSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 16924 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8347 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 16953 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -79,7 +79,7 @@ export default function ConnectGuardianBottomSheet(arg0) {
   items2[1] = metroImportDefault(Text2, obj6);
   items3 = [metroImportAll(View, obj4), , ];
   const obj7 = { style: tmp.cardContainer, children: metroImportDefault(ConnectGuardianCard, obj8) };
-  ConnectGuardianCard = tmp2(16925).ConnectGuardianCard;
+  ConnectGuardianCard = tmp2(16954).ConnectGuardianCard;
   if (stateFromStores == null) {
     stateFromStores = linkCode;
   }

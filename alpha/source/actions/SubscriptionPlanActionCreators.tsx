@@ -1,10 +1,10 @@
-// Module ID: 7745
-// Function ID: 7746
+// Module ID: 7746
+// Function ID: 7747
 // Name: SubscriptionPlanActionCreators
-// Dependencies: [5, 2181, 1071, 1391, 572, 5993, 1287, 5995, 5062, 2]
+// Dependencies: [5, 2181, 1071, 1391, 572, 5993, 1287, 5995, 5064, 2]
 // Exports: fetchPremiumSubscriptionPlans, fetchSubscriptionPlansBySKUs, resetSubscriptionPlanData
 
-// Module 7745 (SubscriptionPlanActionCreators)
+// Module 7746 (SubscriptionPlanActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
@@ -40,7 +40,7 @@ let obj = function _fetchSubscriptionPlansForSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

@@ -1,24 +1,24 @@
-// Module ID: 18491
-// Function ID: 18492
+// Module ID: 18531
+// Function ID: 18532
 // Name: RTCConnectionDesyncHooks
-// Dependencies: [32, 19, 502, 15716, 5451, 5447, 1071, 12, 504, 9928, 18492, 2]
+// Dependencies: [32, 19, 502, 15743, 5449, 5445, 1071, 12, 504, 9935, 18532, 2]
 // Exports: useDesyncedChannelParticipants, useEnsureSyncedChannelParticipants, useEnsureSyncedChannelVoiceStates, useIsRTCDisconnectedUIVisible, useIsSelfDisconnectedUIVisible
 
-// Module 18491 (RTCConnectionDesyncHooks)
+// Module 18531 (RTCConnectionDesyncHooks)
 import Constants from "Constants" /* 1071 */;
-import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 18492 */;
+import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 18532 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 15716 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 15743 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, desyncedParticipants, set;
 
-const f116401 = () => {
+const f116733 = () => {
   desyncedParticipants = null;
   if (closure_0 === channelId.getChannelId()) {
     desyncedParticipants = desyncedParticipants.getDesyncedParticipants();
@@ -79,7 +79,7 @@ export function useDesyncedChannelParticipants(arg0) {
   _require = arg0;
   const items = [RTCConnectionDesyncStore, RTCConnectionStore];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f116401);
+  return obj.useStateFromStores(items, f116733);
 }
 export function useEnsureSyncedChannelParticipants(arg0, arg1) {
   let channelId;
@@ -87,7 +87,7 @@ export function useEnsureSyncedChannelParticipants(arg0, arg1) {
   _require = arg0;
   let obj = require("get initialized");
   let items = [RTCConnectionDesyncStore, RTCConnectionStore];
-  const stateFromStores = obj.useStateFromStores(items, f116401);
+  const stateFromStores = obj.useStateFromStores(items, f116733);
   const items1 = [stateFromStores, arg1];
   return react.useMemo(() => {
     let tmp3 = closure_0;

@@ -1,14 +1,14 @@
-// Module ID: 19605
-// Function ID: 19606
+// Module ID: 19647
+// Function ID: 19648
 // Name: useSearchHostSurface
-// Dependencies: [19548, 1507, 5753, 575, 2]
+// Dependencies: [19585, 1507, 5753, 575, 2]
 // Exports: useSearchHostSurfaceColor
 
-// Module 19605 (useSearchHostSurface)
+// Module 19647 (useSearchHostSurface)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1507 */;
 import useToken2 from "useToken" /* 5753 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19548 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19585 */;
 import size from "module_2" /* 2 */;
 
 const SearchNavigatorScreens = SearchNavigatorConstants.SearchNavigatorScreens;

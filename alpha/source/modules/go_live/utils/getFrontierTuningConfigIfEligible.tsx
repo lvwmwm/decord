@@ -1,14 +1,14 @@
 // Module ID: 5596
 // Function ID: 5597
 // Name: getFrontierTuningConfigIfEligible
-// Dependencies: [5113, 1071, 2114, 2180, 5597, 2]
+// Dependencies: [5115, 1071, 2114, 2180, 5597, 2]
 // Exports: default
 
 // Module 5596 (getFrontierTuningConfigIfEligible)
 import Constants from "Constants" /* 1071 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const BoostedGuildTiers = Constants.BoostedGuildTiers;

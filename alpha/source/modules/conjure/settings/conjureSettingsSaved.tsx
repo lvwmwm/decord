@@ -1,15 +1,15 @@
-// Module ID: 19098
-// Function ID: 19099
+// Module ID: 19140
+// Function ID: 19141
 // Name: conjureSettingsSaved
-// Dependencies: [7806, 7858, 1113, 4381, 15180, 2]
+// Dependencies: [7807, 7863, 1113, 4381, 15200, 2]
 // Exports: settleProjectSettingsSave
 
-// Module 19098 (conjureSettingsSaved)
+// Module 19140 (conjureSettingsSaved)
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 15180 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 15200 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

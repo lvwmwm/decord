@@ -1,18 +1,18 @@
-// Module ID: 10828
-// Function ID: 10829
+// Module ID: 10837
+// Function ID: 10838
 // Name: conjureMoveSettling
-// Dependencies: [32, 5, 109, 19, 7806, 510, 7813, 7807, 7809, 2]
+// Dependencies: [32, 5, 109, 19, 7807, 510, 7814, 7808, 7810, 2]
 // Exports: cancelConjureMoveSettling, getConjureMoveSettlingState, startConjureMoveSettling, useConjureMoveSettlingState, watchConjureMoveTurn
 
-// Module 10828 (conjureMoveSettling)
+// Module 10837 (conjureMoveSettling)
 import Storage8 from "Storage" /* 510 */;
-import conjureChatTurns from "conjureChatTurns" /* 7807 */;
-import conjureChatHistory from "conjureChatHistory" /* 7809 */;
+import conjureChatTurns from "conjureChatTurns" /* 7808 */;
+import conjureChatHistory from "conjureChatHistory" /* 7810 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -206,7 +206,7 @@ let obj = function _readAppThenSettle() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -246,7 +246,7 @@ let obj = function _readAppThenSettle() {
           }
           closure_131_19(closure_0, closure_1);
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp15) {
         tmp16 = c4;
@@ -361,7 +361,7 @@ function turnId(role) {
         turn_id = null;
         if (id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
           const id1 = role.id;
-          turn_id = id1.slice(tmp3(7809).TURN_ENTRY_PREFIX.length);
+          turn_id = id1.slice(tmp3(7810).TURN_ENTRY_PREFIX.length);
         }
       }
       tmp = turn_id;
@@ -403,9 +403,9 @@ function checkTurn(id, replaced) {
                 } else {
                   id = tmp5.id;
                   turn_id = null;
-                  if (id.startsWith(tmp27(7809).TURN_ENTRY_PREFIX)) {
+                  if (id.startsWith(tmp27(7810).TURN_ENTRY_PREFIX)) {
                     let id1 = tmp5.id;
-                    turn_id = id1.slice(tmp27(7809).TURN_ENTRY_PREFIX.length);
+                    turn_id = id1.slice(tmp27(7810).TURN_ENTRY_PREFIX.length);
                   }
                 }
                 tmp7 = turn_id;
@@ -713,7 +713,7 @@ obj = function _watchConjureMoveTurn() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -823,7 +823,7 @@ obj = function _watchConjureMoveTurn() {
           }
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp56) {
         if (0 === c4) {
           c6 = 3;

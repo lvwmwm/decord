@@ -1,10 +1,10 @@
-// Module ID: 8897
-// Function ID: 8898
+// Module ID: 8902
+// Function ID: 8903
 // Name: useAvatarDecorationIfNotExpired
-// Dependencies: [32, 19, 1071, 2110, 5085, 2]
+// Dependencies: [32, 19, 1071, 2110, 5087, 2]
 // Exports: default
 
-// Module 8897 (useAvatarDecorationIfNotExpired)
+// Module 8902 (useAvatarDecorationIfNotExpired)
 import Constants from "Constants" /* 1071 */;
 import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2110 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -39,7 +39,7 @@ export default function useAvatarDecorationIfNotExpired(arg0) {
               if (0 < diff) {
                 const self = this;
                 const self2 = this;
-                const timeout = new tmp3(5085).Timeout();
+                const timeout = new tmp3(5087).Timeout();
                 const _Math = Math;
                 timeout.start(Math.min(MAX_TIMEOUT_MS, diff), () => {
                   maybeScheduleExpirationCheck();

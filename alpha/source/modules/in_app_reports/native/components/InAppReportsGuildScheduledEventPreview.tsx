@@ -1,17 +1,17 @@
-// Module ID: 15100
-// Function ID: 15101
+// Module ID: 15119
+// Function ID: 15120
 // Name: InAppReportsGuildScheduledEventPreview
-// Dependencies: [19, 17, 5113, 21, 5242, 575, 504, 5239, 5762, 1113, 6707, 2]
+// Dependencies: [19, 17, 5115, 21, 5244, 575, 504, 5241, 5762, 1113, 6708, 2]
 // Exports: default
 
-// Module 15100 (InAppReportsGuildScheduledEventPreview)
+// Module 15119 (InAppReportsGuildScheduledEventPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -43,7 +43,7 @@ export default function GuildScheduledEventPreview(event) {
     return null;
   } else {
     const obj2 = { style: tmp.container, children: items1 };
-    const tmp2Result = event(5239);
+    const tmp2Result = event(5241);
     const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "body-xs/semibold", children: intl.string(event(1113).t.SDTOL7) };
     const hexWithOpacityResult = tmp2Result.hexWithOpacity(tmp.borderColor.color, 0.08);
     const Text = tmp2(5762).Text;
@@ -54,7 +54,7 @@ export default function GuildScheduledEventPreview(event) {
     const obj5 = { borderColor: hexWithOpacityResult };
     items2[1] = obj5;
     const obj6 = { style: tmp.guildInfo, children: items3 };
-    const obj7 = { guild: stateFromStores, size: event(6707).GuildIconSizes.XXSMALL, selected: false };
+    const obj7 = { guild: stateFromStores, size: event(6708).GuildIconSizes.XXSMALL, selected: false };
     const tmp10 = GuildIconDefault;
     items3 = [closure_5(tmp10, obj7), ];
     const obj8 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };

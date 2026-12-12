@@ -1,14 +1,14 @@
-// Module ID: 17168
-// Function ID: 17169
+// Module ID: 17199
+// Function ID: 17200
 // Name: OrbsArcadeRewardRing
-// Dependencies: [19, 17, 21, 1659, 8103, 2]
+// Dependencies: [19, 17, 21, 1659, 8108, 2]
 // Exports: default
 
-// Module 17168 (OrbsArcadeRewardRing)
+// Module 17199 (OrbsArcadeRewardRing)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import inlineStyles from "inlineStyles" /* 8103 */;
+import inlineStyles from "inlineStyles" /* 8108 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

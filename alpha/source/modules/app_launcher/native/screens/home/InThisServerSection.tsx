@@ -1,19 +1,19 @@
-// Module ID: 13090
-// Function ID: 13091
+// Module ID: 13105
+// Function ID: 13106
 // Name: InThisServerSection
-// Dependencies: [19, 17, 21, 5242, 575, 13068, 1257, 5762, 1113, 6865, 13021, 9163, 12224, 13026, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 13083, 1257, 5762, 1113, 6866, 13036, 9168, 12240, 13041, 2]
 // Exports: default
 
-// Module 13090 (InThisServerSection)
+// Module 13105 (InThisServerSection)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12224 */;
-import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13068 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12240 */;
+import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13083 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2, dependencyMap;
@@ -30,7 +30,7 @@ function AppInThisServer(onAppSelected) {
   let tmp = closure_7();
   const application = appItem.application;
   let tmp2 = onAppSelected;
-  let obj = onAppSelected(13021);
+  let obj = onAppSelected(13036);
   const appLauncherIconSource = obj.getAppLauncherIconSource(application);
   let tmp6 = null;
   const obj2 = {
@@ -51,11 +51,11 @@ function AppInThisServer(onAppSelected) {
     style: tmp.appCardContainer,
     children: items
   };
-  const PressableScale = onAppSelected(9163).PressableScale;
+  const PressableScale = onAppSelected(9168).PressableScale;
   const tmp5 = closure_6;
   if (null != appLauncherIconSource) {
     const obj3 = { iconSource: appLauncherIconSource, wrapperStyle: tmp.iconContainer, iconSize: 36 };
-    tmp6 = closure_5(application(13026), obj3);
+    tmp6 = closure_5(application(13041), obj3);
   }
   items = [tmp6, ];
   const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: application.name };
@@ -122,7 +122,7 @@ export default function InThisServerSection(arg0) {
         accessibilityRole: "button",
         children: closure_5(Text, obj5)
       };
-      const PressableOpacity = tmp11(6865).PressableOpacity;
+      const PressableOpacity = tmp11(6866).PressableOpacity;
       obj5 = { variant: "body-sm/medium", color: "text-brand", children: intl2.string(intl3.t["/qG8v7"]) };
       Text = tmp11(5762).Text;
       intl2 = tmp11(1113).intl;

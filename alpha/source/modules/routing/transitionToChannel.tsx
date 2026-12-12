@@ -1,7 +1,7 @@
 // Module ID: 5802
 // Function ID: 5803
 // Name: transitionToChannel
-// Dependencies: [5091, 1071, 5803, 5804, 1099, 5805, 38, 2]
+// Dependencies: [5093, 1071, 5803, 5804, 1099, 5805, 38, 2]
 // Exports: transitionToChannel, transitionToMessage, transitionToStaticChannelRoute, transitionToThread, transitionToThreadMessage, tryTransitionToThreadMessage
 
 // Module 5802 (transitionToChannel)
@@ -10,7 +10,7 @@ import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5803 */;
 import preloadChannelDefault from "preloadChannel" /* 5804 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

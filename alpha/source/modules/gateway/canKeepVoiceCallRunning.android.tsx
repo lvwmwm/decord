@@ -1,14 +1,14 @@
-// Module ID: 15724
-// Function ID: 15725
+// Module ID: 15751
+// Function ID: 15752
 // Name: canKeepVoiceCallRunning
-// Dependencies: [17, 1071, 1631, 9860, 2]
+// Dependencies: [17, 1071, 1631, 9867, 2]
 // Exports: default
 
-// Module 15724 (canKeepVoiceCallRunning)
+// Module 15751 (canKeepVoiceCallRunning)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9860 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9867 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = react_native.NativeModules;

@@ -1,37 +1,37 @@
-// Module ID: 18565
-// Function ID: 18566
+// Module ID: 18605
+// Function ID: 18606
 // Name: WaterwheelsDiscoverGameCard
-// Dependencies: [32, 19, 17, 2146, 18561, 21, 18563, 8810, 9585, 7340, 9430, 9587, 9589, 9420, 5242, 575, 1381, 9592, 9616, 9619, 1113, 2689, 5958, 1416, 10791, 5762, 504, 2163, 18566, 5753, 9441, 8996, 7919, 18567, 5789, 671, 9445, 2]
+// Dependencies: [32, 19, 17, 2146, 18601, 21, 18603, 8815, 9590, 7341, 9435, 9592, 9594, 9425, 5244, 575, 1381, 9597, 9621, 9624, 1113, 2689, 5958, 1416, 10799, 5762, 504, 2163, 18606, 5753, 9446, 9001, 7924, 18607, 5789, 671, 9450, 2]
 // Exports: default
 
-// Module 18565 (WaterwheelsDiscoverGameCard)
+// Module 18605 (WaterwheelsDiscoverGameCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2689 from "module_2689" /* 2689 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7340 */;
-import PlatformType from "PlatformType" /* 8810 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8996 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9420 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9430 */;
-import GameProfileRankPillDefault from "GameProfileRankPill" /* 9445 */;
-import ScreenIcon from "ScreenIcon" /* 9585 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9587 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9589 */;
-import useGameProfilePlatforms from "useGameProfilePlatforms" /* 9592 */;
-import ServerIcon2 from "ServerIcon" /* 10791 */;
-import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 18561 */;
-import useCoverColorDefault from "useCoverColor" /* 18566 */;
-import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18567 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7341 */;
+import PlatformType from "PlatformType" /* 8815 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9001 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9425 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9435 */;
+import GameProfileRankPillDefault from "GameProfileRankPill" /* 9450 */;
+import ScreenIcon from "ScreenIcon" /* 9590 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9592 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9594 */;
+import useGameProfilePlatforms from "useGameProfilePlatforms" /* 9597 */;
+import ServerIcon2 from "ServerIcon" /* 10799 */;
+import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 18601 */;
+import useCoverColorDefault from "useCoverColor" /* 18606 */;
+import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18607 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GameStore from "GameStore" /* 2146 */;
 import Fragment from "Fragment" /* 21 */;
-import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18563 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18603 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -100,9 +100,9 @@ function GameMeta(arg0) {
   dependencyMap = undefined;
   const tmp = closure_14();
   _require = tmp;
-  ({ data, isLoading } = gameId(9616)(gameId));
-  const tmp4 = gameId(9616)(gameId);
-  const filteredGuilds = gameId(9619)(gameId, data).filteredGuilds;
+  ({ data, isLoading } = gameId(9621)(gameId));
+  const tmp4 = gameId(9621)(gameId);
+  const filteredGuilds = gameId(9624)(gameId, data).filteredGuilds;
   let num;
   if (profile != null) {
     const communityGuildIds = profile.communityGuildIds;
@@ -292,7 +292,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   react = undefined;
   c5 = undefined;
   const tmp = closure_14();
-  obj = game(18563);
+  obj = game(18603);
   const discoverShortWindow = obj.useDiscoverShortWindow();
   [tmp6, c3] = react.useState(0);
   _slicedToArray(react.useState(0), 2);
@@ -382,7 +382,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   if (discoverShortWindow) {
     GAME_GRADIENT_STOPS = closure_11;
   } else {
-    GAME_GRADIENT_STOPS = tmp2(18563).GAME_GRADIENT_STOPS;
+    GAME_GRADIENT_STOPS = tmp2(18603).GAME_GRADIENT_STOPS;
   }
   let iconURL;
   if (stateFromStores != null) {
@@ -403,7 +403,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   let joined;
   if (stateFromStores != null) {
     const genres = stateFromStores.genres;
-    const mapped = genres.map(tmp2(9441).getGenreText);
+    const mapped = genres.map(tmp2(9446).getGenreText);
     joined = mapped.join(", ");
   }
   let id;
@@ -439,7 +439,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   }
   const _Math = Math;
   let num6 = 0;
-  const diff = sum - tmp2(18563).DISCOVER_SHORT_WINDOW_ART_DELTA;
+  const diff = sum - tmp2(18603).DISCOVER_SHORT_WINDOW_ART_DELTA;
   if (isIntegerResult) {
     const sum1 = tmp21(575).space.PX_12 + num5;
     const _Math2 = Math;
@@ -484,7 +484,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   items7[0] = tmp50(game(5762).Text, obj13);
   const obj14 = { style: tmp.subtitle, children: items8 };
   const obj15 = { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false };
-  const GameControllerIcon = tmp2(7919).GameControllerIcon;
+  const GameControllerIcon = tmp2(7924).GameControllerIcon;
   items8 = [tmp50(GameControllerIcon, obj15), ];
   const obj16 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: formatToPlainStringResult };
   items8[1] = tmp50(game(5762).Text, obj16);
@@ -579,7 +579,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
     tmp50Result6 = tmp50(tmp21(5958), obj29);
   } else {
     const obj32 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-    const GameControllerIcon2 = tmp2(7919).GameControllerIcon;
+    const GameControllerIcon2 = tmp2(7924).GameControllerIcon;
     tmp50Result6 = tmp50(GameControllerIcon2, obj32);
   }
   items17 = [tmp50Result6, ];

@@ -1,13 +1,13 @@
 // Module ID: 6119
 // Function ID: 6120
 // Name: RawGuildEmojiStore
-// Dependencies: [32, 5107, 5114, 5191, 5117, 2]
+// Dependencies: [32, 5109, 5116, 5193, 5119, 2]
 
 // Module 6119 (RawGuildEmojiStore)
-import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5107 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5114 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5117 */;
-import EmojiTypes from "EmojiTypes" /* 5191 */;
+import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5109 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5116 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5119 */;
+import EmojiTypes from "EmojiTypes" /* 5193 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

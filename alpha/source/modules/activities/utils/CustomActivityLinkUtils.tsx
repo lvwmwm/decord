@@ -1,27 +1,31 @@
-// Module ID: 14903
-// Function ID: 14904
+// Module ID: 14922
+// Function ID: 14923
 // Name: CustomActivityLinkUtils
-// Dependencies: [5, 14904, 1071, 14906, 1287, 572, 2]
-// Exports: getCustomActivityLinkParams, getOrFetchCustomActivityLink
+// Dependencies: [5, 14923, 1071, 14925, 1287, 572, 13063, 5363, 2]
+// Exports: getCustomActivityLinkParams, getCustomActivityLinkSession, getOrFetchCustomActivityLink
 
-// Module 14903 (CustomActivityLinkUtils)
+// Module 14922 (CustomActivityLinkUtils)
 import Constants from "Constants" /* 1071 */;
-import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14906 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14904 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14923 */;
+import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
-let c2, c3, closure_4, customId;
+const require = globalThis.__r;
+let _require, c2, c3, c4, closure_4, customId, dependencyMap;
 
 function fetchCustomActivityLink() {
   return obj(...arguments);
 }
 let obj = function _fetchCustomActivityLink() {
-  obj = _asyncToGenerator(async (arg0, value) => {
+  obj = _asyncToGenerator(async (arg0, value, arg2) => {
+    let closure_2;
     let closure_0 = arg0;
     let closure_1 = value;
-    if (c2 === 2) {
-      c2 = 3;
+    signal = arg2;
+    if (c3 === 2) {
+      c3 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp2 === 3) {
       if (arg0 === 1) {
@@ -30,84 +34,93 @@ let obj = function _fetchCustomActivityLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
-        c2 = 2;
-        if (0 === c3) {
+        c3 = 2;
+        if (0 === c4) {
           if (arg0 === 1) {
-            c2 = 3;
+            c3 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c2 = 3;
+            c3 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
             if (null != closure_0) {
               if (null != closure_1) {
-                const obj11 = utils_CustomActivityLinkUtils;
-                const result = obj11.decodeCustomActivityLink(tmp11);
+                const obj13 = require("utils/CustomActivityLinkUtils");
+                const result = obj13.decodeCustomActivityLink(tmp17);
                 if (null == result) {
-                  c2 = 3;
+                  c3 = 3;
                   return { value: null, done: true };
                 } else {
-                  const type2 = result.type;
-                  if (utils_CustomActivityLinkUtils.CustomLinkType.MANAGED === type2) {
-                    const HTTP2 = tmp13(tmp14[4]).HTTP;
-                    const obj4 = { url: Endpoints.APPLICATION_MANAGED_ACTIVITY_LINK(closure_0, result.decodedLinkId), rejectWithError: false };
-                    const get2 = HTTP2.get;
-                    c3 = 1;
-                    c2 = 1;
-                    const obj5 = { value: get2(obj4), done: false };
-                    return obj5;
-                  } else if (utils_CustomActivityLinkUtils.CustomLinkType.QUICK === type2) {
-                    const HTTP = tmp13(tmp14[4]).HTTP;
-                    const obj6 = { url: Endpoints.APPLICATION_QUICK_ACTIVITY_LINK(closure_0, result.decodedLinkId), rejectWithError: false };
-                    const get = HTTP.get;
-                    c3 = 2;
-                    c2 = 1;
-                    const obj7 = { value: get(obj6), done: false };
-                    return obj7;
+                  let obj5;
+                  if (null != signal) {
+                    const obj4 = { signal: signal.signal, failImmediatelyWhenRateLimited: true };
+                    obj5 = obj4;
                   } else {
-                    const type = result.type;
-                    c2 = 3;
+                    obj5 = {};
+                  }
+                  const type = result.type;
+                  if (require("utils/CustomActivityLinkUtils").CustomLinkType.MANAGED === type) {
+                    const HTTP2 = tmp20(tmp21[4]).HTTP;
+                    const obj6 = { url: Endpoints.APPLICATION_MANAGED_ACTIVITY_LINK(closure_0, result.decodedLinkId), rejectWithError: false };
+                    const get2 = HTTP2.get;
+                    const merged = Object.assign(obj5);
+                    c4 = 1;
+                    c3 = 1;
+                    const obj7 = { value: get2(obj6), done: false };
+                    return obj7;
+                  } else if (require("utils/CustomActivityLinkUtils").CustomLinkType.QUICK === type) {
+                    const HTTP = tmp20(tmp21[4]).HTTP;
+                    const obj8 = { url: Endpoints.APPLICATION_QUICK_ACTIVITY_LINK(closure_0, result.decodedLinkId), rejectWithError: false };
+                    const get = HTTP.get;
+                    const merged1 = Object.assign(obj5);
+                    c4 = 2;
+                    c3 = 1;
+                    const obj9 = { value: get(obj8), done: false };
+                    return obj9;
+                  } else {
+                    const type2 = result.type;
+                    c3 = 3;
                     return { value: null, done: true };
                   }
                 }
               }
             }
-            c2 = 3;
+            c3 = 3;
             return { value: null, done: true };
           }
         } else if (1 === tmp3) {
           if (arg0 === 1) {
-            c2 = 3;
+            c3 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c2 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
+            c3 = 3;
+            const obj10 = { value, done: true };
+            return obj10;
           } else {
-            c2 = 3;
-            const obj9 = { value: value.body, done: true };
-            return obj9;
+            c3 = 3;
+            const obj11 = { value: value.body, done: true };
+            return obj11;
           }
         } else if (arg0 === 1) {
-          c2 = 3;
+          c3 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c2 = 3;
-          const obj10 = { value, done: true };
-          return obj10;
+          c3 = 3;
+          const obj12 = { value, done: true };
+          return obj12;
         } else {
-          c2 = 3;
+          c3 = 3;
           obj = { value: value.body, done: true };
           return obj;
         }
-      } catch (tmp6) {
-        c2 = 3;
-        throw tmp6;
+      } catch (tmp12) {
+        c3 = 3;
+        throw tmp12;
       }
     }
   });
@@ -132,7 +145,7 @@ obj = function _getCustomActivityLinkParams() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -169,7 +182,7 @@ obj = function _getCustomActivityLinkParams() {
           } else if (1 === tmp3) {
             c6 = 0;
             c7 = 3;
-            return { value: { customId: "fileFinishedImporting" }, done: true };
+            return { value: { customId: "fill" }, done: true };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -180,7 +193,7 @@ obj = function _getCustomActivityLinkParams() {
           } else {
             custom_id = value;
             if (null == custom_id) {
-              obj = { customId: "fileFinishedImporting" };
+              obj = { customId: "fill" };
             } else {
               obj = { customId: custom_id.custom_id };
             }
@@ -202,55 +215,143 @@ obj = function _getCustomActivityLinkParams() {
   });
   return obj(...arguments);
 };
-function loadCustomActivityLink() {
-  return obj(...arguments);
-}
-obj = function _loadCustomActivityLink() {
-  obj = _asyncToGenerator(async (applicationId, link) => {
-    let closure_2;
-    let closure_3;
-    let c4 = 0;
-    let c5 = 0;
-    return (async (arg0, value) => {
-      if (null == link) {
-        return Promise.reject("fetchCustomActivityLink body is null");
-      }
-      const obj8 = { type: "CUSTOM_ACTIVITY_LINK_FETCH_SUCCESS", applicationId, link };
-      obj = closure_131_1(closure_131_2[5]);
-      obj.dispatch(obj8);
-      await "IconComponent";
-      if (null != applicationId) {
-        if (null != link) {
-          c4 = 1;
-          c5 = 1;
-          const obj4 = { value: fetchCustomActivityLink(tmp22, link), done: false };
-          return obj4;
+function loadCustomActivityLink(id, linkId) {
+  let closure_2;
+  _require = id;
+  let closure_1 = linkId;
+  if (null != id) {
+    if (null != linkId) {
+      let obj3 = require("utils/CustomActivityLinkUtils");
+      const result = obj3.decodeCustomActivityLink(linkId);
+      const tmp16 = _require;
+      if (null != result) {
+        if (regex.test(result.decodedLinkId)) {
+          const tmp = globalThis;
+          const _HermesInternal = HermesInternal;
+          const combined = "" + id + ":" + result.type + ":" + result.decodedLinkId;
+          obj = map;
+          const value = map.get(combined);
+          if (null != value) {
+            return value;
+          } else if (obj.size >= 100) {
+            let _Error = Error;
+            let self = this;
+            let self2 = this;
+            let error = new Error("Automatic activity link lookup limit reached");
+            return reject(error);
+          } else {
+            dependencyMap = closure_11;
+            const signal = abortController.signal;
+            const tmp16Result = tmp16(13063);
+            const result1 = tmp16Result.queueMessageLinkFetch(signal(function*(arg0, value) {
+              let closure_1;
+              if (c3 === 2) {
+                c3 = 3;
+                throw new TypeError("Generator functions may not be called on executing generators");
+              } else if (tmp3 === 3) {
+                if (arg0 === 1) {
+                  throw value;
+                } else if (arg0 === 2) {
+                  const obj2 = { value, done: true };
+                  return obj2;
+                } else {
+                  return { value: "JSON", done: "JSON" };
+                }
+              } else {
+                try {
+                  let link;
+                  c3 = 2;
+                  if (0 === c2) {
+                    if (arg0 === 1) {
+                      c3 = 3;
+                      throw value;
+                    } else if (arg0 === 2) {
+                      c3 = 3;
+                      const obj3 = { value, done: true };
+                      return obj3;
+                    } else {
+                      link = undefined;
+                      const obj4 = { signal };
+                      c2 = 1;
+                      c3 = 1;
+                      const obj5 = { value: fetchCustomActivityLink(link, tmp, obj4), done: false };
+                      return obj5;
+                    }
+                  } else if (arg0 === 1) {
+                    c3 = 3;
+                    throw value;
+                  } else if (arg0 === 2) {
+                    c3 = 3;
+                    const obj6 = { value, done: true };
+                    return obj6;
+                  } else {
+                    link = value;
+                    if (closure_129_2 === closure_1_11) {
+                      if (null == link) {
+                        const _Error = Error;
+                        const self = this;
+                        const self2 = this;
+                        const error = new Error("Activity link unavailable");
+                        throw error;
+                      } else {
+                        const obj7 = { type: "CUSTOM_ACTIVITY_LINK_FETCH_SUCCESS", applicationId: closure_129_0, link };
+                        obj = tmp(c2[5]);
+                        obj.dispatch(obj7);
+                      }
+                    }
+                    c3 = 3;
+                    return { value: "JSON", done: "JSON" };
+                  }
+                } catch (tmp21) {
+                  c3 = 3;
+                  throw tmp21;
+                }
+              }
+            }), signal);
+            const result2 = obj.set(combined, result1);
+            return result1;
+          }
         }
       }
-      return Promise.reject("appId or linkId null");
-    })();
-  });
-  return obj(...arguments);
-};
+      const _Error2 = Error;
+      const self3 = this;
+      const self4 = this;
+      const reject2 = Promise.reject;
+      const error1 = new Error("Invalid activity link");
+      return reject2(error1);
+    }
+  }
+  const reject3 = Promise.reject;
+  const error2 = new Error("appId or linkId null");
+  return reject3(error2);
+}
 const Endpoints = Constants.Endpoints;
-const set = new Set();
+const re9 = /^\d{1,20}$/;
+const map = new Map();
+let closure_11 = 0;
+let abortController = new AbortController();
+const subscription = Dispatcher.subscribe("LOGOUT", () => {
+  closure_11 = closure_11 + 1;
+  abortController.abort();
+  abortController = new AbortController();
+  map.clear();
+});
 let result = size.fileFinishedImporting("modules/activities/utils/CustomActivityLinkUtils.tsx");
 
 export { fetchCustomActivityLink };
 export function getCustomActivityLinkParams() {
   return obj(...arguments);
 }
+export function getCustomActivityLinkSession() {
+  return closure_11;
+}
 export { loadCustomActivityLink };
 export function getOrFetchCustomActivityLink(id, linkId) {
   let one = CustomActivityLinksStore.getOne(id, linkId);
   if (null == one) {
+    obj = utils_FunctionUtils;
+    obj.ignoreErrors(loadCustomActivityLink(id, linkId));
     one = null;
-    obj = set;
-    if (!set.has(linkId)) {
-      loadCustomActivityLink(id, linkId);
-      obj.add(linkId);
-      one = null;
-    }
   }
   return one;
 }

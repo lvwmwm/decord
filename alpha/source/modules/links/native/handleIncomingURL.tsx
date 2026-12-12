@@ -1,19 +1,19 @@
-// Module ID: 21048
-// Function ID: 21049
+// Module ID: 21094
+// Function ID: 21095
 // Name: handleIncomingURL
-// Dependencies: [5, 5091, 5451, 2124, 1071, 3, 9753, 21047, 9124, 1258, 6022, 5986, 6021, 5861, 1256, 7983, 18186, 21049, 2]
+// Dependencies: [5, 5093, 5449, 2124, 1071, 3, 9759, 21093, 9129, 1258, 6022, 5986, 6021, 5861, 1256, 7988, 18224, 21095, 2]
 // Exports: default
 
-// Module 21048 (handleIncomingURL)
+// Module 21094 (handleIncomingURL)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import handleSupportedURLDefault from "handleSupportedURL" /* 6022 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9124 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9753 */;
-import DeepLinkTypes from "DeepLinkTypes" /* 21047 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9759 */;
+import DeepLinkTypes from "DeepLinkTypes" /* 21093 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ let obj = function _handleIncomingURL() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -175,18 +175,18 @@ let obj = function _handleIncomingURL() {
                       }
                     }
                     c8 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   } else {
                     const parts = url.split("voice/");
                     if (2 !== parts.length) {
                       c8 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: "JSON" };
                     } else {
                       const str36 = parts[1];
                       const parts1 = str36.split("/");
                       if (0 === parts1.length) {
                         c8 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: "JSON" };
                       } else if ("user" !== parts1[0]) {
                         if ("invite" === parts1[0]) {
                           const obj13 = { payload: obj14, isAppStartupNavigation };
@@ -226,7 +226,7 @@ let obj = function _handleIncomingURL() {
                 }
               }
               c8 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (1 === tmp4) {
             c6 = 0;

@@ -1,37 +1,58 @@
 // Module ID: 16252
 // Function ID: 16253
-// Dependencies: [16253, 16256, 16238, 16260, 16261, 16257]
+// Dependencies: [16169, 16253]
+// Exports: getSupportedCurrencies
 
 // Module 16252
-import _mod16238 from "module_16238" /* 16238 */;
-import _mod16253 from "module_16253" /* 16253 */;
-import _mod16257 from "module_16257" /* 16257 */;
-import _mod16260 from "module_16260" /* 16260 */;
-import _mod16261 from "module_16261" /* 16261 */;
-import prop from "module_16256" /* 16256 */;
+import _mod16169 from "module_16169" /* 16169 */;
+import currencies2 from "currencies" /* 16253 */;
 
-let tmp2;
-let closure_2 = _mod16253("wks");
-const _Symbol = _mod16238.Symbol;
-if (prop) {
-  tmp2 = _Symbol.for || _mod16238.Symbol;
-  const tmp3 = _Symbol.for || _mod16238.Symbol;
-} else {
-  tmp2 = _Symbol && _mod16238.Symbol.withoutSetter || _mod16260;
-}
-let closure_3 = tmp2;
-
-export default (arg0) => {
-  if (!_mod16261(closure_2, arg0)) {
-    if (_mod16257) {
-      let tmp6;
-      const tmpResult = _mod16261;
-      if (tmpResult(_mod16238.Symbol, arg0)) {
-        tmp6 = tmp(16238).Symbol[arg0];
-      }
-      closure_2[arg0] = tmp6;
-    }
-    tmp6 = closure_3(`Symbol.${arg0}`);
+function isSupportedCurrency(arr3, locale) {
+  let str = locale;
+  if (undefined === locale) {
+    str = "en";
   }
-  return closure_2[arg0];
-};
+  try {
+    const obj = { style: "currency", currencyDisplay: "name", currency: arr3 };
+    const memoizedNumberFormat = _mod16169.createMemoizedNumberFormat(str, obj);
+    const str2 = memoizedNumberFormat.format(123);
+    if (str2.substring(0, 3) !== arr3) {
+      if (str2.substring(str2.length - 3) !== arr3) {
+        return true;
+      }
+    }
+    return false;
+  } catch (err) {
+  }
+}
+
+export function getSupportedCurrencies(locale) {
+  let num;
+  const items = [];
+  const currencies = currencies2.currencies;
+  for (let num = 0; num < currencies.length; num = num + 1) {
+    let arr3 = currencies[num];
+    if (3 === arr3.length) {
+      if (isSupportedCurrency(arr3, locale)) {
+        let arr = items.push(arr3);
+      }
+    } else if (5 === arr3.length) {
+      if ("~" === arr3[3]) {
+        let indexOf = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".indexOf;
+        let index = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".indexOf(arr3[2]);
+        let indexOf2 = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".indexOf;
+        let index1 = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".indexOf(arr3[4]);
+        if (index <= index1) {
+          do {
+            let sum = arr3.substring(0, 2) + "ABCDEFGHIJKLMNOPQRSTUVWXYZ"[index];
+            if (isSupportedCurrency(sum, locale)) {
+              let arr2 = items.push(sum);
+            }
+            index = index + 1;
+          } while (index <= index1);
+        }
+      }
+    }
+  }
+  return items;
+}

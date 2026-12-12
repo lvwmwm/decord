@@ -1,10 +1,10 @@
-// Module ID: 7712
-// Function ID: 7713
+// Module ID: 7713
+// Function ID: 7714
 // Name: FormSwitch
-// Dependencies: [32, 19, 17, 21, 1659, 5242, 575, 5778, 5256, 5773, 5779, 5753, 6876, 7713, 5673, 5674, 2]
+// Dependencies: [32, 19, 17, 21, 1659, 5244, 575, 5778, 5258, 5773, 5779, 5753, 6877, 7714, 5673, 5674, 2]
 // Exports: FormSwitch
 
-// Module 7712 (FormSwitch)
+// Module 7713 (FormSwitch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,7 +15,7 @@ import spring_spring from "spring/spring" /* 5773 */;
 import IconDefault from "Icon" /* 5778 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const module_1659_mod = _mod1659;

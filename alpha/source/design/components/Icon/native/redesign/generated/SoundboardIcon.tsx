@@ -1,14 +1,14 @@
-// Module ID: 13536
-// Function ID: 13537
+// Module ID: 13552
+// Function ID: 13553
 // Name: SoundboardIcon
-// Dependencies: [19, 21, 575, 5957, 13537, 2]
+// Dependencies: [19, 21, 575, 5957, 13553, 2]
 // Exports: SoundboardIcon
 
-// Module 13536 (SoundboardIcon)
+// Module 13552 (SoundboardIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 13537 */;
+import AssetRegistry from "AssetRegistry" /* 13553 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

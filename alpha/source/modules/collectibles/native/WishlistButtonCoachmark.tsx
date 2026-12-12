@@ -1,13 +1,13 @@
-// Module ID: 18051
-// Function ID: 18052
+// Module ID: 18089
+// Function ID: 18090
 // Name: WishlistButtonCoachmark
-// Dependencies: [32, 19, 5088, 8783, 5074, 9714, 18047, 1113, 11537, 2]
+// Dependencies: [32, 19, 5090, 8788, 5076, 9720, 18085, 1113, 11552, 2]
 // Exports: default
 
-// Module 18051 (WishlistButtonCoachmark)
+// Module 18089 (WishlistButtonCoachmark)
 import intl3 from "intl" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
   _slicedToArray = undefined;
   let registerDismiss;
   anchorRef = anchorRef.anchorRef;
-  let obj = hasNeverWishlisted(8783);
+  let obj = hasNeverWishlisted(8788);
   hasNeverWishlisted = obj.useHasNeverWishlisted();
   let items = [hasNeverWishlisted];
   const memo = registerDismiss.useMemo(() => {
@@ -40,12 +40,12 @@ export default function WishlistButtonCoachmark(anchorRef) {
     }
     return items1;
   }, items);
-  const obj2 = hasNeverWishlisted(9714);
+  const obj2 = hasNeverWishlisted(9720);
   const tmp3 = _slicedToArray(obj2.useSelectedDismissibleContent(memo), 2);
   dependencyMap = tmp4;
-  const tmp5 = tmp3[0] === hasNeverWishlisted(5074).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
+  const tmp5 = tmp3[0] === hasNeverWishlisted(5076).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
   _slicedToArray = tmp5;
-  const obj3 = hasNeverWishlisted(18047);
+  const obj3 = hasNeverWishlisted(18085);
   registerDismiss = obj3.useCollectiblesCoachmarkScrollDismissContext().registerDismiss;
   let items1 = [tmp5, registerDismiss, tmp3[1]];
   const effect = registerDismiss.useEffect(() => {
@@ -70,7 +70,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
     intl2 = intl3.intl;
     return obj;
   }, items2);
-  const obj4 = hasNeverWishlisted(11537);
+  const obj4 = hasNeverWishlisted(11552);
   const coachmark = obj4.useCoachmark(anchorRef, memo1);
   return null;
 };

@@ -1,20 +1,20 @@
-// Module ID: 6951
-// Function ID: 6952
+// Module ID: 6952
+// Function ID: 6953
 // Name: ChangeEmailWarning
-// Dependencies: [19, 17, 1389, 6944, 1071, 21, 5242, 575, 1506, 504, 1258, 1091, 6952, 5762, 1113, 5776, 6881, 2]
+// Dependencies: [19, 17, 1389, 6945, 1071, 21, 5244, 575, 1506, 504, 1258, 1091, 6953, 5762, 1113, 5776, 6882, 2]
 // Exports: default
 
-// Module 6951 (ChangeEmailWarning)
+// Module 6952 (ChangeEmailWarning)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import VerificationConstants from "VerificationConstants" /* 6944 */;
+import VerificationConstants from "VerificationConstants" /* 6945 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -62,7 +62,7 @@ export default function ChangeEmailWarning(changeEmailReason) {
   if (null != stateFromStores) {
     const obj3 = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: closure_10(closure_4, obj4) };
     obj4 = { style: tmp.container, children: items2 };
-    items2 = [closure_9(changeEmailReason(6952).TrafficConeSpotIllustration, {}), , , ];
+    items2 = [closure_9(changeEmailReason(6953).TrafficConeSpotIllustration, {}), , , ];
     const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(changeEmailReason(1113).t.hhR7gX) };
     const Text = tmp2(5762).Text;
     intl = tmp2(1113).intl;

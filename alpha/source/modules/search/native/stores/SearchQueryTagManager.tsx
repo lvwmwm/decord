@@ -1,11 +1,11 @@
-// Module ID: 13323
-// Function ID: 13324
+// Module ID: 13338
+// Function ID: 13339
 // Name: SearchQueryTagManager
-// Dependencies: [9106, 9105, 2]
+// Dependencies: [9111, 9110, 2]
 
-// Module 13323 (SearchQueryTagManager)
-import TrackingConstants from "TrackingConstants" /* 9105 */;
-import SearchConstants from "SearchConstants" /* 9106 */;
+// Module 13338 (SearchQueryTagManager)
+import TrackingConstants from "TrackingConstants" /* 9110 */;
+import SearchConstants from "SearchConstants" /* 9111 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -46,7 +46,7 @@ class SearchQueryTagManager {
     let closure_1 = channelId;
     const tags = this.tags;
     const items = [];
-    items[HermesBuiltin.arraySpread(items, tags.filter((item) => item !== c0 && item !== c1), 0)] = { type: SearchQueryTagTypes.COMPLETE, text: "" + location.text + " " + channelId.text, location: location.location, searchTokenType: location.searchTokenType, channelId: channelId.channelId, userId: channelId.userId };
+    items[HermesBuiltin.arraySpread(items, tags.filter((item) => item !== closure_0 && item !== closure_1_1), 0)] = { type: SearchQueryTagTypes.COMPLETE, text: "" + location.text + " " + channelId.text, location: location.location, searchTokenType: location.searchTokenType, channelId: channelId.channelId, userId: channelId.userId };
     this.tags = items;
     ({ type: SearchQueryTagTypes.COMPLETE, text: "" + location.text + " " + channelId.text, location: location.location, searchTokenType: location.searchTokenType, channelId: channelId.channelId, userId: channelId.userId });
   }

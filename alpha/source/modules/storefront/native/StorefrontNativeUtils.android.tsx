@@ -1,12 +1,12 @@
-// Module ID: 10551
-// Function ID: 10552
+// Module ID: 10559
+// Function ID: 10560
 // Name: StorefrontNativeUtils
-// Dependencies: [19, 10126, 504, 6040, 2]
+// Dependencies: [19, 10133, 504, 6040, 2]
 // Exports: useFormattedSKUPrice
 
-// Module 10551 (StorefrontNativeUtils)
+// Module 10559 (StorefrontNativeUtils)
 import IAPStoreDefault from "IAPStore" /* 6040 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10126 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10133 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

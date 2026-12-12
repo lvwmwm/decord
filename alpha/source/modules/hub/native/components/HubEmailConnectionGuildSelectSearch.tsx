@@ -1,10 +1,10 @@
-// Module ID: 13805
-// Function ID: 13806
+// Module ID: 13821
+// Function ID: 13822
 // Name: HubEmailConnectionGuildSelectSearch
-// Dependencies: [5, 32, 19, 17, 13777, 21, 5242, 575, 5958, 13806, 5762, 1113, 1506, 6631, 1634, 13793, 5915, 6884, 13306, 7626, 1188, 13801, 2]
+// Dependencies: [5, 32, 19, 17, 13793, 21, 5244, 575, 5958, 13822, 5762, 1113, 1506, 6632, 1634, 13809, 5915, 6885, 13321, 7627, 1188, 13817, 2]
 // Exports: default
 
-// Module 13805 (HubEmailConnectionGuildSelectSearch)
+// Module 13821 (HubEmailConnectionGuildSelectSearch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -13,14 +13,14 @@ import useNavigation from "useNavigation" /* 1506 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6631 */;
-import HubConstants from "HubConstants" /* 13777 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13806 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
+import HubConstants from "HubConstants" /* 13793 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13822 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,9 +33,9 @@ let obj2;
 let obj3;
 let tmp2;
 let tmp9;
-const NavigatorHeader = tmp2(6884);
-const defaultMVCPConfig = tmp2(7626);
-const SearchBarNavDefault = tmp9(13306);
+const NavigatorHeader = tmp2(6885);
+const defaultMVCPConfig = tmp2(7627);
+const SearchBarNavDefault = tmp9(13321);
 function EmptyState() {
   let intl;
   let items;
@@ -149,7 +149,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             let c3;
@@ -206,7 +206,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
                 c3 = 0;
                 constants(false);
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp42) {
               closure_2 = tmp42;

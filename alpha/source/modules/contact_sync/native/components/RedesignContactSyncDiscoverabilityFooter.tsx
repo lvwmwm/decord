@@ -1,16 +1,16 @@
-// Module ID: 13703
-// Function ID: 13704
+// Module ID: 13719
+// Function ID: 13720
 // Name: RedesignContactSyncDiscoverabilityFooter
-// Dependencies: [1071, 21, 6947, 1113, 2195, 7711, 2]
+// Dependencies: [1071, 21, 6948, 1113, 2195, 7712, 2]
 // Exports: default
 
-// Module 13703 (RedesignContactSyncDiscoverabilityFooter)
+// Module 13719 (RedesignContactSyncDiscoverabilityFooter)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import TableRowGroup2 from "TableRowGroup" /* 6947 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7711 */;
+import TableRowGroup2 from "TableRowGroup" /* 6948 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7712 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

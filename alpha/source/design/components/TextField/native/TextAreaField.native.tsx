@@ -1,23 +1,23 @@
-// Module ID: 7455
-// Function ID: 7456
+// Module ID: 7456
+// Function ID: 7457
 // Name: TextAreaField
-// Dependencies: [19, 17, 21, 5242, 575, 5753, 5800, 6989, 6977, 5406, 7456, 1113, 6992, 7317, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5753, 5800, 6990, 6978, 5404, 7457, 1113, 6993, 7318, 5762, 2]
 // Exports: TextAreaField
 
-// Module 7455 (TextAreaField)
+// Module 7456 (TextAreaField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import native from "native" /* 5406 */;
+import native from "native" /* 5404 */;
 import useToken from "useToken" /* 5753 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
-import useTextField from "useTextField" /* 6977 */;
-import InputFieldContainer2 from "InputFieldContainer" /* 6989 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 7317 */;
-import useCharacterLimitAnnouncement2 from "useCharacterLimitAnnouncement" /* 7456 */;
+import useTextField from "useTextField" /* 6978 */;
+import InputFieldContainer2 from "InputFieldContainer" /* 6990 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 7318 */;
+import useCharacterLimitAnnouncement2 from "useCharacterLimitAnnouncement" /* 7457 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -81,10 +81,10 @@ export function TextAreaField(ref) {
   intl = tmp2(1113).intl;
   const characterLimitAnnouncement = useCharacterLimitAnnouncement(obj3);
   const obj4 = { isFocused, children: items1 };
-  const InputFieldContainer = tmp2(6989).InputFieldContainer;
+  const InputFieldContainer = tmp2(6990).InputFieldContainer;
   const merged1 = Object.assign(merged);
   const obj5 = { ref: innerRef, style: items, placeholderTextColor: inputStyles.placeholderText.color, multiline: true };
-  const NativeTextInput = tmp2(6992).NativeTextInput;
+  const NativeTextInput = tmp2(6993).NativeTextInput;
   const propsForNativeTextInput = _objectWithoutProperties.propsForNativeTextInput;
   _objectWithoutProperties;
   const tmp2Result14 = native;

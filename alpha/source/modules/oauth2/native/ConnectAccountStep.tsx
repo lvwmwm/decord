@@ -1,26 +1,26 @@
-// Module ID: 7907
-// Function ID: 7908
+// Module ID: 7912
+// Function ID: 7913
 // Name: ConnectAccountStep
-// Dependencies: [19, 17, 2171, 502, 1389, 21, 5242, 575, 6050, 504, 7477, 1416, 5249, 7667, 1188, 7908, 5762, 1113, 5776, 7910, 5975, 6879, 2]
+// Dependencies: [19, 17, 2171, 502, 1389, 21, 5244, 575, 6050, 504, 7478, 1416, 5251, 7668, 1188, 7913, 5762, 1113, 5776, 7915, 5975, 6880, 2]
 // Exports: ConnectedAccountCard, default
 
-// Module 7907 (ConnectAccountStep)
+// Module 7912 (ConnectAccountStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7910 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let currentUser;
@@ -75,14 +75,14 @@ export default function ConnectAccountStep(clientId) {
     }
     return currentUser;
   });
-  const obj3 = platformType(7477);
+  const obj3 = platformType(7478);
   const value = obj3.get(platformType);
   let source = null;
   if (null != value) {
     const makeSource = clientId(1416).makeSource;
     clientId(1416);
     const icon = value.icon;
-    const tmp5Result2 = clientId(5249);
+    const tmp5Result2 = clientId(5251);
     source = makeSource(tmp5Result2.isThemeLight(tmp4) ? icon.lightPNG : icon.darkPNG);
   }
   let applicationIconSource;
@@ -116,7 +116,7 @@ export default function ConnectAccountStep(clientId) {
   const Avatar = tmp5(1188).Avatar;
   items4 = [closure_8(Avatar, obj9), , ];
   const obj10 = { color: platformType(575).colors.INTERACTIVE_TEXT_DEFAULT, size: "md" };
-  const MoreHorizontalIcon = tmp5(7908).MoreHorizontalIcon;
+  const MoreHorizontalIcon = tmp5(7913).MoreHorizontalIcon;
   items4[1] = closure_8(MoreHorizontalIcon, obj10);
   const obj11 = { source: userAvatarSource, size: clientId(1188).AvatarSizes.XLARGE };
   const Avatar2 = tmp5(1188).Avatar;
@@ -214,7 +214,7 @@ export function ConnectedAccountCard(arg0) {
   items2[1] = metroImportAll(Text2, obj9);
   items1[1] = React4(View, obj7);
   const obj11 = { color: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE, size: "sm" };
-  const CheckmarkLargeIcon = tmp12(6879).CheckmarkLargeIcon;
+  const CheckmarkLargeIcon = tmp12(6880).CheckmarkLargeIcon;
   items1[2] = metroImportAll(CheckmarkLargeIcon, obj11);
   items[1] = React4(View, obj5);
   const obj12 = { variant: "body-sm/normal", color: "text-default", children: intl3.format(intl5.t.pyRNXJ, { applicationName }) };

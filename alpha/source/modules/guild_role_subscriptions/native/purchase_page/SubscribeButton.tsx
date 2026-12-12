@@ -1,23 +1,23 @@
-// Module ID: 18989
-// Function ID: 18990
+// Module ID: 19029
+// Function ID: 19030
 // Name: SubscribeButton
-// Dependencies: [5, 32, 19, 17, 5145, 5167, 1071, 5098, 21, 17363, 504, 10125, 5762, 5670, 1113, 6684, 2175, 1188, 18983, 5671, 18990, 2125, 18979, 6783, 5776, 11108, 2]
+// Dependencies: [5, 32, 19, 17, 5147, 5169, 1071, 5100, 21, 17400, 504, 10132, 5762, 5670, 1113, 6685, 2175, 1188, 19023, 5671, 19030, 2125, 19019, 6784, 5776, 11121, 2]
 // Exports: default
 
-// Module 18989 (SubscribeButton)
+// Module 19029 (SubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5169 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ function SwitchTiersButton(activeSubscription) {
   activeSubscription = activeSubscription.activeSubscription;
   const activeListingId = activeSubscription.activeListingId;
   const changeToListingId = activeSubscription.changeToListingId;
-  let obj = changeToListingId(17363);
+  let obj = changeToListingId(17400);
   const first = _slicedToArray(obj.useName(activeListingId), 1)[0];
   const obj3 = { children: items };
   const obj2 = activeListingId(2175)(activeSubscription.currentPeriodEnd);
@@ -53,11 +53,11 @@ function SwitchTiersButton(activeSubscription) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activeSubscription, activeListingId, changeToListingId };
-      const tmp2 = asyncRequire(18990, dependencyMap.paths);
+      const tmp2 = asyncRequire(19030, dependencyMap.paths);
       openLazy(tmp2, "ChangeSubscriptionCard:" + changeToListingId, obj);
     }
   };
-  const ArrowButton = activeSubscription(18983).ArrowButton;
+  const ArrowButton = activeSubscription(19023).ArrowButton;
   intl2 = activeSubscription(1113).intl;
   items[2] = closure_12(ArrowButton, obj6);
   return closure_13(View, obj3);
@@ -129,7 +129,7 @@ export default function SubscribeButton(listingId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -169,7 +169,7 @@ export default function SubscribeButton(listingId) {
           c3 = 0;
           closure_128_1(false);
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp19) {
         closure_2 = tmp19;

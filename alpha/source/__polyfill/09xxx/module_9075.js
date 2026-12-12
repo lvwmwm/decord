@@ -1,313 +1,238 @@
 // Module ID: 9075
 // Function ID: 9076
-// Dependencies: [32, 109, 5, 9052, 9066]
-// Exports: callRefreshEndpoint, clearTokenRefresh, getStoredTokenRefreshConfig, registerTokenRefresh
+// Dependencies: [5, 9073]
+// Exports: fetchLocalResource
 
 // Module 9075
-import _mod9052 from "module_9052" /* 9052 */;
-import hybridObject from "hybridObject" /* 9066 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import NitroFetchHybrid from "NitroFetchHybrid" /* 9073 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 
-let c14, c15;
+const require = globalThis.__r;
+let _TextDecoder1;
 
-function getNestedField(arg0, str) {
-  const parts = str.split(".");
-  let tmp2 = arg0;
-  const iter = parts[Symbol.iterator]();
-  const nextResult = iter.next();
-  while (iter !== undefined) {
-    if (null != tmp2) {
-      if (typeof tmp2 === "object") {
-        tmp2 = tmp2[tmp4];
-        continue;
-      }
-    }
-    iter.return();
-  }
-  let StringResult;
-  if (null != tmp2) {
-    const _String = String;
-    StringResult = String(tmp2);
-  }
-  return StringResult;
-}
-function applyTemplate(str, arg1) {
-  return str.replace(/\{\{value\}\}/g, arg1);
-}
-function applyCompositeTemplate(str, arg1) {
-  let closure_0 = arg1;
-  return str.replace(/\{\{(\w+)\}\}/g, (arg0, arg1) => {
-    let str = closure_0[arg1];
-    if (str == null) {
-      str = "";
-    }
-    return str;
-  });
-}
-let obj = function _callRefreshEndpoint() {
-  obj = _asyncToGenerator(async function(arg0, value) {
-    let JSON;
-    let closure_0 = arg0;
-    if (c15 === 2) {
-      c15 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "IconComponent", done: "IconComponent" };
-      }
+function decodeUtf8(uint8Array1) {
+  function resolveTextDecoder() {
+    if (undefined !== _TextDecoder1) {
+      return _TextDecoder1;
     } else {
-      while (true) {
-        let closure_3;
-        let closure_4;
-        let compositeHeaders;
-        let closure_6;
-        let entries;
-        let closure_8;
-        let c9;
-        let closure_10;
-        let closure_11;
-        let closure_12;
-        let POST;
-        c15 = 2;
-        let tmp4 = c14;
-        if (0 === c14) {
-          if (arg0 === 1) {
-            c15 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c15 = 3;
-            let obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let tmp109 = closure_0;
-            value = undefined;
-            closure_3 = undefined;
-            closure_4 = undefined;
-            compositeHeaders = undefined;
-            closure_6 = undefined;
-            entries = undefined;
-            closure_8 = undefined;
-            c9 = undefined;
-            closure_10 = undefined;
-            closure_11 = undefined;
-            closure_12 = undefined;
-            let method = closure_0.method;
-            POST = method;
-            if (method == null) {
-              POST = "POST";
-            }
-            let obj8 = _mod9052;
-            let request = { method: POST, headers: null, body: null };
-            ({ headers: obj9.headers, body: obj9.body } = tmp109);
-            c14 = 1;
-            c15 = 1;
-            let obj4 = { value: obj8.nitroFetch(tmp109.url, request), done: false };
-            return obj4;
-          }
-        } else {
-          let parse;
-          if (1 === tmp4) {
-            if (arg0 === 1) {
-              c15 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c15 = 3;
-              let obj5 = { value, done: true };
-              return obj5;
-            } else {
-              POST = value;
-              if (POST.ok) {
-                value = {};
-                if ("text" === closure_0.responseType) {
-                  c14 = 2;
-                  c15 = 1;
-                  let obj6 = { value: POST.text(), done: false };
-                  return obj6;
-                } else {
-                  let _JSON = JSON;
-                  parse = JSON.parse;
-                  c14 = 3;
-                  c15 = 1;
-                  let obj7 = { value: POST.text(), done: false };
-                  return obj7;
-                }
-              } else {
-                let _Error = Error;
-                let _HermesInternal = HermesInternal;
-                let self = this;
-                let self2 = this;
-                let error = new Error("Token refresh failed: " + POST.status + " " + POST.statusText);
-                throw error;
-              }
-            }
-          } else if (2 === tmp4) {
-            if (arg0 === 1) {
-              c15 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c15 = 3;
-              let obj10 = { value, done: true };
-              return obj10;
-            } else {
-              closure_3 = value;
-              if (closure_0.textHeader) {
-                let tmp67;
-                let tmp63 = value;
-                let textHeader = closure_0.textHeader;
-                if (closure_0.textTemplate) {
-                  tmp67 = closure_139_9(closure_0.textTemplate, closure_3);
-                } else {
-                  tmp67 = closure_3;
-                }
-                tmp63[textHeader] = tmp67;
-              }
-              c15 = 3;
-              let obj11 = { value, done: true };
-              return obj11;
-            }
-          } else if (3 === tmp4) {
-            if (arg0 === 1) {
-              c15 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c15 = 3;
-              let obj12 = { value, done: true };
-              return obj12;
-            } else {
-              closure_4 = parse(value);
-              if (closure_0.mappings) {
-                let mappings = closure_0.mappings;
-                value = mappings[Symbol.iterator]();
-                while (value !== undefined) {
-                  let c12 = 1;
-                  compositeHeaders = tmp19;
-                  closure_6 = closure_139_8(closure_4, compositeHeaders.jsonPath);
-                  if (null != closure_6) {
-                    let tmp25;
-                    let tmp21 = value;
-                    let header = compositeHeaders.header;
-                    if (compositeHeaders.valueTemplate) {
-                      tmp25 = closure_139_9(compositeHeaders.valueTemplate, closure_6);
-                    } else {
-                      tmp25 = closure_6;
-                    }
-                    tmp21[header] = tmp25;
-                  }
-                  c12 = 0;
-                  continue;
-                }
-              }
-              if (closure_0.compositeHeaders) {
-                compositeHeaders = closure_0.compositeHeaders;
-                closure_4 = compositeHeaders[Symbol.iterator]();
-                while (closure_4 !== undefined) {
-                  c12 = 2;
-                  entries = tmp37;
-                  closure_8 = {};
-                  let _Object = Object;
-                  entries = Object.entries(entries.paths);
-                  closure_6 = entries[Symbol.iterator]();
-                  while (closure_6 !== undefined) {
-                    c12 = 3;
-                    c9 = tmp40;
-                    closure_10 = closure_139_3(c9, 2);
-                    closure_11 = closure_10[0];
-                    closure_12 = closure_139_8(closure_4, closure_10[1]);
-                    if (null != closure_12) {
-                      closure_8[closure_11] = closure_12;
-                    }
-                    c12 = 2;
-                    continue;
-                  }
-                  value[entries.header] = closure_139_10(entries.template, closure_8);
-                  c12 = 0;
-                  continue;
-                }
-              }
-              c15 = 3;
-              obj = { value, done: true };
-              return obj;
-            }
-          } else if (4 === tmp4) {
-            c12 = 0;
-            value.return();
-            throw closure_1_13;
-          } else if (5 === tmp4) {
-            c12 = 0;
-            closure_4.return();
-            throw closure_1_13;
-          } else {
-            c12 = 2;
-            closure_6.return();
-            throw closure_1_13;
+      try {
+        const tmp2 = require("react-native-nitro-text-decoder");
+        if (tmp2) {
+          if (typeof tmp3.TextDecoder === "function") {
+            const self = this;
+            const self2 = this;
+            const textDecoder = new tmp2.TextDecoder("utf-8", { fatal: true });
+            _TextDecoder1 = textDecoder;
+            return textDecoder;
           }
         }
+        const _globalThis = globalThis;
+        const _TextDecoder = TextDecoder;
+        _TextDecoder1 = null;
+        if (typeof _TextDecoder === "function") {
+          const self3 = this;
+          const self4 = this;
+          _TextDecoder1 = new _TextDecoder("utf-8", { fatal: true });
+        }
+        return _TextDecoder1;
+      } catch (err) {
       }
     }
+  }
+  const decoder = resolveTextDecoder();
+  if (decoder) {
+    try {
+      return decoder.decode(uint8Array1);
+    } catch (err) {
+      return null;
+    }
+  } else {
+    const tmp = c4;
+    if (!tmp) {
+      c4 = true;
+      let tmp2 = globalThis;
+      const _console = console;
+      console.warn("[nitro-fetch] Reading a data: URL as text needs a TextDecoder. Install react-native-nitro-text-decoder or expose a global TextDecoder. The body is still available via response.arrayBuffer()/bytes().");
+    }
+    return null;
+  }
+}
+function decodeDataUrl(url) {
+  let buffer;
+  let byteLength;
+  let items;
+  let length2;
+  const index = url.indexOf(",");
+  if (index < 0) {
+    const _TypeError = TypeError;
+    const self5 = this;
+    const self6 = this;
+    const typeError = new TypeError("Failed to fetch: invalid data: URL");
+    throw typeError;
+  } else {
+    let length;
+    let tmp5;
+    let tmp6;
+    const str4 = url.slice(5, index);
+    const str5 = url.slice(index + 1);
+    const obj4 = /;base64\s*$/i;
+    const isMatch = obj4.test(str4);
+    let str2 = str4;
+    if (isMatch) {
+      str2 = str4.replace(/;base64\s*$/i, "");
+    }
+    const tmp2 = str2.trim() || "text/plain;charset=US-ASCII";
+    if (isMatch) {
+      let tmp14;
+      const _globalThis = globalThis;
+      const _atob = atob;
+      if (typeof _atob === "function") {
+        const _atobResult = _atob(str5);
+        const _Uint8Array = Uint8Array;
+        const self3 = this;
+        const self4 = this;
+        const uint8Array = new Uint8Array(_atobResult.length);
+        let num5 = 0;
+        tmp14 = uint8Array;
+        if (0 < _atobResult.length) {
+          do {
+            uint8Array[num5] = _atobResult.charCodeAt(num5);
+            num5 = num5 + 1;
+            tmp14 = uint8Array;
+            length2 = _atobResult.length;
+          } while (num5 < length2);
+        }
+      } else {
+        const replaced = str5.replace(/[^A-Za-z0-9+/]/g, "");
+        const _Uint8Array2 = Uint8Array;
+        const _Math = Math;
+        const self7 = this;
+        const self8 = this;
+        const uint8Array1 = new Uint8Array(Math.floor(3 * replaced.length / 4));
+        let num = 0;
+        let num2 = 0;
+        let num4 = 0;
+        let num3 = 0;
+        tmp14 = uint8Array1;
+        if (0 < replaced.length) {
+          do {
+            let indexOf = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".indexOf;
+            let tmp7 = num4 << 6 | "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".indexOf(replaced[num]);
+            let sum = num2 + 6;
+            let sum1 = num3;
+            let tmp12 = sum;
+            if (8 <= sum) {
+              let diff = sum - 8;
+              sum1 = num3 + 1;
+              uint8Array1[num3] = tmp7 >> diff & 255;
+              tmp12 = diff;
+            }
+            num = num + 1;
+            num2 = tmp12;
+            num3 = sum1;
+            num4 = tmp7;
+            tmp14 = uint8Array1;
+          } while (num < replaced.length);
+        }
+      }
+      ({ byteLength, buffer } = tmp14);
+      const tmp18 = decodeUtf8(tmp14);
+      length = byteLength;
+      tmp5 = buffer;
+      if (null != tmp18) {
+        length = byteLength;
+        tmp5 = buffer;
+        tmp6 = tmp18;
+      }
+    } else {
+      const _decodeURIComponent = decodeURIComponent;
+      const decodeURIComponentResult = decodeURIComponent(str5);
+      const _TextEncoder = TextEncoder;
+      if (typeof TextEncoder !== "undefined") {
+        const _TextEncoder2 = TextEncoder;
+        const self = this;
+        const self2 = this;
+        const encoder = new TextEncoder();
+        length = encoder.encode(decodeURIComponentResult).length;
+      } else {
+        length = decodeURIComponentResult.length;
+      }
+      tmp6 = decodeURIComponentResult;
+    }
+    const response = { url, status: 200, statusText: "OK", ok: true, redirected: false, headers: items, bodyString: tmp6, bodyBytes: tmp5 };
+    const entry = { key: "Content-Type", value: tmp2 };
+    items = [entry, ];
+    const entry1 = { key: "Content-Length", value: String(length) };
+    const _String = String;
+    items[1] = entry1;
+    return response;
+  }
+}
+let obj = function _fetchLocalResource() {
+  obj = _asyncToGenerator(async (arg0) => {
+    let url = arg0;
+    let c1 = 0;
+    return (async function(arg0, value) {
+      if (c1 === 2) {
+        c1 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        try {
+          c1 = 2;
+          if (arg0 === 1) {
+            c1 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c1 = 3;
+            return { value, done: true };
+          } else {
+            url = url.url;
+            const tmp13 = url;
+            if (url.startsWith("data:")) {
+              c1 = 3;
+              const obj4 = { value: decodeDataUrl(url), done: true };
+              return obj4;
+            } else if (url.startsWith("blob:")) {
+              const _TypeError = TypeError;
+              const self = this;
+              const self2 = this;
+              const typeError = new TypeError("nitro-fetch cannot read blob: URLs (the React Native blob registry is not reachable from native). Read blobs with the platform fetch/FileReader instead.");
+              throw typeError;
+            } else {
+              obj = NitroFetchHybrid;
+              const ensureClientResult = obj.ensureClient();
+              const tmp3 = require;
+              const tmp4 = dependencyMap;
+              if (ensureClientResult) {
+                if (typeof ensureClientResult.request === "function") {
+                  c1 = 3;
+                  const obj5 = { value: ensureClientResult.request(tmp13), done: true };
+                  return obj5;
+                }
+              }
+              const tmp3Result = tmp3(tmp4[1]);
+              throw tmp3Result.clientUnavailableError();
+            }
+          }
+        } catch (tmp9) {
+          c1 = 3;
+          throw tmp9;
+        }
+      }
+    })();
   });
   return obj(...arguments);
 };
-let closure_2 = ["target"];
-const nitro_token_refresh_websocket = "nitro_token_refresh_websocket";
-const nitro_token_refresh_fetch = "nitro_token_refresh_fetch";
+let c4 = false;
 
-export { getNestedField };
-export { applyTemplate };
-export function callRefreshEndpoint(arg0) {
+export function fetchLocalResource(arg0) {
   return obj(...arguments);
-}
-export function registerTokenRefresh(target) {
-  target = target.target;
-  const json = JSON.stringify(_objectWithoutProperties(target, closure_2));
-  const tmp2 = "websocket" !== target && "all" !== target;
-  if (!tmp2) {
-    const NativeStorage = hybridObject.NativeStorage;
-    NativeStorage.setSecureString(nitro_token_refresh_websocket, json);
-  }
-  const tmp7 = "fetch" !== target && "all" !== target;
-  if (!tmp7) {
-    const NativeStorage2 = hybridObject.NativeStorage;
-    NativeStorage2.setSecureString(nitro_token_refresh_fetch, json);
-  }
-}
-export function clearTokenRefresh(arg0) {
-  let str = arg0;
-  if (arg0 == null) {
-    str = "all";
-  }
-  const tmp = "websocket" !== str && "all" !== str;
-  if (!tmp) {
-    const NativeStorage = hybridObject.NativeStorage;
-    NativeStorage.removeSecureString(nitro_token_refresh_websocket);
-    const NativeStorage2 = hybridObject.NativeStorage;
-    NativeStorage2.removeSecureString("nitro_token_refresh_ws_cache");
-  }
-  const tmp7 = "fetch" !== str && "all" !== str;
-  if (!tmp7) {
-    const NativeStorage3 = hybridObject.NativeStorage;
-    NativeStorage3.removeSecureString(nitro_token_refresh_fetch);
-    const NativeStorage4 = hybridObject.NativeStorage;
-    NativeStorage4.removeSecureString("nitro_token_refresh_fetch_cache");
-  }
-}
-export function getStoredTokenRefreshConfig(arg0) {
-  try {
-    const NativeStorage = hybridObject.NativeStorage;
-    const secureString = NativeStorage.getSecureString(tmp);
-    let parsed = null;
-    if (secureString) {
-      const _JSON = JSON;
-      parsed = JSON.parse(secureString);
-    }
-    return parsed;
-  } catch (err) {
-    return null;
-  }
 }

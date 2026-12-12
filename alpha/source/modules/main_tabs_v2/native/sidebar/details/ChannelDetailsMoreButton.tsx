@@ -1,14 +1,14 @@
-// Module ID: 19651
-// Function ID: 19652
+// Module ID: 19698
+// Function ID: 19699
 // Name: ChannelDetailsMoreButton
-// Dependencies: [19, 21, 10674, 9094, 9084, 1113, 9289, 2]
+// Dependencies: [19, 21, 10682, 9099, 9089, 1113, 9294, 2]
 // Exports: default
 
-// Module 19651 (ChannelDetailsMoreButton)
+// Module 19698 (ChannelDetailsMoreButton)
 import Fragment from "Fragment" /* 21 */;
-import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9094 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9289 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10674 */;
+import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9099 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9294 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ export default function MoreButton(channel) {
     if (channel.isDM()) {
       let obj2 = { accessibilityLabel: intl.string(channel(1113).t["UKOtz+"]), source: AssetRegistryDefault, onPress: tmp };
       PressableNavigatorButtonWrapperDefault;
-      const HeaderIconButton = channel(9084).HeaderIconButton;
+      const HeaderIconButton = channel(9089).HeaderIconButton;
       intl = channel(1113).intl;
       tmp2 = <tmp6>{null}</tmp6>;
     } else {

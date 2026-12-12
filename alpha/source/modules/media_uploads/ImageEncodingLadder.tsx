@@ -1,9 +1,9 @@
-// Module ID: 6607
-// Function ID: 6608
+// Module ID: 6608
+// Function ID: 6609
 // Name: ImageEncodingLadder
 // Dependencies: [1071, 2]
 
-// Module 6607 (ImageEncodingLadder)
+// Module 6608 (ImageEncodingLadder)
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 

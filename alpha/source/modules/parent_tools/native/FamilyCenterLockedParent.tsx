@@ -1,21 +1,21 @@
-// Module ID: 16914
-// Function ID: 16915
+// Module ID: 16943
+// Function ID: 16944
 // Name: FamilyCenterLockedParent
-// Dependencies: [19, 17, 8342, 21, 5242, 575, 8034, 5898, 16909, 16915, 16910, 8098, 5762, 6092, 5776, 1113, 3635, 2881, 2]
+// Dependencies: [19, 17, 8347, 21, 5244, 575, 8039, 5898, 16938, 16944, 16939, 8103, 5762, 6092, 5776, 1113, 3635, 2881, 2]
 // Exports: default
 
-// Module 16914 (FamilyCenterLockedParent)
+// Module 16943 (FamilyCenterLockedParent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3635 from "module_3635" /* 3635 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 16909 */;
-import useSelectedTabDefault from "useSelectedTab" /* 16910 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8347 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 16938 */;
+import useSelectedTabDefault from "useSelectedTab" /* 16939 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -50,7 +50,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   let handleTabChange;
   const tmp = closure_8();
   const tmp4 = useUserAgeGroupDefault();
-  const obj = handleTabChange(16915);
+  const obj = handleTabChange(16944);
   const parentAgeLockoutCopy = obj.getParentAgeLockoutCopy("teen" === tmp4);
   ({ title, description } = parentAgeLockoutCopy);
   handleTabChange = useSelectedTabDefault().handleTabChange;
@@ -60,7 +60,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
     handleTabChange(FamilyCenterSubPages.REQUESTS);
   }, items);
   const obj3 = { size: "lg", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-  const WarningIcon = handleTabChange(8098).WarningIcon;
+  const WarningIcon = handleTabChange(8103).WarningIcon;
   items1 = [closure_6(WarningIcon, obj3), , , ];
   const obj4 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp.text, children: title };
   items1[1] = closure_6(handleTabChange(5762).Heading, obj4);

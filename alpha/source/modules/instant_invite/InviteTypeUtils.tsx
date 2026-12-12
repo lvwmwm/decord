@@ -1,14 +1,14 @@
 // Module ID: 5871
 // Function ID: 5872
 // Name: InviteTypeUtils
-// Dependencies: [5872, 5095, 5873, 5874, 5875, 2]
+// Dependencies: [5872, 5097, 5873, 5874, 5875, 2]
 // Exports: getGuildInviteExtendedType, getInviteType, isEmbeddedApplicationInvite, isFriendInvite, isGroupDMInvite, isGuildScheduledEventInviteEmbed, isRoleSubscriptionInvite, isStreamInvite, isVoiceChannelInvite
 
 // Module 5871 (InviteTypeUtils)
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 import Constants from "Constants" /* 5873 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,16 +1,16 @@
-// Module ID: 7787
-// Function ID: 7788
+// Module ID: 7788
+// Function ID: 7789
 // Name: RPCServer
-// Dependencies: [5, 5920, 1071, 12, 7788, 7790, 7792, 1258, 38, 7793, 7795, 5085, 1088, 2]
+// Dependencies: [5, 5920, 1071, 12, 7789, 7791, 7793, 1258, 38, 7794, 7796, 5087, 1088, 2]
 
-// Module 7787 (RPCServer)
+// Module 7788 (RPCServer)
 import _modDef12 from "module_12" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Constants2 from "Constants" /* 5920 */;
-import transformUserDefault from "transformUser" /* 7788 */;
-import RPCErrorDefault from "RPCError" /* 7790 */;
-import validateScopeDefault from "validateScope" /* 7792 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7795 */;
+import transformUserDefault from "transformUser" /* 7789 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import validateScopeDefault from "validateScope" /* 7793 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7796 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ class RPCServer {
     this.onDisconnect(abortController, arg1);
   }
   handleRequest(socket, arg1) {
-    const f128508 = function() {
+    const f128853 = function() {
       return closure_0(...arguments);
     };
     let closure_2 = arg1;
@@ -148,7 +148,7 @@ class RPCServer {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -221,8 +221,8 @@ class RPCServer {
         }
       })();
     });
-    const then2 = then(f128508).then;
-    then(f128508);
+    const then2 = then(f128853).then;
+    then(f128853);
     let closure_0 = self((command) => {
       let closure_1;
       let c3 = 0;

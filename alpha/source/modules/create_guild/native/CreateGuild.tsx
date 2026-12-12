@@ -1,10 +1,10 @@
-// Module ID: 13302
-// Function ID: 13303
+// Module ID: 13317
+// Function ID: 13318
 // Name: CreateGuild
-// Dependencies: [19, 17, 1389, 1071, 21, 5242, 575, 5745, 5755, 5761, 5762, 1113, 12319, 6969, 7711, 5776, 7321, 2]
+// Dependencies: [19, 17, 1389, 1071, 21, 5244, 575, 5745, 5755, 5761, 5762, 1113, 12334, 6970, 7712, 5776, 7322, 2]
 // Exports: default
 
-// Module 13302 (CreateGuild)
+// Module 13317 (CreateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import react_native2 from "react-native" /* 5755 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -91,9 +91,9 @@ export default function CreateGuild(arg0) {
   }
   items1[1] = closure_7(Text2, obj4);
   const obj5 = { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon };
-  items1[2] = closure_7(ref(12319), obj5);
+  items1[2] = closure_7(ref(12334), obj5);
   const obj6 = { clearable: true, label: intl3.string(isScreenReaderEnabled(1113).t.dBih7e), errorMessage: firstFieldErrorMessage, value: guild.name, onChange: onNameChange, autoFocus, autoCorrect: false, returnKeyType: "done" };
-  const TextInput = tmp4(6969).TextInput;
+  const TextInput = tmp4(6970).TextInput;
   intl3 = tmp4(1113).intl;
   firstFieldErrorMessage = undefined;
   const tmp12 = ref;
@@ -107,7 +107,7 @@ export default function CreateGuild(arg0) {
   items1[3] = closure_7(TextInput, obj6);
   if (tmp9Result) {
     const obj7 = { onValueChange: onStaffOnlyChange, value: guild.staffOnly, start: true, end: true, label: "Staff Only", subLabel: intl4.string(isScreenReaderEnabled(1113).t.edQ5va) };
-    const TableSwitchRow = tmp4(7711).TableSwitchRow;
+    const TableSwitchRow = tmp4(7712).TableSwitchRow;
     intl4 = tmp4(1113).intl;
     tmp9Result = tmp9(TableSwitchRow, obj7);
   }
@@ -143,7 +143,7 @@ export default function CreateGuild(arg0) {
       tmp9Result2 = null;
       if ("" !== message1) {
         let message2;
-        const tmp12Result = tmp12(7321);
+        const tmp12Result = tmp12(7322);
         if (error != null) {
           message2 = error.message;
         }

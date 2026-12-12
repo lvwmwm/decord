@@ -1,9 +1,9 @@
-// Module ID: 6731
-// Function ID: 6732
+// Module ID: 6732
+// Function ID: 6733
 // Name: MarkupLinkRule
-// Dependencies: [32, 1457, 5885, 5796, 1257, 5859, 1382, 6732, 2074, 12, 2]
+// Dependencies: [32, 1457, 5885, 5796, 1257, 5859, 1382, 6733, 2074, 12, 2]
 
-// Module 6731 (MarkupLinkRule)
+// Module 6732 (MarkupLinkRule)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
@@ -11,7 +11,7 @@ import _modDef2074 from "module_2074" /* 2074 */;
 import MarkupTypes from "MarkupTypes" /* 5796 */;
 import findCodedLinks from "findCodedLinks" /* 5859 */;
 import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5885 */;
-import _modDef6732 from "module_6732" /* 6732 */;
+import _modDef6733 from "module_6733" /* 6733 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -179,7 +179,7 @@ function punycodeLink(assetURL) {
           const error1 = new Error("no hostname");
           throw error1;
         }
-        const obj = _modDef6732;
+        const obj = _modDef6733;
         const str6 = uRL.hostname;
         uRL.hostname = obj.toASCII(str6.toLowerCase());
         uRL.username = "";

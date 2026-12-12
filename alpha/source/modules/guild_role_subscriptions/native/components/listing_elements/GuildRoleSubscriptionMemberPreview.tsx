@@ -1,10 +1,10 @@
-// Module ID: 17375
-// Function ID: 17376
+// Module ID: 17412
+// Function ID: 17413
 // Name: GuildRoleSubscriptionMemberPreview
-// Dependencies: [19, 17, 1389, 21, 5242, 575, 1113, 504, 5857, 1416, 7699, 5958, 5762, 1089, 1188, 7716, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 1113, 504, 5857, 1416, 7700, 5958, 5762, 1089, 1188, 7717, 17413, 2]
 // Exports: GuildRoleSubscriptionMemberPreview
 
-// Module 17375 (GuildRoleSubscriptionMemberPreview)
+// Module 17412 (GuildRoleSubscriptionMemberPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,12 +15,13 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import RoleIconUtils from "RoleIconUtils" /* 7699 */;
-import RoleIconDefault from "RoleIcon" /* 7716 */;
+import RoleIconUtils from "RoleIconUtils" /* 7700 */;
+import RoleIconDefault from "RoleIcon" /* 7717 */;
+import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17413 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -102,10 +103,12 @@ export function GuildRoleSubscriptionMemberPreview(content) {
     }
     items3[1] = tmp12Result;
     items3[2] = metroRequire(native.Spacer, { size: 8 });
-    items3[3] = metroRequire(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", children: "4:20 PM" });
+    const obj10 = { variant: "body-xs/medium", color: "text-muted", children: getGuildRoleSubscriptionPreviewTimeDefault() };
+    const Text2 = tmp4(5762).Text;
+    items3[3] = metroRequire(Text2, obj10);
     items5 = [metroImportAll(View, obj5), ];
-    const obj10 = { variant: "body-md/normal", color: "text-default", style: textStyle, children: content };
-    items5[1] = metroRequire(Text_Text.Text, obj10);
+    const obj12 = { variant: "body-md/normal", color: "text-default", style: textStyle, children: content };
+    items5[1] = metroRequire(Text_Text.Text, obj12);
     items2[1] = metroImportAll(View, obj4);
     return metroImportAll(View, obj2);
   }

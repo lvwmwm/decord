@@ -1,7 +1,7 @@
 // Module ID: 5645
 // Function ID: 5646
 // Name: SpatialAudioSessionStats
-// Dependencies: [32, 5, 1248, 502, 2137, 5603, 5604, 5453, 5646, 5605, 5457, 2]
+// Dependencies: [32, 5, 1248, 502, 2137, 5603, 5604, 5451, 5646, 5605, 5455, 2]
 
 // Module 5645 (SpatialAudioSessionStats)
 import SpatialAudioConstants from "SpatialAudioConstants" /* 5604 */;
@@ -13,7 +13,7 @@ import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import SpatialAudioStore from "SpatialAudioStore" /* 5603 */;
-import Constants from "Constants" /* 5453 */;
+import Constants from "Constants" /* 5451 */;
 import size from "module_2" /* 2 */;
 
 const classifyOutputDeviceDefault = classifyOutputDevice;
@@ -47,7 +47,7 @@ obj = function _readNativeStats() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -183,7 +183,7 @@ class SpatialAudioSessionStats {
     let TimeStampProducer = arg0;
     if (arg0 === undefined) {
       let tmp = obj;
-      TimeStampProducer = obj(5457).TimeStampProducer;
+      TimeStampProducer = obj(5455).TimeStampProducer;
     }
     obj = Object.create(new.target.prototype);
     let obj2 = SpatialAudioForVoiceExperimentDefault;

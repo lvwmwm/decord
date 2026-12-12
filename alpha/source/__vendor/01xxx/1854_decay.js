@@ -114,7 +114,7 @@ function pnpm_decayTs3(arg0, arg1) {
       callback,
       velocity: num,
       initialVelocity: 0,
-      current: "fileFinishedImporting",
+      current: "fill",
       lastTimestamp: null,
       startTimestamp: true,
       reduceMotion: closure_6(obj.reduceMotion)

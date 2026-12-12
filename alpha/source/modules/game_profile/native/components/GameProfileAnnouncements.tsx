@@ -1,29 +1,29 @@
-// Module ID: 9515
-// Function ID: 9516
+// Module ID: 9520
+// Function ID: 9521
 // Name: GameProfileAnnouncements
-// Dependencies: [19, 17, 9438, 21, 1113, 5242, 575, 9507, 7325, 9506, 9516, 9517, 5958, 5762, 9520, 9522, 5063, 9523, 7666, 9525, 9408, 9403, 9528, 9454, 2]
+// Dependencies: [19, 17, 9443, 21, 1113, 5244, 575, 9512, 7326, 9511, 9521, 9522, 5958, 5762, 9525, 9527, 5065, 9528, 7667, 9530, 9413, 9408, 9533, 9459, 2]
 // Exports: default
 
-// Module 9515 (GameProfileAnnouncements)
+// Module 9520 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import DateUtils from "DateUtils" /* 5063 */;
+import DateUtils from "DateUtils" /* 5065 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7325 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9403 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9408 */;
-import GameProfileConstants from "GameProfileConstants" /* 9438 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9507 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9516 */;
-import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 9517 */;
-import ImageWithPlaceholder from "ImageWithPlaceholder" /* 9520 */;
-import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 9522 */;
-import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 9528 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9408 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
+import GameProfileConstants from "GameProfileConstants" /* 9443 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9512 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9521 */;
+import AnnouncementMessageUtils from "AnnouncementMessageUtils" /* 9522 */;
+import ImageWithPlaceholder from "ImageWithPlaceholder" /* 9525 */;
+import AnnouncementMarkupDefault from "AnnouncementMarkup" /* 9527 */;
+import navigateToGameAnnouncementDefault from "navigateToGameAnnouncement" /* 9533 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -184,7 +184,7 @@ function EmbedAnnouncementCard(message) {
     if (tmp10Result4) {
       const obj20 = { style: tmp.reactionInfo, children: items5 };
       const obj21 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-      const ReactionIcon = tmp36(9523).ReactionIcon;
+      const ReactionIcon = tmp36(9528).ReactionIcon;
       items5 = [metroImportDefault(ReactionIcon, obj21), ];
       let tmp45 = null != obj16;
       const obj22 = { variant: "body-xs/medium", color: "text-muted", style: tmp.metadataText, children: format.format(reactionCount) };
@@ -311,7 +311,7 @@ function MessageAnnouncementCard(message) {
   if (tmp7Result) {
     const obj13 = { style: tmp.reactionInfo, children: items4 };
     const obj14 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-    const ReactionIcon = tmp30(9523).ReactionIcon;
+    const ReactionIcon = tmp30(9528).ReactionIcon;
     items4 = [metroImportDefault(ReactionIcon, obj14), ];
     let tmp37 = null != obj16;
     const obj15 = { variant: "body-xs/medium", color: "text-muted", style: tmp.metadataText, children: format.format(reactionCount) };
@@ -411,7 +411,7 @@ function PollAnnouncementCard(message) {
     obj9 = { createdAt: date, expiryLabel: tmp11Result.getPollExpiryLabel(poll) };
     t0FTsH = tmp11(1113).t.t0FTsH;
     date = new Date(message.timestamp);
-    tmp11Result = message(9517);
+    tmp11Result = message(9522);
     items[2] = closure_7(closure_4, obj7);
     return closure_7(tmp8, obj2);
   }

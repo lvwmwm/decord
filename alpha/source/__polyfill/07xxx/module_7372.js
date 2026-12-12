@@ -1,79 +1,31 @@
 // Module ID: 7372
 // Function ID: 7373
-// Dependencies: [19, 21, 1507, 7373]
-// Exports: createStackNavigator
+// Dependencies: [7373, 7380, 7374, 7387, 7379, 7385, 7386, 7397, 7377, 7403, 7404]
 
 // Module 7372
-import Fragment from "Fragment" /* 21 */;
-import react from "react" /* 19 */;
-import Link from "Link" /* 1507 */;
+import _mod7373 from "module_7373" /* 7373 */;
+import StackView from "StackView" /* 7374 */;
+import react from "react" /* 7377 */;
+import react_nativeAll from "react-native" /* 7379 */;
+import _mod7380 from "module_7380" /* 7380 */;
+import SlideFromRightIOSAll from "SlideFromRightIOS" /* 7385 */;
+import TransitionIOSSpecAll from "TransitionIOSSpec" /* 7386 */;
+import forHorizontalIOSAll from "forHorizontalIOS" /* 7387 */;
+import react2 from "react" /* 7397 */;
+import react3 from "react" /* 7403 */;
+import react4 from "react" /* 7404 */;
 
-let focused, navigation;
+const StackView_export = StackView.StackView;
 
-function StackNavigator(arg0) {
-  let NavigationContent;
-  let UNSTABLE_routeNamesChangeBehavior;
-  let UNSTABLE_router;
-  let children;
-  let describe;
-  let descriptors;
-  let id;
-  let initialRouteName;
-  let layout;
-  let screenLayout;
-  let screenListeners;
-  let screenOptions;
-  ({ id, initialRouteName, UNSTABLE_routeNamesChangeBehavior, children, layout, screenListeners, screenOptions, screenLayout, UNSTABLE_router } = arg0);
-  let merged = Object.assign(arg0, Object.assign({ id: 0, initialRouteName: 0, UNSTABLE_routeNamesChangeBehavior: 0, children: 0, layout: 0, screenListeners: 0, screenOptions: 0, screenLayout: 0, UNSTABLE_router: 0 }));
-  let state;
-  navigation = undefined;
-  let obj = state(navigation[2]);
-  const direction = obj.useLocale().direction;
-  const obj2 = state(navigation[2]);
-  const navigationBuilder = obj2.useNavigationBuilder(state(navigation[2]).StackRouter, { id, initialRouteName, UNSTABLE_routeNamesChangeBehavior, children, layout, screenListeners, screenOptions, screenLayout, UNSTABLE_router });
-  state = navigationBuilder.state;
-  navigation = navigationBuilder.navigation;
-  const items = [navigation, , ];
-  ({ index: arr[1], key: arr[2] } = state);
-  ({ describe, descriptors, NavigationContent } = navigationBuilder);
-  const effect = react.useEffect(() => {
-    let index;
-    const addListener = navigation.addListener;
-    let addListenerResult;
-    if (addListener != null) {
-      addListenerResult = addListener("tabPress", (arg0) => {
-        let closure_1;
-        const defaultPrevented = arg0;
-        focused = focused.isFocused();
-        const animationFrame = requestAnimationFrame(() => {
-          let tmp2 = index.index > 0;
-          const tmp = index;
-          if (tmp2) {
-            tmp2 = closure_1;
-          }
-          if (tmp2) {
-            tmp2 = !defaultPrevented.defaultPrevented;
-          }
-          if (tmp2) {
-            const dispatch = focused.dispatch;
-            const obj = { target: tmp.key };
-            const StackActions = state(navigation[2]).StackActions;
-            const merged = Object.assign(StackActions.popToTop());
-            dispatch(obj);
-          }
-        });
-      });
-    }
-    return addListenerResult;
-  }, items);
-  const StackView = state(navigation[3]).StackView;
-  const merged1 = Object.assign(merged);
-  return <NavigationContent>{null}</NavigationContent>;
-}
-const jsx = Fragment.jsx;
-
-export function createStackNavigator(arg0) {
-  const obj = Link;
-  return obj.createNavigatorFactory(StackNavigator)(arg0);
-}
-export const createStackScreen = Link.createScreenFactory();
+export const createStackNavigator = _mod7373.createStackNavigator;
+export const createStackScreen = _mod7373.createStackScreen;
+export const Header = _mod7380.Header;
+export { StackView_export as StackView };
+export const CardStyleInterpolators = forHorizontalIOSAll;
+export const HeaderStyleInterpolators = react_nativeAll;
+export const TransitionPresets = SlideFromRightIOSAll;
+export const TransitionSpecs = TransitionIOSSpecAll;
+export const CardAnimationContext = react2.CardAnimationContext;
+export const GestureHandlerRefContext = react.GestureHandlerRefContext;
+export const useCardAnimation = react3.useCardAnimation;
+export const useGestureHandlerRef = react4.useGestureHandlerRef;

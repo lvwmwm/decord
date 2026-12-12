@@ -1,20 +1,23 @@
 // Module ID: 16273
 // Function ID: 16274
-// Dependencies: [16241, 16242, 16274]
+// Dependencies: [16274]
 
 // Module 16273
-import _mod16242 from "module_16242" /* 16242 */;
-import _mod16274 from "module_16274" /* 16274 */;
-import getOwnPropertyDescriptor from "module_16241" /* 16241 */;
+import module_16274_mod from "module_16274" /* 16274 */;
 
-const f67921 = () => {
-  const obj = {
-    get() {
-      return 7;
-    }
+const call = prototype.call;
+let module_16274 = module_16274_mod;
+if (module_16274) {
+  const bind = prototype.bind;
+  module_16274 = bind.bind(call, call);
+}
+if (!module_16274) {
+  module_16274 = (arg0) => {
+    let closure_0 = arg0;
+    return function() {
+      return call(...arguments);
+    };
   };
-  return 7 !== Object.defineProperty(_mod16274("div"), "a", obj).a;
-};
-!getOwnPropertyDescriptor && !_mod16242(f67921);
+}
 
-export default !getOwnPropertyDescriptor && !_mod16242(f67921);
+export default module_16274;

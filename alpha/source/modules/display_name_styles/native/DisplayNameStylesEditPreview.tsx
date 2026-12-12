@@ -1,27 +1,27 @@
-// Module ID: 17500
-// Function ID: 17501
+// Module ID: 17538
+// Function ID: 17539
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5243, 8711, 21, 5242, 575, 8717, 2115, 504, 8720, 8877, 1113, 3375, 10461, 17501, 5762, 10462, 9932, 8710, 5063, 1188, 8887, 10463, 2]
+// Dependencies: [19, 17, 5245, 8716, 21, 5244, 575, 8722, 2115, 504, 8725, 8882, 1113, 3375, 10469, 17539, 5762, 10470, 9939, 8715, 5065, 1188, 8892, 10471, 2]
 // Exports: default
 
-// Module 17500 (DisplayNameStylesEditPreview)
+// Module 17538 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import DateUtils from "DateUtils" /* 5063 */;
+import DateUtils from "DateUtils" /* 5065 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8710 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8720 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8887 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 9932 */;
-import UsernameWithEffects from "UsernameWithEffects" /* 10462 */;
-import types from "types" /* 10463 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8715 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8725 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8892 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9939 */;
+import UsernameWithEffects from "UsernameWithEffects" /* 10470 */;
+import types from "types" /* 10471 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const UsernameWithEffectsDefault = UsernameWithEffects;

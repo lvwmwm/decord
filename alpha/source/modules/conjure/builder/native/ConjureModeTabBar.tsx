@@ -1,17 +1,17 @@
-// Module ID: 19188
-// Function ID: 19189
+// Module ID: 19235
+// Function ID: 19236
 // Name: ConjureModeTabBar
-// Dependencies: [19, 17, 21, 5242, 575, 5753, 1659, 5773, 1381, 8917, 1113, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5753, 1659, 5773, 1381, 8922, 1113, 5762, 2]
 // Exports: default
 
-// Module 19188 (ConjureModeTabBar)
+// Module 19235 (ConjureModeTabBar)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8917 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8922 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

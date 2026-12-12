@@ -1,16 +1,16 @@
-// Module ID: 15438
-// Function ID: 15439
+// Module ID: 15460
+// Function ID: 15461
 // Name: GuildHeaderCountsStore
-// Dependencies: [7800, 5091, 5622, 1389, 5447, 504, 572, 2]
+// Dependencies: [7801, 5093, 5622, 1389, 5445, 504, 572, 2]
 
-// Module 15438 (GuildHeaderCountsStore)
+// Module 15460 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7800 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7801 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "Math" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "isArray" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "Math" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "isArray" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "Math" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "isArray" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

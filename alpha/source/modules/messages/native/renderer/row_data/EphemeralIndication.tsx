@@ -1,14 +1,14 @@
-// Module ID: 8651
-// Function ID: 8652
+// Module ID: 8656
+// Function ID: 8657
 // Name: EphemeralIndication
-// Dependencies: [8416, 1071, 8652, 1113, 2195, 2]
+// Dependencies: [8421, 1071, 8657, 1113, 2195, 2]
 // Exports: createEphemeralIndication
 
-// Module 8651 (EphemeralIndication)
+// Module 8656 (EphemeralIndication)
 import intl6 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import ApplicationCommandUserAppUtils from "ApplicationCommandUserAppUtils" /* 8652 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8416 */;
+import ApplicationCommandUserAppUtils from "ApplicationCommandUserAppUtils" /* 8657 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8421 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

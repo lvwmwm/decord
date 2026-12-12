@@ -1,20 +1,20 @@
-// Module ID: 17379
-// Function ID: 17380
+// Module ID: 17417
+// Function ID: 17418
 // Name: GuildRoleSubscriptionBenefitRow
-// Dependencies: [19, 17, 5091, 21, 5242, 575, 17377, 1188, 5762, 504, 5858, 1113, 17380, 2]
+// Dependencies: [19, 17, 5093, 21, 5244, 575, 17415, 1188, 5762, 504, 5858, 1113, 17418, 2]
 // Exports: ChannelBenefitRow, IntangibleBenefitRow
 
-// Module 17379 (GuildRoleSubscriptionBenefitRow)
+// Module 17417 (GuildRoleSubscriptionBenefitRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
-import EmojiIconDefault from "EmojiIcon" /* 17377 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17380 */;
+import EmojiIconDefault from "EmojiIcon" /* 17415 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17418 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -72,14 +72,14 @@ export function ChannelBenefitRow(benefit) {
     const obj3 = { style: tmp.channelTitle, children: items2 };
     items2 = [, ];
     const obj4 = { style: tmp.channelIcon, size: "xs", color: "interactive-text-default" };
-    const tmp2Result = benefit(17380);
+    const tmp2Result = benefit(17418);
     items2[0] = tmp2Result.renderChannelIcon(stateFromStores, obj4);
     const obj5 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: tmp5 };
     items2[1] = closure_5(benefit(5762).Text, obj5);
     tmp7 = closure_6(View, obj3);
   }
   const obj6 = { emojiId: tmp2Result2.getBenefitEmojiId(benefit), guildId, title: tmp7, description: benefit.description };
-  tmp2Result2 = benefit(17380);
+  tmp2Result2 = benefit(17418);
   return closure_5(BenefitRow, obj6);
 }
 export function IntangibleBenefitRow(benefit) {

@@ -1,12 +1,12 @@
-// Module ID: 7979
-// Function ID: 7980
+// Module ID: 7984
+// Function ID: 7985
 // Name: isChangelogChannel
-// Dependencies: [5091, 5144, 2]
+// Dependencies: [5093, 5146, 2]
 // Exports: default
 
-// Module 7979 (isChangelogChannel)
-import ChangelogConstants from "ChangelogConstants" /* 5144 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+// Module 7984 (isChangelogChannel)
+import ChangelogConstants from "ChangelogConstants" /* 5146 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 const SYSTEM_UPDATES_USER_ID = ChangelogConstants.SYSTEM_UPDATES_USER_ID;

@@ -1,9 +1,9 @@
-// Module ID: 6851
-// Function ID: 6852
+// Module ID: 6852
+// Function ID: 6853
 // Name: MarkupParserTypes
 // Dependencies: [2]
 
-// Module 6851 (MarkupParserTypes)
+// Module 6852 (MarkupParserTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/markup/MarkupParserTypes.tsx");

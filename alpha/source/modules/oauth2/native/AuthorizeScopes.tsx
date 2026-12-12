@@ -1,16 +1,16 @@
-// Module ID: 15156
-// Function ID: 15157
+// Module ID: 15176
+// Function ID: 15177
 // Name: AuthorizeScopes
-// Dependencies: [19, 17, 21, 5242, 1113, 6979, 575, 7682, 5762, 6718, 5877, 7891, 5878, 2]
+// Dependencies: [19, 17, 21, 5244, 1113, 6980, 575, 7683, 5762, 6719, 5877, 7896, 5878, 2]
 // Exports: default
 
-// Module 15156 (AuthorizeScopes)
+// Module 15176 (AuthorizeScopes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -46,11 +46,11 @@ function Scope(arg0) {
   const obj2 = { style: tmp.iconWrapper, accessible: false, importantForAccessibility: "no-hide-descendants", children: tmp10Result };
   if (isFake) {
     const obj3 = { style: tmp.fakeScopeIcon, color: nativeDefault.colors.TEXT_MUTED, size: "refresh_sm" };
-    const CircleXIcon = tmp6(6979).CircleXIcon;
+    const CircleXIcon = tmp6(6980).CircleXIcon;
     tmp10Result = tmp10(CircleXIcon, obj3);
   } else {
     const obj4 = { color: nativeDefault.colors.TEXT_MUTED, size: "refresh_sm" };
-    const CircleCheckIcon = tmp6(7682).CircleCheckIcon;
+    const CircleCheckIcon = tmp6(7683).CircleCheckIcon;
     tmp10Result = tmp10(CircleCheckIcon, obj4);
   }
   items = [React3(View, obj2), ];
@@ -108,7 +108,7 @@ export default function AuthorizeScopes(accountScopes) {
       PZpY9c = t["1Hz+Sl"];
       tmp5 = tmp15;
     }
-    let hasItem = integrationType === tmp5(7891).ApplicationIntegrationType.USER_INSTALL;
+    let hasItem = integrationType === tmp5(7896).ApplicationIntegrationType.USER_INSTALL;
     if (hasItem) {
       hasItem = requestedScopes.includes(tmp5(5878).OAuth2Scopes.APPLICATIONS_COMMANDS);
     }

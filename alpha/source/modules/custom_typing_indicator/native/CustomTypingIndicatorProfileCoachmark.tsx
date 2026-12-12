@@ -1,10 +1,10 @@
-// Module ID: 19712
-// Function ID: 19713
+// Module ID: 19759
+// Function ID: 19760
 // Name: CustomTypingIndicatorProfileCoachmark
-// Dependencies: [19, 17, 1071, 5088, 21, 5242, 575, 1113, 4383, 7666, 7693, 8268, 11537, 12976, 1402, 12979, 12980, 2]
+// Dependencies: [19, 17, 1071, 5090, 21, 5244, 575, 1113, 4383, 7667, 7694, 8273, 11552, 12991, 1402, 12994, 12995, 2]
 // Exports: default
 
-// Module 19712 (CustomTypingIndicatorProfileCoachmark)
+// Module 19759 (CustomTypingIndicatorProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,12 +12,12 @@ import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import user from "user" /* 1402 */;
 import _modDef4383 from "module_4383" /* 4383 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
-import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 12976 */;
-import _modDef12979 from "module_12979" /* 12979 */;
-import _modDef12980 from "module_12980" /* 12980 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 12991 */;
+import _modDef12994 from "module_12994" /* 12994 */;
+import _modDef12995 from "module_12995" /* 12995 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -26,7 +26,7 @@ function CoachmarkPreview() {
   const tmp = closure_8();
   ({ name: "Locke", suggestion: user.TypingSuggestion.YAPPING, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: tmp.typingText, emojiSource: items });
   CustomTypingIndicatorDynamicAssetDefault;
-  items = [_modDef12979, _modDef12980, _modDef12979];
+  items = [_modDef12994, _modDef12995, _modDef12994];
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 let react = react_mod;

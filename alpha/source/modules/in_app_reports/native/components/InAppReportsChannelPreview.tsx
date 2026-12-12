@@ -1,16 +1,16 @@
-// Module ID: 15098
-// Function ID: 15099
+// Module ID: 15117
+// Function ID: 15118
 // Name: InAppReportsChannelPreview
-// Dependencies: [19, 17, 5113, 21, 5242, 575, 5858, 504, 5239, 5762, 1113, 6707, 6825, 2]
+// Dependencies: [19, 17, 5115, 21, 5244, 575, 5858, 504, 5241, 5762, 1113, 6708, 6826, 2]
 // Exports: default
 
-// Module 15098 (InAppReportsChannelPreview)
+// Module 15117 (InAppReportsChannelPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -68,7 +68,7 @@ export default function ChannelPreview(stageInstance) {
     return null;
   } else {
     let obj12;
-    const tmp5Result = stageInstance(5239);
+    const tmp5Result = stageInstance(5241);
     const hexWithOpacityResult = tmp5Result.hexWithOpacity(tmp.borderColor.color, 0.08);
     if (null != channel) {
       const obj2 = { style: items1, children: items2 };
@@ -83,13 +83,13 @@ export default function ChannelPreview(stageInstance) {
       ({ itemContainer: arr4[0], channelItem: arr4[1] } = tmp);
       const obj5 = { borderColor: hexWithOpacityResult };
       items3[2] = obj5;
-      const obj6 = { guild: stateFromStores, size: stageInstance(6707).GuildIconSizes.NORMAL, selected: false };
-      const tmp2Result = channel(6707);
+      const obj6 = { guild: stateFromStores, size: stageInstance(6708).GuildIconSizes.NORMAL, selected: false };
+      const tmp2Result = channel(6708);
       items4 = [closure_5(tmp2Result, obj6), ];
       const obj7 = { style: tmp.channelText, children: items6 };
       const obj8 = { style: tmp.channelName, children: items5 };
       const obj9 = { size: "sm", color: channel(575).colors.ICON_DEFAULT };
-      const VoiceNormalIcon = tmp5(6825).VoiceNormalIcon;
+      const VoiceNormalIcon = tmp5(6826).VoiceNormalIcon;
       items5 = [closure_5(VoiceNormalIcon, obj9), ];
       const obj10 = { style: tmp.channelNameText, variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: tmp4 };
       items5[1] = closure_5(stageInstance(5762).Text, obj10);
@@ -110,8 +110,8 @@ export default function ChannelPreview(stageInstance) {
       const obj15 = { borderColor: hexWithOpacityResult };
       items8[1] = obj15;
       const obj16 = { style: tmp.guildInfo, children: items9 };
-      const obj17 = { guild: stateFromStores, size: stageInstance(6707).GuildIconSizes.XXSMALL, selected: false };
-      const tmp2Result2 = channel(6707);
+      const obj17 = { guild: stateFromStores, size: stageInstance(6708).GuildIconSizes.XXSMALL, selected: false };
+      const tmp2Result2 = channel(6708);
       items9 = [closure_5(tmp2Result2, obj17), ];
       const obj18 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };
       items9[1] = closure_5(stageInstance(5762).Text, obj18);

@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 65.5, height: 29.5, scales: [2, 3], hash: "51756b74b0b3dcb31f8ea83114627168", name: "krisp_logo_light", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Slider/native/images", width: 130, height: 130, scales: [1], hash: "7921e5de0110b886c8f0f2c298ac5582", name: "SliderThumbLight", type: "png" });

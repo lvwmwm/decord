@@ -1,9 +1,9 @@
-// Module ID: 10802
-// Function ID: 10803
+// Module ID: 10810
+// Function ID: 10811
 // Dependencies: [2]
 // Exports: getAnimatedAssetAspectRatio
 
-// Module 10802
+// Module 10810
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Graphic/GraphicTypes.shared.tsx");

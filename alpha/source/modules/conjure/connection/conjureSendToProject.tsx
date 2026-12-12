@@ -1,11 +1,11 @@
-// Module ID: 10826
-// Function ID: 10827
+// Module ID: 10834
+// Function ID: 10835
 // Name: conjureSendToProject
-// Dependencies: [5, 7822, 10827, 2]
+// Dependencies: [5, 7824, 10835, 2]
 // Exports: sendConjureMessageToProject
 
-// Module 10826 (conjureSendToProject)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7822 */;
+// Module 10834 (conjureSendToProject)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7824 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _sendConjureMessageToProject() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -155,7 +155,7 @@ let obj = function _sendConjureMessageToProject() {
           clearTimeout(c2);
           conjureWebSocket.close();
           c8 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp28) {
         url = tmp28;

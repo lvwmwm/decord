@@ -1,9 +1,9 @@
-// Module ID: 5168
-// Function ID: 5169
+// Module ID: 5170
+// Function ID: 5171
 // Name: CreatorMonetizationReviewConstants
 // Dependencies: [2]
 
-// Module 5168 (CreatorMonetizationReviewConstants)
+// Module 5170 (CreatorMonetizationReviewConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { NEW_PURCHASES_DISABLED: "NEW_PURCHASES_DISABLED", REAPPLICATION_DISABLED: "REAPPLICATION_DISABLED", SETTINGS_READ_ONLY: "SETTINGS_READ_ONLY", SUBSCRIPTIONS_ENDED_FULL_REFUND: "SUBSCRIPTIONS_ENDED_FULL_REFUND", SUBSCRIPTIONS_ENDED_PRORATED_REFUND: "SUBSCRIPTIONS_ENDED_PRORATED_REFUND" };

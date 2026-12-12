@@ -1,18 +1,18 @@
-// Module ID: 15557
-// Function ID: 15558
+// Module ID: 15579
+// Function ID: 15580
 // Name: GatewaySocketSingleton
-// Dependencies: [15348, 502, 3, 15558, 15592, 15595, 9860, 1258, 11058, 1381, 5052, 1482, 572, 2]
+// Dependencies: [15370, 502, 3, 15580, 15614, 15617, 9867, 1258, 11071, 1381, 5054, 1482, 572, 2]
 
-// Module 15557 (GatewaySocketSingleton)
+// Module 15579 (GatewaySocketSingleton)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordNativeDefault from "DiscordNative" /* 5052 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9860 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11058 */;
-import GatewaySocketDefault from "GatewaySocket" /* 15558 */;
-import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15592 */;
-import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15595 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15348 */;
+import DiscordNativeDefault from "DiscordNative" /* 5054 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9867 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11071 */;
+import GatewaySocketDefault from "GatewaySocket" /* 15580 */;
+import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15614 */;
+import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15617 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15370 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import NetworkUtils_mod from "NetworkUtils" /* 1482 */;

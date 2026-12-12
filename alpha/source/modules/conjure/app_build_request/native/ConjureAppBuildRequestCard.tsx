@@ -1,22 +1,22 @@
-// Module ID: 19401
-// Function ID: 19402
+// Module ID: 19444
+// Function ID: 19445
 // Name: ConjureAppBuildRequestCard
-// Dependencies: [19, 17, 21, 5242, 575, 19235, 1113, 4381, 19090, 5762, 8100, 6940, 6947, 6856, 5671, 19402, 7454, 5776, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 19282, 1113, 4381, 19132, 5762, 8105, 6941, 6948, 6857, 5671, 19445, 7455, 5776, 2]
 // Exports: default
 
-// Module 19401 (ConjureAppBuildRequestCard)
+// Module 19444 (ConjureAppBuildRequestCard)
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import XSmallIcon from "XSmallIcon" /* 6940 */;
-import IconButton2 from "IconButton" /* 8100 */;
-import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19235 */;
-import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19402 */;
+import XSmallIcon from "XSmallIcon" /* 6941 */;
+import IconButton2 from "IconButton" /* 8105 */;
+import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19282 */;
+import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19445 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -29,9 +29,9 @@ let obj2;
 let obj3;
 let tmp2;
 const components_Button_Button = tmp2(5776);
-const TableRow2 = tmp2(6856);
-const TableRowGroup2 = tmp2(6947);
-const TextArea2 = tmp2(7454);
+const TableRow2 = tmp2(6857);
+const TableRowGroup2 = tmp2(6948);
+const TextArea2 = tmp2(7455);
 ({ Keyboard: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
@@ -82,7 +82,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
   const obj3 = { style: tmp.header, children: items };
   const obj4 = { style: tmp.heading, children: closure_5(Text_Text.Text, obj5) };
   obj5 = { variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", children: request.summary };
-  const tmp8 = conjureAppBuildRequestForm(19090);
+  const tmp8 = conjureAppBuildRequestForm(19132);
   items = [closure_5(closure_4, obj4), ];
   const obj6 = { variant: "tertiary", size: "sm", icon: closure_5(XSmallIcon.XSmallIcon, { size: "sm" }), onPress: conjureAppBuildRequestForm.dismiss, accessibilityLabel: intl2.string(conjureAppBuildRequestForm(4381).KQUuAZ) };
   const IconButton = IconButton2.IconButton;

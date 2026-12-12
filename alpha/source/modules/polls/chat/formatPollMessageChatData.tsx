@@ -1,25 +1,25 @@
-// Module ID: 12099
-// Function ID: 12100
+// Module ID: 12115
+// Function ID: 12116
 // Name: formatPollMessageChatData
-// Dependencies: [5243, 6118, 5091, 5154, 6168, 1389, 11830, 1071, 1082, 6015, 5188, 5192, 1416, 9519, 5180, 5161, 12100, 1113, 8449, 12102, 1381, 12103, 12104, 2]
+// Dependencies: [5245, 6118, 5093, 5156, 6168, 1389, 11843, 1071, 1082, 6015, 5190, 5194, 1416, 9524, 5182, 5163, 12116, 1113, 8454, 12118, 1381, 12119, 12120, 2]
 // Exports: default, isPollMessageDirectlyInteractive
 
-// Module 12099 (formatPollMessageChatData)
+// Module 12115 (formatPollMessageChatData)
 import Constants2 from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5161 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5180 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5192 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5163 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5182 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;
 import merged5 from "merged5" /* 6015 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9519 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11830 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12102 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9524 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11843 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12118 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;

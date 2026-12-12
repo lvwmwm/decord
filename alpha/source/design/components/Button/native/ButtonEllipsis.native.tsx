@@ -1,7 +1,7 @@
 // Module ID: 5793
 // Function ID: 5794
 // Name: ButtonEllipsis
-// Dependencies: [19, 17, 21, 1659, 5242, 575, 5788, 5782, 5771, 2]
+// Dependencies: [19, 17, 21, 1659, 5244, 575, 5788, 5782, 5771, 2]
 // Exports: Ellipsis
 
 // Module 5793 (ButtonEllipsis)
@@ -11,7 +11,7 @@ import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let Easing;

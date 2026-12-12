@@ -1,10 +1,10 @@
-// Module ID: 9709
-// Function ID: 9710
+// Module ID: 9715
+// Function ID: 9716
 // Name: v2/Video
 // Dependencies: [2]
 // Exports: desktopVideoAssetsFromServer, desktopVideoMessagesFromServer, mobileVideoAssetsFromServer, mobileVideoMessagesFromServer, videoAssetFromServer
 
-// Module 9709 (v2/Video)
+// Module 9715 (v2/Video)
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;

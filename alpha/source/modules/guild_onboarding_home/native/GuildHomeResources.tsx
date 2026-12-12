@@ -1,26 +1,26 @@
-// Module ID: 19007
-// Function ID: 19008
+// Module ID: 19047
+// Function ID: 19048
 // Name: GuildHomeResources
-// Dependencies: [19, 17, 5091, 5172, 6168, 5174, 1071, 21, 19008, 19009, 5242, 575, 504, 9002, 12456, 19010, 6063, 13253, 1416, 6865, 5762, 6723, 5958, 19001, 1099, 1113, 6956, 5776, 2]
+// Dependencies: [19, 17, 5093, 5174, 6168, 5176, 1071, 21, 19048, 19049, 5244, 575, 504, 9007, 12471, 19050, 6063, 13268, 1416, 6866, 5762, 6724, 5958, 1113, 19041, 1099, 6957, 5776, 2]
 // Exports: default
 
-// Module 19007 (GuildHomeResources)
+// Module 19047 (GuildHomeResources)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13253 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19001 */;
-import _modDef19008 from "module_19008" /* 19008 */;
-import _modDef19009 from "module_19009" /* 19009 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13268 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19041 */;
+import _modDef19048 from "module_19048" /* 19048 */;
+import _modDef19049 from "module_19049" /* 19049 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import MessageStore from "MessageStore" /* 6168 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -38,17 +38,19 @@ function ResourceChannelRow(channelId) {
   let getEmbedColor;
   let icon;
   let id;
+  let intl;
   let items4;
   let items5;
   let obj11;
   let obj13;
   let obj16;
-  let tmp10Result3;
+  let obj17;
+  let title;
   let tmp10Result4;
+  let tmp10Result5;
   channelId = channelId.channelId;
-  ({ icon, description } = channelId);
+  ({ title, icon, description } = channelId);
   dependencyMap = undefined;
-  const title = channelId.title;
   let tmp = closure_14();
   obj = channelId(504);
   const items = [ChannelStore];
@@ -60,10 +62,10 @@ function ResourceChannelRow(channelId) {
   const obj3 = channelId(504);
   const stateFromStores2 = obj3.useStateFromStores(items2, () => MessageStore.getMessages(channelId));
   const firstResult = stateFromStores2.first();
-  const obj5 = channelId(9002);
+  const obj5 = channelId(9007);
   const forumPostMediaProperties = obj5.useForumPostMediaProperties(firstResult, false);
   let length;
-  const obj6 = channelId(9002);
+  const obj6 = channelId(9007);
   const firstMediaIsEmbed = obj6.useFirstMediaIsEmbed(firstResult, false);
   if (forumPostMediaProperties != null) {
     length = forumPostMediaProperties.length;
@@ -72,9 +74,9 @@ function ResourceChannelRow(channelId) {
   if (length > 0) {
     first = forumPostMediaProperties[0];
   }
-  const tmp2Result = channelId(12456);
+  const tmp2Result = channelId(12471);
   let flag = tmp2Result.useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19010)(firstResult);
+  const tmp11 = stateFromStores(19050)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
   dependencyMap = tmp12;
   const items3 = [channelId, tmp12];
@@ -94,27 +96,27 @@ function ResourceChannelRow(channelId) {
       const resourceChannelIconURL = tmp10Result.getResourceChannelIconURL(obj4);
       const obj7 = { onPress: tmp14, style: tmp.channelContainer, children: items5 };
       const obj8 = { style: tmp.textContent, children: items4 };
-      const PressableOpacity = tmp2(6865).PressableOpacity;
+      const PressableOpacity = tmp2(6866).PressableOpacity;
       const obj9 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: title };
       items4 = [closure_11(tmp2(5762).Text, obj9), , ];
       let tmp19Result = tmp16 && null != tmp11;
       const tmp18 = View;
       if (tmp19Result) {
-        const obj10 = { variant: "body-sm/normal", color: "text-default", style: tmp.messageContent, lineClamp: 3, ellipsizeMode: "tail", children: tmp10Result3.parse(tmp11, true, obj11) };
+        const obj10 = { variant: "body-sm/normal", color: "text-default", style: tmp.messageContent, lineClamp: 3, ellipsizeMode: "tail", children: tmp10Result4.parse(tmp11, true, obj11) };
         const Text = tmp2(5762).Text;
         obj11 = { guildId: null, channelId: null };
         ({ guild_id: obj15.guildId, id: obj15.channelId } = stateFromStores);
-        tmp10Result3 = stateFromStores(6723);
+        tmp10Result4 = stateFromStores(6724);
         tmp19Result = tmp19(Text, obj10);
       }
       items4[1] = tmp19Result;
       let tmp19Result4 = !tmp16;
       if (tmp19Result4) {
-        const obj12 = { variant: "body-sm/normal", color: "text-default", style: tmp.messageContent, lineClamp: 3, ellipsizeMode: "tail", children: tmp10Result4.parse(description, true, obj13) };
+        const obj12 = { variant: "body-sm/normal", color: "text-default", style: tmp.messageContent, lineClamp: 3, ellipsizeMode: "tail", children: tmp10Result5.parse(description, true, obj13) };
         const Text2 = tmp2(5762).Text;
         obj13 = { guildId: null, channelId: null };
         ({ guild_id: obj18.guildId, id: obj18.channelId } = stateFromStores);
-        tmp10Result4 = stateFromStores(6723);
+        tmp10Result5 = stateFromStores(6724);
         tmp19Result4 = tmp19(Text2, obj12);
       }
       items4[2] = tmp19Result4;
@@ -123,9 +125,12 @@ function ResourceChannelRow(channelId) {
       if (null != icon) {
         tmp19Result5 = null;
         if (null != resourceChannelIconURL) {
-          const obj14 = { source: obj16, style: tmp.icon };
-          obj16 = { uri: resourceChannelIconURL };
-          tmp19Result5 = tmp19(tmp10(5958), obj14);
+          const obj14 = { accessible: false, accessibilityLabel: intl.formatToPlainString(channelId(1113).t.j0PnmZ, obj16), source: obj17, style: tmp.icon };
+          const tmp10Result6 = stateFromStores(5958);
+          intl = tmp2(1113).intl;
+          obj16 = { name: title };
+          obj17 = { uri: resourceChannelIconURL };
+          tmp19Result5 = tmp19(tmp10Result6, obj14);
         }
       }
       items5[1] = tmp19Result5;
@@ -141,10 +146,10 @@ function ResourceChannelRow(channelId) {
           if (!blocked) {
             tmp19Result6 = null;
             if (null != first) {
-              const obj17 = { channel: stateFromStores, media: first, isEmbed: firstMediaIsEmbed, embedLeftBorderColor: getEmbedColor(firstResult, flag), firstMessageId: id, containerStyle: tmp.thumbnail };
-              const ForumPostMediaThumbnail = tmp2(12456).ForumPostMediaThumbnail;
-              getEmbedColor = tmp2(9002).getEmbedColor;
-              channelId(9002);
+              const obj19 = { channel: stateFromStores, media: first, isEmbed: firstMediaIsEmbed, embedLeftBorderColor: getEmbedColor(firstResult, flag), firstMessageId: id, containerStyle: tmp.thumbnail };
+              const ForumPostMediaThumbnail = tmp2(12471).ForumPostMediaThumbnail;
+              getEmbedColor = tmp2(9007).getEmbedColor;
+              channelId(9007);
               if (flag == null) {
                 flag = false;
               }
@@ -152,7 +157,7 @@ function ResourceChannelRow(channelId) {
               if (firstResult != null) {
                 id = firstResult.id;
               }
-              tmp19Result6 = tmp19(ForumPostMediaThumbnail, obj17);
+              tmp19Result6 = tmp19(ForumPostMediaThumbnail, obj19);
             }
           }
         }
@@ -167,11 +172,11 @@ const View = react_native.View;
 ({ Permissions: c9, Routes: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19008 };
+let obj2 = { uri: _modDef19048 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19008 };
+let obj3 = { uri: _modDef19048 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef19009 };
+let obj4 = { uri: _modDef19049 };
 obj[3] = obj4;
 let obj5 = { container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" }, emptyStateContainer: { padding: 20, display: "flex", flexDirection: "column", alignItems: "center" }, channelContainer: obj6, messageContent: { marginTop: 8 }, textContent: { flex: 1 }, thumbnail: { marginLeft: 8 }, emptyStateImage: { marginTop: 12, marginBottom: 20, width: 223, aspectRatio: 1.5308924485125859 }, icon: { width: 72, height: 72 } };
 obj6 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginBottom: 8, padding: 12, borderRadius: nativeDefault.radii.sm, display: "flex", flexDirection: "row", alignItems: "flex-start" };
@@ -190,12 +195,12 @@ export default function GuildHomeResources(guildId) {
   if (0 === arr.length) {
     const obj2 = { style: tmp.emptyStateContainer, children: items };
     const obj3 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(guildId(1113).t.owvC9U) };
-    const Text = guildId(5762).Text;
+    const Heading = guildId(5762).Heading;
     intl = guildId(1113).intl;
-    items = [closure_11(Text, obj3), , ];
+    items = [closure_11(Heading, obj3), , ];
     const obj4 = { style: tmp.emptyStateImage, source: obj5.getAssetSource(obj) };
     const tmp2Result = FastImageDefault;
-    obj5 = guildId(6956);
+    obj5 = guildId(6957);
     items[1] = closure_11(tmp2Result, obj4);
     const obj6 = {
       onPress() {

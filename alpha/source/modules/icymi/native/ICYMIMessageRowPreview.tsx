@@ -1,17 +1,17 @@
-// Module ID: 18930
-// Function ID: 18931
+// Module ID: 18970
+// Function ID: 18971
 // Name: ICYMIMessageRowPreview
-// Dependencies: [19, 1071, 21, 9002, 9107, 8412, 6627, 6050, 5242, 575, 5066, 8410, 10053, 8692, 1113, 2]
+// Dependencies: [19, 1071, 21, 9007, 9112, 8417, 6628, 6050, 5244, 575, 5068, 8415, 10060, 8697, 1113, 2]
 
-// Module 18930 (ICYMIMessageRowPreview)
+// Module 18970 (ICYMIMessageRowPreview)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import createStyles from "createStyles" /* 5242 */;
-import RowGeneratorDefault from "RowGenerator" /* 8410 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8692 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9107 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import createStyles from "createStyles" /* 5244 */;
+import RowGeneratorDefault from "RowGenerator" /* 8415 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8697 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9112 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -65,7 +65,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
     messageSizeCacheRef,
     maxHeight
   };
-  return setting2(messageOptions(10053), obj3);
+  return setting2(messageOptions(10060), obj3);
 }
 const MessageEmbedTypes = Constants.MessageEmbedTypes;
 const jsx = Fragment.jsx;
@@ -164,10 +164,10 @@ const memoResult2 = react.memo(function MessageRowPreview(message) {
     }
     return obj;
   }, items);
-  const tmp3 = merged(6627)(message);
+  const tmp3 = merged(6628)(message);
   const merged1 = Object.assign(memo);
   const obj2 = { ignoreMentioned: true, renderReplies: false, renderThreadEmbeds: false, renderReactions: false, gifAutoPlay: true, animateEmoji: true, renderPolls: true, renderForumPostActions: false, renderAttachments: tmp3, renderEmbeds: tmp3, inlineEmbedMedia: tmp3 };
-  const merged2 = Object.assign(message(8412).DEFAULT_OPTIONS);
+  const merged2 = Object.assign(message(8417).DEFAULT_OPTIONS);
   const merged3 = Object.assign(messageOptions);
   return <ICYMIMessageRowPreview messageOptions={obj2} seeMoreLabel="..." />;
 });

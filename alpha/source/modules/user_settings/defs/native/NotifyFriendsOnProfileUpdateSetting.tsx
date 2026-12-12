@@ -1,15 +1,15 @@
-// Module ID: 18149
-// Function ID: 18150
+// Module ID: 18187
+// Function ID: 18188
 // Name: NotifyFriendsOnProfileUpdateSetting
-// Dependencies: [8480, 11869, 1113, 3151, 5066, 18150, 2]
+// Dependencies: [8485, 11882, 1113, 3151, 5068, 18188, 2]
 
-// Module 18149 (NotifyFriendsOnProfileUpdateSetting)
+// Module 18187 (NotifyFriendsOnProfileUpdateSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef3151 from "module_3151" /* 3151 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 18150 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 18188 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

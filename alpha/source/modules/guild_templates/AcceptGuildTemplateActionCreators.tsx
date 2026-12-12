@@ -1,14 +1,14 @@
-// Module ID: 12326
-// Function ID: 12327
+// Module ID: 12341
+// Function ID: 12342
 // Name: AcceptGuildTemplateActionCreators
-// Dependencies: [5816, 5113, 1071, 572, 1287, 9007, 2]
+// Dependencies: [5816, 5115, 1071, 572, 1287, 9012, 2]
 
-// Module 12326 (AcceptGuildTemplateActionCreators)
+// Module 12341 (AcceptGuildTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import transitionToGuild from "transitionToGuild" /* 9007 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;

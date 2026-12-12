@@ -1,17 +1,17 @@
-// Module ID: 19094
-// Function ID: 19095
+// Module ID: 19136
+// Function ID: 19137
 // Name: conjureGuildPickerSources
-// Dependencies: [19, 5154, 5148, 1389, 504, 1257, 5297, 6633, 6634, 2]
+// Dependencies: [19, 5156, 5150, 1389, 504, 1257, 5299, 6634, 6635, 2]
 // Exports: conjureMemberUsername, useConjureGuildMemberUsers, useConjureGuildRoles, useConjureMemberRequests
 
-// Module 19094 (conjureGuildPickerSources)
+// Module 19136 (conjureGuildPickerSources)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import UserUtils from "UserUtils" /* 5297 */;
-import GuildUtilsDefault from "GuildUtils" /* 6633 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
+import UserUtils from "UserUtils" /* 5299 */;
+import GuildUtilsDefault from "GuildUtils" /* 6634 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -64,11 +64,11 @@ export function conjureMemberUsername(id, arg1) {
   }
   return getUserTag(id, { identifiable });
 }
-export function useConjureMemberRequests(guildId, result) {
+export function useConjureMemberRequests(guildId, memo) {
   let member;
   let closure_0 = guildId;
-  let items = result;
-  if (result === undefined) {
+  let items = memo;
+  if (memo === undefined) {
     items = [];
   }
   const items1 = [guildId];

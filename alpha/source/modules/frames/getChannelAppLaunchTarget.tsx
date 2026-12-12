@@ -1,15 +1,15 @@
-// Module ID: 18479
-// Function ID: 18480
+// Module ID: 18519
+// Function ID: 18520
 // Name: getChannelAppLaunchTarget
-// Dependencies: [5091, 5174, 5437, 1071, 5904, 5933, 5440, 2]
+// Dependencies: [5093, 5176, 5435, 1071, 5904, 5933, 5438, 2]
 // Exports: default
 
-// Module 18479 (getChannelAppLaunchTarget)
-import getURLForApplicationDefault from "getURLForApplication" /* 5440 */;
+// Module 18519 (getChannelAppLaunchTarget)
+import getURLForApplicationDefault from "getURLForApplication" /* 5438 */;
 import AgeGateUtils from "AgeGateUtils" /* 5904 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import FramesConstants from "FramesConstants" /* 5437 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import FramesConstants from "FramesConstants" /* 5435 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

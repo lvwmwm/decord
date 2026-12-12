@@ -1,10 +1,10 @@
-// Module ID: 20937
-// Function ID: 20938
+// Module ID: 20982
+// Function ID: 20983
 // Name: GuildRoleSubscriptionTierTemplateRolePreview
-// Dependencies: [19, 17, 1389, 21, 5242, 575, 1113, 563, 5857, 5958, 5762, 1089, 1188, 7716, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 1113, 563, 5857, 5958, 5762, 1089, 1188, 7717, 17413, 2]
 // Exports: GuildRoleSubscriptionRolePreview
 
-// Module 20937 (GuildRoleSubscriptionTierTemplateRolePreview)
+// Module 20982 (GuildRoleSubscriptionTierTemplateRolePreview)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,11 +14,12 @@ import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import RoleIconDefault from "RoleIcon" /* 7716 */;
+import RoleIconDefault from "RoleIcon" /* 7717 */;
+import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17413 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -72,7 +73,10 @@ export function GuildRoleSubscriptionRolePreview(content) {
   obj8 = { color: obj9.int2hex(roleColor) };
   const Text = Text_Text.Text;
   obj9 = utils_ColorUtilsAll;
-  items3 = [metroRequire(Text, obj7), metroRequire(native.Spacer, { size: 4 }), metroRequire(RoleIconDefault, { name: roleName, src: roleImage, size: 16 }), metroRequire(native.Spacer, { size: 8 }), metroRequire(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", children: "4:20 PM" })];
+  items3 = [metroRequire(Text, obj7), metroRequire(native.Spacer, { size: 4 }), metroRequire(RoleIconDefault, { name: roleName, src: roleImage, size: 16 }), metroRequire(native.Spacer, { size: 8 }), ];
+  const obj10 = { variant: "body-xs/medium", color: "text-muted", children: getGuildRoleSubscriptionPreviewTimeDefault() };
+  const Text2 = Text_Text.Text;
+  items3[4] = metroRequire(Text2, obj10);
   items4 = [metroImportDefault(View, obj6), metroRequire(Text_Text.Text, { variant: "body-md/normal", color: "text-default", style: textStyle, children: content })];
   items2[1] = metroImportDefault(View, obj5);
   return metroImportDefault(View, obj3);

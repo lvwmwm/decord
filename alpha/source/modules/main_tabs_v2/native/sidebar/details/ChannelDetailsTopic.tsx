@@ -1,21 +1,21 @@
-// Module ID: 19655
-// Function ID: 19656
+// Module ID: 19702
+// Function ID: 19703
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1389, 10677, 1071, 21, 5242, 1381, 19656, 1659, 5773, 6723, 6852, 6865, 5762, 1113, 5789, 504, 5297, 5849, 2]
+// Dependencies: [32, 19, 17, 1389, 10685, 1071, 21, 5244, 1381, 19703, 1659, 5773, 6724, 6853, 6866, 5762, 1113, 5789, 504, 5299, 5849, 2]
 
-// Module 19655 (ChannelDetailsTopic)
+// Module 19702 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ChannelUtils from "ChannelUtils" /* 5849 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6723 */;
-import MentionPillOffset from "MentionPillOffset" /* 6852 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
+import MentionPillOffset from "MentionPillOffset" /* 6853 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10677 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10685 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -345,7 +345,7 @@ let obj = { hidden: { flex: 1, flexGrow: 1, position: "absolute", opacity: 0 }, 
 createStyles = createStyles.createStyles;
 let obj2 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj2 = { lineHeight: "fileFinishedImporting" };
+  obj2 = { lineHeight: "fill" };
 }
 obj3 = { paddingVertical: 5 };
 let merged = Object.assign(obj2);

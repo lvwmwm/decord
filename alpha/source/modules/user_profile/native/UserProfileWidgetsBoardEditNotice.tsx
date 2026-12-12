@@ -1,21 +1,21 @@
-// Module ID: 15897
-// Function ID: 15898
+// Module ID: 15924
+// Function ID: 15925
 // Name: UserProfileWidgetsBoardEditNotice
-// Dependencies: [19, 17, 5088, 21, 5242, 575, 8880, 11461, 5074, 5975, 5762, 1113, 6865, 6940, 2]
+// Dependencies: [19, 17, 5090, 21, 5244, 575, 8885, 11474, 5076, 5975, 5762, 1113, 6866, 6941, 2]
 // Exports: default
 
-// Module 15897 (UserProfileWidgetsBoardEditNotice)
+// Module 15924 (UserProfileWidgetsBoardEditNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
-import XSmallIcon from "XSmallIcon" /* 6940 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8880 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11461 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import XSmallIcon from "XSmallIcon" /* 6941 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8885 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11474 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ export default function UserProfileWidgetsBoardEditNotice() {
           style: closure_0.closeButton,
           children: hasOwnProperty(XSmallIcon.XSmallIcon, { size: "sm" })
         };
-        const PressableOpacity = tmp(6865).PressableOpacity;
+        const PressableOpacity = tmp(6866).PressableOpacity;
         intl2 = tmp(1113).intl;
         items1[2] = hasOwnProperty(PressableOpacity, obj5);
         tmp3 = metroRequire(View, obj);

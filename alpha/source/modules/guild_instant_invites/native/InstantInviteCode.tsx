@@ -1,23 +1,23 @@
-// Module ID: 10713
-// Function ID: 10714
+// Module ID: 10721
+// Function ID: 10722
 // Name: InstantInviteCode
-// Dependencies: [19, 17, 5095, 5184, 1389, 21, 5242, 575, 6754, 6804, 5761, 5762, 5858, 5980, 1113, 10701, 2]
+// Dependencies: [19, 17, 5097, 5186, 1389, 21, 5244, 575, 6755, 6805, 5761, 5762, 5858, 5980, 1113, 10709, 2]
 // Exports: default
 
-// Module 10713 (InstantInviteCode)
+// Module 10721 (InstantInviteCode)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import ClockIcon from "ClockIcon" /* 5980 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import CountDownDefault from "CountDown" /* 10701 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
+import CountDownDefault from "CountDown" /* 10709 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -36,7 +36,7 @@ class InstantInviteDetails {
     const obj = utils_ChannelUtils;
     let TextIcon = obj.getSimpleChannelIconComponent(channel);
     if (TextIcon == null) {
-      TextIcon = tmp2(6804).TextIcon;
+      TextIcon = tmp2(6805).TextIcon;
     }
     const Stack = tmp2(5761).Stack;
     const obj2 = { direction: "horizontal", align: "center", children: items };

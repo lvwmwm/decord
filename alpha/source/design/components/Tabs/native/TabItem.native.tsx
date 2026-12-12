@@ -1,10 +1,10 @@
-// Module ID: 13631
-// Function ID: 13632
+// Module ID: 13647
+// Function ID: 13648
 // Name: TabItem
-// Dependencies: [19, 17, 21, 1659, 5242, 575, 5773, 5762, 1712, 13632, 1381, 1113, 8820, 2]
+// Dependencies: [19, 17, 21, 1659, 5244, 575, 5773, 5762, 1712, 13648, 1381, 1113, 8825, 2]
 // Exports: TabItem
 
-// Module 13631 (TabItem)
+// Module 13647 (TabItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
@@ -12,7 +12,7 @@ import spring_spring from "spring/spring" /* 5773 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const module_1659 = _mod1659;
@@ -220,7 +220,7 @@ export function TabItem(arg0) {
   items2[1] = { flexGrow: num };
   const merged1 = Object.assign(merged);
   formatToPlainStringResult = undefined;
-  tmp3Result = index(13632);
+  tmp3Result = index(13648);
   const tmp3Result2 = index(1381);
   if (tmp3Result2.isAndroid()) {
     const intl = tmp3(1113).intl;
@@ -238,7 +238,7 @@ export function TabItem(arg0) {
   if (null != indicatorDot) {
     let str = "primary";
     const obj5 = { style: tmp2.indicatorDot, children: closure_5(IndicatorDot, obj6) };
-    IndicatorDot = tmp3(8820).IndicatorDot;
+    IndicatorDot = tmp3(8825).IndicatorDot;
     const tmp18 = closure_4;
     if ("overlay" === variant) {
       str = "neutral";

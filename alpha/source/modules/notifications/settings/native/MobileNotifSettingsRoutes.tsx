@@ -1,18 +1,18 @@
-// Module ID: 18155
-// Function ID: 18156
+// Module ID: 18193
+// Function ID: 18194
 // Name: MobileNotifSettingsRoutes
-// Dependencies: [11869, 1113, 9264, 16359, 18156, 18157, 3279, 17636, 18166, 18167, 18168, 18169, 18170, 15601, 16356, 18171, 2]
+// Dependencies: [11882, 1113, 9269, 16387, 18194, 18195, 3279, 17674, 18204, 18205, 18206, 18207, 18208, 15623, 16384, 18209, 2]
 
-// Module 18155 (MobileNotifSettingsRoutes)
+// Module 18193 (MobileNotifSettingsRoutes)
 import intl4 from "intl" /* 1113 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import BellIcon from "BellIcon" /* 9264 */;
-import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15601 */;
-import NotifSettings from "NotifSettings" /* 16356 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16359 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17636 */;
-import MobileNotifSettingsSections from "MobileNotifSettingsSections" /* 18156 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11869 */;
+import BellIcon from "BellIcon" /* 9269 */;
+import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15623 */;
+import NotifSettings from "NotifSettings" /* 16384 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16387 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17674 */;
+import MobileNotifSettingsSections from "MobileNotifSettingsSections" /* 18194 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

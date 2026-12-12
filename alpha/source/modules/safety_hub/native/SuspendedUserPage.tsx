@@ -1,10 +1,10 @@
-// Module ID: 19846
-// Function ID: 19847
+// Module ID: 19893
+// Function ID: 19894
 // Name: SuspendedUserPage
-// Dependencies: [19, 17, 8066, 8040, 21, 5242, 575, 504, 5809, 572, 7624, 8100, 1113, 5910, 7915, 5762, 5950, 16771, 2]
+// Dependencies: [19, 17, 8071, 8045, 21, 5244, 575, 504, 5809, 572, 7625, 8105, 1113, 5910, 7920, 5762, 5950, 16800, 2]
 // Exports: default
 
-// Module 19846 (SuspendedUserPage)
+// Module 19893 (SuspendedUserPage)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,14 +12,14 @@ import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7915 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 16771 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7920 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 16800 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8066 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8040 */;
+import SafetyHubStore from "SafetyHubStore" /* 8071 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -77,7 +77,7 @@ export default function SuspendedUserSafetyHubPage() {
         },
       icon: AssetRegistryDefault
     };
-    const IconButton = tmp2(8100).IconButton;
+    const IconButton = tmp2(8105).IconButton;
     intl = tmp2(1113).intl;
     items1 = [metroImportAll(IconButton, obj4), ];
     const obj5 = {

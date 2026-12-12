@@ -1,32 +1,32 @@
-// Module ID: 19977
-// Function ID: 19978
+// Module ID: 20024
+// Function ID: 20025
 // Name: LaunchPadSearchResultUser
-// Dependencies: [5, 19, 5243, 2196, 5091, 5623, 12466, 6100, 1071, 6101, 21, 5242, 575, 19567, 8012, 5952, 5783, 504, 11, 9092, 19966, 6865, 19568, 19967, 1188, 8898, 19570, 5297, 10942, 9107, 19968, 18675, 17461, 2]
+// Dependencies: [5, 19, 5245, 2196, 5093, 5623, 12481, 6100, 1071, 6101, 21, 5244, 575, 19607, 8017, 5952, 5783, 504, 11, 9097, 20013, 6866, 19608, 20014, 1188, 8903, 19610, 5299, 10955, 9112, 20015, 18715, 17499, 2]
 
-// Module 19977 (LaunchPadSearchResultUser)
+// Module 20024 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18675 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19567 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19568 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19570 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19966 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 19967 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 19968 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18715 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19607 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19608 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19610 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20013 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20014 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 20015 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
-import TypingStore from "TypingStore" /* 12466 */;
+import TypingStore from "TypingStore" /* 12481 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -89,7 +89,7 @@ function UserResult(user) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -132,7 +132,7 @@ function UserResult(user) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         closure_2 = tmp16;
@@ -168,7 +168,7 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    const tmp6Result = user(9092);
+    const tmp6Result = user(9097);
     relativeTimestamp = tmp6Result.getRelativeTimestamp(extractTimestampResult);
   }
   let str = "text-muted";
@@ -181,13 +181,13 @@ function UserResult(user) {
   let obj5 = { onPress: callback, underlayColor: tmp.pressableUnderlayColor.backgroundColor, style: items4, children: tmp2Result6(tmp16(tmp17, obj10), { fontScale }) };
   items4 = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
   const tmp2Result5 = renderChannelPressableWrapperDefault;
-  const PressableHighlight = tmp6(6865).PressableHighlight;
+  const PressableHighlight = tmp6(6866).PressableHighlight;
   tmp16 = closure_15;
   let obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };
   const items5 = [, , ];
   tmp2Result6 = renderChannelWrapperDefault;
   items5[0] = closure_13(UnreadBadgeDefault, obj6);
-  let obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: tmp19, streaming: tmp2(8898)(activities), style: tmp4.icon.margin, size: tmp4.icon.avatarSize, animate: tmp21, typing: flag2, autoStatusCutout: null };
+  let obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: tmp19, streaming: tmp2(8903)(activities), style: tmp4.icon.margin, size: tmp4.icon.avatarSize, animate: tmp21, typing: flag2, autoStatusCutout: null };
   const Avatar = tmp6(1188).Avatar;
   tmp19 = null;
   tmp17 = closure_14;
@@ -212,8 +212,8 @@ function UserResult(user) {
   tmp14Result = undefined;
   if (null != lastMessage) {
     if (null != channel) {
-      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: user(9107).ChannelListLayoutTypes.COMPACT };
-      const ChannelRowPreview = tmp6(10942).ChannelRowPreview;
+      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: user(9112).ChannelListLayoutTypes.COMPACT };
+      const ChannelRowPreview = tmp6(10955).ChannelRowPreview;
       tmp14Result = tmp14(ChannelRowPreview, obj9);
     }
   }
@@ -238,7 +238,7 @@ function UserResultWithChannel(arg0) {
   const obj3 = get_initialized;
   const stateFromStores1 = obj3.useStateFromStores(items1, () => TypingStore.isTyping(channel.id, require.id));
   const obj4 = { channel, lastMessage: tmp4, unread, mentionCount, muted: stateFromStores, isTyping: stateFromStores1 };
-  tmp4 = channel(17461)(channel, { unread });
+  tmp4 = channel(17499)(channel, { unread });
   const merged = Object.assign(arg0);
   return closure_13(UserResult, obj4);
 }

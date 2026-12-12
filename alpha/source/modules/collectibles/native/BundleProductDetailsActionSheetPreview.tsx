@@ -1,23 +1,23 @@
-// Module ID: 8873
-// Function ID: 8874
+// Module ID: 8878
+// Function ID: 8879
 // Name: BundleProductDetailsActionSheetPreview
-// Dependencies: [32, 19, 17, 1073, 21, 5242, 575, 8874, 7023, 1113, 8722, 8358, 8875, 5762, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 5244, 575, 8879, 7024, 1113, 8727, 8363, 8880, 5762, 2]
 // Exports: default
 
-// Module 8873 (BundleProductDetailsActionSheetPreview)
+// Module 8878 (BundleProductDetailsActionSheetPreview)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8358 */;
-import useShopProductItems from "useShopProductItems" /* 8722 */;
-import IndividualProductPreview from "IndividualProductPreview" /* 8875 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
+import useShopProductItems from "useShopProductItems" /* 8727 */;
+import IndividualProductPreview from "IndividualProductPreview" /* 8880 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;

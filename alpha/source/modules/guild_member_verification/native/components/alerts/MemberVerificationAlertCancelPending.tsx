@@ -1,11 +1,11 @@
-// Module ID: 6653
-// Function ID: 6654
+// Module ID: 6654
+// Function ID: 6655
 // Name: MemberVerificationAlertCancelPending
-// Dependencies: [19, 21, 6654, 6650, 1113, 5776, 2]
+// Dependencies: [19, 21, 6655, 6651, 1113, 5776, 2]
 // Exports: default
 
-// Module 6653 (MemberVerificationAlertCancelPending)
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6654 */;
+// Module 6654 (MemberVerificationAlertCancelPending)
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6655 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ export default function MemberVerificationAlertCancelPending(guildId) {
     const result = obj.removeGuildJoinRequest(guildId);
   }, items);
   let obj = { header: intl.string(guildId(1113).t.KYiN1Q), subtitle: subtitleText, buttons: tmp8(tmp9, obj2) };
-  const tmp5 = onClose(6650);
+  const tmp5 = onClose(6651);
   const merged1 = Object.assign(merged);
   intl = guildId(1113).intl;
   if (subtitleText == null) {

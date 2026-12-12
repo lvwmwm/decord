@@ -1,7 +1,7 @@
 // Module ID: 5620
 // Function ID: 5621
 // Name: VideoBackgroundUtils
-// Dependencies: [5091, 5451, 5616, 1071, 1416, 5621, 1258, 2]
+// Dependencies: [5093, 5449, 5616, 1071, 1416, 5621, 1258, 2]
 // Exports: getEffectAnalyticsType, getVideoBackgroundOptionFromProto, getVideoBackgroundProtoFromOption, isCustomBackgroundOption, isDefaultBackgroundOption, trackBackgroundOptionAdded, trackBackgroundOptionDeleted, trackBackgroundOptionUpdated
 
 // Module 5620 (VideoBackgroundUtils)
@@ -9,8 +9,8 @@ import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5616 */;
 import size from "module_2" /* 2 */;
 
@@ -166,7 +166,7 @@ export function getVideoBackgroundProtoFromOption(type) {
   let obj;
   let obj3;
   if (null == type) {
-    obj = { oneofKind: "fileFinishedImporting" };
+    obj = { oneofKind: "fill" };
   } else {
     let tmp = null != type && typeof type === "object" && "id" in type;
     if (tmp) {

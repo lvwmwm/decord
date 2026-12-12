@@ -1,8 +1,8 @@
-// Module ID: 5367
-// Function ID: 5368
+// Module ID: 5369
+// Function ID: 5370
 // Dependencies: [2]
 
-// Module 5367
+// Module 5369
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/BoostThisServer.riv.js");

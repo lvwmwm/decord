@@ -1,11 +1,11 @@
-// Module ID: 13450
-// Function ID: 13451
+// Module ID: 13466
+// Function ID: 13467
 // Name: useRequireConfirmationOnAccept
-// Dependencies: [13451, 2]
+// Dependencies: [13467, 2]
 // Exports: default
 
-// Module 13450 (useRequireConfirmationOnAccept)
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13451 */;
+// Module 13466 (useRequireConfirmationOnAccept)
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13467 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/hooks/useRequireConfirmationOnAccept.tsx");

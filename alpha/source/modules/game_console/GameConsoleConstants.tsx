@@ -1,12 +1,12 @@
-// Module ID: 7930
-// Function ID: 7931
+// Module ID: 7935
+// Function ID: 7936
 // Name: GameConsoleConstants
-// Dependencies: [5878, 7931, 2]
+// Dependencies: [5878, 7936, 2]
 // Exports: XBOX_HANDOFF_SEARCH_PARAMS
 
-// Module 7930 (GameConsoleConstants)
+// Module 7935 (GameConsoleConstants)
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7931 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7936 */;
 import size from "module_2" /* 2 */;
 
 const items = [OAuth2Scopes.OAuth2Scopes.VOICE, OAuth2Scopes.OAuth2Scopes.DM_CHANNELS_READ, OAuth2Scopes.OAuth2Scopes.GUILDS, OAuth2Scopes.OAuth2Scopes.GUILDS_MEMBERS_READ, OAuth2Scopes.OAuth2Scopes.IDENTIFY, OAuth2Scopes.OAuth2Scopes.CONNECTIONS, OAuth2Scopes.OAuth2Scopes.ACTIVITIES_READ];

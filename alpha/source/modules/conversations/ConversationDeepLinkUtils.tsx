@@ -1,15 +1,15 @@
-// Module ID: 11972
-// Function ID: 11973
+// Module ID: 11988
+// Function ID: 11989
 // Name: ConversationDeepLinkUtils
-// Dependencies: [5, 5814, 8434, 5807, 5849, 11973, 5806, 11, 11978, 2]
+// Dependencies: [5, 5814, 8439, 5807, 5849, 11989, 5806, 11, 11994, 2]
 // Exports: consumeConversationFocusParam, getConversationPermalink
 
-// Module 11972 (ConversationDeepLinkUtils)
+// Module 11988 (ConversationDeepLinkUtils)
 import ConversationConstants from "ConversationConstants" /* 5807 */;
 import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5814 */;
 import ChannelUtils from "ChannelUtils" /* 5849 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ConversationStore from "ConversationStore" /* 8434 */;
+import ConversationStore from "ConversationStore" /* 8439 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -34,7 +34,7 @@ let obj = function _resolveConversationFocusLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -58,7 +58,7 @@ let obj = function _resolveConversationFocusLink() {
             conversation = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "format", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -177,7 +177,7 @@ export function consumeConversationFocusParam(state) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -225,7 +225,7 @@ export function consumeConversationFocusParam(state) {
                       const conversationFocus = obj.requestConversationFocus();
                     }
                     guildId = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp16) {
                   guildId = 3;

@@ -1,11 +1,11 @@
-// Module ID: 8812
-// Function ID: 8813
+// Module ID: 8817
+// Function ID: 8818
 // Name: isCrunchyrollActivity
-// Dependencies: [7965, 2]
+// Dependencies: [7970, 2]
 // Exports: default
 
-// Module 8812 (isCrunchyrollActivity)
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7965 */;
+// Module 8817 (isCrunchyrollActivity)
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7970 */;
 import size from "module_2" /* 2 */;
 
 const CRUNCHYROLL_CLIENT_ID = CrunchyrollConnectionConstants.CRUNCHYROLL_CLIENT_ID;

@@ -1,10 +1,10 @@
-// Module ID: 10248
-// Function ID: 10249
+// Module ID: 10255
+// Function ID: 10256
 // Name: useStoreConnectionErrorAlert
 // Dependencies: [19, 6040, 504, 5669, 1113, 2]
 // Exports: default
 
-// Module 10248 (useStoreConnectionErrorAlert)
+// Module 10255 (useStoreConnectionErrorAlert)
 import intl3 from "intl" /* 1113 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import react from "react" /* 19 */;

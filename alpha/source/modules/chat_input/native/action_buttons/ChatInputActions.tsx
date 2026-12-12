@@ -1,30 +1,30 @@
-// Module ID: 13208
-// Function ID: 13209
+// Module ID: 13223
+// Function ID: 13224
 // Name: ChatInputActions
-// Dependencies: [32, 19, 12969, 1071, 21, 5242, 575, 5781, 9100, 5753, 6993, 5829, 1632, 13209, 10037, 5755, 6583, 1113, 11489, 6811, 11474, 13210, 6830, 10057, 10060, 10036, 10038, 1258, 1659, 10045, 13212, 5408, 13213, 13214, 13218, 2]
+// Dependencies: [32, 19, 12984, 1071, 21, 5244, 575, 5781, 9105, 5753, 6994, 5829, 1632, 13224, 10044, 5755, 6584, 1113, 11506, 6812, 11491, 13225, 6831, 10064, 10067, 10043, 10045, 1258, 1659, 10052, 13227, 5406, 13228, 13229, 13233, 2]
 
-// Module 13208 (ChatInputActions)
+// Module 13223 (ChatInputActions)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import mergeProps from "mergeProps" /* 5408 */;
+import mergeProps from "mergeProps" /* 5406 */;
 import ButtonConstants from "ButtonConstants" /* 5781 */;
-import ImagePickerUtils from "ImagePickerUtils" /* 6583 */;
-import ImageIcon from "ImageIcon" /* 6811 */;
-import AppsIcon from "AppsIcon" /* 6830 */;
-import AttachmentIcon from "AttachmentIcon" /* 10057 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10060 */;
-import PollsIcon from "PollsIcon" /* 11474 */;
-import CameraIcon from "CameraIcon" /* 11489 */;
-import ThreadPlusIcon from "ThreadPlusIcon" /* 13210 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13212 */;
-import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13213 */;
+import ImagePickerUtils from "ImagePickerUtils" /* 6584 */;
+import ImageIcon from "ImageIcon" /* 6812 */;
+import AppsIcon from "AppsIcon" /* 6831 */;
+import AttachmentIcon from "AttachmentIcon" /* 10064 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10067 */;
+import PollsIcon from "PollsIcon" /* 11491 */;
+import CameraIcon from "CameraIcon" /* 11506 */;
+import ThreadPlusIcon from "ThreadPlusIcon" /* 13225 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13227 */;
+import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13228 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChatInputConstants from "ChatInputConstants" /* 12969 */;
+import ChatInputConstants from "ChatInputConstants" /* 12984 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;

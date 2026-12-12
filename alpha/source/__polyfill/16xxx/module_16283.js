@@ -4,4 +4,4 @@
 
 // Module 16283
 
-export default {};
+export default false;

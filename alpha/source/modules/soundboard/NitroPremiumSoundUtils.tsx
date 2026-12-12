@@ -1,13 +1,13 @@
-// Module ID: 6747
-// Function ID: 6748
+// Module ID: 6748
+// Function ID: 6749
 // Name: NitroPremiumSoundUtils
-// Dependencies: [6744, 3053, 1113, 2]
+// Dependencies: [6745, 3053, 1113, 2]
 // Exports: getSoundboardSoundName, isNitroPremiumSound, isNitroPremiumSoundPack
 
-// Module 6747 (NitroPremiumSoundUtils)
+// Module 6748 (NitroPremiumSoundUtils)
 import intl2 from "intl" /* 1113 */;
 import _modDef3053 from "module_3053" /* 3053 */;
-import SoundboardConstants from "SoundboardConstants" /* 6744 */;
+import SoundboardConstants from "SoundboardConstants" /* 6745 */;
 import size from "module_2" /* 2 */;
 
 const NITRO_PREMIUM_SOUND_PACK = SoundboardConstants.NITRO_PREMIUM_SOUND_PACK;

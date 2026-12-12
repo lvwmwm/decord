@@ -1,19 +1,19 @@
-// Module ID: 14457
-// Function ID: 14458
+// Module ID: 14474
+// Function ID: 14475
 // Name: Slider
-// Dependencies: [32, 19, 17, 21, 5242, 575, 5302, 8927, 5673, 5674, 5406, 14458, 14459, 1381, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 5304, 8932, 5673, 5674, 5404, 14475, 14476, 1381, 2]
 // Exports: Slider, useLatestSliderValue
 
-// Module 14457 (Slider)
+// Module 14474 (Slider)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import _modDef8927 from "module_8927" /* 8927 */;
+import _modDef8932 from "module_8932" /* 8932 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -96,7 +96,7 @@ export function Slider(maxValue) {
   ({ accessibilityLabel, accessibilityHint, testID } = maxValue);
   const tmp = closure_8();
   const tmp2 = step;
-  let obj = step(5302);
+  let obj = step(5304);
   const theme = obj.useThemeContext().theme;
   [first, _slicedToArray] = react.useState(false);
   let tmp7 = defaultValue;
@@ -182,15 +182,15 @@ export function Slider(maxValue) {
     testID,
     onResponderGrant: fn
   };
-  const tmp24 = _modDef8927;
+  const tmp24 = _modDef8932;
   if (value == null) {
     value = first1;
   }
-  const tmp2Result = tmp2(5406);
+  const tmp2Result = tmp2(5404);
   if (tmp2Result.isThemeDark(theme)) {
-    tmp2Result3 = tmp2(14458);
+    tmp2Result3 = tmp2(14475);
   } else {
-    tmp2Result3 = tmp2(14459);
+    tmp2Result3 = tmp2(14476);
   }
   tmp26 = undefined;
   if (null != formatValue) {

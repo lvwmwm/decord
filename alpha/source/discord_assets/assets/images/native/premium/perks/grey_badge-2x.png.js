@@ -1,8 +1,8 @@
-// Module ID: 10387
-// Function ID: 10388
+// Module ID: 10394
+// Function ID: 10395
 // Dependencies: [2]
 
-// Module 10387
+// Module 10394
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/grey_badge-2x.png.js");

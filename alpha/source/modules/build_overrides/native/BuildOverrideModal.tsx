@@ -1,17 +1,17 @@
-// Module ID: 15319
-// Function ID: 15320
+// Module ID: 15341
+// Function ID: 15342
 // Name: BuildOverrideModal
-// Dependencies: [19, 17, 11825, 21, 5242, 575, 6050, 5249, 15320, 15321, 504, 12327, 2175, 7624, 5958, 5762, 1113, 5776, 5809, 2]
+// Dependencies: [19, 17, 11838, 21, 5244, 575, 6050, 5251, 15342, 15343, 504, 12342, 2175, 7625, 5958, 5762, 1113, 5776, 5809, 2]
 // Exports: default
 
-// Module 15319 (BuildOverrideModal)
+// Module 15341 (BuildOverrideModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12327 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12342 */;
 import react from "react" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11825 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11838 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -54,11 +54,11 @@ export default function BuildOverrideModal(overrideUrl) {
   let stateFromStores;
   const tmp = closure_8();
   const tmp4 = stateFromStores(6050)();
-  const obj = str(5249);
+  const obj = str(5251);
   if (obj.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(15320);
+    tmp2Result = tmp2(15342);
   } else {
-    tmp2Result = tmp2(15321);
+    tmp2Result = tmp2(15343);
   }
   const items = [BuildOverrideStore];
   const items1 = [str];
@@ -69,7 +69,7 @@ export default function BuildOverrideModal(overrideUrl) {
   if (override != null) {
     const targetBuildOverride = override.targetBuildOverride;
     if (targetBuildOverride != null) {
-      const tmp9 = targetBuildOverride[str(undefined, 12327).DEVICE_FIELD];
+      const tmp9 = targetBuildOverride[str(undefined, 12342).DEVICE_FIELD];
       if (tmp9 != null) {
         id = tmp9.id;
       }
@@ -88,7 +88,7 @@ export default function BuildOverrideModal(overrideUrl) {
   const obj2 = { style: tmp.content, children: items2 };
   const obj3 = { style: tmp.imageWrapper, children: closure_5(stateFromStores(5958), { source: tmp2Result }) };
   const humanizeResult = durationResult.humanize();
-  const SafeAreaPaddingView = tmp5(7624).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp5(7625).SafeAreaPaddingView;
   items2 = [closure_5(View, obj3), , ];
   const obj4 = { style: tmp.text, variant: "body-md/medium", children: intl.string(str(1113).t["6ILkNN"]) };
   const Text = tmp5(5762).Text;

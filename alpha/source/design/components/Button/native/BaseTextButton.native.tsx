@@ -1,7 +1,7 @@
 // Module ID: 5777
 // Function ID: 5778
 // Name: BaseTextButton
-// Dependencies: [32, 19, 17, 21, 5242, 575, 1659, 5778, 5773, 5779, 5781, 1381, 5782, 5762, 5256, 5673, 5784, 5406, 5786, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 5778, 5773, 5779, 5781, 1381, 5782, 5762, 5258, 5673, 5784, 5404, 5786, 2]
 
 // Module 5777 (BaseTextButton)
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const module_1659 = _mod1659;
@@ -444,12 +444,12 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
 let obj3 = { sm: rect, md: rect1, lg: rect2 };
 const LARGE_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;
 const bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
-rect = { top: bound, left: "t", right: "IconComponent", bottom: bound };
+rect = { top: bound, left: "t", right: "JSON", bottom: bound };
 const LARGE_BUTTON_HEIGHT2 = ButtonConstants.LARGE_BUTTON_HEIGHT;
 const bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
-rect1 = { top: bound1, left: "t", right: "IconComponent", bottom: bound1 };
+rect1 = { top: bound1, left: "t", right: "JSON", bottom: bound1 };
 const bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
-rect2 = { top: bound2, left: "t", right: "IconComponent", bottom: bound2 };
+rect2 = { top: bound2, left: "t", right: "JSON", bottom: bound2 };
 function getTextPlatformLineHeight(arg0, arg1) {
 
 }

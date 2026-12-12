@@ -1,26 +1,26 @@
-// Module ID: 10662
-// Function ID: 10663
+// Module ID: 10670
+// Function ID: 10671
 // Name: StreakTrophyBadge
-// Dependencies: [19, 21, 10663, 10664, 10665, 6956, 5958, 2]
+// Dependencies: [19, 21, 10671, 10672, 10673, 6957, 5958, 2]
 // Exports: StreakTrophyBadge
 
-// Module 10662 (StreakTrophyBadge)
+// Module 10670 (StreakTrophyBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6956 */;
-import _modDef10663 from "module_10663" /* 10663 */;
-import _modDef10664 from "module_10664" /* 10664 */;
-import _modDef10665 from "module_10665" /* 10665 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef10671 from "module_10671" /* 10671 */;
+import _modDef10672 from "module_10672" /* 10672 */;
+import _modDef10673 from "module_10673" /* 10673 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10663 };
+let obj2 = { uri: _modDef10671 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10664 };
+let obj3 = { uri: _modDef10672 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10665 };
-({ uri: _modDef10665 });
+obj[3] = { uri: _modDef10673 };
+({ uri: _modDef10673 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StreakTrophyBadge.native.tsx");
 

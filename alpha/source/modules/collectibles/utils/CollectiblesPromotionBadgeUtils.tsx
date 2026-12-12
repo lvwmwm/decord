@@ -1,12 +1,12 @@
-// Module ID: 8777
-// Function ID: 8778
+// Module ID: 8782
+// Function ID: 8783
 // Name: CollectiblesPromotionBadgeUtils
-// Dependencies: [8737, 7757, 2]
+// Dependencies: [8742, 7758, 2]
 // Exports: shouldShowPromotionBadge
 
-// Module 8777 (CollectiblesPromotionBadgeUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7757 */;
-import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8737 */;
+// Module 8782 (CollectiblesPromotionBadgeUtils)
+import StorefrontTypes from "StorefrontTypes" /* 7758 */;
+import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8742 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesPromotionBadgeUtils.tsx");

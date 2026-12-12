@@ -1,21 +1,21 @@
-// Module ID: 9041
-// Function ID: 9042
+// Module ID: 9046
+// Function ID: 9047
 // Name: ForwardDestinationUtils
-// Dependencies: [19, 6159, 5095, 5091, 5174, 5184, 1389, 1071, 9024, 1257, 504, 1092, 6555, 2123, 5904, 5888, 5901, 5900, 9042, 1113, 6553, 9043, 5297, 5858, 2]
+// Dependencies: [19, 6159, 5097, 5093, 5176, 5186, 1389, 1071, 9029, 1257, 504, 1092, 6555, 2123, 5904, 5888, 5901, 5900, 9047, 1113, 6553, 9048, 5299, 5858, 2]
 // Exports: getDestinationIsUnavailable, isRatelimitedInChannel, useDestinationNamesWithSlowmode, useSelectedDestinationChannel, useSelectedDestinationNames
 
-// Module 9041 (ForwardDestinationUtils)
+// Module 9046 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
-import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9042 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 9043 */;
+import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9047 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 9048 */;
 import react from "react" /* 19 */;
 import StickersStore from "StickersStore" /* 6159 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,7 @@ const result = size.fileFinishedImporting("modules/forwarding/ForwardDestination
 
 export function useSelectedDestinationChannel(selectedDestinations) {
   let found;
-  const mapped = selectedDestinations.map(found(9024).getChannelIdFromDestinationId);
+  const mapped = selectedDestinations.map(found(9029).getChannelIdFromDestinationId);
   found = mapped.find(found(1257).isNotNullish);
   let obj = found(504);
   const items = [ChannelStore];

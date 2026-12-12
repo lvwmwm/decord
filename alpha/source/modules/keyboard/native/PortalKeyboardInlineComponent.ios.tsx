@@ -1,12 +1,12 @@
-// Module ID: 13658
-// Function ID: 13659
+// Module ID: 13674
+// Function ID: 13675
 // Name: PortalKeyboardInlineComponent
-// Dependencies: [19, 17, 5243, 5829, 2027, 6993, 1632, 5771, 5830, 5827, 5833, 11705, 2]
+// Dependencies: [19, 17, 5245, 5829, 2027, 6994, 1632, 5771, 5830, 5827, 5833, 11718, 2]
 
-// Module 13658 (PortalKeyboardInlineComponent)
+// Module 13674 (PortalKeyboardInlineComponent)
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -25,7 +25,7 @@ const memoResult = react.memo(function InlinePortalKeyboard(messagesRef) {
   const tmp2 = id(5829)();
   dependencyMap = tmp2;
   const tmp3 = id(2027)();
-  let tmp4 = id(6993)({ includeCustomKeyboard: false });
+  let tmp4 = id(6994)({ includeCustomKeyboard: false });
   react = tmp4;
   let obj = messagesRef(5829);
   const keyboardContextForType = obj.useKeyboardContextForType(messagesRef(1632).KeyboardTypes.SYSTEM);

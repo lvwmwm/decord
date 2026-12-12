@@ -1,29 +1,29 @@
-// Module ID: 10613
-// Function ID: 10614
+// Module ID: 10621
+// Function ID: 10622
 // Name: ThemedGradient
-// Dependencies: [19, 17, 5266, 21, 5242, 5249, 5240, 5411, 5239, 1500, 5789, 6050, 575, 5414, 671, 1244, 563, 5416, 10614, 1243, 2]
+// Dependencies: [19, 17, 5268, 21, 5244, 5251, 5242, 5409, 5241, 1500, 5789, 6050, 575, 5412, 671, 1244, 563, 5414, 10622, 1243, 2]
 // Exports: CustomThemedGradient, default, validateColors
 
-// Module 10613 (ThemedGradient)
+// Module 10621 (ThemedGradient)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import ColorUtils from "ColorUtils" /* 5239 */;
-import utils_ColorDefault from "utils/Color" /* 5240 */;
-import shared from "shared" /* 5249 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5411 */;
-import GuildThemePresets from "GuildThemePresets" /* 5414 */;
-import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5416 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
+import utils_ColorDefault from "utils/Color" /* 5242 */;
+import shared from "shared" /* 5251 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5409 */;
+import GuildThemePresets from "GuildThemePresets" /* 5412 */;
+import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5414 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10614 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10622 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5266 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -459,7 +459,7 @@ function ActiveGuildThemeGradient(arg0) {
     }
     GUILD_THEME_DEFAULT_BASE_MIX = customUserThemeSettings.baseMix;
     if (GUILD_THEME_DEFAULT_BASE_MIX == null) {
-      GUILD_THEME_DEFAULT_BASE_MIX = tmp14(5414).GUILD_THEME_DEFAULT_BASE_MIX;
+      GUILD_THEME_DEFAULT_BASE_MIX = tmp14(5412).GUILD_THEME_DEFAULT_BASE_MIX;
     }
     return tmp9(tmp10, obj2);
   } else {

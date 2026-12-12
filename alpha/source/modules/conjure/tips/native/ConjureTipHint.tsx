@@ -1,18 +1,18 @@
-// Module ID: 19260
-// Function ID: 19261
+// Module ID: 19307
+// Function ID: 19308
 // Name: ConjureTipHint
-// Dependencies: [19, 17, 21, 5242, 575, 5762, 19261, 8100, 6940, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5762, 19308, 8105, 6941, 1113, 2]
 // Exports: default
 
-// Module 19260 (ConjureTipHint)
+// Module 19307 (ConjureTipHint)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19261 */;
+import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19308 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -56,9 +56,9 @@ export default function ConjureTipHint(onDismiss) {
   if (null != onDismiss) {
     const obj5 = { style: tmp.dismiss, children: React3(IconButton, obj6) };
     obj6 = { variant: "tertiary", size: "sm", icon: React3(XSmallIcon, obj7), onPress: onDismiss, accessibilityLabel: intl.string(intl2.t.WAI6xu) };
-    IconButton = tmp8(8100).IconButton;
+    IconButton = tmp8(8105).IconButton;
     obj7 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    XSmallIcon = tmp8(6940).XSmallIcon;
+    XSmallIcon = tmp8(6941).XSmallIcon;
     intl = tmp8(1113).intl;
     tmp2Result = tmp2(tmp7, obj5);
   }

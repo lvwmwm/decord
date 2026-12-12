@@ -1,25 +1,25 @@
-// Module ID: 9940
-// Function ID: 9941
+// Module ID: 9947
+// Function ID: 9948
 // Name: PictureInPicture
-// Dependencies: [32, 19, 17, 9918, 1071, 21, 5242, 1188, 9941, 1500, 7352, 9944, 1659, 5773, 9945, 9946, 7023, 1381, 2]
+// Dependencies: [32, 19, 17, 9925, 1071, 21, 5244, 1188, 9948, 1500, 7353, 9951, 1659, 5773, 9952, 9953, 7024, 1381, 2]
 
-// Module 9940 (PictureInPicture)
+// Module 9947 (PictureInPicture)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import spring_spring from "spring/spring" /* 5773 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
-import ChannelCallStore from "ChannelCallStore" /* 9918 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9941 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 9944 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 9945 */;
-import useDraggablePip2 from "useDraggablePip" /* 9946 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
+import ChannelCallStore from "ChannelCallStore" /* 9925 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9948 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 9951 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 9952 */;
+import useDraggablePip2 from "useDraggablePip" /* 9953 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import native_mod from "native" /* 1188 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -116,7 +116,7 @@ const memoResult = react.memo(function PictureInPicture(preferredPosition) {
   ref = obj3.useRef(null);
   const items2 = [tmp2.pipOuterContainer, animatedStyle, style];
   const View = tmp6(1659).View;
-  const GestureDetector = tmp3(7023).GestureDetector;
+  const GestureDetector = tmp3(7024).GestureDetector;
   const items3 = [draggableGridItemStyles, ];
   const View2 = tmp6(1659).View;
   let elevationShadow;

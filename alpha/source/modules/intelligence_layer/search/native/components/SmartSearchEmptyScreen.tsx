@@ -1,20 +1,20 @@
-// Module ID: 19536
-// Function ID: 19537
+// Module ID: 19685
+// Function ID: 19686
 // Name: SmartSearchEmptyScreen
-// Dependencies: [19, 17, 21, 5242, 575, 7352, 5251, 1113, 19537, 5762, 4605, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 7353, 5253, 1113, 19644, 5762, 4605, 2]
 
-// Module 19536 (SmartSearchEmptyScreen)
+// Module 19685 (SmartSearchEmptyScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef4605 from "module_4605" /* 4605 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 19537 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 19644 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

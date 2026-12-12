@@ -1,19 +1,19 @@
-// Module ID: 9815
-// Function ID: 9816
+// Module ID: 9821
+// Function ID: 9822
 // Name: GameRelationshipStore
-// Dependencies: [5184, 1071, 5169, 504, 572, 2]
+// Dependencies: [5186, 1071, 5171, 504, 572, 2]
 
-// Module 9815 (GameRelationshipStore)
+// Module 9821 (GameRelationshipStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5169 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5171 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_2;
 
-const f98654 = (item) => {
+const f98917 = (item) => {
   let id;
   let type;
   ({ type, id } = item);
@@ -35,7 +35,7 @@ function recountRelationshipTypes() {
   let c1 = 0;
   let c2 = 0;
   const values = secondaryIndexMap.values();
-  const item = values.forEach(f98654);
+  const item = values.forEach(f98917);
   let closure_7 = c0;
   let closure_8 = c1;
   let closure_9 = c2;
@@ -163,7 +163,7 @@ let obj = {
     let c1 = 0;
     let c2 = 0;
     const values = secondaryIndexMap.values();
-    const item1 = values.forEach(f98654);
+    const item1 = values.forEach(f98917);
     let closure_7 = c0;
     let closure_8 = c1;
     let closure_9 = c2;
@@ -178,7 +178,7 @@ let obj = {
       let c1 = 0;
       c2 = 0;
       const values = obj.values();
-      const item = values.forEach(f98654);
+      const item = values.forEach(f98917);
       let closure_7 = c0;
       let closure_8 = c1;
       let closure_9 = c2;
@@ -195,7 +195,7 @@ let obj = {
       let closure_1 = 0;
       closure_2 = 0;
       const values = obj.values();
-      const item = values.forEach(f98654);
+      const item = values.forEach(f98917);
       let closure_7 = closure_0;
       let closure_8 = closure_1;
       let closure_9 = closure_2;

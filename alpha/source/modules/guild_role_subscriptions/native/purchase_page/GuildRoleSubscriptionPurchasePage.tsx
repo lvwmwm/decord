@@ -1,26 +1,26 @@
-// Module ID: 18977
-// Function ID: 18978
+// Module ID: 19017
+// Function ID: 19018
 // Name: GuildRoleSubscriptionPurchasePage
-// Dependencies: [19, 17, 1193, 5091, 5113, 1071, 21, 5242, 575, 5762, 1113, 1188, 13478, 17347, 17349, 17350, 563, 18978, 5858, 18980, 18981, 18982, 6754, 5958, 6707, 18983, 5761, 18985, 18986, 5950, 18987, 2]
+// Dependencies: [19, 17, 1193, 5093, 5115, 1071, 21, 5244, 575, 5762, 1113, 1188, 13494, 17384, 17386, 17387, 563, 19018, 5858, 19020, 19021, 19022, 6755, 5958, 6708, 19023, 5761, 19025, 19026, 5950, 19027, 2]
 // Exports: default
 
-// Module 18977 (GuildRoleSubscriptionPurchasePage)
+// Module 19017 (GuildRoleSubscriptionPurchasePage)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13478 */;
-import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 18987 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13494 */;
+import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19027 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,8 +1,8 @@
-// Module ID: 12679
-// Function ID: 12680
+// Module ID: 12694
+// Function ID: 12695
 // Dependencies: [2]
 
-// Module 12679
+// Module 12694
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_01_blossom.webp.js");

@@ -1,25 +1,25 @@
-// Module ID: 16380
-// Function ID: 16381
+// Module ID: 16408
+// Function ID: 16409
 // Name: definitions
-// Dependencies: [1082, 12263, 7931, 14337, 1092, 5438, 2179, 5878, 2151, 16381, 16377, 16382, 5874, 5624, 10637, 16383, 2]
+// Dependencies: [1082, 12279, 7936, 14354, 1092, 5436, 2179, 5878, 2151, 16409, 16405, 16410, 5874, 5624, 10645, 16411, 2]
 
-// Module 16380 (definitions)
+// Module 16408 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2151 */;
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7931 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10637 */;
-import ActivityPlatform from "ActivityPlatform" /* 14337 */;
-import ThermalStates from "ThermalStates" /* 16377 */;
-import SKUTypes from "SKUTypes" /* 16381 */;
-import discord_common_helpers from "discord_common/helpers" /* 16382 */;
-import contextMenuIcons from "contextMenuIcons" /* 16383 */;
-import Constants from "Constants" /* 12263 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7936 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10645 */;
+import ActivityPlatform from "ActivityPlatform" /* 14354 */;
+import ThermalStates from "ThermalStates" /* 16405 */;
+import SKUTypes from "SKUTypes" /* 16409 */;
+import discord_common_helpers from "discord_common/helpers" /* 16410 */;
+import contextMenuIcons from "contextMenuIcons" /* 16411 */;
+import Constants from "Constants" /* 12279 */;
 import size_mod from "module_2" /* 2 */;
 
 let ActivityIntent;
@@ -100,6 +100,74 @@ class QuestEnrollmentStatus {
     allowResult = stringResult1.allow(null);
     return obj;
   }
+}
+function LocalClip(object) {
+  let allowResult;
+  let allowResult1;
+  let allowResult2;
+  let booleanResult;
+  let booleanResult1;
+  let items2Result;
+  let items3Result;
+  let itemsResult;
+  let itemsResult1;
+  let numberResult;
+  let numberResult1;
+  let numberResult2;
+  let numberResult3;
+  let numberResult4;
+  let numberResult5;
+  let numberResult6;
+  let numberResult7;
+  let object1Result;
+  let stringResult;
+  let stringResult4;
+  let stringResult6;
+  let validResult;
+  object = object.object;
+  const obj = { id: stringResult.required(), session_id: object.string(), pov_group_id: object.string(), is_distributed_pov: booleanResult.required(), title: allowResult.required(), game: object1Result.required(), created_at_ms: numberResult.required(), sync_timestamp_ms: object.number(), recording_duration_ms: numberResult1.required(), duration_ms: numberResult2.required(), thumbnail: allowResult2.required(), playback_start_ms: numberResult3.required(), playback_end_ms: numberResult4.required(), participant_user_ids: itemsResult.required(), speaking_events: itemsResult1.required(), audio_events: items2Result.required(), game_events: items3Result.required() };
+  stringResult = object.string();
+  booleanResult = object.boolean();
+  const stringResult1 = object.string();
+  allowResult = stringResult1.allow("");
+  const object2 = object.object;
+  const obj2 = { name: allowResult1.required(), application_id: object.string() };
+  const stringResult2 = object.string();
+  allowResult1 = stringResult2.allow("");
+  object1Result = object2(obj2);
+  numberResult = object.number();
+  numberResult1 = object.number();
+  numberResult2 = object.number();
+  const stringResult3 = object.string();
+  allowResult2 = stringResult3.allow("");
+  numberResult3 = object.number();
+  numberResult4 = object.number();
+  const arrayResult = object.array();
+  itemsResult = arrayResult.items(object.string());
+  const obj3 = { user_id: stringResult4.required(), timestamp_ms: numberResult5.required(), speaking: booleanResult1.required() };
+  const items = object.array().items;
+  const object3 = object.object;
+  object.array();
+  stringResult4 = object.string();
+  numberResult5 = object.number();
+  booleanResult1 = object.boolean();
+  itemsResult1 = items(object3(obj3));
+  const obj4 = { timestamp_ms: numberResult6.required(), type: validResult.required(), start_ms: object.number(), end_ms: object.number(), user_id: object.string() };
+  const items2 = object.array().items;
+  const object4 = object.object;
+  object.array();
+  numberResult6 = object.number();
+  const stringResult5 = object.string();
+  validResult = stringResult5.valid("laughter", "shouting");
+  items2Result = items2(object4(obj4));
+  const obj5 = { timestamp_ms: numberResult7.required(), type: stringResult6.required(), name: object.string(), description: object.string() };
+  const items3 = object.array().items;
+  const object5 = object.object;
+  object.array();
+  numberResult7 = object.number();
+  stringResult6 = object.string();
+  items3Result = items3(object5(obj5));
+  return object(obj);
 }
 function Channel(object) {
   let allowResult1;
@@ -1742,7 +1810,37 @@ let obj26 = {
     return obj;
   }
 };
-let items = [, , , , , , , ];
+let items = [
+  EmbeddedSurface,
+  function AvatarDecoration(object) {
+    let numberResult;
+    let optionalResult;
+    let stringResult;
+    object = object.object;
+    const obj = { asset: stringResult.required(), sku_id: optionalResult.meta({ className: "SkuId" }), expires_at: numberResult.allow(null) };
+    stringResult = object.string();
+    const stringResult1 = object.string();
+    optionalResult = stringResult1.optional();
+    numberResult = object.number();
+    const objectResult = object(obj);
+    const descriptionResult = objectResult.description("Details about avatar decoration");
+    return descriptionResult.meta({ className: "AvatarDecoration" });
+  },
+  User,
+  function ActivityParticipant(string) {
+    let stringResult;
+    const obj = { nickname: stringResult.description("Server nickname. Not unique.") };
+    const keys = User(string).keys;
+    User(string);
+    stringResult = string.string();
+    const keys1 = keys(obj);
+    return keys1.meta({ className: "ActivityParticipant" });
+  },
+  Message,
+  GuildMember,
+  Role,
+  Sku
+];
 const obj27 = {
   request(string) {
     let items;
@@ -2205,92 +2303,24 @@ const obj42 = {
     return obj;
   },
   response(string) {
-    let allowResult;
-    let allowResult1;
-    let allowResult2;
-    let booleanResult;
-    let booleanResult1;
-    let items;
-    let items2Result;
-    let items3Result;
-    let items4Result;
-    let itemsResult;
     let maxResult;
     let minResult;
-    let numberResult;
-    let numberResult1;
-    let numberResult2;
-    let numberResult3;
-    let numberResult4;
-    let numberResult5;
-    let numberResult6;
-    let numberResult7;
     let obj2;
-    let obj7;
     let object;
-    let object1Result;
-    let object6;
-    let stringResult1;
-    let stringResult5;
-    let stringResult7;
+    let requiredResult;
     let validResult;
-    let validResult2;
-    const obj = { status: validResult.required(), clips: items(object(obj2)), next_cursor: object6(obj7) };
+    const obj = { status: validResult.required(), clips: requiredResult.items(LocalClip(string)), next_cursor: object(obj2) };
     const stringResult = string.string();
     validResult = stringResult.valid("ok", "unsupported", "permission_required", "permission_denied");
     const arrayResult = string.array();
-    obj2 = { id: stringResult1.required(), pov_group_id: string.string(), is_distributed_pov: booleanResult.required(), title: allowResult.required(), game: object1Result.required(), created_at_ms: numberResult.required(), sync_timestamp_ms: string.number(), recording_duration_ms: numberResult1.required(), duration_ms: numberResult2.required(), thumbnail: allowResult2.required(), playback_start_ms: numberResult3.required(), playback_end_ms: numberResult4.required(), participant_user_ids: itemsResult.required(), speaking_events: items2Result.required(), audio_events: items3Result.required(), game_events: items4Result.required() };
-    items = arrayResult.required().items;
+    requiredResult = arrayResult.required();
     object = string.object;
-    arrayResult.required();
-    stringResult1 = string.string();
-    booleanResult = string.boolean();
-    const stringResult2 = string.string();
-    allowResult = stringResult2.allow("");
-    const object2 = string.object;
-    const obj3 = { name: allowResult1.required(), application_id: string.string() };
-    const stringResult3 = string.string();
-    allowResult1 = stringResult3.allow("");
-    object1Result = object2(obj3);
-    numberResult = string.number();
-    numberResult1 = string.number();
-    numberResult2 = string.number();
-    const stringResult4 = string.string();
-    allowResult2 = stringResult4.allow("");
-    numberResult3 = string.number();
-    numberResult4 = string.number();
-    const arrayResult5 = string.array();
-    itemsResult = arrayResult5.items(string.string());
-    const obj4 = { user_id: stringResult5.required(), timestamp_ms: numberResult5.required(), speaking: booleanResult1.required() };
-    const items2 = string.array().items;
-    const object3 = string.object;
-    string.array();
-    stringResult5 = string.string();
-    numberResult5 = string.number();
-    booleanResult1 = string.boolean();
-    items2Result = items2(object3(obj4));
-    const obj5 = { timestamp_ms: numberResult6.required(), type: validResult2.required(), start_ms: string.number(), end_ms: string.number(), user_id: string.string() };
-    const items3 = string.array().items;
-    const object4 = string.object;
-    string.array();
-    numberResult6 = string.number();
-    const stringResult6 = string.string();
-    validResult2 = stringResult6.valid("laughter", "shouting");
-    items3Result = items3(object4(obj5));
-    const obj6 = { timestamp_ms: numberResult7.required(), type: stringResult7.required(), name: string.string(), description: string.string() };
-    const items4 = string.array().items;
-    const object5 = string.object;
-    string.array();
-    numberResult7 = string.number();
-    stringResult7 = string.string();
-    items4Result = items4(object5(obj6));
-    object6 = string.object;
-    obj7 = { created_at_ms: minResult.required(), id: maxResult.required() };
-    const numberResult8 = string.number();
-    const integerResult = numberResult8.integer();
+    obj2 = { created_at_ms: minResult.required(), id: maxResult.required() };
+    const numberResult = string.number();
+    const integerResult = numberResult.integer();
     minResult = integerResult.min(0);
-    const stringResult8 = string.string();
-    maxResult = stringResult8.max(128);
+    const stringResult1 = string.string();
+    maxResult = stringResult1.max(128);
     return obj;
   }
 };
@@ -2339,6 +2369,28 @@ const obj44 = {
   }
 };
 const obj45 = {
+  request: "t",
+  response(string) {
+    let requiredResult;
+    const obj = { status: requiredResult.valid("clips_disabled", "frame_hidden", "busy") };
+    const stringResult = string.string();
+    const validResult = stringResult.valid("ok", "unsupported", "permission_required", "permission_denied");
+    requiredResult = validResult.required();
+    return obj;
+  }
+};
+const obj46 = {
+  request: "t",
+  response(string) {
+    let requiredResult;
+    const obj = { status: requiredResult.valid("clips_disabled", "frame_hidden", "no_session"), session_id: string.string() };
+    const stringResult = string.string();
+    const validResult = stringResult.valid("ok", "unsupported", "permission_required", "permission_denied");
+    requiredResult = validResult.required();
+    return obj;
+  }
+};
+const obj47 = {
   embeddedAppSDK: true,
   request: "t",
   response(array) {
@@ -2366,7 +2418,7 @@ const obj45 = {
     return obj;
   }
 };
-const obj46 = {
+const obj48 = {
   embeddedAppSDK: true,
   request(string) {
     let minResult;
@@ -2377,9 +2429,9 @@ const obj46 = {
     minResult = stringResult1.min(0);
     return obj;
   },
-  response: "format"
+  response: "formatToPlainString"
 };
-const obj47 = {
+const obj49 = {
   embeddedAppSDK: true,
   request: "t",
   response(object) {
@@ -2401,7 +2453,7 @@ const obj47 = {
     return obj;
   }
 };
-const obj48 = {
+const obj50 = {
   embeddedAppSDK: true,
   request(string) {
     let maxResult;
@@ -2415,7 +2467,7 @@ const obj48 = {
     return obj.allow(null);
   }
 };
-const obj49 = {
+const obj51 = {
   embeddedAppSDK: true,
   request: "t",
   response(arg0) {
@@ -2423,7 +2475,7 @@ const obj49 = {
     return obj.allow(null);
   }
 };
-const obj50 = {
+const obj52 = {
   embeddedAppSDK: true,
   request(string) {
     let requiredResult;
@@ -2434,7 +2486,7 @@ const obj50 = {
   },
   response: QuestEnrollmentStatus
 };
-const obj51 = {
+const obj53 = {
   embeddedAppSDK: true,
   request(string) {
     let requiredResult;
@@ -2450,7 +2502,7 @@ const obj51 = {
     return obj;
   }
 };
-const obj52 = {
+const obj54 = {
   embeddedAppSDK: true,
   request: "t",
   response(string) {
@@ -2468,7 +2520,7 @@ const obj52 = {
     return obj;
   }
 };
-const obj53 = {
+const obj55 = {
   embeddedAppSDK: true,
   request: "t",
   response(string) {
@@ -2478,7 +2530,7 @@ const obj53 = {
     return obj;
   }
 };
-const obj54 = {
+const obj56 = {
   request(boolean) {
     let booleanResult;
     const obj = { enabled: booleanResult.required() };
@@ -2492,7 +2544,7 @@ const obj54 = {
     return obj;
   }
 };
-const obj55 = {
+const obj57 = {
   request(string) {
     let allowResult;
     const obj = { hash: allowResult.required() };
@@ -2509,7 +2561,7 @@ const obj55 = {
     return obj;
   }
 };
-const obj56 = {
+const obj58 = {
   request: "t",
   response(number) {
     let obj2;
@@ -2518,7 +2570,7 @@ const obj56 = {
     return obj;
   }
 };
-const obj57 = {
+const obj59 = {
   request: "t",
   response(boolean) {
     let booleanResult;
@@ -2527,7 +2579,7 @@ const obj57 = {
     return obj;
   }
 };
-const obj58 = {
+const obj60 = {
   request(string) {
     let validResult;
     const obj = { type: validResult.required() };
@@ -2542,7 +2594,7 @@ const obj58 = {
     return obj;
   }
 };
-const obj59 = {
+const obj61 = {
   embeddedAppSDK: true,
   request(string) {
     let maxResult;
@@ -2554,9 +2606,9 @@ const obj59 = {
     maxResult1 = stringResult1.max(1000);
     return obj;
   },
-  response: "format"
+  response: "formatToPlainString"
 };
-const obj60 = {
+const obj62 = {
   embeddedAppSDK: true,
   request: "t",
   response(boolean) {
@@ -2566,7 +2618,7 @@ const obj60 = {
     return obj;
   }
 };
-const obj61 = {
+const obj63 = {
   embeddedAppSDK: true,
   request: "t",
   response(boolean) {
@@ -2576,7 +2628,7 @@ const obj61 = {
     return obj;
   }
 };
-const obj62 = {
+const obj64 = {
   embeddedAppSDK: true,
   request: "t",
   response(string) {
@@ -2586,7 +2638,7 @@ const obj62 = {
     return obj;
   }
 };
-const obj63 = {
+const obj65 = {
   embeddedAppSDK: true,
   request(number) {
     let obj2;
@@ -2598,9 +2650,9 @@ const obj63 = {
     obj4 = joiEnum(number, "EmbeddedActivityOrientationLockState", { nullable: true });
     return obj;
   },
-  response: "format"
+  response: "formatToPlainString"
 };
-const obj64 = {
+const obj66 = {
   embeddedAppSDK: true,
   request(boolean) {
     let booleanResult;
@@ -2615,7 +2667,7 @@ const obj64 = {
     return obj;
   }
 };
-const obj65 = {
+const obj67 = {
   embeddedAppSDK: true,
   request(string) {
     let maxResult;
@@ -2634,7 +2686,7 @@ const obj65 = {
     return objectResult.default({ opened: null });
   }
 };
-const obj66 = {
+const obj68 = {
   embeddedAppSDK: true,
   request: "t",
   response(string) {
@@ -2646,7 +2698,7 @@ const obj66 = {
     return obj;
   }
 };
-const obj67 = {
+const obj69 = {
   embeddedAppSDK: true,
   request: "t",
   response(array) {
@@ -2657,7 +2709,7 @@ const obj67 = {
     return obj;
   }
 };
-const obj68 = {
+const obj70 = {
   embeddedAppSDK: true,
   request: "t",
   response(array) {
@@ -2668,7 +2720,7 @@ const obj68 = {
     return obj;
   }
 };
-const obj69 = {
+const obj71 = {
   embeddedAppSDK: true,
   request(string) {
     let numberResult;
@@ -2685,7 +2737,7 @@ const obj69 = {
     return itemsResult.allow(null);
   }
 };
-const obj70 = {
+const obj72 = {
   embeddedAppSDK: true,
   request(string) {
     let requiredResult;
@@ -2698,7 +2750,7 @@ const obj70 = {
     return Channel(arg0);
   }
 };
-const obj71 = {
+const obj73 = {
   embeddedAppSDK: true,
   request(string) {
     let optionalResult;
@@ -2727,14 +2779,14 @@ const obj71 = {
     return obj;
   }
 };
-const obj72 = {
+const obj74 = {
   request: "t",
   response(arg0) {
     const obj = Channel(arg0);
     return obj.allow(null);
   }
 };
-const obj73 = {
+const obj75 = {
   request(string) {
     let booleanResult;
     let booleanResult1;
@@ -2759,7 +2811,7 @@ const obj73 = {
     return obj.allow(null);
   }
 };
-const obj74 = {
+const obj76 = {
   request(string) {
     let maxResult;
     let optionalResult;
@@ -2777,7 +2829,7 @@ const obj74 = {
     return obj.allow(null);
   }
 };
-const obj75 = {
+const obj77 = {
   request(string) {
     let allowResult;
     let allowResult2;
@@ -2848,7 +2900,7 @@ const obj75 = {
     return obj;
   }
 };
-const obj76 = {
+const obj78 = {
   embeddedAppSDK: true,
   request(string) {
     let maxResult;
@@ -2877,7 +2929,7 @@ const obj76 = {
     return obj;
   }
 };
-const obj77 = {
+const obj79 = {
   request: "t",
   response(array) {
     let allowResult;
@@ -2898,7 +2950,7 @@ const obj77 = {
     return obj;
   }
 };
-const obj78 = {
+const obj80 = {
   embeddedAppSDK: true,
   request(string) {
     let requiredResult;
@@ -2915,7 +2967,7 @@ const obj78 = {
     return obj;
   }
 };
-const obj79 = {
+const obj81 = {
   embeddedAppSDK: true,
   request(string) {
     let requiredResult;
@@ -2929,7 +2981,7 @@ const obj79 = {
     return obj.allow(null);
   }
 };
-const obj80 = {
+const obj82 = {
   embeddedAppSDK: true,
   request(string) {
     let requiredResult;
@@ -2946,7 +2998,7 @@ const obj80 = {
     return obj.allow(null);
   }
 };
-const obj81 = {
+const obj83 = {
   embeddedAppSDK: true,
   request(string) {
     let _try2Result;
@@ -2998,7 +3050,7 @@ const obj81 = {
     return obj;
   }
 };
-const obj82 = {
+const obj84 = {
   embeddedAppSDK: true,
   request(number) {
     let LISTENING;
@@ -3136,7 +3188,7 @@ const obj82 = {
     return keys1.allow(null);
   }
 };
-const obj83 = {
+const obj85 = {
   embeddedAppSDK: true,
   subscribeArgs(string) {
     let requiredResult;
@@ -3187,7 +3239,7 @@ const obj83 = {
     return keys(obj3);
   }
 };
-const obj84 = {
+const obj86 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(number) {
@@ -3197,14 +3249,14 @@ const obj84 = {
     return obj;
   }
 };
-const obj85 = {
+const obj87 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(arg0) {
     return User(arg0);
   }
 };
-const obj86 = {
+const obj88 = {
   embeddedAppSDK: true,
   subscribeArgs(string) {
     let requiredResult;
@@ -3217,7 +3269,7 @@ const obj86 = {
     return GuildMember(object, { legacyCompat: true });
   }
 };
-const obj87 = {
+const obj89 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(object) {
@@ -3227,7 +3279,7 @@ const obj87 = {
     return obj;
   }
 };
-const obj88 = {
+const obj90 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(number) {
@@ -3237,8 +3289,8 @@ const obj88 = {
     return obj;
   }
 };
-const obj89 = { embeddedAppSDK: true, subscribeArgs: "t", payload: ActivityInstanceParticipants };
-const obj90 = {
+const obj91 = { embeddedAppSDK: true, subscribeArgs: "t", payload: ActivityInstanceParticipants };
+const obj92 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload: function Relationship(object) {
@@ -3259,7 +3311,7 @@ const obj90 = {
     return object(obj);
   }
 };
-const obj91 = {
+const obj93 = {
   embeddedAppSDK: true,
   subscribeArgs: "t",
   payload(string) {
@@ -3273,7 +3325,7 @@ const obj91 = {
     return obj;
   }
 };
-const obj92 = {
+const obj94 = {
   embeddedAppSDK: true,
   subscribeArgs(string) {
     let requiredResult;
@@ -3284,39 +3336,85 @@ const obj92 = {
   },
   payload: QuestEnrollmentStatus
 };
-items[0] = EmbeddedSurface;
-items[1] = function AvatarDecoration(object) {
-  let numberResult;
-  let optionalResult;
-  let stringResult;
-  object = object.object;
-  const obj = { asset: stringResult.required(), sku_id: optionalResult.meta({ className: "SkuId" }), expires_at: numberResult.allow(null) };
-  stringResult = object.string();
-  const stringResult1 = object.string();
-  optionalResult = stringResult1.optional();
-  numberResult = object.number();
-  const objectResult = object(obj);
-  const descriptionResult = objectResult.description("Details about avatar decoration");
-  return descriptionResult.meta({ className: "AvatarDecoration" });
+const obj95 = {
+  subscribeArgs: "t",
+  payload(object) {
+    let allowResult;
+    let allowResult1;
+    let itemsResult;
+    let numberResult;
+    let object1Result;
+    let stringResult;
+    let validResult;
+    const obj = { session: allowResult1.required() };
+    object = object.object;
+    const obj2 = { id: stringResult.required(), status: validResult.required(), game: object1Result.required(), started_at_ms: numberResult.required(), ended_at_ms: object.number(), clip_ids: itemsResult.required() };
+    stringResult = object.string();
+    const stringResult1 = object.string();
+    validResult = stringResult1.valid("active", "ended");
+    const object2 = object.object;
+    const obj3 = { name: allowResult.required(), application_id: object.string() };
+    const stringResult2 = object.string();
+    allowResult = stringResult2.allow("");
+    object1Result = object2(obj3);
+    numberResult = object.number();
+    const arrayResult = object.array();
+    itemsResult = arrayResult.items(object.string());
+    const objectResult = object(obj2);
+    allowResult1 = objectResult.allow(null);
+    return obj;
+  }
 };
-items[2] = User;
-items[3] = function ActivityParticipant(string) {
-  let stringResult;
-  const obj = { nickname: stringResult.description("Server nickname. Not unique.") };
-  const keys = User(string).keys;
-  User(string);
-  stringResult = string.string();
-  const keys1 = keys(obj);
-  return keys1.meta({ className: "ActivityParticipant" });
+const obj96 = {
+  subscribeArgs: "t",
+  payload(string) {
+    let numberResult;
+    let numberResult1;
+    let numberResult2;
+    let obj2;
+    let object;
+    let stringResult;
+    let stringResult1;
+    const obj = { session_id: stringResult.required(), timestamp_ms: numberResult.required(), type: stringResult1.required(), name: string.string(), description: string.string(), importance: string.number(), score: string.number(), window: object(obj2) };
+    stringResult = string.string();
+    numberResult = string.number();
+    stringResult1 = string.string();
+    object = string.object;
+    obj2 = { start_ms: numberResult1.required(), end_ms: numberResult2.required() };
+    numberResult1 = string.number();
+    numberResult2 = string.number();
+    return obj;
+  }
 };
-items[4] = Message;
-items[5] = GuildMember;
-items[6] = Role;
-items[7] = Sku;
+const obj97 = {
+  subscribeArgs: "t",
+  payload(string) {
+    let numberResult;
+    let stringResult;
+    let stringResult2;
+    let validResult;
+    const obj = { session_id: stringResult.required(), timestamp_ms: numberResult.required(), type: validResult.required(), user_id: stringResult2.required(), confidence: string.number(), speaking: string.boolean() };
+    stringResult = string.string();
+    numberResult = string.number();
+    const stringResult1 = string.string();
+    validResult = stringResult1.valid("laughter", "shouting", "speaking");
+    stringResult2 = string.string();
+    return obj;
+  }
+};
+const obj98 = {
+  subscribeArgs: "t",
+  payload(object) {
+    let obj2;
+    const obj = { clip: obj2.required() };
+    obj2 = LocalClip(object);
+    return obj;
+  }
+};
 let size = size_mod;
 const result = size.fileFinishedImporting("../discord_common/js/packages/rpc-schema/definitions.tsx");
 
 export { RPCEnums };
-export const RPCCommandSchemas = { [discord_common_helpers.RPCCommand.INITIATE_IMAGE_UPLOAD]: obj15, [discord_common_helpers.RPCCommand.OPEN_SHARE_MOMENT_DIALOG]: obj16, [discord_common_helpers.RPCCommand.AUTHENTICATE]: obj17, [discord_common_helpers.RPCCommand.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS]: obj18, [discord_common_helpers.RPCCommand.RELAUNCH_FRAME]: obj19, [discord_common_helpers.RPCCommand.GET_VOICE_CAPABILITIES]: obj20, [discord_common_helpers.RPCCommand.GET_VOICE_SESSION_PARTICIPANTS]: obj21, [discord_common_helpers.RPCCommand.START_VOICE_SESSION]: obj22, [discord_common_helpers.RPCCommand.UPDATE_VOICE_SPATIAL]: obj23, [discord_common_helpers.RPCCommand.SET_VOICE_SPATIAL_ACOUSTICS]: obj24, [discord_common_helpers.RPCCommand.ENABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.DISABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.STOP_VOICE_SESSION]: obj11, [discord_common_helpers.RPCCommand.GET_APPLICATION_STREAMING_VIEW_CAPABILITIES]: obj25, [discord_common_helpers.RPCCommand.START_APPLICATION_STREAMING_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_APPLICATION_STREAMING_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.WATCH_APPLICATION_STREAMING_VIEW_ON_DISCORD]: obj11, [discord_common_helpers.RPCCommand.STOP_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.GET_CAMERA_VIEW_CAPABILITIES]: obj26, [discord_common_helpers.RPCCommand.START_CAMERA_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_CAMERA_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.STOP_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SHARE_INTERACTION]: obj27, [discord_common_helpers.RPCCommand.SHARE_LINK]: obj28, [discord_common_helpers.RPCCommand.SHARE_CONTENT]: obj29, [discord_common_helpers.RPCCommand.OPEN_CONTEXT_MENU]: obj30, [discord_common_helpers.RPCCommand.OPEN_USER_POPOUT]: obj31, [discord_common_helpers.RPCCommand.OPEN_MEDIA_VIEWER]: obj32, [discord_common_helpers.RPCCommand.OPEN_USER_PROFILE]: obj33, [discord_common_helpers.RPCCommand.OPEN_GAME_PROFILE]: obj34, [discord_common_helpers.RPCCommand.SHOW_TOOLTIP]: obj35, [discord_common_helpers.RPCCommand.HIDE_TOOLTIP]: obj36, [discord_common_helpers.RPCCommand.SHOW_TOAST]: obj37, [discord_common_helpers.RPCCommand.SHOW_CONFIRM_MODAL]: obj38, [discord_common_helpers.RPCCommand.GET_DEVICE_PERMISSIONS]: obj39, [discord_common_helpers.RPCCommand.REQUEST_DEVICE_PERMISSIONS]: obj40, [discord_common_helpers.RPCCommand.CAPTURE_SCREEN]: obj41, [discord_common_helpers.RPCCommand.GET_LOCAL_CLIPS]: obj42, [discord_common_helpers.RPCCommand.REQUEST_LOCAL_CLIPS_ACCESS]: obj43, [discord_common_helpers.RPCCommand.READ_LOCAL_CLIP_VIDEO]: obj44, [discord_common_helpers.RPCCommand.GET_RELATIONSHIPS]: obj45, [discord_common_helpers.RPCCommand.INVITE_USER_EMBEDDED]: obj46, [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj47, [discord_common_helpers.RPCCommand.GET_USER]: obj48, [discord_common_helpers.RPCCommand.GET_CURRENT_USER]: obj49, [discord_common_helpers.RPCCommand.GET_QUEST_ENROLLMENT_STATUS]: obj50, [discord_common_helpers.RPCCommand.QUEST_START_TIMER]: obj51, [discord_common_helpers.RPCCommand.GET_QUEST]: obj52, [discord_common_helpers.RPCCommand.REQUEST_PROXY_TICKET_REFRESH]: obj53, [discord_common_helpers.RPCCommand.SET_RUNS_IN_BACKGROUND]: obj54, [discord_common_helpers.RPCCommand.SET_FRAME_RELAUNCH_DEEP_LINK]: obj55, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: obj56, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: obj57, [discord_common_helpers.RPCCommand.SET_AUDIO_SESSION_TYPE]: obj58, [discord_common_helpers.RPCCommand.CAPTURE_LOG]: obj59, [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj60, [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj61, [discord_common_helpers.RPCCommand.USER_SETTINGS_GET_LOCALE]: obj62, [discord_common_helpers.RPCCommand.SET_ORIENTATION_LOCK_STATE]: obj63, [discord_common_helpers.RPCCommand.SET_CONFIG]: obj64, [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "color", response: "" }, [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: obj65, [discord_common_helpers.RPCCommand.GET_CHANNEL_PERMISSIONS]: obj66, [discord_common_helpers.RPCCommand.GET_SKUS_EMBEDDED]: obj67, [discord_common_helpers.RPCCommand.GET_ENTITLEMENTS_EMBEDDED]: obj68, [discord_common_helpers.RPCCommand.START_PURCHASE]: obj69, [discord_common_helpers.RPCCommand.GET_CHANNEL]: obj70, [discord_common_helpers.RPCCommand.GET_CHANNELS]: obj71, [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: obj72, [discord_common_helpers.RPCCommand.SELECT_VOICE_CHANNEL]: obj73, [discord_common_helpers.RPCCommand.SELECT_TEXT_CHANNEL]: obj74, [discord_common_helpers.RPCCommand.CREATE_CHANNEL_INVITE]: obj75, [discord_common_helpers.RPCCommand.GET_GUILD]: obj76, [discord_common_helpers.RPCCommand.GET_GUILDS]: obj77, [discord_common_helpers.RPCCommand.GET_ROLES]: obj78, [discord_common_helpers.RPCCommand.GET_CURRENT_USER_GUILD_MEMBER]: obj79, [discord_common_helpers.RPCCommand.GET_GUILD_MEMBER]: obj80, [discord_common_helpers.RPCCommand.AUTHORIZE]: obj81, [discord_common_helpers.RPCCommand.SET_ACTIVITY]: obj82 };
-export const RPCEventSchemas = { [discord_common_helpers.RPCEvent.VOICE_STATE_UPDATE]: obj83, [discord_common_helpers.RPCEvent.SPEAKING_START]: obj14, [discord_common_helpers.RPCEvent.SPEAKING_STOP]: obj14, [discord_common_helpers.RPCEvent.ACTIVITY_LAYOUT_MODE_UPDATE]: obj84, [discord_common_helpers.RPCEvent.CURRENT_USER_UPDATE]: obj85, [discord_common_helpers.RPCEvent.CURRENT_GUILD_MEMBER_UPDATE]: obj86, [discord_common_helpers.RPCEvent.ENTITLEMENT_CREATE]: obj87, [discord_common_helpers.RPCEvent.THERMAL_STATE_UPDATE]: obj88, [discord_common_helpers.RPCEvent.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE]: obj89, [discord_common_helpers.RPCEvent.RELATIONSHIP_UPDATE]: obj90, [discord_common_helpers.RPCEvent.ACTIVITY_JOIN]: obj91, [discord_common_helpers.RPCEvent.QUEST_ENROLLMENT_STATUS_UPDATE]: obj92 };
+export const RPCCommandSchemas = { [discord_common_helpers.RPCCommand.INITIATE_IMAGE_UPLOAD]: obj15, [discord_common_helpers.RPCCommand.OPEN_SHARE_MOMENT_DIALOG]: obj16, [discord_common_helpers.RPCCommand.AUTHENTICATE]: obj17, [discord_common_helpers.RPCCommand.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS]: obj18, [discord_common_helpers.RPCCommand.RELAUNCH_FRAME]: obj19, [discord_common_helpers.RPCCommand.GET_VOICE_CAPABILITIES]: obj20, [discord_common_helpers.RPCCommand.GET_VOICE_SESSION_PARTICIPANTS]: obj21, [discord_common_helpers.RPCCommand.START_VOICE_SESSION]: obj22, [discord_common_helpers.RPCCommand.UPDATE_VOICE_SPATIAL]: obj23, [discord_common_helpers.RPCCommand.SET_VOICE_SPATIAL_ACOUSTICS]: obj24, [discord_common_helpers.RPCCommand.ENABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.DISABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.STOP_VOICE_SESSION]: obj11, [discord_common_helpers.RPCCommand.GET_APPLICATION_STREAMING_VIEW_CAPABILITIES]: obj25, [discord_common_helpers.RPCCommand.START_APPLICATION_STREAMING_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_APPLICATION_STREAMING_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.WATCH_APPLICATION_STREAMING_VIEW_ON_DISCORD]: obj11, [discord_common_helpers.RPCCommand.STOP_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.GET_CAMERA_VIEW_CAPABILITIES]: obj26, [discord_common_helpers.RPCCommand.START_CAMERA_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_CAMERA_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.STOP_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SHARE_INTERACTION]: obj27, [discord_common_helpers.RPCCommand.SHARE_LINK]: obj28, [discord_common_helpers.RPCCommand.SHARE_CONTENT]: obj29, [discord_common_helpers.RPCCommand.OPEN_CONTEXT_MENU]: obj30, [discord_common_helpers.RPCCommand.OPEN_USER_POPOUT]: obj31, [discord_common_helpers.RPCCommand.OPEN_MEDIA_VIEWER]: obj32, [discord_common_helpers.RPCCommand.OPEN_USER_PROFILE]: obj33, [discord_common_helpers.RPCCommand.OPEN_GAME_PROFILE]: obj34, [discord_common_helpers.RPCCommand.SHOW_TOOLTIP]: obj35, [discord_common_helpers.RPCCommand.HIDE_TOOLTIP]: obj36, [discord_common_helpers.RPCCommand.SHOW_TOAST]: obj37, [discord_common_helpers.RPCCommand.SHOW_CONFIRM_MODAL]: obj38, [discord_common_helpers.RPCCommand.GET_DEVICE_PERMISSIONS]: obj39, [discord_common_helpers.RPCCommand.REQUEST_DEVICE_PERMISSIONS]: obj40, [discord_common_helpers.RPCCommand.CAPTURE_SCREEN]: obj41, [discord_common_helpers.RPCCommand.GET_LOCAL_CLIPS]: obj42, [discord_common_helpers.RPCCommand.REQUEST_LOCAL_CLIPS_ACCESS]: obj43, [discord_common_helpers.RPCCommand.READ_LOCAL_CLIP_VIDEO]: obj44, [discord_common_helpers.RPCCommand.CREATE_LOCAL_CLIP]: obj45, [discord_common_helpers.RPCCommand.END_LOCAL_CLIPS_SESSION]: obj46, [discord_common_helpers.RPCCommand.GET_RELATIONSHIPS]: obj47, [discord_common_helpers.RPCCommand.INVITE_USER_EMBEDDED]: obj48, [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj49, [discord_common_helpers.RPCCommand.GET_USER]: obj50, [discord_common_helpers.RPCCommand.GET_CURRENT_USER]: obj51, [discord_common_helpers.RPCCommand.GET_QUEST_ENROLLMENT_STATUS]: obj52, [discord_common_helpers.RPCCommand.QUEST_START_TIMER]: obj53, [discord_common_helpers.RPCCommand.GET_QUEST]: obj54, [discord_common_helpers.RPCCommand.REQUEST_PROXY_TICKET_REFRESH]: obj55, [discord_common_helpers.RPCCommand.SET_RUNS_IN_BACKGROUND]: obj56, [discord_common_helpers.RPCCommand.SET_FRAME_RELAUNCH_DEEP_LINK]: obj57, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: obj58, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: obj59, [discord_common_helpers.RPCCommand.SET_AUDIO_SESSION_TYPE]: obj60, [discord_common_helpers.RPCCommand.CAPTURE_LOG]: obj61, [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj62, [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj63, [discord_common_helpers.RPCCommand.USER_SETTINGS_GET_LOCALE]: obj64, [discord_common_helpers.RPCCommand.SET_ORIENTATION_LOCK_STATE]: obj65, [discord_common_helpers.RPCCommand.SET_CONFIG]: obj66, [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "colors", response: "" }, [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: obj67, [discord_common_helpers.RPCCommand.GET_CHANNEL_PERMISSIONS]: obj68, [discord_common_helpers.RPCCommand.GET_SKUS_EMBEDDED]: obj69, [discord_common_helpers.RPCCommand.GET_ENTITLEMENTS_EMBEDDED]: obj70, [discord_common_helpers.RPCCommand.START_PURCHASE]: obj71, [discord_common_helpers.RPCCommand.GET_CHANNEL]: obj72, [discord_common_helpers.RPCCommand.GET_CHANNELS]: obj73, [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: obj74, [discord_common_helpers.RPCCommand.SELECT_VOICE_CHANNEL]: obj75, [discord_common_helpers.RPCCommand.SELECT_TEXT_CHANNEL]: obj76, [discord_common_helpers.RPCCommand.CREATE_CHANNEL_INVITE]: obj77, [discord_common_helpers.RPCCommand.GET_GUILD]: obj78, [discord_common_helpers.RPCCommand.GET_GUILDS]: obj79, [discord_common_helpers.RPCCommand.GET_ROLES]: obj80, [discord_common_helpers.RPCCommand.GET_CURRENT_USER_GUILD_MEMBER]: obj81, [discord_common_helpers.RPCCommand.GET_GUILD_MEMBER]: obj82, [discord_common_helpers.RPCCommand.AUTHORIZE]: obj83, [discord_common_helpers.RPCCommand.SET_ACTIVITY]: obj84 };
+export const RPCEventSchemas = { [discord_common_helpers.RPCEvent.VOICE_STATE_UPDATE]: obj85, [discord_common_helpers.RPCEvent.SPEAKING_START]: obj14, [discord_common_helpers.RPCEvent.SPEAKING_STOP]: obj14, [discord_common_helpers.RPCEvent.ACTIVITY_LAYOUT_MODE_UPDATE]: obj86, [discord_common_helpers.RPCEvent.CURRENT_USER_UPDATE]: obj87, [discord_common_helpers.RPCEvent.CURRENT_GUILD_MEMBER_UPDATE]: obj88, [discord_common_helpers.RPCEvent.ENTITLEMENT_CREATE]: obj89, [discord_common_helpers.RPCEvent.THERMAL_STATE_UPDATE]: obj90, [discord_common_helpers.RPCEvent.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE]: obj91, [discord_common_helpers.RPCEvent.RELATIONSHIP_UPDATE]: obj92, [discord_common_helpers.RPCEvent.ACTIVITY_JOIN]: obj93, [discord_common_helpers.RPCEvent.QUEST_ENROLLMENT_STATUS_UPDATE]: obj94, [discord_common_helpers.RPCEvent.LOCAL_CLIPS_SESSION_UPDATE]: obj95, [discord_common_helpers.RPCEvent.LOCAL_CLIPS_GAME_EVENT]: obj96, [discord_common_helpers.RPCEvent.LOCAL_CLIPS_AUDIO_EVENT]: obj97, [discord_common_helpers.RPCEvent.LOCAL_CLIPS_LIBRARY_UPDATE]: obj98 };
 export const RPCNamedSchemas = items;

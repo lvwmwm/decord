@@ -1,14 +1,14 @@
 // Module ID: 6156
 // Function ID: 6157
 // Name: IAPEligibility
-// Dependencies: [19, 5113, 1071, 1381, 6157, 563, 2]
+// Dependencies: [19, 5115, 1071, 1381, 6157, 563, 2]
 // Exports: canUseRoleSubscriptionIAP, useCanUseRoleSubscriptionIAP
 
 // Module 6156 (IAPEligibility)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

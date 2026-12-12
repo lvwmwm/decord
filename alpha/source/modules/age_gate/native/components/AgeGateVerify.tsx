@@ -1,19 +1,19 @@
-// Module ID: 20264
-// Function ID: 20265
+// Module ID: 20311
+// Function ID: 20312
 // Name: AgeGateVerify
-// Dependencies: [19, 21, 5242, 575, 11667, 5904, 5776, 8034, 5898, 7624, 5762, 6092, 2]
+// Dependencies: [19, 21, 5244, 575, 11680, 5904, 5776, 8039, 5898, 7625, 5762, 6092, 2]
 // Exports: default
 
-// Module 20264 (AgeGateVerify)
+// Module 20311 (AgeGateVerify)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
 import AgeGateUtils from "AgeGateUtils" /* 5904 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
-import GatedContent from "GatedContent" /* 11667 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
+import GatedContent from "GatedContent" /* 11680 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -78,7 +78,7 @@ export default function AgeGateVerify(onBack) {
     }
   }
   const obj4 = { top: true, style: tmp.container, children: items };
-  const SafeAreaPaddingView = tmp2(7624).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7625).SafeAreaPaddingView;
   items = [, , ];
   const obj5 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: verifyTitle };
   items[0] = _false(Text_Text.Heading, obj5);

@@ -1,9 +1,9 @@
-// Module ID: 11063
-// Function ID: 11064
+// Module ID: 11076
+// Function ID: 11077
 // Name: UploaderQueue
 // Dependencies: [5, 3, 2]
 
-// Module 11063 (UploaderQueue)
+// Module 11076 (UploaderQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -45,7 +45,7 @@ class UploaderQueue {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -72,7 +72,7 @@ class UploaderQueue {
                 logger.log("drainQueue() - No uploads left, setting drainingQueue to false");
                 self.drainingQueue = false;
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               } else {
                 c3 = 1;
                 logger.log("drainQueue() - start uploader");
@@ -114,7 +114,7 @@ class UploaderQueue {
             }
             closure_129_0.drainQueue();
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp27) {
           closure_2 = tmp27;

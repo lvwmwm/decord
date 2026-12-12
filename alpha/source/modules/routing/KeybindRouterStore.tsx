@@ -1,10 +1,10 @@
-// Module ID: 14575
-// Function ID: 14576
+// Module ID: 14592
+// Function ID: 14593
 // Name: KeybindRouterStore
-// Dependencies: [1071, 5279, 5292, 1260, 1265, 2]
+// Dependencies: [1071, 5281, 5294, 1260, 1265, 2]
 
-// Module 14575 (KeybindRouterStore)
-import matchPathCompat from "matchPathCompat" /* 5279 */;
+// Module 14592 (KeybindRouterStore)
+import matchPathCompat from "matchPathCompat" /* 5281 */;
 import Constants from "Constants" /* 1071 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
@@ -28,9 +28,9 @@ function getMatchData(pathname) {
   }
   const obj = { path: CHANNEL(guildIdResult, RouteParam2.channelId({ optional: true }), ":messageId?") };
   CHANNEL = constants.CHANNEL;
-  const RouteParam = tmp(5292).RouteParam;
+  const RouteParam = tmp(5294).RouteParam;
   guildIdResult = RouteParam.guildId();
-  RouteParam2 = tmp(5292).RouteParam;
+  RouteParam2 = tmp(5294).RouteParam;
   const matchPathResult = matchPath(str2, obj);
   const tmp4 = constants;
   if (null != matchPathResult) {
@@ -53,7 +53,7 @@ function getMatchData(pathname) {
     }
     const obj3 = { path: GUILD_BOOSTING_MARKETING(RouteParam3.guildId()) };
     GUILD_BOOSTING_MARKETING = tmp4.GUILD_BOOSTING_MARKETING;
-    RouteParam3 = tmp(5292).RouteParam;
+    RouteParam3 = tmp(5294).RouteParam;
     const matchPath2Result = matchPath2(str, obj3);
     if (null != matchPath2Result) {
       obj5 = { guildId: matchPath2Result.params.guildId, channelId: null };

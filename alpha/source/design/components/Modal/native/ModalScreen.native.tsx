@@ -1,25 +1,25 @@
-// Module ID: 8042
-// Function ID: 8043
+// Module ID: 8047
+// Function ID: 8048
 // Name: ModalScreen
-// Dependencies: [19, 17, 21, 575, 5242, 7352, 7410, 7370, 8043, 2]
+// Dependencies: [19, 17, 21, 575, 5244, 7353, 7411, 7371, 8048, 2]
 // Exports: ModalScreen
 
-// Module 8042 (ModalScreen)
+// Module 8047 (ModalScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
-import react2 from "react" /* 7370 */;
-import NavigatorGradientContext from "NavigatorGradientContext" /* 7410 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
+import react2 from "react" /* 7371 */;
+import NavigatorGradientContext from "NavigatorGradientContext" /* 7411 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let obj3;
 let tmp3;
-const ExpressiveGradient = tmp3(8043);
+const ExpressiveGradient = tmp3(8048);
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let obj = { navigator: nativeDefault.colors.BACKGROUND_BASE_LOW, modal: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };

@@ -1,10 +1,10 @@
-// Module ID: 6963
-// Function ID: 6964
+// Module ID: 6964
+// Function ID: 6965
 // Name: ConfirmEmailChangeStart
-// Dependencies: [5, 32, 19, 17, 1389, 21, 5242, 1506, 504, 6964, 1091, 5916, 5953, 1113, 5958, 6965, 5762, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 21, 5244, 1506, 504, 6965, 1091, 5916, 5953, 1113, 5958, 6966, 5762, 5776, 2]
 // Exports: default
 
-// Module 6963 (ConfirmEmailChangeStart)
+// Module 6964 (ConfirmEmailChangeStart)
 import Text_Text from "Text/Text" /* 5762 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -12,7 +12,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -54,7 +54,7 @@ export default function ConfirmEmailChangeStart() {
     let obj3 = { oldEmail: stateFromStores.email };
     let obj4 = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: closure_10(closure_6, obj5) };
     obj5 = { style: tmp.container, children: items1 };
-    let obj6 = { style: tmp.image, source: navigation(6965) };
+    let obj6 = { style: tmp.image, source: navigation(6966) };
     const formatResult = intl.format(require("intl").t.oMFSgi, obj3);
     const tmp14 = navigation(5958);
     items1 = [closure_9(tmp14, obj6), , , ];

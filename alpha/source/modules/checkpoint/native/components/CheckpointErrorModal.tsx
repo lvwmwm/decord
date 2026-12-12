@@ -1,14 +1,14 @@
-// Module ID: 12940
-// Function ID: 12941
+// Module ID: 12955
+// Function ID: 12956
 // Name: CheckpointErrorModal
-// Dependencies: [21, 12667, 12941, 1113, 2]
+// Dependencies: [21, 12682, 12956, 1113, 2]
 // Exports: default
 
-// Module 12940 (CheckpointErrorModal)
+// Module 12955 (CheckpointErrorModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import useCheckpointMusicDefault from "useCheckpointMusic" /* 12667 */;
-import CheckpointMessageModalDefault from "CheckpointMessageModal" /* 12941 */;
+import useCheckpointMusicDefault from "useCheckpointMusic" /* 12682 */;
+import CheckpointMessageModalDefault from "CheckpointMessageModal" /* 12956 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

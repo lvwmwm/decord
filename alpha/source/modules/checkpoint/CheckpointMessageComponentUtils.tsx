@@ -1,7 +1,7 @@
 // Module ID: 6195
 // Function ID: 6196
 // Name: checkpoint/CheckpointMessageComponentUtils
-// Dependencies: [109, 6173, 5457, 11, 6196, 6197, 6198, 2028, 6218, 6540, 1113, 3599, 6183, 5188, 6544, 6545, 3567, 2123, 2]
+// Dependencies: [109, 6173, 5455, 11, 6196, 6197, 6198, 2028, 6218, 6540, 1113, 3599, 6183, 5190, 6544, 6545, 3567, 2123, 2]
 // Exports: formatCheckpoint2026PowerLevel, getCharacterLayerUrls, getCheckpoint2026PowerBarUnits, getCheckpointDataFromMessage, getCheckpointLabel, getFullSizeCharacterLayerUrls, toCheckpointMessageComponentData, transformCheckpoint2026CardComponent, transformCheckpoint2026CardToRowGeneratedComponent
 
 // Module 6195 (checkpoint/CheckpointMessageComponentUtils)
@@ -10,7 +10,7 @@ import intl18 from "intl" /* 1113 */;
 import Server from "Server" /* 2123 */;
 import _modDef3567 from "module_3567" /* 3567 */;
 import _modDef3599 from "module_3599" /* 3599 */;
-import TimeUtils from "TimeUtils" /* 5457 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
 import CheckpointUtils from "CheckpointUtils" /* 6183 */;
 import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6196 */;
 import CheckpointCardTypes from "CheckpointCardTypes" /* 6197 */;
@@ -153,7 +153,7 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
     if (null != stats.topEmoji) {
       let result;
       if (null == stats.topEmoji.emojiId) {
-        const tmp4Result = tmp4(5188);
+        const tmp4Result = tmp4(5190);
         result = tmp4Result.convertSurrogateToName(stats.topEmoji.emojiName);
       } else {
         const _HermesInternal = HermesInternal;

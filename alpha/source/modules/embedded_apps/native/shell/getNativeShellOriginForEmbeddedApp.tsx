@@ -1,15 +1,15 @@
-// Module ID: 14358
-// Function ID: 14359
+// Module ID: 14375
+// Function ID: 14376
 // Name: getNativeShellOriginForEmbeddedApp
-// Dependencies: [5440, 14359, 2]
+// Dependencies: [5438, 14376, 2]
 // Exports: getNativeShellOriginForEmbeddedApp
 
-// Module 14358 (getNativeShellOriginForEmbeddedApp)
-import getURLForApplication from "getURLForApplication" /* 5440 */;
+// Module 14375 (getNativeShellOriginForEmbeddedApp)
+import getURLForApplication from "getURLForApplication" /* 5438 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const nativeShellOrigin2 = tmp(14359);
+const nativeShellOrigin2 = tmp(14376);
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/getNativeShellOriginForEmbeddedApp.tsx");
 
 export function getNativeShellOriginForEmbeddedApp(assetURL) {

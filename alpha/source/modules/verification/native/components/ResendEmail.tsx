@@ -1,22 +1,22 @@
-// Module ID: 6957
-// Function ID: 6958
+// Module ID: 6958
+// Function ID: 6959
 // Name: ResendEmail
-// Dependencies: [32, 19, 17, 5084, 1389, 1071, 21, 5242, 1506, 504, 38, 6958, 6881, 6959, 5762, 1113, 5776, 5910, 5953, 2]
+// Dependencies: [32, 19, 17, 5086, 1389, 1071, 21, 5244, 1506, 504, 38, 6959, 6882, 6960, 5762, 1113, 5776, 5910, 5953, 2]
 // Exports: default
 
-// Module 6957 (ResendEmail)
+// Module 6958 (ResendEmail)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6881 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6882 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5084 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, navigation;
@@ -58,7 +58,7 @@ export default function ResendEmail() {
   const items1 = [UserRequiredActionStore];
   const obj3 = navigation(504);
   const stateFromStores1 = obj3.useStateFromStores(items1, () => action.getAction());
-  const obj4 = verified(6958);
+  const obj4 = verified(6959);
   const result = obj4.isEmailReverification(stateFromStores1);
   let tmp16Result = !result;
   [tmp10, dependencyMap] = react.useState(false);
@@ -80,7 +80,7 @@ export default function ResendEmail() {
   const callback = react.useCallback(() => {
     navigation.push(VerificationModalScenes.ENTER_EMAIL);
   }, items3);
-  items4 = [closure_9(navigation(6959).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
+  items4 = [closure_9(navigation(6960).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(navigation(1113).t.fUtddV) };
   const Text = navigation(5762).Text;
   intl = navigation(1113).intl;

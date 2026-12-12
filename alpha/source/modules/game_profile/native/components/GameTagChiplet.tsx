@@ -1,15 +1,15 @@
-// Module ID: 20130
-// Function ID: 20131
+// Module ID: 20177
+// Function ID: 20178
 // Name: GameTagChiplet
-// Dependencies: [19, 21, 5242, 9399, 9408, 9377, 5958, 2]
+// Dependencies: [19, 21, 5244, 9404, 9413, 9382, 5958, 2]
 
-// Module 20130 (GameTagChiplet)
+// Module 20177 (GameTagChiplet)
 import Fragment from "Fragment" /* 21 */;
-import GuildTag from "GuildTag" /* 9377 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9399 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9408 */;
+import GuildTag from "GuildTag" /* 9382 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9404 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;

@@ -1,16 +1,16 @@
 // Module ID: 6160
 // Function ID: 6161
 // Name: GuildStickersStore
-// Dependencies: [32, 5107, 5114, 5113, 6161, 5188, 5117, 2]
+// Dependencies: [32, 5109, 5116, 5115, 6161, 5190, 5119, 2]
 
 // Module 6160 (GuildStickersStore)
-import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5107 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5114 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5117 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5109 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5116 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5119 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import StickersTypes from "StickersTypes" /* 6161 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 let map, set;

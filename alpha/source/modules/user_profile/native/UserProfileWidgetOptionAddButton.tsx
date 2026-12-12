@@ -1,18 +1,18 @@
-// Module ID: 15881
-// Function ID: 15882
+// Module ID: 15908
+// Function ID: 15909
 // Name: UserProfileWidgetOptionAddButton
-// Dependencies: [19, 17, 21, 575, 5242, 14993, 5958, 15882, 15884, 13114, 5762, 2]
+// Dependencies: [19, 17, 21, 575, 5244, 15012, 5958, 15909, 15911, 13129, 5762, 2]
 // Exports: default
 
-// Module 15881 (UserProfileWidgetOptionAddButton)
+// Module 15908 (UserProfileWidgetOptionAddButton)
 import nativeDefault from "native" /* 575 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14993 */;
-import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 15882 */;
-import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 15884 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15012 */;
+import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 15909 */;
+import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 15911 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -182,7 +182,7 @@ export default function UserProfileWidgetOptionAddButton(onPress) {
   items = [tmp9, ];
   const obj7 = { style: tmp3.overlay, children: items1 };
   const obj8 = { size: "md", color: nativeDefault.colors.TEXT_DEFAULT };
-  const CirclePlusIcon = tmp4(13114).CirclePlusIcon;
+  const CirclePlusIcon = tmp4(13129).CirclePlusIcon;
   items1 = [hasOwnProperty(CirclePlusIcon, obj8), ];
   const obj9 = { variant: "body-md/medium", color: "text-strong", children: tmp4Result.getAddWidgetTitle(widget) };
   const Text = tmp4(5762).Text;

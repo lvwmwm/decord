@@ -1,24 +1,24 @@
-// Module ID: 9911
-// Function ID: 9912
+// Module ID: 9918
+// Function ID: 9919
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 9912, 5442, 1071, 21, 1113, 6682, 4989, 7838, 5066, 9913, 6176, 8681, 5910, 2195, 9914, 2]
+// Dependencies: [5, 19, 9919, 5440, 1071, 21, 1113, 6683, 4989, 7840, 5068, 9920, 6176, 8686, 5910, 2195, 9921, 2]
 // Exports: getActivityLaunchErrorInfo
 
-// Module 9911 (activityLaunchErrorUtils)
+// Module 9918 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1113 */;
 import _modDef4989 from "module_4989" /* 4989 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5442 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5440 */;
 import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6176 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7838 */;
-import InteractionUtils from "InteractionUtils" /* 8681 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9913 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7840 */;
+import InteractionUtils from "InteractionUtils" /* 8686 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9920 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9912 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9919 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, fetchState;
@@ -46,7 +46,7 @@ let obj = function _getActivityLaunchErrorInfo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

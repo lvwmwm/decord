@@ -1,41 +1,74 @@
 // Module ID: 16044
 // Function ID: 16045
-// Dependencies: [16040, 16011]
+// Dependencies: []
 
 // Module 16044
-import _mod16011 from "module_16011" /* 16011 */;
-
-const require = globalThis.__r;
-let _require, c1, dependencyMap;
-
-
-export default function(arr, arg1, arg2) {
-  let closure_0;
-  _require = arg2;
-  dependencyMap = null;
-  let closure_2 = null;
-  let regex = null;
-  try {
-    let tmp = arg1;
-    let self = this;
-    let self2 = this;
-    const tmp6 = new require("module_16040")(arg1, arg2);
-    let tmp7 = tmp6;
-    regex = tmp6;
-    const item = arr.forEach(function(item) {
-      if (regex.test(item)) {
-        const tmp = c1 && -1 !== closure_2.compare(item);
-        if (!tmp) {
-          c1 = item;
-          const self = this;
-          const self2 = this;
-          closure_2 = new _mod16011(c1, closure_0);
-          const tmp7 = new _mod16011(c1, closure_0);
+const re0 = /^[0-9]+$/;
+const obj = {
+  compareIdentifiers(major, major2) {
+    const isMatch = re0.test(major);
+    const isMatch1 = re0.test(major2);
+    let tmp4 = major2;
+    let tmp5 = major;
+    const tmp3 = isMatch && isMatch1;
+    if (tmp3) {
+      tmp5 = +major;
+      tmp4 = +major2;
+    }
+    let num = 0;
+    if (tmp5 !== tmp4) {
+      let num2;
+      if (!isMatch) {
+        let num3;
+        if (!isMatch1) {
+          let num4 = 1;
+          if (tmp5 < tmp4) {
+            num4 = -1;
+          }
+          num3 = num4;
+        } else {
+          num3 = 1;
         }
+        num2 = num3;
+      } else {
+        num2 = -1;
       }
-    });
-    return dependencyMap;
-  } catch (err) {
-    return null;
+      num = num2;
+    }
+    return num;
+  },
+  rcompareIdentifiers(arg0, arg1) {
+    const isMatch = re0.test(arg1);
+    const isMatch1 = re0.test(arg0);
+    let tmp4 = arg0;
+    let tmp5 = arg1;
+    const tmp3 = isMatch && isMatch1;
+    if (tmp3) {
+      tmp5 = +arg1;
+      tmp4 = +arg0;
+    }
+    let num = 0;
+    if (tmp5 !== tmp4) {
+      let num2;
+      if (!isMatch) {
+        let num3;
+        if (!isMatch1) {
+          let num4 = 1;
+          if (tmp5 < tmp4) {
+            num4 = -1;
+          }
+          num3 = num4;
+        } else {
+          num3 = 1;
+        }
+        num2 = num3;
+      } else {
+        num2 = -1;
+      }
+      num = num2;
+    }
+    return num;
   }
 };
+
+export default obj;

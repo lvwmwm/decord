@@ -1,10 +1,10 @@
-// Module ID: 13559
-// Function ID: 13560
+// Module ID: 13575
+// Function ID: 13576
 // Name: useGuildPowerupColorConfig
 // Dependencies: [575, 2]
 // Exports: default
 
-// Module 13559 (useGuildPowerupColorConfig)
+// Module 13575 (useGuildPowerupColorConfig)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

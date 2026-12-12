@@ -1,16 +1,16 @@
-// Module ID: 19426
-// Function ID: 19427
+// Module ID: 19469
+// Function ID: 19470
 // Name: ConjureSetupAskBar
-// Dependencies: [19, 17, 21, 5242, 575, 19292, 19090, 5762, 1113, 4381, 5776, 8100, 6940, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 19339, 19132, 5762, 1113, 4381, 5776, 8105, 6941, 2]
 // Exports: default
 
-// Module 19426 (ConjureSetupAskBar)
+// Module 19469 (ConjureSetupAskBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19292 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19339 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -44,7 +44,7 @@ export default function ConjureSetupAskBar(projectId) {
   const obj = { style: tmp.bar, children: items2 };
   const obj2 = { style: tmp.label, children: items1 };
   const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(ask(4381).DLw3tf) };
-  const tmp3 = ask(19090);
+  const tmp3 = ask(19132);
   const Text = projectId(5762).Text;
   intl = projectId(1113).intl;
   items1 = [closure_5(Text, obj3), ];
@@ -58,8 +58,8 @@ export default function ConjureSetupAskBar(projectId) {
   const Button = projectId(5776).Button;
   intl3 = projectId(1113).intl;
   items2[1] = closure_5(Button, obj6);
-  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6940).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(ask(4381)["920tul"]) };
-  const IconButton = projectId(8100).IconButton;
+  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6941).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(ask(4381)["920tul"]) };
+  const IconButton = projectId(8105).IconButton;
   intl4 = projectId(1113).intl;
   items2[2] = closure_5(IconButton, obj7);
   return closure_6(tmp3, obj);

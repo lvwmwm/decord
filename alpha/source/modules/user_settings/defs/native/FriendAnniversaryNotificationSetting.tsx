@@ -1,16 +1,16 @@
-// Module ID: 17658
-// Function ID: 17659
+// Module ID: 17696
+// Function ID: 17697
 // Name: FriendAnniversaryNotificationSetting
-// Dependencies: [8480, 11869, 1113, 5066, 17659, 3279, 17636, 2]
+// Dependencies: [8485, 11882, 1113, 5068, 17697, 3279, 17674, 2]
 
-// Module 17658 (FriendAnniversaryNotificationSetting)
+// Module 17696 (FriendAnniversaryNotificationSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17636 */;
-import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 17659 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11869 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17674 */;
+import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 17697 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

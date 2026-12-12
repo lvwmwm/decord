@@ -1,9 +1,9 @@
-// Module ID: 5245
-// Function ID: 5246
+// Module ID: 5247
+// Function ID: 5248
 // Name: GameModeConstants
 // Dependencies: [2]
 
-// Module 5245 (GameModeConstants)
+// Module 5247 (GameModeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_mode/GameModeConstants.tsx");

@@ -1,7 +1,7 @@
 // Module ID: 6118
 // Function ID: 6119
 // Name: EmojiStore
-// Dependencies: [32, 5, 5660, 5197, 2196, 1233, 5154, 5093, 5148, 5113, 6097, 1389, 6119, 5193, 6120, 1392, 1071, 6121, 1081, 5188, 5196, 11, 12, 1088, 5120, 5140, 10, 6122, 572, 5465, 38, 5808, 1257, 6123, 6124, 6156, 5164, 2175, 504, 5192, 5191, 2]
+// Dependencies: [32, 5, 5660, 5199, 2196, 1233, 5156, 5095, 5150, 5115, 6097, 1389, 6119, 5195, 6120, 1392, 1071, 6121, 1081, 5190, 5198, 11, 12, 1088, 5122, 5142, 10, 6122, 572, 5463, 38, 5808, 1257, 6123, 6124, 6156, 5166, 2175, 504, 5194, 5193, 2]
 
 // Module 6118 (EmojiStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -11,12 +11,12 @@ import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
-import TryLoad from "TryLoad" /* 5140 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5164 */;
-import EmojiTypes from "EmojiTypes" /* 5191 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5192 */;
-import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5196 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
+import TryLoad from "TryLoad" /* 5142 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5166 */;
+import EmojiTypes from "EmojiTypes" /* 5193 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;
+import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5198 */;
 import RegexUtilsDefault from "RegexUtils" /* 5808 */;
 import EmojiPickerConstants from "EmojiPickerConstants" /* 6121 */;
 import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6123 */;
@@ -25,22 +25,22 @@ import IAPEligibility from "IAPEligibility" /* 6156 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5197 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5199 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5093 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5095 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
 import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6119 */;
-import EmojiPackStore from "EmojiPackStore" /* 5193 */;
+import EmojiPackStore from "EmojiPackStore" /* 5195 */;
 import TopEmojiStore from "TopEmojiStore" /* 6120 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import UnicodeEmojis from "UnicodeEmojis" /* 5188 */;
+import UnicodeEmojis from "UnicodeEmojis" /* 5190 */;
 import SnowflakeUtils from "SnowflakeUtils" /* 11 */;
-import Frecency_mod from "Frecency" /* 5465 */;
+import Frecency_mod from "Frecency" /* 5463 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -121,7 +121,7 @@ let obj = function _loadSavedEmojis() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ let obj = function _loadSavedEmojis() {
           }
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp17) {
         c3 = 3;
         throw tmp17;

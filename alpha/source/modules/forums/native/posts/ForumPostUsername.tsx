@@ -1,22 +1,22 @@
-// Module ID: 12452
-// Function ID: 12453
+// Module ID: 12467
+// Function ID: 12468
 // Name: ForumPostUsername
-// Dependencies: [19, 17, 5243, 12448, 21, 5242, 9115, 5101, 11896, 12453, 504, 8467, 1188, 5762, 2]
+// Dependencies: [19, 17, 5245, 12463, 21, 5244, 9120, 5103, 11909, 12468, 504, 8472, 1188, 5762, 2]
 // Exports: ForumPostAuthor, ForumPostMessageAuthor
 
-// Module 12452 (ForumPostUsername)
+// Module 12467 (ForumPostUsername)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1188 */;
-import ForumLayout from "ForumLayout" /* 5101 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8467 */;
-import ForumHooks from "ForumHooks" /* 9115 */;
-import useChatWidthDefault from "useChatWidth" /* 11896 */;
-import ForumChannelStore from "ForumChannelStore" /* 12448 */;
+import ForumLayout from "ForumLayout" /* 5103 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8472 */;
+import ForumHooks from "ForumHooks" /* 9120 */;
+import useChatWidthDefault from "useChatWidth" /* 11909 */;
+import ForumChannelStore from "ForumChannelStore" /* 12463 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -47,7 +47,7 @@ function ForumPostUsername(arg0) {
     num = 72;
   }
   const tmp4 = useChatWidthDefault();
-  const diff = tmp4 - tmp2(12453).GRID_HORIZONTAL_PADDING - num;
+  const diff = tmp4 - tmp2(12468).GRID_HORIZONTAL_PADDING - num;
   const items = [AccessibilityStore];
   const tmp2Result = get_initialized;
   const stateFromStores = tmp2Result.useStateFromStores(items, () => roleStyle.roleStyle);

@@ -1,21 +1,21 @@
-// Module ID: 20675
-// Function ID: 20676
+// Module ID: 20720
+// Function ID: 20721
 // Name: IntegrationPermissionActionCreators
-// Dependencies: [5, 1071, 572, 1287, 8300, 12, 8309, 8310, 8308, 2]
+// Dependencies: [5, 1071, 572, 1287, 8305, 12, 8314, 8315, 8313, 2]
 // Exports: clearIntegrationPermissions, editPermissions, getApplicationCommandPermissions, getApplicationCommands, initIntegrationPermissions, resetPermissions, saveApplicationPermissions, saveCommandPermissions
 
-// Module 20675 (IntegrationPermissionActionCreators)
+// Module 20720 (IntegrationPermissionActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8308 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8309 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8314 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, body, closure_2, closure_4, dispatch, status;
+let _require, body, closure_4, dispatch, status;
 
 let obj = function _getApplicationCommandPermissions() {
   obj = _asyncToGenerator(async (applicationId, guildId, commandId) => {
@@ -33,7 +33,7 @@ let obj = function _getApplicationCommandPermissions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -85,7 +85,7 @@ let obj = function _getApplicationCommandPermissions() {
             closure_132_1(closure_132_3[2]);
             dispatch(obj9);
             c8 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp25) {
           status = tmp25;
@@ -106,6 +106,9 @@ function updateApplicationCommandPermissions() {
 }
 obj = function _updateApplicationCommandPermissions() {
   obj = _asyncToGenerator(async (applicationId) => {
+    let closure_2;
+    let commandId;
+    let guildId;
     let c3 = 0;
     let c4 = 0;
     const iter = (async (arg0, value) => {
@@ -114,7 +117,7 @@ obj = function _updateApplicationCommandPermissions() {
       let c2;
       let c4;
       let c5;
-      let tmp;
+      let tmp14;
       function removeDefaultSentinels(c4, c5, c2, c3) {
         const tmp = c2;
         if (tmp) {
@@ -135,83 +138,21 @@ obj = function _updateApplicationCommandPermissions() {
         }
         return c5;
       }
-      if (guildId === 2) {
-        guildId = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
-        } else {
-          return { value: "IconComponent", done: "IconComponent" };
-        }
+      if (commandId === applicationId) {
+        tmp14 = removeDefaultSentinels(guildId, c5, c2, c3);
       } else {
-        try {
-          let closure_6;
-          guildId = 2;
-          if (0 === c3) {
-            if (arg0 === 1) {
-              guildId = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              guildId = 3;
-              return { value, done: true };
-            } else {
-              closure_2 = tmp4;
-              let closure_1 = tmp;
-              applicationId = undefined;
-              commandId = undefined;
-              c2 = undefined;
-              c5 = undefined;
-              ({ applicationId: c0, commandId: c1, defaultEveryoneValue: c2, defaultEverywhereValue: c3, guildId: c4, permissions: c5 } = closure_0);
-              closure_6 = undefined;
-              body = undefined;
-              c3 = 1;
-              guildId = 1;
-              return { value: "format", done: null };
-            }
-          } else if (1 === c3) {
-            if (arg0 === 1) {
-              guildId = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              guildId = 3;
-              return { value, done: true };
-            } else {
-              let tmp14;
-              if (commandId === applicationId) {
-                tmp14 = removeDefaultSentinels(guildId, c5, c2, c3);
-              } else {
-                tmp14 = c5;
-              }
-              closure_6 = tmp14;
-              c3 = 2;
-              guildId = 1;
-              const obj4 = closure_130_2(closure_130_3[4]);
-              const obj6 = { value: obj4.updateApplicationGuildCommandPermissions(applicationId, guildId, commandId, closure_6), done: false };
-              return obj6;
-            }
-          } else if (arg0 === 1) {
-            guildId = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            guildId = 3;
-            return { value, done: true };
-          } else {
-            body = value;
-            obj = closure_130_1(closure_130_3[2]);
-            const obj8 = { type: "INTEGRATION_PERMISSION_SETTINGS_COMMAND_UPDATE", applicationId, commandId, guildId, permissions: body.body.permissions };
-            obj.dispatch(obj8);
-            guildId = 3;
-            return { value: "IconComponent", done: "IconComponent" };
-          }
-        } catch (tmp28) {
-          guildId = 3;
-          throw tmp28;
-        }
+        tmp14 = c5;
       }
+      let closure_6 = tmp14;
+      const obj4 = closure_130_2(closure_130_3[4]);
+      await obj4.updateApplicationGuildCommandPermissions(applicationId, guildId, commandId, closure_6);
+      body = value;
+      obj = closure_130_1(closure_130_3[2]);
+      const obj8 = { type: "INTEGRATION_PERMISSION_SETTINGS_COMMAND_UPDATE", applicationId, commandId, guildId, permissions: body.body.permissions };
+      obj.dispatch(obj8);
+      await "JSON";
+      ({ applicationId: c0, commandId: c1, defaultEveryoneValue: c2, defaultEverywhereValue: c3, guildId: c4, permissions: c5 } = closure_0);
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

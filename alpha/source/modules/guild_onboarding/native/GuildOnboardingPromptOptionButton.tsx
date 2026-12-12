@@ -1,23 +1,23 @@
-// Module ID: 7628
-// Function ID: 7629
+// Module ID: 7629
+// Function ID: 7630
 // Name: GuildOnboardingPromptOptionButton
-// Dependencies: [32, 19, 17, 5243, 6118, 1392, 21, 1659, 5242, 575, 504, 5788, 5773, 7629, 5251, 1113, 5753, 5303, 6865, 7632, 1416, 5762, 7635, 1188, 2]
+// Dependencies: [32, 19, 17, 5245, 6118, 1392, 21, 1659, 5244, 575, 504, 5788, 5773, 7630, 5253, 1113, 5753, 5305, 6866, 7633, 1416, 5762, 7636, 1188, 2]
 // Exports: default
 
-// Module 7628 (GuildOnboardingPromptOptionButton)
+// Module 7629 (GuildOnboardingPromptOptionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -193,7 +193,7 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx1.__workletHash = 7034596428204;
   GuildOnboardingPromptOptionButtonTsx1.__initData = tmp8;
   const animatedStyle = useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx1);
-  const tmp17 = selected(7629)(guildId);
+  const tmp17 = selected(7630)(guildId);
   react = tmp17;
   num = 0;
   if (null != tmp17) {
@@ -482,7 +482,7 @@ export default function PromptOptionButton(option) {
   GuildOnboardingPromptOptionButtonTsx6.__workletHash = 14710088829666;
   GuildOnboardingPromptOptionButtonTsx6.__initData = tmp70;
   const animatedStyle1 = tmp3Result19.useAnimatedStyle(GuildOnboardingPromptOptionButtonTsx6);
-  const tmp3Result20 = tmp3(5303);
+  const tmp3Result20 = tmp3(5305);
   const checkboxA11yNative = tmp3Result20.useCheckboxA11yNative({ checked: selected });
   ({ accessibilityRole, accessibilityState } = checkboxA11yNative);
   let obj3 = { style: items18, children: items21 };
@@ -527,7 +527,7 @@ export default function PromptOptionButton(option) {
     children: items19
   };
   let id1;
-  const PressableOpacity = tmp3(6865).PressableOpacity;
+  const PressableOpacity = tmp3(6866).PressableOpacity;
   if (option != null) {
     const emoji4 = option.emoji;
     if (emoji4 != null) {
@@ -550,7 +550,7 @@ export default function PromptOptionButton(option) {
     obj6 = { textEmojiStyle: null, fastImageStyle: null, src: emojiURL, name: str };
     ({ optionTextEmoji: obj13.textEmojiStyle, optionImageEmoji: obj13.fastImageStyle } = tmp2);
     emojiURL = undefined;
-    tmp16Result = selected(7632);
+    tmp16Result = selected(7633);
     const tmp80 = num;
     if (null != stateFromStores) {
       const obj7 = { id: null, animated: null, size };
@@ -600,7 +600,7 @@ export default function PromptOptionButton(option) {
   items23 = [tmp2.checkIcon, animatedStyle];
   const View3 = tmp16(1659).View;
   obj17 = { size: "xs", color: selected(575).colors.WHITE };
-  CheckmarkSmallIcon = tmp3(7635).CheckmarkSmallIcon;
+  CheckmarkSmallIcon = tmp3(7636).CheckmarkSmallIcon;
   items21[2] = ref(View3, obj16);
   if (canBeNew) {
     canBeNew = !selected;

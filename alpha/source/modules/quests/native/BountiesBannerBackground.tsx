@@ -1,15 +1,15 @@
-// Module ID: 17146
-// Function ID: 17147
+// Module ID: 17177
+// Function ID: 17178
 // Name: BountiesBannerBackground
-// Dependencies: [19, 17, 5243, 21, 504, 8948, 5789, 2]
+// Dependencies: [19, 17, 5245, 21, 504, 8953, 5789, 2]
 
-// Module 17146 (BountiesBannerBackground)
+// Module 17177 (BountiesBannerBackground)
 import get_initialized from "get initialized" /* 504 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import common_Video from "common/Video" /* 8948 */;
+import common_Video from "common/Video" /* 8953 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

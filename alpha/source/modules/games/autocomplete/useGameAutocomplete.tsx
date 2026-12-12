@@ -1,17 +1,17 @@
-// Module ID: 9032
-// Function ID: 9033
+// Module ID: 9037
+// Function ID: 9038
 // Name: useGameAutocomplete
-// Dependencies: [32, 19, 6832, 1071, 504, 6833, 9033, 9034, 2]
+// Dependencies: [32, 19, 6833, 1071, 504, 6834, 9038, 9039, 2]
 // Exports: useDebouncedGameAutocomplete
 
-// Module 9032 (useGameAutocomplete)
+// Module 9037 (useGameAutocomplete)
 import Constants from "Constants" /* 1071 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6833 */;
-import GameAutocompleteActionCreators from "GameAutocompleteActionCreators" /* 9033 */;
-import GameSearchSession from "GameSearchSession" /* 9034 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6834 */;
+import GameAutocompleteActionCreators from "GameAutocompleteActionCreators" /* 9038 */;
+import GameSearchSession from "GameSearchSession" /* 9039 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6832 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6833 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

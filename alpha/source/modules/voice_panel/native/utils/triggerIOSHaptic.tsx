@@ -1,12 +1,12 @@
-// Module ID: 20072
-// Function ID: 20073
+// Module ID: 20119
+// Function ID: 20120
 // Name: triggerIOSHaptic
-// Dependencies: [11671, 5673, 2]
+// Dependencies: [11684, 5673, 2]
 // Exports: default
 
-// Module 20072 (triggerIOSHaptic)
+// Module 20119 (triggerIOSHaptic)
 import HapticUtils from "HapticUtils" /* 5673 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11671 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
 import size from "module_2" /* 2 */;
 
 const IS_IOS = VoicePanelConstants.IS_IOS;

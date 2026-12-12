@@ -1,31 +1,31 @@
-// Module ID: 17406
-// Function ID: 17407
+// Module ID: 17444
+// Function ID: 17445
 // Name: SettingsAppearanceThemePickerScreen
-// Dependencies: [5, 32, 19, 17, 5266, 1240, 1389, 1194, 1193, 1195, 1196, 5267, 1082, 21, 5242, 575, 1381, 1113, 17407, 11623, 17409, 1500, 563, 15976, 1197, 1243, 5264, 6718, 17290, 5270, 1507, 7666, 7693, 6891, 8872, 9281, 1659, 1712, 5239, 5411, 5788, 6695, 17411, 16564, 16565, 6109, 5953, 5302, 9098, 5762, 6701, 6865, 6890, 17291, 17412, 9282, 17422, 17434, 17443, 7624, 9933, 2]
+// Dependencies: [5, 32, 19, 17, 5268, 1240, 1389, 1194, 1193, 1195, 1196, 5269, 1082, 21, 5244, 575, 1381, 1113, 17445, 11638, 17447, 1500, 563, 16004, 1197, 1243, 5266, 6719, 17327, 5272, 1507, 7667, 7694, 6892, 8877, 9286, 1659, 1712, 5241, 5409, 5788, 6696, 17449, 16593, 16594, 6109, 5953, 5304, 9103, 5762, 6702, 6866, 6891, 17328, 17450, 9287, 17460, 17472, 17481, 7625, 9940, 2]
 // Exports: default
 
-// Module 17406 (SettingsAppearanceThemePickerScreen)
+// Module 17444 (SettingsAppearanceThemePickerScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5267 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
-import ThemeDarkIcon from "ThemeDarkIcon" /* 11623 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15976 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16564 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16565 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17290 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17291 */;
-import ThemeLightIcon from "ThemeLightIcon" /* 17407 */;
-import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17409 */;
-import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17411 */;
+import ThemeDarkIcon from "ThemeDarkIcon" /* 11638 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16004 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16593 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16594 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17327 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17328 */;
+import ThemeLightIcon from "ThemeLightIcon" /* 17445 */;
+import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17447 */;
+import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17449 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5266 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
 import UserStore from "UserStore" /* 1389 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
@@ -33,7 +33,7 @@ import ThemeStore from "ThemeStore" /* 1193 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ let num;
 let obj3;
 let obj4;
 let tmp;
-const HexagonCampaignUtils = tmp(5270);
+const HexagonCampaignUtils = tmp(5272);
 function needsHexagonCampaignEnrollment(themes) {
   const obj = MobileThemesUtils;
   let result = obj.isHexagonCampaignMobileTheme(themes);
@@ -420,7 +420,7 @@ function ThemePicker(defaultIndex) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -517,7 +517,7 @@ function ThemePicker(defaultIndex) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -556,7 +556,7 @@ function ThemePicker(defaultIndex) {
                 callback(tmp11);
                 close();
                 c2 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             }
           }
@@ -571,7 +571,7 @@ function ThemePicker(defaultIndex) {
           close();
         }
         c2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp18) {
         c2 = 3;
         throw tmp18;
@@ -626,7 +626,7 @@ function ThemePicker(defaultIndex) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -670,7 +670,7 @@ function ThemePicker(defaultIndex) {
               closure_1_9.dispatch(data.data.action);
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp21) {
             c4 = 3;
             throw tmp21;
@@ -759,11 +759,11 @@ function ThemePicker(defaultIndex) {
         let tmp5;
         let tmpResult;
         if (first1) {
-          tmpResult = tmp(tmp2(6701).ActivityIndicator, { size: "small" });
+          tmpResult = tmp(tmp2(6702).ActivityIndicator, { size: "small" });
         } else {
           let obj2 = result;
           const obj = { hitSlop: 8, disabled: result, onPress: callback2, children: tmp5(Text, obj3) };
-          const PressableOpacity = tmp2(6865).PressableOpacity;
+          const PressableOpacity = tmp2(6866).PressableOpacity;
           items = [obj4.textBrand, ];
           Text = Text_Text.Text;
           tmp5 = authStore4;

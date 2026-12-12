@@ -1,26 +1,41 @@
 // Module ID: 16310
 // Function ID: 16311
-// Dependencies: [16311, 16315, 16318]
+// Dependencies: [16273, 16271, 16289, 16311, 16312]
 
 // Module 16310
+import _mod16271 from "module_16271" /* 16271 */;
+import _mod16273 from "module_16273" /* 16273 */;
+import _mod16289 from "module_16289" /* 16289 */;
 import _mod16311 from "module_16311" /* 16311 */;
-import _mod16315 from "module_16315" /* 16315 */;
-import _mod16318 from "module_16318" /* 16318 */;
 
-const obj = {};
-const _URL = _mod16311.URL;
-_URL.install(obj);
-const _URLSearchParams = _mod16311.URLSearchParams;
-_URLSearchParams.install(obj);
-({ URL: exports.URL, URLSearchParams: exports.URLSearchParams } = obj);
+let closure_2 = _mod16273([].push);
 
-export const parseURL = _mod16315.parseURL;
-export const basicURLParse = _mod16315.basicURLParse;
-export const serializeURL = _mod16315.serializeURL;
-export const serializeHost = _mod16315.serializeHost;
-export const serializeInteger = _mod16315.serializeInteger;
-export const serializeURLOrigin = _mod16315.serializeURLOrigin;
-export const setTheUsername = _mod16315.setTheUsername;
-export const setThePassword = _mod16315.setThePassword;
-export const cannotHaveAUsernamePasswordPort = _mod16315.cannotHaveAUsernamePasswordPort;
-export const percentDecode = _mod16318.percentDecode;
+export default (arg0, arg1) => {
+  let num;
+  const tmp = _mod16271(arg0);
+  const items = [];
+  for (const key10010 in tmp) {
+    let tmp12 = require;
+    let tmp14 = _mod16289;
+    let tmp14Result = tmp14(_mod16311, key10010);
+    let tmp2 = !tmp14Result && tmp12(16289)(tmp, key10010);
+    if (!tmp2) {
+      continue;
+    } else {
+      let tmp4 = closure_2(items, key10010);
+      continue;
+    }
+    continue;
+  }
+  for (let num = 0; arg1.length > num; num = num + 1) {
+    let tmp5 = require;
+    let tmp7 = arg1[num];
+    if (_mod16289(tmp, tmp7)) {
+      let tmp5Result = tmp5(16312);
+      if (!(~tmp5Result.indexOf(items, tmp7))) {
+        let tmp10 = closure_2(items, tmp7);
+      }
+    }
+  }
+  return items;
+};

@@ -1,10 +1,10 @@
-// Module ID: 13156
-// Function ID: 13157
+// Module ID: 13171
+// Function ID: 13172
 // Name: AppLauncherAutocompleteOption
-// Dependencies: [32, 19, 17, 1192, 21, 5242, 6989, 5753, 575, 2024, 5671, 13157, 2125, 13155, 6865, 5762, 2]
+// Dependencies: [32, 19, 17, 1192, 21, 5244, 6990, 5753, 575, 2024, 5671, 13172, 2125, 13170, 6866, 5762, 2]
 // Exports: default
 
-// Module 13156 (AppLauncherAutocompleteOption)
+// Module 13171 (AppLauncherAutocompleteOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,12 +13,12 @@ import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import useToken from "useToken" /* 5753 */;
-import Pressables from "Pressables" /* 6865 */;
-import InputFieldContainer2 from "InputFieldContainer" /* 6989 */;
-import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 13155 */;
+import Pressables from "Pressables" /* 6866 */;
+import InputFieldContainer2 from "InputFieldContainer" /* 6990 */;
+import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 13170 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
@@ -61,7 +61,7 @@ export default function AppLauncherAutocompleteOption(arg0) {
       onDismissAutocompleteSheet: _slicedToArray,
       optionValues: ANDROID_FOREGROUND_RIPPLE.current
     };
-    obj2.openLazy(asyncRequire(13157, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", obj3);
+    obj2.openLazy(asyncRequire(13172, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", obj3);
   }
   ({ autoFocus, hasError } = arg0);
   [initChoice, closure_9] = react.useState(() => {

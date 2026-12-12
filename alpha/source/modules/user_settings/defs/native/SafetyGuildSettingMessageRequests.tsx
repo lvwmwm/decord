@@ -1,24 +1,24 @@
-// Module ID: 18113
-// Function ID: 18114
+// Module ID: 18151
+// Function ID: 18152
 // Name: SafetyGuildSettingMessageRequests
-// Dependencies: [5113, 18103, 8480, 11870, 18114, 16855, 5066, 5669, 1113, 5794, 18115, 8034, 5898, 7364, 18106, 11869, 2]
+// Dependencies: [5115, 18141, 8485, 11883, 18152, 16884, 5068, 5669, 1113, 5794, 18153, 8039, 5898, 7365, 18144, 11882, 2]
 
-// Module 18113 (SafetyGuildSettingMessageRequests)
+// Module 18151 (SafetyGuildSettingMessageRequests)
 import intl5 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import AlertDefault from "Alert" /* 5794 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11870 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16855 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18106 */;
-import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18114 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18115 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18103 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11883 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16884 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18144 */;
+import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18152 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18153 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18141 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -110,9 +110,9 @@ let obj = {
     const shouldDisableMessageRequestSettings = tmpResult.useShouldDisableMessageRequestSettings();
     const tmpResult2 = useParentalControlSettings;
     const isParentallyControlled1 = tmpResult2.useIsParentallyControlled();
-    const MessageRequestRestrictedDefault = tmp(5066).MessageRequestRestrictedDefault;
+    const MessageRequestRestrictedDefault = tmp(5068).MessageRequestRestrictedDefault;
     const tmp12 = !MessageRequestRestrictedDefault.useSetting();
-    const MessageRequestRestrictedGuildIds = tmp(5066).MessageRequestRestrictedGuildIds;
+    const MessageRequestRestrictedGuildIds = tmp(5068).MessageRequestRestrictedGuildIds;
     const setting1 = MessageRequestRestrictedGuildIds.useSetting();
     let tmp13 = !setting1.includes(selectedGuildId);
     let tmp14 = shouldDisableMessageRequestSettings;
@@ -186,7 +186,7 @@ let obj = {
       } else {
         sanitizedMessageRequestRestrictedGuilds.add(tmp7);
       }
-      const MessageRequestRestrictedGuildIds = tmp8(5066).MessageRequestRestrictedGuildIds;
+      const MessageRequestRestrictedGuildIds = tmp8(5068).MessageRequestRestrictedGuildIds;
       const _Array = Array;
       MessageRequestRestrictedGuildIds.updateSetting(Array.from(sanitizedMessageRequestRestrictedGuilds));
     }

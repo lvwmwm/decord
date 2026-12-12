@@ -1,14 +1,14 @@
-// Module ID: 15522
-// Function ID: 15523
+// Module ID: 15544
+// Function ID: 15545
 // Name: DEFAULT_TOAST_POSITION
-// Dependencies: [32, 19, 5253, 5955, 5256, 5251, 2]
+// Dependencies: [32, 19, 5255, 5955, 5258, 5253, 2]
 // Exports: useToastContainer
 
-// Module 15522 (DEFAULT_TOAST_POSITION)
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+// Module 15544 (DEFAULT_TOAST_POSITION)
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import module_5253 from "module_5253" /* 5253 */;
+import module_5255 from "module_5255" /* 5255 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ let _require, containerIdsBySurface, set;
 
 let _slicedToArray = _slicedToArray_mod;
 const top = "top";
-let closure_5 = module_5253.create(() => {
+let closure_5 = module_5255.create(() => {
   const obj = { containerIdsBySurface: new Map() };
   new Map();
   return obj;

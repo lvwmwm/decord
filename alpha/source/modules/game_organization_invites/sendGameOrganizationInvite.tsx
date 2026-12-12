@@ -1,15 +1,15 @@
-// Module ID: 12205
-// Function ID: 12206
+// Module ID: 12221
+// Function ID: 12222
 // Name: sendGameOrganizationInvite
-// Dependencies: [5, 10783, 5873, 5249, 1113, 12206, 2]
+// Dependencies: [5, 10791, 5873, 5251, 1113, 12222, 2]
 // Exports: default
 
-// Module 12205 (sendGameOrganizationInvite)
+// Module 12221 (sendGameOrganizationInvite)
 import intl4 from "intl" /* 1113 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import Constants from "Constants" /* 5873 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10783 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12206 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10791 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12222 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ let obj = function _sendGameOrganizationInvite() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -111,7 +111,7 @@ let obj = function _sendGameOrganizationInvite() {
               c7 = 0;
             }
             c9 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
           AccessibilityAnnouncer = closure_4;
           c8 = 3;

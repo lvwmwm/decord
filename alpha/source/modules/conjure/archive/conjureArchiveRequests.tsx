@@ -1,13 +1,13 @@
-// Module ID: 19182
-// Function ID: 19183
+// Module ID: 19229
+// Function ID: 19230
 // Name: conjureArchiveRequests
-// Dependencies: [5, 15176, 10824, 1113, 4381, 2]
+// Dependencies: [5, 15196, 10832, 1113, 4381, 2]
 // Exports: describeImportFailure, exportProjectArchive, importProjectArchive
 
-// Module 19182 (conjureArchiveRequests)
+// Module 19229 (conjureArchiveRequests)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15176 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15196 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _exportProjectArchive() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ obj = function _importProjectArchive() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -167,7 +167,7 @@ obj = function _importProjectArchive() {
           return obj;
         } else {
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp17) {
         c6 = 3;
@@ -201,11 +201,11 @@ export function exportProjectArchive() {
 export function importProjectArchive() {
   return obj(...arguments);
 }
-export function describeImportFailure(status) {
+export function describeImportFailure(importError) {
   let stringResult;
-  status = null;
-  if (status instanceof ConjureImportError) {
-    status = status.status;
+  let status = null;
+  if (importError instanceof ConjureImportError) {
+    status = importError.status;
   }
   if (409 === status) {
     const intl3 = intl4.intl;

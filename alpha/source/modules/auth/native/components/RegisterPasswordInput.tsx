@@ -1,21 +1,21 @@
-// Module ID: 18214
-// Function ID: 18215
+// Module ID: 18252
+// Function ID: 18253
 // Name: RegisterPasswordInput
-// Dependencies: [109, 32, 19, 7323, 18188, 21, 5242, 575, 1659, 18211, 1113, 5762, 15527, 7337, 504, 5892, 6969, 5408, 2]
+// Dependencies: [109, 32, 19, 7324, 18226, 21, 5244, 575, 1659, 18249, 1113, 5762, 15549, 7338, 504, 5892, 6970, 5406, 2]
 // Exports: RegisterPasswordInput
 
-// Module 18214 (RegisterPasswordInput)
+// Module 18252 (RegisterPasswordInput)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import usePasswordScore from "usePasswordScore" /* 18211 */;
+import usePasswordScore from "usePasswordScore" /* 18249 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7323 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18188 */;
+import PhoneStore from "PhoneStore" /* 7324 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18226 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -123,7 +123,7 @@ export function RegisterPasswordInput(ref) {
   const ref1 = react.useRef(null);
   const obj2 = { inputRef: ref1, enabled: autoFocus };
   const tmp4 = isPasswordFocused;
-  const tmp6 = isPasswordFocused(15527);
+  const tmp6 = isPasswordFocused(15549);
   if (autoFocus == null) {
     autoFocus = false;
   }
@@ -133,7 +133,7 @@ export function RegisterPasswordInput(ref) {
   dependencyMap = tmp10;
   const tmp11 = closure_9((errors) => errors.errors);
   user = tmp11;
-  const tmp12 = tmp4(7337)("password", tmp11);
+  const tmp12 = tmp4(7338)("password", tmp11);
   const items = [onPasswordChange, tmp11];
   const callback = obj.useCallback((arg0) => {
     if (null != user.password) {
@@ -169,8 +169,8 @@ export function RegisterPasswordInput(ref) {
     closure_2(false);
   }, items4);
   const obj4 = { ref: obj5.mergeRefs(ref, ref1), textContentType: "newPassword", autoComplete: "new-password", onChange: callback, value: password, label: intl.string(onPasswordChange(1113).t["CIGa+7"]), accessibilityHint: intl2.string(onPasswordChange(1113).t.cUVsEG), secureTextEntry: true, revealable: true, returnKeyType, autoCapitalize: "none", onSubmitEditing, onFocus: callback1, onBlur: callback2, errorMessage: tmp12, status: str };
-  const TextInput = onPasswordChange(6969).TextInput;
-  obj5 = onPasswordChange(5408);
+  const TextInput = onPasswordChange(6970).TextInput;
+  obj5 = onPasswordChange(5406);
   intl = onPasswordChange(1113).intl;
   intl2 = onPasswordChange(1113).intl;
   const tmp14 = onPasswordChange;

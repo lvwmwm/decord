@@ -1,10 +1,10 @@
-// Module ID: 12299
-// Function ID: 12300
+// Module ID: 12314
+// Function ID: 12315
 // Name: MobileGoLiveActionSheet
-// Dependencies: [32, 19, 5641, 5822, 5091, 5113, 5145, 1389, 5548, 1071, 5453, 21, 5242, 575, 1361, 5671, 12299, 2125, 1266, 504, 12300, 12304, 7666, 7693, 1659, 12007, 5602, 7340, 1113, 2621, 12305, 12307, 6710, 5762, 5957, 10071, 7652, 6995, 7624, 6947, 6945, 9988, 1091, 6948, 11137, 10027, 10072, 7711, 5776, 12298, 2]
+// Dependencies: [32, 19, 5641, 5822, 5093, 5115, 5147, 1389, 5546, 1071, 5451, 21, 5244, 575, 1361, 5671, 12314, 2125, 1266, 504, 12315, 12319, 7667, 7694, 1659, 12023, 5602, 7341, 1113, 2621, 12320, 12322, 6711, 5762, 5957, 10078, 7653, 6996, 7625, 6948, 6946, 9995, 1091, 6949, 11150, 10034, 10079, 7712, 5776, 12313, 2]
 // Exports: showMobileGoLiveActionSheet
 
-// Module 12299 (MobileGoLiveActionSheet)
+// Module 12314 (MobileGoLiveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -12,28 +12,28 @@ import intl8 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import _modDef2621 from "module_2621" /* 2621 */;
-import Constants2 from "Constants" /* 5453 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5548 */;
+import Constants2 from "Constants" /* 5451 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5546 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import NativeViewDefault from "NativeView" /* 6710 */;
-import TableRadioRow2 from "TableRadioRow" /* 6948 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7340 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9988 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10071 */;
-import StreamActionCreators from "StreamActionCreators" /* 12007 */;
-import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 12300 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 12305 */;
-import ImageSparkleIcon from "ImageSparkleIcon" /* 12307 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
+import TableRadioRow2 from "TableRadioRow" /* 6949 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7341 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9995 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10078 */;
+import StreamActionCreators from "StreamActionCreators" /* 12023 */;
+import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 12315 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12320 */;
+import ImageSparkleIcon from "ImageSparkleIcon" /* 12322 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils_mod from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 
@@ -398,6 +398,6 @@ export function showMobileGoLiveActionSheet(location_stack) {
   const obj = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.MOBILE_GO_LIVE_ACTION_SHEET, impressionProperties: obj2 };
   ActionSheetActionCreatorsDefault;
   obj2 = { location_stack };
-  const tmp2 = asyncRequire(12299, dependencyMap.paths);
+  const tmp2 = asyncRequire(12314, dependencyMap.paths);
   openLazy(tmp2, MobileGoLiveActionSheet_str, obj);
 }

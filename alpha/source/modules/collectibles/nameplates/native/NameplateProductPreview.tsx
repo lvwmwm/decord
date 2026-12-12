@@ -1,22 +1,22 @@
-// Module ID: 14830
-// Function ID: 14831
+// Module ID: 14849
+// Function ID: 14850
 // Name: NameplateProductPreview
-// Dependencies: [19, 17, 5243, 21, 5242, 575, 8722, 2115, 1113, 5762, 5789, 8729, 8897, 8717, 504, 5297, 6547, 10462, 10463, 1188, 10670, 6856, 2]
+// Dependencies: [19, 17, 5245, 21, 5244, 575, 8727, 2115, 1113, 5762, 5789, 8734, 8902, 8722, 504, 5299, 6547, 10470, 10471, 1188, 10678, 6857, 2]
 // Exports: default
 
-// Module 14830 (NameplateProductPreview)
+// Module 14849 (NameplateProductPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import utils from "utils" /* 2115 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import TableRow2 from "TableRow" /* 6856 */;
-import useShopProductItems from "useShopProductItems" /* 8722 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import useShopProductItems from "useShopProductItems" /* 8727 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ function NameplateUser(arg0) {
   }
   const items1 = [currentUser, tmp5Result, stateFromStores];
   const icon = react.useMemo(() => {
-    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: null, "aria-hidden": "\u{1F949}" };
+    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: null, "aria-hidden": "cs" };
     const Avatar = native.Avatar;
     return metroRequire(Avatar, obj);
   }, items1);

@@ -1,23 +1,23 @@
-// Module ID: 15423
-// Function ID: 15424
+// Module ID: 15445
+// Function ID: 15446
 // Name: GameOrganizationInviteActionSheet
-// Dependencies: [19, 17, 5113, 11567, 21, 5242, 575, 10729, 15424, 15425, 504, 5769, 1266, 15419, 15422, 1113, 2685, 7708, 5761, 5762, 7420, 15426, 15427, 2]
+// Dependencies: [19, 17, 5115, 11582, 21, 5244, 575, 10737, 15446, 15447, 504, 5769, 1266, 15441, 15444, 1113, 2685, 7709, 5761, 5762, 7421, 15448, 15449, 2]
 // Exports: default
 
-// Module 15423 (GameOrganizationInviteActionSheet)
+// Module 15445 (GameOrganizationInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2685 from "module_2685" /* 2685 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10729 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11567 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15422 */;
-import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15424 */;
-import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15425 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10737 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11582 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15444 */;
+import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15446 */;
+import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15447 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -97,7 +97,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     gameOrganizationId = stateFromStores.gameOrganizationId;
   }
   tmp8(obj2);
-  const tmp6Result = guildId(15419);
+  const tmp6Result = guildId(15441);
   const data = tmp6Result.useLinkedGameOrganization(guildId).data;
   const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
@@ -110,7 +110,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     formatToPlainStringResult = intl.formatToPlainString(tmp2(2685).BBk7Qw, obj5);
   }
   const obj6 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: intl3.string(guildId(1113).t.cpT0Cq), header: closure_7(Stack, obj7), children: tmp14Result2 };
-  const ActionSheet = tmp6(7708).ActionSheet;
+  const ActionSheet = tmp6(7709).ActionSheet;
   intl3 = tmp6(1113).intl;
   obj7 = { spacing: nativeDefault.space.PX_16, style: tmp.header, children: items2 };
   Stack = tmp6(5761).Stack;
@@ -126,7 +126,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   const obj11 = { spacing: nativeDefault.space.PX_8, children: items3 };
   const Stack3 = tmp6(5761).Stack;
   const obj12 = { size: "md", round: true, onChange: search, placeholder: intl5.formatToPlainString(_modDef2685.cRK6SQ, { displayNoun: tmp12 }) };
-  const SearchBar = tmp6(7420).SearchBar;
+  const SearchBar = tmp6(7421).SearchBar;
   intl5 = tmp6(1113).intl;
   items3 = [closure_6(SearchBar, obj12), ];
   let tmp14Result = null;
@@ -146,10 +146,10 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     tmp14Result2 = tmp14(Loading, {});
   } else if (hasNoFriends) {
     const obj15 = { displayNoun: tmp12 };
-    tmp14Result2 = tmp14(tmp2(15426), obj15);
+    tmp14Result2 = tmp14(tmp2(15448), obj15);
   } else {
     const obj16 = { users, getSendState, onInvite: handleInvite };
-    tmp14Result2 = tmp14(tmp2(15427), obj16);
+    tmp14Result2 = tmp14(tmp2(15449), obj16);
   }
   return closure_6(ActionSheet, obj6);
 };

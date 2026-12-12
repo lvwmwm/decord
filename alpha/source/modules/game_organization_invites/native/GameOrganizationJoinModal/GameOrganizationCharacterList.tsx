@@ -1,22 +1,22 @@
-// Module ID: 12348
-// Function ID: 12349
+// Module ID: 12363
+// Function ID: 12364
 // Name: GameOrganizationCharacterList
-// Dependencies: [19, 17, 21, 5242, 575, 5761, 6973, 5762, 5753, 5303, 1113, 2685, 6858, 12194, 6947, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5761, 6974, 5762, 5753, 5305, 1113, 2685, 6859, 12210, 6948, 2]
 // Exports: default
 
-// Module 12348 (GameOrganizationCharacterList)
+// Module 12363 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
 import _modDef2685 from "module_2685" /* 2685 */;
-import react_native from "react-native" /* 5303 */;
+import react_native from "react-native" /* 5305 */;
 import useToken from "useToken" /* 5753 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6973 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12194 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 6974 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12210 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -87,7 +87,7 @@ let closure_9 = react.memo(function CharacterCard(character) {
     formatToPlainStringResult = intl.formatToPlainString(tmp4(2685).VNY3C1, obj3);
   }
   let fn;
-  const Card = tmp2(6858).Card;
+  const Card = tmp2(6859).Card;
   if (eligible) {
     fn = () => closure_1_1(character.id);
   }
@@ -170,7 +170,7 @@ export default function GameOrganizationCharacterList(characters) {
   let obj = { spacing: nativeDefault.space.PX_12, children: items1 };
   const Stack = characters(5761).Stack;
   const obj2 = { style: tmp.title, title: intl.formatToPlainString(_modDef2685["Xm+emB"], { displayNoun }) };
-  const TableRowGroupTitle = characters(6947).TableRowGroupTitle;
+  const TableRowGroupTitle = characters(6948).TableRowGroupTitle;
   intl = characters(1113).intl;
   items1 = [closure_5(TableRowGroupTitle, obj2), , ];
   const obj3 = {

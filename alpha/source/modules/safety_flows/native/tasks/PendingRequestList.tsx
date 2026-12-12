@@ -1,22 +1,22 @@
-// Module ID: 21031
-// Function ID: 21032
+// Module ID: 21077
+// Function ID: 21078
 // Name: PendingRequestList
-// Dependencies: [19, 17, 1389, 21, 5242, 575, 1188, 504, 21029, 21032, 1416, 5762, 1113, 3247, 6865, 2881, 8818, 16972, 16921, 5953, 5761, 21033, 12876, 16926, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 1188, 504, 21075, 21078, 1416, 5762, 1113, 3247, 6866, 2881, 8823, 17003, 16950, 5953, 5761, 21079, 12891, 16955, 2]
 // Exports: default
 
-// Module 21031 (PendingRequestList)
+// Module 21077 (PendingRequestList)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import _modDef3247 from "module_3247" /* 3247 */;
-import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16921 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16972 */;
+import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16950 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17003 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -99,11 +99,11 @@ class PendingRequestRow {
     if (avatar == null) {
       avatar = request.parent_avatar;
     }
-    const tmp2Result = request(21029);
+    const tmp2Result = request(21075);
     const pendingRequestResolution = tmp2Result.usePendingRequestResolution(request.parent_id);
     ({ isConnected, isResolved } = pendingRequestResolution);
     const obj2 = { style: tmp.row, children: items1 };
-    const tmp2Result2 = request(21032);
+    const tmp2Result2 = request(21078);
     const result = tmp2Result2.formatPendingRequestSentText(request.created_at);
     const obj3 = { avatarStyle: tmp.avatar, source: obj6.getUserAvatarSource(obj4), disablePlaceholder: true };
     const Avatar = tmp2(1188).Avatar;
@@ -141,7 +141,7 @@ class PendingRequestRow {
           style: items3,
           children: tmp13Result6
         };
-        const PressableOpacity = tmp2(6865).PressableOpacity;
+        const PressableOpacity = tmp2(6866).PressableOpacity;
         intl = tmp2(1113).intl;
         items3 = [, ];
         obj11 = { name: request.parent_username };
@@ -151,7 +151,7 @@ class PendingRequestRow {
           tmp13Result6 = tmp13(closure_4, obj12);
         } else {
           const obj13 = { size: "sm", color: nativeDefault.colors.WHITE };
-          const CheckmarkLargeBoldIcon = tmp2(8818).CheckmarkLargeBoldIcon;
+          const CheckmarkLargeBoldIcon = tmp2(8823).CheckmarkLargeBoldIcon;
           tmp13Result6 = tmp13(CheckmarkLargeBoldIcon, obj13);
         }
         tmp13Result7 = tmp13(PressableOpacity, obj10);
@@ -167,7 +167,7 @@ class PendingRequestRow {
         style: items5,
         children: tmp13Result8
       };
-      const PressableOpacity2 = tmp2(6865).PressableOpacity;
+      const PressableOpacity2 = tmp2(6866).PressableOpacity;
       intl2 = tmp2(1113).intl;
       items5 = [, ];
       obj15 = { name: request.parent_username };
@@ -341,14 +341,14 @@ export default function PendingRequestList(arg0) {
   items3[1] = tmp7(c5, obj11);
   const obj14 = { style: tmp.actions, children: items6 };
   const obj15 = { accessibilityRole: "button", accessibilityLabel: intl4.string(require("intl").t.Ej3B3Y), onPress: onShare, style: items5, children: c7(require("ShareIcon").ShareIcon, obj16) };
-  const PressableOpacity = tmp5(6865).PressableOpacity;
+  const PressableOpacity = tmp5(6866).PressableOpacity;
   intl4 = tmp5(1113).intl;
   items5 = [, ];
   ({ actionButton: arr6[0], inviteShareButton: arr6[1] } = tmp);
   obj16 = { size: "sm", color: tmp.declineIcon.color };
   items6 = [c7(PressableOpacity, obj15), ];
   const obj17 = { accessibilityRole: "button", accessibilityLabel: intl5.string(_modDef3247.z9gkwZ), onPress: onInviteAnotherGuardian, style: items7, children: c7(require("QrCodeIcon").QrCodeIcon, obj18) };
-  const PressableOpacity2 = tmp5(6865).PressableOpacity;
+  const PressableOpacity2 = tmp5(6866).PressableOpacity;
   intl5 = tmp5(1113).intl;
   items7 = [, ];
   ({ actionButton: arr8[0], inviteQrButton: arr8[1] } = tmp);

@@ -1,17 +1,17 @@
-// Module ID: 12003
-// Function ID: 12004
+// Module ID: 12019
+// Function ID: 12020
 // Name: NsfwGateGuildAlert
-// Dependencies: [19, 5154, 1389, 7729, 1071, 21, 1258, 7730, 5688, 1113, 5950, 2195, 5684, 2]
+// Dependencies: [19, 5156, 1389, 7730, 1071, 21, 1258, 7731, 5688, 1113, 5950, 2195, 5684, 2]
 // Exports: showNsfwGateGuildAlert
 
-// Module 12003 (NsfwGateGuildAlert)
+// Module 12019 (NsfwGateGuildAlert)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
-import Constants2 from "Constants" /* 7729 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7730 */;
+import Constants2 from "Constants" /* 7730 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7731 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

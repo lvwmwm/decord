@@ -1,23 +1,23 @@
-// Module ID: 15515
-// Function ID: 15516
+// Module ID: 15537
+// Function ID: 15538
 // Name: ContextMenuPopout
-// Dependencies: [32, 19, 17, 21, 5242, 575, 10046, 5302, 7352, 1500, 1381, 6705, 6704, 5788, 1659, 5773, 1712, 10047, 7023, 5756, 5762, 15513, 5745, 5746, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 10053, 5304, 7353, 1500, 1381, 6706, 6705, 5788, 1659, 5773, 1712, 10054, 7024, 5756, 5762, 15535, 5745, 5746, 1113, 2]
 // Exports: ContextMenuPopout
 
-// Module 15515 (ContextMenuPopout)
+// Module 15537 (ContextMenuPopout)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import native from "native" /* 5302 */;
+import native from "native" /* 5304 */;
 import spring_spring from "spring/spring" /* 5773 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10046 */;
-import ContextMenuState from "ContextMenuState" /* 10047 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
+import ContextMenuState from "ContextMenuState" /* 10054 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj1;
@@ -419,7 +419,7 @@ export function ContextMenuPopout(cleanUp) {
     update.__closure = items1;
     update.__workletHash = 13202368878205;
     update.__initData = tmp4;
-    const Gesture = tmp(7023).Gesture;
+    const Gesture = tmp(7024).Gesture;
     const PanResult = Gesture.Pan();
     const enabledResult = PanResult.enabled(!first);
     const onStartResult = enabledResult.onStart(update);

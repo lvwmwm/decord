@@ -1,18 +1,18 @@
-// Module ID: 7681
-// Function ID: 7682
+// Module ID: 7682
+// Function ID: 7683
 // Name: ConnectionCardView
-// Dependencies: [19, 17, 21, 5242, 575, 5762, 1113, 7682, 5776, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 7683, 5776, 2]
 // Exports: default
 
-// Module 7681 (ConnectionCardView)
+// Module 7682 (ConnectionCardView)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7682 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2;

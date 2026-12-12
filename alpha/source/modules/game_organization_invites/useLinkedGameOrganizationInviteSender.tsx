@@ -1,16 +1,16 @@
-// Module ID: 15425
-// Function ID: 15426
+// Module ID: 15447
+// Function ID: 15448
 // Name: useLinkedGameOrganizationInviteSender
-// Dependencies: [19, 10783, 5113, 504, 12193, 12205, 12208, 2]
+// Dependencies: [19, 10791, 5115, 504, 12209, 12221, 12224, 2]
 // Exports: default
 
-// Module 15425 (useLinkedGameOrganizationInviteSender)
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10783 */;
-import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12193 */;
-import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12205 */;
-import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12208 */;
+// Module 15447 (useLinkedGameOrganizationInviteSender)
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10791 */;
+import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12209 */;
+import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12221 */;
+import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12224 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

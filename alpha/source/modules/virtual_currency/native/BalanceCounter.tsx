@@ -1,13 +1,13 @@
-// Module ID: 10450
-// Function ID: 10451
+// Module ID: 10458
+// Function ID: 10459
 // Name: BalanceCounter
-// Dependencies: [32, 19, 21, 1659, 5256, 5773, 1712, 10451, 5762, 2]
+// Dependencies: [32, 19, 21, 1659, 5258, 5773, 1712, 10459, 5762, 2]
 
-// Module 10450 (BalanceCounter)
+// Module 10458 (BalanceCounter)
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import react2 from "react" /* 5256 */;
+import react2 from "react" /* 5258 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

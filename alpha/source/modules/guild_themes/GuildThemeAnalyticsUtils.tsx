@@ -1,11 +1,11 @@
-// Module ID: 19662
-// Function ID: 19663
+// Module ID: 19709
+// Function ID: 19710
 // Name: GuildThemeAnalyticsUtils
-// Dependencies: [5113, 2]
+// Dependencies: [5115, 2]
 // Exports: collectGuildThemeAnalyticsMetadata
 
-// Module 19662 (GuildThemeAnalyticsUtils)
-import GuildStore from "GuildStore" /* 5113 */;
+// Module 19709 (GuildThemeAnalyticsUtils)
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_themes/GuildThemeAnalyticsUtils.tsx");

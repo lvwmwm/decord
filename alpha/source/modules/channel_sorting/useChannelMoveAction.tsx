@@ -1,20 +1,20 @@
-// Module ID: 13873
-// Function ID: 13874
+// Module ID: 13889
+// Function ID: 13890
 // Name: useChannelMoveAction
-// Dependencies: [7612, 5113, 5174, 5184, 5274, 6100, 1389, 13874, 1071, 504, 5116, 13875, 13877, 13876, 5858, 1113, 2]
+// Dependencies: [7613, 5115, 5176, 5186, 5276, 6100, 1389, 13890, 1071, 504, 5118, 13891, 13893, 13892, 5858, 1113, 2]
 // Exports: default
 
-// Module 13873 (useChannelMoveAction)
+// Module 13889 (useChannelMoveAction)
 import Constants from "Constants" /* 1071 */;
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13875 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7612 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13891 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
-import getChannelListRecord from "getChannelListRecord" /* 13874 */;
+import getChannelListRecord from "getChannelListRecord" /* 13890 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,6 @@ const result = size.fileFinishedImporting("modules/channel_sorting/useChannelMov
 
 export default function useChannelMoveAction(getGuildId) {
   let categories;
-  let found;
   let guild;
   let intl;
   let listChannel;
@@ -66,21 +65,16 @@ export default function useChannelMoveAction(getGuildId) {
   ({ categories, listChannel, guild } = stateFromStoresObject);
   const isBlocked = stateFromStoresObject.isBlocked;
   let isCategoryResult = listChannel.isCategory();
-  const tmpResult4 = tmp(13877);
+  const tmpResult4 = tmp(13893);
   const categoryKey = tmpResult4.getCategoryKey(listChannel.parent_id, categories);
+  const tmpResult5 = tmp(13893);
+  const reorderSiblings = tmpResult5.getReorderSiblings(listChannel, categories);
+  let tmp12 = null;
   const tmp7 = GuildStore;
   const tmp8 = PermissionStore;
-  if (listChannel.isCategory()) {
-    let _categories = categories._categories;
-    found = _categories.filter((channel) => channel.channel.id !== NULL_STRING_CHANNEL_ID);
-  } else {
-    const tmpResult5 = tmp(13877);
-    found = tmpResult5.getSectionSiblings(listChannel, categories);
-  }
-  let tmp12 = null;
-  if (found.length > 1) {
-    tmp12 = { first: found[0], last: found[found.length - 1] };
-    const obj3 = { first: found[0], last: found[found.length - 1] };
+  if (reorderSiblings.length > 1) {
+    tmp12 = { first: reorderSiblings[0], last: reorderSiblings[reorderSiblings.length - 1] };
+    const obj3 = { first: reorderSiblings[0], last: reorderSiblings[reorderSiblings.length - 1] };
   }
   const items3 = [tmp6, tmp7, tmp8, UserStore, RelationshipStore];
   const items4 = [categories, isCategoryResult, categoryKey, isFavoritesGuildIdResult, guild];

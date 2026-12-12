@@ -1,15 +1,15 @@
-// Module ID: 17397
-// Function ID: 17398
+// Module ID: 17435
+// Function ID: 17436
 // Name: AutomaticGainControlSetting
-// Dependencies: [2137, 8480, 504, 1113, 11869, 14471, 2]
+// Dependencies: [2137, 8485, 504, 1113, 11882, 14488, 2]
 
-// Module 17397 (AutomaticGainControlSetting)
+// Module 17435 (AutomaticGainControlSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14471 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14488 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

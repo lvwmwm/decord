@@ -1,13 +1,13 @@
-// Module ID: 18566
-// Function ID: 18567
+// Module ID: 18606
+// Function ID: 18607
 // Name: useCoverColor
-// Dependencies: [5, 32, 19, 5249, 1457, 671, 1497, 2]
+// Dependencies: [5, 32, 19, 5251, 1457, 671, 1497, 2]
 // Exports: coverArtColor, default
 
-// Module 18566 (useCoverColor)
+// Module 18606 (useCoverColor)
 import _modDef671 from "module_671" /* 671 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -81,7 +81,7 @@ function fetchCoverColor(arg0, uri) {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -206,7 +206,7 @@ export default function useCoverColor(arg0, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -243,7 +243,7 @@ export default function useCoverColor(arg0, arg1) {
                 c2(obj);
               }
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp16) {
             c3 = 3;

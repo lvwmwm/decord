@@ -1,21 +1,21 @@
-// Module ID: 17898
-// Function ID: 17899
+// Module ID: 17936
+// Function ID: 17937
 // Name: DevToolsAccountLinkingScreen
-// Dependencies: [32, 19, 17, 2171, 7608, 5113, 5274, 21, 5242, 575, 504, 7674, 1634, 7672, 7669, 6947, 6856, 5762, 6969, 5776, 5958, 2]
+// Dependencies: [32, 19, 17, 2171, 7609, 5115, 5276, 21, 5244, 575, 504, 7675, 1634, 7673, 7670, 6948, 6857, 5762, 6970, 5776, 5958, 2]
 // Exports: default
 
-// Module 17898 (DevToolsAccountLinkingScreen)
+// Module 17936 (DevToolsAccountLinkingScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7609 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -30,8 +30,8 @@ let size;
 let tmp2;
 let unpackModuleId;
 const FastImageDefault = tmp2(5958);
-const useStartAuthorizeDefault = tmp2(7669);
-const useGetOrFetchApplicationsDefault = tmp2(7672);
+const useStartAuthorizeDefault = tmp2(7670);
+const useGetOrFetchApplicationsDefault = tmp2(7673);
 ({ ScrollView: hasOwnProperty, View: metroRequire } = react_native);
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
 let createStyles = createStyles_mod;
@@ -86,7 +86,7 @@ export default function DevToolsAccountLinkingScreen() {
   }
   const arr4 = useGetOrFetchApplicationsDefault(gameApplicationIds);
   let found = arr4.filter((item) => null != item);
-  const tmp8Result = value(7672);
+  const tmp8Result = value(7673);
   getOrFetchApplication = tmp8Result.useGetOrFetchApplication(value);
   const items2 = [ApplicationStore];
   const tmp8Result3 = value(504);
@@ -146,7 +146,7 @@ export default function DevToolsAccountLinkingScreen() {
   items5 = [tmp.scrollContainer, { paddingBottom: tmp4.bottom + nativeDefault.space.PX_16 }];
   let name;
   ({ paddingBottom: tmp4.bottom + nativeDefault.space.PX_16 });
-  const TableRowGroup = tmp8(6947).TableRowGroup;
+  const TableRowGroup = tmp8(6948).TableRowGroup;
   const tmp17 = connectionApp;
   if (stateFromStores != null) {
     name = stateFromStores.name;
@@ -177,18 +177,18 @@ export default function DevToolsAccountLinkingScreen() {
         return closure_1_11(TableRow, obj, name.id);
       });
     } else {
-      mapped1 = tmp18(tmp8(6856).TableRow, { label: "No official games" });
+      mapped1 = tmp18(tmp8(6857).TableRow, { label: "No official games" });
     }
     tmp18Result = mapped1;
   } else {
-    tmp18Result = tmp18(tmp8(6856).TableRow, { label: "No guild selected" });
+    tmp18Result = tmp18(tmp8(6857).TableRow, { label: "No guild selected" });
   }
   items6 = [closure_11(TableRowGroup, obj6), , , , ];
-  const TableRowGroup2 = tmp8(6947).TableRowGroup;
-  const obj7 = { label: closure_11(value(6969).TextInput, { label: "Application ID", value, onChange: tmp5[1] }) };
-  let TableRow = tmp8(6856).TableRow;
+  const TableRowGroup2 = tmp8(6948).TableRowGroup;
+  const obj7 = { label: closure_11(value(6970).TextInput, { label: "Application ID", value, onChange: tmp5[1] }) };
+  let TableRow = tmp8(6857).TableRow;
   const items7 = [closure_11(TableRow, obj7), , ];
-  const TableRow2 = tmp8(6856).TableRow;
+  const TableRow2 = tmp8(6857).TableRow;
   if (null != getOrFetchApplication) {
     str = getOrFetchApplication.name;
   }
@@ -196,11 +196,11 @@ export default function DevToolsAccountLinkingScreen() {
   const obj9 = { label: "Name: " + str };
   items7[1] = closure_11(TableRow2, obj9);
   const obj10 = { label: "Linked Games: " + str2 };
-  const TableRow3 = tmp8(6856).TableRow;
+  const TableRow3 = tmp8(6857).TableRow;
   items7[2] = closure_11(TableRow3, obj10);
   items6[1] = closure_12(TableRowGroup2, obj8);
-  const TableRowGroup3 = tmp8(6947).TableRowGroup;
-  const TableRow4 = tmp8(6856).TableRow;
+  const TableRowGroup3 = tmp8(6948).TableRowGroup;
+  const TableRow4 = tmp8(6857).TableRow;
   let str4 = "text-feedback-critical";
   const Text = tmp8(5762).Text;
   if (debug.hasConnectionEntrypointUrl) {
@@ -214,7 +214,7 @@ export default function DevToolsAccountLinkingScreen() {
   const items8 = [, ];
   const obj12 = { label: "Connection Entrypoint URL", trailing: closure_11(Text, obj11) };
   items8[0] = closure_11(TableRow4, obj12);
-  const TableRow5 = tmp8(6856).TableRow;
+  const TableRow5 = tmp8(6857).TableRow;
   let str6 = "text-muted";
   const Text2 = tmp8(5762).Text;
   if (hasAlreadyLinked) {
@@ -251,7 +251,7 @@ export default function DevToolsAccountLinkingScreen() {
   let tmp16Result = null != prop;
   if (tmp16Result) {
     let tmp18Result2 = null != connectionApp.applicationAccountLinkBenefitConfig.reward_image;
-    const TableRowGroup4 = tmp8(6947).TableRowGroup;
+    const TableRowGroup4 = tmp8(6948).TableRowGroup;
     if (tmp18Result2) {
       const obj19 = { style: obj20, children: closure_11(FastImageDefault, obj21) };
       obj21 = { source: obj22, style: tmp.rewardImage };
@@ -261,7 +261,7 @@ export default function DevToolsAccountLinkingScreen() {
     }
     const items10 = [tmp18Result2, ];
     let str8 = connectionApp.applicationAccountLinkBenefitConfig.reward_name;
-    const TableRow6 = tmp8(6856).TableRow;
+    const TableRow6 = tmp8(6857).TableRow;
     if (str8 == null) {
       str8 = "Unnamed Reward";
     }

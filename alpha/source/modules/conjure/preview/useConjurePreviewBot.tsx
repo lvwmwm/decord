@@ -1,18 +1,18 @@
-// Module ID: 19038
-// Function ID: 19039
+// Module ID: 19079
+// Function ID: 19080
 // Name: useConjurePreviewBot
-// Dependencies: [32, 5, 19, 7858, 5425, 7815, 10839, 15185, 5426, 504, 2]
+// Dependencies: [32, 5, 19, 7863, 5423, 7817, 10846, 15205, 5424, 504, 2]
 // Exports: default, retryConjurePreviewBot
 
-// Module 19038 (useConjurePreviewBot)
-import conjureBotPermissions from "conjureBotPermissions" /* 7815 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10839 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15185 */;
+// Module 19079 (useConjurePreviewBot)
+import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10846 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15205 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap, integrationStatus;
@@ -33,7 +33,7 @@ let obj = function _retryConjurePreviewBot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -125,7 +125,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   }
   let usesPreviewAppResult = "guild" === install_scope && null != id.guild_id;
   if (usesPreviewAppResult) {
-    obj = id(5426);
+    obj = id(5424);
     usesPreviewAppResult = obj.usesPreviewApp(id);
   }
   if (usesPreviewAppResult) {
@@ -150,7 +150,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    const obj2 = id(7815);
+    const obj2 = id(7817);
     usesPreviewAppResult = obj2.approvesConjureProjectPermissions(approvable_bot_permissions);
   }
   const items = [ConjureConnectionStore];

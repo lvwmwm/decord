@@ -1,21 +1,21 @@
-// Module ID: 9755
-// Function ID: 9756
+// Module ID: 9761
+// Function ID: 9762
 // Name: modules/Messages
-// Dependencies: [5, 32, 5816, 5091, 9756, 3, 6560, 5120, 9762, 9765, 5121, 11, 2]
+// Dependencies: [5, 32, 5816, 5093, 9762, 3, 6560, 5122, 9768, 9771, 5123, 11, 2]
 // Exports: isLikelyNotDelta
 
-// Module 9755 (modules/Messages)
+// Module 9761 (modules/Messages)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
-import _mod5121 from "module_5121" /* 5121 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
+import _mod5123 from "module_5123" /* 5123 */;
 import requireSortedDescending from "requireSortedDescending" /* 6560 */;
-import isReadableChannel from "isReadableChannel" /* 9762 */;
-import KvMessage2 from "KvMessage" /* 9765 */;
+import isReadableChannel from "isReadableChannel" /* 9768 */;
+import KvMessage2 from "KvMessage" /* 9771 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SaveableChannelsStore from "SaveableChannelsStore" /* 9756 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SaveableChannelsStore from "SaveableChannelsStore" /* 9762 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, importDefault;
@@ -140,7 +140,7 @@ class Messages {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -200,7 +200,7 @@ class Messages {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -351,7 +351,7 @@ class Messages {
     const put = messagesTransactionResult.put;
     const KvMessage = KvMessage2.KvMessage;
     const fromMessageResult = KvMessage.fromMessage(guildId, channel_id, item10009, result);
-    put(guildId, channel_id, fromMessageResult, _mod5121.ConflictOptions.Skip);
+    put(guildId, channel_id, fromMessageResult, _mod5123.ConflictOptions.Skip);
   }
   upsertOne(guildId, channelId, message, database) {
     const obj = DatabaseDaosDefault;
@@ -360,7 +360,7 @@ class Messages {
     const put = messagesTransactionResult.put;
     const KvMessage = KvMessage2.KvMessage;
     const fromMessageResult = KvMessage.fromMessage(guildId, channelId, message, result);
-    put(guildId, channelId, fromMessageResult, _mod5121.ConflictOptions.Replace);
+    put(guildId, channelId, fromMessageResult, _mod5123.ConflictOptions.Replace);
     messagesTransactionResult.trimChannel(guildId, channelId, SaveableChannelsStore.saveLimit(channelId));
   }
   upsertMany(guild_id, channelId, messages, database) {
@@ -416,7 +416,7 @@ class Messages {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -468,7 +468,7 @@ class Messages {
             }
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp13) {
           c3 = 3;
           throw tmp13;

@@ -1,13 +1,13 @@
-// Module ID: 5378
-// Function ID: 5379
+// Module ID: 5380
+// Function ID: 5381
 // Name: CheckpointFriendsRive
-// Dependencies: [109, 19, 21, 5310, 5379, 5363, 2]
+// Dependencies: [109, 19, 21, 5312, 5381, 5365, 2]
 // Exports: CheckpointFriendsRive
 
-// Module 5378 (CheckpointFriendsRive)
+// Module 5380 (CheckpointFriendsRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5310 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5363 */;
+import BaseRive2 from "BaseRive" /* 5312 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5365 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

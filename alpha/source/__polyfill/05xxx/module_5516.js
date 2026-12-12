@@ -5,14 +5,14 @@
 // Module 5516
 import _mod539 from "module_539" /* 539 */;
 import baseUnary from "baseUnary" /* 540 */;
-import baseIsSet from "baseIsSet" /* 5517 */;
+import baseIsMap from "baseIsMap" /* 5517 */;
 
 let _module;
-const tmp = _mod539 && _mod539.isSet;
+const tmp = _mod539 && _mod539.isMap;
 if (tmp) {
   _module = baseUnary(tmp);
 } else {
-  _module = baseIsSet;
+  _module = baseIsMap;
 }
 
 export default _module;

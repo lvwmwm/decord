@@ -1,25 +1,25 @@
-// Module ID: 18753
-// Function ID: 18754
+// Module ID: 18793
+// Function ID: 18794
 // Name: useVoicePanelVideoToggle
-// Dependencies: [19, 9938, 5091, 5113, 2137, 5174, 5453, 21, 504, 5847, 14716, 5684, 14719, 1113, 18754, 9300, 9961, 2]
+// Dependencies: [19, 9945, 5093, 5115, 2137, 5176, 5451, 21, 504, 5847, 14733, 5684, 14736, 1113, 18794, 9305, 9968, 2]
 // Exports: default
 
-// Module 18753 (useVoicePanelVideoToggle)
+// Module 18793 (useVoicePanelVideoToggle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import Constants from "Constants" /* 5453 */;
+import Constants from "Constants" /* 5451 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import StreamPermissionUtils from "StreamPermissionUtils" /* 5847 */;
-import CallsUtils from "CallsUtils" /* 9300 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9961 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14719 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18754 */;
+import CallsUtils from "CallsUtils" /* 9305 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9968 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14736 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18794 */;
 import react from "react" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9938 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9945 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

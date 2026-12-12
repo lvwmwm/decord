@@ -1,22 +1,22 @@
-// Module ID: 18512
-// Function ID: 18513
+// Module ID: 18552
+// Function ID: 18553
 // Name: ChannelsEmpty
-// Dependencies: [19, 17, 5174, 1071, 21, 5242, 5762, 575, 563, 9246, 9203, 17210, 8249, 1188, 18513, 1113, 5958, 18514, 5777, 2]
+// Dependencies: [19, 17, 5176, 1071, 21, 5244, 5762, 575, 563, 9251, 9208, 17241, 8254, 1188, 18553, 1113, 5958, 18554, 5777, 2]
 
-// Module 18512 (ChannelsEmpty)
+// Module 18552 (ChannelsEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9203 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18513 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18514 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9208 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18553 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18554 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -72,13 +72,13 @@ const memoResult = react.memo(function ChannelsEmpty(guild) {
   }, items3);
   const obj3 = { style: items4, children: items5 };
   items4 = [tmp.wrapper, ];
-  const obj2 = guild(17210);
+  const obj2 = guild(17241);
   items4[1] = { paddingBottom: obj2.useYouBarTotalHeight(16) };
   ({ paddingBottom: obj2.useYouBarTotalHeight(16) });
   if (canCustomizeGuild) {
     const obj5 = { style: tmp.personalizeButtonWrapper, children: closure_7(RowButton, obj6) };
     obj6 = { icon: closure_7(Icon, obj7), label: intl.string(guild(1113).t["Yhi9/N"]), onPress: callback };
-    RowButton = tmp2(8249).RowButton;
+    RowButton = tmp2(8254).RowButton;
     obj7 = { source: AssetRegistryDefault, disableColor: true };
     Icon = tmp2(1188).Icon;
     intl = tmp2(1113).intl;

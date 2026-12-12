@@ -1,16 +1,16 @@
-// Module ID: 6741
-// Function ID: 6742
+// Module ID: 6742
+// Function ID: 6743
 // Name: getSoundmojiASTFromString
-// Dependencies: [5450, 6168, 1071, 6742, 6743, 6745, 6748, 1416, 2]
+// Dependencies: [5448, 6168, 1071, 6743, 6744, 6746, 6749, 1416, 2]
 // Exports: default, getSoundmojiFromMessage
 
-// Module 6741 (getSoundmojiASTFromString)
+// Module 6742 (getSoundmojiASTFromString)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6742 */;
-import isSoundValidDefault from "isSoundValid" /* 6743 */;
-import getSoundStringDefault from "getSoundString" /* 6748 */;
-import SoundboardStore from "SoundboardStore" /* 5450 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6743 */;
+import isSoundValidDefault from "isSoundValid" /* 6744 */;
+import getSoundStringDefault from "getSoundString" /* 6749 */;
+import SoundboardStore from "SoundboardStore" /* 5448 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export default function getSoundmojiASTFromString(soundId, guildId) {
     const tmp8 = importDefault;
     if (null != messageId) {
       if (null != channelId) {
-        const tmp16 = tmp8(6745)(channelId, messageId, soundId[2], soundboardSounds);
+        const tmp16 = tmp8(6746)(channelId, messageId, soundId[2], soundboardSounds);
         tmp5 = tmp16;
         if (tmp9) {
           tmp5 = tmp16;
@@ -108,7 +108,7 @@ export function getSoundmojiFromMessage(guildId, channelId, messageId, soundId, 
     const tmp8 = importDefault;
     if (null != messageId) {
       if (null != channelId) {
-        const tmp16 = tmp8(6745)(channelId, messageId, soundId, arg4);
+        const tmp16 = tmp8(6746)(channelId, messageId, soundId, arg4);
         if (tmp9) {
           if (null == tmp16) {
             const message = MessageStore.getMessage(channelId, messageId);

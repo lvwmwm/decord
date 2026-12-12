@@ -1,9 +1,9 @@
-// Module ID: 18712
-// Function ID: 18713
+// Module ID: 18752
+// Function ID: 18753
 // Name: YouAccountActionSheet
-// Dependencies: [19, 17, 13406, 1193, 1408, 9737, 5298, 1389, 1071, 1392, 13407, 21, 5242, 575, 5762, 6868, 16106, 16103, 16104, 16105, 5066, 10919, 5671, 1113, 6945, 6948, 9257, 504, 17291, 12953, 5630, 17407, 1241, 18713, 11623, 17409, 5297, 1188, 15349, 18715, 1258, 7693, 13410, 6865, 10918, 6947, 7711, 10892, 18720, 2125, 18710, 8881, 1416, 10627, 5753, 6858, 14802, 7632, 9523, 14809, 5958, 7458, 6886, 7708, 7651, 5761, 18721, 17930, 2]
+// Dependencies: [19, 17, 13422, 1193, 1408, 9743, 5300, 1389, 1071, 1392, 13423, 21, 5244, 575, 5762, 6869, 16134, 16131, 16132, 16133, 5068, 10932, 5671, 1113, 6946, 6949, 9262, 504, 17328, 12968, 5630, 17445, 1241, 18753, 11638, 17447, 5299, 1188, 15371, 18755, 1258, 7694, 13426, 6866, 10931, 6948, 7712, 10905, 18760, 2125, 18750, 8886, 1416, 10635, 5753, 6859, 14821, 7633, 9528, 14828, 5958, 7459, 6887, 7709, 7652, 5761, 18761, 17968, 2]
 
-// Module 18712 (YouAccountActionSheet)
+// Module 18752 (YouAccountActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,45 +12,45 @@ import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5630 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6886 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 6945 */;
-import TableRadioRow5 from "TableRadioRow" /* 6948 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7458 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import ActionSheet2 from "ActionSheet" /* 7708 */;
-import userSettingToActivity from "userSettingToActivity" /* 8881 */;
-import getChannelA11yLabel from "getChannelA11yLabel" /* 9257 */;
-import FocusModeUtils from "FocusModeUtils" /* 10918 */;
-import setUserStatusDefault from "setUserStatus" /* 10919 */;
-import ThemeDarkIcon from "ThemeDarkIcon" /* 11623 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 12953 */;
-import MultiAccountStore2 from "MultiAccountStore" /* 13406 */;
-import Constants2 from "Constants" /* 13407 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13410 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 14802 */;
-import removeCustomStatusDefault from "removeCustomStatus" /* 14809 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17291 */;
-import ThemeLightIcon from "ThemeLightIcon" /* 17407 */;
-import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17409 */;
-import DevToolsContentDefault from "DevToolsContent" /* 17930 */;
-import ThemeGrayIcon from "ThemeGrayIcon" /* 18713 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18715 */;
-import YouSwitchClientsRadioGroupDefault from "YouSwitchClientsRadioGroup" /* 18721 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6887 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 6946 */;
+import TableRadioRow5 from "TableRadioRow" /* 6949 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7459 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import ActionSheet2 from "ActionSheet" /* 7709 */;
+import userSettingToActivity from "userSettingToActivity" /* 8886 */;
+import getChannelA11yLabel from "getChannelA11yLabel" /* 9262 */;
+import FocusModeUtils from "FocusModeUtils" /* 10931 */;
+import setUserStatusDefault from "setUserStatus" /* 10932 */;
+import ThemeDarkIcon from "ThemeDarkIcon" /* 11638 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 12968 */;
+import MultiAccountStore2 from "MultiAccountStore" /* 13422 */;
+import Constants2 from "Constants" /* 13423 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13426 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 14821 */;
+import removeCustomStatusDefault from "removeCustomStatus" /* 14828 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17328 */;
+import ThemeLightIcon from "ThemeLightIcon" /* 17445 */;
+import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17447 */;
+import DevToolsContentDefault from "DevToolsContent" /* 17968 */;
+import ThemeGrayIcon from "ThemeGrayIcon" /* 18753 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18755 */;
+import YouSwitchClientsRadioGroupDefault from "YouSwitchClientsRadioGroup" /* 18761 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9737 */;
-import StreamerModeStore from "StreamerModeStore" /* 5298 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9743 */;
+import StreamerModeStore from "StreamerModeStore" /* 5300 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,11 +72,11 @@ let tmp;
 let tmp2;
 const useToken = tmp2(5753);
 const Stack_Stack = tmp(5761);
-const Card_Card = tmp2(6858);
-const Pressables = tmp2(6865);
-const TableRowGroup2 = tmp2(6947);
-const ReactionIcon = tmp2(9523);
-const useGameMentionsAsPlainText2 = tmp2(10627);
+const Card_Card = tmp2(6859);
+const Pressables = tmp2(6866);
+const TableRowGroup2 = tmp2(6948);
+const ReactionIcon = tmp2(9528);
+const useGameMentionsAsPlainText2 = tmp2(10635);
 function AccountSectionHeading(children) {
   children = children.children;
   const obj = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-subtle", style: closure_21().sectionHeading, children };
@@ -112,9 +112,9 @@ function YouStatusRadioGroup() {
     items[3] = obj7;
     return items;
   }, []);
-  const StatusSetting = setting(5066).StatusSetting;
+  const StatusSetting = setting(5068).StatusSetting;
   setting = StatusSetting.useSetting();
-  const StatusExpiresAtSetting = setting(5066).StatusExpiresAtSetting;
+  const StatusExpiresAtSetting = setting(5068).StatusExpiresAtSetting;
   let closure_1 = StatusExpiresAtSetting.useSetting();
   let items = [setting];
   const callback = react.useCallback((nextStatus) => {
@@ -159,7 +159,7 @@ function YouStatusRadioGroup() {
       return tmp(TableRadioRow, obj, value.value);
     })
   };
-  const TableRadioGroup = setting(6945).TableRadioGroup;
+  const TableRadioGroup = setting(6946).TableRadioGroup;
   let obj2 = { children: items1 };
   items1 = [, ];
   const tmp4 = closure_19(TableRadioGroup, obj);
@@ -224,7 +224,7 @@ function YouAccountRadioGroup() {
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  let obj2 = stateFromStores(15349);
+  let obj2 = stateFromStores(15371);
   const multiAccountUsers = obj2.useMultiAccountUsers().multiAccountUsers;
   let obj3 = stateFromStores(504);
   const items1 = [StreamerModeStore];
@@ -272,7 +272,7 @@ function YouAccountRadioGroup() {
         },
       children: closure_19(Text, obj7)
     };
-    PressableOpacity = tmp2(6865).PressableOpacity;
+    PressableOpacity = tmp2(6866).PressableOpacity;
     obj7 = { variant: "body-sm/semibold", color: "text-brand", children: intl2.string(stateFromStores(1113).t.HxrBOZ) };
     Text = tmp2(5762).Text;
     intl2 = tmp2(1113).intl;
@@ -291,7 +291,7 @@ function YouAccountRadioGroup() {
           return closure_1_19(TableRadioRow, obj, value.value);
         })
     };
-    const TableRadioGroup = tmp2(6945).TableRadioGroup;
+    const TableRadioGroup = tmp2(6946).TableRadioGroup;
     items4[2] = closure_19(TableRadioGroup, obj9);
     return closure_20(View, obj4);
   }
@@ -310,11 +310,11 @@ function FocusModeSetting() {
   const setting = FocusModeExpiresAtSetting.useSetting();
   let tmp7Result = null;
   if (focusModeEnabled) {
-    const TableRowGroup = tmp2(6947).TableRowGroup;
+    const TableRowGroup = tmp2(6948).TableRowGroup;
     let obj2 = {
       accessibilityLabel: intl.string(tmp2(1113).t.wCxBOc),
       accessibilityHint: intl2.string(tmp2(1113).t.wCxBOc),
-      icon: closure_19(tmp2(10892).BellSlashIcon, obj3),
+      icon: closure_19(tmp2(10905).BellSlashIcon, obj3),
       onValueChange(arg0) {
           const tmp = arg0;
           if (tmp) {
@@ -339,7 +339,7 @@ function FocusModeSetting() {
       label: intl3.string(tmp2(1113).t.wCxBOc),
       subLabel: null
     };
-    const TableSwitchRow = tmp2(7711).TableSwitchRow;
+    const TableSwitchRow = tmp2(7712).TableSwitchRow;
     intl = tmp2(1113).intl;
     intl2 = tmp2(1113).intl;
     obj3 = { style: tmp.leadingIcon };
@@ -473,7 +473,7 @@ function CustomStatus() {
     const obj6 = { src: emojiURL, name: emoji1.name, style: tmp.customStatusEmoji, textEmojiStyle: obj7, fastImageStyle: size };
     size = { width, height: width };
     obj7 = { fontSize: width };
-    tmp23Result = tmp23(tmp20(7632), obj6);
+    tmp23Result = tmp23(tmp20(7633), obj6);
   } else {
     const obj8 = { size: "md", style: tmp.leadingIcon };
     tmp23Result = tmp23(ReactionIcon.ReactionIcon, obj8);

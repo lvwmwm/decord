@@ -1,15 +1,15 @@
-// Module ID: 13905
-// Function ID: 13906
+// Module ID: 13922
+// Function ID: 13923
 // Name: ConjureSharingModeSheet
-// Dependencies: [19, 21, 5671, 7708, 7651, 1113, 4381, 6945, 6948, 2]
+// Dependencies: [19, 21, 5671, 7709, 7652, 1113, 4381, 6946, 6949, 2]
 // Exports: default
 
-// Module 13905 (ConjureSharingModeSheet)
+// Module 13922 (ConjureSharingModeSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import TableRadioRow from "TableRadioRow" /* 6948 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
-import ActionSheet2 from "ActionSheet" /* 7708 */;
+import TableRadioRow from "TableRadioRow" /* 6949 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
+import ActionSheet2 from "ActionSheet" /* 7709 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ export default function ConjureSharingModeSheet(onChange) {
     title = intl.string(onChange(4381).jDBYrs);
   }
   let obj = { header: tmp2(BottomSheetTitleHeader, { title }), children: tmp2(TableRadioGroup, obj2) };
-  TableRadioGroup = tmp3(6945).TableRadioGroup;
+  TableRadioGroup = tmp3(6946).TableRadioGroup;
   obj2 = { value, onChange: callback, hasIcons: false, children: options.map((value) => jsx(TableRadioRow.TableRadioRow, { value: value.value, label: value.label }, value.value)) };
   return jsx(ActionSheet, obj);
 };

@@ -1,10 +1,10 @@
-// Module ID: 17489
-// Function ID: 17490
+// Module ID: 17527
+// Function ID: 17528
 // Name: useColorPresetsWithA11yLabels
 // Dependencies: [19, 1397, 1113, 3375, 1089, 2]
 // Exports: default
 
-// Module 17489 (useColorPresetsWithA11yLabels)
+// Module 17527 (useColorPresetsWithA11yLabels)
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1397 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

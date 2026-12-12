@@ -1,14 +1,14 @@
-// Module ID: 15734
-// Function ID: 15735
+// Module ID: 15761
+// Function ID: 15762
 // Name: UserProfileFixedBackground
-// Dependencies: [32, 19, 17, 21, 5302, 8789, 14800, 5789, 2]
+// Dependencies: [32, 19, 17, 21, 5304, 8794, 14819, 5789, 2]
 
-// Module 15734 (UserProfileFixedBackground)
+// Module 15761 (UserProfileFixedBackground)
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 5302 */;
+import native from "native" /* 5304 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import useUserProfileColors from "useUserProfileColors" /* 8789 */;
-import useUserProfileGradientColors from "useUserProfileGradientColors" /* 14800 */;
+import useUserProfileColors from "useUserProfileColors" /* 8794 */;
+import useUserProfileGradientColors from "useUserProfileGradientColors" /* 14819 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

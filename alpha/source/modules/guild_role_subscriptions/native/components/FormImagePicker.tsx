@@ -1,19 +1,19 @@
-// Module ID: 20886
-// Function ID: 20887
+// Module ID: 20931
+// Function ID: 20932
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5242, 575, 6580, 1450, 12558, 1113, 5958, 19074, 10044, 5762, 5776, 2]
+// Dependencies: [5, 19, 17, 21, 5244, 575, 6581, 1450, 12573, 1113, 5958, 19116, 10051, 5762, 5776, 2]
 // Exports: default
 
-// Module 20886 (FormImagePicker)
+// Module 20931 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6580 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12558 */;
+import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6581 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12573 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_2;
@@ -46,7 +46,7 @@ let obj = function _pickImage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = function _pickImage() {
               size(obj);
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           c4 = 3;
@@ -168,7 +168,7 @@ class ImagePickerIcon {
       tmp10 = tmp12;
     } else {
       tmp10 = closure_6;
-      tmp12Result = closure_6(tmp9(19074).ImagePlusIcon, {});
+      tmp12Result = closure_6(tmp9(19116).ImagePlusIcon, {});
     }
     items3 = [tmp12Result, ];
     let tmp10Result = null != image && !flag;
@@ -179,7 +179,7 @@ class ImagePickerIcon {
         standalone = tmp.standaloneIcon;
       }
       items4[1] = standalone;
-      const obj4 = { style: items4, children: tmp10(image(10044).PencilIcon, { color: "#292b30", size: "sm" }) };
+      const obj4 = { style: items4, children: tmp10(image(10051).PencilIcon, { color: "#292b30", size: "sm" }) };
       tmp10Result = tmp10(tmp15, obj4);
     }
     items3[1] = tmp10Result;

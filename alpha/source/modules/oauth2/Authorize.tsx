@@ -1,18 +1,18 @@
 // Module ID: 5876
 // Function ID: 5877
 // Name: Authorize
-// Dependencies: [5091, 5274, 1071, 5877, 5878, 5879, 5179, 1083, 5862, 2]
+// Dependencies: [5093, 5276, 1071, 5877, 5878, 5879, 5181, 1083, 5862, 2]
 // Exports: filterScopes, parseOAuth2AuthorizeProps
 
 // Module 5876 (Authorize)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import QueryStringUtils from "QueryStringUtils" /* 5862 */;
 import scopes from "scopes" /* 5877 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import _mod5879 from "module_5879" /* 5879 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 5186
-// Function ID: 5187
+// Module ID: 5188
+// Function ID: 5189
 // Name: ReactionUtils
-// Dependencies: [502, 1071, 5187, 5188, 1113, 8452, 5066, 1258, 2]
+// Dependencies: [502, 1071, 5189, 5190, 1113, 8457, 5068, 1258, 2]
 // Exports: emojiEquals, getAccessibleEmojiDisplayName, getBurstAnalyticsSection, getReactionEmojiName, isCustomReactionEmojiId, isMeReaction, shouldApplyReaction, toReactionEmoji, updateReactionNotificationsSetting
 
-// Module 5186 (ReactionUtils)
+// Module 5188 (ReactionUtils)
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import NotificationConstants from "NotificationConstants" /* 5187 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8452 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import NotificationConstants from "NotificationConstants" /* 5189 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

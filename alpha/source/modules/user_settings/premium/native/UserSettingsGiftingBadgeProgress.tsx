@@ -1,23 +1,23 @@
-// Module ID: 14248
-// Function ID: 14249
+// Module ID: 14265
+// Function ID: 14266
 // Name: UserSettingsGiftingBadgeProgress
-// Dependencies: [32, 19, 17, 8901, 21, 5242, 575, 7666, 7693, 504, 8786, 5762, 1113, 2977, 10497, 10498, 5776, 12599, 10470, 13974, 12938, 2]
+// Dependencies: [32, 19, 17, 8906, 21, 5244, 575, 7667, 7694, 504, 8791, 5762, 1113, 2977, 10505, 10506, 5776, 12614, 10478, 13991, 12953, 2]
 // Exports: default
 
-// Module 14248 (UserSettingsGiftingBadgeProgress)
+// Module 14265 (UserSettingsGiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import _modDef2977 from "module_2977" /* 2977 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8901 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10470 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10497 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10498 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8906 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10478 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10505 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -216,11 +216,11 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     let ChevronSmallDownIcon;
     let tmp19 = closure_8(currentTier);
     const tmp25 = closure_8(nextTier);
-    const tmp7Result = analyticsLocation(10497);
+    const tmp7Result = analyticsLocation(10505);
     const giftingBadgeProgressPercent = tmp7Result.getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier);
-    const tmp7Result3 = analyticsLocation(10497);
+    const tmp7Result3 = analyticsLocation(10505);
     let giftingBadgeTierIconUrl = tmp7Result3.getGiftingBadgeTierIconUrl(currentTier);
-    const tmp7Result4 = analyticsLocation(10497);
+    const tmp7Result4 = analyticsLocation(10505);
     const giftingBadgeTierIconUrl1 = tmp7Result4.getGiftingBadgeTierIconUrl(nextTier);
     if (null != nextTier) {
       const intl2 = tmp7(1113).intl;
@@ -255,7 +255,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const obj7 = { style: tmp.progressRow, children: items1 };
     if (tmp13) {
       const obj8 = { icon: giftingBadgeTierIconUrl, size: 36, style: { margin: 4 } };
-      tmp13 = closure_9(tmp4(10498), obj8);
+      tmp13 = closure_9(tmp4(10506), obj8);
     }
     items1 = [tmp13, , ];
     const obj9 = { style: tmp.progressTitleText, variant: "body-md/medium", color: "text-strong", children: formatToPlainString2Result };
@@ -263,7 +263,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     let tmp15Result = null != giftingBadgeTierIconUrl1;
     if (tmp15Result) {
       const obj10 = { icon: giftingBadgeTierIconUrl1, size: 36, style: { margin: 4 } };
-      tmp15Result = tmp15(tmp4(10498), obj10);
+      tmp15Result = tmp15(tmp4(10506), obj10);
     }
     items1[2] = tmp15Result;
     items2 = [tmp11(tmp12, obj7), ];
@@ -305,7 +305,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     };
     const Button = tmp7(5776).Button;
     obj19 = { size: "sm", color: nativeDefault.unsafe_rawColors.WHITE };
-    GiftIcon = tmp7(12599).GiftIcon;
+    GiftIcon = tmp7(12614).GiftIcon;
     intl4 = tmp7(1113).intl;
     items5[1] = closure_9(Button, obj18);
     const obj20 = { style: tmp.divider };
@@ -323,9 +323,9 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     items6 = [closure_9(Text2, obj22), ];
     const tmp20 = closure_5;
     if (tmp11Result) {
-      ChevronSmallDownIcon = tmp7(13974).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp7(13991).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp7(12938).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp7(12953).ChevronSmallDownIcon;
     }
     const obj23 = { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
     items6[1] = closure_9(ChevronSmallDownIcon, obj23);

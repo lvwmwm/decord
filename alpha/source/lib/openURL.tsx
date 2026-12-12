@@ -1,7 +1,7 @@
 // Module ID: 5946
 // Function ID: 5947
 // Name: openURL
-// Dependencies: [5, 5947, 7982, 2125, 2]
+// Dependencies: [5, 5947, 7987, 2125, 2]
 // Exports: default
 
 // Module 5946 (openURL)
@@ -27,7 +27,7 @@ let obj = function _openURL() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -57,7 +57,7 @@ let obj = function _openURL() {
             obj = { skipExtensionCheck, analyticsLocations: [] };
             value.default(closure_0, obj);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp14) {
           c4 = 3;

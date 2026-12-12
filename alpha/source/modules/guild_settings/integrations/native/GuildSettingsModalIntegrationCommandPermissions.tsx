@@ -1,17 +1,17 @@
-// Module ID: 20671
-// Function ID: 20672
+// Module ID: 20716
+// Function ID: 20717
 // Name: GuildSettingsModalIntegrationCommandPermissions
-// Dependencies: [5, 32, 19, 20672, 1071, 21, 1506, 504, 20673, 20675, 20674, 5916, 6884, 20676, 7914, 1113, 5761, 575, 20677, 12221, 5762, 8097, 20678, 20692, 2]
+// Dependencies: [5, 32, 19, 20717, 1071, 21, 1506, 504, 20718, 20720, 20719, 5916, 6885, 20721, 7919, 1113, 5761, 575, 20722, 12237, 5762, 8102, 20723, 20737, 2]
 // Exports: default
 
-// Module 20671 (GuildSettingsModalIntegrationCommandPermissions)
+// Module 20716 (GuildSettingsModalIntegrationCommandPermissions)
 import Constants from "Constants" /* 1071 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20675 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20720 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20672 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20717 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -102,7 +102,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -155,7 +155,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
           closure_129_5(false);
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp31) {
         if (0 === hasChanges) {
           c5 = 3;

@@ -1,18 +1,18 @@
-// Module ID: 12903
-// Function ID: 12904
+// Module ID: 12918
+// Function ID: 12919
 // Name: EmojiCube
-// Dependencies: [32, 17, 5243, 6173, 21, 5242, 1361, 575, 504, 12855, 1416, 7632, 2]
+// Dependencies: [32, 17, 5245, 6173, 21, 5244, 1361, 575, 504, 12870, 1416, 7633, 2]
 // Exports: default
 
-// Module 12903 (EmojiCube)
+// Module 12918 (EmojiCube)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
-import EmojiDefault from "Emoji" /* 7632 */;
+import EmojiDefault from "Emoji" /* 7633 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils_mod from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 
@@ -105,7 +105,7 @@ export default function EmojiCube(emoji) {
   let items = [AccessibilityStore];
   const obj = emoji(504);
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const obj2 = emoji(12855);
+  const obj2 = emoji(12870);
   if (scale == null) {
     scale = obj2.useCheckpointScreenFrame().width / 392;
   }

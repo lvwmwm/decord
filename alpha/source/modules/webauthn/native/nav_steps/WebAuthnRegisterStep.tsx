@@ -1,20 +1,20 @@
-// Module ID: 16818
-// Function ID: 16819
+// Module ID: 16847
+// Function ID: 16848
 // Name: WebAuthnRegisterStep
-// Dependencies: [32, 19, 17, 1071, 21, 5242, 575, 7329, 1113, 1188, 1506, 1381, 16819, 7624, 16820, 5762, 6092, 5776, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 7330, 1113, 1188, 1506, 1381, 16848, 7625, 16849, 5762, 6092, 5776, 2]
 // Exports: default
 
-// Module 16818 (WebAuthnRegisterStep)
+// Module 16847 (WebAuthnRegisterStep)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7329 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7330 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, navigation;
@@ -107,13 +107,13 @@ export default function WebAuthnRegisterStep() {
   let closure_5 = obj2.useMemo(() => obj4[first], items1);
   const items2 = [onRegisterSuccess, tmp11, tmp8];
   let closure_6 = obj2.useMemo(() => ({ onRegisterSuccess, setError: dependencyMap, setRegistering: importDefault }), items2);
-  const tmpResult = navigation(16819);
+  const tmpResult = navigation(16848);
   const announceError = tmpResult.useAnnounceError(tmp10);
   obj4 = { contentContainerStyle: tmp4.scrollContent, alwaysBounceVertical: false, children: closure_9(SafeAreaPaddingView, rect) };
   rect = { bottom: true, left: true, right: true, style: tmp4.flexContainer, children: items4 };
   const obj5 = { style: tmp4.centerFlex, children: items3 };
-  SafeAreaPaddingView = tmp(7624).SafeAreaPaddingView;
-  items3 = [closure_8(navigation(16820).KeyImage, {}), , ];
+  SafeAreaPaddingView = tmp(7625).SafeAreaPaddingView;
+  items3 = [closure_8(navigation(16849).KeyImage, {}), , ];
   const obj6 = { style: tmp4.margin, variant: "body-md/normal", children: stringResult };
   const Text = tmp(5762).Text;
   const intl = tmp(1113).intl;

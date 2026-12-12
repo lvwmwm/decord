@@ -1,21 +1,21 @@
-// Module ID: 13366
-// Function ID: 13367
+// Module ID: 13382
+// Function ID: 13383
 // Name: SelectDoubleTapEmojiRow
-// Dependencies: [19, 17, 5243, 7653, 1392, 21, 5242, 1381, 575, 504, 6865, 7632, 1416, 11095, 1500, 5192, 8474, 11531, 8452, 9523, 2]
+// Dependencies: [19, 17, 5245, 7654, 1392, 21, 5244, 1381, 575, 504, 6866, 7633, 1416, 11108, 1500, 5194, 8479, 11546, 8457, 9528, 2]
 
-// Module 13366 (SelectDoubleTapEmojiRow)
+// Module 13382 (SelectDoubleTapEmojiRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmojiDefault from "Emoji" /* 7632 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8452 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11531 */;
+import EmojiDefault from "Emoji" /* 7633 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11546 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -89,7 +89,7 @@ let closure_13 = react.memo(function EmojiButton(emoji) {
   };
   items1 = [tmp.emojiPressable, ];
   let prop;
-  const PressableOpacity = emoji(6865).PressableOpacity;
+  const PressableOpacity = emoji(6866).PressableOpacity;
   if (selected) {
     prop = tmp.selectedEmojiPressable;
   }

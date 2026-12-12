@@ -1,24 +1,24 @@
-// Module ID: 14470
-// Function ID: 14471
+// Module ID: 14487
+// Function ID: 14488
 // Name: UserSettingsVoiceProcessing
-// Dependencies: [19, 17, 2137, 21, 5242, 575, 504, 14471, 14472, 5602, 6945, 1113, 6948, 5762, 14475, 14447, 7711, 2]
+// Dependencies: [19, 17, 2137, 21, 5244, 575, 504, 14488, 14489, 5602, 6946, 1113, 6949, 5762, 14492, 14464, 7712, 2]
 // Exports: default
 
-// Module 14470 (UserSettingsVoiceProcessing)
+// Module 14487 (UserSettingsVoiceProcessing)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
-import TableSwitchRow4 from "TableSwitchRow" /* 7711 */;
-import UserSettingsVoice from "UserSettingsVoice" /* 14447 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14471 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14472 */;
-import KrispLogoDefault from "KrispLogo" /* 14475 */;
+import TableSwitchRow4 from "TableSwitchRow" /* 7712 */;
+import UserSettingsVoice from "UserSettingsVoice" /* 14464 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14488 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14489 */;
+import KrispLogoDefault from "KrispLogo" /* 14492 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -64,18 +64,18 @@ class VoiceProcessingOptions {
         hasIcons: false,
         children: items1
       };
-      const TableRadioGroup = tmp2(6945).TableRadioGroup;
+      const TableRadioGroup = tmp2(6946).TableRadioGroup;
       intl3 = tmp2(1113).intl;
       const obj6 = { value: UserSettingsVoiceUtils.NoiseSuppressionOpt.KRISP, label: intl4.string(intl8.t.rdoNzt), disabled: noiseCancellationDeferredToSystem };
-      const TableRadioRow = tmp2(6948).TableRadioRow;
+      const TableRadioRow = tmp2(6949).TableRadioRow;
       intl4 = tmp2(1113).intl;
       items1 = [hasOwnProperty(TableRadioRow, obj6), , ];
       const obj7 = { disabled: noiseCancellationDeferredToSystem, value: UserSettingsVoiceUtils.NoiseSuppressionOpt.STANDARD, label: intl5.string(intl8.t.qXeYHw) };
-      const TableRadioRow2 = tmp2(6948).TableRadioRow;
+      const TableRadioRow2 = tmp2(6949).TableRadioRow;
       intl5 = tmp2(1113).intl;
       items1[1] = hasOwnProperty(TableRadioRow2, obj7);
       const obj8 = { disabled: noiseCancellationDeferredToSystem, value: UserSettingsVoiceUtils.NoiseSuppressionOpt.NONE, label: intl6.string(intl8.t.wkYAlz) };
-      const TableRadioRow3 = tmp2(6948).TableRadioRow;
+      const TableRadioRow3 = tmp2(6949).TableRadioRow;
       intl6 = tmp2(1113).intl;
       items1[2] = hasOwnProperty(TableRadioRow3, obj8);
       items2 = [metroRequire(TableRadioGroup, obj5), ];
@@ -101,7 +101,7 @@ class VoiceProcessingOptions {
       tmp9Result = tmp9(tmp10, obj4);
     } else {
       const obj13 = { hasIcons: false, children: hasOwnProperty(TableSwitchRow, obj14) };
-      const UserSettingsTableRowGroup = tmp2(14447).UserSettingsTableRowGroup;
+      const UserSettingsTableRowGroup = tmp2(14464).UserSettingsTableRowGroup;
       obj14 = {
         label: intl.string(intl8.t.t8Qhib),
         subLabel: intl2.string(intl8.t.najZCV),
@@ -113,7 +113,7 @@ class VoiceProcessingOptions {
             return handleNoiseSuppressionChange(arg0 ? NoiseSuppressionOpt.STANDARD : NoiseSuppressionOpt.NONE);
           }
       };
-      TableSwitchRow = tmp2(7711).TableSwitchRow;
+      TableSwitchRow = tmp2(7712).TableSwitchRow;
       intl = tmp2(1113).intl;
       intl2 = tmp2(1113).intl;
       tmp9Result = hasOwnProperty(UserSettingsTableRowGroup, obj13);
@@ -175,7 +175,7 @@ export default function UserSettingsVoiceProcessing() {
           return obj.setMode(require, obj2);
         }
     };
-    const TableSwitchRow3 = tmp(7711).TableSwitchRow;
+    const TableSwitchRow3 = tmp(7712).TableSwitchRow;
     intl5 = tmp(1113).intl;
     intl6 = tmp(1113).intl;
     advancedVoiceActivitySupported = tmp6(TableSwitchRow3, obj5);

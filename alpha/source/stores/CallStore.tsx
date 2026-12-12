@@ -1,17 +1,17 @@
-// Module ID: 8029
-// Function ID: 8030
+// Module ID: 8034
+// Function ID: 8035
 // Name: CallStore
-// Dependencies: [5091, 5145, 5274, 1071, 572, 1287, 12, 504, 2]
+// Dependencies: [5093, 5147, 5276, 1071, 572, 1287, 12, 504, 2]
 
-// Module 8029 (CallStore)
+// Module 8034 (CallStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import size from "module_2" /* 2 */;
 
 function callConnect() {

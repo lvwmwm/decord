@@ -1,17 +1,17 @@
-// Module ID: 13915
-// Function ID: 13916
+// Module ID: 13932
+// Function ID: 13933
 // Name: ConjureAppProfileCreator
-// Dependencies: [19, 17, 21, 5242, 575, 5297, 1113, 4381, 5813, 1188, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5299, 1113, 4381, 5813, 1188, 5762, 2]
 // Exports: default
 
-// Module 13915 (ConjureAppProfileCreator)
+// Module 13932 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -41,7 +41,7 @@ export default function ConjureAppProfileCreator(creator) {
   creator = creator.creator;
   ({ guildId, onClose: importDefault } = creator);
   const tmp = closure_7();
-  let obj = creator(5297);
+  let obj = creator(5299);
   const name = obj.getName(creator);
   const obj2 = { style: tmp.footer, children: closure_6(closure_3, obj3) };
   obj3 = {

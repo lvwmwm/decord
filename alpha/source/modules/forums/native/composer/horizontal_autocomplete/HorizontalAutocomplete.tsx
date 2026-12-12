@@ -1,30 +1,30 @@
-// Module ID: 11460
-// Function ID: 11461
+// Module ID: 11473
+// Function ID: 11474
 // Name: HorizontalAutocomplete
-// Dependencies: [19, 17, 5243, 5148, 5113, 5184, 1389, 1071, 21, 5242, 5846, 575, 1659, 5771, 5788, 504, 1188, 5762, 5297, 7699, 7716, 8690, 6754, 5858, 5958, 2]
+// Dependencies: [19, 17, 5245, 5150, 5115, 5186, 1389, 1071, 21, 5244, 5846, 575, 1659, 5771, 5788, 504, 1188, 5762, 5299, 7700, 7717, 8695, 6755, 5858, 5958, 2]
 
-// Module 11460 (HorizontalAutocomplete)
+// Module 11473 (HorizontalAutocomplete)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useMountEffectDefault from "useMountEffect" /* 5771 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import RoleIconUtils from "RoleIconUtils" /* 7699 */;
-import RoleIconDefault from "RoleIcon" /* 7716 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8690 */;
+import RoleIconUtils from "RoleIconUtils" /* 7700 */;
+import RoleIconDefault from "RoleIcon" /* 7717 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8695 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import TextStyles from "TextStyles" /* 5846 */;
 import size from "module_2" /* 2 */;
 
@@ -184,7 +184,7 @@ let obj5 = {
     if (channel.type === constants.GUILD_CATEGORY) {
       channelIconWithGuild = AssetRegistryDefault;
     } else {
-      const tmp2Result = channel(6754);
+      const tmp2Result = channel(6755);
       channelIconWithGuild = tmp2Result.getChannelIconWithGuild(channel, tmp5);
     }
     const obj = { onPress, children: items };

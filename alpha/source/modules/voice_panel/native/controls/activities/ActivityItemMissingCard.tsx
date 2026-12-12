@@ -1,16 +1,16 @@
-// Module ID: 20118
-// Function ID: 20119
+// Module ID: 20165
+// Function ID: 20166
 // Name: ActivityItemMissingCard
-// Dependencies: [5, 19, 17, 21, 5242, 575, 11670, 7666, 14319, 13028, 6865, 20119, 20120, 6710, 2]
+// Dependencies: [5, 19, 17, 21, 5244, 575, 11683, 7667, 14336, 13043, 6866, 20166, 20167, 6711, 2]
 
-// Module 20118 (ActivityItemMissingCard)
+// Module 20165 (ActivityItemMissingCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6710 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1;
@@ -43,10 +43,10 @@ function ActivityItemEmptyCard(activity) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -57,14 +57,14 @@ function ActivityItemEmptyCard(activity) {
             throw value;
           } else if (arg0 === 2) {
             activity = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            const obj5 = { channelId, applicationId: application.id, launchId: activity.launchId, inputApplication: application, analyticsLocations };
+            const obj4 = { channelId, applicationId: application.id, launchId: activity.launchId, inputApplication: application, analyticsLocations };
             c1 = 1;
-            const obj2 = activity(channelId[8]);
+            const obj5 = activity(channelId[8]);
             activity = 1;
-            const obj6 = { value: obj2.maybeJoinEmbeddedActivity(obj5), done: false };
+            const obj6 = { value: obj5.maybeJoinEmbeddedActivity(obj4), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {
@@ -76,11 +76,11 @@ function ActivityItemEmptyCard(activity) {
           return obj;
         } else {
           activity = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
-      } catch (tmp10) {
+      } catch (tmp4) {
         activity = 3;
-        throw tmp10;
+        throw tmp4;
       }
     }
   }), items);

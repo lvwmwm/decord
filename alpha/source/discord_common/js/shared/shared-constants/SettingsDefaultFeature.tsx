@@ -1,9 +1,9 @@
-// Module ID: 8335
-// Function ID: 8336
+// Module ID: 8340
+// Function ID: 8341
 // Name: SettingsDefaultFeature
 // Dependencies: [2]
 
-// Module 8335 (SettingsDefaultFeature)
+// Module 8340 (SettingsDefaultFeature)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SettingsDefaultFeature.tsx");

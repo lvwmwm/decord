@@ -1,17 +1,17 @@
-// Module ID: 20112
-// Function ID: 20113
+// Module ID: 20159
+// Function ID: 20160
 // Name: VoicePanelNoStageSpeakersCard
-// Dependencies: [19, 21, 5242, 575, 6710, 5762, 1113, 4511, 2]
+// Dependencies: [19, 21, 5244, 575, 6711, 5762, 1113, 4511, 2]
 
-// Module 20112 (VoicePanelNoStageSpeakersCard)
+// Module 20159 (VoicePanelNoStageSpeakersCard)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4511 from "module_4511" /* 4511 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import NativeViewDefault from "NativeView" /* 6710 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

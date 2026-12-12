@@ -1,19 +1,20 @@
 // Module ID: 6573
 // Function ID: 6574
 // Name: clipPayloadUtils
-// Dependencies: [32, 6574, 1071, 5453, 6575, 1258, 2]
+// Dependencies: [32, 6574, 1071, 5451, 6575, 6576, 1258, 2]
 // Exports: getClipCreatedAt, getClipEventsTimeline, getClipParticipantIds, getClipSyncTimestamp, getClipTrimWindow
 
 // Module 6573 (clipPayloadUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 5453 */;
+import Constants2 from "Constants" /* 5451 */;
 import ClipsSpeakerVolume from "ClipsSpeakerVolume" /* 6575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ClipsConstants from "ClipsConstants" /* 6574 */;
 import size from "module_2" /* 2 */;
 
-let map, obj;
+const require = globalThis.__r;
+let _require, map, obj, set, set2;
 
 let closure_4;
 let hasOwnProperty;
@@ -263,31 +264,56 @@ export function getClipSyncTimestamp(clip) {
   }
 }
 export function getClipParticipantIds(clip) {
-  const users = clip.users;
-  const found = users.filter((item) => {
-    const editMetadata = clip.editMetadata;
-    let hasItem;
-    const tmp = clip;
-    if (editMetadata != null) {
-      const mutedSpeakerIds = editMetadata.mutedSpeakerIds;
-      if (mutedSpeakerIds != null) {
-        hasItem = mutedSpeakerIds.includes(item);
-      }
+  _require = clip;
+  let tmp = getClipAbsoluteTrimWindow(clip);
+  let editMetadata = clip.editMetadata;
+  let soundboardAudio;
+  const _Set = Set;
+  if (editMetadata != null) {
+    soundboardAudio = editMetadata.soundboardAudio;
+  }
+  if (false !== soundboardAudio) {
+    let flatMapResult;
+    if (null != tmp) {
+      let tmp3 = _require;
+      obj = require("ClipsEventTracker");
+      const soundboardActivity = obj.getSoundboardActivity(clip.timeline, tmp.absoluteStart, tmp.absoluteEnd);
+      flatMapResult = soundboardActivity.flatMap((soundboardUserIds) => soundboardUserIds.soundboardUserIds);
     }
-    let tmp3 = true === hasItem;
-    if (!tmp3) {
-      const editMetadata2 = tmp.editMetadata;
-      let speakerVolumes;
-      const sanitizeSpeakerVolumes = ClipsSpeakerVolume.sanitizeSpeakerVolumes;
-      ClipsSpeakerVolume;
-      if (editMetadata2 != null) {
-        speakerVolumes = editMetadata2.speakerVolumes;
+    const self = this;
+    const self2 = this;
+    const _Set1 = new _Set(flatMapResult);
+    const users = clip.users;
+    const found = users.filter((item) => {
+      const editMetadata = clip.editMetadata;
+      let hasItem;
+      const tmp = clip;
+      if (editMetadata != null) {
+        const mutedSpeakerIds = editMetadata.mutedSpeakerIds;
+        if (mutedSpeakerIds != null) {
+          hasItem = mutedSpeakerIds.includes(item);
+        }
       }
-      tmp3 = 0 === sanitizeSpeakerVolumes(speakerVolumes)[item];
-    }
-    return !tmp3;
-  });
-  return found.slice(0, closure_4);
+      let tmp3 = true === hasItem;
+      if (!tmp3) {
+        const editMetadata2 = tmp.editMetadata;
+        let speakerVolumes;
+        const sanitizeSpeakerVolumes = ClipsSpeakerVolume.sanitizeSpeakerVolumes;
+        ClipsSpeakerVolume;
+        if (editMetadata2 != null) {
+          speakerVolumes = editMetadata2.speakerVolumes;
+        }
+        tmp3 = 0 === sanitizeSpeakerVolumes(speakerVolumes)[item];
+      }
+      let hasItem1 = !tmp3;
+      if (tmp3) {
+        hasItem1 = _Set1.has(item);
+      }
+      return hasItem1;
+    });
+    return found.slice(0, closure_4);
+  }
+  flatMapResult = [];
 }
 export { ServerClipGameEventType };
 export const ServerClipEmotionType = obj2;
@@ -296,8 +322,12 @@ export { getClipSpeakingEvents };
 export function getClipEventsTimeline(clip) {
   let absoluteEnd;
   let absoluteStart;
-  const tmp = getClipAbsoluteTrimWindow(clip);
-  if (null != tmp) {
+  let obj5;
+  let soundboardUserIds;
+  let timestamp;
+  _require = clip;
+  const tmp2 = getClipAbsoluteTrimWindow(clip);
+  if (null != tmp2) {
     const timeline1 = clip.timeline;
     let num;
     if (timeline1 != null) {
@@ -316,8 +346,8 @@ export function getClipEventsTimeline(clip) {
         num3 = 0;
       }
     }
-    ({ absoluteStart, absoluteEnd } = tmp);
-    const editMetadata = clip.editMetadata;
+    ({ absoluteStart, absoluteEnd } = tmp2);
+    let editMetadata = clip.editMetadata;
     let voiceAudio;
     if (editMetadata != null) {
       voiceAudio = editMetadata.voiceAudio;
@@ -332,70 +362,161 @@ export function getClipEventsTimeline(clip) {
       items = [];
     }
     const arr5 = getClipSpeakingEvents(clip);
+    let editMetadata2 = clip.editMetadata;
+    let soundboardAudio;
+    if (editMetadata2 != null) {
+      soundboardAudio = editMetadata2.soundboardAudio;
+    }
+    if (false !== soundboardAudio) {
+      const timeline2 = clip.timeline;
+      const found = timeline2.filter((signal) => signal.signal.type === constants.SOUNDBOARD);
+      if (found.length > 0) {
+        const timeline3 = clip.timeline;
+        const items1 = [];
+        HermesBuiltin.arraySpread(items1, found, HermesBuiltin.arraySpread(items1, timeline3.filter((signal) => {
+          const editMetadata = clip.editMetadata;
+          let voiceAudio;
+          if (editMetadata != null) {
+            voiceAudio = editMetadata.voiceAudio;
+          }
+          let tmp3 = false !== voiceAudio && signal.signal.type === metroRequire.SPEAKING;
+          if (tmp3) {
+            const userId = signal.signal.userId;
+            const editMetadata2 = tmp.editMetadata;
+            let hasItem;
+            if (editMetadata2 != null) {
+              const mutedSpeakerIds = editMetadata2.mutedSpeakerIds;
+              if (mutedSpeakerIds != null) {
+                hasItem = mutedSpeakerIds.includes(userId);
+              }
+            }
+            let tmp6 = true === hasItem;
+            if (!tmp6) {
+              const editMetadata3 = tmp.editMetadata;
+              let speakerVolumes;
+              const sanitizeSpeakerVolumes = ClipsSpeakerVolume.sanitizeSpeakerVolumes;
+              ClipsSpeakerVolume;
+              if (editMetadata3 != null) {
+                speakerVolumes = editMetadata3.speakerVolumes;
+              }
+              tmp6 = 0 === sanitizeSpeakerVolumes(speakerVolumes)[userId];
+            }
+            tmp3 = !tmp6;
+          }
+          return tmp3;
+        }), 0));
+        arr5.length = 0;
+        const _Set3 = Set;
+        const self5 = this;
+        let self4 = this;
+        set = new Set();
+        const obj11 = require("ClipsEventTracker");
+        const soundboardActivity = obj11.getSoundboardActivity(items1, absoluteStart, absoluteEnd);
+        let tmp6 = soundboardActivity;
+        for (const item10033 of soundboardActivity) {
+          ({ timestamp, soundboardUserIds } = item10033);
+          let _Set = Set;
+          let items2 = [];
+          let arraySpreadResult3 = HermesBuiltin.arraySpread(items2, soundboardUserIds, HermesBuiltin.arraySpread(items2, item10033.speakingUserIds, 0));
+          let self = this;
+          let self2 = this;
+          let set1 = new Set(items2);
+          let tmp13 = set1;
+          obj = set1;
+          let _Set2 = Set;
+          let items3 = [];
+          let arraySpreadResult4 = HermesBuiltin.arraySpread(items3, set1, HermesBuiltin.arraySpread(items3, set, 0));
+          let self3 = this;
+          self4 = this;
+          set2 = new Set(items3);
+          for (const item10068 of set2) {
+            let tmp23 = item10068;
+            let hasItem = set.has(item10068);
+            if (hasItem !== obj.has(item10068)) {
+              let NONE;
+              obj2 = { timestamp_ms: Math.round(timestamp - absoluteStart), speaking: obj3 };
+              let _Math = Math;
+              let push = arr5.push;
+              let obj3 = { user_id: tmp23, speaking_flags: NONE };
+              let tmp30 = SpeakingFlags;
+              if (obj.has(tmp23)) {
+                NONE = tmp30.VOICE;
+              } else {
+                NONE = tmp30.NONE;
+              }
+              let arr = push(obj2);
+            }
+            continue;
+          }
+          set = tmp13;
+          continue;
+        }
+      }
+    }
     const timeline = clip.timeline;
     const iter = timeline[Symbol.iterator]();
     const nextResult = iter.next();
     while (iter !== undefined) {
-      let tmp9 = nextResult;
-      if (nextResult.signal.type !== metroRequire.GAME_EVENT) {
+      let tmp37 = nextResult;
+      if (nextResult.signal.type !== constants.GAME_EVENT) {
         continue;
       } else {
-        if (tmp9.timestamp >= absoluteStart) {
-          if (tmp9.timestamp <= absoluteEnd) {
-            let tmp34 = obj;
+        if (tmp37.timestamp >= absoluteStart) {
+          if (tmp37.timestamp <= absoluteEnd) {
+            let tmp71 = obj;
             let DEATH = obj.UNKNOWN;
-            let eventType = tmp9.signal.eventType;
-            let tmp36 = metroImportDefault;
-            if (metroImportDefault.KILL === eventType) {
-              DEATH = tmp34.KILL;
-            } else if (tmp36.MULTIKILL === eventType) {
-              DEATH = tmp34.MULTIKILL;
-            } else if (tmp36.DEATH === eventType) {
-              DEATH = tmp34.DEATH;
+            let eventType = tmp37.signal.eventType;
+            let tmp73 = constants2;
+            if (constants2.KILL === eventType) {
+              DEATH = tmp71.KILL;
+            } else if (tmp73.MULTIKILL === eventType) {
+              DEATH = tmp71.MULTIKILL;
+            } else if (tmp73.DEATH === eventType) {
+              DEATH = tmp71.DEATH;
             }
-            obj = { timestamp_ms: Math.round(tmp9.timestamp - absoluteStart), game: obj2 };
-            let _Math = Math;
-            let push = arr5.push;
-            obj2 = { type: DEATH, event_name: tmp9.signal.eventName };
-            let arr = push(obj);
+            let obj4 = { timestamp_ms: Math.round(tmp37.timestamp - absoluteStart), game: obj5 };
+            let _Math2 = Math;
+            let push2 = arr5.push;
+            obj5 = { type: DEATH, event_name: tmp37.signal.eventName };
+            let push2Result = push2(obj4);
           }
         }
         continue;
       }
       continue;
     }
-    for (const item10057 of items) {
-      let tmp16 = item10057;
-      let tmp17 = item10057.peakMs < absoluteStart;
-      if (!tmp17) {
-        tmp17 = tmp16.peakMs > absoluteEnd;
+    for (const item10127 of items) {
+      let tmp44 = item10127;
+      let tmp45 = item10127.peakMs < absoluteStart;
+      if (!tmp45) {
+        tmp45 = tmp44.peakMs >= absoluteEnd;
       }
-      if (!tmp17) {
+      if (!tmp45) {
         let SHOUTING;
-        let obj3 = { timestamp_ms: Math.round(tmp16.peakMs - absoluteStart), emotion: obj4 };
-        let _Math2 = Math;
-        let push2 = arr5.push;
-        if (tmp16.type === metroRequire.LAUGHTER) {
+        let obj6 = { timestamp_ms: Math.round(tmp44.peakMs - absoluteStart), emotion: obj7 };
+        let _Math3 = Math;
+        let push3 = arr5.push;
+        if (tmp44.type === constants.LAUGHTER) {
           SHOUTING = obj2.LAUGHTER;
         } else {
           SHOUTING = obj2.SHOUTING;
         }
-        let obj4 = { type: SHOUTING };
-        let push2Result = push2(obj3);
+        let obj7 = { type: SHOUTING };
+        let push3Result = push3(obj6);
       }
       continue;
     }
     const sorted = arr5.sort((timestamp_ms, timestamp_ms2) => timestamp_ms.timestamp_ms - timestamp_ms2.timestamp_ms);
-    const substr = arr5.slice(0, hasOwnProperty);
+    const substr = arr5.slice(0, closure_5);
     if (substr.length !== arr5.length) {
-      const obj6 = { clip_uuid: clip.id, clip_event_timeline_size: arr5.length, clip_runtime: metroImportAll };
-      const obj5 = AnalyticsUtilsDefault;
-      obj5.track(AnalyticEvents.CLIP_TIMELINE_TRIMMED, obj6);
+      const obj8 = { clip_uuid: clip.id, clip_event_timeline_size: arr5.length, clip_runtime };
+      const obj9 = AnalyticsUtilsDefault;
+      obj9.track(AnalyticEvents.CLIP_TIMELINE_TRIMMED, obj8);
     }
-    let tmp31;
+    let tmp59;
     if (substr.length > 0) {
-      tmp31 = substr;
+      tmp59 = substr;
     }
-    return tmp31;
+    return tmp59;
   }
 }

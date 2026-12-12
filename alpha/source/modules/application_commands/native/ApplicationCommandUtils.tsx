@@ -1,23 +1,24 @@
-// Module ID: 13204
-// Function ID: 13205
+// Module ID: 13219
+// Function ID: 13220
 // Name: application_commands/ApplicationCommandUtils
-// Dependencies: [8276, 8283, 6729, 1416, 13205, 13206, 8310, 2113, 11469, 9981, 2]
+// Dependencies: [8281, 8288, 6730, 1416, 13220, 13221, 8315, 2113, 11482, 11487, 9988, 2]
 // Exports: getApplicationCommandsIconSource, openCommandAttachmentPreview
 
-// Module 13204 (application_commands/ApplicationCommandUtils)
+// Module 13219 (application_commands/ApplicationCommandUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import AssetRegistryDefault from "AssetRegistry" /* 2113 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
-import DraftStore from "DraftStore" /* 8276 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9981 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11469 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13205 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13206 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
+import DraftStore from "DraftStore" /* 8281 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11482 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13220 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13221 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap, importDefault;
+const require = globalThis.__r;
+let _require, dependencyMap, importDefault;
 
 const DraftType = DraftStore.DraftType;
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
@@ -57,12 +58,14 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
 }
 export function openCommandAttachmentPreview(applicationCommandManager, channelId, name, fn) {
   let upload;
-  let closure_0 = applicationCommandManager;
+  _require = applicationCommandManager;
   importDefault = channelId;
   dependencyMap = name;
   upload = UploadAttachmentStore.getUpload(channelId, name, upload.SlashCommand);
   if (null != upload) {
     let obj = {
+      type: "channel",
+      source: require("trackMediaDraftActionsOpened").MediaDraftActionsSource.APPLICATION_COMMAND,
       channelId,
       disableSpoiler: true,
       onClose: fn,
@@ -87,6 +90,7 @@ export function openCommandAttachmentPreview(applicationCommandManager, channelI
         },
       upload
     };
-    showUploadPreviewActionSheetDefault(obj);
+    const tmp5 = showUploadPreviewActionSheetDefault;
+    tmp5(obj);
   }
 }

@@ -1,7 +1,7 @@
 // Module ID: 5762
 // Function ID: 5763
 // Name: Text/Text
-// Dependencies: [109, 19, 17, 1082, 21, 1659, 575, 12, 5763, 5764, 5242, 5766, 5767, 1361, 5768, 299, 2]
+// Dependencies: [109, 19, 17, 1082, 21, 1659, 575, 12, 5763, 5764, 5244, 5766, 5767, 1361, 5768, 299, 2]
 // Exports: Heading
 
 // Module 5762 (Text/Text)
@@ -19,7 +19,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import module_1659 from "module_1659" /* 1659 */;
 import useManaTextMigrationHighlight from "useManaTextMigrationHighlight" /* 5764 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 class Text {
@@ -157,7 +157,7 @@ const fromEntries2 = Object.fromEntries;
 const TextVariantsFlat = TextVariants.TextVariantsFlat;
 const mapped = TextVariantsFlat.map((fontSize) => {
   let fontStack;
-  let obj4;
+  let obj3;
   let result;
   let str;
   let weight;
@@ -171,22 +171,19 @@ const mapped = TextVariantsFlat.map((fontSize) => {
   ({ fontStack, weight } = fontSize);
   const str1 = weight.toString();
   if (fontSize.italic) {
-    let obj3;
     let tmp6;
     if (closure_14[fontStack] != null) {
       tmp6 = tmp4[str1];
     }
-    if (null != tmp6) {
-      obj3 = { fontFamily: tmp6, fontStyle: "normal" };
-      const obj2 = { fontFamily: tmp6, fontStyle: "normal" };
-    } else {
-      obj3 = { fontFamily: closure_13[fontStack][str1], fontStyle: "italic" };
+    if (tmp6 == null) {
+      tmp6 = tmp2;
     }
-    obj4 = obj3;
+    obj3 = { fontFamily: tmp6, fontStyle: "italic" };
+    const obj2 = { fontFamily: tmp6, fontStyle: "italic" };
   } else {
-    obj4 = { fontFamily: closure_13[fontStack][str1] };
+    obj3 = { fontFamily: closure_13[fontStack][str1] };
   }
-  const merged = Object.assign(obj4);
+  const merged = Object.assign(obj3);
   result = undefined;
   if (null != letterSpacing) {
     result = letterSpacing / 10;

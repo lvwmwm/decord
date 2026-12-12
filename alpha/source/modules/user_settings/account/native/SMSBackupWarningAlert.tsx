@@ -1,15 +1,15 @@
-// Module ID: 7446
-// Function ID: 7447
+// Module ID: 7447
+// Function ID: 7448
 // Name: SMSBackupWarningAlert
-// Dependencies: [19, 21, 5242, 5794, 1113, 5670, 5762, 2]
+// Dependencies: [19, 21, 5244, 5794, 1113, 5670, 5762, 2]
 // Exports: default
 
-// Module 7446 (SMSBackupWarningAlert)
+// Module 7447 (SMSBackupWarningAlert)
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import AlertDefault from "Alert" /* 5794 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,15 +1,15 @@
-// Module ID: 10865
-// Function ID: 10866
+// Module ID: 10869
+// Function ID: 10870
 // Name: conjurePublishAction
-// Dependencies: [10856, 1113, 4381, 7815, 10837, 2]
-// Exports: conjurePublishButtonState
+// Dependencies: [10836, 1113, 4381, 7817, 10844, 2]
+// Exports: conjurePublishActionLabel, conjurePublishButtonState
 
-// Module 10865 (conjurePublishAction)
+// Module 10869 (conjurePublishAction)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7815 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10837 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10856 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10836 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10844 */;
 import size from "module_2" /* 2 */;
 
 function resolveConjurePublishAction(input) {
@@ -18,16 +18,17 @@ function resolveConjurePublishAction(input) {
   let botInGuild;
   let installScope;
   let integrationStatus;
-  let intl2;
   let preview_ready;
   let prop;
   let prop1;
   let prop3;
   let status;
-  let str4;
-  let tmp27;
+  let str5;
+  let stringResult;
   let tmp28;
-  let tmp32;
+  let tmp33;
+  let tmp34;
+  let tmp38;
   let usesAppChannels;
   ({ installScope, integrationStatus, status } = input);
   if (status == null) {
@@ -103,11 +104,32 @@ function resolveConjurePublishAction(input) {
     }
     result1 = requiresPermissionReview(obj7);
   }
-  const obj8 = { label: intl2.string(_modDef4381["120EFN"]), intent: str4, permissionsChanged: result1, isUpdate: "live_outdated" === tmp.publishState && !tmp9, upToDate: tmp27, disabledReason: formatResult, confirmReason: tmp28, missingSurface: tmp32, pendingBotPermissions: prop3 };
-  intl2 = tmp17(1113).intl;
-  str4 = "publish";
+  let tmp25 = tmp9;
+  if (!tmp25) {
+    tmp25 = "user" === installScope && input.ownerInstallMissing;
+  }
+  const tmp17Result2 = ConjurePublishTypes;
+  const tmp27 = tmp17Result2.isConjureLive(tmp.publishState) && !tmp25;
+  const intl2 = tmp17(1113).intl;
+  const string = intl2.string;
+  if (tmp27) {
+    stringResult = string(_modDef4381["120EFN"]);
+    tmp28 = importDefault;
+  } else {
+    let HC4Z7C;
+    if ("guild" === installScope) {
+      HC4Z7C = _modDef4381.eayJhs;
+      tmp28 = importDefault;
+    } else {
+      tmp28 = importDefault;
+      HC4Z7C = _modDef4381.HC4Z7C;
+    }
+    stringResult = string(HC4Z7C);
+  }
+  const obj8 = { label: stringResult, intent: str5, permissionsChanged: result1, isUpdate: "live_outdated" === tmp.publishState && !tmp25, adds: !tmp27, upToDate: tmp33, disabledReason: formatResult, confirmReason: tmp34, missingSurface: tmp38, pendingBotPermissions: prop3 };
+  str5 = "publish";
   if (result1) {
-    str4 = "consent_then_publish";
+    str5 = "consent_then_publish";
   }
   if (result1) {
     let prop2;
@@ -116,39 +138,39 @@ function resolveConjurePublishAction(input) {
     }
     result1 = true === prop2;
   }
-  tmp28 = null;
-  tmp27 = ("live_current" === tmp.publishState || "live_auto_synced" === tmp.publishState) && !tmp9;
+  tmp34 = null;
+  tmp33 = ("live_current" === tmp.publishState || "live_auto_synced" === tmp.publishState) && !tmp25;
   if (null == formatResult) {
-    let str6 = input.guildName;
+    let str7 = input.guildName;
     let format2Result = null;
     if ("guild" === input.installScope) {
       format2Result = null;
-      if (tmp30) {
+      if (tmp36) {
         format2Result = null;
-        if (false === tmp29) {
+        if (false === tmp35) {
           const intl3 = tmp17(1113).intl;
           const format2 = intl3.format;
-          const eHYXFg = _modDef4381.eHYXFg;
-          if (str6 == null) {
-            str6 = "";
+          const eHYXFg = tmp28(4381).eHYXFg;
+          if (str7 == null) {
+            str7 = "";
           }
-          const obj9 = { server: str6 };
+          const obj9 = { server: str7 };
           format2Result = format2(eHYXFg, obj9);
         }
       }
     }
-    tmp28 = format2Result;
+    tmp34 = format2Result;
   }
-  tmp32 = null;
+  tmp38 = null;
   if (tmp9) {
-    let str9 = "bot";
+    let str10 = "bot";
     if ("activity" === tmp.surface) {
-      str9 = "bot";
+      str10 = "bot";
       if (false !== input.botInGuild) {
-        str9 = "channel";
+        str10 = "channel";
       }
     }
-    tmp32 = str9;
+    tmp38 = str10;
   }
   prop3 = null;
   if ("guild" === installScope) {
@@ -158,6 +180,24 @@ function resolveConjurePublishAction(input) {
 }
 let result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishAction.tsx");
 
+export function conjurePublishActionLabel(arg0, arg1) {
+  let stringResult;
+  const intl = intl4.intl;
+  const string = intl.string;
+  const tmp2 = arg1;
+  if (tmp2) {
+    stringResult = string(_modDef4381["120EFN"]);
+  } else {
+    let HC4Z7C;
+    if ("guild" === arg0) {
+      HC4Z7C = _modDef4381.eayJhs;
+    } else {
+      HC4Z7C = _modDef4381.HC4Z7C;
+    }
+    stringResult = string(HC4Z7C);
+  }
+  return stringResult;
+}
 export { resolveConjurePublishAction };
 export function conjurePublishButtonState(memo, canPublish) {
   let publishState;
@@ -181,14 +221,11 @@ export function conjurePublishButtonState(memo, canPublish) {
                 if (null == tmp4) {
                   str2 = "action_needed";
                   if (!canPublish.awaitingApproval) {
-                    str2 = "action_needed";
-                    if (!canPublish.ownerInstallMissing) {
-                      let str3 = "up_to_date";
-                      if ("live_auto_synced" === publishState) {
-                        str3 = "auto_synced";
-                      }
-                      str2 = str3;
+                    let str3 = "up_to_date";
+                    if ("live_auto_synced" === publishState) {
+                      str3 = "auto_synced";
                     }
+                    str2 = str3;
                   }
                 }
               }

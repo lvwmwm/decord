@@ -1,10 +1,10 @@
-// Module ID: 17104
-// Function ID: 17105
+// Module ID: 17135
+// Function ID: 17136
 // Name: SkipForwardIcon
-// Dependencies: [19, 21, 8103, 2]
+// Dependencies: [19, 21, 8108, 2]
 
-// Module 17104 (SkipForwardIcon)
-import inlineStyles from "inlineStyles" /* 8103 */;
+// Module 17135 (SkipForwardIcon)
+import inlineStyles from "inlineStyles" /* 8108 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

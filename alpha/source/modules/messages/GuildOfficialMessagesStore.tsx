@@ -1,18 +1,18 @@
-// Module ID: 15677
-// Function ID: 15678
+// Module ID: 15704
+// Function ID: 15705
 // Name: GuildOfficialMessagesStore
-// Dependencies: [5091, 5154, 5113, 5184, 1389, 1071, 6170, 1407, 504, 572, 2]
+// Dependencies: [5093, 5156, 5115, 5186, 1389, 1071, 6170, 1407, 504, 572, 2]
 
-// Module 15677 (GuildOfficialMessagesStore)
+// Module 15704 (GuildOfficialMessagesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

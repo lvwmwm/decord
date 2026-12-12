@@ -1,10 +1,10 @@
 // Module ID: 5552
 // Function ID: 5553
 // Name: DaveRecipientTracker
-// Dependencies: [5457, 2]
+// Dependencies: [5455, 2]
 
 // Module 5552 (DaveRecipientTracker)
-import TimeUtils from "TimeUtils" /* 5457 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -17,7 +17,7 @@ class DaveRecipientTracker {
       TimeStampProducer = TimeUtils.TimeStampProducer;
     }
     const merged = Object.assign({ mode: "none", modeSince: 0, summary: null, hasGroup: false, recipients: null, newestRoster: null, resetSinceInstall: false, voiceStateUsers: null, connectedUsers: null, everPresent: null, openLingers: null, prepared: null, prepareSeq: 0, submitted: null, earlyExecutes: null });
-    merged[2] = { encryptedDuration: 0, mirrorUncertainCount: 0, lingerCount: 0, lingerTotalDuration: 0, lingerMaxDuration: 0, lingerMaxCause: "assign" };
+    merged[2] = { encryptedDuration: 0, mirrorUncertainCount: 0, lingerCount: 0, lingerTotalDuration: 0, lingerMaxDuration: 0, lingerMaxCause: "backgroundColor" };
     merged[4] = new Set();
     new Set();
     merged[5] = new Set();
@@ -50,7 +50,7 @@ class DaveRecipientTracker {
     const submitted = this.submitted;
     submitted.push(arg0);
   }
-  mlsMessageProcessed(arg0, arg1, protocolVersion, items) {
+  mlsMessageProcessed(arg0, arg1, arg2, items) {
     let submitted;
     let submitted2;
     const self = this;
@@ -64,7 +64,7 @@ class DaveRecipientTracker {
       const self3 = this;
       self.newestRoster = new Set(items);
       set = new Set(items);
-      self.prepare(arg0, protocolVersion);
+      self.prepare(arg0, arg2);
       if (0 === arg0) {
         self.execute(arg0, false);
       } else {

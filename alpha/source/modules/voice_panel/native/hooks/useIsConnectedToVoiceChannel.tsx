@@ -1,14 +1,14 @@
-// Module ID: 18831
-// Function ID: 18832
+// Module ID: 18871
+// Function ID: 18872
 // Name: useIsConnectedToVoiceChannel
-// Dependencies: [502, 5451, 5447, 1071, 504, 2]
+// Dependencies: [502, 5449, 5445, 1071, 504, 2]
 // Exports: default
 
-// Module 18831 (useIsConnectedToVoiceChannel)
+// Module 18871 (useIsConnectedToVoiceChannel)
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

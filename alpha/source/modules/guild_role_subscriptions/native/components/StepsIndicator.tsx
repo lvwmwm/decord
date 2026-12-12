@@ -1,17 +1,17 @@
-// Module ID: 20924
-// Function ID: 20925
+// Module ID: 20969
+// Function ID: 20970
 // Name: StepsIndicator
-// Dependencies: [19, 17, 5243, 21, 5242, 575, 1659, 5788, 5762, 504, 2]
+// Dependencies: [19, 17, 5245, 21, 5244, 575, 1659, 5788, 5762, 504, 2]
 // Exports: default
 
-// Module 20924 (StepsIndicator)
+// Module 20969 (StepsIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

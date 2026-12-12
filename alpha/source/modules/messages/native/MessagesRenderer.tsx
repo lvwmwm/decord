@@ -1,46 +1,46 @@
-// Module ID: 11916
-// Function ID: 11917
+// Module ID: 11929
+// Function ID: 11930
 // Name: MessagesRenderer
-// Dependencies: [5, 32, 19, 9937, 5154, 5174, 5434, 8411, 1071, 21, 9, 11917, 11518, 11895, 11920, 8410, 11561, 11875, 5952, 572, 12, 11, 11922, 9732, 11565, 11560, 11924, 6063, 11925, 11926, 11927, 12955, 6559, 1244, 11563, 12212, 12962, 11891, 558, 5863, 5871, 11901, 12963, 12209, 11931, 1381, 1632, 6109, 12964, 2]
+// Dependencies: [5, 32, 19, 9944, 5156, 5176, 5432, 8416, 1071, 21, 9, 11930, 11533, 11908, 11933, 11936, 8415, 11576, 11888, 5952, 572, 12, 11, 11938, 9738, 11580, 11575, 11940, 6063, 11941, 11942, 11943, 12970, 6559, 1244, 11578, 12228, 12977, 11904, 558, 5863, 5871, 11914, 12978, 12225, 11947, 1381, 1632, 6109, 12979, 2]
 
-// Module 11916 (MessagesRenderer)
+// Module 11929 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import CodedLink from "CodedLink" /* 5863 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5871 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
 import flow_Client from "flow/Client" /* 6559 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8411 */;
-import QuestActionCreators from "QuestActionCreators" /* 9732 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9937 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11518 */;
-import computeScrollData from "computeScrollData" /* 11560 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11561 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11563 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11565 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11901 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11917 */;
-import MessagesHandlers from "MessagesHandlers" /* 11927 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11931 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12212 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12962 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 12963 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
+import QuestActionCreators from "QuestActionCreators" /* 9738 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9944 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11533 */;
+import computeScrollData from "computeScrollData" /* 11575 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11576 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11578 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11580 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11914 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11930 */;
+import MessagesHandlers from "MessagesHandlers" /* 11943 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11947 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12228 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12977 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 12978 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+import react from "react" /* 19 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
-let _undefined, _undefined2, author, c1, closure_2, closure_25, closure_5, dependencyMap, firstIgnoredScrollEventTimestampRef, invites, onMediaPlayFinishedAnalytics, onTapShowAltText, set, shouldForceRender, startOrCancelChannelLatestMessagesLoad;
+let _undefined, _undefined2, author, c1, c2, closure_19, closure_26, closure_3, constants, firstIgnoredScrollEventTimestampRef, invites, onMediaPlayFinishedAnalytics, onTapShowAltText, playbackSpeedEnabled, set, shouldForceRender, startOrCancelChannelLatestMessagesLoad;
 
 let closure_12;
 let closure_14;
@@ -77,7 +77,7 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let react = react_mod;
+let _slicedToArray = _slicedToArray_mod;
 let closure_6 = useChatBottomManagerUIStore.updateShouldShowJumpToPresentButton;
 let closure_7 = GuildMemberStore.getUserCommunicationDisabledVersion;
 const Changeset = RowGeneratorConstants.Changeset;
@@ -88,21 +88,22 @@ class MessagesRenderer {
     let _undefined3;
     let _undefined4;
     let _undefined5;
-    let c15;
-    let c18;
+    let c16;
     let c19;
-    let c2;
     let c20;
     let c21;
     let c22;
     let c23;
     let c24;
     let c25;
-    let c27;
+    let c26;
+    let c28;
     let c3;
-    let c35;
     let c36;
+    let c37;
+    let c4;
     let channelLatestMessageLoadingStatsManager;
+    let first2;
     let handleScrollPosition;
     let hasJumpedToOriginalPost;
     let items5;
@@ -110,15 +111,15 @@ class MessagesRenderer {
     let loadMoreBefore;
     let scrollToTopMessage;
     let updateNativeRows;
-    const f102674 = (id) => id.id;
+    const f102950 = (id) => id.id;
     ref = ref.ref;
     const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-    dependencyMap = undefined;
+    let chatManager;
     c3 = undefined;
-    let first2;
-    react = undefined;
-    c15 = undefined;
-    c18 = undefined;
+    _slicedToArray = undefined;
+    first2 = undefined;
+    closure_6 = undefined;
+    c16 = undefined;
     onTapShowAltText = undefined;
     onMediaPlayFinishedAnalytics = undefined;
     isLoadingAtTop = undefined;
@@ -126,22 +127,23 @@ class MessagesRenderer {
     c23 = undefined;
     c24 = undefined;
     c25 = undefined;
+    c26 = undefined;
     updateNativeRows = undefined;
-    c27 = undefined;
-    let closure_28;
+    c28 = undefined;
+    let closure_29;
     let ref7;
-    c35 = undefined;
     c36 = undefined;
+    c37 = undefined;
     ref = undefined;
-    function handleVisibleMessagesChange(ChatTTITracker) {
+    function handleVisibleMessagesChange(arg0) {
       let firstVisibleMessagePercentVisible;
       let firstVisibleMessageRowIndex;
       let lastVisibleMessagePercentVisible;
       let lastVisibleMessageRowIndex;
       let source;
-      ({ firstVisibleMessageRowIndex, lastVisibleMessageRowIndex } = ChatTTITracker);
-      ({ firstVisibleMessagePercentVisible, lastVisibleMessagePercentVisible, source } = ChatTTITracker);
-      closure_28(firstVisibleMessageRowIndex, lastVisibleMessageRowIndex);
+      ({ firstVisibleMessageRowIndex, lastVisibleMessageRowIndex } = arg0);
+      ({ firstVisibleMessagePercentVisible, lastVisibleMessagePercentVisible, source } = arg0);
+      closure_29(firstVisibleMessageRowIndex, lastVisibleMessageRowIndex);
       const obj = messages_MessagesUtils;
       const obj2 = { firstVisibleMessageRowIndex, lastVisibleMessageRowIndex, firstVisibleMessagePercentVisible, lastVisibleMessagePercentVisible, chatManager, channelId: merged.channelId };
       const visibleMessages = obj.getVisibleMessages(obj2);
@@ -161,10 +163,10 @@ class MessagesRenderer {
         const result5 = tmp2Result10.handleGameOrganizationInviteEmbedViewTracking(visibleMessages, tmp4.guildId, tmp4.channel);
       }
     }
-    function findMessageIndex(startMessageId) {
-      if (null != startMessageId) {
+    function findMessageIndex(handleVisibleMessagesChange) {
+      if (null != handleVisibleMessagesChange) {
         const obj = computeScrollData;
-        return obj.findMessageRowIndex(first.getPreviousRows(), startMessageId);
+        return obj.findMessageRowIndex(first.getPreviousRows(), handleVisibleMessagesChange);
       }
     }
     let current = function _handleTapNavBar() {
@@ -183,7 +185,7 @@ class MessagesRenderer {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -202,27 +204,27 @@ class MessagesRenderer {
                 ({ channel, useReducedMotion } = merged);
                 if (channel.isForumPost()) {
                   if (!ref2.current) {
-                    const obj2 = c1(c2[21]);
+                    const obj2 = c1(c2[22]);
                     if (null == callback2(obj2.castChannelIdAsMessageId(channel.id))) {
                       const obj5 = { channelId: channel.id, jump: obj6, limit };
                       obj6 = { messageId: channel.id, flash: false };
-                      const tmp10Result = c1(c2[27]);
+                      const tmp10Result = c1(c2[28]);
                       c1 = 1;
                       c2 = 1;
                       const obj7 = { value: tmp10Result.fetchMessages(obj5), done: false };
                       return obj7;
                     } else {
-                      const tmp10Result3 = c1(c2[21]);
+                      const tmp10Result3 = c1(c2[22]);
                       const tmp24 = findMessageIndex(tmp10Result3.castChannelIdAsMessageId(channel.id));
                       if (null == tmp24) {
                         c2 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: "JSON" };
                       } else {
                         const obj8 = { animated: !useReducedMotion };
-                        const tmp10Result4 = c1(c2[16]);
+                        const tmp10Result4 = c1(c2[17]);
                         tmp10Result4.scrollTo(ref.current, tmp24, obj8);
                         const _setTimeout2 = setTimeout;
-                        const timerId = setTimeout(() => closure_2_25(!closure_1_0), 10 * tmp24);
+                        const timerId = setTimeout(() => closure_2_26(!closure_1_0), 10 * tmp24);
                       }
                     }
                   }
@@ -237,10 +239,10 @@ class MessagesRenderer {
               return obj;
             } else {
               const _setTimeout = setTimeout;
-              const timerId1 = setTimeout(() => closure_2_25(!closure_1_0), 50);
+              const timerId1 = setTimeout(() => closure_2_26(!closure_1_0), 50);
             }
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp18) {
             c2 = 3;
             throw tmp18;
@@ -306,12 +308,12 @@ class MessagesRenderer {
       let obj3;
       let obj4;
       ref1.current = false;
-      c18.current = false;
-      c20.current = false;
       c19.current = false;
       c21.current = false;
+      c20.current = false;
       c22.current = false;
       c23.current = false;
+      c24.current = false;
       ref2.current = false;
       ref3.current = [];
       ref5.current = false;
@@ -336,30 +338,32 @@ class MessagesRenderer {
         const obj = NavigationSpanTrackerDefault;
         const result = obj.recordExpectedChangesetForDestination(NavigationTTIDefinition.CHANNEL_NAVIGATION_TTI, merged.channelId, tmp);
       }
-      ref1(merged.channelId, merged.screenIndex, false);
+      closure_6(merged.channelId, merged.screenIndex, false);
     }
-    current = react;
-    let tmp2 = first2;
-    const chatManager = first2(react.useState(() => {
-      const tmp = new first(hasJumpedToOriginalPost[14])();
+    let tmp3 = chatManager;
+    const tmp2 = merged;
+    current = merged(chatManager[14]);
+    const isVoiceMessagePlaybackSpeedEnabled = current.useIsVoiceMessagePlaybackSpeedEnabled("MessagesRenderer");
+    let obj2 = first2;
+    let tmp5 = _slicedToArray;
+    chatManager = _slicedToArray(first2.useState(() => {
+      const tmp = new isVoiceMessagePlaybackSpeedEnabled(first[15])();
       return tmp;
     }), 1)[0];
-    const first1 = first2(react.useState(() => {
-      const tmp = new first(hasJumpedToOriginalPost[15])();
+    const first1 = _slicedToArray(first2.useState(() => {
+      const tmp = new isVoiceMessagePlaybackSpeedEnabled(first[16])();
       return tmp;
     }), 1)[0];
-    let tmp5 = first2(react.useState(false), 2);
-    [c2, c3] = tmp5;
-    const tmp6 = first2(react.useState(false), 2);
-    first2 = tmp6[0];
-    react = tmp6[1];
-    const ref1 = react.useRef(false);
-    const ref2 = react.useRef(false);
-    const ref3 = react.useRef([]);
-    const ref4 = react.useRef(null);
-    const ref5 = react.useRef(false);
-    const ref6 = react.useRef(null);
-    const callback = react.useCallback((rows) => {
+    const tmp8 = _slicedToArray(first2.useState(false), 2);
+    [c3, c4] = tmp8;
+    [first2, closure_6] = first2.useState(false);
+    const ref1 = first2.useRef(false);
+    const ref2 = first2.useRef(false);
+    const ref3 = first2.useRef([]);
+    const ref4 = first2.useRef(null);
+    const ref5 = first2.useRef(false);
+    const ref6 = first2.useRef(null);
+    const callback = first2.useCallback((rows) => {
       let HACK_iOSForceAnimations;
       let forceReload;
       let hasMoreMessagesAfter;
@@ -371,22 +375,20 @@ class MessagesRenderer {
       obj.updateRows(ref6.current, { rows, isLoadingAtTop: tmp, scrollData, HACK_iOSForceAnimations, forceReload, isAnimated });
       ref2.current = hasMoreMessagesAfter;
     }, []);
-    let tmp16 = dependencyMap;
-    let tmp15 = merged;
-    let obj2 = merged(11875);
-    const chatUpdatesQueue = obj2.useChatUpdatesQueue(ref6, callback);
+    let obj3 = merged(chatManager[18]);
+    const chatUpdatesQueue = obj3.useChatUpdatesQueue(ref6, callback);
     let items = [, ];
     ({ canChat: arr[0], channel: arr[1] } = merged);
     const items1 = [merged.channelId];
-    const callback1 = react.useCallback(() => {
-      let canChat = merged.canChat && PermissionStore.can(startOrCancelChannelLatestMessagesLoad.ADD_REACTIONS, tmp.channel);
+    const callback1 = first2.useCallback(() => {
+      let canChat = merged.canChat && PermissionStore.can(callback3.ADD_REACTIONS, tmp.channel);
       if (!canChat) {
         const channel = tmp.channel;
         canChat = channel.isPrivate();
       }
       return canChat;
     }, items);
-    const effect = react.useEffect(() => {
+    const effect = first2.useEffect(() => {
       function handleLoadMessagesFailure(jump) {
         jump = jump.jump;
         if (jump.channelId === handleLoadMessagesFailure.channelId) {
@@ -396,15 +398,15 @@ class MessagesRenderer {
           }
           if (null != messageId) {
             if (jump.flash) {
-              const obj2 = merged(c2[18]);
+              const obj2 = merged(first[19]);
               const result = obj2.presentMessageJumpLoadFailed();
             }
           }
-          const obj = merged(c2[18]);
+          const obj = merged(first[19]);
           const result1 = obj.presentMessagesLoadFailed();
         }
       }
-      let obj = first(hasJumpedToOriginalPost[19]);
+      let obj = isVoiceMessagePlaybackSpeedEnabled(first[20]);
       const subscription = obj.subscribe("LOAD_MESSAGES_FAILURE", handleLoadMessagesFailure);
       return () => {
         const obj = DispatcherDefault;
@@ -412,7 +414,7 @@ class MessagesRenderer {
       };
     }, items1);
     const items2 = [merged.messages];
-    const callback2 = react.useCallback((arg0) => {
+    const callback2 = first2.useCallback((arg0) => {
       let closure_0 = arg0;
       const messages = merged.messages;
       const arr = _modDef12;
@@ -421,7 +423,7 @@ class MessagesRenderer {
     const items3 = [, , ];
     ({ channel: arr4[0], channelId: arr4[1] } = merged);
     items3[2] = merged.messages.jumpTargetId;
-    let callback3 = react.useCallback((arg0) => {
+    let callback3 = first2.useCallback((arg0) => {
       const channel = merged.channel;
       let isForumPostResult = channel.isForumPost();
       if (isForumPostResult) {
@@ -433,11 +435,11 @@ class MessagesRenderer {
       }
       return isForumPostResult;
     }, items3);
-    let tmp22 = chatManager;
-    let obj3 = { channelId: merged.channelId, jumpTargetId: merged.messages.jumpTargetId, oldestUnreadMessageId: merged.oldestUnreadMessageId, shouldJumpToOriginalPost: callback3 };
-    let tmp23 = chatManager(11922)(obj3);
-    ({ startOrCancelLatestMessagesLoad: c15, channelLatestMessageLoadingStatsManager } = tmp23);
-    let obj4 = {
+    let tmp23 = isVoiceMessagePlaybackSpeedEnabled;
+    let obj4 = { channelId: merged.channelId, jumpTargetId: merged.messages.jumpTargetId, oldestUnreadMessageId: merged.oldestUnreadMessageId, shouldJumpToOriginalPost: callback3 };
+    let tmp24 = isVoiceMessagePlaybackSpeedEnabled(chatManager[23])(obj4);
+    ({ startOrCancelLatestMessagesLoad: c16, channelLatestMessageLoadingStatsManager } = tmp24);
+    let obj5 = {
       chatRef: ref6,
       chatManager,
       chatUpdatesQueue,
@@ -494,16 +496,16 @@ class MessagesRenderer {
       isStaff: merged.isStaff,
       visibleMessagesWindowHandler: merged.visibleMessagesWindowHandler
     };
-    let tmp24 = chatManager(11924)(obj4);
-    ({ hasHandledScrollRef: c18, isAtBottomRef: c19, isNearBottomRef: c20, isNearTopRef: c21, deceleratingRef: c22, draggingRef: c23, firstIgnoredScrollEventTimestampRef: c24, scrollToTop: c25, updateNativeRows } = tmp24);
-    ({ handleScrollCallbacks: c27, loadMoreBefore, loadMoreAfter, scrollToTopMessage, handleScrollPosition } = tmp24);
-    let obj5 = merged(11925);
-    let isMobileTimestampUpdatingEnabled = obj5.useIsMobileTimestampUpdatingEnabled("MessagesRenderer");
-    let tmp26 = chatManager(11926);
+    let tmp25 = isVoiceMessagePlaybackSpeedEnabled(chatManager[27])(obj5);
+    ({ hasHandledScrollRef: c19, isAtBottomRef: c20, isNearBottomRef: c21, isNearTopRef: c22, deceleratingRef: c23, draggingRef: c24, firstIgnoredScrollEventTimestampRef: c25, scrollToTop: c26, updateNativeRows } = tmp25);
+    ({ handleScrollCallbacks: c28, loadMoreBefore, loadMoreAfter, scrollToTopMessage, handleScrollPosition } = tmp25);
+    let obj6 = merged(chatManager[29]);
+    let isMobileTimestampUpdatingEnabled = obj6.useIsMobileTimestampUpdatingEnabled("MessagesRenderer");
+    let tmp27 = isVoiceMessagePlaybackSpeedEnabled(chatManager[30]);
     if (isMobileTimestampUpdatingEnabled) {
       isMobileTimestampUpdatingEnabled = false !== merged.isActive;
     }
-    let obj6 = {
+    let obj7 = {
       isActive: isMobileTimestampUpdatingEnabled,
       chatManager,
       onRefresh(rows) {
@@ -516,18 +518,18 @@ class MessagesRenderer {
         return flag;
       }
     };
-    closure_28 = tmp26(obj6);
-    ref7 = current.useRef(null);
+    closure_29 = tmp27(obj7);
+    ref7 = obj2.useRef(null);
     ref7.current = { getMessage: callback2, chatInputRef: merged.chatInputRef, selectedChannelId: merged.channelId, revealedMessageId: merged.messages.revealedMessageId, uploads: merged.uploads, paymentsBlocked: merged.paymentsBlocked, loadMoreBefore, loadMoreAfter };
-    const first3 = tmp2(current.useState(() => {
+    const first3 = tmp5(obj2.useState(() => {
       const messagesHandlers = new MessagesHandlers.MessagesHandlers(() => ref.current);
       return messagesHandlers;
     }), 1)[0];
-    const imperativeHandle = current.useImperativeHandle(ref, () => ({ scrollToBottom, jumpToPresent, scrollToNewMessages, getChatRef }));
-    let obj7 = { chatManager, rowGenerator: first1, animatingStickerMessageIdRef: ref4, canAddNewReactions: callback1, channel: merged.channel, messages: merged.messages, isMessagesReady: merged.isMessagesReady, uploads: merged.uploads, roleStyle: merged.roleStyle, oldestUnreadMessageId: merged.oldestUnreadMessageId, replyingMessageId: merged.replyingMessageId, inlineAttachmentMedia: merged.inlineAttachmentMedia, inlineEmbedMedia: merged.inlineEmbedMedia, renderEmbeds: merged.renderEmbeds, renderReactions: merged.renderReactions, animateEmoji: merged.animateEmoji, gifAutoPlay: merged.gifAutoPlay, timestampHourCycle: merged.timestampHourCycle, currentUserId: merged.currentUserId, renderCommunicationDisabled: merged.renderCommunicationDisabled, selectedSummary: merged.selectedSummary, selectedConversation: merged.selectedConversation, enableSwipeActions: merged.enableSwipeActions, isResourceChannel: merged.isResourceChannel, shouldObscureSpoiler: merged.shouldObscureSpoiler, shouldDisableInteractiveComponents: merged.shouldDisableInteractiveComponents, unloadableContentEntryMessageIds: merged.unloadableContentEntryMessageIds, containerWidth: merged.containerWidth, chatRef: ref6, loadedRef: ref5, animatedRef: ref1, hasMoreMessagesAfterForLastUpdateRef: ref2, updateNativeRows, isLoadingAtTop, channelLatestMessageLoadingStatsManager, channelId: merged.channelId, isMessagesCached: merged.isMessagesCached, chatUpdatesQueue, shouldJumpToOriginalPost: callback3, findMessageIndex, scrollToTopMessage, useReducedMotion: merged.useReducedMotion };
-    let tmp30 = tmp22(12955)(obj7);
-    ({ updateRows: c35, scrollToMessageId: c36 } = tmp30);
-    const effect1 = current.useEffect(() => {
+    const imperativeHandle = obj2.useImperativeHandle(ref, () => ({ scrollToBottom, jumpToPresent, scrollToNewMessages, getChatRef }));
+    let obj8 = { chatManager, rowGenerator: first1, animatingStickerMessageIdRef: ref4, canAddNewReactions: callback1, channel: merged.channel, messages: merged.messages, isMessagesReady: merged.isMessagesReady, uploads: merged.uploads, roleStyle: merged.roleStyle, oldestUnreadMessageId: merged.oldestUnreadMessageId, replyingMessageId: merged.replyingMessageId, inlineAttachmentMedia: merged.inlineAttachmentMedia, inlineEmbedMedia: merged.inlineEmbedMedia, renderEmbeds: merged.renderEmbeds, renderReactions: merged.renderReactions, animateEmoji: merged.animateEmoji, gifAutoPlay: merged.gifAutoPlay, timestampHourCycle: merged.timestampHourCycle, currentUserId: merged.currentUserId, renderCommunicationDisabled: merged.renderCommunicationDisabled, selectedSummary: merged.selectedSummary, selectedConversation: merged.selectedConversation, enableSwipeActions: merged.enableSwipeActions, isResourceChannel: merged.isResourceChannel, shouldObscureSpoiler: merged.shouldObscureSpoiler, shouldDisableInteractiveComponents: merged.shouldDisableInteractiveComponents, unloadableContentEntryMessageIds: merged.unloadableContentEntryMessageIds, containerWidth: merged.containerWidth, chatRef: ref6, loadedRef: ref5, animatedRef: ref1, hasMoreMessagesAfterForLastUpdateRef: ref2, updateNativeRows, isLoadingAtTop, channelLatestMessageLoadingStatsManager, channelId: merged.channelId, isMessagesCached: merged.isMessagesCached, chatUpdatesQueue, shouldJumpToOriginalPost: callback3, findMessageIndex, scrollToTopMessage, useReducedMotion: merged.useReducedMotion };
+    let tmp31 = tmp23(tmp3[32])(obj8);
+    ({ updateRows: c36, scrollToMessageId: c37 } = tmp31);
+    const effect1 = obj2.useEffect(() => {
       let channelId;
       let channelId2;
       let messages;
@@ -537,19 +539,19 @@ class MessagesRenderer {
       const oldestUnreadMessageId = messages.oldestUnreadMessageId;
       if (messages.isMessagesReady) {
         ({ jumpTargetId: obj2.scrollToMessageId, jumpTargetId: obj2.jumpTargetId } = messages);
-        const obj5 = { scrollToMessageId: null, jumpTargetId: null, jumpType: merged(hasJumpedToOriginalPost[32]).JumpType.INSTANT, focusTargetId: messages.focusTargetId, hasJumpedToOriginalPost };
+        const obj5 = { scrollToMessageId: null, jumpTargetId: null, jumpType: merged(first[33]).JumpType.INSTANT, focusTargetId: messages.focusTargetId, hasJumpedToOriginalPost };
         _undefined4(obj5);
         const tmp5 = merged;
         const tmp7 = hasJumpedToOriginalPost;
         if (null != messages.jumpTargetId) {
           ({ jumpTargetId: obj3.scrollToMessageId, jumpTargetId: obj3.jumpTargetId } = messages);
-          const obj6 = { scrollToMessageId: null, jumpTargetId: null, jumpType: tmp5(hasJumpedToOriginalPost[32]).JumpType.INSTANT, hasJumpedToOriginalPost: tmp7 };
+          const obj6 = { scrollToMessageId: null, jumpTargetId: null, jumpType: tmp5(first[33]).JumpType.INSTANT, hasJumpedToOriginalPost: tmp7 };
           _undefined5(obj6);
         } else if (null != oldestUnreadMessageId) {
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => {
             const obj = { scrollToMessageId: oldestUnreadMessageId, jumpTargetId: messages.jumpTargetId, jumpType: flow_Client.JumpType.INSTANT, hasJumpedToOriginalPost };
-            return c36(obj);
+            return c37(obj);
           }, 50);
         }
       } else {
@@ -557,18 +559,18 @@ class MessagesRenderer {
         _undefined4(obj);
       }
       ({ channelId, messages: messages2 } = messages);
-      const recordMessageRender = first(hasJumpedToOriginalPost[10]).recordMessageRender;
-      first(hasJumpedToOriginalPost[10]);
-      const mapped = messages2.map(f102674);
+      const recordMessageRender = isVoiceMessagePlaybackSpeedEnabled(first[10]).recordMessageRender;
+      isVoiceMessagePlaybackSpeedEnabled(first[10]);
+      const mapped = messages2.map(f102950);
       let hasFetched = messages2.hasFetched;
       if (!hasFetched) {
         hasFetched = messages2.ready && !messages2.cached;
       }
       recordMessageRender(channelId, mapped, hasFetched, messages2.hasMoreAfter);
       ({ channelId: channelId2, messages: messages3 } = messages);
-      const recordMessageRender2 = tmp15(hasJumpedToOriginalPost[10]).recordMessageRender;
-      first(hasJumpedToOriginalPost[10]);
-      const mapped1 = messages3.map(f102674);
+      const recordMessageRender2 = tmp15(first[10]).recordMessageRender;
+      isVoiceMessagePlaybackSpeedEnabled(first[10]);
+      const mapped1 = messages3.map(f102950);
       let hasFetched2 = messages3.hasFetched;
       if (!hasFetched2) {
         hasFetched2 = messages3.ready && !messages3.cached;
@@ -580,19 +582,21 @@ class MessagesRenderer {
     }, []);
     const items4 = [, ];
     ({ channelId: arr5[0], screenIndex: arr5[1] } = merged);
-    const effect2 = current.useEffect(() => () => {
-      ref1(merged.channelId, merged.screenIndex, false);
+    const effect2 = obj2.useEffect(() => () => {
+      closure_6(merged.channelId, merged.screenIndex, false);
     }, items4);
-    ref = current.useRef({ props: merged, shouldForceRender: first2 });
-    const layoutEffect = current.useLayoutEffect(function() {
+    ref = obj2.useRef({ props: merged, shouldForceRender: first2, playbackSpeedEnabled: isVoiceMessagePlaybackSpeedEnabled });
+    const layoutEffect = obj2.useLayoutEffect(function() {
       let channelId2;
       let channelId3;
       let closure_1;
       let closure_15;
-      let closure_19;
-      let closure_24;
-      let closure_3;
+      let closure_16;
+      let closure_2;
+      let closure_20;
+      let closure_25;
       let closure_4;
+      let closure_5;
       let first;
       let focusTargetId;
       let jumpTargetId;
@@ -603,227 +607,230 @@ class MessagesRenderer {
       let scrollToMessageId;
       let shouldInitialScroll;
       let tmp;
+      let tmp3;
       const props = ref.current.props;
-      current = { props, shouldForceRender };
-      const tmp2 = props;
-      let tmp3 = shouldForceRender;
+      current = { props, shouldForceRender, playbackSpeedEnabled };
+      const tmp4 = props;
       ref.current = current;
       if (null != props.currentUserId) {
-        const messages4 = tmp2.messages;
+        const messages4 = tmp4.messages;
         const messages5 = props.messages;
-        if (props.channelId !== tmp2.channelId) {
-          _undefined(false);
+        if (props.channelId !== tmp4.channelId) {
+          let tmp7 = _undefined(false);
         }
-        const channelId = tmp2.channelId;
-        let obj2 = { clearRows, startOrCancelChannelLatestMessagesLoad, hasJumpedToOriginalPost: tmp6, firstIgnoredScrollEventTimestampRef };
-        let tmp7 = clearRows;
-        let tmp9 = firstIgnoredScrollEventTimestampRef;
+        const channelId = tmp4.channelId;
+        let obj2 = { clearRows, startOrCancelChannelLatestMessagesLoad, hasJumpedToOriginalPost: tmp8, firstIgnoredScrollEventTimestampRef };
+        let tmp9 = clearRows;
         if (props.channelId !== channelId) {
           obj2.clearRows();
-          let obj3 = first(hasJumpedToOriginalPost[13]);
+          let tmp13 = isVoiceMessagePlaybackSpeedEnabled;
+          let obj3 = isVoiceMessagePlaybackSpeedEnabled(first[13]);
           const result = obj3.clearChannelDimensions(channelId);
           const result1 = obj2.startOrCancelChannelLatestMessagesLoad(obj2.hasJumpedToOriginalPost);
           obj2.firstIgnoredScrollEventTimestampRef.current = undefined;
         }
         const isMessagesAckable = props.isMessagesAckable;
         let isMessagesAckable2 = !isMessagesAckable;
-        let tmp15 = closure_18;
+        const tmp17 = closure_19;
         if (!isMessagesAckable) {
-          isMessagesAckable2 = tmp2.isMessagesAckable;
+          isMessagesAckable2 = tmp4.isMessagesAckable;
         }
         if (isMessagesAckable2) {
-          tmp15.current = false;
+          tmp17.current = false;
         }
-        let tmp16 = callback3;
-        const tmp17 = closure_25;
-        const tmp18 = _undefined;
-        if (callback3(props.channelId === tmp2.channelId && closure_2)) {
-          tmp17(false);
+        let tmp20 = _undefined;
+        const tmp19 = closure_26;
+        if (callback3(props.channelId === tmp4.channelId && closure_3)) {
+          tmp19(false);
           if (messages5.jumpSequenceId === messages4.jumpSequenceId) {
-            tmp18(true);
+            tmp20(true);
           }
         }
-        let tmp21 = tmp2.isMessagesReady && !tmp2.isMessagesCached && props.isMessagesCached;
-        let tmp22 = first;
-        let tmp23 = hasJumpedToOriginalPost;
-        let tmp25 = _undefined2;
-        let tmp26 = first;
+        let tmp23 = tmp4.isMessagesReady && !tmp4.isMessagesCached && props.isMessagesCached;
+        let tmp24 = isVoiceMessagePlaybackSpeedEnabled;
+        let tmp25 = first;
+        let tmp27 = _undefined2;
+        let tmp28 = first;
         const obj4 = { isAtBottom: _undefined2.current, hasPreviousMessages: null != first.getPreviousMessages() };
-        let tmp24 = first(hasJumpedToOriginalPost[37]);
-        const tmp24Result = tmp24(tmp2, obj4, props);
-        ({ jumpTargetId, focusTargetId } = tmp24Result);
-        let tmp28 = props.theme !== tmp2.theme;
-        ({ scrollToMessageId, jumpType, minimizeScrolling, shouldInitialScroll } = tmp24Result);
-        if (!tmp28) {
-          tmp28 = props.saturation !== tmp2.saturation;
+        let tmp26 = isVoiceMessagePlaybackSpeedEnabled(first[38]);
+        const tmp26Result = tmp26(tmp4, obj4, props);
+        ({ jumpTargetId, focusTargetId } = tmp26Result);
+        let tmp30 = props.theme !== tmp4.theme;
+        ({ scrollToMessageId, jumpType, minimizeScrolling, shouldInitialScroll } = tmp26Result);
+        if (!tmp30) {
+          tmp30 = props.saturation !== tmp4.saturation;
         }
-        let tmp29 = props.theme !== tmp2.theme || props.saturation !== tmp2.saturation || props.inlineAttachmentMedia !== tmp2.inlineAttachmentMedia || props.inlineEmbedMedia !== tmp2.inlineEmbedMedia || props.renderEmbeds !== tmp2.renderEmbeds || props.renderReactions !== tmp2.renderReactions || props.animateEmoji !== tmp2.animateEmoji || props.animateStickers !== tmp2.animateStickers || props.gifAutoPlay !== tmp2.gifAutoPlay || props.timestampHourCycle !== tmp2.timestampHourCycle || props.containerWidth !== tmp2.containerWidth || props.guildSystemChannelFlags !== tmp2.guildSystemChannelFlags || props.userSettingsLocale !== tmp2.userSettingsLocale || props.roleStyle !== tmp2.roleStyle || props.officialMessageStyle !== tmp2.officialMessageStyle || props.canSendMessages !== tmp2.canSendMessages || props.showPushFeedback !== tmp2.showPushFeedback || props.selectedSummary !== tmp2.selectedSummary || props.selectedConversation !== tmp2.selectedConversation || props.shouldObscureSpoiler !== tmp2.shouldObscureSpoiler || props.explicitMediaFalsePositiveInfo !== tmp2.explicitMediaFalsePositiveInfo || props.familyCenterPendingConnection !== tmp2.familyCenterPendingConnection || props.isStaff !== tmp2.isStaff || props.isAgeVerified !== tmp2.isAgeVerified;
-        if (!tmp29) {
-          let tmp30 = tmp !== tmp3 && tmp3;
-          tmp29 = tmp30;
+        let tmp31 = tmp2 !== tmp3;
+        if (!tmp31) {
+          let tmp32 = props.theme !== tmp4.theme || props.saturation !== tmp4.saturation || props.inlineAttachmentMedia !== tmp4.inlineAttachmentMedia || props.inlineEmbedMedia !== tmp4.inlineEmbedMedia || props.renderEmbeds !== tmp4.renderEmbeds || props.renderReactions !== tmp4.renderReactions || props.animateEmoji !== tmp4.animateEmoji || props.animateStickers !== tmp4.animateStickers || props.gifAutoPlay !== tmp4.gifAutoPlay || props.timestampHourCycle !== tmp4.timestampHourCycle || props.containerWidth !== tmp4.containerWidth || props.guildSystemChannelFlags !== tmp4.guildSystemChannelFlags || props.userSettingsLocale !== tmp4.userSettingsLocale || props.roleStyle !== tmp4.roleStyle || props.officialMessageStyle !== tmp4.officialMessageStyle || props.canSendMessages !== tmp4.canSendMessages || props.showPushFeedback !== tmp4.showPushFeedback || props.selectedSummary !== tmp4.selectedSummary || props.selectedConversation !== tmp4.selectedConversation || props.shouldObscureSpoiler !== tmp4.shouldObscureSpoiler || props.explicitMediaFalsePositiveInfo !== tmp4.explicitMediaFalsePositiveInfo || props.familyCenterPendingConnection !== tmp4.familyCenterPendingConnection || props.isStaff !== tmp4.isStaff || props.isAgeVerified !== tmp4.isAgeVerified;
+          if (!tmp32) {
+            let tmp33 = tmp !== tmp5 && tmp5;
+            tmp32 = tmp33;
+          }
+          if (!tmp32) {
+            tmp32 = props.displayNameStylesEnabled !== tmp4.displayNameStylesEnabled;
+          }
+          if (!tmp32) {
+            tmp32 = props.syntaxHighlighting !== tmp4.syntaxHighlighting;
+          }
+          tmp31 = tmp32;
         }
-        if (!tmp29) {
-          tmp29 = props.displayNameStylesEnabled !== tmp2.displayNameStylesEnabled;
-        }
-        if (!tmp29) {
-          tmp29 = props.syntaxHighlighting !== tmp2.syntaxHighlighting;
-        }
-        first = tmp31;
-        let tmp32 = first;
-        let tmp33 = hasJumpedToOriginalPost;
+        const tmp34 = props.resolvingGiftCodes !== tmp4.resolvingGiftCodes || props.resolvedGiftCodes !== tmp4.resolvedGiftCodes || props.acceptingGiftCodes !== tmp4.acceptingGiftCodes;
+        playbackSpeedEnabled = tmp34;
         const uploads = props.uploads;
-        const uploads2 = tmp2.uploads;
-        const tmp34 = first(hasJumpedToOriginalPost[38])(props.interactionStates, tmp2.interactionStates);
-        closure_2 = !tmp34;
-        _undefined = tmp35;
-        shouldForceRender = tmp36;
-        closure_5 = tmp37;
-        closure_6 = props.shouldDisableInteractiveComponents !== tmp2.shouldDisableInteractiveComponents;
-        closure_7 = tmp38;
-        let closure_8 = tmp39;
-        let tmp40 = props.failedMessagesVersion !== tmp2.failedMessagesVersion;
-        let closure_9 = tmp40;
-        let closure_10 = tmp41;
-        let channel = tmp2.channel;
+        const uploads2 = tmp4.uploads;
+        const tmp37 = isVoiceMessagePlaybackSpeedEnabled(first[39])(props.interactionStates, tmp4.interactionStates);
+        first = !tmp37;
+        closure_3 = tmp38;
+        _undefined = tmp39;
+        let tmp40 = props.interactionComponentStatesVersion !== tmp4.interactionComponentStatesVersion;
+        shouldForceRender = tmp40;
+        closure_6 = props.shouldDisableInteractiveComponents !== tmp4.shouldDisableInteractiveComponents;
+        closure_7 = tmp41;
+        let closure_8 = tmp42;
+        let closure_9 = tmp43;
+        let closure_10 = tmp44;
+        let channel = tmp4.channel;
         const forwardGuildsVersion = props.forwardGuildsVersion;
-        const forwardGuildsVersion2 = tmp2.forwardGuildsVersion;
-        const tmp42 = channel.isForumPost() && props.isFollowingForumPost !== tmp2.isFollowingForumPost;
-        let closure_11 = tmp42;
-        let closure_12 = tmp43;
-        let closure_13 = tmp44;
-        let tmp45 = props.invalidApplicationIds !== tmp2.invalidApplicationIds;
-        callback3 = tmp45;
-        const tmp46 = props.activityInstanceIds !== tmp2.activityInstanceIds || props.activityParticipants !== tmp2.activityParticipants || props.applicationAssetFetchingIds !== tmp2.applicationAssetFetchingIds || props.activityInstancePresenceDetails !== tmp2.activityInstancePresenceDetails || props.messagesWithActivitiesLaunching !== tmp2.messagesWithActivitiesLaunching || tmp45;
-        startOrCancelChannelLatestMessagesLoad = tmp46;
-        let tmp47 = merged;
-        let obj5 = merged(hasJumpedToOriginalPost[38]);
-        const result2 = obj5.areArraysShallowEqual(props.activityInviteMessageIds, tmp2.activityInviteMessageIds);
-        let closure_16 = !result2;
-        let obj6 = merged(hasJumpedToOriginalPost[38]);
-        const result3 = obj6.areArraysShallowEqual(props.resolvedReferralTrialOfferIds, tmp2.resolvedReferralTrialOfferIds);
-        let tmp52 = !result3;
+        const forwardGuildsVersion2 = tmp4.forwardGuildsVersion;
+        let tmp45 = channel.isForumPost() && props.isFollowingForumPost !== tmp4.isFollowingForumPost;
+        let closure_11 = tmp45;
+        let closure_12 = tmp46;
+        let tmp47 = props.unloadedContentEntryMessageIds !== tmp4.unloadedContentEntryMessageIds;
+        let closure_13 = tmp47;
+        constants = tmp48;
+        const tmp49 = props.activityInstanceIds !== tmp4.activityInstanceIds || props.activityParticipants !== tmp4.activityParticipants || props.applicationAssetFetchingIds !== tmp4.applicationAssetFetchingIds || props.activityInstancePresenceDetails !== tmp4.activityInstancePresenceDetails || props.messagesWithActivitiesLaunching !== tmp4.messagesWithActivitiesLaunching || props.invalidApplicationIds !== tmp4.invalidApplicationIds;
+        callback3 = tmp49;
+        let tmp51 = first;
+        let obj5 = merged(first[39]);
+        const result2 = obj5.areArraysShallowEqual(props.activityInviteMessageIds, tmp4.activityInviteMessageIds);
+        startOrCancelChannelLatestMessagesLoad = !result2;
+        let obj6 = merged(first[39]);
+        const result3 = obj6.areArraysShallowEqual(props.resolvedReferralTrialOfferIds, tmp4.resolvedReferralTrialOfferIds);
+        let tmp55 = !result3;
         if (result3) {
-          tmp52 = props.referralTrialOfferId !== tmp2.referralTrialOfferId;
+          tmp55 = props.referralTrialOfferId !== tmp4.referralTrialOfferId;
         }
-        if (!tmp52) {
-          tmp52 = props.isPremiumTier2User !== tmp2.isPremiumTier2User;
+        if (!tmp55) {
+          tmp55 = props.isPremiumTier2User !== tmp4.isPremiumTier2User;
         }
-        let closure_17 = tmp52;
-        closure_18 = tmp53;
-        _undefined2 = tmp54;
-        let closure_20 = tmp55;
-        let tmp56 = props.voiceStateChannelIdSummaryForGuild !== tmp2.voiceStateChannelIdSummaryForGuild;
-        let closure_21 = tmp56;
-        let tmp57 = props.activityLaunchJoinStates !== tmp2.activityLaunchJoinStates;
-        let closure_22 = tmp57;
-        let closure_23 = tmp58;
+        let closure_17 = tmp55;
+        let tmp56 = props.guildInviteColorsFetched !== tmp4.guildInviteColorsFetched;
+        let closure_18 = tmp56;
+        let tmp57 = props.selfActivities !== tmp4.selfActivities;
+        closure_19 = tmp57;
+        _undefined2 = tmp58;
+        let closure_21 = tmp59;
+        let closure_22 = tmp60;
+        let tmp61 = props.authorizedAppsTokens !== tmp4.authorizedAppsTokens;
+        let closure_23 = tmp61;
         const currentUserDisplayNameStyles = props.currentUserDisplayNameStyles;
         let fontId;
         const guildEmojis = props.guildEmojis;
-        const guildEmojis2 = tmp2.guildEmojis;
+        const guildEmojis2 = tmp4.guildEmojis;
         const voiceStatePrivateChannelId = props.voiceStatePrivateChannelId;
-        const voiceStatePrivateChannelId2 = tmp2.voiceStatePrivateChannelId;
+        const voiceStatePrivateChannelId2 = tmp4.voiceStatePrivateChannelId;
         const displayNameStylesEnabled = props.displayNameStylesEnabled;
-        const displayNameStylesEnabled2 = tmp2.displayNameStylesEnabled;
+        const displayNameStylesEnabled2 = tmp4.displayNameStylesEnabled;
         if (currentUserDisplayNameStyles != null) {
           fontId = currentUserDisplayNameStyles.fontId;
         }
-        const currentUserDisplayNameStyles2 = tmp2.currentUserDisplayNameStyles;
+        const currentUserDisplayNameStyles2 = tmp4.currentUserDisplayNameStyles;
         let fontId1;
         if (currentUserDisplayNameStyles2 != null) {
           fontId1 = currentUserDisplayNameStyles2.fontId;
         }
-        let tmp61 = voiceStatePrivateChannelId !== voiceStatePrivateChannelId2;
-        firstIgnoredScrollEventTimestampRef = tmp62;
-        closure_25 = tmp63;
-        const tmp47Result = tmp47(hasJumpedToOriginalPost[38]);
-        const result4 = tmp47Result.areArraysShallowEqual(props.fetchingSkuIds, tmp2.fetchingSkuIds);
-        let closure_26 = !result4;
-        let closure_27 = tmp66;
-        if (!tmp29) {
-          if (!(props.resolvingGiftCodes !== tmp2.resolvingGiftCodes || props.resolvedGiftCodes !== tmp2.resolvedGiftCodes || props.acceptingGiftCodes !== tmp2.acceptingGiftCodes)) {
+        let closure_24 = tmp65;
+        firstIgnoredScrollEventTimestampRef = tmp66;
+        let tmp67 = first;
+        const tmp64 = voiceStatePrivateChannelId !== voiceStatePrivateChannelId2;
+        const tmp50Result = merged(first[39]);
+        const result4 = tmp50Result.areArraysShallowEqual(props.fetchingSkuIds, tmp4.fetchingSkuIds);
+        closure_26 = !result4;
+        let closure_27 = tmp69;
+        if (!tmp31) {
+          if (!tmp34) {
             if (uploads === uploads2) {
-              if (!tmp46) {
-                if (props.messages === tmp2.messages) {
-                  if (props.editingMessageId === tmp2.editingMessageId) {
-                    if (props.replyingMessageId === tmp2.replyingMessageId) {
-                      if (!tmp61) {
-                        if (props.messageAuthorActivities === tmp2.messageAuthorActivities) {
-                          if (props.oldestUnreadMessageId === tmp2.oldestUnreadMessageId) {
-                            if (props.invites === tmp2.invites) {
-                              if (props.appDirectoryEmbedApplications === tmp2.appDirectoryEmbedApplications) {
-                                if (props.invalidAppDirectoryEmbedApplicationIds === tmp2.invalidAppDirectoryEmbedApplicationIds) {
-                                  if (props.appDirectoryEmbedApplicationFetchStates === tmp2.appDirectoryEmbedApplicationFetchStates) {
-                                    if (props.guildTemplates === tmp2.guildTemplates) {
-                                      if (props.gameOrganizationInvites === tmp2.gameOrganizationInvites) {
-                                        if (props.gameOrganizationApplicationConfigs === tmp2.gameOrganizationApplicationConfigs) {
-                                          if (props.gameOrganizationGames === tmp2.gameOrganizationGames) {
-                                            if (props.joinedGameOrganizationGuildIds === tmp2.joinedGameOrganizationGuildIds) {
-                                              if (props.pendingGameOrganizationJoinFlowCodes === tmp2.pendingGameOrganizationJoinFlowCodes) {
-                                                if (props.userProfileEmbedUsers === tmp2.userProfileEmbedUsers) {
-                                                  if (props.buildOverrides === tmp2.buildOverrides) {
-                                                    if (props.experimentEmbeds === tmp2.experimentEmbeds) {
-                                                      if (props.conjureProjectLinkEmbeds === tmp2.conjureProjectLinkEmbeds) {
-                                                        if (props.quests === tmp2.quests) {
-                                                          if (props.isFetchingCurrentQuests === tmp2.isFetchingCurrentQuests) {
-                                                            if (props.participantsLength === tmp2.participantsLength) {
-                                                              if (props.isMessagesReady === tmp2.isMessagesReady) {
-                                                                if (props.channelThreadsVersion === tmp2.channelThreadsVersion) {
-                                                                  if (props.rsvpVersion === tmp2.rsvpVersion) {
-                                                                    if (props.repliedIds === tmp2.repliedIds) {
-                                                                      if (props.hasLoadedExperiments === tmp2.hasLoadedExperiments) {
-                                                                        if (props.isMessageRequest === tmp2.isMessageRequest) {
-                                                                          if (props.isSpamMessageRequest === tmp2.isSpamMessageRequest) {
-                                                                            if (props.currentUserCommunicationDisabled === tmp2.currentUserCommunicationDisabled) {
-                                                                              if (props.userSettingsLocale === tmp2.userSettingsLocale) {
-                                                                                if (props.selectedSummary === tmp2.selectedSummary) {
-                                                                                  if (props.selectedConversation === tmp2.selectedConversation) {
-                                                                                    if (props.showPushFeedback === tmp2.showPushFeedback) {
-                                                                                      if (props.cacheStoreLoaded === tmp2.cacheStoreLoaded) {
-                                                                                        if (props.currentClientVoiceChannelId === tmp2.currentClientVoiceChannelId) {
-                                                                                          if (props.communicationDisabledVersion === tmp2.communicationDisabledVersion) {
-                                                                                            if (props.messageAuthorMembers === tmp2.messageAuthorMembers) {
-                                                                                              if (!tmp40) {
+              if (!tmp49) {
+                if (props.messages === tmp4.messages) {
+                  if (props.editingMessageId === tmp4.editingMessageId) {
+                    if (props.replyingMessageId === tmp4.replyingMessageId) {
+                      if (!tmp64) {
+                        if (props.messageAuthorActivities === tmp4.messageAuthorActivities) {
+                          if (props.oldestUnreadMessageId === tmp4.oldestUnreadMessageId) {
+                            if (props.invites === tmp4.invites) {
+                              if (props.appDirectoryEmbedApplications === tmp4.appDirectoryEmbedApplications) {
+                                if (props.invalidAppDirectoryEmbedApplicationIds === tmp4.invalidAppDirectoryEmbedApplicationIds) {
+                                  if (props.appDirectoryEmbedApplicationFetchStates === tmp4.appDirectoryEmbedApplicationFetchStates) {
+                                    if (props.guildTemplates === tmp4.guildTemplates) {
+                                      if (props.gameOrganizationInvites === tmp4.gameOrganizationInvites) {
+                                        if (props.gameOrganizationApplicationConfigs === tmp4.gameOrganizationApplicationConfigs) {
+                                          if (props.gameOrganizationGames === tmp4.gameOrganizationGames) {
+                                            if (props.joinedGameOrganizationGuildIds === tmp4.joinedGameOrganizationGuildIds) {
+                                              if (props.pendingGameOrganizationJoinFlowCodes === tmp4.pendingGameOrganizationJoinFlowCodes) {
+                                                if (props.userProfileEmbedUsers === tmp4.userProfileEmbedUsers) {
+                                                  if (props.buildOverrides === tmp4.buildOverrides) {
+                                                    if (props.experimentEmbeds === tmp4.experimentEmbeds) {
+                                                      if (props.conjureProjectLinkEmbeds === tmp4.conjureProjectLinkEmbeds) {
+                                                        if (props.quests === tmp4.quests) {
+                                                          if (props.isFetchingCurrentQuests === tmp4.isFetchingCurrentQuests) {
+                                                            if (props.participantsLength === tmp4.participantsLength) {
+                                                              if (props.isMessagesReady === tmp4.isMessagesReady) {
+                                                                if (props.channelThreadsVersion === tmp4.channelThreadsVersion) {
+                                                                  if (props.rsvpVersion === tmp4.rsvpVersion) {
+                                                                    if (props.repliedIds === tmp4.repliedIds) {
+                                                                      if (props.hasLoadedExperiments === tmp4.hasLoadedExperiments) {
+                                                                        if (props.isMessageRequest === tmp4.isMessageRequest) {
+                                                                          if (props.isSpamMessageRequest === tmp4.isSpamMessageRequest) {
+                                                                            if (props.currentUserCommunicationDisabled === tmp4.currentUserCommunicationDisabled) {
+                                                                              if (props.userSettingsLocale === tmp4.userSettingsLocale) {
+                                                                                if (props.selectedSummary === tmp4.selectedSummary) {
+                                                                                  if (props.selectedConversation === tmp4.selectedConversation) {
+                                                                                    if (props.showPushFeedback === tmp4.showPushFeedback) {
+                                                                                      if (props.cacheStoreLoaded === tmp4.cacheStoreLoaded) {
+                                                                                        if (props.currentClientVoiceChannelId === tmp4.currentClientVoiceChannelId) {
+                                                                                          if (props.communicationDisabledVersion === tmp4.communicationDisabledVersion) {
+                                                                                            if (props.messageAuthorMembers === tmp4.messageAuthorMembers) {
+                                                                                              if (props.failedMessagesVersion === tmp4.failedMessagesVersion) {
                                                                                                 if (forwardGuildsVersion === forwardGuildsVersion2) {
-                                                                                                  if (props.renderCommunicationDisabled === tmp2.renderCommunicationDisabled) {
-                                                                                                    if (tmp34) {
-                                                                                                      if (props.interactionComponentStatesVersion === tmp2.interactionComponentStatesVersion) {
-                                                                                                        if (!tmp42) {
+                                                                                                  if (props.renderCommunicationDisabled === tmp4.renderCommunicationDisabled) {
+                                                                                                    if (tmp37) {
+                                                                                                      if (!tmp40) {
+                                                                                                        if (!tmp45) {
                                                                                                           if (null == jumpTargetId) {
                                                                                                             if (null == focusTargetId) {
-                                                                                                              if (props.androidKeyboardHeight === tmp2.androidKeyboardHeight) {
-                                                                                                                if (props.mediaPostPreviewEmbeds === tmp2.mediaPostPreviewEmbeds) {
-                                                                                                                  if (props.shouldObscureSpoiler === tmp2.shouldObscureSpoiler) {
-                                                                                                                    if (props.shouldDisableInteractiveComponents === tmp2.shouldDisableInteractiveComponents) {
-                                                                                                                      if (props.channelPolls === tmp2.channelPolls) {
-                                                                                                                        if (props.messageReferencePolls === tmp2.messageReferencePolls) {
-                                                                                                                          if (props.showMediaPostSharePrompt === tmp2.showMediaPostSharePrompt) {
-                                                                                                                            if (props.threadStartingReferenceMessage === tmp2.threadStartingReferenceMessage) {
-                                                                                                                              if (props.unloadedContentEntryMessageIds === tmp2.unloadedContentEntryMessageIds) {
+                                                                                                              if (props.androidKeyboardHeight === tmp4.androidKeyboardHeight) {
+                                                                                                                if (props.mediaPostPreviewEmbeds === tmp4.mediaPostPreviewEmbeds) {
+                                                                                                                  if (props.shouldObscureSpoiler === tmp4.shouldObscureSpoiler) {
+                                                                                                                    if (props.shouldDisableInteractiveComponents === tmp4.shouldDisableInteractiveComponents) {
+                                                                                                                      if (props.channelPolls === tmp4.channelPolls) {
+                                                                                                                        if (props.messageReferencePolls === tmp4.messageReferencePolls) {
+                                                                                                                          if (props.showMediaPostSharePrompt === tmp4.showMediaPostSharePrompt) {
+                                                                                                                            if (props.threadStartingReferenceMessage === tmp4.threadStartingReferenceMessage) {
+                                                                                                                              if (!tmp47) {
                                                                                                                                 if (result2) {
-                                                                                                                                  if (!tmp52) {
-                                                                                                                                    if (props.guildInviteColorsFetched === tmp2.guildInviteColorsFetched) {
+                                                                                                                                  if (!tmp55) {
+                                                                                                                                    if (!tmp56) {
                                                                                                                                       if (guildEmojis === guildEmojis2) {
-                                                                                                                                        if (props.selfActivities === tmp2.selfActivities) {
-                                                                                                                                          if (!tmp57) {
-                                                                                                                                            if (props.authorizedAppsTokens === tmp2.authorizedAppsTokens) {
+                                                                                                                                        if (!tmp57) {
+                                                                                                                                          if (props.activityLaunchJoinStates === tmp4.activityLaunchJoinStates) {
+                                                                                                                                            if (!tmp61) {
                                                                                                                                               if (displayNameStylesEnabled === displayNameStylesEnabled2) {
                                                                                                                                                 if (fontId === fontId1) {
-                                                                                                                                                  if (!tmp56) {
-                                                                                                                                                    if (props.voiceInviteDataByChannelId === tmp2.voiceInviteDataByChannelId) {
-                                                                                                                                                      if (props.socialLayerStorefrontEmbedData === tmp2.socialLayerStorefrontEmbedData) {
+                                                                                                                                                  if (props.voiceStateChannelIdSummaryForGuild === tmp4.voiceStateChannelIdSummaryForGuild) {
+                                                                                                                                                    if (props.voiceInviteDataByChannelId === tmp4.voiceInviteDataByChannelId) {
+                                                                                                                                                      if (props.socialLayerStorefrontEmbedData === tmp4.socialLayerStorefrontEmbedData) {
                                                                                                                                                         if (result4) {
-                                                                                                                                                          ({ channelId: channelId2, messages } = tmp2);
-                                                                                                                                                          let tmp67 = first;
-                                                                                                                                                          const tmp69 = first(hasJumpedToOriginalPost[10]);
-                                                                                                                                                          const recordMessageRender = tmp69.recordMessageRender;
-                                                                                                                                                          const mapped = messages.map(f102674);
+                                                                                                                                                          ({ channelId: channelId2, messages } = tmp4);
+                                                                                                                                                          const tmp72 = isVoiceMessagePlaybackSpeedEnabled(first[10]);
+                                                                                                                                                          const recordMessageRender = tmp72.recordMessageRender;
+                                                                                                                                                          const mapped = messages.map(f102950);
                                                                                                                                                           let hasFetched = messages.hasFetched;
                                                                                                                                                           if (!hasFetched) {
-                                                                                                                                                            hasFetched = messages.ready && !messages.cached;
-                                                                                                                                                            const tmp71 = messages.ready && !messages.cached;
+                                                                                                                                                            const tmp74 = messages.ready && !messages.cached;
+                                                                                                                                                            hasFetched = tmp74;
                                                                                                                                                           }
-                                                                                                                                                          let tmp73 = channelId2;
+                                                                                                                                                          let tmp78 = hasFetched;
                                                                                                                                                           recordMessageRender(channelId2, mapped, hasFetched, messages.hasMoreAfter);
                                                                                                                                                         }
                                                                                                                                                       }
@@ -898,54 +905,54 @@ class MessagesRenderer {
             }
           }
         }
+        let tmp80 = globalThis;
         const _Set = Set;
         const self = this;
         const self2 = this;
         set = new Set();
-        let tmp78 = set;
-        if (props.editingMessageId !== tmp2.editingMessageId) {
-          if (null != tmp2.editingMessageId) {
-            set.add(tmp2.editingMessageId);
+        if (props.editingMessageId !== tmp4.editingMessageId) {
+          if (null != tmp4.editingMessageId) {
+            set.add(tmp4.editingMessageId);
           }
           if (null != props.editingMessageId) {
             set.add(props.editingMessageId);
           }
         }
-        if (props.replyingMessageId !== tmp2.replyingMessageId) {
-          if (null != tmp2.replyingMessageId) {
-            set.add(tmp2.replyingMessageId);
+        if (props.replyingMessageId !== tmp4.replyingMessageId) {
+          if (null != tmp4.replyingMessageId) {
+            set.add(tmp4.replyingMessageId);
           }
           if (null != props.replyingMessageId) {
             set.add(props.replyingMessageId);
           }
         }
-        if (props.isMessagesReady === tmp2.isMessagesReady) {
-          if (props.isCallActive === tmp2.isCallActive) {
-            let closure_29 = props.channelThreadsVersion !== tmp2.channelThreadsVersion;
-            let closure_30 = props.rsvpVersion !== tmp2.rsvpVersion;
-            let closure_31 = props.repliedIds !== tmp2.repliedIds;
-            let closure_32 = props.hasLoadedExperiments !== tmp2.hasLoadedExperiments;
+        if (props.isMessagesReady === tmp4.isMessagesReady) {
+          if (props.isCallActive === tmp4.isCallActive) {
+            closure_29 = props.channelThreadsVersion !== tmp4.channelThreadsVersion;
+            let closure_30 = props.rsvpVersion !== tmp4.rsvpVersion;
+            let closure_31 = props.repliedIds !== tmp4.repliedIds;
+            let closure_32 = props.hasLoadedExperiments !== tmp4.hasLoadedExperiments;
             let num = props.communicationDisabledVersion;
             if (num == null) {
               num = -1;
             }
-            let tmp87 = !props.cacheStoreLoaded && tmp2.cacheStoreLoaded;
-            let closure_34 = tmp87;
+            let closure_34 = tmp90;
             let voiceChannelIdChangedAuthorIds = null;
-            if (tmp56) {
+            if (props.voiceStateChannelIdSummaryForGuild !== tmp4.voiceStateChannelIdSummaryForGuild) {
+              let tmp92 = first;
               let prop = props.voiceStateChannelIdSummaryForGuild;
-              const getVoiceChannelIdChangedAuthorIds = tmp47(hasJumpedToOriginalPost[12]).getVoiceChannelIdChangedAuthorIds;
-              tmp47(hasJumpedToOriginalPost[12]);
+              const getVoiceChannelIdChangedAuthorIds = tmp50(first[12]).getVoiceChannelIdChangedAuthorIds;
+              merged(first[12]);
               if (prop == null) {
                 prop = null;
               }
-              let prop1 = tmp2.voiceStateChannelIdSummaryForGuild;
+              let prop1 = tmp4.voiceStateChannelIdSummaryForGuild;
               if (prop1 == null) {
                 prop1 = null;
               }
               voiceChannelIdChangedAuthorIds = getVoiceChannelIdChangedAuthorIds(prop, prop1);
             }
-            const messages1 = tmp2.messages;
+            const messages1 = tmp4.messages;
             const item = messages1.forEach((author) => {
               let messageAuthorMembers;
               const tmp = closure_21;
@@ -1213,30 +1220,30 @@ class MessagesRenderer {
               }
               set.add(author.id);
             });
-            let obj7 = { forceRender: tmp29, forceReload: tmp28, updateMessageIds: set, scrollToMessageId, jumpTargetId, jumpType, focusTargetId, ignoreEmbedDescriptionCache: tmp87, messagesNewlyLoaded: tmp21, shouldInitialScroll, minimizeScrolling, isAnimated: props.channelId !== tmp2.channelId || messages5.suppressRowAnimationSequenceId === messages4.suppressRowAnimationSequenceId, hasJumpedToOriginalPost: tmp6 };
-            const tmp94 = props.channelId !== tmp2.channelId || messages5.suppressRowAnimationSequenceId === messages4.suppressRowAnimationSequenceId;
-            const tmp95 = voiceChannelIdChangedAuthorIds;
-            if (!tmp28) {
-              tmp28 = tmp109;
+            let obj7 = { forceRender: tmp31, forceReload: tmp30, updateMessageIds: set, scrollToMessageId, jumpTargetId, jumpType, focusTargetId, ignoreEmbedDescriptionCache: tmp90, messagesNewlyLoaded: tmp23, shouldInitialScroll, minimizeScrolling, isAnimated: props.channelId !== tmp4.channelId || messages5.suppressRowAnimationSequenceId === messages4.suppressRowAnimationSequenceId, hasJumpedToOriginalPost: tmp8 };
+            const tmp97 = props.channelId !== tmp4.channelId || messages5.suppressRowAnimationSequenceId === messages4.suppressRowAnimationSequenceId;
+            const tmp98 = c36;
+            if (!tmp30) {
+              tmp30 = tmp112;
             }
-            tmp95(obj7);
-            closure_5(false);
-            ({ channelId: channelId3, messages: messages3 } = tmp2);
-            const tmp101 = first(hasJumpedToOriginalPost[10]);
-            const recordMessageRender2 = tmp101.recordMessageRender;
-            const mapped1 = messages3.map(f102674);
+            tmp98(obj7);
+            closure_6(false);
+            ({ channelId: channelId3, messages: messages3 } = tmp4);
+            const tmp104 = isVoiceMessagePlaybackSpeedEnabled(first[10]);
+            const recordMessageRender2 = tmp104.recordMessageRender;
+            const mapped1 = messages3.map(f102950);
             let hasFetched2 = messages3.hasFetched;
             if (!hasFetched2) {
-              hasFetched2 = messages3.ready && !messages3.cached;
-              const tmp103 = messages3.ready && !messages3.cached;
+              let tmp106 = messages3.ready && !messages3.cached;
+              hasFetched2 = tmp106;
             }
-            let tmp106 = mapped1;
             recordMessageRender2(channelId3, mapped1, hasFetched2, messages3.hasMoreAfter);
           }
         }
-        const messages2 = tmp2.messages;
-        const find = first(hasJumpedToOriginalPost[20]).find;
-        first(hasJumpedToOriginalPost[20]);
+        let tmp87 = first;
+        const messages2 = tmp4.messages;
+        const find = isVoiceMessagePlaybackSpeedEnabled(first[21]).find;
+        isVoiceMessagePlaybackSpeedEnabled(first[21]);
         const toArrayResult = messages2.toArray();
         const found = find(toArrayResult.reverse(), (type) => type.type === constants.CALL);
         if (null != found) {
@@ -1244,8 +1251,8 @@ class MessagesRenderer {
         }
       }
     });
-    let obj8 = { children: items5 };
-    let obj9 = {
+    let obj9 = { children: items5 };
+    let obj10 = {
       ref: ref6,
       style: merged.style,
       inverted: true,
@@ -1391,10 +1398,10 @@ class MessagesRenderer {
         handleVisibleMessagesChange(obj);
       }
     };
-    items5 = [handleVisibleMessagesChange(tmp22(12209), obj9), ];
-    let obj10 = { messages: merged.messages };
-    items5[1] = handleVisibleMessagesChange(tmp15(12964).ChatTTITracker, obj10);
-    return c18(findMessageIndex, obj8);
+    items5 = [c16(tmp23(tmp3[44]), obj10), ];
+    const obj11 = { messages: merged.messages };
+    items5[1] = c16(tmp2(tmp3[49]).ChatTTITracker, obj11);
+    return findMessageIndex(handleVisibleMessagesChange, obj9);
   }
 }
 MessagesRenderer.displayName = "Messages";

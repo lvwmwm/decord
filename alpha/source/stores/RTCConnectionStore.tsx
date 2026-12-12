@@ -1,20 +1,20 @@
-// Module ID: 5451
-// Function ID: 5452
+// Module ID: 5449
+// Function ID: 5450
 // Name: RTCConnectionStore
-// Dependencies: [5445, 502, 5452, 1071, 5453, 3, 5455, 5567, 572, 15967, 5085, 5457, 504, 15968, 1258, 2125, 2]
+// Dependencies: [5443, 502, 5450, 1071, 5451, 3, 5453, 5567, 572, 15995, 5087, 5455, 504, 15996, 1258, 2125, 2]
 
-// Module 5451 (RTCConnectionStore)
+// Module 5449 (RTCConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import Constants2 from "Constants" /* 5453 */;
-import TimeUtils from "TimeUtils" /* 5457 */;
-import VoiceStateAnalyticsDefault from "VoiceStateAnalytics" /* 15967 */;
-import trackVideoToggle from "trackVideoToggle" /* 15968 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
+import Constants2 from "Constants" /* 5451 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
+import VoiceStateAnalyticsDefault from "VoiceStateAnalytics" /* 15995 */;
+import trackVideoToggle from "trackVideoToggle" /* 15996 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ function createRTCConnection(guildId, channelId, createdTime) {
     let obj = { userId: id, sessionId, guildId, channelId, joinVoiceId, createdTime };
     const self3 = this;
     const self4 = this;
-    _default = new _default(5455).default(obj);
+    _default = new _default(5453).default(obj);
     _default.on(_default(5567).RTCConnectionEvent.State, (state, arg1, arg2) => {
       const dispatch = DispatcherDefault.dispatch;
       const obj = { type: "RTC_CONNECTION_STATE", state };

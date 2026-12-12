@@ -1,20 +1,20 @@
-// Module ID: 18999
-// Function ID: 19000
+// Module ID: 19039
+// Function ID: 19040
 // Name: ResourcesRow
-// Dependencies: [19, 17, 19000, 21, 5242, 575, 19001, 13253, 5671, 19002, 2125, 6865, 5762, 1113, 2]
+// Dependencies: [19, 17, 19040, 21, 5244, 575, 19041, 13268, 5671, 19042, 2125, 6866, 5762, 1113, 2]
 // Exports: default
 
-// Module 18999 (ResourcesRow)
+// Module 19039 (ResourcesRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13253 */;
-import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19000 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19001 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13268 */;
+import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19040 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19041 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -71,11 +71,11 @@ export default function ResourcesRow(guildId) {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guildId };
-          obj.openLazy(asyncRequire(19002, dependencyMap.paths), closure_4, obj2);
+          obj.openLazy(asyncRequire(19042, dependencyMap.paths), closure_4, obj2);
         },
       children: closure_5(Text, obj3)
     };
-    let PressableOpacity = guildId(6865).PressableOpacity;
+    let PressableOpacity = guildId(6866).PressableOpacity;
     obj3 = { variant: "body-md/medium", color: "text-default", children: intl.format(guildId(1113).t.F6iMs4, obj4) };
     Text = guildId(5762).Text;
     intl = guildId(1113).intl;

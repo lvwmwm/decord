@@ -1,30 +1,30 @@
-// Module ID: 12548
-// Function ID: 12549
+// Module ID: 12563
+// Function ID: 12564
 // Name: AutomodUserProfileQuarantineAlert
-// Dependencies: [32, 109, 19, 17, 502, 5154, 5113, 12541, 1071, 5160, 21, 5242, 575, 5794, 1113, 1188, 12549, 5762, 12550, 8268, 563, 5180, 5771, 1258, 2]
+// Dependencies: [32, 109, 19, 17, 502, 5156, 5115, 12556, 1071, 5162, 21, 5244, 575, 5794, 1113, 1188, 12564, 5762, 12565, 8273, 563, 5182, 5771, 1258, 2]
 // Exports: default
 
-// Module 12548 (AutomodUserProfileQuarantineAlert)
+// Module 12563 (AutomodUserProfileQuarantineAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5160 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5180 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5182 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AlertDefault from "Alert" /* 5794 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import Constants2 from "Constants" /* 12541 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import Constants2 from "Constants" /* 12556 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_14;
@@ -33,7 +33,7 @@ let closure_17;
 let map1;
 let size;
 let tmp4;
-const AssetRegistryDefault = tmp4(12549);
+const AssetRegistryDefault = tmp4(12564);
 function ChatBlockedAlert(arg0) {
   let buttonCta;
   let description;
@@ -85,7 +85,7 @@ function PerServerProfileAlert(arg0) {
     const intl = intl6.intl;
     stringResult = intl.string(intl6.t.TBeZmG);
   }
-  const tmp2Result = tmp2(12550);
+  const tmp2Result = tmp2(12565);
   [closure_129_0, tmp8] = tmp2Result.useOpenFixQuarantinedProfileModal({ guildId });
   _slicedToArray(tmp2Result.useOpenFixQuarantinedProfileModal({ guildId }), 2);
   if (!tmp8) {

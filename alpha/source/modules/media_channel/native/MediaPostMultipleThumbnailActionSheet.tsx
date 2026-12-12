@@ -1,17 +1,17 @@
-// Module ID: 11074
-// Function ID: 11075
+// Module ID: 11087
+// Function ID: 11088
 // Name: MediaPostMultipleThumbnailActionSheet
-// Dependencies: [19, 17, 5088, 21, 5242, 575, 1634, 7652, 6995, 5762, 1113, 1188, 5776, 2]
+// Dependencies: [19, 17, 5090, 21, 5244, 575, 1634, 7653, 6996, 5762, 1113, 1188, 5776, 2]
 // Exports: default
 
-// Module 11074 (MediaPostMultipleThumbnailActionSheet)
+// Module 11087 (MediaPostMultipleThumbnailActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -54,12 +54,12 @@ export default function MediaPostThumbnailActionSheet(markAsDismissed) {
     children: closure_5(View, obj2)
   };
   obj2 = { style: tmp.container, children: closure_6(BottomSheetScrollView, obj3) };
-  const BottomSheet = markAsDismissed(7652).BottomSheet;
+  const BottomSheet = markAsDismissed(7653).BottomSheet;
   obj3 = { contentContainerStyle: items, children: items2 };
   items = [tmp.contentContainer, { paddingBottom: bottom }];
   const obj4 = { style: tmp.topContainer, children: closure_6(View, obj5) };
   obj5 = { style: tmp.setAsThumbnailContainer, children: items1 };
-  BottomSheetScrollView = markAsDismissed(6995).BottomSheetScrollView;
+  BottomSheetScrollView = markAsDismissed(6996).BottomSheetScrollView;
   const obj6 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl.string(markAsDismissed(1113).t.ews2pj) };
   const Text = markAsDismissed(5762).Text;
   intl = markAsDismissed(1113).intl;

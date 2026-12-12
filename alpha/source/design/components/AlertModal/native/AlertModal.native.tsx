@@ -1,7 +1,7 @@
 // Module ID: 5688
 // Function ID: 5689
 // Name: AlertModal
-// Dependencies: [5, 32, 717, 19, 17, 1344, 1082, 21, 5242, 575, 5302, 5684, 1659, 2024, 5689, 5741, 1265, 1712, 5746, 1113, 5256, 1634, 5755, 1500, 5756, 5761, 5762, 5769, 5773, 5776, 2]
+// Dependencies: [5, 32, 717, 19, 17, 1344, 1082, 21, 5244, 575, 5304, 5684, 1659, 2024, 5689, 5741, 1265, 1712, 5746, 1113, 5258, 1634, 5755, 1500, 5756, 5761, 5762, 5769, 5773, 5776, 2]
 // Exports: showConfirmModal, useDismissModalCallback
 
 // Module 5688 (AlertModal)
@@ -12,7 +12,7 @@ import StandardAnalyticsConstants from "StandardAnalyticsConstants" /* 1344 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
-import native from "native" /* 5302 */;
+import native from "native" /* 5304 */;
 import useAlertStore2 from "useAlertStore" /* 5684 */;
 import OverlayViewDefault from "OverlayView" /* 5689 */;
 import Dialog2 from "Dialog" /* 5741 */;
@@ -27,7 +27,7 @@ import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -492,7 +492,7 @@ class AlertActionButton {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -542,7 +542,7 @@ class AlertActionButton {
           const obj3 = closure_0(closure_2_2[11]);
           obj3.dismissAlert(c2);
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp16) {
           if (0 === c3) {
             c4 = 3;

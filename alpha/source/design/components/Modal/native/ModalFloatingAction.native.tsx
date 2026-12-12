@@ -1,15 +1,15 @@
-// Module ID: 13870
-// Function ID: 13871
+// Module ID: 13886
+// Function ID: 13887
 // Name: ModalFloatingAction
-// Dependencies: [19, 17, 21, 5242, 1659, 5256, 1634, 5773, 5779, 5789, 671, 13871, 2]
+// Dependencies: [19, 17, 21, 5244, 1659, 5258, 1634, 5773, 5779, 5789, 671, 13887, 2]
 // Exports: ModalFloatingAction, ModalFloatingActionSpacer
 
-// Module 13870 (ModalFloatingAction)
+// Module 13886 (ModalFloatingAction)
 import spring_spring from "spring/spring" /* 5773 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -48,7 +48,7 @@ export function ModalFloatingAction(isVisible) {
     num = 1;
   }
   sharedValue = useSharedValue(num);
-  const enabled = react.useContext(tmp3(5256).AccessibilityPreferencesContext).reducedMotion.enabled;
+  const enabled = react.useContext(tmp3(5258).AccessibilityPreferencesContext).reducedMotion.enabled;
   let items = [isVisible, sharedValue];
   const tmp8 = sharedValue(1634)();
   const effect = react.useEffect(() => {
@@ -112,7 +112,7 @@ export function ModalFloatingAction(isVisible) {
   items4[1] = floatingBackgroundColor;
   items5 = [closure_6(tmp7Result, obj2), ];
   const obj4 = { variant: "primary" };
-  const ModalActionButton = tmp3(13871).ModalActionButton;
+  const ModalActionButton = tmp3(13887).ModalActionButton;
   const merged1 = Object.assign(merged);
   items5[1] = closure_6(ModalActionButton, obj4);
   return tmp17(View, obj);

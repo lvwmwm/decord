@@ -1,16 +1,16 @@
-// Module ID: 20921
-// Function ID: 20922
+// Module ID: 20966
+// Function ID: 20967
 // Name: FormRoleColorPicker
-// Dependencies: [19, 1071, 21, 5242, 5671, 18627, 2125, 15345, 12492, 1089, 2]
+// Dependencies: [19, 1071, 21, 5244, 5671, 18667, 2125, 15367, 12507, 1089, 2]
 // Exports: default
 
-// Module 20921 (FormRoleColorPicker)
+// Module 20966 (FormRoleColorPicker)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_ROLE_COLOR = Constants.DEFAULT_ROLE_COLOR;
@@ -33,10 +33,10 @@ export default function FormRoleColorPicker(color) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { color, onSelect: onChange };
-    obj.openLazy(asyncRequire(18627, dependencyMap.paths), "RoleColorPicker", obj2);
+    obj.openLazy(asyncRequire(18667, dependencyMap.paths), "RoleColorPicker", obj2);
   }, items);
   let obj2 = { color, style: tmp.rowColorBlock, onSelect: callback };
-  onChange(15345);
+  onChange(15367);
   const obj3 = color(1089);
   return <tmp3 leading={null} label={obj3.int2hex(color)} disabled={flag} onPress={callback} />;
 };

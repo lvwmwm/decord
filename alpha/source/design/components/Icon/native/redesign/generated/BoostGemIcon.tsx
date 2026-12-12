@@ -1,14 +1,14 @@
-// Module ID: 10137
-// Function ID: 10138
+// Module ID: 10144
+// Function ID: 10145
 // Name: BoostGemIcon
-// Dependencies: [19, 21, 575, 5957, 10138, 2]
+// Dependencies: [19, 21, 575, 5957, 10145, 2]
 // Exports: BoostGemIcon
 
-// Module 10137 (BoostGemIcon)
+// Module 10144 (BoostGemIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 10138 */;
+import AssetRegistry from "AssetRegistry" /* 10145 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

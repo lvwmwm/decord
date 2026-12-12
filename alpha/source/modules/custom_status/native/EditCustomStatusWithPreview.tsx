@@ -1,37 +1,37 @@
-// Module ID: 14803
-// Function ID: 14804
+// Module ID: 14822
+// Function ID: 14823
 // Name: EditCustomStatusWithPreview
-// Dependencies: [32, 19, 17, 1389, 14804, 1071, 1392, 21, 5242, 575, 6865, 1113, 1188, 7320, 14805, 1258, 8881, 504, 14806, 14807, 5249, 14809, 5755, 11531, 7352, 11505, 14810, 14811, 7914, 6884, 5762, 10643, 8255, 6947, 6856, 5827, 5671, 14821, 2125, 14823, 5978, 1361, 1648, 9084, 5809, 7368, 2]
+// Dependencies: [32, 19, 17, 1389, 14823, 1071, 1392, 21, 5244, 575, 6866, 1113, 1188, 7321, 14824, 1258, 8886, 504, 14825, 14826, 5251, 14828, 5755, 11546, 7353, 11524, 14829, 14830, 7919, 6885, 5762, 10651, 8260, 6948, 6857, 5827, 5671, 14840, 2125, 14842, 5978, 1361, 1648, 9089, 5809, 7369, 2]
 // Exports: default
 
-// Module 14803 (EditCustomStatusWithPreview)
+// Module 14822 (EditCustomStatusWithPreview)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import react_native from "react-native" /* 5755 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import Pressables from "Pressables" /* 6865 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7320 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11531 */;
-import Constants2 from "Constants" /* 14804 */;
-import setCustomStatusDefault from "setCustomStatus" /* 14807 */;
-import removeCustomStatusDefault from "removeCustomStatus" /* 14809 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14810 */;
-import CustomStatusPreviewDefault from "CustomStatusPreview" /* 14811 */;
+import Pressables from "Pressables" /* 6866 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7321 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11546 */;
+import Constants2 from "Constants" /* 14823 */;
+import setCustomStatusDefault from "setCustomStatus" /* 14826 */;
+import removeCustomStatusDefault from "removeCustomStatus" /* 14828 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14829 */;
+import CustomStatusPreviewDefault from "CustomStatusPreview" /* 14830 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let maxLength;
@@ -329,7 +329,7 @@ function EditCustomStatusWithPreview(navigation) {
           obj.dismissKeyboard();
           const obj2 = ActionSheetActionCreatorsDefault;
           const obj3 = { initialValue: first2, onChange };
-          obj2.openLazy(asyncRequire(14821, dependencyMap.paths), "ClearAfterOptionsActionSheet", obj3);
+          obj2.openLazy(asyncRequire(14840, dependencyMap.paths), "ClearAfterOptionsActionSheet", obj3);
         },
       trailing: callback1(Text, obj19)
     };
@@ -412,7 +412,7 @@ export default function EditCustomStatusWithPreviewModal(analyticsLocations) {
     return obj;
   }, items);
   let obj = { initialRouteName: "root", screens: memo, headerStatusBarHeight: 12, headerStyle: obj3 };
-  const Navigator = analyticsLocations(7368).Navigator;
+  const Navigator = analyticsLocations(7369).Navigator;
   let obj2 = analyticsLocations(1361);
   obj3 = undefined;
   const tmp2 = closure_13;

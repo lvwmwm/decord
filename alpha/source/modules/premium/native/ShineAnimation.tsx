@@ -1,9 +1,9 @@
-// Module ID: 10292
-// Function ID: 10293
+// Module ID: 10299
+// Function ID: 10300
 // Name: ShineAnimation
-// Dependencies: [19, 17, 21, 5242, 575, 1659, 5788, 671, 10150, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1659, 5788, 671, 10157, 2]
 
-// Module 10292 (ShineAnimation)
+// Module 10299 (ShineAnimation)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1659 from "module_1659" /* 1659 */;
@@ -11,7 +11,7 @@ import timing_timing from "timing/timing" /* 5788 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;
@@ -135,7 +135,7 @@ const memoResult = react.memo(function ShineAnimation(arg0) {
   const obj4 = { style: tmp.shine, children: closure_5(closure_4, obj5) };
   obj5 = { style: tmp.shineInner };
   items6[1] = closure_5(closure_4, obj4);
-  items7 = [closure_6(closure_4, obj3), closure_5(tmp2(10150).PremiumImage, { image })];
+  items7 = [closure_6(closure_4, obj3), closure_5(tmp2(10157).PremiumImage, { image })];
   return closure_6(View, obj2);
 });
 size = size_mod;

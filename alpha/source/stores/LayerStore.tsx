@@ -1,9 +1,9 @@
-// Module ID: 13480
-// Function ID: 13481
+// Module ID: 13496
+// Function ID: 13497
 // Name: LayerStore
 // Dependencies: [504, 572, 2]
 
-// Module 13480 (LayerStore)
+// Module 13496 (LayerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

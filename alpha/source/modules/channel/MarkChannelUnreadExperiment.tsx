@@ -1,9 +1,9 @@
-// Module ID: 10887
-// Function ID: 10888
+// Module ID: 10900
+// Function ID: 10901
 // Name: MarkChannelUnreadExperiment
 // Dependencies: [1453, 2]
 
-// Module 10887 (MarkChannelUnreadExperiment)
+// Module 10900 (MarkChannelUnreadExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

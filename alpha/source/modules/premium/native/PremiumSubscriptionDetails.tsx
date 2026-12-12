@@ -1,33 +1,33 @@
-// Module ID: 10306
-// Function ID: 10307
+// Module ID: 10313
+// Function ID: 10314
 // Name: PremiumSubscriptionDetails
-// Dependencies: [32, 5, 19, 17, 1389, 6040, 1391, 1071, 21, 575, 5242, 2180, 10287, 10149, 10307, 10308, 10309, 10310, 10311, 10312, 10313, 10314, 10315, 10316, 8628, 10317, 10318, 10285, 10255, 10319, 10320, 10141, 8615, 10337, 10253, 1271, 5993, 1506, 504, 38, 10338, 7666, 6030, 10150, 1188, 5776, 1113, 5762, 8098, 10341, 7693, 10342, 10344, 2]
+// Dependencies: [32, 5, 19, 17, 1389, 6040, 1391, 1071, 21, 575, 5244, 2180, 10294, 10156, 10314, 10315, 10316, 10317, 10318, 10319, 10320, 10321, 10322, 10323, 8633, 10324, 10325, 10292, 10262, 10326, 10327, 10148, 8620, 10344, 10260, 1271, 5993, 1506, 504, 38, 10345, 7667, 6030, 10157, 1188, 5776, 1113, 5762, 8103, 10348, 7694, 10349, 10351, 2]
 // Exports: default, onCancelClick
 
-// Module 10306 (PremiumSubscriptionDetails)
+// Module 10313 (PremiumSubscriptionDetails)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8628 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10141 */;
-import PremiumImages from "PremiumImages" /* 10149 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10285 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10287 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10307 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10308 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10309 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 10310 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 10311 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 10312 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 10313 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 10314 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 10315 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 10316 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 10317 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 10318 */;
-import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10341 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8633 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10148 */;
+import PremiumImages from "PremiumImages" /* 10156 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10294 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10314 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10315 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10316 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10317 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10318 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10319 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10320 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 10321 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 10322 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 10323 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 10324 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 10325 */;
+import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10348 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -37,7 +37,7 @@ import IAPStore from "IAPStore" /* 6040 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -63,8 +63,8 @@ let tmp4;
 let tmp6;
 let unpackModuleId;
 const _modDef38 = tmp6(38);
-const openPremiumPlanWhatYouLoseActionSheetDefault = tmp4(10319);
-const PremiumPlanWhatYouLoseActionSheet = tmp3(10320);
+const openPremiumPlanWhatYouLoseActionSheetDefault = tmp4(10326);
+const PremiumPlanWhatYouLoseActionSheet = tmp3(10327);
 function handleCancelSubscription() {
   return obj(...arguments);
 }
@@ -83,7 +83,7 @@ let obj = function _handleCancelSubscription() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -130,7 +130,7 @@ let obj = function _handleCancelSubscription() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp8) {
           c3 = 3;
           throw tmp8;
@@ -223,7 +223,7 @@ obj = function _onResubscribeClick() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -288,7 +288,7 @@ obj = function _onResubscribeClick() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp19) {
           c3 = 3;
           throw tmp19;
@@ -370,7 +370,7 @@ class PremiumSubscriptionHeader {
     const planIdFromInvoice = obj4.getPlanIdFromInvoice(subscription, renewalInvoicePreview);
     [tmp9, c2] = analyticsLocations(react.useState(false), 2);
     const tmp8 = analyticsLocations(react.useState(false), 2);
-    const obj5 = subscription(10338);
+    const obj5 = subscription(10345);
     const appleSubscriptionOwnership = obj5.useAppleSubscriptionOwnership(subscription);
     const isMismatchResult = appleSubscriptionOwnership.isMismatch();
     obj7 = subscription(2180);
@@ -415,13 +415,13 @@ class PremiumSubscriptionHeader {
     items3 = [, , , ];
     const obj11 = { image: obj8[premiumBranding][ACTIVE], style: tmp.headerBackground };
     const tmp24 = !isMismatchResult && !tmp20 && subscription.isOnPlatformMatchingExternalPaymentGateway && null == subscription.renewalMutations && subscription.status !== constants5.BILLING_RETRY;
-    items3[0] = closure_16(tmp2(10150).PremiumImage, obj11);
+    items3[0] = closure_16(tmp2(10157).PremiumImage, obj11);
     const obj13 = { image: obj14[premiumBranding][ACTIVE], style: items4 };
     items4 = [closure_22[premiumBranding][ACTIVE], tmp.wumpusImg];
     const obj12 = { style: tmp.logoContainer, children: items5 };
-    items5 = [closure_16(tmp2(10150).PremiumImage, obj13), ];
+    items5 = [closure_16(tmp2(10157).PremiumImage, obj13), ];
     obj14 = { image: obj20[premiumBranding][ACTIVE], style: closure_24[premiumBranding] };
-    items5[1] = closure_16(tmp2(10150).PremiumImage, obj14);
+    items5[1] = closure_16(tmp2(10157).PremiumImage, obj14);
     items3[1] = closure_17(closure_7, obj12);
     const obj15 = { style: closure_25[ACTIVE], children: premiumGuildHeaderDescription };
     items3[2] = closure_16(tmp2(1188).LegacyText, obj15);
@@ -447,7 +447,7 @@ class PremiumSubscriptionHeader {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   let c3;
@@ -487,7 +487,7 @@ class PremiumSubscriptionHeader {
                       c3 = 0;
                       closure_128_2(false);
                       c4 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp20) {
                     closure_2 = tmp20;
@@ -590,7 +590,7 @@ class PremiumSubscriptionHeader {
     if (isMismatchResult) {
       const obj24 = { accessibilityRole: "alert", style: tmp.appleAccountMismatchNotice, children: items8 };
       const obj25 = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-      const WarningIcon = tmp2(8098).WarningIcon;
+      const WarningIcon = tmp2(8103).WarningIcon;
       items8 = [closure_16(WarningIcon, obj25), ];
       const obj26 = { variant: "body-sm/medium", color: "text-strong", style: tmp.appleAccountMismatchNoticeText, children: intl6.string(tmp2(1113).t.meauFg) };
       const Text2 = tmp2(5762).Text;
@@ -747,13 +747,13 @@ export default function PremiumSubscriptionDetails(subscription) {
     }
     if (tmp9Result) {
       const obj5 = { subscription, renewalMutations: subscription.renewalMutations };
-      tmp9Result = tmp9(tmp2(10342), obj5);
+      tmp9Result = tmp9(tmp2(10349), obj5);
     }
     items[1] = tmp9Result;
     let tmp9Result2 = subscription.status === constants5.ACCOUNT_HOLD;
     if (tmp9Result2) {
       const obj6 = { subscription };
-      tmp9Result2 = tmp9(tmp2(10344), obj6);
+      tmp9Result2 = tmp9(tmp2(10351), obj6);
     }
     items[2] = tmp9Result2;
     obj7 = { subscription, renewalInvoicePreview: first, onClickManagePremiumGuild };
@@ -779,7 +779,7 @@ export function onCancelClick(subscription, analyticsLocations) {
   } else {
     const obj3 = {
       subscription,
-      mode: tmp(10320).WhatYouLoseMode.CANCEL,
+      mode: tmp(10327).WhatYouLoseMode.CANCEL,
       onContinue(arg0) {
           return closure_2_26(closure_0, closure_1, arg0);
         }

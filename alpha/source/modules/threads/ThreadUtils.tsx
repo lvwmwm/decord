@@ -1,22 +1,22 @@
-// Module ID: 8311
-// Function ID: 8312
+// Module ID: 8316
+// Function ID: 8317
 // Name: ThreadUtils
-// Dependencies: [109, 5434, 6100, 5176, 1112, 1071, 1113, 8312, 5621, 1258, 8289, 7615, 1407, 504, 11, 2175, 2]
+// Dependencies: [109, 5432, 6100, 5178, 1112, 1071, 1113, 8317, 5621, 1258, 8294, 7616, 1407, 504, 11, 2175, 2]
 // Exports: getTimestampAccessibilityLabel, trackActiveThreadsPopoutOpened, trackThreadBrowserOpened, trackThreadBrowserTab, trackThreadNotificationSettingsUpdated, useLastMessageTimestamp
 
-// Module 8311 (ThreadUtils)
+// Module 8316 (ThreadUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8289 */;
-import getTimestampStringDefault from "getTimestampString" /* 8312 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8294 */;
+import getTimestampStringDefault from "getTimestampString" /* 8317 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let _require;
 let c10;
 let c9;
 let tmp;
-const NotificationSettingsUtils = tmp(7615);
+const NotificationSettingsUtils = tmp(7616);
 function getAccessibilityLabelFormatter() {
   let intl;
   const time = { minutes: intl2.t["1Rcf/h"], hours: intl2.t.vgnx51, days: intl2.t.fNvE50, month: intl.string(intl2.t.P7Gygz) };

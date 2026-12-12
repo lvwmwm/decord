@@ -1,14 +1,14 @@
-// Module ID: 18396
-// Function ID: 18397
+// Module ID: 18434
+// Function ID: 18435
 // Name: useFavoritesCleanup
-// Dependencies: [5, 32, 19, 5094, 504, 10794, 2]
+// Dependencies: [5, 32, 19, 5096, 504, 10802, 2]
 // Exports: default
 
-// Module 18396 (useFavoritesCleanup)
+// Module 18434 (useFavoritesCleanup)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5094 */;
+import FavoriteStore from "FavoriteStore" /* 5096 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ export default function useFavoritesCleanup(arg0) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -118,7 +118,7 @@ export default function useFavoritesCleanup(arg0) {
             }
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp48) {
           closure_2 = tmp48;
           if (0 === c3) {

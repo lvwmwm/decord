@@ -1,26 +1,26 @@
-// Module ID: 20835
-// Function ID: 20836
+// Module ID: 20880
+// Function ID: 20881
 // Name: CreatorBenefitsSection
-// Dependencies: [19, 17, 17342, 21, 5242, 575, 5249, 6050, 5762, 1113, 20836, 20840, 20844, 20848, 20852, 20856, 2]
+// Dependencies: [19, 17, 17379, 21, 5244, 575, 5251, 6050, 5762, 1113, 20881, 20885, 20889, 20893, 20897, 20901, 2]
 // Exports: default
 
-// Module 20835 (CreatorBenefitsSection)
+// Module 20880 (CreatorBenefitsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17342 */;
-import AvatarRoseExample from "AvatarRoseExample" /* 20836 */;
-import AvatarLokyExample from "AvatarLokyExample" /* 20840 */;
-import AvatarGraggleExample from "AvatarGraggleExample" /* 20844 */;
-import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 20848 */;
-import StarKeySpotIllustration from "StarKeySpotIllustration" /* 20852 */;
-import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 20856 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17379 */;
+import AvatarRoseExample from "AvatarRoseExample" /* 20881 */;
+import AvatarLokyExample from "AvatarLokyExample" /* 20885 */;
+import AvatarGraggleExample from "AvatarGraggleExample" /* 20889 */;
+import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 20893 */;
+import StarKeySpotIllustration from "StarKeySpotIllustration" /* 20897 */;
+import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 20901 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

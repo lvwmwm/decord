@@ -1,14 +1,14 @@
-// Module ID: 8395
-// Function ID: 8396
+// Module ID: 8400
+// Function ID: 8401
 // Name: LibraryApplicationUtils
-// Dependencies: [32, 1389, 6628, 1071, 5066, 2]
+// Dependencies: [32, 1389, 6629, 1071, 5068, 2]
 // Exports: calculateProgressPercentage, convertComboId, convertToTransitionState, getCombinedProgress, getComboId, isUserEntitledToLibraryApplication, shouldShareApplicationActivity, shouldShowGameInLibrary
 
-// Module 8395 (LibraryApplicationUtils)
-import UserSettings from "UserSettings" /* 5066 */;
+// Module 8400 (LibraryApplicationUtils)
+import UserSettings from "UserSettings" /* 5068 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
-import SKUStore from "SKUStore" /* 6628 */;
+import SKUStore from "SKUStore" /* 6629 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

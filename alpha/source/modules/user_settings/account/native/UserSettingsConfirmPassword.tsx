@@ -1,24 +1,24 @@
-// Module ID: 7362
-// Function ID: 7363
+// Module ID: 7363
+// Function ID: 7364
 // Name: UserSettingsConfirmPassword
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5242, 575, 7363, 504, 7364, 5915, 1244, 1113, 7366, 5762, 6969, 7321, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5244, 575, 7364, 504, 7365, 5915, 1244, 1113, 7367, 5762, 6970, 7322, 5776, 2]
 // Exports: UserSettingsConfirmPasswordWrapped
 
-// Module 7362 (UserSettingsConfirmPassword)
+// Module 7363 (UserSettingsConfirmPassword)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7321 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7363 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
-import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7366 */;
+import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7322 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7364 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
+import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7367 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ let unpackModuleId;
 const intl5 = tmp3(1113);
 const Text_Text = tmp3(5762);
 const components_Button_Button = tmp3(5776);
-const TextInput_TextInput = tmp3(6969);
+const TextInput_TextInput = tmp3(6970);
 let _slicedToArray = _slicedToArray_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 const UserSettingsSections = Constants.UserSettingsSections;
@@ -95,7 +95,7 @@ class UserSettingsConfirmPasswordInner {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -196,7 +196,7 @@ class UserSettingsConfirmPasswordInner {
               closure_129_4(false);
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp75) {
             closure_2 = tmp75;
             if (0 === c3) {

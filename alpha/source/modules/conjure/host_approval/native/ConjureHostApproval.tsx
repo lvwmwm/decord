@@ -1,21 +1,21 @@
-// Module ID: 19089
-// Function ID: 19090
+// Module ID: 19131
+// Function ID: 19132
 // Name: host_approval/ConjureHostApproval
-// Dependencies: [19, 17, 21, 5242, 575, 19090, 19091, 5762, 1113, 4381, 5761, 5776, 7881, 6947, 6856, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 19132, 19133, 5762, 1113, 4381, 5761, 5776, 7886, 6948, 6857, 2]
 // Exports: ConjureAllowedHostsSetting, ConjureHostApprovalCards
 
-// Module 19089 (host_approval/ConjureHostApproval)
+// Module 19131 (host_approval/ConjureHostApproval)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 7881 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19090 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 19091 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 7886 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19132 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 19133 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -117,7 +117,7 @@ const result = size.fileFinishedImporting("modules/conjure/host_approval/native/
 export function ConjureHostApprovalCards(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_6();
-  let obj = projectId(7881);
+  let obj = projectId(7886);
   const conjureHostApprovals = obj.useConjureHostApprovals(projectId);
   let tmp2 = null;
   if (0 !== conjureHostApprovals.length) {
@@ -138,18 +138,18 @@ export function ConjureAllowedHostsSetting(projectId) {
   let intl3;
   let mapped;
   projectId = projectId.projectId;
-  let obj = projectId(7881);
+  let obj = projectId(7886);
   const conjureAllowedHosts = obj.useConjureAllowedHosts(projectId);
   let tmp4Result2 = null;
   if (null != conjureAllowedHosts) {
     let obj2 = { title: intl.string(_modDef4381.Ufr2wk), description: intl2.string(_modDef4381.wremls), hasIcons: false, children: mapped };
-    const TableRowGroup = tmp(6947).TableRowGroup;
+    const TableRowGroup = tmp(6948).TableRowGroup;
     intl = tmp(1113).intl;
     intl2 = tmp(1113).intl;
     const tmp5 = importDefault;
     if (0 === conjureAllowedHosts.length) {
       let obj3 = { label: intl3.string(tmp5(4381).AweHIi) };
-      let TableRow = tmp(6856).TableRow;
+      let TableRow = tmp(6857).TableRow;
       intl3 = tmp(1113).intl;
       mapped = tmp4(TableRow, obj3);
     } else {

@@ -1,29 +1,29 @@
-// Module ID: 18949
-// Function ID: 18950
+// Module ID: 18989
+// Function ID: 18990
 // Name: ICYMIServerRecommendationRow
-// Dependencies: [32, 5, 19, 17, 5243, 5113, 8981, 1071, 21, 18886, 575, 504, 1416, 5105, 8837, 5958, 6707, 8993, 5953, 1113, 6634, 5762, 5776, 18925, 7425, 2]
+// Dependencies: [32, 5, 19, 17, 5245, 5115, 8986, 1071, 21, 18926, 575, 504, 1416, 5107, 8842, 5958, 6708, 8998, 5953, 1113, 6635, 5762, 5776, 18965, 7426, 2]
 // Exports: ICYMIServerRecommendationRow
 
-// Module 18949 (ICYMIServerRecommendationRow)
+// Module 18989 (ICYMIServerRecommendationRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
-import FastestListDefault from "FastestList" /* 7425 */;
-import ClipViewDefault from "ClipView" /* 8837 */;
-import ICYMIShared from "ICYMIShared" /* 18925 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
+import FastestListDefault from "FastestList" /* 7426 */;
+import ClipViewDefault from "ClipView" /* 8842 */;
+import ICYMIShared from "ICYMIShared" /* 18965 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ICYMIStore from "ICYMIStore" /* 8981 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ICYMIStore from "ICYMIStore" /* 8986 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18886 */;
+import createICYMIStyles from "createICYMIStyles" /* 18926 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2, c3, closure_0;
@@ -67,7 +67,7 @@ function CutoutGuildBanner(guild) {
     return obj.fromClientDiscoverableGuild(guild);
   }, items1);
   const obj4 = { cutouts: items2, children: tmp12Result };
-  size = { shape: guild(8837).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(8842).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items2 = [size];
   const tmp10 = closure_15;
   const tmp14 = ClipViewDefault;
@@ -81,7 +81,7 @@ function CutoutGuildBanner(guild) {
     tmp12Result = tmp12(tmp11, obj6);
   }
   items4 = [closure_14(tmp14, obj4), ];
-  const obj7 = { style: tmp.guildIcon, guild: memo, size: guild(6707).GuildIconSizes.LARGE, animate: !stateFromStores };
+  const obj7 = { style: tmp.guildIcon, guild: memo, size: guild(6708).GuildIconSizes.LARGE, animate: !stateFromStores };
   const tmp13Result = GuildIconDefault;
   items4[1] = closure_14(tmp13Result, obj7);
   return tmp10(View, obj3);
@@ -115,7 +115,7 @@ function FeaturedServer(guild) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -174,7 +174,7 @@ function FeaturedServer(guild) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -221,7 +221,7 @@ function FeaturedServer(guild) {
                     const obj = c1(c2[17]);
                     const recommendedGuilds = obj.getRecommendedGuilds();
                     c2 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp13) {
                   c2 = 3;
@@ -260,7 +260,7 @@ function FeaturedServer(guild) {
         } else {
           closure_129_1(false);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp37) {
         c3 = 3;

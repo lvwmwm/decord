@@ -1,38 +1,39 @@
-// Module ID: 7813
-// Function ID: 7814
+// Module ID: 7814
+// Function ID: 7815
 // Name: ConjureActionCreators
-// Dependencies: [109, 5, 5113, 5434, 1389, 7814, 7817, 5425, 1071, 6101, 4, 572, 1287, 7818, 5457, 7820, 559, 7821, 7822, 7824, 7842, 7828, 5438, 5426, 7667, 7843, 5361, 7846, 1083, 7857, 2]
+// Dependencies: [109, 5, 7815, 5115, 5432, 1389, 7816, 7819, 5423, 1071, 6101, 4, 572, 1287, 7820, 5455, 7822, 559, 7823, 7824, 7826, 7844, 7830, 5436, 5424, 7668, 7845, 7846, 7848, 5363, 7851, 1083, 7862, 2]
 // Exports: applyPublishedPreview, applyRemixPreview, approveConjureBotPermissions, clearGlobalChatProject, createProject, createRemix, deleteProjectInBackground, fetchApplicationChannels, fetchMissingConjureProjectNow, fetchProjectLimit, grantConjureDiscordAccess, installConjureProjectForCollaborator, isConjureProjectReadDone, isConjureProjectUnavailable, listGuildProjects, loadMissingConjureProjects, makeConjureProjectPersonal, prefetchProject, refetchProjectsAfterReconnect, refreshPreviewApplication, selectGlobalChatProject, setConjureProjectServer, setSelectedProjectForGuild, takePrefetchedRead
 
-// Module 7813 (ConjureActionCreators)
+// Module 7814 (ConjureActionCreators)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7822 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7824 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7828 */;
-import createProxyTicket from "createProxyTicket" /* 7842 */;
-import conjureAppInServer from "conjureAppInServer" /* 7846 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7824 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7826 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
+import createProxyTicket from "createProxyTicket" /* 7844 */;
+import conjureAppInServer from "conjureAppInServer" /* 7851 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7815 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7814 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7817 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7816 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7819 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_32, flags2, resourceIds;
+let _require, closure_33, flags2, resourceIds;
 
 let closure_12;
-let unpackModuleId;
+let map1;
 function listMyProjects() {
   return obj(...arguments);
 }
@@ -40,7 +41,7 @@ let obj = function _listMyProjects() {
   let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     function forgetMissingProjects() {
-      return closure_1_22(...arguments);
+      return closure_1_23(...arguments);
     }
     if (c4 === 2) {
       c4 = 3;
@@ -52,7 +53,7 @@ let obj = function _listMyProjects() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -88,7 +89,7 @@ let obj = function _listMyProjects() {
         } else {
           if (1 === tmp4) {
             c2 = 0;
-            const obj2 = closure_129_1(closure_129_3[11]);
+            const obj2 = closure_129_1(closure_129_3[12]);
             obj2.dispatch({ type: "CONJURE_PROJECTS_FETCH_FAIL", guildId: null });
           } else if (arg0 === 1) {
             c4 = 3;
@@ -101,18 +102,18 @@ let obj = function _listMyProjects() {
           } else {
             body = value.body;
             const obj9 = { type: "CONJURE_PROJECTS_FETCH_SUCCESS", projects: body, guildId: null, savesCompletedAtRequest };
-            const obj8 = closure_129_1(closure_129_3[11]);
+            const obj8 = closure_129_1(closure_129_3[12]);
             obj8.dispatch(obj9);
-            closure_129_21(body.map((id) => id.id));
+            closure_129_22(body.map((id) => id.id));
             forgetMissingProjects();
             c2 = 0;
           }
-          if (closure_129_14.isReconnectListPending()) {
-            closure_129_18();
+          if (closure_129_15.isReconnectListPending()) {
+            closure_129_19();
           }
         }
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp21) {
         if (0 === c2) {
           c4 = 3;
@@ -143,7 +144,7 @@ obj = function _listGuildProjects() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -179,7 +180,7 @@ obj = function _listGuildProjects() {
           } else if (1 === tmp4) {
             c3 = 0;
             const obj9 = { type: "CONJURE_PROJECTS_FETCH_FAIL", guildId };
-            const obj4 = closure_130_1(closure_130_3[11]);
+            const obj4 = closure_130_1(closure_130_3[12]);
             obj4.dispatch(obj9);
           } else if (arg0 === 1) {
             c5 = 3;
@@ -191,13 +192,13 @@ obj = function _listGuildProjects() {
           } else {
             body = value.body;
             const obj11 = { type: "CONJURE_PROJECTS_FETCH_SUCCESS", projects: body, guildId, savesCompletedAtRequest };
-            obj = closure_130_1(closure_130_3[11]);
+            obj = closure_130_1(closure_130_3[12]);
             obj.dispatch(obj11);
-            closure_130_21(body.map((id) => id.id));
+            closure_130_22(body.map((id) => id.id));
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp28) {
           if (0 === c3) {
             c5 = 3;
@@ -234,7 +235,7 @@ obj = function _forgetMissingProjects() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -269,24 +270,24 @@ obj = function _forgetMissingProjects() {
                 if (closure_0 !== undefined) {
                   let c5 = 1;
                   c1 = tmp45;
-                  if (null == closure_131_14.getProject(c1)) {
-                    let obj5 = closure_131_0(closure_131_3[13]);
+                  if (null == closure_131_15.getProject(c1)) {
+                    let obj5 = closure_131_0(closure_131_3[14]);
                     if (obj5.isConjureProjectUnread(c1)) {
-                      let obj6 = closure_131_0(closure_131_3[14]);
+                      let obj6 = closure_131_0(closure_131_3[15]);
                       let _Math = Math;
                       c6 = 2;
                       c7 = 1;
                       let obj8 = { value: obj6.sleep(5000 * Math.random()), done: false };
                       return obj8;
                     } else {
-                      let tmp55 = closure_131_25(c1);
+                      let tmp55 = closure_131_26(c1);
                     }
                   }
                 }
               }
             }
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp5) {
           c5 = 0;
@@ -302,26 +303,26 @@ obj = function _forgetMissingProjects() {
             c7 = 3;
             let obj9 = { value, done: true };
             return obj9;
-          } else if (closure_131_24(closure_0)) {
-            if (null == closure_131_14.getProject(c1)) {
+          } else if (closure_131_25(closure_0)) {
+            if (null == closure_131_15.getProject(c1)) {
               closure_2 = null;
               c5 = 2;
               c6 = 4;
               c7 = 1;
-              let obj11 = { value: closure_131_42(c1, undefined, closure_0), done: false };
+              let obj11 = { value: closure_131_43(c1, undefined, closure_0), done: false };
               return obj11;
             }
           } else {
             c5 = 0;
             closure_0.return();
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           if (3 === tmp5) {
             c5 = 1;
             closure_3 = closure_1_4;
-            let obj2 = closure_131_0(closure_131_3[15]);
+            let obj2 = closure_131_0(closure_131_3[16]);
             closure_2 = obj2.createFailureStatus(closure_3);
           } else if (arg0 === 1) {
             c7 = 3;
@@ -335,24 +336,24 @@ obj = function _forgetMissingProjects() {
           } else {
             c5 = 1;
           }
-          if (closure_131_24(closure_0)) {
+          if (closure_131_25(closure_0)) {
             if (null == closure_2) {
               let items = [c1];
-              let tmp33 = closure_131_21(items);
+              let tmp33 = closure_131_22(items);
             } else {
               let tmp23 = 403 !== closure_2;
               if (tmp23) {
                 tmp23 = 404 !== closure_2;
               }
               if (!tmp23) {
-                let tmp28 = closure_131_25(c1);
+                let tmp28 = closure_131_26(c1);
               }
             }
           } else {
             c5 = 0;
             closure_0.return();
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         }
         c5 = 0;
@@ -426,7 +427,7 @@ function resetMissingProjectsOnUserChange() {
     set.clear();
     set1.clear();
     set2.clear();
-    closure_26.cancel();
+    closure_27.cancel();
   }
 }
 function fetchMissingProject() {
@@ -439,11 +440,11 @@ obj = function _fetchMissingProject() {
     let closure_0 = arg0;
     const tmp36 = currentSession();
     let closure_2 = tmp36;
-    closure_32 = closure_0;
+    closure_33 = closure_0;
     await getProject(closure_0, undefined, tmp36);
     if (1 === c5) {
       let c4 = 0;
-      const obj2 = closure_130_0(closure_130_3[15]);
+      const obj2 = closure_130_0(closure_130_3[16]);
       c1 = obj2.createFailureStatus(closure_3);
     } else if (arg0 === 1) {
       let c6 = 3;
@@ -457,7 +458,7 @@ obj = function _fetchMissingProject() {
       c1 = 200;
       c4 = 0;
     }
-    const tmp16 = 200 === c1 || !closure_130_24(closure_2);
+    const tmp16 = 200 === c1 || !closure_130_25(closure_2);
     let tmp19 = !tmp16;
     if (tmp19) {
       if (403 !== c1) {
@@ -469,7 +470,7 @@ obj = function _fetchMissingProject() {
         tmp19 = flag;
       }
       set2.add(closure_0);
-      closure_130_25(closure_0);
+      closure_130_26(closure_0);
       flag = false;
     }
     return tmp19;
@@ -492,7 +493,7 @@ obj = function _fetchMissingConjureProjectNow() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -530,15 +531,15 @@ obj = function _fetchMissingConjureProjectNow() {
             closure_1 = value;
             obj = { type: "CONJURE_PROJECT_LOAD_STATUS", projectId, status: str };
             str = null;
-            const dispatch = closure_130_1(closure_130_3[11]).dispatch;
-            closure_130_1(closure_130_3[11]);
+            const dispatch = closure_130_1(closure_130_3[12]).dispatch;
+            closure_130_1(closure_130_3[12]);
             if (closure_1) {
               str = "failed";
             }
             dispatch(obj);
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp24) {
           c4 = 3;
           throw tmp24;
@@ -564,7 +565,7 @@ obj = function _drainMissingProjects() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -584,28 +585,28 @@ obj = function _drainMissingProjects() {
             closure_4 = tmp;
             let closure_3 = tmp2;
             c1 = undefined;
-            c31 = true;
+            c32 = true;
             closure_0 = [];
             let closure_1 = set2;
             closure_0 = set2[Symbol.iterator]();
             if (closure_0 === undefined) {
-              c31 = false;
+              c32 = false;
               if (0 !== closure_0.length) {
-                let failResult = closure_132_26.fail(() => {
+                let failResult = closure_132_27.fail(() => {
                   for (const item10005 of closure_1_0) {
                     let addResult = set.add(item10005);
                     continue;
                   }
-                  const tmp3 = closure_2_31;
+                  const tmp3 = closure_2_32;
                   if (!tmp3) {
-                    closure_2_37();
+                    closure_2_38();
                   }
                 });
               } else {
-                let succeedResult = closure_132_26.succeed();
+                let succeedResult = closure_132_27.succeed();
               }
               c8 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } else {
               let c6 = 1;
               c1 = tmp12;
@@ -617,7 +618,7 @@ obj = function _drainMissingProjects() {
                 if (closure_2) {
                   c7 = 2;
                   c8 = 1;
-                  let obj4 = { value: closure_132_34(c1), done: false };
+                  let obj4 = { value: closure_132_35(c1), done: false };
                   return obj4;
                 }
               }
@@ -664,7 +665,7 @@ obj = function _requestProjectLimit() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -720,11 +721,11 @@ obj = function _requestProjectLimit() {
           }
           if (id === closure_0) {
             const obj7 = { type: "CONJURE_PROJECT_LIMIT_FETCH_SETTLE", maxProjects: max_projects };
-            const obj2 = closure_130_1(closure_130_3[11]);
+            const obj2 = closure_130_1(closure_130_3[12]);
             obj2.dispatch(obj7);
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp26) {
         if (0 === c3) {
@@ -761,7 +762,7 @@ obj = function _getProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -803,7 +804,7 @@ obj = function _getProject() {
             body = value;
             if (null != closure_2) {
               let tmp11;
-              if (!closure_133_24(closure_2)) {
+              if (!closure_133_25(closure_2)) {
                 tmp11 = body;
               }
               c7 = 3;
@@ -815,7 +816,7 @@ obj = function _getProject() {
             }
             if (true !== aborted) {
               obj = { savesCompletedAtRequest };
-              closure_133_46(closure_0, body.body, closure_3, obj);
+              closure_133_47(closure_0, body.body, closure_3, obj);
             }
             tmp11 = body;
           }
@@ -851,7 +852,7 @@ function applyProjectRead(projectId, project, applied, arg3) {
     const obj4 = { bot_permissions_changed: null, integration_installed: null, preview_ready: null, has_activity: null, owner_authorization_revoked: null, test_app_authorization_missing: true === project.test_app_authorization_missing, preview_app_channels: null, approvable_bot_permissions: null, pending_bot_permissions: null, approved_bot_permissions: null, removed_bot_permissions: null, cover_image: null, preview_cover_image: null };
     ({ bot_permissions_changed: obj2.bot_permissions_changed, integration_installed: obj2.integration_installed, preview_ready: obj2.preview_ready, has_activity: obj2.has_activity, owner_authorization_revoked: obj2.owner_authorization_revoked } = project);
     ({ preview_app_channels: obj2.preview_app_channels, approvable_bot_permissions: obj2.approvable_bot_permissions, pending_bot_permissions: obj2.pending_bot_permissions, approved_bot_permissions: obj2.approved_bot_permissions, removed_bot_permissions: obj2.removed_bot_permissions, cover_image: obj2.cover_image, preview_cover_image: obj2.preview_cover_image } = project);
-    const obj6 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj4, staleBotPermissions: "code" };
+    const obj6 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj4, staleBotPermissions: "color" };
     const obj3 = DispatcherDefault;
     obj3.dispatch(obj6);
   }
@@ -878,7 +879,7 @@ obj = function _createProject() {
     const remix_preview = closure_0.remix_preview;
     const project = closure_130_6(closure_0, closure_130_4);
     const obj7 = { type: "CONJURE_PROJECT_CREATE_SUCCESS", project };
-    const obj6 = closure_130_1(closure_130_3[11]);
+    const obj6 = closure_130_1(closure_130_3[12]);
     obj6.dispatch(obj7);
     return project.id;
   });
@@ -896,7 +897,7 @@ obj = function _createRemix() {
       const remix_accepted = value.remix_accepted;
       project = closure_130_6(value, closure_130_5);
       const obj7 = { type: "CONJURE_PROJECT_CREATE_SUCCESS", project };
-      const obj6 = closure_130_1(closure_130_3[11]);
+      const obj6 = closure_130_1(closure_130_3[12]);
       obj6.dispatch(obj7);
       return value;
     })();
@@ -924,7 +925,7 @@ obj = function _postProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -960,12 +961,12 @@ obj = function _postProject() {
           } else if (1 === c6) {
             c5 = 0;
             flags2 = closure_4;
-            const ConjureCreateError = closure_131_0(closure_131_3[15]).ConjureCreateError;
-            const obj4 = closure_131_0(closure_131_3[15]);
+            const ConjureCreateError = closure_131_0(closure_131_3[16]).ConjureCreateError;
+            const obj4 = closure_131_0(closure_131_3[16]);
             const result = obj4.classifyCreateFailure(flags2);
             const self = this;
             const self2 = this;
-            const obj5 = closure_131_0(closure_131_3[15]);
+            const obj5 = closure_131_0(closure_131_3[16]);
             const conjureCreateError = new ConjureCreateError(result, obj5.createFailureStatus(flags2));
             throw conjureCreateError;
           } else if (arg0 === 1) {
@@ -978,7 +979,7 @@ obj = function _postProject() {
           } else {
             body = value.body;
             if (null != body.ws_ticket) {
-              obj = closure_131_0(closure_131_3[18]);
+              obj = closure_131_0(closure_131_3[19]);
               const result1 = obj.rememberCreatedProjectTicket(body.id, body.ws_ticket);
             }
             c5 = 0;
@@ -1011,7 +1012,7 @@ obj = function _patchProject() {
       const patch = HTTP.patch;
       value = await patch(request);
       const obj6 = { type: "CONJURE_PROJECT_UPDATE_SUCCESS", project: value.body, saved: true };
-      obj = closure_131_1(closure_131_3[11]);
+      obj = closure_131_1(closure_131_3[12]);
       obj.dispatch(obj6);
       return value;
     })();
@@ -1035,7 +1036,7 @@ obj = function _fetchConjureApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1070,15 +1071,93 @@ obj = function _fetchConjureApplication() {
           bot = value.bot;
           if (null != bot) {
             const obj7 = { type: "USER_UPDATE", user: bot };
-            obj = closure_130_1(closure_130_3[11]);
+            obj = closure_130_1(closure_130_3[12]);
             obj.dispatch(obj7);
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp17) {
         c4 = 3;
         throw tmp17;
+      }
+    }
+  });
+  return obj(...arguments);
+};
+function refreshPreviewWidgetBranding() {
+  return obj(...arguments);
+}
+obj = function _refreshPreviewWidgetBranding() {
+  let config;
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let closure_0 = arg0;
+    if (c2 === 2) {
+      c2 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj4 = { value, done: true };
+        return obj4;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      try {
+        c2 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c2 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c2 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            const tmp20 = closure_0;
+            if (null != config.getConfig(closure_0)) {
+              let items2;
+              currentUser = currentUser.getCurrentUser();
+              let id;
+              if (currentUser != null) {
+                id = currentUser.id;
+              }
+              let closure_1 = 0;
+              const items = [];
+              const obj2 = require("ApplicationWidgetConfigActions");
+              items[0] = obj2.fetchWidgetConfigs(tmp20, { force: true });
+              closure_1 = closure_1 + 1;
+              const tmp10 = dependencyMap;
+              if (null != id) {
+                const items1 = [];
+                const obj3 = require("UserApplicationIdentityActionCreators");
+                items1[0] = obj3.fetchUserApplicationIdentitiesWithProfiles(id);
+                items2 = items1;
+              } else {
+                items2 = [];
+              }
+              closure_1 = HermesBuiltin.arraySpread(items, items2, closure_1);
+              c3 = 1;
+              c2 = 1;
+              const obj6 = { value: allSettled(items), done: false };
+              return obj6;
+            }
+          }
+        } else if (arg0 === 1) {
+          c2 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c2 = 3;
+          obj = { value, done: true };
+          return obj;
+        }
+        c2 = 3;
+        return { value: "JSON", done: "JSON" };
+      } catch (tmp16) {
+        c2 = 3;
+        throw tmp16;
       }
     }
   });
@@ -1097,7 +1176,7 @@ obj = function _refreshPreviewApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1117,9 +1196,10 @@ obj = function _refreshPreviewApplication() {
               prop = project.preview_application_id;
             }
             if (null != prop) {
+              const items = [fetchConjureApplication(prop), refreshPreviewWidgetBranding(prop)];
               c2 = 1;
               c1 = 1;
-              const obj4 = { value: fetchConjureApplication(prop), done: false };
+              const obj4 = { value: all(items), done: false };
               return obj4;
             }
           }
@@ -1132,10 +1212,10 @@ obj = function _refreshPreviewApplication() {
           return obj;
         }
         c1 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
-      } catch (tmp10) {
+        return { value: "JSON", done: "JSON" };
+      } catch (tmp8) {
         c1 = 3;
-        throw tmp10;
+        throw tmp8;
       }
     }
   });
@@ -1146,44 +1226,72 @@ function updateProjectSettings() {
 }
 obj = function _updateProjectSettings() {
   obj = _asyncToGenerator(async (arg0, arg1) => {
-    let c4;
-    let c5;
-    let closure_2;
-    let prop;
-    function patchProject() {
-      return closure_1_52(...arguments);
-    }
     let closure_0 = arg0;
-    let closure_1 = arg1;
-    let value = tmp4;
-    project = project.getProject(closure_0);
-    const tmp52 = closure_0;
-    const tmp53 = closure_1;
-    if (project != null) {
-      prop = project.preview_application_id;
-    }
-    value = await patchProject(tmp52, tmp53);
-    const preview_application_id = value.body.preview_application_id;
-    const tmp8 = null != prop && prop !== preview_application_id;
-    if (tmp8) {
-      closure_131_1(closure_131_3[25])(prop);
-    }
-    let tmp17 = null == preview_application_id;
-    if (!tmp17) {
-      const tmp20 = null == closure_1.name && null == closure_1.icon && null == closure_1.description && !("cover_image" in closure_1);
-      tmp17 = tmp20;
-    }
-    if (!tmp17) {
-      const promise = closure_131_53(preview_application_id);
-      promise.catch(() => {
+    const user = arg1;
+    let c6 = 0;
+    let c7 = 0;
+    return (async (arg0, value) => {
+      let preview_guild_id1;
+      let prop;
+      function patchProject() {
+        return closure_1_53(...arguments);
+      }
+      value = tmp;
+      project = project.getProject(closure_0);
+      const tmp74 = closure_0;
+      const tmp75 = user;
+      if (project != null) {
+        prop = project.preview_application_id;
+      }
+      if (project != null) {
+        preview_guild_id1 = project.preview_guild_id;
+      }
+      guild_id = preview_guild_id1;
+      if (preview_guild_id1 == null) {
+        guild_id = undefined;
+        if (project != null) {
+          guild_id = project.guild_id;
+        }
+      }
+      let closure_3 = guild_id;
+      value = await patchProject(tmp74, tmp75);
+      const preview_application_id = value.body.preview_application_id;
+      const preview_guild_id = value.body.preview_guild_id;
+      guild_id2 = preview_guild_id;
+      if (preview_guild_id == null) {
+        guild_id2 = value.body.guild_id;
+      }
+      let closure_6 = guild_id2;
+      let tmp10 = null == prop;
+      if (!tmp10) {
+        tmp10 = prop === preview_application_id && closure_3 === closure_6;
+        const tmp14 = prop === preview_application_id && closure_3 === closure_6;
+      }
+      if (!tmp10) {
+        closure_133_1(closure_133_3[28])(prop);
+      }
+      let tmp25 = null == preview_application_id;
+      if (!tmp25) {
+        tmp25 = null == user.name && null == user.icon && null == user.description && !("cover_image" in user);
+        const tmp28 = null == user.name && null == user.icon && null == user.description && !("cover_image" in user);
+      }
+      if (!tmp25) {
+        const promise = closure_133_54(preview_application_id);
+        promise.catch(() => {
 
-      });
-    }
-    if ("cover_image" in closure_1) {
-      obj = closure_131_0(closure_131_3[26]);
-      obj.ignoreErrors(closure_131_42(closure_0, undefined, closure_131_23()));
-    }
-    return value;
+        });
+        const tmp41 = null == user.name && null == user.icon;
+        if (!tmp41) {
+          obj = closure_133_0(closure_133_3[29]);
+          obj.ignoreErrors(closure_133_56(preview_application_id));
+        }
+      }
+      if ("cover_image" in user) {
+        const obj2 = closure_133_0(closure_133_3[29]);
+        obj2.ignoreErrors(closure_133_43(closure_0, undefined, closure_133_24()));
+      }
+      return value;
+    })();
   });
   return obj(...arguments);
 };
@@ -1201,7 +1309,7 @@ obj = function _setConjureProjectServer() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1233,13 +1341,13 @@ obj = function _setConjureProjectServer() {
           obj = { value, done: true };
           return obj;
         } else {
-          preview_guild_id = closure_131_44.get(closure_0);
+          preview_guild_id = closure_131_45.get(closure_0);
           if (null != preview_guild_id) {
-            preview_guild_id.applied = closure_131_45(closure_0);
+            preview_guild_id.applied = closure_131_46(closure_0);
           }
-          closure_131_67(closure_0);
+          closure_131_70(closure_0);
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp25) {
         c5 = 3;
@@ -1262,7 +1370,7 @@ obj = function _fetchApplicationChannels() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -1335,7 +1443,7 @@ obj = function _deleteProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1365,7 +1473,7 @@ obj = function _deleteProject() {
           } else if (1 === c5) {
             c4 = 0;
             const obj8 = { type: "CONJURE_PROJECT_DELETE_FAIL", projectId };
-            const obj5 = closure_130_1(closure_130_3[11]);
+            const obj5 = closure_130_1(closure_130_3[12]);
             obj5.dispatch(obj8);
             throw closure_3;
           } else if (arg0 === 1) {
@@ -1377,14 +1485,14 @@ obj = function _deleteProject() {
             return { value, done: true };
           } else {
             c4 = 0;
-            closure_2 = closure_130_44.get(projectId);
+            closure_2 = closure_130_45.get(projectId);
             if (null != closure_2) {
-              closure_2.applied = closure_130_45(projectId);
+              closure_2.applied = closure_130_46(projectId);
             }
             const obj11 = { type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId };
-            obj = closure_130_1(closure_130_3[11]);
+            obj = closure_130_1(closure_130_3[12]);
             obj.dispatch(obj11);
-            closure_130_11(projectId);
+            closure_130_12(projectId);
             c6 = 3;
             return { value, done: true };
           }
@@ -1405,8 +1513,8 @@ obj = function _deleteProject() {
 obj = function _makeConjureProjectPersonal() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
-    if (c4 === 2) {
-      c4 = 3;
+    if (c6 === 2) {
+      c6 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -1415,60 +1523,85 @@ obj = function _makeConjureProjectPersonal() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
+        let closure_2;
         let body;
         let prop;
-        c4 = 2;
-        if (0 === c3) {
+        c6 = 2;
+        if (0 === c5) {
           if (arg0 === 1) {
-            c4 = 3;
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c4 = 3;
+            c6 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            let c2 = 0;
-            let closure_1 = tmp;
+            let c4 = 0;
+            let closure_3 = tmp;
+            closure_2 = undefined;
             body = undefined;
+            closure_4 = undefined;
             project = project.getProject(closure_0);
             prop = undefined;
-            const tmp32 = closure_0;
+            const tmp44 = closure_0;
             if (project != null) {
               prop = project.preview_application_id;
             }
+            let preview_guild_id1;
+            if (project != null) {
+              preview_guild_id1 = project.preview_guild_id;
+            }
+            let guild_id = preview_guild_id1;
+            if (preview_guild_id1 == null) {
+              guild_id = undefined;
+              if (project != null) {
+                guild_id = project.guild_id;
+              }
+            }
+            closure_2 = guild_id;
             const HTTP = require("HTTPUtils").HTTP;
-            const obj4 = { url: "" + Endpoints.CONJURE_PROJECT(tmp32) + "/server", rejectWithError: true };
+            const obj4 = { url: "" + Endpoints.CONJURE_PROJECT(tmp44) + "/server", rejectWithError: true };
             const del = HTTP.del;
             const _HermesInternal = HermesInternal;
-            c3 = 1;
-            c4 = 1;
+            c5 = 1;
+            c6 = 1;
             const obj5 = { value: del(obj4), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
-          c4 = 3;
+          c6 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c4 = 3;
+          c6 = 3;
           obj = { value, done: true };
           return obj;
         } else {
           body = value.body;
-          closure_130_47(closure_0, body);
-          const tmp8 = null != prop && prop !== body.project.preview_application_id;
-          if (tmp8) {
-            closure_130_1(closure_130_3[25])(prop);
+          closure_132_48(closure_0, body);
+          const preview_guild_id = body.project.preview_guild_id;
+          let guild_id2 = preview_guild_id;
+          if (preview_guild_id == null) {
+            guild_id2 = body.project.guild_id;
           }
-          c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          closure_4 = guild_id2;
+          let tmp10 = null == prop;
+          if (!tmp10) {
+            const tmp14 = prop === body.project.preview_application_id && closure_2 === closure_4;
+            tmp10 = tmp14;
+          }
+          if (!tmp10) {
+            closure_132_1(closure_132_3[28])(prop);
+          }
+          c6 = 3;
+          return { value: "JSON", done: "JSON" };
         }
-      } catch (tmp20) {
-        c4 = 3;
-        throw tmp20;
+      } catch (tmp32) {
+        c6 = 3;
+        throw tmp32;
       }
     }
   });
@@ -1487,7 +1620,7 @@ obj = function _grantConjureDiscordAccess() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1524,7 +1657,7 @@ obj = function _grantConjureDiscordAccess() {
         } else {
           closure_2(closure_1, value.body);
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp7) {
         c4 = 3;
@@ -1547,7 +1680,7 @@ obj = function _installConjureProjectForCollaborator() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1584,7 +1717,7 @@ obj = function _installConjureProjectForCollaborator() {
         } else {
           closure_2(closure_1, value.body);
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp7) {
         c4 = 3;
@@ -1643,12 +1776,12 @@ obj = function _updateConjureBotPermissions() {
     const tmp42Result6 = BigFlagUtilsAll;
     str4 = remove(tmp42Result6.add(deserialize3Result, deserializeResult), deserialize2Result);
     await patch(request);
-    let closure_2 = closure_134_44.get(closure_0);
+    let closure_2 = closure_134_45.get(closure_0);
     if (null != closure_2) {
-      closure_2.applied = closure_134_45(closure_0);
+      closure_2.applied = closure_134_46(closure_0);
     }
-    closure_134_12(closure_0, closure_1);
-    await closure_134_42(closure_0);
+    closure_134_13(closure_0, closure_1);
+    await closure_134_43(closure_0);
     return arg1.body;
   });
   return obj(...arguments);
@@ -1675,20 +1808,20 @@ function refreshConjureInstallState(id) {
 }
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
-({ clearConjureTurnedOffBotPermissions: unpackModuleId, recordConjureBotPermissionsChange: closure_12 } = ConjureTurnedOffBotPermissionsStore);
+({ clearConjureTurnedOffBotPermissions: closure_12, recordConjureBotPermissionsChange: map1 } = ConjureTurnedOffBotPermissionsStore);
 const Endpoints = Constants.Endpoints;
 const ReadStateTypes = ReadStateConstants.ReadStateTypes;
 const logger = new logger_Logger.Logger("ConjureActionCreators");
 let tmp4 = new BackoffDefault(30000, 300000);
-let closure_26 = tmp4;
+let closure_27 = tmp4;
 let set = new Set();
 const set1 = new Set();
 const set2 = new Set();
-let c31 = false;
-let c32 = null;
+let c32 = false;
+let c33 = null;
 obj = null;
 const map = new Map();
-const map1 = new Map();
+map1 = new Map();
 let result = size.fileFinishedImporting("modules/conjure/projects/ConjureActionCreators.tsx");
 
 export function applyPublishedPreview(projectId, project) {
@@ -1756,7 +1889,7 @@ export function isConjureProjectUnavailable(projectId) {
   return hasItem;
 }
 export function isConjureProjectReadDone(arg0) {
-  const hasItem = set.has(arg0) && c32 !== arg0;
+  const hasItem = set.has(arg0) && c33 !== arg0;
   return hasItem;
 }
 export function loadMissingConjureProjects(items) {
@@ -1771,7 +1904,7 @@ export function loadMissingConjureProjects(items) {
       hasItem = !set1.has(tmp3);
     }
     if (hasItem) {
-      hasItem = c32 !== tmp3;
+      hasItem = c33 !== tmp3;
     }
     if (hasItem) {
       hasItem = null == ConjureProjectStore.getProject(tmp3);
@@ -1784,7 +1917,7 @@ export function loadMissingConjureProjects(items) {
     }
     continue;
   }
-  const pending = c31 || closure_26.pending;
+  const pending = c32 || closure_27.pending;
   if (!pending) {
     drainMissingProjects();
   }
@@ -1893,7 +2026,7 @@ export function applyRemixPreview(id, remix_preview) {
     id = remix_preview.application.id;
     rememberProxyTicket(proxy_ticket, id, conjurePreviewSurface.CONJURE_UNKNOWN_CHANNEL, EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL);
   }
-  const obj4 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: { preview_ready: true, has_activity: remix_preview.has_activity, preview_app_channels: remix_preview.preview_app_channels, integration_installed: false, bot_permissions_changed: false, owner_authorization_revoked: false }, staleBotPermissions: "code" };
+  const obj4 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: { preview_ready: true, has_activity: remix_preview.has_activity, preview_app_channels: remix_preview.preview_app_channels, integration_installed: false, bot_permissions_changed: false, owner_authorization_revoked: false }, staleBotPermissions: "color" };
   const tmpResult = DispatcherDefault;
   tmpResult.dispatch(obj4);
   const obj5 = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: id, publishState: "not_live", surface: str, previewAppChannels: remix_preview.preview_app_channels };

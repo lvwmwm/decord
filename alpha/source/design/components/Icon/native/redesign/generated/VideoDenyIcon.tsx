@@ -1,14 +1,14 @@
-// Module ID: 14738
-// Function ID: 14739
+// Module ID: 14757
+// Function ID: 14758
 // Name: VideoDenyIcon
-// Dependencies: [19, 21, 575, 5957, 14739, 2]
+// Dependencies: [19, 21, 575, 5957, 14758, 2]
 // Exports: VideoDenyIcon
 
-// Module 14738 (VideoDenyIcon)
+// Module 14757 (VideoDenyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 14739 */;
+import AssetRegistry from "AssetRegistry" /* 14758 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

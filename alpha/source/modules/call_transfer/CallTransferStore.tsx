@@ -1,13 +1,13 @@
-// Module ID: 15619
-// Function ID: 15620
+// Module ID: 15641
+// Function ID: 15642
 // Name: CallTransferStore
-// Dependencies: [15620, 12, 504, 572, 2]
+// Dependencies: [15642, 12, 504, 572, 2]
 
-// Module 15619 (CallTransferStore)
+// Module 15641 (CallTransferStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CallTransferTypes from "CallTransferTypes" /* 15620 */;
+import CallTransferTypes from "CallTransferTypes" /* 15642 */;
 import size from "module_2" /* 2 */;
 
 function reset() {
@@ -39,10 +39,10 @@ let obj = {
       return false;
     } else {
       ({ platform, form_factor } = payload);
-      const TRANSFER_DEVICE_PLATFORMS = tmp(15620).TRANSFER_DEVICE_PLATFORMS;
+      const TRANSFER_DEVICE_PLATFORMS = tmp(15642).TRANSFER_DEVICE_PLATFORMS;
       let tmp3 = null;
       if (TRANSFER_DEVICE_PLATFORMS.includes(platform)) {
-        const TRANSFER_DEVICE_FORM_FACTORS = tmp(15620).TRANSFER_DEVICE_FORM_FACTORS;
+        const TRANSFER_DEVICE_FORM_FACTORS = tmp(15642).TRANSFER_DEVICE_FORM_FACTORS;
         tmp3 = null;
         if (TRANSFER_DEVICE_FORM_FACTORS.includes(form_factor)) {
           const obj = { platform, formFactor: form_factor, name: trimmed };

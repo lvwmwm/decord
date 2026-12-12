@@ -1,10 +1,10 @@
 // Module ID: 5915
 // Function ID: 5916
 // Name: V6OrEarlierAPIError
-// Dependencies: [2, 5062, 5916, 5917, 5918, 5919, 5922, 5923, 5924]
+// Dependencies: [2, 5064, 5916, 5917, 5918, 5919, 5922, 5923, 5924]
 
 // Module 5915 (V6OrEarlierAPIError)
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5062 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5064 */;
 import APIErrorDefault from "APIError" /* 5916 */;
 import BillingErrorDefault from "BillingError" /* 5917 */;
 import StripeErrorDefault from "StripeError" /* 5918 */;

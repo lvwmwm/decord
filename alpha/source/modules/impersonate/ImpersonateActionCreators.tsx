@@ -1,23 +1,23 @@
-// Module ID: 6664
-// Function ID: 6665
+// Module ID: 6665
+// Function ID: 6666
 // Name: ImpersonateActionCreators
-// Dependencies: [5091, 5172, 5154, 5148, 5174, 5145, 6100, 5147, 1071, 5098, 1258, 5621, 5153, 572, 1099, 2]
+// Dependencies: [5093, 5174, 5156, 5150, 5176, 5147, 6100, 5149, 1071, 5100, 1258, 5621, 5155, 572, 1099, 2]
 // Exports: startImpersonating, stopImpersonating, updateImpersonatedChannels, updateImpersonatedData, updateImpersonatedRoles
 
-// Module 6664 (ImpersonateActionCreators)
+// Module 6665 (ImpersonateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import ImpersonateTypes from "ImpersonateTypes" /* 5153 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import ImpersonateTypes from "ImpersonateTypes" /* 5155 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import ImpersonateStore from "ImpersonateStore" /* 5147 */;
+import ImpersonateStore from "ImpersonateStore" /* 5149 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

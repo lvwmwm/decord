@@ -1,10 +1,10 @@
-// Module ID: 18571
-// Function ID: 18572
+// Module ID: 18611
+// Function ID: 18612
 // Name: DiscoverConnectionCard
-// Dependencies: [19, 17, 21, 5242, 575, 1381, 7477, 5753, 18549, 5967, 1113, 2689, 5789, 671, 5958, 1416, 18572, 5762, 5776, 9509, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1381, 7478, 5753, 18589, 5967, 1113, 2689, 5789, 671, 5958, 1416, 18612, 5762, 5776, 9514, 2]
 // Exports: default
 
-// Module 18571 (DiscoverConnectionCard)
+// Module 18611 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl5 from "intl" /* 1113 */;
@@ -14,13 +14,13 @@ import useToken from "useToken" /* 5753 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import LinkIcon2 from "LinkIcon" /* 5967 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18549 */;
-import AssetRegistry from "AssetRegistry" /* 18572 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18589 */;
+import AssetRegistry from "AssetRegistry" /* 18612 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -178,7 +178,7 @@ export default function DiscoverConnectionCard(onPress) {
   const Button = tmp6(5776).Button;
   intl4 = tmp6(1113).intl;
   obj26 = { size: "sm", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
-  ExperimentalGameControllerLinkIcon = tmp6(9509).ExperimentalGameControllerLinkIcon;
+  ExperimentalGameControllerLinkIcon = tmp6(9514).ExperimentalGameControllerLinkIcon;
   items9[1] = React3(Button, obj25);
   items7[1] = hasOwnProperty(_false, obj21);
   items[1] = React3(_false, obj9);

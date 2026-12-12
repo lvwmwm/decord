@@ -1,18 +1,18 @@
-// Module ID: 15631
-// Function ID: 15632
+// Module ID: 15653
+// Function ID: 15654
 // Name: ConnectivityIndicatorStateStore
-// Dependencies: [9754, 502, 6168, 5145, 2124, 1071, 3, 15632, 504, 1482, 572, 2]
+// Dependencies: [9760, 502, 6168, 5147, 2124, 1071, 3, 15654, 504, 1482, 572, 2]
 
-// Module 15631 (ConnectivityIndicatorStateStore)
+// Module 15653 (ConnectivityIndicatorStateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
-import CacheStore from "CacheStore" /* 9754 */;
+import CacheStore from "CacheStore" /* 9760 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MessageStore from "MessageStore" /* 6168 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ function updateState() {
           } else if (tmp10.CONNECTING === UNKNOWN) {
             const obj4 = { state: obj.WAITING_FOR_NETWORK, delayMs: tmp26 };
             if (CacheStore.hasCache()) {
-              const obj17 = state(15632);
+              const obj17 = state(15654);
               let num2 = obj17.getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num2 == null) {
                 num2 = 10000;
@@ -85,7 +85,7 @@ function updateState() {
           } else if (tmp10.CONNECTING === UNKNOWN) {
             const obj8 = { state: obj.WAITING_FOR_NETWORK, delayMs: tmp21 };
             if (CacheStore.hasCache()) {
-              const obj12 = state(15632);
+              const obj12 = state(15654);
               let num = obj12.getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num == null) {
                 num = 10000;

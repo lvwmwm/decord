@@ -1,12 +1,12 @@
-// Module ID: 14627
-// Function ID: 14628
+// Module ID: 14644
+// Function ID: 14645
 // Name: useConjureProjectShareTarget
-// Dependencies: [5113, 504, 1113, 4381, 2]
+// Dependencies: [5115, 504, 1113, 4381, 2]
 // Exports: isConjureProjectWithoutServer, useConjureProjectShareTargetDetails
 
-// Module 14627 (useConjureProjectShareTarget)
+// Module 14644 (useConjureProjectShareTarget)
 import _modDef4381 from "module_4381" /* 4381 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/projects/useConjureProjectShareTarget.tsx");

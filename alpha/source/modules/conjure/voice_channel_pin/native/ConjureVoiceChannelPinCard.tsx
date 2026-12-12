@@ -1,25 +1,25 @@
-// Module ID: 19288
-// Function ID: 19289
+// Module ID: 19335
+// Function ID: 19336
 // Name: ConjureVoiceChannelPinCard
-// Dependencies: [19, 17, 5113, 5184, 1389, 21, 5242, 575, 19289, 5762, 1113, 4381, 19090, 6754, 6947, 6856, 5858, 6868, 5671, 11641, 5776, 2]
+// Dependencies: [19, 17, 5115, 5186, 1389, 21, 5244, 575, 19336, 5762, 1113, 4381, 19132, 6755, 6948, 6857, 5858, 6869, 5671, 10881, 5776, 2]
 // Exports: default
 
-// Module 19288 (ConjureVoiceChannelPinCard)
+// Module 19335 (ConjureVoiceChannelPinCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11641 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19090 */;
-import useConjureVoiceChannelPin from "useConjureVoiceChannelPin" /* 19289 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10881 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19132 */;
+import useConjureVoiceChannelPin from "useConjureVoiceChannelPin" /* 19336 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -52,7 +52,7 @@ function ConjureVoiceChannelPinForm(projectId) {
   projectId = projectId.projectId;
   let tmp2 = channels;
   const tmp = closure_10();
-  let obj = channels(19289);
+  let obj = channels(19336);
   const conjureVoiceChannelPinForm = obj.useConjureVoiceChannelPinForm(projectId);
   ({ guildId, channels } = conjureVoiceChannelPinForm);
   const selected = conjureVoiceChannelPinForm.selected;
@@ -64,7 +64,7 @@ function ConjureVoiceChannelPinForm(projectId) {
   }
   let channelIconWithGuild = null;
   if (null != selected) {
-    const tmp2Result = tmp2(6754);
+    const tmp2Result = tmp2(6755);
     channelIconWithGuild = tmp2Result.getChannelIconWithGuild(selected, guild);
   }
   let obj2 = { variant: "body-sm/normal", color: "text-default", children: intl.string(selected(4381)["1vVBAw"]) };
@@ -75,8 +75,8 @@ function ConjureVoiceChannelPinForm(projectId) {
   if (channels.length > 0) {
     let stringResult;
     let obj3 = { hasIcons: null != channelIconWithGuild, children: closure_7(TableRow, obj4) };
-    const TableRowGroup = tmp2(6947).TableRowGroup;
-    TableRow = tmp2(6856).TableRow;
+    const TableRowGroup = tmp2(6948).TableRowGroup;
+    TableRow = tmp2(6857).TableRow;
     if (null == selected) {
       const intl3 = tmp2(1113).intl;
       stringResult = intl3.string(tmp11(4381)["9+dfPT"]);
@@ -115,7 +115,7 @@ function ConjureVoiceChannelPinForm(projectId) {
     tmp10Result = undefined;
     if (null != channelIconWithGuild) {
       const obj5 = { source: channelIconWithGuild };
-      tmp10Result = tmp10(tmp2(6868).TableRowIcon, obj5);
+      tmp10Result = tmp10(tmp2(6869).TableRowIcon, obj5);
     }
     tmp10Result4 = tmp10(TableRowGroup, obj3);
   } else {

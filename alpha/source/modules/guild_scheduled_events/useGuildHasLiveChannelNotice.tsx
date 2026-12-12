@@ -1,21 +1,21 @@
-// Module ID: 18435
-// Function ID: 18436
+// Module ID: 18475
+// Function ID: 18476
 // Name: useGuildHasLiveChannelNotice
-// Dependencies: [19, 6080, 5096, 5822, 5091, 5174, 5452, 18436, 5097, 1082, 18437, 504, 9138, 18438, 6090, 6084, 2]
+// Dependencies: [19, 6080, 5098, 5822, 5093, 5176, 5450, 18476, 5099, 1082, 18477, 504, 9143, 18478, 6090, 6084, 2]
 // Exports: useGuildHasLiveChannelNotice, useGuildLiveChannelNoticeInfo
 
-// Module 18435 (useGuildHasLiveChannelNotice)
+// Module 18475 (useGuildHasLiveChannelNotice)
 import Constants from "Constants" /* 1082 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
 import react from "react" /* 19 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
-import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18436 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18476 */;
 import size from "module_2" /* 2 */;
 
 let closure_11 = GuildScheduledEventsConstants.GuildScheduledEventEntityTypes;

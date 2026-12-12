@@ -1,13 +1,13 @@
-// Module ID: 19143
-// Function ID: 19144
+// Module ID: 19190
+// Function ID: 19191
 // Name: conjureChangeRows
-// Dependencies: [1113, 4381, 5426, 2]
+// Dependencies: [1113, 4381, 5424, 2]
 // Exports: conjureMakePersonalRows, conjureMoveRows, conjureShareRows
 
-// Module 19143 (conjureChangeRows)
+// Module 19190 (conjureChangeRows)
 import intl8 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import size from "module_2" /* 2 */;
 
 function conjureLeaveServerRows(canRemoveBot) {

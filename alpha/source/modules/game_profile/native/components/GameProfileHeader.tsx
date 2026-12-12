@@ -1,22 +1,22 @@
-// Module ID: 9440
-// Function ID: 9441
+// Module ID: 9445
+// Function ID: 9446
 // Name: GameProfileHeader
-// Dependencies: [19, 17, 9438, 21, 5242, 575, 1659, 9441, 9442, 5958, 5789, 9443, 9445, 5762, 9447, 2]
+// Dependencies: [19, 17, 9443, 21, 5244, 575, 1659, 9446, 9447, 5958, 5789, 9448, 9450, 5762, 9452, 2]
 // Exports: default
 
-// Module 9440 (GameProfileHeader)
+// Module 9445 (GameProfileHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9442 */;
-import GameCoverArt from "GameCoverArt" /* 9443 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9447 */;
+import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9447 */;
+import GameCoverArt from "GameCoverArt" /* 9448 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9452 */;
 import react from "react" /* 19 */;
-import GameProfileConstants from "GameProfileConstants" /* 9438 */;
+import GameProfileConstants from "GameProfileConstants" /* 9443 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;
@@ -93,7 +93,7 @@ export default function GameProfileHeader(arg0) {
   const genres = game.genres;
   const animatedStyle = useAnimatedStyle(GameProfileHeaderTsx1);
   const name = game.name;
-  const mapped = genres.map(tmp2(9441).getGenreText);
+  const mapped = genres.map(tmp2(9446).getGenreText);
   const joined = mapped.join(", ");
   const l30Rank = game.l30Rank;
   const tmp11 = useGameProfileHeroBackgroundURLDefault(game, 1024);
@@ -130,7 +130,7 @@ export default function GameProfileHeader(arg0) {
   const obj10 = { style: tmp.titleContainer, children: items8 };
   if (tmp16Result) {
     const obj11 = { rank: l30Rank };
-    tmp16Result = tmp16(tmp10(9445), obj11);
+    tmp16Result = tmp16(tmp10(9450), obj11);
   }
   items8 = [tmp16Result, , ];
   const obj13 = { variant: "heading-xxl/semibold", color: "text-overlay-light", lineClamp: 2, style: items9, children: name };

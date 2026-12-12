@@ -1,26 +1,26 @@
-// Module ID: 12941
-// Function ID: 12942
+// Module ID: 12956
+// Function ID: 12957
 // Name: CheckpointMessageModal
-// Dependencies: [17, 6173, 1082, 21, 5242, 575, 5673, 5809, 1634, 1113, 12675, 5302, 12862, 12880, 12857, 12919, 2]
+// Dependencies: [17, 6173, 1082, 21, 5244, 575, 5673, 5809, 1634, 1113, 12690, 5304, 12877, 12895, 12872, 12934, 2]
 // Exports: default
 
-// Module 12941 (CheckpointMessageModal)
+// Module 12956 (CheckpointMessageModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import native from "native" /* 5302 */;
+import native from "native" /* 5304 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import CheckpointStepHeaderRefContext from "CheckpointStepHeaderRefContext" /* 12675 */;
-import CheckpointTextDefault from "CheckpointText" /* 12857 */;
-import CheckpointBackgroundDefault from "CheckpointBackground" /* 12862 */;
-import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12880 */;
-import CheckpointHeaderDefault from "CheckpointHeader" /* 12919 */;
+import CheckpointStepHeaderRefContext from "CheckpointStepHeaderRefContext" /* 12690 */;
+import CheckpointTextDefault from "CheckpointText" /* 12872 */;
+import CheckpointBackgroundDefault from "CheckpointBackground" /* 12877 */;
+import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12895 */;
+import CheckpointHeaderDefault from "CheckpointHeader" /* 12934 */;
 import react_native from "react-native" /* 17 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let CHECKPOINT_CONTROL_SIZE;

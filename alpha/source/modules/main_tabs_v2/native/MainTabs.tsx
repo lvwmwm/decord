@@ -1,21 +1,21 @@
-// Module ID: 18250
-// Function ID: 18251
+// Module ID: 18288
+// Function ID: 18289
 // Name: MainTabs
-// Dependencies: [19, 17, 21, 5242, 575, 5413, 9102, 11981, 5753, 5302, 10613, 18251, 19660, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5411, 9107, 11997, 5753, 5304, 10621, 18289, 19707, 2]
 
-// Module 18250 (MainTabs)
+// Module 18288 (MainTabs)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5302 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5413 */;
+import native from "native" /* 5304 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
 import useToken from "useToken" /* 5753 */;
-import useActiveTheme from "useActiveTheme" /* 9102 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10613 */;
-import useAppFrameDefault from "useAppFrame" /* 11981 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18251 */;
+import useActiveTheme from "useActiveTheme" /* 9107 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
+import useAppFrameDefault from "useAppFrame" /* 11997 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18289 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -60,7 +60,7 @@ const memoResult = react.memo(function MainTabs() {
   if (left > 0) {
     tmp10 = null;
     if (null == styles.container) {
-      tmp10 = hasOwnProperty(tmp(10613), { absolute: true, mix: true });
+      tmp10 = hasOwnProperty(tmp(10621), { absolute: true, mix: true });
     }
   } else {
     tmp10 = null;
@@ -85,7 +85,7 @@ const memoResult = react.memo(function MainTabs() {
   items6 = [metroRequire(ThemeContextProvider, obj4), ];
   let tmp12Result2 = null;
   if (null != styles.container) {
-    tmp12Result2 = tmp12(tmp(19660), {});
+    tmp12Result2 = tmp12(tmp(19707), {});
   }
   items6[1] = tmp12Result2;
   return metroRequire(React3, obj3);

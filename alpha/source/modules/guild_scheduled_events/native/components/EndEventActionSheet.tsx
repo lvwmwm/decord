@@ -1,20 +1,20 @@
-// Module ID: 9299
-// Function ID: 9300
+// Module ID: 9304
+// Function ID: 9305
 // Name: EndEventActionSheet
-// Dependencies: [19, 17, 5097, 1071, 21, 5242, 575, 9138, 5671, 9300, 14660, 1188, 1113, 5762, 5776, 9153, 2]
+// Dependencies: [19, 17, 5099, 1071, 21, 5244, 575, 9143, 5671, 9305, 14677, 1188, 1113, 5762, 5776, 9158, 2]
 // Exports: default
 
-// Module 9299 (EndEventActionSheet)
+// Module 9304 (EndEventActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9153 */;
-import CallsUtils from "CallsUtils" /* 9300 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9158 */;
+import CallsUtils from "CallsUtils" /* 9305 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -42,7 +42,7 @@ export default function EndEventActionSheet(channel) {
   let obj9;
   channel = channel.channel;
   const tmp = closure_7();
-  let obj = channel(9138);
+  let obj = channel(9143);
   const activeEvent = obj.useActiveEvent(channel.id);
   if (null == activeEvent) {
     return null;
@@ -55,7 +55,7 @@ export default function EndEventActionSheet(channel) {
     }
     let obj2 = { children: closure_6(View, obj3) };
     obj3 = { style: tmp.container, children: items };
-    const tmp7 = activeEvent(14660);
+    const tmp7 = activeEvent(14677);
     const obj4 = { style: tmp.title, accessibilityRole: "header", children: intl.string(channel(1113).t["4Ao8LC"]) };
     const LegacyText = tmp2(1188).LegacyText;
     intl = tmp2(1113).intl;

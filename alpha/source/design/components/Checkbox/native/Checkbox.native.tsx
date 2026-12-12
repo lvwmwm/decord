@@ -1,16 +1,16 @@
-// Module ID: 12485
-// Function ID: 12486
+// Module ID: 12500
+// Function ID: 12501
 // Name: Checkbox
-// Dependencies: [17, 21, 5242, 5303, 1113, 5761, 6875, 5762, 2]
+// Dependencies: [17, 21, 5244, 5305, 1113, 5761, 6876, 5762, 2]
 // Exports: Checkbox
 
-// Module 12485 (Checkbox)
+// Module 12500 (Checkbox)
 import intl3 from "intl" /* 1113 */;
-import react_native from "react-native" /* 5303 */;
-import FormCheckbox from "FormCheckbox" /* 6875 */;
+import react_native from "react-native" /* 5305 */;
+import FormCheckbox from "FormCheckbox" /* 6876 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2;

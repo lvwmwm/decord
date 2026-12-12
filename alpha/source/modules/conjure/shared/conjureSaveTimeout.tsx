@@ -1,10 +1,10 @@
-// Module ID: 19085
-// Function ID: 19086
+// Module ID: 19127
+// Function ID: 19128
 // Name: conjureSaveTimeout
 // Dependencies: [5, 2]
 // Exports: awaitConjureSaveAnswer, handleLateConjureSave
 
-// Module 19085 (conjureSaveTimeout)
+// Module 19127 (conjureSaveTimeout)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ obj = function _awaitConjureSaveAnswer() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -66,7 +66,7 @@ obj = function _awaitConjureSaveAnswer() {
             promise = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -146,7 +146,7 @@ obj = function _handleLateConjureSave() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -170,7 +170,7 @@ obj = function _handleLateConjureSave() {
           } else if (1 === c3) {
             c4 = 0;
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
@@ -183,7 +183,7 @@ obj = function _handleLateConjureSave() {
             c4 = 0;
             value(closure_1);
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           if (0 === c4) {

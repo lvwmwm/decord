@@ -1,10 +1,10 @@
-// Module ID: 14314
-// Function ID: 14315
+// Module ID: 14331
+// Function ID: 14332
 // Name: AnimatedEffectEmoji
-// Dependencies: [19, 17, 5243, 21, 1088, 5242, 575, 5958, 1188, 504, 1659, 5788, 14285, 2]
+// Dependencies: [19, 17, 5245, 21, 1088, 5244, 575, 5958, 1188, 504, 1659, 5788, 14302, 2]
 // Exports: default
 
-// Module 14314 (AnimatedEffectEmoji)
+// Module 14331 (AnimatedEffectEmoji)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,8 +12,8 @@ import DurationsDefault from "Durations" /* 1088 */;
 import native from "native" /* 1188 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import createStyles from "createStyles" /* 5242 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let rect;
@@ -140,7 +140,7 @@ export default function AnimatedEffectEmoji(userId) {
     items4[3] = hasNotch;
     const obj3 = { style: tmp.voiceChannelEffectEmoji, children: null };
     ({ url: tmp2Result2.getEffectUrl(emoji), surrogates: emoji.name });
-    tmp2Result2 = tmp2(14285);
+    tmp2Result2 = tmp2(14302);
     tmp16Result = tmp16(View, obj2);
   }
   return tmp16Result;

@@ -1,18 +1,18 @@
-// Module ID: 15447
-// Function ID: 15448
+// Module ID: 15469
+// Function ID: 15470
 // Name: GuildProgressBar
-// Dependencies: [19, 17, 21, 5242, 13481, 575, 1659, 5788, 6695, 2]
+// Dependencies: [19, 17, 21, 5244, 13497, 575, 1659, 5788, 6696, 2]
 // Exports: default
 
-// Module 15447 (GuildProgressBar)
+// Module 15469 (GuildProgressBar)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import timingPresets from "timingPresets" /* 6695 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13481 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13497 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let set;

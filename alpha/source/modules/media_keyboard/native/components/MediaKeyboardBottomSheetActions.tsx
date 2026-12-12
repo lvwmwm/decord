@@ -1,19 +1,19 @@
-// Module ID: 11478
-// Function ID: 11479
+// Module ID: 11495
+// Function ID: 11496
 // Name: MediaKeyboardBottomSheetActions
-// Dependencies: [19, 17, 21, 5242, 575, 1381, 5411, 671, 1634, 5753, 5789, 6865, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1381, 5409, 671, 1634, 5753, 5789, 6866, 5762, 2]
 
-// Module 11478 (MediaKeyboardBottomSheetActions)
+// Module 11495 (MediaKeyboardBottomSheetActions)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import Pressables from "Pressables" /* 6865 */;
+import Pressables from "Pressables" /* 6866 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -67,8 +67,8 @@ const memoResult = react.memo(function MediaKeyboardBottomSheetActions(onHeightC
   let variant;
   let tmp = onHeightChange;
   let tmp2 = dependencyMap;
-  let obj = onHeightChange(5411);
-  const gradientValue = obj.useGradientValue(onHeightChange(5411).GradientPercentage.END);
+  let obj = onHeightChange(5409);
+  const gradientValue = obj.useGradientValue(onHeightChange(5409).GradientPercentage.END);
   let hexResult = null;
   if (null != gradientValue) {
     let obj2 = _modDef671(gradientValue);

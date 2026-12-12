@@ -1,20 +1,20 @@
-// Module ID: 9288
-// Function ID: 9289
+// Module ID: 9293
+// Function ID: 9294
 // Name: GuildEventRecurrence
-// Dependencies: [19, 17, 5091, 5113, 5872, 21, 5242, 575, 504, 9145, 9146, 9144, 9141, 1113, 6865, 9259, 5762, 9148, 1188, 9289, 2]
+// Dependencies: [19, 17, 5093, 5115, 5872, 21, 5244, 575, 504, 9150, 9151, 9149, 9146, 1113, 6866, 9264, 5762, 9153, 1188, 9294, 2]
 // Exports: default
 
-// Module 9288 (GuildEventRecurrence)
+// Module 9293 (GuildEventRecurrence)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ScheduleUtils from "ScheduleUtils" /* 9141 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9148 */;
+import ScheduleUtils from "ScheduleUtils" /* 9146 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9153 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -57,7 +57,7 @@ export default function GuildEventRecurrence(recurrenceId) {
   const stateFromStores = obj.useStateFromStores(items, () => GuildScheduledEventStore.getGuildScheduledEvent(guildEventId));
   let id;
   const tmp5 = guildEventId;
-  const tmp6 = guildEventId(9145);
+  const tmp6 = guildEventId(9150);
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
@@ -82,13 +82,13 @@ export default function GuildEventRecurrence(recurrenceId) {
     }
     return getChannel(channel_id);
   });
-  const useManageResourcePermissions = tmp2(9146).useManageResourcePermissions;
-  tmp2(9146);
+  const useManageResourcePermissions = tmp2(9151).useManageResourcePermissions;
+  tmp2(9151);
   if (stateFromStores2 == null) {
     stateFromStores2 = stateFromStores1;
   }
   closure_5 = useManageResourcePermissions(stateFromStores2).canManageGuildEvent(stateFromStores);
-  const tmp2Result6 = tmp2(9144);
+  const tmp2Result6 = tmp2(9149);
   const eventScheduleById = tmp2Result6.useEventScheduleById(guildEventId, recurrenceId);
   let toISOStringResult;
   if (eventScheduleById != null) {
@@ -148,9 +148,9 @@ export default function GuildEventRecurrence(recurrenceId) {
           }
         },
       style: tmp.eventHeader,
-      children: closure_8(tmp2(9259).GuildEventCardHeader, obj5)
+      children: closure_8(tmp2(9264).GuildEventCardHeader, obj5)
     };
-    const PressableOpacity = tmp2(6865).PressableOpacity;
+    const PressableOpacity = tmp2(6866).PressableOpacity;
     obj5 = { isActive, event: stateFromStores, showUserCount: false, showCreator: false, recurrenceId };
     items5 = [closure_8(PressableOpacity, obj4), ];
     const obj6 = { style: tmp.actions, children: items6 };
@@ -177,10 +177,10 @@ export default function GuildEventRecurrence(recurrenceId) {
       style: tmp.secondarySmallButton,
       children: closure_8(Icon, obj9)
     };
-    const PressableOpacity2 = tmp2(6865).PressableOpacity;
+    const PressableOpacity2 = tmp2(6866).PressableOpacity;
     intl3 = tmp2(1113).intl;
     const _HermesInternal3 = HermesInternal;
-    obj9 = { source: tmp5(9289), size: tmp2(1188).Icon.Sizes.REFRESH_SMALL_16, style: tmp.secondarySmallIcon };
+    obj9 = { source: tmp5(9294), size: tmp2(1188).Icon.Sizes.REFRESH_SMALL_16, style: tmp.secondarySmallIcon };
     Icon = tmp2(1188).Icon;
     items6[1] = closure_8(PressableOpacity2, obj8);
     items5[1] = closure_9(stateFromStores1, obj6);

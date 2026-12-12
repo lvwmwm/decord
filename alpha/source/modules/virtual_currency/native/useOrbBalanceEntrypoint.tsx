@@ -1,16 +1,16 @@
-// Module ID: 17041
-// Function ID: 17042
+// Module ID: 17072
+// Function ID: 17073
 // Name: useOrbBalanceEntrypoint
-// Dependencies: [5, 19, 17042, 17043, 7693, 5671, 17044, 2125, 10453, 5989, 17062, 17046, 2]
+// Dependencies: [5, 19, 17073, 17074, 7694, 5671, 17075, 2125, 10461, 5989, 17093, 17077, 2]
 // Exports: openBalanceWidgetActionSheet, useIsOrbWalletEntrypointEnabled, useOrbBalanceEntrypoint
 
-// Module 17041 (useOrbBalanceEntrypoint)
+// Module 17072 (useOrbBalanceEntrypoint)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5989 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import OrbWalletConstants from "OrbWalletConstants" /* 17042 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17043 */;
-import OrbchievementsExperiment from "OrbchievementsExperiment" /* 17062 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import OrbWalletConstants from "OrbWalletConstants" /* 17073 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17074 */;
+import OrbchievementsExperiment from "OrbchievementsExperiment" /* 17093 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -44,7 +44,7 @@ export function openBalanceWidgetActionSheet(isOrbWalletEntrypointEnabled, analy
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -130,7 +130,7 @@ export function useOrbBalanceEntrypoint(location) {
   let obj2 = require("OrbchievementsExperiment");
   let tmp3 = obj2.useIsOrbchievementsMobileEnabled({ location: _location }) && enabled;
   _require = tmp3;
-  const tmpResult = tmp(17046);
+  const tmpResult = tmp(17077);
   const orbChallengeUnreadState = tmpResult.useOrbChallengeUnreadState({ enabled: tmp3 });
   const items = [tmp3];
   ({ hasUnreadUpdate, notificationType } = orbChallengeUnreadState);
@@ -161,7 +161,7 @@ export function useOrbBalanceEntrypoint(location) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {

@@ -1,18 +1,18 @@
-// Module ID: 17652
-// Function ID: 17653
+// Module ID: 17690
+// Function ID: 17691
 // Name: AndroidNotificationSoundsSetting
-// Dependencies: [17630, 8480, 1381, 17632, 1113, 11869, 16359, 3279, 17636, 2]
+// Dependencies: [17668, 8485, 1381, 17670, 1113, 11882, 16387, 3279, 17674, 2]
 
-// Module 17652 (AndroidNotificationSoundsSetting)
+// Module 17690 (AndroidNotificationSoundsSetting)
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16359 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17632 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17636 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17630 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16387 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17670 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17674 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17668 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 let c3;

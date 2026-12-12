@@ -1,11 +1,11 @@
 // Module ID: 5642
 // Function ID: 5643
 // Name: getReportedStreamResolution
-// Dependencies: [5453, 5643, 2]
+// Dependencies: [5451, 5643, 2]
 // Exports: default
 
 // Module 5642 (getReportedStreamResolution)
-import Constants from "Constants" /* 5453 */;
+import Constants from "Constants" /* 5451 */;
 import getReportedPresetResolutionDefault from "getReportedPresetResolution" /* 5643 */;
 import size from "module_2" /* 2 */;
 

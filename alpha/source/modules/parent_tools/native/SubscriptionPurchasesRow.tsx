@@ -1,15 +1,15 @@
-// Module ID: 16957
-// Function ID: 16958
+// Module ID: 16988
+// Function ID: 16989
 // Name: SubscriptionPurchasesRow
-// Dependencies: [19, 21, 16856, 16937, 16860, 7711, 1113, 2881, 5688, 5297, 2]
+// Dependencies: [19, 21, 16885, 16966, 16889, 7712, 1113, 2881, 5762, 5688, 5299, 2]
 // Exports: default, useShowSubscriptionPurchasesRow
 
-// Module 16957 (SubscriptionPurchasesRow)
+// Module 16988 (SubscriptionPurchasesRow)
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16856 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16885 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,24 +17,27 @@ let importDefault;
 
 let tmp;
 const AlertModal = tmp(5688);
-const FamilyCenterSaveErrorUtils = tmp(16860);
+const FamilyCenterSaveErrorUtils = tmp(16889);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/parent_tools/native/SubscriptionPurchasesRow.tsx");
 
 export default function SubscriptionPurchasesRow(teenId) {
   let closure_1;
+  let intl2;
   teenId = teenId.teenId;
   let tmp = teenId;
-  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16856).ParentalControlledSubscriptionPurchasesAllowed;
+  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16885).ParentalControlledSubscriptionPurchasesAllowed;
   const controlledSetting = ParentalControlledSubscriptionPurchasesAllowed.useControlledSetting(teenId);
-  let obj = teenId(16937);
+  let obj = teenId(16966);
   importDefault = obj.useSelectedTeenUser();
   let tmp4 = null;
   if (null != controlledSetting) {
-    const TableSwitchRow = tmp(7711).TableSwitchRow;
+    const TableSwitchRow = tmp(7712).TableSwitchRow;
     let intl = tmp(1113).intl;
-    let intl2 = tmp(1113).intl;
-    tmp4 = <TableSwitchRow label={intl.string(_modDef2881.bUeYRf)} subLabel={intl2.string(_modDef2881["v4z/im"])} value={controlledSetting} onValueChange={function handleChange(arg0) {
+    let obj3 = { variant: "body-xs/medium", color: "text-muted", children: intl2.string(_modDef2881["v4z/im"]) };
+    const Text = tmp(5762).Text;
+    intl2 = tmp(1113).intl;
+    tmp4 = <TableSwitchRow label={intl.string(_modDef2881.bUeYRf)} subLabel={null} value={controlledSetting} onValueChange={function handleChange(arg0) {
       let format;
       let intl;
       let intl3;

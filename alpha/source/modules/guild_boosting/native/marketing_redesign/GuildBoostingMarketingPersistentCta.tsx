@@ -1,10 +1,10 @@
-// Module ID: 15206
-// Function ID: 15207
+// Module ID: 15226
+// Function ID: 15227
 // Name: GuildBoostingMarketingPersistentCta
-// Dependencies: [19, 17, 5243, 1071, 21, 5242, 575, 563, 1659, 5773, 5789, 6707, 5762, 13599, 2]
+// Dependencies: [19, 17, 5245, 1071, 21, 5244, 575, 563, 1659, 5773, 5789, 6708, 5762, 13615, 2]
 // Exports: default
 
-// Module 15206 (GuildBoostingMarketingPersistentCta)
+// Module 15226 (GuildBoostingMarketingPersistentCta)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,12 +13,12 @@ import _mod1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13599 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13615 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

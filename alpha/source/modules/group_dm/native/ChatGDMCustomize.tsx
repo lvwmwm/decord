@@ -1,18 +1,18 @@
-// Module ID: 10697
-// Function ID: 10698
+// Module ID: 10705
+// Function ID: 10706
 // Name: ChatGDMCustomize
-// Dependencies: [5, 32, 19, 17, 5091, 1071, 21, 5242, 575, 7352, 504, 5858, 6718, 1416, 10698, 8012, 1113, 5953, 10699, 6865, 5762, 6969, 5776, 10701, 2]
+// Dependencies: [5, 32, 19, 17, 5093, 1071, 21, 5244, 575, 7353, 504, 5858, 6719, 1416, 10706, 8017, 1113, 5953, 10707, 6866, 5762, 6970, 5776, 10709, 2]
 
-// Module 10697 (ChatGDMCustomize)
+// Module 10705 (ChatGDMCustomize)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, maxLength;
@@ -195,7 +195,7 @@ const memoResult = react.memo(function ChatGDMCustomize(channelId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -301,7 +301,7 @@ const memoResult = react.memo(function ChatGDMCustomize(channelId) {
           c3 = 0;
           closure_129_10(false);
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
         const tmp31 = closure_129_4;
         if (tmp31) {

@@ -1,18 +1,18 @@
-// Module ID: 10984
-// Function ID: 10985
+// Module ID: 10997
+// Function ID: 10998
 // Name: Sticker
-// Dependencies: [19, 17, 1193, 21, 6161, 6555, 1113, 8502, 5958, 5249, 7633, 7634, 2]
+// Dependencies: [19, 17, 1193, 21, 6161, 6555, 1113, 8507, 5958, 5251, 7634, 7635, 2]
 // Exports: default, getStickerAssetUrl
 
-// Module 10984 (Sticker)
+// Module 10997 (Sticker)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import StickersTypes from "StickersTypes" /* 6161 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
-import NativeLottieViewDefault from "NativeLottieView" /* 8502 */;
+import NativeLottieViewDefault from "NativeLottieView" /* 8507 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import size from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ export default function Sticker(opaque) {
     if (str2 == null) {
       str2 = "";
     }
-    NativeLottieRenderMode = tmp(8502).NativeLottieRenderMode;
+    NativeLottieRenderMode = tmp(8507).NativeLottieRenderMode;
     tmp11Result = tmp8(tmp10, size1);
   } else {
     const obj4 = { enableAnimation: animated, resizeMode: "contain", style: size2, placeholder: tmp12Result, source: obj5, accessible: true, accessibilityLabel: formatToPlainStringResult };
@@ -79,9 +79,9 @@ export default function Sticker(opaque) {
     const tmp11 = jsx;
     const tmpResult6 = shared;
     if (tmpResult6.isThemeDark(ThemeStore.theme)) {
-      tmp12Result = tmp12(7633);
-    } else {
       tmp12Result = tmp12(7634);
+    } else {
+      tmp12Result = tmp12(7635);
     }
     obj5 = { uri: str };
     tmp11Result = tmp11(tmp13, obj4);

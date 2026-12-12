@@ -1,16 +1,16 @@
-// Module ID: 18448
-// Function ID: 18449
+// Module ID: 18488
+// Function ID: 18489
 // Name: GuildProgressButton
-// Dependencies: [19, 21, 13173, 575, 5800, 13481, 13484, 8249, 18449, 1113, 13604, 2]
+// Dependencies: [19, 21, 13188, 575, 5800, 13497, 13500, 8254, 18489, 1113, 13620, 2]
 // Exports: default, getScaledGuildProgressButtonHeight
 
-// Module 18448 (GuildProgressButton)
+// Module 18488 (GuildProgressButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13173 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13481 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13484 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13188 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13497 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13500 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export default function GuildProgressButton(guild) {
   let percentComplete;
   let subtitle;
   guild = guild.guild;
-  let obj = guild(13481);
+  let obj = guild(13497);
   const guildProgressStep = obj.useGuildProgressStep(guild);
   const completed = guildProgressStep.completed;
   const items = [completed, guild.id];
@@ -43,9 +43,9 @@ export default function GuildProgressButton(guild) {
     const obj2 = GuildProgressUtils;
     obj2.openActionSheet(guild);
   }, items1);
-  const RowButton = guild(8249).RowButton;
-  ({ source: completed(18449) });
-  const Icon = guild(8249).RowButton.Icon;
+  const RowButton = guild(8254).RowButton;
+  ({ source: completed(18489) });
+  const Icon = guild(8254).RowButton.Icon;
   const intl = guild(1113).intl;
   return <RowButton icon={null} label={intl.string(guild(1113).t.o3HK3d)} subLabel={subtitle} onPress={callback} trailing={null} />;
 };

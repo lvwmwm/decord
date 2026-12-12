@@ -1,29 +1,29 @@
-// Module ID: 20730
-// Function ID: 20731
+// Module ID: 20775
+// Function ID: 20776
 // Name: EnhancedRoleColorsSelectStyleModal
-// Dependencies: [17, 20710, 20712, 20709, 1082, 21, 5242, 575, 6050, 6733, 20731, 1113, 8410, 7652, 7651, 5671, 10053, 5151, 8467, 11621, 5762, 2913, 2]
+// Dependencies: [17, 20755, 20757, 20754, 1082, 21, 5244, 575, 6050, 6734, 20776, 1113, 8415, 7653, 7652, 5671, 10060, 5153, 8472, 11636, 5762, 2913, 2]
 // Exports: default
 
-// Module 20730 (EnhancedRoleColorsSelectStyleModal)
+// Module 20775 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1113 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5151 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5153 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6733 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
-import RowGeneratorDefault from "RowGenerator" /* 8410 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8467 */;
-import _modDef11621 from "module_11621" /* 11621 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20709 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20710 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20712 */;
-import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 20731 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6734 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
+import RowGeneratorDefault from "RowGenerator" /* 8415 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8472 */;
+import _modDef11636 from "module_11636" /* 11636 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20754 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20755 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20757 */;
+import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 20776 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -147,7 +147,7 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
           const obj2 = enhanced_role_colors_EnhancedRoleColorUtils;
           message.roleColors = obj2.processColorStrings(result);
           message.message.shouldShowRoleOnName = true;
-          message.message.avatarURL = _modDef11621;
+          message.message.avatarURL = _modDef11636;
         }
       };
       items1 = [closure_1_9(require("ChatItem"), obj2), ];

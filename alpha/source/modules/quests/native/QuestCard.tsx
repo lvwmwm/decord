@@ -1,39 +1,39 @@
-// Module ID: 17197
-// Function ID: 17198
+// Module ID: 17228
+// Function ID: 17229
 // Name: QuestCard
-// Dependencies: [5, 32, 19, 17, 1389, 9696, 6106, 1082, 21, 575, 5242, 5250, 5239, 6109, 9704, 17149, 9729, 1507, 1500, 9844, 17198, 7626, 5998, 6003, 9746, 504, 9849, 9743, 9703, 9740, 9854, 6050, 11846, 5753, 17232, 9869, 9734, 9835, 6113, 9871, 5671, 17234, 2125, 14589, 8356, 9867, 1113, 9726, 9900, 17239, 9732, 9851, 9852, 5783, 5800, 9408, 1381, 8763, 5762, 17240, 6858, 17277, 5958, 5789, 1091, 17264, 6712, 17246, 14585, 17278, 5761, 5776, 17281, 8100, 10987, 17265, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 9702, 6106, 1082, 21, 575, 5244, 5252, 5241, 6109, 9710, 17180, 9735, 1507, 1500, 9851, 17229, 7627, 5998, 6003, 9752, 504, 9856, 9749, 9709, 9746, 9861, 6050, 11859, 5753, 17263, 9876, 9740, 9842, 6113, 9878, 5671, 17265, 2125, 14606, 8361, 9874, 1113, 9732, 9907, 17272, 9738, 9858, 9859, 5783, 5800, 9413, 1381, 8768, 5762, 17273, 6859, 17314, 5958, 5789, 1091, 17297, 6713, 17279, 14602, 17315, 5761, 5776, 17318, 8105, 11000, 17298, 2]
 
-// Module 17197 (QuestCard)
+// Module 17228 (QuestCard)
 import nativeDefault from "native" /* 575 */;
-import intl15 from "intl" /* 1113 */;
+import intl16 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ColorUtils from "ColorUtils" /* 5239 */;
-import design_shared from "design/shared" /* 5250 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
+import design_shared from "design/shared" /* 5252 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
 import MetricEvents from "MetricEvents" /* 6003 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
-import OrbsIcon from "OrbsIcon" /* 8763 */;
-import QuestUtils from "QuestUtils" /* 9726 */;
-import captureAdUserAction from "captureAdUserAction" /* 9734 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9835 */;
-import AssetUtils from "AssetUtils" /* 9844 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9871 */;
-import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17232 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 17239 */;
-import VideoQuestModal from "VideoQuestModal" /* 17240 */;
+import OrbsIcon from "OrbsIcon" /* 8768 */;
+import QuestUtils from "QuestUtils" /* 9732 */;
+import captureAdUserAction from "captureAdUserAction" /* 9740 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
+import AssetUtils from "AssetUtils" /* 9851 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
+import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17263 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17272 */;
+import VideoQuestModal from "VideoQuestModal" /* 17273 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import QuestStore_mod from "QuestStore" /* 9696 */;
+import QuestStore_mod from "QuestStore" /* 9702 */;
 import Constants from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -137,10 +137,11 @@ const memoResult = react.memo(function QuestCard(questContent) {
   let intl12;
   let intl13;
   let intl14;
+  let intl15;
   let intl2;
   let intl3;
   let intl4;
-  let intl7;
+  let intl5;
   let intl8;
   let intl9;
   let isClaimingReward;
@@ -160,13 +161,13 @@ const memoResult = react.memo(function QuestCard(questContent) {
   let items27;
   let items9;
   let obj14;
-  let obj17;
-  let obj22;
-  let obj27;
-  let obj35;
-  let obj37;
-  let obj51;
-  let obj53;
+  let obj18;
+  let obj23;
+  let obj28;
+  let obj36;
+  let obj38;
+  let obj52;
+  let obj54;
   let primaryCtaIcon;
   let quest;
   let questContentPosition;
@@ -174,16 +175,25 @@ const memoResult = react.memo(function QuestCard(questContent) {
   let sourceQuestContent;
   let tmp108;
   let tmp11Result;
-  let tmp3Result66;
-  let tmp3Result67;
   let tmp3Result68;
-  let tmp3Result80;
+  let tmp3Result69;
+  let tmp3Result70;
+  let tmp3Result82;
   let tmp95Result6;
   let videoQuestWatchCtaAccessibilityLabel;
   function showQuestBottomSheet() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { questId: quest.id, questContentPosition: _asyncToGenerator, sourceQuestContent };
-    obj.openLazy(asyncRequire(17234, dependencyMap.paths), "QuestBottomSheet", obj2);
+    obj.openLazy(asyncRequire(17265, dependencyMap.paths), "QuestBottomSheet", obj2);
+  }
+  function handleViewRequirements() {
+    const VIEW_REQUIREMENTS = AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS;
+    const obj = captureAdUserAction;
+    const obj2 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, adCreativeType: AdCreativeType.AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: VIEW_REQUIREMENTS, surfaceId: QUEST_HOME_MOBILE, sourceQuestContent, impressionId: getQuestImpressionId() };
+    obj.captureAdUserAction(obj2);
+    const obj3 = ActionSheetActionCreatorsDefault;
+    const obj4 = { questId: quest.id, questContentPosition: _asyncToGenerator, sourceQuestContent };
+    obj3.openLazy(asyncRequire(17265, dependencyMap.paths), "QuestBottomSheet", obj4);
   }
   ({ onLayout: require, quest } = questContent);
   let QUEST_HOME_MOBILE = questContent.questContent;
@@ -245,13 +255,13 @@ const memoResult = react.memo(function QuestCard(questContent) {
     }
     return tmp5;
   }, items);
-  const tmp3Result41 = tmp3(tmp4[20]);
-  const questGameLogotypeAssetUrl = tmp3Result41.useQuestGameLogotypeAssetUrl(quest);
+  const tmp3Result42 = tmp3(tmp4[20]);
+  const questGameLogotypeAssetUrl = tmp3Result42.useQuestGameLogotypeAssetUrl(quest);
   let tmp17 = closure_16();
   ({ gradientEnd, gradientStart, gradientMid } = tmp17);
   let items1 = [quest.id];
-  const tmp3Result42 = tmp3(tmp4[21]);
-  const tmp18 = sourceQuestContent(tmp3Result42.useRecyclingState(null, items1), 2);
+  const tmp3Result43 = tmp3(tmp4[21]);
+  const tmp18 = sourceQuestContent(tmp3Result43.useRecyclingState(null, items1), 2);
   const onPress = tmp18[0];
   const tmp20 = tmp18[1];
   let closure_11 = tmp20;
@@ -276,13 +286,13 @@ const memoResult = react.memo(function QuestCard(questContent) {
     }
   }, items3);
   const items4 = [authStore];
-  const tmp3Result43 = tmp3(tmp4[25]);
-  const stateFromStores = tmp3Result43.useStateFromStores(items4, () => authStore.getCurrentUser());
-  const tmp3Result44 = tmp3(tmp4[26]);
-  const defaultRewardNameWithArticle = tmp3Result44.getDefaultRewardNameWithArticle(quest.config, stateFromStores);
+  const tmp3Result44 = tmp3(tmp4[25]);
+  const stateFromStores = tmp3Result44.useStateFromStores(items4, () => authStore.getCurrentUser());
+  const tmp3Result45 = tmp3(tmp4[26]);
+  const defaultRewardNameWithArticle = tmp3Result45.getDefaultRewardNameWithArticle(quest.config, stateFromStores);
   const items5 = [QuestStore];
-  const tmp3Result45 = tmp3(tmp4[25]);
-  const stateFromStoresObject = tmp3Result45.useStateFromStoresObject(items5, () => {
+  const tmp3Result46 = tmp3(tmp4[25]);
+  const stateFromStoresObject = tmp3Result46.useStateFromStoresObject(items5, () => {
     const obj = { reward: QuestStore.getRewards(quest.id), isFetchingRewardCode: QuestStore.isFetchingRewardCode(quest.id), isClaimingReward: QuestStore.isClaimingReward(quest.id), isEnrolling: QuestStore.isEnrolling(quest.id), questEnrollmentBlockedUntil: QuestStore.questEnrollmentBlockedUntil };
     return obj;
   });
@@ -297,11 +307,11 @@ const memoResult = react.memo(function QuestCard(questContent) {
     completedAt = userStatus2.completedAt;
   }
   const questFormattedDate = useQuestFormattedDate(completedAt, { year: "numeric", month: "long", day: "numeric" });
-  const tmp3Result47 = tmp3(tmp4[27]);
-  const hasWatchVideoTasksResult = tmp3Result47.hasWatchVideoTasks(quest);
+  const tmp3Result48 = tmp3(tmp4[27]);
+  const hasWatchVideoTasksResult = tmp3Result48.hasWatchVideoTasks(quest);
   PX_16 = hasWatchVideoTasksResult;
-  const tmp3Result48 = tmp3(tmp4[20]);
-  hasWatchVideoOnMobileTasks = tmp3Result48.useHasWatchVideoOnMobileTasks(quest.config);
+  const tmp3Result49 = tmp3(tmp4[20]);
+  hasWatchVideoOnMobileTasks = tmp3Result49.useHasWatchVideoOnMobileTasks(quest.config);
   const userStatus3 = quest.userStatus;
   let enrolledAt1;
   if (userStatus3 != null) {
@@ -320,17 +330,17 @@ const memoResult = react.memo(function QuestCard(questContent) {
     claimedAt = userStatus5.claimedAt;
   }
   closure_16 = tmp37;
-  const tmp3Result49 = tmp3(tmp4[28]);
-  const isQuestExpiredResult = tmp3Result49.isQuestExpired(quest);
-  const tmp3Result50 = tmp3(tmp4[29]);
-  const isQuestExpiredButWithinThirtyDayLookback = tmp3Result50.getIsQuestExpiredButWithinThirtyDayLookback(quest);
-  const tmp3Result51 = tmp3(tmp4[30]);
-  const skuId = tmp3Result51.getDefaultReward(quest.config).skuId;
+  const tmp3Result50 = tmp3(tmp4[28]);
+  const isQuestExpiredResult = tmp3Result50.isQuestExpired(quest);
+  const tmp3Result51 = tmp3(tmp4[29]);
+  const isQuestExpiredButWithinThirtyDayLookback = tmp3Result51.getIsQuestExpiredButWithinThirtyDayLookback(quest);
+  const tmp3Result52 = tmp3(tmp4[30]);
+  const skuId = tmp3Result52.getDefaultReward(quest.config).skuId;
   const tmp40 = quest(tmp4[31])();
-  const tmp3Result52 = tmp3(tmp4[11]);
-  const isThemeDarkResult = tmp3Result52.isThemeDark(tmp40);
-  const tmp3Result53 = tmp3(tmp4[26]);
-  const result1 = tmp3Result53.hasCollectiblesQuestReward(quest.config);
+  const tmp3Result53 = tmp3(tmp4[11]);
+  const isThemeDarkResult = tmp3Result53.isThemeDark(tmp40);
+  const tmp3Result54 = tmp3(tmp4[26]);
+  const result1 = tmp3Result54.hasCollectiblesQuestReward(quest.config);
   let tmp44 = null;
   const useFetchCollectiblesProduct = tmp3(tmp4[32]).useFetchCollectiblesProduct;
   tmp3(tmp4[32]);
@@ -344,8 +354,8 @@ const memoResult = react.memo(function QuestCard(questContent) {
   const product = fetchCollectiblesProduct.product;
   const isFetching = fetchCollectiblesProduct.isFetching;
   const items6 = [tmp23];
-  const tmp3Result55 = tmp3(tmp4[25]);
-  const currentUserHasVerifiedEmailOrPhone = tmp3Result55.useStateFromStores(items6, () => {
+  const tmp3Result56 = tmp3(tmp4[25]);
+  const currentUserHasVerifiedEmailOrPhone = tmp3Result56.useStateFromStores(items6, () => {
     const currentUser = authStore.getCurrentUser();
     result = undefined;
     if (currentUser != null) {
@@ -354,8 +364,8 @@ const memoResult = react.memo(function QuestCard(questContent) {
     return result;
   });
   const items7 = [tmp23];
-  const tmp3Result56 = tmp3(tmp4[25]);
-  const currentUserHasVerifiedEmail = tmp3Result56.useStateFromStores(items7, () => {
+  const tmp3Result57 = tmp3(tmp4[25]);
+  const currentUserHasVerifiedEmail = tmp3Result57.useStateFromStores(items7, () => {
     const currentUser = authStore.getCurrentUser();
     let verified;
     if (currentUser != null) {
@@ -363,18 +373,18 @@ const memoResult = react.memo(function QuestCard(questContent) {
     }
     return verified;
   });
-  const tmp3Result57 = tmp3(tmp4[20]);
-  const mobileActivityQuest = tmp3Result57.useMobileActivityQuest(quest);
+  const tmp3Result58 = tmp3(tmp4[20]);
+  const mobileActivityQuest = tmp3Result58.useMobileActivityQuest(quest);
   const isMobileActivityQuest = mobileActivityQuest.isMobileActivityQuest;
   const launchMobileActivity = mobileActivityQuest.launchMobileActivity;
   const questApplication = mobileActivityQuest.questApplication;
-  const tmp3Result58 = tmp3(tmp4[33]);
-  const token = tmp3Result58.useToken(tmp11(tmp4[9]).colors.BACKGROUND_BASE_LOWER);
   const tmp3Result59 = tmp3(tmp4[33]);
-  const token1 = tmp3Result59.useToken(tmp11(tmp4[9]).colors.BACKGROUND_BASE_LOW);
-  let tmp50 = null != questEnrollmentBlockedUntil;
+  const token = tmp3Result59.useToken(tmp11(tmp4[9]).colors.BACKGROUND_BASE_LOWER);
   const tmp3Result60 = tmp3(tmp4[33]);
-  const token2 = tmp3Result60.useToken(tmp11(tmp4[9]).colors.BACKGROUND_BASE_LOWEST);
+  const token1 = tmp3Result60.useToken(tmp11(tmp4[9]).colors.BACKGROUND_BASE_LOW);
+  let tmp50 = null != questEnrollmentBlockedUntil;
+  const tmp3Result61 = tmp3(tmp4[33]);
+  const token2 = tmp3Result61.useToken(tmp11(tmp4[9]).colors.BACKGROUND_BASE_LOWEST);
   if (tmp50) {
     tmp50 = !tmp33;
   }
@@ -384,8 +394,8 @@ const memoResult = react.memo(function QuestCard(questContent) {
   if (tmp50) {
     tmp50 = !tmp37;
   }
-  const tmp3Result61 = tmp3(tmp4[16]);
-  const isQuestAccessSuspended = tmp3Result61.useIsQuestAccessSuspended();
+  const tmp3Result62 = tmp3(tmp4[16]);
+  const isQuestAccessSuspended = tmp3Result62.useIsQuestAccessSuspended();
   let obj6 = {
     disabled: true,
     onPressDisabled() {
@@ -394,21 +404,21 @@ const memoResult = react.memo(function QuestCard(questContent) {
       openQuestAccessSuspendedBottomSheetDefault();
     }
   };
-  const tmp3Result62 = tmp3(tmp4[16]);
-  const questFormattedDate1 = tmp3Result62.useQuestFormattedDate(quest.config.expiresAt, { month: "numeric", day: "numeric" });
-  const tmp3Result63 = tmp3(tmp4[35]);
-  const getQuestImpressionId = tmp3Result63.useGetQuestImpressionId();
+  const tmp3Result63 = tmp3(tmp4[16]);
+  const questFormattedDate1 = tmp3Result63.useQuestFormattedDate(quest.config.expiresAt, { month: "numeric", day: "numeric" });
+  const tmp3Result64 = tmp3(tmp4[35]);
+  const getQuestImpressionId = tmp3Result64.useGetQuestImpressionId();
   const items8 = [quest, QUEST_HOME_MOBILE, getQuestImpressionId, sourceQuestContent];
   const callback1 = obj7.useCallback(() => {
     const obj = QuestPlatformUtils;
     const obj2 = { content: QUEST_HOME_MOBILE, ctaContent: AnalyticsTypes.QuestContentCTA.OPEN_GAME_LINK, impressionId: getQuestImpressionId(), sourceQuestContent };
     obj.openGameLinkDirectly(quest, obj2);
   }, items8);
-  const tmp3Result64 = tmp3(tmp4[43]);
-  const primaryCtaCopy = tmp3Result64.usePrimaryCtaCopy({ quest, application: questApplication, shortText: true });
+  const tmp3Result65 = tmp3(tmp4[43]);
+  const primaryCtaCopy = tmp3Result65.usePrimaryCtaCopy({ quest, application: questApplication, shortText: true });
   let closure_0;
-  const tmp3Result65 = tmp3(tmp4[30]);
-  const ctaLink = tmp3Result65.getCtaLink(quest.config);
+  const tmp3Result66 = tmp3(tmp4[30]);
+  const ctaLink = tmp3Result66.getCtaLink(quest.config);
   if (null != product) {
     const styles2 = product.styles;
     let buttonColors;
@@ -446,10 +456,10 @@ const memoResult = react.memo(function QuestCard(questContent) {
         };
         obj11 = obj10;
       }
-      obj17 = obj11;
+      obj18 = obj11;
     }
     obj11 = {
-      text: intl4.string(tmp3(tmp4[46]).t.vTgCWx),
+      text: intl5.string(tmp3(tmp4[46]).t.vTgCWx),
       loading: isFetching,
       onPress() {
           const SHOW_REWARD = AnalyticsTypes.QuestContentCTA.SHOW_REWARD;
@@ -461,11 +471,11 @@ const memoResult = react.memo(function QuestCard(questContent) {
           obj3.viewReward(obj4);
         }
     };
-    intl4 = tmp3(tmp4[46]).intl;
+    intl5 = tmp3(tmp4[46]).intl;
   } else {
     if (tmp95Result10) {
       let obj12 = {
-        text: intl3.string(tmp3(tmp4[46]).t.cfY4PE),
+        text: intl4.string(tmp3(tmp4[46]).t.cfY4PE),
         loading: isClaimingReward,
         onPress() {
               const CLAIM_REWARD = AnalyticsTypes.QuestContentCTA.CLAIM_REWARD;
@@ -477,7 +487,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
               result = obj3.handleRewardClaimThenView(obj4);
             }
       };
-      intl3 = tmp3(tmp4[46]).intl;
+      intl4 = tmp3(tmp4[46]).intl;
       if (!isClaimingReward) {
         isClaimingReward = isFetchingRewardCode;
       }
@@ -489,19 +499,27 @@ const memoResult = react.memo(function QuestCard(questContent) {
         tmp74 = obj6;
       }
       let merged = Object.assign(tmp74);
-      obj17 = obj12;
+      obj18 = obj12;
     }
     if (isQuestExpiredResult) {
-      let obj13 = { text: intl2.formatToPlainString(tmp3(tmp4[46]).t["6p8BZx"], obj14), loading: isClaimingReward || isFetchingRewardCode || isFetching, disabled: true, variant: "secondary", onPress };
-      intl2 = tmp3(tmp4[46]).intl;
+      let obj13 = { text: intl3.formatToPlainString(tmp3(tmp4[46]).t["6p8BZx"], obj14), loading: isClaimingReward || isFetchingRewardCode || isFetching, disabled: true, variant: "secondary", onPress };
+      intl3 = tmp3(tmp4[46]).intl;
       obj14 = { expiryDate: questFormattedDate1 };
-      obj17 = obj13;
+      obj18 = obj13;
     } else {
       if (tmp33) {
+        const tmp3Result67 = tmp3(tmp4[27]);
+        if (tmp3Result67.hasAchievementInPlatformTask(quest)) {
+          let obj15 = { text: intl2.string(tmp3(tmp4[46]).t.bnuYkB), onPress: handleViewRequirements };
+          intl2 = tmp3(tmp4[46]).intl;
+          obj18 = obj15;
+        }
+      }
+      if (tmp33) {
         if (hasWatchVideoTasksResult) {
-          let obj15 = {
-            text: tmp3Result66.getVideoQuestWatchCtaText(questTaskDetails),
-            accessibilityLabel: tmp3Result67.getVideoQuestWatchCtaAccessibilityLabel(questTaskDetails),
+          let obj16 = {
+            text: tmp3Result68.getVideoQuestWatchCtaText(questTaskDetails),
+            accessibilityLabel: tmp3Result69.getVideoQuestWatchCtaAccessibilityLabel(questTaskDetails),
             disabled: false,
             onPress() {
                       logger.log("Navigating to video quest bottom sheet");
@@ -516,25 +534,25 @@ const memoResult = react.memo(function QuestCard(questContent) {
                       } else {
                         const obj5 = { questId: quest.id, questContentPosition: _asyncToGenerator, sourceQuestContent };
                         const obj3 = ActionSheetActionCreatorsDefault;
-                        obj3.openLazy(asyncRequire(17234, dependencyMap.paths), "QuestBottomSheet", obj5);
+                        obj3.openLazy(asyncRequire(17265, dependencyMap.paths), "QuestBottomSheet", obj5);
                       }
                     }
           };
-          tmp3Result66 = tmp3(tmp4[48]);
+          tmp3Result68 = tmp3(tmp4[48]);
           let tmp69 = null;
-          tmp3Result67 = tmp3(tmp4[48]);
+          tmp3Result69 = tmp3(tmp4[48]);
           if (isQuestAccessSuspended) {
             tmp69 = obj6;
           }
           let merged1 = Object.assign(tmp69);
-          obj17 = obj15;
+          obj18 = obj16;
         }
       }
       if (tmp33) {
         if (isMobileActivityQuest) {
-          let obj16 = {
+          let obj17 = {
             text: primaryCtaCopy,
-            icon: tmp3Result68.getPrimaryCtaIcon(quest),
+            icon: tmp3Result70.getPrimaryCtaIcon(quest),
             disabled: false,
             onPress() {
                       const LAUNCH_MOBILE_ACTIVITY = AnalyticsTypes.QuestContentCTA.LAUNCH_MOBILE_ACTIVITY;
@@ -545,37 +563,31 @@ const memoResult = react.memo(function QuestCard(questContent) {
                     }
           };
           let tmp65 = null;
-          tmp3Result68 = tmp3(tmp4[47]);
+          tmp3Result70 = tmp3(tmp4[47]);
           if (isQuestAccessSuspended) {
             tmp65 = obj6;
           }
           let merged2 = Object.assign(tmp65);
-          obj17 = obj16;
+          obj18 = obj17;
         }
       }
       if (tmp33) {
         if (!hasWatchVideoTasksResult) {
           if (!isMobileActivityQuest) {
-            obj17 = {
+            obj18 = {
               text: intl.string(tmp3(tmp4[46]).t.JiosAn),
               variant: "secondary",
               disabled: false,
               onPress() {
                           logger.log("Navigating to console connection action sheet");
-                          const VIEW_REQUIREMENTS = AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS;
-                          const obj = captureAdUserAction;
-                          const obj2 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, adCreativeType: AdCreativeType.AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: VIEW_REQUIREMENTS, surfaceId: QUEST_HOME_MOBILE, sourceQuestContent, impressionId: getQuestImpressionId() };
-                          obj.captureAdUserAction(obj2);
-                          const obj3 = ActionSheetActionCreatorsDefault;
-                          const obj4 = { questId: quest.id, questContentPosition: _asyncToGenerator, sourceQuestContent };
-                          obj3.openLazy(asyncRequire(17234, dependencyMap.paths), "QuestBottomSheet", obj4);
+                          handleViewRequirements();
                         }
             };
             intl = tmp3(tmp4[46]).intl;
           }
         }
       }
-      let obj18 = {
+      let obj19 = {
         text: primaryCtaCopy,
         disabled: false,
         loading: isEnrolling,
@@ -587,13 +599,13 @@ const memoResult = react.memo(function QuestCard(questContent) {
       };
       videoQuestWatchCtaAccessibilityLabel = undefined;
       if (hasWatchVideoTasksResult) {
-        const tmp3Result69 = tmp3(tmp4[48]);
-        videoQuestWatchCtaAccessibilityLabel = tmp3Result69.getVideoQuestWatchCtaAccessibilityLabel(questTaskDetails);
+        const tmp3Result71 = tmp3(tmp4[48]);
+        videoQuestWatchCtaAccessibilityLabel = tmp3Result71.getVideoQuestWatchCtaAccessibilityLabel(questTaskDetails);
       }
       primaryCtaIcon = undefined;
       if (isMobileActivityQuest) {
-        const tmp3Result70 = tmp3(tmp4[47]);
-        primaryCtaIcon = tmp3Result70.getPrimaryCtaIcon(quest);
+        const tmp3Result72 = tmp3(tmp4[47]);
+        primaryCtaIcon = tmp3Result72.getPrimaryCtaIcon(quest);
       }
       closure_0 = _asyncToGenerator(async (arg0, value) => {
         if (questContent === 2) {
@@ -606,7 +618,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -655,7 +667,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
                   quest(QUEST_HOME_MOBILE[49])(obj);
                 }
                 questContent = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
               const tmp6 = isMobileActivityQuest;
               if (tmp6) {
@@ -675,18 +687,18 @@ const memoResult = react.memo(function QuestCard(questContent) {
         tmp61 = obj6;
       }
       let merged3 = Object.assign(tmp61);
-      obj17 = obj18;
+      obj18 = obj19;
     }
   }
-  const intl5 = tmp3(tmp4[46]).intl;
-  let obj19 = { questName: quest.config.messages.questName };
-  const formatToPlainStringResult = intl5.formatToPlainString(tmp3(tmp4[46]).t.EAYZAr, obj19);
-  const tmp3Result71 = tmp3(tmp4[26]);
-  const result2 = tmp3Result71.hasVirtualCurrencyReward(quest.config);
-  const tmp3Result72 = tmp3(tmp4[51]);
-  const questOrbMultiplierEligibility = tmp3Result72.useQuestOrbMultiplierEligibility();
-  const tmp3Result73 = tmp3(tmp4[16]);
-  let shouldShowBonusOrbsUX = tmp3Result73.useShouldShowBonusOrbsUX(quest, questOrbMultiplierEligibility);
+  const intl6 = tmp3(tmp4[46]).intl;
+  let obj20 = { questName: quest.config.messages.questName };
+  const formatToPlainStringResult = intl6.formatToPlainString(tmp3(tmp4[46]).t.EAYZAr, obj20);
+  const tmp3Result73 = tmp3(tmp4[26]);
+  const result2 = tmp3Result73.hasVirtualCurrencyReward(quest.config);
+  const tmp3Result74 = tmp3(tmp4[51]);
+  const questOrbMultiplierEligibility = tmp3Result74.useQuestOrbMultiplierEligibility();
+  const tmp3Result75 = tmp3(tmp4[16]);
+  let shouldShowBonusOrbsUX = tmp3Result75.useShouldShowBonusOrbsUX(quest, questOrbMultiplierEligibility);
   const userStatus6 = quest.userStatus;
   let orbQuantityClaimed;
   const tmp82 = shouldShowBonusOrbsUX && questOrbMultiplierEligibility === tmp3(tmp4[52]).QuestOrbMultiplierEligibilityType.NITRO;
@@ -694,19 +706,19 @@ const memoResult = react.memo(function QuestCard(questContent) {
     orbQuantityClaimed = userStatus6.orbQuantityClaimed;
   }
   if (orbQuantityClaimed == null) {
-    const tmp3Result74 = tmp3(tmp4[26]);
-    orbQuantityClaimed = tmp3Result74.getVirtualCurrencyRewardOrbQuantity(quest.config);
+    const tmp3Result76 = tmp3(tmp4[26]);
+    orbQuantityClaimed = tmp3Result76.getVirtualCurrencyRewardOrbQuantity(quest.config);
   }
-  const tmp3Result75 = tmp3(tmp4[26]);
-  const questOrbRewardQuantityForUser = tmp3Result75.getQuestOrbRewardQuantityForUser(quest.config, stateFromStores);
-  const tmp3Result76 = tmp3(tmp4[26]);
-  const defaultRewardName = tmp3Result76.getDefaultRewardName(quest.config, stateFromStores);
-  const tmp3Result77 = tmp3(tmp4[53]);
-  const fontScale = tmp3Result77.useFontScale();
-  const tmp3Result78 = tmp3(tmp4[54]);
-  const scaledTextLineHeight = tmp3Result78.useScaledTextLineHeight("body-md/semibold");
-  const tmp3Result79 = tmp3(tmp4[43]);
-  const questDescription = tmp3Result79.useQuestDescription(quest, sourceQuestContent, tmp5.QUEST_HOME_MOBILE, tmp3(tmp4[55]).GameProfileSources.QuestHome);
+  const tmp3Result77 = tmp3(tmp4[26]);
+  const questOrbRewardQuantityForUser = tmp3Result77.getQuestOrbRewardQuantityForUser(quest.config, stateFromStores);
+  const tmp3Result78 = tmp3(tmp4[26]);
+  const defaultRewardName = tmp3Result78.getDefaultRewardName(quest.config, stateFromStores);
+  const tmp3Result79 = tmp3(tmp4[53]);
+  const fontScale = tmp3Result79.useFontScale();
+  const tmp3Result80 = tmp3(tmp4[54]);
+  const scaledTextLineHeight = tmp3Result80.useScaledTextLineHeight("body-md/semibold");
+  const tmp3Result81 = tmp3(tmp4[43]);
+  const questDescription = tmp3Result81.useQuestDescription(quest, sourceQuestContent, tmp5.QUEST_HOME_MOBILE, tmp3(tmp4[55]).GameProfileSources.QuestHome);
   const result3 = 16 * Math.min(fontScale, 1.3);
   const items10 = [null != claimedAt, result2, questOrbRewardQuantityForUser, orbQuantityClaimed, defaultRewardName, defaultRewardNameWithArticle, result3, scaledTextLineHeight, , , ];
   ({ orbWithAmountRow: arr13[8], rewardSubtitleRow: arr13[9], shrinkableText: arr13[10] } = tmp9);
@@ -775,7 +787,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
       const tmp9 = result2;
       if (tmp9) {
         const obj10 = { style: authStore.rewardSubtitleRow, children: items2 };
-        const obj11 = { children: intl2.format(intl15.t["0IUT4Y"], obj12) };
+        const obj11 = { children: intl2.format(intl16.t["0IUT4Y"], obj12) };
         const Text2 = tmp2(5762).Text;
         const merged2 = Object.assign(obj2);
         intl2 = tmp2(1113).intl;
@@ -807,7 +819,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
         items2[1] = authStore2(metroRequire, obj13);
         tmp15Result = tmp15(tmp16, obj10);
       } else {
-        const obj19 = { children: intl.format(intl15.t["0IUT4Y"], obj20) };
+        const obj19 = { children: intl.format(intl16.t["0IUT4Y"], obj20) };
         const Text = tmp2(5762).Text;
         const merged4 = Object.assign(obj2);
         intl = tmp2(1113).intl;
@@ -828,9 +840,9 @@ const memoResult = react.memo(function QuestCard(questContent) {
   }
   let formatToPlainStringResult1 = questDescription;
   if (tmp91) {
-    const intl6 = tmp3(tmp4[46]).intl;
-    let obj20 = { date: questFormattedDate };
-    formatToPlainStringResult1 = intl6.formatToPlainString(tmp3(tmp4[46]).t["l1jCM/"], obj20);
+    const intl7 = tmp3(tmp4[46]).intl;
+    const obj21 = { date: questFormattedDate };
+    formatToPlainStringResult1 = intl7.formatToPlainString(tmp3(tmp4[46]).t["l1jCM/"], obj21);
   }
   const items11 = [quest.id, sourceQuestContent];
   const callback2 = obj7.useCallback(() => {
@@ -851,7 +863,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -881,7 +893,7 @@ const memoResult = react.memo(function QuestCard(questContent) {
           return obj;
         } else {
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp8) {
         c0 = 3;
@@ -889,128 +901,128 @@ const memoResult = react.memo(function QuestCard(questContent) {
       }
     }
   }), items12);
-  const obj21 = {
+  const obj22 = {
     style: items13,
     onLayout(arg0) {
       if (require != null) {
         tmp(arg0, quest.id);
       }
     },
-    children: defaultRewardNameWithArticle(tmp11Result, obj22)
+    children: defaultRewardNameWithArticle(tmp11Result, obj23)
   };
   items13 = [tmp9.container, { marginHorizontal: tmp12 - containerPadding }];
   const Card = tmp3(tmp4[60]).Card;
-  const obj23 = { style: items14, children: items15 };
+  const obj24 = { style: items14, children: items15 };
   items14 = [tmp9.heroContainer, { minHeight: result, backgroundColor: gradientEnd }];
   items15 = [, , , ];
-  obj22 = { visible: tmp82, glow: true, children: items20 };
-  const obj24 = { source: { uri: memo.url }, style: tmp9.heroImg, onError: callback, accessible: true, accessibilityRole: "image", accessibilityLabel: quest.config.messages.questName };
+  obj23 = { visible: tmp82, glow: true, children: items20 };
+  const obj25 = { source: { uri: memo.url }, style: tmp9.heroImg, onError: callback, accessible: true, accessibilityRole: "image", accessibilityLabel: quest.config.messages.questName };
   tmp11Result = quest(tmp4[61]);
-  items15[0] = closure_11(quest(tmp4[62]), obj24);
-  const obj25 = { style: tmp9.heroLinearGradientOverlay, start: tmp3(tmp4[64]).VerticalGradient.START, end: tmp3(tmp4[64]).VerticalGradient.END, colors: items16 };
+  items15[0] = closure_11(quest(tmp4[62]), obj25);
+  const obj26 = { style: tmp9.heroLinearGradientOverlay, start: tmp3(tmp4[64]).VerticalGradient.START, end: tmp3(tmp4[64]).VerticalGradient.END, colors: items16 };
   items16 = [gradientStart, gradientMid, gradientEnd];
   const tmp11Result3 = quest(tmp4[63]);
-  items15[1] = closure_11(tmp11Result3, obj25);
+  items15[1] = closure_11(tmp11Result3, obj26);
   let preview = quest.preview;
   if (preview) {
-    const obj26 = { style: tmp9.previewBadge, children: closure_11(Text, obj27) };
-    obj27 = { variant: "body-xs/semibold", color: "text-overlay-light", style: tmp9.previewBadgeText, children: intl7.string(tmp3(tmp4[46]).t.SKNnqq) };
+    const obj27 = { style: tmp9.previewBadge, children: closure_11(Text, obj28) };
+    obj28 = { variant: "body-xs/semibold", color: "text-overlay-light", style: tmp9.previewBadgeText, children: intl8.string(tmp3(tmp4[46]).t.SKNnqq) };
     Text = tmp3(tmp4[58]).Text;
-    intl7 = tmp3(tmp4[46]).intl;
-    preview = tmp95(tmp98, obj26);
+    intl8 = tmp3(tmp4[46]).intl;
+    preview = tmp95(tmp98, obj27);
   }
   items15[2] = preview;
-  const obj28 = { style: tmp9.heroFooterContainer, children: items19 };
-  const obj29 = { style: tmp9.heroFooterLeftContainer, children: items17 };
+  const obj29 = { style: tmp9.heroFooterContainer, children: items19 };
+  const obj30 = { style: tmp9.heroFooterLeftContainer, children: items17 };
   items17 = [closure_11(tmp11(tmp4[65]), { assetUrl: questGameLogotypeAssetUrl, onError: callback }), ];
   let str = "text-overlay-light";
   let str2 = "text-overlay-light";
-  const obj30 = { style: tmp9.promotedByRow, children: items18 };
+  const obj31 = { style: tmp9.promotedByRow, children: items18 };
   let Text2 = tmp3(tmp4[58]).Text;
   if (isThemeDarkResult) {
     str2 = "text-muted";
   }
-  const obj31 = { variant: "body-xs/medium", color: str2, style: tmp9.shrinkableText, children: intl8.string(tmp3(tmp4[46]).t.VAbKhK) };
-  intl8 = tmp3(tmp4[46]).intl;
-  items18 = [closure_11(Text2, obj31), , ];
-  const obj32 = { source: quest(tmp4[66]), style: { height: 16, width: 16 }, accessible: true, accessibilityRole: "image", accessibilityLabel: intl9.string(tmp3(tmp4[46]).t.OfMjx9) };
-  const tmp11Result4 = quest(tmp4[62]);
+  const obj32 = { variant: "body-xs/medium", color: str2, style: tmp9.shrinkableText, children: intl9.string(tmp3(tmp4[46]).t.VAbKhK) };
   intl9 = tmp3(tmp4[46]).intl;
-  items18[1] = closure_11(tmp11Result4, obj32);
-  const obj33 = { variant: "body-xs/medium", color: "text-overlay-light", style: tmp9.shrinkableText, children: quest.config.messages.gamePublisher };
-  items18[2] = closure_11(tmp3(tmp4[58]).Text, obj33);
-  items17[1] = defaultRewardNameWithArticle(closure_6, obj30);
-  items19 = [defaultRewardNameWithArticle(closure_6, obj29), ];
+  items18 = [closure_11(Text2, obj32), , ];
+  const obj33 = { source: quest(tmp4[66]), style: { height: 16, width: 16 }, accessible: true, accessibilityRole: "image", accessibilityLabel: intl10.string(tmp3(tmp4[46]).t.OfMjx9) };
+  const tmp11Result4 = quest(tmp4[62]);
+  intl10 = tmp3(tmp4[46]).intl;
+  items18[1] = closure_11(tmp11Result4, obj33);
+  const obj34 = { variant: "body-xs/medium", color: "text-overlay-light", style: tmp9.shrinkableText, children: quest.config.messages.gamePublisher };
+  items18[2] = closure_11(tmp3(tmp4[58]).Text, obj34);
+  items17[1] = defaultRewardNameWithArticle(closure_6, obj31);
+  items19 = [defaultRewardNameWithArticle(closure_6, obj30), ];
   let tmp95Result = !isQuestExpiredResult && !tmp37;
   if (tmp95Result) {
     let Text3 = tmp3(tmp4[58]).Text;
     if (isThemeDarkResult) {
       str = "text-default";
     }
-    const obj34 = { variant: "body-xs/medium", color: str, style: tmp9.shrinkableText, children: intl10.format(tmp3(tmp4[46]).t["7D8r4F"], obj35) };
-    intl10 = tmp3(tmp4[46]).intl;
-    obj35 = { expiryDate: questFormattedDate1 };
-    tmp95Result = tmp95(Text3, obj34);
+    const obj35 = { variant: "body-xs/medium", color: str, style: tmp9.shrinkableText, children: intl11.format(tmp3(tmp4[46]).t["7D8r4F"], obj36) };
+    intl11 = tmp3(tmp4[46]).intl;
+    obj36 = { expiryDate: questFormattedDate1 };
+    tmp95Result = tmp95(Text3, obj35);
   }
   items19[1] = tmp95Result;
-  items15[3] = defaultRewardNameWithArticle(closure_6, obj28);
-  items20 = [defaultRewardNameWithArticle(closure_6, obj23), , ];
-  const obj36 = { style: tmp9.detailsWrapper, children: defaultRewardNameWithArticle(closure_6, obj37) };
-  obj37 = { style: tmp9.detailsContainer, children: items21 };
-  const obj38 = { style: tmp9.rewardImgContainer, children: tmp95Result6 };
+  items15[3] = defaultRewardNameWithArticle(closure_6, obj29);
+  items20 = [defaultRewardNameWithArticle(closure_6, obj24), , ];
+  const obj37 = { style: tmp9.detailsWrapper, children: defaultRewardNameWithArticle(closure_6, obj38) };
+  obj38 = { style: tmp9.detailsContainer, children: items21 };
+  const obj39 = { style: tmp9.rewardImgContainer, children: tmp95Result6 };
   if (tmp8) {
-    const obj39 = { quest, progress: completedRatio, size: "sm", paused: !isFocused };
-    tmp95Result6 = tmp95(tmp11(tmp4[67]), obj39);
+    const obj40 = { quest, progress: completedRatio, size: "sm", paused: !isFocused };
+    tmp95Result6 = tmp95(tmp11(tmp4[67]), obj40);
   } else {
     size = { quest, height: 64, width: 64, paused: !isFocused };
     tmp95Result6 = tmp95(tmp11(tmp4[68]), size);
   }
-  items21 = [closure_11(closure_6, obj38), ];
-  const obj40 = { style: tmp9.detailsTextContainer, children: items22 };
+  items21 = [closure_11(closure_6, obj39), ];
+  const obj41 = { style: tmp9.detailsTextContainer, children: items22 };
   items22 = [, ];
-  const obj41 = { variant: "body-sm/medium", color: "text-brand", style: tmp9.questName, accessibilityRole: "header", children: formatToPlainStringResult };
-  items22[0] = closure_11(tmp3(tmp4[58]).Text, obj41);
-  const obj43 = { style: tmp9.subtitleRow, children: items23 };
+  const obj42 = { variant: "body-sm/medium", color: "text-brand", style: tmp9.questName, accessibilityRole: "header", children: formatToPlainStringResult };
+  items22[0] = closure_11(tmp3(tmp4[58]).Text, obj42);
+  const obj44 = { style: tmp9.subtitleRow, children: items23 };
   items23 = [memo1, ];
-  const obj42 = { style: tmp9.bodyContainer, children: items24 };
+  const obj43 = { style: tmp9.bodyContainer, children: items24 };
   if (shouldShowBonusOrbsUX) {
-    const obj44 = { questId: quest.config.id, orbMultiplierEligibility: questOrbMultiplierEligibility };
-    shouldShowBonusOrbsUX = tmp95(tmp3(tmp4[69]).QuestOrbMultiplierPerkPill, obj44);
+    const obj45 = { questId: quest.config.id, orbMultiplierEligibility: questOrbMultiplierEligibility };
+    shouldShowBonusOrbsUX = tmp95(tmp3(tmp4[69]).QuestOrbMultiplierPerkPill, obj45);
   }
   items23[1] = shouldShowBonusOrbsUX;
-  items24 = [defaultRewardNameWithArticle(closure_6, obj43), ];
+  items24 = [defaultRewardNameWithArticle(closure_6, obj44), ];
   let tmp95Result7 = null != formatToPlainStringResult1;
   if (tmp95Result7) {
-    const obj45 = { variant: "body-sm/medium", color: "text-muted", children: formatToPlainStringResult1 };
-    tmp95Result7 = tmp95(tmp3(tmp4[58]).Text, obj45);
+    const obj46 = { variant: "body-sm/medium", color: "text-muted", children: formatToPlainStringResult1 };
+    tmp95Result7 = tmp95(tmp3(tmp4[58]).Text, obj46);
   }
   items24[1] = tmp95Result7;
-  items22[1] = defaultRewardNameWithArticle(closure_6, obj42);
-  items21[1] = defaultRewardNameWithArticle(closure_6, obj40);
-  items20[1] = closure_11(closure_6, obj36);
-  const obj46 = { direction: "horizontal", align: "center", spacing: quest(tmp4[9]).space.PX_8, style: tmp9.buttonContainers, children: items27 };
+  items22[1] = defaultRewardNameWithArticle(closure_6, obj43);
+  items21[1] = defaultRewardNameWithArticle(closure_6, obj41);
+  items20[1] = closure_11(closure_6, obj37);
+  const obj47 = { direction: "horizontal", align: "center", spacing: quest(tmp4[9]).space.PX_8, style: tmp9.buttonContainers, children: items27 };
   const Stack = tmp3(tmp4[70]).Stack;
-  const obj47 = { children: null };
+  const obj48 = { children: null };
   const tmp104 = questEnrollmentBlockedUntil;
   if (tmp50) {
-    const obj48 = { grow: true, onPress, variant: "secondary", disabled: true, text: intl11.string(tmp3(tmp4[46]).t.V293qn) };
+    const obj49 = { grow: true, onPress, variant: "secondary", disabled: true, text: intl12.string(tmp3(tmp4[46]).t.V293qn) };
     const Button3 = tmp3(tmp4[71]).Button;
-    intl11 = tmp3(tmp4[46]).intl;
-    const items25 = [closure_11(Button3, obj48), ];
-    const obj49 = {
+    intl12 = tmp3(tmp4[46]).intl;
+    const items25 = [closure_11(Button3, obj49), ];
+    const obj50 = {
       onPress: function showQuestEnrollmentBlockedBottomSheet() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { questId: quest.id, questEnrollmentBlockedUntil, sourceQuestContent };
-          obj.openLazy(asyncRequire(17281, dependencyMap.paths), "QuestEnrollmentBlockedBottomSheet", obj2);
+          obj.openLazy(asyncRequire(17318, dependencyMap.paths), "QuestEnrollmentBlockedBottomSheet", obj2);
         },
       variant: "tertiary",
-      text: intl12.string(tmp3(tmp4[46]).t.vY9GgG)
+      text: intl13.string(tmp3(tmp4[46]).t.vY9GgG)
     };
     const Button4 = tmp3(tmp4[71]).Button;
-    intl12 = tmp3(tmp4[46]).intl;
-    items25[1] = closure_11(Button4, obj49);
-    obj47.children = items25;
-    tmp108 = obj47;
+    intl13 = tmp3(tmp4[46]).intl;
+    items25[1] = closure_11(Button4, obj50);
+    obj48.children = items25;
+    tmp108 = obj48;
   } else {
     if (tmp95Result8) {
       tmp95Result8 = !tmp50;
@@ -1025,44 +1037,44 @@ const memoResult = react.memo(function QuestCard(questContent) {
       tmp95Result8 = !tmp95Result10;
     }
     if (tmp95Result8) {
-      const obj50 = { style: tmp9.equalWidthContainer, children: closure_11(Button, obj51) };
-      obj51 = { grow: true, variant: "secondary", text: tmp3Result80.getExternalCtaLabel(quest), onPress: callback1 };
+      const obj51 = { style: tmp9.equalWidthContainer, children: closure_11(Button, obj52) };
+      obj52 = { grow: true, variant: "secondary", text: tmp3Result82.getExternalCtaLabel(quest), onPress: callback1 };
       Button = tmp3(tmp4[71]).Button;
-      tmp3Result80 = tmp3(tmp4[30]);
-      tmp95Result8 = tmp95(tmp98, obj50);
+      tmp3Result82 = tmp3(tmp4[30]);
+      tmp95Result8 = tmp95(tmp98, obj51);
     }
     const items26 = [tmp95Result8, ];
-    const obj52 = { style: tmp9.equalWidthContainer, children: closure_11(Button2, obj53) };
-    obj53 = { grow: true };
+    const obj53 = { style: tmp9.equalWidthContainer, children: closure_11(Button2, obj54) };
+    obj54 = { grow: true };
     Button2 = tmp3(tmp4[71]).Button;
-    let merged4 = Object.assign(obj17);
-    items26[1] = closure_11(closure_6, obj52);
-    obj47.children = items26;
-    tmp108 = obj47;
+    let merged4 = Object.assign(obj18);
+    items26[1] = closure_11(closure_6, obj53);
+    obj48.children = items26;
+    tmp108 = obj48;
   }
   items27 = [defaultRewardNameWithArticle(tmp104, tmp108), , , ];
   let tmp95Result9 = tmp95Result10 && hasWatchVideoTasksResult && hasWatchVideoOnMobileTasks;
   if (tmp95Result9) {
-    const obj54 = { accessibilityLabel: intl13.string(tmp3(tmp4[46]).t.YsCuyF), icon: quest(tmp4[74]), onPress: callback2, variant: "secondary" };
+    const obj55 = { accessibilityLabel: intl14.string(tmp3(tmp4[46]).t.YsCuyF), icon: quest(tmp4[74]), onPress: callback2, variant: "secondary" };
     const IconButton = tmp3(tmp4[73]).IconButton;
-    intl13 = tmp3(tmp4[46]).intl;
-    tmp95Result9 = tmp95(IconButton, obj54);
+    intl14 = tmp3(tmp4[46]).intl;
+    tmp95Result9 = tmp95(IconButton, obj55);
   }
   items27[1] = tmp95Result9;
   if (tmp95Result10) {
     tmp95Result10 = isMobileActivityQuest;
   }
   if (tmp95Result10) {
-    const obj55 = { accessibilityLabel: intl14.string(tmp3(tmp4[46]).t.CkUzLd), icon: quest(tmp4[74]), onPress: callback3, variant: "secondary" };
+    const obj56 = { accessibilityLabel: intl15.string(tmp3(tmp4[46]).t.CkUzLd), icon: quest(tmp4[74]), onPress: callback3, variant: "secondary" };
     const IconButton2 = tmp3(tmp4[73]).IconButton;
-    intl14 = tmp3(tmp4[46]).intl;
-    tmp95Result10 = tmp95(IconButton2, obj55);
+    intl15 = tmp3(tmp4[46]).intl;
+    tmp95Result10 = tmp95(IconButton2, obj56);
   }
   items27[2] = tmp95Result10;
-  const obj56 = { quest, showShareLink: !isQuestExpiredResult, location: tmp5.QUESTS_CARD, sourceQuestContent };
-  items27[3] = closure_11(quest(tmp4[75]), obj56);
-  items20[2] = defaultRewardNameWithArticle(Stack, obj46);
-  return closure_11(Card, obj21);
+  const obj57 = { quest, showShareLink: !isQuestExpiredResult, location: tmp5.QUESTS_CARD, sourceQuestContent };
+  items27[3] = closure_11(quest(tmp4[75]), obj57);
+  items20[2] = defaultRewardNameWithArticle(Stack, obj47);
+  return closure_11(Card, obj22);
 });
 size = size_mod;
 let result3 = size.fileFinishedImporting("modules/quests/native/QuestCard.tsx");

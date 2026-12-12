@@ -1,15 +1,20 @@
 // Module ID: 16297
 // Function ID: 16298
-// Dependencies: [16245, 16264, 16254]
+// Dependencies: [16292, 16298]
 
 // Module 16297
-import _mod16245 from "module_16245" /* 16245 */;
-import _mod16254 from "module_16254" /* 16254 */;
-import module_16264 from "module_16264" /* 16264 */;
+import _mod16292 from "module_16292" /* 16292 */;
 
-let closure_0 = _mod16245(Function.toString);
-if (!module_16264(_mod16254.inspectSource)) {
-  _mod16254.inspectSource = (arg0) => closure_0(arg0);
-}
+let tmp;
+const _mod16298 = tmp(16298);
 
-export default _mod16254.inspectSource;
+export default function(arg0) {
+  if (_mod16292(arg0)) {
+    return arg0;
+  } else {
+    const self = this;
+    const self2 = this;
+    const tmp4 = new TypeError(_mod16298(arg0) + " is not a function");
+    throw tmp4;
+  }
+};

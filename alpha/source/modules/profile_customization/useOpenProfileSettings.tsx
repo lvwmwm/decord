@@ -1,27 +1,18 @@
-// Module ID: 10437
-// Function ID: 10438
+// Module ID: 10444
+// Function ID: 10445
 // Name: useOpenProfileSettings
-// Dependencies: [19, 1389, 10438, 1071, 1081, 8711, 10439, 10440, 8268, 2]
+// Dependencies: [19, 10445, 10446, 2]
 // Exports: default
 
-// Module 10437 (useOpenProfileSettings)
+// Module 10444 (useOpenProfileSettings)
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 1071 */;
-import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10440 */;
-import UserStore from "UserStore" /* 1389 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10438 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
+import openProfileSettings from "openProfileSettings" /* 10446 */;
 import size from "module_2" /* 2 */;
 
 react.useCallback;
-const UserSettingsSections = Constants.UserSettingsSections;
-let closure_5 = UserSettingsConstants.ProfileCustomizationSubsection;
 const result = size.fileFinishedImporting("modules/profile_customization/useOpenProfileSettings.tsx");
 
 export default function useOpenProfileSettings() {
-  let constants;
   let obj = arg0;
   if (arg0 === undefined) {
     obj = {};
@@ -30,25 +21,12 @@ export default function useOpenProfileSettings() {
   const scrollPosition = obj.scrollPosition;
   const initialTab = obj.initialTab;
   const analyticsLocations = obj.analyticsLocations;
-  let obj2 = guild(scrollPosition[6]);
-  const items = [guild, scrollPosition, initialTab, analyticsLocations, obj2.useIsEligibleForUserProfileWYSIWYGEditing("useOpenProfileSettings")];
+  let obj2 = guild(scrollPosition[1]);
+  const isEligibleForUserProfileWYSIWYGEditing = obj2.useIsEligibleForUserProfileWYSIWYGEditing("useOpenProfileSettings");
+  const items = [guild, scrollPosition, initialTab, analyticsLocations, isEligibleForUserProfileWYSIWYGEditing];
   return initialTab(() => {
-    let USER_PROFILE;
-    let obj4;
-    if (null != guild) {
-      const obj = GuildIdentityActionCreators;
-      const guildIdentitySettings = obj.initGuildIdentitySettings(tmp.id);
-    }
-    const setState = ProfileCustomizationNavigationStore.setState;
-    if (null != guild) {
-      USER_PROFILE = constants.GUILD;
-    } else {
-      USER_PROFILE = constants.USER_PROFILE;
-    }
-    const obj2 = { subsection: USER_PROFILE, scrollPosition };
-    setState(obj2);
-    const obj3 = { screen: UserSettingsSections.PROFILE_CUSTOMIZATION, params: obj4 };
-    obj4 = { initialTab };
-    openUserSettings.openUserSettings(obj3);
+    const obj = openProfileSettings;
+    const obj2 = { guild, scrollPosition, initialTab, analyticsLocations, isWYSIWYGEnabled: isEligibleForUserProfileWYSIWYGEditing };
+    return obj.openProfileSettings(obj2);
   }, items);
 };

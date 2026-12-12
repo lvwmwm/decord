@@ -1,15 +1,15 @@
-// Module ID: 11207
-// Function ID: 11208
+// Module ID: 11220
+// Function ID: 11221
 // Name: StickerSendability
-// Dependencies: [5154, 6162, 1071, 2180, 6555, 5179, 2]
+// Dependencies: [5156, 6162, 1071, 2180, 6555, 5181, 2]
 // Exports: isSendableSticker
 
-// Module 11207 (StickerSendability)
+// Module 11220 (StickerSendability)
 import Constants from "Constants" /* 1071 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import StickersPackStore from "StickersPackStore" /* 6162 */;
 import size from "module_2" /* 2 */;
 

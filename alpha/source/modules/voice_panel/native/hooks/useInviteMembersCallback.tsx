@@ -1,14 +1,14 @@
-// Module ID: 18751
-// Function ID: 18752
+// Module ID: 18791
+// Function ID: 18792
 // Name: useInviteMembersCallback
-// Dependencies: [19, 5091, 1071, 12160, 10720, 2]
+// Dependencies: [19, 5093, 1071, 12176, 10728, 2]
 // Exports: useInviteMembersCallback
 
-// Module 18751 (useInviteMembersCallback)
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10720 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12160 */;
+// Module 18791 (useInviteMembersCallback)
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12176 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

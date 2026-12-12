@@ -1,18 +1,11 @@
 // Module ID: 16264
 // Function ID: 16265
-// Dependencies: []
+// Dependencies: [16265, 16330]
 
 // Module 16264
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  let fn;
-  if (undefined !== all) {
-    fn = (fn) => typeof fn === "function" || fn === all;
-  }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+import _mod16330 from "module_16330" /* 16330 */;
+import module_16265 from "module_16265" /* 16265 */;
+
+const obj = { target: "Object", stat: true, arity: 2, forced: Object.assign !== _mod16330 };
+const obj2 = { assign: _mod16330 };
+module_16265(obj, obj2);

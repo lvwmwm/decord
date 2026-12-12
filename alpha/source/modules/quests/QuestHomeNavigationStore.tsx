@@ -1,9 +1,9 @@
-// Module ID: 9727
-// Function ID: 9728
+// Module ID: 9733
+// Function ID: 9734
 // Name: QuestHomeNavigationStore
 // Dependencies: [5831, 2]
 
-// Module 9727 (QuestHomeNavigationStore)
+// Module 9733 (QuestHomeNavigationStore)
 import ZustandStore from "ZustandStore" /* 5831 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 19181
-// Function ID: 19182
+// Module ID: 19228
+// Function ID: 19229
 // Name: ConjureArchivePicker
-// Dependencies: [5, 11004, 19073, 1113, 4381, 2]
+// Dependencies: [5, 11017, 19115, 1113, 4381, 2]
 // Exports: describeConjureArchiveRejection, pickConjureArchive
 
-// Module 19181 (ConjureArchivePicker)
+// Module 19228 (ConjureArchivePicker)
 import _modDef4381 from "module_4381" /* 4381 */;
-import FilePickerUtils from "FilePickerUtils" /* 11004 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19073 */;
+import FilePickerUtils from "FilePickerUtils" /* 11017 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19115 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _pickConjureArchive() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

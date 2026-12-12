@@ -1,23 +1,23 @@
-// Module ID: 17721
-// Function ID: 17722
+// Module ID: 17759
+// Function ID: 17760
 // Name: UserSettingsDebugLogs
-// Dependencies: [32, 19, 17, 1071, 21, 5242, 575, 6990, 1634, 5953, 510, 7, 5762, 7420, 17064, 1113, 17722, 5671, 17723, 7626, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 6991, 1634, 5953, 510, 7, 5762, 7421, 17095, 1113, 17760, 5671, 17761, 7627, 2]
 // Exports: default
 
-// Module 17721 (UserSettingsDebugLogs)
+// Module 17759 (UserSettingsDebugLogs)
 import LogAggregator from "LogAggregator" /* 7 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import InputTypes from "InputTypes" /* 6990 */;
-import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 17722 */;
+import InputTypes from "InputTypes" /* 6991 */;
+import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 17760 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

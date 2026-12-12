@@ -1,13 +1,13 @@
-// Module ID: 5128
-// Function ID: 5129
+// Module ID: 5130
+// Function ID: 5131
 // Name: Database
-// Dependencies: [5, 5129, 5127, 5130, 10, 2]
+// Dependencies: [5, 5131, 5129, 5132, 10, 2]
 
-// Module 5128 (Database)
+// Module 5130 (Database)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
-import TableId from "TableId" /* 5127 */;
-import Host2 from "Host" /* 5129 */;
-import Runtime2 from "Runtime" /* 5130 */;
+import TableId from "TableId" /* 5129 */;
+import Host2 from "Host" /* 5131 */;
+import Runtime2 from "Runtime" /* 5132 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ class Database {
       obj.name = openSyncUnsafeResult.name;
       obj.lastState = TableId.DatabaseState.Open;
       obj.handle = openSyncUnsafeResult.handle;
-      const Runtime = tmp2(5130).Runtime;
+      const Runtime = tmp2(5132).Runtime;
       obj.databaseStateCallback = Runtime.addDatabaseStateCallback((arg0, lastState) => {
         if (obj.handle === arg0) {
           tmp.lastState = lastState;
@@ -91,7 +91,7 @@ class Database {
   }
   execute(table, arg1) {
     let closure_0;
-    const f126800 = async (arg0) => {
+    const f127144 = async (arg0) => {
       raw = raw.raw;
       const execute = raw.execute;
       const obj = { handle: 0 };
@@ -123,7 +123,7 @@ class Database {
         if (type == null) {
           type = table.type;
         }
-        executeAsyncResult = executeAsync(type, f126800);
+        executeAsyncResult = executeAsync(type, f127144);
       } else {
         let type2 = type;
         const timeAsync = require("AppStartPerformance").timeAsync;
@@ -142,7 +142,7 @@ class Database {
           if (closure_0 == null) {
             type = table.type;
           }
-          return executeAsync(type, f126800);
+          return executeAsync(type, f127144);
         }
         executeAsyncResult = timeAsync("\u{1F4BE}", "" + type2 + " " + str, callback);
       }
@@ -215,7 +215,7 @@ class Database {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

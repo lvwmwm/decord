@@ -1,10 +1,10 @@
-// Module ID: 21016
-// Function ID: 21017
+// Module ID: 21062
+// Function ID: 21063
 // Name: SafetyFlowsActionCreators
 // Dependencies: [5, 1071, 5914, 1266, 5916, 2]
 // Exports: completeTask, getCurrentTask, resendVerificationCode
 
-// Module 21016 (SafetyFlowsActionCreators)
+// Module 21062 (SafetyFlowsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
@@ -67,7 +67,7 @@ obj = function _resendVerificationCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

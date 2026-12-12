@@ -1,25 +1,25 @@
-// Module ID: 19056
-// Function ID: 19057
+// Module ID: 19098
+// Function ID: 19099
 // Name: ConjurePublishSheet
-// Dependencies: [5, 32, 19, 17, 5425, 21, 5242, 575, 5671, 19055, 10839, 504, 8872, 19057, 5756, 7655, 10857, 5953, 19065, 1113, 4381, 7708, 5762, 7624, 5776, 19066, 6707, 1188, 2]
+// Dependencies: [5, 32, 19, 17, 5423, 21, 5244, 575, 5671, 19097, 10846, 504, 8877, 19099, 5756, 7656, 10861, 5953, 19107, 1113, 4381, 7709, 5762, 7625, 5776, 19108, 6708, 1188, 2]
 // Exports: default
 
-// Module 19056 (ConjurePublishSheet)
+// Module 19098 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10839 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19055 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10846 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19097 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -75,7 +75,7 @@ function PublishSheetBody(project) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -168,7 +168,7 @@ function PublishSheetBody(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -201,7 +201,7 @@ function PublishSheetBody(project) {
               c1(c2[18])(closure_128_0.id);
             }
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           c2 = 3;
@@ -224,7 +224,7 @@ function PublishSheetBody(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -259,7 +259,7 @@ function PublishSheetBody(project) {
               run(closure_128_2, obj.conjurePublishReviewRequest(closure_128_3));
             }
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c2 = 3;

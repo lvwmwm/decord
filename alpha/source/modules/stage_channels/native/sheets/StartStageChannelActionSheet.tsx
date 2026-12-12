@@ -1,22 +1,22 @@
-// Module ID: 8003
-// Function ID: 8004
+// Module ID: 8008
+// Function ID: 8009
 // Name: StartStageChannelActionSheet
-// Dependencies: [5, 32, 19, 17, 5096, 6077, 1071, 5097, 21, 5242, 575, 504, 6083, 5771, 1258, 2024, 8004, 5671, 5915, 5762, 1113, 7652, 7624, 6969, 8033, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 5098, 6077, 1071, 5099, 21, 5244, 575, 504, 6083, 5771, 1258, 2024, 8009, 5671, 5915, 5762, 1113, 7653, 7625, 6970, 8038, 5776, 2]
 // Exports: default
 
-// Module 8003 (StartStageChannelActionSheet)
+// Module 8008 (StartStageChannelActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c5, dependencyMap;
@@ -77,7 +77,7 @@ export default function StartStageChannelEventActionSheet(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -152,7 +152,7 @@ export default function StartStageChannelEventActionSheet(channel) {
             }
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp40) {
           if (0 === c3) {
             c5 = 3;
@@ -230,12 +230,12 @@ export default function StartStageChannelEventActionSheet(channel) {
   function handleSave() {
     return obj(...arguments);
   }
-  const BottomSheet = tmp2(7652).BottomSheet;
+  const BottomSheet = tmp2(7653).BottomSheet;
   let obj7 = { bottom: true, style: tmp.container, children: items2 };
   items2 = [tmp14Result, , , , , ];
-  const SafeAreaPaddingView = tmp2(7624).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7625).SafeAreaPaddingView;
   let obj8 = { label: intl6.string(tmp2(1113).t["5FPBOB"]), maxLength, value, placeholder: intl7.string(tmp2(1113).t.ZwWruY), onChange: tmp7, autoFocus: true, returnKeyType: "done", clearable: true, onSubmitEditing: handleSave };
-  const TextInput = tmp2(6969).TextInput;
+  const TextInput = tmp2(6970).TextInput;
   intl6 = tmp2(1113).intl;
   intl7 = tmp2(1113).intl;
   items2[1] = closure_13(TextInput, obj8);
@@ -247,7 +247,7 @@ export default function StartStageChannelEventActionSheet(channel) {
     style: tmp.ageVerificationNotice,
     channelId: channel.id
   };
-  items2[2] = closure_13(tmp12(8033), obj9);
+  items2[2] = closure_13(tmp12(8038), obj9);
   let tmp16Result = null;
   if (null != obj3) {
     const obj10 = { style: tmp.error, variant: "body-xs/medium", color: "text-feedback-critical", children: obj3.getAnyErrorMessage() };

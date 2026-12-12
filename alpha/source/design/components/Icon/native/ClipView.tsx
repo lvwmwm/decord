@@ -1,12 +1,12 @@
-// Module ID: 8837
-// Function ID: 8838
+// Module ID: 8842
+// Function ID: 8843
 // Name: ClipView
-// Dependencies: [19, 17, 21, 8838, 8840, 1659, 2]
+// Dependencies: [19, 17, 21, 8843, 8845, 1659, 2]
 // Exports: default
 
-// Module 8837 (ClipView)
-import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8838 */;
-import ClipViewNativeComponentDefault from "ClipViewNativeComponent" /* 8840 */;
+// Module 8842 (ClipView)
+import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8843 */;
+import ClipViewNativeComponentDefault from "ClipViewNativeComponent" /* 8845 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

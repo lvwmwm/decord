@@ -1,19 +1,19 @@
-// Module ID: 13290
-// Function ID: 13291
+// Module ID: 13305
+// Function ID: 13306
 // Name: GuildDirectoryAddAlert
-// Dependencies: [19, 17, 21, 5242, 575, 5794, 1113, 6707, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5794, 1113, 6708, 5762, 2]
 // Exports: default
 
-// Module 13290 (GuildDirectoryAddAlert)
+// Module 13305 (GuildDirectoryAddAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AlertDefault from "Alert" /* 5794 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

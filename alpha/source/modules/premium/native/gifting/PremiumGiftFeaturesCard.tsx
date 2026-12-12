@@ -1,9 +1,9 @@
-// Module ID: 10499
-// Function ID: 10500
+// Module ID: 10507
+// Function ID: 10508
 // Name: PremiumGiftFeaturesCard
-// Dependencies: [19, 17, 9629, 1391, 1082, 21, 575, 5242, 5846, 504, 9633, 10131, 10500, 10501, 10144, 10148, 10146, 5762, 1113, 10243, 5776, 10502, 10492, 10503, 5302, 5789, 10504, 10505, 5980, 2159, 2]
+// Dependencies: [19, 17, 9634, 1391, 1082, 21, 575, 5244, 5846, 504, 9638, 10138, 10508, 10509, 10151, 10155, 10153, 5762, 1113, 10250, 5776, 10510, 10500, 10511, 5304, 5789, 10512, 10513, 5980, 2159, 2]
 
-// Module 10499 (PremiumGiftFeaturesCard)
+// Module 10507 (PremiumGiftFeaturesCard)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,25 +11,25 @@ import intl5 from "intl" /* 1113 */;
 import StringUtils from "StringUtils" /* 2159 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import TextStylesDefault from "TextStyles" /* 5846 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9633 */;
-import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10131 */;
-import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10144 */;
-import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10146 */;
-import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10148 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10243 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10492 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10500 */;
-import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10501 */;
-import MarketingComponentHooks from "MarketingComponentHooks" /* 10502 */;
-import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10503 */;
-import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10504 */;
-import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10505 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9638 */;
+import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10138 */;
+import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10151 */;
+import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10153 */;
+import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10155 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10250 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10500 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10508 */;
+import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10509 */;
+import MarketingComponentHooks from "MarketingComponentHooks" /* 10510 */;
+import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10511 */;
+import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10512 */;
+import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10513 */;
 import react from "react" /* 19 */;
-import PromotionsStore from "PromotionsStore" /* 9629 */;
+import PromotionsStore from "PromotionsStore" /* 9634 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let marketingComponentBySurface;
@@ -79,7 +79,7 @@ function PremiumGiftPlanSelectPromotionDetails(config) {
   }
   const tickingFormattedLimitedOfferTimeLeft = useTickingFormattedLimitedOfferTimeLeft(endDate, enabled);
   const obj3 = { theme: metroImportAll.DARK, children: tmp10(tmp12, obj4) };
-  const ThemeContextProvider = tmp2(5302).ThemeContextProvider;
+  const ThemeContextProvider = tmp2(5304).ThemeContextProvider;
   const obj5 = { imageUrl: themeAndReducedMotionAwareAssetUrl, topContent: tmp9Result, title: header, subtitle: mobileBody, subtitleColor: "text-default", shouldAnimate: isSelected };
   tmp9Result = null != tickingFormattedLimitedOfferTimeLeft;
   obj4 = { style: tmp.promotionDetailsContainer, colors: [4294967102, 4294967053], children: items1 };

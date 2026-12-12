@@ -1,31 +1,31 @@
-// Module ID: 9192
-// Function ID: 9193
+// Module ID: 9197
+// Function ID: 9198
 // Name: StageChannelUpsell
-// Dependencies: [32, 19, 17, 5095, 9193, 9149, 1071, 21, 5242, 575, 6865, 1188, 7915, 5958, 9194, 5762, 1113, 5776, 5809, 9195, 2125, 5671, 2]
+// Dependencies: [32, 19, 17, 5097, 9198, 9154, 1071, 21, 5244, 575, 6866, 1188, 7920, 5958, 9199, 5762, 1113, 5776, 5809, 9200, 2125, 5671, 2]
 // Exports: default
 
-// Module 9192 (StageChannelUpsell)
+// Module 9197 (StageChannelUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import Pressables from "Pressables" /* 6865 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7915 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9149 */;
-import StageChannelUpsellCardStore from "StageChannelUpsellCardStore" /* 9193 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9194 */;
+import Pressables from "Pressables" /* 6866 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7920 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9154 */;
+import StageChannelUpsellCardStore from "StageChannelUpsellCardStore" /* 9198 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9199 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -118,7 +118,7 @@ export default function StageChannelUpsell(arg0) {
               obj.popWithKey(closure_1_11);
             }
           };
-          obj2.pushLazy(asyncRequire(9195, dependencyMap.paths), obj3, CREATE_CHANNEL_MODAL_KEY);
+          obj2.pushLazy(asyncRequire(9200, dependencyMap.paths), obj3, CREATE_CHANNEL_MODAL_KEY);
           closure_2();
           const obj4 = ActionSheetActionCreatorsDefault;
           obj4.hideActionSheet();

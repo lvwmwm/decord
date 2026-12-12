@@ -1,14 +1,14 @@
-// Module ID: 6813
-// Function ID: 6814
+// Module ID: 6814
+// Function ID: 6815
 // Name: GroupIcon
-// Dependencies: [19, 21, 575, 5957, 6760, 2]
+// Dependencies: [19, 21, 575, 5957, 6761, 2]
 // Exports: GroupIcon
 
-// Module 6813 (GroupIcon)
+// Module 6814 (GroupIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 6760 */;
+import AssetRegistry from "AssetRegistry" /* 6761 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

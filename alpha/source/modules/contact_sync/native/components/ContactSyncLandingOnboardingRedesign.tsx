@@ -1,22 +1,22 @@
-// Module ID: 13710
-// Function ID: 13711
+// Module ID: 13726
+// Function ID: 13727
 // Name: ContactSyncLandingOnboardingRedesign
-// Dependencies: [5, 19, 17, 6581, 21, 5242, 575, 6942, 6588, 5958, 13711, 5762, 1113, 5776, 13712, 13703, 2]
+// Dependencies: [5, 19, 17, 6582, 21, 5244, 575, 6943, 6589, 5958, 13727, 5762, 1113, 5776, 13728, 13719, 2]
 // Exports: default
 
-// Module 13710 (ContactSyncLandingOnboardingRedesign)
+// Module 13726 (ContactSyncLandingOnboardingRedesign)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6581 */;
-import NavigatorConstants from "NavigatorConstants" /* 6942 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13703 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13711 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13712 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
+import NavigatorConstants from "NavigatorConstants" /* 6943 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13719 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13727 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 13728 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2;
@@ -78,7 +78,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
             closure_128_0();
           }
           c2 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c2 = 3;

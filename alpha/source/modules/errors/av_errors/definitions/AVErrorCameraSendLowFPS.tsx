@@ -1,16 +1,16 @@
-// Module ID: 21002
-// Function ID: 21003
+// Module ID: 21048
+// Function ID: 21049
 // Name: AVErrorCameraSendLowFPS
-// Dependencies: [502, 2137, 5451, 1088, 20988, 5648, 20985, 2]
+// Dependencies: [502, 2137, 5449, 1088, 21034, 5648, 21031, 2]
 
-// Module 21002 (AVErrorCameraSendLowFPS)
+// Module 21048 (AVErrorCameraSendLowFPS)
 import DurationsDefault from "Durations" /* 1088 */;
 import AVError from "AVError" /* 5648 */;
-import AVErrorContext from "AVErrorContext" /* 20985 */;
-import AVErrorUtils from "AVErrorUtils" /* 20988 */;
+import AVErrorContext from "AVErrorContext" /* 21031 */;
+import AVErrorUtils from "AVErrorUtils" /* 21034 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = 20 * DurationsDefault.Millis.SECOND;

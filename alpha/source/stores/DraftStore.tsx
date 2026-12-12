@@ -1,19 +1,19 @@
-// Module ID: 8276
-// Function ID: 8277
+// Module ID: 8281
+// Function ID: 8282
 // Name: DraftStore
-// Dependencies: [32, 502, 5091, 6099, 1071, 8277, 12, 11, 504, 1257, 572, 2]
+// Dependencies: [32, 502, 5093, 6099, 1071, 8282, 12, 11, 504, 1257, 572, 2]
 
-// Module 8276 (DraftStore)
+// Module 8281 (DraftStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import DraftCommand from "DraftCommand" /* 8277 */;
+import DraftCommand from "DraftCommand" /* 8282 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
 import size from "module_2" /* 2 */;
 

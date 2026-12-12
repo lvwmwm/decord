@@ -1,13 +1,13 @@
 // Module ID: 6023
 // Function ID: 6024
 // Name: PremiumPlanPurchasedStore
-// Dependencies: [5672, 1391, 560, 1265, 6024, 7693, 2]
+// Dependencies: [5672, 1391, 560, 1265, 6024, 7694, 2]
 // Exports: handleMobileWebCheckoutStatus, reset, setInitiatedPurchaseFromNewFlow, setMobileWebRedirectCheckoutStatus, setPaymentSuccess, showOldPaymentFlowSuccess
 
 // Module 6023 (PremiumPlanPurchasedStore)
 import react_native from "react-native" /* 1265 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import ActionSheetStore from "ActionSheetStore" /* 5672 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import module_560 from "module_560" /* 560 */;
@@ -114,6 +114,6 @@ export function reset() {
         str = "dismissed";
       }
     }
-    setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "isArray", onPaymentDismiss: "color" });
+    setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "isArray", onPaymentDismiss: "backgroundColor" });
   });
 }

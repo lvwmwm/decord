@@ -1,21 +1,21 @@
-// Module ID: 17078
-// Function ID: 17079
+// Module ID: 17109
+// Function ID: 17110
 // Name: BountiesScrollVideoItem
-// Dependencies: [5, 32, 19, 17, 9553, 9731, 6106, 21, 17079, 504, 17080, 14582, 17086, 17088, 17089, 17084, 17092, 14592, 6113, 6111, 17114, 2]
+// Dependencies: [5, 32, 19, 17, 9558, 9737, 6106, 21, 17110, 504, 17111, 14599, 17117, 17119, 17120, 17115, 17123, 14609, 6113, 6111, 17145, 2]
 // Exports: BountiesScrollVideoItem
 
-// Module 17078 (BountiesScrollVideoItem)
+// Module 17109 (BountiesScrollVideoItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
 import QuestContent from "QuestContent" /* 6111 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14592 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14609 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9553 */;
-import BountyStore from "BountyStore" /* 9731 */;
+import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9558 */;
+import BountyStore from "BountyStore" /* 9737 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;
@@ -58,7 +58,7 @@ function BountiesScrollVideoItemInner(bounty) {
   let tmp23;
   let tmp7;
   let tmp8;
-  const f113232 = () => {
+  const f113529 = () => {
     let currentBalance = null;
     if (isActive) {
       currentBalance = VirtualCurrencyStore.getCurrentBalance();
@@ -136,9 +136,9 @@ function BountiesScrollVideoItemInner(bounty) {
   }, items2);
   [tmp19, tmp20] = isActive(obj.useState(isActive), 2);
   isActive(obj.useState(isActive), 2);
-  [tmp22, tmp23] = isActive(obj.useState(f113232), 2);
+  [tmp22, tmp23] = isActive(obj.useState(f113529), 2);
   VirtualCurrencyStore = tmp23;
-  isActive(obj.useState(f113232), 2);
+  isActive(obj.useState(f113529), 2);
   const first = tmp5(obj.useState(0), 2)[0];
   isActive(obj.useState(0), 2);
   const tmp12 = flushProgress;
@@ -167,7 +167,7 @@ function BountiesScrollVideoItemInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -223,7 +223,7 @@ function BountiesScrollVideoItemInner(bounty) {
             });
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp24) {
         width = tmp24;
@@ -367,6 +367,6 @@ export function BountiesScrollVideoItem(bounty) {
       return <BountiesScrollVideoItemInner bounty={bounty} sourceQuestContent={sourceQuestContent} width={dependencyMap} height={_asyncToGenerator} index={_slicedToArray} isActive={isActive} isRecapPageRevealed={flag} isRecapPageOnTop={flag2} isScrollingInBoundsSharedValue={BountyStore} shouldLoadHls={shouldLoadHls} softDownloadCapsEnabled={flag3} isScrollIndicatorEnabled={flag4} />;
     }
   };
-  const BillableAdPlacementImpressionTrackerNative = bounty(14592).BillableAdPlacementImpressionTrackerNative;
+  const BillableAdPlacementImpressionTrackerNative = bounty(14609).BillableAdPlacementImpressionTrackerNative;
   return flag3(BillableAdPlacementImpressionTrackerNative, obj);
 }

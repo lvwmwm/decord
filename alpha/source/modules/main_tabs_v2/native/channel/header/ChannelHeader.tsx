@@ -1,24 +1,24 @@
-// Module ID: 14720
-// Function ID: 14721
+// Module ID: 14737
+// Function ID: 14738
 // Name: ChannelHeader
-// Dependencies: [19, 5091, 1071, 5098, 21, 1381, 5827, 11867, 1108, 5418, 563, 5904, 14721, 14722, 14723, 14728, 1113, 14729, 2]
+// Dependencies: [19, 5093, 1071, 5100, 21, 1381, 5827, 11880, 1108, 5416, 563, 5904, 14738, 14739, 14742, 14747, 1113, 14748, 2]
 // Exports: default, navigateToChannelDetails
 
-// Module 14720 (ChannelHeader)
+// Module 14737 (ChannelHeader)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11867 */;
-import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14721 */;
-import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14722 */;
-import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14723 */;
-import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14728 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14729 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11880 */;
+import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14738 */;
+import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14739 */;
+import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14742 */;
+import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14747 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14748 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 const ComponentActions = Constants.ComponentActions;

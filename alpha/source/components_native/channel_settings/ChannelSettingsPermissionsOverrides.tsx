@@ -1,30 +1,30 @@
-// Module ID: 19764
-// Function ID: 19765
+// Module ID: 19811
+// Function ID: 19812
 // Name: ChannelSettingsPermissionsOverrides
-// Dependencies: [32, 5, 19, 17, 19765, 5109, 5091, 5148, 5113, 5174, 5184, 1389, 1071, 21, 5242, 575, 504, 19767, 1506, 1634, 7737, 12184, 19766, 19770, 5179, 9202, 1083, 2123, 5297, 5669, 1113, 5950, 2195, 5099, 19378, 9084, 5762, 5858, 10715, 6856, 8097, 6947, 19382, 1381, 2]
+// Dependencies: [32, 5, 19, 17, 19812, 5111, 5093, 5150, 5115, 5176, 5186, 1389, 1071, 21, 5244, 575, 504, 19814, 1506, 1634, 7738, 12200, 19813, 19817, 5181, 9207, 1083, 2123, 5299, 5669, 1113, 5950, 2195, 5101, 19421, 9089, 5762, 5858, 10723, 6857, 8102, 6948, 19425, 1381, 2]
 // Exports: default
 
-// Module 19764 (ChannelSettingsPermissionsOverrides)
+// Module 19811 (ChannelSettingsPermissionsOverrides)
 import nativeDefault from "native" /* 575 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5099 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import TableRowGroup2 from "TableRowGroup" /* 6947 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12184 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19378 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import TableRowGroup2 from "TableRowGroup" /* 6948 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12200 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19421 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19765 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19812 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, channel, dependencyMap, description, guild, navigation, permissions, user;
@@ -117,9 +117,9 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   let obj2 = channelId(504);
   let items = [ChannelStore];
   const stateFromStores = obj2.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  let obj3 = channelId(7737);
+  let obj3 = channelId(7738);
   const appChannelApplication = obj3.useAppChannelApplication(stateFromStores);
-  let obj4 = channelId(12184);
+  let obj4 = channelId(12200);
   const appChannelBotUserId = obj4.useAppChannelBotUserId(stateFromStores);
   let tmp9 = null;
   if (appChannelBotUserId === id) {
@@ -167,7 +167,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } else {
                     try {
@@ -340,10 +340,10 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   const tmp12 = closure_20(Text, obj5);
   if (type === constants.MEMBER) {
     let obj6 = { userId: id, guildId: stateFromStores.guild_id, start: true, end: true, trailing: tmp12 };
-    tmp11Result = tmp11(tmp5(10715), obj6);
+    tmp11Result = tmp11(tmp5(10723), obj6);
   } else {
     let tmp13 = GuildRoleStore;
-    let TableRow = tmp2(6856).TableRow;
+    let TableRow = tmp2(6857).TableRow;
     let role = GuildRoleStore.getRole(stateFromStores.guild_id, id);
     let str;
     if (role != null) {
@@ -367,7 +367,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   if (null != tmp9) {
     let obj10 = { style: tmp.section, children: tmp11(InlineNotice, obj11) };
     obj11 = { type: "info", message: intl.format(tmp2(1113).t["Xq++FA"], obj12), role: "none" };
-    InlineNotice = tmp2(8097).InlineNotice;
+    InlineNotice = tmp2(8102).InlineNotice;
     intl = tmp2(1113).intl;
     obj12 = { appName: tmp9.name };
     tmp11Result2 = tmp11(tmp18, obj10);

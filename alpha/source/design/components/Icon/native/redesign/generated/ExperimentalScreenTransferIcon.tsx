@@ -1,14 +1,14 @@
-// Module ID: 18781
-// Function ID: 18782
+// Module ID: 18821
+// Function ID: 18822
 // Name: ExperimentalScreenTransferIcon
-// Dependencies: [19, 21, 575, 5957, 18782, 2]
+// Dependencies: [19, 21, 575, 5957, 18822, 2]
 // Exports: ExperimentalScreenTransferIcon
 
-// Module 18781 (ExperimentalScreenTransferIcon)
+// Module 18821 (ExperimentalScreenTransferIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 18782 */;
+import AssetRegistry from "AssetRegistry" /* 18822 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

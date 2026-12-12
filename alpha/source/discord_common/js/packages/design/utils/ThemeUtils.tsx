@@ -1,10 +1,10 @@
-// Module ID: 5258
-// Function ID: 5259
+// Module ID: 5260
+// Function ID: 5261
 // Name: ThemeUtils
 // Dependencies: [576, 2]
 // Exports: isThemeDark, isThemeLight
 
-// Module 5258 (ThemeUtils)
+// Module 5260 (ThemeUtils)
 import ThemeTypes from "ThemeTypes" /* 576 */;
 import size from "module_2" /* 2 */;
 

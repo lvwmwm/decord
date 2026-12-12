@@ -1,13 +1,13 @@
-// Module ID: 16825
-// Function ID: 16826
+// Module ID: 16854
+// Function ID: 16855
 // Name: AccountWebAuthnNameSetting
-// Dependencies: [8480, 1071, 11869, 1113, 16826, 2]
+// Dependencies: [8485, 1071, 11882, 1113, 16855, 2]
 
-// Module 16825 (AccountWebAuthnNameSetting)
+// Module 16854 (AccountWebAuthnNameSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

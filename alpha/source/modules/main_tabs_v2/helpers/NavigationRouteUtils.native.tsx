@@ -1,15 +1,15 @@
-// Module ID: 5417
-// Function ID: 5418
+// Module ID: 5415
+// Function ID: 5416
 // Name: NavigationRouteUtils
-// Dependencies: [32, 19, 5418, 1507, 1271, 5419, 9826, 5811, 5827, 2]
+// Dependencies: [32, 19, 5416, 1507, 1271, 5417, 9832, 5811, 5827, 2]
 // Exports: coerceChannelSecondaryViewChatRoute, coerceICYMIRoute, coerceModalRoute, coerceSidebarRoute, getCurrentNavigationRouteName, getCurrentRouteParents, getICYMIRouteIfActive, getOpenModalKey, getSelectedChannelFromRoute, getSelectedGuildFromRoute, getTabsRouteIfActive, isGuildsOnTopOfTabs, navigateToChannel, navigateToContextMenuCommands, navigateToCreateThread, navigateToNewGroupDM, navigateToRootTab, popAllModals, popModalsAboveKey, popScreens, pushModal, resetToAuthRoute, routesBelowFirstRemoved, setHomeDrawerState, useCurrentNavigationRouteName, useIsModalOpen, useOpenModalKey
 
-// Module 5417 (NavigationRouteUtils)
+// Module 5415 (NavigationRouteUtils)
 import v1 from "v1" /* 1271 */;
 import Link from "Link" /* 1507 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import react_nativeDefault from "react-native" /* 9826 */;
+import react_nativeDefault from "react-native" /* 9832 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -362,7 +362,7 @@ export function navigateToRootTab(drawerOpen) {
   let obj3;
   let screen;
   let tmp2Result4;
-  let obj = icymiScreen(5418);
+  let obj = icymiScreen(5416);
   const rootNavigationRef = obj.getRootNavigationRef();
   ({ screen, forceNavigate } = drawerOpen);
   if (null != rootNavigationRef) {
@@ -381,15 +381,15 @@ export function navigateToRootTab(drawerOpen) {
           if (forceNavigate) {
             let obj2 = { screen, params: obj3 };
             obj3 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
-            const tmp2Result = icymiScreen(5418);
+            const tmp2Result = icymiScreen(5416);
             const rootNavigationRef1 = tmp2Result.getRootNavigationRef();
             if (null != rootNavigationRef1) {
               if (rootNavigationRef1.isReady()) {
                 if (tmp4) {
                   const rootState = rootNavigationRef1.getRootState();
                   const obj4 = { name: "tabs", key: "tabs-" + tmp2Result4.v4(), params: obj2 };
-                  const wrapRouteForRootNavigator = icymiScreen(5419).wrapRouteForRootNavigator;
-                  icymiScreen(5419);
+                  const wrapRouteForRootNavigator = icymiScreen(5417).wrapRouteForRootNavigator;
+                  icymiScreen(5417);
                   const _HermesInternal = HermesInternal;
                   const items = [obj4];
                   const items1 = [];

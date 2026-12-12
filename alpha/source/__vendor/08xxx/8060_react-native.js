@@ -1,0 +1,10 @@
+// Module ID: 8060
+// Function ID: 8061
+// Name: react-native
+// Dependencies: [17]
+
+// Module 8060 (react-native)
+import react_native from "react-native" /* 17 */;
+
+
+export default react_native.requireNativeComponent("RNCWebViewContainer");

@@ -1,12 +1,12 @@
-// Module ID: 20552
-// Function ID: 20553
+// Module ID: 20599
+// Function ID: 20600
 // Name: getActionInfo
-// Dependencies: [12541, 6979, 6804, 12530, 13471, 20553, 2]
+// Dependencies: [12556, 6980, 6805, 12545, 13487, 20600, 2]
 // Exports: getActionInfo
 
-// Module 20552 (getActionInfo)
-import Constants from "Constants" /* 12541 */;
-import BaseActionInfo from "BaseActionInfo" /* 20553 */;
+// Module 20599 (getActionInfo)
+import Constants from "Constants" /* 12556 */;
+import BaseActionInfo from "BaseActionInfo" /* 20600 */;
 import size from "module_2" /* 2 */;
 
 const AutomodActionType = Constants.AutomodActionType;
@@ -21,16 +21,16 @@ export function getActionInfo(actionType, action, triggerType) {
     const obj2 = { icon: CircleXIcon };
     const merged = Object.assign(baseActionInfo);
     if (AutomodActionType.BLOCK_MESSAGE === actionType) {
-      CircleXIcon = tmp(6979).CircleXIcon;
+      CircleXIcon = tmp(6980).CircleXIcon;
     } else if (AutomodActionType.FLAG_TO_CHANNEL === actionType) {
-      CircleXIcon = tmp(6804).TextIcon;
+      CircleXIcon = tmp(6805).TextIcon;
     } else if (AutomodActionType.USER_COMMUNICATION_DISABLED === actionType) {
-      CircleXIcon = tmp(12530).ClockWarningIcon;
+      CircleXIcon = tmp(12545).ClockWarningIcon;
     } else if (AutomodActionType.QUARANTINE_USER === actionType) {
-      CircleXIcon = tmp(13471).ChatXIcon;
+      CircleXIcon = tmp(13487).ChatXIcon;
     }
     if (CircleXIcon == null) {
-      CircleXIcon = tmp(6979).CircleXIcon;
+      CircleXIcon = tmp(6980).CircleXIcon;
     }
     tmp4 = obj2;
   }

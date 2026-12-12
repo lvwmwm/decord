@@ -1,15 +1,15 @@
-// Module ID: 7831
-// Function ID: 7832
+// Module ID: 7833
+// Function ID: 7834
 // Name: loadEmbeddedAppCSPForLaunch
-// Dependencies: [5, 7832, 7833, 7834, 7838, 5440, 2]
+// Dependencies: [5, 7834, 7835, 7836, 7840, 5438, 2]
 // Exports: default, getLaunchCSPURL
 
-// Module 7831 (loadEmbeddedAppCSPForLaunch)
-import getURLForApplication from "getURLForApplication" /* 5440 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7833 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7834 */;
+// Module 7833 (loadEmbeddedAppCSPForLaunch)
+import getURLForApplication from "getURLForApplication" /* 5438 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7835 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7836 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7832 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7834 */;
 import size from "module_2" /* 2 */;
 
 const getURLForApplicationDefault = getURLForApplication;
@@ -31,7 +31,7 @@ let obj = function _loadEmbeddedAppCSPForLaunch() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

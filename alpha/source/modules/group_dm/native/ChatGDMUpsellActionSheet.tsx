@@ -1,19 +1,19 @@
-// Module ID: 12175
-// Function ID: 12176
+// Module ID: 12191
+// Function ID: 12192
 // Name: ChatGDMUpsellActionSheet
-// Dependencies: [19, 17, 21, 5242, 575, 1634, 5273, 5074, 5671, 7652, 12176, 5776, 1113, 6995, 5762, 12179, 5967, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1634, 5275, 5076, 5671, 7653, 12192, 5776, 1113, 6996, 5762, 12195, 5967, 2]
 // Exports: default
 
-// Module 12175 (ChatGDMUpsellActionSheet)
+// Module 12191 (ChatGDMUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -68,8 +68,8 @@ export default function ChatGDMUpsellActionSheet(onClick) {
     onClick();
   }, items);
   let obj = { showGradient: true, scrollable: true, startExpanded: true, header: closure_5(View, obj2), footer: closure_6(View, obj3), children: closure_6(BottomSheetScrollView, obj8) };
-  obj2 = { style: tmp.titleImage, children: closure_5(onClick(12176).ChatGDMUpsellImage, { resizeMode: "contain" }) };
-  const BottomSheet = onClick(7652).BottomSheet;
+  obj2 = { style: tmp.titleImage, children: closure_5(onClick(12192).ChatGDMUpsellImage, { resizeMode: "contain" }) };
+  const BottomSheet = onClick(7653).BottomSheet;
   obj3 = { style: items1, children: items2 };
   items1 = [tmp.footer, ];
   const obj4 = { padding: 16, paddingBottom: bottom + 16 };
@@ -91,7 +91,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   intl2 = onClick(1113).intl;
   items2[1] = closure_5(View, obj6);
   obj8 = { children: items3 };
-  BottomSheetScrollView = onClick(6995).BottomSheetScrollView;
+  BottomSheetScrollView = onClick(6996).BottomSheetScrollView;
   const obj9 = { style: tmp.title, variant: "heading-lg/semibold", accessibilityRole: "header", children: intl3.string(onClick(1113).t["bkqux/"]) };
   const Text = onClick(5762).Text;
   intl3 = onClick(1113).intl;
@@ -103,7 +103,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const obj12 = { style: tmp.innerContainer, children: items4 };
   items4 = [, ];
   const obj11 = { style: tmp.noticeContainer, children: items5 };
-  const obj13 = { style: tmp.item, children: closure_5(onClick(12179).TimerIcon, { size: "sm" }) };
+  const obj13 = { style: tmp.item, children: closure_5(onClick(12195).TimerIcon, { size: "sm" }) };
   items4[0] = closure_5(View, obj13);
   const obj14 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: intl5.string(onClick(1113).t.Fq3DJb) };
   const Text3 = onClick(5762).Text;

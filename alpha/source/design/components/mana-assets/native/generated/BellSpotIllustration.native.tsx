@@ -1,26 +1,26 @@
-// Module ID: 18243
-// Function ID: 18244
+// Module ID: 18281
+// Function ID: 18282
 // Name: BellSpotIllustration
-// Dependencies: [19, 21, 18244, 18245, 18246, 6956, 5958, 2]
+// Dependencies: [19, 21, 18282, 18283, 18284, 6957, 5958, 2]
 // Exports: BellSpotIllustration
 
-// Module 18243 (BellSpotIllustration)
+// Module 18281 (BellSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6956 */;
-import _modDef18244 from "module_18244" /* 18244 */;
-import _modDef18245 from "module_18245" /* 18245 */;
-import _modDef18246 from "module_18246" /* 18246 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef18282 from "module_18282" /* 18282 */;
+import _modDef18283 from "module_18283" /* 18283 */;
+import _modDef18284 from "module_18284" /* 18284 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef18244 };
+let obj2 = { uri: _modDef18282 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef18245 };
+let obj3 = { uri: _modDef18283 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef18246 };
-({ uri: _modDef18246 });
+obj[3] = { uri: _modDef18284 };
+({ uri: _modDef18284 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BellSpotIllustration.native.tsx");
 

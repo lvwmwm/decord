@@ -1,23 +1,23 @@
-// Module ID: 17727
-// Function ID: 17728
+// Module ID: 17765
+// Function ID: 17766
 // Name: CacheActionsDiskUsageSection
-// Dependencies: [5, 32, 19, 21, 5242, 575, 17728, 5120, 5251, 1113, 5761, 5762, 5921, 1381, 6858, 17730, 2]
+// Dependencies: [5, 32, 19, 21, 5244, 575, 17766, 5122, 5253, 1113, 5761, 5762, 5921, 1381, 6859, 17768, 2]
 // Exports: default, useDiskUsageMeasurement
 
-// Module 17727 (CacheActionsDiskUsageSection)
+// Module 17765 (CacheActionsDiskUsageSection)
 import nativeDefault from "native" /* 575 */;
 import intl24 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
-import Card_Card from "Card/Card" /* 6858 */;
-import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 17730 */;
+import Card_Card from "Card/Card" /* 6859 */;
+import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 17768 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -260,7 +260,7 @@ export function useDiskUsageMeasurement() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp43;
@@ -373,7 +373,7 @@ export function useDiskUsageMeasurement() {
             closure_129_1.current = false;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp43) {
           if (0 === c3) {
             c5 = 3;

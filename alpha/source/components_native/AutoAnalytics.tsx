@@ -1,35 +1,35 @@
-// Module ID: 19661
-// Function ID: 19662
+// Module ID: 19708
+// Function ID: 19709
 // Name: AutoAnalytics
-// Dependencies: [19, 5435, 5816, 5872, 5096, 5091, 5154, 5113, 2137, 5588, 5451, 5145, 5274, 7801, 6100, 1389, 1071, 5098, 21, 8290, 8294, 5621, 19662, 19663, 5116, 19664, 1258, 1257, 19665, 504, 5624, 19666, 19667, 2]
+// Dependencies: [19, 5433, 5816, 5872, 5098, 5093, 5156, 5115, 2137, 5588, 5449, 5147, 5276, 7802, 6100, 1389, 1071, 5100, 21, 8295, 8299, 5621, 19709, 19710, 5118, 19711, 1258, 1257, 19712, 504, 5624, 19713, 19714, 2]
 // Exports: default
 
-// Module 19661 (AutoAnalytics)
+// Module 19708 (AutoAnalytics)
 import Fragment from "Fragment" /* 21 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8290 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8294 */;
-import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19662 */;
-import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19663 */;
-import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19665 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8295 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8299 */;
+import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19709 */;
+import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19710 */;
+import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19712 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import NetworkStore from "NetworkStore" /* 5588 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -89,7 +89,7 @@ class AutoAnalytics extends PureComponent {
       const obj8 = FavoritesUtils;
       const tmp14 = importDefault;
       if (obj8.isFavoritesGuildId(selectedGuildId)) {
-        tmp14(19664)();
+        tmp14(19711)();
       }
     }
   }
@@ -272,7 +272,7 @@ class AutoAnalytics extends PureComponent {
         const obj19 = FavoritesUtils;
         const tmp70 = importDefault;
         if (obj19.isFavoritesGuildId(selectedGuildId)) {
-          tmp70(19664)();
+          tmp70(19711)();
         }
       }
     }

@@ -1,16 +1,16 @@
-// Module ID: 18488
-// Function ID: 18489
+// Module ID: 18528
+// Function ID: 18529
 // Name: ChannelItemEmbeddedActivities
-// Dependencies: [19, 17, 21, 5242, 575, 7676, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 7677, 5762, 2]
 // Exports: default
 
-// Module 18488 (ChannelItemEmbeddedActivities)
+// Module 18528 (ChannelItemEmbeddedActivities)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GameIcon from "GameIcon" /* 7676 */;
+import GameIcon from "GameIcon" /* 7677 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const GameIconDefault = GameIcon;
@@ -62,7 +62,7 @@ export default function ChannelItemEmbeddedActivities(muted) {
     const tmp17 = importDefault;
     if (2 === embeddedApps.length) {
       const obj = { game: application2, size };
-      tmp16Result = tmp16(tmp17(7676), obj);
+      tmp16Result = tmp16(tmp17(7677), obj);
     } else {
       const obj5 = { style: items1, children: React3(Text, obj7) };
       items1 = [tmp3.overflowContainer, ];

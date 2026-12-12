@@ -1,18 +1,18 @@
-// Module ID: 16595
-// Function ID: 16596
+// Module ID: 16624
+// Function ID: 16625
 // Name: UserProfileEditableTileProfileEffectButton
-// Dependencies: [19, 17, 8823, 21, 575, 5242, 5302, 8789, 5753, 8717, 11846, 5671, 16596, 2125, 16585, 1113, 16586, 9562, 5958, 8825, 8826, 2]
+// Dependencies: [19, 17, 8828, 21, 575, 5244, 5304, 8794, 5753, 8722, 11859, 5671, 16625, 2125, 16614, 1113, 16615, 9567, 5958, 8830, 8831, 2]
 // Exports: default
 
-// Module 16595 (UserProfileEditableTileProfileEffectButton)
+// Module 16624 (UserProfileEditableTileProfileEffectButton)
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8823 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8828 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -88,7 +88,7 @@ export default function UserProfileEditableTileProfileEffectButton(user) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileEffect: pendingProfileEffect, guildId };
-    obj.openLazy(asyncRequire(16596, dependencyMap.paths), "Profile Effect", obj2);
+    obj.openLazy(asyncRequire(16625, dependencyMap.paths), "Profile Effect", obj2);
   }, items);
   const obj4 = { onPress: callback, disabled, accessibilityLabel: intl.string(user(pendingProfileEffect[15]).t.wR5wOo), accessibilityValue: getProfileEffectAccessibleValue(obj5), children: items1 };
   const tmp5Result = guildId(pendingProfileEffect[14]);

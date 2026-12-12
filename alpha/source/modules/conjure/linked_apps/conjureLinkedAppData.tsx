@@ -1,10 +1,10 @@
-// Module ID: 19127
-// Function ID: 19128
+// Module ID: 19174
+// Function ID: 19175
 // Name: conjureLinkedAppData
 // Dependencies: [4381, 1113, 2]
 // Exports: linkedAppCallerSides, linkedAppChatAria, linkedAppChatData, linkedAppDataSummary, linkedAppHeaderAria, linkedAppPurpose, linkedAppSettings, linkedAppTargetSides
 
-// Module 19127 (conjureLinkedAppData)
+// Module 19174 (conjureLinkedAppData)
 import intl6 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;
@@ -21,20 +21,24 @@ function settingOption(targetLive, data, arg2, arg3) {
       obj = { target: targetLive.target };
       formatToPlainStringResult = intl.formatToPlainString(_modDef4381.GNcOoY, obj);
     }
-    obj2 = { data, label: intl3.string(obj[data]), description: formatToPlainStringResult, disabled: tmp13 };
+    obj2 = { data, label: intl3.string(obj[data]), description: formatToPlainStringResult, disabled: tmp14 };
     intl3 = intl6.intl;
     return obj2;
   }
-  let stringResult;
+  let tmp5;
   if (arg3) {
     if ("preview" === data) {
-      if (targetLive.callerLiveOnVibeyard) {
-        const intl2 = intl6.intl;
-        stringResult = intl2.string(_modDef4381.bSQXpN);
+      if (targetLive.callerHostedExternally) {
+        let callerLiveUnavailableReason = targetLive.callerLiveUnavailableReason;
+        if (callerLiveUnavailableReason == null) {
+          const intl2 = intl6.intl;
+          callerLiveUnavailableReason = intl2.string(_modDef4381.mucSNG);
+        }
+        tmp5 = callerLiveUnavailableReason;
       }
     }
   }
-  formatToPlainStringResult = stringResult;
+  formatToPlainStringResult = tmp5;
 }
 let obj = { live: _modDef4381.MLa86y, preview: _modDef4381["6uafcy"] };
 let obj2 = { live: _modDef4381["PeX+1n"], preview: _modDef4381["Gtd/KL"] };
@@ -42,10 +46,18 @@ let obj3 = { gets: _modDef4381.aiHmSc, sends: _modDef4381.i1D8eM, both: _modDef4
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/conjureLinkedAppData.tsx");
 
 export function linkedAppCallerSides(project_id, callerHasPreview) {
-  return { caller: project_id.names[callerHasPreview.project_id], target: project_id.name, targetLive: project_id.live, targetHasPreview: project_id.hasPreview, callerHasPreview: callerHasPreview.has_preview, callerLiveOnVibeyard: true === callerHasPreview.live_on_vibeyard };
+  const live_unavailable_reason = callerHasPreview.live_unavailable_reason;
+  let tmp = typeof live_unavailable_reason === "string";
+  obj = { caller: project_id.names[callerHasPreview.project_id], target: project_id.name, targetLive: project_id.live, targetHasPreview: project_id.hasPreview, callerHasPreview: callerHasPreview.has_preview, callerHostedExternally: true === callerHasPreview.live_hosted_externally };
+  if (typeof live_unavailable_reason === "string") {
+    tmp = { callerLiveUnavailableReason: callerHasPreview.live_unavailable_reason };
+    obj2 = { callerLiveUnavailableReason: callerHasPreview.live_unavailable_reason };
+  }
+  const merged = Object.assign(tmp);
+  return obj;
 }
 export function linkedAppTargetSides(project_id, live) {
-  return { caller: project_id.name, target: project_id.names[live.project_id], targetLive: live.live, targetHasPreview: live.has_preview, callerHasPreview: project_id.hasPreview, callerLiveOnVibeyard: false };
+  return { caller: project_id.name, target: project_id.names[live.project_id], targetLive: live.live, targetHasPreview: live.has_preview, callerHasPreview: project_id.hasPreview, callerHostedExternally: false };
 }
 export function linkedAppChatData(targetHasPreview, build) {
   let intl;

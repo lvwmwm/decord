@@ -1,15 +1,15 @@
-// Module ID: 17335
-// Function ID: 17336
+// Module ID: 17372
+// Function ID: 17373
 // Name: QuestDockPlayableBody
-// Dependencies: [5, 19, 6106, 21, 17295, 17236, 17201, 17208, 9869, 7666, 9734, 9835, 6113, 9746, 6109, 17336, 9871, 17318, 9856, 17332, 1113, 8100, 15120, 2]
+// Dependencies: [5, 19, 6106, 21, 17332, 17269, 17232, 17239, 9876, 7667, 9740, 9842, 6113, 9752, 6109, 17373, 9878, 17355, 9863, 17369, 1113, 8105, 15139, 2]
 
-// Module 17335 (QuestDockPlayableBody)
+// Module 17372 (QuestDockPlayableBody)
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9871 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -54,7 +54,7 @@ const memoResult = react.memo(function QuestDockPlayableBody() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -88,7 +88,7 @@ const memoResult = react.memo(function QuestDockPlayableBody() {
           return obj;
         } else {
           questDockPlayable = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp4) {
         questDockPlayable = 3;

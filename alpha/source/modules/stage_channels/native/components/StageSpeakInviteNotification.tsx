@@ -1,18 +1,18 @@
-// Module ID: 11626
-// Function ID: 11627
+// Module ID: 11641
+// Function ID: 11642
 // Name: StageSpeakInviteNotification
-// Dependencies: [19, 17, 10923, 21, 5242, 575, 5858, 1113, 11627, 11628, 10968, 10978, 11630, 5761, 8100, 6940, 8004, 7635, 11632, 5762, 7999, 2]
+// Dependencies: [19, 17, 10936, 21, 5244, 575, 5858, 1113, 11642, 11643, 10981, 10991, 11645, 5761, 8105, 6941, 8009, 7636, 11647, 5762, 8004, 2]
 
-// Module 11626 (StageSpeakInviteNotification)
+// Module 11641 (StageSpeakInviteNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7999 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8004 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10923 */;
-import speakOnStageDefault from "speakOnStage" /* 11632 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8004 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10936 */;
+import speakOnStageDefault from "speakOnStage" /* 11647 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -61,11 +61,11 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
     stringResult = intl.string(channel(1113).t["/YzI63"]);
   }
   dependencyMap = stringResult;
-  const tmp6 = guild(11627)();
+  const tmp6 = guild(11642)();
   react = tmp6;
-  let obj = channel(11628);
+  let obj = channel(11643);
   isVoicePanelOpen = obj.useIsVoicePanelOpen(channel.id);
-  const obj2 = channel(10968);
+  const obj2 = channel(10981);
   handleDismissNotification = obj2.useInAppNotificationContext().handleDismissNotification;
   ref = react.useRef(false);
   const items = [handleDismissNotification];
@@ -112,15 +112,15 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
     notification
   };
   obj4 = { style: tmp.iconContainer, children: ref(HandRequestSpeakIcon, obj5) };
-  const NotificationPressable = channel(10978).NotificationPressable;
+  const NotificationPressable = channel(10991).NotificationPressable;
   obj5 = { size: "md", color: guild(575).colors.WHITE };
-  HandRequestSpeakIcon = channel(11630).HandRequestSpeakIcon;
+  HandRequestSpeakIcon = channel(11645).HandRequestSpeakIcon;
   obj6 = { direction: "horizontal", spacing: guild(575).space.PX_8, style: tmp.actions, children: items4 };
   Stack = channel(5761).Stack;
   const obj7 = {
     size: "sm",
     variant: "secondary",
-    icon: ref(channel(6940).XSmallIcon, {}),
+    icon: ref(channel(6941).XSmallIcon, {}),
     accessibilityLabel: intl2.string(channel(1113).t["1YDv7a"]),
     onPress() {
       const obj = StageChannelActionCreators;
@@ -128,20 +128,20 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
       callback("declined");
     }
   };
-  const IconButton = channel(8100).IconButton;
+  const IconButton = channel(8105).IconButton;
   intl2 = channel(1113).intl;
   items4 = [ref(IconButton, obj7), ];
   const obj8 = {
     size: "sm",
     variant: "primary",
-    icon: ref(channel(7635).CheckmarkSmallIcon, { color: "white" }),
+    icon: ref(channel(7636).CheckmarkSmallIcon, { color: "white" }),
     accessibilityLabel: intl3.string(channel(1113).t.MpO0px),
     onPress() {
       speakOnStageDefault(channel);
       callback("accepted");
     }
   };
-  const IconButton2 = channel(8100).IconButton;
+  const IconButton2 = channel(8105).IconButton;
   intl3 = channel(1113).intl;
   items4[1] = ref(IconButton2, obj8);
   obj9 = { variant: "heading-sm/medium", color: "text-subtle", lineClamp: handleDismissNotification, children: intl4.string(channel(1113).t.Ul1RJQ) };

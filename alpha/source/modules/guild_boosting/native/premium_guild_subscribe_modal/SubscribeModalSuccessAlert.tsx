@@ -1,28 +1,28 @@
-// Module ID: 15256
-// Function ID: 15257
+// Module ID: 15276
+// Function ID: 15277
 // Name: SubscribeModalSuccessAlert
-// Dependencies: [32, 19, 17, 5113, 6043, 21, 5242, 575, 15257, 15258, 504, 6050, 5794, 1113, 5670, 6093, 5789, 1091, 5958, 5249, 15259, 15260, 5762, 2]
+// Dependencies: [32, 19, 17, 5115, 6043, 21, 5244, 575, 15277, 15278, 504, 6050, 5794, 1113, 5670, 6093, 5789, 1091, 5958, 5251, 15279, 15280, 5762, 2]
 // Exports: default
 
-// Module 15256 (SubscribeModalSuccessAlert)
+// Module 15276 (SubscribeModalSuccessAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1113 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import AlertDefault from "Alert" /* 5794 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import ColorConstants from "ColorConstants" /* 6043 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15257 */;
-import AssetRegistry from "AssetRegistry" /* 15258 */;
+import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15277 */;
+import AssetRegistry from "AssetRegistry" /* 15278 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -127,9 +127,9 @@ export default function SubscribeModalSuccessAlert(arg0) {
   tmp17 = FastImageDefault;
   const tmp2Result = shared;
   if (tmp2Result.isThemeLight(tmp11)) {
-    tmp10Result = tmp10(15259);
+    tmp10Result = tmp10(15279);
   } else {
-    tmp10Result = tmp10(15260);
+    tmp10Result = tmp10(15280);
   }
   const items2 = [closure_8(tmp16, obj4), ];
   const obj7 = { style: tmp.successInfo, children: items3 };

@@ -1,10 +1,10 @@
-// Module ID: 12954
-// Function ID: 12955
+// Module ID: 12969
+// Function ID: 12970
 // Name: sharedClientThemeViewed
 // Dependencies: [5769, 1266, 2]
 // Exports: handleSharedClientThemeViewed
 
-// Module 12954 (sharedClientThemeViewed)
+// Module 12969 (sharedClientThemeViewed)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import useTrackImpression from "useTrackImpression" /* 5769 */;
 import size from "module_2" /* 2 */;

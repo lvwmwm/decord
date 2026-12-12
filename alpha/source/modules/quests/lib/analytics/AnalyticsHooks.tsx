@@ -1,20 +1,20 @@
-// Module ID: 17149
-// Function ID: 17150
+// Module ID: 17180
+// Function ID: 17181
 // Name: AnalyticsHooks
-// Dependencies: [19, 1071, 9869, 9735, 9740, 9747, 9746, 9752, 1271, 1381, 9833, 6109, 6113, 1258, 2]
+// Dependencies: [19, 1071, 9876, 9741, 9746, 9753, 9752, 9758, 1271, 1381, 9840, 6109, 6113, 1258, 2]
 // Exports: useBountyCarouselEmptyStateAnalytics, useQuestHomeEntrypointAnalyticsEvents, useQuestsEmbedFallbackAnalytics, useTrackAdContentClickedWithImpression, useTrackAdContentEventWithImpression, useTrackQuestContentClickedWithImpression, useTrackQuestEventWithImpression
 
-// Module 17149 (AnalyticsHooks)
+// Module 17180 (AnalyticsHooks)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
-import AnalyticsActions from "AnalyticsActions" /* 9735 */;
-import QuestDataUtils from "QuestDataUtils" /* 9740 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9752 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9833 */;
+import AnalyticsActions from "AnalyticsActions" /* 9741 */;
+import QuestDataUtils from "QuestDataUtils" /* 9746 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9758 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9840 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let result = size.fileFinishedImporting("modules/quests/lib/analytics/AnalyticsH
 
 export function useTrackQuestEventWithImpression() {
   let getQuestImpressionId;
-  const obj = getQuestImpressionId(9869);
+  const obj = getQuestImpressionId(9876);
   getQuestImpressionId = obj.useGetQuestImpressionId();
   const items = [getQuestImpressionId];
   return react.useCallback((properties) => {
@@ -41,7 +41,7 @@ export function useTrackQuestEventWithImpression() {
 }
 export function useTrackQuestContentClickedWithImpression() {
   let callback;
-  let obj = callback(9869);
+  let obj = callback(9876);
   const getQuestImpressionId = obj.useGetQuestImpressionId();
   const items = [getQuestImpressionId];
   callback = react.useCallback((properties) => {
@@ -133,7 +133,7 @@ export function useTrackQuestContentClickedWithImpression() {
 }
 export function useTrackAdContentEventWithImpression() {
   let getQuestImpressionId;
-  const obj = getQuestImpressionId(9869);
+  const obj = getQuestImpressionId(9876);
   getQuestImpressionId = obj.useGetQuestImpressionId();
   const items = [getQuestImpressionId];
   return react.useCallback((properties) => {
@@ -149,7 +149,7 @@ export function useTrackAdContentEventWithImpression() {
 }
 export function useTrackAdContentClickedWithImpression() {
   let adContentId;
-  let obj = adContentId(9869);
+  let obj = adContentId(9876);
   const getQuestImpressionId = obj.useGetQuestImpressionId();
   const items = [getQuestImpressionId];
   adContentId = react.useCallback((properties) => {

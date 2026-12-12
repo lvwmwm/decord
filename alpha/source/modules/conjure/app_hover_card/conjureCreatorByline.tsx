@@ -1,13 +1,13 @@
-// Module ID: 15878
-// Function ID: 15879
+// Module ID: 15905
+// Function ID: 15906
 // Name: conjureCreatorByline
-// Dependencies: [1113, 4381, 5297, 2]
+// Dependencies: [1113, 4381, 5299, 2]
 // Exports: formatConjureCreatorByline
 
-// Module 15878 (conjureCreatorByline)
+// Module 15905 (conjureCreatorByline)
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import UserUtils from "UserUtils" /* 5297 */;
+import UserUtils from "UserUtils" /* 5299 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/conjureCreatorByline.tsx");

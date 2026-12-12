@@ -1,10 +1,10 @@
-// Module ID: 6701
-// Function ID: 6702
+// Module ID: 6702
+// Function ID: 6703
 // Name: ActivityIndicator/ActivityIndicator
 // Dependencies: [17, 21, 5753, 575, 2]
 // Exports: ActivityIndicator
 
-// Module 6701 (ActivityIndicator/ActivityIndicator)
+// Module 6702 (ActivityIndicator/ActivityIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

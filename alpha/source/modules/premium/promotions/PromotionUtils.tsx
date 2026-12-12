@@ -1,31 +1,31 @@
-// Module ID: 9691
-// Function ID: 9692
+// Module ID: 9697
+// Function ID: 9698
 // Name: PromotionUtils
-// Dependencies: [5, 1233, 9630, 9629, 1391, 1071, 5249, 1287, 1381, 1258, 1407, 5074, 11, 5075, 9678, 2]
+// Dependencies: [5, 1233, 9635, 9634, 1391, 1071, 5251, 1287, 1381, 1258, 1407, 5076, 11, 5077, 9684, 2]
 // Exports: claimOutboundPromotion, getClaimedEndedOutboundPromotions, getClaimedOutboundPromotionCodeMap, getNextUnseenOutboundPromotionId, getOutboundPromotionRedemptionUrl, getPromotionImageURL, isDedicatedSurfacePromotion, isRecurringPromotion, shouldShowOutboundPromotionNotice, shouldShowOutboundPromotionOnPlatform
 
-// Module 9691 (PromotionUtils)
+// Module 9697 (PromotionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5075 */;
-import shared from "shared" /* 5249 */;
-import promotions_constants from "promotions/constants" /* 9678 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5077 */;
+import shared from "shared" /* 5251 */;
+import promotions_constants from "promotions/constants" /* 9684 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import PromotionRecord from "PromotionRecord" /* 9630 */;
-import PromotionsStore from "PromotionsStore" /* 9629 */;
+import PromotionRecord from "PromotionRecord" /* 9635 */;
+import PromotionsStore from "PromotionsStore" /* 9634 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let closure_4, name, partner, set;
+let closure_4, location_stack, name, partner, promotion_id, set;
 
 let c10;
 let c9;
 let metroImportAll;
-const f98183 = (startDate, startDate2) => {
+const f98446 = (startDate, startDate2) => {
   let num = 1;
   const date = new Date(startDate.startDate);
   const date1 = new Date(startDate2.startDate);
@@ -40,42 +40,103 @@ function claimedOutboundPromotionCodeFromServer(code) {
 }
 let obj = function _claimOutboundPromotion() {
   obj = _asyncToGenerator(async (promotion_id) => {
-    let location_stack;
     let c5 = 0;
     let c6 = 0;
-    const iter = (async (arg0) => {
-      let ANDROID;
+    const iter = (async (arg0, value) => {
       let c0;
       let c1;
       let c2;
       let c3;
       let obj10;
-      ({ promotionId: c0, promotionTitle: c1, partnerId: c2, analyticsLocations: c3 } = closure_0);
-      await "format";
-      const HTTP = closure_132_0(closure_132_2[7]).HTTP;
-      const post = HTTP.post;
-      const obj5 = { url: closure_132_9.CLAIM_OUTBOUND_PROMOTION_CODE(promotion_id), rejectWithError: obj10.rejectWithMigratedError() };
-      obj10 = closure_132_0(closure_132_2[7]);
-      closure_4 = await post(obj5);
-      const body = closure_4.body;
-      const obj8 = closure_132_0(closure_132_2[8]);
-      if (obj8.isIOS()) {
-        ANDROID = tmp37.IOS;
+      if (c6 === 2) {
+        c6 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
       } else {
-        ANDROID = tmp37.ANDROID;
+        try {
+          let body;
+          let ANDROID;
+          c6 = 2;
+          if (0 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              let closure_3 = tmp;
+              promotion_id = undefined;
+              name = undefined;
+              partner = undefined;
+              location_stack = undefined;
+              ({ promotionId: c0, promotionTitle: c1, partnerId: c2, analyticsLocations: c3 } = closure_0);
+              closure_4 = undefined;
+              body = undefined;
+              ANDROID = undefined;
+              c5 = 1;
+              c6 = 1;
+              return { value: "formatToPlainString", done: true };
+            }
+          } else if (1 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              const HTTP = closure_132_0(closure_132_2[7]).HTTP;
+              const post = HTTP.post;
+              const obj5 = { url: closure_132_9.CLAIM_OUTBOUND_PROMOTION_CODE(promotion_id), rejectWithError: obj10.rejectWithMigratedError() };
+              c5 = 2;
+              c6 = 1;
+              obj10 = closure_132_0(closure_132_2[7]);
+              const obj6 = { value: post(obj5), done: false };
+              return obj6;
+            }
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            return { value, done: true };
+          } else {
+            closure_4 = value;
+            body = closure_4.body;
+            const obj8 = closure_132_0(closure_132_2[8]);
+            if (obj8.isIOS()) {
+              ANDROID = tmp37.IOS;
+            } else {
+              ANDROID = tmp37.ANDROID;
+            }
+            obj = { platform: ANDROID, status: closure_4.status, location_stack, promotion_id, name, partner };
+            const track = closure_132_1(closure_132_2[9]).track;
+            const OUTBOUND_PROMOTION_CLAIMED = closure_132_8.OUTBOUND_PROMOTION_CLAIMED;
+            closure_132_1(closure_132_2[9]);
+            if (name == null) {
+              name = null;
+            }
+            if (partner == null) {
+              partner = null;
+            }
+            track(OUTBOUND_PROMOTION_CLAIMED, obj);
+            c6 = 3;
+            const obj9 = { value: closure_132_11(body), done: true };
+            return obj9;
+          }
+        } catch (tmp27) {
+          c6 = 3;
+          throw tmp27;
+        }
       }
-      obj = { platform: ANDROID, status: closure_4.status, location_stack, promotion_id, name, partner };
-      const track = closure_132_1(closure_132_2[9]).track;
-      const OUTBOUND_PROMOTION_CLAIMED = closure_132_8.OUTBOUND_PROMOTION_CLAIMED;
-      closure_132_1(closure_132_2[9]);
-      if (name == null) {
-        name = null;
-      }
-      if (partner == null) {
-        partner = null;
-      }
-      track(OUTBOUND_PROMOTION_CLAIMED, obj);
-      return closure_132_11(body);
     })();
     iter.next();
     return iter;
@@ -160,7 +221,7 @@ export function getNextUnseenOutboundPromotionId() {
   }
   let id = null;
   if (0 !== found1.length) {
-    id = found1.sort(f98183)[0].id;
+    id = found1.sort(f98446)[0].id;
   }
   return id;
 }
@@ -201,7 +262,7 @@ export function shouldShowOutboundPromotionNotice() {
   }
   let id = null;
   if (0 !== found1.length) {
-    id = found1.sort(f98183)[0].id;
+    id = found1.sort(f98446)[0].id;
   }
   let tmp6 = null != id;
   if (tmp6) {

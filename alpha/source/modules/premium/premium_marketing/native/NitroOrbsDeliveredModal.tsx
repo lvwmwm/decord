@@ -1,24 +1,24 @@
-// Module ID: 15294
-// Function ID: 15295
+// Module ID: 15316
+// Function ID: 15317
 // Name: NitroOrbsDeliveredModal
-// Dependencies: [32, 19, 17, 1071, 1073, 21, 5242, 575, 5769, 1266, 8345, 7693, 8268, 14600, 7624, 7709, 5958, 15295, 5762, 1113, 5776, 2]
+// Dependencies: [32, 19, 17, 1071, 1073, 21, 5244, 575, 5769, 1266, 8350, 7694, 8273, 14617, 7625, 7710, 5958, 15317, 5762, 1113, 5776, 2]
 // Exports: default
 
-// Module 15294 (NitroOrbsDeliveredModal)
+// Module 15316 (NitroOrbsDeliveredModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8345 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15295 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15317 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -97,7 +97,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
   }, items1);
   [tmp10, c1] = react.useState(false);
   let obj2 = { style: tmp.root, children: items2 };
-  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(14600).OrbsRewardBackground, obj4) };
+  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(14617).OrbsRewardBackground, obj4) };
   _slicedToArray(react.useState(false), 2);
   const callback2 = react.useCallback(() => _undefined(true), []);
   obj4 = { style: tmp.background, onReady: callback2 };
@@ -110,8 +110,8 @@ export default function NitroOrbsDeliveredModal(arg0) {
   items2[1] = tmp14Result;
   if (tmp12Result) {
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: items3 };
-    const obj6 = { style: tmp.header, children: closure_10(onClose(7709).ActionSheetCloseButton, obj7) };
-    const SafeAreaPaddingView = tmp5(7624).SafeAreaPaddingView;
+    const obj6 = { style: tmp.header, children: closure_10(onClose(7710).ActionSheetCloseButton, obj7) };
+    const SafeAreaPaddingView = tmp5(7625).SafeAreaPaddingView;
     obj7 = { onPress: onClose, variant: "overlay" };
     items3 = [closure_10(View, obj6), , ];
     const obj8 = { style: tmp.body, children: items4 };

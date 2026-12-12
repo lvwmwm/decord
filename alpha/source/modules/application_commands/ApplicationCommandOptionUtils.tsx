@@ -1,15 +1,15 @@
-// Module ID: 11248
-// Function ID: 11249
+// Module ID: 11261
+// Function ID: 11262
 // Name: ApplicationCommandOptionUtils
-// Dependencies: [6729, 38, 11249, 5808, 2123, 2]
+// Dependencies: [6730, 38, 11262, 5808, 2123, 2]
 // Exports: filterEmpty, getBoolean, getChannelId, getInitialValuesFromInteractionOptions, getOptionalBoolean, getOptionalChannelId, getOptionalRoleId, getOptionalString, getOptionalUserId, getRoleId, getUserId, normalizeNumericString
 
-// Module 11248 (ApplicationCommandOptionUtils)
+// Module 11261 (ApplicationCommandOptionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2123 */;
 import RegexUtilsDefault from "RegexUtils" /* 5808 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
-import numberParts from "numberParts" /* 11249 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
+import numberParts from "numberParts" /* 11262 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty, regExp, regExp1;
@@ -364,7 +364,7 @@ export function normalizeNumericString(locale, trimmed) {
     let prop = numberParts.numberParts[locale];
     const tmp8 = require;
     if (prop == null) {
-      prop = tmp8(11249).numberParts["en-US"];
+      prop = tmp8(11262).numberParts["en-US"];
     }
     const _RegExp = RegExp;
     ({ group, decimal } = prop);

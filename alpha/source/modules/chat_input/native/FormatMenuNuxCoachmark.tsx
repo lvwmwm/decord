@@ -1,19 +1,19 @@
-// Module ID: 13423
-// Function ID: 13424
+// Module ID: 13439
+// Function ID: 13440
 // Name: FormatMenuNuxCoachmark
-// Dependencies: [32, 19, 17, 5088, 21, 5242, 575, 1381, 13227, 6993, 9714, 5074, 13424, 1113, 5762, 11537, 2]
+// Dependencies: [32, 19, 17, 5090, 21, 5244, 575, 1381, 13242, 6994, 9720, 5076, 13440, 1113, 5762, 11552, 2]
 // Exports: default
 
-// Module 13423 (FormatMenuNuxCoachmark)
+// Module 13439 (FormatMenuNuxCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
-import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 6993 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 6994 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ let _require, dependencyMap, importDefault;
 
 let num;
 let tmp5;
-const useChatInputKeyboardOffsetDefault = tmp5(13424);
+const useChatInputKeyboardOffsetDefault = tmp5(13440);
 let _slicedToArray = _slicedToArray_mod;
 const View = react_native.View;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;

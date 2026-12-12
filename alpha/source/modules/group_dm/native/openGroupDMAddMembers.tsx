@@ -1,16 +1,16 @@
-// Module ID: 12160
-// Function ID: 12161
+// Module ID: 12176
+// Function ID: 12177
 // Name: openGroupDMAddMembers
-// Dependencies: [5091, 1389, 12161, 12162, 12166, 12167, 5952, 5417, 2]
+// Dependencies: [5093, 1389, 12177, 12178, 12182, 12183, 5952, 5415, 2]
 // Exports: default, showGroupDMAddMembersRoadblock
 
-// Module 12160 (openGroupDMAddMembers)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+// Module 12176 (openGroupDMAddMembers)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12161 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12162 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12167 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12177 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12178 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12183 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
       }
       const obj = { memberCount: num + 1, recipientLimit: getGroupDMRecipientLimitDefault(), audience: getGroupDMNitroAudience(premiumType, flag), showUpsell: tmp5Result.getConfig(obj2).enabled };
       premiumType = undefined;
-      getGroupDMNitroAudience = tmp2(12161).getGroupDMNitroAudience;
+      getGroupDMNitroAudience = tmp2(12177).getGroupDMNitroAudience;
       GroupDMNitroUpsellModel;
       const tmp5 = importDefault;
       if (currentUser != null) {
@@ -50,7 +50,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
         flag = false;
       }
       obj2 = { location: CHANNEL_TEXT_AREA };
-      tmp5Result = tmp5(12166);
+      tmp5Result = tmp5(12182);
       return getGroupDMAddMembersEntryAction(obj);
     }
   }

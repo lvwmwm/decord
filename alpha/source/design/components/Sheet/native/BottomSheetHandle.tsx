@@ -1,10 +1,10 @@
-// Module ID: 7656
-// Function ID: 7657
+// Module ID: 7657
+// Function ID: 7658
 // Name: react
 // Dependencies: [19, 2]
 // Exports: useBottomSheetImperativeHandle
 
-// Module 7656 (react)
+// Module 7657 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

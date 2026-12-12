@@ -1,9 +1,9 @@
-// Module ID: 7445
-// Function ID: 7446
+// Module ID: 7446
+// Function ID: 7447
 // Name: PhoneVerificationActionCreators
 // Dependencies: [572, 2]
 
-// Module 7445 (PhoneVerificationActionCreators)
+// Module 7446 (PhoneVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

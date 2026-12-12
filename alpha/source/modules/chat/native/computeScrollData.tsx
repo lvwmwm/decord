@@ -1,14 +1,14 @@
-// Module ID: 11560
-// Function ID: 11561
+// Module ID: 11575
+// Function ID: 11576
 // Name: computeScrollData
-// Dependencies: [5243, 8411, 11561, 6559, 2]
+// Dependencies: [5245, 8416, 11576, 6559, 2]
 // Exports: default, findMessageRowIndex
 
-// Module 11560 (computeScrollData)
+// Module 11575 (computeScrollData)
 import flow_Client from "flow/Client" /* 6559 */;
-import NativeChatUtils from "NativeChatUtils" /* 11561 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8411 */;
+import NativeChatUtils from "NativeChatUtils" /* 11576 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -37,7 +37,7 @@ export default function computeScrollData(shouldInitialScroll) {
         tmp3 = findIndexResult;
       }
       if (null != tmp3) {
-        const obj2 = { type: NativeChatUtils.ChatScrollType.SCROLL, index: tmp3, animate: animated, highlight: false, position: tmp16(11561).ChatScrollPosition.TOP };
+        const obj2 = { type: NativeChatUtils.ChatScrollType.SCROLL, index: tmp3, animate: animated, highlight: false, position: tmp16(11576).ChatScrollPosition.TOP };
         tmp16 = require;
         if (animated) {
           animated = !AccessibilityStore.useReducedMotion;
@@ -60,7 +60,7 @@ export default function computeScrollData(shouldInitialScroll) {
       const obj = { type: NativeChatUtils.ChatScrollType.SCROLL, index: scrollToRowIndexOverride, animate: !AccessibilityStore.useReducedMotion && jumpType !== flow_Client.JumpType.INSTANT, highlight: scrollToMessageId === jumpTargetId, position: scrollPosition };
       !AccessibilityStore.useReducedMotion && jumpType !== flow_Client.JumpType.INSTANT;
       if (scrollPosition == null) {
-        scrollPosition = tmp7(11561).ChatScrollPosition.TOP;
+        scrollPosition = tmp7(11576).ChatScrollPosition.TOP;
       }
       tmp4 = obj;
     }

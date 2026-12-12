@@ -1,24 +1,24 @@
-// Module ID: 17876
-// Function ID: 17877
+// Module ID: 17914
+// Function ID: 17915
 // Name: DevToolsCampaignsScreen
-// Dependencies: [5, 32, 19, 17, 21, 5242, 575, 17877, 9679, 7708, 6969, 6701, 5762, 5761, 5776, 5671, 6947, 6856, 17879, 17880, 17881, 2125, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 17915, 9685, 7709, 6970, 6702, 5762, 5761, 5776, 5671, 6948, 6857, 17917, 17918, 17919, 2125, 2]
 // Exports: default
 
-// Module 17876 (DevToolsCampaignsScreen)
+// Module 17914 (DevToolsCampaignsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import TableRowGroup3 from "TableRowGroup" /* 6947 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6969 */;
-import ActionSheet2 from "ActionSheet" /* 7708 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9679 */;
-import useCampaignDevTools from "useCampaignDevTools" /* 17877 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17880 */;
+import TableRowGroup3 from "TableRowGroup" /* 6948 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6970 */;
+import ActionSheet2 from "ActionSheet" /* 7709 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9685 */;
+import useCampaignDevTools from "useCampaignDevTools" /* 17915 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17918 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ function CampaignPicker() {
   let require;
   let selectedId;
   let tmp5;
-  const tmp2 = loading(17877)();
+  const tmp2 = loading(17915)();
   ({ select: require, error, loading } = tmp2);
   ({ campaignsLoading, componentsLoading } = tmp2);
   ({ campaigns, selectedId, reload } = tmp2);
@@ -61,7 +61,7 @@ function CampaignPicker() {
   }
   const items = [tmp9(TextInput, { label: "Search campaigns", placeholder: str, disabled: loading, onChange: tmp5, value: first }), , , , ];
   if (componentsLoading) {
-    componentsLoading = tmp9(tmp6(6701).ActivityIndicator, { size: "small", accessibilityLabel: "Loading campaign surfaces" });
+    componentsLoading = tmp9(tmp6(6702).ActivityIndicator, { size: "small", accessibilityLabel: "Loading campaign surfaces" });
   }
   items[1] = componentsLoading;
   let tmp9Result = null != error;
@@ -113,7 +113,7 @@ function CampaignPicker() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -145,7 +145,7 @@ function CampaignPicker() {
                     obj.hideActionSheet();
                   }
                   c2 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp10) {
                 c2 = 3;

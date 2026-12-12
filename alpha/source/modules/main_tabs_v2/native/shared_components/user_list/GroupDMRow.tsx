@@ -1,16 +1,16 @@
-// Module ID: 10671
-// Function ID: 10672
+// Module ID: 10679
+// Function ID: 10680
 // Name: GroupDMRow
-// Dependencies: [19, 9023, 21, 5858, 10051, 1188, 10672, 5762, 6855, 6856, 2]
+// Dependencies: [19, 9028, 21, 5858, 10058, 1188, 10680, 5762, 6856, 6857, 2]
 // Exports: default
 
-// Module 10671 (GroupDMRow)
+// Module 10679 (GroupDMRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
-import UserRowConstants from "UserRowConstants" /* 9023 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10051 */;
-import useRecipientsLabel from "useRecipientsLabel" /* 10672 */;
+import UserRowConstants from "UserRowConstants" /* 9028 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10058 */;
+import useRecipientsLabel from "useRecipientsLabel" /* 10680 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -60,12 +60,12 @@ export default function GroupDMRow(channel) {
   }
   if (NONE === UserRowModes.TOGGLE) {
     const obj5 = { checked: flag };
-    const TableCheckboxRow = tmp7(6855).TableCheckboxRow;
+    const TableCheckboxRow = tmp7(6856).TableCheckboxRow;
     const merged2 = Object.assign(obj3);
     tmp5Result2 = tmp5(TableCheckboxRow, obj5);
   } else {
     const obj6 = {};
-    const TableRow = tmp7(6856).TableRow;
+    const TableRow = tmp7(6857).TableRow;
     const merged3 = Object.assign(obj3);
     tmp5Result2 = tmp5(TableRow, obj6);
   }

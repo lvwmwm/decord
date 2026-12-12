@@ -1,10 +1,10 @@
-// Module ID: 7820
-// Function ID: 7821
+// Module ID: 7822
+// Function ID: 7823
 // Name: ConjureCreateErrors
 // Dependencies: [1071, 1113, 4381, 2]
 // Exports: classifyCreateFailure, createFailureStatus, getConjureCreateErrorMessage
 
-// Module 7820 (ConjureCreateErrors)
+// Module 7822 (ConjureCreateErrors)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -23,12 +23,12 @@ class ConjureCreateError extends Error {
 const result = size.fileFinishedImporting("modules/conjure/create/ConjureCreateErrors.tsx");
 
 export { ConjureCreateError };
-export function classifyCreateFailure(error) {
+export function classifyCreateFailure(obj) {
   let body;
   let status;
-  if (typeof error === "object") {
-    if (null !== error) {
-      ({ status, body } = error);
+  if (typeof obj === "object") {
+    if (null !== obj) {
+      ({ status, body } = obj);
       if (typeof status !== "number") {
         return "unknown";
       } else if (429 === status) {

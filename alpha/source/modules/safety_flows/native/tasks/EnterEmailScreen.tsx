@@ -1,14 +1,14 @@
-// Module ID: 21022
-// Function ID: 21023
+// Module ID: 21068
+// Function ID: 21069
 // Name: EnterEmailScreen
-// Dependencies: [32, 19, 21, 1506, 21023, 1113, 3247, 21015, 5761, 6969, 2]
+// Dependencies: [32, 19, 21, 1506, 21069, 1113, 3247, 21061, 5761, 6970, 2]
 // Exports: default
 
-// Module 21022 (EnterEmailScreen)
+// Module 21068 (EnterEmailScreen)
 import Fragment from "Fragment" /* 21 */;
 import _modDef3247 from "module_3247" /* 3247 */;
-import types from "types" /* 21015 */;
-import SafetyFlowTaskScreenDefault from "SafetyFlowTaskScreen" /* 21023 */;
+import types from "types" /* 21061 */;
+import SafetyFlowTaskScreenDefault from "SafetyFlowTaskScreen" /* 21069 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

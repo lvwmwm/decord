@@ -1,13 +1,13 @@
 // Module ID: 6018
 // Function ID: 6019
 // Name: MobileWebRedirectCheckoutUtils
-// Dependencies: [5988, 1071, 1244, 1631, 5280, 5879, 2]
+// Dependencies: [5988, 1071, 1244, 1631, 5282, 5879, 2]
 // Exports: captureMobileWebRedirectCheckoutSentryError, getCustomCheckoutFlow, getCustomCheckoutFlowForAnalytics, isMobileWebRedirectCheckoutEnabled, useGetCustomCheckoutFlow
 
 // Module 6018 (MobileWebRedirectCheckoutUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import BrowserRouter from "BrowserRouter" /* 5280 */;
+import BrowserRouter from "BrowserRouter" /* 5282 */;
 import _mod5879 from "module_5879" /* 5879 */;
 import PaymentConstants from "PaymentConstants" /* 5988 */;
 import Constants from "Constants" /* 1071 */;

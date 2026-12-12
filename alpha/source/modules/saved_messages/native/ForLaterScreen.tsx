@@ -1,23 +1,23 @@
-// Module ID: 11590
-// Function ID: 11591
+// Module ID: 11605
+// Function ID: 11606
 // Name: ForLaterScreen
-// Dependencies: [32, 19, 17, 11591, 21, 5242, 575, 1659, 5773, 5779, 11592, 11587, 504, 7666, 7693, 5769, 1266, 1088, 11596, 11612, 7626, 2]
+// Dependencies: [32, 19, 17, 11606, 21, 5244, 575, 1659, 5773, 5779, 11607, 11602, 504, 7667, 7694, 5769, 1266, 1088, 11611, 11627, 7627, 2]
 
-// Module 11590 (ForLaterScreen)
+// Module 11605 (ForLaterScreen)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import spring_spring from "spring/spring" /* 5773 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11592 */;
-import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11596 */;
-import ForLaterIntroDefault from "ForLaterIntro" /* 11612 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11607 */;
+import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11611 */;
+import ForLaterIntroDefault from "ForLaterIntro" /* 11627 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11591 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11606 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault, set;
@@ -54,7 +54,7 @@ function ForLaterPage(type) {
   const tmp4 = useSavedMessagesForPageDefault(type);
   ({ savedMessages, fetchState } = tmp4);
   const loadMore = tmp4.loadMore;
-  const LOADING = throttledNow(11587).BookmarksFetchState.LOADING;
+  const LOADING = throttledNow(11602).BookmarksFetchState.LOADING;
   let obj = throttledNow(504);
   const items = [SavedMessagesStore];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
@@ -62,11 +62,11 @@ function ForLaterPage(type) {
     return obj;
   });
   ({ overdueReminderCount, bookmarkCount } = stateFromStoresObject);
-  if (type !== throttledNow(11587).SavedMessageSortTypes.BOOKMARK) {
+  if (type !== throttledNow(11602).SavedMessageSortTypes.BOOKMARK) {
     bookmarkCount = savedMessages.length;
   }
   const tmp2Result = useAnalyticsLocationsDefault;
-  const analyticsLocations = tmp2Result(tmp2(7693).FOR_LATER_POPOUT).analyticsLocations;
+  const analyticsLocations = tmp2Result(tmp2(7694).FOR_LATER_POPOUT).analyticsLocations;
   const obj2 = { type: throttledNow(1266).ImpressionTypes.MODAL, name: throttledNow(1266).ImpressionNames.FOR_LATER_LIST_VIEWED, properties: { tab_type: type, total_count: bookmarkCount, overdue_count: overdueReminderCount } };
   const items1 = [bookmarkCount, overdueReminderCount];
   const tmp2Result2 = useTrackImpressionDefault;
@@ -88,9 +88,9 @@ function ForLaterPage(type) {
   if (0 === savedMessages.length) {
     if (fetchState !== LOADING) {
       let tmp20;
-      if (fetchState !== throttledNow(11587).BookmarksFetchState.LOADED_HAS_MORE) {
+      if (fetchState !== throttledNow(11602).BookmarksFetchState.LOADED_HAS_MORE) {
         const obj3 = { value: analyticsLocations, children: closure_8(ForLaterIntroDefault, obj4) };
-        const AnalyticsLocationProvider = tmp5(7666).AnalyticsLocationProvider;
+        const AnalyticsLocationProvider = tmp5(7667).AnalyticsLocationProvider;
         obj4 = { type };
         tmp20 = closure_8(AnalyticsLocationProvider, obj3);
       }
@@ -101,10 +101,10 @@ function ForLaterPage(type) {
   } else {
     const obj6 = { value: analyticsLocations, children: closure_8(tmp24, obj7) };
     obj7 = { style: tmp.listContainer, children: closure_8(FlashList, obj8) };
-    const AnalyticsLocationProvider2 = tmp5(7666).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider2 = tmp5(7667).AnalyticsLocationProvider;
     obj8 = { data: savedMessages, renderItem: tmp15, contentContainerStyle: tmp.cardContainer, keyExtractor, onScroll: handleScroll, onEndReached: loadMore, ListFooterComponent: tmp23Result };
     tmp23Result = null;
-    FlashList = tmp5(7626).FlashList;
+    FlashList = tmp5(7627).FlashList;
     tmp24 = closure_6;
     if (fetchState === LOADING) {
       const obj9 = { style: tmp.loading };

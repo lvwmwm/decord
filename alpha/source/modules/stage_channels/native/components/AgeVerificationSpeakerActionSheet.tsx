@@ -1,19 +1,19 @@
-// Module ID: 14430
-// Function ID: 14431
+// Module ID: 14447
+// Function ID: 14448
 // Name: AgeVerificationSpeakerActionSheet
-// Dependencies: [19, 17, 21, 5242, 575, 1634, 5671, 7708, 6952, 5762, 1113, 5776, 8034, 5898, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1634, 5671, 7709, 6953, 5762, 1113, 5776, 8039, 5898, 2]
 // Exports: default
 
-// Module 14430 (AgeVerificationSpeakerActionSheet)
+// Module 14447 (AgeVerificationSpeakerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -46,8 +46,8 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
   }
   const tmp = closure_6();
   let obj = { startExpanded: true, onDismiss: handleDismiss, contentStyles: { paddingBottom: useSafeAreaInsetsDefault().bottom }, header: closure_4(View, obj2), children: closure_5(View, obj3) };
-  obj2 = { style: tmp.header, children: closure_4(onClose(6952).TrafficConeSpotIllustration, { width: 120, height: 120 }) };
-  const ActionSheet = onClose(7708).ActionSheet;
+  obj2 = { style: tmp.header, children: closure_4(onClose(6953).TrafficConeSpotIllustration, { width: 120, height: 120 }) };
+  const ActionSheet = onClose(7709).ActionSheet;
   obj3 = { style: tmp.container, children: items };
   const obj4 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl.string(onClose(1113).t.zvubnM) };
   const Text = onClose(5762).Text;

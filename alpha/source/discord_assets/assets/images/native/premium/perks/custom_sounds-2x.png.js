@@ -1,8 +1,8 @@
-// Module ID: 10375
-// Function ID: 10376
+// Module ID: 10382
+// Function ID: 10383
 // Dependencies: [2]
 
-// Module 10375
+// Module 10382
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/custom_sounds-2x.png.js");

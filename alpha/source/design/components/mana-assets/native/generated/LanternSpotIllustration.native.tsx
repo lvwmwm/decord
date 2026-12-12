@@ -1,26 +1,26 @@
-// Module ID: 20436
-// Function ID: 20437
+// Module ID: 20483
+// Function ID: 20484
 // Name: LanternSpotIllustration
-// Dependencies: [19, 21, 20437, 20438, 20439, 6956, 5958, 2]
+// Dependencies: [19, 21, 20484, 20485, 20486, 6957, 5958, 2]
 // Exports: LanternSpotIllustration
 
-// Module 20436 (LanternSpotIllustration)
+// Module 20483 (LanternSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6956 */;
-import _modDef20437 from "module_20437" /* 20437 */;
-import _modDef20438 from "module_20438" /* 20438 */;
-import _modDef20439 from "module_20439" /* 20439 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef20484 from "module_20484" /* 20484 */;
+import _modDef20485 from "module_20485" /* 20485 */;
+import _modDef20486 from "module_20486" /* 20486 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20437 };
+let obj2 = { uri: _modDef20484 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20438 };
+let obj3 = { uri: _modDef20485 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20439 };
-({ uri: _modDef20439 });
+obj[3] = { uri: _modDef20486 };
+({ uri: _modDef20486 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LanternSpotIllustration.native.tsx");
 

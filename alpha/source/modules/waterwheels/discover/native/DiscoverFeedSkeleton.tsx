@@ -1,23 +1,23 @@
-// Module ID: 18601
-// Function ID: 18602
+// Module ID: 18641
+// Function ID: 18642
 // Name: DiscoverFeedSkeleton
-// Dependencies: [32, 19, 17, 5243, 21, 575, 18563, 5242, 5753, 504, 1659, 5788, 1113, 2689, 6924, 5789, 2]
+// Dependencies: [32, 19, 17, 5245, 21, 575, 18603, 5244, 5753, 504, 1659, 5788, 1113, 2689, 6925, 5789, 2]
 // Exports: default
 
-// Module 18601 (DiscoverFeedSkeleton)
+// Module 18641 (DiscoverFeedSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _modDef2689 from "module_2689" /* 2689 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import _modDef6924 from "module_6924" /* 6924 */;
-import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18563 */;
+import _modDef6925 from "module_6925" /* 6925 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18603 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -194,7 +194,7 @@ export default function DiscoverFeedSkeleton() {
   let items4 = [tmp.fill, ];
   let staticFill = stateFromStores;
   obj9 = { style: tmp.masked, maskElement: tmp21, children: closure_7(closure_5, obj10) };
-  tmp4Result = _modDef6924;
+  tmp4Result = _modDef6925;
   if (!stateFromStores) {
     staticFill = !first;
   }

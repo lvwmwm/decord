@@ -1,18 +1,18 @@
-// Module ID: 17501
-// Function ID: 17502
+// Module ID: 17539
+// Function ID: 17540
 // Name: AppIcon
-// Dependencies: [19, 17, 10093, 21, 5242, 575, 6050, 5249, 5958, 2]
+// Dependencies: [19, 17, 10100, 21, 5244, 575, 6050, 5251, 5958, 2]
 // Exports: default
 
-// Module 17501 (AppIcon)
+// Module 17539 (AppIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import AppIconConstants from "AppIconConstants" /* 10093 */;
+import AppIconConstants from "AppIconConstants" /* 10100 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

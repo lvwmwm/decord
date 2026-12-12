@@ -1,10 +1,10 @@
-// Module ID: 10495
-// Function ID: 10496
+// Module ID: 10503
+// Function ID: 10504
 // Name: openGiftingBadgeInfoActionSheet
-// Dependencies: [5671, 10496, 2125, 2]
+// Dependencies: [5671, 10504, 2125, 2]
 // Exports: default
 
-// Module 10495 (openGiftingBadgeInfoActionSheet)
+// Module 10503 (openGiftingBadgeInfoActionSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
@@ -13,5 +13,5 @@ const result = size.fileFinishedImporting("modules/premium/gifting/native/openGi
 
 export default function openGiftingBadgeInfoActionSheet() {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(10496, dependencyMap.paths), "GiftingBadgeInfoActionSheet");
+  obj.openLazy(asyncRequire(10504, dependencyMap.paths), "GiftingBadgeInfoActionSheet");
 };

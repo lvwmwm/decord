@@ -1,16 +1,16 @@
-// Module ID: 20686
-// Function ID: 20687
+// Module ID: 20731
+// Function ID: 20732
 // Name: useAddCommandPermissions
-// Dependencies: [32, 19, 6729, 20687, 8310, 20689, 8309, 6634, 2]
+// Dependencies: [32, 19, 6730, 20732, 8315, 20734, 8314, 6635, 2]
 // Exports: default, useCommandPermissionChannelSearch, useCommandPermissionMemberRoleSearch
 
-// Module 20686 (useAddCommandPermissions)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8309 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
-import useIntegrationPermissionChannelSearch from "useIntegrationPermissionChannelSearch" /* 20687 */;
-import useIntegrationPermissionMemberSearch from "useIntegrationPermissionMemberSearch" /* 20689 */;
+// Module 20731 (useAddCommandPermissions)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8314 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import useIntegrationPermissionChannelSearch from "useIntegrationPermissionChannelSearch" /* 20732 */;
+import useIntegrationPermissionMemberSearch from "useIntegrationPermissionMemberSearch" /* 20734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

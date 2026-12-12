@@ -1,10 +1,10 @@
-// Module ID: 20227
-// Function ID: 20228
-// Dependencies: [2033, 20228, 2]
+// Module ID: 20274
+// Function ID: 20275
+// Dependencies: [2033, 20275, 2]
 
-// Module 20227
+// Module 20274
 import I18N from "I18N" /* 2033 */;
-import updateRulesDefault from "updateRules" /* 20228 */;
+import updateRulesDefault from "updateRules" /* 20275 */;
 import size from "module_2" /* 2 */;
 
 const updateRules = I18N.setUpdateRules(updateRulesDefault);

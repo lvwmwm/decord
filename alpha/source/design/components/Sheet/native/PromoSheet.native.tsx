@@ -1,16 +1,16 @@
-// Module ID: 10800
-// Function ID: 10801
+// Module ID: 10808
+// Function ID: 10809
 // Name: PromoSheet
-// Dependencies: [109, 19, 17, 21, 5242, 575, 8043, 7652, 5761, 10801, 5762, 2]
+// Dependencies: [109, 19, 17, 21, 5244, 575, 8048, 7653, 5761, 10809, 5762, 2]
 // Exports: PromoSheet
 
-// Module 10800 (PromoSheet)
+// Module 10808 (PromoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -52,12 +52,12 @@ export function PromoSheet(arg0) {
     }) : undefined;
   }, items);
   let obj = { startExpanded: true, contentStyles: tmp2.content, backgroundComponent: memo, children: closure_8(Stack, obj6) };
-  const BottomSheet = gradientColor(7652).BottomSheet;
+  const BottomSheet = gradientColor(7653).BottomSheet;
   let merged = Object.assign(tmp);
   Stack = gradientColor(5761).Stack;
   if (null != graphic) {
     let obj2 = { style: tmp2.graphic };
-    const Graphic = tmp5(10801).Graphic;
+    const Graphic = tmp5(10809).Graphic;
     const merged1 = Object.assign(graphic);
     tmp4Result = tmp4(Graphic, obj2);
   } else {

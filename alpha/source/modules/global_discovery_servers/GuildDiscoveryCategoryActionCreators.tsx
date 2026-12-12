@@ -1,15 +1,15 @@
-// Module ID: 18903
-// Function ID: 18904
+// Module ID: 18943
+// Function ID: 18944
 // Name: GuildDiscoveryCategoryActionCreators
-// Dependencies: [5, 2196, 18904, 1071, 1287, 572, 2]
+// Dependencies: [5, 2196, 18944, 1071, 1287, 572, 2]
 // Exports: addGuildCategory, deleteGuildCategory, fetchMetadataForGuild, fetchSlugForGuild, maybeFetchGuildDiscoveryCategories, saveGuildMetadata, updateGuildDiscoveryMetadataAbout, updateGuildDiscoveryMetadataIsPublished, updateGuildDiscoveryMetadataReasonsToJoin, updateGuildDiscoveryMetadataSocialLinks, updateGuildEmojiDiscoverabilityEnabled, updateGuildKeywords, updateGuildPrimaryCategory
 
-// Module 18903 (GuildDiscoveryCategoryActionCreators)
+// Module 18943 (GuildDiscoveryCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18904 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18944 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let obj = function _maybeFetchGuildDiscoveryCategories() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -76,7 +76,7 @@ let obj = function _maybeFetchGuildDiscoveryCategories() {
           obj.dispatch(obj8);
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp16) {
         c3 = 3;
         throw tmp16;
@@ -100,7 +100,7 @@ obj = function _fetchMetadataForGuild() {
       await get(obj4);
       const obj5 = closure_131_1(closure_131_2[5]);
       obj5.dispatch({ type: "GUILD_DISCOVERY_METADATA_FETCH_FAIL" });
-      await "IconComponent";
+      await "JSON";
       const body = value.body;
       const obj8 = { primaryCategoryId: body.primary_category_id, secondaryCategoryIds: body.category_ids, keywords: body.keywords, emojiDiscoverabilityEnabled: body.emoji_discoverability_enabled, partnerActionedTimestamp: body.partner_actioned_timestamp, partnerApplicationTimestamp: body.partner_application_timestamp, isPublished: body.is_published, automaticPages, reasonsToJoin: body.reasons_to_join, socialLinks: body.social_links, about: body.about };
       const automatic_pages = body.automatic_pages;
@@ -131,7 +131,7 @@ obj = function _fetchSlugForGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -182,7 +182,7 @@ obj = function _fetchSlugForGuild() {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           if (0 === c3) {
@@ -225,7 +225,7 @@ obj = function _saveGuildMetadata() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -261,7 +261,7 @@ obj = function _saveGuildMetadata() {
               about = undefined;
               is_published = 1;
               reasons_to_join = 1;
-              return { value: "format", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === is_published) {
             if (arg0 === 1) {
@@ -328,7 +328,7 @@ obj = function _saveGuildMetadata() {
             dispatch(obj12);
             partner_application_timestamp = 0;
             reasons_to_join = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp33) {
           closure_4 = tmp33;

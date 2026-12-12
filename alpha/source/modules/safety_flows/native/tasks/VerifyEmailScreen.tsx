@@ -1,10 +1,10 @@
-// Module ID: 21024
-// Function ID: 21025
+// Module ID: 21070
+// Function ID: 21071
 // Name: VerifyEmailScreen
-// Dependencies: [5, 32, 19, 21, 21019, 21020, 21015, 5953, 1113, 3247, 21023, 5761, 575, 5762, 6969, 21025, 2]
+// Dependencies: [5, 32, 19, 21, 21065, 21066, 21061, 5953, 1113, 3247, 21069, 5761, 575, 5762, 6970, 21071, 2]
 // Exports: default
 
-// Module 21024 (VerifyEmailScreen)
+// Module 21070 (VerifyEmailScreen)
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -65,7 +65,7 @@ export default function _default() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -116,7 +116,7 @@ export default function _default() {
           c3 = 0;
         }
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp28) {
         first = tmp28;
         if (0 === c3) {

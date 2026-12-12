@@ -1,14 +1,14 @@
-// Module ID: 6814
-// Function ID: 6815
+// Module ID: 6815
+// Function ID: 6816
 // Name: AtIcon
-// Dependencies: [19, 21, 575, 5957, 6761, 2]
+// Dependencies: [19, 21, 575, 5957, 6762, 2]
 // Exports: AtIcon
 
-// Module 6814 (AtIcon)
+// Module 6815 (AtIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 6761 */;
+import AssetRegistry from "AssetRegistry" /* 6762 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

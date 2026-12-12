@@ -1,9 +1,9 @@
-// Module ID: 10637
-// Function ID: 10638
+// Module ID: 10645
+// Function ID: 10646
 // Name: StatusDisplayTypes
 // Dependencies: [2]
 
-// Module 10637 (StatusDisplayTypes)
+// Module 10645 (StatusDisplayTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/StatusDisplayTypes.tsx");

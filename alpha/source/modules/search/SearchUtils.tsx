@@ -1,28 +1,28 @@
-// Module ID: 13315
-// Function ID: 13316
+// Module ID: 13330
+// Function ID: 13331
 // Name: SearchUtils
-// Dependencies: [32, 5091, 5172, 5905, 5113, 5184, 5145, 1389, 9106, 1071, 2175, 1113, 13316, 11, 13313, 12, 572, 5858, 5297, 13319, 2]
+// Dependencies: [32, 5093, 5174, 5905, 5115, 5186, 5147, 1389, 9111, 1071, 2175, 1113, 13331, 11, 13328, 12, 572, 5858, 5299, 13334, 2]
 // Exports: clearTokenCache, filterHasAnswer, getAutocompleteMode, getChannelActiveAgoTimestamp, getChannelDisplayName, getChannelIdFromSearchContext, getChannelPlaceholderName, getFlattenedAutocompleteResults, getGuildIdFromSearchContext, getIndexingErrorText, getNonTokenQuery, getQueryContentString, getQueryFromTokens, getSearchAnalyticsIds, getSearchContextId, getSearchHistoryStateId, getSearchOptionAnswer, getSearchQueryFromTokens, getSearchTabFetchId, getSelectionScope, getTabTitle, queryHasFilter, quoteChannelName, refreshSearchTokens, removeInvalidPrivateChannelSearchTokens, searchModeToSearchQueryParams, searchQueryParamsToSearchMode, setIncludeNSFW, showDatePicker, tokenizeQuery
 
-// Module 13315 (SearchUtils)
+// Module 13330 (SearchUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl11 from "intl" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import SearchConstants from "SearchConstants" /* 9106 */;
-import QueryTokenizerDefault from "QueryTokenizer" /* 13313 */;
-import SearchTokens from "SearchTokens" /* 13316 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13319 */;
+import SearchConstants from "SearchConstants" /* 9111 */;
+import QueryTokenizerDefault from "QueryTokenizer" /* 13328 */;
+import SearchTokens from "SearchTokens" /* 13331 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13334 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5905 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ let closure_16;
 let closure_17;
 let map1;
 let unpackModuleId;
-const f105459 = (arg0, arg1) => "\\" + arg1;
+const f105734 = (arg0, arg1) => "\\" + arg1;
 const SearchTabs = SearchConstants.SearchTabs;
 ({ SearchTypes: unpackModuleId, SearchTokenTypes } = Constants);
 ({ SearchPopoutModes: map1, IS_SEARCH_ANSWER_TOKEN: closure_14, IS_SEARCH_FILTER_TOKEN: closure_15, SearchModes: closure_16, ME, GuildFeatures: closure_17 } = Constants);
@@ -432,8 +432,8 @@ export function getQueryContentString(searchQueryFromTokens) {
     content = searchQueryFromTokens.content;
   }
 }
-export function getNonTokenQuery(tokenizeQueryResult) {
-  const mapped = tokenizeQueryResult.map((type) => {
+export function getNonTokenQuery(items) {
+  const mapped = items.map((type) => {
     let str = "";
     if (type.type === QueryTokenizerDefault.NON_TOKEN_TYPE) {
       str = type.getFullMatch();
@@ -504,7 +504,7 @@ export function getAutocompleteMode(cursorScope, tokens) {
     if (currentToken.type === QueryTokenizerDefault.NON_TOKEN_TYPE) {
       if (null != previousToken) {
         let obj7;
-        const tmp10Result = tmp10(13316);
+        const tmp10Result = tmp10(13331);
         if (tmp10Result.isSearchFilterTokenType(previousToken.type)) {
           obj7 = { type: map1.FILTER, filter: previousToken.type, token: currentToken };
           const obj6 = { type: map1.FILTER, filter: previousToken.type, token: currentToken };
@@ -513,7 +513,7 @@ export function getAutocompleteMode(cursorScope, tokens) {
       }
     }
     let tmp4;
-    if (currentToken.type === tmp3(13313).NON_TOKEN_TYPE) {
+    if (currentToken.type === tmp3(13328).NON_TOKEN_TYPE) {
       tmp4 = currentToken;
     }
     obj7 = { type: map1.FILTER_ALL, filter: null, token: tmp4 };
@@ -523,7 +523,7 @@ export function quoteChannelName(channelName) {
   let combined = channelName;
   if (null != channelName.match(/([\\" ])/g)) {
     const _HermesInternal = HermesInternal;
-    combined = "\"" + channelName.replaceAll(/([\\"])/g, f105459) + "\"";
+    combined = "\"" + channelName.replaceAll(/([\\"])/g, f105734) + "\"";
   }
   return combined;
 }
@@ -544,7 +544,7 @@ export function getFlattenedAutocompleteResults(arg0, arg1) {
             let combined = str;
             if (null != text.text.match(/([\\" ])/g)) {
               const _HermesInternal = HermesInternal;
-              combined = "\"" + str.replaceAll(/([\\"])/g, f105459) + "\"";
+              combined = "\"" + str.replaceAll(/([\\"])/g, f105734) + "\"";
             }
             tmp = combined;
           }
@@ -675,7 +675,7 @@ export function getChannelDisplayName(isDM) {
   let combined = str;
   if (null != str.match(/([\\" ])/g)) {
     const _HermesInternal = HermesInternal;
-    combined = "\"" + str.replaceAll(/([\\"])/g, f105459) + "\"";
+    combined = "\"" + str.replaceAll(/([\\"])/g, f105734) + "\"";
   }
   let combined1 = combined;
   if (flag) {

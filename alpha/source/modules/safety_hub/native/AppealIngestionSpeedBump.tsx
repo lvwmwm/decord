@@ -1,19 +1,19 @@
-// Module ID: 12565
-// Function ID: 12566
+// Module ID: 12580
+// Function ID: 12581
 // Name: AppealIngestionSpeedBump
-// Dependencies: [19, 17, 8066, 8040, 21, 5242, 504, 12559, 12566, 1113, 12564, 12567, 12572, 12573, 5762, 2]
+// Dependencies: [19, 17, 8071, 8045, 21, 5244, 504, 12574, 12581, 1113, 12579, 12582, 12587, 12588, 5762, 2]
 // Exports: default
 
-// Module 12565 (AppealIngestionSpeedBump)
+// Module 12580 (AppealIngestionSpeedBump)
 import react_native from "react-native" /* 17 */;
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12567 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12572 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12573 */;
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12582 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12587 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12588 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8066 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8040 */;
+import SafetyHubStore from "SafetyHubStore" /* 8071 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ export default function AppealIngestionSpeedBump(arg0) {
   const stringResult = intl.string(require("intl").t["C5q+pW"]);
   const intl2 = tmp2(1113).intl;
   const stringResult1 = intl2.string(require("intl").t.URt7VI);
-  const AppealIngestionModalScreen = tmp2(12564).AppealIngestionModalScreen;
+  const AppealIngestionModalScreen = tmp2(12579).AppealIngestionModalScreen;
   const items1 = [closure_7(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   let tmp9Result = flagged_content.length > 0;
   const obj4 = { style: tmp.container, children: items2 };

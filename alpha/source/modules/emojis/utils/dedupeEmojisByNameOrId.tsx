@@ -1,11 +1,11 @@
 // Module ID: 6123
 // Function ID: 6124
 // Name: dedupeEmojisByNameOrId
-// Dependencies: [5188, 2]
+// Dependencies: [5190, 2]
 // Exports: default
 
 // Module 6123 (dedupeEmojisByNameOrId)
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import size from "module_2" /* 2 */;
 
 let map;

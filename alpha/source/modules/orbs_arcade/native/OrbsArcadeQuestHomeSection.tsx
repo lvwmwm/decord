@@ -1,22 +1,22 @@
-// Module ID: 17153
-// Function ID: 17154
+// Module ID: 17184
+// Function ID: 17185
 // Name: OrbsArcadeQuestHomeSection
-// Dependencies: [19, 17154, 17158, 21, 5242, 575, 17159, 504, 5761, 7919, 5762, 1113, 17161, 17163, 9571, 2]
+// Dependencies: [19, 17185, 17189, 21, 5244, 575, 17190, 504, 5761, 7924, 5762, 1113, 17192, 17194, 9576, 2]
 // Exports: default
 
-// Module 17153 (OrbsArcadeQuestHomeSection)
+// Module 17184 (OrbsArcadeQuestHomeSection)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import GameControllerIcon from "GameControllerIcon" /* 7919 */;
-import useFetchOrbsArcadeGamesDefault from "useFetchOrbsArcadeGames" /* 17159 */;
-import OrbsArcadeGameTileDefault from "OrbsArcadeGameTile" /* 17161 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17163 */;
+import GameControllerIcon from "GameControllerIcon" /* 7924 */;
+import useFetchOrbsArcadeGamesDefault from "useFetchOrbsArcadeGames" /* 17190 */;
+import OrbsArcadeGameTileDefault from "OrbsArcadeGameTile" /* 17192 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17194 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17154 */;
-import OrbsArcadeNativeConstants from "OrbsArcadeNativeConstants" /* 17158 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17185 */;
+import OrbsArcadeNativeConstants from "OrbsArcadeNativeConstants" /* 17189 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let ORBS_ARCADE_GAME_TILE_MAX_WIDTH;
@@ -86,7 +86,7 @@ export default function OrbsArcadeQuestHomeSection(arg0) {
       });
     } else {
       const obj9 = { style: tmp.skeletonTile };
-      mapped = tmp9(tmp2(9571), obj9);
+      mapped = tmp9(tmp2(9576), obj9);
     }
     items4[1] = mapped;
     tmp8Result = tmp8(Stack, obj3);

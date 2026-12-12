@@ -1,10 +1,10 @@
-// Module ID: 13453
-// Function ID: 13454
+// Module ID: 13469
+// Function ID: 13470
 // Name: SpamMessageHamActionSheet
-// Dependencies: [32, 19, 17, 1389, 21, 5242, 575, 504, 13448, 5953, 1113, 5671, 7652, 7651, 7709, 8247, 5776, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 504, 13464, 5953, 1113, 5671, 7653, 7652, 7710, 8252, 5776, 2]
 // Exports: default
 
-// Module 13453 (SpamMessageHamActionSheet)
+// Module 13469 (SpamMessageHamActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,16 +12,16 @@ import intl4 from "intl" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
-import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7709 */;
-import _mod8247 from "module_8247" /* 8247 */;
-import useMessageRequestActions from "useMessageRequestActions" /* 13448 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
+import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7710 */;
+import _mod8252 from "module_8252" /* 8252 */;
+import useMessageRequestActions from "useMessageRequestActions" /* 13464 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -114,7 +114,7 @@ export default function SpamMessageRequestHamActionSheet(arg0) {
       return closure_4(arg0);
     }
   };
-  const FormSwitchRow = _mod8247.FormSwitchRow;
+  const FormSwitchRow = _mod8252.FormSwitchRow;
   intl2 = intl4.intl;
   items2 = [closure_7(FormSwitchRow, obj8), ];
   const obj9 = { style: tmp.buttonContainer, children: closure_7(Button, obj10) };

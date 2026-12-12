@@ -1,9 +1,9 @@
-// Module ID: 20248
-// Function ID: 20249
+// Module ID: 20295
+// Function ID: 20296
 // Name: HcaptchaModal
-// Dependencies: [109, 19, 17, 2196, 1389, 1071, 21, 5242, 504, 1506, 2123, 1634, 1113, 5996, 5756, 5761, 575, 5762, 1381, 20246, 6865, 10645, 2]
+// Dependencies: [109, 19, 17, 2196, 1389, 1071, 21, 5244, 504, 1506, 2123, 1634, 1113, 5996, 5756, 5761, 575, 5762, 1381, 20293, 6866, 10653, 2]
 
-// Module 20248 (HcaptchaModal)
+// Module 20295 (HcaptchaModal)
 import Constants from "Constants" /* 1071 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -12,7 +12,7 @@ import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -90,17 +90,17 @@ class HcaptchaModal {
     items3 = [tmp13Result, , ];
     const obj7 = { style: absoluteFillObject.absoluteFillObject, children: closure_11(tmp9Result, obj8) };
     obj8 = { languageCode: LocaleStore.locale, onMessage };
-    tmp9Result = onPress(20246);
+    tmp9Result = onPress(20293);
     const merged = Object.assign(tmp);
     items3[1] = closure_11(closure_7, obj7);
     const obj9 = { style: items4, pointerEvents: "box-none", children: closure_11(PressableOpacity, obj11) };
     items4 = [tmp2.closeButtonContainer, { paddingTop: rect.top + onPress(575).space.PX_8, paddingLeft: rect.left + onPress(575).space.PX_16 }];
     obj11 = { accessibilityRole: "button", accessibilityLabel: intl2.string(onMessage(1113).t.cpT0Cq), onPress, style: tmp2.closeButtonHitArea, children: closure_11(XLargeIcon, obj12) };
     ({ paddingTop: rect.top + onPress(575).space.PX_8, paddingLeft: rect.left + onPress(575).space.PX_16 });
-    PressableOpacity = tmp3(6865).PressableOpacity;
+    PressableOpacity = tmp3(6866).PressableOpacity;
     intl2 = tmp3(1113).intl;
     obj12 = { color: onPress(575).colors.INTERACTIVE_ICON_DEFAULT };
-    XLargeIcon = tmp3(10645).XLargeIcon;
+    XLargeIcon = tmp3(10653).XLargeIcon;
     items3[2] = closure_11(closure_7, obj9);
     return closure_12(closure_7, obj3);
   }

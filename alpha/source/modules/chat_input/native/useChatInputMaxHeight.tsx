@@ -1,20 +1,20 @@
-// Module ID: 13001
-// Function ID: 13002
+// Module ID: 13016
+// Function ID: 13017
 // Name: useChatInputMaxHeight
-// Dependencies: [32, 19, 1502, 12969, 2027, 6703, 5829, 1632, 1500, 13002, 13003, 13004, 5788, 6695, 1659, 2]
+// Dependencies: [32, 19, 1502, 12984, 2027, 6704, 5829, 1632, 1500, 13017, 13018, 13019, 5788, 6696, 1659, 2]
 // Exports: default, getChatInputHeightAnimationTiming, getChatInputHeightAnimationTimingWorklet, getChatInputMaxHeightWorklet, getChatInputMinHeight
 
-// Module 13001 (useChatInputMaxHeight)
+// Module 13016 (useChatInputMaxHeight)
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2027 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import useKeyboardType from "useKeyboardType" /* 5829 */;
-import timingPresets from "timingPresets" /* 6695 */;
-import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6703 */;
-import ChatInputConstants from "ChatInputConstants" /* 12969 */;
-import useKeyboardStateSharedValue from "useKeyboardStateSharedValue" /* 13002 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13003 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6704 */;
+import ChatInputConstants from "ChatInputConstants" /* 12984 */;
+import useKeyboardStateSharedValue from "useKeyboardStateSharedValue" /* 13017 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13018 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;

@@ -1,10 +1,10 @@
-// Module ID: 18743
-// Function ID: 18744
+// Module ID: 18783
+// Function ID: 18784
 // Name: NPSSurveyModal
-// Dependencies: [32, 19, 17, 8021, 1071, 7653, 21, 5242, 575, 6884, 1113, 2199, 17817, 7352, 5755, 7635, 5762, 5776, 18744, 7454, 5761, 504, 5809, 1258, 17883, 7368, 12145, 2]
+// Dependencies: [32, 19, 17, 8026, 1071, 7654, 21, 5244, 575, 6885, 1113, 2199, 17855, 7353, 5755, 7636, 5762, 5776, 18784, 7455, 5761, 504, 5809, 1258, 17921, 7369, 12161, 2]
 // Exports: default
 
-// Module 18743 (NPSSurveyModal)
+// Module 18783 (NPSSurveyModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1113 */;
@@ -12,15 +12,15 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2199 from "module_2199" /* 2199 */;
 import react_native from "react-native" /* 5755 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6884 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
-import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 17817 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6885 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
+import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 17855 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import SurveyStore from "SurveyStore" /* 8021 */;
+import SurveyStore from "SurveyStore" /* 8026 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_12;
@@ -73,7 +73,7 @@ function SurveyScreen(step) {
   ({ score, reason } = step);
   ({ onNext, onFinish: dependencyMap } = step);
   ({ onScoreChange, onReasonChange, onClose } = step);
-  const tmp3 = closure_14(reason(7352)().insets.bottom);
+  const tmp3 = closure_14(reason(7353)().insets.bottom);
   const ref = react.useRef(null);
   const items = [step];
   const effect = react.useEffect(() => {
@@ -100,7 +100,7 @@ function SurveyScreen(step) {
   if ("thanks" === step) {
     obj5.style = tmp3.successIcon;
     const obj6 = { size: "md", color: reason(575).colors.ICON_FEEDBACK_POSITIVE };
-    const CheckmarkSmallIcon = step(7635).CheckmarkSmallIcon;
+    const CheckmarkSmallIcon = step(7636).CheckmarkSmallIcon;
     obj5.children = closure_11(CheckmarkSmallIcon, obj6);
     const items2 = [closure_11(closure_7, obj5), , , ];
     const obj7 = { ref, variant: "heading-lg/semibold", children: intl6.string(step(1113).t.kZbFIO) };
@@ -149,13 +149,13 @@ function SurveyScreen(step) {
               return intl.formatToPlainString(reason(dependencyMap[11]).BcGrrr, obj);
             }
       };
-      const tmpResult = reason(18744);
+      const tmpResult = reason(18784);
       intl4 = tmp12(1113).intl;
       intl5 = tmp12(1113).intl;
       tmp8Result = tmp8(tmpResult, obj14);
     } else {
       const obj15 = { label: intl2.string(reason(2199).nUuUpI), description: intl3.string(reason(2199).oQE6BC), value: reason, onChange: onReasonChange, maxLength: 500, autoFocus: true };
-      const TextArea = tmp12(7454).TextArea;
+      const TextArea = tmp12(7455).TextArea;
       intl2 = tmp12(1113).intl;
       intl3 = tmp12(1113).intl;
       tmp8Result = tmp8(TextArea, obj15);

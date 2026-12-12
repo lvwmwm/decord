@@ -1,9 +1,9 @@
-// Module ID: 18403
-// Function ID: 18404
+// Module ID: 18443
+// Function ID: 18444
 // Name: SortableChannels
 // Dependencies: [19, 17, 21, 12, 1500, 2]
 
-// Module 18403 (SortableChannels)
+// Module 18443 (SortableChannels)
 import react2 from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -162,7 +162,7 @@ class SortRow extends Component2 {
     let renderItem;
     let rowData;
     const props = this.props;
-    const obj = { style: items, children: renderItem(rowData.data, true) };
+    const obj = { accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", pointerEvents: "none", style: items, children: renderItem(rowData.data, true) };
     items = [this.state.style, props.sortRowStyle, ];
     const pan = props.list.state.pan;
     ({ rowData, renderItem } = props);
@@ -211,6 +211,11 @@ class SortableChannels extends Component3 {
     };
     obj.handleContentSizeChange = function handleContentSizeChange(arg0, scrollContainerHeight) {
       obj.scrollContainerHeight = scrollContainerHeight;
+      const props = obj.props;
+      const onContentSizeChange = props.onContentSizeChange;
+      if (onContentSizeChange != null) {
+        onContentSizeChange(arg0, scrollContainerHeight);
+      }
     };
     obj.setListRef = function setListRef(_list) {
       obj._list = _list;
@@ -343,11 +348,12 @@ class SortableChannels extends Component3 {
       let hoveringIndex;
       let panResponder;
       let renderActiveDividerResult;
-      let renderSectionHeader;
+      let closure_0 = data;
       let tmp = arg1;
-      const state = list.state;
+      const list = closure_0;
+      const state = closure_0.state;
       ({ active, hoveringIndex } = state);
-      const order = list.props.order;
+      const order = closure_0.props.order;
       ({ activeIndex, panResponder } = state);
       const index = order.indexOf(data.section.category.id);
       let tmp4 = !tmp;
@@ -368,9 +374,23 @@ class SortableChannels extends Component3 {
       }
       const obj2 = { data, index, isRow: false };
       const itemLayoutProps = list.getItemLayoutProps(obj2.index);
-      const obj3 = { renderItem: renderSectionHeader.bind(null, data), activeDivider: renderActiveDividerResult, key: data.section.key, active: tmp, list, sortingEnabled: list.props.sortingEnabled, hovering: str === data.section.key, panResponder, rowData: obj2, onRowActive: list.handleRowActive, isAfter: hoveringIndex > activeIndex };
+      const obj3 = {
+        renderItem(arg0, arg1) {
+          const props = obj.props;
+          return props.renderSectionHeader(data, arg1);
+        },
+        activeDivider: renderActiveDividerResult,
+        key: data.section.key,
+        active: tmp,
+        list,
+        sortingEnabled: list.props.sortingEnabled,
+        hovering: str === data.section.key,
+        panResponder,
+        rowData: obj2,
+        onRowActive: list.handleRowActive,
+        isAfter: hoveringIndex > activeIndex
+      };
       const merged = Object.assign(list.props);
-      renderSectionHeader = list.props.renderSectionHeader;
       renderActiveDividerResult = null;
       const tmp8 = createElement;
       if (str === data.section.key) {
@@ -421,8 +441,8 @@ class SortableChannels extends Component3 {
       }
       return tmp7(tmp2, obj3);
     };
-    obj.getItemLayout = function getItemLayout(arg0, index) {
-      return obj.getItemLayoutProps(index);
+    obj.getItemLayout = function getItemLayout(arg0, findIndexResult) {
+      return obj.getItemLayoutProps(findIndexResult);
     };
     obj.getSectionHeight = function getSectionHeight(data) {
       const props = obj.props;
@@ -440,7 +460,7 @@ class SortableChannels extends Component3 {
     obj.getRowHeight = function getRowHeight() {
       return Math.max(closure_10 + 20 * obj.props.fontScale, 48);
     };
-    obj.getItemLayoutProps = function getItemLayoutProps(index) {
+    obj.getItemLayoutProps = function getItemLayoutProps(findIndexResult) {
       let num = 0;
       let num2 = 0;
       const tmp3 = closure_11(obj.props.sections);
@@ -455,7 +475,7 @@ class SortableChannels extends Component3 {
           sectionHeight = obj.getRowHeight();
         }
         let tmp = sectionHeight;
-        if (num2 === index) {
+        if (num2 === findIndexResult) {
           iter.return();
           break;
         } else {
@@ -463,7 +483,7 @@ class SortableChannels extends Component3 {
           num2 = num2 + 1;
           continue;
         }
-        obj = { length: tmp, offset: num, index };
+        obj = { length: tmp, offset: num, index: findIndexResult };
         if (null == tmp2) {
           return obj;
         } else {
@@ -492,6 +512,24 @@ class SortableChannels extends Component3 {
         const items1 = [];
         HermesBuiltin.arraySpread(items1, items, 0);
         HermesBuiltin.apply(scrollTo, items1, scrollResponder);
+      }
+    };
+    obj.scrollToChannel = function scrollToChannel(pendingFocusId) {
+      let closure_0 = pendingFocusId;
+      const obj2 = closure_11(obj.props.sections);
+      const findIndexResult = obj2.findIndex((type) => {
+        let tmp2;
+        if ("section" === type.type) {
+          tmp2 = type.data.id === closure_0;
+        } else {
+          tmp2 = type.data.channel.id === closure_0;
+        }
+        return tmp2;
+      });
+      if (-1 !== findIndexResult) {
+        const scrollTo = obj.scrollTo;
+        const obj3 = { y: obj.getItemLayoutProps(findIndexResult).offset, animated: false };
+        scrollTo(obj3);
       }
     };
     obj.getScrollResponder = function getScrollResponder() {

@@ -1,10 +1,10 @@
-// Module ID: 20743
-// Function ID: 20744
+// Module ID: 20788
+// Function ID: 20789
 // Name: ApplicationIdentityLinkedRolesExperiment
 // Dependencies: [5658, 2]
 // Exports: useApplicationIdentityLinkedRolesEnabled
 
-// Module 20743 (ApplicationIdentityLinkedRolesExperiment)
+// Module 20788 (ApplicationIdentityLinkedRolesExperiment)
 import createExperiment from "module_5658" /* 5658 */;
 import size from "module_2" /* 2 */;
 

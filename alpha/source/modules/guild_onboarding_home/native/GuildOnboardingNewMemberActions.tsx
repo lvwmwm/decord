@@ -1,27 +1,27 @@
-// Module ID: 19004
-// Function ID: 19005
+// Module ID: 19044
+// Function ID: 19045
 // Name: GuildOnboardingNewMemberActions
-// Dependencies: [19, 17, 6118, 5091, 5154, 5113, 5174, 7764, 8293, 1071, 1392, 5160, 21, 5242, 575, 5303, 504, 5858, 1416, 13253, 5958, 5188, 5762, 1188, 12325, 6865, 1113, 13257, 19005, 1407, 19006, 2]
+// Dependencies: [19, 17, 6118, 5093, 5156, 5115, 5176, 7765, 8298, 1071, 1392, 5162, 21, 5244, 575, 5305, 504, 5858, 1416, 13268, 1113, 5958, 5190, 5762, 1188, 12340, 6866, 13272, 19045, 1407, 19046, 2]
 // Exports: default
 
-// Module 19004 (GuildOnboardingNewMemberActions)
+// Module 19044 (GuildOnboardingNewMemberActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5160 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13253 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13268 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7764 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8293 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8298 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_15;
@@ -35,16 +35,14 @@ function MemberActionRow(channelId) {
   let accessibilityState;
   let completed;
   let emoji;
-  let intl;
-  let intl2;
+  let intl5;
   let items4;
   let items5;
   let obj10;
-  let obj12;
-  let obj17;
-  let obj3;
-  let obj6;
-  let obj7;
+  let obj14;
+  let obj20;
+  let obj4;
+  let obj9;
   let title;
   let tmp6Result4;
   channelId = channelId.channelId;
@@ -81,65 +79,77 @@ function MemberActionRow(channelId) {
   const obj5 = id(stateFromStores[18]);
   const newMemberActionIconURL = obj5.getNewMemberActionIconURL({ channelId, icon });
   [][0] = stateFromStores;
-  let tmp23Result = null;
   if (null != stateFromStores) {
-    tmp23Result = null;
     if (stateFromStores1) {
-      let tmp16;
-      let tmp17;
+      let tmp18;
+      let combined1;
+      let tmp20;
+      const intl = tmp2(tmp3[20]).intl;
+      const obj2 = { channelName: tmp7 };
+      const formatToPlainStringResult = intl.formatToPlainString(channelId(stateFromStores[20]).t.MkzlDL, obj2);
+      const _HermesInternal = HermesInternal;
+      const combined = "" + title + ", " + formatToPlainStringResult;
       if (null != newMemberActionIconURL) {
-        const obj2 = { style: tmp.icon, source: obj3, resizeMode: "contain" };
-        obj3 = { uri: newMemberActionIconURL };
-        tmp16 = closure_15(tmp6(tmp3[20]), obj2);
-        tmp17 = closure_15;
+        const obj3 = { style: tmp.icon, source: obj4, resizeMode: "contain" };
+        obj4 = { uri: newMemberActionIconURL };
+        tmp18 = closure_15(tmp6(tmp3[21]), obj3);
+        const intl4 = tmp2(tmp3[20]).intl;
+        const _HermesInternal2 = HermesInternal;
+        const obj6 = { name: title };
+        combined1 = "" + intl4.formatToPlainString(tmp2(tmp3[20]).t.j0PnmZ, obj6) + ", " + combined;
+        tmp20 = closure_15;
       } else if (null != stateFromStores2) {
-        const obj4 = { style: tmp.emoji, source: obj6, resizeMode: "contain" };
-        obj6 = { uri: tmp6Result4.getEmojiURL(obj7) };
-        obj7 = { id: null, animated: null, size: EMOJI_URL_BASE_SIZE };
-        ({ id: obj13.id, animated: obj13.animated } = stateFromStores2);
-        const tmp6Result = id(stateFromStores[20]);
+        const intl3 = tmp2(tmp3[20]).intl;
+        const obj7 = { emojiName: stateFromStores2.name, title, description: formatToPlainStringResult };
+        combined1 = intl3.formatToPlainString(tmp2(tmp3[20]).t.nSzqkg, obj7);
+        const obj8 = { style: tmp.emoji, source: obj9, resizeMode: "contain" };
+        obj9 = { uri: tmp6Result4.getEmojiURL(obj10) };
+        obj10 = { id: null, animated: null, size: EMOJI_URL_BASE_SIZE };
+        ({ id: obj16.id, animated: obj16.animated } = stateFromStores2);
+        const tmp6Result = id(stateFromStores[21]);
         tmp6Result4 = id(stateFromStores[18]);
-        tmp16 = closure_15(tmp6Result, obj4);
-        tmp17 = closure_15;
+        tmp18 = closure_15(tmp6Result, obj8);
+        tmp20 = closure_15;
       } else {
         if (null != name) {
-          const getByName = id(tmp3[21]).getByName;
-          id(stateFromStores[21]);
-          const tmp6Result6 = id(stateFromStores[21]);
+          const getByName = id(tmp3[22]).getByName;
+          id(stateFromStores[22]);
+          const tmp6Result6 = id(stateFromStores[22]);
           if (null != getByName(tmp6Result6.convertSurrogateToName(name, false))) {
-            const obj8 = { style: tmp.textEmoji, variant: "heading-xxl/medium", children: name };
-            tmp16 = closure_15(tmp2(tmp3[22]).Text, obj8);
-            tmp17 = closure_15;
+            const intl2 = tmp2(tmp3[20]).intl;
+            const obj11 = { emojiName: name, title, description: formatToPlainStringResult };
+            combined1 = intl2.formatToPlainString(tmp2(tmp3[20]).t.nSzqkg, obj11);
+            const obj12 = { style: tmp.textEmoji, variant: "heading-xxl/medium", children: name };
+            tmp18 = closure_15(tmp2(tmp3[23]).Text, obj12);
+            tmp20 = closure_15;
           }
         }
-        const obj9 = { style: tmp.emojiPlaceholder, children: closure_15(Icon, obj10) };
-        obj10 = { size: channelId(stateFromStores[23]).Icon.Sizes.REFRESH_SMALL_16, source: id(stateFromStores[24]) };
-        Icon = tmp2(tmp3[23]).Icon;
-        tmp16 = closure_15(View, obj9);
-        tmp17 = closure_15;
+        const obj13 = { style: tmp.emojiPlaceholder, children: closure_15(Icon, obj14) };
+        obj14 = { size: channelId(stateFromStores[24]).Icon.Sizes.REFRESH_SMALL_16, source: id(stateFromStores[25]) };
+        Icon = tmp2(tmp3[24]).Icon;
+        tmp18 = closure_15(View, obj13);
+        combined1 = combined;
+        tmp20 = closure_15;
       }
-      const obj11 = { accessible: true, accessibilityRole, accessibilityState, accessibilityLabel: "" + title + ", " + intl.formatToPlainString(channelId(stateFromStores[26]).t.MkzlDL, obj12), onPress: tmp11, style: tmp.actionContainer, children: items4 };
-      const PressableOpacity = tmp2(tmp3[25]).PressableOpacity;
-      intl = tmp2(tmp3[26]).intl;
-      const _HermesInternal = HermesInternal;
-      items4 = [tmp16, , ];
-      obj12 = { channelName: tmp7 };
-      const obj14 = { style: tmp.channelNameContainer, children: items5 };
-      const obj15 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: title };
-      items5 = [tmp17(tmp2(tmp3[22]).Text, obj15), ];
-      const obj16 = { variant: "body-xs/normal", color: "text-muted", children: intl2.format(channelId(stateFromStores[26]).t.MkzlDL, obj17) };
-      const Text = tmp2(tmp3[22]).Text;
-      intl2 = tmp2(tmp3[26]).intl;
-      obj17 = { channelName: tmp7 };
-      items5[1] = tmp17(Text, obj16);
-      items4[1] = closure_16(View, obj14);
-      const obj18 = { disableColor: true, size: channelId(stateFromStores[23]).Icon.Sizes.MEDIUM, source: id(completed ? stateFromStores[27] : stateFromStores[28]) };
-      const Icon2 = tmp2(tmp3[23]).Icon;
-      items4[2] = tmp17(Icon2, obj18);
-      tmp23Result = closure_16(PressableOpacity, obj11);
+      const obj15 = { accessible: true, accessibilityRole, accessibilityState, accessibilityLabel: combined1, onPress: tmp11, style: tmp.actionContainer, children: items4 };
+      items4 = [tmp18, , ];
+      const obj17 = { style: tmp.channelNameContainer, children: items5 };
+      const PressableOpacity = tmp2(tmp3[26]).PressableOpacity;
+      const obj18 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: title };
+      items5 = [tmp20(tmp2(tmp3[23]).Text, obj18), ];
+      const obj19 = { variant: "body-xs/normal", color: "text-muted", children: intl5.format(channelId(stateFromStores[20]).t.MkzlDL, obj20) };
+      const Text = tmp2(tmp3[23]).Text;
+      intl5 = tmp2(tmp3[20]).intl;
+      obj20 = { channelName: tmp7 };
+      items5[1] = tmp20(Text, obj19);
+      items4[1] = closure_16(View, obj17);
+      const obj21 = { disableColor: true, size: channelId(stateFromStores[24]).Icon.Sizes.MEDIUM, source: id(completed ? stateFromStores[27] : stateFromStores[28]) };
+      const Icon2 = tmp2(tmp3[24]).Icon;
+      items4[2] = tmp20(Icon2, obj21);
+      return closure_16(PressableOpacity, obj15);
     }
   }
-  return tmp23Result;
+  return null;
 }
 const View = react_native.View;
 const Permissions = Constants.Permissions;
@@ -157,9 +167,9 @@ size = size_mod;
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/native/GuildOnboardingNewMemberActions.tsx");
 
 export default function GuildOnboardingNewMemberActions(guildId) {
+  let Heading;
   let Icon;
   let Text;
-  let Text2;
   let intl;
   let intl2;
   let intl3;
@@ -225,10 +235,10 @@ export default function GuildOnboardingNewMemberActions(guildId) {
       tmp15Result2 = null;
       if (0 !== stateFromStores.length) {
         const obj5 = { style: tmp.actionsContainer, children: items6 };
-        const obj6 = { style: tmp.actionsHeader, children: closure_15(Text2, obj7) };
-        obj7 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl3.string(tmp2(tmp3[26]).t.LhlgY9) };
-        Text2 = tmp2(tmp3[22]).Text;
-        intl3 = tmp2(tmp3[26]).intl;
+        const obj6 = { style: tmp.actionsHeader, children: closure_15(Heading, obj7) };
+        obj7 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl3.string(tmp2(tmp3[20]).t.LhlgY9) };
+        Heading = tmp2(tmp3[23]).Heading;
+        intl3 = tmp2(tmp3[20]).intl;
         items6 = [
           closure_15(View, obj6),
           stateFromStores.map((channelId) => {
@@ -253,17 +263,17 @@ export default function GuildOnboardingNewMemberActions(guildId) {
         }
         let tmp15Result = null != rulesChannelId;
         if (tmp15Result) {
-          const obj8 = { accessible: true, accessibilityRole: "button", accessibilityLabel: intl.string(tmp2(tmp3[26]).t["K/i3iQ"]), onPress: tmp10, style: tmp.actionContainer, children: items7 };
-          const PressableOpacity = tmp2(tmp3[25]).PressableOpacity;
-          intl = tmp2(tmp3[26]).intl;
+          const obj8 = { accessible: true, accessibilityRole: "button", accessibilityLabel: intl.string(tmp2(tmp3[20]).t["K/i3iQ"]), onPress: tmp10, style: tmp.actionContainer, children: items7 };
+          const PressableOpacity = tmp2(tmp3[26]).PressableOpacity;
+          intl = tmp2(tmp3[20]).intl;
           const obj9 = { style: tmp.emojiPlaceholder, children: closure_15(Icon, obj10) };
-          obj10 = { size: tmp2(tmp3[23]).Icon.Sizes.REFRESH_SMALL_16, source: stateFromStores1(tmp3[30]) };
-          Icon = tmp2(tmp3[23]).Icon;
+          obj10 = { size: tmp2(tmp3[24]).Icon.Sizes.REFRESH_SMALL_16, source: stateFromStores1(tmp3[30]) };
+          Icon = tmp2(tmp3[24]).Icon;
           items7 = [closure_15(View, obj9), ];
           const obj11 = { style: tmp.channelNameContainer, children: closure_15(Text, obj12) };
-          obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(tmp2(tmp3[26]).t["K/i3iQ"]) };
-          Text = tmp2(tmp3[22]).Text;
-          intl2 = tmp2(tmp3[26]).intl;
+          obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(tmp2(tmp3[20]).t["K/i3iQ"]) };
+          Text = tmp2(tmp3[23]).Text;
+          intl2 = tmp2(tmp3[20]).intl;
           items7[1] = closure_15(View, obj11);
           tmp15Result = tmp15(PressableOpacity, obj8);
         }

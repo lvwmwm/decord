@@ -1,31 +1,31 @@
-// Module ID: 18370
-// Function ID: 18371
+// Module ID: 18408
+// Function ID: 18409
 // Name: ThreadChannel
-// Dependencies: [19, 17, 5176, 5091, 5174, 5434, 5145, 1389, 5447, 5452, 5799, 1071, 6101, 1112, 21, 5242, 575, 8103, 5783, 504, 13262, 5802, 11039, 18371, 18373, 9257, 18376, 1188, 18378, 18385, 5849, 2]
+// Dependencies: [19, 17, 5178, 5093, 5176, 5432, 5147, 1389, 5445, 5450, 5799, 1071, 6101, 1112, 21, 5244, 575, 8108, 5783, 504, 13277, 5802, 11052, 18409, 18411, 9262, 18414, 1188, 18416, 18423, 5849, 2]
 // Exports: default
 
-// Module 18370 (ThreadChannel)
+// Module 18408 (ThreadChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import inlineStyles from "inlineStyles" /* 8103 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11039 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18371 */;
+import inlineStyles from "inlineStyles" /* 8108 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11052 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18409 */;
 import react_mod from "react" /* 19 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;

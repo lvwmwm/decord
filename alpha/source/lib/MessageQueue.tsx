@@ -1,13 +1,13 @@
 // Module ID: 6565
 // Function ID: 6566
 // Name: MessageQueue
-// Dependencies: [109, 5765, 502, 5588, 1071, 5247, 1088, 6566, 3, 5621, 6567, 6070, 1287, 6177, 38, 6568, 6571, 6605, 6576, 2]
+// Dependencies: [109, 5765, 502, 5588, 1071, 5249, 1088, 6566, 3, 5621, 6567, 6070, 1287, 6177, 38, 6568, 6571, 6606, 6577, 2]
 // Exports: getFailedMessageId, isMessageDataCommand, isMessageDataEdit, isMessageDataSend
 
 // Module 6565 (MessageQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageConstants from "MessageConstants" /* 5247 */;
+import MessageConstants from "MessageConstants" /* 5249 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import NetStats from "NetStats" /* 6070 */;
 import getOverlayMessageAnaylticsLocationDefault from "getOverlayMessageAnaylticsLocation" /* 6567 */;

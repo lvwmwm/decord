@@ -1,24 +1,24 @@
-// Module ID: 8272
-// Function ID: 8273
+// Module ID: 8277
+// Function ID: 8278
 // Name: ChannelSettingsStore
-// Dependencies: [5095, 7985, 1408, 5091, 1071, 1112, 5186, 5188, 5100, 5101, 1287, 572, 12, 5105, 2175, 504, 2]
+// Dependencies: [5097, 7990, 1408, 5093, 1071, 1112, 5188, 5190, 5102, 5103, 1287, 572, 12, 5107, 2175, 504, 2]
 
-// Module 8272 (ChannelSettingsStore)
+// Module 8277 (ChannelSettingsStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5100 */;
-import ForumLayout from "ForumLayout" /* 5101 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
-import ReactionUtils from "ReactionUtils" /* 5186 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
-import InviteRecord from "InviteRecord" /* 7985 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
+import ForumLayout from "ForumLayout" /* 5103 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
+import ReactionUtils from "ReactionUtils" /* 5188 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+import InviteRecord from "InviteRecord" /* 7990 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,13 +29,13 @@ let FormStates;
 let closure_14;
 let closure_15;
 let map1;
-const f94960 = (body) => {
+const f95224 = (body) => {
   c21 = false;
   const obj = DispatcherDefault;
   const obj2 = { type: "CHANNEL_SETTINGS_LOADED_INVITES", invites: body.body };
   obj.dispatch(obj2);
 };
-const f94961 = () => {
+const f95225 = () => {
   c21 = false;
   return false;
 };
@@ -303,7 +303,7 @@ invites = {
         let obj2 = { url: closure_15.INSTANT_INVITES(channel.id), oldFormErrors: true, rejectWithError: true };
         const get = HTTP.get;
         const value = get(obj2);
-        value.then(f94960, f94961);
+        value.then(f95224, f95225);
       }
       return true;
     }
@@ -470,7 +470,7 @@ invites = {
       const get = HTTP.get;
       const obj = { url: closure_15.INSTANT_INVITES(channel.id), oldFormErrors: true, rejectWithError: true };
       const value = get(obj);
-      value.then(f94960, f94961);
+      value.then(f95224, f95225);
     }
   },
   CHANNEL_SETTINGS_LOADED_INVITES: function handleLoadedInvites(invites) {

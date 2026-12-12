@@ -1,19 +1,19 @@
-// Module ID: 13377
-// Function ID: 13378
+// Module ID: 13393
+// Function ID: 13394
 // Name: TimestampSearchHeader
-// Dependencies: [19, 17, 21, 5800, 5242, 575, 5980, 5762, 1113, 8247, 2]
+// Dependencies: [19, 17, 21, 5800, 5244, 575, 5980, 5762, 1113, 8252, 2]
 // Exports: useTimestampSearchHeaderHeight
 
-// Module 13377 (TimestampSearchHeader)
+// Module 13393 (TimestampSearchHeader)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
 import ClockIcon from "ClockIcon" /* 5980 */;
-import _mod8247 from "module_8247" /* 8247 */;
+import _mod8252 from "module_8252" /* 8252 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -61,7 +61,7 @@ const memoResult = react.memo(function TimestampSearchHeader(error) {
   items1[1] = React3(Text, obj5);
   items2 = [hasOwnProperty(_false, obj6), ];
   const obj7 = { style: tmp.divider };
-  items2[1] = React3(_mod8247.FormDivider, obj7);
+  items2[1] = React3(_mod8252.FormDivider, obj7);
   return hasOwnProperty(_false, obj);
 });
 const result = size.fileFinishedImporting("modules/timestamp_autocomplete/native/TimestampSearchHeader.tsx");

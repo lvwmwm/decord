@@ -1,14 +1,14 @@
-// Module ID: 15820
-// Function ID: 15821
+// Module ID: 15847
+// Function ID: 15848
 // Name: useUserProfileActivity
-// Dependencies: [19, 8807, 2137, 5623, 5453, 504, 10625, 15821, 8700, 8809, 8808, 2]
+// Dependencies: [19, 8812, 2137, 5623, 5451, 504, 10633, 15848, 8705, 8814, 8813, 2]
 // Exports: default
 
-// Module 15820 (useUserProfileActivity)
+// Module 15847 (useUserProfileActivity)
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 5453 */;
-import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 15821 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8807 */;
+import Constants from "Constants" /* 5451 */;
+import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 15848 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8812 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
 import size from "module_2" /* 2 */;
@@ -55,7 +55,7 @@ export default function useUserProfileActivity(arg0) {
     if (stateFromStores2 != null) {
       const entries = stateFromStores2.entries;
       found = entries.filter((extra) => {
-        const f143063 = (item) => {
+        const f143441 = (item) => {
           let result = null != item;
           if (result) {
             const obj = userProfileLiveActivities(closure_2_2[10]);
@@ -71,8 +71,8 @@ export default function useUserProfileActivity(arg0) {
           let result;
           const tmpResult = closure_2_0(stateFromStores2[9]);
           if (tmpResult.isListenedSessionEntry(extra)) {
-            result = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f143063);
-            const tmp7 = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f143063);
+            result = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f143441);
+            const tmp7 = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f143441);
           } else {
             const tmpResult3 = closure_2_0(stateFromStores2[9]);
             if (tmpResult3.isWatchedMediaEntry(extra)) {

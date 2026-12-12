@@ -1,8 +1,8 @@
-// Module ID: 12809
-// Function ID: 12810
+// Module ID: 12824
+// Function ID: 12825
 // Dependencies: [2]
 
-// Module 12809
+// Module 12824
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_14_magical_citrine.webp.js");

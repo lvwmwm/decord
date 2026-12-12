@@ -1,10 +1,10 @@
-// Module ID: 14743
-// Function ID: 14744
+// Module ID: 14762
+// Function ID: 14763
 // Name: ForwardPreview
-// Dependencies: [19, 17, 21, 5242, 575, 6050, 8692, 8410, 10053, 14744, 6195, 12, 14745, 1113, 13541, 9450, 6811, 10057, 5958, 1499, 8837, 5762, 14746, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 6050, 8697, 8415, 10060, 14763, 6195, 12, 14764, 1113, 13557, 9455, 6812, 10064, 5958, 1499, 8842, 5762, 14765, 2]
 // Exports: ForwardPreview
 
-// Module 14743 (ForwardPreview)
+// Module 14762 (ForwardPreview)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,16 +14,16 @@ import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6195 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8692 */;
-import ClipView from "ClipView" /* 8837 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9450 */;
-import ChatItemDefault from "ChatItem" /* 10053 */;
-import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14744 */;
-import MosaicMediaType from "MosaicMediaType" /* 14745 */;
-import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14746 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8697 */;
+import ClipView from "ClipView" /* 8842 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9455 */;
+import ChatItemDefault from "ChatItem" /* 10060 */;
+import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14763 */;
+import MosaicMediaType from "MosaicMediaType" /* 14764 */;
+import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14765 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;
@@ -51,7 +51,7 @@ function MessagePreview(contentMessage) {
   } else {
     TEXT_SUBTLE = tmp(575).colors.TEXT_SUBTLE;
   }
-  let obj = attachmentCount(5242);
+  let obj = attachmentCount(5244);
   const tmp4 = obj.createNativeStyleProperties({ seeMoreLabelColor: TEXT_SUBTLE })(tmp3);
   importDefault = tmp4;
   const items = [tmp4.seeMoreLabelColor, attachmentCount];
@@ -149,7 +149,7 @@ export function ForwardPreview(message) {
         const intl4 = tmp2(1113).intl;
         const obj3 = { image_count: num, video_count: num2 };
         formatToPlainStringResult = intl4.formatToPlainString(tmp2(1113).t.Lr0Top, obj3);
-        AttachmentIcon = tmp2(13541).ImagesIcon;
+        AttachmentIcon = tmp2(13557).ImagesIcon;
       }
       if (num2 > 0) {
         if (attachments.length === num2) {
@@ -205,16 +205,16 @@ export function ForwardPreview(message) {
       const intl3 = tmp2(1113).intl;
       const obj12 = { count: num2 };
       formatToPlainStringResult = intl3.formatToPlainString(tmp2(1113).t.SJ6pPX, obj12);
-      AttachmentIcon = tmp2(9450).CirclePlayIcon;
+      AttachmentIcon = tmp2(9455).CirclePlayIcon;
     } else if (num > 0) {
       let ImagesIcon;
       const intl2 = tmp2(1113).intl;
       const obj13 = { count: num };
       const formatToPlainStringResult1 = intl2.formatToPlainString(intl5.t.h4pFfU, obj13);
       if (1 === num) {
-        ImagesIcon = tmp2(6811).ImageIcon;
+        ImagesIcon = tmp2(6812).ImageIcon;
       } else {
-        ImagesIcon = tmp2(13541).ImagesIcon;
+        ImagesIcon = tmp2(13557).ImagesIcon;
       }
       AttachmentIcon = ImagesIcon;
       formatToPlainStringResult = formatToPlainStringResult1;
@@ -222,7 +222,7 @@ export function ForwardPreview(message) {
       const intl = tmp2(1113).intl;
       const obj14 = { count: attachments.length };
       formatToPlainStringResult = intl.formatToPlainString(tmp2(1113).t["89ihS8"], obj14);
-      AttachmentIcon = tmp2(10057).AttachmentIcon;
+      AttachmentIcon = tmp2(10064).AttachmentIcon;
     }
   } else {
     tmp6 = null;

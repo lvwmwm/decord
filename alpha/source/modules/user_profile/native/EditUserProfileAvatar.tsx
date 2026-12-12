@@ -1,24 +1,24 @@
-// Module ID: 16552
-// Function ID: 16553
+// Module ID: 16581
+// Function ID: 16582
 // Name: EditUserProfileAvatar
-// Dependencies: [19, 17, 5243, 5154, 21, 5242, 7666, 7693, 2180, 8710, 8720, 504, 16553, 5671, 16554, 2125, 16546, 16546, 8708, 8717, 5066, 8896, 16555, 16548, 1113, 6865, 16556, 1188, 2]
+// Dependencies: [19, 17, 5245, 5156, 21, 5244, 7667, 7694, 2180, 8715, 8725, 504, 16582, 5671, 16583, 2125, 16575, 16575, 8713, 8722, 5068, 8901, 16584, 16577, 1113, 6866, 16585, 1188, 2]
 // Exports: default
 
-// Module 16552 (EditUserProfileAvatar)
+// Module 16581 (EditUserProfileAvatar)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let tmp3;
-const ProfileCustomizationUtils = tmp3(8717);
+const ProfileCustomizationUtils = tmp3(8722);
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let closure_9 = createStyles.createStyles({ editIcon: { position: "absolute", right: -3 }, editButton: { position: "absolute", top: -8, right: -8 } });
@@ -155,7 +155,7 @@ export default function EditUserProfileAvatar(user) {
       guildId: tmp8,
       analyticsLocations
     };
-    const tmp4 = asyncRequire(16554, dependencyMap.paths);
+    const tmp4 = asyncRequire(16583, dependencyMap.paths);
     if (!flag) {
       editAvatarDecoration = function editAvatarDecoration() {
         const obj = user(flag[18]);

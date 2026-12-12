@@ -1,7 +1,7 @@
 // Module ID: 6042
 // Function ID: 6043
 // Name: PremiumPlanActionSheetHeader
-// Dependencies: [19, 17, 1391, 6043, 21, 5242, 6044, 6045, 2180, 5789, 1091, 5958, 6046, 6047, 6048, 6049, 10150, 10149, 10242, 2]
+// Dependencies: [19, 17, 1391, 6043, 21, 5244, 6044, 6045, 2180, 5789, 1091, 5958, 6046, 6047, 6048, 6049, 10157, 10156, 10249, 2]
 // Exports: default
 
 // Module 6042 (PremiumPlanActionSheetHeader)
@@ -14,7 +14,7 @@ import ColorConstants from "ColorConstants" /* 6043 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -122,13 +122,13 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   }
   items1[2] = tmp21Result2;
   items[1] = metroImportAll(tmp20, obj4);
-  const PremiumImage = tmp6(10150).PremiumImage;
+  const PremiumImage = tmp6(10157).PremiumImage;
   if (TIER_0.TIER_0 === premiumType) {
-    tier1Wumpus = tmp6(10149).PremiumImages.tier0Wumpus;
+    tier1Wumpus = tmp6(10156).PremiumImages.tier0Wumpus;
   } else if (TIER_0.TIER_1 === premiumType) {
-    tier1Wumpus = tmp6(10149).PremiumImages.tier1Wumpus;
+    tier1Wumpus = tmp6(10156).PremiumImages.tier1Wumpus;
   } else if (TIER_0.TIER_2 === premiumType) {
-    tier1Wumpus = tmp13(10242);
+    tier1Wumpus = tmp13(10249);
   }
   const obj7 = { image: tier1Wumpus, style: null, resizeMode: "contain" };
   const items2 = [tmp.imgWumpus, ];

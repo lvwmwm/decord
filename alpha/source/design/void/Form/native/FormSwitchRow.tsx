@@ -1,27 +1,27 @@
-// Module ID: 8260
-// Function ID: 8261
+// Module ID: 8265
+// Function ID: 8266
 // Name: FormSwitchRow
-// Dependencies: [32, 19, 17, 21, 5242, 1381, 7639, 7641, 8258, 6946, 7711, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 1381, 7640, 7642, 8263, 6947, 7712, 2]
 // Exports: default
 
-// Module 8260 (FormSwitchRow)
+// Module 8265 (FormSwitchRow)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RedesignCompat from "RedesignCompat" /* 6946 */;
-import FormRowDefault from "FormRow" /* 7639 */;
-import FormLabelDefault from "FormLabel" /* 7641 */;
+import RedesignCompat from "RedesignCompat" /* 6947 */;
+import FormRowDefault from "FormRow" /* 7640 */;
+import FormLabelDefault from "FormLabel" /* 7642 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
 let tmp;
 let tmp13;
-const TableSwitchRow2 = tmp(7711);
-const FormSwitchDefault = tmp13(8258);
+const TableSwitchRow2 = tmp(7712);
+const FormSwitchDefault = tmp13(8263);
 function FormSwitchRow(onValueChange) {
   let accessibilityHint;
   let closure_3;

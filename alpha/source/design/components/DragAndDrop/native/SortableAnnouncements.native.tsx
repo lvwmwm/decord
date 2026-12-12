@@ -1,14 +1,14 @@
-// Module ID: 15014
-// Function ID: 15015
+// Module ID: 15033
+// Function ID: 15034
 // Name: SortableAnnouncements
-// Dependencies: [551, 5249, 1113, 2265, 2]
+// Dependencies: [551, 5251, 1113, 2265, 2]
 // Exports: announceDrop, announceMove, announceMoved, announcePickUp
 
-// Module 15014 (SortableAnnouncements)
+// Module 15033 (SortableAnnouncements)
 import debounceDefault from "debounce" /* 551 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2265 from "module_2265" /* 2265 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = debounceDefault((intl) => {
@@ -27,15 +27,15 @@ export function announcePickUp(itemName) {
     announce(intl.formatToPlainString(_modDef2265["nZJq+A"], obj));
   }
 }
-export function announceMove(itemName, before) {
+export function announceMove(itemName, arg1) {
   const tmp = null != itemName && "" !== itemName;
   if (tmp) {
     let formatToPlainStringResult;
-    if ("before" === before) {
+    if ("before" === arg1) {
       const intl = intl3.intl;
       const obj = { itemName };
       formatToPlainStringResult = intl.formatToPlainString(_modDef2265.bZpyGN, obj);
-    } else if ("after" === before) {
+    } else if ("after" === arg1) {
       const intl2 = intl3.intl;
       const obj2 = { itemName };
       formatToPlainStringResult = intl2.formatToPlainString(_modDef2265.YZ6nme, obj2);

@@ -1,11 +1,11 @@
-// Module ID: 13972
-// Function ID: 13973
+// Module ID: 13989
+// Function ID: 13990
 // Name: useGiftingPostPurchaseState
-// Dependencies: [19, 10491, 2]
+// Dependencies: [19, 10499, 2]
 // Exports: useGiftingPostPurchaseState
 
-// Module 13972 (useGiftingPostPurchaseState)
-import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10491 */;
+// Module 13989 (useGiftingPostPurchaseState)
+import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10499 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

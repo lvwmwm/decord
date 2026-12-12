@@ -1,26 +1,26 @@
-// Module ID: 20518
-// Function ID: 20519
+// Module ID: 20565
+// Function ID: 20566
 // Name: NewTermsModal
-// Dependencies: [5, 32, 19, 17, 5084, 1071, 21, 5242, 575, 7705, 1113, 5910, 1634, 6890, 5756, 7857, 5769, 1266, 5762, 5776, 12558, 9289, 2]
+// Dependencies: [5, 32, 19, 17, 5086, 1071, 21, 5244, 575, 7706, 1113, 5910, 1634, 6891, 5756, 7862, 5769, 1266, 5762, 5776, 12573, 9294, 2]
 // Exports: default
 
-// Module 20518 (NewTermsModal)
+// Module 20565 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7705 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9289 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12558 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7706 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9294 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12573 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5084 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap;
@@ -106,7 +106,7 @@ export default function NewTermsModal() {
   const bottom = rect.bottom;
   const memo = react.useMemo(() => action.getAction(), []);
   [first, importDefault] = react.useState(false);
-  let obj = memo(6890);
+  let obj = memo(6891);
   obj.useNavigatorBackPressHandler(memo(5756).BackPressHandler.minimize);
   dependencyMap = react.useCallback(_asyncToGenerator(async (arg0, value) => {
     let closure_0;
@@ -120,7 +120,7 @@ export default function NewTermsModal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ export default function NewTermsModal() {
           tmp = value;
           closure_129_1(tmp);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp14) {
         c3 = 3;

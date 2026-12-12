@@ -1,23 +1,23 @@
-// Module ID: 19552
-// Function ID: 19553
+// Module ID: 19591
+// Function ID: 19592
 // Name: MediaGridPlaceholder
-// Dependencies: [19, 17, 9106, 21, 5242, 575, 19551, 1659, 19553, 12, 5762, 1113, 13307, 19554, 2]
+// Dependencies: [19, 17, 9111, 21, 5244, 575, 19590, 1659, 19592, 12, 5762, 1113, 13322, 19593, 2]
 // Exports: RecentsMediaGridPlaceholder, default
 
-// Module 19552 (MediaGridPlaceholder)
+// Module 19591 (MediaGridPlaceholder)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13307 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19551 */;
-import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19553 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13322 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19590 */;
+import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19592 */;
 import react from "react" /* 19 */;
-import SearchConstants from "SearchConstants" /* 9106 */;
+import SearchConstants from "SearchConstants" /* 9111 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;

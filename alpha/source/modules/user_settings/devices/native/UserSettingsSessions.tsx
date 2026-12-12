@@ -1,23 +1,23 @@
-// Module ID: 17009
-// Function ID: 17010
+// Module ID: 17040
+// Function ID: 17041
 // Name: UserSettingsSessions
-// Dependencies: [32, 19, 17, 1389, 1071, 21, 5242, 5846, 575, 16815, 504, 17010, 5761, 6947, 1113, 6856, 7624, 5762, 1257, 6865, 1188, 7915, 1506, 17011, 7360, 17012, 9585, 14555, 7340, 17013, 2]
+// Dependencies: [32, 19, 17, 1389, 1071, 21, 5244, 5846, 575, 16844, 504, 17041, 5761, 6948, 1113, 6857, 7625, 5762, 1257, 6866, 1188, 7920, 1506, 17042, 7361, 17043, 9590, 14572, 7341, 17044, 2]
 // Exports: default
 
-// Module 17009 (UserSettingsSessions)
+// Module 17040 (UserSettingsSessions)
 import nativeDefault from "native" /* 575 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7360 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14555 */;
-import AuthSessionsActionCreators from "AuthSessionsActionCreators" /* 17010 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 17011 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 17012 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14572 */;
+import AuthSessionsActionCreators from "AuthSessionsActionCreators" /* 17041 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 17042 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 17043 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import TextStyles from "TextStyles" /* 5846 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ let obj2;
 let obj3;
 let tmp10;
 let unpackModuleId;
-const AssetRegistryDefault = tmp10(7915);
+const AssetRegistryDefault = tmp10(7920);
 function UserSettingsSessions() {
   let SafeAreaPaddingView;
   let currentSession;
@@ -54,7 +54,7 @@ function UserSettingsSessions() {
   let tmp21Result;
   let tmp7;
   const tmp = closure_13();
-  let obj = otherSessions(16815);
+  let obj = otherSessions(16844);
   let authSessions = obj.useAuthSessions();
   ({ currentSession, otherSessions } = authSessions);
   const items = [UserStore];
@@ -85,7 +85,7 @@ function UserSettingsSessions() {
     const obj4 = { spacing: 24, style: tmp.list, children: items1 };
     const Stack = tmp2(5761).Stack;
     const obj5 = { title: intl5.string(otherSessions(1113).t.LLS19o), hasIcons: true, children: tmp21Result };
-    const TableRowGroup2 = tmp2(6947).TableRowGroup;
+    const TableRowGroup2 = tmp2(6948).TableRowGroup;
     intl5 = tmp2(1113).intl;
     tmp21Result = null;
     if (null != currentSession) {
@@ -95,7 +95,7 @@ function UserSettingsSessions() {
     items1 = [closure_10(TableRowGroup2, obj5), , ];
     if (otherSessions.length > 0) {
       const obj7 = { title: intl.string(otherSessions(1113).t.xx1MWc), hasIcons: true, children: items2 };
-      const TableRowGroup = tmp2(6947).TableRowGroup;
+      const TableRowGroup = tmp2(6948).TableRowGroup;
       intl = tmp2(1113).intl;
       items2 = [
         otherSessions.map((session) => {
@@ -126,7 +126,7 @@ function UserSettingsSessions() {
               return obj.logOutSessions(otherSessions.map((id_hash) => id_hash.id_hash));
             }
       };
-      const TableRow = tmp2(6856).TableRow;
+      const TableRow = tmp2(6857).TableRow;
       intl2 = tmp2(1113).intl;
       intl3 = tmp2(1113).intl;
       tmp21Result2 = tmp21(TableRow, obj8);
@@ -136,7 +136,7 @@ function UserSettingsSessions() {
   }
   const obj9 = { style: tmp.container, children: closure_11(SafeAreaPaddingView, obj10) };
   obj10 = { bottom: true, children: items3 };
-  SafeAreaPaddingView = tmp2(7624).SafeAreaPaddingView;
+  SafeAreaPaddingView = tmp2(7625).SafeAreaPaddingView;
   const obj11 = { variant: "body-sm/medium", style: tmp.description, children: intl4.string(otherSessions(1113).t.zZp618) };
   const Text = tmp2(5762).Text;
   intl4 = tmp2(1113).intl;
@@ -199,22 +199,22 @@ function SessionInfo(session) {
           if ("android" !== trimmed) {
             if ("horizon os" === trimmed) {
               tmp9 = session;
-              obj = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(17013).VrHeadsetIcon };
-              const obj2 = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(17013).VrHeadsetIcon };
+              obj = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(17044).VrHeadsetIcon };
+              const obj2 = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(17044).VrHeadsetIcon };
             } else {
-              obj = { text: os, iconSource: AssetRegistryDefault4, IconComponent: session(9585).ScreenIcon };
+              obj = { text: os, iconSource: AssetRegistryDefault4, IconComponent: session(9590).ScreenIcon };
               tmp9 = session;
             }
           }
         }
         tmp9 = session;
-        obj = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(7340).MobilePhoneIcon };
-        const obj3 = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(7340).MobilePhoneIcon };
+        obj = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(7341).MobilePhoneIcon };
+        const obj3 = { text: os, iconSource: AssetRegistryDefault2, IconComponent: session(7341).MobilePhoneIcon };
       }
       let formatDateResult = null;
       ({ text, iconSource, IconComponent } = obj);
       if (!current) {
-        const tmp9Result = tmp9(16815);
+        const tmp9Result = tmp9(16844);
         formatDateResult = tmp9Result.formatDate(session.approx_last_used_time);
       }
       const items = [text, platform];
@@ -231,7 +231,7 @@ function SessionInfo(session) {
           hitSlop: { top: 5, left: 5, bottom: 5, right: 5 },
           children: closure_10(Icon, obj5)
         };
-        const PressableOpacity = tmp9(6865).PressableOpacity;
+        const PressableOpacity = tmp9(6866).PressableOpacity;
         intl2 = tmp9(1113).intl;
         obj5 = { style: tmp.logoutButton, source: AssetRegistryDefault };
         Icon = tmp9(1188).Icon;
@@ -251,9 +251,9 @@ function SessionInfo(session) {
         tmp22Result = tmp22(closure_12, obj9);
       }
       items1[1] = tmp22Result;
-      const obj12 = { icon: closure_10(tmp9(6856).TableRow.Icon, obj13), label: tmp20Result, subLabel: closure_11(closure_6, obj18), trailing: tmp18 };
+      const obj12 = { icon: closure_10(tmp9(6857).TableRow.Icon, obj13), label: tmp20Result, subLabel: closure_11(closure_6, obj18), trailing: tmp18 };
       tmp20Result = closure_10(closure_6, obj6);
-      const TableRow = tmp9(6856).TableRow;
+      const TableRow = tmp9(6857).TableRow;
       let tmp20Result3 = null != _location;
       obj13 = { source: iconSource, IconComponent };
       if (tmp20Result3) {
@@ -273,7 +273,7 @@ function SessionInfo(session) {
       return closure_10(TableRow, obj12);
     }
   }
-  const obj19 = { text: intl.string(session(1113).t.cDHCNY), iconSource: AssetRegistryDefault4, IconComponent: session(9585).ScreenIcon };
+  const obj19 = { text: intl.string(session(1113).t.cDHCNY), iconSource: AssetRegistryDefault4, IconComponent: session(9590).ScreenIcon };
   intl = session(1113).intl;
   tmp9 = session;
   obj = obj19;

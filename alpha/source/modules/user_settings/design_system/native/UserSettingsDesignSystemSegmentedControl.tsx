@@ -1,18 +1,18 @@
-// Module ID: 17962
-// Function ID: 17963
+// Module ID: 18000
+// Function ID: 18001
 // Name: UserSettingsDesignSystemSegmentedControl
-// Dependencies: [32, 19, 17, 21, 5242, 575, 5762, 8872, 9281, 5761, 9282, 13633, 5776, 5251, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 5762, 8877, 9286, 5761, 9287, 13649, 5776, 5253, 2]
 // Exports: default
 
-// Module 17962 (UserSettingsDesignSystemSegmentedControl)
+// Module 18000 (UserSettingsDesignSystemSegmentedControl)
 import nativeDefault from "native" /* 575 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8872 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -74,13 +74,13 @@ export default function UserSettingsDesignSystemSegmentedControl() {
     }
     return items;
   }, items);
-  let obj = first(9281);
+  let obj = first(9286);
   const segmentedControlState = obj.useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
   let obj2 = { children: closure_8(closure_5, obj3) };
   obj3 = { style: tmp5.container, ref, onLayout, children: closure_7(Stack, obj4) };
   obj4 = { spacing: 24, children: items1 };
   Stack = first(5761).Stack;
-  items1 = [closure_8(first(9282).SegmentedControl, { state: segmentedControlState }), closure_8(first(13633).SegmentedControlPages, { state: segmentedControlState }), ];
+  items1 = [closure_8(first(9287).SegmentedControl, { state: segmentedControlState }), closure_8(first(13649).SegmentedControlPages, { state: segmentedControlState }), ];
   const obj5 = { spacing: 8, direction: "horizontal", children: items2 };
   const Stack2 = first(5761).Stack;
   items2 = [, ];

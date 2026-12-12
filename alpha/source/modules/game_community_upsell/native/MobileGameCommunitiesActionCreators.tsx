@@ -1,18 +1,18 @@
-// Module ID: 18536
-// Function ID: 18537
+// Module ID: 18576
+// Function ID: 18577
 // Name: MobileGameCommunitiesActionCreators
-// Dependencies: [5, 15671, 17779, 1071, 15672, 17780, 1287, 1493, 572, 504, 1088, 2]
+// Dependencies: [5, 15693, 17817, 1071, 15694, 17818, 1287, 1493, 572, 504, 1088, 2]
 // Exports: dismissGuild
 
-// Module 18536 (MobileGameCommunitiesActionCreators)
+// Module 18576 (MobileGameCommunitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef1493 from "module_1493" /* 1493 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15671 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17779 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15693 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17817 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ let obj = function _fetchDetectedGameCommunities() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -88,7 +88,7 @@ let obj = function _fetchDetectedGameCommunities() {
           const obj7 = { type: "MOBILE_GAME_COMMUNITIES_FETCH_SUCCESS", guilds, gameIds };
           obj.dispatch(obj7);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c3 = 3;
@@ -131,7 +131,7 @@ let closure_8 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -163,7 +163,7 @@ let closure_8 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c0 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp7) {
       c0 = 3;
       throw tmp7;

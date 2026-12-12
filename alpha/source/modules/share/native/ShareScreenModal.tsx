@@ -1,19 +1,19 @@
-// Module ID: 15346
-// Function ID: 15347
+// Module ID: 15368
+// Function ID: 15369
 // Name: ShareScreenModal
-// Dependencies: [5, 32, 19, 5091, 15297, 21, 3, 5809, 9010, 504, 8012, 1092, 15347, 2]
+// Dependencies: [5, 32, 19, 5093, 15319, 21, 3, 5809, 9015, 504, 8017, 1092, 15369, 2]
 // Exports: default
 
-// Module 15346 (ShareScreenModal)
+// Module 15368 (ShareScreenModal)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15297 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15319 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -62,7 +62,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -109,7 +109,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp21) {
             closure_2 = tmp21;
             if (0 === c3) {
@@ -150,7 +150,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -198,7 +198,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp21) {
             closure_2 = tmp21;
             if (0 === c3) {

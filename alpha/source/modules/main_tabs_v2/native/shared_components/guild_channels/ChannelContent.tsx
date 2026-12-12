@@ -1,19 +1,19 @@
-// Module ID: 19564
-// Function ID: 19565
+// Module ID: 19604
+// Function ID: 19605
 // Name: ChannelContent
-// Dependencies: [19, 17, 5799, 6101, 21, 5242, 1381, 10947, 6786, 19565, 6819, 8098, 18375, 5762, 2]
+// Dependencies: [19, 17, 5799, 6101, 21, 5244, 1381, 10960, 6787, 19605, 6820, 8103, 18413, 5762, 2]
 // Exports: renderChannelContent
 
-// Module 19564 (ChannelContent)
+// Module 19604 (ChannelContent)
 import react_native from "react-native" /* 17 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6786 */;
-import ChannelListLayout from "ChannelListLayout" /* 10947 */;
-import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 19565 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6787 */;
+import ChannelListLayout from "ChannelListLayout" /* 10960 */;
+import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 19605 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ let metroRequire;
 let num2;
 let obj2;
 let tmp13;
-const GuildRoleSubscriptionGatedChannelIconDefault = tmp13(18375);
+const GuildRoleSubscriptionGatedChannelIconDefault = tmp13(18413);
 function ChannelContentComponent(arg0) {
   let channel;
   let connected;
@@ -99,12 +99,12 @@ function ChannelContentComponent(arg0) {
     items2[1] = obj8;
     if (tmp10Result) {
       const obj9 = { size: "xxs", color: "icon-muted", style: tmp.channelTraitIcon };
-      tmp10Result = tmp10(tmp2(6819).LockIcon, obj9);
+      tmp10Result = tmp10(tmp2(6820).LockIcon, obj9);
     }
     items3 = [tmp10Result, , ];
     if (isNSFWResult) {
       const obj10 = { size: "xxs", color: "icon-muted", style: tmp.channelTraitIcon };
-      isNSFWResult = tmp10(tmp2(8098).WarningIcon, obj10);
+      isNSFWResult = tmp10(tmp2(8103).WarningIcon, obj10);
     }
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {

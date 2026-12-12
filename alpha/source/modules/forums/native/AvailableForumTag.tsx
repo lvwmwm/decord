@@ -1,18 +1,18 @@
-// Module ID: 11515
-// Function ID: 11516
+// Module ID: 11530
+// Function ID: 11531
 // Name: AvailableForumTag
-// Dependencies: [19, 6118, 1392, 21, 5242, 575, 504, 11464, 9163, 7632, 1416, 5762, 2]
+// Dependencies: [19, 6118, 1392, 21, 5244, 575, 504, 11477, 9168, 7633, 1416, 5762, 2]
 // Exports: default
 
-// Module 11515 (AvailableForumTag)
+// Module 11530 (AvailableForumTag)
 import nativeDefault from "native" /* 575 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import EmojiDefault from "Emoji" /* 7632 */;
-import native from "native" /* 9163 */;
+import EmojiDefault from "Emoji" /* 7633 */;
+import native from "native" /* 9168 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

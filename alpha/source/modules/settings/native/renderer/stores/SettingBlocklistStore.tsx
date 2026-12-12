@@ -1,9 +1,9 @@
-// Module ID: 16532
-// Function ID: 16533
+// Module ID: 16561
+// Function ID: 16562
 // Name: SettingBlocklistStore
 // Dependencies: [5831, 2]
 
-// Module 16532 (SettingBlocklistStore)
+// Module 16561 (SettingBlocklistStore)
 import ZustandStore from "ZustandStore" /* 5831 */;
 import size from "module_2" /* 2 */;
 

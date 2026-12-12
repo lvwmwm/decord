@@ -1,21 +1,21 @@
-// Module ID: 7728
-// Function ID: 7729
+// Module ID: 7729
+// Function ID: 7730
 // Name: NsfwGateGuild
-// Dependencies: [19, 17, 5154, 1389, 7729, 1071, 21, 5242, 575, 1113, 2195, 1258, 7730, 6696, 5958, 7732, 5762, 5776, 2]
+// Dependencies: [19, 17, 5156, 1389, 7730, 1071, 21, 5244, 575, 1113, 2195, 1258, 7731, 6697, 5958, 7733, 5762, 5776, 2]
 // Exports: default
 
-// Module 7728 (NsfwGateGuild)
+// Module 7729 (NsfwGateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 7729 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7730 */;
+import Constants2 from "Constants" /* 7730 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7731 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -84,9 +84,9 @@ export default function NsfwGateGuild(guildId) {
     track(GUILD_NSFW_GATE_VIEWED, obj);
   }, items);
   const obj3 = { style: tmp.container, children: items1 };
-  items1 = [closure_10(currentUser(6696), {}), , , , , ];
+  items1 = [closure_10(currentUser(6697), {}), , , , , ];
   const obj4 = { source: obj5, style: tmp.image };
-  obj5 = { uri: currentUser(7732) };
+  obj5 = { uri: currentUser(7733) };
   const tmp7 = currentUser(5958);
   items1[1] = closure_10(tmp7, obj4);
   const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stringResult };

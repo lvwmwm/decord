@@ -1,15 +1,15 @@
-// Module ID: 10627
-// Function ID: 10628
+// Module ID: 10635
+// Function ID: 10636
 // Name: useGameMentionsAsPlainText
-// Dependencies: [19, 2146, 1389, 6730, 9374, 504, 2159, 6835, 1113, 2]
+// Dependencies: [19, 2146, 1389, 6731, 9379, 504, 2159, 6836, 1113, 2]
 // Exports: useGameMentionsAsPlainText
 
-// Module 10627 (useGameMentionsAsPlainText)
+// Module 10635 (useGameMentionsAsPlainText)
 import StringUtils from "StringUtils" /* 2159 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2146 */;
 import UserStore from "UserStore" /* 1389 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6730 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

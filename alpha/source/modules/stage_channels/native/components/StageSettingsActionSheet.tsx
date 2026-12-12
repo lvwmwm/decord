@@ -1,26 +1,26 @@
-// Module ID: 8246
-// Function ID: 8247
+// Module ID: 8251
+// Function ID: 8252
 // Name: StageSettingsActionSheet
-// Dependencies: [19, 17, 5435, 5091, 5174, 5096, 6077, 1071, 21, 5242, 575, 5671, 504, 5099, 6083, 7708, 8247, 1113, 1188, 8266, 7999, 8267, 8268, 8270, 8271, 8315, 8316, 8317, 2]
+// Dependencies: [19, 17, 5433, 5093, 5176, 5098, 6077, 1071, 21, 5244, 575, 5671, 504, 5101, 6083, 7709, 8252, 1113, 1188, 8271, 8004, 8272, 8273, 8275, 8276, 8320, 8321, 8322, 2]
 // Exports: default
 
-// Module 8246 (StageSettingsActionSheet)
+// Module 8251 (StageSettingsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5099 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7999 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8271 */;
-import ReportModals from "ReportModals" /* 8317 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8004 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8276 */;
+import ReportModals from "ReportModals" /* 8322 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;

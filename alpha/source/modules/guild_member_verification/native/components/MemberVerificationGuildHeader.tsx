@@ -1,10 +1,10 @@
-// Module ID: 6706
-// Function ID: 6707
+// Module ID: 6707
+// Function ID: 6708
 // Name: MemberVerificationGuildHeader
-// Dependencies: [19, 17, 6689, 21, 5242, 575, 1634, 1659, 5958, 1416, 5789, 6707, 6711, 5762, 1113, 2]
+// Dependencies: [19, 17, 6690, 21, 5244, 575, 1634, 1659, 5958, 1416, 5789, 6708, 6712, 5762, 1113, 2]
 // Exports: MemberVerificationGuildBanner, default
 
-// Module 6706 (MemberVerificationGuildHeader)
+// Module 6707 (MemberVerificationGuildHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -12,12 +12,12 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import GuildBadgeDefault from "GuildBadge" /* 6711 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import GuildBadgeDefault from "GuildBadge" /* 6712 */;
 import react from "react" /* 19 */;
-import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 6689 */;
+import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 6690 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

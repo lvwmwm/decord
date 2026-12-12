@@ -1,18 +1,18 @@
-// Module ID: 12496
-// Function ID: 12497
+// Module ID: 12511
+// Function ID: 12512
 // Name: HuePicker
-// Dependencies: [32, 19, 17, 21, 5242, 575, 7023, 12493, 1712, 1659, 1113, 5789, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 7024, 12508, 1712, 1659, 1113, 5789, 2]
 // Exports: default
 
-// Module 12496 (HuePicker)
+// Module 12511 (HuePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12493 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12508 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let nativeEvent;

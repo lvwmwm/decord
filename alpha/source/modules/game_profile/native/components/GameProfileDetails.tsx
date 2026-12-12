@@ -1,29 +1,29 @@
-// Module ID: 9584
-// Function ID: 9585
+// Module ID: 9589
+// Function ID: 9590
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 8989, 21, 8810, 9585, 7340, 9430, 9587, 9589, 9420, 5242, 575, 5950, 9591, 9592, 9441, 1113, 2123, 5063, 9593, 5762, 2]
+// Dependencies: [19, 17, 8994, 21, 8815, 9590, 7341, 9435, 9592, 9594, 9425, 5244, 575, 5950, 9596, 9597, 9446, 1113, 2123, 5065, 9598, 5762, 2]
 // Exports: default
 
-// Module 9584 (GameProfileDetails)
+// Module 9589 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1113 */;
 import Server from "Server" /* 2123 */;
-import DateUtilsAll from "DateUtils" /* 5063 */;
+import DateUtilsAll from "DateUtils" /* 5065 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7340 */;
-import PlatformType from "PlatformType" /* 8810 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 8989 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9420 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9430 */;
-import SKUUtils from "SKUUtils" /* 9441 */;
-import ScreenIcon from "ScreenIcon" /* 9585 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9587 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9589 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7341 */;
+import PlatformType from "PlatformType" /* 8815 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 8994 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9425 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9435 */;
+import SKUUtils from "SKUUtils" /* 9446 */;
+import ScreenIcon from "ScreenIcon" /* 9590 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9592 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9594 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -95,9 +95,9 @@ export default function GameProfileDetails(game) {
   dependencyMap = tmp;
   let tmp2 = game;
   const tmp3 = dependencyMap;
-  obj = game(9591);
+  obj = game(9596);
   const gameProfileLinks = obj.useGameProfileLinks(game);
-  const tmp5 = trackAction(9592)(game);
+  const tmp5 = trackAction(9597)(game);
   const length = tmp5;
   let items = [, , , , , , ];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);

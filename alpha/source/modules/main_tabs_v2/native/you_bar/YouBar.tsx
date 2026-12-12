@@ -1,35 +1,35 @@
-// Module ID: 18698
-// Function ID: 18699
+// Module ID: 18738
+// Function ID: 18739
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5266, 18699, 5274, 1389, 17207, 1071, 5088, 21, 5242, 575, 17198, 11698, 11694, 11707, 11898, 17206, 17211, 1659, 5773, 8991, 8999, 9722, 18700, 16746, 504, 10647, 18709, 5418, 5673, 1257, 12, 18710, 2125, 5417, 12227, 9007, 5074, 1113, 8268, 11701, 7023, 1712, 1188, 18724, 18725, 18726, 18731, 18733, 18735, 13430, 5302, 18736, 18737, 2]
+// Dependencies: [5, 19, 17, 5268, 18739, 5276, 1389, 17238, 1071, 5090, 21, 5244, 575, 17229, 11711, 11707, 11720, 11911, 17237, 17242, 1659, 5773, 8996, 9004, 9728, 18740, 16775, 504, 10655, 18749, 5416, 5673, 1257, 12, 18750, 2125, 5415, 12243, 9012, 5076, 1113, 8273, 11714, 7024, 1712, 1188, 18764, 18765, 18766, 18771, 18773, 18775, 13446, 5304, 18776, 18777, 2]
 
-// Module 18698 (YouBar)
+// Module 18738 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
-import native from "native" /* 5302 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import native from "native" /* 5304 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import transitionToGuild from "transitionToGuild" /* 9007 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12227 */;
-import NPSSurveyInviteStore from "NPSSurveyInviteStore" /* 18699 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18736 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18737 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12243 */;
+import NPSSurveyInviteStore from "NPSSurveyInviteStore" /* 18739 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18776 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18777 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5266 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17207 */;
+import YouBarConstants from "YouBarConstants" /* 17238 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -285,7 +285,7 @@ let closure_27 = react.memo(function YouBar() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -321,7 +321,7 @@ let closure_27 = react.memo(function YouBar() {
           const result1 = tmp.showYouAccountActionSheet();
           const result2 = closure_129_2.set(false);
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         c3 = 3;

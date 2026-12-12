@@ -1,26 +1,26 @@
-// Module ID: 12045
-// Function ID: 12046
+// Module ID: 12061
+// Function ID: 12062
 // Name: GuildHighlightsNotificationsActionSheet
-// Dependencies: [32, 19, 17, 5113, 6100, 1071, 12046, 21, 5242, 575, 6707, 5762, 12047, 563, 1113, 12048, 1634, 7652, 6995, 2195, 6858, 8247, 7620, 7615, 5671, 2]
+// Dependencies: [32, 19, 17, 5115, 6100, 1071, 12062, 21, 5244, 575, 6708, 5762, 12063, 563, 1113, 12064, 1634, 7653, 6996, 2195, 6859, 8252, 7621, 7616, 5671, 2]
 // Exports: default
 
-// Module 12045 (GuildHighlightsNotificationsActionSheet)
+// Module 12061 (GuildHighlightsNotificationsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7615 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7620 */;
-import Constants2 from "Constants" /* 12046 */;
-import PushFeedbackActions from "PushFeedbackActions" /* 12047 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
+import Constants2 from "Constants" /* 12062 */;
+import PushFeedbackActions from "PushFeedbackActions" /* 12063 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

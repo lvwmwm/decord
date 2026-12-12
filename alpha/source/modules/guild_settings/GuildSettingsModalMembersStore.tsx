@@ -1,13 +1,13 @@
-// Module ID: 12508
-// Function ID: 12509
+// Module ID: 12523
+// Function ID: 12524
 // Name: GuildSettingsModalMembersStore
-// Dependencies: [5154, 1071, 504, 572, 2]
+// Dependencies: [5156, 1071, 504, 572, 2]
 
-// Module 12508 (GuildSettingsModalMembersStore)
+// Module 12523 (GuildSettingsModalMembersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import size from "module_2" /* 2 */;
 
 function handleStopEditingRoles() {

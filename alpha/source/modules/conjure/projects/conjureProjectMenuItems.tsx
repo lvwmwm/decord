@@ -1,10 +1,10 @@
-// Module ID: 19173
-// Function ID: 19174
+// Module ID: 19220
+// Function ID: 19221
 // Name: conjureProjectMenuItems
 // Dependencies: [1113, 4381, 2]
 // Exports: previewMenuItems
 
-// Module 19173 (conjureProjectMenuItems)
+// Module 19220 (conjureProjectMenuItems)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;

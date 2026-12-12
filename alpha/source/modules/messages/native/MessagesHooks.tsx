@@ -1,23 +1,23 @@
-// Module ID: 11875
-// Function ID: 11876
+// Module ID: 11888
+// Function ID: 11889
 // Name: MessagesHooks
-// Dependencies: [32, 19, 17, 11826, 9937, 6099, 5113, 5623, 504, 12, 558, 7667, 1257, 5871, 11876, 11518, 11877, 2]
+// Dependencies: [32, 19, 17, 11839, 9944, 6099, 5115, 5623, 504, 12, 558, 7668, 1257, 5871, 11889, 11533, 11890, 2]
 // Exports: useChatUpdatesQueue, useFetchMessageApplications, useFetchVoiceChannelInviteStartTimes, useMessageAuthorActivities, useMessagesLifecycle, useMessagesState, useScrollState
 
-// Module 11875 (MessagesHooks)
+// Module 11888 (MessagesHooks)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5871 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9937 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11518 */;
-import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 11877 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9944 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11533 */;
+import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 11890 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11826 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11839 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
 import size from "module_2" /* 2 */;
 
@@ -128,7 +128,7 @@ export function useFetchVoiceChannelInviteStartTimes(stateFromStores4) {
             result = VoiceChannelStartTimeStore.hasRequestedStartTimes(tmp8);
           }
           if (!result) {
-            let tmp4Result = tmp4(11876);
+            let tmp4Result = tmp4(11889);
             let channelInfo = tmp4Result.fetchChannelInfo(tmp8);
           }
         }

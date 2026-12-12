@@ -1,10 +1,10 @@
-// Module ID: 8076
-// Function ID: 8077
+// Module ID: 8081
+// Function ID: 8082
 // Name: AgeVerificationExpressiveV2Modal
-// Dependencies: [5, 32, 19, 17, 5897, 1071, 21, 1402, 8077, 8079, 8081, 1381, 8083, 8085, 7338, 5242, 575, 8087, 8088, 8072, 8089, 5898, 8059, 8060, 5888, 8092, 8042, 8044, 5761, 8093, 5762, 8034, 2195, 8097, 8101, 1113, 3603, 6947, 6856, 8102, 8217, 7719, 5809, 6884, 8219, 8220, 1271, 7368, 2]
+// Dependencies: [5, 32, 19, 17, 5897, 1071, 21, 1402, 8082, 8084, 8086, 1381, 8088, 8090, 7339, 5244, 575, 8092, 8093, 8077, 8094, 5898, 8064, 8065, 5888, 8097, 8047, 8049, 5761, 8098, 5762, 8039, 2195, 8102, 8106, 1113, 3603, 6948, 6857, 8107, 8222, 7720, 5809, 6885, 8224, 8225, 1271, 7369, 2]
 // Exports: default
 
-// Module 8076 (AgeVerificationExpressiveV2Modal)
+// Module 8081 (AgeVerificationExpressiveV2Modal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,15 +13,15 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
 import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
-import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8059 */;
-import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8060 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
+import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8064 */;
+import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8065 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3, closure_4;
@@ -109,7 +109,7 @@ function MethodsScreen(onClose) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -174,7 +174,7 @@ function MethodsScreen(onClose) {
           closure_1_10(null);
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp37) {
         closure_4 = tmp37;
         if (0 === c5) {

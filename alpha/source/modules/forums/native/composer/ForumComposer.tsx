@@ -1,10 +1,10 @@
-// Module ID: 11047
-// Function ID: 11048
+// Module ID: 11060
+// Function ID: 11061
 // Name: ForumComposer
-// Dependencies: [5, 32, 19, 17, 5243, 1193, 8276, 5154, 5174, 5145, 9979, 8283, 1389, 1071, 5098, 5088, 1229, 1112, 1082, 21, 5242, 575, 7666, 504, 5249, 5829, 9977, 5858, 9115, 8644, 11048, 5297, 7352, 1659, 8299, 5802, 6063, 12, 9118, 8271, 11053, 11065, 5670, 1113, 11066, 11068, 1381, 11069, 11070, 11073, 5074, 11074, 2125, 11075, 11076, 8247, 1188, 9207, 1632, 1504, 7321, 5813, 11079, 5762, 11080, 11242, 11461, 11462, 8869, 11463, 11467, 7914, 11512, 6811, 11471, 8275, 5671, 11514, 9523, 5776, 6795, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 1193, 8281, 5156, 5176, 5147, 9986, 8288, 1389, 1071, 5100, 5090, 1229, 1112, 1082, 21, 5244, 575, 7667, 504, 5251, 5829, 9984, 5858, 9120, 8649, 11061, 5299, 7353, 1659, 8304, 5802, 6063, 12, 9123, 8276, 11066, 11078, 5670, 1113, 11079, 11081, 1381, 11082, 11083, 11086, 5076, 11087, 2125, 11088, 11089, 8252, 1188, 9212, 1632, 1504, 7322, 5813, 11092, 5762, 11093, 11255, 11474, 11475, 8874, 11476, 11480, 7919, 11527, 6812, 11488, 8280, 5671, 11529, 9528, 5776, 6796, 2]
 // Exports: default
 
-// Module 11047 (ForumComposer)
+// Module 11060 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import intl6 from "intl" /* 1113 */;
@@ -13,46 +13,46 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import useKeyboardTypeDefault from "useKeyboardType" /* 5829 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
-import Tracking from "Tracking" /* 8275 */;
-import DraftStore2 from "DraftStore" /* 8276 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8299 */;
-import MessageParser from "MessageParser" /* 8644 */;
-import TagIcon from "TagIcon" /* 8869 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9207 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 9979 */;
-import useFocusHandlers from "useFocusHandlers" /* 11068 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11076 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11080 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11471 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
+import Tracking from "Tracking" /* 8280 */;
+import DraftStore2 from "DraftStore" /* 8281 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8304 */;
+import MessageParser from "MessageParser" /* 8649 */;
+import TagIcon from "TagIcon" /* 8874 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9212 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 9986 */;
+import useFocusHandlers from "useFocusHandlers" /* 11081 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11089 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11093 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11488 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 1082 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const DraftStore = DraftStore2;
 const SlowmodeStore = SlowmodeStore2;
-let _require, c2, c3, c5, c6, closure_3, errors, maxLength, set;
+let _require, c2, c3, c5, closure_1, errors, maxLength, set;
 
 let Fonts;
 let StyleSheet;
@@ -76,8 +76,8 @@ let size;
 let size1;
 let tmp;
 let tmp5;
-const DismissibleActionSheet = tmp(11462);
-const ImageCarouselDefault = tmp5(11467);
+const DismissibleActionSheet = tmp(11475);
+const ImageCarouselDefault = tmp5(11480);
 function Tags(tags) {
   let items;
   tags = tags.tags;
@@ -194,15 +194,15 @@ function ActionBar(channel) {
         },
       foregroundRipple: true
     };
-    const HeaderActionButton = tmp2(7914).HeaderActionButton;
+    const HeaderActionButton = tmp2(7919).HeaderActionButton;
     intl = tmp2(1113).intl;
     items4 = [, ];
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     const tmp16 = closure_29;
     if (tmp8) {
-      ImageIcon = tmp2(11512).KeyboardIcon;
+      ImageIcon = tmp2(11527).KeyboardIcon;
     } else {
-      ImageIcon = tmp2(6811).ImageIcon;
+      ImageIcon = tmp2(6812).ImageIcon;
     }
     tmp16Result = tmp16(HeaderActionButton, obj6);
   }
@@ -211,7 +211,7 @@ function ActionBar(channel) {
     const obj7 = {
       accessibilityLabel: intl2.string(tmp2(1113).t["112vVE"]),
       style: items6,
-      IconComponent: tmp2(8869).TagIcon,
+      IconComponent: tmp2(8874).TagIcon,
       onPress: function handlePressTagsButton() {
           let intl;
           metroRequire.dismiss();
@@ -234,23 +234,23 @@ function ActionBar(channel) {
               }
             }
           };
-          const tmp3 = asyncRequire(11514, dependencyMap.paths);
+          const tmp3 = asyncRequire(11529, dependencyMap.paths);
           intl = intl6.intl;
           openLazy(tmp3, "ForumPostTagsActionSheet", obj);
         },
       foregroundRipple: true
     };
-    const HeaderActionButton2 = tmp2(7914).HeaderActionButton;
+    const HeaderActionButton2 = tmp2(7919).HeaderActionButton;
     intl2 = tmp2(1113).intl;
     items6 = [, ];
     ({ actionButton: arr9[0], mediaButton: arr9[1] } = tmp);
     tmp10 = closure_29(HeaderActionButton2, obj7);
   }
   items5[1] = tmp10;
-  let tmp18 = lastInput === tmp2(11068).PostComposerInputs.CONTENT;
+  let tmp18 = lastInput === tmp2(11081).PostComposerInputs.CONTENT;
   if (tmp18) {
-    const obj8 = { accessibilityLabel: intl3.string(tmp2(1113).t.iZ7Mz9), style: tmp.actionButton, IconComponent: tmp2(9523).ReactionIcon, onPress: onShowExpressionPicker, foregroundRipple: true };
-    const HeaderActionButton3 = tmp2(7914).HeaderActionButton;
+    const obj8 = { accessibilityLabel: intl3.string(tmp2(1113).t.iZ7Mz9), style: tmp.actionButton, IconComponent: tmp2(9528).ReactionIcon, onPress: onShowExpressionPicker, foregroundRipple: true };
+    const HeaderActionButton3 = tmp2(7919).HeaderActionButton;
     intl3 = tmp2(1113).intl;
     tmp18 = closure_29(HeaderActionButton3, obj8);
   }
@@ -281,7 +281,7 @@ function ActionBar(channel) {
     submitting = !canPost;
   }
   obj11 = { size: "sm", color: nativeDefault.colors.WHITE };
-  ChatIcon = tmp2(6795).ChatIcon;
+  ChatIcon = tmp2(6796).ChatIcon;
   items5[3] = closure_29(closure_9, obj9);
   items3[1] = closure_30(closure_9, obj5);
   return closure_30(closure_9, obj3);
@@ -635,7 +635,7 @@ export default function ForumComposer(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -670,7 +670,7 @@ export default function ForumComposer(parentChannel) {
               }
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           if (1 === tmp4) {
@@ -759,188 +759,142 @@ export default function ForumComposer(parentChannel) {
   const useCallback2 = obj.useCallback;
   _require = tmp44(function*(arg0, value) {
     let closure_2;
+    let stickerId;
     closure_0 = arg0;
-    if (c6 === 2) {
-      c6 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
+    if (1 === c5) {
       if (arg0 === 1) {
+        let c6 = 3;
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        c6 = 3;
+        const obj7 = { value, done: true };
+        return obj7;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        let tmp71;
+        if (closure_0.hasFlag(constants2.REQUIRE_TAG)) {
+          if (0 === length.length) {
+            const obj8 = closure_0(threadSettingsDraft[41]);
+            closure_1_22(obj8.makeEmptyTagsError());
+          }
+        }
+        closure_1_13(true);
+        const parse = thread(threadSettingsDraft[29]).parse;
+        const tmp68 = thread(threadSettingsDraft[29]);
+        if (c5) {
+          tmp71 = closure_1;
+        } else {
+          tmp71 = closure_0;
+        }
+        const content = parse(tmp71, str4).content;
+        let c4 = 2;
+        constants(null);
+        closure_1_22(null);
+        if (c5) {
+          c5 = 4;
+          c6 = 1;
+          const obj9 = { value: callback4(content), done: false };
+          return obj9;
+        } else {
+          let tmp87;
+          const tmp84 = onPressSticker;
+          const tmp85 = content;
+          if (null != stickerId) {
+            const items = [stickerId];
+            tmp87 = items;
+          }
+          c5 = 5;
+          c6 = 1;
+          const obj10 = { value: tmp84(tmp85, tmp87, stateFromStores5), done: false };
+          return obj10;
+        }
       }
+    } else if (2 === c5) {
+      c4 = 0;
+      closure_1_13(false);
+      throw closure_3;
     } else {
-      let c4;
-      try {
-        let closure_1;
-        let stickerId;
-        let content;
-        c6 = 2;
-        if (0 === c5) {
+      if (3 === c5) {
+        c4 = 1;
+        const tmp = closure_3;
+        const body = tmp.body;
+        let code;
+        if (body != null) {
+          code = body.code;
+        }
+        if (null != code) {
+          const body3 = tmp.body;
+          let code1;
+          if (body3 != null) {
+            code1 = body3.code;
+          }
+          if (code1 === constants.AUTOMOD_TITLE_BLOCKED) {
+            const obj5 = closure_0(threadSettingsDraft[41]);
+            constants(obj5.makeAutomodViolationError(tmp.body, closure_0));
+          } else {
+            const body4 = tmp.body;
+            let code2;
+            if (body4 != null) {
+              code2 = body4.code;
+            }
+            if (code2 === constants.AUTOMOD_MESSAGE_BLOCKED) {
+              const obj4 = closure_0(threadSettingsDraft[41]);
+              closure_1_22(obj4.makeAutomodViolationError(tmp.body, closure_0));
+            } else {
+              const body5 = tmp.body;
+              let code3;
+              if (body5 != null) {
+                code3 = body5.code;
+              }
+              let tmp25 = code3 === constants.INVALID_FORM_BODY;
+              if (tmp25) {
+                const body2 = tmp.body;
+                let name;
+                if (body2 != null) {
+                  errors = body2.errors;
+                  if (errors != null) {
+                    name = errors.name;
+                  }
+                }
+                tmp25 = null != name;
+              }
+              if (tmp25) {
+                const obj3 = closure_0(threadSettingsDraft[41]);
+                constants(obj3.makeApiNameValidationError());
+              }
+            }
+          }
+        }
+      } else {
+        if (4 === c5) {
           if (arg0 === 1) {
             c6 = 3;
             throw value;
           } else if (arg0 === 2) {
+            c4 = 0;
+            closure_1_13(false);
             c6 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
-          } else {
-            closure_1 = tmp4;
-            stickerId = closure_0.stickerId;
-            content = undefined;
-            c5 = 1;
-            c6 = 1;
-            return { value: "format", done: null };
+            const obj11 = { value, done: true };
+            return obj11;
           }
-        } else {
-          if (1 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              const obj7 = { value, done: true };
-              return obj7;
-            } else {
-              let tmp71;
-              if (closure_0.hasFlag(constants2.REQUIRE_TAG)) {
-                if (0 === length.length) {
-                  const obj8 = closure_0(threadSettingsDraft[41]);
-                  closure_1_22(obj8.makeEmptyTagsError());
-                }
-              }
-              closure_1_13(true);
-              const parse = thread(threadSettingsDraft[29]).parse;
-              const tmp68 = thread(threadSettingsDraft[29]);
-              if (c5) {
-                tmp71 = closure_1;
-              } else {
-                tmp71 = closure_0;
-              }
-              content = parse(tmp71, str4).content;
-              c4 = 2;
-              constants(null);
-              closure_1_22(null);
-              if (c5) {
-                c5 = 4;
-                c6 = 1;
-                const obj9 = { value: callback4(content), done: false };
-                return obj9;
-              } else {
-                let tmp87;
-                const tmp84 = onPressSticker;
-                const tmp85 = content;
-                if (null != stickerId) {
-                  const items = [stickerId];
-                  tmp87 = items;
-                }
-                c5 = 5;
-                c6 = 1;
-                const obj10 = { value: tmp84(tmp85, tmp87, stateFromStores5), done: false };
-                return obj10;
-              }
-            }
-          } else if (2 === c5) {
-            c4 = 0;
-            closure_1_13(false);
-            throw closure_3;
-          } else {
-            if (3 === c5) {
-              c4 = 1;
-              const tmp = closure_3;
-              const body = tmp.body;
-              let code;
-              if (body != null) {
-                code = body.code;
-              }
-              if (null != code) {
-                const body3 = tmp.body;
-                let code1;
-                if (body3 != null) {
-                  code1 = body3.code;
-                }
-                if (code1 === constants.AUTOMOD_TITLE_BLOCKED) {
-                  const obj5 = closure_0(threadSettingsDraft[41]);
-                  constants(obj5.makeAutomodViolationError(tmp.body, closure_0));
-                } else {
-                  const body4 = tmp.body;
-                  let code2;
-                  if (body4 != null) {
-                    code2 = body4.code;
-                  }
-                  if (code2 === constants.AUTOMOD_MESSAGE_BLOCKED) {
-                    const obj4 = closure_0(threadSettingsDraft[41]);
-                    closure_1_22(obj4.makeAutomodViolationError(tmp.body, closure_0));
-                  } else {
-                    const body5 = tmp.body;
-                    let code3;
-                    if (body5 != null) {
-                      code3 = body5.code;
-                    }
-                    let tmp25 = code3 === constants.INVALID_FORM_BODY;
-                    if (tmp25) {
-                      const body2 = tmp.body;
-                      let name;
-                      if (body2 != null) {
-                        errors = body2.errors;
-                        if (errors != null) {
-                          name = errors.name;
-                        }
-                      }
-                      tmp25 = null != name;
-                    }
-                    if (tmp25) {
-                      const obj3 = closure_0(threadSettingsDraft[41]);
-                      constants(obj3.makeApiNameValidationError());
-                    }
-                  }
-                }
-              }
-            } else {
-              if (4 === c5) {
-                if (arg0 === 1) {
-                  c6 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c4 = 0;
-                  closure_1_13(false);
-                  c6 = 3;
-                  const obj11 = { value, done: true };
-                  return obj11;
-                }
-              } else if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 0;
-                closure_1_13(false);
-                c6 = 3;
-                const obj = { value, done: true };
-                return obj;
-              }
-              c4 = 1;
-            }
-            c4 = 0;
-            closure_1_13(false);
-          }
+        } else if (arg0 === 1) {
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
-        }
-      } catch (tmp100) {
-        closure_3 = tmp100;
-        if (0 === c4) {
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 0;
+          closure_1_13(false);
           c6 = 3;
-          throw tmp100;
-        } else if (1 === tmp102) {
-          c5 = 2;
-        } else {
-          c5 = 3;
+          const obj = { value, done: true };
+          return obj;
         }
+        c4 = 1;
       }
+      c4 = 0;
+      closure_1_13(false);
     }
+    yield "JSON";
+    closure_1 = tmp4;
+    stickerId = closure_0.stickerId;
+    return "formatToPlainString";
   });
   const items15 = [parentChannel, first1.length, isEdit, thread, str4, callback4, createForumPost, stateFromStores5];
   callback21 = useCallback2(function() {
@@ -1167,7 +1121,7 @@ export default function ForumComposer(parentChannel) {
               }
               if (tmp7Result !== name2) {
                 const obj = { name: tmp7Result };
-                const tmp5Result = tmp5(8299);
+                const tmp5Result = tmp5(8304);
                 tmp5Result.changeThreadSettings(parentChannel.id, obj);
                 closure_15(tmp7Result);
               }

@@ -1,35 +1,35 @@
-// Module ID: 12098
-// Function ID: 12099
+// Module ID: 12114
+// Function ID: 12115
 // Name: PollVotesActionSheet
-// Dependencies: [32, 5, 19, 17, 5243, 6118, 5091, 6168, 1389, 21, 5242, 575, 504, 1416, 7632, 8561, 6723, 1113, 6865, 5762, 8449, 7023, 12099, 7666, 12105, 11541, 8452, 5857, 5297, 6856, 1188, 9295, 5813, 1659, 5788, 7626, 6050, 5958, 5249, 12106, 12107, 7693, 5671, 7652, 2]
+// Dependencies: [32, 5, 19, 17, 5245, 6118, 5093, 6168, 1389, 21, 5244, 575, 504, 1416, 7633, 8566, 6724, 1113, 6866, 5762, 8454, 7024, 12115, 7667, 12121, 11556, 8457, 5857, 5299, 6857, 1188, 9300, 5813, 1659, 5788, 7627, 6050, 5958, 5251, 12122, 12123, 7694, 5671, 7653, 2]
 // Exports: default
 
-// Module 12098 (PollVotesActionSheet)
+// Module 12114 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6723 */;
-import EmojiDefault from "Emoji" /* 7632 */;
-import PollsUtils from "PollsUtils" /* 8449 */;
-import PollTextUtils from "PollTextUtils" /* 8561 */;
-import formatPollMessageChatData from "formatPollMessageChatData" /* 12099 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
+import EmojiDefault from "Emoji" /* 7633 */;
+import PollsUtils from "PollsUtils" /* 8454 */;
+import PollTextUtils from "PollTextUtils" /* 8566 */;
+import formatPollMessageChatData from "formatPollMessageChatData" /* 12115 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2, item, set, user;
@@ -195,7 +195,7 @@ function PollVotesHeader(message) {
           let obj = { value, done: true };
           return obj;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -309,11 +309,11 @@ function PollVotesHeader(message) {
               }
               ref2.current = true;
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp29) {
           c3 = 3;
           throw tmp29;
@@ -497,9 +497,9 @@ function NoResults() {
   const tmp5 = gesture;
   const tmp6 = metroRequire;
   if (obj3.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(12106);
+    tmp2Result = tmp2(12122);
   } else {
-    tmp2Result = tmp2(12107);
+    tmp2Result = tmp2(12123);
   }
   items = [map1(tmp8, obj2), , ];
   const obj4 = { style: tmp.noResultsTitle, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(intl3.t.vhQK3o) };

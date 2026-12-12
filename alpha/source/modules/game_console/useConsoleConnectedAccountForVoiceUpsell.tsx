@@ -1,14 +1,14 @@
-// Module ID: 20090
-// Function ID: 20091
+// Module ID: 20137
+// Function ID: 20138
 // Name: useConsoleConnectedAccountForVoiceUpsell
-// Dependencies: [7475, 7801, 5445, 7930, 504, 5624, 20091, 2]
+// Dependencies: [7476, 7802, 5443, 7935, 504, 5624, 20138, 2]
 // Exports: default
 
-// Module 20090 (useConsoleConnectedAccountForVoiceUpsell)
-import GameConsoleConstants from "GameConsoleConstants" /* 7930 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
+// Module 20137 (useConsoleConnectedAccountForVoiceUpsell)
+import GameConsoleConstants from "GameConsoleConstants" /* 7935 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import size from "module_2" /* 2 */;
 
 let account, platform;

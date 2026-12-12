@@ -1,18 +1,14 @@
 // Module ID: 16289
 // Function ID: 16290
-// Dependencies: [16287]
+// Dependencies: [16273, 16290]
 
 // Module 16289
-import _mod16287 from "module_16287" /* 16287 */;
+import _mod16273 from "module_16273" /* 16273 */;
+import _mod16290 from "module_16290" /* 16290 */;
 
+let closure_2 = _mod16273({}.hasOwnProperty);
+const tmp = Object.hasOwn || (function hasOwn(arg0, arg1) {
+  return closure_2(_mod16290(arg0), arg1);
+});
 
-export default (arg0, arg1) => {
-  let tmp3;
-  const tmp = _mod16287(arg0);
-  if (tmp < 0) {
-    tmp3 = max(tmp + arg1, 0);
-  } else {
-    tmp3 = min(tmp, arg1);
-  }
-  return tmp3;
-};
+export default tmp;

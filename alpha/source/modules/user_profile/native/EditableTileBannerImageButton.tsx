@@ -1,21 +1,21 @@
-// Module ID: 16593
-// Function ID: 16594
+// Module ID: 16622
+// Function ID: 16623
 // Name: EditableTileBannerImageButton
-// Dependencies: [19, 17, 5243, 21, 1089, 575, 504, 5066, 16594, 16585, 1113, 5958, 1416, 2]
+// Dependencies: [19, 17, 5245, 21, 1089, 575, 504, 5068, 16623, 16614, 1113, 5958, 1416, 2]
 // Exports: default
 
-// Module 16593 (EditableTileBannerImageButton)
+// Module 16622 (EditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16585 */;
-import useDesaturatedUserColorValueDefault from "useDesaturatedUserColorValue" /* 16594 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16614 */;
+import useDesaturatedUserColorValueDefault from "useDesaturatedUserColorValue" /* 16623 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ColorUtils from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 

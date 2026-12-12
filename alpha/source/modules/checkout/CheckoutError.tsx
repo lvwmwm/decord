@@ -1,10 +1,10 @@
-// Module ID: 11843
-// Function ID: 11844
+// Module ID: 11856
+// Function ID: 11857
 // Name: CheckoutError
-// Dependencies: [11844, 2]
+// Dependencies: [11857, 2]
 
-// Module 11843 (CheckoutError)
-import RevenueError2 from "RevenueError" /* 11844 */;
+// Module 11856 (CheckoutError)
+import RevenueError2 from "RevenueError" /* 11857 */;
 import size from "module_2" /* 2 */;
 
 const RevenueError = RevenueError2.RevenueError;

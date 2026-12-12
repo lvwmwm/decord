@@ -1,14 +1,14 @@
-// Module ID: 9560
-// Function ID: 9561
+// Module ID: 9565
+// Function ID: 9566
 // Name: StripeNextAction
-// Dependencies: [5, 9559, 5995, 2]
+// Dependencies: [5, 9564, 5995, 2]
 // Exports: reopenStripeNextAction
 
-// Module 9560 (StripeNextAction)
+// Module 9565 (StripeNextAction)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let clientSecret, closure_2, closure_3, closure_4;
+let closure_2, closure_3, closure_4;
 
 function handleStripeNextAction() {
   return obj(...arguments);
@@ -39,93 +39,55 @@ let obj = function _handleStripeNextAction() {
           window.open(c1);
         }
       }
-      if (c5 === 2) {
-        c5 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
+      if (1 === tmp4) {
         if (arg0 === 1) {
+          c5 = 3;
           throw value;
         } else if (arg0 === 2) {
+          c5 = 3;
+          return { value, done: true };
+        } else if (null != clientSecret) {
+          c4 = 2;
+          c5 = 1;
+          const obj6 = { value: obj5.getLoadedStripe(closure_2), done: false };
+          obj5 = closure_131_0(closure_131_1[1]);
+          return obj6;
+        } else {
+          openNextActionInstructions(c1);
+        }
+      } else if (2 === tmp4) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          closure_3 = value;
+          c4 = 3;
+          c5 = 1;
+          const obj8 = { clientSecret };
+          const obj9 = { value: closure_3.handleNextAction(obj8), done: false };
+          return obj9;
         }
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 3;
+        return { value, done: true };
       } else {
-        try {
-          let error;
-          c5 = 2;
-          if (0 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              return { value, done: true };
-            } else {
-              clientSecret = undefined;
-              c1 = undefined;
-              ({ client_secret: c0, instructions_url: c1 } = closure_0);
-              closure_2 = closure_1;
-              closure_3 = undefined;
-              error = undefined;
-              c4 = 1;
-              c5 = 1;
-              return { value: "format", done: null };
-            }
-          } else {
-            if (1 === c4) {
-              if (arg0 === 1) {
-                c5 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c5 = 3;
-                return { value, done: true };
-              } else if (null != clientSecret) {
-                c4 = 2;
-                c5 = 1;
-                const obj6 = { value: obj5.getLoadedStripe(closure_2), done: false };
-                obj5 = closure_131_0(closure_131_1[1]);
-                return obj6;
-              } else {
-                openNextActionInstructions(c1);
-              }
-            } else if (2 === c4) {
-              if (arg0 === 1) {
-                c5 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c5 = 3;
-                return { value, done: true };
-              } else {
-                closure_3 = value;
-                c4 = 3;
-                c5 = 1;
-                const obj8 = { clientSecret };
-                const obj9 = { value: closure_3.handleNextAction(obj8), done: false };
-                return obj9;
-              }
-            } else if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              return { value, done: true };
-            } else {
-              let tmp5 = closure_2;
-              error = value.error;
-              if (null != error) {
-                let self = this;
-                throw new closure_131_5(error.message);
-              }
-            }
-            c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
-          }
-        } catch (tmp21) {
-          c5 = 3;
-          throw tmp21;
+        let tmp5 = closure_2;
+        const error = value.error;
+        if (null != error) {
+          let self = this;
+          throw new closure_131_5(error.message);
         }
       }
+      await "JSON";
+      ({ client_secret: c0, instructions_url: c1 } = closure_0);
+      closure_2 = closure_1;
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -149,7 +111,7 @@ obj = function _reopenStripeNextAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -192,7 +154,7 @@ obj = function _reopenStripeNextAction() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           closure_4 = tmp17;

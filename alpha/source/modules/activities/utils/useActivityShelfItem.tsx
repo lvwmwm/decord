@@ -1,30 +1,30 @@
-// Module ID: 13027
-// Function ID: 13028
+// Module ID: 13042
+// Function ID: 13043
 // Name: useActivityShelfItem
-// Dependencies: [5, 5090, 2150, 1071, 12255, 1381, 13028, 13029, 13030, 2123, 7901, 13031, 13032, 7672, 5163, 7666, 12262, 12268, 9910, 2]
+// Dependencies: [5, 5092, 2150, 1071, 12271, 1381, 13043, 13044, 13045, 2123, 7906, 13046, 13047, 7673, 5165, 7667, 12278, 12284, 9917, 2]
 // Exports: default, getStaffReleasePhase
 
-// Module 13027 (useActivityShelfItem)
+// Module 13042 (useActivityShelfItem)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Constants2 from "Constants" /* 2150 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5163 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7672 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7901 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9910 */;
-import getPlatformDefault from "getPlatform" /* 12255 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13028 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13030 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13031 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13032 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7673 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9917 */;
+import getPlatformDefault from "getPlatform" /* 12271 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13043 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13045 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13046 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13047 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import size from "module_2" /* 2 */;
 
 let c2;
 
-const f104715 = (str) => str.toUpperCase();
+const f104990 = (str) => str.toUpperCase();
 function useActivityAction(applicationId) {
   let context;
   let fetchesApplication;
@@ -49,7 +49,7 @@ function useActivityAction(applicationId) {
     return START;
   } else {
     let JOIN;
-    const getEmbeddedActivityLocationChannelId = tmp6(5163).getEmbeddedActivityLocationChannelId;
+    const getEmbeddedActivityLocationChannelId = tmp6(5165).getEmbeddedActivityLocationChannelId;
     embeddedActivityLocationUtils;
     if (tmp4 != null) {
       const _location = tmp4.location;
@@ -123,7 +123,7 @@ function useOnActivityItemSelected(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -165,7 +165,7 @@ function useOnActivityItemSelected(arg0) {
               }
             }
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp21) {
           c2 = 3;
@@ -188,7 +188,7 @@ function useOnActivityItemSelected(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -244,7 +244,7 @@ function useOnActivityItemSelected(arg0) {
             return obj;
           }
           c2 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp23) {
           c2 = 3;
           throw tmp23;
@@ -316,7 +316,7 @@ export default function useActivityShelfItem(backgroundResolution) {
   const obj2 = { applicationId: application.id, size: num, names: assetNames, format: "webp" };
   const tmp8 = useEmbeddedActivityBackgroundDefault(obj2);
   if (null != activity.activity_preview_video_asset_id) {
-    tmp9 = tmp(13029)(application.id, activity.activity_preview_video_asset_id);
+    tmp9 = tmp(13044)(application.id, activity.activity_preview_video_asset_id);
   }
   let channel;
   const tmpResult = useEmbeddedAppsForChannelDefault;
@@ -339,7 +339,7 @@ export default function useActivityShelfItem(backgroundResolution) {
     let replaced;
     if (STAFF_RELEASE_PHASES.includes(str)) {
       const str4 = str.replace("_", " ");
-      replaced = str4.replace(/(^\w|\s\w)/g, f104715);
+      replaced = str4.replace(/(^\w|\s\w)/g, f104990);
     }
     tmp16 = replaced;
   } else {
@@ -366,7 +366,7 @@ export function getStaffReleasePhase(application, client_platform_config) {
   let replaced;
   if (STAFF_RELEASE_PHASES.includes(str)) {
     const str4 = str.replace("_", " ");
-    replaced = str4.replace(/(^\w|\s\w)/g, f104715);
+    replaced = str4.replace(/(^\w|\s\w)/g, f104990);
   }
   return replaced;
 }

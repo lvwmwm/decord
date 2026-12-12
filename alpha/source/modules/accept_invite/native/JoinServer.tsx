@@ -1,20 +1,20 @@
-// Module ID: 7350
-// Function ID: 7351
+// Module ID: 7351
+// Function ID: 7352
 // Name: JoinServer
-// Dependencies: [19, 17, 7351, 21, 5242, 575, 5762, 1113, 7352, 1506, 1500, 6969, 5776, 2]
+// Dependencies: [19, 17, 7352, 21, 5244, 575, 5762, 1113, 7353, 1506, 1500, 6970, 5776, 2]
 // Exports: default
 
-// Module 7350 (JoinServer)
+// Module 7351 (JoinServer)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7351 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7352 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -116,7 +116,7 @@ export default function JoinServer(arg0) {
   const obj7 = { children: items3 };
   items3 = [tmp6Result, , ];
   const obj8 = { label: intl3.string(navigation(1113).t.qreV25), required: true, errorMessage: error, value: inviteString, onChange: onInviteChange, placeholder, accessibilityLabel: intl4.string(navigation(1113).t.qreV25), autoFocus: true, autoCapitalize: "none", autoCorrect: false, returnKeyType: "join", onSubmitEditing: onDone };
-  const TextInput = tmp3(6969).TextInput;
+  const TextInput = tmp3(6970).TextInput;
   intl3 = tmp3(1113).intl;
   intl4 = tmp3(1113).intl;
   items3[1] = closure_8(TextInput, obj8);

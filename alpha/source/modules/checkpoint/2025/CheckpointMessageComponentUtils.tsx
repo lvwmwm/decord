@@ -1,14 +1,14 @@
 // Module ID: 6182
 // Function ID: 6183
 // Name: CheckpointMessageComponentUtils
-// Dependencies: [11, 1113, 6183, 1361, 5188, 2]
+// Dependencies: [11, 1113, 6183, 1361, 5190, 2]
 // Exports: transformCheckpoint2025CardComponent, transformCheckpoint2025CardToRowGeneratedComponent
 
 // Module 6182 (CheckpointMessageComponentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl from "intl" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import CheckpointUtils from "CheckpointUtils" /* 6183 */;
 import size from "module_2" /* 2 */;
 

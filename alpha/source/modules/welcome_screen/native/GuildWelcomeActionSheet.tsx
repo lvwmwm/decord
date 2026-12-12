@@ -1,10 +1,10 @@
-// Module ID: 13680
-// Function ID: 13681
+// Module ID: 13696
+// Function ID: 13697
 // Name: GuildWelcomeActionSheet
-// Dependencies: [19, 17, 6118, 5091, 5113, 5174, 13677, 13681, 1071, 1392, 1082, 21, 5242, 575, 5846, 504, 5858, 1099, 5671, 5958, 1416, 5188, 5762, 1188, 12325, 8247, 13679, 1258, 7708, 13682, 1113, 2]
+// Dependencies: [19, 17, 6118, 5093, 5115, 5176, 13693, 13697, 1071, 1392, 1082, 21, 5244, 575, 5846, 504, 5858, 1099, 5671, 5958, 1416, 5190, 5762, 1188, 12340, 8252, 13695, 1258, 7709, 13698, 1113, 2]
 // Exports: default
 
-// Module 13680 (GuildWelcomeActionSheet)
+// Module 13696 (GuildWelcomeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -12,18 +12,18 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import WelcomeScreenStore2 from "WelcomeScreenStore" /* 13677 */;
-import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13679 */;
-import WelcomeScreenConstants from "WelcomeScreenConstants" /* 13681 */;
+import WelcomeScreenStore2 from "WelcomeScreenStore" /* 13693 */;
+import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13695 */;
+import WelcomeScreenConstants from "WelcomeScreenConstants" /* 13697 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import TextStyles_mod from "TextStyles" /* 5846 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -235,9 +235,9 @@ export default function GuildWelcomeActionSheet(guildId) {
     if (null != welcomeScreen) {
       const obj3 = { startExpanded: true, children: closure_18(hasError, obj4) };
       obj4 = { contentContainerStyle: tmp.container, children: items9 };
-      const ActionSheet = tmp2(7708).ActionSheet;
-      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(13682).Sizes.MEDIUM, textScale: 2 };
-      const tmp17 = onHide(13682);
+      const ActionSheet = tmp2(7709).ActionSheet;
+      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(13698).Sizes.MEDIUM, textScale: 2 };
+      const tmp17 = onHide(13698);
       items9 = [closure_17(tmp17, obj5), , , , ];
       const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "text-default", children: intl.format(guildId(1113).t["0aydCN"], obj7) };
       const Text = tmp2(5762).Text;

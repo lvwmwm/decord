@@ -1,12 +1,12 @@
-// Module ID: 7321
-// Function ID: 7322
+// Module ID: 7322
+// Function ID: 7323
 // Name: FreeFormErrorLabel
-// Dependencies: [19, 21, 5406, 5249, 5762, 2]
+// Dependencies: [19, 21, 5404, 5251, 5762, 2]
 // Exports: default
 
-// Module 7321 (FreeFormErrorLabel)
+// Module 7322 (FreeFormErrorLabel)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,7 +17,7 @@ export default function Label(children) {
   children = children.children;
   let nodeText;
   const style = children.style;
-  const obj = nodeText(5406);
+  const obj = nodeText(5404);
   nodeText = obj.getNodeText(children);
   const items = [nodeText];
   const effect = react.useEffect(() => {

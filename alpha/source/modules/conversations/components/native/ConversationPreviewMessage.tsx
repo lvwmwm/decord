@@ -1,20 +1,20 @@
-// Module ID: 11993
-// Function ID: 11994
+// Module ID: 12009
+// Function ID: 12010
 // Name: ConversationPreviewMessage
-// Dependencies: [19, 17, 5243, 5154, 21, 8410, 8692, 5242, 575, 504, 5857, 8467, 5066, 5063, 1188, 5762, 10053, 2]
+// Dependencies: [19, 17, 5245, 5156, 21, 8415, 8697, 5244, 575, 504, 5857, 8472, 5068, 5065, 1188, 5762, 10060, 2]
 // Exports: default
 
-// Module 11993 (ConversationPreviewMessage)
+// Module 12009 (ConversationPreviewMessage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 5063 */;
-import RowGeneratorDefault from "RowGenerator" /* 8410 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8692 */;
+import DateUtils from "DateUtils" /* 5065 */;
+import RowGeneratorDefault from "RowGenerator" /* 8415 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8697 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

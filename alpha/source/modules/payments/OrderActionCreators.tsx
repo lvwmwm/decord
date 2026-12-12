@@ -7,7 +7,7 @@
 // Module 6037 (payments/OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
+import intl3 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef2485 from "module_2485" /* 2485 */;
 import BillingError2 from "BillingError" /* 5917 */;
@@ -16,13 +16,12 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import OrderConstants from "OrderConstants" /* 6033 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
 const BillingError_mod = BillingError2;
-let _require, c11, c12, c7, closure_10, closure_4, error;
+let c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f91410 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
+const f91637 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function getConflictingOrder(status) {
   let body1 = null;
   if (status instanceof HTTPUtils.HTTPResponseError) {
@@ -60,8 +59,9 @@ function getOrderSigningConstraintsError(status) {
                 if (prop == null) {
                   prop = [];
                 }
+                const someResult = prop.some(f91637);
                 let orderSigningError = null;
-                if (prop.some(f91410)) {
+                if (someResult) {
                   obj = OrderSigningErrors;
                   orderSigningError = obj.getOrderSigningError(body2);
                 }
@@ -90,12 +90,11 @@ function getOrderSigningConstraintsError(status) {
                 }
                 const self2 = this;
                 const self3 = this;
-                const obj2 = new obj("Order signing failed due to unsatisfied constraints", code, tmp3, code, obj, this, body2, prop, orderSigningError, OrderSigningFailedWithConstraintsError, tmp);
-                obj2.order = body2;
-                obj2.unsatisfiedConstraints = prop;
-                obj2.purchaseRestriction = orderSigningError;
-                obj2.message = obj2.getErrorMessage();
-                tmp = obj2;
+                const someResult1 = new someResult("Order signing failed due to unsatisfied constraints", code, tmp3, code, someResult, this, body2, prop, OrderSigningFailedWithConstraintsError, tmp);
+                someResult1.order = body2;
+                someResult1.unsatisfiedConstraints = prop;
+                someResult1.message = someResult1.getUserFacingMessage();
+                tmp = someResult1;
               } else {
                 throw new TypeError("Trying to call a non-function");
               }
@@ -126,7 +125,7 @@ let obj = function _signOrder() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -160,7 +159,7 @@ let obj = function _signOrder() {
             closure_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -261,7 +260,7 @@ obj = function _getOrder() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -277,7 +276,7 @@ obj = function _getOrder() {
               closure_2 = tmp;
               error = tmp4;
               c4 = 1;
-              const HTTP = require("HTTPUtils").HTTP;
+              const HTTP = HTTPUtils.HTTP;
               const get = HTTP.get;
               c5 = 2;
               c6 = 1;
@@ -339,7 +338,7 @@ obj = function _fetchOrderEntitlements() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -357,7 +356,7 @@ obj = function _fetchOrderEntitlements() {
             let closure_1 = tmp3;
             closure_0 = undefined;
             c4 = 1;
-            const HTTP = require("HTTPUtils").HTTP;
+            const HTTP = HTTPUtils.HTTP;
             const obj4 = { url: Endpoints.ORDER_ENTITLEMENTS(closure_0), rejectWithError: false };
             const get = HTTP.get;
             c2 = 2;
@@ -417,7 +416,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c9;
@@ -470,7 +469,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -523,7 +522,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     } else {
                       length = value;
                       c3 = 3;
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp13) {
                     c3 = 3;
@@ -655,10 +654,11 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
     if (prop == null) {
       prop = [];
     }
+    const someResult = prop.some(f91637);
     let orderSigningError = null;
-    if (prop.some(f91410)) {
-      let tmp2 = require;
-      let tmp3 = dependencyMap;
+    if (someResult) {
+      let tmp3 = require;
+      let tmp4 = dependencyMap;
       obj = OrderSigningErrors;
       orderSigningError = obj.getOrderSigningError(unsatisfied_constraints);
     }
@@ -685,74 +685,61 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
         return null;
       })(unsatisfied_constraints);
     }
-    const obj2 = new obj("Order signing failed due to unsatisfied constraints", code, code, new.target, obj, this, unsatisfied_constraints, prop);
-    obj2.order = unsatisfied_constraints;
-    obj2.unsatisfiedConstraints = prop;
-    obj2.purchaseRestriction = orderSigningError;
-    obj2.message = obj2.getErrorMessage();
-    return obj2;
+    const someResult1 = new someResult("Order signing failed due to unsatisfied constraints", code, code, new.target, someResult, this, unsatisfied_constraints);
+    someResult1.order = unsatisfied_constraints;
+    someResult1.unsatisfiedConstraints = prop;
+    someResult1.message = someResult1.getUserFacingMessage();
+    return someResult1;
   }
-  getOrderConstraintErrorMessage() {
-    const self = this;
-    let message = null;
-    if (null != this.order.error) {
-      message = null;
-      if (self.order.error.code === ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED) {
-        message = self.order.error.message;
-      }
+  getUserFacingMessage() {
+    let constants;
+    obj = arg0;
+    if (arg0 === undefined) {
+      obj = {};
     }
-    return message;
-  }
-  getErrorMessage() {
-    const self = this;
-    if (null != this.purchaseRestriction) {
-      return self.purchaseRestriction.message;
-    } else {
-      let orderConstraintErrorMessage = self.getOrderConstraintErrorMessage();
-      if (null == orderConstraintErrorMessage) {
-        const intl = intl2.intl;
-        orderConstraintErrorMessage = intl.string(intl2.t["5mlOCW"]);
-      }
-      return orderConstraintErrorMessage;
+    let blockingReasonCode = obj.blockingReasonCode;
+    if (blockingReasonCode === undefined) {
+      blockingReasonCode = null;
     }
-  }
-  getOrbCheckoutErrorMessage(reason_code) {
+    let fallbackMessage = obj.fallbackMessage;
+    if (fallbackMessage === undefined) {
+      const intl = blockingReasonCode(1113).intl;
+      fallbackMessage = intl.string(blockingReasonCode(1113).t["5mlOCW"]);
+    }
     const self = this;
-    _require = reason_code;
-    if (null != reason_code) {
+    const unsatisfiedConstraints = this.unsatisfiedConstraints;
+    if (unsatisfiedConstraints.some((reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED)) {
+      const intl2 = blockingReasonCode(1113).intl;
+      return intl2.string(blockingReasonCode(1113).t.ngZimk);
+    } else if (null != blockingReasonCode) {
       const prop = self.unsatisfiedConstraints;
-      const found = prop.find((reason_code) => reason_code.reason_code === reason_code);
-      let message = null;
+      const found = prop.find((reason_code) => reason_code.reason_code === blockingReasonCode);
+      const getOrderConstraintMessage = blockingReasonCode(6034).getOrderConstraintMessage;
+      blockingReasonCode(6034);
       if (null != found) {
-        message = found.message;
+        blockingReasonCode = found;
       }
-      if (message == null) {
-        const obj2 = require("OrderConstraintUtils");
-        message = obj2.getOrbConstraintMessage(reason_code);
+      return getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
+    } else {
+      let message;
+      const prop1 = self.unsatisfiedConstraints;
+      const found1 = prop1.find((reason_code) => {
+        obj = blockingReasonCode(dependencyMap[7]);
+        return !obj.isOrderDriftReasonCode(reason_code.reason_code);
+      });
+      if (null != found1) {
+        const obj2 = blockingReasonCode(6034);
+        message = obj2.getOrderConstraintMessage(found1, fallbackMessage);
+      } else {
+        message = fallbackMessage;
+        if (null != self.order.error) {
+          message = fallbackMessage;
+          if (self.order.error.code === ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED) {
+            message = self.order.error.message;
+          }
+        }
       }
       return message;
-    } else {
-      const orderConstraintErrorMessage = self.getOrderConstraintErrorMessage();
-      if (null != orderConstraintErrorMessage) {
-        return orderConstraintErrorMessage;
-      } else {
-        const prop1 = self.unsatisfiedConstraints;
-        const found1 = prop1.find((reason_code) => {
-          reason_code = reason_code.reason_code;
-          obj = reason_code(dependencyMap[7]);
-          return !obj.isOrderDriftReasonCode(reason_code);
-        });
-        reason_code = null;
-        if (null != found1) {
-          reason_code = found1.reason_code;
-        }
-        let orbConstraintMessage;
-        if (null != reason_code) {
-          obj = require("OrderConstraintUtils");
-          orbConstraintMessage = obj.getOrbConstraintMessage(reason_code);
-        }
-        return orbConstraintMessage;
-      }
     }
   }
 }
@@ -767,7 +754,7 @@ class OrderSigningOrderChangedError extends OrderSigningFailedWithConstraintsErr
       someResult = unsatisfied_constraints.some((name) => set.has(name.name));
     }
     const tmp4 = new OrderSigningOrderChangedError(unsatisfied_constraints, tmp2, tmp);
-    const intl = intl2.intl;
+    const intl = intl3.intl;
     const string = intl.string;
     if (true === someResult) {
       vfMgld = _modDef2485.vfMgld;
@@ -783,8 +770,8 @@ class OrderProcessingPendingError extends BillingError {
   constructor() {
     const tmp2 = new tmp("Order signed but entitlements not yet visible after polling", new.target, tmp, this);
     tmp2.name = "OrderProcessingPending";
-    const intl = intl2.intl;
-    tmp2.message = intl.string(intl2.t["ZF+8W4"]);
+    const intl = intl3.intl;
+    tmp2.message = intl.string(intl3.t["ZF+8W4"]);
     return tmp2;
   }
 }

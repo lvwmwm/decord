@@ -1,26 +1,26 @@
-// Module ID: 7696
-// Function ID: 7697
+// Module ID: 7697
+// Function ID: 7698
 // Name: UserProfileRolesCard
-// Dependencies: [19, 17, 5154, 5148, 1071, 21, 5242, 575, 7697, 1257, 5789, 7698, 5066, 7700, 5952, 1113, 7699, 7705, 7714, 5762, 7716, 6865, 504, 5152, 7717, 2]
+// Dependencies: [19, 17, 5156, 5150, 1071, 21, 5244, 575, 7698, 1257, 5789, 7699, 5068, 7701, 5952, 1113, 7700, 7706, 7715, 5762, 7717, 6866, 504, 5154, 7718, 2]
 // Exports: default
 
-// Module 7696 (UserProfileRolesCard)
+// Module 7697 (UserProfileRolesCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5152 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5154 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import useRoleGradient from "useRoleGradient" /* 7697 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7714 */;
-import RoleIconDefault from "RoleIcon" /* 7716 */;
+import useRoleGradient from "useRoleGradient" /* 7698 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7715 */;
+import RoleIconDefault from "RoleIcon" /* 7717 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -209,7 +209,7 @@ export default function UserProfileRolesCard(userId) {
   let tmp4 = null;
   if (0 !== roles.length) {
     const obj2 = { title: intl.string(userId(1113).t["LPJmL/"]), style, children: closure_9(RolesList, obj3) };
-    const tmp7 = guildId(7717);
+    const tmp7 = guildId(7718);
     intl = tmp(1113).intl;
     obj3 = { guildId, guildMemberRoleIds: roles };
     tmp4 = closure_9(tmp7, obj2);

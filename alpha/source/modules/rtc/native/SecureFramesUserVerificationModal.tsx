@@ -1,27 +1,27 @@
-// Module ID: 9349
-// Function ID: 9350
+// Module ID: 9354
+// Function ID: 9355
 // Name: SecureFramesUserVerificationModal
-// Dependencies: [19, 17, 5091, 1389, 9345, 1071, 1192, 21, 5242, 575, 504, 5857, 9350, 9352, 9325, 9353, 9344, 5809, 5953, 1113, 6019, 9347, 9009, 7666, 5813, 9354, 7624, 6865, 6888, 5762, 5761, 9355, 9357, 6872, 5776, 2]
+// Dependencies: [19, 17, 5093, 1389, 9350, 1071, 1192, 21, 5244, 575, 504, 5857, 9355, 9357, 9330, 9358, 9349, 5809, 5953, 1113, 6019, 9352, 9014, 7667, 5813, 9359, 7625, 6866, 6889, 5762, 5761, 9360, 9362, 6873, 5776, 2]
 // Exports: default
 
-// Module 9349 (SecureFramesUserVerificationModal)
+// Module 9354 (SecureFramesUserVerificationModal)
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
 import FormConstants from "FormConstants" /* 1192 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import showShareActionSheet from "showShareActionSheet" /* 9009 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9344 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9347 */;
+import showShareActionSheet from "showShareActionSheet" /* 9014 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9349 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9352 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9345 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9350 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;

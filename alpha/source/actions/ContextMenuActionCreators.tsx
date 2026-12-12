@@ -1,13 +1,13 @@
-// Module ID: 6665
-// Function ID: 6666
+// Module ID: 6666
+// Function ID: 6667
 // Name: ContextMenuActionCreators
-// Dependencies: [1071, 572, 6666, 6678, 1381, 2]
+// Dependencies: [1071, 572, 6667, 6679, 1381, 2]
 // Exports: closeContextMenu, openContextMenuLazy
 
-// Module 6665 (ContextMenuActionCreators)
+// Module 6666 (ContextMenuActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SpellcheckUtils from "SpellcheckUtils" /* 6666 */;
+import SpellcheckUtils from "SpellcheckUtils" /* 6667 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

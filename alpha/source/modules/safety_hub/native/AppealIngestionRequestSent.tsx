@@ -1,18 +1,18 @@
-// Module ID: 12578
-// Function ID: 12579
+// Module ID: 12593
+// Function ID: 12594
 // Name: AppealIngestionRequestSent
-// Dependencies: [19, 17, 8040, 21, 5242, 12566, 1113, 12564, 5958, 12579, 5762, 12573, 2]
+// Dependencies: [19, 17, 8045, 21, 5244, 12581, 1113, 12579, 5958, 12594, 5762, 12588, 2]
 // Exports: default
 
-// Module 12578 (AppealIngestionRequestSent)
+// Module 12593 (AppealIngestionRequestSent)
 import react_native from "react-native" /* 17 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12573 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12579 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12588 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12594 */;
 import react from "react" /* 19 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8040 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8045 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

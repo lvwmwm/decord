@@ -1,35 +1,35 @@
-// Module ID: 19965
-// Function ID: 19966
+// Module ID: 20012
+// Function ID: 20013
 // Name: LaunchPadSearchResults
-// Dependencies: [19, 17, 2196, 9087, 5113, 6101, 21, 5242, 575, 19567, 9007, 504, 5783, 19966, 6865, 19568, 19967, 6707, 19570, 19968, 9026, 19969, 19974, 19975, 19977, 18363, 5762, 1113, 1500, 19569, 7442, 2]
+// Dependencies: [19, 17, 2196, 9092, 5115, 6101, 21, 5244, 575, 19607, 9012, 504, 5783, 20013, 6866, 19608, 20014, 6708, 19610, 20015, 9031, 20016, 20021, 20022, 20024, 18401, 5762, 1113, 1500, 19609, 7443, 2]
 
-// Module 19965 (LaunchPadSearchResults)
+// Module 20012 (LaunchPadSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
-import transitionToGuild from "transitionToGuild" /* 9007 */;
-import _mod9026 from "module_9026" /* 9026 */;
-import RedesignCategory from "RedesignCategory" /* 18363 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19567 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19568 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19569 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19570 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19966 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 19967 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 19968 */;
-import shared_TextChannelDefault from "shared/TextChannel" /* 19969 */;
-import shared_DMChannelDefault from "shared/DMChannel" /* 19974 */;
-import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 19975 */;
-import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 19977 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
+import _mod9031 from "module_9031" /* 9031 */;
+import RedesignCategory from "RedesignCategory" /* 18401 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19607 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19608 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19609 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19610 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20013 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20014 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 20015 */;
+import shared_TextChannelDefault from "shared/TextChannel" /* 20016 */;
+import shared_DMChannelDefault from "shared/DMChannel" /* 20021 */;
+import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20022 */;
+import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20024 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -44,23 +44,23 @@ function renderItemJSX(result) {
     return null;
   } else {
     const type = result.type;
-    if (_mod9026.AutocompleterResultTypes.GUILD === type) {
+    if (_mod9031.AutocompleterResultTypes.GUILD === type) {
       const obj2 = { guild: result.record };
       return React4(closure_14, obj2);
-    } else if (_mod9026.AutocompleterResultTypes.TEXT_CHANNEL === type) {
+    } else if (_mod9031.AutocompleterResultTypes.TEXT_CHANNEL === type) {
       const obj3 = { channel: result.record, navigationReplace: true, showGuildBadgeIcon: true };
       return React4(shared_TextChannelDefault, obj3);
-    } else if (_mod9026.AutocompleterResultTypes.GROUP_DM === type) {
+    } else if (_mod9031.AutocompleterResultTypes.GROUP_DM === type) {
       const obj5 = { channel: result.record, navigationReplace: true };
       return React4(shared_DMChannelDefault, obj5);
-    } else if (_mod9026.AutocompleterResultTypes.VOICE_CHANNEL === type) {
+    } else if (_mod9031.AutocompleterResultTypes.VOICE_CHANNEL === type) {
       const obj6 = { channel: result.record };
       return React4(VoiceOrStageChannelDefault, obj6);
-    } else if (_mod9026.AutocompleterResultTypes.USER === type) {
+    } else if (_mod9031.AutocompleterResultTypes.USER === type) {
       const obj7 = { user: null, comparator: null };
       ({ record: obj4.user, comparator: obj4.comparator } = result);
       return React4(LaunchPadSearchResultUserDefault, obj7);
-    } else if (_mod9026.AutocompleterResultTypes.HEADER === type) {
+    } else if (_mod9031.AutocompleterResultTypes.HEADER === type) {
       const obj8 = { name: result.record.text, styles: tmp };
       const tmp13Result = RedesignCategory;
       return tmp13Result.renderCategoryItem(obj8);
@@ -121,7 +121,7 @@ let closure_14 = react.memo(function Guild(guild) {
   const obj4 = { onPress: callback, underlayColor: tmp.pressableUnderlayColor.backgroundColor, style: items3, children: tmp8(closure_11(closure_10, obj5), { fontScale }) };
   items3 = [tmp.pressable, { borderRadius: tmp2.container.borderRadius }];
   const tmp7 = renderChannelPressableWrapperDefault;
-  const PressableHighlight = guild(6865).PressableHighlight;
+  const PressableHighlight = guild(6866).PressableHighlight;
   obj5 = { children: items4 };
   items4 = [, , ];
   const obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };
@@ -243,7 +243,7 @@ const memoResult = react.memo(function InitialResultsInner(history) {
       } else {
         tmp3 = unreads[arg1];
       }
-      if (tmp3.type === _mod9026.AutocompleterResultTypes.VOICE_CHANNEL) {
+      if (tmp3.type === _mod9031.AutocompleterResultTypes.VOICE_CHANNEL) {
         diff = getScaledChannelRowHeightDefault(fontScale) + voiceUsers.voiceUsers.height - 2;
       } else {
         diff = getScaledChannelRowHeightDefault(fontScale);

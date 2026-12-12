@@ -1,9 +1,9 @@
-// Module ID: 8026
-// Function ID: 8027
+// Module ID: 8031
+// Function ID: 8032
 // Name: SurveyActionSamplePercents
 // Dependencies: [2]
 
-// Module 8026 (SurveyActionSamplePercents)
+// Module 8031 (SurveyActionSamplePercents)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SurveyActionSamplePercents.tsx");

@@ -1,28 +1,28 @@
-// Module ID: 18916
-// Function ID: 18917
+// Module ID: 18956
+// Function ID: 18957
 // Name: ICYMIJoinGuildsScreen
-// Dependencies: [5, 32, 19, 17, 5243, 5113, 18915, 1071, 21, 18886, 575, 6707, 10791, 1659, 5788, 7425, 504, 1416, 8837, 5958, 6865, 5762, 5776, 7682, 1113, 1634, 16341, 8993, 5953, 5809, 18901, 7626, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 5115, 18955, 1071, 21, 18926, 575, 6708, 10799, 1659, 5788, 7426, 504, 1416, 8842, 5958, 6866, 5762, 5776, 7683, 1113, 1634, 16369, 8998, 5953, 5809, 18941, 7627, 2]
 // Exports: default
 
-// Module 18916 (ICYMIJoinGuildsScreen)
+// Module 18956 (ICYMIJoinGuildsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import ClipViewDefault from "ClipView" /* 8837 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8993 */;
-import ServerIcon2 from "ServerIcon" /* 10791 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16341 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18901 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import ClipViewDefault from "ClipView" /* 8842 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
+import ServerIcon2 from "ServerIcon" /* 10799 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16369 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18941 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 18915 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 18955 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18886 */;
+import createICYMIStyles from "createICYMIStyles" /* 18926 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -146,7 +146,7 @@ function SelectedServersRow(selectedGuilds) {
   const View = tmp9(1659).View;
   let num = 3;
   obj2 = { ref, sections: items5, insetStart: first(575).space.PX_24, insetEnd: first(575).space.PX_12, renderItem: callback, estimatedListSize: "windowSize", itemSize: 50 + first(575).space.PX_12, horizontal: true, listId: "selected-servers-list", showsHorizontalScrollIndicator: false };
-  tmp9Result = first(7425);
+  tmp9Result = first(7426);
   if (selectedGuilds.length >= 3) {
     let num2 = 1;
     num = selectedGuilds.length + 1;
@@ -182,7 +182,7 @@ function CutoutGuildBanner(guild) {
   }
   const obj3 = { style: tmp.bannerImage, children: items3 };
   const obj4 = { cutouts: items1, children: tmp11Result };
-  size = { shape: guild(8837).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(8842).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items1 = [size];
   const tmp13 = ClipViewDefault;
   const tmp9 = closure_13;
@@ -196,7 +196,7 @@ function CutoutGuildBanner(guild) {
     tmp11Result = tmp11(tmp10, obj6);
   }
   items3 = [closure_12(tmp13, obj4), ];
-  const obj7 = { style: items4, guild, size: guild(6707).GuildIconSizes.LARGE, animate: !stateFromStores };
+  const obj7 = { style: items4, guild, size: guild(6708).GuildIconSizes.LARGE, animate: !stateFromStores };
   items4 = [, ];
   ({ guildIcon: arr5[0], guildIconBorder: arr5[1] } = tmp);
   const tmp12Result = GuildIconDefault;
@@ -220,7 +220,7 @@ function FeaturedServer(guild) {
     handlePress(guild);
   }, items1);
   const obj2 = { underlayColor: tmp.pressableUnderlayColor.backgroundColor, unstable_pressDelay: 50, style: tmp.featuredServerContainer, onPress: callback, children: null };
-  const PressableHighlight = guild(6865).PressableHighlight;
+  const PressableHighlight = guild(6866).PressableHighlight;
   const items2 = [closure_12(CutoutGuildBanner, { guild }), ];
   const obj3 = { style: tmp.featuredServerInnerContainer, children: null };
   const items3 = [, , ];
@@ -234,7 +234,7 @@ function FeaturedServer(guild) {
   const Button = guild(5776).Button;
   if (selected) {
     const obj8 = { size: "sm", color: handlePress(575).colors.CONTROL_CONNECTED_TEXT_DEFAULT };
-    const CircleCheckIcon = tmp2(7682).CircleCheckIcon;
+    const CircleCheckIcon = tmp2(7683).CircleCheckIcon;
     tmp7Result = tmp7(CircleCheckIcon, obj8);
   }
   if (stateFromStores) {
@@ -386,7 +386,7 @@ export default function ICYMIJoinGuildsScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -471,7 +471,7 @@ export default function ICYMIJoinGuildsScreen() {
           const obj20 = stateFromStoresArray1(stateFromStores[29]);
           obj20.popWithKey(stateFromStoresArray(stateFromStores[30]).ICYMI_INFO_MODAL_KEY);
           stateFromStores = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp33) {
         stateFromStores = 3;

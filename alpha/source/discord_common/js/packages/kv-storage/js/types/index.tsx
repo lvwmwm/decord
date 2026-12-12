@@ -1,9 +1,9 @@
-// Module ID: 5127
-// Function ID: 5128
+// Module ID: 5129
+// Function ID: 5130
 // Name: TableId
 // Dependencies: [2]
 
-// Module 5127 (TableId)
+// Module 5129 (TableId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/types/index.tsx");

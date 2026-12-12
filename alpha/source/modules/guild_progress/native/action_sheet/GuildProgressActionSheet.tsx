@@ -1,10 +1,10 @@
-// Module ID: 13483
-// Function ID: 13484
+// Module ID: 13499
+// Function ID: 13500
 // Name: GuildProgressActionSheet
-// Dependencies: [5, 19, 17, 9247, 5172, 13475, 1071, 21, 5242, 575, 504, 13481, 5952, 1258, 13484, 13485, 10720, 13486, 1113, 9246, 6580, 13487, 5802, 5671, 1108, 13488, 13489, 7693, 13601, 5762, 5776, 6865, 7708, 1188, 2]
+// Dependencies: [5, 19, 17, 9252, 5174, 13491, 1071, 21, 5244, 575, 504, 13497, 5952, 1258, 13500, 13501, 10728, 13502, 1113, 9251, 6581, 13503, 5802, 5671, 1108, 13504, 13505, 7694, 13617, 5762, 5776, 6866, 7709, 1188, 2]
 // Exports: default
 
-// Module 13483 (GuildProgressActionSheet)
+// Module 13499 (GuildProgressActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
@@ -14,19 +14,19 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import Text_Text from "Text/Text" /* 5762 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10720 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13481 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13484 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13489 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13497 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13500 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13505 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildProgressConstants from "GuildProgressConstants" /* 13475 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildProgressConstants from "GuildProgressConstants" /* 13491 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -105,7 +105,7 @@ export default function GuildProgressActionSheet(guild) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -146,7 +146,7 @@ export default function GuildProgressActionSheet(guild) {
               obj.updateIcon(closure_129_5, base64);
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c3 = 3;
@@ -205,7 +205,7 @@ export default function GuildProgressActionSheet(guild) {
     analyticsSetupType: constants.GUILD_PROGRESS,
     analyticsAction: constants2.INVITE
   };
-  obj5 = { uri: require("module_13486") };
+  obj5 = { uri: require("module_13502") };
   const tmp10 = require("ProgressItem");
   intl = guild(numFinished[18]).intl;
   const tmp11 = closure_14(tmp10, obj4);
@@ -219,7 +219,7 @@ export default function GuildProgressActionSheet(guild) {
     analyticsSetupType: constants.GUILD_PROGRESS,
     analyticsAction: constants2.PERSONALIZE_SERVER
   };
-  obj7 = { uri: require("module_13487") };
+  obj7 = { uri: require("module_13503") };
   const tmp12 = require("ProgressItem");
   intl2 = guild(numFinished[18]).intl;
   const tmp13 = closure_14(tmp12, obj6);
@@ -245,7 +245,7 @@ export default function GuildProgressActionSheet(guild) {
     analyticsSetupType: constants.GUILD_PROGRESS,
     analyticsAction: constants2.SEND_MESSAGE
   };
-  obj9 = { uri: require("module_13488") };
+  obj9 = { uri: require("module_13504") };
   const tmp14 = require("ProgressItem");
   intl3 = guild(numFinished[18]).intl;
   const tmp15 = closure_14(tmp14, obj8);
@@ -263,7 +263,7 @@ export default function GuildProgressActionSheet(guild) {
     analyticsSetupType: constants.GUILD_PROGRESS,
     analyticsAction: constants2.BOOST
   };
-  obj11 = { uri: require("module_13601") };
+  obj11 = { uri: require("module_13617") };
   const tmp16 = require("ProgressItem");
   intl4 = guild(numFinished[18]).intl;
   const obj12 = { style: tmp.container, children: items5 };

@@ -1,9 +1,9 @@
-// Module ID: 8426
-// Function ID: 8427
+// Module ID: 8431
+// Function ID: 8432
 // Name: AutomodNotificationEmbedKeys
 // Dependencies: [2]
 
-// Module 8426 (AutomodNotificationEmbedKeys)
+// Module 8431 (AutomodNotificationEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodNotificationEmbedKeys.tsx");

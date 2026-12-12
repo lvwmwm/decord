@@ -1,17 +1,17 @@
-// Module ID: 6861
-// Function ID: 6862
+// Module ID: 6862
+// Function ID: 6863
 // Name: BaseIconButton
-// Dependencies: [19, 21, 5242, 5781, 1659, 5778, 5782, 5784, 5786, 2]
+// Dependencies: [19, 21, 5244, 5781, 1659, 5778, 5782, 5784, 5786, 2]
 // Exports: BaseIconButton
 
-// Module 6861 (BaseIconButton)
+// Module 6862 (BaseIconButton)
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import IconDefault from "Icon" /* 5778 */;
 import ButtonConstants from "ButtonConstants" /* 5781 */;
 import ButtonHooks from "ButtonHooks" /* 5782 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const module_1659 = _mod1659;

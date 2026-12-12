@@ -1,19 +1,19 @@
-// Module ID: 14662
-// Function ID: 14663
+// Module ID: 14679
+// Function ID: 14680
 // Name: GuildEventsNoContent
-// Dependencies: [19, 17, 5174, 1071, 1082, 21, 5242, 575, 5846, 504, 5762, 1113, 9246, 2]
+// Dependencies: [19, 17, 5176, 1071, 1082, 21, 5244, 575, 5846, 504, 5762, 1113, 9251, 2]
 // Exports: default
 
-// Module 14662 (GuildEventsNoContent)
+// Module 14679 (GuildEventsNoContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import TextStyles from "TextStyles" /* 5846 */;
 import size from "module_2" /* 2 */;
 

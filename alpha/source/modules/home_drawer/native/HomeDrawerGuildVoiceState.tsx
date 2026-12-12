@@ -1,28 +1,28 @@
-// Module ID: 18653
-// Function ID: 18654
+// Module ID: 18693
+// Function ID: 18694
 // Name: HomeDrawerGuildVoiceState
-// Dependencies: [19, 17, 5172, 5184, 6100, 5452, 1071, 21, 5242, 575, 15529, 1188, 5762, 1113, 14553, 5958, 5789, 18652, 504, 12, 15658, 2]
+// Dependencies: [19, 17, 5174, 5186, 6100, 5450, 1071, 21, 5244, 575, 15551, 1188, 5762, 1113, 14570, 5958, 5789, 18692, 504, 12, 15680, 2]
 // Exports: GuildVoiceState, useVoiceUsers
 
-// Module 18653 (HomeDrawerGuildVoiceState)
+// Module 18693 (HomeDrawerGuildVoiceState)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5172 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14553 */;
-import AvatarPile2 from "AvatarPile" /* 15529 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14570 */;
+import AvatarPile2 from "AvatarPile" /* 15551 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

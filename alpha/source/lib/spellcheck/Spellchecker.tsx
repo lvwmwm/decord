@@ -1,18 +1,18 @@
-// Module ID: 6667
-// Function ID: 6668
+// Module ID: 6668
+// Function ID: 6669
 // Name: Spellchecker
-// Dependencies: [5, 32, 2196, 3, 5052, 6668, 6669, 6670, 6671, 1257, 12, 2162, 2]
+// Dependencies: [5, 32, 2196, 3, 5054, 6669, 6670, 6671, 6672, 1257, 12, 2162, 2]
 // Exports: install
 
-// Module 6667 (Spellchecker)
+// Module 6668 (Spellchecker)
 import LoggerDefault from "Logger" /* 3 */;
 import DOMUtils from "DOMUtils" /* 2162 */;
-import fallbackLocalesDefault from "fallbackLocales" /* 6668 */;
-import _mod6669 from "module_6669" /* 6669 */;
+import fallbackLocalesDefault from "fallbackLocales" /* 6669 */;
+import _mod6670 from "module_6670" /* 6670 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import DiscordNative from "DiscordNative" /* 5052 */;
+import DiscordNative from "DiscordNative" /* 5054 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -71,7 +71,7 @@ class Spellchecker {
       if (str2 == null) {
         str2 = str;
       }
-      obj = _mod6669;
+      obj = _mod6670;
       const parsed = obj.parse(str2.replace(/[_-]/g, "-"));
       if (null != parsed) {
         if (null != parsed.langtag.language) {
@@ -207,7 +207,7 @@ class Spellchecker {
       if (str2 == null) {
         str2 = str;
       }
-      obj = _mod6669;
+      obj = _mod6670;
       const parsed = obj.parse(str2.replace(/[_-]/g, "-"));
       if (null != parsed) {
         if (null != parsed.langtag.language) {

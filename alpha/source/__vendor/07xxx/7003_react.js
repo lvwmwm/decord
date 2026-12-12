@@ -1,21 +1,12 @@
 // Module ID: 7003
 // Function ID: 7004
 // Name: react
-// Dependencies: [19, 7004]
-// Exports: useBottomSheetInternal
+// Dependencies: [19]
 
 // Module 7003 (react)
 import react from "react" /* 19 */;
-import react2 from "react" /* 7004 */;
 
-const useContext = react.useContext;
+const context = react.createContext(null);
 
-export function useBottomSheetInternal(arg0) {
-  const tmp = useContext(react2.BottomSheetInternalContext);
-  if (true !== arg0) {
-    if (null === tmp) {
-      throw "'useBottomSheetInternal' cannot be used out of the BottomSheet!";
-    }
-  }
-  return tmp;
-}
+export const BottomSheetContext = context;
+export const BottomSheetProvider = context.Provider;

@@ -1,23 +1,23 @@
-// Module ID: 19881
-// Function ID: 19882
+// Module ID: 19928
+// Function ID: 19929
 // Name: AppIconsCoachmark
-// Dependencies: [19, 17, 1389, 5088, 21, 5242, 575, 504, 2180, 5671, 7652, 5958, 19882, 1188, 10071, 5762, 1113, 5776, 14084, 2]
+// Dependencies: [19, 17, 1389, 5090, 21, 5244, 575, 504, 2180, 5671, 7653, 5958, 19929, 1188, 10078, 5762, 1113, 5776, 14101, 2]
 // Exports: default
 
-// Module 19881 (AppIconsCoachmark)
+// Module 19928 (AppIconsCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10071 */;
-import AppIconUtils from "AppIconUtils" /* 14084 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19882 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10078 */;
+import AppIconUtils from "AppIconUtils" /* 14101 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19929 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -70,7 +70,7 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
     children: items4
   };
   const obj4 = { style: tmp.info, children: items2 };
-  const BottomSheet = markAsDismissed(7652).BottomSheet;
+  const BottomSheet = markAsDismissed(7653).BottomSheet;
   const obj5 = { source: AssetRegistryDefault2, style: tmp.image };
   const tmp10 = FastImageDefault;
   items2 = [closure_7(tmp10, obj5), , ];

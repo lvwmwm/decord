@@ -1,38 +1,38 @@
-// Module ID: 16997
-// Function ID: 16998
+// Module ID: 17028
+// Function ID: 17029
 // Name: UserSettingsAuthedApp
-// Dependencies: [19, 17, 5090, 7608, 5091, 5184, 6100, 2196, 1071, 10677, 11744, 21, 5242, 575, 5975, 5762, 1506, 1507, 1113, 7674, 9910, 7900, 504, 13615, 1416, 5684, 13613, 5671, 11745, 2125, 1266, 8015, 8010, 7360, 7364, 7975, 5418, 7620, 7615, 11, 13026, 13131, 6947, 7711, 2358, 6856, 2]
+// Dependencies: [19, 17, 5092, 7609, 5093, 5186, 6100, 2196, 1071, 10685, 11757, 21, 5244, 575, 5975, 5762, 1506, 1507, 1113, 7675, 9917, 7905, 504, 13631, 1416, 5684, 13629, 5671, 11758, 2125, 1266, 8020, 8015, 7361, 7365, 7980, 5416, 7621, 7616, 11, 13041, 13146, 6948, 7712, 2358, 6857, 2]
 // Exports: default, handleDeleteApp
 
-// Module 16997 (UserSettingsAuthedApp)
+// Module 17028 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1113 */;
 import Link from "Link" /* 1507 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import CircleInformationIcon2 from "CircleInformationIcon" /* 5975 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7360 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7615 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7620 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7674 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7975 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9910 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10677 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11744 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13613 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7675 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9917 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10685 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11757 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13629 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7609 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;

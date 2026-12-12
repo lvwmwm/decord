@@ -1,10 +1,10 @@
-// Module ID: 8910
-// Function ID: 8911
+// Module ID: 8915
+// Function ID: 8916
 // Name: useMediaViewerSources
 // Dependencies: [5831, 2]
 // Exports: removeSpoiler, setMediaViewerSources, toggleSpoiler, updateMediaViewerSources
 
-// Module 8910 (useMediaViewerSources)
+// Module 8915 (useMediaViewerSources)
 import ZustandStore from "ZustandStore" /* 5831 */;
 import size from "module_2" /* 2 */;
 

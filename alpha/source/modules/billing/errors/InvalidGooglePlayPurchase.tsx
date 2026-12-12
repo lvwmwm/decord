@@ -1,9 +1,9 @@
-// Module ID: 10479
-// Function ID: 10480
+// Module ID: 10487
+// Function ID: 10488
 // Name: InvalidGooglePlayPurchase
 // Dependencies: [5917, 2]
 
-// Module 10479 (InvalidGooglePlayPurchase)
+// Module 10487 (InvalidGooglePlayPurchase)
 import BillingError from "BillingError" /* 5917 */;
 import size from "module_2" /* 2 */;
 

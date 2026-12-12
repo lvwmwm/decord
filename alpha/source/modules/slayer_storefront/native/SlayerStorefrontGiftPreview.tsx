@@ -1,18 +1,18 @@
-// Module ID: 11853
-// Function ID: 11854
+// Module ID: 11866
+// Function ID: 11867
 // Name: SlayerStorefrontGiftPreview
-// Dependencies: [19, 17, 21, 5242, 8863, 5762, 1113, 11854, 4251, 2]
+// Dependencies: [19, 17, 21, 5244, 8868, 5762, 1113, 11867, 4251, 2]
 // Exports: default
 
-// Module 11853 (SlayerStorefrontGiftPreview)
+// Module 11866 (SlayerStorefrontGiftPreview)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8863 */;
-import InfoBox from "InfoBox" /* 11854 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8868 */;
+import InfoBox from "InfoBox" /* 11867 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const InfoBoxDefault = InfoBox;

@@ -1,12 +1,12 @@
 // Module ID: 5610
 // Function ID: 5611
 // Name: AudioSettingsUtils
-// Dependencies: [1081, 5474, 5611, 5612, 2]
+// Dependencies: [1081, 5472, 5611, 5612, 2]
 // Exports: coerceAudioContextForProto, snapVolumeToDefault
 
 // Module 5610 (AudioSettingsUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5474 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5612 */;
 import size from "module_2" /* 2 */;
 

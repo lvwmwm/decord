@@ -1,14 +1,14 @@
-// Module ID: 12250
-// Function ID: 12251
+// Module ID: 12266
+// Function ID: 12267
 // Name: ActivityFlagUtils
-// Dependencies: [1071, 5066, 510, 1407, 9369, 2]
+// Dependencies: [1071, 5068, 510, 1407, 9374, 2]
 // Exports: computeActivityFlags, isContextlessEmbeddedActivity
 
-// Module 12250 (ActivityFlagUtils)
+// Module 12266 (ActivityFlagUtils)
 import Storage2 from "Storage" /* 510 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9369 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9374 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 5275
-// Function ID: 5276
+// Module ID: 5277
+// Function ID: 5278
 // Name: UserGuildJoinRequestStore
-// Dependencies: [1389, 5276, 504, 5105, 572, 2]
+// Dependencies: [1389, 5278, 504, 5107, 572, 2]
 // Exports: joinRequestFromServer
 
-// Module 5275 (UserGuildJoinRequestStore)
+// Module 5277 (UserGuildJoinRequestStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5276 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5278 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

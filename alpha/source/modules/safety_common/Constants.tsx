@@ -1,9 +1,9 @@
-// Module ID: 8005
-// Function ID: 8006
+// Module ID: 8010
+// Function ID: 8011
 // Name: Constants
 // Dependencies: [2]
 
-// Module 8005 (Constants)
+// Module 8010 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_common/Constants.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 10546
-// Function ID: 10547
+// Module ID: 10554
+// Function ID: 10555
 // Name: WishlistBannerUtils
-// Dependencies: [19, 1113, 6682, 4989, 8791, 7750, 2]
+// Dependencies: [19, 1113, 6683, 4989, 8796, 7751, 2]
 // Exports: getBannerMode, useWishlistBannerConfig
 
-// Module 10546 (WishlistBannerUtils)
+// Module 10554 (WishlistBannerUtils)
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef4989 from "module_4989" /* 4989 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
 import size from "module_2" /* 2 */;
 
 let intl;

@@ -1,17 +1,19 @@
 // Module ID: 7141
 // Function ID: 7142
-// Dependencies: [7139, 7085]
-// Exports: useSimultaneousGestures
+// Dependencies: [7140, 7086]
+// Exports: useExclusiveGestures
 
 // Module 7141
-import ComposedGestureName from "ComposedGestureName" /* 7085 */;
-import _mod7139 from "module_7139" /* 7139 */;
+import ComposedGestureName from "ComposedGestureName" /* 7086 */;
+import _mod7140 from "module_7140" /* 7140 */;
 
 
-export function useSimultaneousGestures() {
+export function useExclusiveGestures() {
   const items = [...arguments];
-  const useComposedGesture = _mod7139.useComposedGesture;
-  _mod7139;
-  const items1 = [ComposedGestureName.ComposedGestureName.Simultaneous, ...items];
-  return useComposedGesture.apply(items1);
+  const useComposedGesture = _mod7140.useComposedGesture;
+  _mod7140;
+  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
+  const applyResult = useComposedGesture.apply(items1);
+  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
+  return applyResult;
 }

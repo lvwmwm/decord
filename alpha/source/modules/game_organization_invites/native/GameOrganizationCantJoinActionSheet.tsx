@@ -1,18 +1,18 @@
-// Module ID: 12339
-// Function ID: 12340
+// Module ID: 12354
+// Function ID: 12355
 // Name: GameOrganizationCantJoinActionSheet
-// Dependencies: [19, 5113, 11567, 21, 5671, 12340, 12341, 12342, 1266, 504, 9007, 2685, 10800, 7651, 1113, 5776, 2]
+// Dependencies: [19, 5115, 11582, 21, 5671, 12355, 12356, 12357, 1266, 504, 9012, 2685, 10808, 7652, 1113, 5776, 2]
 // Exports: default
 
-// Module 12339 (GameOrganizationCantJoinActionSheet)
+// Module 12354 (GameOrganizationCantJoinActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import transitionToGuild from "transitionToGuild" /* 9007 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12340 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12341 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12355 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12356 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11567 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11582 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -20,7 +20,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 const _modDef2685 = tmp(2685);
-const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12342);
+const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12357);
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(hasOwnProperty);
@@ -74,7 +74,7 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
     } else {
       lXyJMS = _modDef2685["IIR/NZ"];
     }
-    const PromoSheet = tmp12(10800).PromoSheet;
+    const PromoSheet = tmp12(10808).PromoSheet;
     const intl = tmp12(1113).intl;
     const obj4 = { displayNoun };
     const intl2 = tmp12(1113).intl;

@@ -1,13 +1,13 @@
-// Module ID: 11505
-// Function ID: 11506
+// Module ID: 11524
+// Function ID: 11525
 // Name: useSafeAreaAvoidingInputs
-// Dependencies: [5, 19, 1500, 575, 11506, 6705, 2]
+// Dependencies: [5, 19, 1500, 575, 11525, 6706, 2]
 // Exports: default
 
-// Module 11505 (useSafeAreaAvoidingInputs)
+// Module 11524 (useSafeAreaAvoidingInputs)
 import nativeDefault from "native" /* 575 */;
-import useKeyboardDuration from "useKeyboardDuration" /* 6705 */;
-import ViewMeasureUtils from "ViewMeasureUtils" /* 11506 */;
+import useKeyboardDuration from "useKeyboardDuration" /* 6706 */;
+import ViewMeasureUtils from "ViewMeasureUtils" /* 11525 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ let obj = function _calculateScrollOffset() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -68,7 +68,7 @@ let obj = function _calculateScrollOffset() {
                   return { value: Number.MAX_SAFE_INTEGER, done: true };
                 } else {
                   c6 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               }
             }
@@ -168,7 +168,7 @@ export default function useSafeAreaAvoidingInputs(insets) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -289,7 +289,7 @@ export default function useSafeAreaAvoidingInputs(insets) {
           }
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp31) {
         c3 = 3;
         throw tmp31;

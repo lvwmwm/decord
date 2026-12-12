@@ -1,10 +1,10 @@
-// Module ID: 13864
-// Function ID: 13865
+// Module ID: 13880
+// Function ID: 13881
 // Name: ChannelTabRoutes
-// Dependencies: [1071, 5098, 1072, 5292, 1113, 2881, 4381, 2913, 3439, 1100, 5279, 2]
+// Dependencies: [1071, 5100, 1072, 5294, 1113, 2881, 4381, 2913, 3439, 1100, 5281, 2]
 // Exports: getChannelTabPage, getChannelTabPageName, getFriendsTabLocation, getTabLocationForPath, isSameTabLocation
 
-// Module 13864 (ChannelTabRoutes)
+// Module 13880 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import _mod1100 from "module_1100" /* 1100 */;
 import intl2 from "intl" /* 1113 */;
@@ -12,15 +12,15 @@ import _modDef2881 from "module_2881" /* 2881 */;
 import _modDef2913 from "module_2913" /* 2913 */;
 import _modDef3439 from "module_3439" /* 3439 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import RouteUtils from "RouteUtils" /* 5292 */;
+import RouteUtils from "RouteUtils" /* 5294 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
 import size from "module_2" /* 2 */;
 
 let Routes;
 let c3;
 let tmp;
-const matchPathCompat = tmp(5279);
+const matchPathCompat = tmp(5281);
 function getRouteTabForLocation(location) {
   let pathname;
   let search;

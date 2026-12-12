@@ -1,11 +1,11 @@
-// Module ID: 13008
-// Function ID: 13009
+// Module ID: 13023
+// Function ID: 13024
 // Name: useActivityApplications
-// Dependencies: [19, 13009, 9956, 2]
+// Dependencies: [19, 13024, 9963, 2]
 // Exports: useActivityApplications
 
-// Module 13008 (useActivityApplications)
-import fetchShelf from "fetchShelf" /* 9956 */;
+// Module 13023 (useActivityApplications)
+import fetchShelf from "fetchShelf" /* 9963 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -15,7 +15,7 @@ export function useActivityApplications(guildId) {
   guildId = guildId.guildId;
   const fetchesShelf = guildId.fetchesShelf;
   const items = [fetchesShelf, guildId];
-  const arr = fetchesShelf(13009)({ guildId });
+  const arr = fetchesShelf(13024)({ guildId });
   const mapped = arr.map((application) => application.application);
   const effect = react.useEffect(() => {
     const tmp = fetchesShelf;

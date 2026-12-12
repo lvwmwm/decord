@@ -1,21 +1,23 @@
-// Module ID: 19620
-// Function ID: 19621
+// Module ID: 19663
+// Function ID: 19664
 // Name: BaseMessagesScreen
-// Dependencies: [19, 8304, 13322, 9105, 21, 13329, 504, 13315, 19609, 19621, 13307, 19622, 19623, 13312, 19542, 19555, 2]
+// Dependencies: [19, 8309, 13337, 9111, 9110, 21, 13344, 504, 13330, 19652, 13327, 19664, 13345, 19665, 13322, 19666, 19667, 19650, 19594, 2]
 // Exports: default, trackMessageItemPress
 
-// Module 19620 (BaseMessagesScreen)
+// Module 19663 (BaseMessagesScreen)
 import Fragment from "Fragment" /* 21 */;
-import TrackingConstants from "TrackingConstants" /* 9105 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13307 */;
-import SearchUtils from "SearchUtils" /* 13315 */;
-import TrackingDefault from "Tracking" /* 13329 */;
-import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 19622 */;
+import TrackingConstants from "TrackingConstants" /* 9110 */;
+import SearchConstants from "SearchConstants" /* 9111 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13322 */;
+import SearchUtils from "SearchUtils" /* 13330 */;
+import TrackingDefault from "Tracking" /* 13344 */;
+import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 19666 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8304 */;
-import SearchQueryStore from "SearchQueryStore" /* 13322 */;
+import SearchMessageStore from "SearchMessageStore" /* 8309 */;
+import SearchQueryStore from "SearchQueryStore" /* 13337 */;
 import size from "module_2" /* 2 */;
 
+const SearchTabs = SearchConstants.SearchTabs;
 const constants = TrackingConstants.SearchResultContentEntityTypes;
 const jsx = Fragment.jsx;
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/messages/BaseMessagesScreen.tsx");
@@ -24,9 +26,10 @@ export default function BaseMessagesScreen(tab) {
   let ItemSeparatorComponent;
   let contentContainerStyle;
   let data;
-  let errorText;
   let isErrorFullscreen;
+  let isErrorToast;
   let isFirstPageLoading;
+  let isHistoricalIndexing;
   let isIndexing;
   let isNextPageLoading;
   let keywordResultCount;
@@ -34,6 +37,8 @@ export default function BaseMessagesScreen(tab) {
   let searchContext;
   let searchResultsQuery;
   let smartSearchStatus;
+  let tmp15;
+  let tmp24;
   ({ data, searchContext } = tab);
   tab = tab.tab;
   const isFocused = tab.isFocused;
@@ -42,24 +47,26 @@ export default function BaseMessagesScreen(tab) {
   if (smartSearchStatus === undefined) {
     smartSearchStatus = null;
   }
-  isFirstPageLoading = undefined;
-  keywordResultCount = undefined;
-  let isHistoricalIndexing;
+  isNextPageLoading = undefined;
+  let length;
+  isHistoricalIndexing = undefined;
   let documentsIndexed;
   let hasError;
-  let isErrorToast;
+  isErrorToast = undefined;
   let showErrorToast;
   let searchFetchPendingManager;
+  let tmp = isFirstPageLoading;
   const viewabilityConfigCallbackPairs = tab.viewabilityConfigCallbackPairs;
   if (!isFirstPageLoading) {
-    isFirstPageLoading = isNextPageLoading;
+    tmp = isNextPageLoading;
   }
+  isNextPageLoading = tmp;
+  length = keywordResultCount;
   if (keywordResultCount == null) {
-    keywordResultCount = data.length;
+    length = data.length;
   }
-  let tmp = searchContext;
-  let obj = searchContext(isFocused[6]);
-  const items = [isHistoricalIndexing, keywordResultCount];
+  let obj = searchContext(isFocused[7]);
+  const items = [isHistoricalIndexing, length];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     const searchResultsQuery = SearchQueryStore.getSearchResultsQuery(searchContext);
     const obj = SearchUtils;
@@ -67,23 +74,48 @@ export default function BaseMessagesScreen(tab) {
     const obj2 = { searchResultsQuery, isIndexing: SearchMessageStore.getIsIndexing(searchTabFetchId), isHistoricalIndexing: SearchMessageStore.getIsHistoricalIndexing(searchTabFetchId), documentsIndexed: SearchMessageStore.getDocumentsIndexed(searchTabFetchId) };
     return obj2;
   });
-  isHistoricalIndexing = stateFromStoresObject.isHistoricalIndexing;
+  ({ searchResultsQuery, isIndexing, isHistoricalIndexing } = stateFromStoresObject);
   documentsIndexed = stateFromStoresObject.documentsIndexed;
-  ({ searchResultsQuery, isIndexing } = stateFromStoresObject);
-  let obj2 = searchContext(isFocused[8]);
-  const obj3 = { searchContext, tab, hasListItems: keywordResultCount > 0 };
+  let obj2 = searchContext(isFocused[9]);
+  const obj3 = { searchContext, tab, hasListItems: length > 0 };
   const messageSearchErrorScreen = obj2.useMessageSearchErrorScreen(obj3);
   hasError = messageSearchErrorScreen.hasError;
-  isErrorToast = messageSearchErrorScreen.isErrorToast;
+  ({ isErrorFullscreen, isErrorToast } = messageSearchErrorScreen);
   showErrorToast = messageSearchErrorScreen.showErrorToast;
-  ({ errorText, isErrorFullscreen } = messageSearchErrorScreen);
-  const obj4 = searchContext(isFocused[9]);
-  searchFetchPendingManager = obj4.useSearchFetchPendingManager(searchContext);
-  const items1 = [keywordResultCount, isFirstPageLoading, isFocused, hasError, searchContext, tab, searchFetchPendingManager];
-  const items2 = [isFocused, isFirstPageLoading, searchContext, searchFetchPendingManager, tab];
-  const callback = isFirstPageLoading.useCallback(() => {
-    if (0 !== keywordResultCount) {
-      const tmp17 = isFirstPageLoading;
+  const errorText = messageSearchErrorScreen.errorText;
+  const tmp6 = smartSearchStatus === searchContext(isFocused[10]).SmartSearchStatus.LOADING || smartSearchStatus === searchContext(isFocused[10]).SmartSearchStatus.LOADED;
+  let tmp7 = isIndexing;
+  if (!tmp7) {
+    tmp7 = isErrorFullscreen && !tmp && !tmp6;
+    const tmp8 = isErrorFullscreen && !tmp && !tmp6;
+  }
+  let tmp9 = !tmp7;
+  let tmp14 = null;
+  const tmp12 = tab(isFocused[11]);
+  const tmp13 = documentsIndexed;
+  if (tab === documentsIndexed.MESSAGES) {
+    tmp14 = searchContext;
+  }
+  const obj4 = { searchContext: tmp14, session: tab(isFocused[12]), renderedQueryId: null, queryString: searchResultsQuery, isVisible: tab === tmp13.MESSAGES && isFocused, hasValidResults: tmp15, hasKeywordResults: tmp9, smartSearchStatus };
+  tmp15 = tmp9;
+  if (!tmp7) {
+    tmp15 = !isFirstPageLoading;
+  }
+  if (tmp15) {
+    tmp15 = tmp10 || smartSearchStatus === tmp2(tmp3[10]).SmartSearchStatus.LOADED;
+    !isFirstPageLoading && keywordResultCount > 0 || smartSearchStatus === searchContext(isFocused[10]).SmartSearchStatus.LOADED;
+  }
+  if (!tmp7) {
+    tmp9 = tmp10;
+  }
+  tmp12(obj4);
+  const tmp2Result = searchContext(isFocused[13]);
+  searchFetchPendingManager = tmp2Result.useSearchFetchPendingManager(searchContext);
+  const items1 = [length, tmp, isFocused, hasError, searchContext, tab, searchFetchPendingManager];
+  const items2 = [isFocused, tmp, searchContext, searchFetchPendingManager, tab];
+  const callback = isNextPageLoading.useCallback(() => {
+    if (0 !== length) {
+      const tmp17 = isNextPageLoading;
       if (tmp17) {
         searchFetchPendingManager.add(tab);
       } else {
@@ -102,39 +134,36 @@ export default function BaseMessagesScreen(tab) {
       }
     }
   }, items1);
-  const effect = isFirstPageLoading.useEffect(() => {
-    const tmp = isFocused && !isFirstPageLoading;
+  const effect = isNextPageLoading.useEffect(() => {
+    const tmp = isFocused && !isNextPageLoading;
     if (tmp) {
       searchFetchPendingManager.flush(searchContext, tab);
     }
   }, items2);
-  const items3 = [isErrorToast, isFirstPageLoading, isFocused, showErrorToast];
-  const effect1 = isFirstPageLoading.useEffect(() => {
-    const tmp = isErrorToast && !isFirstPageLoading && isFocused;
+  const items3 = [isErrorToast, tmp, isFocused, showErrorToast];
+  const effect1 = isNextPageLoading.useEffect(() => {
+    const tmp = isErrorToast && !isNextPageLoading && isFocused;
     if (tmp) {
       showErrorToast();
     }
   }, items3);
   const items4 = [documentsIndexed, isHistoricalIndexing, searchContext, tab];
   if (isIndexing) {
-    let tmp17 = tab;
     const obj5 = { searchContext };
-    return hasError(tab(isFocused[12]), obj5);
+    tmp24 = isErrorToast(tmp11(tmp3[16]), obj5);
   } else {
-    const tmp10 = smartSearchStatus === tmp(isFocused[13]).SmartSearchStatus.LOADING || smartSearchStatus === tmp(isFocused[13]).SmartSearchStatus.LOADED;
     if (isErrorFullscreen) {
-      if (!isFirstPageLoading) {
-        let tmp13;
-        if (!tmp10) {
+      if (!tmp) {
+        if (!tmp6) {
           const obj6 = { text: errorText };
-          tmp13 = hasError(tab(tmp2[14]), obj6);
+          tmp24 = isErrorToast(tmp11(tmp3[17]), obj6);
         }
-        return tmp13;
       }
     }
-    const obj7 = { contentContainerStyle, data, onEndReached: callback, ListHeaderComponent: tmp9, ItemSeparatorComponent, numColumns, viewabilityConfigCallbackPairs, scrollToTopKey: searchResultsQuery };
-    tmp13 = hasError(tab(tmp2[15]), obj7);
+    const obj7 = { contentContainerStyle, data, onEndReached: callback, ListHeaderComponent: tmp22, ItemSeparatorComponent, numColumns, viewabilityConfigCallbackPairs, scrollToTopKey: searchResultsQuery };
+    tmp24 = isErrorToast(tmp11(tmp3[18]), obj7);
   }
+  return tmp24;
 };
 export function trackMessageItemPress(messageId) {
   let channelId;

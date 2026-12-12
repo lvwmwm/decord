@@ -1,10 +1,10 @@
-// Module ID: 17378
-// Function ID: 17379
+// Module ID: 17416
+// Function ID: 17417
 // Name: useEmojiByIdOrName
 // Dependencies: [6118, 504, 2]
 // Exports: default, useEmojiByIdOrName
 
-// Module 17378 (useEmojiByIdOrName)
+// Module 17416 (useEmojiByIdOrName)
 import EmojiStore from "EmojiStore" /* 6118 */;
 import size from "module_2" /* 2 */;
 

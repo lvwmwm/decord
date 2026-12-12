@@ -1,18 +1,18 @@
-// Module ID: 12358
-// Function ID: 12359
+// Module ID: 12373
+// Function ID: 12374
 // Name: GameOrganizationJoinOutcomeChecklist
-// Dependencies: [19, 17, 21, 5242, 575, 12353, 7682, 5980, 6973, 5761, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 12368, 7683, 5980, 6974, 5761, 5762, 2]
 // Exports: default
 
-// Module 12358 (GameOrganizationJoinOutcomeChecklist)
+// Module 12373 (GameOrganizationJoinOutcomeChecklist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12353 */;
+import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12368 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, subtitle;
@@ -25,7 +25,7 @@ function RowIcon(status) {
   status = status.status;
   if (useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeRowStatus.SUCCESS === status) {
     const obj2 = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const CircleCheckIcon = tmp(7682).CircleCheckIcon;
+    const CircleCheckIcon = tmp(7683).CircleCheckIcon;
     return React3(CircleCheckIcon, obj2);
   } else if (useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeRowStatus.PENDING === status) {
     const obj3 = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
@@ -33,7 +33,7 @@ function RowIcon(status) {
     return React3(ClockIcon, obj3);
   } else if (useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeRowStatus.ERROR === status) {
     const obj = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    const CircleErrorIcon = tmp(6973).CircleErrorIcon;
+    const CircleErrorIcon = tmp(6974).CircleErrorIcon;
     return React3(CircleErrorIcon, obj);
   }
 }

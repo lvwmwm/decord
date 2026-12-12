@@ -1,24 +1,24 @@
-// Module ID: 19471
-// Function ID: 19472
+// Module ID: 19514
+// Function ID: 19515
 // Name: ConjurePerfTraceModal
-// Dependencies: [19, 17, 7859, 21, 5242, 575, 19472, 7719, 12938, 5762, 8098, 19473, 19476, 1634, 19480, 7879, 5776, 504, 6884, 5809, 12145, 2]
+// Dependencies: [19, 17, 7864, 21, 5244, 575, 19515, 7720, 12953, 5762, 8103, 19516, 19519, 1634, 19523, 7884, 5776, 504, 6885, 5809, 12161, 2]
 // Exports: default
 
-// Module 19471 (ConjurePerfTraceModal)
+// Module 19514 (ConjurePerfTraceModal)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7719 */;
-import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19472 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19473 */;
-import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19476 */;
-import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19480 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7720 */;
+import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19515 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19516 */;
+import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19519 */;
+import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19523 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7859 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7864 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,12 +76,12 @@ function WaterfallRow(node) {
   const detail = tmp;
   let tmp2 = node;
   let tmp3 = dependencyMap;
-  let obj = node(19472);
+  let obj = node(19515);
   const perfCategoryColors = obj.usePerfCategoryColors();
   if (collapsed) {
-    ChevronSmallDownIcon = tmp2(7719).ChevronSmallRightIcon;
+    ChevronSmallDownIcon = tmp2(7720).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(12938).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(12953).ChevronSmallDownIcon;
   }
   if (node.failed) {
     running = tmp.failed;
@@ -166,13 +166,13 @@ function WaterfallRow(node) {
   let tmp14Result5 = null;
   if (node.failed) {
     const obj15 = { size: "xs", color: selected(575).colors.STATUS_DANGER };
-    const WarningIcon = tmp2(8098).WarningIcon;
+    const WarningIcon = tmp2(8103).WarningIcon;
     tmp14Result5 = tmp14(WarningIcon, obj15);
   }
   items2[6] = tmp14Result5;
   const obj16 = { variant: "body-xs/normal", color: "text-muted", children: tmp2Result.perfNodeDuration(node) };
   const Text2 = tmp2(5762).Text;
-  tmp2Result = tmp2(19473);
+  tmp2Result = tmp2(19516);
   items2[7] = tmp14(Text2, obj16);
   items4 = [tmp6(closure_6, obj4), , ];
   const obj17 = { style: tmp.track, children: tmp14(closure_6, obj18) };
@@ -232,7 +232,7 @@ function WaterfallRow(node) {
     items6 = [tmp.detail, ];
     items6[1] = { paddingLeft: node.depth * selected(575).space.PX_12 };
     const obj21 = { paddingLeft: node.depth * selected(575).space.PX_12 };
-    const tmp2Result2 = tmp2(19473);
+    const tmp2Result2 = tmp2(19516);
     perfNodeSectionsResult = tmp2Result2.perfNodeSections(node);
     tmp14Result6 = tmp14(tmp10, obj20);
   }

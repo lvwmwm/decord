@@ -1,14 +1,14 @@
-// Module ID: 8945
-// Function ID: 8946
+// Module ID: 8950
+// Function ID: 8951
 // Name: MediaModalTiktok
-// Dependencies: [32, 19, 21, 8946, 5902, 8911, 8912, 8913, 2]
+// Dependencies: [32, 19, 21, 8951, 5902, 8916, 8917, 8918, 2]
 // Exports: createTiktokVideoControls
 
-// Module 8945 (MediaModalTiktok)
+// Module 8950 (MediaModalTiktok)
 import Fragment from "Fragment" /* 21 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8911 */;
-import useVideoControls from "useVideoControls" /* 8912 */;
-import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8946 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8916 */;
+import useVideoControls from "useVideoControls" /* 8917 */;
+import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8951 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

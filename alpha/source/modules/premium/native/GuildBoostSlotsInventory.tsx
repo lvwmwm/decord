@@ -1,10 +1,10 @@
-// Module ID: 14156
-// Function ID: 14157
+// Module ID: 14173
+// Function ID: 14174
 // Name: GuildBoostSlotsInventory
-// Dependencies: [19, 17, 1193, 5113, 8510, 2185, 1071, 21, 5242, 575, 5846, 6051, 5762, 1113, 11, 6865, 6093, 6707, 5958, 14157, 504, 1416, 14158, 14162, 5993, 8512, 12, 2]
+// Dependencies: [19, 17, 1193, 5115, 8515, 2185, 1071, 21, 5244, 575, 5846, 6051, 5762, 1113, 11, 6866, 6093, 6708, 5958, 14174, 504, 1416, 14175, 14179, 5993, 8517, 12, 2]
 // Exports: default
 
-// Module 14156 (GuildBoostSlotsInventory)
+// Module 14173 (GuildBoostSlotsInventory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -17,16 +17,16 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import actions_BillingActionCreatorsAll from "actions/BillingActionCreators" /* 5993 */;
 import useCountdownDefault from "useCountdown" /* 6051 */;
 import BoostingActionCreators from "BoostingActionCreators" /* 6093 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8512 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14157 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8517 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14174 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8510 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8515 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import TextStyles from "TextStyles" /* 5846 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ let size;
 let size1;
 let tmp2;
 let unpackModuleId;
-const SubscriptionPlaceholderPattern = tmp2(14158);
+const SubscriptionPlaceholderPattern = tmp2(14175);
 function GuildBoostSlotCooldown(cooldownEndsAt) {
   let days;
   let hours;
@@ -152,7 +152,7 @@ function GuildBoostSlot(guildBoostSlot) {
             },
         children: closure_10(Text, obj6)
       };
-      const PressableOpacity = guildBoostSlot(6865).PressableOpacity;
+      const PressableOpacity = guildBoostSlot(6866).PressableOpacity;
       obj6 = { variant: "body-md/medium", color: "control-brand-foreground", children: intl2.string(guildBoostSlot(1113).t.jqqLb6) };
       Text = guildBoostSlot(5762).Text;
       intl2 = guildBoostSlot(1113).intl;
@@ -216,7 +216,7 @@ function UnusedGuildBoostSlots(unusedSlots) {
         },
       children: closure_10(Text, obj5)
     };
-    PressableOpacity = found(6865).PressableOpacity;
+    PressableOpacity = found(6866).PressableOpacity;
     obj5 = { variant: "body-md/medium", color: "text-link", children: intl2.string(found(1113).t["7KyPor"]) };
     Text = found(5762).Text;
     intl2 = found(1113).intl;
@@ -323,7 +323,7 @@ function BoostedGuild(arg0) {
     tmp11Result = tmp11(tmp10, obj8);
   }
   items3[1] = tmp11Result;
-  items3[2] = closure_10(tmp12(14162), { guild: stateFromStores, theme: stateFromStores1 });
+  items3[2] = closure_10(tmp12(14179), { guild: stateFromStores, theme: stateFromStores1 });
   items4 = [closure_11(View, obj6), ];
   const obj9 = { guild: stateFromStores, numGuildBoostSlots: guildBoostSlots.length };
   items4[1] = closure_10(BoostedGuildInfo, obj9);
