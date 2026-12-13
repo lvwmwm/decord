@@ -1,9 +1,9 @@
-// Module ID: 18642
-// Function ID: 18643
+// Module ID: 18644
+// Function ID: 18645
 // Name: VoicePanelDock
-// Dependencies: [19, 17, 5037, 11587, 11611, 11612, 21, 5188, 575, 18643, 1658, 9991, 1113, 9992, 5621, 11586, 504, 1647, 1381, 12910, 1633, 11619, 1711, 5506, 11591, 6969, 5736, 18641, 18666, 18672, 2]
+// Dependencies: [19, 17, 5037, 11587, 11611, 11612, 21, 5188, 575, 18645, 1658, 9991, 1113, 9992, 5621, 11586, 504, 1647, 1381, 12910, 1633, 11619, 1711, 5506, 11591, 6969, 5736, 18643, 18668, 18674, 2]
 
-// Module 18642 (VoicePanelDock)
+// Module 18644 (VoicePanelDock)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
@@ -16,7 +16,7 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11591 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11619 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18643 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18645 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5037 */;

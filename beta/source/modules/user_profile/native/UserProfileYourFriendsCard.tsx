@@ -1,10 +1,10 @@
-// Module ID: 19591
-// Function ID: 19592
+// Module ID: 19593
+// Function ID: 19594
 // Name: UserProfileYourFriendsCard
 // Dependencies: [32, 19, 17, 8564, 5130, 1389, 1071, 21, 1188, 5188, 504, 15744, 10539, 12, 1257, 6802, 5710, 1113, 2]
 // Exports: default
 
-// Module 19591 (UserProfileYourFriendsCard)
+// Module 19593 (UserProfileYourFriendsCard)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

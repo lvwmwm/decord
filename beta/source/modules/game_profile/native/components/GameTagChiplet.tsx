@@ -1,9 +1,9 @@
-// Module ID: 19976
-// Function ID: 19977
+// Module ID: 19978
+// Function ID: 19979
 // Name: GameTagChiplet
 // Dependencies: [19, 21, 5188, 9330, 9339, 9308, 5906, 2]
 
-// Module 19976 (GameTagChiplet)
+// Module 19978 (GameTagChiplet)
 import Fragment from "Fragment" /* 21 */;
 import GuildTag from "GuildTag" /* 9308 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9330 */;

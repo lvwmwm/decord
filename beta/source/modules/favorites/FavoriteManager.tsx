@@ -1,9 +1,9 @@
-// Module ID: 20349
-// Function ID: 20350
+// Module ID: 20351
+// Function ID: 20352
 // Name: FavoriteManager
 // Dependencies: [5, 502, 5040, 18350, 1071, 10728, 5062, 7565, 2]
 
-// Module 20349 (FavoriteManager)
+// Module 20351 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5062 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 10728 */;

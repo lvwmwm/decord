@@ -19,7 +19,7 @@ let obj = function _withDiscoverRequestDeadline() {
     let c5 = 0;
     return (async function(arg0, value) {
       let tmp2;
-      const f140505 = function(arg0, arg1) {
+      const f140518 = function(arg0, arg1) {
         let tmp2;
         function observeRequest() {
           return obj(...arguments);
@@ -121,8 +121,8 @@ let obj = function _withDiscoverRequestDeadline() {
                 let self2 = this;
                 c3 = 2;
                 c6 = 1;
-                let obj4 = { value: new Promise(f140505), done: false };
-                const promise = new Promise(f140505);
+                let obj4 = { value: new Promise(f140518), done: false };
+                const promise = new Promise(f140518);
                 return obj4;
               }
             } else if (1 === tmp3) {

@@ -1,10 +1,10 @@
-// Module ID: 19047
-// Function ID: 19048
+// Module ID: 19049
+// Function ID: 19050
 // Name: conjureProjectActions
-// Dependencies: [5, 1389, 7802, 7767, 5372, 5044, 19048, 5900, 5636, 1113, 4340, 7645, 5797, 5901, 5919, 12423, 19049, 7758, 9195, 10818, 7761, 10746, 9012, 5921, 12332, 5915, 11388, 10676, 6929, 18954, 19040, 5926, 2]
+// Dependencies: [5, 1389, 7802, 7767, 5372, 5044, 19050, 5900, 5636, 1113, 4340, 7645, 5797, 5901, 5919, 12423, 19051, 7758, 9195, 10818, 7761, 10746, 9012, 5921, 12332, 5915, 11388, 10676, 6929, 18956, 19042, 5926, 2]
 // Exports: canUnpublishConjureUserApp, copyConjureProjectId, copyConjureProjectLink, exportConjureProject, importConjureProject, loadConjureProjectActions
 
-// Module 19047 (conjureProjectActions)
+// Module 19049 (conjureProjectActions)
 import intl12 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import ChannelConstants from "ChannelConstants" /* 5044 */;
@@ -15,7 +15,7 @@ import CopyIcon from "CopyIcon" /* 5919 */;
 import ClipboardUtils from "ClipboardUtils" /* 7645 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
 import conjureRemoveApp from "conjureRemoveApp" /* 12423 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19049 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19051 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7802 */;

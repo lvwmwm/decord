@@ -1,10 +1,10 @@
-// Module ID: 19605
-// Function ID: 19606
+// Module ID: 19607
+// Function ID: 19608
 // Name: useVoiceChannelApp
 // Dependencies: [5059, 5120, 1071, 504, 5575, 2]
 // Exports: useCanConfigureVoiceChannelApp, useIsVoiceChannelAppEnabled, useVoiceChannelApplicationId
 
-// Module 19605 (useVoiceChannelApp)
+// Module 19607 (useVoiceChannelApp)
 import GuildStore from "GuildStore" /* 5059 */;
 import PermissionStore from "PermissionStore" /* 5120 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,7 +16,7 @@ let _require, getGuild;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f119509 = () => {
+const f119522 = () => {
   guild_id = undefined;
   getGuild = getGuild.getGuild;
   if (guild_id != null) {
@@ -31,7 +31,7 @@ export function useIsVoiceChannelAppEnabled(guild_id) {
   _require = guild_id;
   const items = [GuildStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f119509);
+  const stateFromStores = obj.useStateFromStores(items, f119522);
   guild_id = undefined;
   const useIsConjureGuildEnabled = require("ConjureGuildExperiment").useIsConjureGuildEnabled;
   require("ConjureGuildExperiment");
@@ -60,7 +60,7 @@ export function useVoiceChannelApplicationId(guild_id) {
   _require = guild_id;
   const items = [GuildStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f119509);
+  const stateFromStores = obj.useStateFromStores(items, f119522);
   guild_id = undefined;
   const useIsConjureGuildEnabled = require("ConjureGuildExperiment").useIsConjureGuildEnabled;
   require("ConjureGuildExperiment");
@@ -101,7 +101,7 @@ export function useCanConfigureVoiceChannelApp(channel) {
   const tmp = _require;
   const items = [GuildStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f119509);
+  const stateFromStores = obj.useStateFromStores(items, f119522);
   let guild_id;
   const useIsConjureGuildEnabled = require("ConjureGuildExperiment").useIsConjureGuildEnabled;
   const tmp4 = require("ConjureGuildExperiment");

@@ -1,14 +1,14 @@
-// Module ID: 20826
-// Function ID: 20827
+// Module ID: 20828
+// Function ID: 20829
 // Name: AVErrorManager
-// Dependencies: [109, 5770, 5091, 5394, 14173, 3, 20827, 7565, 5596, 572, 20847, 2]
+// Dependencies: [109, 5770, 5091, 5394, 14173, 3, 20829, 7565, 5596, 572, 20849, 2]
 
-// Module 20826 (AVErrorManager)
+// Module 20828 (AVErrorManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AVError from "AVError" /* 5596 */;
-import ErrorDefinitions from "ErrorDefinitions" /* 20827 */;
-import AVErrorAnalytics from "AVErrorAnalytics" /* 20847 */;
+import ErrorDefinitions from "ErrorDefinitions" /* 20829 */;
+import AVErrorAnalytics from "AVErrorAnalytics" /* 20849 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;

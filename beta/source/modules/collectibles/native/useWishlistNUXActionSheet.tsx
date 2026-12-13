@@ -14,9 +14,9 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f95127 = () => id.getId();
-const f95128 = () => UserProfileStore.getFirstWishlistId(closure_0);
-const f95129 = () => {
+const f95134 = () => id.getId();
+const f95135 = () => UserProfileStore.getFirstWishlistId(closure_0);
+const f95136 = () => {
   const userProfile = UserProfileStore.getUserProfile(closure_0);
   return null != userProfile && userProfile.fetchEndedAt > 0;
 };
@@ -29,13 +29,13 @@ export default function useWishlistNUXActionSheet() {
   let paths;
   let obj = require("get initialized");
   const items = [AuthenticationStore];
-  _require = obj.useStateFromStores(items, f95127);
+  _require = obj.useStateFromStores(items, f95134);
   let obj2 = require("get initialized");
   const items1 = [UserProfileStore];
-  const stateFromStores = obj2.useStateFromStores(items1, f95128);
+  const stateFromStores = obj2.useStateFromStores(items1, f95135);
   let obj3 = require("get initialized");
   const items2 = [UserProfileStore];
-  let stateFromStores1 = obj3.useStateFromStores(items2, f95129) && null == stateFromStores;
+  let stateFromStores1 = obj3.useStateFromStores(items2, f95136) && null == stateFromStores;
   const useIsDismissibleContentDismissed_UNSAFE = require("DismissibleContentUnsafeUtils").useIsDismissibleContentDismissed_UNSAFE;
   require("DismissibleContentUnsafeUtils");
   if (stateFromStores1) {
@@ -60,12 +60,12 @@ export function useHasNeverWishlisted() {
   let closure_0;
   const items = [AuthenticationStore];
   const obj = require("get initialized");
-  _require = obj.useStateFromStores(items, f95127);
+  _require = obj.useStateFromStores(items, f95134);
   const items1 = [UserProfileStore];
   const obj2 = require("get initialized");
-  const stateFromStores = obj2.useStateFromStores(items1, f95128);
+  const stateFromStores = obj2.useStateFromStores(items1, f95135);
   const items2 = [UserProfileStore];
   const obj3 = require("get initialized");
-  const stateFromStores1 = obj3.useStateFromStores(items2, f95129) && null == stateFromStores;
+  const stateFromStores1 = obj3.useStateFromStores(items2, f95136) && null == stateFromStores;
   return stateFromStores1;
 }

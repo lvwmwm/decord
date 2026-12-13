@@ -1,10 +1,10 @@
-// Module ID: 18993
-// Function ID: 18994
+// Module ID: 18995
+// Function ID: 18996
 // Name: conjureLinkedAppData
 // Dependencies: [4340, 1113, 2]
 // Exports: linkedAppCallerSides, linkedAppChatAria, linkedAppChatData, linkedAppDataSummary, linkedAppHeaderAria, linkedAppPurpose, linkedAppSettings, linkedAppTargetSides
 
-// Module 18993 (conjureLinkedAppData)
+// Module 18995 (conjureLinkedAppData)
 import intl6 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import size from "module_2" /* 2 */;

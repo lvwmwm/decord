@@ -1,14 +1,14 @@
-// Module ID: 19121
-// Function ID: 19122
+// Module ID: 19123
+// Function ID: 19124
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 19122, 10799, 1113, 4340, 7800, 18908, 5901, 19112, 2]
+// Dependencies: [5, 19, 21, 19124, 10799, 1113, 4340, 7800, 18910, 5901, 19114, 2]
 
-// Module 19121 (ConjureBotPermissionsTip)
+// Module 19123 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7800 */;
 import ShieldIcon from "ShieldIcon" /* 10799 */;
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19112 */;
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19114 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ function BotPermissionsHint(arg0) {
   let tmp = null;
   if (null != pendingBotPermissions) {
     const tmp3 = pendingBotPermissions;
-    pendingBotPermissions(19122);
+    pendingBotPermissions(19124);
     let intl = intl2.intl;
     const format = intl.format;
     let obj2 = {

@@ -1,15 +1,15 @@
-// Module ID: 20043
-// Function ID: 20044
+// Module ID: 20045
+// Function ID: 20046
 // Name: VoicePanelDrawerToggleButton
-// Dependencies: [19, 21, 5188, 575, 20020, 20007, 20021, 6656, 12844, 13885, 2]
+// Dependencies: [19, 21, 5188, 575, 20022, 20009, 20023, 6656, 12844, 13885, 2]
 // Exports: default
 
-// Module 20043 (VoicePanelDrawerToggleButton)
+// Module 20045 (VoicePanelDrawerToggleButton)
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 6656 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 20007 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20020 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20021 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 20009 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20022 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20023 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5188 */;

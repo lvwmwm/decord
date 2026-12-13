@@ -1,10 +1,10 @@
-// Module ID: 20876
-// Function ID: 20877
+// Module ID: 20878
+// Function ID: 20879
 // Name: PendingRequestList
-// Dependencies: [19, 17, 1389, 21, 5188, 575, 1188, 504, 20874, 20877, 1416, 5710, 1113, 3240, 6811, 2876, 8749, 16856, 16807, 5901, 5709, 20878, 12782, 16812, 2]
+// Dependencies: [19, 17, 1389, 21, 5188, 575, 1188, 504, 20876, 20879, 1416, 5710, 1113, 3240, 6811, 2876, 8749, 16856, 16807, 5901, 5709, 20880, 12782, 16812, 2]
 // Exports: default
 
-// Module 20876 (PendingRequestList)
+// Module 20878 (PendingRequestList)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -99,11 +99,11 @@ class PendingRequestRow {
     if (avatar == null) {
       avatar = request.parent_avatar;
     }
-    const tmp2Result = request(20874);
+    const tmp2Result = request(20876);
     const pendingRequestResolution = tmp2Result.usePendingRequestResolution(request.parent_id);
     ({ isConnected, isResolved } = pendingRequestResolution);
     const obj2 = { style: tmp.row, children: items1 };
-    const tmp2Result2 = request(20877);
+    const tmp2Result2 = request(20879);
     const result = tmp2Result2.formatPendingRequestSentText(request.created_at);
     const obj3 = { avatarStyle: tmp.avatar, source: obj6.getUserAvatarSource(obj4), disablePlaceholder: true };
     const Avatar = tmp2(1188).Avatar;

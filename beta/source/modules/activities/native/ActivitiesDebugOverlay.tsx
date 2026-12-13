@@ -1,10 +1,10 @@
-// Module ID: 19963
-// Function ID: 19964
+// Module ID: 19965
+// Function ID: 19966
 // Name: ActivitiesDebugOverlay
 // Dependencies: [19, 17, 21, 5188, 5185, 575, 16277, 16278, 1633, 5710, 2]
 // Exports: default
 
-// Module 19963 (ActivitiesDebugOverlay)
+// Module 19965 (ActivitiesDebugOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5710 */;

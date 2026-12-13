@@ -1,9 +1,9 @@
-// Module ID: 19496
-// Function ID: 19497
+// Module ID: 19498
+// Function ID: 19499
 // Name: smartSearchViewabilityConfig
 // Dependencies: [13216, 9037, 13242, 13237, 2]
 
-// Module 19496 (smartSearchViewabilityConfig)
+// Module 19498 (smartSearchViewabilityConfig)
 import SearchConstants from "SearchConstants" /* 9037 */;
 import SmartSearchConstants from "SmartSearchConstants" /* 13216 */;
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13237 */;

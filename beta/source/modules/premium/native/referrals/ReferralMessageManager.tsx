@@ -1,12 +1,12 @@
-// Module ID: 20825
-// Function ID: 20826
+// Module ID: 20827
+// Function ID: 20828
 // Name: ReferralMessageManager
-// Dependencies: [2184, 6005, 1087, 11, 8556, 7565, 20241, 2]
+// Dependencies: [2184, 6005, 1087, 11, 8556, 7565, 20243, 2]
 
-// Module 20825 (ReferralMessageManager)
+// Module 20827 (ReferralMessageManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20241 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20243 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import UserOfferStore from "UserOfferStore" /* 6005 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;

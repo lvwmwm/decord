@@ -1,10 +1,10 @@
-// Module ID: 18723
-// Function ID: 18724
+// Module ID: 18725
+// Function ID: 18726
 // Name: ForYouItemActionButtons
 // Dependencies: [5, 32, 19, 17, 5037, 1389, 1071, 21, 5188, 1108, 1658, 1711, 5736, 5709, 5724, 1113, 5710, 563, 8420, 18197, 5934, 5970, 10552, 9022, 7955, 7958, 5901, 11984, 1258, 2]
 // Exports: ForYouItemActionButtons, useItemActionButtonPropsV2
 
-// Module 18723 (ForYouItemActionButtons)
+// Module 18725 (ForYouItemActionButtons)
 import react_native from "react-native" /* 17 */;
 import intl20 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

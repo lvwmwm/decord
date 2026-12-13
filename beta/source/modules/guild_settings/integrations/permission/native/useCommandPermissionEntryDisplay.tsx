@@ -1,10 +1,10 @@
-// Module ID: 20527
-// Function ID: 20528
+// Module ID: 20529
+// Function ID: 20530
 // Name: useCommandPermissionEntryDisplay
-// Dependencies: [19, 1071, 21, 20528, 6700, 6802, 6750, 1113, 7643, 7661, 9161, 1188, 5244, 2]
+// Dependencies: [19, 1071, 21, 20530, 6700, 6802, 6750, 1113, 7643, 7661, 9161, 1188, 5244, 2]
 // Exports: useChannelEntryDisplay, useRoleEntryDisplay, useUserEntryDisplay
 
-// Module 20527 (useCommandPermissionEntryDisplay)
+// Module 20529 (useCommandPermissionEntryDisplay)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import utils_ChannelUtils from "utils/ChannelUtils" /* 6700 */;
 import TextIcon from "TextIcon" /* 6750 */;
 import useRoleIconProps from "useRoleIconProps" /* 7643 */;
 import RoleIconDefault from "RoleIcon" /* 7661 */;
-import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 20528 */;
+import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 20530 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

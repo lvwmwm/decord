@@ -109,7 +109,7 @@ class MessagesRenderer {
     let loadMoreBefore;
     let scrollToTopMessage;
     let updateNativeRows;
-    const f101972 = (id) => id.id;
+    const f101979 = (id) => id.id;
     ref = ref.ref;
     const merged = Object.assign(ref, Object.assign({ ref: 0 }));
     dependencyMap = undefined;
@@ -532,7 +532,7 @@ class MessagesRenderer {
       ({ channelId, messages: messages2 } = messages);
       const recordMessageRender = first(hasJumpedToOriginalPost[10]).recordMessageRender;
       first(hasJumpedToOriginalPost[10]);
-      const mapped = messages2.map(f101972);
+      const mapped = messages2.map(f101979);
       let hasFetched = messages2.hasFetched;
       if (!hasFetched) {
         hasFetched = messages2.ready && !messages2.cached;
@@ -541,7 +541,7 @@ class MessagesRenderer {
       ({ channelId: channelId2, messages: messages3 } = messages);
       const recordMessageRender2 = tmp15(hasJumpedToOriginalPost[10]).recordMessageRender;
       first(hasJumpedToOriginalPost[10]);
-      const mapped1 = messages3.map(f101972);
+      const mapped1 = messages3.map(f101979);
       let hasFetched2 = messages3.hasFetched;
       if (!hasFetched2) {
         hasFetched2 = messages3.ready && !messages3.cached;
@@ -785,7 +785,7 @@ class MessagesRenderer {
                                                                                                                                                       let tmp67 = first;
                                                                                                                                                       const tmp69 = first(hasJumpedToOriginalPost[10]);
                                                                                                                                                       const recordMessageRender = tmp69.recordMessageRender;
-                                                                                                                                                      const mapped = messages.map(f101972);
+                                                                                                                                                      const mapped = messages.map(f101979);
                                                                                                                                                       let hasFetched = messages.hasFetched;
                                                                                                                                                       if (!hasFetched) {
                                                                                                                                                         hasFetched = messages.ready && !messages.cached;
@@ -1190,7 +1190,7 @@ class MessagesRenderer {
             ({ channelId: channelId3, messages: messages3 } = tmp2);
             const tmp101 = first(hasJumpedToOriginalPost[10]);
             const recordMessageRender2 = tmp101.recordMessageRender;
-            const mapped1 = messages3.map(f101972);
+            const mapped1 = messages3.map(f101979);
             let hasFetched2 = messages3.hasFetched;
             if (!hasFetched2) {
               hasFetched2 = messages3.ready && !messages3.cached;

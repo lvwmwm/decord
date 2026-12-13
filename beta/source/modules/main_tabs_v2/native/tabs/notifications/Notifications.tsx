@@ -1,10 +1,10 @@
-// Module ID: 18705
-// Function ID: 18706
+// Module ID: 18707
+// Function ID: 18708
 // Name: Notifications
-// Dependencies: [19, 17, 10367, 5034, 21, 5188, 575, 5365, 7271, 18706, 7570, 6811, 1113, 16472, 5710, 18707, 11510, 18708, 11883, 7612, 7639, 9686, 6836, 7606, 18712, 18713, 13733, 12114, 5360, 1633, 18167, 10547, 5249, 2]
+// Dependencies: [19, 17, 10367, 5034, 21, 5188, 575, 5365, 7271, 18708, 7570, 6811, 1113, 16472, 5710, 18709, 11510, 18710, 11883, 7612, 7639, 9686, 6836, 7606, 18714, 18715, 13733, 12114, 5360, 1633, 18167, 10547, 5249, 2]
 // Exports: ThemedNotificationsModal
 
-// Module 18705 (Notifications)
+// Module 18707 (Notifications)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
@@ -23,11 +23,11 @@ import useAppFrameDefault from "useAppFrame" /* 11883 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12114 */;
 import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13733 */;
 import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18167 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18706 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18707 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18708 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18712 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 18713 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18708 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18709 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18710 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18714 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 18715 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5188 */;

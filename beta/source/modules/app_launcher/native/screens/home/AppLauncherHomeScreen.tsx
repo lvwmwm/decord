@@ -284,7 +284,7 @@ function ActivityItem(context) {
   let onActivityItemSelected;
   let tmp19;
   let width;
-  const f104149 = () => {
+  const f104156 = () => {
     const items = [EmbeddedActivitiesStore.isLaunchingActivity(), ];
     let id1;
     const getLaunchState = EmbeddedActivitiesStore.getLaunchState;
@@ -325,8 +325,8 @@ function ActivityItem(context) {
   let items = [EmbeddedActivitiesStore];
   const tmp2Result = context(flag[30]);
   let isLaunching = null != tmp14;
-  const first1 = tmp5(tmp2Result.useStateFromStoresArray(items, f104149), 2)[0];
-  const tmp5Result = tmp5(tmp2Result.useStateFromStoresArray(items, f104149), 2);
+  const first1 = tmp5(tmp2Result.useStateFromStoresArray(items, f104156), 2)[0];
+  const tmp5Result = tmp5(tmp2Result.useStateFromStoresArray(items, f104156), 2);
   if (isLaunching) {
     isLaunching = tmp14.isLaunching;
   }
@@ -933,7 +933,7 @@ export default function AppLauncherHomeScreen(route) {
   }
   items13[1] = sections1;
   let memo5 = useMemo(() => {
-    const f144731 = (commands) => Object.keys(commands.commands).length > 0;
+    const f144745 = (commands) => Object.keys(commands.commands).length > 0;
     result = result.result;
     let sections;
     if (result != null) {
@@ -951,11 +951,11 @@ export default function AppLauncherHomeScreen(route) {
       sections1 = {};
     }
     const values = Object.values(sections);
-    let someResult = values.some(f144731);
+    let someResult = values.some(f144745);
     if (!someResult) {
       const _Object = Object;
       const values2 = Object.values(sections1);
-      someResult = values2.some(f144731);
+      someResult = values2.some(f144745);
     }
     return someResult;
   }, items13);

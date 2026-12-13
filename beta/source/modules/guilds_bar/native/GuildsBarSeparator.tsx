@@ -1,9 +1,9 @@
-// Module ID: 18572
-// Function ID: 18573
+// Module ID: 18574
+// Function ID: 18575
 // Name: GuildsBarSeparator
 // Dependencies: [19, 21, 5188, 575, 5701, 18176, 1658, 6656, 2]
 
-// Module 18572 (GuildsBarSeparator)
+// Module 18574 (GuildsBarSeparator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;

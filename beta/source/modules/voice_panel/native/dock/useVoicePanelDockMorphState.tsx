@@ -1,14 +1,14 @@
-// Module ID: 19902
-// Function ID: 19903
+// Module ID: 19904
+// Function ID: 19905
 // Name: useVoicePanelDockMorphState
-// Dependencies: [19, 11587, 11611, 1658, 5721, 11619, 19903, 5736, 2]
+// Dependencies: [19, 11587, 11611, 1658, 5721, 11619, 19905, 5736, 2]
 // Exports: default
 
-// Module 19902 (useVoicePanelDockMorphState)
+// Module 19904 (useVoicePanelDockMorphState)
 import spring_spring from "spring/spring" /* 5721 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11619 */;
-import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 19903 */;
+import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 19905 */;
 import react from "react" /* 19 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11611 */;
 import size from "module_2" /* 2 */;

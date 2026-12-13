@@ -1,9 +1,9 @@
-// Module ID: 18892
-// Function ID: 18893
+// Module ID: 18894
+// Function ID: 18895
 // Name: JoinRequestActionSheetContent
-// Dependencies: [19, 17, 5037, 7599, 7663, 21, 5188, 575, 8811, 15629, 8809, 8720, 5761, 18890, 8817, 8826, 14706, 15740, 15848, 504, 13565, 5223, 5724, 6741, 1113, 5224, 14998, 5710, 6925, 5010, 11, 7628, 6040, 8041, 6825, 10579, 1633, 18893, 2]
+// Dependencies: [19, 17, 5037, 7599, 7663, 21, 5188, 575, 8811, 15629, 8809, 8720, 5761, 18892, 8817, 8826, 14706, 15740, 15848, 504, 13565, 5223, 5724, 6741, 1113, 5224, 14998, 5710, 6925, 5010, 11, 7628, 6040, 8041, 6825, 10579, 1633, 18895, 2]
 
-// Module 18892 (JoinRequestActionSheetContent)
+// Module 18894 (JoinRequestActionSheetContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5710 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7599 */;
 import Constants from "Constants" /* 7663 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18890 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18892 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import Fragment from "Fragment" /* 21 */;
@@ -523,7 +523,7 @@ const memoResult = react.memo(function JoinRequestActionSheetContent(displayProf
   items1[2] = closure_8(View, obj6);
   items1[3] = closure_8(closure_17, { joinRequest, user });
   const obj7 = { guildId: joinRequest.guildId, userId: joinRequest.userId, selectedJoinRequestId: joinRequest.joinRequestId };
-  items1[4] = closure_8(tmp2(18893), obj7);
+  items1[4] = closure_8(tmp2(18895), obj7);
   return closure_9(View, obj);
 });
 size = size_mod;

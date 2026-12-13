@@ -1,10 +1,10 @@
-// Module ID: 19081
-// Function ID: 19082
+// Module ID: 19083
+// Function ID: 19084
 // Name: conjureQueuedMessage
 // Dependencies: [7818, 2]
 // Exports: queuedMessageActionHandler, queuedUserMessages
 
-// Module 19081 (conjureQueuedMessage)
+// Module 19083 (conjureQueuedMessage)
 import conjureChatConnection from "conjureChatConnection" /* 7818 */;
 import size from "module_2" /* 2 */;
 

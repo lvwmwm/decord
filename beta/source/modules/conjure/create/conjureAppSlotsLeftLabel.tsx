@@ -1,10 +1,10 @@
-// Module ID: 19327
-// Function ID: 19328
+// Module ID: 19329
+// Function ID: 19330
 // Name: conjureAppSlotsLeftLabel
 // Dependencies: [1113, 4340, 2]
 // Exports: conjureAppSlotsLeftLabel
 
-// Module 19327 (conjureAppSlotsLeftLabel)
+// Module 19329 (conjureAppSlotsLeftLabel)
 import intl3 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import size from "module_2" /* 2 */;

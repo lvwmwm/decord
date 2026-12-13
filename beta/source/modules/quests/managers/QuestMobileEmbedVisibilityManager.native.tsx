@@ -1,9 +1,9 @@
-// Module ID: 20812
-// Function ID: 20813
+// Module ID: 20814
+// Function ID: 20815
 // Name: QuestMobileEmbedVisibilityManager
 // Dependencies: [32, 5620, 5382, 9035, 7943, 5041, 5037, 5091, 11832, 2123, 9628, 9666, 1071, 9636, 7565, 1458, 5811, 6057, 6061, 14501, 10839, 5364, 1091, 1092, 5632, 9679, 5365, 2]
 
-// Module 20812 (QuestMobileEmbedVisibilityManager)
+// Module 20814 (QuestMobileEmbedVisibilityManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;

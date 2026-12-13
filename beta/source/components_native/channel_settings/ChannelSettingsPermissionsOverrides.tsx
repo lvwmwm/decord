@@ -1,21 +1,21 @@
-// Module ID: 19624
-// Function ID: 19625
+// Module ID: 19626
+// Function ID: 19627
 // Name: ChannelSettingsPermissionsOverrides
-// Dependencies: [32, 5, 19, 17, 19625, 5055, 5037, 5094, 5059, 5120, 5130, 1389, 1071, 21, 5188, 575, 504, 19627, 1505, 1633, 7682, 12083, 19626, 19630, 5125, 9133, 1083, 2122, 5244, 5617, 1113, 5898, 2194, 5045, 19240, 9015, 5710, 5806, 10649, 6802, 8038, 6893, 19244, 1381, 2]
+// Dependencies: [32, 5, 19, 17, 19627, 5055, 5037, 5094, 5059, 5120, 5130, 1389, 1071, 21, 5188, 575, 504, 19629, 1505, 1633, 7682, 12083, 19628, 19632, 5125, 9133, 1083, 2122, 5244, 5617, 1113, 5898, 2194, 5045, 19242, 9015, 5710, 5806, 10649, 6802, 8038, 6893, 19246, 1381, 2]
 // Exports: default
 
-// Module 19624 (ChannelSettingsPermissionsOverrides)
+// Module 19626 (ChannelSettingsPermissionsOverrides)
 import nativeDefault from "native" /* 575 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5045 */;
 import GuildRecord from "GuildRecord" /* 5055 */;
 import TableRowGroup2 from "TableRowGroup" /* 6893 */;
 import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12083 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19240 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19242 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19625 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19627 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import GuildRoleStore from "GuildRoleStore" /* 5094 */;
 import GuildStore from "GuildStore" /* 5059 */;

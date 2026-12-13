@@ -1,10 +1,10 @@
-// Module ID: 18558
-// Function ID: 18559
+// Module ID: 18560
+// Function ID: 18561
 // Name: GuildsBarActivityIndicator
-// Dependencies: [19, 21, 5188, 575, 5701, 6656, 1188, 9204, 9202, 6767, 8204, 9517, 18559, 10869, 18560, 6771, 18561, 6776, 6705, 18557, 2]
+// Dependencies: [19, 21, 5188, 575, 5701, 6656, 1188, 9204, 9202, 6767, 8204, 9517, 18561, 10869, 18562, 6771, 18563, 6776, 6705, 18559, 2]
 // Exports: useActivityIndicatorState
 
-// Module 18558 (GuildsBarActivityIndicator)
+// Module 18560 (GuildsBarActivityIndicator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5701 */;
@@ -18,10 +18,10 @@ import AssetRegistryDefault3 from "AssetRegistry" /* 9202 */;
 import CalendarIcon from "CalendarIcon" /* 9204 */;
 import ScreenIcon from "ScreenIcon" /* 9517 */;
 import VideoIcon from "VideoIcon" /* 10869 */;
-import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18557 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 18559 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 18560 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 18561 */;
+import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18559 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18561 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 18562 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 18563 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;

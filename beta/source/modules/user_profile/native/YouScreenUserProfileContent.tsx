@@ -1,10 +1,10 @@
-// Module ID: 19575
-// Function ID: 19576
+// Module ID: 19577
+// Function ID: 19578
 // Name: YouScreenUserProfileContent
-// Dependencies: [32, 19, 17, 5029, 7746, 7789, 8716, 7663, 5034, 16542, 21, 9657, 18604, 1381, 8826, 8811, 15765, 15800, 5701, 575, 8830, 5021, 15673, 5724, 9990, 6647, 1113, 19576, 19581, 19583, 19584, 15745, 15746, 17764, 9646, 15748, 14721, 19585, 15749, 19586, 1506, 8735, 8812, 8816, 504, 8809, 8720, 5937, 19588, 15000, 15792, 14920, 15813, 8803, 14712, 19589, 15816, 15825, 15675, 14731, 15820, 19591, 15734, 15831, 15840, 15846, 9212, 1658, 7606, 14708, 9188, 13541, 2]
+// Dependencies: [32, 19, 17, 5029, 7746, 7789, 8716, 7663, 5034, 16542, 21, 9657, 18606, 1381, 8826, 8811, 15765, 15800, 5701, 575, 8830, 5021, 15673, 5724, 9990, 6647, 1113, 19578, 19583, 19585, 19586, 15745, 15746, 17764, 9646, 15748, 14721, 19587, 15749, 19588, 1506, 8735, 8812, 8816, 504, 8809, 8720, 5937, 19590, 15000, 15792, 14920, 15813, 8803, 14712, 19591, 15816, 15825, 15675, 14731, 15820, 19593, 15734, 15831, 15840, 15846, 9212, 1658, 7606, 14708, 9188, 13541, 2]
 // Exports: default
 
-// Module 19575 (YouScreenUserProfileContent)
+// Module 19577 (YouScreenUserProfileContent)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -33,13 +33,13 @@ import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15831 */;
 import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15840 */;
 import UserProfileEditConstants from "UserProfileEditConstants" /* 16542 */;
 import BalanceWidgetMenu from "BalanceWidgetMenu" /* 17764 */;
-import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18604 */;
-import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19583 */;
-import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19584 */;
-import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19585 */;
-import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19586 */;
-import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19589 */;
-import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19591 */;
+import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18606 */;
+import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19585 */;
+import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19586 */;
+import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19587 */;
+import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19588 */;
+import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19591 */;
+import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19593 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7746 */;

@@ -1,10 +1,10 @@
-// Module ID: 19407
-// Function ID: 19408
+// Module ID: 19409
+// Function ID: 19410
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8375, 5037, 13229, 9037, 19408, 9036, 1071, 5044, 13214, 13243, 1382, 5900, 1113, 7918, 5898, 1505, 13336, 19409, 13217, 11876, 11884, 1108, 5881, 8840, 7955, 5750, 9055, 2124, 5852, 15033, 6683, 6729, 6630, 1099, 13236, 2]
+// Dependencies: [5, 19, 8375, 5037, 13229, 9037, 19410, 9036, 1071, 5044, 13214, 13243, 1382, 5900, 1113, 7918, 5898, 1505, 13336, 19411, 13217, 11876, 11884, 1108, 5881, 8840, 7955, 5750, 9055, 2124, 5852, 15033, 6683, 6729, 6630, 1099, 13236, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
-// Module 19407 (useOnPressSearchItem)
+// Module 19409 (useOnPressSearchItem)
 import intl2 from "intl" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import ChannelConstants from "ChannelConstants" /* 5044 */;
@@ -15,7 +15,7 @@ import TrackingConstants from "TrackingConstants" /* 9036 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 13214 */;
 import TrackingDefault from "Tracking" /* 13236 */;
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13243 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19408 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19410 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConversationPreviewStore from "ConversationPreviewStore" /* 8375 */;

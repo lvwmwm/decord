@@ -1,10 +1,10 @@
-// Module ID: 18516
-// Function ID: 18517
+// Module ID: 18518
+// Function ID: 18519
 // Name: getGuildsBarGuildMenuItems
 // Dependencies: [5, 5059, 1071, 7396, 1113, 15323, 2124, 9195, 7566, 10676, 15265, 2]
 // Exports: default
 
-// Module 18516 (getGuildsBarGuildMenuItems)
+// Module 18518 (getGuildsBarGuildMenuItems)
 import Constants from "Constants" /* 1071 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7566 */;
 import openGuildActionSheetDefault from "openGuildActionSheet" /* 15265 */;

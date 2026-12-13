@@ -1,10 +1,10 @@
-// Module ID: 19355
-// Function ID: 19356
+// Module ID: 19357
+// Function ID: 19358
 // Name: ConjureDebugGitSection
-// Dependencies: [32, 19, 17, 21, 5188, 575, 6744, 9990, 14511, 19356, 9204, 19358, 10725, 19360, 12202, 10890, 7628, 8039, 6925, 17831, 17833, 19362, 19350, 5710, 5250, 5636, 5709, 6821, 5724, 10912, 2]
+// Dependencies: [32, 19, 17, 21, 5188, 575, 6744, 9990, 14511, 19358, 9204, 19360, 10725, 19362, 12202, 10890, 7628, 8039, 6925, 17831, 17833, 19364, 19352, 5710, 5250, 5636, 5709, 6821, 5724, 10912, 2]
 // Exports: ConjureDebugGitSection, ConjureDebugRestartAgent
 
-// Module 19355 (ConjureDebugGitSection)
+// Module 19357 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
 import AlertModal from "AlertModal" /* 5636 */;
 import FolderIcon from "FolderIcon" /* 6744 */;
@@ -19,11 +19,11 @@ import SpeedometerIcon from "SpeedometerIcon" /* 12202 */;
 import CloudIcon from "CloudIcon" /* 14511 */;
 import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 17831 */;
 import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 17833 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19350 */;
-import ListNumberedIcon from "ListNumberedIcon" /* 19356 */;
-import SaveIcon from "SaveIcon" /* 19358 */;
-import CloudDownloadIcon from "CloudDownloadIcon" /* 19360 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19362 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19352 */;
+import ListNumberedIcon from "ListNumberedIcon" /* 19358 */;
+import SaveIcon from "SaveIcon" /* 19360 */;
+import CloudDownloadIcon from "CloudDownloadIcon" /* 19362 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19364 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,9 +1,9 @@
-// Module ID: 18469
-// Function ID: 18470
+// Module ID: 18471
+// Function ID: 18472
 // Name: WaterwheelsInterestPickerModalConstants
 // Dependencies: [2]
 
-// Module 18469 (WaterwheelsInterestPickerModalConstants)
+// Module 18471 (WaterwheelsInterestPickerModalConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/WaterwheelsInterestPickerModalConstants.tsx");

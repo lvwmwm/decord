@@ -1,9 +1,9 @@
-// Module ID: 20132
-// Function ID: 20133
+// Module ID: 20134
+// Function ID: 20135
 // Name: BlockedDomainManager
 // Dependencies: [7565, 1257, 1367, 2]
 
-// Module 20132 (BlockedDomainManager)
+// Module 20134 (BlockedDomainManager)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import shim from "shim" /* 1367 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;

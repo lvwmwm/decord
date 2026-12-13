@@ -19,8 +19,8 @@ let fn = function m() {
   let tmp74;
   let tmp8;
   let tmp9;
-  const f140594 = (item) => null !== item;
-  const f140609 = (getTime, getTime2) => {
+  const f140607 = (item) => null !== item;
+  const f140622 = (getTime, getTime2) => {
     const time = getTime.getTime();
     return time - getTime2.getTime();
   };
@@ -5083,7 +5083,7 @@ let fn = function m() {
     }
   }
   function st(str) {
-    const f140595 = function(item) {
+    const f140608 = function(item) {
       let formatted;
       let index;
       let isMatch;
@@ -5095,7 +5095,7 @@ let fn = function m() {
       let str;
       let str2;
       let tmp24;
-      const f145485 = function(item) {
+      const f145499 = function(item) {
         if (2 === item.length) {
           return closure_1_69[item];
         } else {
@@ -5337,7 +5337,7 @@ let fn = function m() {
         case "BYWEEKDAY":
         {
           parts2 = str2.split(",");
-          fn = f145485;
+          fn = f145499;
           mapped1 = parts2.map(fn);
           closure_1.byweekday = mapped1;
           break;
@@ -5345,7 +5345,7 @@ let fn = function m() {
         case "BYDAY":
         {
           parts2 = str2.split(",");
-          fn = f145485;
+          fn = f145499;
           mapped1 = parts2.map(fn);
           closure_1.byweekday = mapped1;
           break;
@@ -5445,7 +5445,7 @@ let fn = function m() {
         let closure_1 = tmp12;
         const str9 = replaced.replace(/^(?:RRULE|EXRULE):/i, "");
         let parts = str9.split(";");
-        const item = parts.forEach(f140595);
+        const item = parts.forEach(f140608);
         return tmp12;
       } else {
         const tmp4 = at(replaced.replace(/^RRULE:/i, ""));
@@ -5453,7 +5453,7 @@ let fn = function m() {
         str = replaced.replace(/^(?:RRULE|EXRULE):/i, "");
         const str2 = ";";
         let parts1 = str.split(";");
-        const item1 = parts1.forEach(f140595);
+        const item1 = parts1.forEach(f140608);
         return tmp4;
       }
     } else {
@@ -6471,7 +6471,7 @@ let fn = function m() {
                       throw new TypeError("Trying to call a non-function");
                     }
                     if (typeof R === "function") {
-                      let sorted = items3.sort(f140609);
+                      let sorted = items3.sort(f140622);
                       let num10 = 0;
                       let tmp185 = count;
                       tmp122 = count;
@@ -6760,7 +6760,7 @@ let fn = function m() {
         }
         let item1 = parts1.forEach(function(value) {
           let name;
-          const f140600 = function(item) {
+          const f140613 = function(item) {
             if (typeof closure_1_34 === "function") {
               obj = /^(\d{4})(\d{2})(\d{2})(T(\d{2})(\d{2})(\d{2})Z?)?$/;
               const match = obj.exec(item);
@@ -6795,7 +6795,7 @@ let fn = function m() {
               throw new TypeError("Trying to call a non-function");
             }
           };
-          const f144472 = function(item) {
+          const f144486 = function(item) {
             obj = /(VALUE=DATE(-TIME)?)|(TZID=)/;
             if (!obj.test(item)) {
               const _Error = Error;
@@ -6840,7 +6840,7 @@ let fn = function m() {
                   const push2 = items1.push;
                   const parts2 = value.split("\n");
                   const mapped = parts2.map(st);
-                  const found = mapped.filter(f140594);
+                  const found = mapped.filter(f140607);
                   push2(closure_2_38(closure_2_38({}, found[0]), found[1]));
                 }
               } else if ("RDATE" === formatted) {
@@ -6854,9 +6854,9 @@ let fn = function m() {
                   closure_4 = tmp19;
                 }
                 const concat4 = concat.concat;
-                const item = substr2.forEach(f144472);
+                const item = substr2.forEach(f144486);
                 const parts3 = value.split(",");
-                concat = concat4(parts3.map(f140600));
+                concat = concat4(parts3.map(f140613));
               } else if ("EXRULE" === formatted) {
                 if (substr2.length) {
                   const _Error2 = Error;
@@ -6871,14 +6871,14 @@ let fn = function m() {
                   const parts4 = value.split("\n");
                   let tmp11 = st;
                   const mapped1 = parts4.map(st);
-                  const found1 = mapped1.filter(f140594);
+                  const found1 = mapped1.filter(f140607);
                   push(closure_2_38(closure_2_38({}, found1[0]), found1[1]));
                 }
               } else if ("EXDATE" === formatted) {
                 concat2 = concat2.concat;
-                const item1 = substr2.forEach(f144472);
+                const item1 = substr2.forEach(f144486);
                 const parts5 = value.split(",");
-                concat2 = concat2(parts5.map(f140600));
+                concat2 = concat2(parts5.map(f140613));
               } else if ("DTSTART" !== formatted) {
                 const _Error4 = Error;
                 const self7 = this;
@@ -7055,7 +7055,7 @@ let fn = function m() {
               if (!tmp12) {
                 _exdate.push(arg0);
                 if (typeof R === "function") {
-                  const sorted = _exdate.sort(f140609);
+                  const sorted = _exdate.sort(f140622);
                 } else {
                   throw new TypeError("Trying to call a non-function");
                 }
@@ -8691,7 +8691,7 @@ let fn = function m() {
       });
       obj = closure_4;
       if (typeof R === "function") {
-        const sorted = obj.sort(f140609);
+        const sorted = obj.sort(f140622);
         return closure_4;
       } else {
         throw new TypeError("Trying to call a non-function");
@@ -8715,7 +8715,7 @@ let fn = function m() {
         }
       });
       if (typeof R === "function") {
-        const sorted = mapped.sort(f140609);
+        const sorted = mapped.sort(f140622);
         return mapped;
       } else {
         throw new TypeError("Trying to call a non-function");
@@ -9127,14 +9127,14 @@ let fn = function m() {
   }
   let closure_36 = tmp4;
   fn = function j(arg0, arg1) {
-    const f140615 = (arg0, arg1) => {
+    const f140628 = (arg0, arg1) => {
       arg0.__proto__ = arg1;
     };
     fn = Object.setPrototypeOf;
     if (!fn) {
       const _Array = Array;
-      fn = Object.create([]) instanceof Array && f140615;
-      const fn2 = Object.create([]) instanceof Array && f140615;
+      fn = Object.create([]) instanceof Array && f140628;
+      const fn2 = Object.create([]) instanceof Array && f140628;
     }
     if (!fn) {
       fn = (arg0, obj) => {
@@ -9749,7 +9749,7 @@ let fn = function m() {
       });
       const _result = accept._result;
       if (typeof R === "function") {
-        const sorted = _result.sort(f140609);
+        const sorted = _result.sort(f140622);
         const method = accept.method;
         let tmp10 = _result;
         if ("all" !== method) {
@@ -9802,7 +9802,7 @@ let fn = function m() {
       });
     }
     valueOf() {
-      const f140602 = function(item) {
+      const f140615 = function(item) {
         let flag = closure_0;
         const valueOfResult = item.valueOf();
         if (typeof closure_2_33 === "function") {
@@ -9874,7 +9874,7 @@ let fn = function m() {
           const combined1 = concat("RDATE", ";TZID=");
           combined = combined1.concat(str, ":");
         }
-        let mapped = _rdate.map(f140602);
+        let mapped = _rdate.map(f140615);
         const concat2 = "".concat;
         const joined = mapped.join(",");
         const combined2 = "".concat(combined);
@@ -9898,7 +9898,7 @@ let fn = function m() {
           const concat3Result1 = concat3("EXDATE", ";TZID=");
           concat3Result = concat3Result1.concat(str8, ":");
         }
-        const mapped1 = _exdate.map(f140602);
+        const mapped1 = _exdate.map(f140615);
         const concat4 = "".concat;
         const joined1 = mapped1.join(",");
         const combined3 = "".concat(concat3Result);
@@ -10489,7 +10489,7 @@ let fn = function m() {
   function ot(str) {
     const parts = str.split("\n");
     const mapped = parts.map(st);
-    const found = mapped.filter(f140594);
+    const found = mapped.filter(f140607);
     return obj(obj({}, found[0]), found[1]);
   }
   const obj9 = {

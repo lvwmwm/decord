@@ -1,10 +1,10 @@
-// Module ID: 19688
-// Function ID: 19689
+// Module ID: 19690
+// Function ID: 19691
 // Name: MessageRequestsPreviewScreen
-// Dependencies: [19, 5381, 1071, 21, 13355, 8977, 10827, 19689, 11576, 2]
+// Dependencies: [19, 5381, 1071, 21, 13355, 8977, 10827, 19691, 11576, 2]
 // Exports: default
 
-// Module 19688 (MessageRequestsPreviewScreen)
+// Module 19690 (MessageRequestsPreviewScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import MessageManagerDefault from "MessageManager" /* 8977 */;
@@ -31,7 +31,7 @@ export default function MessageRequestsScreen(route) {
   const ChannelContainer = channelId(10827).ChannelContainer;
   if (isMessageRequestRestrictedViewer) {
     const obj3 = { channelId };
-    tmp5Result = tmp5(tmp7(19689), obj3);
+    tmp5Result = tmp5(tmp7(19691), obj3);
   } else {
     const obj4 = { guildId: tmp6, channelId, chatInputRef: ref, HACK_fixModalInteraction: true, screenIndex: "message-request" };
     tmp5Result = tmp5(tmp7(11576), obj4);

@@ -1,9 +1,9 @@
-// Module ID: 19363
-// Function ID: 19364
+// Module ID: 19365
+// Function ID: 19366
 // Name: CreateThreadView
-// Dependencies: [5, 32, 19, 17, 8214, 9913, 1071, 21, 5188, 575, 9912, 8237, 7612, 7639, 1633, 7298, 10547, 6743, 19364, 7656, 1113, 19366, 7606, 12895, 12871, 13574, 11621, 1506, 1258, 5569, 5759, 1099, 10979, 19365, 5775, 2]
+// Dependencies: [5, 32, 19, 17, 8214, 9913, 1071, 21, 5188, 575, 9912, 8237, 7612, 7639, 1633, 7298, 10547, 6743, 19366, 7656, 1113, 19368, 7606, 12895, 12871, 13574, 11621, 1506, 1258, 5569, 5759, 1099, 10979, 19367, 5775, 2]
 
-// Module 19363 (CreateThreadView)
+// Module 19365 (CreateThreadView)
 import nativeDefault from "native" /* 575 */;
 import DraftStore from "DraftStore" /* 8214 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8237 */;
@@ -269,7 +269,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
   obj9 = { style: tmp.options, children: items7 };
   let obj10 = { style: tmp.optionsInner, children: items6 };
   const obj11 = { style: tmp.threadIconContainer, children: closure_13(tmp2(6743).ThreadIcon, { size: "lg" }) };
-  items6 = [closure_13(closure_6, obj11), closure_13(tmp12(19364), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: first, optional: tmp21 }), ];
+  items6 = [closure_13(closure_6, obj11), closure_13(tmp12(19366), { ref: ref1, chatInputRef: ref, threadSettingsDraft, threadNameError: first, optional: tmp21 }), ];
   let tmp23Result = null;
   const tmp25 = closure_7;
   if (!isForumLikeChannelResult) {
@@ -310,7 +310,7 @@ function CreateThreadViewInner(threadSettingsDraft) {
     const obj15 = { style: tmp.border };
     items8 = [tmp23(tmp24, obj15), ];
     const obj16 = { channelId: parentChannel.id, messageId: threadSettingsDraft.parentMessageId };
-    items8[1] = closure_13(threadSettingsDraft(19366).ThreadCreationStarterMessage, obj16);
+    items8[1] = closure_13(threadSettingsDraft(19368).ThreadCreationStarterMessage, obj16);
     tmp22Result = tmp22(tmp24, obj14);
   }
   items7[1] = tmp22Result;

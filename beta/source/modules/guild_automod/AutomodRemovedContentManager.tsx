@@ -1,10 +1,10 @@
-// Module ID: 20122
-// Function ID: 20123
+// Module ID: 20124
+// Function ID: 20125
 // Name: AutomodRemovedContentManager
-// Dependencies: [6116, 5091, 20123, 7565, 2]
+// Dependencies: [6116, 5091, 20125, 7565, 2]
 
-// Module 20122 (AutomodRemovedContentManager)
-import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20123 */;
+// Module 20124 (AutomodRemovedContentManager)
+import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20125 */;
 import MessageStore from "MessageStore" /* 6116 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;

@@ -1,16 +1,16 @@
-// Module ID: 19060
-// Function ID: 19061
+// Module ID: 19062
+// Function ID: 19063
 // Name: ConjureNativeControlOverlay
-// Dependencies: [19, 17, 5189, 21, 5188, 575, 19061, 15071, 504, 1658, 5721, 5727, 5736, 1113, 4340, 15368, 17885, 5710, 5724, 2]
+// Dependencies: [19, 17, 5189, 21, 5188, 575, 19063, 15071, 504, 1658, 5721, 5727, 5736, 1113, 4340, 15368, 17885, 5710, 5724, 2]
 // Exports: default
 
-// Module 19060 (ConjureNativeControlOverlay)
+// Module 19062 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5721 */;
 import springPresets from "springPresets" /* 5727 */;
 import timing_timing from "timing/timing" /* 5736 */;
-import useConjureControlBar from "useConjureControlBar" /* 19061 */;
+import useConjureControlBar from "useConjureControlBar" /* 19063 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5189 */;
@@ -89,9 +89,9 @@ export default function ConjureNativeControlOverlay(arg0) {
   ({ active, children } = arg0);
   let tmp = closure_9();
   let tmp2 = conjureControlPhase;
-  let obj = conjureControlPhase(19061);
+  let obj = conjureControlPhase(19063);
   conjureControlPhase = obj.useConjureControlPhase(active);
-  let obj2 = conjureControlPhase(19061);
+  let obj2 = conjureControlPhase(19063);
   const conjureControlStop = obj2.useConjureControlStop(projectId);
   ({ stop, stopping } = conjureControlStop);
   const obj3 = conjureControlPhase(15071);

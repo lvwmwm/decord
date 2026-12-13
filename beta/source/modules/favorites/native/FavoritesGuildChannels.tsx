@@ -1,10 +1,10 @@
-// Module ID: 18501
-// Function ID: 18502
+// Module ID: 18503
+// Function ID: 18504
 // Name: FavoritesGuildChannels
-// Dependencies: [19, 18350, 21, 7365, 5731, 18502, 18503, 18414, 18504, 18204, 18287, 18349, 18509, 18257, 2]
+// Dependencies: [19, 18350, 21, 7365, 5731, 18504, 18505, 18414, 18506, 18204, 18287, 18349, 18511, 18257, 2]
 // Exports: default
 
-// Module 18501 (FavoritesGuildChannels)
+// Module 18503 (FavoritesGuildChannels)
 import useFontScale from "useFontScale" /* 5731 */;
 import useScaledRowHeightDefault from "useScaledRowHeight" /* 7365 */;
 import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 18204 */;
@@ -12,9 +12,9 @@ import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18287 */
 import FavoritesGuildSuggestedChannels from "FavoritesGuildSuggestedChannels" /* 18349 */;
 import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18350 */;
 import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18414 */;
-import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18502 */;
-import useFavoritesPruneInactiveThreadsDefault from "useFavoritesPruneInactiveThreads" /* 18503 */;
-import FavoritesGuildSuggestionsLoaderDefault from "FavoritesGuildSuggestionsLoader" /* 18504 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18504 */;
+import useFavoritesPruneInactiveThreadsDefault from "useFavoritesPruneInactiveThreads" /* 18505 */;
+import FavoritesGuildSuggestionsLoaderDefault from "FavoritesGuildSuggestionsLoader" /* 18506 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -59,7 +59,7 @@ export default function FavoritesGuildChannels(guild) {
       items1[1] = React3(FavoritesGuildSuggestedChannelsDefault, {});
       let tmp13Result = null;
       if (shouldShowEmptyState) {
-        tmp13Result = tmp13(tmp2(18509), {});
+        tmp13Result = tmp13(tmp2(18511), {});
       }
       items1[2] = tmp13Result;
       tmp13Result1 = tmp11(tmp2Result, obj5);

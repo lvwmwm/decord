@@ -1,10 +1,10 @@
-// Module ID: 19288
-// Function ID: 19289
+// Module ID: 19290
+// Function ID: 19291
 // Name: ConjureNativeComposer
-// Dependencies: [5, 32, 19, 17, 5189, 7811, 19097, 11391, 21, 575, 5188, 1113, 4340, 5701, 11390, 8039, 19289, 15094, 19290, 1381, 12901, 12339, 19095, 18969, 19133, 19291, 18940, 18971, 504, 19258, 10930, 13449, 10569, 10931, 12332, 11530, 5619, 18999, 13119, 19164, 16948, 5917, 13126, 9991, 10001, 13133, 5249, 19292, 5710, 2]
+// Dependencies: [5, 32, 19, 17, 5189, 7811, 19099, 11391, 21, 575, 5188, 1113, 4340, 5701, 11390, 8039, 19291, 15094, 19292, 1381, 12901, 12339, 19097, 18971, 19135, 19293, 18942, 18973, 504, 19260, 10930, 13449, 10569, 10931, 12332, 11530, 5619, 19001, 13119, 19166, 16948, 5917, 13126, 9991, 10001, 13133, 5249, 19294, 5710, 2]
 // Exports: default
 
-// Module 19288 (ConjureNativeComposer)
+// Module 19290 (ConjureNativeComposer)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -24,21 +24,21 @@ import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13119 */;
 import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13126 */;
 import ImagesIcon from "ImagesIcon" /* 13449 */;
 import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 16948 */;
-import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18969 */;
-import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 18999 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19095 */;
-import conjureMentions from "conjureMentions" /* 19133 */;
-import StopIcon from "StopIcon" /* 19164 */;
-import conjurePickedFiles from "conjurePickedFiles" /* 19258 */;
-import conjureComposerPills from "conjureComposerPills" /* 19289 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19290 */;
+import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18971 */;
+import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 19001 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19097 */;
+import conjureMentions from "conjureMentions" /* 19135 */;
+import StopIcon from "StopIcon" /* 19166 */;
+import conjurePickedFiles from "conjurePickedFiles" /* 19260 */;
+import conjureComposerPills from "conjureComposerPills" /* 19291 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19292 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7811 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19097 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19099 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;

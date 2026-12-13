@@ -1,9 +1,9 @@
-// Module ID: 20798
-// Function ID: 20799
+// Module ID: 20800
+// Function ID: 20801
 // Name: clips/ClipsManager
-// Dependencies: [32, 5, 5415, 1233, 502, 5037, 2136, 5398, 5766, 1389, 2143, 6522, 1071, 5767, 5400, 20799, 7565, 15444, 5421, 5771, 1258, 5013, 572, 20800, 20801, 15443, 2]
+// Dependencies: [32, 5, 5415, 1233, 502, 5037, 2136, 5398, 5766, 1389, 2143, 6522, 1071, 5767, 5400, 20801, 7565, 15444, 5421, 5771, 1258, 5013, 572, 20802, 20803, 15443, 2]
 
-// Module 20798 (clips/ClipsManager)
+// Module 20800 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5013 */;
@@ -13,7 +13,7 @@ import BaseConnectionEvent from "BaseConnectionEvent" /* 5421 */;
 import Constants3 from "Constants" /* 5767 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5771 */;
 import ClipsExperiment from "ClipsExperiment" /* 15444 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20800 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20802 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
@@ -520,7 +520,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           let tmp7 = tmp6 && classification === tmp.MEETS_AUTO_ENABLE;
           let allowDefaultOn = null;
           if (true === nsfwAllowed) {
-            const tmp2Result = tmp2(20801);
+            const tmp2Result = tmp2(20803);
             allowDefaultOn = tmp2Result.getConfig({ location: "getClipsDefaultSettingsDecision" }).allowDefaultOn;
           }
           const obj2 = { clipsEnabled: tmp7, enableAutoclipping: tmp7, allowVoiceRecording: true === allowDefaultOn, nsfwAllowed, geoAllowed: allowDefaultOn };

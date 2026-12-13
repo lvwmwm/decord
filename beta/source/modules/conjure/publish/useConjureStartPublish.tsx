@@ -1,15 +1,15 @@
-// Module ID: 18918
-// Function ID: 18919
+// Module ID: 18920
+// Function ID: 18921
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 5059, 5372, 7767, 10769, 7788, 18919, 18920, 18922, 2]
+// Dependencies: [5, 19, 5059, 5372, 7767, 10769, 7788, 18921, 18922, 18924, 2]
 // Exports: default
 
-// Module 18918 (useConjureStartPublish)
+// Module 18920 (useConjureStartPublish)
 import conjureAppInServer from "conjureAppInServer" /* 7788 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 10769 */;
-import conjurePublishReview from "conjurePublishReview" /* 18919 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 18920 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 18922 */;
+import conjurePublishReview from "conjurePublishReview" /* 18921 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 18922 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 18924 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5059 */;

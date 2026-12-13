@@ -1,10 +1,10 @@
-// Module ID: 18509
-// Function ID: 18510
+// Module ID: 18511
+// Function ID: 18512
 // Name: FavoritesGuildSidebarHeader
 // Dependencies: [19, 17, 18350, 21, 5188, 575, 13767, 5710, 1113, 3922, 6750, 6771, 6741, 5709, 2]
 // Exports: default
 
-// Module 18509 (FavoritesGuildSidebarHeader)
+// Module 18511 (FavoritesGuildSidebarHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;

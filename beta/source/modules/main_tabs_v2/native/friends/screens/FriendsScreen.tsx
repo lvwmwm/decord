@@ -1,10 +1,10 @@
-// Module ID: 19529
-// Function ID: 19530
+// Module ID: 19531
+// Function ID: 19532
 // Name: FriendsScreen
-// Dependencies: [19, 17, 9748, 5130, 21, 5188, 575, 1505, 7612, 7639, 1633, 504, 19530, 2023, 5761, 19531, 19534, 18744, 5917, 1113, 6802, 13249, 17136, 5724, 10537, 12114, 2]
+// Dependencies: [19, 17, 9748, 5130, 21, 5188, 575, 1505, 7612, 7639, 1633, 504, 19532, 2023, 5761, 19533, 19536, 18746, 5917, 1113, 6802, 13249, 17136, 5724, 10537, 12114, 2]
 // Exports: default
 
-// Module 19529 (FriendsScreen)
+// Module 19531 (FriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
@@ -15,7 +15,7 @@ import SendMessageIcon from "SendMessageIcon" /* 5917 */;
 import TableRow2 from "TableRow" /* 6802 */;
 import NoResultsDefault from "NoResults" /* 13249 */;
 import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17136 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18744 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18746 */;
 import react from "react" /* 19 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 9748 */;
 import RelationshipStore from "RelationshipStore" /* 5130 */;

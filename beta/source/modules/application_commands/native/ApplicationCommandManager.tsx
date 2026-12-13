@@ -38,13 +38,13 @@ let closure_12;
 let map1;
 let metroImportAll;
 let unpackModuleId;
-const f105028 = (location, location2) => location.location - location2.location;
+const f105035 = (location, location2) => location.location - location2.location;
 function getMentionInputNodes(text) {
   const items = [...ChatInputCommandOptionParser.getTimestampMentionInputNodes(text)];
   ChatInputCommandOptionParser;
   const obj2 = ChatInputCommandOptionParser;
   HermesBuiltin.arraySpread(items, obj2.getGameMentionInputNodes(text), tmp2);
-  return items.sort(f105028);
+  return items.sort(f105035);
 }
 let _slicedToArray = _slicedToArray_mod;
 let DraftType = DraftStore2.DraftType;
@@ -1145,7 +1145,7 @@ class ApplicationCommandManager {
     ChatInputCommandOptionParser;
     const obj2 = ChatInputCommandOptionParser;
     HermesBuiltin.arraySpread(items, obj2.getGameMentionInputNodes(text), tmp4);
-    const sorted = items.sort(f105028);
+    const sorted = items.sort(f105035);
     [arr3, tmp7] = sorted;
     _slicedToArray(sorted, 2);
     if (null == arr3) {

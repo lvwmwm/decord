@@ -1,10 +1,10 @@
-// Module ID: 18843
-// Function ID: 18844
+// Module ID: 18845
+// Function ID: 18846
 // Name: NavigationTTIRegionHierarchy
 // Dependencies: [32, 19, 3, 2]
 // Exports: useNavigationTTIRegionHierarchy
 
-// Module 18843 (NavigationTTIRegionHierarchy)
+// Module 18845 (NavigationTTIRegionHierarchy)
 import LoggerDefault from "Logger" /* 3 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,9 +1,9 @@
-// Module ID: 19313
-// Function ID: 19314
+// Module ID: 19315
+// Function ID: 19316
 // Name: conjureHomeShowcaseTiles
 // Dependencies: [4340, 2]
 
-// Module 19313 (conjureHomeShowcaseTiles)
+// Module 19315 (conjureHomeShowcaseTiles)
 import _modDef4340 from "module_4340" /* 4340 */;
 import size from "module_2" /* 2 */;
 

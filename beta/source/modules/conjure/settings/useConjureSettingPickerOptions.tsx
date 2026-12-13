@@ -1,10 +1,10 @@
-// Module ID: 18959
-// Function ID: 18960
+// Module ID: 18961
+// Function ID: 18962
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 5118, 5130, 5245, 1389, 5372, 504, 7681, 18960, 5806, 5805, 2]
+// Dependencies: [19, 5118, 5130, 5245, 1389, 5372, 504, 7681, 18962, 5806, 5805, 2]
 // Exports: conjureSettingPickedIds, default, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 18959 (useConjureSettingPickerOptions)
+// Module 18961 (useConjureSettingPickerOptions)
 import ConjureUtils from "ConjureUtils" /* 7681 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5118 */;
@@ -47,8 +47,8 @@ export default function useConjureSettingPickerOptions(arg0, type) {
   }
   conjureGuildRoles = useConjureGuildRoles(tmp5);
   let tmp8 = null;
-  const useConjureGuildMemberUsers = tmp(18960).useConjureGuildMemberUsers;
-  tmp(18960);
+  const useConjureGuildMemberUsers = tmp(18962).useConjureGuildMemberUsers;
+  tmp(18962);
   if ("user" === type.type) {
     tmp8 = arg0;
   }

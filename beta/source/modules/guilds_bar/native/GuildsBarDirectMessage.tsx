@@ -1,9 +1,9 @@
-// Module ID: 18567
-// Function ID: 18568
+// Module ID: 18569
+// Function ID: 18570
 // Name: GuildsBarDirectMessage
-// Dependencies: [19, 502, 7972, 5037, 9018, 5130, 1389, 1071, 21, 5188, 575, 18524, 504, 9188, 1113, 18527, 5750, 10608, 18568, 9978, 1188, 5906, 2]
+// Dependencies: [19, 502, 7972, 5037, 9018, 5130, 1389, 1071, 21, 5188, 575, 18526, 504, 9188, 1113, 18529, 5750, 10608, 18570, 9978, 1188, 5906, 2]
 
-// Module 18567 (GuildsBarDirectMessage)
+// Module 18569 (GuildsBarDirectMessage)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

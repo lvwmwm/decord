@@ -1,10 +1,10 @@
-// Module ID: 19403
-// Function ID: 19404
+// Module ID: 19405
+// Function ID: 19406
 // Name: useCanShowNoSearchResults
 // Dependencies: [13229, 504, 2]
 // Exports: useCanShowNoSearchResults
 
-// Module 19403 (useCanShowNoSearchResults)
+// Module 19405 (useCanShowNoSearchResults)
 import SearchQueryStore from "SearchQueryStore" /* 13229 */;
 import size from "module_2" /* 2 */;
 

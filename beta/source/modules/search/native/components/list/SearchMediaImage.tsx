@@ -1,10 +1,10 @@
-// Module ID: 19434
-// Function ID: 19435
+// Module ID: 19436
+// Function ID: 19437
 // Name: SearchMediaImage
 // Dependencies: [32, 19, 17, 5037, 8242, 1071, 21, 5188, 5998, 5195, 8597, 11430, 6751, 5696, 504, 8852, 1498, 12355, 1381, 5906, 1113, 9451, 10909, 1407, 5881, 8846, 9381, 10942, 2]
 // Exports: SearchAttachmentMediaImage, SearchComponentMediaImage, SearchEmbedMediaImage, SearchFileMediaImage, SearchSoundMediaImage
 
-// Module 19434 (SearchMediaImage)
+// Module 19436 (SearchMediaImage)
 import Constants from "Constants" /* 1071 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6751 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8597 */;

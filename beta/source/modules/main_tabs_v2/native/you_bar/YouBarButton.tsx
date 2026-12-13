@@ -1,9 +1,9 @@
-// Module ID: 18626
-// Function ID: 18627
+// Module ID: 18628
+// Function ID: 18629
 // Name: YouBarButton
 // Dependencies: [19, 17, 17117, 21, 5188, 575, 8768, 9028, 8041, 2]
 
-// Module 18626 (YouBarButton)
+// Module 18628 (YouBarButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import IconButton2 from "IconButton" /* 8041 */;
@@ -70,7 +70,7 @@ class YouBarButtonIcon {
     let items1 = [size2, badgeSize, num4, num3];
     const items2 = [memo, hasBadge];
     const memo1 = obj2.useMemo(() => {
-      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "JSON", bottom: "color", padding: "userId", minWidth: "forEach" };
+      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "backgroundColor", bottom: "exports", padding: "__d", minWidth: "isArray" };
       return rect;
     }, items1);
     const obj4 = { style: { position: "relative", height: tmp, width: tmp }, children: items3 };

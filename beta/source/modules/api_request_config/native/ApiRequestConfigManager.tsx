@@ -1,9 +1,9 @@
-// Module ID: 20817
-// Function ID: 20818
+// Module ID: 20819
+// Function ID: 20820
 // Name: ApiRequestConfigManager
 // Dependencies: [17, 502, 1287, 1258, 7565, 1381, 2]
 
-// Module 20817 (ApiRequestConfigManager)
+// Module 20819 (ApiRequestConfigManager)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

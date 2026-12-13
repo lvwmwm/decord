@@ -1,9 +1,9 @@
-// Module ID: 20802
-// Function ID: 20803
+// Module ID: 20804
+// Function ID: 20805
 // Name: MidjourneyOnboardingManager
 // Dependencies: [5, 15210, 1071, 7565, 15209, 7678, 2]
 
-// Module 20802 (MidjourneyOnboardingManager)
+// Module 20804 (MidjourneyOnboardingManager)
 import Constants from "Constants" /* 1071 */;
 import MidjourneyOnboardingConstants from "MidjourneyOnboardingConstants" /* 15210 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

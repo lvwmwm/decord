@@ -1,10 +1,10 @@
-// Module ID: 18582
-// Function ID: 18583
+// Module ID: 18584
+// Function ID: 18585
 // Name: GuildsBarTopFade
 // Dependencies: [19, 21, 575, 5188, 5701, 5358, 1089, 1658, 5737, 11883, 2]
 // Exports: default
 
-// Module 18582 (GuildsBarTopFade)
+// Module 18584 (GuildsBarTopFade)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;

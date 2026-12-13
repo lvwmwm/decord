@@ -1,10 +1,10 @@
-// Module ID: 20596
-// Function ID: 20597
+// Module ID: 20598
+// Function ID: 20599
 // Name: InviteEmpty
-// Dependencies: [19, 21, 9170, 10724, 20597, 10723, 5195, 5906, 2]
+// Dependencies: [19, 21, 9170, 10724, 20599, 10723, 5195, 5906, 2]
 // Exports: InviteEmpty, getInviteEmptySource, useInviteEmptySource
 
-// Module 20596 (InviteEmpty)
+// Module 20598 (InviteEmpty)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5195 */;
 import FastImageDefault from "FastImage" /* 5906 */;

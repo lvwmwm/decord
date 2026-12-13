@@ -1,13 +1,13 @@
-// Module ID: 18769
-// Function ID: 18770
+// Module ID: 18771
+// Function ID: 18772
 // Name: NativeICYMIUtils
-// Dependencies: [5757, 18770, 2124, 18771, 2]
+// Dependencies: [5757, 18772, 2124, 18773, 2]
 // Exports: pushICYMIInfoModal
 
-// Module 18769 (NativeICYMIUtils)
+// Module 18771 (NativeICYMIUtils)
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18771 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18773 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/native/NativeICYMIUtils.tsx");
@@ -19,6 +19,6 @@ export function pushICYMIInfoModal(arg0) {
   const pushLazy = ModalActionCreatorsDefault.pushLazy;
   ModalActionCreatorsDefault;
   const obj = { extendedOnboarding, skipIntro };
-  const tmp2 = asyncRequire(18770, dependencyMap.paths);
+  const tmp2 = asyncRequire(18772, dependencyMap.paths);
   pushLazy(tmp2, obj, ICYMIInfoModalTypes.ICYMI_INFO_MODAL_KEY, { presentation: "fullScreenModal" });
 }

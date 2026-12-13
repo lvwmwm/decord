@@ -1,10 +1,10 @@
-// Module ID: 20926
-// Function ID: 20927
+// Module ID: 20928
+// Function ID: 20929
 // Name: AppShare
-// Dependencies: [32, 19, 17, 6019, 16238, 502, 1071, 13315, 21, 504, 5858, 1381, 6543, 16244, 13318, 9686, 1630, 8941, 1258, 5719, 5618, 16408, 20927, 15252, 7354, 19718, 19791, 5636, 2]
+// Dependencies: [32, 19, 17, 6019, 16238, 502, 1071, 13315, 21, 504, 5858, 1381, 6543, 16244, 13318, 9686, 1630, 8941, 1258, 5719, 5618, 16408, 20929, 15252, 7354, 19720, 19793, 5636, 2]
 // Exports: default
 
-// Module 20926 (AppShare)
+// Module 20928 (AppShare)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -16,7 +16,7 @@ import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9686 */;
 import Constants2 from "Constants" /* 13315 */;
 import AccessibilityManagerDefault from "AccessibilityManager" /* 16244 */;
 import AppContainerDefault from "AppContainer" /* 16408 */;
-import AppToastContainerDefault from "AppToastContainer" /* 19791 */;
+import AppToastContainerDefault from "AppToastContainer" /* 19793 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6019 */;
@@ -161,7 +161,7 @@ export default function AppShare(targetUserId) {
   const tmp22 = AppContainerDefault;
   if (null != tmp14) {
     const obj5 = { reason: tmp14, onClose: exitApp };
-    tmp24Result = closure_9(tmp19(20927), obj5);
+    tmp24Result = closure_9(tmp19(20929), obj5);
     tmp26 = closure_9;
   } else if (first) {
     const obj6 = { appEntryKey: share, sharedContent: targetUserId, onClose: exitApp };

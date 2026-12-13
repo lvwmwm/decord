@@ -1,9 +1,9 @@
-// Module ID: 20933
-// Function ID: 20934
+// Module ID: 20935
+// Function ID: 20936
 // Name: MarkAsRead
 // Dependencies: [1071, 7557, 2]
 
-// Module 20933 (MarkAsRead)
+// Module 20935 (MarkAsRead)
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7557 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

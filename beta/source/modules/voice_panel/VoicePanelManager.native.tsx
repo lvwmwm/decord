@@ -1,9 +1,9 @@
-// Module ID: 20795
-// Function ID: 20796
+// Module ID: 20797
+// Function ID: 20798
 // Name: VoicePanelManager
 // Dependencies: [5037, 5398, 7943, 11552, 7565, 2]
 
-// Module 20795 (VoicePanelManager)
+// Module 20797 (VoicePanelManager)
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11552 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;

@@ -1,10 +1,10 @@
-// Module ID: 19719
-// Function ID: 19720
+// Module ID: 19721
+// Function ID: 19722
 // Name: PictureInPictureGlobal
-// Dependencies: [32, 19, 17, 5036, 5382, 9871, 502, 2136, 1071, 5396, 21, 5188, 1188, 575, 9876, 504, 9862, 9861, 9055, 9875, 9893, 9878, 8909, 14167, 14171, 14179, 14192, 14224, 9851, 14168, 9874, 10839, 1658, 5736, 6888, 19720, 1633, 2]
+// Dependencies: [32, 19, 17, 5036, 5382, 9871, 502, 2136, 1071, 5396, 21, 5188, 1188, 575, 9876, 504, 9862, 9861, 9055, 9875, 9893, 9878, 8909, 14167, 14171, 14179, 14192, 14224, 9851, 14168, 9874, 10839, 1658, 5736, 6888, 19722, 1633, 2]
 // Exports: default
 
-// Module 19719 (PictureInPictureGlobal)
+// Module 19721 (PictureInPictureGlobal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
@@ -18,7 +18,7 @@ import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9862 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9871 */;
 import PictureInPictureDefault from "PictureInPicture" /* 9874 */;
 import isChannelFocused from "isChannelFocused" /* 10839 */;
-import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19720 */;
+import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19722 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -233,11 +233,11 @@ let closure_18 = react.memo(function PIPContent(channel) {
 let closure_19 = react.memo(function PIPContentContainer(channel) {
   let tmp2;
   let tmp3;
-  const f119895 = () => constants.TOP_RIGHT;
+  const f119908 = () => constants.TOP_RIGHT;
   channel = channel.channel;
-  [tmp2, tmp3] = react.useState(f119895);
+  [tmp2, tmp3] = react.useState(f119908);
   const obj = { channel, preferredPosition: tmp2, onMove: tmp3, children: closure_15(closure_18, { channel }) };
-  _slicedToArray(react.useState(f119895), 2);
+  _slicedToArray(react.useState(f119908), 2);
   const tmp4 = PictureInPictureDefault;
   return closure_15(tmp4, obj);
 });

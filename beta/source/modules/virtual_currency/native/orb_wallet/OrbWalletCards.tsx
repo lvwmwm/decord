@@ -188,7 +188,7 @@ export function useOrbWalletPrimaryCard(balance) {
   let obj5;
   let orbWalletAnalyticsPage;
   let tmp9;
-  const f112396 = (dismissibleContent) => dismissibleContent.dismissibleContent;
+  const f112403 = (dismissibleContent) => dismissibleContent.dismissibleContent;
   const tmp = orbWalletAnalyticsPage;
   let obj = orbWalletAnalyticsPage(16929);
   orbWalletAnalyticsPage = obj.useOrbWalletAnalyticsPage();
@@ -210,9 +210,9 @@ export function useOrbWalletPrimaryCard(balance) {
   }
   const obj6 = { groupName: constants2.ORB_WALLET, bypassAutoDismiss: true };
   const tmpResult = tmp(9646);
-  [importDefault, tmp9] = cardType1(tmpResult.useSelectedDismissibleContent(arr2.map(f112396), obj6), 2);
+  [importDefault, tmp9] = cardType1(tmpResult.useSelectedDismissibleContent(arr2.map(f112403), obj6), 2);
   dependencyMap = tmp9;
-  const tmp8 = cardType1(tmpResult.useSelectedDismissibleContent(arr2.map(f112396), obj6), 2);
+  const tmp8 = cardType1(tmpResult.useSelectedDismissibleContent(arr2.map(f112403), obj6), 2);
   const found = arr2.find((dismissibleContent) => dismissibleContent.dismissibleContent === importDefault);
   cardType1 = undefined;
   if (found != null) {

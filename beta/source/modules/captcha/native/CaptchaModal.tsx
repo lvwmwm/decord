@@ -1,10 +1,10 @@
-// Module ID: 20089
-// Function ID: 20090
+// Module ID: 20091
+// Function ID: 20092
 // Name: CaptchaModal
-// Dependencies: [19, 17, 18085, 18086, 21, 5188, 7270, 1506, 20090, 7598, 5709, 20091, 5710, 1113, 5724, 5944, 20095, 18092, 2]
+// Dependencies: [19, 17, 18085, 18086, 21, 5188, 7270, 1506, 20092, 7598, 5709, 20093, 5710, 1113, 5724, 5944, 20097, 18092, 2]
 // Exports: default
 
-// Module 20089 (CaptchaModal)
+// Module 20091 (CaptchaModal)
 import intl4 from "intl" /* 1113 */;
 import Link from "Link" /* 1506 */;
 import Stack_Stack from "Stack/Stack" /* 5709 */;
@@ -13,8 +13,8 @@ import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5944 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7598 */;
 import RegistrationUIStore from "RegistrationUIStore" /* 18085 */;
 import RegistrationUtils from "RegistrationUtils" /* 18092 */;
-import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20091 */;
-import CaptchaUtilsDefault from "CaptchaUtils" /* 20095 */;
+import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20093 */;
+import CaptchaUtilsDefault from "CaptchaUtils" /* 20097 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import RegistrationConstants from "RegistrationConstants" /* 18086 */;
@@ -78,7 +78,7 @@ export default function CaptchaModal(arg0) {
     }
     return str;
   }, items);
-  let closure_9 = onReject(20090)({ onReject, analyticsType: memo });
+  let closure_9 = onReject(20092)({ onReject, analyticsType: memo });
   const effect = react.useEffect(() => {
     closure_4.dismiss();
   }, []);

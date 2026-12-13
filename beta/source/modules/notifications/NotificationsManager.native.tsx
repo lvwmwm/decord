@@ -1,9 +1,9 @@
-// Module ID: 20291
-// Function ID: 20292
+// Module ID: 20293
+// Function ID: 20294
 // Name: NotificationsManager
-// Dependencies: [5, 5122, 502, 5037, 6048, 13306, 1071, 6529, 13311, 5619, 20292, 2124, 1266, 2174, 6543, 13313, 10835, 1258, 1381, 7565, 17530, 1091, 2]
+// Dependencies: [5, 5122, 502, 5037, 6048, 13306, 1071, 6529, 13311, 5619, 20294, 2124, 1266, 2174, 6543, 13313, 10835, 1258, 1381, 7565, 17530, 1091, 2]
 
-// Module 20291 (NotificationsManager)
+// Module 20293 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import _modDef2174 from "module_2174" /* 2174 */;
@@ -180,7 +180,7 @@ function showPrompt(arg0, arg1, arg2) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj2 = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT, impressionProperties: { action_location: location }, location };
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(20292, dependencyMap.paths);
+    const tmp3 = asyncRequire(20294, dependencyMap.paths);
     openLazy(tmp3, gesture, obj2);
   }, arg2);
 }

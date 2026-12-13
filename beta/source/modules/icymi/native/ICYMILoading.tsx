@@ -1,18 +1,18 @@
-// Module ID: 18815
-// Function ID: 18816
+// Module ID: 18817
+// Function ID: 18818
 // Name: ICYMILoading
-// Dependencies: [19, 17, 21, 18756, 575, 13571, 1658, 18795, 2]
+// Dependencies: [19, 17, 21, 18758, 575, 13571, 1658, 18797, 2]
 // Exports: ICYMILoading
 
-// Module 18815 (ICYMILoading)
+// Module 18817 (ICYMILoading)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 13571 */;
-import ICYMIShared from "ICYMIShared" /* 18795 */;
+import ICYMIShared from "ICYMIShared" /* 18797 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18756 */;
+import createICYMIStyles from "createICYMIStyles" /* 18758 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

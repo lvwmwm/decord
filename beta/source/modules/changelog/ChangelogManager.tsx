@@ -1,9 +1,9 @@
-// Module ID: 20136
-// Function ID: 20137
+// Module ID: 20138
+// Function ID: 20139
 // Name: ChangelogManager
-// Dependencies: [5, 32, 2195, 7956, 7565, 1257, 8508, 20137, 572, 11, 20139, 2]
+// Dependencies: [5, 32, 2195, 7956, 7565, 1257, 8508, 20139, 572, 11, 20141, 2]
 
-// Module 20136 (ChangelogManager)
+// Module 20138 (ChangelogManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2195 */;

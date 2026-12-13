@@ -1,10 +1,10 @@
-// Module ID: 19665
-// Function ID: 19666
+// Module ID: 19667
+// Function ID: 19668
 // Name: modal/ModalScreen
-// Dependencies: [109, 19, 17, 1071, 21, 5188, 575, 7271, 5145, 19666, 11883, 5757, 5717, 1266, 9686, 16429, 1381, 19067, 2]
+// Dependencies: [109, 19, 17, 1071, 21, 5188, 575, 7271, 5145, 19668, 11883, 5757, 5717, 1266, 9686, 16429, 1381, 19069, 2]
 // Exports: default
 
-// Module 19665 (modal/ModalScreen)
+// Module 19667 (modal/ModalScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7271 */;
@@ -62,7 +62,7 @@ export default function Modal(route) {
     isIpadOSResult = "modal" === presentation;
   }
   if (!isIpadOSResult) {
-    const obj2 = modal(19666);
+    const obj2 = modal(19668);
     isIpadOSResult = obj2.shouldExcludeSafeAreaForModalKey(modal.key);
   }
   const obj3 = { enabled: !isIpadOSResult };
@@ -143,7 +143,7 @@ export default function Modal(route) {
   items3[1] = tmp18Result;
   items4 = [closure_10(closure_6, obj7), ];
   const tmp12Result = modal(1381);
-  items4[1] = tmp12Result.isIOS() && closure_9(modal(19067).PortalKeyboardRenderer, { portal: false });
-  tmp12Result.isIOS() && closure_9(modal(19067).PortalKeyboardRenderer, { portal: false });
+  items4[1] = tmp12Result.isIOS() && closure_9(modal(19069).PortalKeyboardRenderer, { portal: false });
+  tmp12Result.isIOS() && closure_9(modal(19069).PortalKeyboardRenderer, { portal: false });
   return closure_9(closure_6, obj6);
 };

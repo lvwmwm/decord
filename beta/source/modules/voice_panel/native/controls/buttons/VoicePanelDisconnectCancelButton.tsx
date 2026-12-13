@@ -1,10 +1,10 @@
-// Module ID: 20030
-// Function ID: 20031
+// Module ID: 20032
+// Function ID: 20033
 // Name: VoicePanelDisconnectCancelButton
-// Dependencies: [32, 19, 5036, 5770, 5037, 7943, 11587, 21, 5188, 575, 11586, 9862, 1658, 1711, 9844, 5753, 11909, 14316, 7942, 6022, 13760, 20031, 9043, 20021, 1113, 2]
+// Dependencies: [32, 19, 5036, 5770, 5037, 7943, 11587, 21, 5188, 575, 11586, 9862, 1658, 1711, 9844, 5753, 11909, 14316, 7942, 6022, 13760, 20033, 9043, 20023, 1113, 2]
 // Exports: default
 
-// Module 20030 (VoicePanelDisconnectCancelButton)
+// Module 20032 (VoicePanelDisconnectCancelButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5753 */;

@@ -1,10 +1,10 @@
-// Module ID: 19058
-// Function ID: 19059
+// Module ID: 19060
+// Function ID: 19061
 // Name: getInlineFramePresentation
 // Dependencies: [5384, 2]
 // Exports: default
 
-// Module 19058 (getInlineFramePresentation)
+// Module 19060 (getInlineFramePresentation)
 import FramesConstants from "FramesConstants" /* 5384 */;
 import size from "module_2" /* 2 */;
 

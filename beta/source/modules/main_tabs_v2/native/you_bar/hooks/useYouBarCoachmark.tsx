@@ -1,10 +1,10 @@
-// Module ID: 18594
-// Function ID: 18595
+// Module ID: 18596
+// Function ID: 18597
 // Name: useYouBarCoachmark
-// Dependencies: [32, 19, 5221, 5034, 1113, 5021, 1658, 16637, 18595, 1506, 504, 15547, 5404, 9646, 18598, 11460, 2]
+// Dependencies: [32, 19, 5221, 5034, 1113, 5021, 1658, 16637, 18597, 1506, 504, 15547, 5404, 9646, 18600, 11460, 2]
 // Exports: useYouBarCoachmark
 
-// Module 18594 (useYouBarCoachmark)
+// Module 18596 (useYouBarCoachmark)
 import dismissible_content from "dismissible_content" /* 5021 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

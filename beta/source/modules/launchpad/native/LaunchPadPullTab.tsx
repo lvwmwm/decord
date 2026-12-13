@@ -1,15 +1,15 @@
-// Module ID: 19800
-// Function ID: 19801
+// Module ID: 19802
+// Function ID: 19803
 // Name: LaunchPadPullTab
-// Dependencies: [19, 17, 11774, 12875, 21, 5188, 575, 18900, 1658, 12910, 19801, 5721, 1113, 19721, 15864, 2]
+// Dependencies: [19, 17, 11774, 12875, 21, 5188, 575, 18902, 1658, 12910, 19803, 5721, 1113, 19723, 15864, 2]
 
-// Module 19800 (LaunchPadPullTab)
+// Module 19802 (LaunchPadPullTab)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ChatInputConstants from "ChatInputConstants" /* 12875 */;
 import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12910 */;
-import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 19801 */;
+import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 19803 */;
 import react from "react" /* 19 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 11774 */;
 import createStyles_mod from "createStyles" /* 5188 */;
@@ -28,8 +28,8 @@ let size;
 let tmp2;
 let unpackModuleId;
 const _modDef1658 = tmp2(1658);
-const useAnimatedKeyboardHeightDefault = tmp2(18900);
-const showLaunchPadDefault = tmp2(19721);
+const useAnimatedKeyboardHeightDefault = tmp2(18902);
+const showLaunchPadDefault = tmp2(19723);
 const Pressable = react_native.Pressable;
 ({ LAUNCH_PAD_MARGIN: closure_4, LAUNCH_PAD_PULL_TAB_BORDER_RADIUS } = LaunchPadConstants);
 const LAUNCH_PAD_PULL_TAB_HEIGHT = LaunchPadConstants.LAUNCH_PAD_PULL_TAB_HEIGHT;

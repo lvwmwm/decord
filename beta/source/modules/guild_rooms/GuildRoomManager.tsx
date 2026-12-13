@@ -1,9 +1,9 @@
-// Module ID: 20203
-// Function ID: 20204
+// Module ID: 20205
+// Function ID: 20206
 // Name: GuildRoomManager
 // Dependencies: [502, 11914, 7565, 11937, 11912, 2]
 
-// Module 20203 (GuildRoomManager)
+// Module 20205 (GuildRoomManager)
 import GuildRoomActionCreators from "GuildRoomActionCreators" /* 11912 */;
 import GuildRoomsExperiment from "GuildRoomsExperiment" /* 11937 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

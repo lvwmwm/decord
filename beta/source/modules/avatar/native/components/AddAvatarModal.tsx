@@ -1,9 +1,9 @@
-// Module ID: 20253
-// Function ID: 20254
+// Module ID: 20255
+// Function ID: 20256
 // Name: AddAvatarModal
-// Dependencies: [5, 32, 19, 17, 8642, 1071, 21, 5188, 575, 6888, 5794, 1633, 504, 20254, 16442, 8651, 8819, 6528, 8646, 8648, 5710, 1113, 20263, 1188, 5724, 20251, 1266, 7857, 6830, 7314, 2]
+// Dependencies: [5, 32, 19, 17, 8642, 1071, 21, 5188, 575, 6888, 5794, 1633, 504, 20256, 16442, 8651, 8819, 6528, 8646, 8648, 5710, 1113, 20265, 1188, 5724, 20253, 1266, 7857, 6830, 7314, 2]
 
-// Module 20253 (AddAvatarModal)
+// Module 20255 (AddAvatarModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import Navigator from "Navigator" /* 7314 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 8651 */;
 import VideoBackground from "VideoBackground" /* 8819 */;
 import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16442 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20251 */;
-import PresetAvatarSelect from "PresetAvatarSelect" /* 20254 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20253 */;
+import PresetAvatarSelect from "PresetAvatarSelect" /* 20256 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -199,7 +199,7 @@ function AddAvatarScreen() {
       return obj(...arguments);
     }
   };
-  items3[1] = closure_9(selectedAvatar(20263), obj9);
+  items3[1] = closure_9(selectedAvatar(20265), obj9);
   let obj10 = { style: tmp.errorContainer, children: tmp19(LegacyText, obj11) };
   obj11 = { style: tmp.errorText, children: stringResult };
   LegacyText = tmp9(1188).LegacyText;
@@ -208,7 +208,7 @@ function AddAvatarScreen() {
     stringResult = intl3.string(intl5.t.XyLlVm);
   }
   items3[2] = closure_9(View, obj10);
-  items4 = [tmp17(tmp18, obj5), tmp19(tmp7(20254), { onAvatarSelect: tmp6, selectedAvatar }), ];
+  items4 = [tmp17(tmp18, obj5), tmp19(tmp7(20256), { onAvatarSelect: tmp6, selectedAvatar }), ];
   const obj12 = { style: tmp.buttonContainer, children: closure_9(Button, obj13) };
   obj13 = {
     text: intl4.string(intl5.t.PDTjLN),

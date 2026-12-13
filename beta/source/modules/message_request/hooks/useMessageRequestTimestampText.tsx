@@ -1,10 +1,10 @@
-// Module ID: 19671
-// Function ID: 19672
+// Module ID: 19673
+// Function ID: 19674
 // Name: useMessageRequestTimestampText
 // Dependencies: [5381, 11, 13518, 504, 2174, 8249, 2]
 // Exports: useMessageRequestRelativeTimestampText, useMessageRequestTimestampText
 
-// Module 19671 (useMessageRequestTimestampText)
+// Module 19673 (useMessageRequestTimestampText)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import ReadStateStore from "ReadStateStore" /* 5381 */;

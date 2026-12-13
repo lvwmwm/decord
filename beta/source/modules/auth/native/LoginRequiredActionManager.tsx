@@ -1,9 +1,9 @@
-// Module ID: 20234
-// Function ID: 20235
+// Module ID: 20236
+// Function ID: 20237
 // Name: LoginRequiredActionManager
 // Dependencies: [1389, 5030, 1071, 7565, 8206, 5858, 2]
 
-// Module 20234 (LoginRequiredActionManager)
+// Module 20236 (LoginRequiredActionManager)
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5858 */;
 import UserStore from "UserStore" /* 1389 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5030 */;

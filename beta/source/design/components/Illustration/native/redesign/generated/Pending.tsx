@@ -1,10 +1,10 @@
-// Module ID: 19681
-// Function ID: 19682
+// Module ID: 19683
+// Function ID: 19684
 // Name: Pending
-// Dependencies: [19, 21, 9170, 19682, 19683, 19684, 5195, 5906, 2]
+// Dependencies: [19, 21, 9170, 19684, 19685, 19686, 5195, 5906, 2]
 // Exports: Pending, getPendingSource, usePendingSource
 
-// Module 19681 (Pending)
+// Module 19683 (Pending)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5195 */;
 import FastImageDefault from "FastImage" /* 5906 */;

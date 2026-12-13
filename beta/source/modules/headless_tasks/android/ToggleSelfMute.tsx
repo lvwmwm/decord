@@ -1,12 +1,12 @@
-// Module ID: 20936
-// Function ID: 20937
+// Module ID: 20938
+// Function ID: 20939
 // Name: ToggleSelfMute
-// Dependencies: [5037, 20932, 13343, 13342, 2]
+// Dependencies: [5037, 20934, 13343, 13342, 2]
 
-// Module 20936 (ToggleSelfMute)
+// Module 20938 (ToggleSelfMute)
 import VoiceActionUtils from "VoiceActionUtils" /* 13342 */;
 import useMuteStates from "useMuteStates" /* 13343 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20932 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 20934 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 

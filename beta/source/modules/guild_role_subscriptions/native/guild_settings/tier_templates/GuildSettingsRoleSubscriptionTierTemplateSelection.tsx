@@ -1,18 +1,18 @@
-// Module ID: 20777
-// Function ID: 20778
+// Module ID: 20779
+// Function ID: 20780
 // Name: GuildSettingsRoleSubscriptionTierTemplateSelection
-// Dependencies: [32, 19, 17, 17276, 20728, 1071, 21, 575, 5188, 5710, 7572, 20778, 563, 17256, 17257, 13096, 20784, 1633, 1505, 1258, 5569, 20737, 9990, 1113, 6830, 5717, 1266, 20724, 1188, 2]
+// Dependencies: [32, 19, 17, 17276, 20730, 1071, 21, 575, 5188, 5710, 7572, 20780, 563, 17256, 17257, 13096, 20786, 1633, 1505, 1258, 5569, 20739, 9990, 1113, 6830, 5717, 1266, 20726, 1188, 2]
 // Exports: default
 
-// Module 20777 (GuildSettingsRoleSubscriptionTierTemplateSelection)
+// Module 20779 (GuildSettingsRoleSubscriptionTierTemplateSelection)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
 import NavigatorHeader from "NavigatorHeader" /* 6830 */;
 import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17257 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20728 */;
-import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 20737 */;
-import GuildRoleSubscriptionTierTemplatePreviewCardDefault from "GuildRoleSubscriptionTierTemplatePreviewCard" /* 20778 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20730 */;
+import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 20739 */;
+import GuildRoleSubscriptionTierTemplatePreviewCardDefault from "GuildRoleSubscriptionTierTemplatePreviewCard" /* 20780 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -74,7 +74,7 @@ function TierTemplatesRenderer(groupListingId) {
                   return closure_1_13(closure_1_8, obj);
                 },
           decelerationRate: "fast",
-          snapToInterval: guildId(20778).CARD_WIDTH + PX_16,
+          snapToInterval: guildId(20780).CARD_WIDTH + PX_16,
           renderItem(template) {
                   const obj = { template: template.item, priceTiers: tiers, guildId, groupListingId, editGroupId: guildId };
                   return map1(GuildRoleSubscriptionTierTemplatePreviewCardDefault, obj);

@@ -1,10 +1,10 @@
-// Module ID: 20183
-// Function ID: 20184
+// Module ID: 20185
+// Function ID: 20186
 // Name: FeedbackActionSheetV2
 // Dependencies: [32, 19, 17, 11948, 21, 5188, 575, 5619, 12, 5850, 5719, 5757, 11970, 2124, 1113, 5710, 11952, 6801, 6893, 6802, 5724, 1633, 7598, 7597, 7654, 6941, 2]
 // Exports: default
 
-// Module 20183 (FeedbackActionSheetV2)
+// Module 20185 (FeedbackActionSheetV2)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -81,7 +81,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
   let tmp33Result;
   let tmp40Result;
   let tmp41;
-  const f121093 = (problemOptions) => {
+  const f121106 = (problemOptions) => {
     let concat;
     let freeformConfig;
     const obj = { problemOptions: concat(freeformConfig) };
@@ -125,14 +125,14 @@ export default function FeedbackActionSheetV2(optionsTree) {
   let closure_5 = tmp5;
   const useState = ref.useState;
   let obj2 = _modDef12;
-  [first, closure_7] = useState(obj2.shuffle(optionsTree.map(f121093)));
+  [first, closure_7] = useState(obj2.shuffle(optionsTree.map(f121106)));
   const items = [optionsTree, tmp5];
   const effect = ref.useEffect(() => {
     let obj = _modDef12;
     const arr = optionsTree;
     if (!obj.isEqual(closure_5, optionsTree)) {
       const tmpResult = _modDef12;
-      closure_7(tmpResult.shuffle(arr.map(f121093)));
+      closure_7(tmpResult.shuffle(arr.map(f121106)));
     }
   }, items);
   [first1, closure_9] = ref.useState(false);

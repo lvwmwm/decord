@@ -226,7 +226,7 @@ class GameRecord extends Record {
     });
     return mapped.filter(tmp(tmp2[5]).isNotNullish);
   }
-  getScreenshotURL(index, size) {
+  getScreenshotURL(index, bound) {
     let str;
     const screenshotUrls = this.screenshotUrls;
     let tmp;
@@ -236,7 +236,7 @@ class GameRecord extends Record {
     let tmp7Result = null;
     if (null != tmp) {
       const id = this.id;
-      const obj2 = { size, format: str, keepAspectRatio: true };
+      const obj2 = { size: bound, format: str, keepAspectRatio: true };
       str = null;
       const obj = { type: "url", value: tmp };
       const tmp7 = getGameMediaRefURLDefault;

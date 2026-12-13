@@ -1,11 +1,11 @@
-// Module ID: 20275
-// Function ID: 20276
+// Module ID: 20277
+// Function ID: 20278
 // Name: useInterestPickerCatalog
-// Dependencies: [19, 18471, 18472, 2]
+// Dependencies: [19, 18473, 18474, 2]
 // Exports: default
 
-// Module 20275 (useInterestPickerCatalog)
-import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18472 */;
+// Module 20277 (useInterestPickerCatalog)
+import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18474 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/waterwheels/interest/native/u
 
 export default function useInterestPickerCatalog(InterestPickerStep) {
   let interestPickerGameList;
-  let obj = interestPickerGameList(18471);
+  let obj = interestPickerGameList(18473);
   interestPickerGameList = obj.useInterestPickerGameList(InterestPickerStep);
   const items = [interestPickerGameList];
   return react.useMemo(() => {

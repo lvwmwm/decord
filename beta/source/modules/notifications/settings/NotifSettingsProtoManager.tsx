@@ -1,9 +1,9 @@
-// Module ID: 20294
-// Function ID: 20295
+// Module ID: 20296
+// Function ID: 20297
 // Name: NotifSettingsProtoManager
 // Dependencies: [15503, 16256, 18062, 15517, 18070, 16261, 572, 7565, 1454, 2]
 
-// Module 20294 (NotifSettingsProtoManager)
+// Module 20296 (NotifSettingsProtoManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15517 */;
@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 
 let c3;
 
-const f121357 = () => {
+const f121370 = () => {
   c3 = undefined;
   const obj = closure_1_0(closure_1_2[2]);
   const effectiveNotifSettings = obj.fetchEffectiveNotifSettings();
@@ -37,7 +37,7 @@ function handleRemoteSettingsUpdate() {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
         const _setTimeout = setTimeout;
-        timeout = setTimeout(f121357, 250);
+        timeout = setTimeout(f121370, 250);
       }
     }
   }
@@ -55,7 +55,7 @@ function handleConnectionRestored() {
     const _clearTimeout = clearTimeout;
     clearTimeout(timeout);
     const _setTimeout = setTimeout;
-    timeout = setTimeout(f121357, 250);
+    timeout = setTimeout(f121370, 250);
   }
 }
 function handleAppStateUpdate(state) {
@@ -67,14 +67,14 @@ function handleAppStateUpdate(state) {
   }
 }
 function handleAssignmentChange() {
-  const f121359 = (item) => null != item;
+  const f121372 = (item) => null != item;
   let obj = DeclarativeNotificationSettingsRedesignExperiment;
   const result = obj.isDeclarativeNotificationSettingsRedesignEnabled("effectiveNotifSettingsAssignment");
   require = result;
   const mapped = NOTIF_SETTINGS.map((experiment) => experiment.experiment);
-  let items = [...new Set(mapped.filter(f121359))];
+  let items = [...new Set(mapped.filter(f121372))];
   const items1 = [result];
-  new Set(mapped.filter(f121359));
+  new Set(mapped.filter(f121372));
   const sorted = items.sort();
   HermesBuiltin.arraySpread(items1, sorted.map((item) => {
     const items = [item, ];
@@ -113,7 +113,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f121357, 250);
+            timeout = setTimeout(f121370, 250);
           }
         }
       },
@@ -132,7 +132,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f121357, 250);
+            timeout = setTimeout(f121370, 250);
           }
         }
       },
@@ -154,7 +154,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
               const _clearTimeout = clearTimeout;
               clearTimeout(timeout);
               const _setTimeout = setTimeout;
-              timeout = setTimeout(f121357, 250);
+              timeout = setTimeout(f121370, 250);
             }
           }
         }

@@ -1,10 +1,10 @@
-// Module ID: 18862
-// Function ID: 18863
+// Module ID: 18864
+// Function ID: 18865
 // Name: GuildOnboardingHomePage
-// Dependencies: [19, 5608, 7709, 8231, 1071, 21, 1658, 504, 7711, 13160, 1258, 5569, 6582, 18863, 18864, 18868, 18872, 18873, 18876, 7708, 2]
+// Dependencies: [19, 5608, 7709, 8231, 1071, 21, 1658, 504, 7711, 13160, 1258, 5569, 6582, 18865, 18866, 18870, 18874, 18875, 18878, 7708, 2]
 // Exports: default
 
-// Module 18862 (GuildOnboardingHomePage)
+// Module 18864 (GuildOnboardingHomePage)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
@@ -108,21 +108,21 @@ function GuildOnboardingHomePage(guildId) {
     let obj4 = { guildId, hideDescription: tmp5 };
     const obj3 = { guildId, scrollValue: sharedValue, children: items3 };
     items3 = [, ];
-    const tmp4Result = stateFromStores(18863);
-    items3[0] = closure_9(stateFromStores(18864), obj4);
+    const tmp4Result = stateFromStores(18865);
+    items3[0] = closure_9(stateFromStores(18866), obj4);
     if (tmp5) {
       let tmp15 = closure_10;
       const obj5 = { children: items4 };
       const obj6 = { guildId };
-      items4 = [tmp13(tmp4(18868), obj6), , ];
+      items4 = [tmp13(tmp4(18870), obj6), , ];
       const obj7 = { guildId };
-      items4[1] = closure_9(stateFromStores(18872), obj7);
+      items4[1] = closure_9(stateFromStores(18874), obj7);
       const obj8 = { guildId };
-      items4[2] = closure_9(stateFromStores(18873), obj8);
+      items4[2] = closure_9(stateFromStores(18875), obj8);
       tmp13Result = tmp11(closure_10, obj5);
     } else {
       const obj9 = { guildId };
-      tmp13Result = tmp13(tmp4(18876), obj9);
+      tmp13Result = tmp13(tmp4(18878), obj9);
     }
     items3[1] = tmp13Result;
     tmp11Result2 = tmp11(tmp4Result, obj3);

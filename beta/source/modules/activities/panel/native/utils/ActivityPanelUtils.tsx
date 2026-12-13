@@ -1,10 +1,10 @@
-// Module ID: 19857
-// Function ID: 19858
+// Module ID: 19859
+// Function ID: 19860
 // Name: ActivityPanelUtils
 // Dependencies: [5037, 5091, 5036, 5386, 5109, 11733, 1092, 504, 2]
 // Exports: isActivityPanelFullscreen, isConnectedToActivityInText, useIsActivityPanelFullscreen, useIsConnectedToActivityInText
 
-// Module 19857 (ActivityPanelUtils)
+// Module 19859 (ActivityPanelUtils)
 import get_initialized from "get initialized" /* 504 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5109 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5386 */;

@@ -1,10 +1,10 @@
-// Module ID: 18838
-// Function ID: 18839
+// Module ID: 18840
+// Function ID: 18841
 // Name: ChannelScreenFrameContainer
 // Dependencies: [19, 17, 21, 5188, 575, 11883, 5701, 1658, 5145, 2]
 // Exports: ChannelScreenFrameTopBorder, default
 
-// Module 18838 (ChannelScreenFrameContainer)
+// Module 18840 (ChannelScreenFrameContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import DeviceUtils from "DeviceUtils" /* 5145 */;

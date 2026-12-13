@@ -24,7 +24,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c1, c3, c6, c7, importDefault, publishStatus;
 
-const f99438 = (item) => null != guild.getGuild(item);
+const f99445 = (item) => null != guild.getGuild(item);
 function useConjurePublishEvalSoak(projectId, arg1) {
   let stateFromStores;
   let closure_0 = projectId;
@@ -52,7 +52,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
         closure_0 = GuildStore;
         const CONJURE_PUBLISH_EVAL_GUILD_IDS = stateFromStores(dependencyMap[9]).CONJURE_PUBLISH_EVAL_GUILD_IDS;
         tmp3 = null;
-        if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99438)) {
+        if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99445)) {
           tmp3 = pending;
         }
       }
@@ -201,7 +201,7 @@ let result = size.fileFinishedImporting("modules/conjure/publish_eval/conjurePub
 export function isConjurePublishEvalUser() {
   let closure_0 = GuildStore;
   const CONJURE_PUBLISH_EVAL_GUILD_IDS = ConjurePublishEvalTypes.CONJURE_PUBLISH_EVAL_GUILD_IDS;
-  return CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99438);
+  return CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99445);
 }
 export function getPendingConjurePublishEval() {
   const pending = ConjurePublishEvalStore.getPending();
@@ -219,7 +219,7 @@ export function getPendingConjurePublishEval() {
       const CONJURE_PUBLISH_EVAL_GUILD_IDS = ConjurePublishEvalTypes.CONJURE_PUBLISH_EVAL_GUILD_IDS;
       tmp2 = null;
       const tmp7 = require;
-      if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99438)) {
+      if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99445)) {
         const _Date = Date;
         let tmp10 = null;
         const tmp7Result = tmp7(10790);
@@ -257,7 +257,7 @@ export function usePendingConjurePublishEval(arg0) {
         closure_0 = GuildStore;
         const CONJURE_PUBLISH_EVAL_GUILD_IDS = stateFromStores(dependencyMap[9]).CONJURE_PUBLISH_EVAL_GUILD_IDS;
         tmp3 = null;
-        if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99438)) {
+        if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99445)) {
           tmp3 = pending;
         }
       }
@@ -333,7 +333,7 @@ export function requestConjurePublishEval(projectId) {
   if (null != id1) {
     let closure_0 = GuildStore;
     const CONJURE_PUBLISH_EVAL_GUILD_IDS = ConjurePublishEvalTypes.CONJURE_PUBLISH_EVAL_GUILD_IDS;
-    if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99438)) {
+    if (CONJURE_PUBLISH_EVAL_GUILD_IDS.some(f99445)) {
       const submittedAt = ConjurePublishEvalCooldownStore.getSubmittedAt(id1, projectId);
       if (null == submittedAt) {
         const _Date2 = Date;

@@ -1,20 +1,20 @@
-// Module ID: 18920
-// Function ID: 18921
+// Module ID: 18922
+// Function ID: 18923
 // Name: conjureViewPlacement
-// Dependencies: [32, 7769, 18921, 12, 2]
+// Dependencies: [32, 7769, 18923, 12, 2]
 // Exports: addConjureViewAppChannel, checkConjureViewPlacement, conjureViewForSurface, conjureViewPlacementCreatedChannels, conjureViewPlacementNeeded, conjureViewPlacementToSend, conjureViewPlacementWire, conjureViewRows, initialConjureViewPlacement
 
-// Module 18920 (conjureViewPlacement)
+// Module 18922 (conjureViewPlacement)
 import _mod12 from "module_12" /* 12 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 7769 */;
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 18921 */;
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 18923 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 let map, set, set2, set3;
 
-const f117366 = (view) => view.view;
-const f117367 = (view) => {
+const f117379 = (view) => view.view;
+const f117380 = (view) => {
   let existing;
   let name;
   ({ name, existing } = view);
@@ -29,7 +29,7 @@ const f117367 = (view) => {
 };
 function placedViewIds(appChannels) {
   appChannels = appChannels.appChannels;
-  set = new Set(appChannels.map(f117366));
+  set = new Set(appChannels.map(f117379));
   if (null != appChannels.activity) {
     set.add(appChannels.activity);
   }
@@ -61,7 +61,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
   let live;
   let personal;
   let substr;
-  const f117364 = (name) => {
+  const f117377 = (name) => {
     let id;
     let items1;
     const items = [, ];
@@ -94,7 +94,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
     }
     return items1;
   };
-  const f142782 = (suggestedSurfaces) => {
+  const f142796 = (suggestedSurfaces) => {
     suggestedSurfaces = suggestedSurfaces.suggestedSurfaces;
     return suggestedSurfaces.includes(app_channel);
   };
@@ -119,7 +119,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
       if (null != first) {
         views = views.views;
         activity = "activity";
-        const first1 = views.filter(f142782)[0];
+        const first1 = views.filter(f142796)[0];
         let id;
         if (first1 != null) {
           id = first1.id;
@@ -137,7 +137,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
         } else {
           let str = "voice_channel";
           const voice_channel = "voice_channel";
-          const first2 = views.filter(f142782)[0];
+          const first2 = views.filter(f142796)[0];
           let id1;
           if (first2 != null) {
             id1 = first2.id;
@@ -146,7 +146,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
             id1 = null;
           }
           const app_channel = "app_channel";
-          let found = views.filter(f142782);
+          let found = views.filter(f142796);
           if (null == id) {
             if (null == id1) {
               tmp7 = null;
@@ -158,7 +158,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
           const self2 = this;
           set = new Set();
           tmp7 = obj;
-          flatMapResult = found.flatMap(f117364);
+          flatMapResult = found.flatMap(f117377);
         }
         if (tmp7 == null) {
           let tmp17;
@@ -173,7 +173,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
             const self3 = this;
             const self4 = this;
             const set1 = new Set();
-            obj3.appChannels = items.flatMap(f117364);
+            obj3.appChannels = items.flatMap(f117377);
             tmp17 = obj3;
           }
           tmp7 = tmp17;
@@ -293,7 +293,7 @@ export function addConjureViewAppChannel(appChannels, arr) {
       appChannels = appChannels.appChannels;
       const self4 = this;
       const self3 = this;
-      set = new Set(appChannels.map(f117366));
+      set = new Set(appChannels.map(f117379));
       if (null != appChannels.activity) {
         set.add(appChannels.activity);
       }
@@ -350,8 +350,8 @@ export function addConjureViewAppChannel(appChannels, arr) {
   return appChannels;
 }
 export function conjureViewRows(appChannels, views1, appChannels1) {
-  const f135971 = (view) => view.view === view;
-  const f135972 = (existing) => {
+  const f135984 = (view) => view.view === view;
+  const f135985 = (existing) => {
     existing = existing.existing;
     let currentName;
     if (existing != null) {
@@ -362,7 +362,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
     }
     return currentName;
   };
-  const f135973 = (item) => {
+  const f135986 = (item) => {
     let closure_0 = item;
     return !appChannels1.some((name) => {
       let existing;
@@ -383,7 +383,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
   let closure_1 = appChannels1;
   set = new Set(views1.map((id) => id.id));
   appChannels = appChannels.appChannels;
-  const set1 = new Set(appChannels.map(f117366));
+  const set1 = new Set(appChannels.map(f117379));
   if (null != appChannels.activity) {
     set1.add(appChannels.activity);
   }
@@ -397,15 +397,15 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
       id = id.id;
       appChannels = id.appChannels;
       const name = id.name;
-      const found = appChannels.filter(f135971);
-      const obj = { view: id, name, missing: false, channels: found.map(f135972), createsChannel: found.some(f135973) };
+      const found = appChannels.filter(f135984);
+      const obj = { view: id, name, missing: false, channels: found.map(f135985), createsChannel: found.some(f135986) };
       return obj;
     }),
     ...found.map((view) => {
       appChannels = view;
       appChannels = appChannels.appChannels;
-      const found = appChannels.filter(f135971);
-      const obj = { view, name: view, missing: true, channels: found.map(f135972), createsChannel: found.some(f135973) };
+      const found = appChannels.filter(f135984);
+      const obj = { view, name: view, missing: true, channels: found.map(f135985), createsChannel: found.some(f135986) };
       return obj;
     })
   ];
@@ -467,7 +467,7 @@ export function checkConjureViewPlacement(appChannels, arr) {
 }
 export function conjureViewPlacementWire(activity) {
   let appChannels;
-  const obj = { activity: activity.activity, voice_channel: activity.voiceChannel, app_channels: appChannels.map(f117367) };
+  const obj = { activity: activity.activity, voice_channel: activity.voiceChannel, app_channels: appChannels.map(f117380) };
   appChannels = activity.appChannels;
   return obj;
 }
@@ -476,13 +476,13 @@ export function conjureViewPlacementToSend(activity, first1, arg2) {
   let appChannels1;
   let live;
   let placed;
-  const obj = { activity: activity.activity, voice_channel: activity.voiceChannel, app_channels: appChannels1.map(f117367) };
+  const obj = { activity: activity.activity, voice_channel: activity.voiceChannel, app_channels: appChannels1.map(f117380) };
   appChannels1 = activity.appChannels;
   ({ live, placed } = arg2);
   if (live) {
     let tmp5;
     if (!placed) {
-      ({ activity: null, voice_channel: null, app_channels: appChannels.map(f117367) });
+      ({ activity: null, voice_channel: null, app_channels: appChannels.map(f117380) });
       ({ activity: obj2.activity, voiceChannel: obj2.voice_channel, appChannels } = first1);
       const isEqual = _mod12.isEqual;
       _mod12;

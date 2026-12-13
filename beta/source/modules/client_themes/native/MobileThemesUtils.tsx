@@ -29,7 +29,7 @@ let metroImportDefault;
 let tmp;
 let unpackModuleId;
 const HexagonCampaignUtils = tmp(5216);
-const f110579 = () => {
+const f110586 = () => {
   if (null == closure_0) {
     return null;
   } else {
@@ -50,7 +50,7 @@ const f110579 = () => {
     return tmp3;
   }
 };
-const f110580 = () => savedCustomTheme.getSavedCustomTheme();
+const f110587 = () => savedCustomTheme.getSavedCustomTheme();
 function getCustomThemesName() {
   const intl = intl2.intl;
   return intl.string(_modDef3176.yl1iMm);
@@ -111,7 +111,7 @@ export function usePerModeCustomBackgroundGradient(arg0) {
   _require = arg0;
   const items = [ThemeStore];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f110579);
+  return obj.useStateFromStores(items, f110586);
 }
 export function getAllMobileThemes() {
   let id;
@@ -168,7 +168,7 @@ export function useAllMobileThemes(mode) {
   let tmp3 = dependencyMap;
   let obj = require("get initialized");
   const items = [SavedCustomThemeStore];
-  const stateFromStores = obj.useStateFromStores(items, f110580);
+  const stateFromStores = obj.useStateFromStores(items, f110587);
   let tmp5 = null;
   if (null != stateFromStores) {
     tmp5 = stateFromStores;
@@ -186,7 +186,7 @@ export function useAllMobileThemes(mode) {
   const tmp2Result6 = require("get initialized");
   const tmp9 = ThemeStore;
   if (null != mode) {
-    stateFromStores1 = tmp2Result6.useStateFromStores(items1, f110579);
+    stateFromStores1 = tmp2Result6.useStateFromStores(items1, f110586);
   }
   const tmp2Result7 = require("HexagonCampaignPerkAvailability");
   const hexagonCampaignPerkAvailability = tmp2Result7.useHexagonCampaignPerkAvailability(constants.CLIENT_THEME, MobileThemesUtils);
@@ -224,7 +224,7 @@ export function useAllMobileThemes(mode) {
 export function useSavedCustomTheme() {
   const items = [SavedCustomThemeStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f110580);
+  const stateFromStores = obj.useStateFromStores(items, f110587);
   let tmp2 = null;
   if (null != stateFromStores) {
     tmp2 = stateFromStores;

@@ -1,10 +1,10 @@
-// Module ID: 20367
-// Function ID: 20368
+// Module ID: 20369
+// Function ID: 20370
 // Name: GuildSettingsModalLanding
-// Dependencies: [19, 5118, 5059, 5120, 1389, 18296, 9178, 1071, 21, 5569, 5188, 6802, 1113, 5923, 5125, 20368, 19611, 9180, 8800, 20370, 5915, 14827, 6893, 20371, 9454, 10871, 13444, 12022, 6759, 9161, 20372, 12028, 6599, 12430, 17649, 11126, 5701, 575, 1505, 504, 9177, 20374, 7693, 7717, 5900, 8185, 5709, 19644, 1416, 20375, 7355, 2]
+// Dependencies: [19, 5118, 5059, 5120, 1389, 18296, 9178, 1071, 21, 5569, 5188, 6802, 1113, 5923, 5125, 20370, 19613, 9180, 8800, 20372, 5915, 14827, 6893, 20373, 9454, 10871, 13444, 12022, 6759, 9161, 20374, 12028, 6599, 12430, 17649, 11126, 5701, 575, 1505, 504, 9177, 20376, 7693, 7717, 5900, 8185, 5709, 19646, 1416, 20377, 7355, 2]
 // Exports: default
 
-// Module 20367 (GuildSettingsModalLanding)
+// Module 20369 (GuildSettingsModalLanding)
 import intl8 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5125 */;
@@ -22,8 +22,8 @@ import RobotIcon from "RobotIcon" /* 12028 */;
 import HammerIcon from "HammerIcon" /* 12430 */;
 import SoundboardIcon from "SoundboardIcon" /* 13444 */;
 import AssetRegistryDefault from "AssetRegistry" /* 14827 */;
-import SoundboardMobileCreationExperimentDefault from "SoundboardMobileCreationExperiment" /* 20371 */;
-import ModerationIcon from "ModerationIcon" /* 20372 */;
+import SoundboardMobileCreationExperimentDefault from "SoundboardMobileCreationExperiment" /* 20373 */;
+import ModerationIcon from "ModerationIcon" /* 20374 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5118 */;
 import GuildStore from "GuildStore" /* 5059 */;
@@ -109,7 +109,7 @@ function SettingsSection(guild) {
     };
     const TableRow2 = tmp2(6802).TableRow;
     intl2 = tmp2(1113).intl;
-    obj5 = { IconComponent: guild(20368).ChannelListIcon };
+    obj5 = { IconComponent: guild(20370).ChannelListIcon };
     Icon2 = tmp2(6802).TableRow.Icon;
     items.push(closure_15(TableRow2, obj4, "channels"));
   }
@@ -125,7 +125,7 @@ function SettingsSection(guild) {
     };
     const TableRow3 = tmp2(6802).TableRow;
     intl3 = tmp2(1113).intl;
-    obj7 = { IconComponent: guild(19611).PuzzlePieceIcon };
+    obj7 = { IconComponent: guild(19613).PuzzlePieceIcon };
     Icon3 = tmp2(6802).TableRow.Icon;
     items.push(closure_15(TableRow3, obj6, "integrations"));
   }
@@ -146,7 +146,7 @@ function SettingsSection(guild) {
     items.push(closure_15(TableRow4, obj8, "server-tag"));
   }
   if (isGuildAdmin) {
-    const tmp2Result2 = guild(20370);
+    const tmp2Result2 = guild(20372);
     isGuildAdmin = tmp2Result2.canSeeVanityUrlSettings(guild);
   }
   if (isGuildAdmin) {
@@ -586,7 +586,7 @@ function GuildSettingsModalLandingInner(guild) {
     }
   }, items2);
   ({ canManageGuild, isGuildAdmin, canManageRoles, canManageBans, canManageGuildExpressions, canManageChannels, canViewAuditLog, canManageWebhooks, canViewGuildAnalytics } = stateFromStoresObject);
-  const obj6 = guild(20374);
+  const obj6 = guild(20376);
   const tmp11 = obj6.useChannelsAllowedToUnlink(guild.id).length > 0;
   const obj7 = guild(7693);
   const canManageGuildRoleSubscriptions = obj7.useCanManageGuildRoleSubscriptions(guild);
@@ -632,7 +632,7 @@ function GuildSettingsModalLandingInner(guild) {
     text: guild.name,
     textAccessibilityRole: "header"
   };
-  items5[0] = closure_15(tmp3(19644), obj10);
+  items5[0] = closure_15(tmp3(19646), obj10);
   items5[1] = closure_15(SettingsSection, { guild, categories: stateFromStores, isGuildAdmin, canManageGuild, canManageChannels, canUnlinkChannelLobbies: tmp11, canManageWebhooks, pushScreen: callback });
   const obj11 = { guildId: guild.id, canManageGuildExpressions, canConfigureOfficialMessages: result, pushScreen: callback };
   items5[2] = closure_15(ExpressionSection, obj11);
@@ -643,7 +643,7 @@ function GuildSettingsModalLandingInner(guild) {
   const tmp16 = closure_17;
   if (tmp17Result) {
     const obj12 = { guild, pushScreen: callback };
-    tmp17Result = tmp17(tmp3(20375), obj12);
+    tmp17Result = tmp17(tmp3(20377), obj12);
   }
   const obj13 = { children: items6 };
   items5[6] = tmp17Result;

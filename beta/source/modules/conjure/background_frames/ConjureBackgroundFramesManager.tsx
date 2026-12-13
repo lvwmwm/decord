@@ -1,9 +1,9 @@
-// Module ID: 20149
-// Function ID: 20150
+// Module ID: 20151
+// Function ID: 20152
 // Name: ConjureBackgroundFramesManager
 // Dependencies: [5, 7565, 5385, 16356, 2124, 2]
 
-// Module 20149 (ConjureBackgroundFramesManager)
+// Module 20151 (ConjureBackgroundFramesManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;

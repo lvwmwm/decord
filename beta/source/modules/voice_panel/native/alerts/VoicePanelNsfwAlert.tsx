@@ -1,10 +1,10 @@
-// Module ID: 20027
-// Function ID: 20028
+// Module ID: 20029
+// Function ID: 20030
 // Name: VoicePanelNsfwAlert
 // Dependencies: [19, 5055, 5059, 21, 5636, 5636, 1113, 6582, 2]
 // Exports: default
 
-// Module 20027 (VoicePanelNsfwAlert)
+// Module 20029 (VoicePanelNsfwAlert)
 import GuildRecord from "GuildRecord" /* 5055 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6582 */;
 import react from "react" /* 19 */;

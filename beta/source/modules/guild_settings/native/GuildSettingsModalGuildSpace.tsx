@@ -1,15 +1,15 @@
-// Module ID: 20786
-// Function ID: 20787
+// Module ID: 20788
+// Function ID: 20789
 // Name: GuildSettingsModalGuildSpace
-// Dependencies: [19, 5120, 9178, 1071, 21, 5188, 575, 1407, 9177, 20379, 7656, 504, 8185, 5709, 6893, 1113, 2748, 7355, 2]
+// Dependencies: [19, 5120, 9178, 1071, 21, 5188, 575, 1407, 9177, 20381, 7656, 504, 8185, 5709, 6893, 1113, 2748, 7355, 2]
 // Exports: default
 
-// Module 20786 (GuildSettingsModalGuildSpace)
+// Module 20788 (GuildSettingsModalGuildSpace)
 import nativeDefault from "native" /* 575 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import _modDef2748 from "module_2748" /* 2748 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9177 */;
-import ServerHubAnalytics from "ServerHubAnalytics" /* 20379 */;
+import ServerHubAnalytics from "ServerHubAnalytics" /* 20381 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5120 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9178 */;
@@ -96,14 +96,14 @@ export default function GuildSettingsModalGuildSpace(contentContainerStyle) {
     TableRowGroup = tmp2(6893).TableRowGroup;
     intl = tmp2(1113).intl;
     intl2 = tmp2(1113).intl;
-    const obj7 = { guild: stateFromStores, flag: constants2.SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS, settingType: stateFromStores(20379).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES, label: intl3.string(_modDef2748.btBTIw), subLabel: intl4.string(stateFromStores(1113).t.n3aRYQ), disabled: !stateFromStores1 };
+    const obj7 = { guild: stateFromStores, flag: constants2.SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS, settingType: stateFromStores(20381).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES, label: intl3.string(_modDef2748.btBTIw), subLabel: intl4.string(stateFromStores(1113).t.n3aRYQ), disabled: !stateFromStores1 };
     intl3 = tmp2(1113).intl;
     intl4 = tmp2(1113).intl;
     items4 = [closure_8(GuildSpaceSystemMessageSwitch, obj7), , ];
-    const obj8 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS, settingType: stateFromStores(20379).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES, label: intl5.string(stateFromStores(1113).t["9tlK5J"]), disabled: !stateFromStores1 };
+    const obj8 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS, settingType: stateFromStores(20381).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES, label: intl5.string(stateFromStores(1113).t["9tlK5J"]), disabled: !stateFromStores1 };
     intl5 = tmp2(1113).intl;
     items4[1] = closure_8(GuildSpaceSystemMessageSwitch, obj8);
-    const obj9 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS, settingType: stateFromStores(20379).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES, label: intl6.string(_modDef2748["5xxUI2"]), subLabel: intl7.string(_modDef2748.FMGoDB), disabled: !stateFromStores1 };
+    const obj9 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS, settingType: stateFromStores(20381).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES, label: intl6.string(_modDef2748["5xxUI2"]), subLabel: intl7.string(_modDef2748.FMGoDB), disabled: !stateFromStores1 };
     intl6 = tmp2(1113).intl;
     intl7 = tmp2(1113).intl;
     items4[2] = closure_8(GuildSpaceSystemMessageSwitch, obj9);

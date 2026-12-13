@@ -1,10 +1,10 @@
-// Module ID: 19705
-// Function ID: 19706
+// Module ID: 19707
+// Function ID: 19708
 // Name: PlayableGameHeader
-// Dependencies: [19, 17, 5189, 6054, 21, 5711, 575, 5188, 504, 1658, 5721, 5736, 19706, 16996, 5710, 1113, 4788, 8041, 6886, 2]
+// Dependencies: [19, 17, 5189, 6054, 21, 5711, 575, 5188, 504, 1658, 5721, 5736, 19708, 16996, 5710, 1113, 4788, 8041, 6886, 2]
 // Exports: default
 
-// Module 19705 (PlayableGameHeader)
+// Module 19707 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import TextVariants from "TextVariants" /* 5711 */;

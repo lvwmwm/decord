@@ -1,10 +1,10 @@
-// Module ID: 19723
-// Function ID: 19724
+// Module ID: 19725
+// Function ID: 19726
 // Name: NativeMenuPresenter
 // Dependencies: [10864, 504, 2]
 // Exports: default
 
-// Module 19723 (NativeMenuPresenter)
+// Module 19725 (NativeMenuPresenter)
 import get_initialized from "get initialized" /* 504 */;
 import NativeMenuStore from "NativeMenuStore" /* 10864 */;
 import size from "module_2" /* 2 */;

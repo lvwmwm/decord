@@ -1,10 +1,10 @@
-// Module ID: 19868
-// Function ID: 19869
+// Module ID: 19870
+// Function ID: 19871
 // Name: triggerIOSHaptic
 // Dependencies: [11588, 5621, 2]
 // Exports: default
 
-// Module 19868 (triggerIOSHaptic)
+// Module 19870 (triggerIOSHaptic)
 import HapticUtils from "HapticUtils" /* 5621 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11588 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 20049
-// Function ID: 20050
+// Module ID: 20051
+// Function ID: 20052
 // Name: JankVoicePanelTabReporter
 // Dependencies: [19, 11587, 11585, 18163, 1658, 1711, 2]
 // Exports: reportJankVoicePanelTabRequest
 
-// Module 20049 (JankVoicePanelTabReporter)
+// Module 20051 (JankVoicePanelTabReporter)
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
 import getJankSurfaceName from "getJankSurfaceName" /* 18163 */;

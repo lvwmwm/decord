@@ -1,9 +1,9 @@
-// Module ID: 20173
-// Function ID: 20174
+// Module ID: 20175
+// Function ID: 20176
 // Name: ExplicitMediaManager
-// Dependencies: [8371, 502, 8241, 5037, 6116, 5091, 5221, 15542, 6511, 1071, 1081, 8599, 8593, 8596, 8598, 572, 11996, 5946, 5951, 20174, 20175, 11, 6118, 5476, 7565, 2]
+// Dependencies: [8371, 502, 8241, 5037, 6116, 5091, 5221, 15542, 6511, 1071, 1081, 8599, 8593, 8596, 8598, 572, 11996, 5946, 5951, 20176, 20177, 11, 6118, 5476, 7565, 2]
 
-// Module 20173 (ExplicitMediaManager)
+// Module 20175 (ExplicitMediaManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
@@ -16,7 +16,7 @@ import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8596 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8598 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8599 */;
 import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 11996 */;
-import uniqWithDefault from "uniqWith" /* 20175 */;
+import uniqWithDefault from "uniqWith" /* 20177 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8241 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
@@ -30,7 +30,7 @@ import size from "module_2" /* 2 */;
 const ReferencedMessageStore = ReferencedMessageStore2;
 let messageByReference, set;
 
-const f121058 = (channel_id) => {
+const f121071 = (channel_id) => {
   const tmp = obj;
   if (null == obj[channel_id.channel_id]) {
     tmp[channel_id.channel_id] = { numOfAttachments: 0, numOfAttachmentsPendingScan: 0, numOfEmbeds: 0, numOfEmbedsPendingScan: 0 };
@@ -216,7 +216,7 @@ function withoutScheduledTimeout(arg0) {
 }
 function handleUnscannedMessages(found2, isMessageUpdate) {
   let found1;
-  const f121052 = (id) => id.id;
+  const f121065 = (id) => id.id;
   let obj = isMessageUpdate;
   if (isMessageUpdate == null) {
     obj = {};
@@ -305,7 +305,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
         if (tmp) {
           const result = obj.sendMultiChannelMessagesForScanning(found);
         } else {
-          const result1 = obj.sendMessagesForScanning(found[0].channel_id, found.map(f121052));
+          const result1 = obj.sendMessagesForScanning(found[0].channel_id, found.map(f121065));
         }
       }
     }, 800 * Math.random());
@@ -314,7 +314,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
     if (tmp) {
       let result = obj2.sendMultiChannelMessagesForScanning(found1);
     } else {
-      let result1 = obj2.sendMessagesForScanning(found1[0].channel_id, found1.map(f121052));
+      let result1 = obj2.sendMessagesForScanning(found1[0].channel_id, found1.map(f121065));
     }
   }
 }
@@ -355,14 +355,14 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     HermesBuiltin.arraySpread(items, found1, HermesBuiltin.arraySpread(items, found, 0));
     tmp3 = items;
   }
-  const arr4 = obj2(20175)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+  const arr4 = obj2(20177)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
   const found2 = arr4.filter((item) => {
     obj = obj(dependencyMap[12]);
     return obj.hasUnscannedMedia(item);
   });
   let obj = {};
   obj2 = {};
-  const item = arr4.forEach(f121058);
+  const item = arr4.forEach(f121071);
   const obj3 = obj2(11);
   const entries = obj3.entries(obj);
   const item1 = entries.forEach((item) => {
@@ -639,14 +639,14 @@ function maybeScanMessagesForChannelId(channelId) {
       HermesBuiltin.arraySpread(items, found1, HermesBuiltin.arraySpread(items, found, 0));
       tmp4 = items;
     }
-    const arr5 = obj2(20175)(tmp4, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+    const arr5 = obj2(20177)(tmp4, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
     const found2 = arr5.filter((item) => {
       obj = obj(dependencyMap[12]);
       return obj.hasUnscannedMedia(item);
     });
     let obj = {};
     obj2 = {};
-    const item = arr5.forEach(f121058);
+    const item = arr5.forEach(f121071);
     const obj3 = obj2(11);
     const entries = obj3.entries(obj);
     const item1 = entries.forEach((item) => {

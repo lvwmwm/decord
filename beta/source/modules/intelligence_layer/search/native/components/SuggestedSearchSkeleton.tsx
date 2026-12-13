@@ -1,10 +1,10 @@
-// Module ID: 19467
-// Function ID: 19468
+// Module ID: 19469
+// Function ID: 19470
 // Name: SuggestedSearchSkeleton
 // Dependencies: [19, 17, 13216, 9037, 21, 5188, 575, 1658, 5736, 2]
 // Exports: default
 
-// Module 19467 (SuggestedSearchSkeleton)
+// Module 19469 (SuggestedSearchSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;

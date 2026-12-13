@@ -1,9 +1,9 @@
-// Module ID: 20119
-// Function ID: 20120
+// Module ID: 20121
+// Function ID: 20122
 // Name: AgeVerificationManager
 // Dependencies: [5, 8241, 5037, 6116, 5091, 1389, 1071, 3, 1093, 12491, 8180, 6011, 11501, 5018, 7565, 5836, 5849, 8273, 6505, 2]
 
-// Module 20119 (AgeVerificationManager)
+// Module 20121 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserStore2 from "UserStore" /* 1389 */;

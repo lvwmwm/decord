@@ -1,10 +1,10 @@
-// Module ID: 18693
-// Function ID: 18694
+// Module ID: 18695
+// Function ID: 18696
 // Name: useSoundboardSoundLock
 // Dependencies: [19, 1389, 6690, 504, 14370, 2179, 9956, 9959, 5901, 1113, 10072, 2]
 // Exports: useSoundboardSoundLock
 
-// Module 18693 (useSoundboardSoundLock)
+// Module 18695 (useSoundboardSoundLock)
 import intl3 from "intl" /* 1113 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;

@@ -1,9 +1,9 @@
-// Module ID: 18619
-// Function ID: 18620
+// Module ID: 18621
+// Function ID: 18622
 // Name: YouBarNameplate
 // Dependencies: [19, 5189, 17117, 21, 5701, 575, 17204, 504, 1658, 5721, 8773, 2]
 
-// Module 18619 (YouBarNameplate)
+// Module 18621 (YouBarNameplate)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

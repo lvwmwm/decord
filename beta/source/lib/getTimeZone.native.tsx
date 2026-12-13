@@ -1,10 +1,10 @@
-// Module ID: 20082
-// Function ID: 20083
+// Module ID: 20084
+// Function ID: 20085
 // Name: getTimeZone
 // Dependencies: [5145, 2]
 // Exports: default
 
-// Module 20082 (getTimeZone)
+// Module 20084 (getTimeZone)
 import DeviceUtils from "DeviceUtils" /* 5145 */;
 import size from "module_2" /* 2 */;
 

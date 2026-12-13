@@ -1,10 +1,10 @@
-// Module ID: 19780
-// Function ID: 19781
+// Module ID: 19782
+// Function ID: 19783
 // Name: UnionOrbsIcon
 // Dependencies: [19, 17, 21, 5188, 575, 5709, 5906, 17957, 2]
 // Exports: UnionOrbsIcon
 
-// Module 19780 (UnionOrbsIcon)
+// Module 19782 (UnionOrbsIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5709 */;

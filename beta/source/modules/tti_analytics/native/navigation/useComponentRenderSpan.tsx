@@ -1,14 +1,14 @@
-// Module ID: 18841
-// Function ID: 18842
+// Module ID: 18843
+// Function ID: 18844
 // Name: useComponentRenderSpan
-// Dependencies: [19, 3, 12108, 12112, 12109, 18842, 2]
+// Dependencies: [19, 3, 12108, 12112, 12109, 18844, 2]
 // Exports: useNavigationTTIRegionMeasurement
 
-// Module 18841 (useComponentRenderSpan)
+// Module 18843 (useComponentRenderSpan)
 import LoggerDefault from "Logger" /* 3 */;
 import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12109 */;
 import NavigationSpanTypes from "NavigationSpanTypes" /* 12112 */;
-import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 18842 */;
+import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 18844 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

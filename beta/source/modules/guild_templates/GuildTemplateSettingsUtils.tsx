@@ -1,10 +1,10 @@
-// Module ID: 20599
-// Function ID: 20600
+// Module ID: 20601
+// Function ID: 20602
 // Name: GuildTemplateSettingsUtils
 // Dependencies: [5, 32, 19, 5037, 5120, 6014, 1071, 504, 7974, 5863, 2]
 // Exports: isGuildTemplateNameValid, useCanViewAllChannels, useGuildTemplate
 
-// Module 20599 (GuildTemplateSettingsUtils)
+// Module 20601 (GuildTemplateSettingsUtils)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

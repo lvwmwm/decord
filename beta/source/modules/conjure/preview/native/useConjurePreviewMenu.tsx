@@ -1,15 +1,15 @@
-// Module ID: 19037
-// Function ID: 19038
+// Module ID: 19039
+// Function ID: 19040
 // Name: useConjurePreviewMenu
-// Dependencies: [19, 7815, 14993, 19038, 5900, 504, 19014, 19039, 1113, 4340, 2]
+// Dependencies: [19, 7815, 14993, 19040, 5900, 504, 19016, 19041, 1113, 4340, 2]
 // Exports: default
 
-// Module 19037 (useConjurePreviewMenu)
+// Module 19039 (useConjurePreviewMenu)
 import intl2 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import ToastUtils from "ToastUtils" /* 5900 */;
-import conjureExternalConnections from "conjureExternalConnections" /* 19014 */;
-import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19039 */;
+import conjureExternalConnections from "conjureExternalConnections" /* 19016 */;
+import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19041 */;
 import react from "react" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7815 */;
 import size from "module_2" /* 2 */;

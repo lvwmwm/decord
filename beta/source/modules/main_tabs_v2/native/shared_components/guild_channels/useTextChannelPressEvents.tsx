@@ -1,10 +1,10 @@
-// Module ID: 19818
-// Function ID: 19819
+// Module ID: 19820
+// Function ID: 19821
 // Name: useTextChannelPressEvents
 // Dependencies: [19, 5037, 7955, 5750, 10965, 18268, 10608, 2]
 // Exports: useTextChannelPressEvents
 
-// Module 19818 (useTextChannelPressEvents)
+// Module 19820 (useTextChannelPressEvents)
 import transitionToChannel from "transitionToChannel" /* 5750 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10608 */;

@@ -1,10 +1,10 @@
-// Module ID: 19707
-// Function ID: 19708
+// Module ID: 19709
+// Function ID: 19710
 // Name: PlayableFrameBanner
 // Dependencies: [5, 32, 19, 17109, 1071, 21, 3, 575, 5188, 1633, 504, 9803, 5930, 1108, 572, 9792, 9805, 6061, 9679, 6057, 16995, 16994, 2]
 // Exports: default
 
-// Module 19707 (PlayableFrameBanner)
+// Module 19709 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

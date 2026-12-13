@@ -1,12 +1,12 @@
-// Module ID: 19432
-// Function ID: 19433
+// Module ID: 19434
+// Function ID: 19435
 // Name: GuildTextChannelRow
-// Dependencies: [19, 9037, 21, 11, 19420, 13222, 19423, 2]
+// Dependencies: [19, 9037, 21, 11, 19422, 13222, 19425, 2]
 
-// Module 19432 (GuildTextChannelRow)
+// Module 19434 (GuildTextChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import SearchConstants from "SearchConstants" /* 9037 */;
-import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19420 */;
+import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19422 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

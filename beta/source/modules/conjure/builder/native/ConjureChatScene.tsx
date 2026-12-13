@@ -1,10 +1,10 @@
-// Module ID: 18898
-// Function ID: 18899
+// Module ID: 18900
+// Function ID: 18901
 // Name: ConjureChatScene
-// Dependencies: [5, 32, 19, 17, 1389, 2123, 7802, 7759, 5372, 7767, 5384, 21, 5188, 575, 1505, 18899, 1633, 18900, 1647, 1711, 504, 18901, 7758, 10750, 7613, 18902, 15081, 18904, 18905, 5387, 18906, 5901, 1113, 4340, 18907, 18909, 10761, 10767, 1658, 18910, 12844, 18912, 1499, 9212, 7830, 7785, 18913, 18918, 13799, 18945, 5619, 18946, 10748, 19005, 13808, 19011, 17129, 19015, 5900, 19017, 19018, 19020, 19034, 19035, 7770, 14606, 14613, 1506, 19036, 19037, 12423, 19040, 19041, 19050, 19051, 19052, 10746, 10068, 19053, 7851, 10547, 5710, 5724, 19054, 19055, 19056, 10769, 18967, 19076, 5365, 5364, 6836, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 2123, 7802, 7759, 5372, 7767, 5384, 21, 5188, 575, 1505, 18901, 1633, 18902, 1647, 1711, 504, 18903, 7758, 10750, 7613, 18904, 15081, 18906, 18907, 5387, 18908, 5901, 1113, 4340, 18909, 18911, 10761, 10767, 1658, 18912, 12844, 18914, 1499, 9212, 7830, 7785, 18915, 18920, 13799, 18947, 5619, 18948, 10748, 19007, 13808, 19013, 17129, 19017, 5900, 19019, 19020, 19022, 19036, 19037, 7770, 14606, 14613, 1506, 19038, 19039, 12423, 19042, 19043, 19052, 19053, 19054, 10746, 10068, 19055, 7851, 10547, 5710, 5724, 19056, 19057, 19058, 10769, 18969, 19078, 5365, 5364, 6836, 2]
 // Exports: default
 
-// Module 18898 (ConjureChatScene)
+// Module 18900 (ConjureChatScene)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
@@ -21,13 +21,13 @@ import ConjureRemixSheet from "ConjureRemixSheet" /* 10748 */;
 import ConjureRemix from "ConjureRemix" /* 10750 */;
 import openConjureShareSheetDefault from "openConjureShareSheet" /* 13808 */;
 import restartFrames from "restartFrames" /* 14613 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18905 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 18910 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 18946 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19005 */;
-import ConjureConnectToolSheet from "ConjureConnectToolSheet" /* 19011 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19020 */;
-import ConjureChatMoreSheet from "ConjureChatMoreSheet" /* 19041 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18907 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 18912 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 18948 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19007 */;
+import ConjureConnectToolSheet from "ConjureConnectToolSheet" /* 19013 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 19022 */;
+import ConjureChatMoreSheet from "ConjureChatMoreSheet" /* 19043 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 19049
-// Function ID: 19050
+// Module ID: 19051
+// Function ID: 19052
 // Name: openConjureRemoveAppAlert
 // Dependencies: [32, 5, 19, 21, 5188, 12422, 1113, 4340, 5901, 5636, 12420, 5709, 5710, 12418, 12423, 7758, 5632, 2]
 // Exports: ConjureRemoveBotAlert, default
 
-// Module 19049 (openConjureRemoveAppAlert)
+// Module 19051 (openConjureRemoveAppAlert)
 import useAlertStore from "useAlertStore" /* 5632 */;
 import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 12422 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

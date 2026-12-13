@@ -1,10 +1,10 @@
-// Module ID: 18514
-// Function ID: 18515
+// Module ID: 18516
+// Function ID: 18517
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 5059, 6045, 18515, 18512, 1658, 551, 5621, 5195, 12, 1244, 1113, 7388, 18176, 5701, 575, 5103, 12970, 1265, 6582, 5578, 9993, 1381, 1633, 5693, 18516, 18517, 9993, 17118, 6969, 1711, 2]
+// Dependencies: [5, 19, 17, 5059, 6045, 18517, 18514, 1658, 551, 5621, 5195, 12, 1244, 1113, 7388, 18176, 5701, 575, 5103, 12970, 1265, 6582, 5578, 9993, 1381, 1633, 5693, 18518, 18519, 9993, 17118, 6969, 1711, 2]
 // Exports: default
 
-// Module 18514 (useGuildsBarGesture)
+// Module 18516 (useGuildsBarGesture)
 import react_native from "react-native" /* 17 */;
 import intl15 from "intl" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
@@ -20,8 +20,8 @@ import ContextMenuState from "ContextMenuState" /* 9993 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5059 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18515 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18512 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18517 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18514 */;
 import "module_1658";
 import module_1658_mod from "module_1658" /* 1658 */;
 import debounce from "debounce" /* 551 */;

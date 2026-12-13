@@ -1,7 +1,7 @@
 // Module ID: 18434
 // Function ID: 18435
 // Name: WaterwheelsDiscoverPanel
-// Dependencies: [5, 32, 19, 17, 1248, 8912, 502, 1389, 8925, 1071, 21, 5188, 575, 17120, 18435, 8924, 18439, 18447, 8927, 5619, 18450, 18455, 8206, 18467, 7572, 18493, 18494, 1113, 2684, 8922, 504, 18473, 18204, 18466, 1244, 2]
+// Dependencies: [5, 32, 19, 17, 1248, 8912, 502, 1389, 8925, 1071, 21, 5188, 575, 17120, 18435, 8924, 18439, 18447, 8927, 5619, 18450, 18455, 8206, 18469, 7572, 18495, 18496, 1113, 2684, 8922, 504, 18475, 18204, 18468, 1244, 2]
 // Exports: default
 
 // Module 18434 (WaterwheelsDiscoverPanel)
@@ -9,8 +9,10 @@ import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
 import openUserSettings from "openUserSettings" /* 8206 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8927 */;
+import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics" /* 18447 */;
 import WaterwheelsDiscoverCardDefault from "WaterwheelsDiscoverCard" /* 18455 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18473 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18475 */;
+import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus" /* 18496 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -64,13 +66,15 @@ function WaterwheelsDiscoverFeed(enabled) {
   let str3;
   let tmp25Result2;
   let tmp7;
+  let trackAction;
   let viewabilityConfigCallbackPairs;
+  let visibilityInitialized;
   let visible;
   enabled = enabled.enabled;
   let youBarTotalHeight;
   dependencyMap = undefined;
   _slicedToArray = undefined;
-  let trackAction;
+  trackAction = undefined;
   c6 = undefined;
   let ref;
   let callback1;
@@ -307,8 +311,8 @@ function WaterwheelsDiscoverFeed(enabled) {
     tmp14 = str;
   }
   const tmp13Result = tmp13(tmp14, entries);
-  trackAction = tmp13Result.trackAction;
-  ({ trackScroll: c6, visible, viewabilityConfigCallbackPairs } = tmp13Result);
+  ({ visible, visibilityInitialized, trackAction } = tmp13Result);
+  ({ trackScroll: c6, viewabilityConfigCallbackPairs } = tmp13Result);
   ref = obj3.useRef(false);
   const tmp2Result = tmp2(18439);
   const waterwheelsDiscoverInitialRequest = tmp2Result.useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot);
@@ -502,7 +506,7 @@ function WaterwheelsDiscoverFeed(enabled) {
   let tmp23 = closure_17;
   let tmp24 = closure_16;
   let tmp25 = closure_15;
-  const items6 = [closure_15(tmp11(18467), { status }), ];
+  const items6 = [closure_15(tmp11(18469), { status }), ];
   let obj4 = { style: tmp.feed, children: tmp25(FlashList, obj5, str3) };
   let tmp26 = ref;
   let tmp27 = "cards" === status;
@@ -537,21 +541,21 @@ function WaterwheelsDiscoverFeed(enabled) {
     accessibilityLabel: intl.string(tmp11(2684)["EZRv/H"])
   };
   obj7 = { refreshing: tmp7, onRefresh: callback, tintColor: tmp.refreshSpinner.color };
-  items7 = [tmp25(tmp11(18493), {}), ];
+  items7 = [tmp25(tmp11(18495), {}), ];
   let tmp25Result = null;
   if (tmp27) {
     let str2 = "error";
     tmp25Result = null;
     if ("error" === snapshot.status) {
-      let obj8 = { onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
-      tmp25Result = tmp25(tmp2(18494).WaterwheelsDiscoverRefreshError, obj8);
+      let obj8 = { visible, visibilityInitialized, onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
+      tmp25Result = tmp25(tmp2(18496).WaterwheelsDiscoverRefreshError, obj8);
     }
   }
   items7[1] = tmp25Result;
   tmp25Result2 = null;
   if ("cards" !== status) {
-    const obj9 = { status, onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
-    tmp25Result2 = tmp25(tmp11(18494), obj9);
+    const obj9 = { status, visible, visibilityInitialized, onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
+    tmp25Result2 = tmp25(tmp11(18496), obj9);
   }
   ({ contentContainer: obj6.contentContainerStyle, scrollIndicator: obj6.scrollIndicatorInsets } = memo);
   intl = tmp2(1113).intl;
@@ -567,6 +571,15 @@ function WaterwheelsDiscoverFeed(enabled) {
   const obj10 = { children: items6 };
   items6[1] = tmp25(tmp26, obj4);
   return tmp23(tmp24, obj10);
+}
+function WaterwheelsDiscoverErrorFallback(onRetry) {
+  let initialized;
+  let visible;
+  onRetry = onRetry.onRetry;
+  const obj = useWaterwheelsDiscoverAnalytics;
+  const waterwheelsDiscoverVisibility = obj.useWaterwheelsDiscoverVisibility();
+  ({ visible, initialized } = waterwheelsDiscoverVisibility);
+  return closure_15(WaterwheelsDiscoverStatusDefault, { status: "error", visible, visibilityInitialized, onRetry });
 }
 let _asyncToGenerator = _asyncToGenerator_mod;
 let _slicedToArray = _slicedToArray_mod;
@@ -623,11 +636,12 @@ export default function WaterwheelsDiscoverPanel(style) {
           return obj.captureException(arg0, { tags: { feature: "waterwheels_discover" } });
         },
       fallbackRender(onRetry) {
-          return closure_1_15(gateReady(dependencyMap[26]), { status: "error", onRetry: onRetry.resetErrorBoundary });
+          const obj = { onRetry: onRetry.resetErrorBoundary };
+          return closure_1_15(WaterwheelsDiscoverErrorFallback, obj);
         },
       children: closure_15(WaterwheelsDiscoverFeed, obj6)
     };
-    ErrorBoundary = tmp2(18466).ErrorBoundary;
+    ErrorBoundary = tmp2(18468).ErrorBoundary;
     obj6 = { enabled: waterwheelsDiscoverEnabled };
     tmp7Result = tmp7(closure_7, obj4);
   }

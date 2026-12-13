@@ -1,9 +1,9 @@
-// Module ID: 20940
-// Function ID: 20941
+// Module ID: 20942
+// Function ID: 20943
 // Name: GenerateInvite
-// Dependencies: [17, 20932, 7926, 10653, 2]
+// Dependencies: [17, 20934, 7926, 10653, 2]
 
-// Module 20940 (GenerateInvite)
+// Module 20942 (GenerateInvite)
 import react_native from "react-native" /* 17 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7926 */;
 import size from "module_2" /* 2 */;

@@ -1,14 +1,14 @@
-// Module ID: 19239
-// Function ID: 19240
+// Module ID: 19241
+// Function ID: 19242
 // Name: conjurePlanExperienceSections
-// Dependencies: [4340, 1113, 19229, 19240, 19230, 2]
+// Dependencies: [4340, 1113, 19231, 19242, 19232, 2]
 // Exports: conjurePlanDisplayedSections, conjurePlanExperienceIsApp, conjurePlanExperienceKindLabel, conjurePlanExperienceKindNote, conjurePlanFrameFeatures, conjurePlanRequirementGroups, conjurePlanRequirementsSectionId
 
-// Module 19239 (conjurePlanExperienceSections)
+// Module 19241 (conjurePlanExperienceSections)
 import intl4 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 19230 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19240 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19232 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19242 */;
 import size from "module_2" /* 2 */;
 
 let changes, set;
@@ -135,8 +135,8 @@ export function conjurePlanRequirementGroups(proposal, guild) {
   }
   let items = [{ key: "permissions", caption: _modDef4340["2UbW6r"], names: proposal.bot_permissions, label }, ];
   ({ key: "permissions", caption: _modDef4340["2UbW6r"], names: proposal.bot_permissions, label });
-  items[1] = { key: "intents", caption: _modDef4340["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19230).formatConjurePlanRequirementLabel };
-  ({ key: "intents", caption: _modDef4340["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19230).formatConjurePlanRequirementLabel });
+  items[1] = { key: "intents", caption: _modDef4340["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19232).formatConjurePlanRequirementLabel };
+  ({ key: "intents", caption: _modDef4340["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19232).formatConjurePlanRequirementLabel });
   return items.flatMap(function(names) {
     let intl;
     let items;

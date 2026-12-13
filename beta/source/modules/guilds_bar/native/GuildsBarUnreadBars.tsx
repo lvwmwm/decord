@@ -1,9 +1,9 @@
-// Module ID: 18583
-// Function ID: 18584
+// Module ID: 18585
+// Function ID: 18586
 // Name: GuildsBarUnreadBars
-// Dependencies: [32, 19, 17, 9018, 5221, 6045, 18512, 17117, 21, 5188, 7388, 1633, 17108, 17120, 551, 558, 504, 1658, 1711, 18584, 2]
+// Dependencies: [32, 19, 17, 9018, 5221, 6045, 18514, 17117, 21, 5188, 7388, 1633, 17108, 17120, 551, 558, 504, 1658, 1711, 18586, 2]
 
-// Module 18583 (GuildsBarUnreadBars)
+// Module 18585 (GuildsBarUnreadBars)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -14,7 +14,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9018 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18512 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18514 */;
 import YouBarConstants from "YouBarConstants" /* 17117 */;
 import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;

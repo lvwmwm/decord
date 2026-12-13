@@ -1,10 +1,10 @@
-// Module ID: 19616
-// Function ID: 19617
+// Module ID: 19618
+// Function ID: 19619
 // Name: EasyChannelPermissionSettings
-// Dependencies: [32, 5, 19, 17, 19617, 5037, 5100, 5094, 5059, 5120, 5130, 1389, 7950, 1071, 21, 5188, 575, 1505, 12083, 504, 9131, 9132, 9133, 1113, 5806, 5617, 9160, 5125, 5709, 6893, 7656, 8038, 6802, 13021, 12081, 6836, 5569, 9212, 9213, 19618, 19620, 2]
+// Dependencies: [32, 5, 19, 17, 19619, 5037, 5100, 5094, 5059, 5120, 5130, 1389, 7950, 1071, 21, 5188, 575, 1505, 12083, 504, 9131, 9132, 9133, 1113, 5806, 5617, 9160, 5125, 5709, 6893, 7656, 8038, 6802, 13021, 12081, 6836, 5569, 9212, 9213, 19620, 19622, 2]
 // Exports: default
 
-// Module 19616 (EasyChannelPermissionSettings)
+// Module 19618 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
@@ -17,7 +17,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19617 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19619 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import GuildMemberStore from "GuildMemberStore" /* 5100 */;
 import GuildRoleStore from "GuildRoleStore" /* 5094 */;

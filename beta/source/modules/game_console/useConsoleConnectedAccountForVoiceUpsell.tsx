@@ -1,10 +1,10 @@
-// Module ID: 19935
-// Function ID: 19936
+// Module ID: 19937
+// Function ID: 19938
 // Name: useConsoleConnectedAccountForVoiceUpsell
-// Dependencies: [7421, 7746, 5392, 7873, 504, 5572, 19936, 2]
+// Dependencies: [7421, 7746, 5392, 7873, 504, 5572, 19938, 2]
 // Exports: default
 
-// Module 19935 (useConsoleConnectedAccountForVoiceUpsell)
+// Module 19937 (useConsoleConnectedAccountForVoiceUpsell)
 import GameConsoleConstants from "GameConsoleConstants" /* 7873 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7421 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7746 */;

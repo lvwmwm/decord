@@ -1,9 +1,9 @@
-// Module ID: 19386
-// Function ID: 19387
+// Module ID: 19388
+// Function ID: 19389
 // Name: SearchBarActivityIcon
 // Dependencies: [19, 17, 8242, 13229, 9037, 21, 5188, 575, 563, 13222, 1658, 5736, 7367, 1381, 2]
 
-// Module 19386 (SearchBarActivityIcon)
+// Module 19388 (SearchBarActivityIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5736 */;

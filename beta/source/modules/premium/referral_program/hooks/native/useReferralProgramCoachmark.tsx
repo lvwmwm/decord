@@ -1,10 +1,10 @@
-// Module ID: 19569
-// Function ID: 19570
+// Module ID: 19571
+// Function ID: 19572
 // Name: useReferralProgramCoachmark
-// Dependencies: [32, 19, 17, 1071, 5034, 21, 5188, 5906, 19570, 5220, 5021, 8550, 9646, 1113, 575, 8206, 2]
+// Dependencies: [32, 19, 17, 1071, 5034, 21, 5188, 5906, 19572, 5220, 5021, 8550, 9646, 1113, 575, 8206, 2]
 // Exports: useReferralProgramCoachmark
 
-// Module 19569 (useReferralProgramCoachmark)
+// Module 19571 (useReferralProgramCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
 import FastImageDefault from "FastImage" /* 5906 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19570 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5188 */;

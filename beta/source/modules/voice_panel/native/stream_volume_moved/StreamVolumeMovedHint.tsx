@@ -1,10 +1,10 @@
-// Module ID: 19948
-// Function ID: 19949
+// Module ID: 19950
+// Function ID: 19951
 // Name: StreamVolumeMovedHint
 // Dependencies: [19, 17, 15725, 21, 5188, 575, 1658, 1113, 5197, 5710, 2]
 // Exports: default
 
-// Module 19948 (StreamVolumeMovedHint)
+// Module 19950 (StreamVolumeMovedHint)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

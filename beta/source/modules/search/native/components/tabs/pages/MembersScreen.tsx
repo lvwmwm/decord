@@ -1,9 +1,9 @@
-// Module ID: 19470
-// Function ID: 19471
+// Module ID: 19472
+// Function ID: 19473
 // Name: MembersScreen
-// Dependencies: [19, 17, 7745, 5037, 5100, 5059, 5091, 1389, 13246, 13229, 9037, 9036, 1071, 21, 5188, 575, 563, 1633, 11610, 7612, 13222, 19411, 5125, 2023, 13236, 5761, 1113, 5197, 19471, 19415, 19469, 19402, 12048, 19472, 7639, 12063, 13079, 19474, 2]
+// Dependencies: [19, 17, 7745, 5037, 5100, 5059, 5091, 1389, 13246, 13229, 9037, 9036, 1071, 21, 5188, 575, 563, 1633, 11610, 7612, 13222, 19413, 5125, 2023, 13236, 5761, 1113, 5197, 19473, 19417, 19471, 19404, 12048, 19474, 7639, 12063, 13079, 19476, 2]
 
-// Module 19470 (MembersScreen)
+// Module 19472 (MembersScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,7 +16,7 @@ import ChannelMemberStore from "ChannelMemberStore" /* 7745 */;
 import TrackingConstants from "TrackingConstants" /* 9036 */;
 import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12063 */;
 import TrackingDefault from "Tracking" /* 13236 */;
-import SearchList from "SearchList" /* 19415 */;
+import SearchList from "SearchList" /* 19417 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import GuildMemberStore from "GuildMemberStore" /* 5100 */;
@@ -82,7 +82,7 @@ function SearchableMembersScreen(searchContext) {
   const tmp4Result = tmp4(563);
   stateFromStores2 = tmp4Result.useStateFromStores(items3, () => stateFromStores5.getChannelId());
   let obj4 = { placeholderHeight, numColumns: 1 };
-  const tmp4Result9 = tmp4(19411);
+  const tmp4Result9 = tmp4(19413);
   fullscreenPlaceholderCount = tmp4Result9.useFullscreenPlaceholderCount(obj4);
   const items4 = [callback];
   const tmp4Result10 = tmp4(563);
@@ -242,7 +242,7 @@ function SearchableMembersScreen(searchContext) {
     }
     return items;
   }, items13);
-  const tmp4Result14 = tmp4(19471);
+  const tmp4Result14 = tmp4(19473);
   contentContainerStyles = tmp4Result14.useContentContainerStyles();
   const bottom = tmp2(1633)().bottom;
   const tmp4Result15 = tmp4(11610);
@@ -265,17 +265,17 @@ function SearchableMembersScreen(searchContext) {
     }
     return membersContentContainer;
   }, items14);
-  const tmp4Result16 = tmp4(19469);
+  const tmp4Result16 = tmp4(19471);
   const messageTabCountsErrorText = tmp4Result16.useMessageTabCountsErrorText({ searchContext });
   if (null != messageTabCountsErrorText) {
-    tmp29 = jsx(tmp2(19402), { text: messageTabCountsErrorText });
+    tmp29 = jsx(tmp2(19404), { text: messageTabCountsErrorText });
   } else {
     if (stateFromStores5) {
       if (null != stateFromStores4) {
         tmp29 = jsx(tmp2(12048), { onUserPress: callback1, onUserLongPress: callback2, channelId: stateFromStores4, guildId, disableStickySections: true, listStyleOverride: tmp.userList, isNameplatedList: true, canShowDisplayNameStylesFont: true, disableBottomSafeZone: null != bound, insetEnd: bound });
       }
     }
-    tmp29 = jsx(tmp2(19415), { contentContainerStyle: memo1, data: memo });
+    tmp29 = jsx(tmp2(19417), { contentContainerStyle: memo1, data: memo });
   }
   return tmp29;
 }
@@ -315,7 +315,7 @@ function ThreadMembersScreen(searchContext) {
       const tmp2 = SearchQueryStore.isInitialSearchQuery(searchContext) && !SearchQueryStore.isTagsEmpty(searchContext);
       return tmp2;
     }, items2)) {
-      tmp(19472);
+      tmp(19474);
       tmp11 = <tmpResult channelId={channelId} guildId={guildId} onUserPress={searchContext(2023).dismissGlobalKeyboard} disableStickySections disableBottomSafeZone={null != bound} insetEnd={bound} />;
     }
     return tmp11;
@@ -402,7 +402,7 @@ const memoResult = react.memo(function MembersScreen(searchContext) {
     tmp22Result = null;
     if (stateFromStores) {
       const obj5 = { location: "GroupDMDetailsMembers", memberCount: stateFromStores1, recipientLimit: tmp14, wrapperStyle: tmp.promoBanner };
-      tmp22Result = tmp22(tmp2(19474), obj5);
+      tmp22Result = tmp22(tmp2(19476), obj5);
     }
     return <AnalyticsLocationProvider2 value={analyticsLocations}>{null}</AnalyticsLocationProvider2>;
   } else if (constants3.THREAD === type) {

@@ -1,14 +1,14 @@
-// Module ID: 19928
-// Function ID: 19929
+// Module ID: 19930
+// Function ID: 19931
 // Name: useVoicePanelCardUserStateIcons
-// Dependencies: [19, 6030, 5037, 5398, 5394, 5396, 11586, 9243, 563, 14422, 5421, 14359, 18388, 11552, 19897, 5901, 1113, 6919, 575, 2]
+// Dependencies: [19, 6030, 5037, 5398, 5394, 5396, 11586, 9243, 563, 14422, 5421, 14359, 18388, 11552, 19899, 5901, 1113, 6919, 575, 2]
 // Exports: default
 
-// Module 19928 (useVoicePanelCardUserStateIcons)
+// Module 19930 (useVoicePanelCardUserStateIcons)
 import CallConstants from "CallConstants" /* 5396 */;
 import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9243 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19897 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19899 */;
 import react from "react" /* 19 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6030 */;
 import ChannelStore from "ChannelStore" /* 5037 */;

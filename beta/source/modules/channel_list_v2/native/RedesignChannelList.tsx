@@ -1,7 +1,7 @@
 // Module ID: 18257
 // Function ID: 18258
 // Name: RedesignChannelList
-// Dependencies: [32, 19, 17, 5189, 9721, 18170, 5059, 5091, 5399, 1071, 9729, 21, 1508, 5364, 12124, 18258, 18259, 18284, 18327, 18328, 17118, 18176, 18329, 18285, 18331, 9731, 504, 9024, 18332, 18336, 9723, 18337, 12970, 18154, 17120, 11818, 7606, 18204, 18395, 18407, 18410, 18412, 18414, 18168, 18415, 9656, 18417, 18421, 18434, 18496, 5062, 18501, 11028, 18510, 12114, 2]
+// Dependencies: [32, 19, 17, 5189, 9721, 18170, 5059, 5091, 5399, 1071, 9729, 21, 1508, 5364, 12124, 18258, 18259, 18284, 18327, 18328, 17118, 18176, 18329, 18285, 18331, 9731, 504, 9024, 18332, 18336, 9723, 18337, 12970, 18154, 17120, 11818, 7606, 18204, 18395, 18407, 18410, 18412, 18414, 18168, 18415, 9656, 18417, 18421, 18434, 18498, 5062, 18503, 11028, 18512, 12114, 2]
 
 // Module 18257 (RedesignChannelList)
 import react_native from "react-native" /* 17 */;
@@ -17,8 +17,8 @@ import renderRedesignChannelListItem from "renderRedesignChannelListItem" /* 183
 import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18414 */;
 import GuildUpsellChannelListDefault from "GuildUpsellChannelList" /* 18421 */;
 import WaterwheelsDiscoverPanelDefault from "WaterwheelsDiscoverPanel" /* 18434 */;
-import GuildsEmptyDefault from "GuildsEmpty" /* 18496 */;
-import NsfwGateGuildSidebarDefault from "NsfwGateGuildSidebar" /* 18510 */;
+import GuildsEmptyDefault from "GuildsEmpty" /* 18498 */;
+import NsfwGateGuildSidebarDefault from "NsfwGateGuildSidebar" /* 18512 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5189 */;
@@ -117,7 +117,7 @@ function ChannelsWrapper(selectedGuildId) {
         const tmp2Result = selectedGuildId(5062);
         if (tmp2Result.isFavoritesGuildId(selectedGuildId)) {
           const obj5 = { guild: stateFromStores, selectedChannelId, selectedVoiceChannelId: stateFromStores1 };
-          const _default = selectedGuildId(18501).default;
+          const _default = selectedGuildId(18503).default;
           const merged1 = Object.assign(merged);
           return closure_16(_default, obj5);
         } else {

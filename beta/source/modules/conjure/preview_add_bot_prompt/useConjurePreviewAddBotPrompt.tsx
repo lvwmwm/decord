@@ -1,10 +1,10 @@
-// Module ID: 18907
-// Function ID: 18908
+// Module ID: 18909
+// Function ID: 18910
 // Name: useConjurePreviewAddBotPrompt
-// Dependencies: [5, 32, 19, 5372, 7813, 504, 7800, 10769, 15090, 18908, 15082, 2]
+// Dependencies: [5, 32, 19, 5372, 7813, 504, 7800, 10769, 15090, 18910, 15082, 2]
 // Exports: useConjurePreviewAddBotPrompt
 
-// Module 18907 (useConjurePreviewAddBotPrompt)
+// Module 18909 (useConjurePreviewAddBotPrompt)
 import conjureBotPermissions from "conjureBotPermissions" /* 7800 */;
 import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 15082 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

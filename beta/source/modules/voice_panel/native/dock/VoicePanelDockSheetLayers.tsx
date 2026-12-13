@@ -1,17 +1,17 @@
-// Module ID: 19920
-// Function ID: 19921
+// Module ID: 19922
+// Function ID: 19923
 // Name: VoicePanelDockSheetLayers
-// Dependencies: [19, 17, 13341, 21, 5188, 11586, 1658, 18669, 575, 8848, 19921, 5782, 2]
+// Dependencies: [19, 17, 13341, 21, 5188, 11586, 1658, 18671, 575, 8848, 19923, 5782, 2]
 // Exports: default
 
-// Module 19920 (VoicePanelDockSheetLayers)
+// Module 19922 (VoicePanelDockSheetLayers)
 import native from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import Portal from "Portal" /* 5782 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8848 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18669 */;
-import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 19921 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18671 */;
+import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 19923 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13341 */;

@@ -1,9 +1,9 @@
-// Module ID: 18658
-// Function ID: 18659
+// Module ID: 18660
+// Function ID: 18661
 // Name: VoicePanelSettingsOverview
-// Dependencies: [19, 5036, 5382, 9872, 502, 5037, 2136, 5120, 1389, 5399, 1071, 5396, 9276, 21, 5188, 575, 504, 18659, 5806, 11552, 14327, 9293, 9256, 6656, 5710, 14563, 1113, 6765, 7, 5901, 18656, 8940, 6802, 6814, 17618, 8253, 6815, 572, 7656, 5013, 5550, 5753, 8209, 14355, 5619, 18660, 2124, 9279, 9296, 18661, 18644, 18645, 11731, 13827, 9242, 18662, 10676, 18663, 9248, 18664, 10869, 14350, 10803, 10804, 18665, 2]
+// Dependencies: [19, 5036, 5382, 9872, 502, 5037, 2136, 5120, 1389, 5399, 1071, 5396, 9276, 21, 5188, 575, 504, 18661, 5806, 11552, 14327, 9293, 9256, 6656, 5710, 14563, 1113, 6765, 7, 5901, 18658, 8940, 6802, 6814, 17618, 8253, 6815, 572, 7656, 5013, 5550, 5753, 8209, 14355, 5619, 18662, 2124, 9279, 9296, 18663, 18646, 18647, 11731, 13827, 9242, 18664, 10676, 18665, 9248, 18666, 10869, 14350, 10803, 10804, 18667, 2]
 
-// Module 18658 (VoicePanelSettingsOverview)
+// Module 18660 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -31,8 +31,8 @@ import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9293 */;
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11552 */;
 import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14355 */;
 import WrenchIcon from "WrenchIcon" /* 17618 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18656 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18659 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18658 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18661 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
@@ -316,7 +316,7 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   const callback4 = stateFromStores1.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { channelId };
-    obj.openLazy(asyncRequire(18660, dependencyMap.paths), closure_17, obj2);
+    obj.openLazy(asyncRequire(18662, dependencyMap.paths), closure_17, obj2);
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

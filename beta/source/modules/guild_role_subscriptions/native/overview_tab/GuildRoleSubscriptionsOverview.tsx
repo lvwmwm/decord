@@ -1,10 +1,10 @@
-// Module ID: 18845
-// Function ID: 18846
+// Module ID: 18847
+// Function ID: 18848
 // Name: GuildRoleSubscriptionsOverview
-// Dependencies: [19, 5764, 5225, 5059, 21, 5710, 18846, 1113, 10061, 17257, 18847, 563, 7684, 6104, 5618, 1099, 2]
+// Dependencies: [19, 5764, 5225, 5059, 21, 5710, 18848, 1113, 10061, 17257, 18849, 563, 7684, 6104, 5618, 1099, 2]
 // Exports: default
 
-// Module 18845 (GuildRoleSubscriptionsOverview)
+// Module 18847 (GuildRoleSubscriptionsOverview)
 import Fragment from "Fragment" /* 21 */;
 import router_utils from "router_utils" /* 1099 */;
 import intl4 from "intl" /* 1113 */;
@@ -12,7 +12,7 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import Text_Text from "Text/Text" /* 5710 */;
 import NativePaymentHooksDefault from "NativePaymentHooks" /* 10061 */;
 import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17257 */;
-import UnavailableNoticeDefault from "UnavailableNotice" /* 18846 */;
+import UnavailableNoticeDefault from "UnavailableNotice" /* 18848 */;
 import react_mod from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5225 */;

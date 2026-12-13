@@ -1,10 +1,10 @@
-// Module ID: 18947
-// Function ID: 18948
+// Module ID: 18949
+// Function ID: 18950
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 32, 19, 17, 5094, 1071, 21, 5188, 575, 504, 5373, 5619, 1113, 4340, 7653, 5710, 7597, 9112, 7366, 6893, 6801, 18948, 18928, 18937, 18939, 6802, 13816, 2124, 13816, 18952, 15412, 18953, 18955, 2]
+// Dependencies: [5, 32, 19, 17, 5094, 1071, 21, 5188, 575, 504, 5373, 5619, 1113, 4340, 7653, 5710, 7597, 9112, 7366, 6893, 6801, 18950, 18930, 18939, 18941, 6802, 13816, 2124, 13816, 18954, 15412, 18955, 18957, 2]
 // Exports: default
 
-// Module 18947 (useConjureProjectSettingsForm)
+// Module 18949 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

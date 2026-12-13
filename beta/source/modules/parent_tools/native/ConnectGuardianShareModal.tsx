@@ -1,10 +1,10 @@
-// Module ID: 20300
-// Function ID: 20301
+// Module ID: 20302
+// Function ID: 20303
 // Name: ConnectGuardianShareModal
 // Dependencies: [19, 17, 8279, 21, 5188, 575, 1113, 2876, 5900, 5757, 12498, 563, 16810, 7985, 7987, 5709, 5710, 16811, 6647, 6830, 12046, 2]
 // Exports: default
 
-// Module 20300 (ConnectGuardianShareModal)
+// Module 20302 (ConnectGuardianShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;

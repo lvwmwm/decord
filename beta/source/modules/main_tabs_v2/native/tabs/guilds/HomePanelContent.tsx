@@ -1,9 +1,9 @@
-// Module ID: 18511
-// Function ID: 18512
+// Module ID: 18513
+// Function ID: 18514
 // Name: HomePanelContent
-// Dependencies: [19, 17, 18170, 1071, 18512, 21, 5188, 18176, 18513, 1499, 1658, 12970, 10547, 18179, 9033, 5701, 575, 1361, 5703, 18590, 2]
+// Dependencies: [19, 17, 18170, 1071, 18514, 21, 5188, 18176, 18515, 1499, 1658, 12970, 10547, 18179, 9033, 5701, 575, 1361, 5703, 18592, 2]
 
-// Module 18511 (HomePanelContent)
+// Module 18513 (HomePanelContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
@@ -12,8 +12,8 @@ import _mod1658 from "module_1658" /* 1658 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10547 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 12970 */;
 import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18176 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18512 */;
-import GuildsBarDefault from "GuildsBar" /* 18513 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18514 */;
+import GuildsBarDefault from "GuildsBar" /* 18515 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import HomeDrawerStore from "HomeDrawerStore" /* 18170 */;
@@ -237,7 +237,7 @@ function HomeDrawerPanelContent() {
   items7[1] = closure_9(View3, obj10);
   let tmp36Result2 = null;
   if (doesLandOnHomeDrawer) {
-    tmp36Result2 = tmp36(tmp11(18590), {});
+    tmp36Result2 = tmp36(tmp11(18592), {});
   }
   items7[2] = tmp36Result2;
   return closure_9(View, obj8);

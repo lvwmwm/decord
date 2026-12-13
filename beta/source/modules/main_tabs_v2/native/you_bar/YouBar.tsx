@@ -1,9 +1,9 @@
-// Module ID: 18592
-// Function ID: 18593
+// Module ID: 18594
+// Function ID: 18595
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5212, 18593, 5221, 1389, 17117, 1071, 5034, 21, 5188, 575, 17108, 12877, 11610, 11619, 11801, 17116, 17121, 1658, 5721, 8922, 8930, 9654, 18594, 16637, 504, 10581, 18603, 5365, 5621, 1257, 12, 18604, 2124, 5364, 12124, 8938, 5021, 1113, 8206, 11613, 6969, 1711, 1188, 18618, 18619, 18620, 18625, 18627, 18629, 13338, 5249, 18630, 18631, 2]
+// Dependencies: [5, 19, 17, 5212, 18595, 5221, 1389, 17117, 1071, 5034, 21, 5188, 575, 17108, 12877, 11610, 11619, 11801, 17116, 17121, 1658, 5721, 8922, 8930, 9654, 18596, 16637, 504, 10581, 18605, 5365, 5621, 1257, 12, 18606, 2124, 5364, 12124, 8938, 5021, 1113, 8206, 11613, 6969, 1711, 1188, 18620, 18621, 18622, 18627, 18629, 18631, 13338, 5249, 18632, 18633, 2]
 
-// Module 18592 (YouBar)
+// Module 18594 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,9 +18,9 @@ import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
 import openUserSettings from "openUserSettings" /* 8206 */;
 import transitionToGuild from "transitionToGuild" /* 8938 */;
 import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12124 */;
-import NPSSurveyInviteStore from "NPSSurveyInviteStore" /* 18593 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18630 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18631 */;
+import NPSSurveyInviteStore from "NPSSurveyInviteStore" /* 18595 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18632 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18633 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

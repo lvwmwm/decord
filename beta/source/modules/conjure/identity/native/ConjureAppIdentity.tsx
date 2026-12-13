@@ -1,10 +1,10 @@
-// Module ID: 18939
-// Function ID: 18940
+// Module ID: 18941
+// Function ID: 18942
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 575, 5188, 6519, 6530, 18940, 1113, 4340, 1496, 18927, 10068, 10801, 9991, 16455, 6804, 18941, 5906, 5709, 6915, 5373, 5710, 7400, 2]
+// Dependencies: [32, 5, 19, 17, 21, 575, 5188, 6519, 6530, 18942, 1113, 4340, 1496, 18929, 10068, 10801, 9991, 16455, 6804, 18943, 5906, 5709, 6915, 5373, 5710, 7400, 2]
 // Exports: ConjureAppIdentitySection
 
-// Module 18939 (ConjureAppIdentity)
+// Module 18941 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -338,7 +338,7 @@ function IconTileCard(arg0) {
   t = tmp4(1113).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(18941).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(18943).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };

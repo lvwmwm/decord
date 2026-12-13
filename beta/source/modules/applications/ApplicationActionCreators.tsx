@@ -20,7 +20,7 @@ let _require, c0, c1, c4, c5, c9, closure_3, constants;
 let QueryIds;
 let metroImportAll;
 let metroImportDefault;
-const f127470 = async function(arg0, value) {
+const f127483 = async function(arg0, value) {
   let closure_0;
   let closure_5;
   let obj5;
@@ -836,7 +836,7 @@ class OpportunisticApplicationQueue {
     obj.isDispatchingOwnFetch = false;
     obj.sessionGeneration = 0;
     new Set();
-    obj.sendBatch = _asyncToGenerator(f127470);
+    obj.sendBatch = _asyncToGenerator(f127483);
     return obj;
   }
   isNotFound(application_id) {
@@ -1048,7 +1048,7 @@ const set1 = new Set();
 obj3.otherFetchIds = set1;
 obj3.isDispatchingOwnFetch = false;
 obj3.sessionGeneration = 0;
-obj3.sendBatch = _asyncToGenerator(f127470);
+obj3.sendBatch = _asyncToGenerator(f127483);
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("APPLICATION_FETCH", (applicationId) => {
   const items = [applicationId.applicationId];

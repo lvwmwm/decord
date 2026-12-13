@@ -1,10 +1,10 @@
-// Module ID: 18547
-// Function ID: 18548
+// Module ID: 18549
+// Function ID: 18550
 // Name: HomeDrawerGuildVoiceState
-// Dependencies: [19, 17, 5118, 5130, 6048, 5399, 1071, 21, 5188, 575, 15433, 1188, 5710, 1113, 14462, 5906, 5737, 18546, 504, 12, 15557, 2]
+// Dependencies: [19, 17, 5118, 5130, 6048, 5399, 1071, 21, 5188, 575, 15433, 1188, 5710, 1113, 14462, 5906, 5737, 18548, 504, 12, 15557, 2]
 // Exports: GuildVoiceState, useVoiceUsers
 
-// Module 18547 (HomeDrawerGuildVoiceState)
+// Module 18549 (HomeDrawerGuildVoiceState)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;

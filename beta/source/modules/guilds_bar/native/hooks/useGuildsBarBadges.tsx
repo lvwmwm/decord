@@ -1,15 +1,15 @@
-// Module ID: 18556
-// Function ID: 18557
+// Module ID: 18558
+// Function ID: 18559
 // Name: useGuildsBarBadges
-// Dependencies: [109, 19, 10830, 5222, 5100, 5059, 5120, 1389, 1071, 21, 5188, 504, 5223, 18557, 5701, 575, 1188, 18558, 18528, 18527, 2]
+// Dependencies: [109, 19, 10830, 5222, 5100, 5059, 5120, 1389, 1071, 21, 5188, 504, 5223, 18559, 5701, 575, 1188, 18560, 18530, 18529, 2]
 // Exports: default
 
-// Module 18556 (useGuildsBarBadges)
+// Module 18558 (useGuildsBarBadges)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
 import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5223 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18528 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18558 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18530 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18560 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import GuildIncidentsStore from "GuildIncidentsStore" /* 10830 */;

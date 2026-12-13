@@ -1,10 +1,10 @@
-// Module ID: 19901
-// Function ID: 19902
+// Module ID: 19903
+// Function ID: 19904
 // Name: PanelSizeUtils
 // Dependencies: [11587, 2]
 // Exports: getMaxPanelWidth, getPanelX
 
-// Module 19901 (PanelSizeUtils)
+// Module 19903 (PanelSizeUtils)
 import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 20118
-// Function ID: 20119
+// Module ID: 20120
+// Function ID: 20121
 // Name: ExistingUserAgeGateConfirm
 // Dependencies: [5, 32, 19, 17, 1071, 21, 5188, 1505, 7570, 5710, 1113, 2194, 5724, 2]
 // Exports: default
 
-// Module 20118 (ExistingUserAgeGateConfirm)
+// Module 20120 (ExistingUserAgeGateConfirm)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;

@@ -120,28 +120,28 @@ export function getEffectUrl(emoji) {
 export function getEffectAnnouncement(items) {
   let username2;
   let username4;
-  const f106948 = (item) => {
+  const f106955 = (item) => {
     let tmp = item[emojiName];
     if (tmp == null) {
       tmp = null;
     }
     return tmp;
   };
-  const f106949 = (item) => null != item;
+  const f106956 = (item) => null != item;
   if (items.length < 1) {
     return "";
   } else {
     let joined;
     const userId = "userId";
     const arr = module_12(items);
-    const mapped = arr.map(f106948);
-    const found = mapped.filter(f106949);
+    const mapped = arr.map(f106955);
+    const found = mapped.filter(f106956);
     const iter = found.uniq();
     const valueResult = iter.value();
     const emojiName = "emojiName";
     const arr4 = module_12(items);
-    const mapped1 = arr4.map(f106948);
-    const found1 = mapped1.filter(f106949);
+    const mapped1 = arr4.map(f106955);
+    const found1 = mapped1.filter(f106956);
     const iter2 = found1.uniq();
     const valueResult2 = iter2.value();
     if (valueResult2.length < 2) {

@@ -1,9 +1,9 @@
-// Module ID: 18662
-// Function ID: 18663
+// Module ID: 18664
+// Function ID: 18665
 // Name: VoicePanelChannelOptInNotice
 // Dependencies: [19, 21, 7560, 6656, 6802, 1113, 6814, 15864, 2]
 
-// Module 18662 (VoicePanelChannelOptInNotice)
+// Module 18664 (VoicePanelChannelOptInNotice)
 import Fragment from "Fragment" /* 21 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7560 */;
 import react from "react" /* 19 */;

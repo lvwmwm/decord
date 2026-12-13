@@ -1,10 +1,10 @@
-// Module ID: 19523
-// Function ID: 19524
+// Module ID: 19525
+// Function ID: 19526
 // Name: trackGuildViewedClickstream
 // Dependencies: [1071, 5239, 8233, 2]
 // Exports: default
 
-// Module 19523 (trackGuildViewedClickstream)
+// Module 19525 (trackGuildViewedClickstream)
 import Constants from "Constants" /* 1071 */;
 import RouteUtils from "RouteUtils" /* 5239 */;
 import Clickstream from "Clickstream" /* 8233 */;

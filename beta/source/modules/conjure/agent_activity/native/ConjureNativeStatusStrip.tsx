@@ -1,19 +1,19 @@
-// Module ID: 19280
-// Function ID: 19281
+// Module ID: 19282
+// Function ID: 19283
 // Name: ConjureNativeStatusStrip
-// Dependencies: [32, 19, 17, 7767, 15369, 21, 5188, 575, 19105, 15368, 15372, 504, 1113, 5619, 19281, 19282, 6811, 4340, 19283, 5710, 5923, 2]
+// Dependencies: [32, 19, 17, 7767, 15369, 21, 5188, 575, 19107, 15368, 15372, 504, 1113, 5619, 19283, 19284, 6811, 4340, 19285, 5710, 5923, 2]
 // Exports: default
 
-// Module 19280 (ConjureNativeStatusStrip)
+// Module 19282 (ConjureNativeStatusStrip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5619 */;
 import AILoaderConstants from "AILoaderConstants" /* 15369 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19105 */;
-import ConjureUsageSheet from "ConjureUsageSheet" /* 19281 */;
-import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19282 */;
-import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19283 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19107 */;
+import ConjureUsageSheet from "ConjureUsageSheet" /* 19283 */;
+import ConjureQueuedSheet from "ConjureQueuedSheet" /* 19284 */;
+import ConjureNativeTurnTimerDefault from "ConjureNativeTurnTimer" /* 19285 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7767 */;
@@ -211,8 +211,8 @@ export default function ConjureNativeStatusStrip(projectId) {
   }
   let obj2 = { activity, compacting, saving, remixing: tmp5, recalling: flag, controlling, publishPending: tmp9, publishing: stateFromStores };
   tmp9 = stateFromStores;
-  const thinkingLabel = projectId(19105).thinkingLabel;
-  projectId(19105);
+  const thinkingLabel = projectId(19107).thinkingLabel;
+  projectId(19107);
   if (stateFromStores) {
     tmp9 = tmp7;
   }
@@ -220,9 +220,9 @@ export default function ConjureNativeStatusStrip(projectId) {
   const intl = tmp2(1113).intl;
   const stringResult = intl.string(thinkingLabelResult);
   let runesUsedLabelsResult = null;
-  const first = tmp2(19105).RECALLING_LINES[0];
+  const first = tmp2(19107).RECALLING_LINES[0];
   if (null != projectUsage) {
-    const tmp2Result2 = projectId(19105);
+    const tmp2Result2 = projectId(19107);
     runesUsedLabelsResult = tmp2Result2.runesUsedLabels(projectUsage);
   }
   let tmp14 = null != activity && "" !== activity.text;

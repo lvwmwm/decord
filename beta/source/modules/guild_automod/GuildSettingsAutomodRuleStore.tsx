@@ -1,10 +1,10 @@
-// Module ID: 20391
-// Function ID: 20392
+// Module ID: 20393
+// Function ID: 20394
 // Name: GuildSettingsAutomodRuleStore
-// Dependencies: [5, 1071, 1113, 1260, 12, 1257, 1265, 20392, 20397, 20393, 8355, 20390, 12442, 5863, 5103, 2]
+// Dependencies: [5, 1071, 1113, 1260, 12, 1257, 1265, 20394, 20399, 20395, 8355, 20392, 12442, 5863, 5103, 2]
 // Exports: useAutomodEditingRuleActions, useAutomodEditingRuleState
 
-// Module 20391 (GuildSettingsAutomodRuleStore)
+// Module 20393 (GuildSettingsAutomodRuleStore)
 import Constants from "Constants" /* 1071 */;
 import react_native from "react-native" /* 1265 */;
 import _slicedToArray from "_slicedToArray" /* 5103 */;

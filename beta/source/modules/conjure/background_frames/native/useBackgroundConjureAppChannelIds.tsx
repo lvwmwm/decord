@@ -1,10 +1,10 @@
-// Module ID: 19517
-// Function ID: 19518
+// Module ID: 19519
+// Function ID: 19520
 // Name: useBackgroundConjureAppChannelIds
 // Dependencies: [16361, 7770, 5391, 504, 2]
 // Exports: default
 
-// Module 19517 (useBackgroundConjureAppChannelIds)
+// Module 19519 (useBackgroundConjureAppChannelIds)
 import get_initialized from "get initialized" /* 504 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5391 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7770 */;

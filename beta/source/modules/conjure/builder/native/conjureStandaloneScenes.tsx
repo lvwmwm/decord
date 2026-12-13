@@ -1,10 +1,10 @@
-// Module ID: 18905
-// Function ID: 18906
+// Module ID: 18907
+// Function ID: 18908
 // Name: conjureStandaloneScenes
 // Dependencies: [1071, 5044, 12282, 10763, 2]
 // Exports: projectOpener, pushServerProjectScreen, takeServerProjectEntryPoint
 
-// Module 18905 (conjureStandaloneScenes)
+// Module 18907 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5044 */;
 import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10763 */;

@@ -1,9 +1,9 @@
-// Module ID: 20141
-// Function ID: 20142
+// Module ID: 20143
+// Function ID: 20144
 // Name: ChannelResyncManager
 // Dependencies: [5, 502, 5037, 6047, 5059, 5764, 1071, 5044, 3, 1088, 7565, 1258, 572, 9742, 1407, 2]
 
-// Module 20141 (ChannelResyncManager)
+// Module 20143 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;

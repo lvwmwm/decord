@@ -1,10 +1,10 @@
-// Module ID: 20076
-// Function ID: 20077
+// Module ID: 20078
+// Function ID: 20079
 // Name: NativeAppStartup
-// Dependencies: [32, 5, 20077, 20079, 17, 20105, 2196, 5091, 2123, 6019, 20106, 1071, 9, 3, 20892, 1381, 9703, 20893, 10, 20895, 20896, 10929, 504, 1265, 1246, 20897, 2127, 20898, 16386, 572, 20899, 9686, 1244, 20900, 20901, 13307, 510, 1258, 16035, 5083, 8979, 9901, 2197, 1153, 20902, 2124, 8909, 20904, 16232, 9761, 20922, 20923, 20924, 8977, 9699, 9687, 5366, 1193, 5189, 16248, 19793, 19794, 1098, 16032, 6018, 16255, 16269, 9018, 20925, 6969, 6020, 9687, 2]
+// Dependencies: [32, 5, 20079, 20081, 17, 20107, 2196, 5091, 2123, 6019, 20108, 1071, 9, 3, 20894, 1381, 9703, 20895, 10, 20897, 20898, 10929, 504, 1265, 1246, 20899, 2127, 20900, 16386, 572, 20901, 9686, 1244, 20902, 20903, 13307, 510, 1258, 16035, 5083, 8979, 9901, 2197, 1153, 20904, 2124, 8909, 20906, 16232, 9761, 20924, 20925, 20926, 8977, 9699, 9687, 5366, 1193, 5189, 16248, 19795, 19796, 1098, 16032, 6018, 16255, 16269, 9018, 20927, 6969, 6020, 9687, 2]
 // Exports: init, initHeadlessTask
 
-// Module 20076 (NativeAppStartup)
+// Module 20078 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -18,18 +18,18 @@ import DatabaseManagerDefault from "DatabaseManager" /* 5083 */;
 import timeRequireDefault from "timeRequire" /* 9703 */;
 import Future from "Future" /* 9901 */;
 import react_nativeDefault from "react-native" /* 16035 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 20895 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 20896 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 20897 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 20898 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_20077 from "module_20077" /* 20077 */;
-import superagentPatch from "superagentPatch" /* 20079 */;
+import module_20079 from "module_20079" /* 20079 */;
+import superagentPatch from "superagentPatch" /* 20081 */;
 import react_native from "react-native" /* 17 */;
-import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20105 */;
+import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20107 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6019 */;
-import ManagerRegistry from "ManagerRegistry" /* 20106 */;
+import ManagerRegistry from "ManagerRegistry" /* 20108 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -156,7 +156,7 @@ let obj = function _getInitialURLs() {
 function sharedInit() {
   let _true;
   let closure_1;
-  const f137555 = () => closure_1_0(closure_1_3[33]);
+  const f137568 = () => closure_1_0(closure_1_3[33]);
   function handleLocalNotification(getData) {
     const tmp = c0;
     if (tmp) {
@@ -284,7 +284,7 @@ function sharedInit() {
     closure_20.log("Push notification received, the app state is " + state);
     const tmp3 = c0;
     if (tmp3) {
-      timeRequireDefault("receiveNotification", f137555).default(arg0, false, state === constants.ACTIVE);
+      timeRequireDefault("receiveNotification", f137568).default(arg0, false, state === constants.ACTIVE);
       const tmp7 = importDefault;
       if (state !== constants.ACTIVE) {
         tmp7(9).extraProperties.tapped_notification = true;
@@ -301,7 +301,7 @@ function sharedInit() {
       const item = closure_1.forEach((item) => {
         const tmp = _true;
         if (tmp) {
-          closure_1(handleLocalNotification[16])("receiveNotification", f137555).default(item, false, false);
+          closure_1(handleLocalNotification[16])("receiveNotification", f137568).default(item, false, false);
           closure_1(handleLocalNotification[12]).extraProperties.tapped_notification = true;
         } else {
           closure_1_1.push(item);

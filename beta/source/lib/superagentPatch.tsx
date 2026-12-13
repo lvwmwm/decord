@@ -1,19 +1,19 @@
-// Module ID: 20079
-// Function ID: 20080
+// Module ID: 20081
+// Function ID: 20082
 // Name: superagentPatch
-// Dependencies: [5, 5608, 1071, 1288, 20080, 1382, 1454, 572, 1287, 502, 1363, 2195, 1389, 1258, 1381, 20081, 1114, 20082, 20083, 20085, 7, 1244, 20088, 2124, 5944, 17725, 7961, 6584, 20099, 5774, 20100, 1482, 2]
+// Dependencies: [5, 5608, 1071, 1288, 20082, 1382, 1454, 572, 1287, 502, 1363, 2195, 1389, 1258, 1381, 20083, 1114, 20084, 20085, 20087, 7, 1244, 20090, 2124, 5944, 17725, 7961, 6584, 20101, 5774, 20102, 1482, 2]
 
-// Module 20079 (superagentPatch)
+// Module 20081 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import RequestDefault from "Request" /* 1288 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7961 */;
-import IdGenerator from "IdGenerator" /* 20080 */;
-import getTimeZoneDefault from "getTimeZone" /* 20082 */;
-import trackHttpRequestDefault from "trackHttpRequest" /* 20085 */;
-import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 20099 */;
+import IdGenerator from "IdGenerator" /* 20082 */;
+import getTimeZoneDefault from "getTimeZone" /* 20084 */;
+import trackHttpRequestDefault from "trackHttpRequest" /* 20087 */;
+import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 20101 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ExperimentStore from "ExperimentStore" /* 5608 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
@@ -164,7 +164,7 @@ let obj3 = {
       const trafficContextHeaderValue = tmpResult4.getTrafficContextHeaderValue();
       const tmp27 = null != trafficContextHeaderValue && "" !== trafficContextHeaderValue;
       if (tmp27) {
-        const result10 = promise.set(tmp(20083).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+        const result10 = promise.set(tmp(20085).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
       }
       if (_default2.isTracingRequests) {
         const currentUser = _default4.getCurrentUser();
@@ -302,7 +302,7 @@ let obj3 = {
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        const items = [asyncRequire(20088, dependencyMap.paths), asyncRequire(5944, dependencyMap.paths)];
+        const items = [asyncRequire(20090, dependencyMap.paths), asyncRequire(5944, dependencyMap.paths)];
         const allResult = all(items);
         const nextPromise = allResult.then((result) => {
           const iter = result[Symbol.iterator]();
@@ -383,7 +383,7 @@ let obj3 = {
     } else {
       const body5 = statusCode.body;
       let code2;
-      const isLimitedAccessErrorCode2 = tmp7(20099).isLimitedAccessErrorCode;
+      const isLimitedAccessErrorCode2 = tmp7(20101).isLimitedAccessErrorCode;
       const statusCode2 = statusCode.statusCode;
       GuildLimitedAccessUtils;
       if (body5 != null) {
@@ -409,7 +409,7 @@ let obj3 = {
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            const promise = asyncRequire(20100, dependencyMap.paths);
+            const promise = asyncRequire(20102, dependencyMap.paths);
             promise.then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });

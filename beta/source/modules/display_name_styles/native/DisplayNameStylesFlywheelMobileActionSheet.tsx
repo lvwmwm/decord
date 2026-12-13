@@ -1,10 +1,10 @@
-// Module ID: 19746
-// Function ID: 19747
+// Module ID: 19748
+// Function ID: 19749
 // Name: DisplayNameStylesFlywheelMobileActionSheet
-// Dependencies: [19, 17, 1389, 1071, 5034, 21, 5202, 5195, 5998, 504, 2179, 15195, 1113, 3368, 5220, 5021, 16493, 8206, 7353, 7598, 7570, 7603, 19747, 5906, 19751, 5710, 5724, 5188, 575, 2]
+// Dependencies: [19, 17, 1389, 1071, 5034, 21, 5202, 5195, 5998, 504, 2179, 15195, 1113, 3368, 5220, 5021, 16493, 8206, 7353, 7598, 7570, 7603, 19749, 5906, 19753, 5710, 5724, 5188, 575, 2]
 // Exports: default
 
-// Module 19746 (DisplayNameStylesFlywheelMobileActionSheet)
+// Module 19748 (DisplayNameStylesFlywheelMobileActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 5021 */;
@@ -134,12 +134,12 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   };
   items4[0] = closure_9(tmp2(7603).ActionSheetHeaderBar, obj8);
   const obj9 = { style: tmp6.imageContainer, children: items5 };
-  items5 = [enabled && tmp14(tmp2(19747).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
+  items5 = [enabled && tmp14(tmp2(19749).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
   let tmp14Result = !enabled;
-  enabled && closure_9(tmp2(19747).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
+  enabled && closure_9(tmp2(19749).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
   if (tmp14Result) {
     const obj10 = { source: obj11, style: tmp6.image, resizeMode: "contain" };
-    obj11 = { uri: ref(19751) };
+    obj11 = { uri: ref(19753) };
     const tmp4Result = ref(5906);
     tmp14Result = tmp14(tmp4Result, obj10);
   }

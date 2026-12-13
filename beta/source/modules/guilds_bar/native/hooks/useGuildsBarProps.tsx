@@ -1,13 +1,13 @@
-// Module ID: 18522
-// Function ID: 18523
+// Module ID: 18524
+// Function ID: 18525
 // Name: useGuildsBarProps
-// Dependencies: [19, 5764, 5121, 5379, 5380, 15604, 6047, 5100, 5059, 15612, 5221, 6045, 18515, 18512, 21, 18523, 18537, 18538, 18540, 18543, 18567, 18570, 18572, 18573, 18574, 18576, 18577, 18578, 18579, 18580, 18582, 18583, 5701, 575, 1633, 17108, 17120, 8922, 17370, 12537, 504, 15873, 18585, 18586, 5693, 1499, 18588, 7388, 2]
+// Dependencies: [19, 5764, 5121, 5379, 5380, 15604, 6047, 5100, 5059, 15612, 5221, 6045, 18517, 18514, 21, 18525, 18539, 18540, 18542, 18545, 18569, 18572, 18574, 18575, 18576, 18578, 18579, 18580, 18581, 18582, 18584, 18585, 5701, 575, 1633, 17108, 17120, 8922, 17370, 12537, 504, 15873, 18587, 18588, 5693, 1499, 18590, 7388, 2]
 // Exports: default
 
-// Module 18522 (useGuildsBarProps)
+// Module 18524 (useGuildsBarProps)
 import useWindowDimensions from "useWindowDimensions" /* 1499 */;
 import SortedGuildStore2 from "SortedGuildStore" /* 6045 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18576 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18578 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
 import LurkingStore from "LurkingStore" /* 5121 */;
@@ -19,8 +19,8 @@ import GuildMemberStore from "GuildMemberStore" /* 5100 */;
 import GuildStore from "GuildStore" /* 5059 */;
 import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15612 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18515 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18512 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18517 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18514 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

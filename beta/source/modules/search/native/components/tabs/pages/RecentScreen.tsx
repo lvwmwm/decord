@@ -1,9 +1,9 @@
-// Module ID: 19405
-// Function ID: 19406
+// Module ID: 19407
+// Function ID: 19408
 // Name: RecentScreen
-// Dependencies: [32, 5, 19, 8242, 13245, 19406, 13229, 9037, 13231, 1071, 21, 6811, 13243, 1113, 5710, 10538, 19407, 7955, 13236, 13222, 504, 13217, 19398, 1506, 19410, 13214, 16753, 7977, 5846, 19411, 19412, 19415, 2]
+// Dependencies: [32, 5, 19, 8242, 13245, 19408, 13229, 9037, 13231, 1071, 21, 6811, 13243, 1113, 5710, 10538, 19409, 7955, 13236, 13222, 504, 13217, 19400, 1506, 19412, 13214, 16753, 7977, 5846, 19413, 19414, 19417, 2]
 
-// Module 19405 (RecentScreen)
+// Module 19407 (RecentScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
@@ -22,7 +22,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8242 */;
 import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13245 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19406 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19408 */;
 import SearchQueryStore from "SearchQueryStore" /* 13229 */;
 import SearchConstants from "SearchConstants" /* 9037 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let _undefined;
   let c1;
   let tmp4;
-  const f136603 = () => memo.getSearchHistory(searchContextId);
+  const f136616 = () => memo.getSearchHistory(searchContextId);
   searchContext = searchContext.searchContext;
   const onJumpToMedia = searchContext.onJumpToMedia;
   const suggestedData = searchContext.suggestedData;
@@ -89,8 +89,8 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let obj2 = searchContext(suggestedData[19]);
   const searchContextId = obj2.getSearchContextId(searchContext);
   c1 = undefined;
-  [tmp4, c1] = messages(isInitialSearchQuery.useState(f136603), 2);
-  const tmp3 = messages(isInitialSearchQuery.useState(f136603), 2);
+  [tmp4, c1] = messages(isInitialSearchQuery.useState(f136616), 2);
+  const tmp3 = messages(isInitialSearchQuery.useState(f136616), 2);
   const obj3 = searchContext(suggestedData[23]);
   let items1 = [searchContextId];
   const focusEffect = obj3.useFocusEffect(isInitialSearchQuery.useCallback(() => {

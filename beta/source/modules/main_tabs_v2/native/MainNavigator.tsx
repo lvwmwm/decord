@@ -1,7 +1,7 @@
 // Module ID: 18079
 // Function ID: 18080
 // Name: MainNavigator
-// Dependencies: [32, 19, 17, 502, 18080, 1071, 21, 5188, 1381, 5145, 15430, 18081, 18082, 18147, 19521, 19528, 19560, 19592, 11881, 19657, 19658, 19661, 19665, 19667, 19696, 19702, 19703, 5775, 1503, 1631, 19704, 19714, 5569, 9015, 19718, 19792, 563, 9869, 5367, 7314, 11818, 19573, 19795, 19826, 14294, 19828, 10630, 2]
+// Dependencies: [32, 19, 17, 502, 18080, 1071, 21, 5188, 1381, 5145, 15430, 18081, 18082, 18147, 19523, 19530, 19562, 19594, 11881, 19659, 19660, 19663, 19667, 19669, 19698, 19704, 19705, 5775, 1503, 1631, 19706, 19716, 5569, 9015, 19720, 19794, 563, 9869, 5367, 7314, 11818, 19575, 19797, 19828, 14294, 19830, 10630, 2]
 // Exports: getChannelScreen
 
 // Module 18079 (MainNavigator)
@@ -15,10 +15,10 @@ import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14294 */;
 import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15430 */;
 import NavigationConstants from "NavigationConstants" /* 18080 */;
 import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18081 */;
-import AutoAnalytics from "AutoAnalytics" /* 19521 */;
-import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 19573 */;
-import LaunchPadContainerDefault from "LaunchPadContainer" /* 19795 */;
-import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 19826 */;
+import AutoAnalytics from "AutoAnalytics" /* 19523 */;
+import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 19575 */;
+import LaunchPadContainerDefault from "LaunchPadContainer" /* 19797 */;
+import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 19828 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -476,7 +476,7 @@ const memoResult = react.memo(function StackNavigator() {
     };
     items1[15] = tmp(closure_16.Screen, obj26);
     items[1] = tmp(tmp2Result, obj3);
-    items2 = [tmp(tmp8, obj17), tmp5(19828).APP_EXTRA_COMPONENTS, tmp5(19828).APP_EXTRA_COMPONENTS_NEVER_FREEZE, tmp5(19828).APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
+    items2 = [tmp(tmp8, obj17), tmp5(19830).APP_EXTRA_COMPONENTS, tmp5(19830).APP_EXTRA_COMPONENTS_NEVER_FREEZE, tmp5(19830).APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
     return tmp(tmp4, obj);
   }, items1);
 });

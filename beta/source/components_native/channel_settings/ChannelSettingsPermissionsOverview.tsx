@@ -1,10 +1,10 @@
-// Module ID: 19620
-// Function ID: 19621
+// Module ID: 19622
+// Function ID: 19623
 // Name: ChannelSettingsPermissionsOverview
-// Dependencies: [32, 5, 19, 17, 5095, 5037, 5094, 5059, 5130, 1389, 1071, 21, 5188, 575, 5617, 1113, 5806, 5125, 12083, 9133, 8209, 12, 6893, 6802, 13821, 1505, 13728, 11005, 17357, 504, 2122, 10649, 19621, 13686, 9015, 7955, 1658, 2]
+// Dependencies: [32, 5, 19, 17, 5095, 5037, 5094, 5059, 5130, 1389, 1071, 21, 5188, 575, 5617, 1113, 5806, 5125, 12083, 9133, 8209, 12, 6893, 6802, 13821, 1505, 13728, 11005, 17357, 504, 2122, 10649, 19623, 13686, 9015, 7955, 1658, 2]
 // Exports: default
 
-// Module 19620 (ChannelSettingsPermissionsOverview)
+// Module 19622 (ChannelSettingsPermissionsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10649 */;
 import RoleLabel from "RoleLabel" /* 11005 */;
 import CircleMinusIcon2 from "CircleMinusIcon" /* 17357 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19621 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19623 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;

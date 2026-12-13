@@ -1,10 +1,10 @@
-// Module ID: 20792
-// Function ID: 20793
+// Module ID: 20794
+// Function ID: 20795
 // Name: useInviteApplicationBypassInfo
 // Dependencies: [5120, 1071, 504, 2]
 // Exports: useInviteApplicationBypassInfo
 
-// Module 20792 (useInviteApplicationBypassInfo)
+// Module 20794 (useInviteApplicationBypassInfo)
 import PermissionStore from "PermissionStore" /* 5120 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

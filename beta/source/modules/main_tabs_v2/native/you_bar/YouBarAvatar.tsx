@@ -1,9 +1,9 @@
-// Module ID: 18622
-// Function ID: 18623
+// Module ID: 18624
+// Function ID: 18625
 // Name: YouBarAvatar
 // Dependencies: [5, 32, 19, 17, 5189, 7746, 1389, 17117, 1071, 21, 5188, 575, 504, 1188, 5249, 1658, 9866, 8768, 5721, 1711, 5701, 8767, 8639, 5621, 8206, 2124, 6969, 2]
 
-// Module 18622 (YouBarAvatar)
+// Module 18624 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;

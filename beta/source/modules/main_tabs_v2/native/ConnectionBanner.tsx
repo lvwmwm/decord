@@ -1,10 +1,10 @@
-// Module ID: 18631
-// Function ID: 18632
+// Module ID: 18633
+// Function ID: 18634
 // Name: ConnectionBanner
-// Dependencies: [32, 19, 17, 15530, 17117, 1071, 21, 5188, 575, 1113, 5701, 18632, 18634, 5710, 671, 1658, 6870, 5737, 504, 1258, 17116, 5721, 1711, 15531, 2]
+// Dependencies: [32, 19, 17, 15530, 17117, 1071, 21, 5188, 575, 1113, 5701, 18634, 18636, 5710, 671, 1658, 6870, 5737, 504, 1258, 17116, 5721, 1711, 15531, 2]
 // Exports: default
 
-// Module 18631 (ConnectionBanner)
+// Module 18633 (ConnectionBanner)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
@@ -53,12 +53,12 @@ function ConnectionBannerIcon(state) {
   } else if (constants.NO_CONNECTION === state) {
     const obj4 = { style: tmp.leadingSlot, children: authStore2(ConnectionUnknownIcon, obj5) };
     obj5 = { size: "xs", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
-    ConnectionUnknownIcon = tmp2(18632).ConnectionUnknownIcon;
+    ConnectionUnknownIcon = tmp2(18634).ConnectionUnknownIcon;
     return authStore2(metroRequire, obj4);
   } else if (constants.BACK_ONLINE === state) {
     const obj = { style: tmp.leadingSlot, children: authStore2(ConnectionFineIcon, obj6) };
     obj6 = { size: "xs", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    ConnectionFineIcon = tmp2(18634).ConnectionFineIcon;
+    ConnectionFineIcon = tmp2(18636).ConnectionFineIcon;
     return authStore2(metroRequire, obj);
   }
 }

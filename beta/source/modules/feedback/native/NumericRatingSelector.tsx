@@ -1,10 +1,10 @@
-// Module ID: 18638
-// Function ID: 18639
+// Module ID: 18640
+// Function ID: 18641
 // Name: NumericRatingSelector
 // Dependencies: [19, 17, 21, 5188, 575, 5250, 5710, 5709, 2]
 // Exports: default
 
-// Module 18638 (NumericRatingSelector)
+// Module 18640 (NumericRatingSelector)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5250 */;
 import Stack_Stack from "Stack/Stack" /* 5709 */;

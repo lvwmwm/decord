@@ -1,10 +1,10 @@
-// Module ID: 19412
-// Function ID: 19413
+// Module ID: 19414
+// Function ID: 19415
 // Name: MediaGridPlaceholder
-// Dependencies: [19, 17, 9037, 21, 5188, 575, 19411, 1658, 19413, 12, 5710, 1113, 13214, 19414, 2]
+// Dependencies: [19, 17, 9037, 21, 5188, 575, 19413, 1658, 19415, 12, 5710, 1113, 13214, 19416, 2]
 // Exports: RecentsMediaGridPlaceholder, default
 
-// Module 19412 (MediaGridPlaceholder)
+// Module 19414 (MediaGridPlaceholder)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,8 +12,8 @@ import intl3 from "intl" /* 1113 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5710 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 13214 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19411 */;
-import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19413 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19413 */;
+import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19415 */;
 import react from "react" /* 19 */;
 import SearchConstants from "SearchConstants" /* 9037 */;
 import Fragment_mod from "Fragment" /* 21 */;

@@ -1,10 +1,10 @@
-// Module ID: 20771
-// Function ID: 20772
+// Module ID: 20773
+// Function ID: 20774
 // Name: ActionableNotice
 // Dependencies: [19, 17, 21, 5188, 5710, 5724, 2]
 // Exports: default
 
-// Module 20771 (ActionableNotice)
+// Module 20773 (ActionableNotice)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5710 */;
 import components_Button_Button from "components/Button/Button" /* 5724 */;

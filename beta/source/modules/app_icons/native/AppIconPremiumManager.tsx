@@ -1,9 +1,9 @@
-// Module ID: 20121
-// Function ID: 20122
+// Module ID: 20123
+// Function ID: 20124
 // Name: AppIconPremiumManager
 // Dependencies: [5, 16237, 1389, 10027, 1071, 5213, 3, 5214, 7565, 1381, 13997, 5216, 5218, 5220, 5021, 2179, 1258, 2]
 
-// Module 20121 (AppIconPremiumManager)
+// Module 20123 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

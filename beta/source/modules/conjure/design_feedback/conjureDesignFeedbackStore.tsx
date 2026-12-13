@@ -1,11 +1,11 @@
-// Module ID: 19042
-// Function ID: 19043
+// Module ID: 19044
+// Function ID: 19045
 // Name: conjureDesignFeedbackStore
-// Dependencies: [19, 19043, 2]
+// Dependencies: [19, 19045, 2]
 // Exports: addConjureDesignAnnotation, canEditConjureDesignAnnotation, enterConjureDesignFeedback, exitConjureDesignFeedback, getConjureDesignFeedback, pauseConjureDesignFeedback, relocateConjureDesignAnnotations, removeConjureDesignAnnotation, setConjureDesignFeedbackContext, updateConjureDesignAnnotation, useConjureDesignFeedback
 
-// Module 19042 (conjureDesignFeedbackStore)
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19043 */;
+// Module 19044 (conjureDesignFeedbackStore)
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19045 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

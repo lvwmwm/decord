@@ -1,10 +1,10 @@
-// Module ID: 19012
-// Function ID: 19013
+// Module ID: 19014
+// Function ID: 19015
 // Name: ConjureMcpConnectionPanel
-// Dependencies: [32, 5, 19, 19013, 2]
+// Dependencies: [32, 5, 19, 19015, 2]
 // Exports: useMcpConnectionPanel
 
-// Module 19012 (ConjureMcpConnectionPanel)
+// Module 19014 (ConjureMcpConnectionPanel)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

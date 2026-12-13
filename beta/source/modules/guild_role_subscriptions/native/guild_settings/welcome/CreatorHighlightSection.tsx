@@ -1,10 +1,10 @@
-// Module ID: 20704
-// Function ID: 20705
+// Module ID: 20706
+// Function ID: 20707
 // Name: CreatorHighlightSection
-// Dependencies: [19, 17, 21, 5188, 575, 5710, 1188, 11033, 1113, 20705, 5898, 20654, 5906, 17283, 5724, 7572, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 5710, 1188, 11033, 1113, 20707, 5898, 20656, 5906, 17283, 5724, 7572, 2]
 // Exports: default
 
-// Module 20704 (CreatorHighlightSection)
+// Module 20706 (CreatorHighlightSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -82,12 +82,12 @@ function CreatorGuildCard(highlightedCreatorGuild) {
   const guild_id = highlightedCreatorGuild.guild_id;
   let quote_attribution_title = highlightedCreatorGuild.quote_attribution_title;
   ({ quote, quote_attribution } = highlightedCreatorGuild);
-  const tmp4 = guild_id(20705)(guild_id, 3, 60);
+  const tmp4 = guild_id(20707)(guild_id, 3, 60);
   dependencyMap = tmp4;
   const hasAllImperativeDetails = tmp4.hasAllImperativeDetails;
   let items = [hasAllImperativeDetails, tmp4];
   if (tmp4.isLoading) {
-    const obj2 = { style: tmp.cardContainer, children: closure_5(guild_id(20654), {}) };
+    const obj2 = { style: tmp.cardContainer, children: closure_5(guild_id(20656), {}) };
     return closure_5(View, obj2);
   } else if (hasAllImperativeDetails) {
     const details = tmp4.details;

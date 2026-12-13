@@ -1,10 +1,10 @@
-// Module ID: 19897
-// Function ID: 19898
+// Module ID: 19899
+// Function ID: 19900
 // Name: VoicePanelFloatingCTAUtils
-// Dependencies: [32, 19, 17, 5382, 19898, 5820, 5037, 5043, 21, 5998, 11586, 18701, 9069, 563, 9077, 9072, 9199, 5619, 9079, 19899, 9201, 8187, 9204, 1113, 6886, 18645, 10803, 11552, 11550, 8183, 14297, 11553, 5709, 575, 8041, 7947, 7581, 11555, 14286, 6767, 7942, 19900, 9647, 8848, 5220, 6919, 5021, 18680, 13444, 15879, 2]
+// Dependencies: [32, 19, 17, 5382, 19900, 5820, 5037, 5043, 21, 5998, 11586, 18703, 9069, 563, 9077, 9072, 9199, 5619, 9079, 19901, 9201, 8187, 9204, 1113, 6886, 18647, 10803, 11552, 11550, 8183, 14297, 11553, 5709, 575, 8041, 7947, 7581, 11555, 14286, 6767, 7942, 19902, 9647, 8848, 5220, 6919, 5021, 18682, 13444, 15879, 2]
 // Exports: useShouldShowFloatingCTA
 
-// Module 19897 (VoicePanelFloatingCTAUtils)
+// Module 19899 (VoicePanelFloatingCTAUtils)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5021 */;
@@ -14,11 +14,11 @@ import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5820 */;
 import XSmallIcon from "XSmallIcon" /* 6886 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 7947 */;
 import speakOnStageDefault from "speakOnStage" /* 11555 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18680 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18682 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
-import EventBannerStore from "EventBannerStore" /* 19898 */;
+import EventBannerStore from "EventBannerStore" /* 19900 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ function useStageCTAProps(stateFromStores) {
   let tmp = showControls;
   const context = react.useContext(showControls(11586));
   showControls = context.showControls;
-  const tmp4 = showControls(18701)(context.channelId);
+  const tmp4 = showControls(18703)(context.channelId);
   const obj2 = require("StageChannelUnifiedCallExperiment");
   const isStageUnifiedCall = obj2.useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   const tmp7 = showControls(11550)();
@@ -118,7 +118,7 @@ function useStageCTAProps(stateFromStores) {
     tmp16 = obj3;
   }
   _require = stateFromStores;
-  const tmp20 = tmp(18701)(obj.useContext(tmp(11586)).channelId);
+  const tmp20 = tmp(18703)(obj.useContext(tmp(11586)).channelId);
   const tmp5Result3 = require("StageChannelUnifiedCallExperiment");
   const isStageUnifiedCall1 = tmp5Result3.useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   let id2;
@@ -199,7 +199,7 @@ function useFloatingCTAProps(stateFromStores) {
   let nextRecurrenceIdInEvent;
   const tmp5 = setShowFloatingCTA(5998)();
   let id1;
-  const tmp6 = setShowFloatingCTA(18701)(react.useContext(setShowFloatingCTA(11586)).channelId);
+  const tmp6 = setShowFloatingCTA(18703)(react.useContext(setShowFloatingCTA(11586)).channelId);
   const useImminentUpcomingGuildEvents = require("useGuildScheduledEvents").useImminentUpcomingGuildEvents;
   require("useGuildScheduledEvents");
   if (stateFromStores != null) {
@@ -273,7 +273,7 @@ function useFloatingCTAProps(stateFromStores) {
   const context = obj.useContext(tmp(11586));
   ({ channelId, isDockEnabled } = context);
   const items4 = [ChannelRTCStore];
-  const tmp29 = tmp(18701)(channelId);
+  const tmp29 = tmp(18703)(channelId);
   const tmp7Result11 = require("useStateFromStores");
   const stateFromStores1 = tmp7Result11.useStateFromStores(items4, () => {
     let id;

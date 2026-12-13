@@ -1,7 +1,7 @@
 // Module ID: 18169
 // Function ID: 18170
 // Name: MainChannels
-// Dependencies: [32, 19, 17, 18170, 1071, 18159, 21, 18172, 6655, 5188, 575, 11883, 5367, 1633, 18173, 18174, 18175, 18257, 7606, 18511, 1658, 18176, 18156, 18161, 18158, 18591, 15876, 11818, 2]
+// Dependencies: [32, 19, 17, 18170, 1071, 18159, 21, 18172, 6655, 5188, 575, 11883, 5367, 1633, 18173, 18174, 18175, 18257, 7606, 18513, 1658, 18176, 18156, 18161, 18158, 18593, 15876, 11818, 2]
 
 // Module 18169 (MainChannels)
 import nativeDefault from "native" /* 575 */;
@@ -16,7 +16,7 @@ import useGuildsRouteGuildId from "useGuildsRouteGuildId" /* 18172 */;
 import messages_MessagesDefault from "messages/Messages" /* 18175 */;
 import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18176 */;
 import RedesignChannelListDefault from "RedesignChannelList" /* 18257 */;
-import HomePanelContent from "HomePanelContent" /* 18511 */;
+import HomePanelContent from "HomePanelContent" /* 18513 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -142,7 +142,7 @@ function LeftPanelHomeDrawerContainer() {
   }
   items = [tmp7, ];
   const obj5 = { gesture, children: unpackModuleId(LeftPanelContent, { panelStyles }) };
-  const NonCollapsableGestureDetector = tmp(18591).NonCollapsableGestureDetector;
+  const NonCollapsableGestureDetector = tmp(18593).NonCollapsableGestureDetector;
   items[1] = unpackModuleId(NonCollapsableGestureDetector, obj5);
   return tmp6(Provider, obj2);
 }

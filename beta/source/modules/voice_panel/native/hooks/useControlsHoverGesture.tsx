@@ -1,10 +1,10 @@
-// Module ID: 19922
-// Function ID: 19923
+// Module ID: 19924
+// Function ID: 19925
 // Name: useControlsHoverGesture
 // Dependencies: [19, 11587, 11585, 11586, 1658, 6969, 1711, 2]
 // Exports: default
 
-// Module 19922 (useControlsHoverGesture)
+// Module 19924 (useControlsHoverGesture)
 import _mod1711 from "module_1711" /* 1711 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;

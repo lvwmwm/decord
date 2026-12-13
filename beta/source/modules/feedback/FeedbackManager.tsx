@@ -1,14 +1,14 @@
-// Module ID: 20179
-// Function ID: 20180
+// Module ID: 20181
+// Function ID: 20182
 // Name: feedback/FeedbackManager
-// Dependencies: [7669, 20180, 11948, 20181, 5013, 510, 12, 7565, 2]
+// Dependencies: [7669, 20182, 11948, 20183, 5013, 510, 12, 7565, 2]
 
-// Module 20179 (feedback/FeedbackManager)
+// Module 20181 (feedback/FeedbackManager)
 import _mod12 from "module_12" /* 12 */;
 import UserSettings from "UserSettings" /* 5013 */;
-import FeedbackConfig from "FeedbackConfig" /* 20181 */;
+import FeedbackConfig from "FeedbackConfig" /* 20183 */;
 import HotspotStore from "hotspot/HotspotStore" /* 7669 */;
-import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20180 */;
+import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20182 */;
 import Constants from "Constants" /* 11948 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;

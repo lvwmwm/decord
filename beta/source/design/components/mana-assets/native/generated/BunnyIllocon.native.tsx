@@ -1,27 +1,27 @@
-// Module ID: 19182
-// Function ID: 19183
+// Module ID: 19184
+// Function ID: 19185
 // Name: BunnyIllocon
-// Dependencies: [19, 21, 19183, 19184, 19185, 6902, 5906, 2]
+// Dependencies: [19, 21, 19185, 19186, 19187, 6902, 5906, 2]
 // Exports: BunnyIllocon
 
-// Module 19182 (BunnyIllocon)
+// Module 19184 (BunnyIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5906 */;
 import react_native from "react-native" /* 6902 */;
-import _modDef19183 from "module_19183" /* 19183 */;
-import _modDef19184 from "module_19184" /* 19184 */;
 import _modDef19185 from "module_19185" /* 19185 */;
+import _modDef19186 from "module_19186" /* 19186 */;
+import _modDef19187 from "module_19187" /* 19187 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19183 };
+let obj2 = { uri: _modDef19185 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19184 };
-({ uri: _modDef19184 });
-obj[3] = { uri: _modDef19185 };
-({ uri: _modDef19185 });
+obj[2] = { uri: _modDef19186 };
+({ uri: _modDef19186 });
+obj[3] = { uri: _modDef19187 };
+({ uri: _modDef19187 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BunnyIllocon.native.tsx");
 

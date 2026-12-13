@@ -1,15 +1,15 @@
-// Module ID: 19452
-// Function ID: 19453
+// Module ID: 19454
+// Function ID: 19455
 // Name: SmartSearchContent
-// Dependencies: [19, 21, 13219, 19453, 19454, 19397, 2]
+// Dependencies: [19, 21, 13219, 19455, 19456, 19399, 2]
 // Exports: SmartSearchContent
 
-// Module 19452 (SmartSearchContent)
+// Module 19454 (SmartSearchContent)
 import Fragment from "Fragment" /* 21 */;
 import SmartSearchTypes from "SmartSearchTypes" /* 13219 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 19397 */;
-import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 19453 */;
-import SmartSearchResults from "SmartSearchResults" /* 19454 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 19399 */;
+import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 19455 */;
+import SmartSearchResults from "SmartSearchResults" /* 19456 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

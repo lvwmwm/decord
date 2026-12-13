@@ -1,10 +1,10 @@
-// Module ID: 19794
-// Function ID: 19795
+// Module ID: 19796
+// Function ID: 19797
 // Name: react-native
 // Dependencies: [16249, 2]
 // Exports: updateTheme
 
-// Module 19794 (react-native)
+// Module 19796 (react-native)
 import react_nativeDefault from "react-native" /* 16249 */;
 import size from "module_2" /* 2 */;
 

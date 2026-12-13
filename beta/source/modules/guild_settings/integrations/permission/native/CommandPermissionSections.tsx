@@ -1,19 +1,19 @@
-// Module ID: 20525
-// Function ID: 20526
+// Module ID: 20527
+// Function ID: 20528
 // Name: CommandPermissionSections
-// Dependencies: [19, 5059, 21, 5125, 5188, 20526, 6802, 5709, 575, 8041, 5926, 1113, 19627, 20527, 8248, 6893, 6811, 5710, 20456, 504, 20529, 20531, 5619, 20532, 2124, 8038, 6804, 5923, 5724, 20537, 20533, 2]
+// Dependencies: [19, 5059, 21, 5125, 5188, 20528, 6802, 5709, 575, 8041, 5926, 1113, 19629, 20529, 8248, 6893, 6811, 5710, 20458, 504, 20531, 20533, 5619, 20534, 2124, 8038, 6804, 5923, 5724, 20539, 20535, 2]
 // Exports: default
 
-// Module 20525 (CommandPermissionSections)
+// Module 20527 (CommandPermissionSections)
 import nativeDefault from "native" /* 575 */;
 import intl12 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import PermissionUtils from "PermissionUtils" /* 5125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8248 */;
-import useCommandPermissionListDefault from "useCommandPermissionList" /* 20526 */;
-import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20527 */;
-import useAddCommandPermissions from "useAddCommandPermissions" /* 20533 */;
+import useCommandPermissionListDefault from "useCommandPermissionList" /* 20528 */;
+import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20529 */;
+import useAddCommandPermissions from "useAddCommandPermissions" /* 20535 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5059 */;
 import Fragment from "Fragment" /* 21 */;
@@ -25,8 +25,8 @@ let hasOwnProperty;
 let metroRequire;
 let tmp2;
 let tmp8;
-const ChannelSettingsPermissionsOverrideCheckboxDefault = tmp8(19627);
-const GuildSettingsModalIntegrationEmptyCardDefault = tmp2(20456);
+const ChannelSettingsPermissionsOverrideCheckboxDefault = tmp8(19629);
+const GuildSettingsModalIntegrationEmptyCardDefault = tmp2(20458);
 function PermissionRow(display) {
   let Stack;
   let commandId;
@@ -50,7 +50,7 @@ function PermissionRow(display) {
   const tmp2 = dependencyMap;
   const icon = display.icon;
   ({ guild, commandId, hasAccessToMutatePermissions } = display);
-  const obj = overwrite(20526);
+  const obj = overwrite(20528);
   const obj2 = { overwrite, guildId: guild.id, commandId, hasAccessToMutatePermissions };
   const commandPermissionEntryRestrictions = obj.getCommandPermissionEntryRestrictions(obj2);
   ({ isUpdateRestricted, lockReason } = commandPermissionEntryRestrictions);
@@ -297,7 +297,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
         onPress() {
               const obj = ActionSheetActionCreatorsDefault;
               const obj2 = { defaultMemberPermissions, guildId };
-              return obj.openLazy(asyncRequire(20537, dependencyMap.paths), "DefaultMemberPermissions", obj2);
+              return obj.openLazy(asyncRequire(20539, dependencyMap.paths), "DefaultMemberPermissions", obj2);
             }
       };
       const Button = tmp2(tmp3[28]).Button;
@@ -325,7 +325,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj = { editPermissions, guildId, hasMemberSearch: true, title: stringResult, overwrittenKeys: Object.keys(membersAndRoles), search: useCommandPermissionMemberRoleSearch, searchPlaceholder: stringResult1, selectedPermissionCount };
           ActionSheetActionCreatorsDefault;
-          const tmp4 = asyncRequire(20532, dependencyMap.paths);
+          const tmp4 = asyncRequire(20534, dependencyMap.paths);
           openLazy(tmp4, "AddCommandPermissions", obj);
         }
     };
@@ -358,7 +358,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj = { editPermissions, guildId, hasMemberSearch: false, title: stringResult, overwrittenKeys: Object.keys(channels), search: useCommandPermissionChannelSearch, searchPlaceholder: stringResult1, selectedPermissionCount };
           ActionSheetActionCreatorsDefault;
-          const tmp4 = asyncRequire(20532, dependencyMap.paths);
+          const tmp4 = asyncRequire(20534, dependencyMap.paths);
           openLazy(tmp4, "AddCommandPermissions", obj);
         }
     };

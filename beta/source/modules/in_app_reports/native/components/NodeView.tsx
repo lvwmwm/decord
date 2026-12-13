@@ -185,6 +185,7 @@ let closure_18 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/in_app_reports/native/components/NodeView.tsx");
 
 export default function NodeView(node) {
+  let body;
   let closure_13;
   let closure_15;
   let closure_17;
@@ -459,7 +460,7 @@ export default function NodeView(node) {
     tmp34Result = tmp34(tmp35(tmp3[32]), obj6);
   }
   items8[3] = tmp34Result;
-  let tmp34Result18 = null != found2;
+  let tmp34Result18 = null != found2 && "voice_call" !== reportType.name;
   if (tmp34Result18) {
     const obj7 = { element: found2 };
     tmp34Result18 = tmp34(tmp35(tmp3[33]), obj7);
@@ -721,6 +722,7 @@ export default function NodeView(node) {
     isModeratorReport: hasItem,
     disabled: tmp14,
     button: node.button,
+    description: body,
     hasError: first2,
     onPress(type) {
       type = type.type;
@@ -760,6 +762,16 @@ export default function NodeView(node) {
     if (tmp71) {
       const _Object = Object;
       tmp71 = 0 === Object.keys(first1).length;
+    }
+  }
+  body = undefined;
+  if ("voice_call" === reportType.name) {
+    let is_localized;
+    if (found2 != null) {
+      is_localized = found2.data.is_localized;
+    }
+    if (is_localized) {
+      body = found2.data.body;
     }
   }
   items10[1] = first1(tmp35Result16, obj30);

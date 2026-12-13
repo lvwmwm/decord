@@ -1,9 +1,9 @@
-// Module ID: 19617
-// Function ID: 19618
+// Module ID: 19619
+// Function ID: 19620
 // Name: ChannelSettingsPermissionsStore
 // Dependencies: [2170, 8210, 5037, 1071, 7950, 510, 5125, 12083, 12, 504, 572, 2]
 
-// Module 19617 (ChannelSettingsPermissionsStore)
+// Module 19619 (ChannelSettingsPermissionsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;

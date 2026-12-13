@@ -1,16 +1,16 @@
-// Module ID: 20871
-// Function ID: 20872
+// Module ID: 20873
+// Function ID: 20874
 // Name: AgeVerificationScreen
-// Dependencies: [19, 17, 1389, 1071, 21, 5188, 1271, 20864, 504, 12466, 20859, 2122, 5846, 20867, 7988, 1113, 3240, 3564, 7977, 2194, 15432, 5858, 5710, 12468, 2]
+// Dependencies: [19, 17, 1389, 1071, 21, 5188, 1271, 20866, 504, 12466, 20861, 2122, 5846, 20869, 7988, 1113, 3240, 3564, 7977, 2194, 15432, 5858, 5710, 12468, 2]
 // Exports: default
 
-// Module 20871 (AgeVerificationScreen)
+// Module 20873 (AgeVerificationScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2122 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5846 */;
-import types from "types" /* 20859 */;
+import types from "types" /* 20861 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import createStyles from "createStyles" /* 5188 */;

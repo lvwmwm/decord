@@ -1,10 +1,10 @@
-// Module ID: 19953
-// Function ID: 19954
+// Module ID: 19955
+// Function ID: 19956
 // Name: useTapGestures
 // Dependencies: [19, 11586, 6969, 1711, 5736, 5721, 5621, 2]
 // Exports: default
 
-// Module 19953 (useTapGestures)
+// Module 19955 (useTapGestures)
 import _mod1711 from "module_1711" /* 1711 */;
 import HapticUtils from "HapticUtils" /* 5621 */;
 import spring_spring from "spring/spring" /* 5721 */;

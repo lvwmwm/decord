@@ -1,16 +1,16 @@
-// Module ID: 18589
-// Function ID: 18590
+// Module ID: 18591
+// Function ID: 18592
 // Name: GuildsBarDragPreview
-// Dependencies: [19, 6045, 18515, 18512, 21, 5188, 18176, 1658, 5721, 1711, 5249, 5701, 575, 18523, 18543, 5103, 2]
+// Dependencies: [19, 6045, 18517, 18514, 21, 5188, 18176, 1658, 5721, 1711, 5249, 5701, 575, 18525, 18545, 5103, 2]
 
-// Module 18589 (GuildsBarDragPreview)
+// Module 18591 (GuildsBarDragPreview)
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 5103 */;
 import native from "native" /* 5249 */;
 import SortedGuildStore from "SortedGuildStore" /* 6045 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18512 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18514 */;
 import react from "react" /* 19 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18515 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18517 */;
 import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
@@ -196,7 +196,7 @@ function PreviewItem(overState) {
     let items;
     if ("convert-after" === overState) {
       if (null != overNode) {
-        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "assign", expanded: null, children: items };
+        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "round", expanded: false, children: items };
         items = [tmp2];
         return element;
       }
@@ -388,11 +388,11 @@ function AnimatedItemPreview(cleanUp) {
   if (node.type === tmp9.FOLDER) {
     let obj4 = { id: null, expanded: null, color: null, name: null, childNodes: null, isDragPreview: true, hideExpandedChildren: !isHomeDrawerEnabled };
     ({ id: obj5.id, expanded: obj5.expanded, color: obj5.color, name: obj5.name, children: obj5.childNodes } = node);
-    tmp24Result = tmp24(tmp4(18523), obj4);
+    tmp24Result = tmp24(tmp4(18525), obj4);
   } else {
     const obj8 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: tmp27 };
     tmp27 = !isHomeDrawerEnabled;
-    const tmp4Result = tmp4(18543);
+    const tmp4Result = tmp4(18545);
     if (isHomeDrawerEnabled) {
       tmp27 = transitionState === YEETED;
     }

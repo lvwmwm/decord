@@ -1,13 +1,13 @@
-// Module ID: 19293
-// Function ID: 19294
+// Module ID: 19295
+// Function ID: 19296
 // Name: ConjureHomeLanding
-// Dependencies: [5, 32, 19, 17, 7751, 7802, 21, 575, 5188, 19294, 1505, 1633, 18900, 1658, 19307, 19008, 19290, 19308, 19309, 19258, 7758, 1506, 18905, 1113, 4340, 7762, 5901, 19311, 6818, 5710, 19312, 19288, 19314, 2]
+// Dependencies: [5, 32, 19, 17, 7751, 7802, 21, 575, 5188, 19296, 1505, 1633, 18902, 1658, 19309, 19010, 19292, 19310, 19311, 19260, 7758, 1506, 18907, 1113, 4340, 7762, 5901, 19313, 6818, 5710, 19314, 19290, 19316, 2]
 // Exports: default
 
-// Module 19293 (ConjureHomeLanding)
+// Module 19295 (ConjureHomeLanding)
 import nativeDefault from "native" /* 575 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7802 */;
-import ConjureHomeCarousel from "ConjureHomeCarousel" /* 19294 */;
+import ConjureHomeCarousel from "ConjureHomeCarousel" /* 19296 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -180,12 +180,12 @@ export default function ConjureHomeLanding(focusRequest) {
     function whenFirstPromptShown(value) {
       closure_0 = value;
       const promise = new Promise((fn) => {
-        const f145893 = (role) => "user" === role.role;
+        const f145907 = (role) => "user" === role.role;
         closure_0 = fn;
         function check() {
           const messages = ref.getMessages(closure_0);
           const obj = ref;
-          if (messages.some(f145893)) {
+          if (messages.some(f145907)) {
             obj.removeChangeListener(check);
             const _clearTimeout = clearTimeout;
             clearTimeout(timerId);
@@ -200,7 +200,7 @@ export default function ConjureHomeLanding(focusRequest) {
         let obj = closure_1_8;
         closure_1_8.addChangeListener(check);
         let messages = closure_1_8.getMessages(closure_0);
-        if (messages.some(f145893)) {
+        if (messages.some(f145907)) {
           obj.removeChangeListener(check);
           let _clearTimeout = clearTimeout;
           clearTimeout(timerId);

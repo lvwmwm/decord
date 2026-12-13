@@ -1,10 +1,10 @@
-// Module ID: 18743
-// Function ID: 18744
+// Module ID: 18745
+// Function ID: 18746
 // Name: ContactSuggestionActions
-// Dependencies: [19, 17, 21, 1658, 5188, 575, 18197, 1711, 5736, 5721, 1188, 18744, 5724, 1113, 2]
+// Dependencies: [19, 17, 21, 1658, 5188, 575, 18197, 1711, 5736, 5721, 1188, 18746, 5724, 1113, 2]
 // Exports: ContactSuggestionActions
 
-// Module 18743 (ContactSuggestionActions)
+// Module 18745 (ContactSuggestionActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;

@@ -1,17 +1,17 @@
-// Module ID: 19658
-// Function ID: 19659
+// Module ID: 19660
+// Function ID: 19661
 // Name: SearchNavigator
-// Dependencies: [19, 9036, 19408, 1071, 21, 10620, 7314, 13236, 11882, 19659, 9015, 19653, 19654, 11884, 11885, 1361, 11897, 2]
+// Dependencies: [19, 9036, 19410, 1071, 21, 10620, 7314, 13236, 11882, 19661, 9015, 19655, 19656, 11884, 11885, 1361, 11897, 2]
 
-// Module 19658 (SearchNavigator)
+// Module 19660 (SearchNavigator)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import TrackingConstants from "TrackingConstants" /* 9036 */;
 import AppFrameContainerDefault from "AppFrameContainer" /* 11882 */;
 import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 11885 */;
 import TrackingDefault from "Tracking" /* 13236 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19408 */;
-import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 19653 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19410 */;
+import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 19655 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 10620 */;

@@ -1,10 +1,10 @@
-// Module ID: 18795
-// Function ID: 18796
+// Module ID: 18797
+// Function ID: 18798
 // Name: ICYMIShared
-// Dependencies: [19, 17, 8220, 5037, 5100, 5120, 1389, 1071, 21, 8917, 14548, 6757, 9381, 11086, 7557, 7678, 7353, 6011, 6507, 18756, 1381, 575, 1188, 8768, 6653, 5731, 6811, 5710, 9023, 18796, 7851, 504, 5805, 8924, 5761, 6764, 8923, 12370, 9204, 1113, 18757, 5998, 5701, 5185, 1658, 5736, 7955, 6741, 7664, 6669, 2]
+// Dependencies: [19, 17, 8220, 5037, 5100, 5120, 1389, 1071, 21, 8917, 14548, 6757, 9381, 11086, 7557, 7678, 7353, 6011, 6507, 18758, 1381, 575, 1188, 8768, 6653, 5731, 6811, 5710, 9023, 18798, 7851, 504, 5805, 8924, 5761, 6764, 8923, 12370, 9204, 1113, 18759, 5998, 5701, 5185, 1658, 5736, 7955, 6741, 7664, 6669, 2]
 // Exports: AnnouncementContentPost, GuildEventPost, MessageContentPost, SimplePost, ThreadAsComments, navigateToPost, truncateUsername
 
-// Module 18795 (ICYMIShared)
+// Module 18797 (ICYMIShared)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -22,7 +22,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
 import ClipView from "ClipView" /* 8768 */;
 import ICYMIUtils from "ICYMIUtils" /* 8923 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
-import openDetailsActionSheet2 from "openDetailsActionSheet" /* 18796 */;
+import openDetailsActionSheet2 from "openDetailsActionSheet" /* 18798 */;
 import react from "react" /* 19 */;
 import ThreadMessageStore from "ThreadMessageStore" /* 8220 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
@@ -31,7 +31,7 @@ import PermissionStore from "PermissionStore" /* 5120 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18756 */;
+import createICYMIStyles from "createICYMIStyles" /* 18758 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

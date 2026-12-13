@@ -1,9 +1,9 @@
-// Module ID: 18629
-// Function ID: 18630
+// Module ID: 18631
+// Function ID: 18632
 // Name: YouBarNotificationsButton
-// Dependencies: [19, 17, 11514, 17117, 21, 5188, 575, 16473, 1658, 5721, 504, 5621, 11509, 11510, 1113, 9195, 18626, 8041, 1188, 5365, 2]
+// Dependencies: [19, 17, 11514, 17117, 21, 5188, 575, 16473, 1658, 5721, 504, 5621, 11509, 11510, 1113, 9195, 18628, 8041, 1188, 5365, 2]
 
-// Module 18629 (YouBarNotificationsButton)
+// Module 18631 (YouBarNotificationsButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16473 */;
@@ -122,7 +122,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
     const _HermesInternal = HermesInternal;
     combined = "" + formatToPlainStringResult + ", " + intl2.formatToPlainString(tmp4(1113).t.yBmFPA, obj2);
   }
-  const YouBarButtonContainer = tmp4(18626).YouBarButtonContainer;
+  const YouBarButtonContainer = tmp4(18628).YouBarButtonContainer;
   const obj3 = {
     accessibilityLabel: combined,
     accessibilityActions: memo,
@@ -153,7 +153,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   items4 = [, ];
   const obj4 = { children: closure_8(IconButton, obj3) };
   const obj6 = { icon: tmp17Result, hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
-  items4[0] = closure_8(onLongPress(18626).YouBarButtonIcon, obj6);
+  items4[0] = closure_8(onLongPress(18628).YouBarButtonIcon, obj6);
   const obj7 = { style: animatedStyle, children: closure_8(onLongPress(1188).Badge, { value }) };
   View = _modDef1658.View;
   items4[1] = closure_8(View, obj7);

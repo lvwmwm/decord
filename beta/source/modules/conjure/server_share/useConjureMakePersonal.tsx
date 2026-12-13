@@ -1,12 +1,12 @@
-// Module ID: 19274
-// Function ID: 19275
+// Module ID: 19276
+// Function ID: 19277
 // Name: useConjureMakePersonal
-// Dependencies: [5, 32, 19, 5372, 7758, 12423, 19009, 10761, 1113, 4340, 10757, 2]
+// Dependencies: [5, 32, 19, 5372, 7758, 12423, 19011, 10761, 1113, 4340, 10757, 2]
 // Exports: default
 
-// Module 19274 (useConjureMakePersonal)
+// Module 19276 (useConjureMakePersonal)
 import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
-import conjureChangeRows from "conjureChangeRows" /* 19009 */;
+import conjureChangeRows from "conjureChangeRows" /* 19011 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

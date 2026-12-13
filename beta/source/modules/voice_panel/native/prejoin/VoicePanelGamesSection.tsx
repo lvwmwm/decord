@@ -1,16 +1,16 @@
-// Module ID: 19978
-// Function ID: 19979
+// Module ID: 19980
+// Function ID: 19981
 // Name: VoicePanelGamesSection
-// Dependencies: [19, 21, 9305, 9330, 9339, 1113, 9307, 6802, 19979, 9242, 2]
+// Dependencies: [19, 21, 9305, 9330, 9339, 1113, 9307, 6802, 19981, 9242, 2]
 
-// Module 19978 (VoicePanelGamesSection)
+// Module 19980 (VoicePanelGamesSection)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import FormComponents from "FormComponents" /* 9242 */;
 import useGame from "useGame" /* 9305 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9330 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9339 */;
-import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 19979 */;
+import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 19981 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

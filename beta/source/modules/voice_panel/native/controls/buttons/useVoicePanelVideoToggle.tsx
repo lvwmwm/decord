@@ -1,10 +1,10 @@
-// Module ID: 18647
-// Function ID: 18648
+// Module ID: 18649
+// Function ID: 18650
 // Name: useVoicePanelVideoToggle
-// Dependencies: [19, 9872, 5037, 5059, 2136, 5120, 5400, 21, 504, 5795, 14623, 5632, 14626, 1113, 18648, 9231, 9895, 2]
+// Dependencies: [19, 9872, 5037, 5059, 2136, 5120, 5400, 21, 504, 5795, 14623, 5632, 14626, 1113, 18650, 9231, 9895, 2]
 // Exports: default
 
-// Module 18647 (useVoicePanelVideoToggle)
+// Module 18649 (useVoicePanelVideoToggle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import Constants from "Constants" /* 5400 */;
@@ -13,7 +13,7 @@ import StreamPermissionUtils from "StreamPermissionUtils" /* 5795 */;
 import CallsUtils from "CallsUtils" /* 9231 */;
 import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9895 */;
 import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14626 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18648 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18650 */;
 import react from "react" /* 19 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9872 */;
 import ChannelStore from "ChannelStore" /* 5037 */;

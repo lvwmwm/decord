@@ -1,9 +1,9 @@
-// Module ID: 19822
-// Function ID: 19823
+// Module ID: 19824
+// Function ID: 19825
 // Name: LaunchPadSearchResultUser
-// Dependencies: [19, 5189, 2195, 5037, 5571, 12362, 6048, 1071, 6049, 21, 5188, 575, 19427, 7955, 5731, 504, 11, 9023, 19811, 6811, 19428, 19812, 1188, 8829, 19430, 5244, 10868, 9038, 19813, 18569, 17362, 2]
+// Dependencies: [19, 5189, 2195, 5037, 5571, 12362, 6048, 1071, 6049, 21, 5188, 575, 19429, 7955, 5731, 504, 11, 9023, 19813, 6811, 19430, 19814, 1188, 8829, 19432, 5244, 10868, 9038, 19815, 18571, 17362, 2]
 
-// Module 19822 (LaunchPadSearchResultUser)
+// Module 19824 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,13 +12,13 @@ import UserUtilsDefault from "UserUtils" /* 5244 */;
 import ReadStateConstants from "ReadStateConstants" /* 6049 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
 import isStreamingDefault from "isStreaming" /* 8829 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18569 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19427 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19428 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19430 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19811 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 19812 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 19813 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18571 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19429 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19430 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19432 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19813 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 19814 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 19815 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import LocaleStore from "LocaleStore" /* 2195 */;

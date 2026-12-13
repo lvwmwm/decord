@@ -1,9 +1,9 @@
-// Module ID: 20065
-// Function ID: 20066
+// Module ID: 20067
+// Function ID: 20068
 // Name: VoicePanelControlsAppLauncher
 // Dependencies: [19, 5037, 11585, 1071, 21, 5188, 9031, 11586, 8848, 504, 38, 13155, 1108, 12120, 12121, 1658, 12968, 13156, 1113, 2]
 
-// Module 20065 (VoicePanelControlsAppLauncher)
+// Module 20067 (VoicePanelControlsAppLauncher)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;

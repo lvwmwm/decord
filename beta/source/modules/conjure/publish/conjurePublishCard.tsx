@@ -1,10 +1,10 @@
-// Module ID: 19080
-// Function ID: 19081
+// Module ID: 19082
+// Function ID: 19083
 // Name: conjurePublishCard
 // Dependencies: [4340, 2]
 // Exports: isConjurePublishCtaVisible, isPublishCardLive, livePublishCardMessageId, publishNoticeMessage, withLivePublishCard
 
-// Module 19080 (conjurePublishCard)
+// Module 19082 (conjurePublishCard)
 import _modDef4340 from "module_4340" /* 4340 */;
 import size from "module_2" /* 2 */;
 

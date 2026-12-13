@@ -1,10 +1,10 @@
-// Module ID: 18962
-// Function ID: 18963
+// Module ID: 18964
+// Function ID: 18965
 // Name: conjureSettingsRequired
 // Dependencies: [2]
 // Exports: conjureMissingRequiredSettings, isConjureSettingRequired
 
-// Module 18962 (conjureSettingsRequired)
+// Module 18964 (conjureSettingsRequired)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["select", "checkbox", "channel", "role", "user", "game"]);

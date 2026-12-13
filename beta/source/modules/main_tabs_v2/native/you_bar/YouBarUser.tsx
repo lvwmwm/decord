@@ -1,9 +1,9 @@
-// Module ID: 18620
-// Function ID: 18621
+// Module ID: 18622
+// Function ID: 18623
 // Name: YouBarUser
-// Dependencies: [19, 17, 1389, 17117, 21, 5188, 575, 504, 1658, 5721, 5244, 18621, 18622, 18623, 2]
+// Dependencies: [19, 17, 1389, 17117, 21, 5188, 575, 504, 1658, 5721, 5244, 18623, 18624, 18625, 2]
 
-// Module 18620 (YouBarUser)
+// Module 18622 (YouBarUser)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5721 */;
@@ -86,8 +86,8 @@ const memoResult = react.memo(function YouBarUser(isCondensed) {
     if (null != name) {
       obj3 = { style: tmp.youButton, children: items4 };
       const obj5 = { isLargeAvatar: !isCondensed, onPress: onAvatarPress, coachmarkAnchorRef: avatarCoachmarkAnchorRef };
-      items4 = [closure_9(sharedValue(18622), obj5), ];
-      const obj6 = { style: items5, children: closure_9(sharedValue(18623), obj7) };
+      items4 = [closure_9(sharedValue(18624), obj5), ];
+      const obj6 = { style: items5, children: closure_9(sharedValue(18625), obj7) };
       items5 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
       const View2 = tmp11(1658).View;
       obj7 = { userId: stateFromStores.id, username: name };
@@ -96,7 +96,7 @@ const memoResult = react.memo(function YouBarUser(isCondensed) {
     return tmp13(View, obj3);
   }
   const obj8 = { style: tmp.youButton, children: items6 };
-  items6 = [closure_9(sharedValue(18621), { isLarge: !isCondensed }), ];
+  items6 = [closure_9(sharedValue(18623), { isLarge: !isCondensed }), ];
   const obj9 = { style: items7, children: closure_9(View, obj10) };
   items7 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
   obj10 = { style: tmp.placeholder };

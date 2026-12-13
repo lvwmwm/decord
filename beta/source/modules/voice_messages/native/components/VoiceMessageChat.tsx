@@ -188,7 +188,7 @@ function VoiceMessageStoreDuration(animationValue) {
   const items1 = [first];
   const effect1 = react.useEffect(() => {
     let flash;
-    const f141685 = (arg0) => !arg0;
+    const f141698 = (arg0) => !arg0;
     if (null != flash) {
       if (flash !== constants.ENDED) {
         let num = 1000;
@@ -200,10 +200,10 @@ function VoiceMessageStoreDuration(animationValue) {
           num = num2;
         }
         flash = function flash() {
-          closure_5(f141685);
+          closure_5(f141698);
           const timeout = setTimeout(flash, num);
         };
-        closure_5(f141685);
+        closure_5(f141698);
         const _setTimeout = setTimeout;
         let timeout = setTimeout(flash, num);
         return () => {

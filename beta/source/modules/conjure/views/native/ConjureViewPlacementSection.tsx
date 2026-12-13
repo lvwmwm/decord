@@ -1,10 +1,10 @@
-// Module ID: 18943
-// Function ID: 18944
+// Module ID: 18945
+// Function ID: 18946
 // Name: ConjureViewPlacementSection
 // Dependencies: [19, 17, 21, 5188, 575, 5710, 1113, 4340, 5724, 9498, 6825, 9991, 15130, 6915, 7769, 8041, 5926, 2]
 // Exports: default
 
-// Module 18943 (ConjureViewPlacementSection)
+// Module 18945 (ConjureViewPlacementSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;

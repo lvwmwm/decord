@@ -1,10 +1,10 @@
-// Module ID: 20595
-// Function ID: 20596
+// Module ID: 20597
+// Function ID: 20598
 // Name: GuildSettingsModalInstantInvites
-// Dependencies: [32, 19, 17, 10830, 7928, 5037, 5059, 9178, 1071, 21, 5188, 575, 1113, 2194, 6801, 5710, 6814, 15146, 13261, 504, 12, 8474, 8472, 5619, 12394, 2124, 5901, 10637, 7354, 1188, 20596, 7572, 7355, 2]
+// Dependencies: [32, 19, 17, 10830, 7928, 5037, 5059, 9178, 1071, 21, 5188, 575, 1113, 2194, 6801, 5710, 6814, 15146, 13261, 504, 12, 8474, 8472, 5619, 12394, 2124, 5901, 10637, 7354, 1188, 20598, 7572, 7355, 2]
 // Exports: default
 
-// Module 20595 (GuildSettingsModalInstantInvites)
+// Module 20597 (GuildSettingsModalInstantInvites)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

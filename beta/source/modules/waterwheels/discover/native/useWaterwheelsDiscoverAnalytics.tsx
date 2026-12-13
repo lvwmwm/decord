@@ -2,7 +2,7 @@
 // Function ID: 18448
 // Name: useWaterwheelsDiscoverAnalytics
 // Dependencies: [32, 19, 17, 502, 5221, 1071, 18445, 1506, 18448, 18449, 8927, 18436, 572, 2]
-// Exports: default
+// Exports: default, useWaterwheelsDiscoverVisibility
 
 // Module 18447 (useWaterwheelsDiscoverAnalytics)
 import react_native from "react-native" /* 17 */;
@@ -12,13 +12,13 @@ import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8927 */;
 import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18445 */;
 import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18449 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
+import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_4, navigation;
+let _require, navigation;
 
 let tmp;
 const WaterwheelsDiscoverJoinAttribution = tmp(18436);
@@ -36,79 +36,118 @@ function toAnalyticsItems(arg0) {
   }
   return items;
 }
-let react = react_mod;
 const AppState = react_native.AppState;
 const WATERWHEELS = Constants.WATERWHEELS;
 let result = size.fileFinishedImporting("modules/waterwheels/discover/native/useWaterwheelsDiscoverAnalytics.tsx");
 
 export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
-  let closure_0;
-  let first;
+  let c2;
+  let initialized;
   let items3;
   let items4;
   let items5;
+  let memo;
+  let tmp4;
+  let visible;
   _require = arg0;
   let closure_1 = arg1;
-  let obj = require("Link");
-  navigation = obj.useNavigation();
-  first = first(react.useState(() => {
-    const waterwheelsDiscoverAnalyticsSession = new closure_0(navigation[8]).WaterwheelsDiscoverAnalyticsSession(closure_0(navigation[9]).discoverAnalyticsTracker);
+  const first = memo(react.useState(() => {
+    const waterwheelsDiscoverAnalyticsSession = new closure_0(first[8]).WaterwheelsDiscoverAnalyticsSession(closure_0(first[9]).discoverAnalyticsTracker);
     return waterwheelsDiscoverAnalyticsSession;
   }), 1)[0];
-  const tmp3 = first(react.useState(false), 2);
-  react = tmp3[1];
+  c2 = undefined;
+  let obj = require("Link");
+  navigation = obj.useNavigation();
+  let tmp3 = memo(react.useState({ visible: false, initialized: false }), 2);
+  [tmp4, c2] = tmp3;
   let items = [navigation, first];
-  const first1 = tmp3[0];
   const effect = react.useEffect(() => {
-    let closure_3;
+    const f142644 = (initialized) => {
+      let tmp = initialized;
+      if (!initialized.initialized) {
+        tmp = { visible, initialized: true };
+        const obj = { visible, initialized: true };
+      }
+      return tmp;
+    };
     function update() {
       const tmp = c0 && closure_1 && SelectedGuildStore.getGuildId() === WATERWHEELS;
-      first.setVisible(tmp);
-      closure_4(tmp);
+      closure_0 = tmp;
+      const obj = first;
+      if (first != null) {
+        obj.setVisible(tmp);
+      }
+      update(f142644);
     }
-    let c0 = update.isFocused();
-    closure_1 = "active" === memo.currentState;
-    first = update.addListener("focus", () => {
+    let c0 = navigation.isFocused();
+    navigation = "active" === closure_1_5.currentState;
+    let closure_3 = navigation.addListener("focus", () => {
       c0 = true;
       const tmp = closure_1 && SelectedGuildStore.getGuildId() === WATERWHEELS;
-      first.setVisible(tmp);
-      closure_4(tmp);
+      closure_0 = tmp;
+      const obj = first;
+      if (first != null) {
+        obj.setVisible(tmp);
+      }
+      update(f142644);
     });
-    closure_4 = update.addListener("blur", () => {
+    let closure_4 = navigation.addListener("blur", () => {
       c0 = false;
-      first.setVisible(false);
-      closure_4(false);
+      const obj = first;
+      if (first != null) {
+        obj.setVisible(false);
+      }
+      update(f142644);
     });
-    let closure_5 = memo.addEventListener("change", (event) => {
+    let closure_5 = closure_1_5.addEventListener("change", (event) => {
+      let tmp = "active" === event;
       closure_1 = tmp;
-      const tmp2 = c0 && tmp && SelectedGuildStore.getGuildId() === WATERWHEELS;
-      first.setVisible(tmp2);
-      closure_4(tmp2);
+      closure_0 = undefined;
+      let tmp2 = c0 && tmp;
+      if (tmp2) {
+        tmp2 = SelectedGuildStore.getGuildId() === WATERWHEELS;
+      }
+      closure_0 = tmp2;
+      let obj = first;
+      if (first != null) {
+        obj.setVisible(tmp2);
+      }
+      update(f142644);
     });
-    SelectedGuildStore.addChangeListener(update);
-    let tmp2 = c0 && closure_1;
-    const obj = SelectedGuildStore;
+    let obj = closure_1_7;
+    closure_1_7.addChangeListener(update);
+    closure_0 = undefined;
+    let tmp2 = c0 && navigation;
     if (tmp2) {
-      tmp2 = obj.getGuildId() === WATERWHEELS;
+      tmp2 = obj.getGuildId() === closure_1_8;
     }
-    first.setVisible(tmp2);
-    closure_4(tmp2);
+    closure_0 = tmp2;
+    const obj2 = c0;
+    if (c0 != null) {
+      obj2.setVisible(tmp2);
+    }
+    update(f142644);
     return () => {
       closure_3();
       closure_4();
       closure_5.remove();
       SelectedGuildStore.removeChangeListener(update);
-      first.dispose();
+      const obj = first;
+      if (first != null) {
+        obj.dispose();
+      }
     };
   }, items);
   const items1 = [arg1];
-  const memo = react.useMemo(() => closure_1.map(WaterwheelsDiscoverFeedState.toDiscoverAnalyticsItem), items1);
+  ({ visible, initialized } = tmp4);
+  memo = react.useMemo(() => closure_1.map(WaterwheelsDiscoverFeedState.toDiscoverAnalyticsItem), items1);
   const items2 = [first, arg0, memo];
   const layoutEffect = react.useLayoutEffect(() => {
     first.setFeed(closure_0, memo);
   }, items2);
   let obj2 = {
-    visible: first1,
+    visible,
+    visibilityInitialized: initialized,
     viewabilityConfigCallbackPairs: react.useMemo(() => {
       const items = [, ];
       const obj = {
@@ -145,3 +184,91 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
   items5 = [first];
   return obj2;
 };
+export function useWaterwheelsDiscoverVisibility(arg0) {
+  let closure_0;
+  let closure_2;
+  let first;
+  _require = arg0;
+  const obj = require("Link");
+  navigation = obj.useNavigation();
+  [first, dependencyMap] = react.useState({ visible: false, initialized: false });
+  const items = [navigation, arg0];
+  const effect = react.useEffect(() => {
+    const f142644 = (initialized) => {
+      let tmp = initialized;
+      if (!initialized.initialized) {
+        tmp = { visible, initialized: true };
+        const obj = { visible, initialized: true };
+      }
+      return tmp;
+    };
+    function update() {
+      const tmp = c0 && closure_1 && SelectedGuildStore.getGuildId() === WATERWHEELS;
+      closure_0 = tmp;
+      const obj = first;
+      if (first != null) {
+        obj.setVisible(tmp);
+      }
+      update(f142644);
+    }
+    let c0 = navigation.isFocused();
+    navigation = "active" === closure_1_5.currentState;
+    let closure_3 = navigation.addListener("focus", () => {
+      c0 = true;
+      const tmp = closure_1 && SelectedGuildStore.getGuildId() === WATERWHEELS;
+      closure_0 = tmp;
+      const obj = first;
+      if (first != null) {
+        obj.setVisible(tmp);
+      }
+      update(f142644);
+    });
+    let closure_4 = navigation.addListener("blur", () => {
+      c0 = false;
+      const obj = first;
+      if (first != null) {
+        obj.setVisible(false);
+      }
+      update(f142644);
+    });
+    let closure_5 = closure_1_5.addEventListener("change", (event) => {
+      let tmp = "active" === event;
+      closure_1 = tmp;
+      closure_0 = undefined;
+      let tmp2 = c0 && tmp;
+      if (tmp2) {
+        tmp2 = SelectedGuildStore.getGuildId() === WATERWHEELS;
+      }
+      closure_0 = tmp2;
+      let obj = first;
+      if (first != null) {
+        obj.setVisible(tmp2);
+      }
+      update(f142644);
+    });
+    let obj = closure_1_7;
+    closure_1_7.addChangeListener(update);
+    closure_0 = undefined;
+    let tmp2 = c0 && navigation;
+    if (tmp2) {
+      tmp2 = obj.getGuildId() === closure_1_8;
+    }
+    closure_0 = tmp2;
+    const obj2 = c0;
+    if (c0 != null) {
+      obj2.setVisible(tmp2);
+    }
+    update(f142644);
+    return () => {
+      closure_3();
+      closure_4();
+      closure_5.remove();
+      SelectedGuildStore.removeChangeListener(update);
+      const obj = first;
+      if (first != null) {
+        obj.dispose();
+      }
+    };
+  }, items);
+  return first;
+}

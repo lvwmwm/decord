@@ -1,10 +1,10 @@
-// Module ID: 19722
-// Function ID: 19723
+// Module ID: 19724
+// Function ID: 19725
 // Name: BurstReactionAnimationContainer
 // Dependencies: [32, 19, 17, 5034, 21, 5188, 575, 5146, 5621, 5622, 572, 1658, 5736, 1711, 11384, 5021, 1188, 11475, 5710, 1113, 5249, 2]
 // Exports: default
 
-// Module 19722 (BurstReactionAnimationContainer)
+// Module 19724 (BurstReactionAnimationContainer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;

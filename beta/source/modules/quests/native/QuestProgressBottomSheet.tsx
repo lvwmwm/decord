@@ -1,10 +1,10 @@
-// Module ID: 19880
-// Function ID: 19881
+// Module ID: 19882
+// Function ID: 19883
 // Name: QuestProgressBottomSheet
 // Dependencies: [5, 19, 17, 5383, 9628, 6054, 5386, 21, 5188, 575, 504, 14500, 6057, 8041, 7852, 1113, 9893, 7618, 9676, 12935, 9661, 14497, 17147, 9840, 5619, 9658, 8940, 9788, 7598, 5906, 5737, 1091, 14493, 9194, 17175, 5709, 5710, 5724, 17142, 2]
 // Exports: default
 
-// Module 19880 (QuestProgressBottomSheet)
+// Module 19882 (QuestProgressBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5386 */;

@@ -1,9 +1,9 @@
-// Module ID: 19492
-// Function ID: 19493
+// Module ID: 19494
+// Function ID: 19495
 // Name: ThreadListEmpty
 // Dependencies: [19, 17, 21, 5188, 575, 1188, 13118, 5710, 1113, 5724, 2]
 
-// Module 19492 (ThreadListEmpty)
+// Module 19494 (ThreadListEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;

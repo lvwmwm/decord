@@ -1,10 +1,10 @@
-// Module ID: 20628
-// Function ID: 20629
+// Module ID: 20630
+// Function ID: 20631
 // Name: ChannelSetupScreen
-// Dependencies: [19, 17, 9178, 5037, 5118, 5130, 1389, 8493, 1071, 21, 5701, 575, 20617, 504, 5806, 1113, 20618, 5619, 9104, 2124, 9177, 20615, 5710, 5906, 5709, 6893, 6802, 2]
+// Dependencies: [19, 17, 9178, 5037, 5118, 5130, 1389, 8493, 1071, 21, 5701, 575, 20619, 504, 5806, 1113, 20620, 5619, 9104, 2124, 9177, 20617, 5710, 5906, 5709, 6893, 6802, 2]
 // Exports: default
 
-// Module 20628 (ChannelSetupScreen)
+// Module 20630 (ChannelSetupScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl13 from "intl" /* 1113 */;
@@ -58,7 +58,7 @@ export default function ChannelSetupScreen() {
   const ref = react.useRef(null);
   let obj = guild(5701);
   const token = obj.useToken(callback(575).modules.mobile.TABLE_ROW_PADDING);
-  let obj2 = guild(20617);
+  let obj2 = guild(20619);
   const enableCommunitySharedStyles = obj2.useEnableCommunitySharedStyles();
   let obj3 = guild(504);
   let items = [GuildSettingsStore];
@@ -116,7 +116,7 @@ export default function ChannelSetupScreen() {
     tmp12 = stringResult1;
   }
   let id;
-  const tmp16 = callback(20618)();
+  const tmp16 = callback(20620)();
   const useCallback = tmp.useCallback;
   if (guild != null) {
     id = guild.id;
@@ -229,8 +229,8 @@ export default function ChannelSetupScreen() {
     }
     openLazy(tmp2, "SelectUpdatesChannel", obj);
   }, items4);
-  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(20615).EnableCommunityModalSteps.STEP_2, children: items6 };
-  const EnableCommunityModalScreen = tmp3(20615).EnableCommunityModalScreen;
+  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(20617).EnableCommunityModalSteps.STEP_2, children: items6 };
+  const EnableCommunityModalScreen = tmp3(20617).EnableCommunityModalScreen;
   const obj6 = { style: enableCommunitySharedStyles.content, children: items5 };
   const obj7 = { ref, accessibilityRole: "header", variant: "body-md/semibold", color: "text-subtle", children: intl4.formatToPlainString(guild(1113).t.tInpJj, { number: 2, total: 3 }) };
   const Text = tmp3(5710).Text;

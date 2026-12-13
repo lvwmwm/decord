@@ -1,10 +1,10 @@
-// Module ID: 20767
-// Function ID: 20768
+// Module ID: 20769
+// Function ID: 20770
 // Name: FormPriceTier
-// Dependencies: [19, 20728, 1071, 21, 1113, 15250, 5978, 38, 5619, 9104, 2124, 2]
+// Dependencies: [19, 20730, 1071, 21, 1113, 15250, 5978, 38, 5619, 9104, 2124, 2]
 // Exports: default
 
-// Module 20767 (FormPriceTier)
+// Module 20769 (FormPriceTier)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import intl4 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20728 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20730 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,9 +1,9 @@
-// Module ID: 20197
-// Function ID: 20198
+// Module ID: 20199
+// Function ID: 20200
 // Name: GameConsoleManager
-// Dependencies: [5, 502, 2136, 5398, 5393, 5394, 5392, 7873, 5400, 3, 38, 5550, 14398, 7565, 5032, 14400, 1257, 5617, 1113, 20198, 14404, 2]
+// Dependencies: [5, 502, 2136, 5398, 5393, 5394, 5392, 7873, 5400, 3, 38, 5550, 14398, 7565, 5032, 14400, 1257, 5617, 1113, 20200, 14404, 2]
 
-// Module 20197 (GameConsoleManager)
+// Module 20199 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import intl3 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import Constants from "Constants" /* 5400 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5550 */;
 import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14400 */;
 import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14404 */;
-import _modDef20198 from "module_20198" /* 20198 */;
+import _modDef20200 from "module_20200" /* 20200 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -270,7 +270,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               str2 = "";
             }
             let device = getDevice(type, str2);
-            const tmp8 = _modDef20198;
+            const tmp8 = _modDef20200;
             if (device == null) {
               obj = { id: "id", platform: intl.string(intl3.t["UQMV/E"]), name: intl2.string(intl3.t["UQMV/E"]) };
               intl = intl3.intl;

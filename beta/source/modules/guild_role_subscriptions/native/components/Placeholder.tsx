@@ -1,10 +1,10 @@
-// Module ID: 20654
-// Function ID: 20655
+// Module ID: 20656
+// Function ID: 20657
 // Name: Placeholder
 // Dependencies: [19, 17, 21, 5188, 2]
 // Exports: default
 
-// Module 20654 (Placeholder)
+// Module 20656 (Placeholder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

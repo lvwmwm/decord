@@ -1,12 +1,12 @@
-// Module ID: 20539
-// Function ID: 20540
+// Module ID: 20541
+// Function ID: 20542
 // Name: CommandList
-// Dependencies: [19, 21, 5188, 20540, 20456, 1113, 5709, 575, 6893, 7366, 6802, 2122, 12118, 14603, 8247, 6817, 2]
+// Dependencies: [19, 21, 5188, 20542, 20458, 1113, 5709, 575, 6893, 7366, 6802, 2122, 12118, 14603, 8247, 6817, 2]
 // Exports: default
 
-// Module 20539 (CommandList)
+// Module 20541 (CommandList)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20456 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20458 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5188 */;
@@ -29,7 +29,7 @@ export default function CommandList(onPressCommand) {
   const tmp2 = onPressCommand;
   const tmp3 = dependencyMap;
   const tmp = closure_5();
-  let obj = onPressCommand(20540);
+  let obj = onPressCommand(20542);
   const integrationPermissionCommandSearch = obj.useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
@@ -93,7 +93,7 @@ export default function CommandList(onPressCommand) {
         tmp13Result = tmp13(TableRowGroup, obj5);
       } else {
         const obj6 = { text: intl4.string(tmp2(1113).t["Xe+fJM"]) };
-        const tmp12Result = tmp12(20456);
+        const tmp12Result = tmp12(20458);
         intl4 = tmp2(1113).intl;
         tmp13Result = tmp13(tmp12Result, obj6);
       }

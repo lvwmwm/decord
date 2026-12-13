@@ -1,10 +1,10 @@
-// Module ID: 18568
-// Function ID: 18569
+// Module ID: 18570
+// Function ID: 18571
 // Name: HomeDrawerDM
-// Dependencies: [19, 17, 5041, 5130, 6048, 1389, 1082, 21, 5188, 504, 5806, 18569, 17362, 11532, 10818, 5710, 10868, 9038, 18536, 15876, 5367, 2]
+// Dependencies: [19, 17, 5041, 5130, 6048, 1389, 1082, 21, 5188, 504, 5806, 18571, 17362, 11532, 10818, 5710, 10868, 9038, 18538, 15876, 5367, 2]
 // Exports: default
 
-// Module 18568 (HomeDrawerDM)
+// Module 18570 (HomeDrawerDM)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import ChannelRecord from "ChannelRecord" /* 5041 */;
@@ -52,7 +52,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   });
-  const obj3 = channel(18569);
+  const obj3 = channel(18571);
   let tmp3 = useMessagePreviewsDefault(channel, { unread: obj3.useBaseChannelUnreadBadgeState(channel, false).unread });
   let closure_4 = tmp3;
   const items2 = [UserGuildSettingsStore];
@@ -121,7 +121,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(18536).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(18538).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = react_native.View;
 const isMultiUserDM = ChannelRecord.isMultiUserDM;

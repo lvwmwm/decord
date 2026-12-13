@@ -1,10 +1,10 @@
-// Module ID: 19879
-// Function ID: 19880
+// Module ID: 19881
+// Function ID: 19882
 // Name: QuestActivityUnenrolledModal
-// Dependencies: [5, 32, 19, 17, 9628, 19878, 6054, 21, 5188, 575, 1361, 5998, 5210, 504, 7618, 9676, 9661, 14497, 6057, 1416, 9664, 9679, 5757, 5250, 17032, 17142, 5709, 5906, 14493, 5710, 1113, 5724, 6821, 7857, 7858, 14500, 12046, 2]
+// Dependencies: [5, 32, 19, 17, 9628, 19880, 6054, 21, 5188, 575, 1361, 5998, 5210, 504, 7618, 9676, 9661, 14497, 6057, 1416, 9664, 9679, 5757, 5250, 17032, 17142, 5709, 5906, 14493, 5710, 1113, 5724, 6821, 7857, 7858, 14500, 12046, 2]
 // Exports: default
 
-// Module 19879 (QuestActivityUnenrolledModal)
+// Module 19881 (QuestActivityUnenrolledModal)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
@@ -23,7 +23,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import QuestStore from "QuestStore" /* 9628 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19878 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19880 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;

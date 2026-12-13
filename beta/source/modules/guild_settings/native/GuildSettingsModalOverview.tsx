@@ -1,10 +1,10 @@
-// Module ID: 20378
-// Function ID: 20379
+// Module ID: 20380
+// Function ID: 20381
 // Name: GuildSettingsModalOverview
-// Dependencies: [19, 5055, 5037, 5118, 5570, 5120, 5130, 1389, 9178, 1071, 21, 5188, 575, 1113, 5249, 5900, 6830, 7857, 9177, 11563, 20379, 1407, 7650, 5618, 5742, 6915, 5806, 6893, 6802, 8434, 20147, 10588, 7656, 6891, 6894, 2194, 20382, 1416, 11604, 7400, 6609, 8185, 5709, 7355, 1505, 504, 2]
+// Dependencies: [19, 5055, 5037, 5118, 5570, 5120, 5130, 1389, 9178, 1071, 21, 5188, 575, 1113, 5249, 5900, 6830, 7857, 9177, 11563, 20381, 1407, 7650, 5618, 5742, 6915, 5806, 6893, 6802, 8434, 20149, 10588, 7656, 6891, 6894, 2194, 20384, 1416, 11604, 7400, 6609, 8185, 5709, 7355, 1505, 504, 2]
 // Exports: default
 
-// Module 20378 (GuildSettingsModalOverview)
+// Module 20380 (GuildSettingsModalOverview)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
@@ -32,7 +32,7 @@ import _mod8185 from "module_8185" /* 8185 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9177 */;
 import openChannelPickerDefault from "openChannelPicker" /* 11563 */;
 import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11604 */;
-import AssetChooserDefault from "AssetChooser" /* 20382 */;
+import AssetChooserDefault from "AssetChooser" /* 20384 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import GuildChannelStore from "GuildChannelStore" /* 5118 */;
@@ -477,7 +477,7 @@ class GuildSettingsModalOverview extends PureComponent {
       const tmpResult14 = tmp(1407);
       hasFlagResult1 = tmpResult14.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES);
     }
-    const tmpResult15 = tmp(20147);
+    const tmpResult15 = tmp(20149);
     let result1 = tmpResult15.isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
     if (!result1) {
       const tmpResult16 = tmp(1407);

@@ -1,10 +1,10 @@
-// Module ID: 19691
-// Function ID: 19692
+// Module ID: 19693
+// Function ID: 19694
 // Name: RestrictedMessagePreviewActions
 // Dependencies: [19, 17, 5130, 1071, 11656, 21, 5188, 575, 13514, 504, 7958, 10552, 13550, 5244, 5619, 11657, 2124, 8255, 7955, 5724, 1113, 5710, 2]
 // Exports: default
 
-// Module 19691 (RestrictedMessagePreviewActions)
+// Module 19693 (RestrictedMessagePreviewActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;

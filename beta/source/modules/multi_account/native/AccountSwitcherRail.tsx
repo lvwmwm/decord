@@ -1,9 +1,9 @@
-// Module ID: 19520
-// Function ID: 19521
+// Module ID: 19522
+// Function ID: 19523
 // Name: AccountSwitcherRail
-// Dependencies: [19, 17, 1408, 5245, 1389, 13314, 15253, 13315, 1071, 21, 575, 5188, 5250, 5244, 1113, 5906, 1416, 7581, 5923, 1633, 5701, 15254, 504, 18609, 1258, 7639, 13318, 5909, 10676, 9991, 2]
+// Dependencies: [19, 17, 1408, 5245, 1389, 13314, 15253, 13315, 1071, 21, 575, 5188, 5250, 5244, 1113, 5906, 1416, 7581, 5923, 1633, 5701, 15254, 504, 18611, 1258, 7639, 13318, 5909, 10676, 9991, 2]
 
-// Module 19520 (AccountSwitcherRail)
+// Module 19522 (AccountSwitcherRail)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -14,7 +14,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7639 */;
 import SettingsIcon2 from "SettingsIcon" /* 10676 */;
 import MultiAccountStore2 from "MultiAccountStore" /* 13314 */;
 import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13318 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18609 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18611 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1408 */;

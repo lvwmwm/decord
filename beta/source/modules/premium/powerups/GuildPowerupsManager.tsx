@@ -1,9 +1,9 @@
-// Module ID: 20202
-// Function ID: 20203
+// Module ID: 20204
+// Function ID: 20205
 // Name: GuildPowerupsManager
 // Dependencies: [5059, 5120, 5221, 8458, 7565, 5062, 7716, 13427, 18315, 5601, 13406, 8451, 2]
 
-// Module 20202 (GuildPowerupsManager)
+// Module 20204 (GuildPowerupsManager)
 import FavoritesUtils from "FavoritesUtils" /* 5062 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5601 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8451 */;

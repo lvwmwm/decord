@@ -1,9 +1,9 @@
-// Module ID: 19240
-// Function ID: 19241
+// Module ID: 19242
+// Function ID: 19243
 // Name: PermissionSpecUtils
-// Dependencies: [5041, 5059, 1071, 7950, 19241, 7684, 6688, 19242, 1113, 2194, 7719, 6027, 19243, 7718, 19244, 9177, 8213, 2]
+// Dependencies: [5041, 5059, 1071, 7950, 19243, 7684, 6688, 19244, 1113, 2194, 7719, 6027, 19245, 7718, 19246, 9177, 8213, 2]
 
-// Module 19240 (PermissionSpecUtils)
+// Module 19242 (PermissionSpecUtils)
 import intl34 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import ChannelRecord from "ChannelRecord" /* 5041 */;
@@ -13,9 +13,9 @@ import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperim
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7950 */;
 import Tracking from "Tracking" /* 8213 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9177 */;
-import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19241 */;
-import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19242 */;
-import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19244 */;
+import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19243 */;
+import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19244 */;
+import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19246 */;
 import GuildStore from "GuildStore" /* 5059 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -81,7 +81,7 @@ let obj = {
     const enabled = VoiceInThreadsExperiment.getCurrentConfig(obj2).enabled && set.has(stateFromStores.type);
     const tmp4Result = tmp4(6027);
     const isStageVideoEnabledResult = tmp4Result.isStageVideoEnabled(guild_id);
-    const tmp4Result2 = tmp4(19243);
+    const tmp4Result2 = tmp4(19245);
     let result = tmp4Result2.canCurrentUserManageMessageFilters(guild_id);
     const isMediaChannelResult = stateFromStores.isMediaChannel();
     importDefault = isMediaChannelResult;
@@ -219,7 +219,7 @@ let obj = {
       }
       const obj9 = { sectionDescription: formatResult1, inSoundmojiExperiment };
       items4[5] = generateChannelVoiceChatSection(tmp3, stringResult1, obj9);
-      const generateChannelAppsSection2 = tmp33(19244).generateChannelAppsSection;
+      const generateChannelAppsSection2 = tmp33(19246).generateChannelAppsSection;
       permissions_PermissionUtilsAll;
       const intl15 = tmp4(1113).intl;
       items4[6] = generateChannelAppsSection2(tmp3, intl15.string(tmp4(1113).t["rrh/W6"]), { showActivities: false });
@@ -248,7 +248,7 @@ let obj = {
           const intl33 = tmp4(1113).intl;
           items5[3] = generateChannelAppsSection5(tmp3, intl33.string(tmp4(1113).t["rrh/W6"]));
           if (enabled) {
-            const generateChannelVoiceSection = tmp64(19244).generateChannelVoiceSection;
+            const generateChannelVoiceSection = tmp64(19246).generateChannelVoiceSection;
             permissions_PermissionUtilsAll;
             const intl = tmp4(1113).intl;
             const items6 = [generateChannelVoiceSection(tmp3, intl.string(tmp4(1113).t["46Ra1b"]))];

@@ -1,9 +1,9 @@
-// Module ID: 19615
-// Function ID: 19616
+// Module ID: 19617
+// Function ID: 19618
 // Name: InstantInviteSelfMeasurer
 // Dependencies: [19, 17, 21, 5188, 10637, 2]
 
-// Module 19615 (InstantInviteSelfMeasurer)
+// Module 19617 (InstantInviteSelfMeasurer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import InstantInvite from "InstantInvite" /* 10637 */;

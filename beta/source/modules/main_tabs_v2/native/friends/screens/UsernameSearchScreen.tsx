@@ -1,10 +1,10 @@
-// Module ID: 19551
-// Function ID: 19552
+// Module ID: 19553
+// Function ID: 19554
 // Name: UsernameSearchScreen
 // Dependencies: [19, 17, 1071, 21, 5188, 575, 1258, 7298, 5693, 9031, 1381, 6648, 10547, 15206, 1113, 2]
 // Exports: default
 
-// Module 19551 (UsernameSearchScreen)
+// Module 19553 (UsernameSearchScreen)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

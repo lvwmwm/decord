@@ -1,10 +1,10 @@
-// Module ID: 19241
-// Function ID: 19242
+// Module ID: 19243
+// Function ID: 19244
 // Name: useGuildEligibleForStageChannels
 // Dependencies: [5059, 1071, 504, 2]
 // Exports: isGuildEligibleForStageChannels, useGuildEligibleForStageChannels
 
-// Module 19241 (useGuildEligibleForStageChannels)
+// Module 19243 (useGuildEligibleForStageChannels)
 import Constants from "Constants" /* 1071 */;
 import GuildStore from "GuildStore" /* 5059 */;
 import size from "module_2" /* 2 */;

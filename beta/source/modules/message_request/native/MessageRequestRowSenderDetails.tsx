@@ -1,16 +1,16 @@
-// Module ID: 19670
-// Function ID: 19671
+// Module ID: 19672
+// Function ID: 19673
 // Name: MessageRequestRowSenderDetails
-// Dependencies: [19, 17, 5130, 21, 5188, 1188, 575, 504, 5244, 19671, 1419, 5710, 1113, 19672, 19673, 2]
+// Dependencies: [19, 17, 5130, 21, 5188, 1188, 575, 504, 5244, 19673, 1419, 5710, 1113, 19674, 19675, 2]
 // Exports: default
 
-// Module 19670 (MessageRequestRowSenderDetails)
+// Module 19672 (MessageRequestRowSenderDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import utils_AvatarUtilsDefault from "utils/AvatarUtils" /* 1419 */;
 import UserUtilsDefault from "UserUtils" /* 5244 */;
-import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 19673 */;
+import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 19675 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5130 */;
 import Fragment from "Fragment" /* 21 */;
@@ -65,7 +65,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     }
     return tmp2;
   });
-  const obj2 = otherUser(19671);
+  const obj2 = otherUser(19673);
   const messageRequestRelativeTimestampText = obj2.useMessageRequestRelativeTimestampText(channel);
   const random = Math.random();
   const obj3 = { style: tmp.avatarContainer, children: closure_5(Avatar, obj5) };
@@ -121,7 +121,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
   let tmp12Result = !flag;
   if (tmp12Result) {
     const obj12 = { style: tmp.messagePreview, channel };
-    tmp12Result = tmp12(tmp7(19672), obj12);
+    tmp12Result = tmp12(tmp7(19674), obj12);
   }
   items5[1] = tmp12Result;
   if (flag) {

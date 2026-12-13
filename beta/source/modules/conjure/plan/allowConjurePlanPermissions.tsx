@@ -1,10 +1,10 @@
-// Module ID: 19251
-// Function ID: 19252
+// Module ID: 19253
+// Function ID: 19254
 // Name: allowConjurePlanPermissions
-// Dependencies: [5, 5059, 5372, 1071, 4, 7800, 1083, 19230, 7788, 7758, 2]
+// Dependencies: [5, 5059, 5372, 1071, 4, 7800, 1083, 19232, 7788, 7758, 2]
 // Exports: default
 
-// Module 19251 (allowConjurePlanPermissions)
+// Module 19253 (allowConjurePlanPermissions)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;

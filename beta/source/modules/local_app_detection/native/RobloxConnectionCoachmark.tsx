@@ -1,10 +1,10 @@
-// Module ID: 19741
-// Function ID: 19742
+// Module ID: 19743
+// Function ID: 19744
 // Name: RobloxConnectionCoachmark
 // Dependencies: [32, 19, 17, 7421, 1389, 15570, 1071, 5034, 21, 5188, 575, 5249, 1633, 5619, 7598, 7597, 7654, 5709, 7851, 5710, 1113, 5724, 14643, 7853, 8206, 5210, 7423, 1416, 1188, 504, 15571, 7635, 5220, 5021, 2]
 // Exports: default, useShouldShowRobloxConnectionCoachmark
 
-// Module 19741 (RobloxConnectionCoachmark)
+// Module 19743 (RobloxConnectionCoachmark)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

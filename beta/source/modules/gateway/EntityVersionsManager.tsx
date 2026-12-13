@@ -1,9 +1,9 @@
-// Module ID: 20172
-// Function ID: 20173
+// Module ID: 20174
+// Function ID: 20175
 // Name: EntityVersionsManager
 // Dependencies: [6066, 6107, 5037, 5094, 5059, 5764, 3, 7565, 572, 504, 9741, 1253, 11, 2]
 
-// Module 20172 (EntityVersionsManager)
+// Module 20174 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;

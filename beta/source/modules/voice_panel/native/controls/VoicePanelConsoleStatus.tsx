@@ -1,10 +1,10 @@
-// Module ID: 20015
-// Function ID: 20016
+// Module ID: 20017
+// Function ID: 20018
 // Name: VoicePanelConsoleStatus
-// Dependencies: [19, 11587, 11590, 11585, 21, 5188, 575, 11586, 20009, 1658, 5249, 20016, 20014, 5721, 1711, 6656, 1188, 5710, 6811, 14400, 1113, 20017, 2]
+// Dependencies: [19, 11587, 11590, 11585, 21, 5188, 575, 11586, 20011, 1658, 5249, 20018, 20016, 5721, 1711, 6656, 1188, 5710, 6811, 14400, 1113, 20019, 2]
 // Exports: renderVoicePanelConsoleStatus
 
-// Module 20015 (VoicePanelConsoleStatus)
+// Module 20017 (VoicePanelConsoleStatus)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5249 */;
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;
@@ -68,7 +68,7 @@ class VoicePanelConsoleStatus {
     let tmp2 = sharedValue;
     const context = react.useContext(sharedValue(11586));
     ({ windowDimensions, mode, channelId } = context);
-    const tmp5 = sharedValue(20009)(channelId);
+    const tmp5 = sharedValue(20011)(channelId);
     const tmp6 = state;
     ({ icon, text, color, displayCancel } = tmp5);
     let obj = state(1658);
@@ -77,9 +77,9 @@ class VoicePanelConsoleStatus {
     const effect = react.useEffect(() => {
       const result = sharedValue.set(state !== native.TransitionStates.YEETED);
     }, items);
-    const tmp9 = sharedValue(20016)(mode, wrapperSpecs, accessoryHeights);
-    ({ hiddenProps, hiddenStyles } = sharedValue(20014)(mode, wrapperSpecs));
-    sharedValue(20014)(mode, wrapperSpecs);
+    const tmp9 = sharedValue(20018)(mode, wrapperSpecs, accessoryHeights);
+    ({ hiddenProps, hiddenStyles } = sharedValue(20016)(mode, wrapperSpecs));
+    sharedValue(20016)(mode, wrapperSpecs);
     let items1 = [closure_11, color, windowDimensions, EDGE_GUTTER, CONTROLS_HEIGHT, 36, , , , , , ];
     const useAnimatedStyle = state(1658).useAnimatedStyle;
     state(1658);
@@ -188,7 +188,7 @@ class VoicePanelConsoleStatus {
     }
     items6[2] = tmp31Result;
     items7 = [closure_6(tmp2Result, obj3), ];
-    const obj10 = { style: items8, children: closure_6(tmp6(20017).VoicePanelVisualEffectView, {}) };
+    const obj10 = { style: items8, children: closure_6(tmp6(20019).VoicePanelVisualEffectView, {}) };
     items8 = [tmp.blockingControlCover, animatedStyle1];
     const View3 = tmp2(1658).View;
     items7[1] = closure_6(View3, obj10);

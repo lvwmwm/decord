@@ -1,9 +1,9 @@
-// Module ID: 20351
-// Function ID: 20352
+// Module ID: 20353
+// Function ID: 20354
 // Name: UserOfferManager
 // Dependencies: [1389, 6005, 1082, 7565, 1381, 2113, 8556, 2]
 
-// Module 20351 (UserOfferManager)
+// Module 20353 (UserOfferManager)
 import Constants from "Constants" /* 1082 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;

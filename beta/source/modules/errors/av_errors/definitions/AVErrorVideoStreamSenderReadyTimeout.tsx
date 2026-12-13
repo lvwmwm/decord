@@ -1,9 +1,9 @@
-// Module ID: 20842
-// Function ID: 20843
+// Module ID: 20844
+// Function ID: 20845
 // Name: AVErrorVideoStreamSenderReadyTimeout
 // Dependencies: [502, 9863, 5596, 2]
 
-// Module 20842 (AVErrorVideoStreamSenderReadyTimeout)
+// Module 20844 (AVErrorVideoStreamSenderReadyTimeout)
 import AVError from "AVError" /* 5596 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VideoStreamStore from "VideoStreamStore" /* 9863 */;

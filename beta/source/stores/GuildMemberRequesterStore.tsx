@@ -14,7 +14,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5100 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
-const f39572 = (arg0, userIds) => {
+const f39574 = (arg0, userIds) => {
   let items;
   const obj2 = { type: "GUILD_MEMBERS_REQUEST", guildIds: items, userIds };
   items = [arg0];
@@ -107,8 +107,8 @@ function handleLoadSearchResults(arg0) {
     return false;
   }
 }
-const metroRequire = new GuildMemberRequesterDefault(GuildMemberStore.isMember, f39572);
-new GuildMemberRequesterDefault(GuildMemberStore.isMember, f39572);
+const metroRequire = new GuildMemberRequesterDefault(GuildMemberStore.isMember, f39574);
+new GuildMemberRequesterDefault(GuildMemberStore.isMember, f39574);
 const Store = get_initializedDefault.Store;
 class GuildMemberRequesterStore extends Store {
   initialize() {

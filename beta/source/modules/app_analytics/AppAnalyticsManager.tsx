@@ -1,16 +1,16 @@
-// Module ID: 20120
-// Function ID: 20121
+// Module ID: 20122
+// Function ID: 20123
 // Name: AppAnalyticsManager
-// Dependencies: [2144, 2136, 5398, 7746, 6029, 5399, 1071, 1088, 7565, 5032, 5569, 5572, 19527, 5889, 2]
+// Dependencies: [2144, 2136, 5398, 7746, 6029, 5399, 1071, 1088, 7565, 5032, 5569, 5572, 19529, 5889, 2]
 
-// Module 20120 (AppAnalyticsManager)
+// Module 20122 (AppAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import Timers from "Timers" /* 5032 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
 import ActivityTypes from "ActivityTypes" /* 5572 */;
 import RobloxSubgameUtils from "RobloxSubgameUtils" /* 5889 */;
-import getGamePlatformDefault from "getGamePlatform" /* 19527 */;
+import getGamePlatformDefault from "getGamePlatform" /* 19529 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;

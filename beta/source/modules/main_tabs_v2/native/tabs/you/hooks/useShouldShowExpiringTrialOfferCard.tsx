@@ -1,10 +1,10 @@
-// Module ID: 19588
-// Function ID: 19589
+// Module ID: 19590
+// Function ID: 19591
 // Name: useShouldShowExpiringTrialOfferCard
 // Dependencies: [15578, 1071, 1391, 1088, 563, 6002, 5999, 2]
 // Exports: useShouldShowExpiringTrialOfferCard
 
-// Module 19588 (useShouldShowExpiringTrialOfferCard)
+// Module 19590 (useShouldShowExpiringTrialOfferCard)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;

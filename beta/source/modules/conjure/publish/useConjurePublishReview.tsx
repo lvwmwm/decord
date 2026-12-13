@@ -1,19 +1,19 @@
-// Module ID: 18925
-// Function ID: 18926
+// Module ID: 18927
+// Function ID: 18928
 // Name: useConjurePublishReview
-// Dependencies: [5, 32, 19, 5094, 5059, 5120, 1389, 5372, 7767, 1071, 5373, 18926, 18928, 18929, 18930, 504, 18931, 7800, 7788, 18919, 18932, 18920, 9131, 7758, 2]
+// Dependencies: [5, 32, 19, 5094, 5059, 5120, 1389, 5372, 7767, 1071, 5373, 18928, 18930, 18931, 18932, 504, 18933, 7800, 7788, 18921, 18934, 18922, 9131, 7758, 2]
 // Exports: conjurePublishReviewRequest, default
 
-// Module 18925 (useConjurePublishReview)
+// Module 18927 (useConjurePublishReview)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5372 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5373 */;
 import conjureAppInServer from "conjureAppInServer" /* 7788 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7800 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9131 */;
-import conjurePublishReview from "conjurePublishReview" /* 18919 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18926 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18929 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18930 */;
+import conjurePublishReview from "conjurePublishReview" /* 18921 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18928 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18931 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18932 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -32,7 +32,7 @@ let _require, c5, closure_2, constants, dependencyMap, importDefault;
 let closure_14;
 let map1;
 let tmp;
-const useConjureViewPlacementDefault = tmp(18932);
+const useConjureViewPlacementDefault = tmp(18934);
 let UserStore = UserStore_mod;
 const isProjectOwner = ConjureProjectStore2.isProjectOwner;
 ({ ChannelTypes: map1, Permissions: closure_14 } = Constants);
@@ -263,7 +263,7 @@ export default function useConjurePublishReview(id, arg1) {
   if (null == tmp27) {
     length = memo1.filter((creates) => creates.creates).length;
   } else {
-    const conjureViewPlacementCreatedChannels = tmp4(18920).conjureViewPlacementCreatedChannels;
+    const conjureViewPlacementCreatedChannels = tmp4(18922).conjureViewPlacementCreatedChannels;
     const draft = tmp27.draft;
     require("conjureViewPlacement");
     if (appChannels == null) {

@@ -1,16 +1,16 @@
-// Module ID: 19387
-// Function ID: 19388
+// Module ID: 19389
+// Function ID: 19390
 // Name: SearchFilterSuggestions
-// Dependencies: [32, 19, 17, 9036, 21, 5188, 575, 19388, 6802, 5710, 1658, 5721, 5727, 5249, 1711, 19382, 19391, 13214, 2]
+// Dependencies: [32, 19, 17, 9036, 21, 5188, 575, 19390, 6802, 5710, 1658, 5721, 5727, 5249, 1711, 19384, 19393, 13214, 2]
 
-// Module 19387 (SearchFilterSuggestions)
+// Module 19389 (SearchFilterSuggestions)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5249 */;
 import TrackingConstants from "TrackingConstants" /* 9036 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13214 */;
-import SearchFilterUtils from "SearchFilterUtils" /* 19388 */;
+import SearchFilterUtils from "SearchFilterUtils" /* 19390 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5188 */;
@@ -19,7 +19,7 @@ import size from "module_2" /* 2 */;
 let dependencyMap, set, token;
 
 let obj2;
-const f118817 = (text) => text.text;
+const f118830 = (text) => text.text;
 function SearchFilterPrefixRow(text) {
   text = text.text;
   const require = text;
@@ -50,7 +50,7 @@ function SearchFilterPrefixRow(text) {
   return <TableRow icon={memo} onPress={callback} label={null} subLabel={memo1} />;
 }
 function getSuggestionsKey(arr) {
-  const mapped = arr.map(f118817);
+  const mapped = arr.map(f118830);
   return mapped.join(" ");
 }
 function AnimatedEnterExitContainer(state) {
@@ -183,12 +183,12 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
   let tmp = memo();
   dependencyMap = tmp;
   let tmp2 = searchContext;
-  let obj = searchContext(19382);
+  let obj = searchContext(19384);
   const searchSuggestionsContext = obj.useSearchSuggestionsContext();
   const suggestionsRef = searchSuggestionsContext.suggestionsRef;
   const suggestionsMounted = searchSuggestionsContext.suggestionsMounted;
   const dismissed = searchSuggestionsContext.dismissed;
-  let obj2 = searchContext(19391);
+  let obj2 = searchContext(19393);
   const validFilterTokens = obj2.useValidFilterTokens(searchContext);
   const tmp6 = suggestionsRef(suggestionsMounted.useState([]), 2);
   const first = tmp6[0];
@@ -222,10 +222,10 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
               }
             });
             closure_7((arr) => {
-              const mapped = arr.map(f118817);
+              const mapped = arr.map(f118830);
               let tmp2 = closure_1;
               const joined = mapped.join(" ");
-              const mapped1 = closure_1.map(f118817);
+              const mapped1 = closure_1.map(f118830);
               if (joined === mapped1.join(" ")) {
                 tmp2 = arr;
               }

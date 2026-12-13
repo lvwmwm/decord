@@ -1,8 +1,8 @@
-// Module ID: 20454
-// Function ID: 20455
+// Module ID: 20456
+// Function ID: 20457
 // Dependencies: [2]
 
-// Module 20454
+// Module 20456
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AppMagnifierSpotIllustration-2x.png.js");

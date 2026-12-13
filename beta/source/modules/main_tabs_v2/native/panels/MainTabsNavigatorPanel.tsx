@@ -1,7 +1,7 @@
 // Module ID: 18148
 // Function ID: 18149
 // Name: MainTabsNavigatorPanel
-// Dependencies: [32, 19, 17, 1071, 5044, 21, 3, 5188, 575, 18149, 5365, 1506, 5367, 11801, 11799, 11802, 18150, 5775, 18151, 5750, 1108, 18152, 7955, 18155, 1658, 6832, 9033, 11613, 18156, 18157, 6969, 18164, 18165, 18830, 18831, 18832, 19518, 18639, 2]
+// Dependencies: [32, 19, 17, 1071, 5044, 21, 3, 5188, 575, 18149, 5365, 1506, 5367, 11801, 11799, 11802, 18150, 5775, 18151, 5750, 1108, 18152, 7955, 18155, 1658, 6832, 9033, 11613, 18156, 18157, 6969, 18164, 18165, 18832, 18833, 18834, 19520, 18641, 2]
 
 // Module 18148 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
@@ -76,7 +76,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   let tmp77;
   let tmp78;
   let type1;
-  const f135088 = () => first4;
+  const f135101 = () => first4;
   let flag = showHeaderGradient.showHeaderGradient;
   if (flag === undefined) {
     flag = true;
@@ -191,9 +191,9 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     const obj = navigation(drawerWidth[9]);
     return obj.isActiveTabsGuilds(navigation.getState());
   });
-  [tmp25, c3] = obj3.useState(f135088);
+  [tmp25, c3] = obj3.useState(f135101);
   const items3 = [navigation];
-  _slicedToArray(obj3.useState(f135088), 2);
+  _slicedToArray(obj3.useState(f135101), 2);
   const effect1 = obj3.useEffect(() => {
     let addListenerResult1;
     let state;

@@ -1,13 +1,13 @@
-// Module ID: 19844
-// Function ID: 19845
+// Module ID: 19846
+// Function ID: 19847
 // Name: useExternalPipParticipant
-// Dependencies: [19, 5382, 15600, 5770, 502, 2136, 5398, 5396, 11587, 19845, 11592, 504, 2]
+// Dependencies: [19, 5382, 15600, 5770, 502, 2136, 5398, 5396, 11587, 19847, 11592, 504, 2]
 // Exports: default
 
-// Module 19844 (useExternalPipParticipant)
+// Module 19846 (useExternalPipParticipant)
 import CallConstants from "CallConstants" /* 5396 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19845 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19847 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
 import PIPSpeakerStore from "PIPSpeakerStore" /* 15600 */;
@@ -54,7 +54,7 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
 }
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "delete", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "Tuvalu" };
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "delete", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: "merge" };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");
 

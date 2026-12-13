@@ -1,9 +1,9 @@
-// Module ID: 20810
-// Function ID: 20811
+// Module ID: 20812
+// Function ID: 20813
 // Name: QuestFetchManager
-// Dependencies: [5, 9628, 1088, 7565, 9653, 1244, 9664, 1381, 9794, 20811, 2]
+// Dependencies: [5, 9628, 1088, 7565, 9653, 1244, 9664, 1381, 9794, 20813, 2]
 
-// Module 20810 (QuestFetchManager)
+// Module 20812 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

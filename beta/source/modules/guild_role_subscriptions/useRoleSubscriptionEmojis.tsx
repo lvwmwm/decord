@@ -1,10 +1,10 @@
-// Module ID: 20747
-// Function ID: 20748
+// Module ID: 20749
+// Function ID: 20750
 // Name: useRoleSubscriptionEmojis
 // Dependencies: [19, 6066, 504, 5142, 2]
 // Exports: default
 
-// Module 20747 (useRoleSubscriptionEmojis)
+// Module 20749 (useRoleSubscriptionEmojis)
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6066 */;
 import size from "module_2" /* 2 */;

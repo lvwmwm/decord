@@ -1,10 +1,10 @@
-// Module ID: 20022
-// Function ID: 20023
+// Module ID: 20024
+// Function ID: 20025
 // Name: VoicePanelConnectButton
-// Dependencies: [19, 5037, 21, 5188, 575, 11586, 19938, 504, 1113, 5852, 5881, 7941, 6022, 5632, 20023, 20026, 20027, 15034, 20021, 5710, 2]
+// Dependencies: [19, 5037, 21, 5188, 575, 11586, 19940, 504, 1113, 5852, 5881, 7941, 6022, 5632, 20025, 20028, 20029, 15034, 20023, 5710, 2]
 // Exports: default
 
-// Module 20022 (VoicePanelConnectButton)
+// Module 20024 (VoicePanelConnectButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useAlertStore from "useAlertStore" /* 5632 */;
@@ -12,9 +12,9 @@ import Text_Text from "Text/Text" /* 5710 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6022 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7941 */;
 import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15034 */;
-import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20023 */;
-import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20026 */;
-import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20027 */;
+import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20025 */;
+import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20028 */;
+import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20029 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import createStyles from "createStyles" /* 5188 */;

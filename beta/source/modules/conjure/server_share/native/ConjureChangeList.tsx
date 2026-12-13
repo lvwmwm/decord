@@ -1,10 +1,10 @@
-// Module ID: 19275
-// Function ID: 19276
+// Module ID: 19277
+// Function ID: 19278
 // Name: ConjureChangeList
 // Dependencies: [19, 17, 21, 12028, 6776, 17641, 8022, 7862, 10799, 6759, 12314, 10801, 10725, 10676, 5188, 575, 5709, 5710, 1113, 4340, 2]
 // Exports: default
 
-// Module 19275 (ConjureChangeList)
+// Module 19277 (ConjureChangeList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4340 from "module_4340" /* 4340 */;

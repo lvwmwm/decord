@@ -1,10 +1,10 @@
-// Module ID: 18477
-// Function ID: 18478
+// Module ID: 18479
+// Function ID: 18480
 // Name: InterestGamePicker
-// Dependencies: [32, 19, 17, 5189, 2145, 18461, 1071, 21, 5188, 575, 18462, 18475, 1258, 5701, 1633, 1658, 6939, 1502, 5704, 1381, 8803, 504, 18478, 6779, 14881, 5621, 2684, 18479, 7290, 18480, 5736, 5197, 1113, 5901, 5619, 18481, 9305, 7570, 9015, 5710, 18484, 7366, 1711, 18485, 18486, 18487, 5724, 18488, 18489, 18491, 18492, 2]
+// Dependencies: [32, 19, 17, 5189, 2145, 18463, 1071, 21, 5188, 575, 18464, 18477, 1258, 5701, 1633, 1658, 6939, 1502, 5704, 1381, 8803, 504, 18480, 6779, 14881, 5621, 2684, 18481, 7290, 18482, 5736, 5197, 1113, 5901, 5619, 18483, 9305, 7570, 9015, 5710, 18486, 7366, 1711, 18487, 18488, 18489, 5724, 18490, 18491, 18493, 18494, 2]
 // Exports: default
 
-// Module 18477 (InterestGamePicker)
+// Module 18479 (InterestGamePicker)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl13 from "intl" /* 1113 */;
@@ -19,15 +19,15 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6779 */;
 import useKeyboardIsOpen from "useKeyboardIsOpen" /* 6939 */;
 import useGame2 from "useGame" /* 9305 */;
-import InterestPickerPerformance2 from "InterestPickerPerformance" /* 18475 */;
-import InterestReviewGamesSheetDefault from "InterestReviewGamesSheet" /* 18481 */;
-import InterestGameTileDefault from "InterestGameTile" /* 18489 */;
+import InterestPickerPerformance2 from "InterestPickerPerformance" /* 18477 */;
+import InterestReviewGamesSheetDefault from "InterestReviewGamesSheet" /* 18483 */;
+import InterestGameTileDefault from "InterestGameTile" /* 18491 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import GameStore from "GameStore" /* 2145 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18461 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18463 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
@@ -154,8 +154,8 @@ export default function InterestGamePicker(catalog) {
   let tmp90;
   let tmp94;
   let tmp95;
-  const f115945 = (item, index) => item !== first4[index];
-  const f115970 = (arr, index) => {
+  const f115954 = (item, index) => item !== first4[index];
+  const f115979 = (arr, index) => {
     let items;
     let onPress;
     let radius;
@@ -623,8 +623,8 @@ export default function InterestGamePicker(catalog) {
     let tmp68 = memo6.length > 0;
     const tmp67 = tmpResult[1];
     if (tmp68) {
-      tmp68 = memo6.length !== first4.length || memo6.some(f115945);
-      memo6.length !== first4.length || memo6.some(f115945);
+      tmp68 = memo6.length !== first4.length || memo6.some(f115954);
+      memo6.length !== first4.length || memo6.some(f115954);
     }
     if (tmp68) {
       tmp67(memo6);
@@ -1245,14 +1245,14 @@ export default function InterestGamePicker(catalog) {
     items41[2] = tmp108Result4;
     let tmp110Result6 = !tmp55 && !tmp60 && memo3.length > 0 && roundToNearestPixel2Result > 0;
     if (tmp110Result6) {
-      const obj40 = { games: memo3, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult, gridStyle: tmp11.grid, onRevealedChange: setGridRevealed, children: roundToNearestPixel2Result > 0 && memo5.map(f115970) };
+      const obj40 = { games: memo3, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult, gridStyle: tmp11.grid, onRevealedChange: setGridRevealed, children: roundToNearestPixel2Result > 0 && memo5.map(f115979) };
       setGridRevealed = undefined;
       const tmp6Result2 = tmp6(tmp5[47]);
       if (!tmp46) {
         setGridRevealed = tmp6ResultResult.setGridRevealed;
       }
       let str = "browse";
-      roundToNearestPixel2Result > 0 && memo5.map(f115970);
+      roundToNearestPixel2Result > 0 && memo5.map(f115979);
       if (tmp46) {
         str = "search";
       }
@@ -1324,7 +1324,7 @@ export default function InterestGamePicker(catalog) {
     items49 = [flag ? tmp11.centeredFan : tmp11.fan, ];
     const obj51 = { bottom: bound };
     items49[1] = obj51;
-    obj52 = { games: first4, selectionCount: tmp63, reduceMotion: stateFromStores, firstRun: !flag, centered: flag, onOpenSheet: tmp103 };
+    obj52 = { games: first4, selectionEmpty: 0 === memo6.length, coverImageWidth: roundToNearestPixel2Result, selectionCount: tmp63, reduceMotion: stateFromStores, firstRun: !flag, centered: flag, onOpenSheet: tmp103 };
     items48[1] = closure_21(onSearch, obj50);
     items44[2] = closure_21(View2, obj42);
     return ref3(onSearch, obj8);

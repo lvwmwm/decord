@@ -1,10 +1,10 @@
-// Module ID: 19545
-// Function ID: 19546
+// Module ID: 19547
+// Function ID: 19548
 // Name: ContactSuggestionRow
-// Dependencies: [19, 5189, 1071, 21, 5244, 1658, 1113, 563, 18197, 18196, 10550, 18742, 18743, 1258, 2]
+// Dependencies: [19, 5189, 1071, 21, 5244, 1658, 1113, 563, 18197, 18196, 10550, 18744, 18745, 1258, 2]
 // Exports: ContactSuggestionRow
 
-// Module 19545 (ContactSuggestionRow)
+// Module 19547 (ContactSuggestionRow)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

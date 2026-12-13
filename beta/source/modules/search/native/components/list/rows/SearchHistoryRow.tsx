@@ -1,9 +1,9 @@
-// Module ID: 19418
-// Function ID: 19419
+// Module ID: 19420
+// Function ID: 19421
 // Name: SearchHistoryRow
-// Dependencies: [5, 19, 17, 5037, 5381, 1389, 9037, 21, 5188, 575, 13243, 6811, 6886, 19407, 13236, 19401, 5710, 7367, 563, 19417, 7799, 7955, 19416, 19419, 19432, 1113, 2]
+// Dependencies: [5, 19, 17, 5037, 5381, 1389, 9037, 21, 5188, 575, 13243, 6811, 6886, 19409, 13236, 19403, 5710, 7367, 563, 19419, 7799, 7955, 19418, 19421, 19434, 1113, 2]
 
-// Module 19418 (SearchHistoryRow)
+// Module 19420 (SearchHistoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5710 */;
@@ -46,7 +46,7 @@ function SearchHistoryTextRow(searchContext) {
   const searchHistoryItem = searchContext.searchHistoryItem;
   const tmp = closure_12();
   dependencyMap = tmp;
-  let obj = searchContext(19407);
+  let obj = searchContext(19409);
   const onPressSearchHistoryText = obj.useOnPressSearchHistoryText({ searchContext });
   const items = [onPressSearchHistoryText, searchContext, , , ];
   ({ tags: arr[2], text: arr[3], type: arr[4] } = searchHistoryItem);
@@ -59,7 +59,7 @@ function SearchHistoryTextRow(searchContext) {
   let obj2 = { style: tmp.textContainer, children: items1 };
   const tags = searchHistoryItem.tags;
   let mapped;
-  const SearchListRow = searchContext(19401).SearchListRow;
+  const SearchListRow = searchContext(19403).SearchListRow;
   const tmp7 = closure_11;
   if (tags != null) {
     mapped = tags.map((children) => {

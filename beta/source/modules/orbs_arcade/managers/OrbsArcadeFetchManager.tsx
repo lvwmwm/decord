@@ -1,9 +1,9 @@
-// Module ID: 20809
-// Function ID: 20810
+// Module ID: 20811
+// Function ID: 20812
 // Name: OrbsArcadeFetchManager
 // Dependencies: [17064, 1088, 7565, 17070, 17065, 17066, 2]
 
-// Module 20809 (OrbsArcadeFetchManager)
+// Module 20811 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17065 */;
 import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17066 */;

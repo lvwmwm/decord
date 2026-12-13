@@ -1,9 +1,9 @@
-// Module ID: 19438
-// Function ID: 19439
+// Module ID: 19440
+// Function ID: 19441
 // Name: MessageRow
-// Dependencies: [19, 17, 5189, 5040, 5037, 5059, 6048, 1071, 21, 5188, 575, 504, 6700, 5806, 1188, 5710, 10901, 11135, 9227, 5244, 7799, 19439, 11532, 19440, 6494, 8406, 5881, 19401, 1113, 10868, 9038, 2]
+// Dependencies: [19, 17, 5189, 5040, 5037, 5059, 6048, 1071, 21, 5188, 575, 504, 6700, 5806, 1188, 5710, 10901, 11135, 9227, 5244, 7799, 19441, 11532, 19442, 6494, 8406, 5881, 19403, 1113, 10868, 9038, 2]
 
-// Module 19438 (MessageRow)
+// Module 19440 (MessageRow)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,8 +18,8 @@ import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9038 */;
 import BotTagDefault from "BotTag" /* 9227 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10901 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 11135 */;
-import SearchListRow2 from "SearchListRow" /* 19401 */;
-import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19439 */;
+import SearchListRow2 from "SearchListRow" /* 19403 */;
+import useSearchMessageTimestamp from "useSearchMessageTimestamp" /* 19441 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5189 */;
@@ -37,7 +37,7 @@ let closure_4;
 let obj2;
 let tmp5;
 let unpackModuleId;
-const PollBadgeDefault = tmp5(19440);
+const PollBadgeDefault = tmp5(19442);
 function GuildChannelMessageRowHeader(channel) {
   let isFavorite;
   let items1;
@@ -118,7 +118,7 @@ function PrivateChannelMessageRowLabel(message) {
       });
     }
   }, items1);
-  let obj = message(19439);
+  let obj = message(19441);
   const searchMessageTimestamp = obj.useSearchMessageTimestamp(message, channel);
   const obj2 = { style: tmp.labelContainer, children: items3 };
   const obj3 = { style: tmp.authorRow, children: items2 };
@@ -149,7 +149,7 @@ function PrivateChannelMessageRowLabel(message) {
   let tmp9Result2 = null;
   if (message.isPoll()) {
     const obj8 = { style: tmp.pollBadge };
-    tmp9Result2 = tmp9(channel(19440), obj8);
+    tmp9Result2 = tmp9(channel(19442), obj8);
   }
   items3[3] = tmp9Result2;
   return closure_12(closure_4, obj2);

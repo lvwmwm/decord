@@ -1,15 +1,15 @@
-// Module ID: 19122
-// Function ID: 19123
+// Module ID: 19124
+// Function ID: 19125
 // Name: ConjureTipHint
-// Dependencies: [19, 17, 21, 5188, 575, 5710, 19123, 8041, 6886, 1113, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 5710, 19125, 8041, 6886, 1113, 2]
 // Exports: default
 
-// Module 19122 (ConjureTipHint)
+// Module 19124 (ConjureTipHint)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5710 */;
-import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19123 */;
+import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19125 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5188 */;

@@ -1,16 +1,16 @@
-// Module ID: 19950
-// Function ID: 19951
+// Module ID: 19952
+// Function ID: 19953
 // Name: VoicePanelUserSheet
-// Dependencies: [19, 17, 5037, 5130, 1389, 1071, 21, 5188, 575, 7612, 7639, 15648, 8830, 504, 12819, 5013, 15646, 5761, 1113, 15662, 7955, 1658, 9991, 7851, 5805, 15720, 19949, 8795, 7598, 1188, 5906, 5710, 15675, 15723, 2]
+// Dependencies: [19, 17, 5037, 5130, 1389, 1071, 21, 5188, 575, 7612, 7639, 15648, 8830, 504, 12819, 5013, 15646, 5761, 1113, 15662, 7955, 1658, 9991, 7851, 5805, 15720, 19951, 8795, 7598, 1188, 5906, 5710, 15675, 15723, 2]
 // Exports: default
 
-// Module 19950 (VoicePanelUserSheet)
+// Module 19952 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
 import UserProfileActivity from "UserProfileActivity" /* 15675 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19949 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19951 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5037 */;

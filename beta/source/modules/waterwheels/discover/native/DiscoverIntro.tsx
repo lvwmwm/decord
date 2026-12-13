@@ -1,10 +1,10 @@
-// Module ID: 18493
-// Function ID: 18494
+// Module ID: 18495
+// Function ID: 18496
 // Name: DiscoverIntro
 // Dependencies: [19, 17, 21, 5188, 575, 5710, 1113, 2684, 2]
 // Exports: default
 
-// Module 18493 (DiscoverIntro)
+// Module 18495 (DiscoverIntro)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -38,12 +38,12 @@ export default function DiscoverIntro() {
   const obj = { style: tmp.block, children: hasOwnProperty(View, obj2) };
   obj2 = { style: tmp.copy, children: items };
   const obj3 = { variant: "body-md/semibold", color: "text-strong", children: intl.string(intl3.t["3S2xmm"]) };
-  const Text = Text_Text.Text;
+  const Heading = Text_Text.Heading;
   intl = intl3.intl;
-  items = [React3(Text, obj3), ];
+  items = [React3(Heading, obj3), ];
   const obj4 = { variant: "body-md/normal", color: "text-default", children: intl2.string(_modDef2684.mba5qu) };
-  const Text2 = Text_Text.Text;
+  const Text = Text_Text.Text;
   intl2 = intl3.intl;
-  items[1] = React3(Text2, obj4);
+  items[1] = React3(Text, obj4);
   return React3(View, obj);
 };

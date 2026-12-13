@@ -1,10 +1,10 @@
-// Module ID: 19219
-// Function ID: 19220
+// Module ID: 19221
+// Function ID: 19222
 // Name: ConjureNativeCollapsibleSection
 // Dependencies: [19, 17, 21, 5188, 575, 5710, 12844, 7664, 9094, 2]
 // Exports: ConjureNativeCollapsibleMeta, default
 
-// Module 19219 (ConjureNativeCollapsibleSection)
+// Module 19221 (ConjureNativeCollapsibleSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5710 */;

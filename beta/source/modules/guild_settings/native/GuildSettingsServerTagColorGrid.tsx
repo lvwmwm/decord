@@ -1,10 +1,10 @@
-// Module ID: 20508
-// Function ID: 20509
+// Module ID: 20510
+// Function ID: 20511
 // Name: GuildSettingsServerTagColorGrid
-// Dependencies: [19, 17, 8377, 21, 575, 5188, 1113, 5709, 5710, 20506, 20509, 15278, 13821, 17396, 2]
+// Dependencies: [19, 17, 8377, 21, 575, 5188, 1113, 5709, 5710, 20508, 20511, 15278, 13821, 17396, 2]
 // Exports: default
 
-// Module 20508 (GuildSettingsServerTagColorGrid)
+// Module 20510 (GuildSettingsServerTagColorGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

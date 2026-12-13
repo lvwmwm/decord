@@ -1,10 +1,10 @@
-// Module ID: 18772
-// Function ID: 18773
+// Module ID: 18774
+// Function ID: 18775
 // Name: ICYMIInfoScreen
-// Dependencies: [32, 5, 19, 17, 1082, 21, 5188, 575, 6888, 1633, 5998, 1505, 16242, 18773, 5757, 9015, 9030, 1113, 5906, 18775, 18776, 18777, 18778, 5710, 10725, 15690, 7628, 5619, 18779, 2124, 5724, 2]
+// Dependencies: [32, 5, 19, 17, 1082, 21, 5188, 575, 6888, 1633, 5998, 1505, 16242, 18775, 5757, 9015, 9030, 1113, 5906, 18777, 18778, 18779, 18780, 5710, 10725, 15690, 7628, 5619, 18781, 2124, 5724, 2]
 // Exports: default
 
-// Module 18772 (ICYMIInfoScreen)
+// Module 18774 (ICYMIInfoScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import NavigatorConstants from "NavigatorConstants" /* 6888 */;
@@ -181,7 +181,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   let obj4 = { style: items4, children: items5 };
   items4 = [tmp.container, { marginBottom: bottom }];
   let obj5 = { source: obj6, style: tmp.bgImage };
-  obj6 = { uri: navigation(18775) };
+  obj6 = { uri: navigation(18777) };
   const tmp17 = navigation(5906);
   items5 = [closure_9(tmp17, obj5), ];
   const obj7 = { style: items6, children: items8 };
@@ -192,14 +192,14 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   const tmp16 = closure_7;
   const tmp18 = navigation(5906);
   if (tmp5 === ThemeTypes.LIGHT) {
-    tmp2Result = tmp2(18776);
+    tmp2Result = tmp2(18778);
   } else {
-    tmp2Result = tmp2(18777);
+    tmp2Result = tmp2(18779);
   }
   items7 = [, , , ];
   const obj10 = { source: { uri: tmp2Result }, style: tmp.headerImg };
   items7[0] = closure_9(tmp18, obj10);
-  const obj11 = { source: navigation(18778), style: tmp.flashIcon };
+  const obj11 = { source: navigation(18780), style: tmp.flashIcon };
   const tmp2Result2 = navigation(5906);
   items7[1] = closure_9(tmp2Result2, obj11);
   const obj12 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl2.string(extendedOnboarding(1113).t["jnXV/V"]) };

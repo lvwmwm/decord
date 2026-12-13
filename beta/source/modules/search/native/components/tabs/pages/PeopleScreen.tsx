@@ -1,9 +1,9 @@
-// Module ID: 19468
-// Function ID: 19469
+// Module ID: 19470
+// Function ID: 19471
 // Name: PeopleScreen
-// Dependencies: [5, 32, 19, 13247, 13229, 9037, 9036, 21, 13222, 504, 19411, 19407, 7955, 13236, 19469, 19402, 19415, 2]
+// Dependencies: [5, 32, 19, 13247, 13229, 9037, 9036, 21, 13222, 504, 19413, 19409, 7955, 13236, 19471, 19404, 19417, 2]
 
-// Module 19468 (PeopleScreen)
+// Module 19470 (PeopleScreen)
 import Fragment from "Fragment" /* 21 */;
 import TrackingConstants from "TrackingConstants" /* 9036 */;
 import TrackingDefault from "Tracking" /* 13236 */;

@@ -1,18 +1,18 @@
-// Module ID: 18955
-// Function ID: 18956
+// Module ID: 18957
+// Function ID: 18958
 // Name: host_approval/ConjureHostApproval
-// Dependencies: [19, 17, 21, 5188, 575, 18956, 18957, 5710, 1113, 4340, 5709, 5724, 7824, 6893, 6802, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 18958, 18959, 5710, 1113, 4340, 5709, 5724, 7824, 6893, 6802, 2]
 // Exports: ConjureAllowedHostsSetting, ConjureHostApprovalCards
 
-// Module 18955 (host_approval/ConjureHostApproval)
+// Module 18957 (host_approval/ConjureHostApproval)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import Text_Text from "Text/Text" /* 5710 */;
 import ConjureHostApproval from "ConjureHostApproval" /* 7824 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18956 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 18957 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18958 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 18959 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5188 */;

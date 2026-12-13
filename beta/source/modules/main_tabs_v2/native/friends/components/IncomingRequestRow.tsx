@@ -1,10 +1,10 @@
-// Module ID: 19543
-// Function ID: 19544
+// Module ID: 19545
+// Function ID: 19546
 // Name: IncomingRequestRow
-// Dependencies: [19, 5189, 2170, 8954, 1071, 21, 1658, 563, 1113, 5244, 18197, 13559, 10550, 18742, 19544, 2]
+// Dependencies: [19, 5189, 2170, 8954, 1071, 21, 1658, 563, 1113, 5244, 18197, 13559, 10550, 18744, 19546, 2]
 // Exports: ConnectedIncomingGameFriendRequestRow, IncomingFriendRequestRow
 
-// Module 19543 (IncomingRequestRow)
+// Module 19545 (IncomingRequestRow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;

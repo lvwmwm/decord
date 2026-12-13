@@ -1,10 +1,10 @@
-// Module ID: 19503
-// Function ID: 19504
+// Module ID: 19505
+// Function ID: 19506
 // Name: useAutoSearchPeopleTab
 // Dependencies: [19, 13229, 13231, 10539, 13243, 12, 13214, 2]
 // Exports: useAutoSearchPeopleTab
 
-// Module 19503 (useAutoSearchPeopleTab)
+// Module 19505 (useAutoSearchPeopleTab)
 import _mod12 from "module_12" /* 12 */;
 import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10539 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13214 */;

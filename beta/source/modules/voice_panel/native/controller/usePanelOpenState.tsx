@@ -1,10 +1,10 @@
-// Module ID: 19913
-// Function ID: 19914
+// Module ID: 19915
+// Function ID: 19916
 // Name: usePanelOpenState
 // Dependencies: [32, 19, 7943, 11587, 1071, 1658, 1711, 1108, 14483, 5226, 5239, 14476, 9841, 2]
 // Exports: default
 
-// Module 19913 (usePanelOpenState)
+// Module 19915 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

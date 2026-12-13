@@ -1,10 +1,10 @@
-// Module ID: 19399
-// Function ID: 19400
+// Module ID: 19401
+// Function ID: 19402
 // Name: search/useSuggestedSearches
 // Dependencies: [13215, 13216, 13239, 504, 2]
 // Exports: useSuggestedSearches
 
-// Module 19399 (search/useSuggestedSearches)
+// Module 19401 (search/useSuggestedSearches)
 import SuggestedSearchStore2 from "SuggestedSearchStore" /* 13215 */;
 import SmartSearchConstants from "SmartSearchConstants" /* 13216 */;
 import size from "module_2" /* 2 */;

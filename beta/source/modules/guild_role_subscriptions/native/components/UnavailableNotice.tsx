@@ -1,10 +1,10 @@
-// Module ID: 18846
-// Function ID: 18847
+// Module ID: 18848
+// Function ID: 18849
 // Name: UnavailableNotice
 // Dependencies: [19, 17, 21, 5188, 575, 5906, 18397, 5710, 2]
 // Exports: default
 
-// Module 18846 (UnavailableNotice)
+// Module 18848 (UnavailableNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5710 */;

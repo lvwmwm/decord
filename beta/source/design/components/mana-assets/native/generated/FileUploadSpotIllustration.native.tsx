@@ -1,26 +1,26 @@
-// Module ID: 19762
-// Function ID: 19763
+// Module ID: 19764
+// Function ID: 19765
 // Name: FileUploadSpotIllustration
-// Dependencies: [19, 21, 19763, 19764, 19765, 6902, 5906, 2]
+// Dependencies: [19, 21, 19765, 19766, 19767, 6902, 5906, 2]
 // Exports: FileUploadSpotIllustration
 
-// Module 19762 (FileUploadSpotIllustration)
+// Module 19764 (FileUploadSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6902 */;
-import _modDef19763 from "module_19763" /* 19763 */;
-import _modDef19764 from "module_19764" /* 19764 */;
 import _modDef19765 from "module_19765" /* 19765 */;
+import _modDef19766 from "module_19766" /* 19766 */;
+import _modDef19767 from "module_19767" /* 19767 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19763 };
+let obj2 = { uri: _modDef19765 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19764 };
+let obj3 = { uri: _modDef19766 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef19765 };
-({ uri: _modDef19765 });
+obj[3] = { uri: _modDef19767 };
+({ uri: _modDef19767 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FileUploadSpotIllustration.native.tsx");
 

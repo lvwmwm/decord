@@ -1,20 +1,20 @@
-// Module ID: 20044
-// Function ID: 20045
+// Module ID: 20046
+// Function ID: 20047
 // Name: VoicePanelRaiseHandButton
-// Dependencies: [19, 5037, 21, 20020, 14335, 14341, 11553, 20021, 1113, 11586, 504, 2]
+// Dependencies: [19, 5037, 21, 20022, 14335, 14341, 11553, 20023, 1113, 11586, 504, 2]
 // Exports: default
 
-// Module 20044 (VoicePanelRaiseHandButton)
+// Module 20046 (VoicePanelRaiseHandButton)
 import Fragment from "Fragment" /* 21 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
 import useRaiseHandControlDefault from "useRaiseHandControl" /* 14335 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20020 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20022 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const VoicePanelAnimatedButtonWrapperDefault = tmp4(20021);
+const VoicePanelAnimatedButtonWrapperDefault = tmp4(20023);
 function RaiseHandButtonInner(arg0) {
   let channel;
   let disabled;

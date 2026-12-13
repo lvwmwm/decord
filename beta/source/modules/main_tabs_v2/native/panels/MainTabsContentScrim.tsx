@@ -1,10 +1,10 @@
-// Module ID: 18830
-// Function ID: 18831
+// Module ID: 18832
+// Function ID: 18833
 // Name: MainTabsContentScrim
 // Dependencies: [17, 21, 5188, 575, 1658, 2]
 // Exports: MainTabsContentScrim
 
-// Module 18830 (MainTabsContentScrim)
+// Module 18832 (MainTabsContentScrim)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

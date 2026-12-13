@@ -1,16 +1,16 @@
-// Module ID: 20070
-// Function ID: 20071
+// Module ID: 20072
+// Function ID: 20073
 // Name: MediaPlaybackPip
-// Dependencies: [32, 19, 17, 5037, 6116, 5130, 1389, 1071, 19846, 21, 5188, 575, 5701, 504, 5806, 8847, 5710, 20071, 5737, 6011, 7678, 1658, 5736, 1113, 9094, 6834, 10579, 1258, 16391, 5105, 20068, 8856, 7904, 20072, 2]
+// Dependencies: [32, 19, 17, 5037, 6116, 5130, 1389, 1071, 19848, 21, 5188, 575, 5701, 504, 5806, 8847, 5710, 20073, 5737, 6011, 7678, 1658, 5736, 1113, 9094, 6834, 10579, 1258, 16391, 5105, 20070, 8856, 7904, 20074, 2]
 // Exports: default
 
-// Module 20070 (MediaPlaybackPip)
+// Module 20072 (MediaPlaybackPip)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import useChannelName from "useChannelName" /* 5806 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
 import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16391 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19846 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19848 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -124,7 +124,7 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: items3 };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          items3 = [closure_15(message(20071).Marquee, obj7), ];
+          items3 = [closure_15(message(20073).Marquee, obj7), ];
           const obj8 = { start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, locations: [0, 0.1, 0.2, 0.8, 0.9, 1], colors: items4, style: tmp.infoContainerGradient };
           items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
           items3[1] = closure_15(first(5737), obj8);

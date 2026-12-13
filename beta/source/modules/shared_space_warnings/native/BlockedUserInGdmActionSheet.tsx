@@ -1,10 +1,10 @@
-// Module ID: 20332
-// Function ID: 20333
+// Module ID: 20334
+// Function ID: 20335
 // Name: BlockedUserInGdmActionSheet
-// Dependencies: [19, 17, 5037, 1389, 15592, 1071, 21, 5188, 575, 5710, 5805, 1113, 504, 1257, 1188, 12314, 9978, 7628, 5923, 1258, 7653, 5906, 11643, 6893, 6802, 5724, 5619, 20333, 7955, 2]
+// Dependencies: [19, 17, 5037, 1389, 15592, 1071, 21, 5188, 575, 5710, 5805, 1113, 504, 1257, 1188, 12314, 9978, 7628, 5923, 1258, 7653, 5906, 11643, 6893, 6802, 5724, 5619, 20335, 7955, 2]
 // Exports: default
 
-// Module 20332 (BlockedUserInGdmActionSheet)
+// Module 20334 (BlockedUserInGdmActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,7 +15,7 @@ import Text_Text from "Text/Text" /* 5710 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5805 */;
 import TableRow2 from "TableRow" /* 6802 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20333 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20335 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import UserStore from "UserStore" /* 1389 */;

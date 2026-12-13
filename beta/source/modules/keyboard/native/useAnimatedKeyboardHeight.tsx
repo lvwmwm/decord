@@ -1,10 +1,10 @@
-// Module ID: 18900
-// Function ID: 18901
+// Module ID: 18902
+// Function ID: 18903
 // Name: useAnimatedKeyboardHeight
 // Dependencies: [16426, 2]
 // Exports: default
 
-// Module 18900 (useAnimatedKeyboardHeight)
+// Module 18902 (useAnimatedKeyboardHeight)
 import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 16426 */;
 import size from "module_2" /* 2 */;
 

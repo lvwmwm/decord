@@ -1,10 +1,10 @@
-// Module ID: 18628
-// Function ID: 18629
+// Module ID: 18630
+// Function ID: 18631
 // Name: useICYMITabBadge
 // Dependencies: [8912, 504, 2]
 // Exports: default, icymiTabBadgeShown
 
-// Module 18628 (useICYMITabBadge)
+// Module 18630 (useICYMITabBadge)
 import get_initialized from "get initialized" /* 504 */;
 import ICYMIStore from "ICYMIStore" /* 8912 */;
 import size from "module_2" /* 2 */;

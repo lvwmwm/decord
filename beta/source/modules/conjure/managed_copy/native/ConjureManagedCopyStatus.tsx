@@ -1,14 +1,14 @@
-// Module ID: 18937
-// Function ID: 18938
+// Module ID: 18939
+// Function ID: 18940
 // Name: ConjureManagedCopyStatus
-// Dependencies: [19, 21, 18928, 5709, 575, 5710, 1113, 4340, 18938, 2]
+// Dependencies: [19, 21, 18930, 5709, 575, 5710, 1113, 4340, 18940, 2]
 // Exports: default
 
-// Module 18937 (ConjureManagedCopyStatus)
+// Module 18939 (ConjureManagedCopyStatus)
 import nativeDefault from "native" /* 575 */;
 import _modDef4340 from "module_4340" /* 4340 */;
-import useConjureManagedCopy from "useConjureManagedCopy" /* 18928 */;
-import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18938 */;
+import useConjureManagedCopy from "useConjureManagedCopy" /* 18930 */;
+import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18940 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

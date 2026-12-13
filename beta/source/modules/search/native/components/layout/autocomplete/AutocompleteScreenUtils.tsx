@@ -1,10 +1,10 @@
-// Module ID: 19507
-// Function ID: 19508
+// Module ID: 19509
+// Function ID: 19510
 // Name: AutocompleteScreenUtils
-// Dependencies: [5100, 5130, 1389, 13229, 9037, 1071, 1113, 9011, 5915, 15065, 11397, 9984, 10869, 6757, 13444, 10871, 12314, 12028, 19508, 13222, 5244, 2]
+// Dependencies: [5100, 5130, 1389, 13229, 9037, 1071, 1113, 9011, 5915, 15065, 11397, 9984, 10869, 6757, 13444, 10871, 12314, 12028, 19510, 13222, 5244, 2]
 // Exports: getSearchFilterAuthorTypeIcon, getSearchFilterHasIcon, getSearchQueryChannelIds, getSearchQueryUserIds, toSearchListChannelItem, toSearchListUserItem
 
-// Module 19507 (AutocompleteScreenUtils)
+// Module 19509 (AutocompleteScreenUtils)
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5244 */;
@@ -21,7 +21,7 @@ import UserIcon from "UserIcon" /* 12314 */;
 import SearchUtils from "SearchUtils" /* 13222 */;
 import SoundboardIcon from "SoundboardIcon" /* 13444 */;
 import EmbedIcon from "EmbedIcon" /* 15065 */;
-import WebhookIcon from "WebhookIcon" /* 19508 */;
+import WebhookIcon from "WebhookIcon" /* 19510 */;
 import GuildMemberStore from "GuildMemberStore" /* 5100 */;
 import RelationshipStore from "RelationshipStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;

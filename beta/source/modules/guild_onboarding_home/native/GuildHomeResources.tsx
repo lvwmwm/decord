@@ -1,18 +1,18 @@
-// Module ID: 18876
-// Function ID: 18877
+// Module ID: 18878
+// Function ID: 18879
 // Name: GuildHomeResources
-// Dependencies: [19, 17, 5037, 5118, 6116, 5120, 1071, 21, 5188, 575, 504, 8933, 12352, 18877, 6011, 13160, 1416, 6811, 5710, 6669, 5906, 18870, 1099, 1113, 18878, 5724, 2]
+// Dependencies: [19, 17, 5037, 5118, 6116, 5120, 1071, 21, 5188, 575, 504, 8933, 12352, 18879, 6011, 13160, 1416, 6811, 5710, 6669, 5906, 18872, 1099, 1113, 18880, 5724, 2]
 // Exports: default
 
-// Module 18876 (GuildHomeResources)
+// Module 18878 (GuildHomeResources)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import FastImageDefault from "FastImage" /* 5906 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
 import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13160 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 18870 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18878 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 18872 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18880 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import GuildChannelStore from "GuildChannelStore" /* 5118 */;
@@ -72,7 +72,7 @@ function ResourceChannelRow(channelId) {
   }
   const tmp2Result = channelId(12352);
   let flag = tmp2Result.useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(18877)(firstResult);
+  const tmp11 = stateFromStores(18879)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
   dependencyMap = tmp12;
   const items3 = [channelId, tmp12];

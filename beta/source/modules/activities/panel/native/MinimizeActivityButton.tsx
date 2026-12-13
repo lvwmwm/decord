@@ -1,9 +1,9 @@
-// Module ID: 19876
-// Function ID: 19877
+// Module ID: 19878
+// Function ID: 19879
 // Name: MinimizeActivityButton
 // Dependencies: [19, 17, 5386, 21, 5188, 5724, 12845, 1113, 8041, 2]
 
-// Module 19876 (MinimizeActivityButton)
+// Module 19878 (MinimizeActivityButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5386 */;

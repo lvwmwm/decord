@@ -1,21 +1,21 @@
-// Module ID: 18519
-// Function ID: 18520
+// Module ID: 18521
+// Function ID: 18522
 // Name: GuildsBarFolderSettingsModal
-// Dependencies: [32, 19, 17, 6045, 18520, 21, 5188, 5578, 7298, 5619, 18521, 2124, 575, 5709, 6915, 1113, 6893, 6802, 1089, 12388, 6830, 504, 18518, 7314, 2]
+// Dependencies: [32, 19, 17, 6045, 18522, 21, 5188, 5578, 7298, 5619, 18523, 2124, 575, 5709, 6915, 1113, 6893, 6802, 1089, 12388, 6830, 504, 18520, 7314, 2]
 // Exports: default
 
-// Module 18519 (GuildsBarFolderSettingsModal)
+// Module 18521 (GuildsBarFolderSettingsModal)
 import intl5 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5578 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
 import NavigatorHeader from "NavigatorHeader" /* 6830 */;
-import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 18518 */;
+import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 18520 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SortedGuildStore from "SortedGuildStore" /* 6045 */;
-import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 18520 */;
+import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 18522 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
@@ -57,7 +57,7 @@ function GuildFolderSettingsScene(color) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     let tmp4 = color;
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(18521, dependencyMap.paths);
+    const tmp3 = asyncRequire(18523, dependencyMap.paths);
     if (color == null) {
       tmp4 = metroImportAll;
     }

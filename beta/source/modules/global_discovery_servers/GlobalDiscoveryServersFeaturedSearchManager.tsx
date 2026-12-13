@@ -1,9 +1,9 @@
-// Module ID: 20822
-// Function ID: 20823
+// Module ID: 20824
+// Function ID: 20825
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15553, 9179, 1071, 7565, 20823, 572, 1287, 1492, 20824, 8937, 2]
+// Dependencies: [5, 15553, 9179, 1071, 7565, 20825, 572, 1287, 1492, 20826, 8937, 2]
 
-// Module 20822 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 20824 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9179 */;
 import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15553 */;

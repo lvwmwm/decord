@@ -1,10 +1,10 @@
-// Module ID: 18487
-// Function ID: 18488
+// Module ID: 18489
+// Function ID: 18490
 // Name: InterestGhostShimmer
-// Dependencies: [32, 19, 17, 5189, 18461, 21, 5188, 575, 504, 5701, 1658, 5736, 6870, 18485, 5737, 2]
+// Dependencies: [32, 19, 17, 5189, 18463, 21, 5188, 575, 504, 5701, 1658, 5736, 6870, 18487, 5737, 2]
 // Exports: default
 
-// Module 18487 (InterestGhostShimmer)
+// Module 18489 (InterestGhostShimmer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18461 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18463 */;
 import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 

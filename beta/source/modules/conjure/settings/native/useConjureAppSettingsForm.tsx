@@ -1,10 +1,10 @@
-// Module ID: 18958
-// Function ID: 18959
+// Module ID: 18960
+// Function ID: 18961
 // Name: useConjureAppSettingsForm
-// Dependencies: [5, 32, 19, 17, 5118, 5059, 5130, 1389, 7815, 21, 5188, 575, 504, 18959, 18961, 18962, 1113, 4340, 15086, 18963, 15085, 18964, 5902, 6893, 18965, 6801, 6891, 6894, 18977, 18981, 7400, 6915, 18982, 5710, 5724, 18983, 7681, 6802, 6817, 5806, 5619, 11564, 18960, 18984, 2]
+// Dependencies: [5, 32, 19, 17, 5118, 5059, 5130, 1389, 7815, 21, 5188, 575, 504, 18961, 18963, 18964, 1113, 4340, 15086, 18965, 15085, 18966, 5902, 6893, 18967, 6801, 6891, 6894, 18979, 18983, 7400, 6915, 18984, 5710, 5724, 18985, 7681, 6802, 6817, 5806, 5619, 11564, 18962, 18986, 2]
 // Exports: default
 
-// Module 18958 (useConjureAppSettingsForm)
+// Module 18960 (useConjureAppSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
@@ -12,8 +12,8 @@ import _modDef4340 from "module_4340" /* 4340 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5619 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11564 */;
 import conjureSettingValues from "conjureSettingValues" /* 15086 */;
-import conjureSetupForm from "conjureSetupForm" /* 18963 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 18984 */;
+import conjureSetupForm from "conjureSetupForm" /* 18965 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 18986 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -39,7 +39,7 @@ let obj6;
 let obj7;
 let obj8;
 let tmp;
-const useConjureSettingPickerOptions = tmp(18959);
+const useConjureSettingPickerOptions = tmp(18961);
 function ConjureChannelSettingRow(guildId) {
   let TableRowTrailingText;
   let disabled;
@@ -122,7 +122,7 @@ function ConjureChannelSettingRow(guildId) {
         let obj3 = { variant: "body-xs/medium", color: "text-subtle", children: tmpResult3.conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
         const Text = tmp(5710).Text;
         let str = "body-xs/medium";
-        tmpResult3 = tmp(18965);
+        tmpResult3 = tmp(18967);
         tmp5Result = tmp5(Text, obj3);
       }
       TableRowTrailingText = tmp(6817).TableRowTrailingText;
@@ -159,12 +159,12 @@ function ConjurePickerSettingRow(guildId) {
   let tmp = def;
   let tmp2 = dependencyMap;
   ({ shortLinks, disabled, fallback } = guildId);
-  let tmp3 = def(18959)(guildId, def);
+  let tmp3 = def(18961)(guildId, def);
   let tmp4 = guildId;
-  let obj = guildId(18959);
+  let obj = guildId(18961);
   const result = obj.conjureSettingPickedIds(value);
   let c3 = result;
-  let tmp5 = guildId(18960);
+  let tmp5 = guildId(18962);
   let tmp6 = null;
   const useConjureMemberRequests = tmp5.useConjureMemberRequests;
   if ("user" === def.type) {
@@ -174,7 +174,7 @@ function ConjurePickerSettingRow(guildId) {
   if (null != guildId) {
     if (null != tmp3) {
       let formatToPlainStringResult;
-      const tmp4Result = tmp4(18959);
+      const tmp4Result = tmp4(18961);
       const withSavedPicksResult = tmp4Result.withSavedPicks(tmp3, value, (id) => ({ id, label: id }));
       c4 = withSavedPicksResult;
       closure_5 = tmp12;
@@ -242,7 +242,7 @@ function ConjurePickerSettingRow(guildId) {
         const obj4 = { variant: "body-xs/medium", color: "text-subtle", children: tmp4Result2.conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
         const Text = tmp4(5710).Text;
         let str = "body-xs/medium";
-        tmp4Result2 = tmp4(18965);
+        tmp4Result2 = tmp4(18967);
         tmp10Result = tmp10(Text, obj4);
       }
       const obj5 = { hasIcons: false, children: closure_12(TableRow, obj3) };
@@ -310,7 +310,7 @@ export default function useConjureAppSettingsForm(projectId) {
   let tmp13;
   let tmp56;
   let values;
-  const f117537 = (filled) => filled.filled;
+  const f117550 = (filled) => filled.filled;
   projectId = projectId.projectId;
   ({ note, notifyAgent } = projectId);
   const scopeKeys = projectId.scopeKeys;
@@ -1576,8 +1576,8 @@ export default function useConjureAppSettingsForm(projectId) {
     items12 = [c12(Text4, obj18), memo1.map(renderSecret), tmp33];
     tmp56 = null;
     if (null != conjureSetupItemsResult) {
-      tmp56 = { filled: conjureSetupItemsResult.filter(f117537).length, total: conjureSetupItemsResult.length };
-      const obj19 = { filled: conjureSetupItemsResult.filter(f117537).length, total: conjureSetupItemsResult.length };
+      tmp56 = { filled: conjureSetupItemsResult.filter(f117550).length, total: conjureSetupItemsResult.length };
+      const obj19 = { filled: conjureSetupItemsResult.filter(f117550).length, total: conjureSetupItemsResult.length };
     }
     if (null != found6) {
       if (null != draftErrorOfResult) {

@@ -1,10 +1,10 @@
-// Module ID: 18807
-// Function ID: 18808
+// Module ID: 18809
+// Function ID: 18810
 // Name: reactionUtils
 // Dependencies: [8576, 6011, 2]
 // Exports: sendMessageWithEmbed, sendMessageWithoutContentInventoryEntry
 
-// Module 18807 (reactionUtils)
+// Module 18809 (reactionUtils)
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
 import MessageParserDefault from "MessageParser" /* 8576 */;
 import size from "module_2" /* 2 */;

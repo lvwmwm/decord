@@ -1,17 +1,17 @@
-// Module ID: 19055
-// Function ID: 19056
+// Module ID: 19057
+// Function ID: 19058
 // Name: ConjurePreviewAddBotBanner
-// Dependencies: [19, 17, 21, 5188, 575, 18956, 5710, 1113, 4340, 5724, 8041, 6886, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 18958, 5710, 1113, 4340, 5724, 8041, 6886, 2]
 // Exports: default
 
-// Module 19055 (ConjurePreviewAddBotBanner)
+// Module 19057 (ConjurePreviewAddBotBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import Text_Text from "Text/Text" /* 5710 */;
 import XSmallIcon from "XSmallIcon" /* 6886 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18956 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18958 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5188 */;

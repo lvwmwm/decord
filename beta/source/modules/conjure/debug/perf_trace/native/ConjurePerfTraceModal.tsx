@@ -1,19 +1,19 @@
-// Module ID: 19332
-// Function ID: 19333
+// Module ID: 19334
+// Function ID: 19335
 // Name: ConjurePerfTraceModal
-// Dependencies: [19, 17, 7803, 21, 5188, 575, 19333, 7664, 12844, 5710, 8039, 19334, 19337, 1633, 19341, 7822, 5724, 504, 6830, 5757, 12046, 2]
+// Dependencies: [19, 17, 7803, 21, 5188, 575, 19335, 7664, 12844, 5710, 8039, 19336, 19339, 1633, 19343, 7822, 5724, 504, 6830, 5757, 12046, 2]
 // Exports: default
 
-// Module 19332 (ConjurePerfTraceModal)
+// Module 19334 (ConjurePerfTraceModal)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import Text_Text from "Text/Text" /* 5710 */;
 import NavigatorHeader from "NavigatorHeader" /* 6830 */;
 import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7664 */;
-import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19333 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19334 */;
-import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19337 */;
-import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19341 */;
+import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19335 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19336 */;
+import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19339 */;
+import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19343 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConjureDebugStore from "ConjureDebugStore" /* 7803 */;
@@ -76,7 +76,7 @@ function WaterfallRow(node) {
   const detail = tmp;
   let tmp2 = node;
   let tmp3 = dependencyMap;
-  let obj = node(19333);
+  let obj = node(19335);
   const perfCategoryColors = obj.usePerfCategoryColors();
   if (collapsed) {
     ChevronSmallDownIcon = tmp2(7664).ChevronSmallRightIcon;
@@ -172,7 +172,7 @@ function WaterfallRow(node) {
   items2[6] = tmp14Result5;
   const obj16 = { variant: "body-xs/normal", color: "text-muted", children: tmp2Result.perfNodeDuration(node) };
   const Text2 = tmp2(5710).Text;
-  tmp2Result = tmp2(19334);
+  tmp2Result = tmp2(19336);
   items2[7] = tmp14(Text2, obj16);
   items4 = [tmp6(closure_6, obj4), , ];
   const obj17 = { style: tmp.track, children: tmp14(closure_6, obj18) };
@@ -232,7 +232,7 @@ function WaterfallRow(node) {
     items6 = [tmp.detail, ];
     items6[1] = { paddingLeft: node.depth * selected(575).space.PX_12 };
     const obj21 = { paddingLeft: node.depth * selected(575).space.PX_12 };
-    const tmp2Result2 = tmp2(19334);
+    const tmp2Result2 = tmp2(19336);
     perfNodeSectionsResult = tmp2Result2.perfNodeSections(node);
     tmp14Result6 = tmp14(tmp10, obj20);
   }

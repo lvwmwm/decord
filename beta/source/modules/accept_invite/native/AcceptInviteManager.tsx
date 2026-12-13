@@ -1,9 +1,9 @@
-// Module ID: 20107
-// Function ID: 20108
+// Module ID: 20109
+// Function ID: 20110
 // Name: AcceptInviteManager
-// Dependencies: [502, 5037, 5100, 5059, 5808, 5120, 9758, 1071, 5819, 1099, 5619, 5757, 20108, 2124, 7565, 20109, 9444, 2]
+// Dependencies: [502, 5037, 5100, 5059, 5808, 5120, 9758, 1071, 5819, 1099, 5619, 5757, 20110, 2124, 7565, 20111, 9444, 2]
 
-// Module 20107 (AcceptInviteManager)
+// Module 20109 (AcceptInviteManager)
 import router_utils from "router_utils" /* 1099 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
@@ -11,7 +11,7 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5819 */;
 import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9444 */;
 import AcceptInviteConstants from "AcceptInviteConstants" /* 9758 */;
-import FriendInviteUtils from "FriendInviteUtils" /* 20109 */;
+import FriendInviteUtils from "FriendInviteUtils" /* 20111 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import GuildMemberStore from "GuildMemberStore" /* 5100 */;
@@ -158,7 +158,7 @@ class AcceptInviteManager extends AutomaticLifecycleManager {
             obj.hideActionSheet();
             const obj5 = { code: tmp, isRegistration: _isRegistration, deeplinkAttemptId, inviteInstanceId };
             const obj2 = ModalActionCreatorsDefault;
-            obj2.pushLazy(asyncRequire(20108, dependencyMap.paths), obj5, ACCEPT_INVITE_MODAL_KEY);
+            obj2.pushLazy(asyncRequire(20110, dependencyMap.paths), obj5, ACCEPT_INVITE_MODAL_KEY);
             flag = false;
           }
         }

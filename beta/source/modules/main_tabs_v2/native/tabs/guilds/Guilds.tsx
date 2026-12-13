@@ -1,7 +1,7 @@
 // Module ID: 18166
 // Function ID: 18167
 // Name: guilds/Guilds
-// Dependencies: [32, 19, 5764, 10367, 1071, 21, 5367, 9, 15876, 5364, 5365, 572, 1108, 18167, 5360, 9653, 18168, 5249, 17118, 18169, 18592, 18636, 18639, 17203, 18151, 2]
+// Dependencies: [32, 19, 5764, 10367, 1071, 21, 5367, 9, 15876, 5364, 5365, 572, 1108, 18167, 5360, 9653, 18168, 5249, 17118, 18169, 18594, 18638, 18641, 17203, 18151, 2]
 
 // Module 18166 (guilds/Guilds)
 import TTITrackerDefault from "TTITracker" /* 9 */;
@@ -136,7 +136,7 @@ const memoResult = react.memo(function GuildsOnly() {
     const obj3 = { gradient: tmp5, children: tmp12(QuestDockExternalCoordinationContextProvider, obj4) };
     const ThemeContextProvider = tmp(5249).ThemeContextProvider;
     QuestDockExternalCoordinationContextProvider = tmp(17118).QuestDockExternalCoordinationContextProvider;
-    const items1 = [closure_8(tmp4(18169), {}), closure_8(tmp4(18592), {}), closure_8(tmp4(18636), {}), closure_8(tmp4(18639), { placement: "channel-list" }), , ];
+    const items1 = [closure_8(tmp4(18169), {}), closure_8(tmp4(18594), {}), closure_8(tmp4(18638), {}), closure_8(tmp4(18641), { placement: "channel-list" }), , ];
     obj4 = { children: items1 };
     items1[4] = isEligibleForQuests && closure_8(tmp4(17203), {});
     isEligibleForQuests && closure_8(tmp4(17203), {});

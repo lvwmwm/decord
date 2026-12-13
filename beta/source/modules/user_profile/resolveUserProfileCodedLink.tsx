@@ -1,10 +1,10 @@
-// Module ID: 20236
-// Function ID: 20237
+// Module ID: 20238
+// Function ID: 20239
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 5037, 11790, 20237, 12955, 8732, 2]
+// Dependencies: [5, 5037, 11790, 20239, 12955, 8732, 2]
 // Exports: default
 
-// Module 20236 (resolveUserProfileCodedLink)
+// Module 20238 (resolveUserProfileCodedLink)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;

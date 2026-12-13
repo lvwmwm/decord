@@ -1,14 +1,14 @@
-// Module ID: 18963
-// Function ID: 18964
+// Module ID: 18965
+// Function ID: 18966
 // Name: conjureSetupForm
-// Dependencies: [18961, 15086, 1113, 4340, 2]
+// Dependencies: [18963, 15086, 1113, 4340, 2]
 // Exports: conjureSettingDraftError, conjureSetupFieldErrorText, conjureSetupItems, conjureSetupNeededText, conjureSetupStatusText, conjureSetupTitle
 
-// Module 18963 (conjureSetupForm)
+// Module 18965 (conjureSetupForm)
 import intl5 from "intl" /* 1113 */;
 import _modDef4340 from "module_4340" /* 4340 */;
 import conjureSettingValues from "conjureSettingValues" /* 15086 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 18961 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 18963 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSetupForm.tsx");

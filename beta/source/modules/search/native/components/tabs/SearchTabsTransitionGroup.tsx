@@ -1,10 +1,10 @@
-// Module ID: 19499
-// Function ID: 19500
+// Module ID: 19501
+// Function ID: 19502
 // Name: SearchTabsTransitionGroup
 // Dependencies: [19, 21, 5013, 13541, 1658, 5249, 5721, 5727, 1711, 13336, 2]
 // Exports: default
 
-// Module 19499 (SearchTabsTransitionGroup)
+// Module 19501 (SearchTabsTransitionGroup)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 5249 */;
 import react from "react" /* 19 */;

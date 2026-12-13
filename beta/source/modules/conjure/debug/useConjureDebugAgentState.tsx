@@ -1,10 +1,10 @@
-// Module ID: 19354
-// Function ID: 19355
+// Module ID: 19356
+// Function ID: 19357
 // Name: useConjureDebugAgentState
 // Dependencies: [19, 7751, 7803, 504, 7821, 2]
 // Exports: default
 
-// Module 19354 (useConjureDebugAgentState)
+// Module 19356 (useConjureDebugAgentState)
 import conjureDebugConnection from "conjureDebugConnection" /* 7821 */;
 import react from "react" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7751 */;

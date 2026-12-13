@@ -1,10 +1,10 @@
-// Module ID: 19544
-// Function ID: 19545
+// Module ID: 19546
+// Function ID: 19547
 // Name: IncomingRequestRowActions
 // Dependencies: [19, 17, 21, 5188, 1658, 5736, 18197, 5709, 8041, 16856, 14821, 5724, 1113, 5710, 2]
 // Exports: IncomingRequestRowActions
 
-// Module 19544 (IncomingRequestRowActions)
+// Module 19546 (IncomingRequestRowActions)
 import react_native from "react-native" /* 17 */;
 import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18197 */;
 import react from "react" /* 19 */;

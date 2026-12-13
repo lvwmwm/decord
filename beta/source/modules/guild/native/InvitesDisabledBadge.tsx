@@ -1,9 +1,9 @@
-// Module ID: 18533
-// Function ID: 18534
+// Module ID: 18535
+// Function ID: 18536
 // Name: InvitesDisabledBadge
 // Dependencies: [19, 17, 21, 5188, 575, 1188, 13694, 2]
 
-// Module 18533 (InvitesDisabledBadge)
+// Module 18535 (InvitesDisabledBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
