@@ -1,10 +1,10 @@
-// Module ID: 17913
-// Function ID: 17914
+// Module ID: 17914
+// Function ID: 17915
 // Name: DevToolsGuildTagBadgesScreen
 // Dependencies: [32, 19, 17, 8443, 21, 5244, 575, 5761, 5762, 5776, 15394, 2]
 // Exports: default
 
-// Module 17913 (DevToolsGuildTagBadgesScreen)
+// Module 17914 (DevToolsGuildTagBadgesScreen)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import badges_GuildBadge from "badges/GuildBadge" /* 15394 */;

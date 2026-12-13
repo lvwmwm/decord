@@ -1,14 +1,14 @@
-// Module ID: 17729
-// Function ID: 17730
+// Module ID: 17730
+// Function ID: 17731
 // Name: NativeMarkdownSetting
-// Dependencies: [8485, 8571, 8568, 17730, 11882, 1113, 2]
+// Dependencies: [8485, 8571, 8568, 17731, 11882, 1113, 2]
 
-// Module 17729 (NativeMarkdownSetting)
+// Module 17730 (NativeMarkdownSetting)
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8568 */;
 import useLabFeatureDefault from "useLabFeature" /* 8571 */;
-import LabFeatureActions from "LabFeatureActions" /* 17730 */;
+import LabFeatureActions from "LabFeatureActions" /* 17731 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

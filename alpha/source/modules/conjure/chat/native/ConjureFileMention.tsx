@@ -1,10 +1,10 @@
-// Module ID: 19149
-// Function ID: 19150
+// Module ID: 19156
+// Function ID: 19157
 // Name: ConjureFileMention
-// Dependencies: [5, 19, 17, 21, 5244, 575, 19146, 19150, 19153, 5762, 1113, 4381, 19115, 19155, 2125, 2]
+// Dependencies: [5, 19, 17, 21, 5244, 575, 19152, 19157, 19160, 5762, 1113, 4381, 19121, 19162, 2125, 2]
 // Exports: default
 
-// Module 19149 (ConjureFileMention)
+// Module 19156 (ConjureFileMention)
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -50,12 +50,12 @@ export default function ConjureFileMention(variant) {
   let context;
   const tmp = closure_9();
   const tmp3 = dependencyMap;
-  context = react.useContext(context(19146).ConjureFileMentionProjectContext);
-  let obj = context(19150);
+  context = react.useContext(context(19152).ConjureFileMentionProjectContext);
+  let obj = context(19157);
   const conjureStoredAttachment = obj.useConjureStoredAttachment(context, attachmentId);
   const obj2 = { style: tmp.chip, children: items };
   let obj3 = { projectId: context, file: conjureStoredAttachment, style: tmp.thumbnail, iconColor: conjureStoredAttachment(575).colors.MENTION_FOREGROUND };
-  const tmp10 = conjureStoredAttachment(19153);
+  const tmp10 = conjureStoredAttachment(19160);
   items = [closure_7(tmp10, obj3), ];
   let obj4 = { variant: str, style: tmp.name, children: name };
   name = undefined;
@@ -75,7 +75,7 @@ export default function ConjureFileMention(variant) {
   if (null != context) {
     tmp8Result = tmp6Result;
     if (null != conjureStoredAttachment) {
-      const CONJURE_VIEWABLE_IMAGE_TYPES = tmp2(19115).CONJURE_VIEWABLE_IMAGE_TYPES;
+      const CONJURE_VIEWABLE_IMAGE_TYPES = tmp2(19121).CONJURE_VIEWABLE_IMAGE_TYPES;
       tmp8Result = tmp6Result;
       if (CONJURE_VIEWABLE_IMAGE_TYPES.has(conjureStoredAttachment.content_type)) {
         let obj5 = {
@@ -91,7 +91,7 @@ export default function ConjureFileMention(variant) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -140,7 +140,7 @@ export default function ConjureFileMention(variant) {
                         return obj;
                       } else {
                         c3 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     } catch (tmp12) {
                       c3 = 3;

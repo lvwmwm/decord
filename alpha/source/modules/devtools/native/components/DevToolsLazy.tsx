@@ -1,10 +1,10 @@
-// Module ID: 16558
-// Function ID: 16559
+// Module ID: 16559
+// Function ID: 16560
 // Name: DevToolsLazy
-// Dependencies: [19, 9743, 9742, 21, 5757, 16559, 2125, 504, 1381, 9838, 18213, 2]
+// Dependencies: [19, 9743, 9742, 21, 5757, 16560, 2125, 504, 1381, 9838, 18214, 2]
 // Exports: default
 
-// Module 16558 (DevToolsLazy)
+// Module 16559 (DevToolsLazy)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
@@ -22,7 +22,7 @@ let obj = {
   eventName: "keyCommandShowDevTools",
   discoverabilityTitle: "Open DevTools Panel",
   onKeyCommand() {
-    const promise = asyncRequire(16559, dependencyMap.paths);
+    const promise = asyncRequire(16560, dependencyMap.paths);
     promise.then((navigateToDevTools) => {
       navigateToDevTools.navigateToDevTools();
     });
@@ -58,7 +58,7 @@ export default function DevToolsLazy() {
   const keyCommands = obj3.useKeyCommands(stateFromStores ? items : []);
   if (stateFromStores) {
     if (stateFromStores1) {
-      return jsx(tmp(18213).default, {});
+      return jsx(tmp(18214).default, {});
     }
   }
   return null;

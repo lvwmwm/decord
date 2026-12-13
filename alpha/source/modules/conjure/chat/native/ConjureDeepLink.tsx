@@ -1,13 +1,13 @@
-// Module ID: 19145
-// Function ID: 19146
+// Module ID: 19151
+// Function ID: 19152
 // Name: ConjureDeepLink
-// Dependencies: [19, 21, 19146, 19147, 5762, 2]
+// Dependencies: [19, 21, 19152, 19153, 5762, 2]
 // Exports: default
 
-// Module 19145 (ConjureDeepLink)
+// Module 19151 (ConjureDeepLink)
 import Fragment from "Fragment" /* 21 */;
-import conjureFileMentions from "conjureFileMentions" /* 19146 */;
-import useConjureDeepLinkActionDefault from "useConjureDeepLinkAction" /* 19147 */;
+import conjureFileMentions from "conjureFileMentions" /* 19152 */;
+import useConjureDeepLinkActionDefault from "useConjureDeepLinkAction" /* 19153 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

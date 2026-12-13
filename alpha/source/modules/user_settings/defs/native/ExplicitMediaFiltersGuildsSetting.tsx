@@ -1,18 +1,18 @@
-// Module ID: 16898
-// Function ID: 16899
+// Module ID: 16899
+// Function ID: 16900
 // Name: ExplicitMediaFiltersGuildsSetting
-// Dependencies: [8485, 8344, 16884, 16893, 8672, 8339, 1113, 16894, 1197, 11882, 2]
+// Dependencies: [8485, 8344, 16885, 16894, 8672, 8339, 1113, 16895, 1197, 11882, 2]
 
-// Module 16898 (ExplicitMediaFiltersGuildsSetting)
+// Module 16899 (ExplicitMediaFiltersGuildsSetting)
 import intl4 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8339 */;
 import useUserIsTeen from "useUserIsTeen" /* 8344 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8672 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16884 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16893 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16894 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16885 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16894 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16895 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

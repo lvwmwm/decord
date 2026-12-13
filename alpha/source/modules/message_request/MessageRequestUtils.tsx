@@ -1,10 +1,10 @@
-// Module ID: 16000
-// Function ID: 16001
+// Module ID: 16001
+// Function ID: 16002
 // Name: MessageRequestUtils
 // Dependencies: [5430, 5431, 11, 2]
 // Exports: filterOutMessageRequestsAndSpam, filterOutMessageRequestsAndSpamById, isMessageRequestOrSpamRequest, shouldShowMessageRequests
 
-// Module 16000 (MessageRequestUtils)
+// Module 16001 (MessageRequestUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import MessageRequestStore from "MessageRequestStore" /* 5430 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;

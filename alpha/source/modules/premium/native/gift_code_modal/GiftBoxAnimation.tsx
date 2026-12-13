@@ -23,7 +23,7 @@ const result = size.fileFinishedImporting("modules/premium/native/gift_code_moda
 
 export default function GiftBoxAnimation(giftStyle) {
   let useReducedMotion;
-  const f102819 = () => require("AssetRegistry");
+  const f102861 = () => require("AssetRegistry");
   giftStyle = giftStyle.giftStyle;
   get_initialized;
   [][0] = AccessibilityStore;
@@ -43,7 +43,7 @@ export default function GiftBoxAnimation(giftStyle) {
     const withResult8 = withResult7.with(PremiumGiftStyles.SEASONAL_CAKE, () => require("AssetRegistry"));
     const withResult9 = withResult8.with(PremiumGiftStyles.SEASONAL_CHEST, () => require("AssetRegistry"));
     const withResult10 = withResult9.with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("AssetRegistry"));
-    withResult10.otherwise(f102819);
-    return jsx(LottieAnimationViewDefault, { source: withResult10.otherwise(f102819), autoPlay: !tmp4, style: { width: 320, height: 212 } });
+    withResult10.otherwise(f102861);
+    return jsx(LottieAnimationViewDefault, { source: withResult10.otherwise(f102861), autoPlay: !tmp4, style: { width: 320, height: 212 } });
   }
 };

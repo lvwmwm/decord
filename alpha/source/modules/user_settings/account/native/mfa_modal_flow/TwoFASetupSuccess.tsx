@@ -1,10 +1,10 @@
-// Module ID: 16826
-// Function ID: 16827
+// Module ID: 16827
+// Function ID: 16828
 // Name: TwoFASetupSuccess
-// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 5925, 1113, 16815, 7330, 16816, 5958, 16827, 5762, 1188, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 5925, 1113, 16816, 7330, 16817, 5958, 16828, 5762, 1188, 5776, 2]
 // Exports: default
 
-// Module 16826 (TwoFASetupSuccess)
+// Module 16827 (TwoFASetupSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import NativeCeremoniesDefault from "NativeCeremonies" /* 7330 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16816 */;
-import AssetRegistry from "AssetRegistry" /* 16827 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16817 */;
+import AssetRegistry from "AssetRegistry" /* 16828 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

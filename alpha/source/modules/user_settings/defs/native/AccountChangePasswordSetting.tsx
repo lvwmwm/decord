@@ -1,9 +1,9 @@
-// Module ID: 16809
-// Function ID: 16810
+// Module ID: 16810
+// Function ID: 16811
 // Name: AccountChangePasswordSetting
-// Dependencies: [8485, 1071, 11882, 1113, 16810, 2]
+// Dependencies: [8485, 1071, 11882, 1113, 16811, 2]
 
-// Module 16809 (AccountChangePasswordSetting)
+// Module 16810 (AccountChangePasswordSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

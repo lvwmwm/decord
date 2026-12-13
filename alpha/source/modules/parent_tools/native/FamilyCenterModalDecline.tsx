@@ -1,10 +1,10 @@
-// Module ID: 17006
-// Function ID: 17007
+// Module ID: 17007
+// Function ID: 17008
 // Name: FamilyCenterModalDecline
-// Dependencies: [19, 17, 21, 5244, 575, 12611, 5809, 5952, 1113, 12607, 38, 8047, 8049, 17002, 7920, 5762, 2881, 16965, 12364, 6092, 5776, 6885, 12161, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 12611, 5809, 5952, 1113, 12607, 38, 8047, 8049, 17003, 7920, 5762, 2881, 16966, 12364, 6092, 5776, 6885, 12161, 2]
 // Exports: default
 
-// Module 17006 (FamilyCenterModalDecline)
+// Module 17007 (FamilyCenterModalDecline)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
@@ -62,13 +62,13 @@ function FamilyCenterModalDeclineScreen(otherUser) {
   const obj4 = { style: tmp.header, children: items1 };
   const ModalContent = otherUser(8049).ModalContent;
   const obj5 = { otherUser, iconSrc: declineLinkRequest(7920) };
-  const tmp8 = declineLinkRequest(17002);
+  const tmp8 = declineLinkRequest(17003);
   items1 = [closure_5(tmp8, obj5), , ];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(declineLinkRequest(2881).teIRCR) };
   const Text = otherUser(5762).Text;
   intl = otherUser(1113).intl;
   items1[1] = closure_5(Text, obj6);
-  items1[2] = closure_5(declineLinkRequest(16965), { user: otherUser });
+  items1[2] = closure_5(declineLinkRequest(16966), { user: otherUser });
   items2 = [closure_6(View, obj4), ];
   const obj7 = { style: tmp.body, children: items3 };
   const obj8 = { style: tmp.noticeHeader, variant: "body-sm/medium", color: "mobile-text-heading-primary", children: intl2.string(declineLinkRequest(2881).cXgKMD) };

@@ -1,10 +1,10 @@
-// Module ID: 16487
-// Function ID: 16488
+// Module ID: 16488
+// Function ID: 16489
 // Name: isConjureAppChannelFrame
 // Dependencies: [5436, 7830, 12274, 2]
 // Exports: default
 
-// Module 16487 (isConjureAppChannelFrame)
+// Module 16488 (isConjureAppChannelFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import isConjureApplicationDefault from "isConjureApplication" /* 12274 */;
 import size from "module_2" /* 2 */;

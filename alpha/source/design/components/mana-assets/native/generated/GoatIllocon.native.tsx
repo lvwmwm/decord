@@ -1,27 +1,27 @@
-// Module ID: 19355
-// Function ID: 19356
+// Module ID: 19364
+// Function ID: 19365
 // Name: GoatIllocon
-// Dependencies: [19, 21, 19356, 19357, 19358, 6957, 5958, 2]
+// Dependencies: [19, 21, 19365, 19366, 19367, 6957, 5958, 2]
 // Exports: GoatIllocon
 
-// Module 19355 (GoatIllocon)
+// Module 19364 (GoatIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef19356 from "module_19356" /* 19356 */;
-import _modDef19357 from "module_19357" /* 19357 */;
-import _modDef19358 from "module_19358" /* 19358 */;
+import _modDef19365 from "module_19365" /* 19365 */;
+import _modDef19366 from "module_19366" /* 19366 */;
+import _modDef19367 from "module_19367" /* 19367 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19356 };
+let obj2 = { uri: _modDef19365 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19357 };
-({ uri: _modDef19357 });
-obj[3] = { uri: _modDef19358 };
-({ uri: _modDef19358 });
+obj[2] = { uri: _modDef19366 };
+({ uri: _modDef19366 });
+obj[3] = { uri: _modDef19367 };
+({ uri: _modDef19367 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GoatIllocon.native.tsx");
 

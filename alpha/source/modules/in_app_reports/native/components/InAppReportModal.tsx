@@ -41,7 +41,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
   let menu;
   let name;
   let screens;
-  const f129298 = (fn) => fn();
+  const f129378 = (fn) => fn();
   ({ reportType: require, menu } = isEligibleForFeedback);
   ({ afterSubmit: dependencyMap, voiceCallSession: _asyncToGenerator, initialReportId } = isEligibleForFeedback);
   isEligibleForFeedback = isEligibleForFeedback.isEligibleForFeedback;
@@ -70,7 +70,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
     }
     const obj2 = showReportModal;
     obj2.hideReportModal();
-    const item = _undefined.forEach(f129298);
+    const item = _undefined.forEach(f129378);
     const tmp9 = isEligibleForFeedback;
     if (tmp9) {
       const obj3 = in_app_reports_ReportUtils;
@@ -113,7 +113,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -164,7 +164,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp32) {
               c4 = 3;
               throw tmp32;
@@ -183,7 +183,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
       }
       const obj2 = showReportModal;
       obj2.hideReportModal();
-      const item = _undefined.forEach(f129298);
+      const item = _undefined.forEach(f129378);
       const tmp15 = isEligibleForFeedback;
       if (tmp15) {
         let obj3 = in_app_reports_ReportUtils;

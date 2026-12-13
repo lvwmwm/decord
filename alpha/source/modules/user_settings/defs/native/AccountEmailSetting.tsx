@@ -1,9 +1,9 @@
-// Module ID: 16771
-// Function ID: 16772
+// Module ID: 16772
+// Function ID: 16773
 // Name: AccountEmailSetting
 // Dependencies: [1389, 8485, 504, 6882, 11882, 1113, 2]
 
-// Module 16771 (AccountEmailSetting)
+// Module 16772 (AccountEmailSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6882 */;

@@ -1,9 +1,9 @@
-// Module ID: 18007
-// Function ID: 18008
+// Module ID: 18008
+// Function ID: 18009
 // Name: DesignSystemsToastSetting
-// Dependencies: [8485, 1071, 11882, 18008, 2]
+// Dependencies: [8485, 1071, 11882, 18009, 2]
 
-// Module 18007 (DesignSystemsToastSetting)
+// Module 18008 (DesignSystemsToastSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

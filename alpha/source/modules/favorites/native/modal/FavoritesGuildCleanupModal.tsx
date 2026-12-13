@@ -1,10 +1,10 @@
-// Module ID: 18433
-// Function ID: 18434
+// Module ID: 18434
+// Function ID: 18435
 // Name: FavoritesGuildCleanupModal
-// Dependencies: [19, 17, 5106, 21, 5244, 575, 5809, 1634, 18434, 5761, 6946, 1113, 3961, 6949, 5762, 5776, 6885, 12161, 2]
+// Dependencies: [19, 17, 5106, 21, 5244, 575, 5809, 1634, 18435, 5761, 6946, 1113, 3961, 6949, 5762, 5776, 6885, 12161, 2]
 // Exports: default
 
-// Module 18433 (FavoritesGuildCleanupModal)
+// Module 18434 (FavoritesGuildCleanupModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3961 from "module_3961" /* 3961 */;
@@ -62,7 +62,7 @@ function CleanupScreen() {
   let tmp = loading;
   const tmp2 = dependencyMap;
   const tmp3 = closure_14(loading(1634)().bottom);
-  const tmp4 = loading(18434)(closeCleanup);
+  const tmp4 = loading(18435)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: items4 };

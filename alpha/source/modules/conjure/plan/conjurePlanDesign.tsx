@@ -1,17 +1,17 @@
-// Module ID: 19404
-// Function ID: 19405
+// Module ID: 19413
+// Function ID: 19414
 // Name: conjurePlanDesign
-// Dependencies: [5424, 4381, 19405, 1113, 2]
+// Dependencies: [5424, 4381, 19414, 1113, 2]
 // Exports: conjurePlanDesignAlt, conjurePlanDesignSurface, conjurePlanReferenceImages
 
-// Module 19404 (conjurePlanDesign)
+// Module 19413 (conjurePlanDesign)
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import conjurePlanTags from "conjurePlanTags" /* 19405 */;
+import conjurePlanTags from "conjurePlanTags" /* 19414 */;
 import size from "module_2" /* 2 */;
 
-const f119443 = (item) => {
+const f119522 = (item) => {
   const obj = conjurePlanTags;
   return obj.planDeclaresSurface(proposal, item);
 };
@@ -30,7 +30,7 @@ const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanDesig
 export { CONJURE_PLAN_DESIGN_ALTS };
 export function conjurePlanDesignSurface(experiences) {
   let closure_0 = experiences;
-  let found = items.find(f119443);
+  let found = items.find(f119522);
   if (found == null) {
     found = null;
   }
@@ -40,7 +40,7 @@ export function conjurePlanDesignAlt(proposal) {
   let obj;
   let prop;
   let closure_0 = proposal;
-  let found = items.find(f119443);
+  let found = items.find(f119522);
   if (found == null) {
     found = null;
   }

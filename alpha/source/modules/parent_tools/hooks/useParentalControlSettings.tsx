@@ -1,18 +1,18 @@
-// Module ID: 16884
-// Function ID: 16885
+// Module ID: 16885
+// Function ID: 16886
 // Name: useParentalControlSettings
-// Dependencies: [5, 19, 8349, 8010, 8409, 16885, 16888, 1197, 8343, 7365, 8345, 504, 8348, 8015, 2]
+// Dependencies: [5, 19, 8349, 8010, 8409, 16886, 16889, 1197, 8343, 7365, 8345, 504, 8348, 8015, 2]
 // Exports: useAllowFriendsFromMutualGuildsOnlyForTeen, useDefaultGuildsRestricted, useIsParentallyControlled, useParentalControlledConsent, useParentalControlledExplicitContentSettings, useParentalControlledGoreContentSettings
 
-// Module 16884 (useParentalControlSettings)
+// Module 16885 (useParentalControlSettings)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
 import Constants from "Constants" /* 8010 */;
 import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8343 */;
 import useUserLinks from "useUserLinks" /* 8345 */;
 import useSelectedTeen from "useSelectedTeen" /* 8409 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16885 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16888 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16886 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16889 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8349 */;
@@ -126,7 +126,7 @@ export function useAllowFriendsFromMutualGuildsOnlyForTeen() {
   let controlledSetting;
   let obj = controlledSetting(8409);
   const selectedTeen = obj.useSelectedTeen();
-  const ParentalControlledFriendSourceFlags = controlledSetting(16885).ParentalControlledFriendSourceFlags;
+  const ParentalControlledFriendSourceFlags = controlledSetting(16886).ParentalControlledFriendSourceFlags;
   let id;
   const useControlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting;
   if (selectedTeen != null) {
@@ -168,7 +168,7 @@ export function useParentalControlledConsent(PERSONALIZATION) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -222,7 +222,7 @@ export function useParentalControlledConsent(PERSONALIZATION) {
           c4 = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp15) {
         let closure_3 = tmp15;
         if (0 === c4) {

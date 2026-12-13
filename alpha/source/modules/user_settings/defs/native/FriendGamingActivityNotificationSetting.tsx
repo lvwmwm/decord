@@ -1,13 +1,13 @@
-// Module ID: 17706
-// Function ID: 17707
+// Module ID: 17707
+// Function ID: 17708
 // Name: FriendGamingActivityNotificationSetting
-// Dependencies: [8485, 11882, 1113, 5068, 17707, 2]
+// Dependencies: [8485, 11882, 1113, 5068, 17708, 2]
 
-// Module 17706 (FriendGamingActivityNotificationSetting)
+// Module 17707 (FriendGamingActivityNotificationSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import FriendGamingActivityNotificationUtils from "FriendGamingActivityNotificationUtils" /* 17707 */;
+import FriendGamingActivityNotificationUtils from "FriendGamingActivityNotificationUtils" /* 17708 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

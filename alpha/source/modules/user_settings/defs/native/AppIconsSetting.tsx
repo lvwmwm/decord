@@ -1,15 +1,15 @@
-// Module ID: 17718
-// Function ID: 17719
+// Module ID: 17719
+// Function ID: 17720
 // Name: AppIconsSetting
-// Dependencies: [1071, 16783, 5076, 11882, 1113, 17719, 14101, 17720, 2]
+// Dependencies: [1071, 16784, 5076, 11882, 1113, 17720, 14101, 17721, 2]
 
-// Module 17718 (AppIconsSetting)
+// Module 17719 (AppIconsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import AppIconUtils from "AppIconUtils" /* 14101 */;
-import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17719 */;
-import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16783 */;
+import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17720 */;
+import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16784 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

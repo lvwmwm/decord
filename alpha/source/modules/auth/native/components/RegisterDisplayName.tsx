@@ -1,18 +1,18 @@
-// Module ID: 18246
-// Function ID: 18247
+// Module ID: 18247
+// Function ID: 18248
 // Name: RegisterDisplayName
-// Dependencies: [5, 32, 19, 17, 16767, 18226, 18227, 21, 5244, 575, 1113, 7325, 1506, 18223, 18242, 18225, 1091, 18241, 15549, 16768, 7919, 7338, 7347, 6970, 5776, 6703, 2]
+// Dependencies: [5, 32, 19, 17, 16768, 18227, 18228, 21, 5244, 575, 1113, 7325, 1506, 18224, 18243, 18226, 1091, 18242, 15549, 16769, 7919, 7338, 7347, 6970, 5776, 6703, 2]
 // Exports: default
 
-// Module 18246 (RegisterDisplayName)
+// Module 18247 (RegisterDisplayName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16767 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18226 */;
-import RegistrationConstants from "RegistrationConstants" /* 18227 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16768 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18227 */;
+import RegistrationConstants from "RegistrationConstants" /* 18228 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -123,7 +123,7 @@ export default function RegisterDisplayName() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -155,7 +155,7 @@ export default function RegisterDisplayName() {
               const obj4 = globalName(str[15]);
               const result = obj4.handleNextOrSubmitRegistration(globalName(str[16]).AuthStates.REGISTER_DISPLAY_NAME, globalName, closure_1_4);
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c3 = 3;

@@ -1,9 +1,9 @@
-// Module ID: 16391
-// Function ID: 16392
+// Module ID: 16392
+// Function ID: 16393
 // Name: VoiceNotificationManager
-// Dependencies: [32, 17, 5092, 2171, 5111, 5822, 5093, 5115, 2137, 5449, 5186, 1389, 1071, 575, 11073, 11070, 14549, 10646, 5858, 1113, 16392, 14932, 2127, 2]
+// Dependencies: [32, 17, 5092, 2171, 5111, 5822, 5093, 5115, 2137, 5449, 5186, 1389, 1071, 575, 11073, 11070, 14549, 10646, 5858, 1113, 16393, 14932, 2127, 2]
 
-// Module 16391 (VoiceNotificationManager)
+// Module 16392 (VoiceNotificationManager)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11070 
 import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11073 */;
 import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14549 */;
 import getChannelIcon from "getChannelIcon" /* 14932 */;
-import AndroidCallWifiLockExperiment from "AndroidCallWifiLockExperiment" /* 16392 */;
+import AndroidCallWifiLockExperiment from "AndroidCallWifiLockExperiment" /* 16393 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_native from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
@@ -77,7 +77,7 @@ class VoiceNotificationManager {
     let createAction;
     obj = Object.create(new.target.prototype);
     obj.voiceServiceHandlerId = 9000;
-    obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: true, isPushToTalk: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=", embeddedActivity: null, isStreaming: "509a2b6d541ef7d5b8efcd6829a68e9c" };
+    obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: true, isPushToTalk: "/assets/.cache/intl/ZGVzaWdu", embeddedActivity: null, isStreaming: "c7fa29ecfa112e5d72c9d0cdfbe095ed" };
     obj.handleVoiceStateChange = handleVoiceStateChange;
     obj.handleMediaEngineStateChange = function handleMediaEngineStateChange() {
       const tmp = MediaEngineStore.isSelfMute() || MediaEngineStore.isSelfMutedTemporarily();
@@ -274,7 +274,7 @@ class VoiceNotificationManager {
 const prototype = VoiceNotificationManager.prototype;
 let obj = Object.create(VoiceNotificationManager.prototype);
 obj.voiceServiceHandlerId = 9000;
-obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: true, isPushToTalk: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=", embeddedActivity: null, isStreaming: "509a2b6d541ef7d5b8efcd6829a68e9c" };
+obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: true, isPushToTalk: "/assets/.cache/intl/ZGVzaWdu", embeddedActivity: null, isStreaming: "c7fa29ecfa112e5d72c9d0cdfbe095ed" };
 obj.handleVoiceStateChange = handleVoiceStateChange;
 obj.handleMediaEngineStateChange = function handleMediaEngineStateChange() {
   const tmp = MediaEngineStore.isSelfMute() || MediaEngineStore.isSelfMutedTemporarily();

@@ -1,10 +1,10 @@
-// Module ID: 18190
-// Function ID: 18191
+// Module ID: 18191
+// Function ID: 18192
 // Name: go_live/GoLiveNotificationUtils
 // Dependencies: [5189, 1071, 5068, 1258, 2]
 // Exports: onNotifyServerMembersOnGoLiveSettingsChanged
 
-// Module 18190 (go_live/GoLiveNotificationUtils)
+// Module 18191 (go_live/GoLiveNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5068 */;

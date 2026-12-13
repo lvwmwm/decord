@@ -1,10 +1,10 @@
-// Module ID: 20600
-// Function ID: 20601
+// Module ID: 20608
+// Function ID: 20609
 // Name: BaseActionInfo
 // Dependencies: [5093, 5186, 1389, 12556, 5158, 1113, 5858, 2]
 // Exports: getBaseActionInfo
 
-// Module 20600 (BaseActionInfo)
+// Module 20608 (BaseActionInfo)
 import intl13 from "intl" /* 1113 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5158 */;
 import useChannelName from "useChannelName" /* 5858 */;

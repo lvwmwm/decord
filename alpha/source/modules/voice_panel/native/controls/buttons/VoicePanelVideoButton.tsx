@@ -1,10 +1,10 @@
-// Module ID: 20229
-// Function ID: 20230
+// Module ID: 20237
+// Function ID: 20238
 // Name: VoicePanelVideoButton
-// Dependencies: [19, 17, 21, 11683, 20222, 18793, 20223, 1113, 14757, 5374, 10956, 15856, 2]
+// Dependencies: [19, 17, 21, 11683, 20230, 18799, 20231, 1113, 14757, 5374, 10956, 15857, 2]
 // Exports: default
 
-// Module 20229 (VoicePanelVideoButton)
+// Module 20237 (VoicePanelVideoButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CameraRive2 from "CameraRive" /* 5374 */;
@@ -23,7 +23,7 @@ function VideoButtonRive(arg0) {
   if (isVideoEnabled) {
     let VideoSlashIcon = tmp3(10956).VideoIcon;
   } else {
-    VideoSlashIcon = tmp3(15856).VideoSlashIcon;
+    VideoSlashIcon = tmp3(15857).VideoSlashIcon;
   }
   return <tmp2 style={{ width: 24, height: 24, pointerEvents: "none" }}>{null}</tmp2>;
 }
@@ -42,9 +42,9 @@ export default function VideoButton(arg0) {
   let color;
   ({ props, wrapperSpecs } = arg0);
   const channelId = react.useContext(color(11683)).channelId;
-  const obj2 = isVideoEnabled(20222);
+  const obj2 = isVideoEnabled(20230);
   const voicePanelButtonStyles = obj2.useVoicePanelButtonStyles(wrapperSpecs);
-  const tmp5 = color(18793)(channelId, "VoicePanelVideoButton");
+  const tmp5 = color(18799)(channelId, "VoicePanelVideoButton");
   isVideoEnabled = tmp5.isVideoEnabled;
   ({ videoSupported, videoBlocked, onPress } = tmp5);
   const obj = react;
@@ -63,7 +63,7 @@ export default function VideoButton(arg0) {
   const items = [color, isVideoEnabled];
   let memo = obj.useMemo(() => <VideoButtonRive isVideoEnabled={isVideoEnabled} color={color} />, items);
   let tmp9 = !videoBlocked;
-  tmp(20223);
+  tmp(20231);
   if (!videoBlocked) {
     tmp9 = !videoSupported;
   }

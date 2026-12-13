@@ -1,10 +1,10 @@
-// Module ID: 19897
-// Function ID: 19898
+// Module ID: 19905
+// Function ID: 19906
 // Name: PlayableFrameBanner
-// Dependencies: [5, 32, 19, 17230, 1071, 21, 3, 575, 5244, 1634, 504, 9876, 5982, 1108, 572, 9865, 9878, 6113, 9752, 6109, 17143, 17142, 2]
+// Dependencies: [5, 32, 19, 17231, 1071, 21, 3, 575, 5244, 1634, 504, 9876, 5982, 1108, 572, 9865, 9878, 6113, 9752, 6109, 17144, 17143, 2]
 // Exports: default
 
-// Module 19897 (PlayableFrameBanner)
+// Module 19905 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,7 +16,7 @@ import PlayableTypes from "PlayableTypes" /* 9865 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17230 */;
+import PlayableStore from "PlayableStore" /* 17231 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -112,7 +112,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -180,7 +180,7 @@ export default function PlayableFrameBanner(frameId) {
           ref2.current = false;
         }
         ref2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp35) {
         if (0 === c4) {
           ref2 = 3;

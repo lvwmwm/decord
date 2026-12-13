@@ -1,10 +1,10 @@
-// Module ID: 16399
-// Function ID: 16400
+// Module ID: 16400
+// Function ID: 16401
 // Name: validateEmbeddedAppFrame
 // Dependencies: [15190, 1071, 7784, 5436, 7830, 14358, 2157, 7791, 7785, 2]
 // Exports: tryValidateEmbeddedAppFrame, validateEmbeddedAppFrameOnAnySurface
 
-// Module 16399 (validateEmbeddedAppFrame)
+// Module 16400 (validateEmbeddedAppFrame)
 import Constants from "Constants" /* 1071 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;

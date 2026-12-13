@@ -1,10 +1,10 @@
-// Module ID: 18852
-// Function ID: 18853
+// Module ID: 18858
+// Function ID: 18859
 // Name: SoundboardSoundPickerList
-// Dependencies: [32, 19, 17, 1389, 18845, 21, 5244, 575, 6747, 1113, 11170, 504, 2180, 10095, 11128, 18853, 5783, 5258, 12, 6996, 1659, 1712, 6708, 1188, 18860, 11224, 5980, 9451, 11127, 7443, 5762, 6873, 2]
+// Dependencies: [32, 19, 17, 1389, 18851, 21, 5244, 575, 6747, 1113, 11170, 504, 2180, 10095, 11128, 18859, 5783, 5258, 12, 6996, 1659, 1712, 6708, 1188, 18866, 11224, 5980, 9451, 11127, 7443, 5762, 6873, 2]
 // Exports: scrollToSoundboardCategory
 
-// Module 18852 (SoundboardSoundPickerList)
+// Module 18858 (SoundboardSoundPickerList)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -21,11 +21,11 @@ import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11127 *
 import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11128 */;
 import chunkDefault from "chunk" /* 11170 */;
 import AssetRegistryDefault from "AssetRegistry" /* 11224 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18860 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18866 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18845 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18851 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -111,7 +111,7 @@ function SoundPickerButtonRow(section) {
         const sound = type.sound;
         const obj = { sound, channel, style: soundButtonNotFirst, isSectionLocked, isNew: true === tmp13, newSheenStartTime: _slicedToArray };
         soundButtonNotFirst = null;
-        const SoundButton = tmp(18853).SoundButton;
+        const SoundButton = tmp(18859).SoundButton;
         const tmp7 = metroImportAll;
         if (index > 0) {
           soundButtonNotFirst = soundButtonNotFirst.soundButtonNotFirst;

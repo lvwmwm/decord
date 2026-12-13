@@ -1,10 +1,10 @@
-// Module ID: 19144
-// Function ID: 19145
+// Module ID: 19150
+// Function ID: 19151
 // Name: ConjureLiveDestinationTypes
 // Dependencies: [2]
 // Exports: parseConjureDeepLink
 
-// Module 19144 (ConjureLiveDestinationTypes)
+// Module 19150 (ConjureLiveDestinationTypes)
 import size from "module_2" /* 2 */;
 
 let c0 = "conjure://";
@@ -28,6 +28,8 @@ export function parseConjureDeepLink(str) {
       return { type: "overlay" };
     } else if ("server" === substr) {
       return { type: "server" };
+    } else if ("pin" === substr) {
+      return { type: "rail_pin" };
     } else {
       const index = substr.indexOf("/");
       if (-1 === index) {

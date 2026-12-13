@@ -1,14 +1,14 @@
-// Module ID: 20036
-// Function ID: 20037
+// Module ID: 20044
+// Function ID: 20045
 // Name: getFrameIFrameQueryParams
-// Dependencies: [7838, 14339, 20037, 20038, 20033, 2]
+// Dependencies: [7838, 14339, 20045, 20046, 20041, 2]
 // Exports: default, useFrameIFrameQueryParams
 
-// Module 20036 (getFrameIFrameQueryParams)
+// Module 20044 (getFrameIFrameQueryParams)
 import DiscordEnvironment from "DiscordEnvironment" /* 14339 */;
-import react from "react" /* 20033 */;
-import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 20037 */;
-import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 20038 */;
+import react from "react" /* 20041 */;
+import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 20045 */;
+import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 20046 */;
 import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
 import size from "module_2" /* 2 */;
 

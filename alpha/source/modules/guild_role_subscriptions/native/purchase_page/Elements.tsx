@@ -1,10 +1,10 @@
-// Module ID: 19023
-// Function ID: 19024
+// Module ID: 19029
+// Function ID: 19030
 // Name: Elements
-// Dependencies: [32, 19, 17, 2184, 1071, 21, 5244, 575, 5762, 1113, 6866, 1188, 19024, 10132, 17400, 563, 10135, 6030, 2]
+// Dependencies: [32, 19, 17, 2184, 1071, 21, 5244, 575, 5762, 1113, 6866, 1188, 19030, 10132, 17401, 563, 10135, 6030, 2]
 // Exports: ArrowButton, TruncatedText, useFormattedSubscriptionPlan
 
-// Module 19023 (Elements)
+// Module 19029 (Elements)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import Pressables from "Pressables" /* 6866 */;
 import NativePaymentHooksDefault from "NativePaymentHooks" /* 10132 */;
 import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 10135 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17400 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19024 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17401 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19030 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

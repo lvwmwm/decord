@@ -1,10 +1,10 @@
-// Module ID: 20001
-// Function ID: 20002
+// Module ID: 20009
+// Function ID: 20010
 // Name: LaunchPadPullTabCache
 // Dependencies: [11878, 510, 1381, 6598, 1500, 2]
 // Exports: clearLaunchPadPullTabExclusionRect, getLaunchPadPullTabPositionCached, persistLaunchPadPullTabPosition, setLaunchPadPullTabPositionCached
 
-// Module 20001 (LaunchPadPullTabCache)
+// Module 20009 (LaunchPadPullTabCache)
 import Storage2 from "Storage" /* 510 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;

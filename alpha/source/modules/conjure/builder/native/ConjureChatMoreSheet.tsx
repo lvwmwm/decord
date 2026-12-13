@@ -1,15 +1,15 @@
-// Module ID: 19222
-// Function ID: 19223
+// Module ID: 19231
+// Function ID: 19232
 // Name: ConjureChatMoreSheet
-// Dependencies: [19, 19223, 21, 5671, 7712, 6869, 6857, 7821, 15187, 19224, 7709, 1113, 4381, 6948, 2]
+// Dependencies: [19, 19232, 21, 5671, 7712, 6869, 6857, 7821, 15187, 19233, 7709, 1113, 4381, 6948, 2]
 // Exports: default
 
-// Module 19222 (ConjureChatMoreSheet)
+// Module 19231 (ConjureChatMoreSheet)
 import Fragment from "Fragment" /* 21 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import react from "react" /* 19 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19223 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19232 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -70,8 +70,8 @@ export default function ConjureChatMoreSheet(canAnnotate) {
   const obj2 = id(15187);
   const conjureControlActive = obj2.useConjureControlActive(id);
   const obj3 = { muted: isConjureProjectMuted, annotate: tmp };
-  const conjureChatMoreSections = id(19224).conjureChatMoreSections;
-  id(19224);
+  const conjureChatMoreSections = id(19233).conjureChatMoreSections;
+  id(19233);
   const merged1 = Object.assign(merged);
   if (canAnnotate) {
     tmp = { active, busy: conjureControlActive, onToggle };

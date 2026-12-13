@@ -1,10 +1,10 @@
-// Module ID: 18418
-// Function ID: 18419
+// Module ID: 18419
+// Function ID: 18420
 // Name: VoiceUserItem
-// Dependencies: [19, 17, 1071, 21, 1188, 5800, 5244, 575, 10960, 9376, 9378, 1258, 1416, 18419, 9324, 9326, 9320, 9322, 10956, 6760, 14676, 9381, 2]
+// Dependencies: [19, 17, 1071, 21, 1188, 5800, 5244, 575, 10960, 9376, 9378, 1258, 1416, 18420, 9324, 9326, 9320, 9322, 10956, 6760, 14676, 9381, 2]
 // Exports: getVoiceUserHeight
 
-// Module 18418 (VoiceUserItem)
+// Module 18419 (VoiceUserItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

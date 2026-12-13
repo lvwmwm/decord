@@ -1,10 +1,10 @@
-// Module ID: 20986
-// Function ID: 20987
+// Module ID: 20994
+// Function ID: 20995
 // Name: GuildSettingsModalOfficialMessages
-// Dependencies: [32, 19, 17, 6855, 5245, 5115, 9252, 5249, 1082, 21, 5244, 575, 1113, 17445, 11638, 17447, 1506, 504, 9251, 6885, 7919, 5671, 18667, 2125, 8877, 9286, 1659, 1712, 6857, 12507, 1089, 5762, 9287, 5065, 7773, 671, 1188, 17465, 2]
+// Dependencies: [32, 19, 17, 6855, 5245, 5115, 9252, 5249, 1082, 21, 5244, 575, 1113, 17446, 11638, 17448, 1506, 504, 9251, 6885, 7919, 5671, 18668, 2125, 8877, 9286, 1659, 1712, 6857, 12507, 1089, 5762, 9287, 5065, 7773, 671, 1188, 17466, 2]
 // Exports: default
 
-// Module 20986 (GuildSettingsModalOfficialMessages)
+// Module 20994 (GuildSettingsModalOfficialMessages)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
@@ -16,7 +16,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import TableRowConstants from "TableRowConstants" /* 6855 */;
 import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7773 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17465 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17466 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -235,7 +235,7 @@ export default function GuildSettingsModalOfficialMessages(guildId) {
       }
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(18667, dependencyMap.paths);
+    const tmp2 = asyncRequire(18668, dependencyMap.paths);
     intl = intl4.intl;
     openLazy(tmp2, "RoleColorPicker", obj);
   }, items5);

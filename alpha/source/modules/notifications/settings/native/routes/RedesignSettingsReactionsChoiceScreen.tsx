@@ -1,12 +1,12 @@
-// Module ID: 18209
-// Function ID: 18210
+// Module ID: 18210
+// Function ID: 18211
 // Name: RedesignSettingsReactionsChoiceScreen
-// Dependencies: [19, 21, 1506, 1113, 3279, 11882, 18196, 18202, 2]
+// Dependencies: [19, 21, 1506, 1113, 3279, 11882, 18197, 18203, 2]
 
-// Module 18209 (RedesignSettingsReactionsChoiceScreen)
+// Module 18210 (RedesignSettingsReactionsChoiceScreen)
 import Fragment from "Fragment" /* 21 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import EffectiveNotifSettingsLayoutDefault from "EffectiveNotifSettingsLayout" /* 18202 */;
+import EffectiveNotifSettingsLayoutDefault from "EffectiveNotifSettingsLayout" /* 18203 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -48,7 +48,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -77,7 +77,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp7) {
       c1 = 3;
@@ -93,7 +93,7 @@ export default function useInvitableGameOrganizations(arg0) {
 };
 export const useInvitableGameOrganizationsFetch = fetchStore;
 export function useIsLinkedGameOrganizationInvitable(guild, guild_action_sheet) {
-  const f103749 = (organization) => organization.organization.guildId === id.id;
+  const f103791 = (organization) => organization.organization.guildId === id.id;
   let closure_0 = guild;
   let tmp = useCanInviteToLinkedGameOrganizationDefault(guild, guild_action_sheet);
   let tmp2 = useCanInviteGuildIdsDefault(guild_action_sheet);
@@ -103,8 +103,8 @@ export function useIsLinkedGameOrganizationInvitable(guild, guild_action_sheet) 
   }
   const data = tmp3(tmp2).data;
   if (tmp) {
-    tmp = null == data || data.some(f103749);
-    null == data || data.some(f103749);
+    tmp = null == data || data.some(f103791);
+    null == data || data.some(f103791);
   }
   return tmp;
 }

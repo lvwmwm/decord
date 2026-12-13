@@ -1,10 +1,10 @@
-// Module ID: 18730
-// Function ID: 18731
+// Module ID: 18731
+// Function ID: 18732
 // Name: UnreadBars
 // Dependencies: [19, 17, 5245, 1071, 21, 5244, 5846, 575, 5241, 5304, 5673, 5674, 1188, 1113, 504, 13432, 2]
 // Exports: default
 
-// Module 18730 (UnreadBars)
+// Module 18731 (UnreadBars)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

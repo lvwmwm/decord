@@ -1,10 +1,10 @@
-// Module ID: 16126
-// Function ID: 16127
+// Module ID: 16127
+// Function ID: 16128
 // Name: getStatusContainerStyle
 // Dependencies: [17, 1189, 2]
 // Exports: default
 
-// Module 16126 (getStatusContainerStyle)
+// Module 16127 (getStatusContainerStyle)
 import react_native from "react-native" /* 17 */;
 import StatusConstants from "StatusConstants" /* 1189 */;
 import size_mod from "module_2" /* 2 */;

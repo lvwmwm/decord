@@ -1,10 +1,10 @@
-// Module ID: 20682
-// Function ID: 20683
+// Module ID: 20690
+// Function ID: 20691
 // Name: GuildSettingsModalStickerInfoActionSheet
-// Dependencies: [5, 32, 19, 17, 6159, 21, 504, 11219, 5953, 1113, 7653, 7652, 575, 6948, 6857, 10051, 20674, 5978, 2]
+// Dependencies: [5, 32, 19, 17, 6159, 21, 504, 11219, 5953, 1113, 7653, 7652, 575, 6948, 6857, 10051, 20682, 5978, 2]
 
-// Module 20682 (GuildSettingsModalStickerInfoActionSheet)
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20674 */;
+// Module 20690 (GuildSettingsModalStickerInfoActionSheet)
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20682 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -58,7 +58,7 @@ const memoResult = react.memo(function GuildSettingsModalStickerInfoActionSheet(
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -110,7 +110,7 @@ const memoResult = react.memo(function GuildSettingsModalStickerInfoActionSheet(
             closure_128_4(false);
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp34) {
           closure_2 = tmp34;
           if (0 === c3) {

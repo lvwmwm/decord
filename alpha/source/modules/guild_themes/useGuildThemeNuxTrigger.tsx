@@ -1,10 +1,10 @@
-// Module ID: 18457
-// Function ID: 18458
+// Module ID: 18458
+// Function ID: 18459
 // Name: useGuildThemeNuxTrigger
 // Dependencies: [32, 19, 5090, 15387, 9720, 5076, 2]
 // Exports: default
 
-// Module 18457 (useGuildThemeNuxTrigger)
+// Module 18458 (useGuildThemeNuxTrigger)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9720 */;
 import GuildThemeResolver from "GuildThemeResolver" /* 15387 */;

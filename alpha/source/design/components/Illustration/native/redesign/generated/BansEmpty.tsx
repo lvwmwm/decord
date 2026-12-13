@@ -1,10 +1,10 @@
-// Module ID: 20801
-// Function ID: 20802
+// Module ID: 20809
+// Function ID: 20810
 // Name: BansEmpty
-// Dependencies: [19, 21, 9244, 20802, 20803, 20804, 5251, 5958, 2]
+// Dependencies: [19, 21, 9244, 20810, 20811, 20812, 5251, 5958, 2]
 // Exports: BansEmpty, getBansEmptySource, useBansEmptySource
 
-// Module 20801 (BansEmpty)
+// Module 20809 (BansEmpty)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;

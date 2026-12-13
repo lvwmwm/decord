@@ -1,10 +1,10 @@
-// Module ID: 15787
-// Function ID: 15788
+// Module ID: 15788
+// Function ID: 15789
 // Name: ShareUserProfileModal
-// Dependencies: [5, 32, 19, 17, 9027, 9028, 21, 5244, 575, 14774, 2125, 5684, 1113, 15786, 15788, 15789, 1257, 9051, 5802, 5953, 9085, 5673, 5674, 7701, 5952, 1500, 1381, 9088, 7919, 5967, 10621, 13876, 13886, 2]
+// Dependencies: [5, 32, 19, 17, 9027, 9028, 21, 5244, 575, 14774, 2125, 5684, 1113, 15787, 15789, 15790, 1257, 9051, 5802, 5953, 9085, 5673, 5674, 7701, 5952, 1500, 1381, 9088, 7919, 5967, 10621, 13876, 13886, 2]
 // Exports: default
 
-// Module 15787 (ShareUserProfileModal)
+// Module 15788 (ShareUserProfileModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -17,7 +17,7 @@ import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
 import ForwardConstants from "ForwardConstants" /* 9027 */;
 import UserRowConstants from "UserRowConstants" /* 9028 */;
-import getUserProfileLinkDefault from "getUserProfileLink" /* 15788 */;
+import getUserProfileLinkDefault from "getUserProfileLink" /* 15789 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -108,7 +108,7 @@ export default function ShareUserProfileModal(userId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -189,7 +189,7 @@ export default function ShareUserProfileModal(userId) {
               open("SHARE_USER_PROFILE_SUCCESS", obj12);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
           _undefined = 3;
           c3 = 1;
@@ -232,7 +232,7 @@ export default function ShareUserProfileModal(userId) {
       intl = intl5.intl;
       return React4(HeaderActionButton, obj);
     },
-    onClose: tmp16(15786).closeShareUserProfileModal
+    onClose: tmp16(15787).closeShareUserProfileModal
   };
   const tmp15 = memo(9088);
   intl = userId(1113).intl;

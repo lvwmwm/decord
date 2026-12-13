@@ -1,10 +1,10 @@
-// Module ID: 19571
-// Function ID: 19572
+// Module ID: 19579
+// Function ID: 19580
 // Name: SearchFilterUtils
-// Dependencies: [9111, 9110, 1071, 1113, 12433, 10064, 15991, 6815, 9278, 19572, 10067, 12141, 13331, 13352, 13322, 5671, 9185, 2125, 13344, 2]
+// Dependencies: [9111, 9110, 1071, 1113, 12433, 10064, 15992, 6815, 9278, 19580, 10067, 12141, 13331, 13352, 13322, 5671, 9185, 2125, 13344, 2]
 // Exports: getSearchFilterSuggestions, getSearchTokenIcon, getSearchTokenLabel, getSearchTokenPressHandler, getSearchTokenSubLabel
 
-// Module 19571 (SearchFilterUtils)
+// Module 19579 (SearchFilterUtils)
 import intl10 from "intl" /* 1113 */;
 import AtIcon from "AtIcon" /* 6815 */;
 import TrackingConstants from "TrackingConstants" /* 9110 */;
@@ -16,8 +16,8 @@ import UserIcon from "UserIcon" /* 12433 */;
 import SearchPlatformUtils from "SearchPlatformUtils" /* 13322 */;
 import SearchTokens from "SearchTokens" /* 13331 */;
 import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13352 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15991 */;
-import CalendarMinusIcon from "CalendarMinusIcon" /* 19572 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15992 */;
+import CalendarMinusIcon from "CalendarMinusIcon" /* 19580 */;
 import SearchConstants from "SearchConstants" /* 9111 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

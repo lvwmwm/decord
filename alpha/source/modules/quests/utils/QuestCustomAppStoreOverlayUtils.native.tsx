@@ -1,10 +1,10 @@
-// Module ID: 17113
-// Function ID: 17114
+// Module ID: 17114
+// Function ID: 17115
 // Name: QuestCustomAppStoreOverlayUtils
 // Dependencies: [9874, 9878, 9880, 2]
 // Exports: canOpenCustomAppStoreOverlayFromCta, prefetchCustomAppStoreOverlayContent
 
-// Module 17113 (QuestCustomAppStoreOverlayUtils)
+// Module 17114 (QuestCustomAppStoreOverlayUtils)
 import apexExperiment from "apexExperiment" /* 9874 */;
 import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9880 */;
 import size from "module_2" /* 2 */;

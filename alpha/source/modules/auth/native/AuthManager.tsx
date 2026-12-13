@@ -1,9 +1,9 @@
-// Module ID: 18278
-// Function ID: 18279
+// Module ID: 18279
+// Function ID: 18280
 // Name: AuthManager
-// Dependencies: [5, 17, 13414, 1071, 6582, 13739, 2127, 572, 5089, 6596, 18279, 1381, 13421, 10728, 13826, 18285, 13738, 9012, 15303, 2]
+// Dependencies: [5, 17, 13414, 1071, 6582, 13739, 2127, 572, 5089, 6596, 18280, 1381, 13421, 10728, 13826, 18286, 13738, 9012, 15303, 2]
 
-// Module 18278 (AuthManager)
+// Module 18279 (AuthManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -15,7 +15,7 @@ import NUFActionCreators from "NUFActionCreators" /* 13738 */;
 import NUFConstants from "NUFConstants" /* 13739 */;
 import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13826 */;
 import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15303 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18285 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
@@ -61,7 +61,7 @@ class AuthManager extends LifecycleManager {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -102,7 +102,7 @@ class AuthManager extends LifecycleManager {
               onComplete();
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } catch (tmp18) {
             c4 = 3;
             throw tmp18;

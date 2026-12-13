@@ -1,10 +1,10 @@
-// Module ID: 19560
-// Function ID: 19561
+// Module ID: 19568
+// Function ID: 19569
 // Name: useAppChannelClosed
 // Dependencies: [32, 19, 5435, 14716, 2]
 // Exports: default, isAppChannelRememberedClosed
 
-// Module 19560 (useAppChannelClosed)
+// Module 19568 (useAppChannelClosed)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FramesConstants from "FramesConstants" /* 5435 */;

@@ -1,10 +1,10 @@
-// Module ID: 17030
-// Function ID: 17031
+// Module ID: 17031
+// Function ID: 17032
 // Name: UserSettingsAuthedApps
 // Dependencies: [19, 17, 7609, 1071, 21, 5244, 575, 7903, 9225, 15181, 5975, 504, 1507, 7675, 5762, 1113, 1506, 6857, 9216, 7361, 7365, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 17030 (UserSettingsAuthedApps)
+// Module 17031 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;

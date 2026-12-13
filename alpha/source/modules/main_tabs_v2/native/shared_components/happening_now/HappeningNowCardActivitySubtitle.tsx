@@ -1,17 +1,17 @@
-// Module ID: 18376
-// Function ID: 18377
+// Module ID: 18377
+// Function ID: 18378
 // Name: HappeningNowCardActivitySubtitle
-// Dependencies: [19, 17, 5093, 21, 5244, 504, 5858, 17478, 9262, 5624, 1113, 8903, 10647, 2]
+// Dependencies: [19, 17, 5093, 21, 5244, 504, 5858, 17479, 9262, 5624, 1113, 8903, 10647, 2]
 // Exports: HappeningNowActivityCardSubtitle, HappeningNowVoiceCardSubtitle
 
-// Module 18376 (HappeningNowCardActivitySubtitle)
+// Module 18377 (HappeningNowCardActivitySubtitle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
 import isStreamingDefault from "isStreaming" /* 8903 */;
-import HappeningNowCard from "HappeningNowCard" /* 17478 */;
+import HappeningNowCard from "HappeningNowCard" /* 17479 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -31,7 +31,7 @@ export function HappeningNowVoiceCardSubtitle(voiceState) {
   const obj = voiceState(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(voiceState.channelId));
   useChannelNameDefault(stateFromStores);
-  const HappeningNowCardSubtitle = voiceState(17478).HappeningNowCardSubtitle;
+  const HappeningNowCardSubtitle = voiceState(17479).HappeningNowCardSubtitle;
   if (null != stateFromStores) {
     const obj3 = { channel: stateFromStores };
     getChannelA11yLabelDefault(obj3);

@@ -323,7 +323,7 @@ closure_4 = _asyncToGenerator(async function(arg0) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -374,7 +374,7 @@ closure_4 = _asyncToGenerator(async function(arg0) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 let c3;
@@ -440,7 +440,7 @@ closure_4 = _asyncToGenerator(async function(arg0) {
                     }
                     _throwOnTimeout._next();
                     c5 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp26) {
                   throwOnTimeout = tmp26;
@@ -496,7 +496,7 @@ _false = _asyncToGenerator(async function(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -527,7 +527,7 @@ _false = _asyncToGenerator(async function(arg0, arg1) {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "JSON", done: null };
                         }
                       } else {
                         try {
@@ -609,7 +609,7 @@ closure_2 = _asyncToGenerator(async function() {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -640,7 +640,7 @@ closure_2 = _asyncToGenerator(async function() {
             return obj;
           } else {
             c1 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         }
       } catch (tmp7) {
@@ -670,7 +670,7 @@ _asyncToGenerator(async function() {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -686,7 +686,7 @@ _asyncToGenerator(async function() {
           if (0 === self._pendingCount) {
             if (0 === self._queue.size) {
               c1 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
           self = this;

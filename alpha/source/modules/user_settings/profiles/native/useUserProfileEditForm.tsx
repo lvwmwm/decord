@@ -1,10 +1,10 @@
-// Module ID: 16592
-// Function ID: 16593
+// Module ID: 16593
+// Function ID: 16594
 // Name: useUserProfileEditForm
-// Dependencies: [109, 5, 32, 19, 8716, 7852, 14993, 1389, 1071, 5269, 504, 7356, 16593, 10442, 5272, 7359, 16594, 6109, 7362, 16595, 5915, 1113, 8723, 572, 16596, 7862, 8911, 15938, 5068, 15001, 7854, 8905, 15392, 2]
+// Dependencies: [109, 5, 32, 19, 8716, 7852, 14993, 1389, 1071, 5269, 504, 7356, 16594, 10442, 5272, 7359, 16595, 6109, 7362, 16596, 5915, 1113, 8723, 572, 16597, 7862, 8911, 15939, 5068, 15001, 7854, 8905, 15392, 2]
 // Exports: default
 
-// Module 16592 (useUserProfileEditForm)
+// Module 16593 (useUserProfileEditForm)
 import Constants from "Constants" /* 1071 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -64,7 +64,7 @@ export default function useUserProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       c13 = 2;
@@ -85,7 +85,7 @@ export default function useUserProfileEditForm() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -131,7 +131,7 @@ export default function useUserProfileEditForm() {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp15) {
         c3 = 3;
         throw tmp15;

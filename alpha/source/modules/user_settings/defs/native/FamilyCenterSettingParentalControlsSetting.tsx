@@ -1,9 +1,9 @@
-// Module ID: 17009
-// Function ID: 17010
+// Module ID: 17010
+// Function ID: 17011
 // Name: FamilyCenterSettingParentalControlsSetting
-// Dependencies: [8485, 1071, 11882, 1113, 2881, 17010, 2]
+// Dependencies: [8485, 1071, 11882, 1113, 2881, 17011, 2]
 
-// Module 17009 (FamilyCenterSettingParentalControlsSetting)
+// Module 17010 (FamilyCenterSettingParentalControlsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;

@@ -1,10 +1,10 @@
-// Module ID: 20807
-// Function ID: 20808
+// Module ID: 20815
+// Function ID: 20816
 // Name: IntroHeaderIllustration
-// Dependencies: [19, 1071, 21, 6957, 20808, 20809, 20810, 20811, 20812, 20813, 5304, 5958, 9244, 2]
+// Dependencies: [19, 1071, 21, 6957, 20816, 20817, 20818, 20819, 20820, 20821, 5304, 5958, 9244, 2]
 // Exports: IntroHeaderIllustration
 
-// Module 20807 (IntroHeaderIllustration)
+// Module 20815 (IntroHeaderIllustration)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5304 */;
@@ -12,12 +12,12 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import react_native from "react-native" /* 6957 */;
 import _mod9244 from "module_9244" /* 9244 */;
 import react from "react" /* 19 */;
-import "module_20808";
-import "module_20809";
-import "module_20810";
-import "module_20811";
-import "module_20812";
-import metadata from "module_20813" /* 20813 */;
+import "module_20816";
+import "module_20817";
+import "module_20818";
+import "module_20819";
+import "module_20820";
+import metadata from "module_20821" /* 20821 */;
 import size from "module_2" /* 2 */;
 
 const dark = () => {

@@ -1,9 +1,9 @@
-// Module ID: 17980
-// Function ID: 17981
+// Module ID: 17981
+// Function ID: 17982
 // Name: DesignSystemsButtonSetting
-// Dependencies: [8485, 1071, 11882, 17981, 2]
+// Dependencies: [8485, 1071, 11882, 17982, 2]
 
-// Module 17980 (DesignSystemsButtonSetting)
+// Module 17981 (DesignSystemsButtonSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

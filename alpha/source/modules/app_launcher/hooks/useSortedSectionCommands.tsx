@@ -42,7 +42,7 @@ export default function useSortedSectionCommands(sectionId) {
   }, items);
   const items1 = [memo];
   const memo1 = react.useMemo(() => {
-    const f142921 = (command) => command.command;
+    const f143009 = (command) => command.command;
     if (memo.length <= 1) {
       return { popularSortedCommands: memo, canSort: false };
     } else {
@@ -72,8 +72,8 @@ export default function useSortedSectionCommands(sectionId) {
             return 1;
           }
         });
-        obj = { popularSortedCommands: mapped.map(f142921), canSort: true };
-        const obj3 = { popularSortedCommands: mapped.map(f142921), canSort: true };
+        obj = { popularSortedCommands: mapped.map(f143009), canSort: true };
+        const obj3 = { popularSortedCommands: mapped.map(f143009), canSort: true };
       } else {
         obj = { popularSortedCommands: memo, canSort: false };
       }

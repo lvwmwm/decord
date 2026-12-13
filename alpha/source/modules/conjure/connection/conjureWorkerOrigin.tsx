@@ -1,10 +1,10 @@
-// Module ID: 15903
-// Function ID: 15904
+// Module ID: 15904
+// Function ID: 15905
 // Name: conjureWorkerOrigin
 // Dependencies: [7825, 2]
 // Exports: getConjureWorkerOrigin
 
-// Module 15903 (conjureWorkerOrigin)
+// Module 15904 (conjureWorkerOrigin)
 import conjureLocalDev from "conjureLocalDev" /* 7825 */;
 import size from "module_2" /* 2 */;
 

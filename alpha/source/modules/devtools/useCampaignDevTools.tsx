@@ -1,13 +1,13 @@
-// Module ID: 17915
-// Function ID: 17916
+// Module ID: 17916
+// Function ID: 17917
 // Name: useCampaignDevTools
-// Dependencies: [32, 5, 19, 1390, 9634, 2196, 1389, 1391, 560, 1287, 504, 17916, 9685, 572, 17885, 2]
+// Dependencies: [32, 5, 19, 1390, 9634, 2196, 1389, 1391, 560, 1287, 504, 17917, 9685, 572, 17886, 2]
 // Exports: default
 
-// Module 17915 (useCampaignDevTools)
+// Module 17916 (useCampaignDevTools)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9685 */;
-import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17885 */;
+import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17886 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -65,7 +65,7 @@ let closure_13 = module_560.create((arg0) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -137,7 +137,7 @@ let closure_13 = module_560.create((arg0) => {
             closure_129_0({ campaignsLoading: false });
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp29) {
         closure_2 = tmp29;
@@ -181,7 +181,7 @@ export default function useCampaignDevTools() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -308,7 +308,7 @@ export default function useCampaignDevTools() {
   const obj3 = campaigns(504);
   const items1 = [closure_7];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items1, () => closure_7.campaignOverrideRows);
-  const tmp9 = reload(17916)(stateFromStores, stateFromStoresArray);
+  const tmp9 = reload(17917)(stateFromStores, stateFromStoresArray);
   let obj4 = campaigns(504);
   const items2 = [obj];
   stateFromStores1 = obj4.useStateFromStores(items2, () => obj.locale);

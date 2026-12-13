@@ -1,10 +1,10 @@
-// Module ID: 20255
-// Function ID: 20256
+// Module ID: 20263
+// Function ID: 20264
 // Name: ChannelCallUtils
-// Dependencies: [19, 5818, 1071, 21, 1113, 20256, 8273, 5671, 5805, 5670, 20253, 2125, 20257, 5823, 20258, 10728, 12176, 14500, 8320, 7, 5953, 9014, 2]
+// Dependencies: [19, 5818, 1071, 21, 1113, 20264, 8273, 5671, 5805, 5670, 20261, 2125, 20265, 5823, 20266, 10728, 12176, 14500, 8320, 7, 5953, 9014, 2]
 // Exports: invite, openHideSelfStreamAndVideoConfirmDialog, reportStreamIssue, rtcDebugPanel, selfVideoHidden, shareActivityLogs, videoParticipantsHidden, voiceSettings
 
-// Module 20255 (ChannelCallUtils)
+// Module 20263 (ChannelCallUtils)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
@@ -16,8 +16,8 @@ import AssetRegistryDefault from "AssetRegistry" /* 8320 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
 import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12176 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 14500 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 20256 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 20257 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 20264 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 20265 */;
 import react from "react" /* 19 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 import Constants from "Constants" /* 1071 */;
@@ -77,7 +77,7 @@ export function openHideSelfStreamAndVideoConfirmDialog(arg0, arg1) {
     importer() {
       let onConfirm;
       let type;
-      const promise = asyncRequire(20253, dependencyMap.paths);
+      const promise = asyncRequire(20261, dependencyMap.paths);
       return promise.then((result) => {
         closure_0 = result.default;
         return (arg0) => {
@@ -121,7 +121,7 @@ export function reportStreamIssue(stream) {
       const merged = Object.assign(videoStats);
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
-      const tmp7 = asyncRequire(20258, tmp2.paths);
+      const tmp7 = asyncRequire(20266, tmp2.paths);
       openLazy(tmp7, "StreamReportProblem" + stream.ownerId, { stream, analyticsData: obj3 });
     }
   };

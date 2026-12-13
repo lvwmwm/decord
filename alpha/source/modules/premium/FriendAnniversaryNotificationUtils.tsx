@@ -1,10 +1,10 @@
-// Module ID: 17697
-// Function ID: 17698
+// Module ID: 17698
+// Function ID: 17699
 // Name: FriendAnniversaryNotificationUtils
 // Dependencies: [1071, 5189, 5068, 1258, 2]
 // Exports: onFriendAnniversaryNotificationSettingsChanged
 
-// Module 17697 (FriendAnniversaryNotificationUtils)
+// Module 17698 (FriendAnniversaryNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5068 */;

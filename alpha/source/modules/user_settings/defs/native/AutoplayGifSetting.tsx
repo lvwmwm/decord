@@ -1,9 +1,9 @@
-// Module ID: 17604
-// Function ID: 17605
+// Module ID: 17605
+// Function ID: 17606
 // Name: AutoplayGifSetting
 // Dependencies: [8485, 11882, 1113, 5068, 2]
 
-// Module 17604 (AutoplayGifSetting)
+// Module 17605 (AutoplayGifSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

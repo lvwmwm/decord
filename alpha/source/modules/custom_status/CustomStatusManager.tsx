@@ -1,9 +1,9 @@
-// Module ID: 20352
-// Function ID: 20353
+// Module ID: 20360
+// Function ID: 20361
 // Name: CustomStatusManager
 // Dependencies: [7802, 1071, 5087, 7620, 5068, 10932, 5073, 1228, 10931, 2]
 
-// Module 20352 (CustomStatusManager)
+// Module 20360 (CustomStatusManager)
 import UserSettings from "UserSettings" /* 5068 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
 import Timers from "Timers" /* 5087 */;

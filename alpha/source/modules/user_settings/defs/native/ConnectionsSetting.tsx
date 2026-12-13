@@ -1,9 +1,9 @@
-// Module ID: 17045
-// Function ID: 17046
+// Module ID: 17046
+// Function ID: 17047
 // Name: ConnectionsSetting
-// Dependencies: [1071, 11882, 1113, 5967, 17019, 2]
+// Dependencies: [1071, 11882, 1113, 5967, 17020, 2]
 
-// Module 17045 (ConnectionsSetting)
+// Module 17046 (ConnectionsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import LinkIcon from "LinkIcon" /* 5967 */;

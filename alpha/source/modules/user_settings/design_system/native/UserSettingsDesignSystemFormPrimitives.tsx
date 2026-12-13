@@ -1,10 +1,10 @@
-// Module ID: 18036
-// Function ID: 18037
+// Module ID: 18037
+// Function ID: 18038
 // Name: UserSettingsDesignSystemFormPrimitives
 // Dependencies: [32, 19, 17, 1071, 21, 5244, 5762, 6946, 6949, 6948, 7712, 12500, 6856, 6857, 14474, 12935, 6826, 15529, 5761, 2]
 // Exports: default
 
-// Module 18036 (UserSettingsDesignSystemFormPrimitives)
+// Module 18037 (UserSettingsDesignSystemFormPrimitives)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
@@ -51,24 +51,24 @@ function Switch() {
   let tmp4;
   let tmp6;
   let tmp8;
-  const f115612 = (arg0) => {
+  const f115656 = (arg0) => {
     _undefined(arg0);
   };
   [tmp2, closure_129_0] = _slicedToArray(react.useState(true), 2);
   const tmp = _slicedToArray(react.useState(true), 2);
-  const obj = { value: tmp2, onValueChange: react.useCallback(f115612, []) };
+  const obj = { value: tmp2, onValueChange: react.useCallback(f115656, []) };
   [tmp4, c0] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
-  const obj2 = { value: tmp4, onValueChange: react.useCallback(f115612, []) };
+  const obj2 = { value: tmp4, onValueChange: react.useCallback(f115656, []) };
   [tmp6, c0] = react.useState(true);
   _slicedToArray(react.useState(true), 2);
   c0 = undefined;
-  const obj3 = { value: tmp6, onValueChange: react.useCallback(f115612, []) };
+  const obj3 = { value: tmp6, onValueChange: react.useCallback(f115656, []) };
   [tmp8, c0] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
   const obj5 = { children: items };
   items = [, , , ];
-  const obj4 = { value: tmp8, onValueChange: react.useCallback(f115612, []) };
+  const obj4 = { value: tmp8, onValueChange: react.useCallback(f115656, []) };
   items[0] = metroRequire(Text_Text.Text, { variant: "heading-lg/semibold", children: "Switch" });
   items[1] = metroRequire(Text_Text.Text, { variant: "body-md/normal", children: "Toggle the state of a single setting on or off, immediately" });
   const obj6 = { title: "Emoji", hasIcons: false, children: metroRequire(TableSwitchRow, obj7) };

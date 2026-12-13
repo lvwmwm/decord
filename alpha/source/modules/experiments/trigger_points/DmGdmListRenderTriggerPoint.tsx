@@ -1,9 +1,9 @@
-// Module ID: 18344
-// Function ID: 18345
+// Module ID: 18345
+// Function ID: 18346
 // Name: DmGdmListRenderTriggerPoint
 // Dependencies: [5661, 10308, 2]
 
-// Module 18344 (DmGdmListRenderTriggerPoint)
+// Module 18345 (DmGdmListRenderTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5661 */;
 import Helpers from "Helpers" /* 10308 */;
 import size from "module_2" /* 2 */;

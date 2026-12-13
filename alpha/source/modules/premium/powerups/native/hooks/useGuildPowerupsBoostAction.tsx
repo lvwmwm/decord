@@ -1,10 +1,10 @@
-// Module ID: 18462
-// Function ID: 18463
+// Module ID: 18463
+// Function ID: 18464
 // Name: useGuildPowerupsBoostAction
 // Dependencies: [5, 19, 8515, 8525, 1071, 13564, 7667, 10260, 8517, 8514, 6093, 13565, 2]
 // Exports: default
 
-// Module 18462 (useGuildPowerupsBoostAction)
+// Module 18463 (useGuildPowerupsBoostAction)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13564 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
@@ -50,7 +50,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c3 = 3;

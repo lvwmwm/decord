@@ -1,9 +1,9 @@
-// Module ID: 17419
-// Function ID: 17420
+// Module ID: 17420
+// Function ID: 17421
 // Name: PremiumRestoreSubscriptionSetting
-// Dependencies: [1389, 21, 10260, 5670, 1113, 17420, 2125, 504, 1381, 11882, 8764, 2]
+// Dependencies: [1389, 21, 10260, 5670, 1113, 17421, 2125, 504, 1381, 11882, 8764, 2]
 
-// Module 17419 (PremiumRestoreSubscriptionSetting)
+// Module 17420 (PremiumRestoreSubscriptionSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;

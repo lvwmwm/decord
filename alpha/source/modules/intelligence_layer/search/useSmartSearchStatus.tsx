@@ -1,10 +1,10 @@
-// Module ID: 19680
-// Function ID: 19681
+// Module ID: 19688
+// Function ID: 19689
 // Name: useSmartSearchStatus
 // Dependencies: [13326, 504, 13327, 13325, 2]
 // Exports: useSmartSearchStatus
 
-// Module 19680 (useSmartSearchStatus)
+// Module 19688 (useSmartSearchStatus)
 import SmartSearchUtils from "SmartSearchUtils" /* 13325 */;
 import SmartSearchTypes from "SmartSearchTypes" /* 13327 */;
 import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13326 */;

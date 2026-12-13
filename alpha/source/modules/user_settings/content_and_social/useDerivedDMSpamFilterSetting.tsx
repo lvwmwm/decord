@@ -1,10 +1,10 @@
-// Module ID: 16907
-// Function ID: 16908
+// Module ID: 16908
+// Function ID: 16909
 // Name: useDerivedDMSpamFilterSetting
 // Dependencies: [1389, 5070, 5068, 504, 5901, 8340, 1197, 2]
 // Exports: useDerivedDmSpamFilterSettingValue
 
-// Module 16907 (useDerivedDMSpamFilterSetting)
+// Module 16908 (useDerivedDMSpamFilterSetting)
 import get_initialized from "get initialized" /* 504 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettings from "UserSettings" /* 5068 */;

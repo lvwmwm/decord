@@ -1,10 +1,10 @@
-// Module ID: 20155
-// Function ID: 20156
+// Module ID: 20163
+// Function ID: 20164
 // Name: useCameraEncodeError
 // Dependencies: [502, 14281, 504, 5648, 2]
 // Exports: default
 
-// Module 20155 (useCameraEncodeError)
+// Module 20163 (useCameraEncodeError)
 import AVError from "AVError" /* 5648 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AVErrorStore from "AVErrorStore" /* 14281 */;

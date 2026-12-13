@@ -1,9 +1,9 @@
-// Module ID: 16027
-// Function ID: 16028
+// Module ID: 16028
+// Function ID: 16029
 // Name: UserSettingsVoiceAndVideoConstants
 // Dependencies: [2]
 
-// Module 16027 (UserSettingsVoiceAndVideoConstants)
+// Module 16028 (UserSettingsVoiceAndVideoConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/voice/UserSettingsVoiceAndVideoConstants.tsx");

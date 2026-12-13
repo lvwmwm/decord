@@ -1,10 +1,10 @@
-// Module ID: 19856
-// Function ID: 19857
+// Module ID: 19864
+// Function ID: 19865
 // Name: MessageRequestList
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 1113, 5953, 5802, 5809, 13464, 1258, 6866, 19857, 1188, 14935, 17003, 8252, 1634, 19862, 19864, 13463, 19867, 7627, 1381, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1113, 5953, 5802, 5809, 13464, 1258, 6866, 19865, 1188, 14935, 17004, 8252, 1634, 19870, 19872, 13463, 19875, 7627, 1381, 5762, 2]
 // Exports: default
 
-// Module 19856 (MessageRequestList)
+// Module 19864 (MessageRequestList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -217,14 +217,14 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   const tmp3 = dependencyMap;
   let tmp2 = data;
   const bottom = data(1634)().bottom;
-  data = data(19862)();
-  let obj = goToMessageRequestPreview(19864);
+  data = data(19870)();
+  let obj = goToMessageRequestPreview(19872);
   dependencyMap = obj.useListHasSingleMessageRequest();
   const obj2 = goToMessageRequestPreview(13463);
   const isRestricted = obj2.useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: intl2.string(goToMessageRequestPreview(1113).t.SXrqTf) };
-    const tmp2Result = tmp2(19867);
+    const tmp2Result = tmp2(19875);
     intl2 = tmp4(1113).intl;
     tmp9Result = closure_7(tmp2Result, obj3);
   } else {

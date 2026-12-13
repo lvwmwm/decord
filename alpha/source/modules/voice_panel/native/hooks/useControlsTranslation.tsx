@@ -1,10 +1,10 @@
-// Module ID: 20218
-// Function ID: 20219
+// Module ID: 20226
+// Function ID: 20227
 // Name: useControlsTranslation
 // Dependencies: [19, 11684, 11687, 11683, 1659, 5773, 2]
 // Exports: default
 
-// Module 20218 (useControlsTranslation)
+// Module 20226 (useControlsTranslation)
 import _mod1659 from "module_1659" /* 1659 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;

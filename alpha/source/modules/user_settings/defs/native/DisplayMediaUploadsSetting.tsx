@@ -1,9 +1,9 @@
-// Module ID: 17646
-// Function ID: 17647
+// Module ID: 17647
+// Function ID: 17648
 // Name: DisplayMediaUploadsSetting
 // Dependencies: [8485, 11882, 1113, 5068, 2]
 
-// Module 17646 (DisplayMediaUploadsSetting)
+// Module 17647 (DisplayMediaUploadsSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

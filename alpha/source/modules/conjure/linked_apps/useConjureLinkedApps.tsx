@@ -1,10 +1,10 @@
-// Module ID: 19166
-// Function ID: 19167
+// Module ID: 19173
+// Function ID: 19174
 // Name: useConjureLinkedApps
-// Dependencies: [5, 32, 19, 5423, 504, 7814, 19167, 1113, 4381, 2]
+// Dependencies: [5, 32, 19, 5423, 504, 7814, 19174, 1113, 4381, 2]
 // Exports: default
 
-// Module 19166 (useConjureLinkedApps)
+// Module 19173 (useConjureLinkedApps)
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -98,10 +98,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f137387 = (id) => id.id;
+    const f137474 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f137387))];
-    new Set(items.map(f137387));
+    const items1 = [...new Set(items.map(f137474))];
+    new Set(items.map(f137474));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);
@@ -125,7 +125,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -172,11 +172,11 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 } else {
                   c2 = 0;
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp15) {
             if (0 === c2) {
@@ -217,7 +217,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -262,7 +262,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp15) {
             if (0 === c2) {
@@ -341,7 +341,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -427,7 +427,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;

@@ -1,9 +1,9 @@
-// Module ID: 18039
-// Function ID: 18040
+// Module ID: 18040
+// Function ID: 18041
 // Name: DesignSystemAnimatedAssetSetting
-// Dependencies: [8485, 1071, 11882, 18040, 2]
+// Dependencies: [8485, 1071, 11882, 18041, 2]
 
-// Module 18039 (DesignSystemAnimatedAssetSetting)
+// Module 18040 (DesignSystemAnimatedAssetSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

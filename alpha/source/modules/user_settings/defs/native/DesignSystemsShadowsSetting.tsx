@@ -1,9 +1,9 @@
-// Module ID: 17998
-// Function ID: 17999
+// Module ID: 17999
+// Function ID: 18000
 // Name: DesignSystemsShadowsSetting
-// Dependencies: [8485, 1071, 11882, 17996, 2]
+// Dependencies: [8485, 1071, 11882, 17997, 2]
 
-// Module 17998 (DesignSystemsShadowsSetting)
+// Module 17999 (DesignSystemsShadowsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

@@ -1,10 +1,10 @@
-// Module ID: 20500
-// Function ID: 20501
+// Module ID: 20508
+// Function ID: 20509
 // Name: ConnectGuardianShareModal
-// Dependencies: [19, 17, 8346, 21, 5244, 575, 1113, 2881, 5952, 5809, 12607, 563, 16953, 8047, 8049, 5761, 5762, 16954, 6702, 6885, 12161, 2]
+// Dependencies: [19, 17, 8346, 21, 5244, 575, 1113, 2881, 5952, 5809, 12607, 563, 16954, 8047, 8049, 5761, 5762, 16955, 6702, 6885, 12161, 2]
 // Exports: default
 
-// Module 20500 (ConnectGuardianShareModal)
+// Module 20508 (ConnectGuardianShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -12,7 +12,7 @@ import _modDef2881 from "module_2881" /* 2881 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import Modal2 from "Modal" /* 12161 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 16953 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 16954 */;
 import react from "react" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 import Fragment from "Fragment" /* 21 */;
@@ -78,7 +78,7 @@ function ConnectGuardianShareScreen() {
     let tmp11Result;
     if (null != stateFromStores1) {
       const obj11 = { shareActions: "full", linkCode: stateFromStores, expiresAt: stateFromStores1, onRefresh: getLinkCode };
-      tmp11Result = tmp11(tmp2(16954).ConnectGuardianCard, obj11);
+      tmp11Result = tmp11(tmp2(16955).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: closure_6(ModalContent, obj13) };
     items4[1] = tmp11Result;

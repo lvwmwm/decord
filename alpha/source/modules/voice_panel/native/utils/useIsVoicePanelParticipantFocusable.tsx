@@ -1,10 +1,10 @@
-// Module ID: 20106
-// Function ID: 20107
+// Module ID: 20114
+// Function ID: 20115
 // Name: useIsVoicePanelParticipantFocusable
 // Dependencies: [5092, 5433, 5822, 2137, 5447, 11689, 1257, 504, 2]
 // Exports: default
 
-// Module 20106 (useIsVoicePanelParticipantFocusable)
+// Module 20114 (useIsVoicePanelParticipantFocusable)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import participantHasVideo from "participantHasVideo" /* 11689 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;

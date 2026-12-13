@@ -1,10 +1,10 @@
-// Module ID: 18401
-// Function ID: 18402
+// Module ID: 18402
+// Function ID: 18403
 // Name: RedesignCategory
-// Dependencies: [19, 17, 9799, 7619, 6100, 5799, 21, 5244, 575, 1381, 5762, 13833, 6866, 12953, 11960, 10682, 504, 5858, 13871, 18402, 18403, 7615, 1113, 7707, 11961, 6980, 2]
+// Dependencies: [19, 17, 9799, 7619, 6100, 5799, 21, 5244, 575, 1381, 5762, 13833, 6866, 12953, 11960, 10682, 504, 5858, 13871, 18403, 18404, 7615, 1113, 7707, 11961, 6980, 2]
 // Exports: CategoryChannel, RecentlyActiveCategory, SuggestedCategory, useCategoryPressEvents
 
-// Module 18401 (RedesignCategory)
+// Module 18402 (RedesignCategory)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -14,8 +14,8 @@ import CircleXIcon from "CircleXIcon" /* 6980 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7615 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */;
 import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 13871 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18402 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18403 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18403 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18404 */;
 import react from "react" /* 19 */;
 import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9799 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7619 */;

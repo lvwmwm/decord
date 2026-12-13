@@ -1,10 +1,10 @@
-// Module ID: 19794
-// Function ID: 19795
+// Module ID: 19802
+// Function ID: 19803
 // Name: voiceChannelAppListState
 // Dependencies: [2]
 // Exports: voiceChannelAppListState
 
-// Module 19794 (voiceChannelAppListState)
+// Module 19802 (voiceChannelAppListState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_channel_apps/voiceChannelAppListState.tsx");

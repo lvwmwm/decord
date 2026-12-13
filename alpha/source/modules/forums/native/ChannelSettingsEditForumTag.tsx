@@ -1,10 +1,10 @@
-// Module ID: 19835
-// Function ID: 19836
+// Module ID: 19843
+// Function ID: 19844
 // Name: ChannelSettingsEditForumTag
 // Dependencies: [32, 19, 17, 6118, 5093, 1392, 21, 5244, 575, 1506, 504, 5762, 1113, 9123, 7919, 5761, 6948, 6857, 6866, 11546, 7633, 1416, 9528, 1188, 6980, 7712, 5670, 2]
 // Exports: default
 
-// Module 19835 (ChannelSettingsEditForumTag)
+// Module 19843 (ChannelSettingsEditForumTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -269,7 +269,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
       };
       setOptions(obj);
     } else {
-      setOptions({ headerRight: "fill" });
+      setOptions({ headerRight: "isArray" });
     }
   }, items5);
   const obj5 = { style: tmp.container, children: null };

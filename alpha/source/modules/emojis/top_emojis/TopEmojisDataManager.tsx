@@ -1,9 +1,9 @@
-// Module ID: 20362
-// Function ID: 20363
+// Module ID: 20370
+// Function ID: 20371
 // Name: TopEmojisDataManager
 // Dependencies: [5276, 1392, 7620, 11100, 2]
 
-// Module 20362 (TopEmojisDataManager)
+// Module 20370 (TopEmojisDataManager)
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import TopEmojisUtils from "TopEmojisUtils" /* 11100 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;

@@ -1,10 +1,10 @@
-// Module ID: 19726
-// Function ID: 19727
+// Module ID: 19734
+// Function ID: 19735
 // Name: AddFriendScreen
 // Dependencies: [32, 19, 17, 1389, 1071, 13711, 21, 5244, 575, 13713, 5299, 1258, 1113, 9014, 9089, 1381, 10621, 5762, 15323, 15324, 2]
 // Exports: default
 
-// Module 19726 (AddFriendScreen)
+// Module 19734 (AddFriendScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ContactSyncConstants from "ContactSyncConstants" /* 13711 */;

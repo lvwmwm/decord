@@ -1,10 +1,10 @@
-// Module ID: 18534
-// Function ID: 18535
+// Module ID: 18535
+// Function ID: 18536
 // Name: useStageChannelSpeakerVoiceStates
 // Dependencies: [32, 5096, 5093, 5450, 6080, 504, 5118, 11, 1257, 6084, 6091, 2]
 // Exports: default
 
-// Module 18534 (useStageChannelSpeakerVoiceStates)
+// Module 18535 (useStageChannelSpeakerVoiceStates)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import FavoritesUtils from "FavoritesUtils" /* 5118 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;

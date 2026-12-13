@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, dependencyMap, importDefault, length;
 
-const f102862 = (item, index) => {
+const f102904 = (item, index) => {
   const items = [item, index];
   return items;
 };
@@ -83,7 +83,7 @@ export default function useUserProfileMutuals(arg0) {
       const arr2 = stateFromStores1;
       if (length.length >= 2) {
         const _Object = Object;
-        closure_1 = Object.fromEntries(arr2.map(f102862));
+        closure_1 = Object.fromEntries(arr2.map(f102904));
         const obj = _mod12;
         sortByResult = obj.sortBy(arr, (arg0) => {
           length = closure_1[arg0.guild.id];
@@ -134,7 +134,7 @@ export function sortMutualGuilds(mutualGuilds, flattenedGuildIds) {
     return mutualGuilds;
   } else {
     const _Object = Object;
-    let closure_1 = Object.fromEntries(flattenedGuildIds.map(f102862));
+    let closure_1 = Object.fromEntries(flattenedGuildIds.map(f102904));
     const obj = _mod12;
     return obj.sortBy(mutualGuilds, (arg0) => {
       length = closure_1[arg0.guild.id];

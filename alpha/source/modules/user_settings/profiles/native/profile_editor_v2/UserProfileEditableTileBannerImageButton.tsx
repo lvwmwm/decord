@@ -1,10 +1,10 @@
-// Module ID: 16621
-// Function ID: 16622
+// Module ID: 16622
+// Function ID: 16623
 // Name: UserProfileEditableTileBannerImageButton
-// Dependencies: [19, 8716, 7852, 21, 8809, 504, 16615, 7667, 7694, 16567, 8722, 16622, 2]
+// Dependencies: [19, 8716, 7852, 21, 8809, 504, 16616, 7667, 7694, 16568, 8722, 16623, 2]
 // Exports: default
 
-// Module 16621 (UserProfileEditableTileBannerImageButton)
+// Module 16622 (UserProfileEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
@@ -63,12 +63,12 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     tmp7 = flag;
   }
   if (null === pendingBanner) {
-    const tmp4Result = id(16615);
+    const tmp4Result = id(16616);
     const bannerAccessibleValue = tmp4Result.getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = { user, guildId, analyticsLocations, showRemoveBanner: tmp4Result2.showRemoveBanner(pendingBanner, currentProfileBanner) };
-    const tmpResult = tmp(16567);
+    const tmpResult = tmp(16568);
     tmp4Result2 = id(8722);
     tmpResult(obj3);
-    return jsx(tmp(16622), { displayProfile: obj, bannerChange: pendingBanner, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
+    return jsx(tmp(16623), { displayProfile: obj, bannerChange: pendingBanner, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
   }
 };

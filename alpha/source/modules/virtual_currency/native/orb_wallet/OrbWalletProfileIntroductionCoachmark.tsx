@@ -1,13 +1,13 @@
-// Module ID: 19773
-// Function ID: 19774
+// Module ID: 19781
+// Function ID: 19782
 // Name: OrbWalletProfileIntroductionCoachmark
-// Dependencies: [19, 5090, 1113, 19774, 11552, 2]
+// Dependencies: [19, 5090, 1113, 19782, 11552, 2]
 // Exports: default
 
-// Module 19773 (OrbWalletProfileIntroductionCoachmark)
+// Module 19781 (OrbWalletProfileIntroductionCoachmark)
 import intl4 from "intl" /* 1113 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import _modDef19774 from "module_19774" /* 19774 */;
+import _modDef19782 from "module_19782" /* 19782 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -44,8 +44,8 @@ export default function OrbWalletProfileIntroductionCoachmark(visible) {
     };
     intl = intl4.intl;
     intl2 = intl4.intl;
-    obj2 = { type: "image", src: { uri: _modDef19774 }, aspectRatio: "16/9" };
-    ({ uri: _modDef19774 });
+    obj2 = { type: "image", src: { uri: _modDef19782 }, aspectRatio: "16/9" };
+    ({ uri: _modDef19782 });
     intl3 = intl4.intl;
     return obj;
   }, items);

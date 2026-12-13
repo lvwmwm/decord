@@ -1,10 +1,10 @@
-// Module ID: 19805
-// Function ID: 19806
+// Module ID: 19813
+// Function ID: 19814
 // Name: ViewModerators
-// Dependencies: [5, 19, 5156, 5150, 5115, 1071, 8012, 21, 1258, 5671, 19806, 2125, 1506, 504, 6078, 9205, 5101, 2123, 5670, 1113, 8017, 9206, 5952, 1188, 9234, 5761, 6948, 6857, 13129, 2]
+// Dependencies: [5, 19, 5156, 5150, 5115, 1071, 8012, 21, 1258, 5671, 19814, 2125, 1506, 504, 6078, 9205, 5101, 2123, 5670, 1113, 8017, 9206, 5952, 1188, 9234, 5761, 6948, 6857, 13129, 2]
 // Exports: default, openAddModeratorsActionSheet
 
-// Module 19805 (ViewModerators)
+// Module 19813 (ViewModerators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
@@ -90,7 +90,7 @@ export default function ViewModerators(channel) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -143,7 +143,7 @@ export default function ViewModerators(channel) {
             const obj3 = v1(handleRemovePermission[9]);
             obj3.hideActionSheet();
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           c2 = 3;
@@ -211,7 +211,7 @@ export default function ViewModerators(channel) {
                     const _HermesInternal = HermesInternal;
                     ActionSheetActionCreatorsDefault;
                     const obj2 = { channel, canSkip: false };
-                    const tmp8 = asyncRequire(19806, dependencyMap.paths);
+                    const tmp8 = asyncRequire(19814, dependencyMap.paths);
                     openLazy(tmp8, "channel-add-moderators-" + channel.id, obj2);
                   }
                 },
@@ -260,6 +260,6 @@ export function openAddModeratorsActionSheet(channel) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj2 = { channel, canSkip: flag };
-  const tmp3 = asyncRequire(19806, dependencyMap.paths);
+  const tmp3 = asyncRequire(19814, dependencyMap.paths);
   openLazy(tmp3, "channel-add-moderators-" + channel.id, obj2);
 }

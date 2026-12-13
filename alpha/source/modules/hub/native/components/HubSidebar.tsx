@@ -1,10 +1,10 @@
-// Module ID: 18502
-// Function ID: 18503
+// Module ID: 18503
+// Function ID: 18504
 // Name: HubSidebar
-// Dependencies: [19, 17, 5174, 5147, 1071, 5799, 21, 5244, 575, 13378, 1188, 504, 18503, 18504, 17790, 1113, 5802, 13833, 13291, 5961, 10728, 2]
+// Dependencies: [19, 17, 5174, 5147, 1071, 5799, 21, 5244, 575, 13378, 1188, 504, 18504, 18505, 17791, 1113, 5802, 13833, 13291, 5961, 10728, 2]
 // Exports: default
 
-// Module 18502 (HubSidebar)
+// Module 18503 (HubSidebar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -89,7 +89,7 @@ export default function HubSidebar(guild) {
     const tmp2 = null != stateFromStores && SelectedChannelStore.getChannelId() === tmp.id;
     return tmp2;
   });
-  guild(18503);
+  guild(18504);
   let tmp9Result = null;
   if (null != stateFromStores) {
     let row = null;
@@ -100,10 +100,10 @@ export default function HubSidebar(guild) {
     }
     const obj4 = { style: row, children: items4 };
     const obj5 = { guild };
-    items4 = [closure_7(stateFromStores(18504), obj5), , , ];
+    items4 = [closure_7(stateFromStores(18505), obj5), , , ];
     const obj6 = {
       active: stateFromStores1,
-      IconComponent: tmp(17790).CompassIcon,
+      IconComponent: tmp(17791).CompassIcon,
       label: intl.string(tmp(1113).t.K50GHd),
       handleItemClick() {
           const obj = transitionToChannel;

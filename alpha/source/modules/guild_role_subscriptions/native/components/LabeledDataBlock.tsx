@@ -1,10 +1,10 @@
-// Module ID: 17395
-// Function ID: 17396
+// Module ID: 17396
+// Function ID: 17397
 // Name: LabeledDataBlock
 // Dependencies: [19, 17, 21, 5244, 575, 5762, 6866, 2]
 // Exports: default
 
-// Module 17395 (LabeledDataBlock)
+// Module 17396 (LabeledDataBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;

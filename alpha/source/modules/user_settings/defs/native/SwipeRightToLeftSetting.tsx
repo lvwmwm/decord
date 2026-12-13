@@ -1,9 +1,9 @@
-// Module ID: 17660
-// Function ID: 17661
+// Module ID: 17661
+// Function ID: 17662
 // Name: SwipeRightToLeftSetting
-// Dependencies: [8485, 1071, 5068, 1197, 1113, 11882, 17661, 2]
+// Dependencies: [8485, 1071, 5068, 1197, 1113, 11882, 17662, 2]
 
-// Module 17660 (SwipeRightToLeftSetting)
+// Module 17661 (SwipeRightToLeftSetting)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;

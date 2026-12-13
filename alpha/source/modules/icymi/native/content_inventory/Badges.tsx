@@ -1,10 +1,10 @@
-// Module ID: 15816
-// Function ID: 15817
+// Module ID: 15817
+// Function ID: 15818
 // Name: Badges
-// Dependencies: [19, 17, 2196, 21, 575, 5244, 15814, 8705, 5762, 504, 7924, 12195, 15817, 1113, 15819, 15821, 14658, 10999, 9451, 1088, 2]
+// Dependencies: [19, 17, 2196, 21, 575, 5244, 15815, 8705, 5762, 504, 7924, 12195, 15818, 1113, 15820, 15822, 14658, 10999, 9451, 1088, 2]
 // Exports: BadgesContainer, CustomStatusTimestampBadge, GameTimestampBadge, MarathonBadge, NewGameBadge, ResurrectedBadge, StreakBadge, TopGameBadge, TrendingBadge
 
-// Module 15816 (Badges)
+// Module 15817 (Badges)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,9 +16,9 @@ import TrophyIcon from "TrophyIcon" /* 9451 */;
 import RetryIcon from "RetryIcon" /* 10999 */;
 import TimerIcon2 from "TimerIcon" /* 12195 */;
 import FireIcon from "FireIcon" /* 14658 */;
-import NewUserIcon from "NewUserIcon" /* 15817 */;
-import FlashIcon from "FlashIcon" /* 15819 */;
-import TrendingType from "TrendingType" /* 15821 */;
+import NewUserIcon from "NewUserIcon" /* 15818 */;
+import FlashIcon from "FlashIcon" /* 15820 */;
+import TrendingType from "TrendingType" /* 15822 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,7 +36,7 @@ class ActiveTimestamp {
   constructor(entry) {
     entry = entry.entry;
     const style = entry.style;
-    obj = entry(15814);
+    obj = entry(15815);
     const now = obj.useTimestampTickedNow().now;
     const items = [entry, now];
     const children = react.useMemo(() => {

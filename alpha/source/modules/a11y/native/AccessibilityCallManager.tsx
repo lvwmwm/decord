@@ -1,9 +1,9 @@
-// Module ID: 16381
-// Function ID: 16382
+// Module ID: 16382
+// Function ID: 16383
 // Name: AccessibilityCallManager
 // Dependencies: [502, 5093, 5186, 1389, 1381, 5068, 5858, 5251, 1113, 2127, 572, 2]
 
-// Module 16381 (AccessibilityCallManager)
+// Module 16382 (AccessibilityCallManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

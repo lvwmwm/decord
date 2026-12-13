@@ -31,11 +31,11 @@ const GlobalUtils = tmp(1257);
 const UserProfileGameWidgetTypes = tmp(7854);
 const UserProfileApplicationWidgetTypes = tmp(7856);
 const UserProfileClipsGalleryWidgetTypes = tmp(7857);
-const f94318 = (user) => {
+const f94360 = (user) => {
   const str = user.user.username;
   return str.toLowerCase();
 };
-const f94324 = (id) => id.id;
+const f94366 = (id) => id.id;
 function createUserWidgetFromServer(data) {
   let mapped;
   const type = data.data.type;
@@ -271,7 +271,7 @@ function handleMutualFriendsFetchSuccess(userId) {
     new UserRecord(obj2);
     return obj;
   });
-  const iter = mapped.sortBy(f94318);
+  const iter = mapped.sortBy(f94360);
   const result = set(userId, iter.value());
   const result1 = map4.set(userId.userId, userId.mutualFriends.length);
 }
@@ -357,7 +357,7 @@ function handleProfileFetch(arg0) {
       new UserRecord(obj2);
       return obj;
     });
-    const iter = mapped.sortBy(f94318);
+    const iter = mapped.sortBy(f94360);
     set3(id3, iter.value());
     const result3 = map4.set(userProfile.user.id, userProfile.mutual_friends.length);
   }
@@ -424,7 +424,7 @@ function handleProfileFetch(arg0) {
       const _Set = Set;
       const self7 = this;
       const self8 = this;
-      new Set(mapped1.map(f94324));
+      new Set(mapped1.map(f94366));
       let found1;
       if (c24 != null) {
         const badges1 = tmp61.badges;
@@ -726,7 +726,7 @@ function handlePinBadgesToProfile(badges) {
       let found;
       const self = this;
       const self2 = this;
-      const set1 = new Set(badges.map(f94324));
+      const set1 = new Set(badges.map(f94366));
       if (obj != null) {
         const badges1 = tmp3.badges;
         found = badges1.filter((id) => !set1.has(id.id));

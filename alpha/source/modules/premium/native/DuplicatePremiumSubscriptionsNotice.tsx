@@ -34,7 +34,7 @@ let obj = function _openAppleSubscriptionManagement() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -74,7 +74,7 @@ let obj = function _openAppleSubscriptionManagement() {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           tmp18 = c3;

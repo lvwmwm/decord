@@ -1,15 +1,15 @@
-// Module ID: 17196
-// Function ID: 17197
+// Module ID: 17197
+// Function ID: 17198
 // Name: OrbsArcadeRewardsSheet
-// Dependencies: [19, 17185, 21, 5244, 575, 504, 7709, 7652, 1113, 5761, 17197, 17204, 17194, 17186, 2]
+// Dependencies: [19, 17186, 21, 5244, 575, 504, 7709, 7652, 1113, 5761, 17198, 17205, 17195, 17187, 2]
 // Exports: default
 
-// Module 17196 (OrbsArcadeRewardsSheet)
+// Module 17197 (OrbsArcadeRewardsSheet)
 import nativeDefault from "native" /* 575 */;
-import OrbsArcadeRewardChainDefault from "OrbsArcadeRewardChain" /* 17197 */;
-import OrbsArcadeSheetActionsDefault from "OrbsArcadeSheetActions" /* 17204 */;
+import OrbsArcadeRewardChainDefault from "OrbsArcadeRewardChain" /* 17198 */;
+import OrbsArcadeSheetActionsDefault from "OrbsArcadeSheetActions" /* 17205 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17185 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17186 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -70,14 +70,14 @@ export default function OrbsArcadeRewardsSheet(gameId) {
     Stack = tmp2(5761).Stack;
     const obj8 = { game: stateFromStores, gameState: stateFromStores1 };
     const items6 = [closure_4(OrbsArcadeRewardChainDefault, obj8), ];
-    const obj9 = { game: stateFromStores, sheetKey: "OrbsArcadeRewardsSheet", location: gameId(17194).OrbsArcadeCtaLocation.REWARDS_SHEET, surface, primaryAction: result ? OrbsArcadeSheetPrimaryAction.CLAIM : OrbsArcadeSheetPrimaryAction.PLAY, secondaryAction: result1 ? OrbsArcadeSheetSecondaryAction.CLOSE : OrbsArcadeSheetSecondaryAction.HOW_TO_PLAY, style: tmp.actionsContainer };
+    const obj9 = { game: stateFromStores, sheetKey: "OrbsArcadeRewardsSheet", location: gameId(17195).OrbsArcadeCtaLocation.REWARDS_SHEET, surface, primaryAction: result ? OrbsArcadeSheetPrimaryAction.CLAIM : OrbsArcadeSheetPrimaryAction.PLAY, secondaryAction: result1 ? OrbsArcadeSheetSecondaryAction.CLOSE : OrbsArcadeSheetSecondaryAction.HOW_TO_PLAY, style: tmp.actionsContainer };
     const tmp13 = OrbsArcadeSheetActionsDefault;
-    const tmp2Result = gameId(17186);
+    const tmp2Result = gameId(17187);
     result = tmp2Result.hasOrbsArcadeUnclaimedRewards(stateFromStores1);
-    OrbsArcadeSheetPrimaryAction = tmp2(17204).OrbsArcadeSheetPrimaryAction;
-    const tmp2Result2 = gameId(17186);
+    OrbsArcadeSheetPrimaryAction = tmp2(17205).OrbsArcadeSheetPrimaryAction;
+    const tmp2Result2 = gameId(17187);
     result1 = tmp2Result2.hasOrbsArcadeUnlockedRewards(stateFromStores1);
-    OrbsArcadeSheetSecondaryAction = tmp2(17204).OrbsArcadeSheetSecondaryAction;
+    OrbsArcadeSheetSecondaryAction = tmp2(17205).OrbsArcadeSheetSecondaryAction;
     obj10 = { spacing: 0, children: items6 };
     items6[1] = closure_4(tmp13, obj9);
     tmp8Result = tmp8(ActionSheet, obj7);

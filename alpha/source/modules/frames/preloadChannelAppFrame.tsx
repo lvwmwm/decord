@@ -1,14 +1,14 @@
-// Module ID: 18518
-// Function ID: 18519
+// Module ID: 18519
+// Function ID: 18520
 // Name: preloadChannelAppFrame
-// Dependencies: [5434, 18519, 7843, 7841, 7832, 2]
+// Dependencies: [5434, 18520, 7843, 7841, 7832, 2]
 // Exports: preloadChannelAppFrame
 
-// Module 18518 (preloadChannelAppFrame)
+// Module 18519 (preloadChannelAppFrame)
 import frameLaunchSteps from "frameLaunchSteps" /* 7832 */;
 import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7841 */;
 import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7843 */;
-import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 18519 */;
+import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 18520 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import size from "module_2" /* 2 */;
 

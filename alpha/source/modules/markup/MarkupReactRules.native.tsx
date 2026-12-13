@@ -1,7 +1,7 @@
 // Module ID: 5797
 // Function ID: 5798
 // Name: MarkupReactRules
-// Dependencies: [19, 17, 5245, 5093, 5150, 1071, 5100, 1082, 21, 575, 5798, 5762, 5244, 5802, 5806, 5416, 5809, 5813, 5669, 1113, 7701, 5952, 6708, 1188, 1382, 7980, 5950, 12016, 12085, 6850, 504, 5241, 8472, 5671, 12162, 2125, 11, 8572, 12150, 5068, 5958, 11154, 11967, 15989, 15991, 5967, 11949, 15993, 12236, 10970, 5796, 1381, 6729, 6755, 10967, 10971, 2]
+// Dependencies: [19, 17, 5245, 5093, 5150, 1071, 5100, 1082, 21, 575, 5798, 5762, 5244, 5802, 5806, 5416, 5809, 5813, 5669, 1113, 7701, 5952, 6708, 1188, 1382, 7980, 5950, 12016, 12085, 6850, 504, 5241, 8472, 5671, 12162, 2125, 11, 8572, 12150, 5068, 5958, 11154, 11967, 15990, 15992, 5967, 11949, 15994, 12236, 10970, 5796, 1381, 6729, 6755, 10967, 10971, 2]
 // Exports: default, plainMentionRenderer, plainSpoilerRenderer
 
 // Module 5797 (MarkupReactRules)
@@ -78,7 +78,7 @@ class MarkupText {
     let tmp = null;
     const merged = Object.assign(color, Object.assign({ children: 0, color: 0, variant: 0 }));
     if (react.useContext(Spoiler.SpoilerHiddenContext)) {
-      const obj = { style: items, onPress: "globalThis", onLongPress: "value", accessibilityRole: "flex" };
+      const obj = { style: items, onPress: "colors", onLongPress: "filter", accessibilityRole: "AnalyticEvents" };
       items = [merged.style, obj.spoilerHiddenText];
       tmp = obj;
     }
@@ -697,7 +697,7 @@ function MarkupStaticRouteLink(state) {
   const node = state.node;
   ({ output, styles, variants } = state);
   let tmp = closure_16();
-  let SignPostIcon = state(15989).SignPostIcon;
+  let SignPostIcon = state(15990).SignPostIcon;
   const channelId = node.channelId;
   if (StaticChannelId.GUILD_HOME !== channelId) {
     if (StaticChannelId.SERVER_GUIDE !== channelId) {
@@ -708,7 +708,7 @@ function MarkupStaticRouteLink(state) {
           }
         }
       }
-      SignPostIcon = tmp2(15991).ChannelListMagnifyingGlassIcon;
+      SignPostIcon = tmp2(15992).ChannelListMagnifyingGlassIcon;
     }
     let str = "button";
     if (state.noStyleAndInteraction) {
@@ -782,7 +782,7 @@ function MarkupStaticRouteLink(state) {
       return tmp7Result;
     }
   }
-  SignPostIcon = tmp2(15989).SignPostIcon;
+  SignPostIcon = tmp2(15990).SignPostIcon;
 }
 function MarkupAttachmentLink(state) {
   let SMALL;
@@ -808,7 +808,7 @@ function MarkupAttachmentLink(state) {
     str2 = "body-xs/medium";
   }
   let obj = { variant: str2, style: tmp.channelMentionText, children: items };
-  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15993), size: SMALL };
+  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15994), size: SMALL };
   const ThemedIcon = tmp3(1188).ThemedIcon;
   const fontScale = closure_4.getFontScale();
   if (fontScale < 1) {
@@ -887,7 +887,7 @@ let style = { unicodeEmoji: obj2, emoji: { width: EMOJI_CHAT_SIZE, height: EMOJI
 obj2 = { transform: items };
 let obj3 = { translateY: nativeDefault.space.PX_4 };
 items = [obj3];
-obj4 = { color: Spoiler.SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "isArray" };
+obj4 = { color: Spoiler.SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "t" };
 let createStyles = createStyles_mod;
 let obj5 = { link: obj6, channelMention: obj7, channelMentionText: obj8, mention: obj9, inlineCode: obj10, codeBlock: obj11, blockQuote: obj12 };
 obj6 = { fontFamily: Fonts.PRIMARY_BOLD, color: nativeDefault.colors.TEXT_LINK };

@@ -1,10 +1,10 @@
-// Module ID: 15893
-// Function ID: 15894
+// Module ID: 15894
+// Function ID: 15895
 // Name: ConjureServerWidgetUpsell
-// Dependencies: [19, 17, 1389, 21, 5244, 575, 5761, 5776, 1113, 4381, 15894, 5954, 5762, 15048, 6708, 15904, 15906, 504, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 5761, 5776, 1113, 4381, 15895, 5954, 5762, 15048, 6708, 15905, 15907, 504, 2]
 // Exports: default
 
-// Module 15893 (ConjureServerWidgetUpsell)
+// Module 15894 (ConjureServerWidgetUpsell)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import toastUtils from "toastUtils" /* 5954 */;
 import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15048 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15894 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15906 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15895 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15907 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -106,7 +106,7 @@ function ServerWidgetUpsellCard(guildId) {
   let onDismiss;
   const cardStyle = guildId.cardStyle;
   const tmp = closure_8();
-  let obj = widget(15894);
+  let obj = widget(15895);
   const conjureServerWidgetUpsellDetails = obj.useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
@@ -138,7 +138,7 @@ function ServerWidgetUpsellCard(guildId) {
     let tmp11Result = null;
     if (null != creator) {
       const obj10 = { creator, guildId };
-      tmp11Result = tmp11(tmp10(15904), obj10);
+      tmp11Result = tmp11(tmp10(15905), obj10);
     }
     items1[2] = tmp11Result;
     items[1] = closure_6(Stack2, obj5);

@@ -1,7 +1,7 @@
 // Module ID: 15621
 // Function ID: 15622
 // Name: dispatchSocketMessage
-// Dependencies: [109, 5097, 8519, 1408, 502, 5093, 5156, 1389, 5445, 2184, 2185, 3, 5624, 15592, 15579, 9, 504, 15622, 1235, 15623, 9776, 15639, 15747, 572, 1411, 12, 8319, 2111, 1397, 5164, 11602, 8457, 15749, 5993, 7746, 7862, 8911, 6012, 6172, 12031, 2110, 15750, 2]
+// Dependencies: [109, 5097, 8519, 1408, 502, 5093, 5156, 1389, 5445, 2184, 2185, 3, 5624, 15592, 15579, 9, 504, 15622, 1235, 15623, 9776, 15639, 15748, 572, 1411, 12, 8319, 2111, 1397, 5164, 11602, 8457, 15750, 5993, 7746, 7862, 8911, 6012, 6172, 12031, 2110, 15751, 2]
 // Exports: default
 
 // Module 15621 (dispatchSocketMessage)
@@ -18,8 +18,8 @@ import convertServerThreadMemberDefault from "convertServerThreadMember" /* 8319
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8911 */;
 import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15579 */;
 import ReadyPayloadUtilsAll from "ReadyPayloadUtils" /* 15622 */;
-import isUserSettingsOpen from "isUserSettingsOpen" /* 15749 */;
-import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15750 */;
+import isUserSettingsOpen from "isUserSettingsOpen" /* 15750 */;
+import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15751 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8519 */;
 import UserRecord from "UserRecord" /* 1408 */;
@@ -38,7 +38,7 @@ let _require, from_session_id, importDefault, op, purchase_token_hash, timestamp
 
 let tmp3;
 const actions_BillingActionCreators = tmp3(5993);
-const f110466 = (sessionId) => {
+const f110508 = (sessionId) => {
   let activities;
   let hidden_activities;
   const obj = {
@@ -682,7 +682,7 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
           let regional_feature_config;
           let relationships;
           let sessions;
-          let obj = { type: "CONNECTION_OPEN", sessionId: user.session_id, authSessionIdHash: user.auth_session_id_hash, staticAuthSessionId: user.static_client_session_id, user: user.user, users: user.users, guilds, initialPrivateChannels, unavailableGuilds, readState: user.read_state, userGuildSettings: user.user_guild_settings, tutorial: user.tutorial, relationships, gameRelationships: user.game_relationships, friendSuggestionCount: user.friend_suggestion_count, analyticsToken: user.analytics_token, experiments: user.experiments, connectedAccounts: user.connected_accounts, guildExperiments: user.guild_experiments, apexExperiments: apex_experiments, requiredAction: user.required_action, consents: user.consents, sessions: sessions.map(f110466), pendingPayments: user.pending_payments, countryCode: country_code, guildJoinRequests: guild_join_requests, userSettingsProto: result, apiCodeVersion: user.api_code_version, auth: user.auth, notificationSettings: obj2, geoRestrictedGuilds, explicitContentScanVersion: user.explicit_content_scan_version, failedStates: user.failed_states, linkedUsers: linked_users, regionalFeatureConfig: regional_feature_config, qosToken: qos_token };
+          let obj = { type: "CONNECTION_OPEN", sessionId: user.session_id, authSessionIdHash: user.auth_session_id_hash, staticAuthSessionId: user.static_client_session_id, user: user.user, users: user.users, guilds, initialPrivateChannels, unavailableGuilds, readState: user.read_state, userGuildSettings: user.user_guild_settings, tutorial: user.tutorial, relationships, gameRelationships: user.game_relationships, friendSuggestionCount: user.friend_suggestion_count, analyticsToken: user.analytics_token, experiments: user.experiments, connectedAccounts: user.connected_accounts, guildExperiments: user.guild_experiments, apexExperiments: apex_experiments, requiredAction: user.required_action, consents: user.consents, sessions: sessions.map(f110508), pendingPayments: user.pending_payments, countryCode: country_code, guildJoinRequests: guild_join_requests, userSettingsProto: result, apiCodeVersion: user.api_code_version, auth: user.auth, notificationSettings: obj2, geoRestrictedGuilds, explicitContentScanVersion: user.explicit_content_scan_version, failedStates: user.failed_states, linkedUsers: linked_users, regionalFeatureConfig: regional_feature_config, qosToken: qos_token };
           relationships = user.relationships;
           if (relationships == null) {
             relationships = [];
@@ -1883,7 +1883,7 @@ defineSimpleDispatch(["PRESENCES_REPLACE"], (arr) => {
   });
 });
 defineSimpleDispatch(["SESSIONS_REPLACE"], (arr) => {
-  const obj = { type: "SESSIONS_REPLACE", sessions: arr.map(f110466) };
+  const obj = { type: "SESSIONS_REPLACE", sessions: arr.map(f110508) };
   const obj2 = DispatcherDefault;
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -2214,7 +2214,7 @@ defineSimpleDispatch(["USER_PAYMENT_SOURCES_UPDATE"], () => {
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
-  const obj3 = obj(15749);
+  const obj3 = obj(15750);
   const tmp3 = obj;
   if (obj3.isUserSettingsOpen()) {
     const tmp3Result = tmp3(5993);

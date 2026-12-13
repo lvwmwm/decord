@@ -1,10 +1,10 @@
-// Module ID: 17454
-// Function ID: 17455
+// Module ID: 17455
+// Function ID: 17456
 // Name: SynchronizeIconNative
 // Dependencies: [19, 21, 8108, 2]
 // Exports: default
 
-// Module 17454 (SynchronizeIconNative)
+// Module 17455 (SynchronizeIconNative)
 import inlineStyles from "inlineStyles" /* 8108 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

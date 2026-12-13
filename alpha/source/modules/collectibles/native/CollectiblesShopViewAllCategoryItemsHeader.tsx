@@ -1,10 +1,10 @@
-// Module ID: 18115
-// Function ID: 18116
+// Module ID: 18116
+// Function ID: 18117
 // Name: CollectiblesShopViewAllCategoryItemsHeader
 // Dependencies: [19, 17, 21, 5244, 1506, 14113, 9089, 9100, 1113, 5958, 2]
 // Exports: default
 
-// Module 18115 (CollectiblesShopViewAllCategoryItemsHeader)
+// Module 18116 (CollectiblesShopViewAllCategoryItemsHeader)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1113 */;
 import useNavigation from "useNavigation" /* 1506 */;

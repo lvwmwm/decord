@@ -1,10 +1,10 @@
-// Module ID: 18640
-// Function ID: 18641
+// Module ID: 18641
+// Function ID: 18642
 // Name: WaterwheelsDiscoverStatus
-// Dependencies: [19, 17, 21, 5244, 575, 1381, 5253, 1113, 2689, 18641, 5762, 5776, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1381, 5253, 1113, 2689, 18642, 5762, 5776, 2]
 // Exports: WaterwheelsDiscoverRefreshError, default
 
-// Module 18640 (WaterwheelsDiscoverStatus)
+// Module 18641 (WaterwheelsDiscoverStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

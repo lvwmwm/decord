@@ -1,10 +1,10 @@
-// Module ID: 15839
-// Function ID: 15840
+// Module ID: 15840
+// Function ID: 15841
 // Name: UserProfileActivityVoiceChannelUsers
 // Dependencies: [19, 5623, 21, 9939, 504, 6857, 5857, 1188, 13636, 1113, 2]
 // Exports: default
 
-// Module 15839 (UserProfileActivityVoiceChannelUsers)
+// Module 15840 (UserProfileActivityVoiceChannelUsers)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;

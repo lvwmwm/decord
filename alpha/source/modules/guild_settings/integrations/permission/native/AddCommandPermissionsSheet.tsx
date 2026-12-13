@@ -1,15 +1,15 @@
-// Module ID: 20730
-// Function ID: 20731
+// Module ID: 20738
+// Function ID: 20739
 // Name: AddCommandPermissionsSheet
-// Dependencies: [19, 17, 5115, 21, 5244, 575, 20725, 6856, 8315, 504, 7353, 20731, 7653, 7652, 5776, 1113, 5671, 7421, 5762, 7627, 8314, 2]
+// Dependencies: [19, 17, 5115, 21, 5244, 575, 20733, 6856, 8315, 504, 7353, 20739, 7653, 7652, 5776, 1113, 5671, 7421, 5762, 7627, 8314, 2]
 // Exports: default
 
-// Module 20730 (AddCommandPermissionsSheet)
+// Module 20738 (AddCommandPermissionsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
-import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20725 */;
+import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20733 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
@@ -142,7 +142,7 @@ export default function AddCommandPermissionsSheet(guildId) {
   const items1 = [guildId];
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
   const insets = stateFromStores(7353)({ isKeyboardAwareOnAndroid: false }).insets;
-  const tmp6 = stateFromStores(20731)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
+  const tmp6 = stateFromStores(20739)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
   ({ filteredResults, onSelect: c2, isSelected } = tmp6);
   ({ submit: c4, maximumPermissionsSelected } = tmp6);
   const tmp5 = stateFromStores;

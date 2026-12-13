@@ -1,10 +1,10 @@
-// Module ID: 18950
-// Function ID: 18951
+// Module ID: 18956
+// Function ID: 18957
 // Name: ICYMITopicsScreen
-// Dependencies: [5, 32, 19, 17, 18944, 18951, 21, 7924, 10638, 6813, 18952, 10643, 6800, 17438, 12615, 12141, 12421, 11179, 18953, 11181, 11519, 5244, 575, 5305, 5776, 1634, 1506, 18955, 2125, 8998, 5953, 1113, 504, 16369, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 18950, 18957, 21, 7924, 10638, 6813, 18958, 10643, 6800, 17439, 12615, 12141, 12421, 11179, 18959, 11181, 11519, 5244, 575, 5305, 5776, 1634, 1506, 18961, 2125, 8998, 5953, 1113, 504, 16370, 5762, 2]
 // Exports: default
 
-// Module 18950 (ICYMITopicsScreen)
+// Module 18956 (ICYMITopicsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import react_native from "react-native" /* 5305 */;
@@ -19,16 +19,16 @@ import PencilSparkleIcon from "PencilSparkleIcon" /* 11519 */;
 import RobotIcon from "RobotIcon" /* 12141 */;
 import MedalIcon from "MedalIcon" /* 12421 */;
 import PiggyBankIcon from "PiggyBankIcon" /* 12615 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16369 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17438 */;
-import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 18951 */;
-import ScienceIcon from "ScienceIcon" /* 18952 */;
-import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18953 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16370 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17439 */;
+import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 18957 */;
+import ScienceIcon from "ScienceIcon" /* 18958 */;
+import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18959 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18944 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18950 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -167,7 +167,7 @@ export default function ICYMITopicsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -225,7 +225,7 @@ export default function ICYMITopicsScreen() {
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => v2(false), 500);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         c3 = 3;

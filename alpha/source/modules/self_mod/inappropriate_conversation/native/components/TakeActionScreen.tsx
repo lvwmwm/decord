@@ -1,10 +1,10 @@
-// Module ID: 17931
-// Function ID: 17932
+// Module ID: 17932
+// Function ID: 17933
 // Name: TakeActionScreen
 // Dependencies: [5, 32, 19, 17, 5186, 1389, 11727, 21, 5244, 575, 504, 11768, 11771, 1506, 8020, 8015, 11740, 8322, 5952, 1113, 5776, 11779, 11186, 6775, 12503, 5950, 5762, 2]
 // Exports: default
 
-// Module 17931 (TakeActionScreen)
+// Module 17932 (TakeActionScreen)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
@@ -115,7 +115,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ export default function TakeActionButtons(senderId) {
           closure_128_3(tmp3(setReported[16]).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
         }
         setReported = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp16) {
         setReported = 3;
         throw tmp16;

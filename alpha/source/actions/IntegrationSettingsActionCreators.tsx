@@ -1,9 +1,9 @@
-// Module ID: 20719
-// Function ID: 20720
+// Module ID: 20727
+// Function ID: 20728
 // Name: IntegrationSettingsActionCreators
-// Dependencies: [5, 572, 20720, 9251, 19823, 2]
+// Dependencies: [5, 572, 20728, 9251, 19831, 2]
 
-// Module 20719 (IntegrationSettingsActionCreators)
+// Module 20727 (IntegrationSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -78,7 +78,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -124,7 +124,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           closure_2 = tmp17;
@@ -152,7 +152,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -198,7 +198,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           closure_2 = tmp17;
@@ -227,7 +227,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -274,7 +274,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           closure_2 = tmp17;

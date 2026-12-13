@@ -1,9 +1,9 @@
-// Module ID: 17658
-// Function ID: 17659
+// Module ID: 17659
+// Function ID: 17660
 // Name: TextAndMediaSyncSetting
 // Dependencies: [1194, 8485, 504, 11882, 1113, 5630, 2]
 
-// Module 17658 (TextAndMediaSyncSetting)
+// Module 17659 (TextAndMediaSyncSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5630 */;

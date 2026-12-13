@@ -1,0 +1,7 @@
+// Module ID: 16304
+// Function ID: 16305
+// Dependencies: []
+
+// Module 16304
+
+export default (arg0, value) => ({ enumerable: !(1 & arg0), configurable: !(2 & arg0), writable: !(4 & arg0), value });

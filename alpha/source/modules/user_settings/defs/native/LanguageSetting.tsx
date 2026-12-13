@@ -1,9 +1,9 @@
-// Module ID: 17607
-// Function ID: 17608
+// Module ID: 17608
+// Function ID: 17609
 // Name: LanguageSetting
-// Dependencies: [2196, 1071, 504, 1113, 11882, 9628, 17608, 2]
+// Dependencies: [2196, 1071, 504, 1113, 11882, 9628, 17609, 2]
 
-// Module 17607 (LanguageSetting)
+// Module 17608 (LanguageSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import LanguageIcon from "LanguageIcon" /* 9628 */;

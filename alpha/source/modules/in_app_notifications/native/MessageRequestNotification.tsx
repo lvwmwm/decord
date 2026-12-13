@@ -35,7 +35,7 @@ export default function MessageRequestInAppNotification(notification) {
     }
   }, []);
   const NotificationPressable = author(10991).NotificationPressable;
-  let obj2 = { user: author, size: author(1188).AvatarSizes.NORMAL, guildId: "t" };
+  let obj2 = { user: author, size: author(1188).AvatarSizes.NORMAL, guildId: "fileFinishedImporting" };
   const Avatar = author(1188).Avatar;
   ({ text: intl.string(author(1113).t["Bx4/Lf"]) });
   const SystemMessageText = author(10953).SystemMessageText;

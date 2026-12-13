@@ -1,12 +1,12 @@
-// Module ID: 17976
-// Function ID: 17977
+// Module ID: 17977
+// Function ID: 17978
 // Name: DesignSystemsSetting
-// Dependencies: [1071, 11882, 17438, 17977, 17811, 2]
+// Dependencies: [1071, 11882, 17439, 17978, 17812, 2]
 
-// Module 17976 (DesignSystemsSetting)
+// Module 17977 (DesignSystemsSetting)
 import Constants from "Constants" /* 1071 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17438 */;
-import useDesignSystemsSettingPredicate from "useDesignSystemsSettingPredicate" /* 17977 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17439 */;
+import useDesignSystemsSettingPredicate from "useDesignSystemsSettingPredicate" /* 17978 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

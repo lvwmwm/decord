@@ -1,9 +1,9 @@
-// Module ID: 20262
-// Function ID: 20263
+// Module ID: 20270
+// Function ID: 20271
 // Name: VoicePanelControlsAppLauncher
 // Dependencies: [19, 5093, 11682, 1071, 21, 5244, 9105, 11683, 8922, 504, 38, 13263, 1108, 12239, 12240, 1659, 13076, 13264, 1113, 2]
 
-// Module 20262 (VoicePanelControlsAppLauncher)
+// Module 20270 (VoicePanelControlsAppLauncher)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;

@@ -1,10 +1,10 @@
-// Module ID: 20953
-// Function ID: 20954
+// Module ID: 20961
+// Function ID: 20962
 // Name: ChannelSelectorActionSheet
-// Dependencies: [32, 19, 17, 5093, 7613, 5115, 5176, 5186, 1389, 1071, 21, 5244, 575, 5858, 17418, 5671, 6949, 6857, 1634, 504, 1113, 7653, 7652, 7421, 7627, 13833, 5809, 9200, 2125, 9203, 9208, 5762, 2]
+// Dependencies: [32, 19, 17, 5093, 7613, 5115, 5176, 5186, 1389, 1071, 21, 5244, 575, 5858, 17419, 5671, 6949, 6857, 1634, 504, 1113, 7653, 7652, 7421, 7627, 13833, 5809, 9200, 2125, 9203, 9208, 5762, 2]
 // Exports: default
 
-// Module 20953 (ChannelSelectorActionSheet)
+// Module 20961 (ChannelSelectorActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -41,7 +41,7 @@ function ChannelRow(channel) {
   const onChannelSelected = channel.onChannelSelected;
   ({ selected, guild, start, end } = channel);
   let str = onChannelSelected(5858)(channel);
-  let obj = channel(17418);
+  let obj = channel(17419);
   const items = [onChannelSelected, channel];
   const channelIconComponentOrDefault = obj.getChannelIconComponentOrDefault(channel, guild);
   const callback = react.useCallback(() => {

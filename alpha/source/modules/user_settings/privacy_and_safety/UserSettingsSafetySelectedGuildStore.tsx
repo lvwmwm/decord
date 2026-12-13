@@ -1,10 +1,10 @@
-// Module ID: 18141
-// Function ID: 18142
+// Module ID: 18142
+// Function ID: 18143
 // Name: UserSettingsSafetySelectedGuildStore
 // Dependencies: [560, 2]
 // Exports: getSelectedGuildId, setSelectedGuildId
 
-// Module 18141 (UserSettingsSafetySelectedGuildStore)
+// Module 18142 (UserSettingsSafetySelectedGuildStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

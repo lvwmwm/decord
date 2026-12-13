@@ -1,20 +1,20 @@
-// Module ID: 19915
-// Function ID: 19916
+// Module ID: 19923
+// Function ID: 19924
 // Name: Alerts
-// Dependencies: [19, 17, 5245, 15740, 16366, 11945, 21, 19916, 19917, 19921, 5244, 575, 504, 1659, 5304, 5788, 1712, 5773, 5779, 5670, 5756, 5741, 6703, 5689, 558, 19922, 2]
+// Dependencies: [19, 17, 5245, 15741, 16367, 11945, 21, 19924, 19925, 19929, 5244, 575, 504, 1659, 5304, 5788, 1712, 5773, 5779, 5670, 5756, 5741, 6703, 5689, 558, 19930, 2]
 
-// Module 19915 (Alerts)
+// Module 19923 (Alerts)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5304 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import OverlayViewDefault from "OverlayView" /* 5689 */;
-import ModalRegistryDefault from "ModalRegistry" /* 19916 */;
+import ModalRegistryDefault from "ModalRegistry" /* 19924 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15740 */;
-import PermissionVADStore from "PermissionVADStore" /* 16366 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15741 */;
+import PermissionVADStore from "PermissionVADStore" /* 16367 */;
 import AlertStore from "AlertStore" /* 11945 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -300,7 +300,7 @@ function renderAlertItem(arg0, item, transitionState, cleanUp) {
   const obj = { item, transitionState, cleanUp };
   return unpackModuleId(AlertWrapper, obj, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "color", props: "isArray" });
+let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "color", props: "category" });
 const memoResult = react.memo(function Alerts() {
   let alertDismissable;
   let ref;
@@ -337,7 +337,7 @@ const memoResult = react.memo(function Alerts() {
           return <component />;
         };
       } else {
-        return { renderAlert: "t", renderKey: "color", props: "isArray" };
+        return { renderAlert: "t", renderKey: "color", props: "category" };
       }
     }
   });

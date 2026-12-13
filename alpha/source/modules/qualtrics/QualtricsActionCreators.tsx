@@ -37,7 +37,7 @@ let obj = function _fetchSurveyDetails() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -118,8 +118,8 @@ obj = function _submitSurveyResponse() {
       let survey;
       let tmp2;
       let tmp27;
-      function parseSurveyResponses(arg0, arg1, arr) {
-        survey = survey.getSurvey(arg0);
+      function parseSurveyResponses(id, arg1, arr) {
+        survey = survey.getSurvey(id);
         if (null == survey) {
           return null;
         } else {
@@ -214,7 +214,7 @@ obj = function _submitSurveyResponse() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -356,7 +356,7 @@ obj = function _fireSurveyAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -415,7 +415,7 @@ obj = function _fireSurveyAction() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp15) {
           if (0 === c5) {
             c7 = 3;

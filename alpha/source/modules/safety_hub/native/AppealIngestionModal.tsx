@@ -47,7 +47,7 @@ export default function AppealIngestionModal(classificationId) {
   let c0;
   let classification;
   let intl;
-  const f104477 = () => {
+  const f104519 = () => {
     let obj11;
     let obj3;
     let obj5;
@@ -152,8 +152,8 @@ export default function AppealIngestionModal(classificationId) {
   if (!flag2) {
     flag2 = false;
   }
-  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6719)(f104477), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
-  flag(6719)(f104477);
+  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6719)(f104519), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
+  flag(6719)(f104519);
   const Navigator = tmp(7369).Navigator;
   intl = tmp(1113).intl;
   return closure_11(Navigator, obj2);
@@ -282,7 +282,7 @@ export function AppealIngestionModalScreen(children) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -333,7 +333,7 @@ export function AppealIngestionModalScreen(children) {
           navigation = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp25) {
         if (0 === navigation) {
           c5 = 3;

@@ -1,16 +1,16 @@
-// Module ID: 17734
-// Function ID: 17735
+// Module ID: 17735
+// Function ID: 17736
 // Name: UploadIntlDataSetting
-// Dependencies: [5, 17, 1071, 21, 560, 1265, 1380, 1117, 1152, 1113, 1381, 1287, 5953, 5975, 11882, 12451, 16910, 2]
+// Dependencies: [5, 17, 1071, 21, 560, 1265, 1380, 1117, 1152, 1113, 1381, 1287, 5953, 5975, 11882, 12451, 16911, 2]
 
-// Module 17734 (UploadIntlDataSetting)
+// Module 17735 (UploadIntlDataSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
 import AssetRegistry from "AssetRegistry" /* 1152 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import FileUpIcon from "FileUpIcon" /* 12451 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16910 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16911 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
@@ -41,7 +41,7 @@ let obj = function _serializeIntlData() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let tmp32;
@@ -174,7 +174,7 @@ obj = function _handleUploadIntlDataSettingPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -260,7 +260,7 @@ obj = function _handleUploadIntlDataSettingPress() {
           c3 = 0;
           onUploadIntlDataRequestFinish();
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         url = tmp28;

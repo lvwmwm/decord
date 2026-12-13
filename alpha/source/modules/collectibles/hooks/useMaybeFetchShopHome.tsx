@@ -1,10 +1,10 @@
-// Module ID: 18065
-// Function ID: 18066
+// Module ID: 18066
+// Function ID: 18067
 // Name: useMaybeFetchShopHome
-// Dependencies: [32, 19, 5660, 8351, 8393, 1073, 504, 8397, 8350, 18066, 2]
+// Dependencies: [32, 19, 5660, 8351, 8393, 1073, 504, 8397, 8350, 18067, 2]
 // Exports: useMaybeFetchCollectiblesShopHome
 
-// Module 18065 (useMaybeFetchShopHome)
+// Module 18066 (useMaybeFetchShopHome)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
 import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8397 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

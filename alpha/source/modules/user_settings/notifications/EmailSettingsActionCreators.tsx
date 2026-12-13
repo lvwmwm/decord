@@ -1,17 +1,17 @@
-// Module ID: 17683
-// Function ID: 17684
+// Module ID: 17684
+// Function ID: 17685
 // Name: EmailSettingsActionCreators
-// Dependencies: [5, 15724, 17684, 1071, 572, 5914, 1266, 5105, 17685, 2]
+// Dependencies: [5, 15725, 17685, 1071, 572, 5914, 1266, 5105, 17686, 2]
 // Exports: fetchEmailSettings, updateEmailSetting, updateMarketingEmailSettings
 
-// Module 17683 (EmailSettingsActionCreators)
+// Module 17684 (EmailSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
-import EmailSettingsConstants from "EmailSettingsConstants" /* 17684 */;
+import EmailSettingsConstants from "EmailSettingsConstants" /* 17685 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 15724 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 15725 */;
 import size from "module_2" /* 2 */;
 
 let c4, closure_3, closure_4;
@@ -31,7 +31,7 @@ let obj = function _fetchEmailSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -98,7 +98,7 @@ let obj = function _fetchEmailSettings() {
           return obj11;
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp25) {
         if (0 === c2) {
           c4 = 3;
@@ -145,7 +145,7 @@ obj = function _updateEmailSetting() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ obj = function _updateEmailSetting() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp21) {
           closure_4 = tmp21;
@@ -240,7 +240,7 @@ obj = function _updateMarketingEmailSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -302,7 +302,7 @@ obj = function _updateMarketingEmailSettings() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp21) {
         let closure_2 = tmp21;

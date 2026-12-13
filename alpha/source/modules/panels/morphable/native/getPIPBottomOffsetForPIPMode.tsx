@@ -1,10 +1,10 @@
-// Module ID: 19910
-// Function ID: 19911
+// Module ID: 19918
+// Function ID: 19919
 // Name: getPIPBottomOffsetForPIPMode
 // Dependencies: [11685, 2]
 // Exports: default
 
-// Module 19910 (getPIPBottomOffsetForPIPMode)
+// Module 19918 (getPIPBottomOffsetForPIPMode)
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11685 */;
 import size from "module_2" /* 2 */;
 

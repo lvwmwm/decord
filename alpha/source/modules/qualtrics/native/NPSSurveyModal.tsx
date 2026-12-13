@@ -1,223 +1,95 @@
-// Module ID: 18783
-// Function ID: 18784
+// Module ID: 18784
+// Function ID: 18785
 // Name: NPSSurveyModal
-// Dependencies: [32, 19, 17, 8026, 1071, 7654, 21, 5244, 575, 6885, 1113, 2199, 17855, 7353, 5755, 7636, 5762, 5776, 18784, 7455, 5761, 504, 5809, 1258, 17921, 7369, 12161, 2]
+// Dependencies: [32, 19, 17, 8026, 1071, 21, 5244, 18785, 1113, 2199, 5776, 18786, 7455, 504, 5809, 1258, 17922, 7369, 6885, 12161, 2]
 // Exports: default
 
-// Module 18783 (NPSSurveyModal)
-import nativeDefault from "native" /* 575 */;
+// Module 18784 (NPSSurveyModal)
+import react_native from "react-native" /* 17 */;
+import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl10 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2199 from "module_2199" /* 2199 */;
-import react_native from "react-native" /* 5755 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6885 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 17855 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import SurveyModalScreenDefault from "SurveyModalScreen" /* 18785 */;
+import NumericRatingSelectorDefault from "NumericRatingSelector" /* 18786 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import react_native2 from "react-native" /* 17 */;
 import SurveyStore from "SurveyStore" /* 8026 */;
-import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
-import size_mod from "module_2" /* 2 */;
+import size from "module_2" /* 2 */;
 
-let closure_12;
-let hasOwnProperty;
-let map1;
-let metroImportDefault;
-let metroRequire;
-let unpackModuleId;
-function SurveyHeader() {
-  let ClipboardCheckIcon;
-  let intl;
-  let obj2;
-  let obj3;
-  const obj = { title: intl.string(_modDef2199["8I9sPr"]), icon: unpackModuleId(metroImportDefault, obj2) };
-  const tmp = closure_14();
-  const NavigatorHeader = NavigatorHeader2.NavigatorHeader;
-  intl = intl10.intl;
-  obj2 = { style: tmp.headerIcon, children: unpackModuleId(ClipboardCheckIcon, obj3) };
-  obj3 = { size: "sm", color: nativeDefault.colors.ICON_DEFAULT };
-  ClipboardCheckIcon = ClipboardCheckIcon2.ClipboardCheckIcon;
-  return unpackModuleId(NavigatorHeader, obj);
-}
-function SurveyScreen(step) {
-  let Button2;
-  let Stack;
-  let intl2;
+function SurveyScreen(arg0) {
   let intl3;
   let intl4;
   let intl5;
   let intl6;
-  let intl7;
-  let intl8;
-  let items5;
-  let obj11;
-  let obj13;
-  let obj17;
-  let obj18;
-  let obj19;
-  let obj3;
   let onClose;
   let onNext;
   let onReasonChange;
   let onScoreChange;
   let reason;
   let score;
-  let tmp11;
-  let tmp16;
-  let tmp17;
-  step = step.step;
-  ({ score, reason } = step);
-  ({ onNext, onFinish: dependencyMap } = step);
-  ({ onScoreChange, onReasonChange, onClose } = step);
-  const tmp3 = closure_14(reason(7353)().insets.bottom);
-  const ref = react.useRef(null);
-  const items = [step];
-  const effect = react.useEffect(() => {
-    if ("thanks" === step) {
-      hasOwnProperty.dismiss();
-      const obj2 = { ref };
-      const obj = react_native;
-      const result = obj.setAccessibilityFocus(obj2);
+  let step;
+  let tmp2Result;
+  ({ step, score, reason } = arg0);
+  ({ onNext, onFinish: importDefault } = arg0);
+  ({ onScoreChange, onReasonChange, onClose } = arg0);
+  let num = 1;
+  const tmp = closure_9();
+  SurveyModalScreenDefault;
+  if ("score" !== step) {
+    let num2;
+    if ("reason" === step) {
+      num2 = 2;
     }
-  }, items);
-  let obj = { style: tmp3.screen, children: items5 };
-  let obj2 = { style: tmp3.scroll, contentContainerStyle: tmp3.scrollContent, keyboardShouldPersistTaps: "handled", children: closure_11(closure_7, obj3) };
-  const items1 = [tmp3.content, ];
-  let thanks = tmp10;
-  const tmp9 = closure_6;
-  if ("thanks" === step) {
-    thanks = tmp3.thanks;
+    num = num2;
   }
-  items1[1] = thanks;
-  const obj4 = { children: null };
-  const obj5 = { style: null, children: null };
-  obj3 = { style: items1, children: closure_13(tmp11, tmp17) };
-  tmp11 = closure_12;
-  if ("thanks" === step) {
-    obj5.style = tmp3.successIcon;
-    const obj6 = { size: "md", color: reason(575).colors.ICON_FEEDBACK_POSITIVE };
-    const CheckmarkSmallIcon = step(7636).CheckmarkSmallIcon;
-    obj5.children = closure_11(CheckmarkSmallIcon, obj6);
-    const items2 = [closure_11(closure_7, obj5), , , ];
-    const obj7 = { ref, variant: "heading-lg/semibold", children: intl6.string(step(1113).t.kZbFIO) };
-    const Heading = step(5762).Heading;
-    intl6 = step(1113).intl;
-    items2[1] = closure_11(Heading, obj7);
-    const obj8 = { variant: "body-md/normal", color: "text-subtle", style: tmp3.thanksBody, children: intl7.string(reason(2199)["4xWajj"]) };
-    const Text2 = step(5762).Text;
-    intl7 = step(1113).intl;
-    items2[2] = closure_11(Text2, obj8);
-    const obj9 = { text: intl8.string(step(1113).t.cpT0Cq), variant: "secondary", onPress: onClose };
-    const Button = step(5776).Button;
-    intl8 = step(1113).intl;
-    items2[3] = closure_11(Button, obj9);
-    obj4.children = items2;
-    tmp16 = step;
-    tmp17 = obj4;
+  let intl = reason(1113).intl;
+  const Button = reason(5776).Button;
+  const intl2 = reason(1113).intl;
+  const string = intl2.string;
+  const t = reason(1113).t;
+  ({ text: string("score" === step ? t.PDTjLN : t.geKm7t), disabled: null == score, onPress: onNext });
+  if ("score" !== step) {
+    onNext = () => importDefault(reason);
+  }
+  if ("score" === step) {
+    const obj4 = {
+      value: score,
+      onChange: onScoreChange,
+      label: intl5.string(_modDef2199.hgrowF),
+      scaleDescription: intl6.string(_modDef2199["8h0pcW"]),
+      getScoreLabel(score) {
+          const intl = reason(dependencyMap[8]).intl;
+          const obj = { score };
+          return intl.formatToPlainString(_modDef2199.BcGrrr, obj);
+        }
+    };
+    const tmp3Result = NumericRatingSelectorDefault;
+    intl5 = tmp7(1113).intl;
+    intl6 = tmp7(1113).intl;
+    tmp2Result = tmp2(tmp3Result, obj4);
   } else {
-    let tmp8Result;
-    obj5.style = tmp3.progress;
-    const Text = step(5762).Text;
-    let intl = step(1113).intl;
-    const format = intl.format;
-    let num = 2;
-    const oVt9CC = tmp(2199).oVt9CC;
-    if ("score" === step) {
-      num = 1;
-    }
-    const obj10 = { variant: "body-sm/medium", color: "text-subtle", children: format(oVt9CC, obj11) };
-    obj11 = { step: num };
-    const items3 = [closure_11(Text, obj10), ];
-    const obj12 = { style: tmp3.track, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_11(closure_7, obj13) };
-    obj13 = { style: "score" === step ? tmp3.first : tmp3.second };
-    items3[1] = closure_11(closure_7, obj12);
-    obj5.children = items3;
-    const items4 = [closure_13(closure_7, obj5), ];
-    if ("score" === step) {
-      const obj14 = {
-        value: score,
-        onChange: onScoreChange,
-        label: intl4.string(reason(2199).hgrowF),
-        scaleDescription: intl5.string(reason(2199)["8h0pcW"]),
-        getScoreLabel(score) {
-              const intl = step(dependencyMap[10]).intl;
-              const obj = { score };
-              return intl.formatToPlainString(reason(dependencyMap[11]).BcGrrr, obj);
-            }
-      };
-      const tmpResult = reason(18784);
-      intl4 = tmp12(1113).intl;
-      intl5 = tmp12(1113).intl;
-      tmp8Result = tmp8(tmpResult, obj14);
-    } else {
-      const obj15 = { label: intl2.string(reason(2199).nUuUpI), description: intl3.string(reason(2199).oQE6BC), value: reason, onChange: onReasonChange, maxLength: 500, autoFocus: true };
-      const TextArea = tmp12(7455).TextArea;
-      intl2 = tmp12(1113).intl;
-      intl3 = tmp12(1113).intl;
-      tmp8Result = tmp8(TextArea, obj15);
-    }
-    items4[1] = tmp8Result;
-    obj4.children = items4;
-    tmp16 = tmp12;
-    tmp17 = obj4;
+    const obj5 = { label: intl3.string(_modDef2199.nUuUpI), description: intl4.string(_modDef2199.oQE6BC), value: reason, onChange: onReasonChange, maxLength: 500, autoFocus: true };
+    const TextArea = tmp7(7455).TextArea;
+    intl3 = tmp7(1113).intl;
+    intl4 = tmp7(1113).intl;
+    tmp2Result = tmp2(TextArea, obj5);
   }
-  items5 = [closure_11(tmp9, obj2), ];
-  let tmp8Result2 = null;
-  if ("thanks" !== step) {
-    const obj16 = { style: tmp3.footer, children: closure_11(Stack, obj17) };
-    obj17 = { direction: "horizontal", spacing: reason(575).space.PX_8, style: tmp3.actions, children: closure_11(closure_7, obj18) };
-    Stack = tmp16(5761).Stack;
-    obj18 = { style: tmp3.action, children: closure_11(Button2, obj19) };
-    Button2 = tmp16(5776).Button;
-    const intl9 = tmp16(1113).intl;
-    const string = intl9.string;
-    const t = tmp16(1113).t;
-    obj19 = { text: string("score" === step ? t.PDTjLN : t.geKm7t), disabled: null == score, onPress: onNext };
-    if ("score" !== step) {
-      onNext = () => dependencyMap(reason);
-    }
-    tmp8Result2 = tmp8(tmp7, obj16);
-  }
-  items5[1] = tmp8Result2;
-  return closure_13(closure_7, obj);
+  return <tmp5 question={num} thanksBody={intl.string(_modDef2199["4xWajj"])} onClose={onClose} footer={null}>{tmp2Result}</tmp5>;
 }
 let react = react_mod;
-({ Keyboard: hasOwnProperty, ScrollView: metroRequire, View: metroImportDefault } = react_native2);
+const View = react_native.View;
 const AnalyticEvents = Constants.AnalyticEvents;
-const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;
-({ jsx: unpackModuleId, Fragment: closure_12, jsxs: map1 } = Fragment);
-let closure_14 = createStyles.createStyles(() => {
-  let items;
-  let obj9;
-  let size1;
-  let num = arg0;
-  if (arg0 === undefined) {
-    num = 0;
-  }
-  const obj = { screen: { flex: 1, paddingBottom: num }, scroll: { flex: 1 }, scrollContent: { flexGrow: 1, padding: nativeDefault.space.PX_16 }, content: { width: "100%", maxWidth: ACTION_SHEET_MAX_WIDTH, alignSelf: "center", gap: nativeDefault.space.PX_16 }, progress: { gap: nativeDefault.space.PX_8 }, track: { height: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, overflow: "hidden" }, first: size, second: size1, footer: { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED }, actions: { width: "100%", maxWidth: ACTION_SHEET_MAX_WIDTH, alignSelf: "center" }, action: { flex: 1 }, thanks: { flex: 1, justifyContent: "center", gap: 0 }, successIcon: { alignSelf: "flex-start", padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE, marginBottom: nativeDefault.space.PX_16 }, thanksBody: { marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_24 }, headerIcon: obj9 };
-  ({ flexGrow: 1, padding: nativeDefault.space.PX_16 });
-  ({ width: "100%", maxWidth: ACTION_SHEET_MAX_WIDTH, alignSelf: "center", gap: nativeDefault.space.PX_16 });
-  ({ gap: nativeDefault.space.PX_8 });
-  ({ height: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, overflow: "hidden" });
-  size = { height: "100%", width: "50%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
-  size1 = { height: "100%", width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
-  ({ paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED });
-  ({ alignSelf: "flex-start", padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE, marginBottom: nativeDefault.space.PX_16 });
-  ({ marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_24 });
-  obj9 = { marginEnd: nativeDefault.space.PX_8, transform: items };
-  items = [{ translateY: -nativeDefault.space.PX_4 / 2 }];
-  ({ translateY: -nativeDefault.space.PX_4 / 2 });
-  return obj;
-});
-let size = size_mod;
-let result = size.fileFinishedImporting("modules/qualtrics/native/NPSSurveyModal.tsx");
+let jsx = Fragment.jsx;
+let closure_9 = createStyles.createStyles({ action: { flex: 1 } });
+const result = size.fileFinishedImporting("modules/qualtrics/native/NPSSurveyModal.tsx");
 
 export default function NPSSurveyModal(surveyId) {
   let closure_4;
+  let closure_8;
   surveyId = surveyId.surveyId;
   const surveyKey = surveyId.surveyKey;
   const responseId = surveyId.responseId;
@@ -231,9 +103,9 @@ export default function NPSSurveyModal(surveyId) {
   let closure_6 = tmp3[1];
   const tmp5 = first(react.useState(""), 2);
   const first2 = tmp5[0];
-  let closure_8 = tmp5[1];
-  let obj = surveyId(responseId[21]);
-  const items = [closure_8];
+  jsx = tmp5[1];
+  let obj = surveyId(responseId[13]);
+  const items = [closure_6];
   const stateFromStores = obj.useStateFromStores(items, () => {
     const currentSurvey = SurveyStore.getCurrentSurvey();
     let key;
@@ -271,12 +143,12 @@ export default function NPSSurveyModal(surveyId) {
       if (current.isSurveyCurrent) {
         if (!current.finished) {
           const obj = { survey_id, response_id, action_type: "dismissed", score, has_text: false };
-          const track = surveyKey(responseId[23]).track;
-          const SENTIMENT_SURVEY_ACTIONED = stateFromStores.SENTIMENT_SURVEY_ACTIONED;
-          surveyKey(responseId[23]);
+          const track = surveyKey(responseId[15]).track;
+          const SENTIMENT_SURVEY_ACTIONED = first2.SENTIMENT_SURVEY_ACTIONED;
+          surveyKey(responseId[15]);
           track(SENTIMENT_SURVEY_ACTIONED, obj);
         }
-        const obj2 = surveyId(responseId[24]);
+        const obj2 = surveyId(responseId[16]);
         obj2.surveyHide(closure_1_1, true);
       }
     };
@@ -305,7 +177,7 @@ export default function NPSSurveyModal(surveyId) {
       }
     }
   }, items5);
-  let obj2 = surveyId(responseId[25]);
+  let obj2 = surveyId(responseId[17]);
   const items6 = [first, first1, first2, callback, callback1];
   const screens = obj2.useNavigatorScreens(() => {
     let obj2;
@@ -324,7 +196,11 @@ export default function NPSSurveyModal(surveyId) {
       },
       headerRight: obj3.getHeaderCloseButton(callback),
       headerTitle() {
-        return onClose(closure_1_15, {});
+        let intl;
+        const obj = { title: intl.string(surveyKey(responseId[9])["8I9sPr"]) };
+        const SurveyModalHeader = surveyId(responseId[7]).SurveyModalHeader;
+        intl = surveyId(responseId[8]).intl;
+        return onReasonChange(SurveyModalHeader, obj);
       },
       render() {
         const obj = {
@@ -339,11 +215,11 @@ export default function NPSSurveyModal(surveyId) {
           onFinish,
           onClose
         };
-        return callback(SurveyScreen, obj);
+        return onReasonChange(closure_10, obj);
       }
     };
-    obj3 = NavigatorHeader2;
+    obj3 = NavigatorHeader;
     return obj;
   }, items6);
-  return callback(surveyId(responseId[26]).Modal, { screens, initialRouteName: "survey" });
+  return jsx(surveyId(responseId[19]).Modal, { screens, initialRouteName: "survey" });
 };

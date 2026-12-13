@@ -1,9 +1,9 @@
-// Module ID: 18669
-// Function ID: 18670
+// Module ID: 18670
+// Function ID: 18671
 // Name: GuildsBarGuildFolder
-// Dependencies: [19, 5245, 9092, 5115, 5276, 6097, 18661, 18666, 18658, 21, 5244, 575, 5753, 504, 6708, 5773, 5241, 1089, 1659, 5304, 1712, 5958, 6758, 18670, 18673, 13654, 18680, 1113, 5673, 6635, 6711, 18663, 18681, 2]
+// Dependencies: [19, 5245, 9092, 5115, 5276, 6097, 18662, 18667, 18659, 21, 5244, 575, 5753, 504, 6708, 5773, 5241, 1089, 1659, 5304, 1712, 5958, 6758, 18671, 18674, 13654, 18681, 1113, 5673, 6635, 6711, 18664, 18682, 2]
 
-// Module 18669 (GuildsBarGuildFolder)
+// Module 18670 (GuildsBarGuildFolder)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -15,15 +15,15 @@ import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
 import NativeViewDefault from "NativeView" /* 6711 */;
 import AssetRegistryDefault from "AssetRegistry" /* 6758 */;
 import ListUtils from "ListUtils" /* 13654 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18663 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18664 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18661 */;
-import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 18666 */;
-import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 18658 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18662 */;
+import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 18667 */;
+import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 18659 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 17156
-// Function ID: 17157
+// Module ID: 17157
+// Function ID: 17158
 // Name: BountiesModalContent
-// Dependencies: [5, 32, 19, 17, 9737, 6106, 17102, 1071, 1082, 21, 1500, 1634, 5244, 575, 504, 9556, 17111, 14599, 17117, 17120, 17115, 9741, 6113, 9752, 6111, 9906, 17098, 17123, 14609, 17157, 17155, 7625, 17148, 1659, 5788, 6696, 9879, 1108, 17112, 17154, 9746, 5304, 2]
+// Dependencies: [5, 32, 19, 17, 9737, 6106, 17103, 1071, 1082, 21, 1500, 1634, 5244, 575, 504, 9556, 17112, 14599, 17118, 17121, 17116, 9741, 6113, 9752, 6111, 9906, 17099, 17124, 14609, 17158, 17156, 7625, 17149, 1659, 5788, 6696, 9879, 1108, 17113, 17155, 9746, 5304, 2]
 // Exports: default
 
-// Module 17156 (BountiesModalContent)
+// Module 17157 (BountiesModalContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -20,12 +20,12 @@ import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9879 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
 import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14609 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17098 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17099 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import BountyStore from "BountyStore" /* 9737 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 17102 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 17103 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -173,7 +173,7 @@ function BountiesModalContentInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -227,7 +227,7 @@ function BountiesModalContentInner(bounty) {
             closure_129_6(current + closure_1_8);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp31) {
         dismissVideoEndAppStoreOverlay = tmp31;

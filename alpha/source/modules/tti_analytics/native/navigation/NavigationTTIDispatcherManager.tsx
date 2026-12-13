@@ -1,11 +1,11 @@
-// Module ID: 21058
-// Function ID: 21059
+// Module ID: 21066
+// Function ID: 21067
 // Name: NavigationTTIDispatcherManager
-// Dependencies: [5093, 6168, 5147, 19004, 12228, 12977, 7620, 2]
+// Dependencies: [5093, 6168, 5147, 19010, 12228, 12977, 7620, 2]
 
-// Module 21058 (NavigationTTIDispatcherManager)
+// Module 21066 (NavigationTTIDispatcherManager)
 import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12228 */;
-import navigationTTIEnabled from "navigationTTIEnabled" /* 19004 */;
+import navigationTTIEnabled from "navigationTTIEnabled" /* 19010 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;

@@ -1,10 +1,10 @@
-// Module ID: 15801
-// Function ID: 15802
+// Module ID: 15802
+// Function ID: 15803
 // Name: AddOrOpenAppButton
 // Dependencies: [5, 32, 19, 9971, 1071, 1505, 21, 13144, 12411, 5671, 7701, 13126, 5952, 1382, 12502, 9571, 1113, 5776, 575, 7668, 8017, 5827, 1632, 1258, 2]
 // Exports: default
 
-// Module 15801 (AddOrOpenAppButton)
+// Module 15802 (AddOrOpenAppButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
@@ -96,7 +96,7 @@ function OpenAppButton(profileApplication) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function OpenAppButton(profileApplication) {
             obj.track(constants.APP_PROFILE_OPEN_APP_BUTTON_CLICKED, obj11);
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
         tmp = application1;
         closure_130_3(false);

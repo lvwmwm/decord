@@ -1,9 +1,9 @@
-// Module ID: 20525
-// Function ID: 20526
+// Module ID: 20533
+// Function ID: 20534
 // Name: MessageRemindersNotificationManager
 // Dependencies: [11606, 572, 1088, 7620, 2]
 
-// Module 20525 (MessageRemindersNotificationManager)
+// Module 20533 (MessageRemindersNotificationManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SavedMessagesStore from "SavedMessagesStore" /* 11606 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;

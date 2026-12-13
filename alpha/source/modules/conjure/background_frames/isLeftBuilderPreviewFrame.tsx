@@ -1,10 +1,10 @@
-// Module ID: 16489
-// Function ID: 16490
+// Module ID: 16490
+// Function ID: 16491
 // Name: isLeftBuilderPreviewFrame
 // Dependencies: [15190, 7830, 12274, 2]
 // Exports: default
 
-// Module 16489 (isLeftBuilderPreviewFrame)
+// Module 16490 (isLeftBuilderPreviewFrame)
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
 import isConjureApplicationDefault from "isConjureApplication" /* 12274 */;
 import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15190 */;

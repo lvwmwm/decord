@@ -1,10 +1,10 @@
-// Module ID: 18875
-// Function ID: 18876
+// Module ID: 18881
+// Function ID: 18882
 // Name: Notifications
-// Dependencies: [19, 17, 10440, 5090, 21, 5244, 575, 5416, 7326, 18876, 7625, 6866, 1113, 16603, 5762, 18877, 11602, 18878, 11997, 7667, 7694, 9759, 6891, 7661, 18882, 18883, 13838, 12233, 5411, 1634, 18308, 10621, 5304, 2]
+// Dependencies: [19, 17, 10440, 5090, 21, 5244, 575, 5416, 7326, 18882, 7625, 6866, 1113, 16604, 5762, 18883, 11602, 18884, 11997, 7667, 7694, 9759, 6891, 7661, 18888, 18889, 13838, 12233, 5411, 1634, 18309, 10621, 5304, 2]
 // Exports: ThemedNotificationsModal
 
-// Module 18875 (Notifications)
+// Module 18881 (Notifications)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -22,12 +22,12 @@ import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
 import useAppFrameDefault from "useAppFrame" /* 11997 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12233 */;
 import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13838 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18308 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18876 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18877 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18878 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18882 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 18883 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18309 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18882 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18883 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18884 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18888 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 18889 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

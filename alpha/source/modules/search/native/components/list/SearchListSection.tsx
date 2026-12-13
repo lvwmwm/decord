@@ -1,9 +1,9 @@
-// Module ID: 19629
-// Function ID: 19630
+// Module ID: 19637
+// Function ID: 19638
 // Name: SearchListSection
 // Dependencies: [19, 17, 9111, 21, 5244, 5762, 7720, 12953, 6866, 2]
 
-// Module 19629 (SearchListSection)
+// Module 19637 (SearchListSection)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import SearchConstants from "SearchConstants" /* 9111 */;

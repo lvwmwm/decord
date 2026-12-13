@@ -1,10 +1,10 @@
-// Module ID: 19989
-// Function ID: 19990
+// Module ID: 19997
+// Function ID: 19998
 // Name: useNitroFileUploadMarketingEligible
 // Dependencies: [1391, 14835, 6572, 2]
 // Exports: useNitroFileUploadAnnouncementEligible, useNitroFileUploadUpsellEligible
 
-// Module 19989 (useNitroFileUploadMarketingEligible)
+// Module 19997 (useNitroFileUploadMarketingEligible)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6572 */;
 import useIsPremiumSubscriber from "useIsPremiumSubscriber" /* 14835 */;

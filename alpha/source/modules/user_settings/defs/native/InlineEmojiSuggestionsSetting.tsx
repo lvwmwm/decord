@@ -1,9 +1,9 @@
-// Module ID: 17657
-// Function ID: 17658
+// Module ID: 17658
+// Function ID: 17659
 // Name: InlineEmojiSuggestionsSetting
 // Dependencies: [8485, 1071, 1258, 5068, 11882, 1113, 12985, 2]
 
-// Module 17657 (InlineEmojiSuggestionsSetting)
+// Module 17658 (InlineEmojiSuggestionsSetting)
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5068 */;

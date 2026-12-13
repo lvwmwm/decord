@@ -1,10 +1,10 @@
-// Module ID: 17979
-// Function ID: 17980
+// Module ID: 17980
+// Function ID: 17981
 // Name: UserSettingsDesignSystemText
 // Dependencies: [19, 17, 21, 5753, 575, 5761, 6948, 5763, 6857, 5762, 2]
 // Exports: default
 
-// Module 17979 (UserSettingsDesignSystemText)
+// Module 17980 (UserSettingsDesignSystemText)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

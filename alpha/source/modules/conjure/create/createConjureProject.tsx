@@ -1,10 +1,10 @@
-// Module ID: 19496
-// Function ID: 19497
+// Module ID: 19505
+// Function ID: 19506
 // Name: createConjureProject
-// Dependencies: [5, 7863, 7814, 19497, 2]
+// Dependencies: [5, 7863, 7814, 19194, 2]
 // Exports: default
 
-// Module 19496 (createConjureProject)
+// Module 19505 (createConjureProject)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
 import size from "module_2" /* 2 */;
@@ -29,7 +29,7 @@ let obj = function _createConjureProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

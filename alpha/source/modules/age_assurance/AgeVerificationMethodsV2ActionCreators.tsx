@@ -113,7 +113,7 @@ obj = function _getAgeVerificationMethodsV() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

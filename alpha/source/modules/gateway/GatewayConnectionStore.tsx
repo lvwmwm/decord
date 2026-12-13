@@ -1,7 +1,7 @@
 // Module ID: 5816
 // Function ID: 5817
 // Name: GatewayConnectionStore
-// Dependencies: [5, 5817, 1233, 5641, 502, 8034, 5093, 2137, 5449, 5545, 5147, 7802, 5818, 1071, 1081, 5451, 15579, 15621, 3, 510, 15751, 15752, 6074, 1381, 9867, 15612, 12, 5823, 15591, 504, 572, 2]
+// Dependencies: [5, 5817, 1233, 5641, 502, 8034, 5093, 2137, 5449, 5545, 5147, 7802, 5818, 1071, 1081, 5451, 15579, 15621, 3, 510, 15752, 15753, 6074, 1381, 9867, 15612, 12, 5823, 15591, 504, 572, 2]
 
 // Module 5816 (GatewayConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -52,7 +52,7 @@ let obj = function _handleConnectionOpen() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -140,7 +140,7 @@ let obj = function _handleConnectionOpen() {
               c25 = false;
               let c27 = null;
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c4 = 3;

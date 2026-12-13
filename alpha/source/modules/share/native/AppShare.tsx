@@ -1,10 +1,10 @@
-// Module ID: 21127
-// Function ID: 21128
+// Module ID: 21135
+// Function ID: 21136
 // Name: AppShare
-// Dependencies: [32, 19, 17, 6071, 16365, 502, 1071, 13423, 21, 504, 5910, 1381, 6596, 16371, 13426, 9759, 1631, 9015, 1258, 5771, 5670, 16536, 21128, 15369, 7409, 19908, 19993, 5688, 2]
+// Dependencies: [32, 19, 17, 6071, 16366, 502, 1071, 13423, 21, 504, 5910, 1381, 6596, 16372, 13426, 9759, 1631, 9015, 1258, 5771, 5670, 16537, 21136, 15369, 7409, 19916, 20001, 5688, 2]
 // Exports: default
 
-// Module 21127 (AppShare)
+// Module 21135 (AppShare)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -14,13 +14,13 @@ import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /
 import react_nativeDefault from "react-native" /* 9015 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9759 */;
 import Constants2 from "Constants" /* 13423 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 16371 */;
-import AppContainerDefault from "AppContainer" /* 16536 */;
-import AppToastContainerDefault from "AppToastContainer" /* 19993 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 16372 */;
+import AppContainerDefault from "AppContainer" /* 16537 */;
+import AppToastContainerDefault from "AppToastContainer" /* 20001 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6071 */;
-import ShareStore from "ShareStore" /* 16365 */;
+import ShareStore from "ShareStore" /* 16366 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -161,7 +161,7 @@ export default function AppShare(targetUserId) {
   const tmp22 = AppContainerDefault;
   if (null != tmp14) {
     const obj5 = { reason: tmp14, onClose: exitApp };
-    tmp24Result = closure_9(tmp19(21128), obj5);
+    tmp24Result = closure_9(tmp19(21136), obj5);
     tmp26 = closure_9;
   } else if (first) {
     const obj6 = { appEntryKey: share, sharedContent: targetUserId, onClose: exitApp };

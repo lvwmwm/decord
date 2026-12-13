@@ -1,10 +1,10 @@
-// Module ID: 18066
-// Function ID: 18067
+// Module ID: 18067
+// Function ID: 18068
 // Name: useHasExpiredShopBlocks
 // Dependencies: [32, 19, 1071, 8381, 2]
 // Exports: useHasExpiredShopBlocks
 
-// Module 18066 (useHasExpiredShopBlocks)
+// Module 18067 (useHasExpiredShopBlocks)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

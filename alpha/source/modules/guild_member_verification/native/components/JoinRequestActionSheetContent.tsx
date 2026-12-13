@@ -1,9 +1,9 @@
-// Module ID: 19064
-// Function ID: 19065
+// Module ID: 19070
+// Function ID: 19071
 // Name: JoinRequestActionSheetContent
-// Dependencies: [19, 17, 5093, 7654, 7719, 21, 5244, 575, 8885, 15758, 8883, 8794, 5813, 19062, 8891, 8900, 14818, 15867, 15975, 504, 13670, 5278, 5776, 6796, 1113, 5279, 15112, 5762, 6980, 5065, 11, 7683, 6092, 8105, 6880, 10653, 1634, 19065, 2]
+// Dependencies: [19, 17, 5093, 7654, 7719, 21, 5244, 575, 8885, 15759, 8883, 8794, 5813, 19068, 8891, 8900, 14818, 15868, 15976, 504, 13670, 5278, 5776, 6796, 1113, 5279, 15112, 5762, 6980, 5065, 11, 7683, 6092, 8105, 6880, 10653, 1634, 19071, 2]
 
-// Module 19064 (JoinRequestActionSheetContent)
+// Module 19070 (JoinRequestActionSheetContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
 import Constants from "Constants" /* 7719 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19062 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19068 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
@@ -104,7 +104,7 @@ let closure_12 = react.memo(function JoinRequestActionSheetHeader(user) {
   ({ displayProfile, joinRequest } = user);
   const tmp = joinRequest;
   const tmp3 = joinRequest(8885)();
-  const tmp4 = joinRequest(15758)(ACTION_SHEET_MAX_WIDTH);
+  const tmp4 = joinRequest(15759)(ACTION_SHEET_MAX_WIDTH);
   ({ primaryColor, secondaryColor, theme } = joinRequest(8883)({ user, displayProfile }));
   joinRequest(8883)({ user, displayProfile });
   let obj = user(8794);
@@ -130,9 +130,9 @@ let closure_12 = react.memo(function JoinRequestActionSheetHeader(user) {
     items4 = [, ];
     const obj10 = { user, displayProfile, badgeContainerBackground: containerBackground, isPreviewingChanges: false };
     const tmpResult = tmp(14818);
-    items4[0] = closure_8(tmp6(15867).PrimaryInfo, obj10);
+    items4[0] = closure_8(tmp6(15868).PrimaryInfo, obj10);
     const obj11 = { user };
-    items4[1] = closure_8(tmp(15975), obj11);
+    items4[1] = closure_8(tmp(15976), obj11);
     items2[1] = closure_8(tmpResult, obj7);
     items1[1] = closure_9(View, obj4);
     tmp9 = closure_9(closure_10, obj2);
@@ -523,7 +523,7 @@ const memoResult = react.memo(function JoinRequestActionSheetContent(displayProf
   items1[2] = closure_8(View, obj6);
   items1[3] = closure_8(closure_17, { joinRequest, user });
   const obj7 = { guildId: joinRequest.guildId, userId: joinRequest.userId, selectedJoinRequestId: joinRequest.joinRequestId };
-  items1[4] = closure_8(tmp2(19065), obj7);
+  items1[4] = closure_8(tmp2(19071), obj7);
   return closure_9(View, obj);
 });
 size = size_mod;

@@ -1,10 +1,10 @@
-// Module ID: 19232
-// Function ID: 19233
+// Module ID: 19241
+// Function ID: 19242
 // Name: ConjureProjectHeaderTitle
 // Dependencies: [19, 17, 21, 5244, 575, 6866, 1113, 4381, 13920, 5762, 6873, 2]
 // Exports: default
 
-// Module 19232 (ConjureProjectHeaderTitle)
+// Module 19241 (ConjureProjectHeaderTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

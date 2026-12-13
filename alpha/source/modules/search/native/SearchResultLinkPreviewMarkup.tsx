@@ -1,12 +1,12 @@
-// Module ID: 19623
-// Function ID: 19624
+// Module ID: 19631
+// Function ID: 19632
 // Name: SearchResultLinkPreviewMarkup
-// Dependencies: [6728, 6729, 19624, 6851, 2]
+// Dependencies: [6728, 6729, 19632, 6851, 2]
 
-// Module 19623 (SearchResultLinkPreviewMarkup)
+// Module 19631 (SearchResultLinkPreviewMarkup)
 import MarkupRulesDefault from "MarkupRules" /* 6729 */;
 import combineMarkupRules from "combineMarkupRules" /* 6728 */;
-import MarkupSearchResultLinkPreviewReactRules from "MarkupSearchResultLinkPreviewReactRules" /* 19624 */;
+import MarkupSearchResultLinkPreviewReactRules from "MarkupSearchResultLinkPreviewReactRules" /* 19632 */;
 import MarkupParser from "markup/MarkupParser" /* 6851 */;
 import size from "module_2" /* 2 */;
 

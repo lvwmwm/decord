@@ -1,9 +1,9 @@
-// Module ID: 18370
-// Function ID: 18371
+// Module ID: 18371
+// Function ID: 18372
 // Name: HappeningNowCardActivity
-// Dependencies: [19, 17, 5098, 1389, 17477, 1071, 1082, 21, 18371, 18372, 5244, 575, 7667, 504, 7673, 5624, 1258, 12302, 2125, 5813, 18366, 5857, 18373, 17478, 18367, 1188, 18376, 10647, 18377, 10643, 15739, 9435, 6822, 7924, 1113, 5241, 1381, 14567, 5958, 18368, 18379, 14570, 7799, 18381, 8893, 2]
+// Dependencies: [19, 17, 5098, 1389, 17478, 1071, 1082, 21, 18372, 18373, 5244, 575, 7667, 504, 7673, 5624, 1258, 12302, 2125, 5813, 18367, 5857, 18374, 17479, 18368, 1188, 18377, 10647, 18378, 10643, 15740, 9435, 6822, 7924, 1113, 5241, 1381, 14567, 5958, 18369, 18380, 14570, 7799, 18382, 8893, 2]
 
-// Module 18370 (HappeningNowCardActivity)
+// Module 18371 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -16,16 +16,16 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10647 */;
 import StreamPreviewDefault from "StreamPreview" /* 14567 */;
 import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14570 */;
-import isOnXboxDefault from "isOnXbox" /* 15739 */;
-import useLiveStageData from "useLiveStageData" /* 18368 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18371 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18372 */;
-import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18379 */;
+import isOnXboxDefault from "isOnXbox" /* 15740 */;
+import useLiveStageData from "useLiveStageData" /* 18369 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18372 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18373 */;
+import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18380 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 import UserStore from "UserStore" /* 1389 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17477 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17478 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -157,7 +157,7 @@ function IconOrPreview(arg0) {
       const substr = userId.slice(-1);
       tmp2Result = items[substr.charCodeAt(substr, 0) % items.length];
     } else {
-      tmp2Result = tmp2(18381);
+      tmp2Result = tmp2(18382);
     }
     assetImage = tmp2Result;
   }

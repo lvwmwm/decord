@@ -1,10 +1,10 @@
-// Module ID: 16147
-// Function ID: 16148
+// Module ID: 16148
+// Function ID: 16149
 // Name: CarouselPagination
 // Dependencies: [19, 17, 21, 5244, 575, 1659, 5788, 15479, 2]
 // Exports: default
 
-// Module 16147 (CarouselPagination)
+// Module 16148 (CarouselPagination)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

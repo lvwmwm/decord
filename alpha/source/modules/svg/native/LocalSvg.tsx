@@ -1,10 +1,10 @@
-// Module ID: 17082
-// Function ID: 17083
+// Module ID: 17083
+// Function ID: 17084
 // Name: LocalSvg
 // Dependencies: [5, 32, 19, 17, 21, 1149, 8108, 2]
 // Exports: default
 
-// Module 17082 (LocalSvg)
+// Module 17083 (LocalSvg)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -43,7 +43,7 @@ export default function LocalSvg(asset) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -79,7 +79,7 @@ export default function LocalSvg(asset) {
                 tmp4(closure_0);
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp15) {
             c3 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 19555
-// Function ID: 19556
+// Module ID: 19563
+// Function ID: 19564
 // Name: ConjureFrameUpdateBar
-// Dependencies: [19, 17, 5434, 19551, 21, 5244, 575, 6866, 5762, 1113, 4381, 13927, 14723, 2]
+// Dependencies: [19, 17, 5434, 19559, 21, 5244, 575, 6866, 5762, 1113, 4381, 13927, 14723, 2]
 // Exports: default
 
-// Module 19555 (ConjureFrameUpdateBar)
+// Module 19563 (ConjureFrameUpdateBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import Pressables from "Pressables" /* 6866 */;
 import RefreshIcon2 from "RefreshIcon" /* 13927 */;
 import restartFrames from "restartFrames" /* 14723 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19551 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19559 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,13 +1,13 @@
-// Module ID: 17766
-// Function ID: 17767
+// Module ID: 17767
+// Function ID: 17768
 // Name: DiskUsageManager
-// Dependencies: [5, 1389, 1071, 3, 1359, 510, 11069, 1381, 17767, 1258, 9759, 7620, 11014, 11015, 2]
+// Dependencies: [5, 1389, 1071, 3, 1359, 510, 11069, 1381, 17768, 1258, 9759, 7620, 11014, 11015, 2]
 
-// Module 17766 (DiskUsageManager)
+// Module 17767 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 1359 */;
 import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11069 */;
-import react_nativeDefault from "react-native" /* 17767 */;
+import react_nativeDefault from "react-native" /* 17768 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -41,7 +41,7 @@ let obj = function _measureAndReportInstallSize() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -147,7 +147,7 @@ let obj = function _measureAndReportInstallSize() {
             obj3.endBackgroundTask(caches_directory_bytes);
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp55) {
         closure_3 = tmp55;
@@ -199,7 +199,7 @@ class DiskUsageManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

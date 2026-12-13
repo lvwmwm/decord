@@ -1,10 +1,10 @@
-// Module ID: 17644
-// Function ID: 17645
+// Module ID: 17645
+// Function ID: 17646
 // Name: SettingsChatScreen
-// Dependencies: [19, 17, 1389, 2185, 8485, 1071, 21, 5244, 575, 1506, 563, 2180, 5762, 1113, 6859, 1188, 11231, 7361, 11882, 16746, 2]
+// Dependencies: [19, 17, 1389, 2185, 8485, 1071, 21, 5244, 575, 1506, 563, 2180, 5762, 1113, 6859, 1188, 11231, 7361, 11882, 16747, 2]
 // Exports: default
 
-// Module 17644 (SettingsChatScreen)
+// Module 17645 (SettingsChatScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreat
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import AssetRegistryDefault from "AssetRegistry" /* 11231 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
-import SettingLayoutDefault from "SettingLayout" /* 16746 */;
+import SettingLayoutDefault from "SettingLayout" /* 16747 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;

@@ -1,9 +1,9 @@
-// Module ID: 16917
-// Function ID: 16918
+// Module ID: 16918
+// Function ID: 16919
 // Name: IOSConversationSuggestionsSetting
 // Dependencies: [19, 17, 8485, 1260, 1265, 5159, 1381, 3, 11882, 1113, 2]
 
-// Module 16917 (IOSConversationSuggestionsSetting)
+// Module 16918 (IOSConversationSuggestionsSetting)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;

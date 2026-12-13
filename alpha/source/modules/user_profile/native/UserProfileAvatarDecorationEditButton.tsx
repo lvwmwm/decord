@@ -1,10 +1,10 @@
-// Module ID: 16716
-// Function ID: 16717
+// Module ID: 16717
+// Function ID: 16718
 // Name: UserProfileAvatarDecorationEditButton
-// Dependencies: [19, 17, 5156, 7719, 1082, 21, 5244, 575, 504, 8902, 8722, 11859, 8713, 1113, 16637, 8841, 1188, 14892, 2]
+// Dependencies: [19, 17, 5156, 7719, 1082, 21, 5244, 575, 504, 8902, 8722, 11859, 8713, 1113, 16638, 8841, 1188, 14892, 2]
 // Exports: default
 
-// Module 16716 (UserProfileAvatarDecorationEditButton)
+// Module 16717 (UserProfileAvatarDecorationEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;

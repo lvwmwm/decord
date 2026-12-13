@@ -1,10 +1,10 @@
-// Module ID: 18097
-// Function ID: 18098
+// Module ID: 18098
+// Function ID: 18099
 // Name: PersonalizationDisclaimerActionSheet
 // Dependencies: [19, 1071, 21, 5244, 575, 5950, 2195, 7653, 5762, 1113, 6092, 5776, 12502, 5671, 2]
 // Exports: default
 
-// Module 18097 (PersonalizationDisclaimerActionSheet)
+// Module 18098 (PersonalizationDisclaimerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;

@@ -1,10 +1,10 @@
-// Module ID: 20966
-// Function ID: 20967
+// Module ID: 20974
+// Function ID: 20975
 // Name: FormRoleColorPicker
-// Dependencies: [19, 1071, 21, 5244, 5671, 18667, 2125, 15367, 12507, 1089, 2]
+// Dependencies: [19, 1071, 21, 5244, 5671, 18668, 2125, 15367, 12507, 1089, 2]
 // Exports: default
 
-// Module 20966 (FormRoleColorPicker)
+// Module 20974 (FormRoleColorPicker)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
@@ -33,7 +33,7 @@ export default function FormRoleColorPicker(color) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { color, onSelect: onChange };
-    obj.openLazy(asyncRequire(18667, dependencyMap.paths), "RoleColorPicker", obj2);
+    obj.openLazy(asyncRequire(18668, dependencyMap.paths), "RoleColorPicker", obj2);
   }, items);
   let obj2 = { color, style: tmp.rowColorBlock, onSelect: callback };
   onChange(15367);

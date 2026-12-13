@@ -1,10 +1,10 @@
-// Module ID: 18525
-// Function ID: 18526
+// Module ID: 18526
+// Function ID: 18527
 // Name: ChannelBadge
-// Dependencies: [19, 17, 2196, 21, 5244, 563, 18526, 13279, 5762, 2031, 2]
+// Dependencies: [19, 17, 2196, 21, 5244, 563, 18527, 13279, 5762, 2031, 2]
 // Exports: default
 
-// Module 18525 (ChannelBadge)
+// Module 18526 (ChannelBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;

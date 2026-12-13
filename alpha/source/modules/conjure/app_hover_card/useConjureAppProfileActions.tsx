@@ -18,7 +18,7 @@ export default function useConjureAppProfileActions(arg0, ownerProject, arg2) {
     ({ project: obj2.copyProject, ticket } = arg2);
     obj = obj3;
   } else {
-    obj = { ownerProject, copyProject: tmp3, copyTicket: "t" };
+    obj = { ownerProject, copyProject: tmp3, copyTicket: "fileFinishedImporting" };
     tmp3 = null;
     if (tmp) {
       tmp3 = arg0;

@@ -1,9 +1,9 @@
-// Module ID: 17654
-// Function ID: 17655
+// Module ID: 17655
+// Function ID: 17656
 // Name: ChatEmojiEmoticonsSetting
 // Dependencies: [8485, 11882, 1113, 5068, 2]
 
-// Module 17654 (ChatEmojiEmoticonsSetting)
+// Module 17655 (ChatEmojiEmoticonsSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

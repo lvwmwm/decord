@@ -1,10 +1,10 @@
-// Module ID: 20222
-// Function ID: 20223
+// Module ID: 20230
+// Function ID: 20231
 // Name: VoicePanelStyles
 // Dependencies: [5244, 575, 8922, 2]
 // Exports: useVoicePanelButtonStyles
 
-// Module 20222 (VoicePanelStyles)
+// Module 20230 (VoicePanelStyles)
 import nativeDefault from "native" /* 575 */;
 import useStateFromSharedValue from "useStateFromSharedValue" /* 8922 */;
 import createStyles from "createStyles" /* 5244 */;

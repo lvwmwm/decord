@@ -1,10 +1,10 @@
-// Module ID: 17762
-// Function ID: 17763
+// Module ID: 17763
+// Function ID: 17764
 // Name: UserSettingsStartupTimings
 // Dependencies: [5, 32, 19, 17, 1363, 1071, 21, 5244, 575, 5762, 9832, 1634, 11012, 504, 9, 9759, 9014, 7627, 5761, 6948, 6856, 1364, 6857, 12891, 2]
 // Exports: default
 
-// Module 17762 (UserSettingsStartupTimings)
+// Module 17763 (UserSettingsStartupTimings)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -109,7 +109,7 @@ export default function UserSettingsStartupTimings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -147,7 +147,7 @@ export default function UserSettingsStartupTimings() {
           const obj = tmp(c2[16]);
           obj.showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c3 = 3;

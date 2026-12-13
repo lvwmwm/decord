@@ -1,9 +1,9 @@
-// Module ID: 18768
-// Function ID: 18769
+// Module ID: 18769
+// Function ID: 18770
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5245, 7802, 1389, 17238, 1071, 21, 5244, 575, 504, 1188, 5304, 1659, 9939, 8842, 5773, 1712, 5753, 8841, 8713, 5673, 8273, 2125, 7024, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 7802, 1389, 17239, 1071, 21, 5244, 575, 504, 1188, 5304, 1659, 9939, 8842, 5773, 1712, 5753, 8841, 8713, 5673, 8273, 2125, 7024, 2]
 
-// Module 18768 (YouBarAvatar)
+// Module 18769 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
@@ -18,7 +18,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17238 */;
+import YouBarConstants from "YouBarConstants" /* 17239 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -540,7 +540,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -572,7 +572,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
           value.openUserSettings();
           closure_128_2(false);
           _undefined = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         _undefined = 3;

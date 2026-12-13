@@ -1,16 +1,16 @@
-// Module ID: 20349
-// Function ID: 20350
+// Module ID: 20357
+// Function ID: 20358
 // Name: ConjureTurnNotificationManager
-// Dependencies: [8346, 1233, 10918, 5147, 5276, 7802, 7813, 5423, 1071, 5100, 7620, 7894, 5068, 7821, 10943, 7737, 19318, 2]
+// Dependencies: [8346, 1233, 10918, 5147, 5276, 7802, 7813, 5423, 1071, 5100, 7620, 7894, 5068, 7821, 10943, 7737, 19327, 2]
 
-// Module 20349 (ConjureTurnNotificationManager)
+// Module 20357 (ConjureTurnNotificationManager)
 import UserSettings from "UserSettings" /* 5068 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
 import ConjureUtils from "ConjureUtils" /* 7737 */;
 import conjureProjectMute from "conjureProjectMute" /* 7821 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7894 */;
 import SoundUtils from "SoundUtils" /* 10943 */;
-import conjureMentions from "conjureMentions" /* 19318 */;
+import conjureMentions from "conjureMentions" /* 19327 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import NotificationSettingsStore from "NotificationSettingsStore" /* 10918 */;

@@ -1,9 +1,9 @@
-// Module ID: 17959
-// Function ID: 17960
+// Module ID: 17960
+// Function ID: 17961
 // Name: BuildOverridesScreen
-// Dependencies: [5, 32, 19, 17, 11838, 21, 5244, 575, 7353, 504, 12342, 12344, 12343, 1378, 7701, 5952, 5761, 6948, 6857, 5971, 7341, 13927, 5978, 6946, 6949, 8874, 17960, 6970, 5776, 5967, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 11838, 21, 5244, 575, 7353, 504, 12342, 12344, 12343, 1378, 7701, 5952, 5761, 6948, 6857, 5971, 7341, 13927, 5978, 6946, 6949, 8874, 17961, 6970, 5776, 5967, 5762, 2]
 
-// Module 17959 (BuildOverridesScreen)
+// Module 17960 (BuildOverridesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
@@ -73,7 +73,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -113,7 +113,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
             c4 = 0;
             closure_129_5(false);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           closure_3 = tmp19;
@@ -143,7 +143,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -229,7 +229,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
             closure_129_6(false);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp52) {
           closure_2 = tmp52;
           if (0 === c3) {
@@ -364,7 +364,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
   const obj11 = { value: "branch", label: "Branch name", icon: tmp16(tmp3(8874).TagIcon, {}) };
   const TableRadioRow = tmp3(6949).TableRadioRow;
   items6 = [tmp16(TableRadioRow, obj11), ];
-  const obj12 = { value: "id", label: "Commit SHA", icon: tmp16(tmp3(17960).HashmarkIcon, {}) };
+  const obj12 = { value: "id", label: "Commit SHA", icon: tmp16(tmp3(17961).HashmarkIcon, {}) };
   const TableRadioRow2 = tmp3(6949).TableRadioRow;
   items6[1] = tmp16(TableRadioRow2, obj12);
   items5[1] = obj(TableRadioGroup, obj10);
@@ -372,7 +372,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
   if ("branch" === first.type) {
     HashmarkIcon = tmp3(8874).TagIcon;
   } else {
-    HashmarkIcon = tmp3(17960).HashmarkIcon;
+    HashmarkIcon = tmp3(17961).HashmarkIcon;
   }
   const obj13 = {
     leadingIcon: HashmarkIcon,

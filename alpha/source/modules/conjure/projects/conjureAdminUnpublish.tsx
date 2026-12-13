@@ -1,10 +1,10 @@
-// Module ID: 19221
-// Function ID: 19222
+// Module ID: 19230
+// Function ID: 19231
 // Name: conjureAdminUnpublish
 // Dependencies: [5, 19, 2171, 7852, 5174, 5115, 5176, 1389, 5423, 7851, 504, 7862, 12542, 2]
 // Exports: conjureAdminUnpublishTarget, loadConjureAdminUnpublishLookup, useConjureAdminUnpublishLookup, useConjureAdminUnpublishTarget
 
-// Module 19221 (conjureAdminUnpublish)
+// Module 19230 (conjureAdminUnpublish)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
 import conjureAppInServer from "conjureAppInServer" /* 7851 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -21,7 +21,7 @@ const require = globalThis.__r;
 const ConjureProjectStore = ConjureProjectStore2;
 let _require, c1, c2;
 
-const f118930 = () => {
+const f119009 = () => {
   project = null;
   const tmp = readUnknownBotUserId;
   if (null != closure_0) {
@@ -88,7 +88,7 @@ let obj = function _loadConjureAdminUnpublishLookup() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ let obj = function _loadConjureAdminUnpublishLookup() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp9) {
         c1 = 3;
         throw tmp9;
@@ -145,7 +145,7 @@ obj = function _loadBotServers() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -182,7 +182,7 @@ obj = function _loadBotServers() {
             c3 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         if (0 === c3) {
@@ -218,7 +218,7 @@ export function useConjureAdminUnpublishLookup(projectId) {
   const items = [ConjureProjectStore, UserStore, GuildStore, GuildChannelStore, ApplicationStore, UserProfileStore, PermissionStore];
   const items1 = [projectId];
   obj = require("get initialized");
-  stateFromStores = obj.useStateFromStores(items, f118930, items1);
+  stateFromStores = obj.useStateFromStores(items, f119009, items1);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null != stateFromStores) {
@@ -235,7 +235,7 @@ export function useConjureAdminUnpublishTarget(id) {
   const items = [ConjureProjectStore, UserStore, GuildStore, GuildChannelStore, ApplicationStore, UserProfileStore, PermissionStore];
   const items1 = [id];
   obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f118930, items1);
+  const stateFromStores = obj.useStateFromStores(items, f119009, items1);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null != stateFromStores) {

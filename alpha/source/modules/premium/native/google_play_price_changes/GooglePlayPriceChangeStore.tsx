@@ -1,9 +1,9 @@
-// Module ID: 19933
-// Function ID: 19934
+// Module ID: 19941
+// Function ID: 19942
 // Name: GooglePlayPriceChangeStore
 // Dependencies: [2185, 1071, 1381, 504, 572, 2]
 
-// Module 19933 (GooglePlayPriceChangeStore)
+// Module 19941 (GooglePlayPriceChangeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

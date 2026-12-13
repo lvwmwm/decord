@@ -1,22 +1,22 @@
-// Module ID: 19868
-// Function ID: 19869
+// Module ID: 19876
+// Function ID: 19877
 // Name: PendingIllustration
-// Dependencies: [19, 21, 6957, 19869, 19870, 19871, 19872, 19873, 19874, 5304, 5958, 9244, 2]
+// Dependencies: [19, 21, 6957, 19877, 19878, 19879, 19880, 19881, 19882, 5304, 5958, 9244, 2]
 // Exports: PendingIllustration
 
-// Module 19868 (PendingIllustration)
+// Module 19876 (PendingIllustration)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 5304 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import react_native from "react-native" /* 6957 */;
 import _mod9244 from "module_9244" /* 9244 */;
 import react from "react" /* 19 */;
-import "module_19869";
-import "module_19870";
-import "module_19871";
-import "module_19872";
-import "module_19873";
-import metadata from "module_19874" /* 19874 */;
+import "module_19877";
+import "module_19878";
+import "module_19879";
+import "module_19880";
+import "module_19881";
+import metadata from "module_19882" /* 19882 */;
 import size from "module_2" /* 2 */;
 
 const dark = () => {

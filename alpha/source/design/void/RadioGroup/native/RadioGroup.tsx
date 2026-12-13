@@ -1,9 +1,9 @@
-// Module ID: 16117
-// Function ID: 16118
+// Module ID: 16118
+// Function ID: 16119
 // Name: RadioGroup
-// Dependencies: [19, 17, 1082, 21, 5244, 575, 5305, 7640, 16118, 2]
+// Dependencies: [19, 17, 1082, 21, 5244, 575, 5305, 7640, 16119, 2]
 
-// Module 16117 (RadioGroup)
+// Module 16118 (RadioGroup)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;

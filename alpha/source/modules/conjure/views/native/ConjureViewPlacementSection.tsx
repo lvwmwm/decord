@@ -1,10 +1,10 @@
-// Module ID: 19118
-// Function ID: 19119
+// Module ID: 19124
+// Function ID: 19125
 // Name: ConjureViewPlacementSection
-// Dependencies: [19, 17, 21, 5244, 575, 7829, 5762, 1113, 4381, 5776, 9571, 6880, 10052, 15245, 6970, 19111, 8105, 5978, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 7829, 5762, 1113, 4381, 5776, 9571, 6880, 10052, 15245, 6970, 19117, 8105, 5978, 2]
 // Exports: default
 
-// Module 19118 (ConjureViewPlacementSection)
+// Module 19124 (ConjureViewPlacementSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
@@ -199,7 +199,7 @@ function AppChannel(row) {
         disabled
       };
       ({ label: obj6.channelLabel, isPrivate: obj6.checked } = found);
-      tmp12Result = tmp12(tmp15(19111), obj7);
+      tmp12Result = tmp12(tmp15(19117), obj7);
     }
   }
   items2[1] = tmp12Result;

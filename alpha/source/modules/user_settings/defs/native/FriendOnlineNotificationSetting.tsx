@@ -1,13 +1,13 @@
-// Module ID: 17704
-// Function ID: 17705
+// Module ID: 17705
+// Function ID: 17706
 // Name: FriendOnlineNotificationSetting
-// Dependencies: [8485, 11882, 1113, 5068, 17705, 2]
+// Dependencies: [8485, 11882, 1113, 5068, 17706, 2]
 
-// Module 17704 (FriendOnlineNotificationSetting)
+// Module 17705 (FriendOnlineNotificationSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17705 */;
+import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17706 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

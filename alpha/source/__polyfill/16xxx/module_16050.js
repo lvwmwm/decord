@@ -1,12 +1,12 @@
 // Module ID: 16050
 // Function ID: 16051
-// Dependencies: [16039]
+// Dependencies: [16040]
 
 // Module 16050
-import _mod16039 from "module_16039" /* 16039 */;
+import _mod16040 from "module_16040" /* 16040 */;
 
 
 export default (arg0, arg1) => {
-  const tmp = new _mod16039(arg0, arg1);
-  return tmp.minor;
+  const tmp = new _mod16040(arg0, arg1);
+  return tmp.major;
 };

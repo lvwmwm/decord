@@ -1,19 +1,21 @@
-// Module ID: 19514
-// Function ID: 19515
+// Module ID: 19522
+// Function ID: 19523
 // Name: ConjurePerfTraceModal
-// Dependencies: [19, 17, 7864, 21, 5244, 575, 19515, 7720, 12953, 5762, 8103, 19516, 19519, 1634, 19523, 7884, 5776, 504, 6885, 5809, 12161, 2]
+// Dependencies: [19, 17, 7864, 21, 5244, 575, 19523, 7720, 12953, 5762, 8103, 19524, 19527, 1634, 19531, 7884, 1113, 4381, 5776, 504, 6885, 5809, 12161, 2]
 // Exports: default
 
-// Module 19514 (ConjurePerfTraceModal)
+// Module 19522 (ConjurePerfTraceModal)
 import nativeDefault from "native" /* 575 */;
+import intl7 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7720 */;
-import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19515 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19516 */;
-import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19519 */;
-import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19523 */;
+import ConjurePerfTraceStatsHeaderDefault from "ConjurePerfTraceStatsHeader" /* 19523 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19524 */;
+import ConjurePerfTraceStats from "ConjurePerfTraceStats" /* 19527 */;
+import useConjurePerfTraceTreeDefault from "useConjurePerfTraceTree" /* 19531 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConjureDebugStore from "ConjureDebugStore" /* 7864 */;
@@ -76,7 +78,7 @@ function WaterfallRow(node) {
   const detail = tmp;
   let tmp2 = node;
   let tmp3 = dependencyMap;
-  let obj = node(19515);
+  let obj = node(19523);
   const perfCategoryColors = obj.usePerfCategoryColors();
   if (collapsed) {
     ChevronSmallDownIcon = tmp2(7720).ChevronSmallRightIcon;
@@ -172,7 +174,7 @@ function WaterfallRow(node) {
   items2[6] = tmp14Result5;
   const obj16 = { variant: "body-xs/normal", color: "text-muted", children: tmp2Result.perfNodeDuration(node) };
   const Text2 = tmp2(5762).Text;
-  tmp2Result = tmp2(19516);
+  tmp2Result = tmp2(19524);
   items2[7] = tmp14(Text2, obj16);
   items4 = [tmp6(closure_6, obj4), , ];
   const obj17 = { style: tmp.track, children: tmp14(closure_6, obj18) };
@@ -232,7 +234,7 @@ function WaterfallRow(node) {
     items6 = [tmp.detail, ];
     items6[1] = { paddingLeft: node.depth * selected(575).space.PX_12 };
     const obj21 = { paddingLeft: node.depth * selected(575).space.PX_12 };
-    const tmp2Result2 = tmp2(19516);
+    const tmp2Result2 = tmp2(19524);
     perfNodeSectionsResult = tmp2Result2.perfNodeSections(node);
     tmp14Result6 = tmp14(tmp10, obj20);
   }
@@ -304,22 +306,29 @@ function TraceStats(trace) {
 function Waterfall(trace) {
   let closure_0;
   let extent;
+  let intl;
+  let intl2;
+  let intl3;
+  let intl4;
+  let intl5;
+  let intl6;
   let items;
   let items1;
   let items2;
   let items3;
+  let obj10;
+  let obj12;
   let obj6;
   let obj8;
   let rows;
-  let tmp4Result;
   trace = trace.trace;
   const tmp = closure_11();
   const bottom = useSafeAreaInsetsDefault().bottom;
-  const tmp3 = useConjurePerfTraceTreeDefault(trace);
-  _require = tmp3;
+  const tmp4 = useConjurePerfTraceTreeDefault(trace);
+  _require = tmp4;
+  let tmp5 = _require;
   let obj = require("ConjurePerfTraceLayout");
   importDefault = obj.perfTraceExtent(trace);
-  let tmp5 = closure_9;
   const obj2 = { contentContainerStyle: items, children: items2 };
   items = [tmp.content, ];
   let obj3 = { paddingBottom: nativeDefault.space.PX_16 + bottom };
@@ -333,36 +342,45 @@ function Waterfall(trace) {
   const Text2 = require("Text/Text").Text;
   obj8 = require("ConjurePerfTraceFormat");
   items1[1] = closure_8(Text2, obj7);
-  let tmp8Result = null;
-  const tmp6 = closure_5;
+  let tmp9Result = null;
+  const tmp7 = closure_5;
   if (null != trace.started_by) {
-    const _HermesInternal = HermesInternal;
-    const obj9 = { variant: "body-sm/normal", color: "text-muted", children: "Started by " + trace.started_by.trace_name };
-    const Text3 = tmp4(5762).Text;
-    tmp8Result = tmp8(Text3, obj9);
+    const obj9 = { variant: "body-sm/normal", color: "text-muted", children: intl.formatToPlainString(_modDef4381.qrxxEn, obj10) };
+    const Text3 = tmp5(5762).Text;
+    intl = tmp5(1113).intl;
+    obj10 = { name: trace.started_by.trace_name };
+    tmp9Result = tmp9(Text3, obj9);
   }
-  items1[2] = tmp8Result;
-  let tmp8Result2 = null;
+  items1[2] = tmp9Result;
+  let tmp9Result2 = null;
   if (0 !== trace.dropped) {
-    const obj10 = { variant: "body-sm/normal", color: "text-feedback-warning", children: "" + tmp4Result.formatSpanCount(trace.dropped) + " not recorded" };
-    const Text4 = tmp4(5762).Text;
-    const _HermesInternal2 = HermesInternal;
-    tmp4Result = require("ConjurePerfTraceFormat");
-    tmp8Result2 = tmp8(Text4, obj10);
+    const obj11 = { variant: "body-sm/normal", color: "text-feedback-warning", children: intl2.formatToPlainString(_modDef4381.k816xe, obj12) };
+    const Text4 = tmp5(5762).Text;
+    intl2 = tmp5(1113).intl;
+    obj12 = { count: trace.dropped };
+    tmp9Result2 = tmp9(Text4, obj11);
   }
-  items1[3] = tmp8Result2;
-  items2 = [tmp5(tmp7, obj4), tmp8(TraceStats, { trace }), , , ];
-  const obj11 = { style: tmp.toolbar, children: items3 };
-  items3 = [, , ];
-  const obj12 = { size: "sm", variant: "secondary", text: "Time sinks", onPress: tmp3.reset };
-  items3[0] = closure_8(require("components/Button/Button").Button, obj12);
-  const obj13 = { size: "sm", variant: "secondary", text: "Expand all", onPress: tmp3.expandAll };
-  items3[1] = closure_8(require("components/Button/Button").Button, obj13);
-  const obj14 = { size: "sm", variant: "secondary", text: "Collapse all", onPress: tmp3.collapseAll };
-  items3[2] = closure_8(require("components/Button/Button").Button, obj14);
-  items2[2] = tmp5(closure_6, obj11);
-  items2[3] = closure_8(require("Text/Text").Text, { variant: "body-xs/normal", color: "text-muted", children: "Long-press a span to expand everything under it." });
-  const obj15 = {
+  items1[3] = tmp9Result2;
+  items2 = [tmp6(tmp8, obj4), tmp9(TraceStats, { trace }), , , ];
+  const obj13 = { style: tmp.toolbar, children: items3 };
+  const obj14 = { size: "sm", variant: "secondary", text: intl3.string(_modDef4381["lXKLs/"]), onPress: tmp4.reset };
+  const Button = tmp5(5776).Button;
+  intl3 = tmp5(1113).intl;
+  items3 = [tmp9(Button, obj14), , ];
+  const obj15 = { size: "sm", variant: "secondary", text: intl4.string(_modDef4381["TcW+PW"]), onPress: tmp4.expandAll };
+  const Button2 = tmp5(5776).Button;
+  intl4 = tmp5(1113).intl;
+  items3[1] = closure_8(Button2, obj15);
+  const obj16 = { size: "sm", variant: "secondary", text: intl5.string(_modDef4381.gdNkw5), onPress: tmp4.collapseAll };
+  const Button3 = tmp5(5776).Button;
+  intl5 = tmp5(1113).intl;
+  items3[2] = closure_8(Button3, obj16);
+  items2[2] = closure_9(closure_6, obj13);
+  const obj17 = { variant: "body-xs/normal", color: "text-muted", children: intl6.string(_modDef4381.hg7Htg) };
+  const Text5 = tmp5(5762).Text;
+  intl6 = tmp5(1113).intl;
+  items2[3] = closure_8(Text5, obj17);
+  const obj18 = {
     children: rows.map((kind) => {
       let collapsed;
       let tmp5;
@@ -378,11 +396,12 @@ function Waterfall(trace) {
       return tmp5;
     })
   };
-  rows = tmp3.rows;
-  items2[4] = closure_8(closure_6, obj15);
-  return tmp5(tmp6, obj2);
+  rows = tmp4.rows;
+  items2[4] = closure_8(closure_6, obj18);
+  return closure_9(tmp7, obj2);
 }
 function PerfTraceScreen(projectId) {
+  let intl;
   let tmp6;
   projectId = projectId.projectId;
   const traceId = projectId.traceId;
@@ -390,12 +409,14 @@ function PerfTraceScreen(projectId) {
   const items1 = [projectId, traceId];
   const obj = projectId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ConjureDebugStore.getTimingTrace(projectId, traceId), items1);
-  const tmp = projectId;
   if (null == stateFromStores) {
-    tmp6 = closure_8(tmp(5762).Text, { variant: "body-sm/normal", color: "text-muted", children: "This trace is no longer available." });
+    const obj2 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(traceId(4381).nUFNQz) };
+    const Text = tmp(5762).Text;
+    intl = tmp(1113).intl;
+    tmp6 = closure_8(Text, obj2);
   } else {
-    const obj2 = { trace: stateFromStores };
-    tmp6 = closure_8(Waterfall, obj2);
+    const obj3 = { trace: stateFromStores };
+    tmp6 = closure_8(Waterfall, obj3);
   }
   return tmp6;
 }
@@ -429,19 +450,20 @@ export default function ConjurePerfTraceModal(projectId) {
   projectId = projectId.projectId;
   const traceId = projectId.traceId;
   let stateFromStores;
-  let obj = projectId(stateFromStores[17]);
+  let obj = projectId(stateFromStores[19]);
   const items = [ConjureDebugStore];
   const items1 = [projectId, traceId];
   stateFromStores = obj.useStateFromStores(items, () => {
     const timingTrace = ConjureDebugStore.getTimingTrace(projectId, traceId);
-    let str;
+    let name;
     if (timingTrace != null) {
-      str = timingTrace.name;
+      name = timingTrace.name;
     }
-    if (str == null) {
-      str = "Perf Trace";
+    if (name == null) {
+      const intl = intl7.intl;
+      name = intl.string(_modDef4381.X5yRea);
     }
-    return str;
+    return name;
   }, items1);
   const items2 = [projectId, stateFromStores, traceId];
   const memo = react.useMemo(() => {
@@ -450,7 +472,7 @@ export default function ConjurePerfTraceModal(projectId) {
     const obj2 = {
       title: stateFromStores,
       headerLeft: obj3.getHeaderCloseButton(() => {
-        const arr = traceId(stateFromStores[19]);
+        const arr = traceId(stateFromStores[21]);
         return arr.pop();
       }),
       render() {
@@ -463,5 +485,5 @@ export default function ConjurePerfTraceModal(projectId) {
     return obj;
   }, items2);
   let obj2 = { initialRouteName: perf_trace, screens: memo };
-  return closure_8(projectId(stateFromStores[20]).Modal, obj2);
+  return closure_8(projectId(stateFromStores[22]).Modal, obj2);
 };

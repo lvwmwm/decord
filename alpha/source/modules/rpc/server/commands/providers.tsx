@@ -1,9 +1,9 @@
-// Module ID: 16446
-// Function ID: 16447
+// Module ID: 16447
+// Function ID: 16448
 // Name: providers
-// Dependencies: [5, 7476, 5920, 1071, 2150, 1082, 7690, 7791, 14355, 14358, 7478, 16425, 572, 1108, 7915, 2]
+// Dependencies: [5, 7476, 5920, 1071, 2150, 1082, 7690, 7791, 14355, 14358, 7478, 16426, 572, 1108, 7915, 2]
 
-// Module 16446 (providers)
+// Module 16447 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7690 */;
@@ -47,7 +47,7 @@ let value = function _refreshProviderAccessToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -269,7 +269,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

@@ -1,14 +1,14 @@
-// Module ID: 20407
-// Function ID: 20408
+// Module ID: 20415
+// Function ID: 20416
 // Name: HolidayEventsManager
-// Dependencies: [1248, 10944, 502, 10945, 7620, 20408, 20410, 20411, 20412, 10946, 2]
+// Dependencies: [1248, 10944, 502, 10945, 7620, 20416, 20418, 20419, 20420, 10946, 2]
 
-// Module 20407 (HolidayEventsManager)
+// Module 20415 (HolidayEventsManager)
 import Constants from "Constants" /* 10945 */;
-import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20408 */;
-import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20410 */;
-import SoundpackActions from "SoundpackActions" /* 20411 */;
-import react_native from "react-native" /* 20412 */;
+import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20416 */;
+import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20418 */;
+import SoundpackActions from "SoundpackActions" /* 20419 */;
+import react_native from "react-native" /* 20420 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import SoundpackStore from "SoundpackStore" /* 10944 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -53,13 +53,13 @@ class HolidayEventsManager extends AutomaticLifecycleManager {
       }
     }
     if (isEligibleResult) {
-      isEligibleResult = null != tmp3(20408).soundpack;
+      isEligibleResult = null != tmp3(20416).soundpack;
     }
     if (isEligibleResult) {
       isEligibleResult = name !== lastSoundpackExperimentId;
     }
     if (isEligibleResult) {
-      isEligibleResult = soundpack !== tmp3(20408).soundpack;
+      isEligibleResult = soundpack !== tmp3(20416).soundpack;
     }
     if (isEligibleResult) {
       const obj3 = SoundpackActions;

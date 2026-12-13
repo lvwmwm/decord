@@ -1,10 +1,10 @@
-// Module ID: 20224
-// Function ID: 20225
+// Module ID: 20232
+// Function ID: 20233
 // Name: VoicePanelConnectButton
-// Dependencies: [32, 19, 5093, 5449, 21, 5244, 575, 11683, 504, 11710, 1113, 3535, 18831, 20223, 5762, 2]
+// Dependencies: [32, 19, 5093, 5449, 21, 5244, 575, 11683, 504, 11710, 1113, 3535, 18837, 20231, 5762, 2]
 // Exports: default
 
-// Module 20224 (VoicePanelConnectButton)
+// Module 20232 (VoicePanelConnectButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -33,7 +33,7 @@ export default function ConnectButton(props) {
   let connectText;
   let stringResult;
   let tmp7;
-  const f121891 = () => _undefined(true);
+  const f121971 = () => _undefined(true);
   let channelId;
   dependencyMap = undefined;
   _slicedToArray = undefined;
@@ -53,11 +53,11 @@ export default function ConnectButton(props) {
   if (!isHeldElsewhere) {
     if (tmp7) {
       _slicedToArray = stringResult;
-      const tmp2Result = channelId(18831);
+      const tmp2Result = channelId(18837);
       const items2 = [stringResult, tmp.connectText];
-      tmp2Result(channelId, react.useCallback(f121891, []));
-      channelId(20223);
-      return <tmp2Result2 onPress={tmp2Result(channelId, react.useCallback(f121891, []))} props={props} accessibilityLabel={stringResult} style={tmp.connectButton}>{react.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2)}</tmp2Result2>;
+      tmp2Result(channelId, react.useCallback(f121971, []));
+      channelId(20231);
+      return <tmp2Result2 onPress={tmp2Result(channelId, react.useCallback(f121971, []))} props={props} accessibilityLabel={stringResult} style={tmp.connectButton}>{react.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2)}</tmp2Result2>;
     }
     const intl = tmp4(1113).intl;
     let isGuildStageVoiceResult;

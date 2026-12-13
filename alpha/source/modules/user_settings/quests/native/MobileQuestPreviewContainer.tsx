@@ -1,10 +1,10 @@
-// Module ID: 17323
-// Function ID: 17324
+// Module ID: 17324
+// Function ID: 17325
 // Name: MobileQuestPreviewContainer
 // Dependencies: [17, 21, 5244, 575, 5762, 2]
 // Exports: default
 
-// Module 17323 (MobileQuestPreviewContainer)
+// Module 17324 (MobileQuestPreviewContainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;

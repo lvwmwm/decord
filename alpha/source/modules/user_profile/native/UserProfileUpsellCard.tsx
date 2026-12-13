@@ -1,10 +1,10 @@
-// Module ID: 16642
-// Function ID: 16643
+// Module ID: 16643
+// Function ID: 16644
 // Name: UserProfileUpsellCard
 // Dependencies: [19, 17, 7719, 6043, 21, 5244, 575, 1188, 8764, 5762, 5789, 1091, 2]
 // Exports: default
 
-// Module 16642 (UserProfileUpsellCard)
+// Module 16643 (UserProfileUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;

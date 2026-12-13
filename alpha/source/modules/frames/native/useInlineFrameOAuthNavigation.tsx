@@ -1,10 +1,10 @@
-// Module ID: 19239
-// Function ID: 19240
+// Module ID: 19248
+// Function ID: 19249
 // Name: useInlineFrameOAuthNavigation
 // Dependencies: [5, 19, 5434, 5435, 1071, 12412, 5809, 7898, 2125, 1108, 2]
 // Exports: default
 
-// Module 19239 (useInlineFrameOAuthNavigation)
+// Module 19248 (useInlineFrameOAuthNavigation)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
@@ -54,7 +54,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -98,7 +98,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
                 }
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp20) {
               c3 = 3;
               throw tmp20;

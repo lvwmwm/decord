@@ -1,17 +1,17 @@
-// Module ID: 15894
-// Function ID: 15895
+// Module ID: 15895
+// Function ID: 15896
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 5, 19, 7815, 1233, 5115, 1389, 7875, 10876, 5073, 1197, 510, 15895, 15900, 504, 5363, 7845, 14994, 7856, 15103, 7673, 10842, 15901, 15902, 1113, 4381, 5627, 11926, 2]
+// Dependencies: [32, 5, 19, 7815, 1233, 5115, 1389, 7875, 10876, 5073, 1197, 510, 15896, 15901, 504, 5363, 7845, 14994, 7856, 15103, 7673, 10842, 15902, 15903, 1113, 4381, 5627, 11926, 2]
 // Exports: dismissServerWidgetUpsell, useConjureCopyWidgetUpsellCard, useConjureCopyWidgetUpsellOffers, useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffers
 
-// Module 15894 (useConjureServerWidgetUpsell)
+// Module 15895 (useConjureServerWidgetUpsell)
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7815 */;
 import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10842 */;
 import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14994 */;
-import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15895 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15900 */;
+import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15896 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15901 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -85,7 +85,7 @@ let obj = function _migrateLegacyServerWidgetUpsellDismissals() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -149,7 +149,7 @@ let obj = function _migrateLegacyServerWidgetUpsellDismissals() {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -277,7 +277,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -307,7 +307,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 } else {
                   closure_1_6(getLegacyDismissedGuildIds(stateFromStores1));
                   c2 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp13) {
                 c2 = 3;
@@ -465,7 +465,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -497,7 +497,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget, showToast) {
             closure_128_2();
           }
           dismiss = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         dismiss = 3;

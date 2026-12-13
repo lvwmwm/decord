@@ -1,9 +1,9 @@
-// Module ID: 17675
-// Function ID: 17676
+// Module ID: 17676
+// Function ID: 17677
 // Name: SystemNotificationsSetting
 // Dependencies: [5, 8485, 1071, 6582, 13419, 6596, 13427, 1258, 13415, 11882, 1113, 2]
 
-// Module 17675 (SystemNotificationsSetting)
+// Module 17676 (SystemNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
@@ -32,7 +32,7 @@ let obj = function _handleEnableSystemNotification() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -91,7 +91,7 @@ let obj = function _handleEnableSystemNotification() {
             let result = obj2.openNotificationSettings();
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp26) {
         c3 = 3;

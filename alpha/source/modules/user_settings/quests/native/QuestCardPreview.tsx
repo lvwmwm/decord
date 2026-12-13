@@ -1,16 +1,16 @@
-// Module ID: 17322
-// Function ID: 17323
+// Module ID: 17323
+// Function ID: 17324
 // Name: QuestCardPreview
-// Dependencies: [21, 14609, 6109, 17323, 1113, 17228, 575, 2]
+// Dependencies: [21, 14609, 6109, 17324, 1113, 17229, 575, 2]
 // Exports: QuestCardPreview
 
-// Module 17322 (QuestCardPreview)
+// Module 17323 (QuestCardPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
-import QuestCard2 from "QuestCard" /* 17228 */;
-import MobileQuestPreviewContainerDefault from "MobileQuestPreviewContainer" /* 17323 */;
+import QuestCard2 from "QuestCard" /* 17229 */;
+import MobileQuestPreviewContainerDefault from "MobileQuestPreviewContainer" /* 17324 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

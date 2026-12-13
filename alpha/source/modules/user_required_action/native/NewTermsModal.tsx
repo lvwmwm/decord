@@ -1,10 +1,10 @@
-// Module ID: 20565
-// Function ID: 20566
+// Module ID: 20573
+// Function ID: 20574
 // Name: NewTermsModal
 // Dependencies: [5, 32, 19, 17, 5086, 1071, 21, 5244, 575, 7706, 1113, 5910, 1634, 6891, 5756, 7862, 5769, 1266, 5762, 5776, 12573, 9294, 2]
 // Exports: default
 
-// Module 20565 (NewTermsModal)
+// Module 20573 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -120,7 +120,7 @@ export default function NewTermsModal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ export default function NewTermsModal() {
           tmp = value;
           closure_129_1(tmp);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp14) {
         c3 = 3;

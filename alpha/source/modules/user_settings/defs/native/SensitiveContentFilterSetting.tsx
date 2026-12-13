@@ -1,9 +1,9 @@
-// Module ID: 16877
-// Function ID: 16878
+// Module ID: 16878
+// Function ID: 16879
 // Name: SensitiveContentFilterSetting
-// Dependencies: [8485, 1071, 11882, 1113, 6806, 16878, 2]
+// Dependencies: [8485, 1071, 11882, 1113, 6806, 16879, 2]
 
-// Module 16877 (SensitiveContentFilterSetting)
+// Module 16878 (SensitiveContentFilterSetting)
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6806 */;

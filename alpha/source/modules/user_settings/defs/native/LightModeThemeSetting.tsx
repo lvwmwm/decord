@@ -1,15 +1,15 @@
-// Module ID: 17486
-// Function ID: 17487
+// Module ID: 17487
+// Function ID: 17488
 // Name: LightModeThemeSetting
-// Dependencies: [1193, 1196, 8485, 1071, 504, 11882, 1113, 17487, 17488, 2]
+// Dependencies: [1193, 1196, 8485, 1071, 504, 11882, 1113, 17488, 17489, 2]
 
-// Module 17486 (LightModeThemeSetting)
+// Module 17487 (LightModeThemeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17487 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17488 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;

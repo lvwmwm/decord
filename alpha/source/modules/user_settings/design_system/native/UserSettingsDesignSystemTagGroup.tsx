@@ -1,10 +1,10 @@
-// Module ID: 18029
-// Function ID: 18030
+// Module ID: 18030
+// Function ID: 18031
 // Name: UserSettingsDesignSystemTagGroup
 // Dependencies: [19, 17, 21, 5244, 575, 5753, 5761, 5762, 6859, 15530, 2]
 // Exports: default
 
-// Module 18029 (UserSettingsDesignSystemTagGroup)
+// Module 18030 (UserSettingsDesignSystemTagGroup)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5753 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;

@@ -1,18 +1,18 @@
-// Module ID: 19047
-// Function ID: 19048
+// Module ID: 19053
+// Function ID: 19054
 // Name: GuildHomeResources
-// Dependencies: [19, 17, 5093, 5174, 6168, 5176, 1071, 21, 19048, 19049, 5244, 575, 504, 9007, 12471, 19050, 6063, 13268, 1416, 6866, 5762, 6724, 5958, 1113, 19041, 1099, 6957, 5776, 2]
+// Dependencies: [19, 17, 5093, 5174, 6168, 5176, 1071, 21, 19054, 19055, 5244, 575, 504, 9007, 12471, 19056, 6063, 13268, 1416, 6866, 5762, 6724, 5958, 1113, 19047, 1099, 6957, 5776, 2]
 // Exports: default
 
-// Module 19047 (GuildHomeResources)
+// Module 19053 (GuildHomeResources)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13268 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19041 */;
-import _modDef19048 from "module_19048" /* 19048 */;
-import _modDef19049 from "module_19049" /* 19049 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19047 */;
+import _modDef19054 from "module_19054" /* 19054 */;
+import _modDef19055 from "module_19055" /* 19055 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
@@ -76,7 +76,7 @@ function ResourceChannelRow(channelId) {
   }
   const tmp2Result = channelId(12471);
   let flag = tmp2Result.useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19050)(firstResult);
+  const tmp11 = stateFromStores(19056)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
   dependencyMap = tmp12;
   const items3 = [channelId, tmp12];
@@ -172,11 +172,11 @@ const View = react_native.View;
 ({ Permissions: c9, Routes: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19048 };
+let obj2 = { uri: _modDef19054 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19048 };
+let obj3 = { uri: _modDef19054 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef19049 };
+let obj4 = { uri: _modDef19055 };
 obj[3] = obj4;
 let obj5 = { container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" }, emptyStateContainer: { padding: 20, display: "flex", flexDirection: "column", alignItems: "center" }, channelContainer: obj6, messageContent: { marginTop: 8 }, textContent: { flex: 1 }, thumbnail: { marginLeft: 8 }, emptyStateImage: { marginTop: 12, marginBottom: 20, width: 223, aspectRatio: 1.5308924485125859 }, icon: { width: 72, height: 72 } };
 obj6 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginBottom: 8, padding: 12, borderRadius: nativeDefault.radii.sm, display: "flex", flexDirection: "row", alignItems: "flex-start" };

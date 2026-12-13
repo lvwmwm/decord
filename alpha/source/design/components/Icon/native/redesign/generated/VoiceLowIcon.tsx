@@ -1,14 +1,14 @@
-// Module ID: 20193
-// Function ID: 20194
+// Module ID: 20201
+// Function ID: 20202
 // Name: VoiceLowIcon
-// Dependencies: [19, 21, 575, 5957, 20194, 2]
+// Dependencies: [19, 21, 575, 5957, 20202, 2]
 // Exports: VoiceLowIcon
 
-// Module 20193 (VoiceLowIcon)
+// Module 20201 (VoiceLowIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 20194 */;
+import AssetRegistry from "AssetRegistry" /* 20202 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 20996
-// Function ID: 20997
+// Module ID: 21004
+// Function ID: 21005
 // Name: VoicePanelManager
-// Dependencies: [8034, 5093, 5449, 8005, 18813, 11644, 7620, 11711, 2]
+// Dependencies: [8034, 5093, 5449, 8005, 18819, 11644, 7620, 11711, 2]
 
-// Module 20996 (VoicePanelManager)
+// Module 21004 (VoicePanelManager)
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11644 */;
 import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 11711 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18813 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18819 */;
 import CallStore from "CallStore" /* 8034 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;

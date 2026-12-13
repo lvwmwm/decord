@@ -1,10 +1,10 @@
-// Module ID: 16722
-// Function ID: 16723
+// Module ID: 16723
+// Function ID: 16724
 // Name: UserProfileNameplateEditButton
-// Dependencies: [19, 17, 5156, 7719, 1082, 21, 5244, 575, 504, 8722, 16723, 5671, 16611, 2125, 16637, 1113, 8847, 1188, 14892, 2]
+// Dependencies: [19, 17, 5156, 7719, 1082, 21, 5244, 575, 504, 8722, 16724, 5671, 16612, 2125, 16638, 1113, 8847, 1188, 14892, 2]
 // Exports: default
 
-// Module 16722 (UserProfileNameplateEditButton)
+// Module 16723 (UserProfileNameplateEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -79,8 +79,8 @@ export default function UserProfileNameplateEditButton(user) {
   }
   const profilePreviewValue = getProfilePreviewValue(obj2);
   let skuId;
-  const useFetchNameplate = tmp3(16723).useFetchNameplate;
-  user(16723);
+  const useFetchNameplate = tmp3(16724).useFetchNameplate;
+  user(16724);
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
@@ -106,7 +106,7 @@ export default function UserProfileNameplateEditButton(user) {
   }
   const items1 = [user, nameplate, guildId];
   if (isFetching) {
-    const UserProfileEditFormButton2 = tmp3(16637).UserProfileEditFormButton;
+    const UserProfileEditFormButton2 = tmp3(16638).UserProfileEditFormButton;
     const intl4 = tmp3(1113).intl;
     const intl5 = tmp3(1113).intl;
     return <UserProfileEditFormButton2 label={intl4.string(user(1113).t.x5CoXR)} buttonText={intl5.string(user(1113).t.MKDeyL)} onPress={NOOP} leading={null} loading disabled hideArrow />;
@@ -129,7 +129,7 @@ export default function UserProfileNameplateEditButton(user) {
       }
     }
     const obj5 = { label: intl3.string(user(1113).t.x5CoXR), buttonText: formatToPlainStringResult, accessibilityValue: obj6, onPress: tmp14, leading: null };
-    const UserProfileEditFormButton = tmp3(16637).UserProfileEditFormButton;
+    const UserProfileEditFormButton = tmp3(16638).UserProfileEditFormButton;
     intl3 = tmp3(1113).intl;
     obj6 = { text: formatToPlainStringResult };
     if (null != nameplateData) {

@@ -1,10 +1,10 @@
-// Module ID: 19108
-// Function ID: 19109
+// Module ID: 19114
+// Function ID: 19115
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 9590, 6826, 6831, 5424, 12141, 18800, 19109, 10886, 13911, 5244, 575, 5953, 6830, 19111, 12500, 1113, 4381, 19112, 19114, 6970, 7455, 5958, 5762, 19118, 19093, 19119, 6873, 2]
+// Dependencies: [19, 17, 21, 9590, 6826, 6831, 5424, 12141, 18806, 19115, 10886, 13911, 5244, 575, 5953, 6830, 19117, 12500, 1113, 4381, 19118, 19120, 6970, 7455, 5958, 5762, 19124, 19099, 19125, 6873, 2]
 // Exports: default
 
-// Module 19108 (ConjurePublishReviewDetails)
+// Module 19114 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
@@ -16,9 +16,9 @@ import ScreenIcon from "ScreenIcon" /* 9590 */;
 import ShieldIcon from "ShieldIcon" /* 10886 */;
 import RobotIcon from "RobotIcon" /* 12141 */;
 import WindowTopIcon from "WindowTopIcon" /* 13911 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18800 */;
-import BadgeIcon from "BadgeIcon" /* 19109 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19111 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18806 */;
+import BadgeIcon from "BadgeIcon" /* 19115 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19117 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

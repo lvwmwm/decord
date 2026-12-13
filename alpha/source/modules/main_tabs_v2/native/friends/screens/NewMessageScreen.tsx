@@ -1,10 +1,10 @@
-// Module ID: 19722
-// Function ID: 19723
+// Module ID: 19730
+// Function ID: 19731
 // Name: NewMessageScreen
-// Dependencies: [5, 32, 19, 17, 5097, 5093, 5186, 5429, 9028, 1071, 21, 1659, 5762, 5244, 575, 1381, 8017, 8459, 572, 504, 1258, 19723, 5788, 19724, 9089, 1113, 11672, 19250, 7667, 7694, 7353, 5771, 12182, 12178, 12177, 9108, 1099, 12183, 5952, 10891, 10890, 5962, 5961, 13358, 5776, 13357, 19657, 2]
+// Dependencies: [5, 32, 19, 17, 5097, 5093, 5186, 5429, 9028, 1071, 21, 1659, 5762, 5244, 575, 1381, 8017, 8459, 572, 504, 1258, 19731, 5788, 19732, 9089, 1113, 11672, 19259, 7667, 7694, 7353, 5771, 12182, 12178, 12177, 9108, 1099, 12183, 5952, 10891, 10890, 5962, 5961, 13358, 5776, 13357, 19665, 2]
 // Exports: default
 
-// Module 19722 (NewMessageScreen)
+// Module 19730 (NewMessageScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -28,8 +28,8 @@ import GroupPlusIcon from "GroupPlusIcon" /* 10890 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 10891 */;
 import ChatViewDefault from "ChatView" /* 11672 */;
 import NoResultsDefault from "NoResults" /* 13358 */;
-import useOnMessageSendDefault from "useOnMessageSend" /* 19723 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19724 */;
+import useOnMessageSendDefault from "useOnMessageSend" /* 19731 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19732 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -60,7 +60,7 @@ let tmp2;
 const getGroupDMRecipientLimitDefault = tmp2(12178);
 const GroupDMNitroCapExperimentDefault = tmp2(12182);
 const NewMessageUserListDefault = tmp2(13357);
-const GroupDMNitroUpsellBannerDefault = tmp2(19657);
+const GroupDMNitroUpsellBannerDefault = tmp2(19665);
 function isPrivateChannelMatch(arr, channel) {
   const recipients = channel.recipients;
   if (recipients.length !== arr.length) {
@@ -127,7 +127,7 @@ let obj = function _findMatchingPrivateChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -293,7 +293,7 @@ function ChatPreview(channelId) {
   const obj3 = { guildId, channelId, chatInputRef: ref, HACK_fixModalInteraction: true, alwaysRespectKeyboard: true, screenIndex: "new-message", secondaryTextFieldRef: tagListInputRef };
   items2[0] = closure_17(ChatViewDefault, obj3);
   const obj4 = { portal: obj5.isAndroid() };
-  const PortalKeyboardRenderer = channelId(19250).PortalKeyboardRenderer;
+  const PortalKeyboardRenderer = channelId(19259).PortalKeyboardRenderer;
   obj5 = channelId(1381);
   items2[1] = closure_17(PortalKeyboardRenderer, obj4);
   return closure_17(View, obj);
@@ -436,7 +436,7 @@ export default function NewMessageScreen(navigation) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -475,7 +475,7 @@ export default function NewMessageScreen(navigation) {
               }
               tmp8(FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID);
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp17) {
             c3 = 3;
@@ -599,7 +599,7 @@ export default function NewMessageScreen(navigation) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -651,7 +651,7 @@ export default function NewMessageScreen(navigation) {
               closure_1_5(items);
               closure_1_7(false);
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else {
               c3 = 1;
               c4 = 1;

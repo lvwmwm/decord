@@ -1,9 +1,9 @@
-// Module ID: 16916
-// Function ID: 16917
+// Module ID: 16917
+// Function ID: 16918
 // Name: DiscoveryByEmailSetting
 // Dependencies: [8485, 1071, 1113, 5068, 1407, 13717, 11882, 2]
 
-// Module 16916 (DiscoveryByEmailSetting)
+// Module 16917 (DiscoveryByEmailSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;

@@ -1,18 +1,18 @@
-// Module ID: 17375
-// Function ID: 17376
+// Module ID: 17376
+// Function ID: 17377
 // Name: QuestDockPlayableBackground
-// Dependencies: [19, 17, 17233, 6106, 17235, 21, 5244, 563, 17360, 17362, 17269, 9851, 5753, 575, 671, 17359, 2]
+// Dependencies: [19, 17, 17234, 6106, 17236, 21, 5244, 563, 17361, 17363, 17270, 9851, 5753, 575, 671, 17360, 2]
 
-// Module 17375 (QuestDockPlayableBackground)
+// Module 17376 (QuestDockPlayableBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
 import AssetUtils from "AssetUtils" /* 9851 */;
-import QuestDockConstants from "QuestDockConstants" /* 17235 */;
+import QuestDockConstants from "QuestDockConstants" /* 17236 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17233 */;
+import QuestDockStore from "QuestDockStore" /* 17234 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -23,8 +23,8 @@ function QuestDockBackgroundSmokeArt() {
   const tmp = closure_9();
   const obj = width(563);
   const stateFromStores = obj.useStateFromStores(items, () => QuestDockStore.prevRestingQuestDockMode);
-  const tmp7 = height(17360)(QuestDockMode.EXPANDED);
-  const obj2 = width(17362);
+  const tmp7 = height(17361)(QuestDockMode.EXPANDED);
+  const obj2 = width(17363);
   size = obj2.useSmokeArtSize();
   const tmp2 = width;
   width = size.width;
@@ -35,8 +35,8 @@ function QuestDockBackgroundSmokeArt() {
   const tmp6 = QuestDockMode;
   if (tmp7) {
     const items2 = [tmp.smokeArtWrapper, tmp8];
-    ({ surface: tmp2(17362).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== tmp6.EXPANDED });
-    tmp5(17362);
+    ({ surface: tmp2(17363).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== tmp6.EXPANDED });
+    tmp5(17363);
     tmp9 = <View style={items2}>{null}</View>;
   }
   return tmp9;
@@ -50,7 +50,7 @@ const memoResult = react.memo(function QuestDockPlayableBackground(previewImageU
   let questDockPlayable;
   let token;
   previewImageUrl = previewImageUrl.previewImageUrl;
-  let obj = questDockPlayable(17269);
+  let obj = questDockPlayable(17270);
   questDockPlayable = obj.useQuestDockPlayable();
   const items = [questDockPlayable.videoPreview];
   const memo = react.useMemo(() => {
@@ -65,8 +65,8 @@ const memoResult = react.memo(function QuestDockPlayableBackground(previewImageU
     const mixResult = obj.mix(token, nativeDefault.unsafe_rawColors.BLACK, 0.77, "rgb");
     return mixResult.hex();
   }, items1);
-  token(17359);
-  return <tmp5 imageUrl={previewImageUrl} videoUrl={questDockPlayable.videoPreview} videoMimetype={memo} collapsedMediaMode={questDockPlayable(17359).QuestDockBackgroundCollapsedMediaMode.HIDDEN} gradientBaseColor={memo1} backdropColor={memo1} expandedHeight={expandedHeight} foregroundContent={null} />;
+  token(17360);
+  return <tmp5 imageUrl={previewImageUrl} videoUrl={questDockPlayable.videoPreview} videoMimetype={memo} collapsedMediaMode={questDockPlayable(17360).QuestDockBackgroundCollapsedMediaMode.HIDDEN} gradientBaseColor={memo1} backdropColor={memo1} expandedHeight={expandedHeight} foregroundContent={null} />;
 });
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockPlayableBackground.tsx");

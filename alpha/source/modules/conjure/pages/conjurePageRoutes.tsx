@@ -2,7 +2,7 @@
 // Function ID: 5428
 // Name: conjurePageRoutes
 // Dependencies: [1071, 5100, 5281, 5294, 2]
-// Exports: conjureOpenProjectId, conjurePageProjectId, conjurePageRoute, conjureServerHomeRoute, conjureServerProjectRoute, isConjurePagePath
+// Exports: conjureAppProjectId, conjureAppRoute, conjureOpenProjectId, conjurePageProjectId, conjurePageRoute, conjureServerHomeRoute, conjureServerProjectRoute, isConjureAppPath, isConjurePagePath
 
 // Module 5427 (conjurePageRoutes)
 import Constants from "Constants" /* 1071 */;
@@ -14,13 +14,16 @@ import size from "module_2" /* 2 */;
 const Routes = Constants.Routes;
 const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const items = [Routes.CONJURE, Routes.CONJURE_PROJECT(":projectId")];
+const CONJURE_APPResult = Routes.CONJURE_APP(":projectId");
+const hasOwnProperty = CONJURE_APPResult;
 const CHANNEL = Routes.CHANNEL;
 const RouteParam = RouteUtils.RouteParam;
 const CHANNELResult = CHANNEL(RouteParam.guildId(), StaticChannelRoute.CONJURE_PROJECT, ":projectId");
-const hasOwnProperty = CHANNELResult;
+const metroRequire = CHANNELResult;
 const result = size.fileFinishedImporting("modules/conjure/pages/conjurePageRoutes.tsx");
 
 export const CONJURE_PAGE_PATHS = items;
+export const CONJURE_APP_PATH = CONJURE_APPResult;
 export function conjurePageRoute(arg0) {
   let CONJURE;
   if (null == arg0) {
@@ -30,9 +33,17 @@ export function conjurePageRoute(arg0) {
   }
   return CONJURE;
 }
+export function conjureAppRoute(arg0) {
+  return Routes.CONJURE_APP(arg0);
+}
 export function isConjurePagePath(pathname) {
   const obj = matchPathCompat;
   const obj2 = { path: items, exact: true };
+  return null != obj.matchPath(pathname, obj2);
+}
+export function isConjureAppPath(pathname) {
+  const obj = matchPathCompat;
+  const obj2 = { path: hasOwnProperty, exact: true };
   return null != obj.matchPath(pathname, obj2);
 }
 export const CONJURE_SERVER_PROJECT_PATH = CHANNELResult;
@@ -55,9 +66,22 @@ export function conjurePageProjectId(pathname) {
   }
   return projectId;
 }
+export function conjureAppProjectId(pathname) {
+  const obj = matchPathCompat;
+  const obj2 = { path: hasOwnProperty, exact: true };
+  const matchPathResult = obj.matchPath(pathname, obj2);
+  let projectId;
+  if (matchPathResult != null) {
+    projectId = matchPathResult.params.projectId;
+  }
+  if (projectId == null) {
+    projectId = null;
+  }
+  return projectId;
+}
 export function conjureOpenProjectId(pathname) {
   const obj = matchPathCompat;
-  const obj2 = { path: Routes.CONJURE_PROJECT(":projectId"), exact: true };
+  const obj2 = { path: hasOwnProperty, exact: true };
   const matchPathResult = obj.matchPath(pathname, obj2);
   let projectId;
   if (matchPathResult != null) {
@@ -67,14 +91,28 @@ export function conjureOpenProjectId(pathname) {
     projectId = null;
   }
   if (projectId == null) {
-    const obj3 = { path: hasOwnProperty, exact: true };
-    const tmpResult = matchPathCompat;
-    const matchPathResult1 = tmpResult.matchPath(pathname, obj3);
+    const obj3 = { path: Routes.CONJURE_PROJECT(":projectId"), exact: true };
+    const matchPath = matchPathCompat.matchPath;
+    matchPathCompat;
+    const matchPathResult1 = matchPath(pathname, obj3);
     let projectId1;
     if (matchPathResult1 != null) {
       projectId1 = matchPathResult1.params.projectId;
     }
+    if (projectId1 == null) {
+      projectId1 = null;
+    }
     projectId = projectId1;
+  }
+  if (projectId == null) {
+    const obj4 = { path: metroRequire, exact: true };
+    const tmpResult2 = matchPathCompat;
+    const matchPathResult2 = tmpResult2.matchPath(pathname, obj4);
+    let projectId2;
+    if (matchPathResult2 != null) {
+      projectId2 = matchPathResult2.params.projectId;
+    }
+    projectId = projectId2;
   }
   if (projectId == null) {
     projectId = null;

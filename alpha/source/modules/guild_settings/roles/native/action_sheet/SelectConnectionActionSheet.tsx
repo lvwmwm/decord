@@ -1,10 +1,10 @@
-// Module ID: 20785
-// Function ID: 20786
+// Module ID: 20793
+// Function ID: 20794
 // Name: SelectConnectionActionSheet
 // Dependencies: [32, 19, 17, 21, 11965, 6857, 1188, 6050, 7652, 1113, 9786, 1416, 5251, 5671, 9286, 7709, 9287, 6996, 7625, 6948, 2]
 // Exports: default
 
-// Module 20785 (SelectConnectionActionSheet)
+// Module 20793 (SelectConnectionActionSheet)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -47,7 +47,7 @@ function IdentityApplicationRow(arg0) {
     let tmp6Result = null;
     const TableRow = tmp(6857).TableRow;
     if (null != bot) {
-      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "t" };
+      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "fileFinishedImporting" };
       const Avatar = tmp(1188).Avatar;
       tmp6Result = tmp6(Avatar, obj2);
     }
@@ -147,7 +147,7 @@ export default function SelectConnectionActionSheet(arg0) {
             }
         };
         const TableRow = TableRow2.TableRow;
-        obj2 = { user: application.bot, size: native.AvatarSizes.XSMALL, guildId: "t" };
+        obj2 = { user: application.bot, size: native.AvatarSizes.XSMALL, guildId: "fileFinishedImporting" };
         Avatar = native.Avatar;
         description = undefined;
         const tmp2 = closure_1_6;

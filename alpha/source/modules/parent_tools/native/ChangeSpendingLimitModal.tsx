@@ -1,10 +1,10 @@
-// Module ID: 16980
-// Function ID: 16981
+// Module ID: 16981
+// Function ID: 16982
 // Name: ChangeSpendingLimitModal
-// Dependencies: [5, 19, 17, 8347, 21, 5244, 575, 8103, 5762, 1113, 2881, 5809, 16981, 5953, 5952, 8047, 8049, 6702, 12364, 5776, 6030, 5761, 6970, 6092, 6885, 12161, 2]
+// Dependencies: [5, 19, 17, 8347, 21, 5244, 575, 8103, 5762, 1113, 2881, 5809, 16982, 5953, 5952, 8047, 8049, 6702, 12364, 5776, 6030, 5761, 6970, 6092, 6885, 12161, 2]
 // Exports: default
 
-// Module 16980 (ChangeSpendingLimitModal)
+// Module 16981 (ChangeSpendingLimitModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
@@ -79,7 +79,7 @@ function ChangeSpendingLimitScreen(teenId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -126,7 +126,7 @@ function ChangeSpendingLimitScreen(teenId) {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           if (0 === c2) {

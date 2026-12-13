@@ -1,26 +1,26 @@
-// Module ID: 18668
-// Function ID: 18669
+// Module ID: 18669
+// Function ID: 18670
 // Name: useGuildsBarProps
-// Dependencies: [19, 5816, 5177, 5430, 5431, 15733, 6099, 5156, 5115, 15741, 5276, 6097, 18661, 18658, 21, 18669, 18683, 18684, 18686, 18689, 18713, 18716, 18718, 18719, 18720, 18722, 18723, 18724, 18725, 18726, 18728, 18729, 5753, 575, 1634, 17229, 17241, 8996, 17507, 12646, 504, 16000, 18731, 18732, 5745, 1500, 18734, 7443, 2]
+// Dependencies: [19, 5816, 5177, 5430, 5431, 15734, 6099, 5156, 5115, 15742, 5276, 6097, 18662, 18659, 21, 18670, 18684, 18685, 18687, 18690, 18714, 18717, 18719, 18720, 18721, 18723, 18724, 18725, 18726, 18727, 18729, 18730, 5753, 575, 1634, 17230, 17242, 8996, 17508, 12646, 504, 16001, 18732, 18733, 5745, 1500, 18735, 7443, 2]
 // Exports: default
 
-// Module 18668 (useGuildsBarProps)
+// Module 18669 (useGuildsBarProps)
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
 import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18722 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18723 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import MessageRequestStore from "MessageRequestStore" /* 5430 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15733 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15734 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15741 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15742 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18661 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18658 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18662 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18659 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

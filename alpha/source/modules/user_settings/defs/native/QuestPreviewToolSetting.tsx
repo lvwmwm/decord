@@ -1,9 +1,9 @@
-// Module ID: 17320
-// Function ID: 17321
+// Module ID: 17321
+// Function ID: 17322
 // Name: QuestPreviewToolSetting
-// Dependencies: [1071, 11882, 1113, 9735, 14650, 17321, 2]
+// Dependencies: [1071, 11882, 1113, 9735, 14650, 17322, 2]
 
-// Module 17320 (QuestPreviewToolSetting)
+// Module 17321 (QuestPreviewToolSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9735 */;

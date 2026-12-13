@@ -1,16 +1,16 @@
-// Module ID: 16899
-// Function ID: 16900
+// Module ID: 16900
+// Function ID: 16901
 // Name: GoreMediaFiltersFriendsDMsSetting
-// Dependencies: [8485, 16893, 8672, 8343, 16894, 1113, 11882, 16896, 2]
+// Dependencies: [8485, 16894, 8672, 8343, 16895, 1113, 11882, 16897, 2]
 
-// Module 16899 (GoreMediaFiltersFriendsDMsSetting)
+// Module 16900 (GoreMediaFiltersFriendsDMsSetting)
 import intl4 from "intl" /* 1113 */;
 import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8343 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8672 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16893 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16894 */;
-import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 16896 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16894 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16895 */;
+import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 16897 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

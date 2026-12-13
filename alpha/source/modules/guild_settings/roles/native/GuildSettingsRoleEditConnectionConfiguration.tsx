@@ -1,10 +1,10 @@
-// Module ID: 20783
-// Function ID: 20784
+// Module ID: 20791
+// Function ID: 20792
 // Name: GuildSettingsRoleEditConnectionConfiguration
-// Dependencies: [32, 19, 17, 1071, 7692, 21, 5244, 575, 6050, 11965, 1188, 1416, 5251, 6857, 1113, 6866, 6941, 7712, 20784, 1381, 5762, 7478, 6948, 2]
+// Dependencies: [32, 19, 17, 1071, 7692, 21, 5244, 575, 6050, 11965, 1188, 1416, 5251, 6857, 1113, 6866, 6941, 7712, 20792, 1381, 5762, 7478, 6948, 2]
 // Exports: default
 
-// Module 20783 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 20791 (GuildSettingsRoleEditConnectionConfiguration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
@@ -18,7 +18,7 @@ import XSmallIcon from "XSmallIcon" /* 6941 */;
 import TableRowGroup3 from "TableRowGroup" /* 6948 */;
 import PlatformsDefault from "Platforms" /* 7478 */;
 import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 11965 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20784 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20792 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 7692 */;
@@ -77,7 +77,7 @@ function Header(arg0) {
     application2 = integration.application;
   }
   if (null != application2) {
-    const obj = { size: native.AvatarSizes.XSMALL, user: bot, guildId: "t" };
+    const obj = { size: native.AvatarSizes.XSMALL, user: bot, guildId: "fileFinishedImporting" };
     const Avatar2 = tmp3(1188).Avatar;
     bot = undefined;
     const tmp16 = authStore2;
@@ -99,7 +99,7 @@ function Header(arg0) {
       }
       let tmp13;
       if (null != bot1) {
-        const obj2 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "t" };
+        const obj2 = { size: native.AvatarSizes.XSMALL, user: getOrFetchApplicationBatched.bot, guildId: "fileFinishedImporting" };
         const Avatar = tmp3(1188).Avatar;
         tmp13 = authStore2(Avatar, obj2);
       }
@@ -244,7 +244,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   }
   let tmp2 = metadataField;
   let tmp3 = dependencyMap;
-  let obj = metadataField(20784);
+  let obj = metadataField(20792);
   const realizedOperatorForResult = obj.realizedOperatorFor(operator);
   c7 = realizedOperatorForResult;
   value = undefined;
@@ -253,7 +253,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  const tmp2Result = tmp2(20784);
+  const tmp2Result = tmp2(20792);
   const str = tmp2Result.displayedValueFor(value, realizedOperatorForResult);
   str1 = str.toString();
   [value, tmp10] = react.useState(str1);

@@ -1,10 +1,10 @@
-// Module ID: 18597
-// Function ID: 18598
+// Module ID: 18598
+// Function ID: 18599
 // Name: InterestGuildProfileBanner
 // Dependencies: [19, 17, 5115, 1071, 21, 5244, 1416, 8893, 1500, 504, 5107, 9388, 5958, 2]
 // Exports: default
 
-// Module 18597 (InterestGuildProfileBanner)
+// Module 18598 (InterestGuildProfileBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

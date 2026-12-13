@@ -1,10 +1,10 @@
-// Module ID: 17307
-// Function ID: 17308
+// Module ID: 17308
+// Function ID: 17309
 // Name: QuestServerBlock
 // Dependencies: [32, 19, 17, 1389, 1071, 21, 5244, 575, 5753, 8361, 8702, 8108, 5762, 5107, 1416, 504, 5958, 6708, 9394, 1113, 2]
 // Exports: default
 
-// Module 17307 (QuestServerBlock)
+// Module 17308 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;

@@ -1,20 +1,20 @@
-// Module ID: 19319
-// Function ID: 19320
+// Module ID: 19328
+// Function ID: 19329
 // Name: ConjureMessageAuthor
-// Dependencies: [19, 17, 21, 5244, 575, 19309, 19320, 5762, 6866, 1113, 11926, 5299, 19321, 4381, 1188, 5958, 19324, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 19318, 19329, 5762, 6866, 1113, 11926, 5299, 19330, 4381, 1188, 5958, 19333, 2]
 // Exports: ConjureAvatar, ConjureHeader, ConjureUserAvatar, ConjureUserHeader
 
-// Module 19319 (ConjureMessageAuthor)
+// Module 19328 (ConjureMessageAuthor)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19309 */;
-import ConjureMessageTime from "ConjureMessageTime" /* 19320 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19321 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19324 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19318 */;
+import ConjureMessageTime from "ConjureMessageTime" /* 19329 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19330 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19333 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -126,7 +126,7 @@ export function ConjureUserAvatar(size) {
     const obj2 = { onPress: callback, onLongPress: callback, accessibilityRole: "button", accessibilityLabel: intl.string(messageAuthorUser(1113).t.iXAna6), children: closure_5(messageAuthorUser(1188).Avatar, obj3) };
     const PressableOpacity = tmp3(6866).PressableOpacity;
     intl = tmp3(1113).intl;
-    obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "t" };
+    obj3 = { size: NORMAL, user: messageAuthorUser, guildId: "fileFinishedImporting" };
     tmp7 = closure_5(PressableOpacity, obj2);
   }
   return tmp7;

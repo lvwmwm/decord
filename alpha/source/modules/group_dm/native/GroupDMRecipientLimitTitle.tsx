@@ -1,10 +1,10 @@
-// Module ID: 19724
-// Function ID: 19725
+// Module ID: 19732
+// Function ID: 19733
 // Name: GroupDMRecipientLimitTitle
 // Dependencies: [19, 17, 1071, 21, 5244, 575, 1381, 12177, 5753, 1113, 5762, 8764, 13189, 2]
 // Exports: default
 
-// Module 19724 (GroupDMRecipientLimitTitle)
+// Module 19732 (GroupDMRecipientLimitTitle)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;

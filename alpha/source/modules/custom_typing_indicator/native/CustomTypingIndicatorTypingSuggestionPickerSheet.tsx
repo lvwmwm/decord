@@ -1,10 +1,10 @@
-// Module ID: 17545
-// Function ID: 17546
+// Module ID: 17546
+// Function ID: 17547
 // Name: CustomTypingIndicatorTypingSuggestionPickerSheet
 // Dependencies: [32, 19, 21, 5244, 575, 7709, 7652, 1113, 4383, 6946, 6949, 12987, 2]
 // Exports: default
 
-// Module 17545 (CustomTypingIndicatorTypingSuggestionPickerSheet)
+// Module 17546 (CustomTypingIndicatorTypingSuggestionPickerSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

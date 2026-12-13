@@ -1,10 +1,10 @@
-// Module ID: 19431
-// Function ID: 19432
+// Module ID: 19440
+// Function ID: 19441
 // Name: ConjurePlanCommandMenuPreview
 // Dependencies: [19, 17, 21, 5244, 575, 12131, 5762, 1113, 5958, 1416, 2]
 // Exports: default
 
-// Module 19431 (ConjurePlanCommandMenuPreview)
+// Module 19440 (ConjurePlanCommandMenuPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;

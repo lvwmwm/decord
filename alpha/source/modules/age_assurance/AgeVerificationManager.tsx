@@ -1,9 +1,9 @@
-// Module ID: 20316
-// Function ID: 20317
+// Module ID: 20324
+// Function ID: 20325
 // Name: AgeVerificationManager
 // Dependencies: [5, 8308, 5093, 6168, 5147, 1389, 1071, 3, 1093, 12600, 8247, 6063, 11593, 5073, 7620, 5888, 5901, 8340, 6557, 2]
 
-// Module 20316 (AgeVerificationManager)
+// Module 20324 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserStore2 from "UserStore" /* 1389 */;
@@ -82,7 +82,7 @@ let actions = function _handleReloadSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -124,7 +124,7 @@ let actions = function _handleReloadSettings() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp14) {
         closure_2 = tmp14;

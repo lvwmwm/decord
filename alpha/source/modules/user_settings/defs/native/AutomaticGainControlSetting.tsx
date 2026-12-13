@@ -1,9 +1,9 @@
-// Module ID: 17435
-// Function ID: 17436
+// Module ID: 17436
+// Function ID: 17437
 // Name: AutomaticGainControlSetting
 // Dependencies: [2137, 8485, 504, 1113, 11882, 14488, 2]
 
-// Module 17435 (AutomaticGainControlSetting)
+// Module 17436 (AutomaticGainControlSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

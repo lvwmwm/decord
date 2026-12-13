@@ -118,7 +118,7 @@ export function findOneChild(arg0, arr) {
 }
 export { findOne };
 export function existsOne(arg0, arg1) {
-  const f97912 = (children) => {
+  const f97954 = (children) => {
     let isTagResult = DomHandler.isTag(children);
     if (isTagResult) {
       isTagResult = closure_0(children);
@@ -133,7 +133,7 @@ export function existsOne(arg0, arg1) {
           const items = [children];
           obj = items;
         }
-        hasChildrenResult = obj.some(f97912);
+        hasChildrenResult = obj.some(f97954);
       }
       isTagResult = hasChildrenResult;
     }
@@ -145,7 +145,7 @@ export function existsOne(arg0, arg1) {
     let items = [arg1];
     obj = items;
   }
-  return obj.some(f97912);
+  return obj.some(f97954);
 }
 export function findAll(fn, arg1) {
   const items = [];

@@ -1,9 +1,9 @@
-// Module ID: 19883
-// Function ID: 19884
+// Module ID: 19891
+// Function ID: 19892
 // Name: RestrictedMessagePreviewLayout
 // Dependencies: [1188, 2]
 
-// Module 19883 (RestrictedMessagePreviewLayout)
+// Module 19891 (RestrictedMessagePreviewLayout)
 import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 

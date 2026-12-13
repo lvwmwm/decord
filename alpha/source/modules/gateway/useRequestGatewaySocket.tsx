@@ -1,10 +1,10 @@
-// Module ID: 16541
-// Function ID: 16542
+// Module ID: 16542
+// Function ID: 16543
 // Name: useRequestGatewaySocket
 // Dependencies: [19, 9867, 11071, 2]
 // Exports: useRequestGatewaySocket
 
-// Module 16541 (useRequestGatewaySocket)
+// Module 16542 (useRequestGatewaySocket)
 import DiscordAppStateDefault from "DiscordAppState" /* 9867 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11071 */;
 import react from "react" /* 19 */;

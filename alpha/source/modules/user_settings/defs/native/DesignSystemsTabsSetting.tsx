@@ -1,9 +1,9 @@
-// Module ID: 18001
-// Function ID: 18002
+// Module ID: 18002
+// Function ID: 18003
 // Name: DesignSystemsTabsSetting
-// Dependencies: [8485, 1071, 11882, 18002, 2]
+// Dependencies: [8485, 1071, 11882, 18003, 2]
 
-// Module 18001 (DesignSystemsTabsSetting)
+// Module 18002 (DesignSystemsTabsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

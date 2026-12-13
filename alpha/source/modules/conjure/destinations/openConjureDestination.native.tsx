@@ -2,7 +2,7 @@
 // Function ID: 10874
 // Name: openConjureDestination
 // Dependencies: [502, 8790, 5813, 10874, 5671, 10878, 2125, 2]
-// Exports: canOpenConjureOverlay, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
+// Exports: canOpenConjureOverlay, canPinConjureAppToRail, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
 
 // Module 10873 (openConjureDestination)
 import asyncRequire from "asyncRequire" /* 2125 */;
@@ -17,6 +17,9 @@ const UserProfileSections = Constants.UserProfileSections;
 const result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestination.native.tsx");
 
 export function canOpenConjureOverlay() {
+  return false;
+}
+export function canPinConjureAppToRail() {
   return false;
 }
 export function openOwnProfileWidgets() {

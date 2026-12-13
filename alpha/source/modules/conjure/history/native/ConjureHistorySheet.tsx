@@ -1,10 +1,10 @@
-// Module ID: 19201
-// Function ID: 19202
+// Module ID: 19210
+// Function ID: 19211
 // Name: ConjureHistorySheet
-// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 5761, 5762, 5776, 1113, 4381, 6702, 19198, 6948, 6857, 15530, 19202, 6859, 10052, 8105, 7914, 8877, 9286, 13646, 5671, 9185, 2125, 2175, 1634, 19203, 19200, 19204, 5688, 19199, 5953, 5952, 19196, 19206, 19206, 7709, 7652, 6996, 19207, 19205, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 5761, 5762, 5776, 1113, 4381, 6702, 19207, 6948, 6857, 15530, 19211, 6859, 10052, 8105, 7914, 8877, 9286, 13646, 5671, 9185, 2125, 2175, 1634, 19212, 19209, 19213, 5688, 19208, 5953, 5952, 19205, 19215, 19215, 7709, 7652, 6996, 19216, 19214, 2]
 // Exports: default
 
-// Module 19201 (ConjureHistorySheet)
+// Module 19210 (ConjureHistorySheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
@@ -17,10 +17,10 @@ import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndic
 import AssetRegistryDefault from "AssetRegistry" /* 7914 */;
 import IconButton2 from "IconButton" /* 8105 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;
-import conjureHistoryRequests from "conjureHistoryRequests" /* 19196 */;
-import ConjureHistoryFormat from "ConjureHistoryFormat" /* 19198 */;
-import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 19202 */;
-import ConjureSaveBackupSheet from "ConjureSaveBackupSheet" /* 19206 */;
+import conjureHistoryRequests from "conjureHistoryRequests" /* 19205 */;
+import ConjureHistoryFormat from "ConjureHistoryFormat" /* 19207 */;
+import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 19211 */;
+import ConjureSaveBackupSheet from "ConjureSaveBackupSheet" /* 19215 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -102,7 +102,7 @@ function HistoryDayGroups(renderItem) {
     })
   };
   const Stack = renderItem(5761).Stack;
-  const obj2 = renderItem(19198);
+  const obj2 = renderItem(19207);
   groupHistoryByDayResult = obj2.groupHistoryByDay(items, getMs, nowMs);
   return closure_7(Stack, obj);
 }
@@ -523,13 +523,13 @@ export default function ConjureHistorySheet(projectId) {
   const tmp3 = onSaveBackup(onRestoreVersion(1634)().bottom + onRestoreVersion(575).space.PX_16);
   let tmp4 = versionTitles(conjureDatabaseBusy.useState("versions"), 2);
   [tmp5, tmp6] = tmp4;
-  const tmp7 = onRestoreVersion(19203)(projectId);
+  const tmp7 = onRestoreVersion(19212)(projectId);
   ({ sharedDatabase: c2, versions, databases, refreshAllBackups } = tmp7);
   versionTitles = tmp7.versionTitles;
   ({ previewBackups, previewBackupsLoading } = tmp7);
-  let obj = projectId(19200);
+  let obj = projectId(19209);
   conjureDatabaseBusy = obj.useConjureDatabaseBusy(projectId);
-  const tmp10 = onRestoreVersion(19204)(projectId);
+  const tmp10 = onRestoreVersion(19213)(projectId);
   [tmp12, c6] = versionTitles(conjureDatabaseBusy.useState(false), 2);
   const refresh = versions.refresh;
   const tmp11 = versionTitles(conjureDatabaseBusy.useState(false), 2);
@@ -550,7 +550,7 @@ export default function ConjureHistorySheet(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -595,7 +595,7 @@ export default function ConjureHistorySheet(projectId) {
             tmp();
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp29) {
         closure_4 = tmp29;
@@ -648,7 +648,7 @@ export default function ConjureHistorySheet(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -702,7 +702,7 @@ export default function ConjureHistorySheet(projectId) {
               presentError(string(uyjFNZ));
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp38) {
           c3 = 3;
@@ -780,7 +780,7 @@ export default function ConjureHistorySheet(projectId) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj = { projectId, environment, onSaved: refreshAllBackups };
-    const tmp2 = asyncRequire(19206, dependencyMap.paths);
+    const tmp2 = asyncRequire(19215, dependencyMap.paths);
     return openLazy(tmp2, ConjureSaveBackupSheet.CONJURE_SAVE_BACKUP_SHEET_KEY, obj, "stack");
   }, items4);
   let obj2 = { scrollable: true, startExpanded: true, header: callback1(onRestoreBackup, obj3), children: tmp15(BottomSheetScrollView, obj5) };
@@ -808,14 +808,14 @@ export default function ConjureHistorySheet(projectId) {
     let str = "publishes";
     if ("publishes" === tmp5) {
       const obj7 = { projectId };
-      tmp16Result = tmp15(tmp(19207), obj7, projectId);
+      tmp16Result = tmp15(tmp(19216), obj7, projectId);
     } else {
       const obj8 = { children: items6 };
       const obj9 = { variant: "body-sm/normal", color: "text-muted", children: formatToPlainString(ptsHZu, obj10) };
       const Text = tmp8(5762).Text;
       let intl2 = tmp8(1113).intl;
       formatToPlainString = intl2.formatToPlainString;
-      obj10 = { days: projectId(19205).RESTORE_WINDOW_DAYS };
+      obj10 = { days: projectId(19214).RESTORE_WINDOW_DAYS };
       ptsHZu = tmp(4381).ptsHZu;
       items6 = [
         tmp15(Text, obj9),

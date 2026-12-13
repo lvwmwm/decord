@@ -1,10 +1,10 @@
-// Module ID: 17390
-// Function ID: 17391
+// Module ID: 17391
+// Function ID: 17392
 // Name: ManageSubscriptionCard
-// Dependencies: [32, 5, 19, 17, 1071, 5100, 21, 5244, 575, 1113, 5762, 6866, 6708, 12953, 17391, 5670, 17392, 2125, 10132, 7667, 17388, 17394, 5993, 6974, 1188, 17395, 5975, 5952, 6948, 6857, 5950, 2180, 1099, 11121, 17396, 1506, 6859, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 5100, 21, 5244, 575, 1113, 5762, 6866, 6708, 12953, 17392, 5670, 17393, 2125, 10132, 7667, 17389, 17395, 5993, 6974, 1188, 17396, 5975, 5952, 6948, 6857, 5950, 2180, 1099, 11121, 17397, 1506, 6859, 2]
 // Exports: default
 
-// Module 17390 (ManageSubscriptionCard)
+// Module 17391 (ManageSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -16,8 +16,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import Pressables from "Pressables" /* 6866 */;
-import FormSeparatorDefault from "FormSeparator" /* 17391 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17396 */;
+import FormSeparatorDefault from "FormSeparator" /* 17392 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17397 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -211,7 +211,7 @@ function CardBody(isTrial) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -302,7 +302,7 @@ function CardBody(isTrial) {
             closure_129_4(false);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp28) {
           if (0 === c3) {
             c5 = 3;

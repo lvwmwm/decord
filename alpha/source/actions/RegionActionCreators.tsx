@@ -1,9 +1,9 @@
-// Module ID: 19785
-// Function ID: 19786
+// Module ID: 19793
+// Function ID: 19794
 // Name: RegionActionCreators
 // Dependencies: [1071, 1287, 572, 2]
 
-// Module 19785 (RegionActionCreators)
+// Module 19793 (RegionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

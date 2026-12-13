@@ -1,13 +1,13 @@
-// Module ID: 20473
-// Function ID: 20474
+// Module ID: 20481
+// Function ID: 20482
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 8716, 1071, 21, 5244, 575, 1634, 504, 20454, 16570, 8725, 8893, 6581, 8720, 8722, 5762, 1113, 20463, 5776, 20451, 2]
+// Dependencies: [5, 32, 19, 17, 8716, 1071, 21, 5244, 575, 1634, 504, 20462, 16571, 8725, 8893, 6581, 8720, 8722, 5762, 1113, 20471, 5776, 20459, 2]
 // Exports: default
 
-// Module 20473 (RedesignAddAvatarModal)
+// Module 20481 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20451 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20459 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -75,7 +75,7 @@ export default function RedesignAddAvatarModal(route) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ export default function RedesignAddAvatarModal(route) {
                 closure_129_1(true);
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
             pendingImage = undefined;
             if (null != base64) {

@@ -1,9 +1,9 @@
-// Module ID: 19783
-// Function ID: 19784
+// Module ID: 19791
+// Function ID: 19792
 // Name: ChannelSettingsConstants
 // Dependencies: [2]
 
-// Module 19783 (ChannelSettingsConstants)
+// Module 19791 (ChannelSettingsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("components_native/channel_settings/ChannelSettingsConstants.tsx");

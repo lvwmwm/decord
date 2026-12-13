@@ -1,10 +1,10 @@
-// Module ID: 18331
-// Function ID: 18332
+// Module ID: 18332
+// Function ID: 18333
 // Name: useRelativeTimestamp
 // Dependencies: [32, 19, 9097, 1088, 2]
 // Exports: useRelativeTimestamp
 
-// Module 18331 (useRelativeTimestamp)
+// Module 18332 (useRelativeTimestamp)
 import NotificationCenterUtils from "NotificationCenterUtils" /* 9097 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

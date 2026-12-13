@@ -1,9 +1,9 @@
-// Module ID: 18026
-// Function ID: 18027
+// Module ID: 18027
+// Function ID: 18028
 // Name: DesignSystemPileSetting
-// Dependencies: [8485, 1071, 11882, 18027, 2]
+// Dependencies: [8485, 1071, 11882, 18028, 2]
 
-// Module 18026 (DesignSystemPileSetting)
+// Module 18027 (DesignSystemPileSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

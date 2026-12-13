@@ -1,9 +1,9 @@
-// Module ID: 18642
-// Function ID: 18643
+// Module ID: 18643
+// Function ID: 18644
 // Name: GuildsEmpty
-// Dependencies: [32, 19, 17, 5111, 502, 5115, 5276, 1071, 21, 5244, 575, 5762, 13742, 18643, 1113, 5761, 5776, 1507, 563, 5769, 1266, 5118, 5417, 9966, 17241, 2]
+// Dependencies: [32, 19, 17, 5111, 502, 5115, 5276, 1071, 21, 5244, 575, 5762, 13742, 18644, 1113, 5761, 5776, 1507, 563, 5769, 1266, 5118, 5417, 9966, 17242, 2]
 
-// Module 18642 (GuildsEmpty)
+// Module 18643 (GuildsEmpty)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import GuildRecord from "GuildRecord" /* 5111 */;
@@ -12,7 +12,7 @@ import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13742 */;
-import CheersSpotIllustration from "CheersSpotIllustration" /* 18643 */;
+import CheersSpotIllustration from "CheersSpotIllustration" /* 18644 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -206,7 +206,7 @@ const memoResult = react.memo(function GuildsEmpty(arg0) {
   }, items1);
   const tmp2Result = navigation(9966);
   const isScreenLandscape = tmp2Result.useIsScreenLandscape();
-  navigation(17241);
+  navigation(17242);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: items2, children: items3 };

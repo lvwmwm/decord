@@ -1,11 +1,11 @@
-// Module ID: 16896
-// Function ID: 16897
+// Module ID: 16897
+// Function ID: 16898
 // Name: useSensitiveMediaSettingDisabled
-// Dependencies: [16884, 2]
+// Dependencies: [16885, 2]
 // Exports: useSensitiveMediaSettingDisabled
 
-// Module 16896 (useSensitiveMediaSettingDisabled)
-import useParentalControlSettings from "useParentalControlSettings" /* 16884 */;
+// Module 16897 (useSensitiveMediaSettingDisabled)
+import useParentalControlSettings from "useParentalControlSettings" /* 16885 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/hooks/useSensitiveMediaSettingDisabled.tsx");

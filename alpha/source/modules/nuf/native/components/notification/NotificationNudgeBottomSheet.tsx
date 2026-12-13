@@ -1,10 +1,10 @@
-// Module ID: 18998
-// Function ID: 18999
+// Module ID: 19004
+// Function ID: 19005
 // Name: NotificationNudgeBottomSheet
-// Dependencies: [19, 17, 13419, 1071, 5090, 21, 5244, 575, 1258, 5671, 13420, 7653, 18281, 5762, 6092, 5776, 1113, 2]
+// Dependencies: [19, 17, 13419, 1071, 5090, 21, 5244, 575, 1258, 5671, 13420, 7653, 18282, 5762, 6092, 5776, 1113, 2]
 // Exports: default
 
-// Module 18998 (NotificationNudgeBottomSheet)
+// Module 19004 (NotificationNudgeBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

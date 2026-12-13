@@ -1,10 +1,10 @@
-// Module ID: 19745
-// Function ID: 19746
+// Module ID: 19753
+// Function ID: 19754
 // Name: SpamRequestsScreen
-// Dependencies: [19, 5186, 1389, 9028, 1071, 21, 7667, 7694, 504, 19744, 5769, 1266, 5813, 10618, 2]
+// Dependencies: [19, 5186, 1389, 9028, 1071, 21, 7667, 7694, 504, 19752, 5769, 1266, 5813, 10618, 2]
 // Exports: default
 
-// Module 19745 (SpamRequestsScreen)
+// Module 19753 (SpamRequestsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;

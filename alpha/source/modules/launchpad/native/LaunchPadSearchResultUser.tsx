@@ -1,22 +1,22 @@
-// Module ID: 20024
-// Function ID: 20025
+// Module ID: 20032
+// Function ID: 20033
 // Name: LaunchPadSearchResultUser
-// Dependencies: [5, 19, 5245, 2196, 5093, 5623, 12481, 6100, 1071, 6101, 21, 5244, 575, 19607, 8017, 5952, 5783, 504, 11, 9097, 20013, 6866, 19608, 20014, 1188, 8903, 19610, 5299, 10955, 9112, 20015, 18715, 17499, 2]
+// Dependencies: [5, 19, 5245, 2196, 5093, 5623, 12481, 6100, 1071, 6101, 21, 5244, 575, 19615, 8017, 5952, 5783, 504, 11, 9097, 20021, 6866, 19616, 20022, 1188, 8903, 19618, 5299, 10955, 9112, 20023, 18716, 17500, 2]
 
-// Module 20024 (LaunchPadSearchResultUser)
+// Module 20032 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18715 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19607 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19608 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19610 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20013 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20014 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 20015 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18716 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19615 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19616 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19618 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20021 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20022 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 20023 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -89,7 +89,7 @@ function UserResult(user) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -132,7 +132,7 @@ function UserResult(user) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         closure_2 = tmp16;
@@ -238,7 +238,7 @@ function UserResultWithChannel(arg0) {
   const obj3 = get_initialized;
   const stateFromStores1 = obj3.useStateFromStores(items1, () => TypingStore.isTyping(channel.id, require.id));
   const obj4 = { channel, lastMessage: tmp4, unread, mentionCount, muted: stateFromStores, isTyping: stateFromStores1 };
-  tmp4 = channel(17499)(channel, { unread });
+  tmp4 = channel(17500)(channel, { unread });
   const merged = Object.assign(arg0);
   return closure_13(UserResult, obj4);
 }

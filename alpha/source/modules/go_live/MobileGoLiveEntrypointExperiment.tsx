@@ -1,9 +1,9 @@
-// Module ID: 20126
-// Function ID: 20127
+// Module ID: 20134
+// Function ID: 20135
 // Name: MobileGoLiveEntrypointExperiment
 // Dependencies: [1453, 2]
 
-// Module 20126 (MobileGoLiveEntrypointExperiment)
+// Module 20134 (MobileGoLiveEntrypointExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

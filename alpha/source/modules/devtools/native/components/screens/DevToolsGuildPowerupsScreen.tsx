@@ -1,10 +1,10 @@
-// Module ID: 17910
-// Function ID: 17911
+// Module ID: 17911
+// Function ID: 17912
 // Name: DevToolsGuildPowerupsScreen
-// Dependencies: [5, 19, 17, 1233, 13589, 5115, 5276, 17911, 1071, 21, 5244, 575, 1287, 2175, 8517, 13514, 17813, 7712, 13520, 5073, 5076, 1634, 504, 5762, 6948, 6857, 2]
+// Dependencies: [5, 19, 17, 1233, 13589, 5115, 5276, 17912, 1071, 21, 5244, 575, 1287, 2175, 8517, 13514, 17814, 7712, 13520, 5073, 5076, 1634, 504, 5762, 6948, 6857, 2]
 // Exports: default
 
-// Module 17910 (DevToolsGuildPowerupsScreen)
+// Module 17911 (DevToolsGuildPowerupsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -14,7 +14,7 @@ import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /*
 import dismissible_content from "dismissible_content" /* 5076 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7712 */;
 import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13520 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17813 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17814 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -22,7 +22,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13589 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import DevToolsGuildPowerupsConstants from "DevToolsGuildPowerupsConstants" /* 17911 */;
+import DevToolsGuildPowerupsConstants from "DevToolsGuildPowerupsConstants" /* 17912 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -62,7 +62,7 @@ let obj = function _setWarningBoosts() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -105,7 +105,7 @@ let obj = function _setWarningBoosts() {
           const obj2 = closure_132_0(closure_132_2[15]);
           const guildBoostEntitlements = obj2.fetchGuildBoostEntitlements(closure_0, true);
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         c6 = 3;
@@ -128,7 +128,7 @@ obj = function _sendPowerupsSystemMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -159,7 +159,7 @@ obj = function _sendPowerupsSystemMessage() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp8) {
         c1 = 3;

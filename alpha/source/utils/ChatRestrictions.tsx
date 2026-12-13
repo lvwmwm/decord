@@ -58,7 +58,7 @@ let obj = {
     }
   },
   analyticsType: "@Everyone Warning",
-  animation: "color"
+  animation: "backgroundColor"
 };
 const items = [
   obj,

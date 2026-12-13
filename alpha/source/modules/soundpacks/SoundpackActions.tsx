@@ -1,10 +1,10 @@
-// Module ID: 20411
-// Function ID: 20412
+// Module ID: 20419
+// Function ID: 20420
 // Name: SoundpackActions
 // Dependencies: [10944, 1071, 1258, 572, 2]
 // Exports: setSoundpack
 
-// Module 20411 (SoundpackActions)
+// Module 20419 (SoundpackActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

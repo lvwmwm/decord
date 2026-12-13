@@ -1,13 +1,13 @@
-// Module ID: 19529
-// Function ID: 19530
+// Module ID: 19537
+// Function ID: 19538
 // Name: ConjureDebugLabels
-// Dependencies: [1113, 4381, 19530, 2]
+// Dependencies: [1113, 4381, 19538, 2]
 // Exports: analyticsMemoryValue, analyticsRoleLabel, analyticsUnavailableReason, debugEnvLabel, debugLogFilterLabel, debugYesNo, filterDebugLogs, forceCompactionStatus, isRenderableLog, sandboxRestartStatus
 
-// Module 19529 (ConjureDebugLabels)
+// Module 19537 (ConjureDebugLabels)
 import intl6 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19530 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19538 */;
 import size from "module_2" /* 2 */;
 
 let log;
@@ -138,34 +138,39 @@ export function filterDebugLogs(stateFromStores, arg1, first1) {
 }
 export function forceCompactionStatus(forceState) {
   if ("idle" === forceState) {
-    const intl4 = intl6.intl;
-    return intl4.string(_modDef4381.wox6Ev);
+    const intl5 = intl6.intl;
+    return intl5.string(_modDef4381.wox6Ev);
   } else if ("pending" === forceState) {
-    const intl3 = intl6.intl;
-    return intl3.string(_modDef4381.OcPHQ1);
+    const intl4 = intl6.intl;
+    return intl4.string(_modDef4381.OcPHQ1);
   } else {
     const obj3 = ConjureDebugFormat;
     const formatObservedAtResult = obj3.formatObservedAt(forceState.observedAt);
     if ("compacted" === forceState.outcome) {
-      const intl2 = tmp12(1113).intl;
+      const intl3 = tmp13(1113).intl;
       const obj2 = { time: formatObservedAtResult };
-      return intl2.formatToPlainString(_modDef4381.BhRjZZ, obj2);
+      return intl3.formatToPlainString(_modDef4381.BhRjZZ, obj2);
     } else {
       let ZoUSVK;
+      let tmp2;
       if ("declined" === forceState.outcome) {
         ZoUSVK = _modDef4381["o/FKzF"];
+        tmp2 = importDefault;
       } else if ("busy" === forceState.outcome) {
         ZoUSVK = _modDef4381.YZb4hK;
+        tmp2 = importDefault;
       } else {
         ZoUSVK = _modDef4381.ZoUSVK;
+        tmp2 = importDefault;
       }
-      const intl = tmp12(1113).intl;
-      let str2 = forceState.reason;
+      const intl = tmp13(1113).intl;
+      let reason = forceState.reason;
       const formatToPlainString = intl.formatToPlainString;
-      if (str2 == null) {
-        str2 = "no reason given";
+      if (reason == null) {
+        const intl2 = tmp13(1113).intl;
+        reason = intl2.string(tmp2(4381)["8bqZ/R"]);
       }
-      const obj = { reason: str2, time: formatObservedAtResult };
+      const obj = { reason, time: formatObservedAtResult };
       return formatToPlainString(ZoUSVK, obj);
     }
   }
@@ -210,7 +215,7 @@ export function analyticsMemoryValue(found) {
     }
     const obj = { p50: formatBytes(num), p999: formatBytes2(num2) };
     num2 = found.memory_p999_bytes;
-    formatBytes2 = tmp2(19530).formatBytes;
+    formatBytes2 = tmp2(19538).formatBytes;
     ConjureDebugFormat;
     if (num2 == null) {
       num2 = found.memory_p50_bytes;

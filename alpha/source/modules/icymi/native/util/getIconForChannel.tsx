@@ -1,10 +1,10 @@
-// Module ID: 18968
-// Function ID: 18969
+// Module ID: 18974
+// Function ID: 18975
 // Name: getIconForChannel
 // Dependencies: [1071, 6819, 6826, 6822, 6805, 6813, 6812, 2]
 // Exports: getIconForChannel
 
-// Module 18968 (getIconForChannel)
+// Module 18974 (getIconForChannel)
 import Constants from "Constants" /* 1071 */;
 import TextIcon from "TextIcon" /* 6805 */;
 import ImageIcon from "ImageIcon" /* 6812 */;

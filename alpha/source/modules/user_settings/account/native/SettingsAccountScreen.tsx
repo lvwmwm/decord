@@ -1,9 +1,9 @@
-// Module ID: 16738
-// Function ID: 16739
+// Module ID: 16739
+// Function ID: 16740
 // Name: SettingsAccountScreen
-// Dependencies: [32, 19, 17, 16739, 8485, 1071, 21, 5244, 575, 1506, 6859, 5958, 16740, 5762, 1113, 5776, 504, 16741, 7332, 5925, 6948, 16742, 11882, 16743, 16746, 5771, 12575, 2]
+// Dependencies: [32, 19, 17, 16740, 8485, 1071, 21, 5244, 575, 1506, 6859, 5958, 16741, 5762, 1113, 5776, 504, 16742, 7332, 5925, 6948, 16743, 11882, 16744, 16747, 5771, 12575, 2]
 
-// Module 16738 (SettingsAccountScreen)
+// Module 16739 (SettingsAccountScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,12 +15,12 @@ import TableRowGroup from "TableRowGroup" /* 6948 */;
 import MFAUtils from "MFAUtils" /* 7332 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12575 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16742 */;
-import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 16743 */;
-import SettingLayoutDefault from "SettingLayout" /* 16746 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16743 */;
+import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 16744 */;
+import SettingLayoutDefault from "SettingLayout" /* 16747 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 16739 */;
+import WebAuthnStore from "WebAuthnStore" /* 16740 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -95,7 +95,7 @@ function AccountTwoFALabel() {
   }), 2);
   first = tmp3[0];
   let closure_1 = tmp5;
-  const obj2 = first(16741);
+  const obj2 = first(16742);
   const isUserVerified = obj2.useIsUserVerified();
   const items1 = [tmp3[1], first, isUserVerified];
   const memo = react.useMemo(() => {

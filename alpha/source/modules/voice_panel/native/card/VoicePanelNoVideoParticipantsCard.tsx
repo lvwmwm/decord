@@ -1,9 +1,9 @@
-// Module ID: 20157
-// Function ID: 20158
+// Module ID: 20165
+// Function ID: 20166
 // Name: VoicePanelNoVideoParticipantsCard
 // Dependencies: [19, 17, 21, 5244, 575, 11683, 5805, 6711, 5762, 1113, 2]
 
-// Module 20157 (VoicePanelNoVideoParticipantsCard)
+// Module 20165 (VoicePanelNoVideoParticipantsCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;

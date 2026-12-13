@@ -1,9 +1,9 @@
-// Module ID: 17991
-// Function ID: 17992
+// Module ID: 17992
+// Function ID: 17993
 // Name: DesignSystemsExperimentalButtonsSetting
-// Dependencies: [8485, 1071, 11882, 17992, 2]
+// Dependencies: [8485, 1071, 11882, 17993, 2]
 
-// Module 17991 (DesignSystemsExperimentalButtonsSetting)
+// Module 17992 (DesignSystemsExperimentalButtonsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

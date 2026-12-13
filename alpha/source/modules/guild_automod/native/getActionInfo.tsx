@@ -1,12 +1,12 @@
-// Module ID: 20599
-// Function ID: 20600
+// Module ID: 20607
+// Function ID: 20608
 // Name: getActionInfo
-// Dependencies: [12556, 6980, 6805, 12545, 13487, 20600, 2]
+// Dependencies: [12556, 6980, 6805, 12545, 13487, 20608, 2]
 // Exports: getActionInfo
 
-// Module 20599 (getActionInfo)
+// Module 20607 (getActionInfo)
 import Constants from "Constants" /* 12556 */;
-import BaseActionInfo from "BaseActionInfo" /* 20600 */;
+import BaseActionInfo from "BaseActionInfo" /* 20608 */;
 import size from "module_2" /* 2 */;
 
 const AutomodActionType = Constants.AutomodActionType;

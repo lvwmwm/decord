@@ -1,10 +1,10 @@
-// Module ID: 19097
-// Function ID: 19098
+// Module ID: 19103
+// Function ID: 19104
 // Name: showConjurePublishSheet
-// Dependencies: [5671, 19098, 2125, 2]
+// Dependencies: [5671, 19104, 2125, 2]
 // Exports: default
 
-// Module 19097 (showConjurePublishSheet)
+// Module 19103 (showConjurePublishSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
@@ -14,6 +14,6 @@ const result = size.fileFinishedImporting("modules/conjure/publish/native/showCo
 
 export default function showConjurePublishSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(19098, dependencyMap.paths), ConjurePublishSheet, arg0);
+  obj.openLazy(asyncRequire(19104, dependencyMap.paths), ConjurePublishSheet, arg0);
 };
 export const CONJURE_PUBLISH_SHEET_KEY = "ConjurePublishSheet";

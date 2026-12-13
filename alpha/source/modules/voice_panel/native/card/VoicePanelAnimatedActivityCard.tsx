@@ -1,9 +1,9 @@
-// Module ID: 20161
-// Function ID: 20162
+// Module ID: 20169
+// Function ID: 20170
 // Name: VoicePanelAnimatedActivityCard
-// Dependencies: [32, 19, 5092, 9945, 5093, 11684, 11682, 1071, 2150, 12279, 21, 5244, 575, 11683, 19072, 504, 20162, 9963, 7673, 13047, 7667, 7694, 11152, 16009, 1659, 1712, 9935, 7024, 2151, 1500, 9930, 20163, 14337, 20164, 20165, 20169, 5304, 2]
+// Dependencies: [32, 19, 5092, 9945, 5093, 11684, 11682, 1071, 2150, 12279, 21, 5244, 575, 11683, 19078, 504, 20170, 9963, 7673, 13047, 7667, 7694, 11152, 16010, 1659, 1712, 9935, 7024, 2151, 1500, 9930, 20171, 14337, 20172, 20173, 20177, 5304, 2]
 
-// Module 20161 (VoicePanelAnimatedActivityCard)
+// Module 20169 (VoicePanelAnimatedActivityCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;

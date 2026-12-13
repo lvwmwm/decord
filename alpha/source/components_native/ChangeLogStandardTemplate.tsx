@@ -45,7 +45,7 @@ function LHeading(className) {
   let combined;
   let items;
   let stringResult;
-  const f129385 = (item) => {
+  const f129465 = (item) => {
     let obj;
     if ("marginTop" === item) {
       obj = { marginTop: 10 };
@@ -91,7 +91,7 @@ function LHeading(className) {
   combined = undefined;
   if (null != className.className) {
     const parts1 = str.split(" ");
-    const mapped = parts1.map(f129385);
+    const mapped = parts1.map(f129465);
     combined = mapped.concat(tmp8);
   }
   items = [authStore(LegacyText, obj2), ];
@@ -99,7 +99,7 @@ function LHeading(className) {
   let combined1;
   if (null != className.className) {
     const parts2 = str.split(" ");
-    const mapped1 = parts2.map(f129385);
+    const mapped1 = parts2.map(f129465);
     combined1 = mapped1.concat(tmp10);
   }
   items[1] = authStore(React3, { style: combined1 });

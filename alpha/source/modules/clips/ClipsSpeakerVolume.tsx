@@ -8,7 +8,7 @@
 import _mod12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
-const f92135 = (item) => {
+const f92177 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -16,7 +16,7 @@ const f92135 = (item) => {
   const tmp3 = obj.test(tmp) && typeof tmp2 === "number";
   return tmp3;
 };
-const f92136 = (item) => {
+const f92178 = (item) => {
   let clampResult;
   let tmp;
   let tmp2;
@@ -67,8 +67,8 @@ export function sanitizeSpeakerVolumes(speakerVolumes) {
         const _Object = Object;
         const _Object2 = Object;
         const entries = Object.entries(speakerVolumes);
-        const found = entries.filter(f92135);
-        fromEntries(found.map(f92136));
+        const found = entries.filter(f92177);
+        fromEntries(found.map(f92178));
       }
       return {};
     }
@@ -89,8 +89,8 @@ export function getExportTrackVolumes(speakerVolumes) {
         const _Object = Object;
         const _Object2 = Object;
         const entries = Object.entries(speakerVolumes);
-        const found = entries.filter(f92135);
-        fromEntriesResult = fromEntries(found.map(f92136));
+        const found = entries.filter(f92177);
+        fromEntriesResult = fromEntries(found.map(f92178));
       }
       let obj = { application: clampResult, soundboard: clampResult1 };
       const tmp2 = obj;

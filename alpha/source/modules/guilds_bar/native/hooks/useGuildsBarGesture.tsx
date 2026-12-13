@@ -1,10 +1,10 @@
-// Module ID: 18660
-// Function ID: 18661
+// Module ID: 18661
+// Function ID: 18662
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 5115, 6097, 18661, 18658, 1659, 551, 5673, 5251, 12, 1244, 1113, 7443, 18317, 5753, 575, 5159, 13078, 1265, 6635, 5630, 10054, 1381, 1634, 5745, 18662, 18663, 10054, 17239, 7024, 1712, 2]
+// Dependencies: [5, 19, 17, 5115, 6097, 18662, 18659, 1659, 551, 5673, 5251, 12, 1244, 1113, 7443, 18318, 5753, 575, 5159, 13078, 1265, 6635, 5630, 10054, 1381, 1634, 5745, 18663, 18664, 10054, 17240, 7024, 1712, 2]
 // Exports: default
 
-// Module 18660 (useGuildsBarGesture)
+// Module 18661 (useGuildsBarGesture)
 import react_native from "react-native" /* 17 */;
 import intl15 from "intl" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
@@ -20,8 +20,8 @@ import ContextMenuState from "ContextMenuState" /* 10054 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18661 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18658 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18662 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18659 */;
 import "module_1659";
 import module_1659_mod from "module_1659" /* 1659 */;
 import debounce from "debounce" /* 551 */;
@@ -594,7 +594,7 @@ export default function useGuildsBarGesture() {
                             const obj3 = { value, done: true };
                             return obj3;
                           } else {
-                            return { value: "JSON", done: "JSON" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           let c3;
@@ -631,7 +631,7 @@ export default function useGuildsBarGesture() {
                                 c3 = 0;
                               }
                               c0 = 3;
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "JSON", done: null };
                             }
                           } catch (tmp8) {
                             closure_2 = tmp8;
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
+    setStateShallow({ dragSpecs: "find", overSpecs: "AnalyticEvents" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };

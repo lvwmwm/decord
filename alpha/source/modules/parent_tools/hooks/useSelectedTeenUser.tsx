@@ -1,10 +1,10 @@
-// Module ID: 16966
-// Function ID: 16967
+// Module ID: 16967
+// Function ID: 16968
 // Name: useSelectedTeenUser
 // Dependencies: [1389, 8349, 8346, 12611, 563, 2]
 // Exports: useHasLoadedSettingsForTeen, useSelectedTeenUser, useShouldLoadSettingsForSelectedTeenUser, useTeenUserForId
 
-// Module 16966 (useSelectedTeenUser)
+// Module 16967 (useSelectedTeenUser)
 import useIsParentExperienceDefault from "useIsParentExperience" /* 12611 */;
 import UserStore from "UserStore" /* 1389 */;
 import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8349 */;

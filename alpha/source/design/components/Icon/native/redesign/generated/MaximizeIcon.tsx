@@ -1,10 +1,10 @@
-// Module ID: 19438
-// Function ID: 19439
+// Module ID: 19447
+// Function ID: 19448
 // Name: MaximizeIcon
 // Dependencies: [19, 21, 575, 5957, 12976, 2]
 // Exports: MaximizeIcon
 
-// Module 19438 (MaximizeIcon)
+// Module 19447 (MaximizeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;

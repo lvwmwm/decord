@@ -1,15 +1,15 @@
-// Module ID: 18882
-// Function ID: 18883
+// Module ID: 18888
+// Function ID: 18889
 // Name: NotificationCenterPermissionNudge
-// Dependencies: [32, 19, 17, 1071, 5090, 13419, 21, 5244, 575, 1258, 10905, 5762, 1113, 5776, 13420, 6866, 6941, 17669, 9720, 5076, 2]
+// Dependencies: [32, 19, 17, 1071, 5090, 13419, 21, 5244, 575, 1258, 10905, 5762, 1113, 5776, 13420, 6866, 6941, 17670, 9720, 5076, 2]
 // Exports: default
 
-// Module 18882 (NotificationCenterPermissionNudge)
+// Module 18888 (NotificationCenterPermissionNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17669 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17670 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;

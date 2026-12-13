@@ -1,10 +1,10 @@
-// Module ID: 17309
-// Function ID: 17310
+// Module ID: 17310
+// Function ID: 17311
 // Name: useQuestJoinServerBarCopy
 // Dependencies: [14606, 9749, 1113, 2]
 // Exports: useQuestJoinServerBarCopy
 
-// Module 17309 (useQuestJoinServerBarCopy)
+// Module 17310 (useQuestJoinServerBarCopy)
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import QuestCopyHooks from "QuestCopyHooks" /* 14606 */;
 import size from "module_2" /* 2 */;

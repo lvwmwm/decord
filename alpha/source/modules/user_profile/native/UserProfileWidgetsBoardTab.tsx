@@ -1,10 +1,10 @@
-// Module ID: 15892
-// Function ID: 15893
+// Module ID: 15893
+// Function ID: 15894
 // Name: UserProfileWidgetsBoardTab
-// Dependencies: [19, 17, 21, 8885, 15036, 15114, 15893, 15907, 15924, 15925, 14985, 2]
+// Dependencies: [19, 17, 21, 8885, 15036, 15114, 15894, 15908, 15925, 15926, 14985, 2]
 // Exports: default
 
-// Module 15892 (UserProfileWidgetsBoardTab)
+// Module 15893 (UserProfileWidgetsBoardTab)
 import react_native from "react-native" /* 17 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8885 */;
 import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 14985 */;
@@ -37,14 +37,14 @@ export default function UserProfileWidgetsBoardTab(isVisible) {
   const tmp7 = View;
   if (isCurrentUser) {
     const obj4 = { cardStyle };
-    tmp8 = React3(tmp(15893), obj4);
+    tmp8 = React3(tmp(15894), obj4);
   }
   const items = [tmp8, ];
   if (isCurrentUser) {
     if (isMobileWidgetEditingEnabled) {
       let tmp6Result;
       if (!tmp5) {
-        tmp6Result = React3(tmp(15907), {});
+        tmp6Result = React3(tmp(15908), {});
       }
       items[1] = tmp6Result;
       obj3.children = items;
@@ -57,11 +57,11 @@ export default function UserProfileWidgetsBoardTab(isVisible) {
     tmp13 = !isMobileWidgetEditingEnabled;
   }
   if (tmp13) {
-    tmp13 = React3(tmp(15924), {});
+    tmp13 = React3(tmp(15925), {});
   }
   const items1 = [tmp13, , ];
   if (isCurrentUser) {
-    isCurrentUser = React3(tmp(15925), {});
+    isCurrentUser = React3(tmp(15926), {});
   }
   const obj5 = { children: items1 };
   items1[1] = isCurrentUser;

@@ -94,7 +94,7 @@ function PlaintextFilePreviewContent(wordWrap) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -151,7 +151,7 @@ function PlaintextFilePreviewContent(wordWrap) {
                   }
                 }
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp28) {
               c5 = 3;

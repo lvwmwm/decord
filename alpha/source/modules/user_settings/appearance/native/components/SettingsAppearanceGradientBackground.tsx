@@ -1,15 +1,15 @@
-// Module ID: 17481
-// Function ID: 17482
+// Module ID: 17482
+// Function ID: 17483
 // Name: SettingsAppearanceGradientBackground
-// Dependencies: [19, 17, 17451, 21, 1659, 5789, 17482, 5788, 6696, 575, 17483, 2]
+// Dependencies: [19, 17, 17452, 21, 1659, 5789, 17483, 5788, 6696, 575, 17484, 2]
 
-// Module 17481 (SettingsAppearanceGradientBackground)
+// Module 17482 (SettingsAppearanceGradientBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import LinearGradient from "LinearGradient" /* 5789 */;
-import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17482 */;
+import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17483 */;
 import react from "react" /* 19 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17451 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17452 */;
 import module_1659_mod from "module_1659" /* 1659 */;
 import size_mod from "module_2" /* 2 */;
 

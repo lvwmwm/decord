@@ -1,10 +1,10 @@
-// Module ID: 18213
-// Function ID: 18214
+// Module ID: 18214
+// Function ID: 18215
 // Name: DevWidget
-// Dependencies: [19, 9742, 573, 21, 5244, 575, 1659, 11715, 13018, 7024, 1712, 5773, 5779, 6866, 16559, 17774, 18214, 17773, 2]
+// Dependencies: [19, 9742, 573, 21, 5244, 575, 1659, 11715, 13018, 7024, 1712, 5773, 5779, 6866, 16560, 17775, 18215, 17774, 2]
 // Exports: default
 
-// Module 18213 (DevWidget)
+// Module 18214 (DevWidget)
 import Constants from "Constants" /* 573 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
@@ -15,8 +15,8 @@ import Pressables from "Pressables" /* 6866 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11715 */;
 import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13018 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17774 */;
-import VEVOODefault from "VEVOO" /* 18214 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17775 */;
+import VEVOODefault from "VEVOO" /* 18215 */;
 import react from "react" /* 19 */;
 import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9742 */;
 import Fragment from "Fragment" /* 21 */;

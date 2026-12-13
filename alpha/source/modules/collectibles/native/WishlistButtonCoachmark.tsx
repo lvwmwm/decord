@@ -1,10 +1,10 @@
-// Module ID: 18089
-// Function ID: 18090
+// Module ID: 18090
+// Function ID: 18091
 // Name: WishlistButtonCoachmark
-// Dependencies: [32, 19, 5090, 8788, 5076, 9720, 18085, 1113, 11552, 2]
+// Dependencies: [32, 19, 5090, 8788, 5076, 9720, 18086, 1113, 11552, 2]
 // Exports: default
 
-// Module 18089 (WishlistButtonCoachmark)
+// Module 18090 (WishlistButtonCoachmark)
 import intl3 from "intl" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
@@ -45,7 +45,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
   dependencyMap = tmp4;
   const tmp5 = tmp3[0] === hasNeverWishlisted(5076).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
   _slicedToArray = tmp5;
-  const obj3 = hasNeverWishlisted(18085);
+  const obj3 = hasNeverWishlisted(18086);
   registerDismiss = obj3.useCollectiblesCoachmarkScrollDismissContext().registerDismiss;
   let items1 = [tmp5, registerDismiss, tmp3[1]];
   const effect = registerDismiss.useEffect(() => {

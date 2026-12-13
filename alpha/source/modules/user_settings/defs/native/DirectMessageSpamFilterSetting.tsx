@@ -1,14 +1,14 @@
-// Module ID: 16904
-// Function ID: 16905
+// Module ID: 16905
+// Function ID: 16906
 // Name: DirectMessageSpamFilterSetting
-// Dependencies: [19, 8485, 16905, 5068, 11882, 1113, 16907, 2]
+// Dependencies: [19, 8485, 16906, 5068, 11882, 1113, 16908, 2]
 
-// Module 16904 (DirectMessageSpamFilterSetting)
+// Module 16905 (DirectMessageSpamFilterSetting)
 import intl3 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import ModerationUtils from "ModerationUtils" /* 16905 */;
-import useDerivedDMSpamFilterSetting from "useDerivedDMSpamFilterSetting" /* 16907 */;
+import ModerationUtils from "ModerationUtils" /* 16906 */;
+import useDerivedDMSpamFilterSetting from "useDerivedDMSpamFilterSetting" /* 16908 */;
 import react from "react" /* 19 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;

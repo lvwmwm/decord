@@ -1,10 +1,10 @@
-// Module ID: 15790
-// Function ID: 15791
+// Module ID: 15791
+// Function ID: 15792
 // Name: AddFriendNicknameModal
 // Dependencies: [5, 32, 19, 17, 5186, 1389, 21, 5244, 575, 10706, 504, 1113, 5809, 8020, 6703, 5794, 5762, 6977, 5299, 2]
 // Exports: default
 
-// Module 15790 (AddFriendNicknameModal)
+// Module 15791 (AddFriendNicknameModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -70,7 +70,7 @@ export default function AddFriendNicknameModal(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -151,7 +151,7 @@ export default function AddFriendNicknameModal(arg0) {
             closure_130_3(false);
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp42) {
           closure_3 = tmp42;
           if (0 === c4) {

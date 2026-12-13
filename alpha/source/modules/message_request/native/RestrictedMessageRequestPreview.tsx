@@ -1,10 +1,10 @@
-// Module ID: 19879
-// Function ID: 19880
+// Module ID: 19887
+// Function ID: 19888
 // Name: RestrictedMessageRequestPreview
-// Dependencies: [32, 19, 17, 5093, 6168, 1389, 21, 5244, 575, 1634, 504, 13634, 19880, 19882, 13667, 13462, 2]
+// Dependencies: [32, 19, 17, 5093, 6168, 1389, 21, 5244, 575, 1634, 504, 13634, 19888, 19890, 13667, 13462, 2]
 // Exports: default
 
-// Module 19879 (RestrictedMessageRequestPreview)
+// Module 19887 (RestrictedMessageRequestPreview)
 import nativeDefault from "native" /* 575 */;
 import useIsEmptyMessageRequestChat from "useIsEmptyMessageRequestChat" /* 13634 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -153,9 +153,9 @@ export default function RestrictedMessageRequestPreview(channelId) {
       }
       items8[1] = scrollContentEmpty;
       const obj6 = { channel: stateFromStores, user: stateFromStores1 };
-      items9 = [closure_10(tmp2(19880), obj6), , ];
+      items9 = [closure_10(tmp2(19888), obj6), , ];
       const obj7 = { channelId };
-      items9[1] = closure_10(ref(19882), obj7);
+      items9[1] = closure_10(ref(19890), obj7);
       let tmp19Result = null;
       if (isEmpty) {
         const obj8 = { style: tmp.emptyChat };

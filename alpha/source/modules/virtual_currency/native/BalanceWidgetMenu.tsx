@@ -1,10 +1,10 @@
-// Module ID: 17903
-// Function ID: 17904
+// Module ID: 17904
+// Function ID: 17905
 // Name: BalanceWidgetMenu
-// Dependencies: [19, 17, 1071, 1073, 5090, 6106, 21, 6857, 5762, 1113, 11474, 5076, 1258, 9732, 6109, 17904, 9556, 17072, 7694, 5671, 8350, 5275, 17905, 10460, 5793, 2]
+// Dependencies: [19, 17, 1071, 1073, 5090, 6106, 21, 6857, 5762, 1113, 11474, 5076, 1258, 9732, 6109, 17905, 9556, 17073, 7694, 5671, 8350, 5275, 17906, 10460, 5793, 2]
 // Exports: default, useIsOrbWalletEntryRowShown, useOpenOrbWalletFromYouScreen
 
-// Module 17903 (BalanceWidgetMenu)
+// Module 17904 (BalanceWidgetMenu)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -20,7 +20,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import _mod9556 from "module_9556" /* 9556 */;
 import QuestUtils from "QuestUtils" /* 9732 */;
 import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11474 */;
-import useOrbBalanceEntrypoint from "useOrbBalanceEntrypoint" /* 17072 */;
+import useOrbBalanceEntrypoint from "useOrbBalanceEntrypoint" /* 17073 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
@@ -88,7 +88,7 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
   orbWalletEntryRowRef = orbWalletEntryRowRef.orbWalletEntryRowRef;
   let obj = str(9556);
   str = obj.useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
-  let obj2 = str(17072);
+  let obj2 = str(17073);
   const isOrbWalletEntrypointEnabled = obj2.useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
   let items = [str, isOrbWalletEntrypointEnabled];
   const callback = react.useCallback(() => {
@@ -136,7 +136,7 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
     intl2 = intl3.intl;
     let result = openBalanceWidgetActionSheet(isOrbWalletEntrypointEnabled, obj2);
   }, items);
-  str(17072);
+  str(17073);
   if (isOrbWalletEntrypointEnabled) {
     let obj3 = { ref: orbWalletEntryRowRef, collapsable: false, children: null };
     let obj4 = { balance: str, notificationType: tmp6, onPress: callback };
@@ -195,7 +195,7 @@ export function useOpenOrbWalletFromYouScreen() {
   let balance;
   const obj = balance(9556);
   balance = obj.useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
-  const obj2 = balance(17072);
+  const obj2 = balance(17073);
   const isOrbWalletEntrypointEnabled = obj2.useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
   const items = [balance, isOrbWalletEntrypointEnabled];
   const obj3 = {

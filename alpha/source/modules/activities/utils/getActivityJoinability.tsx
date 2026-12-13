@@ -1,10 +1,10 @@
-// Module ID: 15842
-// Function ID: 15843
+// Module ID: 15843
+// Function ID: 15844
 // Name: getActivityJoinability
 // Dependencies: [1071, 12267, 12263, 12268, 5436, 14333, 9961, 9375, 14963, 1381, 12260, 12261, 12262, 2]
 // Exports: default
 
-// Module 15842 (getActivityJoinability)
+// Module 15843 (getActivityJoinability)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import hasFlagDefault from "hasFlag" /* 9375 */;

@@ -1,10 +1,10 @@
-// Module ID: 18915
-// Function ID: 18916
+// Module ID: 18921
+// Function ID: 18922
 // Name: ForYouShowAllRow
-// Dependencies: [19, 17, 1071, 13733, 21, 5244, 10960, 575, 1381, 1506, 1258, 1188, 5783, 18910, 6866, 18911, 15555, 5762, 1113, 7645, 2]
+// Dependencies: [19, 17, 1071, 13733, 21, 5244, 10960, 575, 1381, 1506, 1258, 1188, 5783, 18916, 6866, 18917, 15555, 5762, 1113, 7645, 2]
 // Exports: ForYouSuggestedFriendShowAllRow
 
-// Module 18915 (ForYouShowAllRow)
+// Module 18921 (ForYouShowAllRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,8 +18,8 @@ import AssetRegistryDefault from "AssetRegistry" /* 7645 */;
 import ChannelListLayout from "ChannelListLayout" /* 10960 */;
 import FriendsScreenConstants from "FriendsScreenConstants" /* 13733 */;
 import AvatarDuoPile2 from "AvatarDuoPile" /* 15555 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18910 */;
-import ChannelWrapper from "ChannelWrapper" /* 18911 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18916 */;
+import ChannelWrapper from "ChannelWrapper" /* 18917 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

@@ -1,10 +1,10 @@
-// Module ID: 16913
-// Function ID: 16914
+// Module ID: 16914
+// Function ID: 16915
 // Name: ContactSyncNameUpdateModal
 // Dependencies: [5, 32, 19, 17, 13711, 21, 5809, 5244, 575, 6943, 13713, 13717, 5953, 1113, 13731, 6885, 7369, 2]
 // Exports: default
 
-// Module 16913 (ContactSyncNameUpdateModal)
+// Module 16914 (ContactSyncNameUpdateModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -49,7 +49,7 @@ function ContactSyncNameInputScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -95,7 +95,7 @@ function ContactSyncNameInputScreen() {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           if (0 === c3) {

@@ -1,10 +1,10 @@
-// Module ID: 19965
-// Function ID: 19966
+// Module ID: 19973
+// Function ID: 19974
 // Name: IncentivizedAccountLinkConfirmationBottomSheet
-// Dependencies: [19, 1071, 21, 19966, 1113, 3861, 5776, 14755, 575, 5671, 5950, 2195, 2]
+// Dependencies: [19, 1071, 21, 19974, 1113, 3861, 5776, 14755, 575, 5671, 5950, 2195, 2]
 // Exports: default
 
-// Module 19965 (IncentivizedAccountLinkConfirmationBottomSheet)
+// Module 19973 (IncentivizedAccountLinkConfirmationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,7 +15,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import WindowLaunchIcon2 from "WindowLaunchIcon" /* 14755 */;
-import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19966 */;
+import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19974 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

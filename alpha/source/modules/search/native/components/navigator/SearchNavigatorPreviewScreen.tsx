@@ -1,10 +1,10 @@
-// Module ID: 19841
-// Function ID: 19842
+// Module ID: 19849
+// Function ID: 19850
 // Name: SearchNavigatorPreviewScreen
-// Dependencies: [19, 17, 1071, 21, 5244, 1506, 1509, 13344, 19800, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 1506, 1509, 13344, 19808, 2]
 // Exports: default
 
-// Module 19841 (SearchNavigatorPreviewScreen)
+// Module 19849 (SearchNavigatorPreviewScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

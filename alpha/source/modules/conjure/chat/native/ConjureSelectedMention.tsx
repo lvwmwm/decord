@@ -1,10 +1,10 @@
-// Module ID: 19325
-// Function ID: 19326
+// Module ID: 19334
+// Function ID: 19335
 // Name: ConjureSelectedMention
 // Dependencies: [19, 21, 5244, 575, 5762, 2]
 // Exports: default
 
-// Module 19325 (ConjureSelectedMention)
+// Module 19334 (ConjureSelectedMention)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;

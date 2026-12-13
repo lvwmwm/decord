@@ -1,9 +1,9 @@
-// Module ID: 19645
-// Function ID: 19646
+// Module ID: 19653
+// Function ID: 19654
 // Name: SuggestedSearchRow
-// Dependencies: [19, 17, 13324, 21, 5244, 575, 13351, 13345, 13352, 13322, 13368, 5762, 19596, 7422, 2]
+// Dependencies: [19, 17, 13324, 21, 5244, 575, 13351, 13345, 13352, 13322, 13368, 5762, 19604, 7422, 2]
 
-// Module 19645 (SuggestedSearchRow)
+// Module 19653 (SuggestedSearchRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

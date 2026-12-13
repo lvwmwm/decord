@@ -1,47 +1,27 @@
 // Module ID: 16286
 // Function ID: 16287
-// Dependencies: [16266, 16287]
+// Dependencies: [16271, 16267, 16287]
 
 // Module 16286
-import _mod16266 from "module_16266" /* 16266 */;
-import _mod16287 from "module_16287" /* 16287 */;
+import _mod16267 from "module_16267" /* 16267 */;
+import _mod16271 from "module_16271" /* 16271 */;
 
-let tmp4;
-let tmp = _mod16266.process && _mod16266.process.versions;
-if (!tmp) {
-  tmp = _mod16266.Deno && _mod16266.Deno.version;
-  _mod16266.Deno && _mod16266.Deno.version;
-}
-let tmp3;
-if (tmp && tmp.v8) {
-  let num3;
-  const parts = str.split(".");
-  if (parts[0] <= 0) {
-    num3 = +parts[0] + parts[1];
-  } else {
-    num3 = 1;
+const prop = Object.getOwnPropertySymbols && !_mod16271(() => {
+  const SymbolResult = Symbol("symbol detection");
+  const obj = _mod16267;
+  const StringResult = obj.String(SymbolResult);
+  let tmp5 = !StringResult;
+  if (StringResult) {
+    const _Object = Object;
+    const _Symbol = Symbol;
+    tmp5 = !(Object(SymbolResult) instanceof Symbol);
   }
-  tmp3 = num3;
-  tmp4 = parts;
-}
-let match1 = !tmp3 && _mod16287;
-if (match1) {
-  const str3 = _mod16287;
-  const match = str3.match(/Edge\/(\d+)/);
-  let tmp8 = !match;
-  if (match) {
-    tmp8 = match[1] >= 74;
+  if (!tmp5) {
+    const _Symbol2 = Symbol;
+    tmp5 = !Symbol.sham && tmp2(16287) && tmp2(16287) < 41;
+    const tmp6 = !Symbol.sham && tmp2(16287) && tmp2(16287) < 41;
   }
-  match1 = tmp8;
-  tmp4 = match;
-}
-if (match1) {
-  const str4 = _mod16287;
-  match1 = str4.match(/Chrome\/(\d+)/);
-  tmp4 = match1;
-}
-if (match1) {
-  tmp3 = +tmp4[1];
-}
+  return tmp5;
+});
 
-export default tmp3;
+export default prop;

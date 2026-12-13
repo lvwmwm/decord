@@ -1,11 +1,11 @@
-// Module ID: 18957
-// Function ID: 18958
+// Module ID: 18963
+// Function ID: 18964
 // Name: ICYMIStoreUtils
-// Dependencies: [5, 6168, 8986, 18958, 8997, 8991, 504, 2]
+// Dependencies: [5, 6168, 8986, 18964, 8997, 8991, 504, 2]
 // Exports: getViewableFeedItemsArray, hydrateNextPage, useGravityMessage, useGravityMessageItem, useICYMIMessage
 
-// Module 18957 (ICYMIStoreUtils)
-import ICYMIItemTypes from "ICYMIItemTypes" /* 18958 */;
+// Module 18963 (ICYMIStoreUtils)
+import ICYMIItemTypes from "ICYMIItemTypes" /* 18964 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import ICYMIStore from "ICYMIStore" /* 8986 */;
@@ -26,7 +26,7 @@ let obj = function _hydrateNextPage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -62,7 +62,7 @@ let obj = function _hydrateNextPage() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp5) {
         c0 = 3;

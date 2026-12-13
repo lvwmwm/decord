@@ -1,14 +1,14 @@
-// Module ID: 20130
-// Function ID: 20131
+// Module ID: 20138
+// Function ID: 20139
 // Name: useVoicePanelCardUserStateIcons
-// Dependencies: [19, 6082, 5093, 5449, 5445, 5447, 11683, 9317, 563, 14530, 5472, 14467, 18531, 11644, 20099, 5953, 1113, 6974, 575, 2]
+// Dependencies: [19, 6082, 5093, 5449, 5445, 5447, 11683, 9317, 563, 14530, 5472, 14467, 18532, 11644, 20107, 5953, 1113, 6974, 575, 2]
 // Exports: default
 
-// Module 20130 (useVoicePanelCardUserStateIcons)
+// Module 20138 (useVoicePanelCardUserStateIcons)
 import CallConstants from "CallConstants" /* 5447 */;
 import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9317 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20099 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20107 */;
 import react from "react" /* 19 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -97,7 +97,7 @@ export default function useVoicePanelCardUserStateIcons(arg0, id, guildId) {
   if (showTileVolumeIndicator) {
     showTileVolumeIndicator = arg0 === tmp6.STREAM;
   }
-  const tmp4Result9 = tmp4(18531);
+  const tmp4Result9 = tmp4(18532);
   isRTCDisconnectedUIVisible = tmp4Result9.useIsRTCDisconnectedUIVisible(tmp, id);
   const items3 = [videoIconState];
   const items4 = [tmp];

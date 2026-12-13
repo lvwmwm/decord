@@ -1,20 +1,42 @@
 // Module ID: 16301
 // Function ID: 16302
-// Dependencies: [16269, 16270, 16302]
+// Dependencies: [16293, 16292, 16300]
 
 // Module 16301
-import _mod16270 from "module_16270" /* 16270 */;
-import _mod16302 from "module_16302" /* 16302 */;
-import getOwnPropertyDescriptor from "module_16269" /* 16269 */;
+import _mod16292 from "module_16292" /* 16292 */;
+import _mod16293 from "module_16293" /* 16293 */;
+import _mod16300 from "module_16300" /* 16300 */;
 
-const f68088 = () => {
-  const obj = {
-    get() {
-      return 7;
+
+export default (arg0, arg1) => {
+  if ("string" === arg1) {
+    const toString = arg0.toString;
+    if (_mod16293(toString)) {
+      const tmpResult = _mod16292;
+      const tmp4 = _mod16300(toString, arg0);
+      if (!tmpResult(tmp4)) {
+        return tmp4;
+      }
     }
-  };
-  return 7 !== Object.defineProperty(_mod16302("div"), "a", obj).a;
+  }
+  const valueOf = arg0.valueOf;
+  if (_mod16293(valueOf)) {
+    const tmp5Result = _mod16292;
+    const tmp8 = _mod16300(valueOf, arg0);
+    if (!tmp5Result(tmp8)) {
+      return tmp8;
+    }
+  }
+  if ("string" !== arg1) {
+    const toString2 = arg0.toString;
+    if (_mod16293(toString2)) {
+      const tmp5Result2 = _mod16292;
+      const tmp10 = _mod16300(toString2, arg0);
+      if (!tmp5Result2(tmp10)) {
+        return tmp10;
+      }
+    }
+  }
+  const tmp11 = new TypeError("Can't convert object to primitive value");
+  throw tmp11;
 };
-!getOwnPropertyDescriptor && !_mod16270(f68088);
-
-export default !getOwnPropertyDescriptor && !_mod16270(f68088);

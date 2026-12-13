@@ -1,10 +1,10 @@
-// Module ID: 18755
-// Function ID: 18756
+// Module ID: 18756
+// Function ID: 18757
 // Name: openManageAccountsModal
-// Dependencies: [13423, 5671, 5809, 18756, 2125, 2]
+// Dependencies: [13423, 5671, 5809, 18757, 2125, 2]
 // Exports: default
 
-// Module 18755 (openManageAccountsModal)
+// Module 18756 (openManageAccountsModal)
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
@@ -19,5 +19,5 @@ export default function openManageAccountsModal(initialRouteName) {
   obj.hideActionSheet();
   const obj2 = ModalActionCreatorsDefault;
   const obj3 = { initialRouteName };
-  obj2.pushLazy(asyncRequire(18756, dependencyMap.paths), obj3, SWITCH_ACCOUNTS_MODAL_KEY);
+  obj2.pushLazy(asyncRequire(18757, dependencyMap.paths), obj3, SWITCH_ACCOUNTS_MODAL_KEY);
 };

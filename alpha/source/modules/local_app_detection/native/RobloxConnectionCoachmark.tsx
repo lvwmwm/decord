@@ -1,10 +1,10 @@
-// Module ID: 19931
-// Function ID: 19932
+// Module ID: 19939
+// Function ID: 19940
 // Name: RobloxConnectionCoachmark
-// Dependencies: [32, 19, 17, 7476, 1389, 15693, 1071, 5090, 21, 5244, 575, 5304, 1634, 5671, 7653, 7652, 7710, 5761, 7913, 5762, 1113, 5776, 14755, 7915, 8273, 5266, 7478, 1416, 1188, 504, 15694, 7690, 5275, 5076, 2]
+// Dependencies: [32, 19, 17, 7476, 1389, 15694, 1071, 5090, 21, 5244, 575, 5304, 1634, 5671, 7653, 7652, 7710, 5761, 7913, 5762, 1113, 5776, 14755, 7915, 8273, 5266, 7478, 1416, 1188, 504, 15695, 7690, 5275, 5076, 2]
 // Exports: default, useShouldShowRobloxConnectionCoachmark
 
-// Module 19931 (RobloxConnectionCoachmark)
+// Module 19939 (RobloxConnectionCoachmark)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -23,7 +23,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15693 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15694 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -74,7 +74,7 @@ function UserIcon() {
   const obj3 = { style: tmp.avatarInnerBorder };
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   items1 = [map1(View, obj3), ];
-  const obj4 = { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "t" };
+  const obj4 = { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "fileFinishedImporting" };
   const Avatar = native.Avatar;
   items1[1] = map1(Avatar, obj4);
   return gesture(View, obj2);

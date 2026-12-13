@@ -1,10 +1,10 @@
-// Module ID: 16718
-// Function ID: 16719
+// Module ID: 16719
+// Function ID: 16720
 // Name: UserProfileFrameEditButton
-// Dependencies: [32, 19, 17, 7719, 5090, 1082, 21, 575, 5244, 9720, 5076, 8722, 11859, 2118, 5671, 16719, 2125, 1113, 16637, 6702, 8851, 1188, 14892, 2]
+// Dependencies: [32, 19, 17, 7719, 5090, 1082, 21, 575, 5244, 9720, 5076, 8722, 11859, 2118, 5671, 16720, 2125, 1113, 16638, 6702, 8851, 1188, 14892, 2]
 // Exports: default
 
-// Module 16718 (UserProfileFrameEditButton)
+// Module 16719 (UserProfileFrameEditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -110,7 +110,7 @@ export default function UserProfileFrameEditButton(arg0) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileFrame: userProfileFrame, guildId };
-    obj.openLazy(asyncRequire(16719, dependencyMap.paths), "Profile Frame", obj2);
+    obj.openLazy(asyncRequire(16720, dependencyMap.paths), "Profile Frame", obj2);
     closure_2(ContentDismissActionType.TAKE_ACTION);
   }, items1);
   if (product != null) {
@@ -129,7 +129,7 @@ export default function UserProfileFrameEditButton(arg0) {
       formatToPlainStringResult = intl2.formatToPlainString(tmp2(1113).t.ep5D4i, obj2);
     }
   }
-  const UserProfileEditFormButton = tmp2(16637).UserProfileEditFormButton;
+  const UserProfileEditFormButton = tmp2(16638).UserProfileEditFormButton;
   if (isFetching) {
     const obj3 = { label: intl4.string(user(1113).t.GWrZOd), buttonText: intl5.string(user(1113).t.MKDeyL), onPress: NOOP, leading: null, loading: true, disabled: true, hideArrow: true };
     intl4 = tmp2(1113).intl;
@@ -139,7 +139,7 @@ export default function UserProfileFrameEditButton(arg0) {
     obj4 = { label: intl3.string(tmp2(1113).t.GWrZOd), labelTrailing: null, buttonText: formatToPlainStringResult, accessibilityValue: obj6, onPress: callback, leading: tmp22Result };
     intl3 = tmp2(1113).intl;
     ({ showNewBadge: first === user(5076).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE });
-    const UserProfileEditFormLabelBadges = tmp2(16637).UserProfileEditFormLabelBadges;
+    const UserProfileEditFormLabelBadges = tmp2(16638).UserProfileEditFormLabelBadges;
     obj6 = { text: formatToPlainStringResult };
     if (null != first2) {
       const obj7 = { style: tmp.previewContainer, children: null };

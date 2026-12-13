@@ -1,9 +1,9 @@
-// Module ID: 19256
-// Function ID: 19257
+// Module ID: 19265
+// Function ID: 19266
 // Name: MediaKeyboardFloatingSend
 // Dependencies: [32, 19, 17, 8288, 21, 5244, 575, 504, 1659, 1634, 5773, 5779, 671, 5789, 9175, 1113, 5969, 2]
 
-// Module 19256 (MediaKeyboardFloatingSend)
+// Module 19265 (MediaKeyboardFloatingSend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;

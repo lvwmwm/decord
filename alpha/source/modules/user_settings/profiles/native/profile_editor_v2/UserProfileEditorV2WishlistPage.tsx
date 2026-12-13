@@ -1,10 +1,10 @@
-// Module ID: 16649
-// Function ID: 16650
+// Module ID: 16650
+// Function ID: 16651
 // Name: UserProfileEditorV2WishlistPage
-// Dependencies: [5, 19, 17, 7852, 8798, 1389, 1071, 1073, 8790, 21, 5244, 575, 1113, 7667, 8877, 15784, 504, 8796, 15868, 8905, 8350, 7694, 5671, 15966, 2125, 8804, 5251, 5953, 5762, 5776, 13833, 8105, 13152, 15957, 13971, 8786, 2]
+// Dependencies: [5, 19, 17, 7852, 8798, 1389, 1071, 1073, 8790, 21, 5244, 575, 1113, 7667, 8877, 15785, 504, 8796, 15869, 8905, 8350, 7694, 5671, 15967, 2125, 8804, 5251, 5953, 5762, 5776, 13833, 8105, 13152, 15958, 13971, 8786, 2]
 // Exports: default
 
-// Module 16649 (UserProfileEditorV2WishlistPage)
+// Module 16650 (UserProfileEditorV2WishlistPage)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -65,7 +65,7 @@ function WishlistContent(userId) {
   let tmp4 = editingDisabled(8877)();
   ({ width, ref, onLayout } = tmp4);
   let tmp6;
-  const tmp5 = editingDisabled(15784);
+  const tmp5 = editingDisabled(15785);
   if (null != width) {
     let obj = { containerWidth: width, sidePadding: 0 };
     tmp6 = obj;
@@ -131,7 +131,7 @@ function WishlistContent(userId) {
       const result = trackUserProfileWishlistAction(obj2);
       const obj3 = { wishlistId: stateFromStores, analyticsLocations: tmp11, isUserProfileEditingRefresh: true };
       const obj = ActionSheetActionCreatorsDefault;
-      obj.openLazy(tmp7(2125)(15966, tmp8.paths), "EditWishlistActionSheet", obj3);
+      obj.openLazy(tmp7(2125)(15967, tmp8.paths), "EditWishlistActionSheet", obj3);
     }
   }, items4);
   const useCallback = react.useCallback;
@@ -149,7 +149,7 @@ function WishlistContent(userId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -197,7 +197,7 @@ function WishlistContent(userId) {
           c3 = 0;
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp27) {
         if (0 === c3) {
           c4 = 3;
@@ -239,7 +239,7 @@ function WishlistContent(userId) {
   if (null == stateFromStores) {
     let tmp15Result2;
     if (0 === memo.length) {
-      tmp15Result2 = tmp15(tmp8(15957).WishlistEmptyState, {});
+      tmp15Result2 = tmp15(tmp8(15958).WishlistEmptyState, {});
     } else {
       const items9 = [tmp.items, ];
       let tmp18;

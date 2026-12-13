@@ -1,10 +1,10 @@
-// Module ID: 17926
-// Function ID: 17927
+// Module ID: 17927
+// Function ID: 17928
 // Name: CollectiblesTool
-// Dependencies: [32, 19, 17, 10482, 1389, 8351, 8367, 8854, 1071, 1391, 21, 5244, 575, 9535, 5762, 5777, 11850, 563, 10498, 17927, 1188, 10430, 2]
+// Dependencies: [32, 19, 17, 10482, 1389, 8351, 8367, 8854, 1071, 1391, 21, 5244, 575, 9535, 5762, 5777, 11850, 563, 10498, 17928, 1188, 10430, 2]
 // Exports: default
 
-// Module 17926 (CollectiblesTool)
+// Module 17927 (CollectiblesTool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;

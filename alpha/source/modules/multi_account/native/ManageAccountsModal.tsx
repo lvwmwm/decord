@@ -1,9 +1,9 @@
-// Module ID: 18756
-// Function ID: 18757
+// Module ID: 18757
+// Function ID: 18758
 // Name: ManageAccountsModal
-// Dependencies: [32, 5, 19, 17, 502, 5300, 1389, 13422, 13423, 18757, 1071, 21, 10694, 5244, 575, 504, 1188, 5670, 1113, 13426, 6866, 17494, 15371, 1659, 5788, 5902, 1258, 7625, 18758, 15379, 13432, 18759, 6863, 8252, 13129, 7369, 9089, 10704, 18256, 5910, 7323, 18255, 2]
+// Dependencies: [32, 5, 19, 17, 502, 5300, 1389, 13422, 13423, 18758, 1071, 21, 10694, 5244, 575, 504, 1188, 5670, 1113, 13426, 6866, 17495, 15371, 1659, 5788, 5902, 1258, 7625, 18759, 15379, 13432, 18760, 6863, 8252, 13129, 7369, 9089, 10704, 18257, 5910, 7323, 18256, 2]
 
-// Module 18756 (ManageAccountsModal)
+// Module 18757 (ManageAccountsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import HeaderShared from "HeaderShared" /* 9089 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10704 */;
 import MultiAccountStore from "MultiAccountStore" /* 13422 */;
 import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13426 */;
-import ManageAccountsConstants from "ManageAccountsConstants" /* 18757 */;
+import ManageAccountsConstants from "ManageAccountsConstants" /* 18758 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -68,7 +68,7 @@ function RemoveMultiAccountUserButton(user) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ function RemoveMultiAccountUserButton(user) {
               obj.removeAccount(closure_128_0.id);
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c2 = 3;
@@ -152,7 +152,7 @@ function RemoveMultiAccountUserButton(user) {
     const PressableOpacity = tmp(6866).PressableOpacity;
     intl = tmp(1113).intl;
     obj4 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    CircleMinusIcon = tmp(17494).CircleMinusIcon;
+    CircleMinusIcon = tmp(17495).CircleMinusIcon;
     return closure_18(PressableOpacity, obj3);
   }
 }

@@ -1,9 +1,9 @@
-// Module ID: 16700
-// Function ID: 16701
+// Module ID: 16701
+// Function ID: 16702
 // Name: DisplayNameStylesSeenStore
 // Dependencies: [504, 572, 2]
 
-// Module 16700 (DisplayNameStylesSeenStore)
+// Module 16701 (DisplayNameStylesSeenStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

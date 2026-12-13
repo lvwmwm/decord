@@ -1,10 +1,10 @@
-// Module ID: 18382
-// Function ID: 18383
+// Module ID: 18383
+// Function ID: 18384
 // Name: HappeningNowCardEmbeddedActivity
-// Dependencies: [32, 19, 17, 1389, 17477, 1071, 21, 5244, 575, 563, 18383, 7673, 1258, 7694, 12302, 2125, 18355, 1659, 1712, 5769, 1266, 18366, 17478, 6831, 5958, 18379, 2]
+// Dependencies: [32, 19, 17, 1389, 17478, 1071, 21, 5244, 575, 563, 18384, 7673, 1258, 7694, 12302, 2125, 18356, 1659, 1712, 5769, 1266, 18367, 17479, 6831, 5958, 18380, 2]
 // Exports: default
 
-// Module 18382 (HappeningNowCardEmbeddedActivity)
+// Module 18383 (HappeningNowCardEmbeddedActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17477 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17478 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

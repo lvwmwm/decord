@@ -1,10 +1,10 @@
-// Module ID: 17956
-// Function ID: 17957
+// Module ID: 17957
+// Function ID: 17958
 // Name: PhoenixSettingsScreen
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 1391, 21, 5244, 575, 10252, 7694, 10129, 1113, 4861, 1381, 5776, 14658, 8617, 1634, 17950, 504, 2114, 17952, 17957, 5761, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 1391, 21, 5244, 575, 10252, 7694, 10129, 1113, 4861, 1381, 5776, 14658, 8617, 1634, 17951, 504, 2114, 17953, 17958, 5761, 5762, 2]
 // Exports: default
 
-// Module 17956 (PhoenixSettingsScreen)
+// Module 17957 (PhoenixSettingsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import PremiumConstants from "PremiumConstants" /* 1391 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import switchToPhoenix from "switchToPhoenix" /* 17957 */;
+import switchToPhoenix from "switchToPhoenix" /* 17958 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -81,7 +81,7 @@ export default function PhoenixSettingsScreen() {
     ({ paddingBottom: bottom + nativeDefault.space.PX_16 });
     return items;
   }, items);
-  let obj2 = bottom(17950);
+  let obj2 = bottom(17951);
   const requiresNitro = obj2.useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
   let obj3 = require("get initialized");
   const items1 = [UserStore];
@@ -109,7 +109,7 @@ export default function PhoenixSettingsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -149,7 +149,7 @@ export default function PhoenixSettingsScreen() {
           c4 = 0;
           c2(false);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         closure_3 = tmp19;

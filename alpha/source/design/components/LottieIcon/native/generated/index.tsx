@@ -1,8 +1,8 @@
-// Module ID: 18324
-// Function ID: 18325
+// Module ID: 18325
+// Function ID: 18326
 // Dependencies: [2, 15496, 15498, 15500, 15502, 15504, 14456, 15506, 15508, 15510, 15512, 15514, 15516, 15518, 15520, 15522, 15524, 10456, 10453]
 
-// Module 18324
+// Module 18325
 import SpendEarnOrbsLightThemeLottie from "SpendEarnOrbsLightThemeLottie" /* 10453 */;
 import SpendEarnOrbsLottie from "SpendEarnOrbsLottie" /* 10456 */;
 import CameraLottie from "CameraLottie" /* 14456 */;

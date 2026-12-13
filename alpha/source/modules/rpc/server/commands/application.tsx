@@ -1,9 +1,9 @@
-// Module ID: 16415
-// Function ID: 16416
+// Module ID: 16416
+// Function ID: 16417
 // Name: application
-// Dependencies: [2171, 5920, 1071, 14355, 14358, 16416, 7906, 7791, 16417, 1258, 1287, 10310, 2]
+// Dependencies: [2171, 5920, 1071, 14355, 14358, 16417, 7906, 7791, 16418, 1258, 1287, 10310, 2]
 
-// Module 16415 (application)
+// Module 16416 (application)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import Constants2 from "Constants" /* 5920 */;
@@ -12,8 +12,8 @@ import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
 import TestModeUtils from "TestModeUtils" /* 10310 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14355 */;
 import RPCHelpers from "RPCHelpers" /* 14358 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16416 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16417 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16417 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16418 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

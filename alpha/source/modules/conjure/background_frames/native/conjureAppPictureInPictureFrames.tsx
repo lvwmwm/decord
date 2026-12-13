@@ -1,10 +1,10 @@
-// Module ID: 16488
-// Function ID: 16489
+// Module ID: 16489
+// Function ID: 16490
 // Name: conjureAppPictureInPictureFrames
-// Dependencies: [2171, 5434, 1195, 15190, 5423, 5435, 16487, 7830, 16484, 16489, 7849, 504, 13867, 5953, 1113, 4381, 9913, 2]
+// Dependencies: [2171, 5434, 1195, 15190, 5423, 5435, 16488, 7830, 16485, 16490, 7849, 504, 13867, 5953, 1113, 4381, 9913, 2]
 // Exports: enterConjureAppPictureInPicture, exitConjureAppPictureInPicture, getFloatableFrames, getStrandedFloatingFrames, isConjureAppPictureInPictureInteractive, useConjureAppPictureInPictureFrameIds
 
-// Module 16488 (conjureAppPictureInPictureFrames)
+// Module 16489 (conjureAppPictureInPictureFrames)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -12,8 +12,8 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
 import closeFrameDefault from "closeFrame" /* 13867 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16484 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16487 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16485 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16488 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -24,14 +24,14 @@ import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
-const f112284 = (id) => id.id;
+const f112328 = (id) => id.id;
 function canFloat(id) {
   let tmp3;
   if (isConjureAppChannelFrameDefault(id)) {
     const obj = conjureBackgroundFrameRules;
     tmp3 = !obj.isBuilderPreviewFrame(id);
   } else {
-    tmp3 = tmp(16489)(id);
+    tmp3 = tmp(16490)(id);
   }
   if (tmp3) {
     tmp3 = tmp(7849)(id, UnsyncedUserSettingsStore);
@@ -52,7 +52,7 @@ function isConjureAppPictureInPictureFrame(frame) {
     const obj = conjureBackgroundFrameRules;
     tmp3 = !obj.isBuilderPreviewFrame(frame);
   } else {
-    tmp3 = tmp(16489)(frame);
+    tmp3 = tmp(16490)(frame);
   }
   if (tmp3) {
     tmp3 = tmp(7849)(frame, UnsyncedUserSettingsStore);
@@ -78,7 +78,7 @@ function isConjureAppPictureInPictureFrame(frame) {
 function getConjureAppPictureInPictureFrameIds() {
   const allFrames = FramesStore.getAllFrames();
   const found = allFrames.filter(isConjureAppPictureInPictureFrame);
-  return found.map(f112284);
+  return found.map(f112328);
 }
 function closeToMakeRoom(frameId) {
   let intl;
@@ -182,7 +182,7 @@ export function enterConjureAppPictureInPicture(id) {
       const obj2 = conjureBackgroundFrameRules;
       tmp2 = !obj2.isBuilderPreviewFrame(frame);
     } else {
-      tmp2 = tmp13(16489)(frame);
+      tmp2 = tmp13(16490)(frame);
     }
     if (tmp2) {
       tmp2 = tmp13(7849)(frame, UnsyncedUserSettingsStore);
@@ -200,7 +200,7 @@ export function enterConjureAppPictureInPicture(id) {
       if (!isConjureAppPictureInPictureFrame(frame)) {
         const allFrames = obj.getAllFrames();
         const found = allFrames.filter(tmp7);
-        const mapped = found.map(f112284);
+        const mapped = found.map(f112328);
         const _Math = Math;
         const substr = mapped.slice(0, Math.max(0, mapped.length - 2 + 1));
         const item = substr.forEach(closeToMakeRoom);

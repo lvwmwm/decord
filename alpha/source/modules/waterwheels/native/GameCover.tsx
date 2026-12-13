@@ -1,15 +1,15 @@
-// Module ID: 18628
-// Function ID: 18629
+// Module ID: 18629
+// Function ID: 18630
 // Name: GameCover
-// Dependencies: [32, 19, 17, 18608, 21, 575, 5763, 5244, 18606, 5958, 18629, 18621, 2]
+// Dependencies: [32, 19, 17, 18609, 21, 575, 5763, 5244, 18607, 5958, 18630, 18622, 2]
 // Exports: GameCoverFromURLs, default
 
-// Module 18628 (GameCover)
+// Module 18629 (GameCover)
 import nativeDefault from "native" /* 575 */;
 import TextVariants from "TextVariants" /* 5763 */;
-import useCoverColor from "useCoverColor" /* 18606 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18608 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 18621 */;
+import useCoverColor from "useCoverColor" /* 18607 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18609 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 18622 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -97,7 +97,7 @@ function NoCover(arg0) {
       }
     }
   }, items);
-  const tmp13 = tmp4(18606)(gameId, iconURL1);
+  const tmp13 = tmp4(18607)(gameId, iconURL1);
   const tmp15 = closure_12(width, minResult, Math.max(width / aspectRatio - width, c10), tmp13);
   const items1 = [tmp6.fallback, , ];
   let titleOnly = tmp18;
@@ -170,7 +170,7 @@ function NoCover(arg0) {
     const _Math3 = Math;
     obj11 = { name, width: Math.max(0, width - tmp4(575).space.PX_16), maxLines: num3 };
     num3 = undefined;
-    tmp4Result = tmp4(18629);
+    tmp4Result = tmp4(18630);
     if (!compact && tmp11) {
       num3 = 2;
     }

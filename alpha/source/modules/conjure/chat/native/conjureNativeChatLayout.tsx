@@ -1,11 +1,11 @@
-// Module ID: 19316
-// Function ID: 19317
+// Module ID: 19325
+// Function ID: 19326
 // Name: conjureNativeChatLayout
-// Dependencies: [575, 19309, 2]
+// Dependencies: [575, 19318, 2]
 
-// Module 19316 (conjureNativeChatLayout)
+// Module 19325 (conjureNativeChatLayout)
 import nativeDefault from "native" /* 575 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19309 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19318 */;
 import size from "module_2" /* 2 */;
 
 const PX_8 = nativeDefault.space.PX_8;

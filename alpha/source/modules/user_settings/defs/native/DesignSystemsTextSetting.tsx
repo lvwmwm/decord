@@ -1,9 +1,9 @@
-// Module ID: 17978
-// Function ID: 17979
+// Module ID: 17979
+// Function ID: 17980
 // Name: DesignSystemsTextSetting
-// Dependencies: [8485, 1071, 11882, 17979, 2]
+// Dependencies: [8485, 1071, 11882, 17980, 2]
 
-// Module 17978 (DesignSystemsTextSetting)
+// Module 17979 (DesignSystemsTextSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

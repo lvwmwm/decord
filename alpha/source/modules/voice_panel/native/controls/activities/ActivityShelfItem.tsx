@@ -1,10 +1,10 @@
-// Module ID: 20169
-// Function ID: 20170
+// Module ID: 20177
+// Function ID: 20178
 // Name: ActivityShelfItem
-// Dependencies: [19, 1071, 1192, 21, 5244, 575, 5241, 13139, 13042, 6711, 20167, 2028, 8315, 13043, 10310, 6866, 5304, 20166, 13081, 1188, 20170, 20168, 5857, 13858, 5762, 13147, 1113, 2]
+// Dependencies: [19, 1071, 1192, 21, 5244, 575, 5241, 13139, 13042, 6711, 20175, 2028, 8315, 13043, 10310, 6866, 5304, 20174, 13081, 1188, 20178, 20176, 5857, 13858, 5762, 13147, 1113, 2]
 // Exports: default
 
-// Module 20169 (ActivityShelfItem)
+// Module 20177 (ActivityShelfItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
@@ -20,10 +20,10 @@ import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground"
 import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 13139 */;
 import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 13147 */;
 import AssetRegistryDefault from "AssetRegistry" /* 13858 */;
-import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 20166 */;
-import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 20167 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20168 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 20170 */;
+import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 20174 */;
+import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 20175 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20176 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 20178 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

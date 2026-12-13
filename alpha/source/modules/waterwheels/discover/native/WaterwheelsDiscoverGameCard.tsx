@@ -1,10 +1,10 @@
-// Module ID: 18605
-// Function ID: 18606
+// Module ID: 18606
+// Function ID: 18607
 // Name: WaterwheelsDiscoverGameCard
-// Dependencies: [32, 19, 17, 2146, 18601, 21, 18603, 8815, 9590, 7341, 9435, 9592, 9594, 9425, 5244, 575, 1381, 9597, 9621, 9624, 1113, 2689, 5958, 1416, 10799, 5762, 504, 2163, 18606, 5753, 9446, 9001, 7924, 18607, 5789, 671, 9450, 2]
+// Dependencies: [32, 19, 17, 2146, 18602, 21, 18604, 8815, 9590, 7341, 9435, 9592, 9594, 9425, 5244, 575, 1381, 9597, 9621, 9624, 1113, 2689, 5958, 1416, 10799, 5762, 504, 2163, 18607, 5753, 9446, 9001, 7924, 18608, 5789, 671, 9450, 2]
 // Exports: default
 
-// Module 18605 (WaterwheelsDiscoverGameCard)
+// Module 18606 (WaterwheelsDiscoverGameCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -22,15 +22,15 @@ import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9592 */;
 import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9594 */;
 import useGameProfilePlatforms from "useGameProfilePlatforms" /* 9597 */;
 import ServerIcon2 from "ServerIcon" /* 10799 */;
-import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 18601 */;
-import useCoverColorDefault from "useCoverColor" /* 18606 */;
-import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18607 */;
+import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 18602 */;
+import useCoverColorDefault from "useCoverColor" /* 18607 */;
+import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18608 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GameStore from "GameStore" /* 2146 */;
 import Fragment from "Fragment" /* 21 */;
-import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18603 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18604 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
@@ -292,7 +292,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   react = undefined;
   c5 = undefined;
   const tmp = closure_14();
-  obj = game(18603);
+  obj = game(18604);
   const discoverShortWindow = obj.useDiscoverShortWindow();
   [tmp6, c3] = react.useState(0);
   _slicedToArray(react.useState(0), 2);
@@ -382,7 +382,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   if (discoverShortWindow) {
     GAME_GRADIENT_STOPS = closure_11;
   } else {
-    GAME_GRADIENT_STOPS = tmp2(18603).GAME_GRADIENT_STOPS;
+    GAME_GRADIENT_STOPS = tmp2(18604).GAME_GRADIENT_STOPS;
   }
   let iconURL;
   if (stateFromStores != null) {
@@ -439,7 +439,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   }
   const _Math = Math;
   let num6 = 0;
-  const diff = sum - tmp2(18603).DISCOVER_SHORT_WINDOW_ART_DELTA;
+  const diff = sum - tmp2(18604).DISCOVER_SHORT_WINDOW_ART_DELTA;
   if (isIntegerResult) {
     const sum1 = tmp21(575).space.PX_12 + num5;
     const _Math2 = Math;

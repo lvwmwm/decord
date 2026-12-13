@@ -1,17 +1,17 @@
-// Module ID: 19349
-// Function ID: 19350
+// Module ID: 19358
+// Function ID: 19359
 // Name: ConjureActivityBox
-// Dependencies: [32, 19, 17, 1071, 21, 5244, 19316, 575, 19350, 19269, 10871, 1113, 4381, 19309, 19396, 5762, 19115, 8103, 19397, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 19325, 575, 19359, 19278, 10871, 1113, 4381, 19318, 19405, 5762, 19121, 8103, 19406, 2]
 // Exports: default, stretchOf
 
-// Module 19349 (ConjureActivityBox)
+// Module 19358 (ConjureActivityBox)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19309 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19316 */;
-import ConjureSubagentMark from "ConjureSubagentMark" /* 19350 */;
+import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19318 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19325 */;
+import ConjureSubagentMark from "ConjureSubagentMark" /* 19359 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ let obj5;
 let tmp2;
 let tmp5;
 const WarningIcon2 = tmp2(8103);
-const ConjureNativeStepImagesDefault = tmp5(19397);
+const ConjureNativeStepImagesDefault = tmp5(19406);
 function TurnStatusLine(epoch) {
   let _undefined;
   let c3;
@@ -252,7 +252,7 @@ function TimelineRow(inGutter) {
   let obj = { line: obj2.describeNode(node), live: flag2, settled: tmp9, failed: "failed" === node.status, presentation: str2, crestColor, inGutter: flag, epoch, trailing: tmp4Result };
   let tmp8 = node;
   let tmp7 = ConjureNativeStatusLineDefault;
-  obj2 = node(19269);
+  obj2 = node(19278);
   str2 = "detail";
   tmp9 = !flag2 && "failed" !== node.status;
   if (flag2) {

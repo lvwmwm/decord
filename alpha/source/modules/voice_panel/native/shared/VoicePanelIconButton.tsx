@@ -1,9 +1,9 @@
-// Module ID: 20083
-// Function ID: 20084
+// Module ID: 20091
+// Function ID: 20092
 // Name: VoicePanelIconButton
 // Dependencies: [19, 21, 1659, 8105, 2]
 
-// Module 20083 (VoicePanelIconButton)
+// Module 20091 (VoicePanelIconButton)
 import Fragment from "Fragment" /* 21 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import IconButton2 from "IconButton" /* 8105 */;

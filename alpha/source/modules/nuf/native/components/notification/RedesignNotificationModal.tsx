@@ -1,10 +1,10 @@
-// Module ID: 18280
-// Function ID: 18281
+// Module ID: 18281
+// Function ID: 18282
 // Name: RedesignNotificationModal
-// Dependencies: [19, 17, 13414, 13419, 1071, 21, 5244, 575, 13420, 1258, 13421, 13721, 18281, 1113, 2]
+// Dependencies: [19, 17, 13414, 13419, 1071, 21, 5244, 575, 13420, 1258, 13421, 13721, 18282, 1113, 2]
 // Exports: RedesignNotificationScreen
 
-// Module 18280 (RedesignNotificationModal)
+// Module 18281 (RedesignNotificationModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

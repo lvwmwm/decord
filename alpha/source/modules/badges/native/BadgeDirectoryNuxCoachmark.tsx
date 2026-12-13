@@ -1,17 +1,17 @@
-// Module ID: 15876
-// Function ID: 15877
+// Module ID: 15877
+// Function ID: 15878
 // Name: BadgeDirectoryNuxCoachmark
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 14010, 15877, 15878, 15879, 15874, 15880, 15884, 15888, 1113, 14030, 14006, 11552, 2]
+// Dependencies: [19, 17, 5090, 21, 5244, 575, 14010, 15878, 15879, 15880, 15875, 15881, 15885, 15889, 1113, 14030, 14006, 11552, 2]
 // Exports: default
 
-// Module 15876 (BadgeDirectoryNuxCoachmark)
+// Module 15877 (BadgeDirectoryNuxCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import BadgeArtImageDefault from "BadgeArtImage" /* 14010 */;
-import _modDef15877 from "module_15877" /* 15877 */;
 import _modDef15878 from "module_15878" /* 15878 */;
 import _modDef15879 from "module_15879" /* 15879 */;
+import _modDef15880 from "module_15880" /* 15880 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -30,14 +30,14 @@ function NoProgressGraphic() {
   const obj = { style: items, children: items1 };
   items = [, ];
   ({ graphicRow: arr[0], badgeGraphicRow: arr[1] } = closure_9());
-  const obj2 = { url: _modDef15877, height: 44 };
+  const obj2 = { url: _modDef15878, height: 44 };
   closure_9();
   const tmp2 = BadgeArtImageDefault;
   items1 = [metroRequire(tmp2, obj2), , ];
-  const obj3 = { url: _modDef15878, height: 72 };
+  const obj3 = { url: _modDef15879, height: 72 };
   const tmp3 = BadgeArtImageDefault;
   items1[1] = metroRequire(tmp3, obj3);
-  const obj4 = { url: _modDef15879, height: 44 };
+  const obj4 = { url: _modDef15880, height: 44 };
   const tmp4 = BadgeArtImageDefault;
   items1[2] = metroRequire(tmp4, obj4);
   return metroImportDefault(View, obj);

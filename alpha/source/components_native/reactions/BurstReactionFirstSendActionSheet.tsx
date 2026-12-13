@@ -1,7 +1,7 @@
 // Module ID: 5243
 // Function ID: 5244
 // Name: BurstReactionFirstSendActionSheet
-// Dependencies: [19, 17, 21, 5244, 575, 5671, 16006, 1113, 7653, 5202, 11566, 8457, 1188, 5762, 5776, 5275, 5076, 5243, 2125, 572, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5671, 16007, 1113, 7653, 5202, 11566, 8457, 1188, 5762, 5776, 5275, 5076, 5243, 2125, 572, 2]
 // Exports: default, openBurstReactionFirstSendActionSheet
 
 // Module 5243 (BurstReactionFirstSendActionSheet)
@@ -19,7 +19,7 @@ import components_Button_Button from "components/Button/Button" /* 5776 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
 import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11566 */;
-import getDeviceSpecificString from "getDeviceSpecificString" /* 16006 */;
+import getDeviceSpecificString from "getDeviceSpecificString" /* 16007 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

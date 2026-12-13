@@ -1,10 +1,10 @@
-// Module ID: 20284
-// Function ID: 20285
+// Module ID: 20292
+// Function ID: 20293
 // Name: trackZoomedInHttpRequest
 // Dependencies: [1071, 2128, 2]
 // Exports: default
 
-// Module 20284 (trackZoomedInHttpRequest)
+// Module 20292 (trackZoomedInHttpRequest)
 import Constants from "Constants" /* 1071 */;
 import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2128 */;
 import size from "module_2" /* 2 */;

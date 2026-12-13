@@ -1,10 +1,10 @@
-// Module ID: 16912
-// Function ID: 16913
+// Module ID: 16913
+// Function ID: 16914
 // Name: ContactSyncSettings
-// Dependencies: [5, 19, 1389, 13712, 1071, 21, 13713, 5953, 1113, 13717, 1258, 13709, 504, 5068, 1407, 8252, 5809, 16913, 2125, 2]
+// Dependencies: [5, 19, 1389, 13712, 1071, 21, 13713, 5953, 1113, 13717, 1258, 13709, 504, 5068, 1407, 8252, 5809, 16914, 2125, 2]
 // Exports: default, handleSyncContacts
 
-// Module 16912 (ContactSyncSettings)
+// Module 16913 (ContactSyncSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13709 */;
 import ContactSyncUtils from "ContactSyncUtils" /* 13713 */;
@@ -47,7 +47,7 @@ let obj = function _syncContacts() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -127,7 +127,7 @@ let obj = function _syncContacts() {
           c6 = 0;
         }
         c8 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp22) {
         closure_5 = tmp22;
         if (0 === c6) {
@@ -160,7 +160,7 @@ obj = function _updateFriendSync() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -223,7 +223,7 @@ obj = function _updateFriendSync() {
           c6 = 0;
         }
         c8 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp22) {
         let closure_5 = tmp22;
         if (0 === c6) {

@@ -1,10 +1,10 @@
-// Module ID: 18074
-// Function ID: 18075
+// Module ID: 18075
+// Function ID: 18076
 // Name: ShopCategory
-// Dependencies: [19, 17, 1073, 1071, 21, 9535, 5244, 575, 1659, 5788, 1113, 7667, 1506, 17172, 18072, 7627, 18075, 8750, 9568, 5671, 8732, 8350, 7694, 6866, 5958, 7720, 2]
+// Dependencies: [19, 17, 1073, 1071, 21, 9535, 5244, 575, 1659, 5788, 1113, 7667, 1506, 17173, 18073, 7627, 18076, 8750, 9568, 5671, 8732, 8350, 7694, 6866, 5958, 7720, 2]
 // Exports: ShopCategory, ShopCategorySkeleton
 
-// Module 18074 (ShopCategory)
+// Module 18075 (ShopCategory)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -143,11 +143,11 @@ export function ShopCategory(category) {
   dependencyMap = obj.useNavigation();
   const unpublishedAt = category.unpublishedAt;
   const products = category.products;
-  let obj2 = category(17172);
+  let obj2 = category(17173);
   const obj3 = { products, bypassAndroidUnsyncedFilter: category.isOrbsExclusive };
   const filteredAndSortedProducts = obj2.useFilteredAndSortedProducts(obj3);
   const mobileBannerUrl = category.mobileBannerUrl;
-  const obj4 = category(18072);
+  const obj4 = category(18073);
   const collectiblesShopDeepLinkProps = obj4.useCollectiblesShopDeepLinkProps({ products: filteredAndSortedProducts });
   ({ productIndex, initialProductSkuId } = collectiblesShopDeepLinkProps);
   const initialVariantIndex = collectiblesShopDeepLinkProps.initialVariantIndex;
@@ -161,12 +161,12 @@ export function ShopCategory(category) {
     }
   });
   let tmp10 = null != productIndex;
-  const useScrollToInitialIndexOnce = category(18075).useScrollToInitialIndexOnce;
-  const tmp9 = category(18075);
+  const useScrollToInitialIndexOnce = category(18076).useScrollToInitialIndexOnce;
+  const tmp9 = category(18076);
   if (tmp10) {
     tmp10 = productIndex > 0;
   }
-  const obj7 = { shouldScroll: tmp10, initialScrollIndex: productIndex, flashListRef: ref, afterMs: category(18075).INITIAL_SCROLL_DELAY_MS, resetKey: category.storeListingId };
+  const obj7 = { shouldScroll: tmp10, initialScrollIndex: productIndex, flashListRef: ref, afterMs: category(18076).INITIAL_SCROLL_DELAY_MS, resetKey: category.storeListingId };
   const scrollToInitialIndexOnce = useScrollToInitialIndexOnce(obj7);
   const tmp4Result = category(8750);
   collectiblesAnalyticsContext = tmp4Result.useCollectiblesAnalyticsContext();

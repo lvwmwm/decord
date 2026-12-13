@@ -1,9 +1,9 @@
-// Module ID: 16705
-// Function ID: 16706
+// Module ID: 16706
+// Function ID: 16707
 // Name: shared/ThemeTypes
 // Dependencies: [2]
 
-// Module 16705 (shared/ThemeTypes)
+// Module 16706 (shared/ThemeTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { ASH: "dark", LIGHT: "light", ONYX: "midnight", DARK: "darker" };

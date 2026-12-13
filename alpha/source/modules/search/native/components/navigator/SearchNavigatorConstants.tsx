@@ -1,9 +1,9 @@
-// Module ID: 19585
-// Function ID: 19586
+// Module ID: 19593
+// Function ID: 19594
 // Name: SearchNavigatorConstants
 // Dependencies: [2]
 
-// Module 19585 (SearchNavigatorConstants)
+// Module 19593 (SearchNavigatorConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/native/components/navigator/SearchNavigatorConstants.tsx");

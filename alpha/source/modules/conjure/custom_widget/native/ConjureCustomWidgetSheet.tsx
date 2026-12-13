@@ -1,10 +1,10 @@
-// Module ID: 15920
-// Function ID: 15921
+// Module ID: 15921
+// Function ID: 15922
 // Name: ConjureCustomWidgetSheet
-// Dependencies: [5, 32, 19, 17, 7863, 21, 5244, 575, 7737, 1113, 4381, 7814, 15918, 10839, 7822, 7709, 7652, 7455, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 7863, 21, 5244, 575, 7737, 1113, 4381, 7814, 15919, 10839, 7822, 7709, 7652, 7455, 5776, 2]
 // Exports: default
 
-// Module 15920 (ConjureCustomWidgetSheet)
+// Module 15921 (ConjureCustomWidgetSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -80,7 +80,7 @@ export default function ConjureCustomWidgetSheet() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -163,7 +163,7 @@ export default function ConjureCustomWidgetSheet() {
           closure_129_3(false);
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp55) {
         dependencyMap = tmp55;
         if (0 === c3) {
@@ -183,7 +183,7 @@ export default function ConjureCustomWidgetSheet() {
   BottomSheetTitleHeader = value(7652).BottomSheetTitleHeader;
   intl = value(1113).intl;
   obj3 = { style: tmp.body, children: items1 };
-  let obj4 = { label: intl2.string(_modDef4381["09BSx3"]), placeholder: intl3.string(_modDef4381.K7zdCZ), description: intl4.string(_modDef4381.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(15918).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
+  let obj4 = { label: intl2.string(_modDef4381["09BSx3"]), placeholder: intl3.string(_modDef4381.K7zdCZ), description: intl4.string(_modDef4381.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(15919).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
   const TextArea = value(7455).TextArea;
   intl2 = value(1113).intl;
   intl3 = value(1113).intl;

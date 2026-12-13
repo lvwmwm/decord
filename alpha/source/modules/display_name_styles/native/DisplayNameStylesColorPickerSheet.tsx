@@ -1,10 +1,10 @@
-// Module ID: 17537
-// Function ID: 17538
+// Module ID: 17538
+// Function ID: 17539
 // Name: DisplayNameStylesColorPickerSheet
-// Dependencies: [32, 19, 17, 17526, 1071, 21, 5244, 575, 8726, 10474, 17527, 1113, 1089, 5673, 5671, 12505, 1258, 7653, 17522, 3375, 5776, 17531, 2]
+// Dependencies: [32, 19, 17, 17527, 1071, 21, 5244, 575, 8726, 10474, 17528, 1113, 1089, 5673, 5671, 12505, 1258, 7653, 17523, 3375, 5776, 17532, 2]
 // Exports: default
 
-// Module 17537 (DisplayNameStylesColorPickerSheet)
+// Module 17538 (DisplayNameStylesColorPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -13,10 +13,10 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import HapticUtils from "HapticUtils" /* 5673 */;
 import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10474 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12505 */;
-import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 17522 */;
-import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17526 */;
-import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 17527 */;
-import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 17531 */;
+import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 17523 */;
+import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17527 */;
+import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 17528 */;
+import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 17532 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

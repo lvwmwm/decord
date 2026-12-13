@@ -1,20 +1,20 @@
-// Module ID: 18647
-// Function ID: 18648
+// Module ID: 18648
+// Function ID: 18649
 // Name: FavoritesGuildChannels
-// Dependencies: [19, 18493, 21, 7420, 5783, 18648, 18649, 18559, 18650, 18345, 18428, 18492, 18655, 18398, 2]
+// Dependencies: [19, 18494, 21, 7420, 5783, 18649, 18650, 18560, 18651, 18346, 18429, 18493, 18656, 18399, 2]
 // Exports: default
 
-// Module 18647 (FavoritesGuildChannels)
+// Module 18648 (FavoritesGuildChannels)
 import useFontScale from "useFontScale" /* 5783 */;
 import useScaledRowHeightDefault from "useScaledRowHeight" /* 7420 */;
-import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 18345 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18428 */;
-import FavoritesGuildSuggestedChannels from "FavoritesGuildSuggestedChannels" /* 18492 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18493 */;
-import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18559 */;
-import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18648 */;
-import useFavoritesPruneInactiveThreadsDefault from "useFavoritesPruneInactiveThreads" /* 18649 */;
-import FavoritesGuildSuggestionsLoaderDefault from "FavoritesGuildSuggestionsLoader" /* 18650 */;
+import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 18346 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18429 */;
+import FavoritesGuildSuggestedChannels from "FavoritesGuildSuggestedChannels" /* 18493 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18494 */;
+import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18560 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18649 */;
+import useFavoritesPruneInactiveThreadsDefault from "useFavoritesPruneInactiveThreads" /* 18650 */;
+import FavoritesGuildSuggestionsLoaderDefault from "FavoritesGuildSuggestionsLoader" /* 18651 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -59,13 +59,13 @@ export default function FavoritesGuildChannels(guild) {
       items1[1] = React3(FavoritesGuildSuggestedChannelsDefault, {});
       let tmp13Result = null;
       if (shouldShowEmptyState) {
-        tmp13Result = tmp13(tmp2(18655), {});
+        tmp13Result = tmp13(tmp2(18656), {});
       }
       items1[2] = tmp13Result;
       tmp13Result1 = tmp11(tmp2Result, obj5);
     } else {
       const obj8 = { guildChannels, guildChannelsVersion: 0, favoritesSuggestionsNoticeHeight: tmp5Result.getFavoritesSuggestionsNoticeHeight(fontScale, tmp4, tmp) };
-      const ChannelList = tmp5(18398).ChannelList;
+      const ChannelList = tmp5(18399).ChannelList;
       const merged = Object.assign(guild);
       tmp5Result = FavoritesGuildSuggestedChannels;
       tmp13Result1 = tmp13(ChannelList, obj8);

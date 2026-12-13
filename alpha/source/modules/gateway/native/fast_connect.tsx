@@ -1,7 +1,7 @@
 // Module ID: 15
 // Function ID: 16
 // Name: fast_connect
-// Dependencies: [16, 17, 499, 3, 500, 1266, 11071, 15613, 16162, 9812, 15595, 15583, 10, 9, 2]
+// Dependencies: [16, 17, 499, 3, 500, 1266, 11071, 15613, 16163, 9812, 15595, 15583, 10, 9, 2]
 // Exports: closeFastConnectSocket, createFastConnectSocket, getLastFastConnectIdentifyUserId, identifyWebSocket
 
 // Module 15 (fast_connect)
@@ -15,7 +15,7 @@ import discord_common_AnalyticsUtilsAll from "discord_common/AnalyticsUtils" /* 
 import isCacheEnabled from "isCacheEnabled" /* 9812 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11071 */;
 import GatewayCapabilities from "GatewayCapabilities" /* 15613 */;
-import react_nativeDefault from "react-native" /* 16162 */;
+import react_nativeDefault from "react-native" /* 16163 */;
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
 

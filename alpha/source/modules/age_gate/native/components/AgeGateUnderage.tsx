@@ -1,10 +1,10 @@
-// Module ID: 18267
-// Function ID: 18268
+// Module ID: 18268
+// Function ID: 18269
 // Name: AgeGateUnderage
 // Dependencies: [19, 17, 1071, 21, 5244, 575, 7325, 1506, 6885, 6891, 1113, 6697, 7350, 8050, 7349, 5762, 2195, 5776, 2]
 // Exports: default
 
-// Module 18267 (AgeGateUnderage)
+// Module 18268 (AgeGateUnderage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

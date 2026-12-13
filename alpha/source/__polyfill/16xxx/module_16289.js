@@ -1,14 +1,20 @@
 // Module ID: 16289
 // Function ID: 16290
-// Dependencies: [16273, 16290]
+// Dependencies: [16274]
 
 // Module 16289
-import _mod16273 from "module_16273" /* 16273 */;
-import _mod16290 from "module_16290" /* 16290 */;
+import _mod16274 from "module_16274" /* 16274 */;
 
-let closure_2 = _mod16273({}.hasOwnProperty);
-const tmp = Object.hasOwn || (function hasOwn(arg0, arg1) {
-  return closure_2(_mod16290(arg0), arg1);
-});
+let _window = 0;
+let closure_1 = Math.random();
+let closure_2 = _mod16274((1).toString);
 
-export default tmp;
+export default (arg0) => {
+  let _window;
+  let str = "";
+  if (undefined !== arg0) {
+    str = arg0;
+  }
+  _window = _window + 1;
+  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
+};

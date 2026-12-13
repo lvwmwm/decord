@@ -1,10 +1,10 @@
-// Module ID: 18053
-// Function ID: 18054
+// Module ID: 18054
+// Function ID: 18055
 // Name: UserSettingsDesignSystemDragHandle
 // Dependencies: [19, 17, 1071, 21, 5244, 575, 5762, 6861, 5761, 5789, 6948, 6857, 10750, 6859, 2]
 // Exports: default
 
-// Module 18053 (UserSettingsDesignSystemDragHandle)
+// Module 18054 (UserSettingsDesignSystemDragHandle)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;

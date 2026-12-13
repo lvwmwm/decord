@@ -1,10 +1,10 @@
-// Module ID: 20656
-// Function ID: 20657
+// Module ID: 20664
+// Function ID: 20665
 // Name: IntegrationAppUtils
 // Dependencies: [5878, 11, 1113, 5299, 2]
 // Exports: getIntegrationAddedLabel, integrationHasBot, integrationHasCommands, integrationHasCommandsScope
 
-// Module 20656 (IntegrationAppUtils)
+// Module 20664 (IntegrationAppUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl3 from "intl" /* 1113 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;

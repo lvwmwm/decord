@@ -1,10 +1,10 @@
-// Module ID: 19066
-// Function ID: 19067
+// Module ID: 19072
+// Function ID: 19073
 // Name: useOtherGuildJoinRequestsForUser
 // Dependencies: [19, 6065, 504, 6655, 2]
 // Exports: useOtherGuildJoinRequestsForUser
 
-// Module 19066 (useOtherGuildJoinRequestsForUser)
+// Module 19072 (useOtherGuildJoinRequestsForUser)
 import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6655 */;
 import react from "react" /* 19 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6065 */;

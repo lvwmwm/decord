@@ -1,9 +1,9 @@
-// Module ID: 17434
-// Function ID: 17435
+// Module ID: 17435
+// Function ID: 17436
 // Name: SidechainCompressionSetting
 // Dependencies: [2137, 8485, 5451, 504, 11882, 1113, 5602, 2]
 
-// Module 17434 (SidechainCompressionSetting)
+// Module 17435 (SidechainCompressionSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import Constants from "Constants" /* 5451 */;

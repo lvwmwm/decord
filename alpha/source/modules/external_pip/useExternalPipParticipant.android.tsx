@@ -1,16 +1,16 @@
-// Module ID: 20046
-// Function ID: 20047
+// Module ID: 20054
+// Function ID: 20055
 // Name: useExternalPipParticipant
-// Dependencies: [19, 5433, 15728, 5822, 502, 2137, 5449, 5447, 11684, 20047, 11689, 504, 2]
+// Dependencies: [19, 5433, 15729, 5822, 502, 2137, 5449, 5447, 11684, 20055, 11689, 504, 2]
 // Exports: default
 
-// Module 20046 (useExternalPipParticipant)
+// Module 20054 (useExternalPipParticipant)
 import CallConstants from "CallConstants" /* 5447 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20047 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20055 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15728 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15729 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
@@ -54,7 +54,7 @@ function getExternalPipSelectedParticipant(batchedStoreListener, selectedPartici
 }
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "delete", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: 2625 };
+let closure_9 = { participantType: "formatToPlainString", selectedParticipantId: "delete", selectedParticipantSpeaking: 0, selectedParticipantStreamId: null, selectedParticipantUserId: 2615 };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipParticipant.android.tsx");
 

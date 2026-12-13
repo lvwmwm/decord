@@ -1,9 +1,9 @@
-// Module ID: 18022
-// Function ID: 18023
+// Module ID: 18023
+// Function ID: 18024
 // Name: DesignSystemsNavigatorSetting
-// Dependencies: [8485, 1071, 11882, 18023, 2]
+// Dependencies: [8485, 1071, 11882, 18024, 2]
 
-// Module 18022 (DesignSystemsNavigatorSetting)
+// Module 18023 (DesignSystemsNavigatorSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

@@ -1,10 +1,10 @@
-// Module ID: 18841
-// Function ID: 18842
+// Module ID: 18847
+// Function ID: 18848
 // Name: CallTransferRemoteControls
-// Dependencies: [19, 17, 502, 5093, 5445, 15641, 1071, 21, 5244, 575, 11712, 504, 18790, 14451, 18791, 1113, 5961, 9322, 13554, 5673, 18833, 6796, 1108, 18795, 14484, 13552, 18842, 18863, 9117, 18815, 18827, 9305, 10052, 8105, 3535, 9324, 9326, 12663, 10053, 2]
+// Dependencies: [19, 17, 502, 5093, 5445, 15641, 1071, 21, 5244, 575, 11712, 504, 18796, 14451, 18797, 1113, 5961, 9322, 13554, 5673, 18839, 6796, 1108, 18801, 14484, 13552, 18848, 18869, 9117, 18821, 18833, 9305, 10052, 8105, 3535, 9324, 9326, 12663, 10053, 2]
 // Exports: CallTransferRemoteControls
 
-// Module 18841 (CallTransferRemoteControls)
+// Module 18847 (CallTransferRemoteControls)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,8 +12,8 @@ import Constants from "Constants" /* 1071 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import CallsUtils from "CallsUtils" /* 9305 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18815 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 18833 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18821 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 18839 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -95,14 +95,14 @@ function CallTransferRemoteMuteButton(arg0) {
   const selfMute = stateFromStoresObject.selfMute;
   ({ selfDeaf, serverMute } = stateFromStoresObject);
   let checked = selfMute || serverMute;
-  const tmp4Result = tmp4(18827);
+  const tmp4Result = tmp4(18833);
   name = tmp4Result.useTransferDevice(sessionId).name;
   const id = channel.id;
-  const tmp4Result3 = tmp4(18790);
+  const tmp4Result3 = tmp4(18796);
   const canInviteMembers = tmp4Result3.useCanInviteMembers(id);
   let tmp7 = useIsVoiceChannelFullDefault(channel);
   checked = tmp7;
-  const tmp4Result4 = tmp4(18791);
+  const tmp4Result4 = tmp4(18797);
   const inviteMembersCallback = tmp4Result4.useInviteMembersCallback(id);
   let items2 = [canInviteMembers, channel, onExpand, tmp7, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = react.useMemo(() => {

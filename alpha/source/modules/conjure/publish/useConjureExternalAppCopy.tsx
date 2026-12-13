@@ -1,10 +1,10 @@
-// Module ID: 19074
-// Function ID: 19075
+// Module ID: 19080
+// Function ID: 19081
 // Name: useConjureExternalAppCopy
 // Dependencies: [19, 7827, 504, 1113, 4381, 2]
 // Exports: default
 
-// Module 19074 (useConjureExternalAppCopy)
+// Module 19080 (useConjureExternalAppCopy)
 import intl3 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import react from "react" /* 19 */;

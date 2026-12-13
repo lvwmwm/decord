@@ -1,10 +1,10 @@
-// Module ID: 16873
-// Function ID: 16874
+// Module ID: 16874
+// Function ID: 16875
 // Name: IgnoredUserRow
-// Dependencies: [5, 19, 1389, 21, 8020, 7667, 1113, 5813, 6857, 1188, 16870, 5776, 504, 7862, 2]
+// Dependencies: [5, 19, 1389, 21, 8020, 7667, 1113, 5813, 6857, 1188, 16871, 5776, 504, 7862, 2]
 // Exports: default
 
-// Module 16873 (IgnoredUserRow)
+// Module 16874 (IgnoredUserRow)
 import Fragment from "Fragment" /* 21 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
@@ -77,7 +77,7 @@ export default function ConnectedIgnoredUserRow(userId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -102,7 +102,7 @@ export default function ConnectedIgnoredUserRow(userId) {
             } else if (1 === tmp3) {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } else if (arg0 === 1) {
               c0 = 3;
               throw value;
@@ -114,7 +114,7 @@ export default function ConnectedIgnoredUserRow(userId) {
             } else {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp7) {
             if (0 === c2) {

@@ -1,10 +1,10 @@
-// Module ID: 20181
-// Function ID: 20182
+// Module ID: 20189
+// Function ID: 20190
 // Name: VoicePanelPreJoinUtils
 // Dependencies: [558, 2]
 // Exports: areVoicePanelPreJoinContentPropsEqual
 
-// Module 20181 (VoicePanelPreJoinUtils)
+// Module 20189 (VoicePanelPreJoinUtils)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import size from "module_2" /* 2 */;
 

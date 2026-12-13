@@ -1,9 +1,9 @@
-// Module ID: 17505
-// Function ID: 17506
+// Module ID: 17506
+// Function ID: 17507
 // Name: GameMentionsAutocompleteSetting
 // Dependencies: [8485, 11882, 1113, 5068, 2]
 
-// Module 17505 (GameMentionsAutocompleteSetting)
+// Module 17506 (GameMentionsAutocompleteSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

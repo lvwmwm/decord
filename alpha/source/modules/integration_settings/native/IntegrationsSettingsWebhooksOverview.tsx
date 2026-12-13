@@ -1,10 +1,10 @@
-// Module ID: 19821
-// Function ID: 19822
+// Module ID: 19829
+// Function ID: 19830
 // Name: IntegrationsSettingsWebhooksOverview
-// Dependencies: [5, 19, 5093, 5174, 5115, 5176, 1389, 19822, 1071, 21, 5244, 575, 1506, 1416, 6857, 1188, 1113, 11, 5299, 504, 19823, 8254, 19824, 5304, 2195, 5762, 19826, 6948, 8252, 5761, 7410, 2]
+// Dependencies: [5, 19, 5093, 5174, 5115, 5176, 1389, 19830, 1071, 21, 5244, 575, 1506, 1416, 6857, 1188, 1113, 11, 5299, 504, 19831, 8254, 19832, 5304, 2195, 5762, 19834, 6948, 8252, 5761, 7410, 2]
 // Exports: default
 
-// Module 19821 (IntegrationsSettingsWebhooksOverview)
+// Module 19829 (IntegrationsSettingsWebhooksOverview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -14,7 +14,7 @@ import native from "native" /* 5304 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import NavScrim from "NavScrim" /* 7410 */;
 import _mod8252 from "module_8252" /* 8252 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19823 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19831 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -22,7 +22,7 @@ import GuildChannelStore_mod from "GuildChannelStore" /* 5174 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
-import WebhooksStore from "WebhooksStore" /* 19822 */;
+import WebhooksStore from "WebhooksStore" /* 19830 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -159,7 +159,7 @@ function CreateWebhookButton(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -205,7 +205,7 @@ function CreateWebhookButton(guild) {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         c4 = 3;
         throw tmp17;
@@ -276,7 +276,7 @@ class WebhooksOverview extends PureComponent {
     }
     children[1] = tmp4Result;
     if (0 === found.length) {
-      const obj2 = { Illustration: webhookType(19826).WebhookEmpty, title: stringResult };
+      const obj2 = { Illustration: webhookType(19834).WebhookEmpty, title: stringResult };
       const EmptyState = tmp5(1188).EmptyState;
       if (webhookType === tmp7.CHANNEL_FOLLOWER) {
         const intl2 = tmp5(1113).intl;

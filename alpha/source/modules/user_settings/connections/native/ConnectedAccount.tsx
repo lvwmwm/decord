@@ -1,9 +1,9 @@
-// Module ID: 17021
-// Function ID: 17022
+// Module ID: 17022
+// Function ID: 17023
 // Name: ConnectedAccount
-// Dependencies: [5, 32, 19, 17, 7476, 5115, 1071, 7692, 21, 5244, 1188, 575, 5846, 7690, 504, 5776, 1113, 5762, 6708, 7478, 6854, 5304, 17022, 11867, 5669, 5794, 7915, 8102, 17023, 17026, 7712, 7691, 11979, 5950, 2195, 8105, 8823, 13927, 3731, 1416, 5251, 9368, 6858, 6857, 2]
+// Dependencies: [5, 32, 19, 17, 7476, 5115, 1071, 7692, 21, 5244, 1188, 575, 5846, 7690, 504, 5776, 1113, 5762, 6708, 7478, 6854, 5304, 17023, 11867, 5669, 5794, 7915, 8102, 17024, 17027, 7712, 7691, 11979, 5950, 2195, 8105, 8823, 13927, 3731, 1416, 5251, 9368, 6858, 6857, 2]
 
-// Module 17021 (ConnectedAccount)
+// Module 17022 (ConnectedAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
@@ -23,9 +23,9 @@ import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
 import InlineNotice2 from "InlineNotice" /* 8102 */;
 import XLargeBoldIcon from "XLargeBoldIcon" /* 9368 */;
 import InfoBoxDefault from "InfoBox" /* 11867 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17022 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17023 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17026 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17023 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17024 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17027 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -249,7 +249,7 @@ class ConnectedAccount extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -308,7 +308,7 @@ class ConnectedAccount extends PureComponent {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           if (0 === c3) {
@@ -338,7 +338,7 @@ class ConnectedAccount extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -397,7 +397,7 @@ class ConnectedAccount extends PureComponent {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           if (0 === c3) {
@@ -427,7 +427,7 @@ class ConnectedAccount extends PureComponent {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -468,7 +468,7 @@ class ConnectedAccount extends PureComponent {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp10) {
             if (0 === c3) {
@@ -499,7 +499,7 @@ class ConnectedAccount extends PureComponent {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -540,7 +540,7 @@ class ConnectedAccount extends PureComponent {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp10) {
             if (0 === c3) {

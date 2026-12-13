@@ -1,9 +1,9 @@
-// Module ID: 20404
-// Function ID: 20405
+// Module ID: 20412
+// Function ID: 20413
 // Name: GuildVerificationManager
 // Dependencies: [1071, 15150, 1407, 8002, 15151, 7620, 2]
 
-// Module 20404 (GuildVerificationManager)
+// Module 20412 (GuildVerificationManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 8002 */;

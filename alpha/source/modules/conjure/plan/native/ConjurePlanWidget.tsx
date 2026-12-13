@@ -1,10 +1,10 @@
-// Module ID: 19427
-// Function ID: 19428
+// Module ID: 19436
+// Function ID: 19437
 // Name: ConjurePlanWidget
 // Dependencies: [19, 502, 21, 5244, 575, 8885, 504, 7856, 15048, 2]
 // Exports: default
 
-// Module 19427 (ConjurePlanWidget)
+// Module 19436 (ConjurePlanWidget)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7856 */;

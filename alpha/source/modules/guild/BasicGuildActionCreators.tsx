@@ -1,10 +1,10 @@
-// Module ID: 21022
-// Function ID: 21023
+// Module ID: 21030
+// Function ID: 21031
 // Name: BasicGuildActionCreators
 // Dependencies: [5, 5115, 8466, 1071, 572, 1287, 2]
 // Exports: fetchBasicGuild
 
-// Module 21022 (BasicGuildActionCreators)
+// Module 21030 (BasicGuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -32,7 +32,7 @@ let obj = function _fetchBasicGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -97,7 +97,7 @@ let obj = function _fetchBasicGuild() {
             closure_130_7.delete(guildId);
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp44) {
           closure_3 = tmp44;
           if (0 === c4) {

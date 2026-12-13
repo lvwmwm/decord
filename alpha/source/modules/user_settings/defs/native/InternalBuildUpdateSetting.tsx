@@ -1,15 +1,15 @@
-// Module ID: 17966
-// Function ID: 17967
+// Module ID: 17967
+// Function ID: 17968
 // Name: InternalBuildUpdateSetting
-// Dependencies: [16363, 21, 15381, 504, 2175, 16910, 5973, 13927, 11882, 2]
+// Dependencies: [16364, 21, 15381, 504, 2175, 16911, 5973, 13927, 11882, 2]
 
-// Module 17966 (InternalBuildUpdateSetting)
+// Module 17967 (InternalBuildUpdateSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15381 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16910 */;
-import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16363 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16911 */;
+import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16364 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

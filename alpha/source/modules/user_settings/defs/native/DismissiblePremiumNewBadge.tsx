@@ -1,10 +1,10 @@
-// Module ID: 16782
-// Function ID: 16783
+// Module ID: 16783
+// Function ID: 16784
 // Name: DismissiblePremiumNewBadge
 // Dependencies: [19, 6043, 21, 5244, 575, 11474, 1381, 1188, 5789, 1091, 2]
 // Exports: default
 
-// Module 16782 (DismissiblePremiumNewBadge)
+// Module 16783 (DismissiblePremiumNewBadge)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

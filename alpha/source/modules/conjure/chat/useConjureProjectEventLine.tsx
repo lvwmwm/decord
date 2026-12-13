@@ -1,10 +1,10 @@
-// Module ID: 19333
-// Function ID: 19334
+// Module ID: 19342
+// Function ID: 19343
 // Name: useConjureProjectEventLine
-// Dependencies: [19, 5115, 1389, 11926, 504, 5299, 19334, 1113, 4381, 2]
+// Dependencies: [19, 5115, 1389, 11926, 504, 5299, 19343, 1113, 4381, 2]
 // Exports: default
 
-// Module 19333 (useConjureProjectEventLine)
+// Module 19342 (useConjureProjectEventLine)
 import conjureMessageAuthors from "conjureMessageAuthors" /* 11926 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;

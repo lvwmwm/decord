@@ -1,9 +1,9 @@
-// Module ID: 20041
-// Function ID: 20042
+// Module ID: 20049
+// Function ID: 20050
 // Name: ExternalPipEnablerState
 // Dependencies: [2]
 
-// Module 20041 (ExternalPipEnablerState)
+// Module 20049 (ExternalPipEnablerState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/external_pip/ExternalPipEnablerState.tsx");

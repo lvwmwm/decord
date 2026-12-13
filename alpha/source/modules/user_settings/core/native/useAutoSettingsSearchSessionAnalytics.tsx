@@ -1,16 +1,16 @@
-// Module ID: 19890
-// Function ID: 19891
+// Module ID: 19898
+// Function ID: 19899
 // Name: useAutoSettingsSearchSessionAnalytics
-// Dependencies: [19, 2124, 16748, 504, 1091, 5902, 5771, 7366, 2]
+// Dependencies: [19, 2124, 16749, 504, 1091, 5902, 5771, 7366, 2]
 // Exports: useAutoSettingsSearchSessionAnalytics
 
-// Module 19890 (useAutoSettingsSearchSessionAnalytics)
+// Module 19898 (useAutoSettingsSearchSessionAnalytics)
 import useMountEffectDefault from "useMountEffect" /* 5771 */;
 import usePreviousDefault from "usePrevious" /* 5902 */;
 import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7366 */;
 import react from "react" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16748 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16749 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, isFocused, state;

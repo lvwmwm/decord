@@ -1,10 +1,10 @@
-// Module ID: 17109
-// Function ID: 17110
+// Module ID: 17110
+// Function ID: 17111
 // Name: BountiesScrollVideoItem
-// Dependencies: [5, 32, 19, 17, 9558, 9737, 6106, 21, 17110, 504, 17111, 14599, 17117, 17119, 17120, 17115, 17123, 14609, 6113, 6111, 17145, 2]
+// Dependencies: [5, 32, 19, 17, 9558, 9737, 6106, 21, 17111, 504, 17112, 14599, 17118, 17120, 17121, 17116, 17124, 14609, 6113, 6111, 17146, 2]
 // Exports: BountiesScrollVideoItem
 
-// Module 17109 (BountiesScrollVideoItem)
+// Module 17110 (BountiesScrollVideoItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
@@ -58,7 +58,7 @@ function BountiesScrollVideoItemInner(bounty) {
   let tmp23;
   let tmp7;
   let tmp8;
-  const f113529 = () => {
+  const f113573 = () => {
     let currentBalance = null;
     if (isActive) {
       currentBalance = VirtualCurrencyStore.getCurrentBalance();
@@ -136,9 +136,9 @@ function BountiesScrollVideoItemInner(bounty) {
   }, items2);
   [tmp19, tmp20] = isActive(obj.useState(isActive), 2);
   isActive(obj.useState(isActive), 2);
-  [tmp22, tmp23] = isActive(obj.useState(f113529), 2);
+  [tmp22, tmp23] = isActive(obj.useState(f113573), 2);
   VirtualCurrencyStore = tmp23;
-  isActive(obj.useState(f113529), 2);
+  isActive(obj.useState(f113573), 2);
   const first = tmp5(obj.useState(0), 2)[0];
   isActive(obj.useState(0), 2);
   const tmp12 = flushProgress;
@@ -167,7 +167,7 @@ function BountiesScrollVideoItemInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -223,7 +223,7 @@ function BountiesScrollVideoItemInner(bounty) {
             });
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp24) {
         width = tmp24;

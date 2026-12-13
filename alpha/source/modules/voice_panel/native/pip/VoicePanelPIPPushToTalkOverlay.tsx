@@ -1,10 +1,10 @@
-// Module ID: 20205
-// Function ID: 20206
+// Module ID: 20213
+// Function ID: 20214
 // Name: VoicePanelPIPPushToTalkOverlay
-// Dependencies: [32, 19, 17, 2137, 11684, 21, 1659, 6711, 1188, 5244, 575, 11671, 11694, 11683, 20206, 1381, 5773, 20047, 7024, 1712, 1113, 20207, 2]
+// Dependencies: [32, 19, 17, 2137, 11684, 21, 1659, 6711, 1188, 5244, 575, 11671, 11694, 11683, 20214, 1381, 5773, 20055, 7024, 1712, 1113, 20215, 2]
 // Exports: default
 
-// Module 20205 (VoicePanelPIPPushToTalkOverlay)
+// Module 20213 (VoicePanelPIPPushToTalkOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;

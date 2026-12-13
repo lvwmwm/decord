@@ -1,9 +1,9 @@
-// Module ID: 15761
-// Function ID: 15762
+// Module ID: 15762
+// Function ID: 15763
 // Name: UserProfileFixedBackground
 // Dependencies: [32, 19, 17, 21, 5304, 8794, 14819, 5789, 2]
 
-// Module 15761 (UserProfileFixedBackground)
+// Module 15762 (UserProfileFixedBackground)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 5304 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;

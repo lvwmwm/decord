@@ -1,9 +1,9 @@
-// Module ID: 19859
-// Function ID: 19860
+// Module ID: 19867
+// Function ID: 19868
 // Name: MessageRequestPreview
 // Dependencies: [19, 17, 5186, 1071, 21, 5244, 5846, 575, 13626, 504, 1258, 1113, 8592, 6555, 1188, 2]
 
-// Module 19859 (MessageRequestPreview)
+// Module 19867 (MessageRequestPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

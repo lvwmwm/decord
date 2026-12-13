@@ -1,10 +1,10 @@
-// Module ID: 20055
-// Function ID: 20056
+// Module ID: 20063
+// Function ID: 20064
 // Name: conjureAppPictureInPictureActions
-// Dependencies: [5434, 5423, 5435, 7830, 16483, 10838, 1113, 4381, 14755, 13864, 13865, 13867, 7707, 13897, 2]
+// Dependencies: [5434, 5423, 5435, 7830, 16484, 10838, 1113, 4381, 14755, 13864, 13865, 13867, 7707, 13897, 2]
 // Exports: openConjureAppPictureInPictureFrame, showConjureAppPictureInPictureActions
 
-// Module 20055 (conjureAppPictureInPictureActions)
+// Module 20063 (conjureAppPictureInPictureActions)
 import _modDef4381 from "module_4381" /* 4381 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */;
@@ -22,7 +22,7 @@ let _require;
 let tmp;
 let tmp3;
 const getConjureAppSoundButtonDefault = tmp3(13864);
-const conjureBackgroundFrames = tmp(16483);
+const conjureBackgroundFrames = tmp(16484);
 function getConjureAppPictureInPictureActions(id, appName, arg2) {
   let intl;
   let intl2;

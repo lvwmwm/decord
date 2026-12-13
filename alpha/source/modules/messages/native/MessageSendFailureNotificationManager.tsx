@@ -1,9 +1,9 @@
-// Module ID: 21015
-// Function ID: 21016
+// Module ID: 21023
+// Function ID: 21024
 // Name: MessageSendFailureNotificationManager
 // Dependencies: [5147, 5276, 1389, 2124, 1071, 7895, 10935, 10937, 13415, 1113, 7620, 2]
 
-// Module 21015 (MessageSendFailureNotificationManager)
+// Module 21023 (MessageSendFailureNotificationManager)
 import intl3 from "intl" /* 1113 */;
 import Constants2 from "Constants" /* 7895 */;
 import InAppNotificationUtils from "InAppNotificationUtils" /* 10935 */;

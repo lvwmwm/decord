@@ -1,9 +1,9 @@
-// Module ID: 18060
-// Function ID: 18061
+// Module ID: 18061
+// Function ID: 18062
 // Name: CollectiblesShopSetting
-// Dependencies: [1071, 11882, 1113, 13136, 18061, 8350, 7694, 2]
+// Dependencies: [1071, 11882, 1113, 13136, 18062, 8350, 7694, 2]
 
-// Module 18060 (CollectiblesShopSetting)
+// Module 18061 (CollectiblesShopSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;

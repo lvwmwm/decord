@@ -1,10 +1,10 @@
-// Module ID: 18479
-// Function ID: 18480
+// Module ID: 18480
+// Function ID: 18481
 // Name: GuildLiveChannelNotice
-// Dependencies: [19, 17, 6080, 5098, 5822, 5176, 5450, 5099, 1082, 21, 575, 1188, 6724, 10970, 6850, 5800, 1381, 5781, 5244, 5762, 13554, 10960, 5904, 2024, 9129, 8003, 6050, 9106, 5776, 5251, 5858, 504, 1113, 6755, 9278, 9160, 9183, 9283, 6090, 6084, 6079, 9143, 6822, 18478, 10682, 6859, 2]
+// Dependencies: [19, 17, 6080, 5098, 5822, 5176, 5450, 5099, 1082, 21, 575, 1188, 6724, 10970, 6850, 5800, 1381, 5781, 5244, 5762, 13554, 10960, 5904, 2024, 9129, 8003, 6050, 9106, 5776, 5251, 5858, 504, 1113, 6755, 9278, 9160, 9183, 9283, 6090, 6084, 6079, 9143, 6822, 18479, 10682, 6859, 2]
 // Exports: getScaledLiveChannelNoticeHeight
 
-// Module 18479 (GuildLiveChannelNotice)
+// Module 18480 (GuildLiveChannelNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -448,7 +448,7 @@ const memoResult = react.memo(function GuildLiveChannelNotice(guild) {
   const style = guild.style;
   const tmp2 = activeEventOrStageInstanceChannel;
   const tmp = closure_29();
-  let obj = activeEventOrStageInstanceChannel(18478);
+  let obj = activeEventOrStageInstanceChannel(18479);
   activeEventOrStageInstanceChannel = obj.useActiveEventOrStageInstanceChannel(guild.id);
   let obj2 = activeEventOrStageInstanceChannel(9143);
   const guildActiveEvent = obj2.useGuildActiveEvent(guild.id);

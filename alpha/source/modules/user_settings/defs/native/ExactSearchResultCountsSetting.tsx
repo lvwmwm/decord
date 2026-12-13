@@ -1,9 +1,9 @@
-// Module ID: 17504
-// Function ID: 17505
+// Module ID: 17505
+// Function ID: 17506
 // Name: ExactSearchResultCountsSetting
 // Dependencies: [8485, 1113, 11882, 5068, 2]
 
-// Module 17504 (ExactSearchResultCountsSetting)
+// Module 17505 (ExactSearchResultCountsSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

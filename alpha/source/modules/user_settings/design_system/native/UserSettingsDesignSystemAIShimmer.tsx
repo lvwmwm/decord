@@ -1,10 +1,10 @@
-// Module ID: 18057
-// Function ID: 18058
+// Module ID: 18058
+// Function ID: 18059
 // Name: UserSettingsDesignSystemAIShimmer
 // Dependencies: [32, 19, 17, 21, 5244, 5776, 5761, 6859, 5762, 15490, 2]
 // Exports: default
 
-// Module 18057 (UserSettingsDesignSystemAIShimmer)
+// Module 18058 (UserSettingsDesignSystemAIShimmer)
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;

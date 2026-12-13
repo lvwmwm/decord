@@ -1,10 +1,10 @@
-// Module ID: 18912
-// Function ID: 18913
+// Module ID: 18918
+// Function ID: 18919
 // Name: ActionStatusSubLabel
 // Dependencies: [19, 21, 5244, 5253, 1659, 5762, 5783, 5788, 1712, 2]
 // Exports: ActionStatusSubLabel
 
-// Module 18912 (ActionStatusSubLabel)
+// Module 18918 (ActionStatusSubLabel)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;

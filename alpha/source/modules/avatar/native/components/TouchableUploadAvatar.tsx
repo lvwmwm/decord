@@ -1,10 +1,10 @@
-// Module ID: 20463
-// Function ID: 20464
+// Module ID: 20471
+// Function ID: 20472
 // Name: TouchableUploadAvatar
 // Dependencies: [19, 17, 21, 5244, 575, 15329, 6866, 1113, 5958, 1188, 13853, 2]
 // Exports: default
 
-// Module 20463 (TouchableUploadAvatar)
+// Module 20471 (TouchableUploadAvatar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;

@@ -1,9 +1,9 @@
-// Module ID: 17069
-// Function ID: 17070
+// Module ID: 17070
+// Function ID: 17071
 // Name: QuestHomeSetting
-// Dependencies: [1071, 11882, 1113, 9727, 14650, 17070, 9747, 6111, 2]
+// Dependencies: [1071, 11882, 1113, 9727, 14650, 17071, 9747, 6111, 2]
 
-// Module 17069 (QuestHomeSetting)
+// Module 17070 (QuestHomeSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import QuestContent from "QuestContent" /* 6111 */;

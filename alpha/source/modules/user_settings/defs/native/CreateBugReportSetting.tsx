@@ -1,16 +1,16 @@
-// Module ID: 17975
-// Function ID: 17976
+// Module ID: 17976
+// Function ID: 17977
 // Name: CreateBugReportSetting
-// Dependencies: [1363, 1364, 11045, 504, 1381, 1113, 11882, 17757, 17962, 2]
+// Dependencies: [1363, 1364, 11045, 504, 1381, 1113, 11882, 17758, 17963, 2]
 
-// Module 17975 (CreateBugReportSetting)
+// Module 17976 (CreateBugReportSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import DeveloperOptionsActionCreators from "DeveloperOptionsActionCreators" /* 1364 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import BugReportManagerDefault from "BugReportManager" /* 11045 */;
-import WrenchIcon from "WrenchIcon" /* 17757 */;
-import BugReporterSetting from "BugReporterSetting" /* 17962 */;
+import WrenchIcon from "WrenchIcon" /* 17758 */;
+import BugReporterSetting from "BugReporterSetting" /* 17963 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 19807
-// Function ID: 19808
+// Module ID: 19815
+// Function ID: 19816
 // Name: ChannelSettingsPermissionsOverview
-// Dependencies: [32, 5, 19, 17, 5151, 5093, 5150, 5115, 5186, 1389, 1071, 21, 5244, 575, 5669, 1113, 5858, 5181, 12200, 9207, 8276, 12, 6948, 6857, 13927, 1506, 13833, 11092, 17494, 504, 2123, 10723, 19808, 13791, 9089, 8017, 1659, 2]
+// Dependencies: [32, 5, 19, 17, 5151, 5093, 5150, 5115, 5186, 1389, 1071, 21, 5244, 575, 5669, 1113, 5858, 5181, 12200, 9207, 8276, 12, 6948, 6857, 13927, 1506, 13833, 11092, 17495, 504, 2123, 10723, 19816, 13791, 9089, 8017, 1659, 2]
 // Exports: default
 
-// Module 19807 (ChannelSettingsPermissionsOverview)
+// Module 19815 (ChannelSettingsPermissionsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,8 +16,8 @@ import TableRow3 from "TableRow" /* 6857 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10723 */;
 import RoleLabel from "RoleLabel" /* 11092 */;
-import CircleMinusIcon2 from "CircleMinusIcon" /* 17494 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19808 */;
+import CircleMinusIcon2 from "CircleMinusIcon" /* 17495 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19816 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -96,7 +96,7 @@ function ChannelPermissionSyncModule(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -139,7 +139,7 @@ function ChannelPermissionSyncModule(channel) {
               saveChannel(id, obj);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c3 = 3;
@@ -232,7 +232,7 @@ function RoleRow(onDelete) {
     tmp2Result = null;
     if (!tmp) {
       const obj3 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, accessibilityLabel: intl.string(intl5.t.N86XcP) };
-      const CircleMinusIcon = tmp3(17494).CircleMinusIcon;
+      const CircleMinusIcon = tmp3(17495).CircleMinusIcon;
       intl = tmp3(1113).intl;
       tmp2Result = tmp2(CircleMinusIcon, obj3);
     }

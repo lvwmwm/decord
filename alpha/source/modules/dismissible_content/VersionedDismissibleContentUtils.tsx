@@ -1,7 +1,7 @@
 // Module ID: 5091
 // Function ID: 5092
 // Name: VersionedDismissibleContentUtils
-// Dependencies: [5092, 8366, 1391, 5076, 14654, 16010, 2123, 16011, 5105, 2]
+// Dependencies: [5092, 8366, 1391, 5076, 14654, 16011, 2123, 16012, 5105, 2]
 // Exports: getVersionedDismissibleContentCurrentVersion
 
 // Module 5091 (VersionedDismissibleContentUtils)
@@ -9,8 +9,8 @@ import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Server from "Server" /* 2123 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import TypeUtils from "TypeUtils" /* 5105 */;
-import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16010 */;
-import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16011 */;
+import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16011 */;
+import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16012 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8366 */;
 import size from "module_2" /* 2 */;

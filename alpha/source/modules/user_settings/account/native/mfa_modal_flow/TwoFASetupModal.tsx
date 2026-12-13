@@ -1,19 +1,19 @@
-// Module ID: 16816
-// Function ID: 16817
+// Module ID: 16817
+// Function ID: 16818
 // Name: TwoFASetupModal
-// Dependencies: [19, 17, 16817, 21, 5244, 575, 1506, 1507, 16815, 7625, 5776, 1113, 16818, 6885, 16819, 16822, 16823, 16826, 6719, 7332, 7369, 2]
+// Dependencies: [19, 17, 16818, 21, 5244, 575, 1506, 1507, 16816, 7625, 5776, 1113, 16819, 6885, 16820, 16823, 16824, 16827, 6719, 7332, 7369, 2]
 // Exports: TwoFASetupModalScreen, default
 
-// Module 16816 (TwoFASetupModal)
+// Module 16817 (TwoFASetupModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import reactDefault from "react" /* 6719 */;
 import Navigator2 from "Navigator" /* 7369 */;
-import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 16815 */;
-import TwoFAConstants from "TwoFAConstants" /* 16817 */;
-import TwoFASetupScanDefault from "TwoFASetupScan" /* 16822 */;
-import TwoFASetupEnterCodeDefault from "TwoFASetupEnterCode" /* 16823 */;
+import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 16816 */;
+import TwoFAConstants from "TwoFAConstants" /* 16818 */;
+import TwoFASetupScanDefault from "TwoFASetupScan" /* 16823 */;
+import TwoFASetupEnterCodeDefault from "TwoFASetupEnterCode" /* 16824 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -36,7 +36,7 @@ const result = size.fileFinishedImporting("modules/user_settings/account/native/
 export default function TwoFASetupModal(initialRouteName) {
   let constants;
   let intl;
-  const f112996 = () => {
+  const f113040 = () => {
     let obj4;
     let obj6;
     let totpSecret;
@@ -97,8 +97,8 @@ export default function TwoFASetupModal(initialRouteName) {
   if (LANDING === undefined) {
     LANDING = TwoFAModalSetupSections.LANDING;
   }
-  let obj = { initialRouteName: LANDING, screens: reactDefault(f112996), headerBackTitle: intl.string(intl3.t["13/7kX"]), headerTitleAlign: "center" };
-  reactDefault(f112996);
+  let obj = { initialRouteName: LANDING, screens: reactDefault(f113040), headerBackTitle: intl.string(intl3.t["13/7kX"]), headerTitleAlign: "center" };
+  reactDefault(f113040);
   const Navigator = Navigator2.Navigator;
   intl = intl3.intl;
   return metroRequire(Navigator, obj);

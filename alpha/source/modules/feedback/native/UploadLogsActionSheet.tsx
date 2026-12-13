@@ -1,10 +1,10 @@
-// Module ID: 20384
-// Function ID: 20385
+// Module ID: 20392
+// Function ID: 20393
 // Name: UploadLogsActionSheet
 // Dependencies: [19, 17, 1071, 21, 5244, 575, 7653, 7652, 1113, 5762, 5776, 11007, 1258, 5671, 2]
 // Exports: default
 
-// Module 20384 (UploadLogsActionSheet)
+// Module 20392 (UploadLogsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;

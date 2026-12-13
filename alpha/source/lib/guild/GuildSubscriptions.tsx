@@ -19,25 +19,25 @@ const ME = Constants.ME;
 const result = size.fileFinishedImporting("lib/guild/GuildSubscriptions.tsx");
 class GuildSubscriptions {
   constructor(_onChange) {
-    const f109962 = (guildId1, members) => {
+    const f110004 = (guildId1, members) => {
       obj = { members };
       return obj._enqueue(guildId1, obj);
     };
-    const f109963 = (guildId1, channels) => {
+    const f110005 = (guildId1, channels) => {
       obj = { channels };
       return obj._enqueue(guildId1, obj);
     };
-    const f109964 = (guildId1, thread_member_lists) => {
+    const f110006 = (guildId1, thread_member_lists) => {
       obj = { thread_member_lists };
       return obj._enqueue(guildId1, obj);
     };
     let obj = Object.create(new.target.prototype);
-    obj._members = new GuildMemberSubscriptionsDefault(f109962);
-    new GuildMemberSubscriptionsDefault(f109962);
-    obj._channels = new GuildChannelSubscriptionsDefault(f109963);
-    new GuildChannelSubscriptionsDefault(f109963);
-    obj._threadMemberLists = new GuildThreadSubscriptionsDefault(f109964);
-    new GuildThreadSubscriptionsDefault(f109964);
+    obj._members = new GuildMemberSubscriptionsDefault(f110004);
+    new GuildMemberSubscriptionsDefault(f110004);
+    obj._channels = new GuildChannelSubscriptionsDefault(f110005);
+    new GuildChannelSubscriptionsDefault(f110005);
+    obj._threadMemberLists = new GuildThreadSubscriptionsDefault(f110006);
+    new GuildThreadSubscriptionsDefault(f110006);
     obj._typing = new Set();
     new Set();
     obj._threads = new Set();

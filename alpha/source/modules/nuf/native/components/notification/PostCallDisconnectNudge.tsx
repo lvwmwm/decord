@@ -1,17 +1,17 @@
-// Module ID: 18999
-// Function ID: 19000
+// Module ID: 19005
+// Function ID: 19006
 // Name: PostCallDisconnectNudge
-// Dependencies: [32, 19, 5147, 5445, 13414, 13419, 21, 18998, 1113, 17669, 13420, 504, 9720, 5076, 13421, 5671, 18999, 2125, 2]
+// Dependencies: [32, 19, 5147, 5445, 13414, 13419, 21, 19004, 1113, 17670, 13420, 504, 9720, 5076, 13421, 5671, 19005, 2125, 2]
 // Exports: default, usePostCallDisconnectNudge
 
-// Module 18999 (PostCallDisconnectNudge)
+// Module 19005 (PostCallDisconnectNudge)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13414 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13421 */;
-import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18998 */;
+import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 19004 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
@@ -50,7 +50,7 @@ export function usePostCallDisconnectNudge() {
   let stateFromStores;
   let stateFromStores1;
   let tmp = dependencyMap;
-  let obj = stateFromStores1(17669);
+  let obj = stateFromStores1(17670);
   const inHoldout = obj.useConfig({ location: "usePostCallDisconnectNudge" }).inHoldout;
   let tmp2 = stateFromStores;
   let obj2 = stateFromStores(13420);
@@ -101,7 +101,7 @@ export function usePostCallDisconnectNudge() {
       const result = obj.setPushPermissionReactivationSeen(PermissionPromptType.CALL_DISCONNECT_BOTTOM_SHEET);
       const obj3 = { markAsDismissed };
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequire(18999, dependencyMap.paths), c11, obj3);
+      obj2.openLazy(asyncRequire(19005, dependencyMap.paths), c11, obj3);
     }
   }, items3);
 }

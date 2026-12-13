@@ -1,16 +1,16 @@
-// Module ID: 17720
-// Function ID: 17721
+// Module ID: 17721
+// Function ID: 17722
 // Name: UserSettingsAppIcons
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 10100, 5269, 21, 5244, 504, 14101, 2114, 7667, 16593, 5953, 1113, 16594, 6109, 5270, 5272, 5273, 10252, 10129, 9995, 8252, 17721, 10079, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 10100, 5269, 21, 5244, 504, 14101, 2114, 7667, 16594, 5953, 1113, 16595, 6109, 5270, 5272, 5273, 10252, 10129, 9995, 8252, 17722, 10079, 2]
 
-// Module 17720 (UserSettingsAppIcons)
+// Module 17721 (UserSettingsAppIcons)
 import react_native from "react-native" /* 17 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AppIconConstants from "AppIconConstants" /* 10100 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import AppIconRowsDefault from "AppIconRows" /* 17721 */;
+import AppIconRowsDefault from "AppIconRows" /* 17722 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -64,7 +64,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -170,7 +170,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
             c5 = 0;
             closure_132_7(null);
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp68) {
           closure_6 = tmp68;
@@ -204,7 +204,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -305,7 +305,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
             return obj;
           }
           c1 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp23) {
           c1 = 3;
           throw tmp23;

@@ -1,9 +1,9 @@
-// Module ID: 19682
-// Function ID: 19683
+// Module ID: 19690
+// Function ID: 19691
 // Name: messages/PinsScreen
-// Dependencies: [19, 12103, 8309, 13337, 9111, 9110, 1071, 21, 504, 19590, 12102, 5952, 19584, 13344, 19654, 19594, 19593, 19678, 2]
+// Dependencies: [19, 12103, 8309, 13337, 9111, 9110, 1071, 21, 504, 19598, 12102, 5952, 19592, 13344, 19662, 19602, 19601, 19686, 2]
 
-// Module 19682 (messages/PinsScreen)
+// Module 19690 (messages/PinsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
@@ -11,7 +11,7 @@ import TrackingConstants from "TrackingConstants" /* 9110 */;
 import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 12102 */;
 import ChannelPinsStore2 from "ChannelPinsStore" /* 12103 */;
 import TrackingDefault from "Tracking" /* 13344 */;
-import MessagesScreenDefault from "MessagesScreen" /* 19678 */;
+import MessagesScreenDefault from "MessagesScreen" /* 19686 */;
 import react from "react" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8309 */;
 import SearchQueryStore from "SearchQueryStore" /* 13337 */;

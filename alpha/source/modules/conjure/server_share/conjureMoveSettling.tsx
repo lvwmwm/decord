@@ -206,7 +206,7 @@ let obj = function _readAppThenSettle() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -246,7 +246,7 @@ let obj = function _readAppThenSettle() {
           }
           closure_131_19(closure_0, closure_1);
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp15) {
         tmp16 = c4;
@@ -713,7 +713,7 @@ obj = function _watchConjureMoveTurn() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -823,7 +823,7 @@ obj = function _watchConjureMoveTurn() {
           }
         }
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp56) {
         if (0 === c4) {
           c6 = 3;

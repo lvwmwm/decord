@@ -1,12 +1,12 @@
-// Module ID: 15873
-// Function ID: 15874
+// Module ID: 15874
+// Function ID: 15875
 // Name: useBadgeDirectoryNuxPopoverVariant
-// Dependencies: [32, 19, 8906, 504, 559, 1088, 8911, 14011, 15874, 2]
+// Dependencies: [32, 19, 8906, 504, 559, 1088, 8911, 14011, 15875, 2]
 // Exports: useBadgeDirectoryNuxPopoverVariant
 
-// Module 15873 (useBadgeDirectoryNuxPopoverVariant)
+// Module 15874 (useBadgeDirectoryNuxPopoverVariant)
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8911 */;
-import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 15874 */;
+import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 15875 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;

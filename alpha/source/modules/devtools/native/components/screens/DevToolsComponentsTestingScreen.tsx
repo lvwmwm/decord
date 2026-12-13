@@ -1,10 +1,10 @@
-// Module ID: 17924
-// Function ID: 17925
+// Module ID: 17925
+// Function ID: 17926
 // Name: DevToolsComponentsTestingScreen
 // Dependencies: [32, 19, 17, 5147, 21, 5244, 575, 6172, 2123, 6181, 8683, 6859, 5762, 12440, 12446, 5776, 5761, 12447, 572, 2]
 // Exports: default
 
-// Module 17924 (DevToolsComponentsTestingScreen)
+// Module 17925 (DevToolsComponentsTestingScreen)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;

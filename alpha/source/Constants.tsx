@@ -2128,6 +2128,7 @@ const obj2 = {
     return "/conjure/projects/" + arg0 + "/unpublish";
   },
   CONJURE_PROJECT_LIMIT: "/conjure/project-limit",
+  CONJURE_MODEL_SETTINGS: "/conjure/model-settings",
   CONJURE_PROJECT_WS_TICKET(projectId) {
     return "/conjure/projects/" + projectId + "/ws-ticket";
   },

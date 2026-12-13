@@ -1,9 +1,9 @@
-// Module ID: 19907
-// Function ID: 19908
+// Module ID: 19915
+// Function ID: 19916
 // Name: LeaveActivityButton
 // Dependencies: [19, 5437, 21, 5776, 13866, 1113, 9917, 2]
 
-// Module 19907 (LeaveActivityButton)
+// Module 19915 (LeaveActivityButton)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;

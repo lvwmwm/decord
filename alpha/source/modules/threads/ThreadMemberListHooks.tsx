@@ -1,10 +1,10 @@
-// Module ID: 19656
-// Function ID: 19657
+// Module ID: 19664
+// Function ID: 19665
 // Name: ThreadMemberListHooks
 // Dependencies: [19, 5150, 7776, 1082, 5771, 12164, 12165, 504, 1113, 2]
 // Exports: useThreadMemberListSections
 
-// Module 19656 (ThreadMemberListHooks)
+// Module 19664 (ThreadMemberListHooks)
 import Constants from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1113 */;
 import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12164 */;

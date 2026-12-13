@@ -1,9 +1,9 @@
-// Module ID: 20437
-// Function ID: 20438
+// Module ID: 20445
+// Function ID: 20446
 // Name: useGameOrganizationInviteFetch
 // Dependencies: [5, 11581, 11582, 1071, 504, 1088, 12172, 12173, 2]
 
-// Module 20437 (useGameOrganizationInviteFetch)
+// Module 20445 (useGameOrganizationInviteFetch)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11582 */;
@@ -59,7 +59,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -88,7 +88,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp8) {
       c1 = 3;
       throw tmp8;

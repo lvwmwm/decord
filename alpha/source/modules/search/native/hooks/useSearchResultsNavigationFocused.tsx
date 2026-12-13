@@ -1,10 +1,10 @@
-// Module ID: 19578
-// Function ID: 19579
+// Module ID: 19586
+// Function ID: 19587
 // Name: useSearchResultsNavigationFocused
 // Dependencies: [19, 5415, 13444, 1507, 5418, 2]
 // Exports: default
 
-// Module 19578 (useSearchResultsNavigationFocused)
+// Module 19586 (useSearchResultsNavigationFocused)
 import Link from "Link" /* 1507 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import useChatLayoutDefault from "useChatLayout" /* 5418 */;

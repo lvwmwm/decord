@@ -1,16 +1,16 @@
-// Module ID: 16450
-// Function ID: 16451
+// Module ID: 16451
+// Function ID: 16452
 // Name: merged17
-// Dependencies: [5, 5920, 1071, 16451, 16452, 7791, 10310, 10309, 16453, 8402, 16407, 2]
+// Dependencies: [5, 5920, 1071, 16452, 16453, 7791, 10310, 10309, 16454, 8402, 16408, 2]
 
-// Module 16450 (merged17)
+// Module 16451 (merged17)
 import RPCErrorDefault from "RPCError" /* 7791 */;
 import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8402 */;
-import validateTransportType from "validateTransportType" /* 16452 */;
+import validateTransportType from "validateTransportType" /* 16453 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16407 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16408 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, subscription_plans;
@@ -69,7 +69,7 @@ let obj = function _getSubscriptionSkusViaListings() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -181,7 +181,7 @@ obj = function _getSkusHandler() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

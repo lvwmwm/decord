@@ -1,10 +1,10 @@
-// Module ID: 17672
-// Function ID: 17673
+// Module ID: 17673
+// Function ID: 17674
 // Name: FamilyCenterAgeGroupPrefetch
 // Dependencies: [8346, 8348, 2]
 // Exports: prefetchFamilyCenterAgeGroup
 
-// Module 17672 (FamilyCenterAgeGroupPrefetch)
+// Module 17673 (FamilyCenterAgeGroupPrefetch)
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8348 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 import size from "module_2" /* 2 */;

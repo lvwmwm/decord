@@ -1,14 +1,14 @@
-// Module ID: 17136
-// Function ID: 17137
+// Module ID: 17137
+// Function ID: 17138
 // Name: FullscreenEnterIcon
-// Dependencies: [19, 21, 575, 5957, 17137, 2]
+// Dependencies: [19, 21, 575, 5957, 17138, 2]
 // Exports: FullscreenEnterIcon
 
-// Module 17136 (FullscreenEnterIcon)
+// Module 17137 (FullscreenEnterIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17137 */;
+import AssetRegistry from "AssetRegistry" /* 17138 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

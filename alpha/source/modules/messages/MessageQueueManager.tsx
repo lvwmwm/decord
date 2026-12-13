@@ -1,9 +1,9 @@
-// Module ID: 20442
-// Function ID: 20443
+// Module ID: 20450
+// Function ID: 20451
 // Name: MessageQueueManager
 // Dependencies: [7620, 6565, 2]
 
-// Module 20442 (MessageQueueManager)
+// Module 20450 (MessageQueueManager)
 import MessageQueueDefault from "MessageQueue" /* 6565 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;

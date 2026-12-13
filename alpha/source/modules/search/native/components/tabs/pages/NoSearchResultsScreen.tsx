@@ -1,10 +1,10 @@
-// Module ID: 19684
-// Function ID: 19685
+// Module ID: 19692
+// Function ID: 19693
 // Name: NoSearchResultsScreen
-// Dependencies: [19, 13337, 21, 504, 13325, 19680, 13348, 19664, 13345, 13344, 19685, 19650, 1113, 2]
+// Dependencies: [19, 13337, 21, 504, 13325, 19688, 13348, 19672, 13345, 13344, 19693, 19658, 1113, 2]
 // Exports: default
 
-// Module 19684 (NoSearchResultsScreen)
+// Module 19692 (NoSearchResultsScreen)
 import Fragment from "Fragment" /* 21 */;
 import SmartSearchUtils from "SmartSearchUtils" /* 13325 */;
 import TrackingDefault from "Tracking" /* 13344 */;
@@ -28,7 +28,7 @@ export default function NoSearchResultsScreen(searchContext) {
     const obj = SmartSearchUtils;
     return obj.getSmartSearchQuery(searchContext, stateFromStores);
   }, items2);
-  const obj3 = searchContext(19680);
+  const obj3 = searchContext(19688);
   const smartSearchStatus = obj3.useSmartSearchStatus(memo);
   let guildId;
   const useIsNlpSearchEnabled = searchContext(13348).useIsNlpSearchEnabled;
@@ -39,7 +39,7 @@ export default function NoSearchResultsScreen(searchContext) {
   const isNlpSearchEnabled = useIsNlpSearchEnabled(guildId, "fetch_answer");
   const obj4 = { searchContext, session: stateFromStores(13345), renderedQueryId: null, queryString: stateFromStores, isVisible: true, hasValidResults: false, hasKeywordResults: false, smartSearchStatus: tmp11 };
   tmp11 = null;
-  const tmp10 = stateFromStores(19664);
+  const tmp10 = stateFromStores(19672);
   if (isNlpSearchEnabled) {
     tmp11 = null;
     if (null != memo) {
@@ -57,11 +57,11 @@ export default function NoSearchResultsScreen(searchContext) {
     let tmp15;
     const tmpResult = searchContext(13325);
     if (tmpResult.isSmartSearchEmptyOrErrored(smartSearchStatus)) {
-      tmp15 = jsx(tmp9(19685), { smartSearchQuery: memo });
+      tmp15 = jsx(tmp9(19693), { smartSearchQuery: memo });
     }
     return tmp15;
   }
-  stateFromStores(19650);
+  stateFromStores(19658);
   const intl = tmp(1113).intl;
   tmp15 = <tmp9Result text={intl.string(searchContext(1113).t.V6nAfF)} />;
 };

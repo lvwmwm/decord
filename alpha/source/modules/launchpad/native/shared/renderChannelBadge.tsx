@@ -1,10 +1,10 @@
-// Module ID: 20015
-// Function ID: 20016
+// Module ID: 20023
+// Function ID: 20024
 // Name: renderChannelBadge
 // Dependencies: [19, 21, 1188, 13279, 5762, 1113, 2031, 2]
 // Exports: default
 
-// Module 20015 (renderChannelBadge)
+// Module 20023 (renderChannelBadge)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;

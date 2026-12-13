@@ -1,15 +1,15 @@
-// Module ID: 19061
-// Function ID: 19062
+// Module ID: 19067
+// Function ID: 19068
 // Name: GuildSettingsModalMemberApplications
-// Dependencies: [19, 17, 6065, 21, 5244, 575, 5299, 5762, 19062, 1416, 6857, 1188, 1634, 19067, 5279, 19068, 504, 1113, 7627, 11562, 7410, 2]
+// Dependencies: [19, 17, 6065, 21, 5244, 575, 5299, 5762, 19068, 1416, 6857, 1188, 1634, 19073, 5279, 19074, 504, 1113, 7627, 11562, 7410, 2]
 
-// Module 19061 (GuildSettingsModalMemberApplications)
+// Module 19067 (GuildSettingsModalMemberApplications)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19062 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19068 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6065 */;
@@ -98,10 +98,10 @@ const memoResult1 = react.memo(function GuildSettingsModalMemberApplications(gui
   let tmp = closure_10();
   dependencyMap = tmp;
   const bottom = applicationStatus(1634)().bottom;
-  let obj = guildId(19067);
+  let obj = guildId(19073);
   let obj2 = { guildId, applicationStatus, sortOrder: guildId(5279).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
   const guildJoinRequests = obj.useSortedMemberApplications(obj2).guildJoinRequests;
-  const obj3 = guildId(19068);
+  const obj3 = guildId(19074);
   const fetchNextPage = obj3.usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
   const items = [onEndReached];
   const items1 = [guildId, applicationStatus];

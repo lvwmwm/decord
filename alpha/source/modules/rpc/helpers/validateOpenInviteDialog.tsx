@@ -1,10 +1,10 @@
-// Module ID: 16434
-// Function ID: 16435
+// Module ID: 16435
+// Function ID: 16436
 // Name: validateOpenInviteDialog
 // Dependencies: [5093, 5115, 5176, 1071, 7785, 7791, 5442, 5441, 7795, 9266, 2]
 // Exports: validateOpenInviteDialog
 
-// Module 16434 (validateOpenInviteDialog)
+// Module 16435 (validateOpenInviteDialog)
 import Constants from "Constants" /* 1071 */;
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5441 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;

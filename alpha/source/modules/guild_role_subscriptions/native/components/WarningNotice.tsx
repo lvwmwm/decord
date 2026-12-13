@@ -1,10 +1,10 @@
-// Module ID: 20858
-// Function ID: 20859
+// Module ID: 20866
+// Function ID: 20867
 // Name: WarningNotice
 // Dependencies: [19, 17, 21, 5244, 575, 6974, 5762, 5776, 2]
 // Exports: default
 
-// Module 20858 (WarningNotice)
+// Module 20866 (WarningNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;

@@ -1,13 +1,13 @@
-// Module ID: 19271
-// Function ID: 19272
+// Module ID: 19280
+// Function ID: 19281
 // Name: conjureSetupAsk
-// Dependencies: [32, 19, 7876, 19272, 19137, 7808, 19270, 504, 2]
+// Dependencies: [32, 19, 7876, 19281, 19143, 7808, 19279, 504, 2]
 // Exports: useConjureSetupAskBar
 
-// Module 19271 (conjureSetupAsk)
+// Module 19280 (conjureSetupAsk)
 import conjureChatTurns from "conjureChatTurns" /* 7808 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 19137 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19272 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 19143 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19281 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7876 */;
@@ -98,7 +98,7 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
           if (null != secretRequest) {
             if (secretRequest.fields.length > 0) {
               let obj = { kind: "keys", request: secretRequest, status: str };
-              let tmp14Result = tmp14(19270);
+              let tmp14Result = tmp14(19279);
               let secrets;
               let secretRequestStatuses = tmp14Result.secretRequestStatuses;
               if (stateFromStores != null) {
@@ -115,13 +115,13 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
               }
             }
           }
-          let tmp14Result4 = tmp14(19272);
+          let tmp14Result4 = tmp14(19281);
           let result1 = tmp14Result4.messageSettingsRequest(tmp3);
           tmp7 = null;
           if (null != result1) {
             let obj2 = { kind: "settings", request: result1, askId: tmp3.id, saved: tmp14Result5.conjureSettingsRequestSaved(tmp3.id, message, tmp), superseded: result2.has(tmp3.id) };
-            tmp14Result5 = tmp14(19272);
-            let tmp14Result6 = tmp14(19272);
+            tmp14Result5 = tmp14(19281);
+            let tmp14Result6 = tmp14(19281);
             result2 = tmp14Result6.supersededSettingsRequests(message);
             tmp7 = obj2;
           }

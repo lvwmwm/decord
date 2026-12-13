@@ -1,9 +1,9 @@
-// Module ID: 17703
-// Function ID: 17704
+// Module ID: 17704
+// Function ID: 17705
 // Name: VoiceActivityNotificationSetting
 // Dependencies: [8485, 1071, 5189, 11882, 1113, 5068, 1258, 2]
 
-// Module 17703 (VoiceActivityNotificationSetting)
+// Module 17704 (VoiceActivityNotificationSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

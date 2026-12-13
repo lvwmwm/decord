@@ -1,10 +1,10 @@
-// Module ID: 15982
-// Function ID: 15983
+// Module ID: 15983
+// Function ID: 15984
 // Name: UserProfileContactButtons
-// Dependencies: [5, 19, 17, 5186, 1071, 21, 5244, 575, 5776, 7667, 8904, 15871, 504, 5299, 15983, 5961, 1113, 13655, 8020, 12242, 5671, 5809, 8017, 5952, 15985, 8105, 6796, 9115, 14735, 2]
+// Dependencies: [5, 19, 17, 5186, 1071, 21, 5244, 575, 5776, 7667, 8904, 15872, 504, 5299, 15984, 5961, 1113, 13655, 8020, 12242, 5671, 5809, 8017, 5952, 15986, 8105, 6796, 9115, 14735, 2]
 // Exports: default
 
-// Module 15982 (UserProfileContactButtons)
+// Module 15983 (UserProfileContactButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -72,7 +72,7 @@ function FriendRequestButton(user) {
     _location = newestAnalyticsLocation;
   }
   dependencyMap = { location: _location };
-  const tmp3Result = user(15871);
+  const tmp3Result = user(15872);
   const gameFriendsForUser = tmp3Result.useGameFriendsForUser(user.id);
   const items = [RelationshipStore];
   const tmp3Result2 = user(504);
@@ -90,7 +90,7 @@ function FriendRequestButton(user) {
         let stringResult;
         let string2Result;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          UserPlusIcon = tmp3(15983).UserClockIcon;
+          UserPlusIcon = tmp3(15984).UserClockIcon;
         } else {
           UserPlusIcon = tmp3(5961).UserPlusIcon;
         }
@@ -217,7 +217,7 @@ export default function UserProfileContactButtons(user) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -261,7 +261,7 @@ export default function UserProfileContactButtons(user) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           closure_2 = tmp13;

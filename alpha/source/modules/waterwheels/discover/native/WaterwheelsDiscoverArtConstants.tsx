@@ -1,9 +1,9 @@
-// Module ID: 18601
-// Function ID: 18602
+// Module ID: 18602
+// Function ID: 18603
 // Name: WaterwheelsDiscoverArtConstants
 // Dependencies: [2]
 
-// Module 18601 (WaterwheelsDiscoverArtConstants)
+// Module 18602 (WaterwheelsDiscoverArtConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverArtConstants.tsx");

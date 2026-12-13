@@ -1,10 +1,10 @@
-// Module ID: 20340
-// Function ID: 20341
+// Module ID: 20348
+// Function ID: 20349
 // Name: showTakeoverModal
-// Dependencies: [11727, 11734, 5809, 17930, 2125, 2]
+// Dependencies: [11727, 11734, 5809, 17931, 2125, 2]
 // Exports: showTakeoverModal
 
-// Module 20340 (showTakeoverModal)
+// Module 20348 (showTakeoverModal)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import Constants from "Constants" /* 11727 */;
 import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11734 */;
@@ -26,6 +26,6 @@ export function showTakeoverModal(arg0) {
   if (obj.isEligibleForInappropriateConversationWarning({ location: "takeover-modal" })) {
     const obj3 = { warningId, warningType, senderId, channelId };
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(17930, tmp2.paths), obj3, TAKEOVER_MODAL_KEY);
+    obj2.pushLazy(asyncRequire(17931, tmp2.paths), obj3, TAKEOVER_MODAL_KEY);
   }
 }

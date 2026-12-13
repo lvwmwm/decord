@@ -1,9 +1,9 @@
-// Module ID: 17993
-// Function ID: 17994
+// Module ID: 17994
+// Function ID: 17995
 // Name: DesignSystemsTableRowSetting
-// Dependencies: [8485, 1071, 11882, 17994, 2]
+// Dependencies: [8485, 1071, 11882, 17995, 2]
 
-// Module 17993 (DesignSystemsTableRowSetting)
+// Module 17994 (DesignSystemsTableRowSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

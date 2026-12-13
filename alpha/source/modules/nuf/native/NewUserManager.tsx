@@ -1,9 +1,9 @@
-// Module ID: 20450
-// Function ID: 20451
+// Module ID: 20458
+// Function ID: 20459
 // Name: NewUserManager
-// Dependencies: [5, 7324, 7476, 1389, 5815, 13739, 1071, 13793, 20451, 13709, 13738, 1091, 10728, 572, 7620, 13716, 13826, 2]
+// Dependencies: [5, 7324, 7476, 1389, 5815, 13739, 1071, 13793, 20459, 13709, 13738, 1091, 10728, 572, 7620, 13716, 13826, 2]
 
-// Module 20450 (NewUserManager)
+// Module 20458 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -12,7 +12,7 @@ import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 1
 import NUFActionCreators from "NUFActionCreators" /* 13738 */;
 import NUFConstants from "NUFConstants" /* 13739 */;
 import HubConstants from "HubConstants" /* 13793 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20451 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20459 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PhoneStore from "PhoneStore" /* 7324 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;

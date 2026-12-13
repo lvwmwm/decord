@@ -1,15 +1,15 @@
-// Module ID: 16921
-// Function ID: 16922
+// Module ID: 16922
+// Function ID: 16923
 // Name: BaseUpsellActionSheet
-// Dependencies: [19, 17, 5115, 21, 5244, 575, 504, 6708, 16919, 1113, 5762, 13651, 13360, 5671, 5953, 7653, 5776, 2]
+// Dependencies: [19, 17, 5115, 21, 5244, 575, 504, 6708, 16920, 1113, 5762, 13651, 13360, 5671, 5953, 7653, 5776, 2]
 // Exports: default
 
-// Module 16921 (BaseUpsellActionSheet)
+// Module 16922 (BaseUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16919 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16920 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 5115 */;

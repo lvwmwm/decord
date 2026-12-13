@@ -1,15 +1,15 @@
-// Module ID: 16466
-// Function ID: 16467
+// Module ID: 16467
+// Function ID: 16468
 // Name: commands/conjureDevicePermissions
-// Dependencies: [5, 5920, 1071, 16407, 16400, 10851, 10849, 2]
+// Dependencies: [5, 5920, 1071, 16408, 16401, 10851, 10849, 2]
 
-// Module 16466 (commands/conjureDevicePermissions)
+// Module 16467 (commands/conjureDevicePermissions)
 import Constants2 from "Constants" /* 1071 */;
 import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 10849 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16400 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16401 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 5920 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16407 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16408 */;
 import size from "module_2" /* 2 */;
 
 let RPC_AUTHENTICATED_SCOPE;

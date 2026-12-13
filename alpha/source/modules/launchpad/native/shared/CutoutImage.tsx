@@ -1,9 +1,9 @@
-// Module ID: 20009
-// Function ID: 20010
+// Module ID: 20017
+// Function ID: 20018
 // Name: CutoutImage
 // Dependencies: [32, 19, 21, 1271, 8108, 5958, 15554, 2]
 
-// Module 20009 (CutoutImage)
+// Module 20017 (CutoutImage)
 import v1 from "v1" /* 1271 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import inlineStylesDefault from "inlineStyles" /* 8108 */;

@@ -1,10 +1,10 @@
-// Module ID: 19630
-// Function ID: 19631
+// Module ID: 19638
+// Function ID: 19639
 // Name: SmartSearchRow
-// Dependencies: [32, 19, 17, 5245, 13326, 21, 5244, 575, 7627, 19631, 13351, 13345, 13327, 19632, 13325, 19646, 19648, 504, 2]
+// Dependencies: [32, 19, 17, 5245, 13326, 21, 5244, 575, 7627, 19639, 13351, 13345, 13327, 19640, 13325, 19654, 19656, 504, 2]
 // Exports: default
 
-// Module 19630 (SmartSearchRow)
+// Module 19638 (SmartSearchRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13345 */;
@@ -44,7 +44,7 @@ let closure_11 = react.memo(function SmartSearchRowContainer(smartSearchQuery) {
   const tmp4 = flashListContext(obj.useRecyclingState(hasKeywordResults, items), 2);
   const isCollapsed = tmp4[0];
   dependencyMap = tmp6;
-  let obj2 = smartSearchQuery(19631);
+  let obj2 = smartSearchQuery(19639);
   const smartSearchRowViewability = obj2.useSmartSearchRowViewability();
   let obj3 = smartSearchQuery(7627);
   flashListContext = obj3.useFlashListContext();
@@ -69,18 +69,18 @@ let closure_11 = react.memo(function SmartSearchRowContainer(smartSearchQuery) {
   if (entry.status !== smartSearchQuery(13327).SmartSearchStatus.NOT_QUALIFIED) {
     let obj4 = { style: isCollapsed ? tmp.collapsedFrame : tmp.expandedContent, children: null };
     const obj5 = { smartSearchQuery, hasKeywordResults, entry, isCollapsed };
-    const items2 = [closure_8(tmp2(19632).SmartSearchContent, obj5), , ];
+    const items2 = [closure_8(tmp2(19640).SmartSearchContent, obj5), , ];
     if (isCollapsed) {
       let tmp11Result;
       const tmp2Result = smartSearchQuery(13325);
       if (!tmp2Result.isSmartSearchEmptyOrErrored(entry.status)) {
-        tmp11Result = tmp11(isCollapsed(19646), { height: 72 });
+        tmp11Result = tmp11(isCollapsed(19654), { height: 72 });
       }
       items2[1] = tmp11Result;
       let tmp11Result4 = hasKeywordResults && entry.status === tmp2(13327).SmartSearchStatus.LOADED;
       if (tmp11Result4) {
         const obj6 = { isCollapsed, onPress: callback };
-        tmp11Result4 = tmp11(isCollapsed(19648), obj6);
+        tmp11Result4 = tmp11(isCollapsed(19656), obj6);
       }
       items2[2] = tmp11Result4;
       obj4.children = items2;
@@ -96,7 +96,7 @@ let closure_11 = react.memo(function SmartSearchRowContainer(smartSearchQuery) {
     }
     let tmp11Result6 = null;
     if (entry.status === smartSearchQuery(13327).SmartSearchStatus.LOADING) {
-      tmp11Result6 = tmp11(isCollapsed(19646), { height: 120 });
+      tmp11Result6 = tmp11(isCollapsed(19654), { height: 120 });
     }
     tmp11Result = tmp11Result6;
   }

@@ -1,9 +1,9 @@
-// Module ID: 18020
-// Function ID: 18021
+// Module ID: 18021
+// Function ID: 18022
 // Name: DesignSystemsModalSetting
-// Dependencies: [8485, 1071, 11882, 18021, 2]
+// Dependencies: [8485, 1071, 11882, 18022, 2]
 
-// Module 18020 (DesignSystemsModalSetting)
+// Module 18021 (DesignSystemsModalSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

@@ -1,9 +1,9 @@
-// Module ID: 19054
-// Function ID: 19055
+// Module ID: 19060
+// Function ID: 19061
 // Name: GuildSettingsModalMembers
-// Dependencies: [32, 19, 17, 502, 5622, 5156, 5150, 5115, 5176, 1389, 9252, 1071, 21, 9031, 5244, 575, 1506, 10795, 5857, 5299, 1113, 10723, 1634, 504, 7769, 19055, 9205, 10052, 19056, 7919, 9294, 6635, 9251, 11, 5253, 12, 11472, 7421, 7627, 1188, 11562, 7410, 2]
+// Dependencies: [32, 19, 17, 502, 5622, 5156, 5150, 5115, 5176, 1389, 9252, 1071, 21, 9031, 5244, 575, 1506, 10795, 5857, 5299, 1113, 10723, 1634, 504, 7769, 19061, 9205, 10052, 19062, 7919, 9294, 6635, 9251, 11, 5253, 12, 11472, 7421, 7627, 1188, 11562, 7410, 2]
 
-// Module 19054 (GuildSettingsModalMembers)
+// Module 19060 (GuildSettingsModalMembers)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -129,7 +129,7 @@ const memoResult = react.memo(function GuildSettingsModalMembers(guildId) {
   let obj10;
   let obj12;
   let tmp35Result;
-  const f118283 = () => {
+  const f118356 = () => {
     const tmp = new _modDef9031((arg0) => {
       closure_1_10(arg0);
       closure_1_14(false);
@@ -201,9 +201,9 @@ const memoResult = react.memo(function GuildSettingsModalMembers(guildId) {
   const tmp16 = guildLoaded(sortedGuildRoles.useState(false), 2);
   first2 = tmp16[0];
   let closure_14 = tmp16[1];
-  const first3 = guildLoaded(sortedGuildRoles.useState(f118283), 2)[0];
+  const first3 = guildLoaded(sortedGuildRoles.useState(f118356), 2)[0];
   const items8 = [guildId, stateFromStoresArray, first, stateFromStores1, first1];
-  const tmp18 = guildLoaded(sortedGuildRoles.useState(f118283), 2);
+  const tmp18 = guildLoaded(sortedGuildRoles.useState(f118356), 2);
   const memo = sortedGuildRoles.useMemo(() => {
     function guildRoleIsFiltered(roles) {
       let tmp2 = null != stateFromStores1;

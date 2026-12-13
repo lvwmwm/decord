@@ -9,7 +9,7 @@ import ShopBlockType from "ShopBlockType" /* 8381 */;
 import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8352 */;
 import size from "module_2" /* 2 */;
 
-const f95580 = (type) => {
+const f95622 = (type) => {
   let fromServerResult;
   const tmp = require;
   const tmp2 = dependencyMap;
@@ -21,17 +21,17 @@ const f95580 = (type) => {
   }
   return fromServerResult;
 };
-const f95581 = (item) => undefined !== item;
-const f95582 = (item) => CollectiblesCategoryRecord.fromServer(item);
+const f95623 = (item) => undefined !== item;
+const f95624 = (item) => CollectiblesCategoryRecord.fromServer(item);
 const HeroBlockRecord = HeroBlockRecord2.HeroBlockRecord;
 class CollectiblesShopHomeRecord {
   constructor(shop_blocks) {
     const obj = Object.create(new.target.prototype);
     shop_blocks = shop_blocks.shop_blocks;
-    const mapped = shop_blocks.map(f95580);
-    obj.shopBlocks = mapped.filter(f95581);
+    const mapped = shop_blocks.map(f95622);
+    obj.shopBlocks = mapped.filter(f95623);
     const categories = shop_blocks.categories;
-    obj.categories = categories.map(f95582);
+    obj.categories = categories.map(f95624);
     return obj;
   }
   static fromServer(shop_blocks) {
@@ -40,10 +40,10 @@ class CollectiblesShopHomeRecord {
       let tmp2 = shop_blocks;
       const obj = Object.create(tmp.prototype);
       shop_blocks = shop_blocks.shop_blocks;
-      const mapped = shop_blocks.map(f95580);
-      obj.shopBlocks = mapped.filter(f95581);
+      const mapped = shop_blocks.map(f95622);
+      obj.shopBlocks = mapped.filter(f95623);
       const categories = shop_blocks.categories;
-      obj.categories = categories.map(f95582);
+      obj.categories = categories.map(f95624);
       return obj;
     } else {
       throw new TypeError("Trying to call a non-function");

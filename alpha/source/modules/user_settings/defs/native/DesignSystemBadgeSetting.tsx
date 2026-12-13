@@ -1,9 +1,9 @@
-// Module ID: 18030
-// Function ID: 18031
+// Module ID: 18031
+// Function ID: 18032
 // Name: DesignSystemBadgeSetting
-// Dependencies: [8485, 1071, 11882, 18031, 2]
+// Dependencies: [8485, 1071, 11882, 18032, 2]
 
-// Module 18030 (DesignSystemBadgeSetting)
+// Module 18031 (DesignSystemBadgeSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;

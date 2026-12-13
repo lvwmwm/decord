@@ -1,10 +1,10 @@
-// Module ID: 19463
-// Function ID: 19464
+// Module ID: 19472
+// Function ID: 19473
 // Name: ConjureUsageSheet
 // Dependencies: [19, 17, 7807, 21, 5244, 575, 5762, 7866, 504, 7709, 7652, 1113, 4381, 5761, 2]
 // Exports: default
 
-// Module 19463 (ConjureUsageSheet)
+// Module 19472 (ConjureUsageSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -98,7 +98,7 @@ export default function ConjureUsageSheet(projectId) {
     const Text = tmp2(5762).Text;
     const intl2 = tmp2(1113).intl;
     formatToPlainString = intl2.formatToPlainString;
-    obj7 = { mana: runesFromUsdResult.toLocaleString() };
+    obj7 = { mp: runesFromUsdResult.toLocaleString() };
     gMuw5d = _modDef4381.gMuw5d;
     const tmp2Result10 = projectId(7866);
     runesFromUsdResult = tmp2Result10.runesFromUsd(stateFromStores.cost_usd);

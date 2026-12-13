@@ -1,11 +1,13 @@
-// Module ID: 19538
-// Function ID: 19539
+// Module ID: 19546
+// Function ID: 19547
 // Name: ConjureDebugGitSection
-// Dependencies: [32, 19, 17, 21, 5244, 575, 6799, 10051, 14621, 19539, 9278, 19541, 10799, 19543, 12320, 10977, 7683, 8103, 6980, 17970, 17972, 19545, 19532, 5762, 5305, 5688, 5761, 6876, 5776, 10999, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 6799, 10051, 14621, 19547, 9278, 19549, 10799, 19551, 12320, 10977, 7683, 8103, 6980, 17971, 17973, 19553, 19540, 1113, 4381, 5762, 5305, 5688, 5761, 6876, 5776, 10999, 2]
 // Exports: ConjureDebugGitSection, ConjureDebugRestartAgent
 
-// Module 19538 (ConjureDebugGitSection)
+// Module 19546 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef4381 from "module_4381" /* 4381 */;
 import AlertModal from "AlertModal" /* 5688 */;
 import FolderIcon from "FolderIcon" /* 6799 */;
 import CircleXIcon from "CircleXIcon" /* 6980 */;
@@ -17,13 +19,13 @@ import ServerIcon from "ServerIcon" /* 10799 */;
 import FileIcon from "FileIcon" /* 10977 */;
 import SpeedometerIcon from "SpeedometerIcon" /* 12320 */;
 import CloudIcon from "CloudIcon" /* 14621 */;
-import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 17970 */;
-import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 17972 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19532 */;
-import ListNumberedIcon from "ListNumberedIcon" /* 19539 */;
-import SaveIcon from "SaveIcon" /* 19541 */;
-import CloudDownloadIcon from "CloudDownloadIcon" /* 19543 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19545 */;
+import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 17971 */;
+import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 17973 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19540 */;
+import ListNumberedIcon from "ListNumberedIcon" /* 19547 */;
+import SaveIcon from "SaveIcon" /* 19549 */;
+import CloudDownloadIcon from "CloudDownloadIcon" /* 19551 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19553 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -65,6 +67,8 @@ items4 = [ArrowSmallDownIcon.ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED
 const result = size.fileFinishedImporting("modules/conjure/debug/native/ConjureDebugGitSection.tsx");
 
 export function ConjureDebugGitSection(projectId) {
+  let intl;
+  let items;
   let tmp6Result;
   projectId = projectId.projectId;
   let tmp2 = require;
@@ -73,10 +77,12 @@ export function ConjureDebugGitSection(projectId) {
   const state = obj.useConjureDebugGitInfo(projectId).state;
   let obj2 = ConjureDebugGit;
   const gitInfoStatusResult = obj2.gitInfoStatus(state);
-  let tmp6 = metroImportDefault;
-  let obj3 = { style: tmp.controls, children: tmp6Result };
-  tmp6Result = null;
+  let obj3 = { title: intl.string(_modDef4381.yMn68a), children: items };
   const DebugSection = ConjureDebugPrimitives.DebugSection;
+  intl = intl2.intl;
+  let tmp6 = metroImportDefault;
+  obj4 = { style: tmp.controls, children: tmp6Result };
+  tmp6Result = null;
   const tmp7 = metroRequire;
   const tmp5 = metroImportAll;
   if ("" !== gitInfoStatusResult.line) {
@@ -85,10 +91,10 @@ export function ConjureDebugGitSection(projectId) {
     if (gitInfoStatusResult.critical) {
       str = "text-feedback-critical";
     }
-    obj4 = { variant: "body-xs/normal", accessibilityLiveRegion: "polite", color: str, children: gitInfoStatusResult.line };
-    tmp6Result = tmp6(Text, obj4);
+    obj5 = { variant: "body-xs/normal", accessibilityLiveRegion: "polite", color: str, children: gitInfoStatusResult.line };
+    tmp6Result = tmp6(Text, obj5);
   }
-  const children = [tmp6(tmp7, obj3), ];
+  items = [tmp6(tmp7, obj4), ];
   let mapped = null;
   if (null != state.info) {
     let tmp2Result = ConjureDebugGit;
@@ -124,8 +130,8 @@ export function ConjureDebugGitSection(projectId) {
       return closure_1_7(DebugStatRow, obj, label);
     });
   }
-  children[1] = mapped;
-  return tmp5(DebugSection, { title: "Git", children });
+  items[1] = mapped;
+  return tmp5(DebugSection, obj3);
 }
 export function ConjureDebugRestartAgent(projectId) {
   let RetryIcon;
@@ -155,7 +161,7 @@ export function ConjureDebugRestartAgent(projectId) {
   ({ state, busy, clearAlarm } = conjureRestartAgent);
   ({ setClearAlarm: c1, confirmCopy } = conjureRestartAgent);
   const restart = conjureRestartAgent.restart;
-  let obj2 = clearAlarm(confirmCopy[24]);
+  let obj2 = clearAlarm(confirmCopy[26]);
   const checkboxA11yNative = obj2.useCheckboxA11yNative({ checked: clearAlarm, disabled: busy });
   const items = [confirmCopy, restart];
   ({ accessibilityRole, accessibilityState } = checkboxA11yNative);
@@ -186,20 +192,20 @@ export function ConjureDebugRestartAgent(projectId) {
   }
   items1[1] = disabled;
   obj6 = { direction: "horizontal", spacing: 8, align: "center", children: items2 };
-  Stack = tmp2(tmp3[26]).Stack;
-  items2 = [closure_7(clearAlarm(confirmCopy[27]).FormCheckbox, { checked: clearAlarm }), ];
+  Stack = tmp2(tmp3[28]).Stack;
+  items2 = [closure_7(clearAlarm(confirmCopy[29]).FormCheckbox, { checked: clearAlarm }), ];
   const obj7 = { variant: "body-sm/medium", color: "text-default", children: clearAlarm(confirmCopy[21]).RESTART_AGENT_CLEAR_ALARM_LABEL };
-  const Text = tmp2(tmp3[23]).Text;
+  const Text = tmp2(tmp3[25]).Text;
   items2[1] = closure_7(Text, obj7);
   items3 = [closure_7(tmp10, obj5), ];
   const obj8 = { variant: "critical-secondary", size: "sm", icon: closure_7(RetryIcon, obj9), text: clearAlarm(confirmCopy[21]).RESTART_AGENT_LABEL, loading: busy, disabled: busy, onPress: callback };
-  const Button = tmp2(tmp3[28]).Button;
+  const Button = tmp2(tmp3[30]).Button;
   obj9 = { size: "xs", color: require("native").colors.TEXT_FEEDBACK_CRITICAL };
-  RetryIcon = tmp2(tmp3[29]).RetryIcon;
+  RetryIcon = tmp2(tmp3[31]).RetryIcon;
   items3[1] = closure_7(Button, obj8);
   items4 = [closure_8(closure_6, obj4), ];
   let str = "text-muted";
-  const Text2 = tmp2(tmp3[23]).Text;
+  const Text2 = tmp2(tmp3[25]).Text;
   if ("failed" === state.phase) {
     str = "text-feedback-critical";
   }

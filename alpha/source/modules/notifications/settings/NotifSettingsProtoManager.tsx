@@ -1,23 +1,23 @@
-// Module ID: 20494
-// Function ID: 20495
+// Module ID: 20502
+// Function ID: 20503
 // Name: NotifSettingsProtoManager
-// Dependencies: [15624, 16383, 18203, 15638, 18211, 16388, 572, 7620, 1453, 2]
+// Dependencies: [15624, 16384, 18204, 15638, 18212, 16389, 572, 7620, 1453, 2]
 
-// Module 20494 (NotifSettingsProtoManager)
+// Module 20502 (NotifSettingsProtoManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15638 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16383 */;
-import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 16388 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18203 */;
-import NotifSettingsActionCreators from "NotifSettingsActionCreators" /* 18211 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16384 */;
+import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 16389 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18204 */;
+import NotifSettingsActionCreators from "NotifSettingsActionCreators" /* 18212 */;
 import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15624 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 
-const f122561 = () => {
+const f122641 = () => {
   c3 = undefined;
   const obj = closure_1_0(closure_1_2[2]);
   const effectiveNotifSettings = obj.fetchEffectiveNotifSettings();
@@ -37,7 +37,7 @@ function handleRemoteSettingsUpdate() {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
         const _setTimeout = setTimeout;
-        timeout = setTimeout(f122561, 250);
+        timeout = setTimeout(f122641, 250);
       }
     }
   }
@@ -55,7 +55,7 @@ function handleConnectionRestored() {
     const _clearTimeout = clearTimeout;
     clearTimeout(timeout);
     const _setTimeout = setTimeout;
-    timeout = setTimeout(f122561, 250);
+    timeout = setTimeout(f122641, 250);
   }
 }
 function handleAppStateUpdate(state) {
@@ -67,14 +67,14 @@ function handleAppStateUpdate(state) {
   }
 }
 function handleAssignmentChange() {
-  const f122563 = (item) => null != item;
+  const f122643 = (item) => null != item;
   let obj = DeclarativeNotificationSettingsRedesignExperiment;
   const result = obj.isDeclarativeNotificationSettingsRedesignEnabled("effectiveNotifSettingsAssignment");
   require = result;
   const mapped = NOTIF_SETTINGS.map((experiment) => experiment.experiment);
-  let items = [...new Set(mapped.filter(f122563))];
+  let items = [...new Set(mapped.filter(f122643))];
   const items1 = [result];
-  new Set(mapped.filter(f122563));
+  new Set(mapped.filter(f122643));
   const sorted = items.sort();
   HermesBuiltin.arraySpread(items1, sorted.map((item) => {
     const items = [item, ];
@@ -113,7 +113,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f122561, 250);
+            timeout = setTimeout(f122641, 250);
           }
         }
       },
@@ -132,7 +132,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f122561, 250);
+            timeout = setTimeout(f122641, 250);
           }
         }
       },
@@ -154,7 +154,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
               const _clearTimeout = clearTimeout;
               clearTimeout(timeout);
               const _setTimeout = setTimeout;
-              timeout = setTimeout(f122561, 250);
+              timeout = setTimeout(f122641, 250);
             }
           }
         }

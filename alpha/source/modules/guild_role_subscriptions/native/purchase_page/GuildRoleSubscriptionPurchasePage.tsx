@@ -1,10 +1,10 @@
-// Module ID: 19017
-// Function ID: 19018
+// Module ID: 19023
+// Function ID: 19024
 // Name: GuildRoleSubscriptionPurchasePage
-// Dependencies: [19, 17, 1193, 5093, 5115, 1071, 21, 5244, 575, 5762, 1113, 1188, 13494, 17384, 17386, 17387, 563, 19018, 5858, 19020, 19021, 19022, 6755, 5958, 6708, 19023, 5761, 19025, 19026, 5950, 19027, 2]
+// Dependencies: [19, 17, 1193, 5093, 5115, 1071, 21, 5244, 575, 5762, 1113, 1188, 13494, 17385, 17387, 17388, 563, 19024, 5858, 19026, 19027, 19028, 6755, 5958, 6708, 19029, 5761, 19031, 19032, 5950, 19033, 2]
 // Exports: default
 
-// Module 19017 (GuildRoleSubscriptionPurchasePage)
+// Module 19023 (GuildRoleSubscriptionPurchasePage)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
 import AssetRegistryDefault from "AssetRegistry" /* 13494 */;
-import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19027 */;
+import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19033 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;

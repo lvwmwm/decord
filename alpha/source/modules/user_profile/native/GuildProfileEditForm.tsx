@@ -1,10 +1,10 @@
-// Module ID: 16734
-// Function ID: 16735
+// Module ID: 16735
+// Function ID: 16736
 // Name: GuildProfileEditForm
-// Dependencies: [109, 19, 17, 8906, 5156, 7852, 1071, 1391, 21, 2180, 7667, 7694, 16576, 5671, 16568, 2125, 8722, 8720, 16575, 16575, 9995, 1113, 15312, 16578, 7353, 16677, 16642, 575, 5762, 8885, 8718, 6994, 11524, 16597, 504, 8809, 8886, 8890, 8911, 8725, 15440, 16735, 8883, 8794, 5304, 16736, 14818, 14820, 14833, 16632, 5299, 16698, 16714, 16716, 16717, 16718, 16722, 10252, 10129, 2]
+// Dependencies: [109, 19, 17, 8906, 5156, 7852, 1071, 1391, 21, 2180, 7667, 7694, 16577, 5671, 16569, 2125, 8722, 8720, 16576, 16576, 9995, 1113, 15312, 16579, 7353, 16678, 16643, 575, 5762, 8885, 8718, 6994, 11524, 16598, 504, 8809, 8886, 8890, 8911, 8725, 15440, 16736, 8883, 8794, 5304, 16737, 14818, 14820, 14833, 16633, 5299, 16699, 16715, 16717, 16718, 16719, 16723, 10252, 10129, 2]
 // Exports: default
 
-// Module 16734 (GuildProfileEditForm)
+// Module 16735 (GuildProfileEditForm)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -20,10 +20,10 @@ import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9995 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
 import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15312 */;
-import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16576 */;
-import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 16578 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16642 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16677 */;
+import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16577 */;
+import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 16579 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16643 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16678 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -103,7 +103,7 @@ function EditGuildProfileBanner(user) {
         };
         ActionSheetActionCreatorsDefault;
         banner = undefined;
-        const tmp14 = asyncRequire(16568, dependencyMap.paths);
+        const tmp14 = asyncRequire(16569, dependencyMap.paths);
         showRemoveBanner = ProfileCustomizationUtils.showRemoveBanner;
         ProfileCustomizationUtils;
         tmp20 = pendingBanner;

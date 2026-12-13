@@ -1,16 +1,16 @@
-// Module ID: 18959
-// Function ID: 18960
+// Module ID: 18965
+// Function ID: 18966
 // Name: useSharedICYMILogic
-// Dependencies: [32, 19, 8986, 18925, 9009, 8991, 18960, 504, 16369, 18958, 9292, 8998, 18957, 8997, 18961, 2]
+// Dependencies: [32, 19, 8986, 18931, 9009, 8991, 18966, 504, 16370, 18964, 9292, 8998, 18963, 8997, 18967, 2]
 // Exports: useSharedICYMILogic
 
-// Module 18959 (useSharedICYMILogic)
+// Module 18965 (useSharedICYMILogic)
 import ICYMITypes from "ICYMITypes" /* 8991 */;
 import ICYMIUtils from "ICYMIUtils" /* 8997 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16369 */;
-import ICYMIConstants from "ICYMIConstants" /* 18925 */;
-import ICYMIStoreUtils from "ICYMIStoreUtils" /* 18957 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16370 */;
+import ICYMIConstants from "ICYMIConstants" /* 18931 */;
+import ICYMIStoreUtils from "ICYMIStoreUtils" /* 18963 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ICYMIStore from "ICYMIStore" /* 8986 */;
@@ -29,7 +29,7 @@ export function useSharedICYMILogic(notificationItem) {
   let closure_1;
   let isWaterwheelsCardEligible;
   let showDot;
-  const f117949 = (item) => {
+  const f118022 = (item) => {
     let items;
     let tmpResult;
     const obj = notificationItem(unreadItems[4]);
@@ -162,7 +162,7 @@ export function useSharedICYMILogic(notificationItem) {
         obj3.ackGravityItems(items, true);
       }
       const ICYMIAnalytics = ICYMIAnalytics2.ICYMIAnalytics;
-      const result = ICYMIAnalytics.trackItemShortImpression(viewableItems, viewableFeedItemsArray.flatMap(f117949), stateFromStores);
+      const result = ICYMIAnalytics.trackItemShortImpression(viewableItems, viewableFeedItemsArray.flatMap(f118022), stateFromStores);
     }
   }, items7);
   const items8 = [stateFromStores];
@@ -174,7 +174,7 @@ export function useSharedICYMILogic(notificationItem) {
       let obj = ICYMIStoreUtils;
       const viewableFeedItemsArray = obj.getViewableFeedItemsArray(viewableItems);
       const ICYMIAnalytics = ICYMIAnalytics2.ICYMIAnalytics;
-      const result = ICYMIAnalytics.trackItemLongImpression(viewableItems, viewableFeedItemsArray.flatMap(f117949), stateFromStores);
+      const result = ICYMIAnalytics.trackItemLongImpression(viewableItems, viewableFeedItemsArray.flatMap(f118022), stateFromStores);
       const triggerItemsLongImpression = ICYMIActionCreatorsDefault.triggerItemsLongImpression;
       ICYMIActionCreatorsDefault;
       const found = viewableItems.filter((item) => {

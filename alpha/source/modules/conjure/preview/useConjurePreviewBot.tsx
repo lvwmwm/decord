@@ -1,10 +1,10 @@
-// Module ID: 19079
-// Function ID: 19080
+// Module ID: 19085
+// Function ID: 19086
 // Name: useConjurePreviewBot
 // Dependencies: [32, 5, 19, 7863, 5423, 7817, 10846, 15205, 5424, 504, 2]
 // Exports: default, retryConjurePreviewBot
 
-// Module 19079 (useConjurePreviewBot)
+// Module 19085 (useConjurePreviewBot)
 import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 10846 */;
 import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15205 */;
@@ -33,7 +33,7 @@ let obj = function _retryConjurePreviewBot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

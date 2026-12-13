@@ -1,10 +1,10 @@
-// Module ID: 17001
-// Function ID: 17002
+// Module ID: 17002
+// Function ID: 17003
 // Name: FamilyCenterModalDisconnect
-// Dependencies: [32, 19, 17, 21, 5244, 575, 5809, 5299, 8345, 5952, 1113, 12607, 12610, 2881, 8047, 8049, 17002, 7920, 5762, 16946, 5761, 12500, 12364, 6092, 5776, 6885, 12161, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 5809, 5299, 8345, 5952, 1113, 12607, 12610, 2881, 8047, 8049, 17003, 7920, 5762, 16947, 5761, 12500, 12364, 6092, 5776, 6885, 12161, 2]
 // Exports: default
 
-// Module 17001 (FamilyCenterModalDisconnect)
+// Module 17002 (FamilyCenterModalDisconnect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1113 */;
@@ -14,7 +14,7 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7920 */;
-import FamilyCenterAvatarPairDefault from "FamilyCenterAvatarPair" /* 17002 */;
+import FamilyCenterAvatarPairDefault from "FamilyCenterAvatarPair" /* 17003 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -138,7 +138,7 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
   let tmp33Result = requiresParentalConsent;
   if (tmp33Result) {
     const obj8 = { style: tmp.warning, text: ageSpecificText2 };
-    tmp33Result = tmp33(tmp3(16946), obj8);
+    tmp33Result = tmp33(tmp3(16947), obj8);
   }
   items4[1] = tmp33Result;
   const obj9 = { style: tmp.body, variant: "body-md/normal", color: "text-default", children: ageSpecificText3 };

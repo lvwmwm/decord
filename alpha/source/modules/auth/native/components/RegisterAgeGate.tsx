@@ -1,20 +1,20 @@
-// Module ID: 18261
-// Function ID: 18262
+// Module ID: 18262
+// Function ID: 18263
 // Name: RegisterAgeGate
-// Dependencies: [32, 19, 17, 5912, 18226, 18227, 1071, 21, 5244, 575, 2175, 18262, 5304, 1506, 18223, 504, 7338, 18242, 18225, 38, 7347, 1113, 6971, 9168, 18263, 5776, 7322, 9187, 5251, 2]
+// Dependencies: [32, 19, 17, 5912, 18227, 18228, 1071, 21, 5244, 575, 2175, 18263, 5304, 1506, 18224, 504, 7338, 18243, 18226, 38, 7347, 1113, 6971, 9168, 18264, 5776, 7322, 9187, 5251, 2]
 // Exports: default
 
-// Module 18261 (RegisterAgeGate)
+// Module 18262 (RegisterAgeGate)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18225 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18226 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConsentStore from "ConsentStore" /* 5912 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18226 */;
-import RegistrationConstants from "RegistrationConstants" /* 18227 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18227 */;
+import RegistrationConstants from "RegistrationConstants" /* 18228 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import module_2175_mod from "module_2175" /* 2175 */;

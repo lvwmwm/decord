@@ -1,10 +1,10 @@
-// Module ID: 19631
-// Function ID: 19632
+// Module ID: 19639
+// Function ID: 19640
 // Name: useSmartSearchRowViewability
-// Dependencies: [19, 2124, 19578, 13351, 13345, 504, 1091, 2]
+// Dependencies: [19, 2124, 19586, 13351, 13345, 504, 1091, 2]
 // Exports: useSmartSearchRowViewability
 
-// Module 19631 (useSmartSearchRowViewability)
+// Module 19639 (useSmartSearchRowViewability)
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13345 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13351 */;
 import react from "react" /* 19 */;
@@ -19,7 +19,7 @@ let result = size.fileFinishedImporting("modules/intelligence_layer/search/nativ
 export function useSmartSearchRowViewability() {
   let closure_0;
   let stateFromStores;
-  const tmp = stateFromStores(19578)();
+  const tmp = stateFromStores(19586)();
   _require = tmp;
   const items = [tmp];
   const effect = react.useEffect(() => {

@@ -1,9 +1,9 @@
-// Module ID: 21087
-// Function ID: 21088
+// Module ID: 21095
+// Function ID: 21096
 // Name: SentryExperimentFeatureFlagManager
 // Dependencies: [5660, 1248, 5276, 1244, 7620, 2]
 
-// Module 21087 (SentryExperimentFeatureFlagManager)
+// Module 21095 (SentryExperimentFeatureFlagManager)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;

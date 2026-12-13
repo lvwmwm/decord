@@ -1,10 +1,10 @@
 // Module ID: 16246
 // Function ID: 16247
-// Dependencies: []
-// Exports: shouldPolyfill
+// Dependencies: [16247, 16248]
 
 // Module 16246
+const require = globalThis.__r;
 
-export function shouldPolyfill() {
-  return !("supportedValuesOf" in Intl);
-}
+
+export const shouldPolyfill = require("module_16247").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

@@ -1,10 +1,10 @@
-// Module ID: 17922
-// Function ID: 17923
+// Module ID: 17923
+// Function ID: 17924
 // Name: DevToolsTogglesScreen
-// Dependencies: [32, 19, 17, 6888, 5765, 21, 6632, 5244, 575, 6857, 5953, 7713, 504, 6948, 17898, 7353, 15538, 5761, 17923, 7421, 2]
+// Dependencies: [32, 19, 17, 6888, 5765, 21, 6632, 5244, 575, 6857, 5953, 7713, 504, 6948, 17899, 7353, 15538, 5761, 17924, 7421, 2]
 // Exports: default
 
-// Module 17922 (DevToolsTogglesScreen)
+// Module 17923 (DevToolsTogglesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DevSettingsStore2 from "DevSettingsStore" /* 5765 */;

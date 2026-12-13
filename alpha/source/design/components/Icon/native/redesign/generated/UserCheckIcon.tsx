@@ -1,10 +1,10 @@
-// Module ID: 15869
-// Function ID: 15870
+// Module ID: 15870
+// Function ID: 15871
 // Name: UserCheckIcon
 // Dependencies: [19, 21, 575, 5957, 8642, 2]
 // Exports: UserCheckIcon
 
-// Module 15869 (UserCheckIcon)
+// Module 15870 (UserCheckIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;

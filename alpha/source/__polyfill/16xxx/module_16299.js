@@ -1,17 +1,13 @@
 // Module ID: 16299
 // Function ID: 16300
-// Dependencies: [16274]
+// Dependencies: []
 
 // Module 16299
-import _mod16274 from "module_16274" /* 16274 */;
 
-let fn;
-if (_mod16274) {
-  fn = call.bind(call);
-} else {
-  fn = function() {
-    return call(...arguments);
-  };
-}
-
-export default fn;
+export default (arg0) => {
+  try {
+    return String(arg0);
+  } catch (err) {
+    return "Object";
+  }
+};

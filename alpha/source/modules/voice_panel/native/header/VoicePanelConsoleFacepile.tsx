@@ -1,10 +1,10 @@
-// Module ID: 20139
-// Function ID: 20140
+// Module ID: 20147
+// Function ID: 20148
 // Name: VoicePanelConsoleFacepile
 // Dependencies: [19, 1071, 21, 5244, 575, 14676, 1113, 14505, 1257, 6711, 1188, 2]
 // Exports: default
 
-// Module 20139 (VoicePanelConsoleFacepile)
+// Module 20147 (VoicePanelConsoleFacepile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

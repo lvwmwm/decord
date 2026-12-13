@@ -1,10 +1,10 @@
-// Module ID: 19288
-// Function ID: 19289
+// Module ID: 19297
+// Function ID: 19298
 // Name: ConjureStatusLabels
 // Dependencies: [4381, 1113, 7866, 2]
 // Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, runesUsedLabels, thinkingLine
 
-// Module 19288 (ConjureStatusLabels)
+// Module 19297 (ConjureStatusLabels)
 import intl9 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureUsageTypes from "ConjureUsageTypes" /* 7866 */;
@@ -152,7 +152,7 @@ export function runesUsedLabels(projectUsage) {
   const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4381.Z4LvGa, obj4) };
   const intl = intl9.intl;
   formatToPlainString = intl.formatToPlainString;
-  obj3 = { mana: runesFromUsdResult.toLocaleString() };
+  obj3 = { mp: runesFromUsdResult.toLocaleString() };
   gMuw5d = _modDef4381.gMuw5d;
   intl2 = intl9.intl;
   return obj2;

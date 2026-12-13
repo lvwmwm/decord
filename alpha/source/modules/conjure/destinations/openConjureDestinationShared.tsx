@@ -79,7 +79,7 @@ export function openSharedConjureDestination(type, transitionToGuildFirst) {
           const conjureServerProfileWidgets = obj2.fetchConjureServerProfileWidgets();
         }
         return false;
-      } else if ("overlay" === type) {
+      } else {
         return false;
       }
     }

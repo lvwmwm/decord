@@ -1,9 +1,9 @@
-// Module ID: 16414
-// Function ID: 16415
+// Module ID: 16415
+// Function ID: 16416
 // Name: unavailableCommand
 // Dependencies: [1071, 7791, 2]
 
-// Module 16414 (unavailableCommand)
+// Module 16415 (unavailableCommand)
 import Constants from "Constants" /* 1071 */;
 import RPCErrorDefault from "RPCError" /* 7791 */;
 import size from "module_2" /* 2 */;

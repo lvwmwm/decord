@@ -1,14 +1,14 @@
-// Module ID: 15908
-// Function ID: 15909
+// Module ID: 15909
+// Function ID: 15910
 // Name: UserProfileWidgetOptionAddButton
-// Dependencies: [19, 17, 21, 575, 5244, 15012, 5958, 15909, 15911, 13129, 5762, 2]
+// Dependencies: [19, 17, 21, 575, 5244, 15012, 5958, 15910, 15912, 13129, 5762, 2]
 // Exports: default
 
-// Module 15908 (UserProfileWidgetOptionAddButton)
+// Module 15909 (UserProfileWidgetOptionAddButton)
 import nativeDefault from "native" /* 575 */;
 import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15012 */;
-import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 15909 */;
-import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 15911 */;
+import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 15910 */;
+import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 15912 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

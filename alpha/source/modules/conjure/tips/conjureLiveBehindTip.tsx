@@ -1,12 +1,12 @@
-// Module ID: 19297
-// Function ID: 19298
+// Module ID: 19306
+// Function ID: 19307
 // Name: conjureLiveBehindTip
-// Dependencies: [19263, 19298, 2]
+// Dependencies: [19272, 19307, 2]
 // Exports: resolveLiveBehindTip
 
-// Module 19297 (conjureLiveBehindTip)
-import conjurePublishCard from "conjurePublishCard" /* 19263 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19298 */;
+// Module 19306 (conjureLiveBehindTip)
+import conjurePublishCard from "conjurePublishCard" /* 19272 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19307 */;
 import size from "module_2" /* 2 */;
 
 function resolveLiveBehindTip(draftHasText) {

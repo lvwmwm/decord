@@ -1,10 +1,10 @@
-// Module ID: 21034
-// Function ID: 21035
+// Module ID: 21042
+// Function ID: 21043
 // Name: AVErrorUtils
 // Dependencies: [5464, 1088, 5558, 2]
 // Exports: getAccumulatedStatsWithMinDatapoints, getReportInboundErrors, getWarningFrameRate
 
-// Module 21034 (AVErrorUtils)
+// Module 21042 (AVErrorUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5558 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5464 */;

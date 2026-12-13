@@ -1,10 +1,10 @@
-// Module ID: 18387
-// Function ID: 18388
+// Module ID: 18388
+// Function ID: 18389
 // Name: HappeningNowActions
-// Dependencies: [19, 17, 5174, 5115, 5147, 17477, 1071, 21, 5244, 575, 1258, 9208, 18388, 1113, 9251, 18389, 10728, 18390, 13291, 13853, 17478, 5958, 5762, 2]
+// Dependencies: [19, 17, 5174, 5115, 5147, 17478, 1071, 21, 5244, 575, 1258, 9208, 18389, 1113, 9251, 18390, 10728, 18391, 13291, 13853, 17479, 5958, 5762, 2]
 // Exports: HappeningNowCardCreateChannel, HappeningNowCardCustomizeGuild, HappeningNowCardInvite, HappeningNowStudentHubAddServer
 
-// Module 18387 (HappeningNowActions)
+// Module 18388 (HappeningNowActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -15,15 +15,15 @@ import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
 import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13291 */;
 import AssetRegistryDefault from "AssetRegistry" /* 13853 */;
-import HappeningNowCardDefault from "HappeningNowCard" /* 17478 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18388 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18389 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 18390 */;
+import HappeningNowCardDefault from "HappeningNowCard" /* 17479 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18389 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18390 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18391 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17477 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17478 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

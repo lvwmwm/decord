@@ -1,26 +1,26 @@
-// Module ID: 20876
-// Function ID: 20877
+// Module ID: 20884
+// Function ID: 20885
 // Name: CoinsAndBagSpotIllustration
-// Dependencies: [19, 21, 20877, 20878, 20879, 6957, 5958, 2]
+// Dependencies: [19, 21, 20885, 20886, 20887, 6957, 5958, 2]
 // Exports: CoinsAndBagSpotIllustration
 
-// Module 20876 (CoinsAndBagSpotIllustration)
+// Module 20884 (CoinsAndBagSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef20877 from "module_20877" /* 20877 */;
-import _modDef20878 from "module_20878" /* 20878 */;
-import _modDef20879 from "module_20879" /* 20879 */;
+import _modDef20885 from "module_20885" /* 20885 */;
+import _modDef20886 from "module_20886" /* 20886 */;
+import _modDef20887 from "module_20887" /* 20887 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20877 };
+let obj2 = { uri: _modDef20885 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20878 };
+let obj3 = { uri: _modDef20886 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20879 };
-({ uri: _modDef20879 });
+obj[3] = { uri: _modDef20887 };
+({ uri: _modDef20887 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CoinsAndBagSpotIllustration.native.tsx");
 

@@ -1,10 +1,10 @@
-// Module ID: 16991
-// Function ID: 16992
+// Module ID: 16992
+// Function ID: 16993
 // Name: FamilyCenterLinkingBanner
-// Dependencies: [19, 17, 21, 5244, 575, 12611, 12610, 1113, 2881, 16992, 5762, 16949, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 12611, 12610, 1113, 2881, 16993, 5762, 16950, 2]
 // Exports: default
 
-// Module 16991 (FamilyCenterLinkingBanner)
+// Module 16992 (FamilyCenterLinkingBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
@@ -12,8 +12,8 @@ import _modDef2881 from "module_2881" /* 2881 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useAgeSpecificText3 from "useAgeSpecificText" /* 12610 */;
 import useIsParentExperienceDefault from "useIsParentExperience" /* 12611 */;
-import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 16949 */;
-import WizardHatAndBookSpotIllustration from "WizardHatAndBookSpotIllustration" /* 16992 */;
+import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 16950 */;
+import WizardHatAndBookSpotIllustration from "WizardHatAndBookSpotIllustration" /* 16993 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

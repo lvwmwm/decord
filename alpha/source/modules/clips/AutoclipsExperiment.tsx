@@ -1,9 +1,9 @@
-// Module ID: 21001
-// Function ID: 21002
+// Module ID: 21009
+// Function ID: 21010
 // Name: AutoclipsExperiment
 // Dependencies: [1453, 2]
 
-// Module 21001 (AutoclipsExperiment)
+// Module 21009 (AutoclipsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

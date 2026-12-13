@@ -1,9 +1,9 @@
-// Module ID: 17673
-// Function ID: 17674
+// Module ID: 17674
+// Function ID: 17675
 // Name: InAppNotificationsSetting
-// Dependencies: [8485, 1071, 5068, 10931, 1113, 3279, 1258, 11882, 16387, 17674, 2]
+// Dependencies: [8485, 1071, 5068, 10931, 1113, 3279, 1258, 11882, 16388, 17675, 2]
 
-// Module 17673 (InAppNotificationsSetting)
+// Module 17674 (InAppNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -11,8 +11,8 @@ import _modDef3279 from "module_3279" /* 3279 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
 import FocusModeUtils from "FocusModeUtils" /* 10931 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16387 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17674 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16388 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17675 */;
 import SettingBuilders_mod from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

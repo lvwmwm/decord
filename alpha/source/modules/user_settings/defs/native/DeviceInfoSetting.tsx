@@ -1,14 +1,14 @@
-// Module ID: 17753
-// Function ID: 17754
+// Module ID: 17754
+// Function ID: 17755
 // Name: DeviceInfoSetting
-// Dependencies: [17752, 5201, 11882, 1113, 17754, 5068, 2]
+// Dependencies: [17753, 5201, 11882, 1113, 17755, 5068, 2]
 
-// Module 17753 (DeviceInfoSetting)
+// Module 17754 (DeviceInfoSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import DeviceUtils from "DeviceUtils" /* 5201 */;
-import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17752 */;
-import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 17754 */;
+import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17753 */;
+import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 17755 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 

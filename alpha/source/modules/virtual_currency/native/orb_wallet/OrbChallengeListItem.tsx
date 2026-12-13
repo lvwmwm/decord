@@ -1,16 +1,16 @@
-// Module ID: 17080
-// Function ID: 17081
+// Module ID: 17081
+// Function ID: 17082
 // Name: OrbChallengeListItem
-// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 15726, 1113, 2421, 14603, 9863, 5776, 7720, 5762, 8768, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 15727, 1113, 2421, 14603, 9863, 5776, 7720, 5762, 8768, 2]
 // Exports: OrbChallengeListItem
 
-// Module 17080 (OrbChallengeListItem)
+// Module 17081 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
 import _modDef2421 from "module_2421" /* 2421 */;
 import OrbsIcon2 from "OrbsIcon" /* 8768 */;
 import _modDef9863 from "module_9863" /* 9863 */;
 import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14603 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 15726 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 15727 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -106,7 +106,7 @@ export function OrbChallengeListItem(achievementIdentifier) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -149,7 +149,7 @@ export function OrbChallengeListItem(achievementIdentifier) {
           closure_128_5(false);
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp20) {
         closure_2 = tmp20;
         if (0 === c3) {

@@ -1,13 +1,13 @@
-// Module ID: 17603
-// Function ID: 17604
+// Module ID: 17604
+// Function ID: 17605
 // Name: SyncReducedMotionWithDeviceSetting
-// Dependencies: [5245, 8485, 504, 16374, 11882, 1113, 2]
+// Dependencies: [5245, 8485, 504, 16375, 11882, 1113, 2]
 
-// Module 17603 (SyncReducedMotionWithDeviceSetting)
+// Module 17604 (SyncReducedMotionWithDeviceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16374 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16375 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;

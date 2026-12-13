@@ -1,14 +1,14 @@
-// Module ID: 18212
-// Function ID: 18213
+// Module ID: 18213
+// Function ID: 18214
 // Name: useIsNotifSettingDisabled
-// Dependencies: [18198, 18200, 18199, 504, 1113, 3279, 2]
+// Dependencies: [18199, 18201, 18200, 504, 1113, 3279, 2]
 // Exports: default
 
-// Module 18212 (useIsNotifSettingDisabled)
+// Module 18213 (useIsNotifSettingDisabled)
 import _modDef3279 from "module_3279" /* 3279 */;
-import DeclarativeSystemNotifPermissionHelpersDefault from "DeclarativeSystemNotifPermissionHelpers" /* 18199 */;
-import DeclarativeSystemNotifPermissionAnalytics from "DeclarativeSystemNotifPermissionAnalytics" /* 18200 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18198 */;
+import DeclarativeSystemNotifPermissionHelpersDefault from "DeclarativeSystemNotifPermissionHelpers" /* 18200 */;
+import DeclarativeSystemNotifPermissionAnalytics from "DeclarativeSystemNotifPermissionAnalytics" /* 18201 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18199 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

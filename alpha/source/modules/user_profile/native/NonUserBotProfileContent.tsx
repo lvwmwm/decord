@@ -1,9 +1,9 @@
-// Module ID: 15763
-// Function ID: 15764
+// Module ID: 15764
+// Function ID: 15765
 // Name: NonUserBotProfileContent
-// Dependencies: [19, 17, 7719, 7654, 21, 8885, 8904, 5857, 5299, 8890, 15758, 15764, 1634, 8883, 8794, 7701, 5952, 15765, 1659, 8900, 14833, 1113, 14843, 2]
+// Dependencies: [19, 17, 7719, 7654, 21, 8885, 8904, 5857, 5299, 8890, 15759, 15765, 1634, 8883, 8794, 7701, 5952, 15766, 1659, 8900, 14833, 1113, 14843, 2]
 
-// Module 15763 (NonUserBotProfileContent)
+// Module 15764 (NonUserBotProfileContent)
 import react_native from "react-native" /* 17 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
@@ -15,8 +15,8 @@ import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8885 */;
 import useBadgesDefault from "useBadges" /* 8890 */;
 import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14833 */;
 import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14843 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15758 */;
-import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 15764 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15759 */;
+import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 15765 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 7719 */;
 import Fragment from "Fragment" /* 21 */;
@@ -90,7 +90,7 @@ const memoResult = react.memo(function NonUserBotProfileContent(scrollPosition) 
     return null;
   } else {
     let obj2 = { user, displayProfile, bannerHeight: tmp10, bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur };
-    const items = [closure_7(tmp(15765), obj2), ];
+    const items = [closure_7(tmp(15766), obj2), ];
     const obj3 = { style: contentAnimatedStyle, children: items1 };
     View = tmp(1659).View;
     const obj4 = { user, guildId, backgroundColor: tmp14, disableStatus: true };

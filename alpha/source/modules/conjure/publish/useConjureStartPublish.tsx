@@ -1,16 +1,16 @@
-// Module ID: 19090
-// Function ID: 19091
+// Module ID: 19096
+// Function ID: 19097
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 5115, 5423, 19091, 7827, 10846, 7851, 19093, 19094, 19092, 19096, 2]
+// Dependencies: [5, 19, 5115, 5423, 19097, 7827, 10846, 7851, 19099, 19100, 19098, 19102, 2]
 // Exports: default
 
-// Module 19090 (useConjureStartPublish)
+// Module 19096 (useConjureStartPublish)
 import useConjurePublishAction from "useConjurePublishAction" /* 10846 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19091 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19097 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 import size from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ let obj = function _publishNow() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -81,7 +81,7 @@ let obj = function _publishNow() {
             c6 = 0;
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         let closure_5 = tmp10;
@@ -175,7 +175,7 @@ obj = function _startConjurePublish() {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -225,7 +225,7 @@ obj = function _startConjurePublish() {
             }
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         } catch (tmp24) {
           c6 = 3;
           throw tmp24;

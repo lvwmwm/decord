@@ -1,19 +1,19 @@
-// Module ID: 15824
-// Function ID: 15825
+// Module ID: 15825
+// Function ID: 15826
 // Name: getActivityPlatform
-// Dependencies: [1071, 15823, 10647, 7478, 8817, 15739, 15811, 15825, 15826, 2]
+// Dependencies: [1071, 15824, 10647, 7478, 8817, 15740, 15812, 15826, 15827, 2]
 // Exports: default
 
-// Module 15824 (getActivityPlatform)
+// Module 15825 (getActivityPlatform)
 import Constants from "Constants" /* 1071 */;
 import PlatformsDefault from "Platforms" /* 7478 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8817 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10647 */;
-import isOnXboxDefault from "isOnXbox" /* 15739 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 15811 */;
-import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 15823 */;
-import isOnMetaQuestDefault from "isOnMetaQuest" /* 15825 */;
-import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 15826 */;
+import isOnXboxDefault from "isOnXbox" /* 15740 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15812 */;
+import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 15824 */;
+import isOnMetaQuestDefault from "isOnMetaQuest" /* 15826 */;
+import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 15827 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

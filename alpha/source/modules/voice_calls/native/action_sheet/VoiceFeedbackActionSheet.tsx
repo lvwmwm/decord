@@ -1,10 +1,10 @@
-// Module ID: 20388
-// Function ID: 20389
+// Module ID: 20396
+// Function ID: 20397
 // Name: VoiceFeedbackActionSheet
-// Dependencies: [19, 1071, 12062, 21, 1258, 1113, 3215, 12065, 20382, 20389, 20383, 5671, 20384, 2125, 5952, 2]
+// Dependencies: [19, 1071, 12062, 21, 1258, 1113, 3215, 12065, 20390, 20397, 20391, 5671, 20392, 2125, 5952, 2]
 // Exports: default
 
-// Module 20388 (VoiceFeedbackActionSheet)
+// Module 20396 (VoiceFeedbackActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants2 from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -12,9 +12,9 @@ import asyncRequire from "asyncRequire" /* 2125 */;
 import _modDef3215 from "module_3215" /* 3215 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import FeedbackUtils from "FeedbackUtils" /* 12065 */;
-import FeedbackActionSheetV2Default from "FeedbackActionSheetV2" /* 20382 */;
-import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20383 */;
-import trackVoiceFeedbackDefault from "trackVoiceFeedback" /* 20389 */;
+import FeedbackActionSheetV2Default from "FeedbackActionSheetV2" /* 20390 */;
+import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20391 */;
+import trackVoiceFeedbackDefault from "trackVoiceFeedback" /* 20397 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 12062 */;
 import size from "module_2" /* 2 */;
@@ -130,7 +130,7 @@ export default function VoiceFeedbackActionSheet(analyticsData) {
           const obj7 = { mediaSessionId: null, rtcConnectionId: null };
           ({ media_session_id: obj6.mediaSessionId, rtc_connection_id: obj6.rtcConnectionId } = tmp7);
           const tmp20Result = tmp20(5671);
-          tmp20Result.openLazy(asyncRequire(20384, dependencyMap.paths), "UploadLogs", obj7);
+          tmp20Result.openLazy(asyncRequire(20392, dependencyMap.paths), "UploadLogs", obj7);
         }
       }
       const obj4 = ToastUtils;

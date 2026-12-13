@@ -1,10 +1,10 @@
-// Module ID: 20698
-// Function ID: 20699
+// Module ID: 20706
+// Function ID: 20707
 // Name: GuildSettingsModalServerTag
-// Dependencies: [5, 32, 19, 17, 9221, 5115, 9252, 1071, 8443, 21, 5244, 575, 1506, 9254, 504, 9222, 8721, 9223, 9251, 5952, 1113, 13505, 8444, 6885, 7919, 1507, 5670, 1188, 7409, 14663, 5762, 6948, 7712, 6857, 5761, 15394, 8252, 15391, 20699, 2]
+// Dependencies: [5, 32, 19, 17, 9221, 5115, 9252, 1071, 8443, 21, 5244, 575, 1506, 9254, 504, 9222, 8721, 9223, 9251, 5952, 1113, 13505, 8444, 6885, 7919, 1507, 5670, 1188, 7409, 14663, 5762, 6948, 7712, 6857, 5761, 15394, 8252, 15391, 20707, 2]
 // Exports: default
 
-// Module 20698 (GuildSettingsModalServerTag)
+// Module 20706 (GuildSettingsModalServerTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -197,7 +197,7 @@ export default function GuildSettingsModalServerTag(guildId) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -264,7 +264,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp27) {
         c3 = 3;
         throw tmp27;
@@ -300,7 +300,7 @@ export default function GuildSettingsModalServerTag(guildId) {
         }
       }
     }
-    navigation.setOptions({ headerRight: "fill" });
+    navigation.setOptions({ headerRight: "isArray" });
   }, items9);
   const items10 = [guildId, stateFromStores2];
   closure_13 = obj7.useCallback(() => {
@@ -457,7 +457,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           tmp41 = obj16;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp33(tmp40(20699), obj20), tmp32Result2];
+          const items15 = [tmp33(tmp40(20707), obj20), tmp32Result2];
           obj16.children = items15;
           tmp41 = obj16;
         }

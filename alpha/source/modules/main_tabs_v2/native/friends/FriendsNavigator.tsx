@@ -1,10 +1,10 @@
-// Module ID: 19715
-// Function ID: 19716
+// Module ID: 19723
+// Function ID: 19724
 // Name: FriendsNavigator
-// Dependencies: [19, 21, 10694, 5244, 575, 9099, 9089, 13628, 1113, 9759, 7369, 19716, 19722, 19725, 19726, 19727, 19738, 19739, 19740, 19742, 19745, 19746, 5411, 7326, 5201, 5304, 11996, 2]
+// Dependencies: [19, 21, 10694, 5244, 575, 9099, 9089, 13628, 1113, 9759, 7369, 19724, 19730, 19733, 19734, 19735, 19746, 19747, 19748, 19750, 19753, 19754, 5411, 7326, 5201, 5304, 11996, 2]
 // Exports: default
 
-// Module 19715 (FriendsNavigator)
+// Module 19723 (FriendsNavigator)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import DeviceUtils from "DeviceUtils" /* 5201 */;

@@ -1,9 +1,9 @@
-// Module ID: 17645
-// Function ID: 17646
+// Module ID: 17646
+// Function ID: 17647
 // Name: DisplayMediaLinksSetting
 // Dependencies: [8485, 11882, 1113, 5068, 2]
 
-// Module 17645 (DisplayMediaLinksSetting)
+// Module 17646 (DisplayMediaLinksSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;

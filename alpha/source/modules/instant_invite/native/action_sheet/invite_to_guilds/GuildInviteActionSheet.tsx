@@ -1,10 +1,10 @@
-// Module ID: 15771
-// Function ID: 15772
+// Module ID: 15772
+// Function ID: 15773
 // Name: GuildInviteActionSheet
-// Dependencies: [32, 19, 17, 21, 5244, 575, 1188, 1113, 15772, 15773, 15769, 5762, 7353, 13636, 15774, 7652, 7653, 7421, 10730, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 1188, 1113, 15773, 15774, 15770, 5762, 7353, 13636, 15775, 7652, 7653, 7421, 10730, 2]
 // Exports: default
 
-// Module 15771 (GuildInviteActionSheet)
+// Module 15772 (GuildInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -14,9 +14,9 @@ import SearchBar2 from "SearchBar" /* 7421 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
 import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10730 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15772 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15773 */;
-import GuildInviteRowDefault from "GuildInviteRow" /* 15774 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15773 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15774 */;
+import GuildInviteRowDefault from "GuildInviteRow" /* 15775 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -55,7 +55,7 @@ function GuildList(recipientId) {
   dependencyMap = closure_8();
   let tmp = recipientId;
   let tmp2 = dependencyMap;
-  let obj = recipientId(15769);
+  let obj = recipientId(15770);
   [arr, arr2] = _slicedToArray(obj.useServerInviteRows(recipientId, query), 2);
   const tmp3 = _slicedToArray(obj.useServerInviteRows(recipientId, query), 2);
   if (0 === arr.length) {

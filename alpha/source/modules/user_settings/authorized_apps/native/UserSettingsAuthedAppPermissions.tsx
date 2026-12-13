@@ -1,13 +1,13 @@
-// Module ID: 17036
-// Function ID: 17037
+// Module ID: 17037
+// Function ID: 17038
 // Name: UserSettingsAuthedAppPermissions
-// Dependencies: [19, 17, 21, 5244, 5877, 5878, 1113, 5762, 7683, 575, 7902, 17030, 2]
+// Dependencies: [19, 17, 21, 5244, 5877, 5878, 1113, 5762, 7683, 575, 7902, 17031, 2]
 // Exports: default
 
-// Module 17036 (UserSettingsAuthedAppPermissions)
+// Module 17037 (UserSettingsAuthedAppPermissions)
 import Text_Text from "Text/Text" /* 5762 */;
 import disclosures from "disclosures" /* 7902 */;
-import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17030 */;
+import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 17031 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

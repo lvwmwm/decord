@@ -1,15 +1,15 @@
-// Module ID: 21069
-// Function ID: 21070
+// Module ID: 21077
+// Function ID: 21078
 // Name: SafetyFlowTaskScreen
-// Dependencies: [19, 21, 5244, 8047, 8049, 5761, 5762, 12364, 21067, 13887, 2]
+// Dependencies: [19, 21, 5244, 8047, 8049, 5761, 5762, 12364, 21075, 13887, 2]
 // Exports: default
 
-// Module 21069 (SafetyFlowTaskScreen)
+// Module 21077 (SafetyFlowTaskScreen)
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ModalScreen2 from "ModalScreen" /* 8047 */;
 import ModalContent2 from "ModalContent" /* 8049 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21067 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21075 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

@@ -1,10 +1,10 @@
-// Module ID: 15975
-// Function ID: 15976
+// Module ID: 15976
+// Function ID: 15977
 // Name: UserProfileMutuals
 // Dependencies: [19, 17, 8790, 7719, 21, 5244, 8904, 11896, 11895, 5671, 13641, 2125, 5813, 9012, 6866, 15551, 1188, 5762, 11897, 13651, 6708, 11898, 2]
 // Exports: default
 
-// Module 15975 (UserProfileMutuals)
+// Module 15976 (UserProfileMutuals)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -93,7 +93,7 @@ export default function UserProfileMutuals(user) {
         totalCount: mapped.length,
         names: mapped.map((username) => username.username),
         children: mapped.map((user) => {
-              const obj = { user, size: user(c2[16]).AvatarSizes.SIZE_16, guildId: "t" };
+              const obj = { user, size: user(c2[16]).AvatarSizes.SIZE_16, guildId: "fileFinishedImporting" };
               const Avatar = user(c2[16]).Avatar;
               return closure_1_6(Avatar, obj, user.id);
             })

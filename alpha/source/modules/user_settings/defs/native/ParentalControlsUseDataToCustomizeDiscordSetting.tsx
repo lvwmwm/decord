@@ -1,15 +1,15 @@
-// Module ID: 18176
-// Function ID: 18177
+// Module ID: 18177
+// Function ID: 18178
 // Name: ParentalControlsUseDataToCustomizeDiscordSetting
-// Dependencies: [8346, 8485, 1071, 16884, 16889, 8348, 11882, 1113, 2]
+// Dependencies: [8346, 8485, 1071, 16885, 16890, 8348, 11882, 1113, 2]
 
-// Module 18176 (ParentalControlsUseDataToCustomizeDiscordSetting)
+// Module 18177 (ParentalControlsUseDataToCustomizeDiscordSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8348 */;
 import SettingsConstants from "SettingsConstants" /* 8485 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16884 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16889 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16885 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16890 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;

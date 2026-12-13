@@ -1,10 +1,10 @@
-// Module ID: 15966
-// Function ID: 15967
+// Module ID: 15967
+// Function ID: 15968
 // Name: EditWishlistActionSheet
-// Dependencies: [5, 32, 19, 17, 5245, 8797, 8798, 1389, 7852, 8790, 7654, 21, 5244, 575, 1659, 5788, 504, 1634, 7667, 7694, 15784, 15935, 15868, 8804, 8905, 5953, 1113, 13636, 6996, 6948, 7712, 13971, 8105, 8786, 5978, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 8797, 8798, 1389, 7852, 8790, 7654, 21, 5244, 575, 1659, 5788, 504, 1634, 7667, 7694, 15785, 15936, 15869, 8804, 8905, 5953, 1113, 13636, 6996, 6948, 7712, 13971, 8105, 8786, 5978, 2]
 // Exports: default
 
-// Module 15966 (EditWishlistActionSheet)
+// Module 15967 (EditWishlistActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;
@@ -13,7 +13,7 @@ import Constants from "Constants" /* 8790 */;
 import WishlistRecord from "WishlistRecord" /* 8798 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8804 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 15935 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 15936 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -214,7 +214,7 @@ export default function EditWishlistActionSheet(wishlistId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -257,7 +257,7 @@ export default function EditWishlistActionSheet(wishlistId) {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         if (0 === c3) {

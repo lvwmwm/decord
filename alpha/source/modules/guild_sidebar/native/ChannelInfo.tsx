@@ -1,17 +1,17 @@
-// Module ID: 18523
-// Function ID: 18524
+// Module ID: 18524
+// Function ID: 18525
 // Name: ChannelInfo
-// Dependencies: [19, 9800, 5115, 5176, 5432, 5445, 1071, 21, 5244, 504, 13045, 9120, 18524, 18525, 5850, 1188, 18527, 18528, 18413, 6079, 13277, 18414, 18529, 15816, 2]
+// Dependencies: [19, 9800, 5115, 5176, 5432, 5445, 1071, 21, 5244, 504, 13045, 9120, 18525, 18526, 5850, 1188, 18528, 18529, 18414, 6079, 13277, 18415, 18530, 15817, 2]
 // Exports: default
 
-// Module 18523 (ChannelInfo)
+// Module 18524 (ChannelInfo)
 import Fragment from "Fragment" /* 21 */;
 import StageMediaHooks from "StageMediaHooks" /* 6079 */;
 import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13045 */;
 import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13277 */;
-import showChannelBadgeDefault from "showChannelBadge" /* 18524 */;
-import ChannelBadgeDefault from "ChannelBadge" /* 18525 */;
-import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18529 */;
+import showChannelBadgeDefault from "showChannelBadge" /* 18525 */;
+import ChannelBadgeDefault from "ChannelBadge" /* 18526 */;
+import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18530 */;
 import react from "react" /* 19 */;
 import NewChannelsStore from "NewChannelsStore" /* 9800 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -26,7 +26,7 @@ let Fonts;
 let c9;
 let metroImportAll;
 let tmp2;
-const Badges = tmp2(15816);
+const Badges = tmp2(15817);
 function LimitAndDurationInfo(channel) {
   let hasMedia;
   let hasVideo;
@@ -58,7 +58,7 @@ function LimitAndDurationInfo(channel) {
   }
   if (tmp4(obj2)) {
     const obj3 = { userCount: voiceStatesCount, video: hasVideo, channel };
-    const ConnectedUserLimit = tmp(18414).ConnectedUserLimit;
+    const ConnectedUserLimit = tmp(18415).ConnectedUserLimit;
     if (!hasVideo) {
       hasVideo = hasMedia;
     }
@@ -142,16 +142,16 @@ export default function ChannelInfo(channel) {
     }
     if (null != enableActivities) {
       if (enableActivities) {
-        const tmpResult2 = channel(18527);
+        const tmpResult2 = channel(18528);
         if (tmpResult2.showChannelItemEmbeddedActivities(tmp5)) {
-          tmp11Result = jsx(tmp4(18528), { embeddedApps: tmp5, muted });
+          tmp11Result = jsx(tmp4(18529), { embeddedApps: tmp5, muted });
         }
       }
     }
     if (null != isSubscriptionGated) {
       if (null != needSubscriptionToAccess) {
         if (isSubscriptionGated) {
-          tmp11Result = jsx(tmp4(18413), { locked: needSubscriptionToAccess });
+          tmp11Result = jsx(tmp4(18414), { locked: needSubscriptionToAccess });
         }
       }
     }
