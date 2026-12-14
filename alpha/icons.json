@@ -132,34 +132,6 @@
         "width": 24,
         "height": 24
     },
-    "app_dock_no_permissions_dark": {
-        "file": "app/images/native/empties/app_dock_no_permissions_dark.png",
-        "hash": "9ff456ebf382686451302de41b55fa97",
-        "scales": [],
-        "width": 128,
-        "height": 128
-    },
-    "app_dock_no_permissions_light": {
-        "file": "app/images/native/empties/app_dock_no_permissions_light.png",
-        "hash": "9ba5a3a00b166d9fbfaee0f42d9a0d05",
-        "scales": [],
-        "width": 128,
-        "height": 128
-    },
-    "app_dock_not_found_dark": {
-        "file": "app/images/native/empties/app_dock_not_found_dark.png",
-        "hash": "153e24032a5a8790888aef41caaf4b2c",
-        "scales": [],
-        "width": 128,
-        "height": 128
-    },
-    "app_dock_not_found_light": {
-        "file": "app/images/native/empties/app_dock_not_found_light.png",
-        "hash": "e383fc0d018f183d68f1f643b1d8ed25",
-        "scales": [],
-        "width": 128,
-        "height": 128
-    },
     "app_icon_marketing": {
         "file": "app/modules/app_icons/images/app_icon_marketing.png",
         "hash": "b6b1b6176f7b7fe50aec94892b5609a1",
@@ -2322,20 +2294,6 @@
         "scales": [],
         "width": 92,
         "height": 92
-    },
-    "family_center_activity_banner_image_parent": {
-        "file": "app/modules/parent_tools/images/family_center_activity_banner_image_parent.png",
-        "hash": "376b7a68d0db960c9564cbf8aea0d827",
-        "scales": [],
-        "width": 185,
-        "height": 125
-    },
-    "family_center_activity_banner_image_teen": {
-        "file": "app/modules/parent_tools/images/family_center_activity_banner_image_teen.png",
-        "hash": "44dec859ba2af83dfb19efb48b2c9584",
-        "scales": [],
-        "width": 243,
-        "height": 119
     },
     "family_center_activity_checklist_image": {
         "file": "app/modules/parent_tools/images/family_center_activity_checklist_image.png",
