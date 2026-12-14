@@ -1,7 +1,7 @@
 // Module ID: 10469
 // Function ID: 10470
 // Name: NameplatePreview
-// Dependencies: [19, 17, 5245, 5156, 21, 5244, 575, 2115, 9939, 8715, 504, 5299, 6547, 1188, 8892, 8847, 10470, 10471, 5762, 2]
+// Dependencies: [19, 17, 5245, 5156, 21, 5244, 575, 2115, 9939, 8716, 504, 5299, 6547, 1188, 8893, 8848, 10470, 10471, 5762, 2]
 // Exports: NameplatePreview
 
 // Module 10469 (NameplatePreview)
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const profile_customization_ProfileCustomizationUtils = tmp(8892);
+const profile_customization_ProfileCustomizationUtils = tmp(8893);
 let react = react_mod;
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);

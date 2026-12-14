@@ -1,7 +1,7 @@
 // Module ID: 10138
 // Function ID: 10139
 // Name: usePremiumFeatures
-// Dependencies: [19, 1391, 2194, 1402, 10139, 5956, 1113, 3795, 10140, 2180, 9528, 10142, 8764, 7922, 10144, 10146, 575, 2]
+// Dependencies: [19, 1391, 2194, 1402, 10139, 5956, 1113, 3795, 10140, 2180, 9528, 10142, 8765, 7922, 10144, 10146, 575, 2]
 // Exports: default
 
 // Module 10138 (usePremiumFeatures)
@@ -12,7 +12,7 @@ import PremiumGroupConstants from "PremiumGroupConstants" /* 2194 */;
 import _modDef3795 from "module_3795" /* 3795 */;
 import FriendsIcon from "FriendsIcon" /* 5956 */;
 import ScreenStreamIcon from "ScreenStreamIcon" /* 7922 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
 import ReactionIcon from "ReactionIcon" /* 9528 */;
 import UploadIcon from "UploadIcon" /* 10140 */;
 import SuperReactionIcon from "SuperReactionIcon" /* 10142 */;

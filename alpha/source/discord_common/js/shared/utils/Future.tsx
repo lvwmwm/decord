@@ -10,12 +10,12 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/Future.tsx");
 
 export function Future() {
-  const f99208 = (resolve, reject) => {
+  const f99258 = (resolve, reject) => {
     obj.resolve = resolve;
     obj.reject = reject;
   };
   const obj = Object.create(new.target.prototype);
-  obj.promise = new Promise(f99208);
-  new Promise(f99208);
+  obj.promise = new Promise(f99258);
+  new Promise(f99258);
   return obj;
 }

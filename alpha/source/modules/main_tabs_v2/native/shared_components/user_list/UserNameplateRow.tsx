@@ -1,7 +1,7 @@
 // Module ID: 10678
 // Function ID: 10679
 // Name: UserNameplateRow
-// Dependencies: [32, 19, 21, 5244, 575, 6858, 5753, 6859, 8847, 6857, 6854, 2]
+// Dependencies: [32, 19, 21, 5244, 575, 6858, 5753, 6859, 8848, 6857, 6854, 2]
 // Exports: UserNameplateRow
 
 // Module 10678 (UserNameplateRow)
@@ -20,7 +20,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp11;
-const NameplateDefault = tmp11(8847);
+const NameplateDefault = tmp11(8848);
 ({ jsx: hasOwnProperty, jsxs: metroRequire, Fragment: metroImportDefault } = Fragment);
 const obj = { card: obj2 };
 obj2 = { padding: 0, paddingRight: nativeDefault.space.PX_40, overflow: "hidden" };

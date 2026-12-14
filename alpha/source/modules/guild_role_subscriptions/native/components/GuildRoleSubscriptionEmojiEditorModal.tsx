@@ -1,10 +1,10 @@
-// Module ID: 20964
-// Function ID: 20965
+// Module ID: 20977
+// Function ID: 20978
 // Name: GuildRoleSubscriptionEmojiEditorModal
-// Dependencies: [5, 32, 19, 17, 5199, 21, 5244, 575, 20956, 504, 5958, 1416, 20962, 1113, 5669, 5794, 6856, 20952, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 5199, 21, 5244, 575, 20969, 504, 5958, 1416, 20975, 1113, 5669, 5794, 6856, 20965, 5762, 2]
 // Exports: default
 
-// Module 20964 (GuildRoleSubscriptionEmojiEditorModal)
+// Module 20977 (GuildRoleSubscriptionEmojiEditorModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
@@ -71,7 +71,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -109,7 +109,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           let closure_2 = tmp11;

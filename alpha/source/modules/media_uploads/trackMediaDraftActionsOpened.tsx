@@ -1,10 +1,10 @@
-// Module ID: 11487
-// Function ID: 11488
+// Module ID: 11494
+// Function ID: 11495
 // Name: trackMediaDraftActionsOpened
 // Dependencies: [1071, 1258, 2]
 // Exports: trackMediaDraftActionsOpened
 
-// Module 11487 (trackMediaDraftActionsOpened)
+// Module 11494 (trackMediaDraftActionsOpened)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

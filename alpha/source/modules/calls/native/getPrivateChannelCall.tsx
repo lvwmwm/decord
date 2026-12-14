@@ -1,7 +1,7 @@
 // Module ID: 10625
 // Function ID: 10626
 // Name: getPrivateChannelCall
-// Dependencies: [5445, 1071, 9129, 8493, 1113, 9305, 2]
+// Dependencies: [5445, 1071, 9129, 8494, 1113, 9305, 2]
 // Exports: default
 
 // Module 10625 (getPrivateChannelCall)

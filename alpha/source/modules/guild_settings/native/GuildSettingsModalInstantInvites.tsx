@@ -1,10 +1,10 @@
-// Module ID: 20801
-// Function ID: 20802
+// Module ID: 20814
+// Function ID: 20815
 // Name: GuildSettingsModalInstantInvites
-// Dependencies: [32, 19, 17, 10917, 7990, 5093, 5115, 9252, 1071, 21, 5244, 575, 1113, 2195, 6856, 5762, 6869, 15261, 13370, 504, 12, 8540, 8538, 5671, 12513, 2125, 5953, 10711, 7409, 1188, 20802, 7627, 7410, 2]
+// Dependencies: [32, 19, 17, 10924, 7990, 5093, 5115, 9252, 1071, 21, 5244, 575, 1113, 2195, 6856, 5762, 6869, 15264, 13376, 504, 12, 8541, 8539, 5671, 12515, 2125, 5953, 10711, 7409, 1188, 20815, 7627, 7410, 2]
 // Exports: default
 
-// Module 20801 (GuildSettingsModalInstantInvites)
+// Module 20814 (GuildSettingsModalInstantInvites)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -12,14 +12,14 @@ import asyncRequire from "asyncRequire" /* 2125 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8538 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8540 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8539 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8541 */;
 import InstantInvite from "InstantInvite" /* 10711 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15261 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15264 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10917 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10924 */;
 import InviteRecord from "InviteRecord" /* 7990 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -186,7 +186,7 @@ function GuildSettingsModalInstantInvites(invites) {
         obj2 = GuildAntiRaidUtils;
         const obj4 = { guild, analyticsData: obj };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(12513, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        obj3.openLazy(asyncRequire(12515, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp16) {
         closure_7(false);

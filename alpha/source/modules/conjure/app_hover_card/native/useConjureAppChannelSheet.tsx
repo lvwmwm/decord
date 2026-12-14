@@ -1,12 +1,12 @@
-// Module ID: 13898
-// Function ID: 13899
+// Module ID: 13904
+// Function ID: 13905
 // Name: useConjureAppChannelSheet
-// Dependencies: [19, 21, 7738, 13899, 13904, 13906, 13907, 2]
+// Dependencies: [19, 21, 7738, 13905, 13910, 13912, 13913, 2]
 // Exports: default
 
-// Module 13898 (useConjureAppChannelSheet)
+// Module 13904 (useConjureAppChannelSheet)
 import Fragment from "Fragment" /* 21 */;
-import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 13907 */;
+import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 13913 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

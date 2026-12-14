@@ -1,15 +1,15 @@
-// Module ID: 11572
-// Function ID: 11573
+// Module ID: 11579
+// Function ID: 11580
 // Name: MessagePreviewReactions
-// Dependencies: [19, 8439, 9013, 21, 504, 7667, 7694, 11556, 2]
+// Dependencies: [19, 8440, 9013, 21, 504, 7667, 7694, 11563, 2]
 // Exports: default
 
-// Module 11572 (MessagePreviewReactions)
+// Module 11579 (MessagePreviewReactions)
 import Fragment from "Fragment" /* 21 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import react from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8439 */;
+import ConversationStore from "ConversationStore" /* 8440 */;
 import MessagePreviewStore from "MessagePreviewStore" /* 9013 */;
 import size from "module_2" /* 2 */;
 
@@ -39,9 +39,9 @@ export default function MessagePreviewReactions(messageId) {
   const AnalyticsLocationProvider = messageId(7667).AnalyticsLocationProvider;
   if (stateFromStores.length > 0) {
     const obj3 = { channelId, messageId, emoji, reactions: stateFromStores };
-    tmp4Result = tmp4(tmp(11556).MessageReactionsContent, obj3);
+    tmp4Result = tmp4(tmp(11563).MessageReactionsContent, obj3);
   } else {
-    tmp4Result = tmp4(tmp(11556).MessageReactionsEmpty, {});
+    tmp4Result = tmp4(tmp(11563).MessageReactionsEmpty, {});
   }
   return <AnalyticsLocationProvider value={tmp3(AnalyticsLocationDefault.MESSAGE_PREVIEW_REACTIONS).analyticsLocations}>{tmp4Result}</AnalyticsLocationProvider>;
 };

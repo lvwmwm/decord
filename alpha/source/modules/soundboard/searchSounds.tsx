@@ -1,16 +1,16 @@
-// Module ID: 15222
-// Function ID: 15223
+// Module ID: 15225
+// Function ID: 15226
 // Name: searchSounds
-// Dependencies: [6118, 1071, 551, 1258, 11103, 6748, 5190, 6632, 14478, 2]
+// Dependencies: [6118, 1071, 551, 1258, 11110, 6748, 5190, 6632, 14483, 2]
 // Exports: rankSounds, searchSounds, trackSearchResultViewed, trackSearchStart, trackSoundSearch
 
-// Module 15222 (searchSounds)
+// Module 15225 (searchSounds)
 import debounceDefault from "debounce" /* 551 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
 import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6748 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11103 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11110 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp4;
-const SoundboardUtils = tmp4(14478);
+const SoundboardUtils = tmp4(14483);
 function trackSearchStart(location_stack, channel_id) {
   const obj = { channel_id, search_type: hasOwnProperty.SOUNDBOARD, location_stack };
   const track = AnalyticsUtilsDefault.track;

@@ -1,14 +1,14 @@
-// Module ID: 18312
-// Function ID: 18313
+// Module ID: 18318
+// Function ID: 18319
 // Name: HomeDrawerStore
-// Dependencies: [1071, 1260, 1659, 5788, 18313, 5159, 2]
+// Dependencies: [1071, 1260, 1659, 5788, 18319, 5159, 2]
 // Exports: computeMaxX
 
-// Module 18312 (HomeDrawerStore)
+// Module 18318 (HomeDrawerStore)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 5159 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18313 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18319 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
         set3(withTiming(num, HomeDrawerAnimations.HOME_DRAWER_SETTLE_TIMING, "animate-always"));
         set = snapX.set;
         const tmp9Result = timing_timing;
-        const result1 = set(tmp9Result.withTiming(0, tmp9(18313).HOME_DRAWER_SETTLE_TIMING, "animate-always"));
+        const result1 = set(tmp9Result.withTiming(0, tmp9(18319).HOME_DRAWER_SETTLE_TIMING, "animate-always"));
         const obj = { active: false };
         set2 = gestureState.set;
         const merged = Object.assign(gestureState.get());

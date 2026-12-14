@@ -1,10 +1,10 @@
-// Module ID: 11751
-// Function ID: 11752
+// Module ID: 11758
+// Function ID: 11759
 // Name: SafetyTipsRow
 // Dependencies: [19, 17, 21, 5244, 575, 6857, 5762, 2]
 // Exports: default
 
-// Module 11751 (SafetyTipsRow)
+// Module 11758 (SafetyTipsRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

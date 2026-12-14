@@ -1,9 +1,9 @@
-// Module ID: 13445
-// Function ID: 13446
+// Module ID: 13451
+// Function ID: 13452
 // Name: ChatInputCharCounter
-// Dependencies: [32, 19, 1389, 1071, 1391, 21, 5244, 575, 504, 2180, 9984, 9995, 5953, 1113, 6866, 5762, 8764, 2]
+// Dependencies: [32, 19, 1389, 1071, 1391, 21, 5244, 575, 504, 2180, 9984, 9995, 5953, 1113, 6866, 5762, 8765, 2]
 
-// Module 13445 (ChatInputCharCounter)
+// Module 13451 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -111,7 +111,7 @@ class ChatCounter {
       const tmp17 = closure_10;
       const tmp18 = closure_9;
       if (!stateFromStores) {
-        tmp18Result = tmp18(tmp2(8764).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp18Result = tmp18(tmp2(8765).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
       items3[1] = tmp18Result;
       tmp14Result = tmp17(PressableOpacity3, obj2);
@@ -125,14 +125,14 @@ class ChatCounter {
       const tmp14 = closure_10;
       const tmp15 = closure_9;
       if (tmp7 > closure_6) {
-        tmp15Result = tmp15(tmp2(8764).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp15Result = tmp15(tmp2(8765).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
       items5[1] = tmp15Result;
       tmp14Result = tmp14(PressableOpacity2, obj4);
     } else {
       tmp14Result = null;
       if (tmp7 > closure_6) {
-        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(8764).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
+        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(8765).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
         items6 = [tmp.container, style];
         const PressableOpacity = tmp2(6866).PressableOpacity;
         tmp14Result = closure_9(PressableOpacity, obj6);

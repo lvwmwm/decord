@@ -1,13 +1,13 @@
 // Module ID: 9569
 // Function ID: 9570
 // Name: CollectiblesShopCardVariants
-// Dependencies: [19, 17, 21, 5244, 575, 8871, 9570, 7636, 9571, 9536, 8362, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 8872, 9570, 7636, 9571, 9536, 8363, 2]
 
 // Module 9569 (CollectiblesShopCardVariants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7636 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8871 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8872 */;
 import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9570 */;
 import PlusSmallIcon2 from "PlusSmallIcon" /* 9571 */;
 import react from "react" /* 19 */;
@@ -89,7 +89,7 @@ const memoResult = react.memo(function CardProductVariants(product) {
   const tmp = closure_6();
   let obj = defaultVariantIndex(9536);
   defaultVariantIndex = obj.useDefaultVariantIndex(product);
-  const obj2 = defaultVariantIndex(8362);
+  const obj2 = defaultVariantIndex(8363);
   if (obj2.getIsVariantProduct(product)) {
     let num3 = 3;
     if (product.variants.length <= 4) {

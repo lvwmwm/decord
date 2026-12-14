@@ -1,16 +1,16 @@
-// Module ID: 16576
-// Function ID: 16577
+// Module ID: 16579
+// Function ID: 16580
 // Name: ProfileGIFSelectActionSheet
-// Dependencies: [32, 5, 19, 17, 21, 5244, 575, 16570, 6601, 16571, 8725, 8723, 8720, 8722, 7360, 5671, 7653, 7652, 1113, 8764, 11193, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5244, 575, 16573, 6601, 16574, 8726, 8724, 8721, 8723, 7360, 5671, 7653, 7652, 1113, 8765, 11200, 2]
 // Exports: default
 
-// Module 16576 (ProfileGIFSelectActionSheet)
+// Module 16579 (ProfileGIFSelectActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import GIFPickerDefault from "GIFPicker" /* 11193 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16570 */;
+import GIFPickerDefault from "GIFPicker" /* 11200 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16573 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -25,7 +25,7 @@ let metroImportDefault;
 let obj2;
 let tmp2;
 const intl3 = tmp2(1113);
-const NitroWheelIcon = tmp2(8764);
+const NitroWheelIcon = tmp2(8765);
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let obj = { titleWrapper: { flex: 0 }, titleContainer: { justifyContent: "flex-start" }, gifPicker: obj2 };
@@ -56,7 +56,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ export default function ProfileGIFSelectActionSheet(arg0) {
             const obj10 = src(closure_2[15]);
             obj10.hideActionSheet();
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp53) {
           c5 = 3;

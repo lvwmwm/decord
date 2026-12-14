@@ -1,12 +1,12 @@
-// Module ID: 8623
-// Function ID: 8624
+// Module ID: 8624
+// Function ID: 8625
 // Name: useIsEligibleSenderForReferralProgram
-// Dependencies: [6059, 8624, 504, 2]
+// Dependencies: [6059, 8625, 504, 2]
 // Exports: useIsEligibleSenderForReferralProgram
 
-// Module 8623 (useIsEligibleSenderForReferralProgram)
+// Module 8624 (useIsEligibleSenderForReferralProgram)
 import get_initialized from "get initialized" /* 504 */;
-import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8624 */;
+import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8625 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
 import size from "module_2" /* 2 */;
 

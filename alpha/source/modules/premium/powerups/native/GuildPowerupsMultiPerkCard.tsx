@@ -1,12 +1,12 @@
-// Module ID: 13599
-// Function ID: 13600
+// Module ID: 13605
+// Function ID: 13606
 // Name: GuildPowerupsMultiPerkCard
-// Dependencies: [19, 5245, 21, 13576, 504, 13600, 13573, 13598, 2]
+// Dependencies: [19, 5245, 21, 13582, 504, 13606, 13579, 13604, 2]
 // Exports: default
 
-// Module 13599 (GuildPowerupsMultiPerkCard)
+// Module 13605 (GuildPowerupsMultiPerkCard)
 import Fragment from "Fragment" /* 21 */;
-import openGuildPowerupsMultiPerkBottomSheetDefault from "openGuildPowerupsMultiPerkBottomSheet" /* 13573 */;
+import openGuildPowerupsMultiPerkBottomSheetDefault from "openGuildPowerupsMultiPerkBottomSheet" /* 13579 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
@@ -18,12 +18,12 @@ export default function GuildPowerupsMultiPerkCard(guildId) {
   let useReducedMotion;
   guildId = guildId.guildId;
   const listing = guildId.listing;
-  const tmp3 = listing(13576)(guildId, listing);
+  const tmp3 = listing(13582)(guildId, listing);
   let obj = guildId(504);
   const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { guildId, powerups: listing.powerups };
-  const tmp5 = listing(13600)(obj2);
+  const tmp5 = listing(13606)(obj2);
   const items1 = [guildId, listing];
   let tmp8Result = null;
   const tmp = listing;
@@ -33,7 +33,7 @@ export default function GuildPowerupsMultiPerkCard(guildId) {
       ({ title: obj3.title, description: obj3.description } = tmp3);
       const image = tmp3.image;
       ({ status: obj3.status, costDecorator: obj3.costDecorator } = tmp5);
-      tmp8Result = jsx(tmp(13598), { title: null, description: null, cost: tmp5.cost, imageUrl: stateFromStores ? image.staticUrl : image.animatedUrl, status: null, costDecorator: null, onPress: tmp6, badge: tmp3.badge });
+      tmp8Result = jsx(tmp(13604), { title: null, description: null, cost: tmp5.cost, imageUrl: stateFromStores ? image.staticUrl : image.animatedUrl, status: null, costDecorator: null, onPress: tmp6, badge: tmp3.badge });
     }
   }
   return tmp8Result;

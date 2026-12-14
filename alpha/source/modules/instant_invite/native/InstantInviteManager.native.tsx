@@ -1,9 +1,9 @@
-// Module ID: 20430
-// Function ID: 20431
+// Module ID: 20443
+// Function ID: 20444
 // Name: InstantInviteManager
 // Dependencies: [7620, 5953, 1113, 2]
 
-// Module 20430 (InstantInviteManager)
+// Module 20443 (InstantInviteManager)
 import intl2 from "intl" /* 1113 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;

@@ -1,10 +1,10 @@
-// Module ID: 16582
-// Function ID: 16583
+// Module ID: 16585
+// Function ID: 16586
 // Name: EditUserProfileAvatar
-// Dependencies: [19, 17, 5245, 5156, 21, 5244, 7667, 7694, 2180, 8715, 8725, 504, 16583, 5671, 16584, 2125, 16576, 16576, 8713, 8722, 5068, 8901, 16585, 16578, 1113, 6866, 16586, 1188, 2]
+// Dependencies: [19, 17, 5245, 5156, 21, 5244, 7667, 7694, 2180, 8716, 8726, 504, 16586, 5671, 16587, 2125, 16579, 16579, 8714, 8723, 5068, 8902, 16588, 16581, 1113, 6866, 16589, 1188, 2]
 // Exports: default
 
-// Module 16582 (EditUserProfileAvatar)
+// Module 16585 (EditUserProfileAvatar)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 let metroImportAll;
 let metroImportDefault;
 let tmp3;
-const ProfileCustomizationUtils = tmp3(8722);
+const ProfileCustomizationUtils = tmp3(8723);
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let closure_9 = createStyles.createStyles({ editIcon: { position: "absolute", right: -3 }, editButton: { position: "absolute", top: -8, right: -8 } });
@@ -155,7 +155,7 @@ export default function EditUserProfileAvatar(user) {
       guildId: tmp8,
       analyticsLocations
     };
-    const tmp4 = asyncRequire(16584, dependencyMap.paths);
+    const tmp4 = asyncRequire(16587, dependencyMap.paths);
     if (!flag) {
       editAvatarDecoration = function editAvatarDecoration() {
         const obj = user(flag[18]);

@@ -1,17 +1,17 @@
-// Module ID: 14838
-// Function ID: 14839
+// Module ID: 14841
+// Function ID: 14842
 // Name: TieredTenureBadgeCoachmark
-// Dependencies: [32, 19, 17, 1071, 5090, 21, 5244, 14048, 5958, 7858, 5076, 9720, 1113, 8273, 11552, 2]
+// Dependencies: [32, 19, 17, 1071, 5090, 21, 5244, 14053, 5958, 7858, 5076, 9720, 1113, 8274, 11559, 2]
 // Exports: default
 
-// Module 14838 (TieredTenureBadgeCoachmark)
+// Module 14841 (TieredTenureBadgeCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import useMobileTenureBadgeImages2 from "useMobileTenureBadgeImages" /* 14048 */;
+import useMobileTenureBadgeImages2 from "useMobileTenureBadgeImages" /* 14053 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -107,7 +107,7 @@ export default function TieredTenureBadgeCoachmark(arg0) {
     intl3 = intl4.intl;
     return obj;
   }, items2);
-  const tmpResult4 = tieredTenureBadgeData(11552);
+  const tmpResult4 = tieredTenureBadgeData(11559);
   const coachmark = tmpResult4.useCoachmark(targetRef, memo);
   return null;
 };

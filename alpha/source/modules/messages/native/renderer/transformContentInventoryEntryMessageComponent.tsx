@@ -1,10 +1,10 @@
-// Module ID: 8700
-// Function ID: 8701
+// Module ID: 8701
+// Function ID: 8702
 // Name: transformContentInventoryEntryMessageComponent
-// Dependencies: [17, 2171, 2196, 1389, 2150, 8701, 5857, 1418, 8223, 8702, 8703, 5241, 8705, 1088, 1113, 8661, 7925, 6760, 7799, 8707, 8708, 8709, 8706, 2]
+// Dependencies: [17, 2171, 2196, 1389, 2150, 8702, 5857, 1418, 8224, 8703, 8704, 5241, 8706, 1088, 1113, 8662, 7925, 6760, 7799, 8708, 8709, 8710, 8707, 2]
 // Exports: transformToRowGeneratedContentInventoryEntryComponent
 
-// Module 8700 (transformContentInventoryEntryMessageComponent)
+// Module 8701 (transformContentInventoryEntryMessageComponent)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
@@ -13,14 +13,14 @@ import ColorUtils from "ColorUtils" /* 5241 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7799 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7925 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8223 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8661 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8701 */;
-import useAvatarColor from "useAvatarColor" /* 8702 */;
-import useHeroColors from "useHeroColors" /* 8703 */;
-import utils from "utils" /* 8705 */;
-import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8708 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 8709 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8224 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8662 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8702 */;
+import useAvatarColor from "useAvatarColor" /* 8703 */;
+import useHeroColors from "useHeroColors" /* 8704 */;
+import utils from "utils" /* 8706 */;
+import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8709 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 8710 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -119,8 +119,8 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const obj3 = { text: sum };
             items2.push(obj3);
           }
-          tmp53 = { imageUrl: tmp49, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp51, platformIconUrl: obj28.resolveAssetSource(tmp50(8707)).uri };
-          const obj4 = { imageUrl: tmp49, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp51, platformIconUrl: obj28.resolveAssetSource(tmp50(8707)).uri };
+          tmp53 = { imageUrl: tmp49, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp51, platformIconUrl: obj28.resolveAssetSource(tmp50(8708)).uri };
+          const obj4 = { imageUrl: tmp49, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp51, platformIconUrl: obj28.resolveAssetSource(tmp50(8708)).uri };
         }
         tmp21 = tmp53;
       } else if (ContentInventoryEntryType.ContentInventoryEntryType.TOP_ARTIST === content_type) {
@@ -138,7 +138,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const tmpResult36 = ColorUtils;
             items3[1] = tmpResult36.hexToRgba(secondaryColor3);
             const tmpResult37 = utils;
-            const trait = tmpResult37.getTrait(contentInventoryEntry, tmp(8706).ContentInventoryTraitType.AGGREGATE_COUNT);
+            const trait = tmpResult37.getTrait(contentInventoryEntry, tmp(8707).ContentInventoryTraitType.AGGREGATE_COUNT);
             let count;
             if (trait != null) {
               count = trait.count;
@@ -208,7 +208,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             }
           }
           if (null != tmp31) {
-            const obj8 = { imageUrl: uri2, title, subtitles: items7, gradientColors: tmp31, platformIconUrl: obj11.resolveAssetSource(tmp30(8709)).uri };
+            const obj8 = { imageUrl: uri2, title, subtitles: items7, gradientColors: tmp31, platformIconUrl: obj11.resolveAssetSource(tmp30(8710)).uri };
             if ("" !== parent_title) {
               const items6 = [{ text: parent_title }];
               items7 = items6;

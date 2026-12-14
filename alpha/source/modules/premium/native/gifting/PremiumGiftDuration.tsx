@@ -1,10 +1,10 @@
-// Module ID: 13982
-// Function ID: 13983
+// Module ID: 13987
+// Function ID: 13988
 // Name: PremiumGiftDuration
-// Dependencies: [19, 17, 1391, 21, 5244, 575, 10481, 6857, 8254, 10508, 5305, 5762, 1113, 2]
+// Dependencies: [19, 17, 1391, 21, 5244, 575, 10481, 6857, 8255, 10508, 5305, 5762, 1113, 2]
 // Exports: default
 
-// Module 13982 (PremiumGiftDuration)
+// Module 13987 (PremiumGiftDuration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -48,7 +48,7 @@ function PremiumGiftDurationButton(arg0) {
   if (selected) {
     RowButton = tmp(6857).TableRow;
   } else {
-    RowButton = tmp(8254).RowButton;
+    RowButton = tmp(8255).RowButton;
   }
   let combined = null;
   const tmp5 = SubscriptionIntervalTypes;

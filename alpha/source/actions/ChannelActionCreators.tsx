@@ -1,7 +1,7 @@
 // Module ID: 8017
 // Function ID: 8018
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 8018, 5097, 5093, 5432, 1071, 8019, 1287, 8025, 8032, 6637, 5416, 5802, 6074, 572, 7984, 1258, 1099, 5251, 1113, 8035, 5804, 5992, 2]
+// Dependencies: [32, 5, 8018, 5097, 5093, 5432, 1071, 8019, 1287, 8026, 8033, 6637, 5416, 5802, 6074, 572, 7984, 1258, 1099, 5251, 1113, 8036, 5804, 5992, 2]
 
 // Module 8017 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,7 +14,7 @@ import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import preloadChannelDefault from "preloadChannel" /* 5804 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import isChangelogChannelDefault from "isChangelogChannel" /* 7984 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8025 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8026 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChangelogStore from "ChangelogStore" /* 8018 */;
@@ -33,7 +33,7 @@ let tmp;
 let tmp5;
 let unpackModuleId;
 const transitionToChannel = tmp5(5802);
-const SurveyActionTypes = tmp(8032);
+const SurveyActionTypes = tmp(8033);
 let closure_6 = ChannelRecord.createChannelRecordFromServer;
 ({ AnalyticEvents: c9, AbortCodes: c10, Endpoints: unpackModuleId, Routes: closure_12, ChannelTypes: map1 } = Constants);
 let obj = {
@@ -76,7 +76,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -371,7 +371,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -680,7 +680,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -827,7 +827,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;

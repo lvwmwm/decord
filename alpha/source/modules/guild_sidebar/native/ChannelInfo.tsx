@@ -1,17 +1,17 @@
-// Module ID: 18524
-// Function ID: 18525
+// Module ID: 18530
+// Function ID: 18531
 // Name: ChannelInfo
-// Dependencies: [19, 9800, 5115, 5176, 5432, 5445, 1071, 21, 5244, 504, 13045, 9120, 18525, 18526, 5850, 1188, 18528, 18529, 18414, 6079, 13277, 18415, 18530, 15817, 2]
+// Dependencies: [19, 9800, 5115, 5176, 5432, 5445, 1071, 21, 5244, 504, 13047, 9120, 18531, 18532, 5850, 1188, 18534, 18535, 18420, 6079, 13283, 18421, 18536, 15820, 2]
 // Exports: default
 
-// Module 18524 (ChannelInfo)
+// Module 18530 (ChannelInfo)
 import Fragment from "Fragment" /* 21 */;
 import StageMediaHooks from "StageMediaHooks" /* 6079 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13045 */;
-import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13277 */;
-import showChannelBadgeDefault from "showChannelBadge" /* 18525 */;
-import ChannelBadgeDefault from "ChannelBadge" /* 18526 */;
-import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18530 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13047 */;
+import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13283 */;
+import showChannelBadgeDefault from "showChannelBadge" /* 18531 */;
+import ChannelBadgeDefault from "ChannelBadge" /* 18532 */;
+import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18536 */;
 import react from "react" /* 19 */;
 import NewChannelsStore from "NewChannelsStore" /* 9800 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -26,7 +26,7 @@ let Fonts;
 let c9;
 let metroImportAll;
 let tmp2;
-const Badges = tmp2(15817);
+const Badges = tmp2(15820);
 function LimitAndDurationInfo(channel) {
   let hasMedia;
   let hasVideo;
@@ -58,7 +58,7 @@ function LimitAndDurationInfo(channel) {
   }
   if (tmp4(obj2)) {
     const obj3 = { userCount: voiceStatesCount, video: hasVideo, channel };
-    const ConnectedUserLimit = tmp(18415).ConnectedUserLimit;
+    const ConnectedUserLimit = tmp(18421).ConnectedUserLimit;
     if (!hasVideo) {
       hasVideo = hasMedia;
     }
@@ -142,16 +142,16 @@ export default function ChannelInfo(channel) {
     }
     if (null != enableActivities) {
       if (enableActivities) {
-        const tmpResult2 = channel(18528);
+        const tmpResult2 = channel(18534);
         if (tmpResult2.showChannelItemEmbeddedActivities(tmp5)) {
-          tmp11Result = jsx(tmp4(18529), { embeddedApps: tmp5, muted });
+          tmp11Result = jsx(tmp4(18535), { embeddedApps: tmp5, muted });
         }
       }
     }
     if (null != isSubscriptionGated) {
       if (null != needSubscriptionToAccess) {
         if (isSubscriptionGated) {
-          tmp11Result = jsx(tmp4(18414), { locked: needSubscriptionToAccess });
+          tmp11Result = jsx(tmp4(18420), { locked: needSubscriptionToAccess });
         }
       }
     }

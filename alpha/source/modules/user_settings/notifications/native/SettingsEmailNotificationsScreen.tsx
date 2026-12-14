@@ -1,17 +1,17 @@
-// Module ID: 17682
-// Function ID: 17683
+// Module ID: 17687
+// Function ID: 17688
 // Name: SettingsEmailNotificationsScreen
-// Dependencies: [19, 15725, 8485, 21, 5244, 575, 16388, 17683, 504, 17684, 11882, 1113, 3279, 7409, 5761, 8102, 16747, 2]
+// Dependencies: [19, 15728, 8486, 21, 5244, 575, 16391, 17688, 504, 17689, 11884, 1113, 3279, 7409, 5761, 8103, 16750, 2]
 
-// Module 17682 (SettingsEmailNotificationsScreen)
+// Module 17687 (SettingsEmailNotificationsScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import SettingsConstants from "SettingsConstants" /* 8485 */;
-import SettingBuilders from "SettingBuilders" /* 11882 */;
-import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 17684 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
+import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 17689 */;
 import react from "react" /* 19 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 15725 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 15728 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 

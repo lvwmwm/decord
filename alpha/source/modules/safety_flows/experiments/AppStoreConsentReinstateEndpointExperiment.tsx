@@ -1,10 +1,10 @@
-// Module ID: 8231
-// Function ID: 8232
+// Module ID: 8232
+// Function ID: 8233
 // Name: AppStoreConsentReinstateEndpointExperiment
 // Dependencies: [1453, 2]
 // Exports: getIsAppStoreConsentReinstateEndpointEnabled
 
-// Module 8231 (AppStoreConsentReinstateEndpointExperiment)
+// Module 8232 (AppStoreConsentReinstateEndpointExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

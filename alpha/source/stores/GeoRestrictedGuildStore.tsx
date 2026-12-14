@@ -1,9 +1,9 @@
-// Module ID: 15734
-// Function ID: 15735
+// Module ID: 15737
+// Function ID: 15738
 // Name: GeoRestrictedGuildStore
 // Dependencies: [504, 572, 2]
 
-// Module 15734 (GeoRestrictedGuildStore)
+// Module 15737 (GeoRestrictedGuildStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

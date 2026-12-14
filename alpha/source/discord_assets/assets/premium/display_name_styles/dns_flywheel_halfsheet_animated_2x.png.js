@@ -1,8 +1,8 @@
-// Module ID: 19949
-// Function ID: 19950
+// Module ID: 19962
+// Function ID: 19963
 // Dependencies: [2]
 
-// Module 19949
+// Module 19962
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/display_name_styles/dns_flywheel_halfsheet_animated_2x.png.js");

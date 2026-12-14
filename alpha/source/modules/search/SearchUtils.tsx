@@ -1,10 +1,10 @@
-// Module ID: 13330
-// Function ID: 13331
+// Module ID: 13336
+// Function ID: 13337
 // Name: SearchUtils
-// Dependencies: [32, 5093, 5174, 5905, 5115, 5186, 5147, 1389, 9111, 1071, 2175, 1113, 13331, 11, 13328, 12, 572, 5858, 5299, 13334, 2]
+// Dependencies: [32, 5093, 5174, 5905, 5115, 5186, 5147, 1389, 9111, 1071, 2175, 1113, 13337, 11, 13334, 12, 572, 5858, 5299, 13340, 2]
 // Exports: clearTokenCache, filterHasAnswer, getAutocompleteMode, getChannelActiveAgoTimestamp, getChannelDisplayName, getChannelIdFromSearchContext, getChannelPlaceholderName, getFlattenedAutocompleteResults, getGuildIdFromSearchContext, getIndexingErrorText, getNonTokenQuery, getQueryContentString, getQueryFromTokens, getSearchAnalyticsIds, getSearchContextId, getSearchHistoryStateId, getSearchOptionAnswer, getSearchQueryFromTokens, getSearchTabFetchId, getSelectionScope, getTabTitle, queryHasFilter, quoteChannelName, refreshSearchTokens, removeInvalidPrivateChannelSearchTokens, searchModeToSearchQueryParams, searchQueryParamsToSearchMode, setIncludeNSFW, showDatePicker, tokenizeQuery
 
-// Module 13330 (SearchUtils)
+// Module 13336 (SearchUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,9 +13,9 @@ import _modDef2175 from "module_2175" /* 2175 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import SearchConstants from "SearchConstants" /* 9111 */;
-import QueryTokenizerDefault from "QueryTokenizer" /* 13328 */;
-import SearchTokens from "SearchTokens" /* 13331 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13334 */;
+import QueryTokenizerDefault from "QueryTokenizer" /* 13334 */;
+import SearchTokens from "SearchTokens" /* 13337 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13340 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
@@ -38,7 +38,7 @@ let closure_16;
 let closure_17;
 let map1;
 let unpackModuleId;
-const f105776 = (arg0, arg1) => "\\" + arg1;
+const f105832 = (arg0, arg1) => "\\" + arg1;
 const SearchTabs = SearchConstants.SearchTabs;
 ({ SearchTypes: unpackModuleId, SearchTokenTypes } = Constants);
 ({ SearchPopoutModes: map1, IS_SEARCH_ANSWER_TOKEN: closure_14, IS_SEARCH_FILTER_TOKEN: closure_15, SearchModes: closure_16, ME, GuildFeatures: closure_17 } = Constants);
@@ -504,7 +504,7 @@ export function getAutocompleteMode(cursorScope, tokens) {
     if (currentToken.type === QueryTokenizerDefault.NON_TOKEN_TYPE) {
       if (null != previousToken) {
         let obj7;
-        const tmp10Result = tmp10(13331);
+        const tmp10Result = tmp10(13337);
         if (tmp10Result.isSearchFilterTokenType(previousToken.type)) {
           obj7 = { type: map1.FILTER, filter: previousToken.type, token: currentToken };
           const obj6 = { type: map1.FILTER, filter: previousToken.type, token: currentToken };
@@ -513,7 +513,7 @@ export function getAutocompleteMode(cursorScope, tokens) {
       }
     }
     let tmp4;
-    if (currentToken.type === tmp3(13328).NON_TOKEN_TYPE) {
+    if (currentToken.type === tmp3(13334).NON_TOKEN_TYPE) {
       tmp4 = currentToken;
     }
     obj7 = { type: map1.FILTER_ALL, filter: null, token: tmp4 };
@@ -523,7 +523,7 @@ export function quoteChannelName(channelName) {
   let combined = channelName;
   if (null != channelName.match(/([\\" ])/g)) {
     const _HermesInternal = HermesInternal;
-    combined = "\"" + channelName.replaceAll(/([\\"])/g, f105776) + "\"";
+    combined = "\"" + channelName.replaceAll(/([\\"])/g, f105832) + "\"";
   }
   return combined;
 }
@@ -544,7 +544,7 @@ export function getFlattenedAutocompleteResults(arg0, arg1) {
             let combined = str;
             if (null != text.text.match(/([\\" ])/g)) {
               const _HermesInternal = HermesInternal;
-              combined = "\"" + str.replaceAll(/([\\"])/g, f105776) + "\"";
+              combined = "\"" + str.replaceAll(/([\\"])/g, f105832) + "\"";
             }
             tmp = combined;
           }
@@ -675,7 +675,7 @@ export function getChannelDisplayName(isDM) {
   let combined = str;
   if (null != str.match(/([\\" ])/g)) {
     const _HermesInternal = HermesInternal;
-    combined = "\"" + str.replaceAll(/([\\"])/g, f105776) + "\"";
+    combined = "\"" + str.replaceAll(/([\\"])/g, f105832) + "\"";
   }
   let combined1 = combined;
   if (flag) {

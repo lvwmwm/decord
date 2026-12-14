@@ -1,9 +1,9 @@
-// Module ID: 18790
-// Function ID: 18791
+// Module ID: 18796
+// Function ID: 18797
 // Name: CUJSurveyCardExperiment
 // Dependencies: [1454, 2]
 
-// Module 18790 (CUJSurveyCardExperiment)
+// Module 18796 (CUJSurveyCardExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

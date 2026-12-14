@@ -1,10 +1,10 @@
-// Module ID: 11590
-// Function ID: 11591
+// Module ID: 11597
+// Function ID: 11598
 // Name: isGameOrganizationFull
 // Dependencies: [2]
 // Exports: default
 
-// Module 11590 (isGameOrganizationFull)
+// Module 11597 (isGameOrganizationFull)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/isGameOrganizationFull.tsx");

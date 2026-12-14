@@ -1,7 +1,7 @@
 // Module ID: 8985
 // Function ID: 8986
 // Name: MediaShareActions
-// Dependencies: [19, 8986, 5093, 6168, 9013, 1071, 6563, 21, 563, 8672, 8696, 5671, 8920, 5854, 9014, 8916, 7701, 5952, 7980, 5950, 9023, 5802, 5418, 12105, 2125, 12090, 9018, 5973, 1113, 9085, 12891, 5967, 14755, 11622, 6806, 7709, 7711, 2]
+// Dependencies: [19, 8986, 5093, 6168, 9013, 1071, 6563, 21, 563, 8673, 8697, 5671, 8921, 5854, 9014, 8917, 7701, 5952, 7980, 5950, 9023, 5802, 5418, 12107, 2125, 12092, 9018, 5973, 1113, 9085, 12893, 5967, 14760, 11629, 6806, 7709, 7711, 2]
 // Exports: default
 
 // Module 8985 (MediaShareActions)
@@ -21,14 +21,14 @@ import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import ActionSheet2 from "ActionSheet" /* 7709 */;
 import ActionSheetRow2 from "ActionSheetRow" /* 7711 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8916 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8920 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8917 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
 import showShareActionSheet from "showShareActionSheet" /* 9014 */;
 import ForwardModalUtils from "ForwardModalUtils" /* 9023 */;
 import ForwardingIconDefault from "ForwardingIcon" /* 9085 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11622 */;
-import ShareIcon from "ShareIcon" /* 12891 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 14755 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11629 */;
+import ShareIcon from "ShareIcon" /* 12893 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 14760 */;
 import react from "react" /* 19 */;
 import ICYMIStore from "ICYMIStore" /* 8986 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -199,7 +199,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       const tmpResult = ActionSheetActionCreatorsDefault;
-      tmpResult.openLazy(asyncRequire(12105, tmp2.paths), closure_11, obj2);
+      tmpResult.openLazy(asyncRequire(12107, tmp2.paths), closure_11, obj2);
     }
   }, items8);
   let tmpResult = tmp(tmp2[25]);

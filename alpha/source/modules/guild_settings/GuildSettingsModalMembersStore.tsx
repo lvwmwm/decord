@@ -1,9 +1,9 @@
-// Module ID: 12523
-// Function ID: 12524
+// Module ID: 12525
+// Function ID: 12526
 // Name: GuildSettingsModalMembersStore
 // Dependencies: [5156, 1071, 504, 572, 2]
 
-// Module 12523 (GuildSettingsModalMembersStore)
+// Module 12525 (GuildSettingsModalMembersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

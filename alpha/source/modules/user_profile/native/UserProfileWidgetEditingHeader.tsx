@@ -1,16 +1,16 @@
-// Module ID: 16647
-// Function ID: 16648
+// Module ID: 16650
+// Function ID: 16651
 // Name: UserProfileWidgetEditingHeader
-// Dependencies: [19, 17, 502, 8790, 21, 5244, 575, 504, 15115, 5762, 1113, 5776, 9571, 8905, 5671, 15922, 2125, 8105, 13152, 16648, 2]
+// Dependencies: [19, 17, 502, 8791, 21, 5244, 575, 504, 15118, 5762, 1113, 5776, 9571, 8906, 5671, 15925, 2125, 8106, 13156, 16651, 2]
 // Exports: default
 
-// Module 16647 (UserProfileWidgetEditingHeader)
+// Module 16650 (UserProfileWidgetEditingHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Constants from "Constants" /* 8790 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
+import Constants from "Constants" /* 8791 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
@@ -44,7 +44,7 @@ export default function UserProfileWidgetEditingHeader() {
   let obj = stateFromStores(504);
   const items = [AuthenticationStore];
   stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  let obj2 = stateFromStores(15115);
+  let obj2 = stateFromStores(15118);
   const length = obj2.useBoardWidgets(stateFromStores).length;
   const ref = react.useRef(null);
   let obj3 = { style: tmp.header, children: items1 };
@@ -62,7 +62,7 @@ export default function UserProfileWidgetEditingHeader() {
       const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
       const result = obj.trackUserProfileEditAction(obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(15922, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+      obj3.openLazy(asyncRequire(15925, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
     }
   };
   const Button = stateFromStores(5776).Button;
@@ -80,12 +80,12 @@ export default function UserProfileWidgetEditingHeader() {
     onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { returnFocusRef: ref };
-      return obj.openLazy(asyncRequire(16648, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", obj2);
+      return obj.openLazy(asyncRequire(16651, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", obj2);
     }
   };
-  const IconButton = stateFromStores(8105).IconButton;
+  const IconButton = stateFromStores(8106).IconButton;
   obj8 = { size: "sm", color: ref(575).colors.ICON_DEFAULT };
-  ArrowsUpDownIcon = stateFromStores(13152).ArrowsUpDownIcon;
+  ArrowsUpDownIcon = stateFromStores(13156).ArrowsUpDownIcon;
   intl3 = stateFromStores(1113).intl;
   items1[2] = closure_7(IconButton, obj7);
   return closure_8(View, obj3);

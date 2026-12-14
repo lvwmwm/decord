@@ -1,16 +1,16 @@
-// Module ID: 18614
-// Function ID: 18615
+// Module ID: 18620
+// Function ID: 18621
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 8999, 21, 575, 5244, 5673, 18615, 5409, 504, 14996, 8105, 1113, 2689, 7924, 5958, 5762, 2]
+// Dependencies: [19, 17, 8999, 21, 575, 5244, 5673, 18621, 5409, 504, 14999, 8106, 1113, 2689, 7924, 5958, 5762, 2]
 // Exports: default
 
-// Module 18614 (WaterwheelsDiscoverHeader)
+// Module 18620 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import GameControllerIcon2 from "GameControllerIcon" /* 7924 */;
-import useGameRecordsDefault from "useGameRecords" /* 14996 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18615 */;
+import useGameRecordsDefault from "useGameRecords" /* 14999 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18621 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8999 */;
@@ -115,7 +115,7 @@ export default function WaterwheelsDiscoverHeader(status) {
     tmp9 = closure_7;
   } else if (0 === stateFromStoresArray.length) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2689.SCFT8N), icon: closure_7(tmp2(7924).GameControllerIcon, { size: "sm" }), onPress: openPicker };
-    const IconButton = tmp2(8105).IconButton;
+    const IconButton = tmp2(8106).IconButton;
     intl2 = tmp2(1113).intl;
     tmp14Result = closure_7(IconButton, obj4);
     tmp9 = closure_7;

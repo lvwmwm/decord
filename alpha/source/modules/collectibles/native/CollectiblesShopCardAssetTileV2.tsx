@@ -1,7 +1,7 @@
 // Module ID: 9540
 // Function ID: 9541
 // Name: CollectiblesShopCardAssetTileV2
-// Dependencies: [32, 19, 17, 1073, 21, 9535, 575, 5244, 8823, 6820, 8362, 2118, 8727, 8827, 5958, 9541, 1074, 9542, 8839, 8829, 8851, 8867, 5241, 5753, 9536, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 9535, 575, 5244, 8824, 6820, 8363, 2118, 8728, 8828, 5958, 9541, 1074, 9542, 8840, 8830, 8852, 8868, 5241, 5753, 9536, 2]
 
 // Module 9540 (CollectiblesShopCardAssetTileV2)
 import nativeDefault from "native" /* 575 */;
@@ -11,13 +11,13 @@ import ColorUtils from "ColorUtils" /* 5241 */;
 import useToken from "useToken" /* 5753 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import LockIcon from "LockIcon" /* 6820 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8823 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 8827 */;
-import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8829 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8839 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8851 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 8867 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8824 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 8828 */;
+import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8830 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8840 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8852 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 8868 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9535 */;
 import useDefaultVariantIndex from "useDefaultVariantIndex" /* 9536 */;
 import _modDef9541 from "module_9541" /* 9541 */;
@@ -100,7 +100,7 @@ function ProductPreviewInner(arg0) {
   ({ product, cardWidth } = arg0);
   ({ disableBundleStaticBackground, muteBundleStaticBackground } = arg0);
   const tmp = closure_10();
-  const obj = cardWidth(8727);
+  const obj = cardWidth(8728);
   const shopProductItems = obj.useShopProductItems(product);
   const items = [cardWidth];
   ({ firstProfileEffect, firstAvatarDecoration, firstNameplate } = shopProductItems);

@@ -1,9 +1,9 @@
-// Module ID: 13021
-// Function ID: 13022
+// Module ID: 13023
+// Function ID: 13024
 // Name: PortalKeyboardConstants
 // Dependencies: [6996, 2]
 
-// Module 13021 (PortalKeyboardConstants)
+// Module 13023 (PortalKeyboardConstants)
 import BottomSheetModal from "BottomSheetModal" /* 6996 */;
 import size from "module_2" /* 2 */;
 

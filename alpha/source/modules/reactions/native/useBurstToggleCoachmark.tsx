@@ -1,10 +1,10 @@
-// Module ID: 11551
-// Function ID: 11552
+// Module ID: 11558
+// Function ID: 11559
 // Name: useBurstToggleCoachmark
-// Dependencies: [32, 19, 17, 1389, 5090, 21, 5076, 5244, 575, 10142, 504, 2180, 9720, 1113, 11552, 2]
+// Dependencies: [32, 19, 17, 1389, 5090, 21, 5076, 5244, 575, 10142, 504, 2180, 9720, 1113, 11559, 2]
 // Exports: default
 
-// Module 11551 (useBurstToggleCoachmark)
+// Module 11558 (useBurstToggleCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -73,7 +73,7 @@ export default function useBurstToggleCoachmark(targetRef) {
     intl2 = intl3.intl;
     return obj;
   }, items3);
-  const tmpResult2 = first(11552);
+  const tmpResult2 = first(11559);
   const coachmark = tmpResult2.useCoachmark(targetRef, memo);
   return tmp5[1];
 };

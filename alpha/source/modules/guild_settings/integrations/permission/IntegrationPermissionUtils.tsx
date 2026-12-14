@@ -1,13 +1,13 @@
-// Module ID: 8314
-// Function ID: 8315
+// Module ID: 8315
+// Function ID: 8316
 // Name: IntegrationPermissionUtils
-// Dependencies: [32, 2123, 8315, 7818, 1083, 2]
+// Dependencies: [32, 2123, 8316, 7818, 1083, 2]
 // Exports: commandName, commandPermissionChannels, commandPermissionMembersRoles, getRequiredPermissions, keyPermissions, toPermissionKey
 
-// Module 8314 (IntegrationPermissionUtils)
+// Module 8315 (IntegrationPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2123 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

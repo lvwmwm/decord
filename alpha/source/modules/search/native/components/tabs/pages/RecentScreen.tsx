@@ -1,29 +1,29 @@
-// Module ID: 19590
-// Function ID: 19591
+// Module ID: 19603
+// Function ID: 19604
 // Name: RecentScreen
-// Dependencies: [32, 5, 19, 8309, 13354, 19591, 13337, 9111, 13339, 1071, 21, 6866, 13352, 1113, 5762, 10612, 19592, 8017, 13344, 13330, 504, 13325, 19595, 1507, 19597, 13322, 16895, 8039, 5898, 19598, 19599, 19602, 2]
+// Dependencies: [32, 5, 19, 8310, 13360, 19604, 13343, 9111, 13345, 1071, 21, 6866, 13358, 1113, 5762, 10612, 19605, 8017, 13350, 13336, 504, 13331, 19608, 1507, 19610, 13328, 16898, 8040, 5898, 19611, 19612, 19615, 2]
 
-// Module 19590 (RecentScreen)
+// Module 19603 (RecentScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import Pressables from "Pressables" /* 6866 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13322 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13325 */;
-import SearchUtils from "SearchUtils" /* 13330 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 13339 */;
-import TrackingDefault from "Tracking" /* 13344 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13352 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16895 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13328 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13331 */;
+import SearchUtils from "SearchUtils" /* 13336 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 13345 */;
+import TrackingDefault from "Tracking" /* 13350 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16898 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8309 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13354 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19591 */;
-import SearchQueryStore from "SearchQueryStore" /* 13337 */;
+import SearchMessageStore from "SearchMessageStore" /* 8310 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13360 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19604 */;
+import SearchQueryStore from "SearchQueryStore" /* 13343 */;
 import SearchConstants from "SearchConstants" /* 9111 */;
 import size from "module_2" /* 2 */;
 
@@ -66,7 +66,7 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let _undefined;
   let c1;
   let tmp4;
-  const f137988 = () => memo.getSearchHistory(searchContextId);
+  const f138083 = () => memo.getSearchHistory(searchContextId);
   searchContext = searchContext.searchContext;
   const onJumpToMedia = searchContext.onJumpToMedia;
   const suggestedData = searchContext.suggestedData;
@@ -89,8 +89,8 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let obj2 = searchContext(suggestedData[19]);
   const searchContextId = obj2.getSearchContextId(searchContext);
   c1 = undefined;
-  [tmp4, c1] = messages(isInitialSearchQuery.useState(f137988), 2);
-  const tmp3 = messages(isInitialSearchQuery.useState(f137988), 2);
+  [tmp4, c1] = messages(isInitialSearchQuery.useState(f138083), 2);
+  const tmp3 = messages(isInitialSearchQuery.useState(f138083), 2);
   const obj3 = searchContext(suggestedData[23]);
   let items1 = [searchContextId];
   const focusEffect = obj3.useFocusEffect(isInitialSearchQuery.useCallback(() => {
@@ -243,7 +243,7 @@ let closure_20 = react.memo(function RecentUserScreen(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -276,7 +276,7 @@ let closure_20 = react.memo(function RecentUserScreen(searchContext) {
             const result = obj.trackSuggestedSearchClicked(obj7);
             tmp4(searchContext, channelId);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp19) {
           c4 = 3;

@@ -1,15 +1,15 @@
-// Module ID: 19799
-// Function ID: 19800
+// Module ID: 19812
+// Function ID: 19813
 // Name: VoiceChannelAppSetting
-// Dependencies: [19, 21, 19800, 19801, 1113, 4479, 6948, 6857, 19803, 5671, 19804, 2125, 19804, 2]
+// Dependencies: [19, 21, 19813, 19814, 1113, 4479, 6948, 6857, 19816, 5671, 19817, 2125, 19817, 2]
 // Exports: default
 
-// Module 19799 (VoiceChannelAppSetting)
+// Module 19812 (VoiceChannelAppSetting)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import useVoiceChannelApp from "useVoiceChannelApp" /* 19800 */;
-import VoiceChannelAppActionSheet from "VoiceChannelAppActionSheet" /* 19804 */;
+import useVoiceChannelApp from "useVoiceChannelApp" /* 19813 */;
+import VoiceChannelAppActionSheet from "VoiceChannelAppActionSheet" /* 19817 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ function VoiceChannelAppRow(guildId) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { guildId, selectedApplicationId: application_id, onChange };
-      const tmp2 = asyncRequire(19804, dependencyMap.paths);
+      const tmp2 = asyncRequire(19817, dependencyMap.paths);
       openLazy(tmp2, VoiceChannelAppActionSheet.VOICE_CHANNEL_APP_ACTION_SHEET_KEY, obj);
     },
     arrow: true

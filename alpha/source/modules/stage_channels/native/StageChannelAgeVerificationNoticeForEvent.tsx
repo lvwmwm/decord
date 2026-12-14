@@ -1,7 +1,7 @@
 // Module ID: 9250
 // Function ID: 9251
 // Name: StageChannelAgeVerificationNoticeForEvent
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 5888, 1113, 5762, 5946, 2195, 8039, 5898, 5975, 8103, 8102, 6083, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 5888, 1113, 5762, 5946, 2195, 8040, 5898, 5975, 8104, 8103, 6083, 2]
 // Exports: default
 
 // Module 9250 (StageChannelAgeVerificationNoticeForEvent)
@@ -90,7 +90,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
     if (isVerifiedTeen) {
       WarningIcon = tmp2(5975).CircleInformationIcon;
     } else {
-      WarningIcon = tmp2(8103).WarningIcon;
+      WarningIcon = tmp2(8104).WarningIcon;
     }
     const obj5 = { size: "refresh_sm", color: nativeDefault.colors.TEXT_DEFAULT, style: tmp.icon };
     items = [closure_5(WarningIcon, obj5), ];
@@ -99,7 +99,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
     tmp6Result = tmp8(tmp9, obj4);
   } else {
     let str = "warning";
-    const InlineNotice = tmp2(8102).InlineNotice;
+    const InlineNotice = tmp2(8103).InlineNotice;
     const tmp6 = closure_5;
     if (isVerifiedTeen) {
       str = "info";

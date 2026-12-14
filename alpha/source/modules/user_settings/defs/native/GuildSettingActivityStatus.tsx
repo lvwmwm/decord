@@ -1,15 +1,15 @@
-// Module ID: 18155
-// Function ID: 18156
+// Module ID: 18161
+// Function ID: 18162
 // Name: GuildSettingActivityStatus
-// Dependencies: [18142, 8485, 5068, 7365, 11882, 1113, 2]
+// Dependencies: [18148, 8486, 5068, 7365, 11884, 1113, 2]
 
-// Module 18155 (GuildSettingActivityStatus)
+// Module 18161 (GuildSettingActivityStatus)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
-import SettingsConstants from "SettingsConstants" /* 8485 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18142 */;
-import SettingBuilders from "SettingBuilders" /* 11882 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18148 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 let c2;

@@ -1,13 +1,13 @@
-// Module ID: 20365
-// Function ID: 20366
+// Module ID: 20378
+// Function ID: 20379
 // Name: DmSettingsUpsellManager
-// Dependencies: [1071, 7620, 20366, 1287, 2]
+// Dependencies: [1071, 7620, 20379, 1287, 2]
 // Exports: acknowledgeDmSettingsUpsell
 
-// Module 20365 (DmSettingsUpsellManager)
+// Module 20378 (DmSettingsUpsellManager)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import DmSettingsUpsellActionCreatorsDefault from "DmSettingsUpsellActionCreators" /* 20366 */;
+import DmSettingsUpsellActionCreatorsDefault from "DmSettingsUpsellActionCreators" /* 20379 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 

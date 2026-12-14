@@ -1,22 +1,22 @@
-// Module ID: 17932
-// Function ID: 17933
+// Module ID: 17938
+// Function ID: 17939
 // Name: TakeActionScreen
-// Dependencies: [5, 32, 19, 17, 5186, 1389, 11727, 21, 5244, 575, 504, 11768, 11771, 1506, 8020, 8015, 11740, 8322, 5952, 1113, 5776, 11779, 11186, 6775, 12503, 5950, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 5186, 1389, 11734, 21, 5244, 575, 504, 11775, 11778, 1506, 8020, 8015, 11747, 8323, 5952, 1113, 5776, 11786, 11193, 6775, 12505, 5950, 5762, 2]
 // Exports: default
 
-// Module 17932 (TakeActionScreen)
+// Module 17938 (TakeActionScreen)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11740 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11747 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 11727 */;
+import Constants from "Constants" /* 11734 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -115,7 +115,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ export default function TakeActionButtons(senderId) {
           closure_128_3(tmp3(setReported[16]).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
         }
         setReported = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp16) {
         setReported = 3;
         throw tmp16;

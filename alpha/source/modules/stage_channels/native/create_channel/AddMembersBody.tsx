@@ -1,7 +1,7 @@
 // Module ID: 9248
 // Function ID: 9249
 // Name: AddMembersBody
-// Dependencies: [109, 32, 19, 17, 5156, 5150, 1389, 8012, 1082, 21, 5244, 575, 5181, 7353, 504, 5808, 9205, 1188, 1113, 9234, 5253, 6996, 9238, 6634, 5762, 8102, 9243, 2]
+// Dependencies: [109, 32, 19, 17, 5156, 5150, 1389, 8012, 1082, 21, 5244, 575, 5181, 7353, 504, 5808, 9205, 1188, 1113, 9234, 5253, 6996, 9238, 6634, 5762, 8103, 9243, 2]
 // Exports: default
 
 // Module 9248 (AddMembersBody)
@@ -253,7 +253,7 @@ export default function AddMembersBody(pendingAdditions) {
   if (canEveryoneRoleResult) {
     const obj13 = { style: tmp3.adminWarning, children: closure_16(InlineNotice, obj14) };
     obj14 = { type: "warning", message: intl4.string(guild(1113).t["5f3HIC"]), role: "status" };
-    InlineNotice = tmp6(8102).InlineNotice;
+    InlineNotice = tmp6(8103).InlineNotice;
     intl4 = tmp6(1113).intl;
     canEveryoneRoleResult = tmp27(tmp28, obj13);
   }

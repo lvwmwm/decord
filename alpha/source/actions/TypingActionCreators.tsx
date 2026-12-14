@@ -1,9 +1,9 @@
-// Module ID: 13011
-// Function ID: 13012
+// Module ID: 13013
+// Function ID: 13014
 // Name: TypingActionCreators
 // Dependencies: [572, 2]
 
-// Module 13011 (TypingActionCreators)
+// Module 13013 (TypingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

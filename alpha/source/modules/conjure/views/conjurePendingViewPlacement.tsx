@@ -1,10 +1,10 @@
-// Module ID: 19098
-// Function ID: 19099
+// Module ID: 19104
+// Function ID: 19105
 // Name: conjurePendingViewPlacement
 // Dependencies: [2]
 // Exports: conjurePendingViewPlacementDiffers
 
-// Module 19098 (conjurePendingViewPlacement)
+// Module 19104 (conjurePendingViewPlacement)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/views/conjurePendingViewPlacement.tsx");

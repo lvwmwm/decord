@@ -1,15 +1,15 @@
-// Module ID: 8295
-// Function ID: 8296
+// Module ID: 8296
+// Function ID: 8297
 // Name: getChannelOpenedMetadata
-// Dependencies: [5093, 5115, 5176, 5432, 6100, 1389, 1071, 5100, 5621, 1088, 8296, 8297, 2]
+// Dependencies: [5093, 5115, 5176, 5432, 6100, 1389, 1071, 5100, 5621, 1088, 8297, 8298, 2]
 // Exports: getChannelOpenedMetadata
 
-// Module 8295 (getChannelOpenedMetadata)
+// Module 8296 (getChannelOpenedMetadata)
 import DurationsDefault from "Durations" /* 1088 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8296 */;
-import hasPendingMemberAction from "hasPendingMemberAction" /* 8297 */;
+import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8297 */;
+import hasPendingMemberAction from "hasPendingMemberAction" /* 8298 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

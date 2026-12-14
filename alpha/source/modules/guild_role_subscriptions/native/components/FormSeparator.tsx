@@ -1,10 +1,10 @@
-// Module ID: 17392
-// Function ID: 17393
+// Module ID: 17397
+// Function ID: 17398
 // Name: FormSeparator
 // Dependencies: [19, 17, 21, 5244, 575, 2]
 // Exports: default
 
-// Module 17392 (FormSeparator)
+// Module 17397 (FormSeparator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

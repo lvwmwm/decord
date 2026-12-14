@@ -1,10 +1,10 @@
-// Module ID: 19767
-// Function ID: 19768
+// Module ID: 19780
+// Function ID: 19781
 // Name: CustomTypingIndicatorProfileCoachmark
-// Dependencies: [19, 17, 1071, 5090, 21, 5244, 575, 1113, 4383, 7667, 7694, 8273, 11552, 12991, 1402, 12994, 12995, 2]
+// Dependencies: [19, 17, 1071, 5090, 21, 5244, 575, 1113, 4383, 7667, 7694, 8274, 11559, 12993, 1402, 12996, 12997, 2]
 // Exports: default
 
-// Module 19767 (CustomTypingIndicatorProfileCoachmark)
+// Module 19780 (CustomTypingIndicatorProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,9 +13,9 @@ import intl3 from "intl" /* 1113 */;
 import user from "user" /* 1402 */;
 import _modDef4383 from "module_4383" /* 4383 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 12991 */;
-import _modDef12994 from "module_12994" /* 12994 */;
-import _modDef12995 from "module_12995" /* 12995 */;
+import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 12993 */;
+import _modDef12996 from "module_12996" /* 12996 */;
+import _modDef12997 from "module_12997" /* 12997 */;
 import react_mod from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ function CoachmarkPreview() {
   const tmp = closure_8();
   ({ name: "Locke", suggestion: user.TypingSuggestion.YAPPING, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: tmp.typingText, emojiSource: items });
   CustomTypingIndicatorDynamicAssetDefault;
-  items = [_modDef12994, _modDef12995, _modDef12994];
+  items = [_modDef12996, _modDef12997, _modDef12996];
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 let react = react_mod;

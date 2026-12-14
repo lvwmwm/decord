@@ -1,10 +1,10 @@
-// Module ID: 15470
-// Function ID: 15471
+// Module ID: 15473
+// Function ID: 15474
 // Name: GuildActionSheetEmojiSection
-// Dependencies: [32, 19, 17, 6118, 1193, 1389, 1071, 21, 5244, 575, 504, 1500, 5753, 2180, 7667, 7694, 5671, 9995, 5251, 15471, 1113, 6866, 1188, 15472, 5673, 5674, 5952, 5958, 7634, 7635, 1416, 2]
+// Dependencies: [32, 19, 17, 6118, 1193, 1389, 1071, 21, 5244, 575, 504, 1500, 5753, 2180, 7667, 7694, 5671, 9995, 5251, 15474, 1113, 6866, 1188, 15475, 5673, 5674, 5952, 5958, 7634, 7635, 1416, 2]
 // Exports: default
 
-// Module 15470 (GuildActionSheetEmojiSection)
+// Module 15473 (GuildActionSheetEmojiSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;

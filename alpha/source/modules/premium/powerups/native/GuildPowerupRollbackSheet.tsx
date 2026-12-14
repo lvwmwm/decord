@@ -1,10 +1,10 @@
-// Module ID: 13537
-// Function ID: 13538
+// Module ID: 13543
+// Function ID: 13544
 // Name: GuildPowerupRollbackSheet
 // Dependencies: [21, 10808, 5776, 2]
 // Exports: default
 
-// Module 13537 (GuildPowerupRollbackSheet)
+// Module 13543 (GuildPowerupRollbackSheet)
 import Fragment from "Fragment" /* 21 */;
 import PromoSheet2 from "PromoSheet" /* 10808 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
 // Module ID: 10723
 // Function ID: 10724
 // Name: DetailedGuildIdentityUserRow
-// Dependencies: [19, 17, 1389, 21, 5244, 575, 5857, 5299, 9300, 1188, 504, 8252, 6857, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 5857, 5299, 9300, 1188, 504, 8253, 6857, 2]
 
 // Module 10723 (DetailedGuildIdentityUserRow)
 import react_native from "react-native" /* 17 */;
@@ -98,7 +98,7 @@ const memoResult1 = react.memo(function DetailedGuildIdentityUserRow(arrow) {
     let tmp4Result;
     if (deprecatedFormRow) {
       const obj2 = { accessibilityLabel, disabled, leading, label: closure_5(closure_8, obj4), onPress, subLabel, trailing, accessibilityRole, accessibilityState };
-      const FormRow = tmp(8252).FormRow;
+      const FormRow = tmp(8253).FormRow;
       if (leading == null) {
         const obj3 = { source: stateFromStores.getAvatarSource(guildId), size: native.AvatarSizes.SMALL };
         const Avatar2 = tmp(1188).Avatar;

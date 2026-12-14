@@ -1,14 +1,14 @@
-// Module ID: 15870
-// Function ID: 15871
+// Module ID: 15873
+// Function ID: 15874
 // Name: UserCheckIcon
-// Dependencies: [19, 21, 575, 5957, 8642, 2]
+// Dependencies: [19, 21, 575, 5957, 8643, 2]
 // Exports: UserCheckIcon
 
-// Module 15870 (UserCheckIcon)
+// Module 15873 (UserCheckIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 8642 */;
+import AssetRegistry from "AssetRegistry" /* 8643 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

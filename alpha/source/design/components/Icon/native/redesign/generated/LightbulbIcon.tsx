@@ -1,14 +1,14 @@
-// Module ID: 11175
-// Function ID: 11176
+// Module ID: 11182
+// Function ID: 11183
 // Name: LightbulbIcon
-// Dependencies: [19, 21, 575, 5957, 11176, 2]
+// Dependencies: [19, 21, 575, 5957, 11183, 2]
 // Exports: LightbulbIcon
 
-// Module 11175 (LightbulbIcon)
+// Module 11182 (LightbulbIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 11176 */;
+import AssetRegistry from "AssetRegistry" /* 11183 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

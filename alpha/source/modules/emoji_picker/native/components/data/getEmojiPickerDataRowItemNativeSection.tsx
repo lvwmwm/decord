@@ -1,11 +1,11 @@
-// Module ID: 11125
-// Function ID: 11126
+// Module ID: 11132
+// Function ID: 11133
 // Name: getEmojiPickerDataRowItemNativeSection
-// Dependencies: [11124, 2]
+// Dependencies: [11131, 2]
 // Exports: default
 
-// Module 11125 (getEmojiPickerDataRowItemNativeSection)
-import useEmojiPickerData from "useEmojiPickerData" /* 11124 */;
+// Module 11132 (getEmojiPickerDataRowItemNativeSection)
+import useEmojiPickerData from "useEmojiPickerData" /* 11131 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/data/getEmojiPickerDataRowItemNativeSection.tsx");

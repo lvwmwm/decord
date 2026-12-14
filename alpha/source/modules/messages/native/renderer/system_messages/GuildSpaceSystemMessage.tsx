@@ -1,16 +1,16 @@
-// Module ID: 8659
-// Function ID: 8660
+// Module ID: 8660
+// Function ID: 8661
 // Name: GuildSpaceSystemMessage
-// Dependencies: [32, 5093, 1389, 1257, 1113, 2753, 8471, 8473, 8475, 8660, 8662, 2]
+// Dependencies: [32, 5093, 1389, 1257, 1113, 2753, 8472, 8474, 8476, 8661, 8663, 2]
 // Exports: createGuildSpaceSystemMessage
 
-// Module 8659 (GuildSpaceSystemMessage)
+// Module 8660 (GuildSpaceSystemMessage)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import _modDef2753 from "module_2753" /* 2753 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
-import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage" /* 8660 */;
-import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage" /* 8662 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
+import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage" /* 8661 */;
+import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage" /* 8663 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -58,12 +58,12 @@ export function createGuildSpaceSystemMessage(message) {
         obj4 = { userId: tmp22.id, message, author: userAuthorWithProcessedColor, roleStyle };
         if (null != tmp23) {
           const obj5 = { userId: tmp23.id, message, author: userAuthorWithProcessedColor1, roleStyle };
-          tmp12 = tmp15(8473)(obj5);
+          tmp12 = tmp15(8474)(obj5);
         }
         formatToPartsResult = formatToParts(zUiZPF, obj3);
       }
       const obj6 = { content: formatToPartsResult };
-      const merged = Object.assign(tmp15(8475)(message));
+      const merged = Object.assign(tmp15(8476)(message));
       guildSpaceLeaderboardSystemMessage = obj6;
     }
     const intl = tmp9(1113).intl;

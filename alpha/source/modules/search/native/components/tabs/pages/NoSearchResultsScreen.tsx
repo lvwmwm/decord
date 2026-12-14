@@ -1,15 +1,15 @@
-// Module ID: 19692
-// Function ID: 19693
+// Module ID: 19705
+// Function ID: 19706
 // Name: NoSearchResultsScreen
-// Dependencies: [19, 13337, 21, 504, 13325, 19688, 13348, 19672, 13345, 13344, 19693, 19658, 1113, 2]
+// Dependencies: [19, 13343, 21, 504, 13331, 19701, 13354, 19685, 13351, 13350, 19706, 19671, 1113, 2]
 // Exports: default
 
-// Module 19692 (NoSearchResultsScreen)
+// Module 19705 (NoSearchResultsScreen)
 import Fragment from "Fragment" /* 21 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13325 */;
-import TrackingDefault from "Tracking" /* 13344 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13331 */;
+import TrackingDefault from "Tracking" /* 13350 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13337 */;
+import SearchQueryStore from "SearchQueryStore" /* 13343 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -28,18 +28,18 @@ export default function NoSearchResultsScreen(searchContext) {
     const obj = SmartSearchUtils;
     return obj.getSmartSearchQuery(searchContext, stateFromStores);
   }, items2);
-  const obj3 = searchContext(19688);
+  const obj3 = searchContext(19701);
   const smartSearchStatus = obj3.useSmartSearchStatus(memo);
   let guildId;
-  const useIsNlpSearchEnabled = searchContext(13348).useIsNlpSearchEnabled;
-  searchContext(13348);
+  const useIsNlpSearchEnabled = searchContext(13354).useIsNlpSearchEnabled;
+  searchContext(13354);
   if (memo != null) {
     guildId = memo.guildId;
   }
   const isNlpSearchEnabled = useIsNlpSearchEnabled(guildId, "fetch_answer");
-  const obj4 = { searchContext, session: stateFromStores(13345), renderedQueryId: null, queryString: stateFromStores, isVisible: true, hasValidResults: false, hasKeywordResults: false, smartSearchStatus: tmp11 };
+  const obj4 = { searchContext, session: stateFromStores(13351), renderedQueryId: null, queryString: stateFromStores, isVisible: true, hasValidResults: false, hasKeywordResults: false, smartSearchStatus: tmp11 };
   tmp11 = null;
-  const tmp10 = stateFromStores(19672);
+  const tmp10 = stateFromStores(19685);
   if (isNlpSearchEnabled) {
     tmp11 = null;
     if (null != memo) {
@@ -55,13 +55,13 @@ export default function NoSearchResultsScreen(searchContext) {
   }, items3);
   if (null != memo) {
     let tmp15;
-    const tmpResult = searchContext(13325);
+    const tmpResult = searchContext(13331);
     if (tmpResult.isSmartSearchEmptyOrErrored(smartSearchStatus)) {
-      tmp15 = jsx(tmp9(19693), { smartSearchQuery: memo });
+      tmp15 = jsx(tmp9(19706), { smartSearchQuery: memo });
     }
     return tmp15;
   }
-  stateFromStores(19658);
+  stateFromStores(19671);
   const intl = tmp(1113).intl;
   tmp15 = <tmp9Result text={intl.string(searchContext(1113).t.V6nAfF)} />;
 };

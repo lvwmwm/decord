@@ -1,26 +1,26 @@
-// Module ID: 11057
-// Function ID: 11058
+// Module ID: 11064
+// Function ID: 11065
 // Name: ForumComposerModal
-// Dependencies: [19, 17, 10951, 5093, 8281, 8288, 8283, 21, 5244, 575, 8304, 9988, 7667, 504, 11058, 11056, 1504, 1632, 11, 11059, 8280, 6891, 11060, 2]
+// Dependencies: [19, 17, 10958, 5093, 8282, 8289, 8284, 21, 5244, 575, 8305, 9988, 7667, 504, 11065, 11063, 1504, 1632, 11, 11066, 8281, 6891, 11067, 2]
 // Exports: default
 
-// Module 11057 (ForumComposerModal)
+// Module 11064 (ForumComposerModal)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import DraftStore2 from "DraftStore" /* 8281 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8304 */;
+import DraftStore2 from "DraftStore" /* 8282 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11056 */;
-import showForumComposerCloseAlertDefault from "showForumComposerCloseAlert" /* 11059 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11063 */;
+import showForumComposerCloseAlertDefault from "showForumComposerCloseAlert" /* 11066 */;
 import react from "react" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 10951 */;
+import NativeMenuStore from "NativeMenuStore" /* 10958 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8283 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8284 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -128,7 +128,7 @@ export default function ForumComposerModal(parentChannelId) {
   const items2 = [handleClose];
   const items3 = [threadId];
   const stateFromStores1 = obj3.useStateFromStores(items2, () => ChannelStore.getChannel(threadId), items3);
-  const tmp6 = threadId(11058)(parentChannelId);
+  const tmp6 = threadId(11065)(parentChannelId);
   let obj4 = parentChannelId(504);
   const items4 = [ForumPostMessagesStore];
   const stateFromStores2 = obj4.useStateFromStores(items4, () => {
@@ -158,7 +158,7 @@ export default function ForumComposerModal(parentChannelId) {
       if (isEdit) {
         if (!isEdit) {
           let obj2 = { value: analyticsLocations2, children: tmp11(tmp12, obj7) };
-          obj7 = { style: tmp.container, importantForAccessibility: str, children: tmp11(tmp2(11060), obj8) };
+          obj7 = { style: tmp.container, importantForAccessibility: str, children: tmp11(tmp2(11067), obj8) };
           str = undefined;
           const AnalyticsLocationProvider = tmp4(7667).AnalyticsLocationProvider;
           tmp12 = isEdit;

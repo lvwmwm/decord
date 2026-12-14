@@ -1,10 +1,10 @@
-// Module ID: 20859
-// Function ID: 20860
+// Module ID: 20872
+// Function ID: 20873
 // Name: GuildSettingsAnalyticsCard
-// Dependencies: [19, 17, 21, 5244, 575, 5953, 6859, 5762, 5975, 1113, 11826, 20860, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5953, 6859, 5762, 5975, 1113, 11828, 20873, 2]
 // Exports: default
 
-// Module 20859 (GuildSettingsAnalyticsCard)
+// Module 20872 (GuildSettingsAnalyticsCard)
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import react from "react" /* 19 */;
@@ -86,7 +86,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     const obj6 = { style: tmp.line, children: items3 };
     if (isTrendingUp) {
       const obj7 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_POSITIVE, accessible: true, accessibilityLabel: intl2.string(metricKey(1113).t["8mcccd"]) };
-      const ArrowLargeUpIcon = tmp4(11826).ArrowLargeUpIcon;
+      const ArrowLargeUpIcon = tmp4(11828).ArrowLargeUpIcon;
       intl2 = tmp4(1113).intl;
       tmp7Result3 = tmp7(ArrowLargeUpIcon, obj7);
     }
@@ -94,7 +94,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     let tmp7Result4 = null;
     if (isTrendingDown) {
       const obj8 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_CRITICAL, accessible: true, accessibilityLabel: intl3.string(metricKey(1113).t.NLl6Q3) };
-      const ArrowLargeDownIcon = tmp4(20860).ArrowLargeDownIcon;
+      const ArrowLargeDownIcon = tmp4(20873).ArrowLargeDownIcon;
       intl3 = tmp4(1113).intl;
       tmp7Result4 = tmp7(ArrowLargeDownIcon, obj8);
     }

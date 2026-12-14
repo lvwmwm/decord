@@ -1,17 +1,17 @@
-// Module ID: 18721
-// Function ID: 18722
+// Module ID: 18727
+// Function ID: 18728
 // Name: GuildsBarGeoRestrictedGuild
-// Dependencies: [19, 18659, 21, 5244, 575, 18675, 18671, 1416, 6708, 5669, 1113, 9251, 18722, 18691, 5958, 2]
+// Dependencies: [19, 18665, 21, 5244, 575, 18681, 18677, 1416, 6708, 5669, 1113, 9251, 18728, 18697, 5958, 2]
 
-// Module 18721 (GuildsBarGeoRestrictedGuild)
+// Module 18727 (GuildsBarGeoRestrictedGuild)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import GuildIcon from "GuildIcon" /* 6708 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18659 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18671 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18675 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18665 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18677 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18681 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -29,7 +29,7 @@ const memoResult = react.memo(function GuildsBarGeoRestrictedGuild(restrictedGui
   let tmp8Result;
   restrictedGuild = restrictedGuild.restrictedGuild;
   let tmp = closure_5();
-  let obj = restrictedGuild(18671);
+  let obj = restrictedGuild(18677);
   let animatableSourceWithFallback = null;
   const guildsBarAnimatedWrapperStyles = obj.useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: true });
   const tmp2 = restrictedGuild;

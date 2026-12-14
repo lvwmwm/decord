@@ -1,10 +1,10 @@
-// Module ID: 14864
-// Function ID: 14865
+// Module ID: 14867
+// Function ID: 14868
 // Name: ProductDetailsActionSheetPurchaseSection
-// Dependencies: [32, 19, 17, 8367, 1073, 1071, 10440, 1391, 21, 5244, 575, 8105, 12614, 5671, 13945, 1113, 9555, 9573, 8871, 5782, 1506, 7667, 5809, 14865, 2125, 8350, 14872, 1074, 14873, 10430, 8768, 5762, 5777, 2118, 8734, 504, 14835, 2180, 8363, 8362, 9556, 10132, 8730, 14875, 9554, 10439, 14876, 14877, 1634, 5776, 14878, 1244, 1381, 5999, 5670, 2]
+// Dependencies: [32, 19, 17, 8368, 1073, 1071, 10440, 1391, 21, 5244, 575, 8106, 12616, 5671, 13950, 1113, 9555, 9573, 8872, 5782, 1506, 7667, 5809, 14868, 2125, 8351, 14875, 1074, 14876, 10430, 8769, 5762, 5777, 2118, 8735, 504, 14838, 2180, 8364, 8363, 9556, 10132, 8731, 14878, 9554, 10439, 14879, 14880, 1634, 5776, 14881, 1244, 1381, 5999, 5670, 2]
 // Exports: default
 
-// Module 14864 (ProductDetailsActionSheetPurchaseSection)
+// Module 14867 (ProductDetailsActionSheetPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
@@ -19,13 +19,13 @@ import Text_Text from "Text/Text" /* 5762 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5999 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import OrbsIcon from "OrbsIcon" /* 8768 */;
+import OrbsIcon from "OrbsIcon" /* 8769 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10430 */;
 import MainTabsConstants from "MainTabsConstants" /* 10440 */;
-import openGiftModal from "openGiftModal" /* 13945 */;
+import openGiftModal from "openGiftModal" /* 13950 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8367 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8368 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -116,7 +116,7 @@ function VCButton(balance) {
   ({ price, canAfford } = virtualCurrencyData);
   let obj2 = balance(9573);
   let isDisabled = obj2.useProductDisableState(product.skuId).isDisabled;
-  let obj3 = balance(8871);
+  let obj3 = balance(8872);
   const isPartiallyOwnedBundle = obj3.useProductPurchaseState(product).isPartiallyOwnedBundle;
   if (!isDisabled) {
     isDisabled = !canAfford;
@@ -197,7 +197,7 @@ function VCButton(balance) {
         }
       }
     };
-    obj2.pushLazy(asyncRequire(14865, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
+    obj2.pushLazy(asyncRequire(14868, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
   }, items);
   if (null == price) {
     return null;

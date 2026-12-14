@@ -1,18 +1,18 @@
-// Module ID: 15456
-// Function ID: 15457
+// Module ID: 15459
+// Function ID: 15460
 // Name: GuildActionSheetHeader
-// Dependencies: [19, 17, 15457, 5115, 7777, 1071, 21, 5244, 575, 1361, 9392, 1113, 11807, 6866, 5953, 9395, 1188, 9399, 5762, 7326, 504, 5107, 15458, 15459, 1500, 6708, 1416, 5958, 1450, 9105, 5753, 9394, 11813, 2]
+// Dependencies: [19, 17, 15460, 5115, 7777, 1071, 21, 5244, 575, 1361, 9392, 1113, 11814, 6866, 5953, 9395, 1188, 9399, 5762, 7326, 504, 5107, 15461, 15462, 1500, 6708, 1416, 5958, 1450, 9105, 5753, 9394, 11820, 2]
 // Exports: default
 
-// Module 15456 (GuildActionSheetHeader)
+// Module 15459 (GuildActionSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15458 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15461 */;
 import react from "react" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15457 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15460 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7777 */;
 import Fragment from "Fragment" /* 21 */;
@@ -46,7 +46,7 @@ function CommunityPill(guildVisibility) {
   _require = string(tmp4 ? t.op2cJ6 : t.TME4LJ);
   let ExperimentalWebIcon;
   if (tmp4) {
-    ExperimentalWebIcon = tmp2(11807).ExperimentalWebIcon;
+    ExperimentalWebIcon = tmp2(11814).ExperimentalWebIcon;
   }
   let obj = {
     style: tmp.communityPill,

@@ -1,9 +1,9 @@
-// Module ID: 11964
-// Function ID: 11965
+// Module ID: 11966
+// Function ID: 11967
 // Name: GuildRoleConnectionsConnectAccountsActionSheet
-// Dependencies: [5, 32, 19, 17, 7609, 2196, 1408, 502, 5093, 7476, 5156, 5176, 7692, 1071, 21, 5244, 575, 6050, 7478, 1416, 5251, 1188, 6755, 5858, 5762, 1113, 7691, 11965, 7670, 9301, 11966, 11967, 12, 5753, 11968, 38, 5953, 5975, 11971, 5771, 8252, 7690, 504, 7693, 6635, 1258, 5621, 5671, 8273, 11972, 7915, 572, 5809, 7898, 2125, 7896, 11977, 7653, 11978, 7715, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 7609, 2196, 1408, 502, 5093, 7476, 5156, 5176, 7692, 1071, 21, 5244, 575, 6050, 7478, 1416, 5251, 1188, 6755, 5858, 5762, 1113, 7691, 11967, 7670, 9301, 11968, 11969, 12, 5753, 11970, 38, 5953, 5975, 11973, 5771, 8253, 7690, 504, 7693, 6635, 1258, 5621, 5671, 8274, 11974, 7915, 572, 5809, 7898, 2125, 7896, 11979, 7653, 11980, 7715, 5776, 2]
 
-// Module 11964 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 11966 (GuildRoleConnectionsConnectAccountsActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -28,8 +28,8 @@ import PlatformsDefault from "Platforms" /* 7478 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7690 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7691 */;
 import getConnectionsRolesDefault from "getConnectionsRoles" /* 7693 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11977 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11979 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -781,7 +781,7 @@ function ConnectedUserAccountOptions(account) {
           obj.setFriendSync(account.type, account.id, enabled);
         }
     };
-    const FormSwitchRow = account(8252).FormSwitchRow;
+    const FormSwitchRow = account(8253).FormSwitchRow;
     intl = account(1113).intl;
     tmp13 = closure_29(FormSwitchRow, obj2);
   }
@@ -796,7 +796,7 @@ function ConnectedUserAccountOptions(account) {
           obj.setShowActivity(account.type, account.id, show_activity);
         }
     };
-    const FormSwitchRow2 = account(8252).FormSwitchRow;
+    const FormSwitchRow2 = account(8253).FormSwitchRow;
     intl2 = account(1113).intl;
     obj4 = { platform: value.name };
     tmp16 = closure_29(FormSwitchRow2, obj3);
@@ -822,7 +822,7 @@ function ConnectedUserAccountOptions(account) {
           const result = setMetadataVisibility(type, id, num);
         }
     };
-    const FormSwitchRow3 = account(8252).FormSwitchRow;
+    const FormSwitchRow3 = account(8253).FormSwitchRow;
     intl3 = account(1113).intl;
     tmp19 = closure_29(FormSwitchRow3, obj5);
   }
@@ -845,7 +845,7 @@ function ConnectedUserAccountOptions(account) {
       setVisibility(type, id, num);
     }
   };
-  const FormSwitchRow4 = account(8252).FormSwitchRow;
+  const FormSwitchRow4 = account(8253).FormSwitchRow;
   intl4 = account(1113).intl;
   items = [closure_29(FormSwitchRow4, obj7), tmp19, tmp16, tmp13];
   return closure_30(closure_8, obj6);
@@ -939,7 +939,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     let tmp4;
     let tmp58;
     let tmp9;
-    const f103240 = () => {
+    const f103296 = () => {
       let tmp3;
       let tmp2 = null;
       if (null != initialAttemptedPlatformType) {
@@ -981,7 +981,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -1011,7 +1011,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
               return obj;
             } else {
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp10) {
             c0 = 3;
@@ -1046,8 +1046,8 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     const stateFromStores2 = obj3.useStateFromStores(items2, () => first2.getId());
     [first2, closure_13] = react.useState(null);
     [first3, closure_15] = react.useState(null);
-    [tmp27, c16] = react.useState(f103240);
-    _slicedToArray(react.useState(f103240), 2);
+    [tmp27, c16] = react.useState(f103296);
+    _slicedToArray(react.useState(f103296), 2);
     [arr6, c17] = react.useState(null);
     _slicedToArray(react.useState(null), 2);
     const tmp30 = role(initialAttemptedPlatformType[17])();

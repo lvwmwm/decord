@@ -1,9 +1,9 @@
-// Module ID: 16395
-// Function ID: 16396
+// Module ID: 16398
+// Function ID: 16399
 // Name: PreloadedUserSettingsMigrations
-// Dependencies: [5093, 1071, 1197, 5075, 7724, 510, 1235, 504, 1228, 5076, 8313, 2]
+// Dependencies: [5093, 1071, 1197, 5075, 7724, 510, 1235, 504, 1228, 5076, 8314, 2]
 
-// Module 16395 (PreloadedUserSettingsMigrations)
+// Module 16398 (PreloadedUserSettingsMigrations)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /*
 import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5075 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import HotspotStore2 from "HotspotStore" /* 7724 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 

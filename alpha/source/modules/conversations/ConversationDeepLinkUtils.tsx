@@ -1,15 +1,15 @@
-// Module ID: 11988
-// Function ID: 11989
+// Module ID: 11990
+// Function ID: 11991
 // Name: ConversationDeepLinkUtils
-// Dependencies: [5, 5814, 8439, 5807, 5849, 11989, 5806, 11, 11994, 2]
+// Dependencies: [5, 5814, 8440, 5807, 5849, 11991, 5806, 11, 11996, 2]
 // Exports: consumeConversationFocusParam, getConversationPermalink
 
-// Module 11988 (ConversationDeepLinkUtils)
+// Module 11990 (ConversationDeepLinkUtils)
 import ConversationConstants from "ConversationConstants" /* 5807 */;
 import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5814 */;
 import ChannelUtils from "ChannelUtils" /* 5849 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ConversationStore from "ConversationStore" /* 8439 */;
+import ConversationStore from "ConversationStore" /* 8440 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -34,7 +34,7 @@ let obj = function _resolveConversationFocusLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -177,7 +177,7 @@ export function consumeConversationFocusParam(state) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -225,7 +225,7 @@ export function consumeConversationFocusParam(state) {
                       const conversationFocus = obj.requestConversationFocus();
                     }
                     guildId = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp16) {
                   guildId = 3;

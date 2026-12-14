@@ -1,10 +1,10 @@
-// Module ID: 16636
-// Function ID: 16637
+// Module ID: 16639
+// Function ID: 16640
 // Name: UserPrimaryGuildListBottomSheet
-// Dependencies: [32, 19, 17, 8443, 21, 5244, 1381, 575, 8721, 5305, 6857, 5671, 1113, 6708, 11763, 9382, 6950, 14665, 12, 5253, 14668, 14669, 7694, 7709, 7652, 5776, 7421, 7653, 5762, 7627, 8252, 2]
+// Dependencies: [32, 19, 17, 8444, 21, 5244, 1381, 575, 8722, 5305, 6857, 5671, 1113, 6708, 11770, 9382, 6950, 14670, 12, 5253, 14673, 14674, 7694, 7709, 7652, 5776, 7421, 7653, 5762, 7627, 8253, 2]
 // Exports: default
 
-// Module 16636 (UserPrimaryGuildListBottomSheet)
+// Module 16639 (UserPrimaryGuildListBottomSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,10 +13,10 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import _mod8252 from "module_8252" /* 8252 */;
-import GuildTagConstants from "GuildTagConstants" /* 8443 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 14668 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14669 */;
+import _mod8253 from "module_8253" /* 8253 */;
+import GuildTagConstants from "GuildTagConstants" /* 8444 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14673 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14674 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -67,9 +67,9 @@ let closure_11 = react.memo(function Item(item) {
   let guildTagBadgeUrl = null != item;
   if (guildTagBadgeUrl) {
     let badge;
-    const getGuildTagBadgeUrl = item(8721).getGuildTagBadgeUrl;
+    const getGuildTagBadgeUrl = item(8722).getGuildTagBadgeUrl;
     let id = item.id;
-    item(8721);
+    item(8722);
     if (profile != null) {
       badge = profile.badge;
     }
@@ -114,7 +114,7 @@ let closure_11 = react.memo(function Item(item) {
   } else {
     tmp11Result = null;
     if (showNoneIcon) {
-      const obj4 = { IconComponent: item(11763).DenyIcon };
+      const obj4 = { IconComponent: item(11770).DenyIcon };
       const Icon = tmp8(6857).TableRow.Icon;
       tmp11Result = tmp11(Icon, obj4);
     }
@@ -202,7 +202,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   first = tmp7[0];
   const tmp9 = tmp7[1];
   ref = react.useRef(null);
-  const tmp6Result = tmp6(14665);
+  const tmp6Result = tmp6(14670);
   const guildTagCreationUpsell = tmp6Result.useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet_str);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   let items = [availableGuilds];
@@ -316,7 +316,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     ListEmptyComponent: c7(Text, obj14),
     ItemSeparatorComponent() {
       const obj = { iconPush: true, style: divider.divider };
-      return metroImportDefault(_mod8252.FormDivider, obj);
+      return metroImportDefault(_mod8253.FormDivider, obj);
     },
     data: memo1,
     contentContainerStyle: { padding: 16 },

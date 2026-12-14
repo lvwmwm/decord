@@ -1,10 +1,10 @@
-// Module ID: 16945
-// Function ID: 16946
+// Module ID: 16948
+// Function ID: 16949
 // Name: FamilyCenterAgeConfirmationCopy
 // Dependencies: [1113, 2881, 3635, 2]
 // Exports: getParentAgeLockoutCopy, getTeenViewNoticeCopy
 
-// Module 16945 (FamilyCenterAgeConfirmationCopy)
+// Module 16948 (FamilyCenterAgeConfirmationCopy)
 import intl4 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import size from "module_2" /* 2 */;

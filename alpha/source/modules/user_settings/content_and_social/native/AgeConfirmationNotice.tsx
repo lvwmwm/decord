@@ -1,17 +1,17 @@
-// Module ID: 16891
-// Function ID: 16892
+// Module ID: 16894
+// Function ID: 16895
 // Name: AgeConfirmationNotice
-// Dependencies: [19, 17, 8010, 21, 8343, 16746, 5950, 2195, 8039, 5898, 575, 8102, 1113, 5762, 2]
+// Dependencies: [19, 17, 8010, 21, 8344, 16749, 5950, 2195, 8040, 5898, 575, 8103, 1113, 5762, 2]
 // Exports: default
 
-// Module 16891 (AgeConfirmationNotice)
+// Module 16894 (AgeConfirmationNotice)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 16746 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 16749 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 8010 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ export default function AgeConfirmationNotice() {
   let obj6;
   let onPress;
   let sensitiveContentFilterHelpArticle;
-  let obj = sensitiveContentFilterHelpArticle(8343);
+  let obj = sensitiveContentFilterHelpArticle(8344);
   sensitiveContentFilterHelpArticle = obj.useSensitiveContentFilterHelpArticle();
   const effect = react.useEffect(() => {
     const obj = sensitiveContentFilterHelpArticle(dependencyMap[5]);
@@ -56,7 +56,7 @@ export default function AgeConfirmationNotice() {
     const result1 = obj3.trackSafetySettingsNoticeAnalytics(constants2.AGE_CONFIRMATION_NOTICE, constants.CONFIRM_AGE);
   }, []);
   ({ type: "info", message: intl.format(sensitiveContentFilterHelpArticle(1113).t.mFgsfg, obj5), role: "status", action: obj6 });
-  const InlineNotice = sensitiveContentFilterHelpArticle(8102).InlineNotice;
+  const InlineNotice = sensitiveContentFilterHelpArticle(8103).InlineNotice;
   intl = sensitiveContentFilterHelpArticle(1113).intl;
   obj5 = {
     hook(children) {

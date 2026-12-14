@@ -1,10 +1,10 @@
-// Module ID: 20252
-// Function ID: 20253
+// Module ID: 20265
+// Function ID: 20266
 // Name: VoicePanelLeaveStageButton
-// Dependencies: [19, 5093, 21, 11683, 504, 20230, 20231, 8009, 1113, 14426, 2]
+// Dependencies: [19, 5093, 21, 11690, 504, 20243, 20244, 8009, 1113, 14431, 2]
 // Exports: default
 
-// Module 20252 (VoicePanelLeaveStageButton)
+// Module 20265 (VoicePanelLeaveStageButton)
 import Fragment from "Fragment" /* 21 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
 import react from "react" /* 19 */;
@@ -19,17 +19,17 @@ export default function LeaveStageButton(arg0) {
   let wrapperSpecs;
   let stateFromStores;
   ({ props, wrapperSpecs } = arg0);
-  const channelId = react.useContext(stateFromStores(11683)).channelId;
+  const channelId = react.useContext(stateFromStores(11690)).channelId;
   let obj = channelId(504);
   const items = [ChannelStore];
   const items1 = [channelId];
   const tmp = stateFromStores;
   stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  const obj2 = channelId(20230);
+  const obj2 = channelId(20243);
   const voicePanelButtonStyles = obj2.useVoicePanelButtonStyles(wrapperSpecs);
   let tmp6 = null;
   if (null != stateFromStores) {
-    tmp(20231);
+    tmp(20244);
     const intl = tmp3(1113).intl;
     tmp6 = <tmpResult onPress={function onPress() {
       const obj = StageChannelActionCreators;

@@ -1,27 +1,27 @@
-// Module ID: 19368
-// Function ID: 19369
+// Module ID: 19376
+// Function ID: 19377
 // Name: FrogIllocon
-// Dependencies: [19, 21, 19369, 19370, 19371, 6957, 5958, 2]
+// Dependencies: [19, 21, 19377, 19378, 19379, 6957, 5958, 2]
 // Exports: FrogIllocon
 
-// Module 19368 (FrogIllocon)
+// Module 19376 (FrogIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef19369 from "module_19369" /* 19369 */;
-import _modDef19370 from "module_19370" /* 19370 */;
-import _modDef19371 from "module_19371" /* 19371 */;
+import _modDef19377 from "module_19377" /* 19377 */;
+import _modDef19378 from "module_19378" /* 19378 */;
+import _modDef19379 from "module_19379" /* 19379 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19369 };
+let obj2 = { uri: _modDef19377 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19370 };
-({ uri: _modDef19370 });
-obj[3] = { uri: _modDef19371 };
-({ uri: _modDef19371 });
+obj[2] = { uri: _modDef19378 };
+({ uri: _modDef19378 });
+obj[3] = { uri: _modDef19379 };
+({ uri: _modDef19379 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FrogIllocon.native.tsx");
 

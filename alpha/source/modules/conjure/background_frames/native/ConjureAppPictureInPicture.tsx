@@ -1,19 +1,19 @@
-// Module ID: 20062
-// Function ID: 20063
+// Module ID: 20075
+// Function ID: 20076
 // Name: ConjureAppPictureInPicture
-// Dependencies: [19, 17, 5434, 5115, 1071, 19913, 5435, 11685, 21, 5201, 5244, 575, 20061, 7795, 504, 6708, 5762, 14717, 12935, 6826, 7673, 13897, 20063, 16489, 1659, 13867, 5673, 7024, 1712, 5788, 5773, 1113, 4381, 5304, 19251, 16493, 2]
+// Dependencies: [19, 17, 5434, 5115, 1071, 19926, 5435, 11692, 21, 5201, 5244, 575, 20074, 7795, 504, 6708, 5762, 14722, 12937, 6826, 7673, 13903, 20076, 16492, 1659, 13873, 5673, 7024, 1712, 5788, 5773, 1113, 4381, 5304, 19258, 16496, 2]
 
-// Module 20062 (ConjureAppPictureInPicture)
+// Module 20075 (ConjureAppPictureInPicture)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7795 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11685 */;
-import conjureFrameSound from "conjureFrameSound" /* 14717 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19913 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20061 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20063 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
+import conjureFrameSound from "conjureFrameSound" /* 14722 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19926 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20074 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20076 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -74,7 +74,7 @@ function SoundBadge(frame) {
   if (obj.showsFrameSoundToggle(frame)) {
     let VoiceNormalIcon;
     if (frame.data.userMuted) {
-      VoiceNormalIcon = tmp2(12935).VoiceXIcon;
+      VoiceNormalIcon = tmp2(12937).VoiceXIcon;
     } else {
       VoiceNormalIcon = tmp2(6826).VoiceNormalIcon;
     }

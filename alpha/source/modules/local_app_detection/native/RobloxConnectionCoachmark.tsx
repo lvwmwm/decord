@@ -1,10 +1,10 @@
-// Module ID: 19939
-// Function ID: 19940
+// Module ID: 19952
+// Function ID: 19953
 // Name: RobloxConnectionCoachmark
-// Dependencies: [32, 19, 17, 7476, 1389, 15694, 1071, 5090, 21, 5244, 575, 5304, 1634, 5671, 7653, 7652, 7710, 5761, 7913, 5762, 1113, 5776, 14755, 7915, 8273, 5266, 7478, 1416, 1188, 504, 15695, 7690, 5275, 5076, 2]
+// Dependencies: [32, 19, 17, 7476, 1389, 15697, 1071, 5090, 21, 5244, 575, 5304, 1634, 5671, 7653, 7652, 7710, 5761, 7913, 5762, 1113, 5776, 14760, 7915, 8274, 5266, 7478, 1416, 1188, 504, 15698, 7690, 5275, 5076, 2]
 // Exports: default, useShouldShowRobloxConnectionCoachmark
 
-// Module 19939 (RobloxConnectionCoachmark)
+// Module 19952 (RobloxConnectionCoachmark)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,12 +18,12 @@ import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 527
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import PlatformsDefault from "Platforms" /* 7478 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7690 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15694 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15697 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -74,7 +74,7 @@ function UserIcon() {
   const obj3 = { style: tmp.avatarInnerBorder };
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   items1 = [map1(View, obj3), ];
-  const obj4 = { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "fileFinishedImporting" };
+  const obj4 = { size: native.AvatarSizes.NORMAL, user: stateFromStores, guildId: "t" };
   const Avatar = native.Avatar;
   items1[1] = map1(Avatar, obj4);
   return gesture(View, obj2);
@@ -176,7 +176,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
   const Button = markAsDismissed(5776).Button;
   intl3 = markAsDismissed(1113).intl;
   obj12 = { size: "sm", color: nativeDefault.colors.WHITE };
-  WindowLaunchIcon = markAsDismissed(14755).WindowLaunchIcon;
+  WindowLaunchIcon = markAsDismissed(14760).WindowLaunchIcon;
   items3 = [closure_13(Button, obj11), ];
   const obj13 = { text: intl4.string(markAsDismissed(1113).t.DiGJy3), variant: "secondary", size: "lg", onPress: handleCancel };
   const Button2 = markAsDismissed(5776).Button;

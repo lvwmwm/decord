@@ -1,10 +1,10 @@
-// Module ID: 11865
-// Function ID: 11866
+// Module ID: 11867
+// Function ID: 11868
 // Name: GiftModalEmojis
 // Dependencies: [32, 19, 17, 21, 5244, 5194, 7633, 2]
 // Exports: default
 
-// Module 11865 (GiftModalEmojis)
+// Module 11867 (GiftModalEmojis)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import EmojiDefault from "Emoji" /* 7633 */;

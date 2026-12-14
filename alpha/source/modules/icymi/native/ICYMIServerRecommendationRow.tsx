@@ -1,10 +1,10 @@
-// Module ID: 18995
-// Function ID: 18996
+// Module ID: 19001
+// Function ID: 19002
 // Name: ICYMIServerRecommendationRow
-// Dependencies: [32, 5, 19, 17, 5245, 5115, 8986, 1071, 21, 18932, 575, 504, 1416, 5107, 8842, 5958, 6708, 8998, 5953, 1113, 6635, 5762, 5776, 18971, 7426, 2]
+// Dependencies: [32, 5, 19, 17, 5245, 5115, 8986, 1071, 21, 18938, 575, 504, 1416, 5107, 8843, 5958, 6708, 8998, 5953, 1113, 6635, 5762, 5776, 18977, 7426, 2]
 // Exports: ICYMIServerRecommendationRow
 
-// Module 18995 (ICYMIServerRecommendationRow)
+// Module 19001 (ICYMIServerRecommendationRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,8 +13,8 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import FastestListDefault from "FastestList" /* 7426 */;
-import ClipViewDefault from "ClipView" /* 8842 */;
-import ICYMIShared from "ICYMIShared" /* 18971 */;
+import ClipViewDefault from "ClipView" /* 8843 */;
+import ICYMIShared from "ICYMIShared" /* 18977 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -23,7 +23,7 @@ import GuildStore from "GuildStore" /* 5115 */;
 import ICYMIStore from "ICYMIStore" /* 8986 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18932 */;
+import createICYMIStyles from "createICYMIStyles" /* 18938 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2, c3, closure_0;
@@ -67,7 +67,7 @@ function CutoutGuildBanner(guild) {
     return obj.fromClientDiscoverableGuild(guild);
   }, items1);
   const obj4 = { cutouts: items2, children: tmp12Result };
-  size = { shape: guild(8842).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(8843).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items2 = [size];
   const tmp10 = closure_15;
   const tmp14 = ClipViewDefault;
@@ -115,7 +115,7 @@ function FeaturedServer(guild) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -174,7 +174,7 @@ function FeaturedServer(guild) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -221,7 +221,7 @@ function FeaturedServer(guild) {
                     const obj = c1(c2[17]);
                     const recommendedGuilds = obj.getRecommendedGuilds();
                     c2 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp13) {
                   c2 = 3;
@@ -260,7 +260,7 @@ function FeaturedServer(guild) {
         } else {
           closure_129_1(false);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp37) {
         c3 = 3;

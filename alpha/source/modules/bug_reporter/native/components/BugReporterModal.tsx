@@ -1,10 +1,10 @@
-// Module ID: 11004
-// Function ID: 11005
+// Module ID: 11011
+// Function ID: 11012
 // Name: BugReporterModal
-// Dependencies: [5, 32, 19, 17, 1389, 11003, 21, 5244, 575, 671, 1088, 5809, 1506, 504, 1113, 6885, 6570, 6569, 5953, 11005, 559, 11006, 7919, 11016, 6949, 5958, 1416, 1381, 6583, 11017, 1648, 7456, 5761, 8102, 5762, 6859, 11029, 6866, 1188, 7920, 5776, 6970, 6948, 6857, 5671, 11044, 2125, 6946, 7455, 1364, 11045, 10997, 7369, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 11010, 21, 5244, 575, 671, 1088, 5809, 1506, 504, 1113, 6885, 6570, 6569, 5953, 11012, 559, 11013, 7919, 11023, 6949, 5958, 1416, 1381, 6583, 11024, 1648, 7456, 5761, 8103, 5762, 6859, 11036, 6866, 1188, 7920, 5776, 6970, 6948, 6857, 5671, 11051, 2125, 6946, 7455, 1364, 11052, 11004, 7369, 2]
 // Exports: default
 
-// Module 11004 (BugReporterModal)
+// Module 11011 (BugReporterModal)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1113 */;
@@ -23,7 +23,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import BugReportStore from "BugReportStore" /* 11003 */;
+import BugReportStore from "BugReportStore" /* 11010 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import module_671 from "module_671" /* 671 */;
@@ -93,7 +93,7 @@ class BugCreateScreen {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -216,7 +216,7 @@ class BugCreateScreen {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -261,7 +261,7 @@ class BugCreateScreen {
                 });
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp16) {
             c3 = 3;
@@ -385,7 +385,7 @@ class BugCreateScreen {
                 let obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -424,7 +424,7 @@ class BugCreateScreen {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "JSON" };
                           }
                         } else {
                           try {
@@ -617,7 +617,7 @@ class BugCreateScreen {
                   clearTimeout(timeout);
                 }
                 priority = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp65) {
                 closure_2 = tmp65;
                 if (0 === name) {
@@ -679,7 +679,7 @@ class BugCreateScreen {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -713,7 +713,7 @@ class BugCreateScreen {
                 closure_0 = value;
                 closure_1_18(closure_0);
                 c3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp12) {
               c3 = 3;
@@ -747,7 +747,7 @@ class BugCreateScreen {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             let c2;
@@ -792,7 +792,7 @@ class BugCreateScreen {
                   c2 = 0;
                 }
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp13) {
               if (0 === c2) {
@@ -831,7 +831,7 @@ class BugCreateScreen {
     Stack = screenshotUri(5761).Stack;
     if (tmp35) {
       let obj5 = { type: "critical", title: intl.string(tmp25(1113).t.cTVCIK), message: intl2.string(tmp25(1113).t.x18RUs), role: "status" };
-      const InlineNotice = tmp25(8102).InlineNotice;
+      const InlineNotice = tmp25(8103).InlineNotice;
       intl = tmp25(1113).intl;
       intl2 = tmp25(1113).intl;
       tmp40Result = tmp40(InlineNotice, obj5);
@@ -905,7 +905,7 @@ class BugCreateScreen {
         onPress() {
             obj = ActionSheetActionCreatorsDefault;
             const obj2 = { features: null != first7 ? first7.features : [], feature: first8, setFeature };
-            return obj.openLazy(asyncRequire(11044, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
+            return obj.openLazy(asyncRequire(11051, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
           },
         label: name,
         arrow: true
@@ -949,7 +949,7 @@ class BugCreateScreen {
     if (num == null) {
       num = -1;
     }
-    const tmp25Result = tmp25(11006);
+    const tmp25Result = tmp25(11013);
     priorities = tmp25Result.getPriorities();
     items6[4] = tmp40(TableRadioGroup, obj14);
     const obj15 = { label: intl10.string(tmp25(1113).t["1SplH2"]), placeholder: intl11.string(tmp25(1113).t.CQmAZd), onChange: tmp7, autoCorrect: true, autoCapitalize: "sentences" };

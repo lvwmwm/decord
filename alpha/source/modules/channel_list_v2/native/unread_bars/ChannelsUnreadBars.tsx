@@ -1,9 +1,9 @@
-// Module ID: 18473
-// Function ID: 18474
+// Module ID: 18479
+// Function ID: 18480
 // Name: ChannelsUnreadBars
-// Dependencies: [32, 19, 17, 5245, 5178, 5093, 9092, 5432, 6100, 5799, 6101, 21, 5244, 9796, 5783, 7443, 17242, 551, 558, 504, 1659, 1712, 18426, 7326, 5673, 5674, 18474, 2]
+// Dependencies: [32, 19, 17, 5245, 5178, 5093, 9092, 5432, 6100, 5799, 6101, 21, 5244, 9796, 5783, 7443, 17247, 551, 558, 504, 1659, 1712, 18432, 7326, 5673, 5674, 18480, 2]
 
-// Module 18473 (ChannelsUnreadBars)
+// Module 18479 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;

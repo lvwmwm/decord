@@ -1,7 +1,7 @@
 // Module ID: 9699
 // Function ID: 9700
 // Name: useUserProfileFloatingNavBarColors
-// Dependencies: [19, 8794, 5251, 5753, 575, 671, 2]
+// Dependencies: [19, 8795, 5251, 5753, 575, 671, 2]
 // Exports: default
 
 // Module 9699 (useUserProfileFloatingNavBarColors)

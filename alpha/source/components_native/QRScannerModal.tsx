@@ -1,10 +1,10 @@
-// Module ID: 15339
-// Function ID: 15340
+// Module ID: 15342
+// Function ID: 15343
 // Name: QRScannerModal
-// Dependencies: [32, 19, 17, 1071, 8347, 21, 1381, 15340, 575, 7408, 1634, 1382, 6017, 5809, 15330, 2125, 8273, 12604, 5950, 5670, 1113, 12573, 7459, 1188, 2]
+// Dependencies: [32, 19, 17, 1071, 8348, 21, 1381, 15343, 575, 7408, 1634, 1382, 6017, 5809, 15333, 2125, 8274, 12606, 5950, 5670, 1113, 12575, 7459, 1188, 2]
 // Exports: default
 
-// Module 15339 (QRScannerModal)
+// Module 15342 (QRScannerModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
@@ -15,11 +15,11 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import QRLoginUtils from "QRLoginUtils" /* 6017 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8347 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12573 */;
-import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12604 */;
-import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15340 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12575 */;
+import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12606 */;
+import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15343 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -125,7 +125,7 @@ export default function QRScannerModal(showHelp) {
                 tmp22Result.pop();
                 const obj2 = { remoteAuthFingerprint: result };
                 const tmp22Result4 = ModalActionCreatorsDefault;
-                tmp22Result4.pushLazy(asyncRequire(15330, dependencyMap.paths), obj2);
+                tmp22Result4.pushLazy(asyncRequire(15333, dependencyMap.paths), obj2);
               } else {
                 let match;
                 if (url.pathname != null) {

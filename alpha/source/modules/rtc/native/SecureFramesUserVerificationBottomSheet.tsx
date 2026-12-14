@@ -1,7 +1,7 @@
 // Module ID: 9366
 // Function ID: 9367
 // Name: SecureFramesUserVerificationBottomSheet
-// Dependencies: [32, 19, 17, 5449, 1389, 9350, 1071, 21, 5244, 575, 9355, 9367, 9330, 9358, 504, 9359, 7862, 5857, 9349, 9352, 8823, 9368, 5671, 5953, 1113, 7653, 7652, 7710, 5762, 9360, 5761, 5776, 2]
+// Dependencies: [32, 19, 17, 5449, 1389, 9350, 1071, 21, 5244, 575, 9355, 9367, 9330, 9358, 504, 9359, 7862, 5857, 9349, 9352, 8824, 9368, 5671, 5953, 1113, 7653, 7652, 7710, 5762, 9360, 5761, 5776, 2]
 // Exports: default
 
 // Module 9366 (SecureFramesUserVerificationBottomSheet)
@@ -11,7 +11,7 @@ import intl3 from "intl" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import UserActionCreators from "UserActionCreators" /* 7862 */;
-import CheckmarkLargeBoldIcon2 from "CheckmarkLargeBoldIcon" /* 8823 */;
+import CheckmarkLargeBoldIcon2 from "CheckmarkLargeBoldIcon" /* 8824 */;
 import SecureFramesUtils from "SecureFramesUtils" /* 9349 */;
 import SecureFramesTracking from "SecureFramesTracking" /* 9352 */;
 import XLargeBoldIcon2 from "XLargeBoldIcon" /* 9368 */;
@@ -53,7 +53,7 @@ export default function SecureFramesUserVerificationBottomSheet(userId) {
   let obj11;
   let tmp17;
   let tmp18;
-  const f97650 = () => {
+  const f97700 = () => {
     const obj = SecureFramesUtils;
     return obj.getUserVerifyStateText(memo, name);
   };
@@ -137,8 +137,8 @@ export default function SecureFramesUserVerificationBottomSheet(userId) {
   const name = obj9.useName(guildId, channelId, stateFromStores2);
   const items5 = [memo, name];
   const items6 = [channelId, memo, userId];
-  [tmp17, tmp18] = _slicedToArray(fingerprintUserKey.useMemo(f97650, items5), 2);
-  const tmp16 = _slicedToArray(fingerprintUserKey.useMemo(f97650, items5), 2);
+  [tmp17, tmp18] = _slicedToArray(fingerprintUserKey.useMemo(f97700, items5), 2);
+  const tmp16 = _slicedToArray(fingerprintUserKey.useMemo(f97700, items5), 2);
   const effect1 = fingerprintUserKey.useEffect(() => {
     if (stateFromStores.OTHER_USER_ALREADY_VERIFIED !== memo) {
       if (stateFromStores.MATCH !== memo) {

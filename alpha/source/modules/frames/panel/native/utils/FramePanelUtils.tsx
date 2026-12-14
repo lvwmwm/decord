@@ -1,10 +1,10 @@
-// Module ID: 20437
-// Function ID: 20438
+// Module ID: 20450
+// Function ID: 20451
 // Name: FramePanelUtils
 // Dependencies: [5434, 5435, 5437, 504, 2]
 // Exports: isFramePanelFullscreen, useIsActivityPanelFullscreen
 
-// Module 20437 (FramePanelUtils)
+// Module 20450 (FramePanelUtils)
 import get_initialized from "get initialized" /* 504 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;

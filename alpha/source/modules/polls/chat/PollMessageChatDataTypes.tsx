@@ -1,9 +1,9 @@
-// Module ID: 12119
-// Function ID: 12120
+// Module ID: 12121
+// Function ID: 12122
 // Name: PollMessageChatDataTypes
 // Dependencies: [2]
 
-// Module 12119 (PollMessageChatDataTypes)
+// Module 12121 (PollMessageChatDataTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/chat/PollMessageChatDataTypes.tsx");

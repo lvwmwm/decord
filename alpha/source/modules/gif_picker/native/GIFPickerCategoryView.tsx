@@ -1,10 +1,10 @@
-// Module ID: 11214
-// Function ID: 11215
+// Module ID: 11221
+// Function ID: 11222
 // Name: GIFPickerCategoryView
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 1113, 9242, 5958, 11215, 9891, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1113, 9242, 5958, 11222, 9891, 5762, 2]
 // Exports: default
 
-// Module 11214 (GIFPickerCategoryView)
+// Module 11221 (GIFPickerCategoryView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
@@ -69,7 +69,7 @@ export default function GIFPickerCategoryView(onSelectCategory) {
   const tmp8 = hasOwnProperty;
   if (item.type === GIFPickerResultTypes.TRENDING_GIFS) {
     const obj6 = { size: "sm", style: tmp.categoryNameIcon, color: nativeDefault.colors.WHITE };
-    const AnalyticsIcon = tmp3(11215).AnalyticsIcon;
+    const AnalyticsIcon = tmp3(11222).AnalyticsIcon;
     tmp10Result = tmp10(AnalyticsIcon, obj6);
   } else {
     tmp10Result = null;

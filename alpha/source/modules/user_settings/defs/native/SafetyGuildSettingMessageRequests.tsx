@@ -1,24 +1,24 @@
-// Module ID: 18152
-// Function ID: 18153
+// Module ID: 18158
+// Function ID: 18159
 // Name: SafetyGuildSettingMessageRequests
-// Dependencies: [5115, 18142, 8485, 11883, 18153, 16885, 5068, 5669, 1113, 5794, 18154, 8039, 5898, 7365, 18145, 11882, 2]
+// Dependencies: [5115, 18148, 8486, 11885, 18159, 16888, 5068, 5669, 1113, 5794, 18160, 8040, 5898, 7365, 18151, 11884, 2]
 
-// Module 18152 (SafetyGuildSettingMessageRequests)
+// Module 18158 (SafetyGuildSettingMessageRequests)
 import intl5 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import AlertDefault from "Alert" /* 5794 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
-import SettingsConstants from "SettingsConstants" /* 8485 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11883 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16885 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18145 */;
-import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18153 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18154 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11885 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16888 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18151 */;
+import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18159 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18160 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18142 */;
-import SettingBuilders from "SettingBuilders" /* 11882 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18148 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

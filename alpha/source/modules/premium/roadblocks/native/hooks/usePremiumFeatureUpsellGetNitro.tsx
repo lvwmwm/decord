@@ -1,7 +1,7 @@
 // Module ID: 10076
 // Function ID: 10077
 // Name: usePremiumFeatureUpsellGetNitro
-// Dependencies: [32, 19, 2185, 6057, 1391, 1071, 7667, 6024, 5993, 8629, 5952, 1113, 5827, 2]
+// Dependencies: [32, 19, 2185, 6057, 1391, 1071, 7667, 6024, 5993, 8630, 5952, 1113, 5827, 2]
 // Exports: default
 
 // Module 10076 (usePremiumFeatureUpsellGetNitro)
@@ -11,7 +11,7 @@ import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8629 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8630 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;

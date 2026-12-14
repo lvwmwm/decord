@@ -1,10 +1,10 @@
-// Module ID: 13821
-// Function ID: 13822
+// Module ID: 13827
+// Function ID: 13828
 // Name: HubEmailConnectionGuildSelectSearch
-// Dependencies: [5, 32, 19, 17, 13793, 21, 5244, 575, 5958, 13822, 5762, 1113, 1506, 6632, 1634, 13809, 5915, 6885, 13321, 7627, 1188, 13817, 2]
+// Dependencies: [5, 32, 19, 17, 13799, 21, 5244, 575, 5958, 13828, 5762, 1113, 1506, 6632, 1634, 13815, 5915, 6885, 13327, 7627, 1188, 13823, 2]
 // Exports: default
 
-// Module 13821 (HubEmailConnectionGuildSelectSearch)
+// Module 13827 (HubEmailConnectionGuildSelectSearch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -14,8 +14,8 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
-import HubConstants from "HubConstants" /* 13793 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13822 */;
+import HubConstants from "HubConstants" /* 13799 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13828 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -35,7 +35,7 @@ let tmp2;
 let tmp9;
 const NavigatorHeader = tmp2(6885);
 const defaultMVCPConfig = tmp2(7627);
-const SearchBarNavDefault = tmp9(13321);
+const SearchBarNavDefault = tmp9(13327);
 function EmptyState() {
   let intl;
   let items;
@@ -149,7 +149,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             let c3;
@@ -206,7 +206,7 @@ export default function HubEmailConnectionGuildSelectSearch(arg0) {
                 c3 = 0;
                 constants(false);
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp42) {
               closure_2 = tmp42;

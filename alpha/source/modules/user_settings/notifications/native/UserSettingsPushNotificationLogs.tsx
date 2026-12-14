@@ -1,10 +1,10 @@
-// Module ID: 17764
-// Function ID: 17765
+// Module ID: 17769
+// Function ID: 17770
 // Name: UserSettingsPushNotificationLogs
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5244, 575, 6991, 510, 11009, 1634, 7421, 6866, 1113, 9014, 11011, 12891, 7627, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5244, 575, 6991, 510, 11016, 1634, 7421, 6866, 1113, 9014, 11018, 12893, 7627, 5762, 2]
 // Exports: default
 
-// Module 17764 (UserSettingsPushNotificationLogs)
+// Module 17769 (UserSettingsPushNotificationLogs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -81,7 +81,7 @@ export default function UserSettingsPushNotificationLogs() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -114,7 +114,7 @@ export default function UserSettingsPushNotificationLogs() {
               closure_0 = value;
               c2(closure_0);
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp12) {
             c3 = 3;
@@ -195,7 +195,7 @@ export default function UserSettingsPushNotificationLogs() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ export default function UserSettingsPushNotificationLogs() {
             const tmp9 = tmp(c2[15]);
             showShareActionSheet(obj, "push-notification-logs");
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           c3 = 3;
@@ -238,7 +238,7 @@ export default function UserSettingsPushNotificationLogs() {
         }
       }
     }),
-    children: closure_7(defaultValue(12891).ShareIcon, {})
+    children: closure_7(defaultValue(12893).ShareIcon, {})
   };
   const PressableOpacity = defaultValue(6866).PressableOpacity;
   intl = defaultValue(1113).intl;

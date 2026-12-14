@@ -1,10 +1,10 @@
-// Module ID: 18760
-// Function ID: 18761
+// Module ID: 18766
+// Function ID: 18767
 // Name: FadeInOut
 // Dependencies: [19, 21, 1659, 5788, 1712, 2]
 // Exports: default
 
-// Module 18760 (FadeInOut)
+// Module 18766 (FadeInOut)
 import Fragment from "Fragment" /* 21 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

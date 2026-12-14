@@ -1,27 +1,27 @@
-// Module ID: 11259
-// Function ID: 11260
+// Module ID: 11266
+// Function ID: 11267
 // Name: executeCommand
-// Dependencies: [5, 6118, 11260, 2196, 5115, 5432, 8288, 1389, 8307, 1071, 5249, 8315, 572, 8278, 8313, 2123, 11261, 11263, 38, 11264, 5621, 7612, 8305, 9988, 5190, 1257, 10827, 8687, 6177, 6565, 8686, 11266, 7862, 11269, 6063, 6606, 6577, 6571, 1113, 11077, 2]
+// Dependencies: [5, 6118, 11267, 2196, 5115, 5432, 8289, 1389, 8308, 1071, 5249, 8316, 572, 8279, 8314, 2123, 11268, 11270, 38, 11271, 5621, 7612, 8306, 9988, 5190, 1257, 10827, 8688, 6177, 6565, 8687, 11273, 7862, 11276, 6063, 6606, 6577, 6571, 1113, 11084, 2]
 // Exports: default, retryCommandMessage
 
-// Module 11259 (executeCommand)
+// Module 11266 (executeCommand)
 import MessageConstants from "MessageConstants" /* 5249 */;
 import MessageQueue from "MessageQueue" /* 6565 */;
 import UploadUtils from "UploadUtils" /* 6571 */;
 import FileUtils from "FileUtils" /* 6577 */;
 import UploadLimits from "UploadLimits" /* 6606 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8687 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11266 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8688 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11273 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11260 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11267 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
 import UserStore from "UserStore" /* 1389 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8307 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8308 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ let obj = function _executeCommand() {
           let obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         while (true) {
@@ -707,7 +707,7 @@ let obj = function _executeCommand() {
               }
             }
             c16 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       }
@@ -733,7 +733,7 @@ obj = function _retryCommandMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -773,7 +773,7 @@ obj = function _retryCommandMessage() {
             closure_4(obj5);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp12) {
           c6 = 3;
           throw tmp12;
@@ -897,7 +897,7 @@ obj = function _displayInteractionLifecycleInChat() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1071,7 +1071,7 @@ obj = function _getMaxAndTotalFileSize() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         while (true) {

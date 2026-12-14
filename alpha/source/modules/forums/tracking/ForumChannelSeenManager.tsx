@@ -1,7 +1,7 @@
 // Module ID: 9125
 // Function ID: 9126
 // Name: ForumChannelSeenManager
-// Dependencies: [9126, 9124, 8280, 8285, 2]
+// Dependencies: [9126, 9124, 8281, 8286, 2]
 // Exports: getForumPostSeenManagerId, markForumPostItemAsSeen, markForumPostItemAsUnseen
 
 // Module 9125 (ForumChannelSeenManager)

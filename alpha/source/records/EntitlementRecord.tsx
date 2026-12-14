@@ -1,11 +1,11 @@
 // Module ID: 2172
 // Function ID: 2173
 // Name: EntitlementRecord
-// Dependencies: [1409, 2173, 1408, 2179, 2180, 16018, 2]
+// Dependencies: [1409, 2173, 1408, 2179, 2180, 16021, 2]
 
 // Module 2172 (EntitlementRecord)
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import EntitlementTenantFulfillmentStatus from "EntitlementTenantFulfillmentStatus" /* 16018 */;
+import EntitlementTenantFulfillmentStatus from "EntitlementTenantFulfillmentStatus" /* 16021 */;
 import Record from "Record" /* 1409 */;
 import SKURecord from "SKURecord" /* 2173 */;
 import UserRecord from "UserRecord" /* 1408 */;

@@ -1,10 +1,10 @@
-// Module ID: 18549
-// Function ID: 18550
+// Module ID: 18555
+// Function ID: 18556
 // Name: GuildRoleSubscriptionTierTemplateUpsellActionSheet
 // Dependencies: [32, 19, 17, 5245, 1071, 5090, 21, 5244, 575, 9966, 563, 7653, 1113, 8953, 5762, 5761, 5776, 9251, 5671, 2]
 // Exports: default
 
-// Module 18549 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 18555 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;

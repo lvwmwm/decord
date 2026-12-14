@@ -1,7 +1,7 @@
 // Module ID: 9289
 // Function ID: 9290
 // Name: EventDetailInfoSheet
-// Dependencies: [19, 17, 5245, 5156, 5115, 5449, 1389, 5099, 9154, 1082, 21, 5244, 575, 5846, 5671, 504, 9159, 9274, 9273, 9264, 9269, 5762, 1113, 1188, 5299, 8038, 6092, 9290, 2]
+// Dependencies: [19, 17, 5245, 5156, 5115, 5449, 1389, 5099, 9154, 1082, 21, 5244, 575, 5846, 5671, 504, 9159, 9274, 9273, 9264, 9269, 5762, 1113, 1188, 5299, 8039, 6092, 9290, 2]
 // Exports: closeGuildEventInfoActionSheet, default
 
 // Module 9289 (EventDetailInfoSheet)
@@ -12,7 +12,7 @@ import native from "native" /* 1188 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import StageChannelAgeVerificationNoticeDefault from "StageChannelAgeVerificationNotice" /* 8038 */;
+import StageChannelAgeVerificationNoticeDefault from "StageChannelAgeVerificationNotice" /* 8039 */;
 import GuildEventModalConstants from "GuildEventModalConstants" /* 9154 */;
 import useGuildScheduledEventUserCountDefault from "useGuildScheduledEventUserCount" /* 9273 */;
 import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9274 */;
@@ -223,8 +223,8 @@ export default function EventDetailInfoSheet(guildEvent) {
     };
     items11 = [, ];
     const tmp7Result = StageChannelAgeVerificationNoticeDefault;
-    items11[0] = tmp2(8038).DividerPosition.TOP;
-    items11[1] = tmp2(8038).DividerPosition.BOTTOM;
+    items11[0] = tmp2(8039).DividerPosition.TOP;
+    items11[1] = tmp2(8039).DividerPosition.BOTTOM;
     hasItem = tmp13(tmp7Result, obj19);
   }
   items8[7] = hasItem;

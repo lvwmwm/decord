@@ -1,15 +1,15 @@
-// Module ID: 19640
-// Function ID: 19641
+// Module ID: 19653
+// Function ID: 19654
 // Name: SmartSearchContent
-// Dependencies: [19, 21, 13327, 19641, 19642, 19652, 2]
+// Dependencies: [19, 21, 13333, 19654, 19655, 19665, 2]
 // Exports: SmartSearchContent
 
-// Module 19640 (SmartSearchContent)
+// Module 19653 (SmartSearchContent)
 import Fragment from "Fragment" /* 21 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13327 */;
-import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 19641 */;
-import SmartSearchResults from "SmartSearchResults" /* 19642 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 19652 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13333 */;
+import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 19654 */;
+import SmartSearchResults from "SmartSearchResults" /* 19655 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 19665 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ export function SmartSearchContent(arg0) {
     return jsx(SmartSearchResults.SmartSearchResults, { smartSearchQuery, hasKeywordResults, entry });
   } else {
     if (SmartSearchTypes.SmartSearchStatus.ERROR !== status) {
-      const EMPTY = tmp(13327).SmartSearchStatus.EMPTY;
+      const EMPTY = tmp(13333).SmartSearchStatus.EMPTY;
     }
     return jsx(SuggestedSearchListDefault, { smartSearchQuery, source: "smart_search_row" });
   }

@@ -1,7 +1,7 @@
 // Module ID: 9589
 // Function ID: 9590
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 8994, 21, 8815, 9590, 7341, 9435, 9592, 9594, 9425, 5244, 575, 5950, 9596, 9597, 9446, 1113, 2123, 5065, 9598, 5762, 2]
+// Dependencies: [19, 17, 8994, 21, 8816, 9590, 7341, 9435, 9592, 9594, 9425, 5244, 575, 5950, 9596, 9597, 9446, 1113, 2123, 5065, 9598, 5762, 2]
 // Exports: default
 
 // Module 9589 (GameProfileDetails)
@@ -12,7 +12,7 @@ import DateUtilsAll from "DateUtils" /* 5065 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import MobilePhoneIcon from "MobilePhoneIcon" /* 7341 */;
-import PlatformType from "PlatformType" /* 8815 */;
+import PlatformType from "PlatformType" /* 8816 */;
 import ContentInventoryConstants from "ContentInventoryConstants" /* 8994 */;
 import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9425 */;
 import XboxNeutralIcon from "XboxNeutralIcon" /* 9435 */;

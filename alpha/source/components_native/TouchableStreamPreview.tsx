@@ -1,17 +1,17 @@
-// Module ID: 14566
-// Function ID: 14567
+// Module ID: 14571
+// Function ID: 14572
 // Name: TouchableStreamPreview
-// Dependencies: [19, 17, 5443, 5822, 502, 5093, 5115, 5176, 5445, 1071, 21, 5244, 5241, 575, 5849, 504, 1113, 6074, 12023, 12052, 5805, 5823, 5771, 14567, 5762, 2]
+// Dependencies: [19, 17, 5443, 5822, 502, 5093, 5115, 5176, 5445, 1071, 21, 5244, 5241, 575, 5849, 504, 1113, 6074, 12025, 12054, 5805, 5823, 5771, 14572, 5762, 2]
 // Exports: default
 
-// Module 14566 (TouchableStreamPreview)
+// Module 14571 (TouchableStreamPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import StreamActionCreators from "StreamActionCreators" /* 12023 */;
-import transitionToStreamDefault from "transitionToStream" /* 12052 */;
+import StreamActionCreators from "StreamActionCreators" /* 12025 */;
+import transitionToStreamDefault from "transitionToStream" /* 12054 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;

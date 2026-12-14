@@ -1,7 +1,7 @@
 // Module ID: 10494
 // Function ID: 10495
 // Name: GPlayManager
-// Dependencies: [109, 5, 19, 17, 10261, 6023, 502, 2185, 6040, 10134, 6041, 1071, 5988, 1391, 21, 3, 8620, 572, 10133, 1253, 10495, 2175, 6036, 5056, 5993, 1258, 5670, 1113, 10293, 2125, 5809, 10253, 2]
+// Dependencies: [109, 5, 19, 17, 10261, 6023, 502, 2185, 6040, 10134, 6041, 1071, 5988, 1391, 21, 3, 8621, 572, 10133, 1253, 10495, 2175, 6036, 5056, 5993, 1258, 5670, 1113, 10293, 2125, 5809, 10253, 2]
 
 // Module 10494 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
@@ -10,7 +10,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PaymentConstants from "PaymentConstants" /* 5988 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
-import ProductIds from "ProductIds" /* 8620 */;
+import ProductIds from "ProductIds" /* 8621 */;
 import GPlayActionCreators from "GPlayActionCreators" /* 10133 */;
 import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10134 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -90,7 +90,7 @@ let obj = function _handlePurchaseUpdated() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -140,7 +140,7 @@ let obj = function _handlePurchaseUpdated() {
                 return { value, done: true };
               } else if (closure_131_11.isPurchasingProduct(purchase.productId)) {
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 closure_1 = closure_131_12.getState().analyticsByProductId[purchase.productId];
                 giftOptionsForKey = closure_131_25[purchase.productId];
@@ -193,7 +193,7 @@ let obj = function _handlePurchaseUpdated() {
                   const obj50 = closure_131_1(closure_131_2[17]);
                   obj50.dispatch(obj17);
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   c6 = 7;
                   c7 = 1;
@@ -498,7 +498,7 @@ obj = function _executePendingDowngrade() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -595,7 +595,7 @@ obj = function _executePendingDowngrade() {
           obj9.dispatch({ type: "GPLAY_UPDATE_IS_DOWNGRADING", isDowngrading: false });
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp62) {
         closure_2 = tmp62;
         if (0 === c3) {
@@ -630,7 +630,7 @@ obj = function _fetchAndAlertActiveSubscription() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -699,7 +699,7 @@ obj = function _fetchAndAlertActiveSubscription() {
               obj.openLazy(obj2);
             });
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp21) {

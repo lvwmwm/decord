@@ -1,19 +1,19 @@
-// Module ID: 20410
-// Function ID: 20411
+// Module ID: 20423
+// Function ID: 20424
 // Name: GuildPowerupsManager
-// Dependencies: [5115, 5176, 5276, 8524, 7620, 5118, 7772, 13535, 18459, 5653, 13514, 8517, 2]
+// Dependencies: [5115, 5176, 5276, 8525, 7620, 5118, 7772, 13541, 18465, 5653, 13520, 8518, 2]
 
-// Module 20410 (GuildPowerupsManager)
+// Module 20423 (GuildPowerupsManager)
 import FavoritesUtils from "FavoritesUtils" /* 5118 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8517 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13514 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13535 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18459 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8518 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13520 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13541 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18465 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 

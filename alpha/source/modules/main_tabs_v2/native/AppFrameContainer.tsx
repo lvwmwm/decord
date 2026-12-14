@@ -1,13 +1,13 @@
-// Module ID: 11996
-// Function ID: 11997
+// Module ID: 11998
+// Function ID: 11999
 // Name: AppFrameContainer
-// Dependencies: [19, 17, 21, 5244, 575, 11997, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 11999, 2]
 // Exports: default
 
-// Module 11996 (AppFrameContainer)
+// Module 11998 (AppFrameContainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAppFrameDefault from "useAppFrame" /* 11997 */;
+import useAppFrameDefault from "useAppFrame" /* 11999 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

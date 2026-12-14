@@ -1,10 +1,10 @@
-// Module ID: 14929
-// Function ID: 14930
+// Module ID: 14932
+// Function ID: 14933
 // Name: getChannelAndRecipientsFromInvite
 // Dependencies: [5097, 2]
 // Exports: default
 
-// Module 14929 (getChannelAndRecipientsFromInvite)
+// Module 14932 (getChannelAndRecipientsFromInvite)
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import size from "module_2" /* 2 */;
 

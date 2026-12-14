@@ -1,15 +1,15 @@
-// Module ID: 11891
-// Function ID: 11892
+// Module ID: 11893
+// Function ID: 11894
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 5245, 8637, 1233, 5093, 5156, 5186, 6097, 5300, 1389, 7852, 11892, 504, 1453, 11899, 2]
+// Dependencies: [19, 5245, 8638, 1233, 5093, 5156, 5186, 6097, 5300, 1389, 7852, 11894, 504, 1453, 11901, 2]
 // Exports: default
 
-// Module 11891 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11892 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11899 */;
+// Module 11893 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11894 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11901 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

@@ -1,15 +1,15 @@
-// Module ID: 8716
-// Function ID: 8717
+// Module ID: 8717
+// Function ID: 8718
 // Name: UserProfileSettingsStore
-// Dependencies: [1071, 5106, 8717, 1072, 504, 8718, 572, 2]
+// Dependencies: [1071, 5106, 8718, 1072, 504, 8719, 572, 2]
 
-// Module 8716 (UserProfileSettingsStore)
+// Module 8717 (UserProfileSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import FavoritesConstants from "FavoritesConstants" /* 5106 */;
-import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8717 */;
-import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8718 */;
+import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8718 */;
+import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8719 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

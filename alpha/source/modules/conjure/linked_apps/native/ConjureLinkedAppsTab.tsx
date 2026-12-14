@@ -1,71 +1,216 @@
-// Module ID: 19179
-// Function ID: 19180
+// Module ID: 19206
+// Function ID: 19207
 // Name: ConjureLinkedAppsTab
-// Dependencies: [19, 5423, 21, 6857, 5671, 19180, 5688, 1113, 4381, 5761, 575, 5762, 19181, 19182, 6948, 2]
+// Dependencies: [19, 17, 5423, 21, 5244, 575, 19207, 5761, 10886, 6831, 5762, 6948, 7712, 6857, 1113, 4381, 5688, 5776, 2]
 // Exports: default
 
-// Module 19179 (ConjureLinkedAppsTab)
-import intl4 from "intl" /* 1113 */;
+// Module 19206 (ConjureLinkedAppsTab)
+import react_native from "react-native" /* 17 */;
+import nativeDefault from "native" /* 575 */;
+import intl11 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import AlertModal from "AlertModal" /* 5688 */;
-import ConjureLinkedAppBuildSheetDefault from "ConjureLinkedAppBuildSheet" /* 19180 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 19207 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import size from "module_2" /* 2 */;
+import createStyles_mod from "createStyles" /* 5244 */;
+import size_mod from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let dependencyMap, project_id;
+let dependencyMap;
 
-let closure_4;
 let hasOwnProperty;
-function SettingRow(onBuildChange) {
-  let setting;
-  let title;
-  let tmp2Result;
-  ({ name: require, setting } = onBuildChange);
-  onBuildChange = onBuildChange.onBuildChange;
-  const options = setting.options;
-  const found = options.find((data) => data.data === setting.value);
-  let obj = {
-    label: setting.label,
-    trailing: tmp2Result,
-    arrow: !setting.locked,
-    disabled: setting.locked,
-    onPress: function openChoices() {
-      let obj2;
-      let value;
-      const tmp = ActionSheetActionCreators;
-      let obj = { content: React3(ConjureLinkedAppBuildSheetDefault, obj2), key: ConjureLinkedAppSheet, stackingBehavior: "stack" };
-      const showActionSheet = tmp.showActionSheet;
-      obj2 = {
-        sheetKey: ConjureLinkedAppSheet,
-        title: require,
-        setting,
-        onPick(arg0) {
-          const obj = value;
-          if (arg0 !== value.value) {
-            onBuildChange(obj.buildFor(arg0));
-          }
-        }
-      };
-      showActionSheet(obj);
-    }
-  };
-  tmp2Result = undefined;
-  const TableRow = require("TableRow").TableRow;
-  const tmp3 = require;
-  const tmp4 = onBuildChange;
-  if (null != found) {
-    let obj2 = { text: found.label };
-    tmp2Result = tmp2(tmp3(tmp4[3]).TableRow.TrailingText, obj2);
+let metroImportDefault;
+let metroRequire;
+let obj2;
+let size;
+function ConnectionSection(purpose) {
+  let AppsIcon;
+  let TableRow;
+  let _undefined;
+  let build;
+  let editable;
+  let intl;
+  let intl2;
+  let intl3;
+  let intl4;
+  let items;
+  let items1;
+  let obj15;
+  let obj21;
+  let obj22;
+  let obj8;
+  let onConfirm;
+  let onOpenTargetSettings;
+  let otherName;
+  let otherProject;
+  let sides;
+  let tmp14;
+  let tmp15;
+  let tmp21;
+  ({ id: require, otherName } = purpose);
+  ({ otherProject, sides, build, editable, onBuildChange: dependencyMap, onRemove: View, onOpenTargetSettings } = purpose);
+  let c4;
+  purpose = purpose.purpose;
+  let tmp = closure_8();
+  let linkedAppSettingsResult = null;
+  if (editable) {
+    let obj = conjureLinkedAppData;
+    linkedAppSettingsResult = obj.linkedAppSettings(sides, build);
   }
-  return closure_4(TableRow, obj);
+  c4 = linkedAppSettingsResult;
+  let linkedAppDataSummaryResult = null;
+  if (!editable) {
+    let obj2 = conjureLinkedAppData;
+    linkedAppDataSummaryResult = obj2.linkedAppDataSummary(sides, build);
+  }
+  let obj3 = conjureLinkedAppData;
+  const linkedAppPurposeResult = obj3.linkedAppPurpose(purpose);
+  const obj4 = { spacing: otherName(575).space.PX_8, children: items1 };
+  const Stack = Stack_Stack.Stack;
+  const obj5 = { style: tmp.app, children: items };
+  if (null != otherProject) {
+    const obj6 = { project: otherProject, size: "header" };
+    tmp15 = closure_5(tmp12(10886), obj6);
+    tmp14 = closure_5;
+  } else {
+    tmp14 = closure_5;
+    const obj7 = { style: tmp.iconPlaceholder, children: closure_5(AppsIcon, obj8) };
+    obj8 = { size: "xxs", color: otherName(575).colors.INTERACTIVE_ICON_DEFAULT };
+    AppsIcon = tmp8(6831).AppsIcon;
+    tmp15 = closure_5(tmp13, obj7);
+  }
+  items = [tmp15, ];
+  const obj9 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, style: tmp.appName, children: otherName };
+  items[1] = tmp14(Text_Text.Text, obj9);
+  items1 = [closure_6(View, obj5), , ];
+  let tmp14Result = null;
+  if (null != linkedAppPurposeResult) {
+    const obj10 = { variant: "body-sm/normal", color: "text-default", lineClamp: 2, children: linkedAppPurposeResult };
+    tmp14Result = tmp14(tmp8(5762).Text, obj10);
+  }
+  items1[1] = tmp14Result;
+  const obj11 = { children: null };
+  const tmp18 = closure_7;
+  if (editable) {
+    let testDataToggle;
+    const TableRowGroup2 = tmp8(6948).TableRowGroup;
+    if (linkedAppSettingsResult != null) {
+      testDataToggle = linkedAppSettingsResult.testDataToggle;
+    }
+    let tmp14Result7 = null;
+    if (null != testDataToggle) {
+      const obj12 = {
+        label: linkedAppSettingsResult.testDataToggle.label,
+        subLabel: linkedAppSettingsResult.testDataToggle.description,
+        value: linkedAppSettingsResult.testDataToggle.checked,
+        onValueChange(arg0) {
+              const testDataToggle = _undefined.testDataToggle;
+              return dependencyMap(testDataToggle.buildFor(arg0));
+            }
+      };
+      tmp14Result7 = tmp14(tmp8(7712).TableSwitchRow, obj12);
+    }
+    const items2 = [tmp14Result7, , , ];
+    let prop;
+    if (linkedAppSettingsResult != null) {
+      prop = linkedAppSettingsResult.legacyLiveUsesPreview;
+    }
+    let tmp14Result8 = null;
+    if (true === prop) {
+      const obj13 = {
+        label: intl2.string(otherName(4381).oLIrTG),
+        onPress() {
+              return dependencyMap(_undefined.fixLiveBuild);
+            }
+      };
+      const TableRow2 = tmp8(6857).TableRow;
+      intl2 = tmp8(1113).intl;
+      tmp14Result8 = tmp14(TableRow2, obj13);
+    }
+    items2[1] = tmp14Result8;
+    let tmp14Result9 = null;
+    if (null != onOpenTargetSettings) {
+      const obj14 = { label: intl3.formatToPlainString(otherName(4381).DfBXSF, obj15), arrow: true, onPress: onOpenTargetSettings };
+      const TableRow3 = tmp8(6857).TableRow;
+      intl3 = tmp8(1113).intl;
+      obj15 = { target: sides.target };
+      tmp14Result9 = tmp14(TableRow3, obj14);
+    }
+    const obj16 = { hasIcons: false, children: items2 };
+    items2[2] = tmp14Result9;
+    const obj17 = {
+      label: intl4.string(otherName(4381).bN1S9T),
+      variant: "danger",
+      onPress: function confirmRemove() {
+          let intl;
+          let intl2;
+          let intl3;
+          let obj2;
+          let obj3;
+          const tmp = AlertModal;
+          const showConfirmModal = tmp.showConfirmModal;
+          const obj = { key: "ConjureRemoveLinkedApp-" + require, title: intl.formatToPlainString(_modDef4381.zSfIvv, obj2), content: intl2.formatToPlainString(_modDef4381["7TX+mR"], obj3), confirmText: intl3.string(_modDef4381.vDZEGQ), variant: "destructive", onConfirm: View };
+          intl = intl11.intl;
+          obj2 = { name: otherName };
+          intl2 = intl11.intl;
+          obj3 = { name: otherName };
+          intl3 = intl11.intl;
+          showConfirmModal(obj);
+        }
+    };
+    const TableRow4 = tmp8(6857).TableRow;
+    intl4 = tmp8(1113).intl;
+    items2[3] = tmp14(TableRow4, obj17);
+    const items3 = [closure_6(TableRowGroup2, obj16), ];
+    let note;
+    if (linkedAppSettingsResult != null) {
+      note = linkedAppSettingsResult.note;
+    }
+    let tmp14Result10 = null;
+    if (null != note) {
+      const obj18 = { variant: "body-sm/normal", color: "text-muted", children: linkedAppSettingsResult.note };
+      tmp14Result10 = tmp14(tmp8(5762).Text, obj18);
+    }
+    items3[1] = tmp14Result10;
+    obj11.children = items3;
+    tmp21 = obj11;
+  } else {
+    let tmp14Result11 = null;
+    if (null != linkedAppDataSummaryResult) {
+      const obj19 = { variant: "body-sm/normal", color: "text-subtle", children: linkedAppDataSummaryResult };
+      tmp14Result11 = tmp14(tmp8(5762).Text, obj19);
+    }
+    const items4 = [tmp14Result11, ];
+    let tmp14Result12 = null;
+    if (null != onOpenTargetSettings) {
+      const obj20 = { hasIcons: false, children: tmp14(TableRow, obj21) };
+      const TableRowGroup = tmp8(6948).TableRowGroup;
+      obj21 = { label: intl.formatToPlainString(otherName(4381).DfBXSF, obj22), arrow: true, onPress: onOpenTargetSettings };
+      TableRow = tmp8(6857).TableRow;
+      intl = tmp8(1113).intl;
+      obj22 = { target: sides.target };
+      tmp14Result12 = tmp14(TableRowGroup, obj20);
+    }
+    items4[1] = tmp14Result12;
+    obj11.children = items4;
+    tmp21 = obj11;
+  }
+  items1[2] = closure_6(tmp18, tmp21);
+  return closure_6(Stack, obj4);
 }
+const View = react_native.View;
 const canPublishProject = ConjureProjectStore.canPublishProject;
-({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
-const ConjureLinkedAppSheet = "ConjureLinkedAppSheet";
+({ jsx: hasOwnProperty, jsxs: metroRequire, Fragment: metroImportDefault } = Fragment);
+let createStyles = createStyles_mod;
+let obj = { app: obj2, appName: { flexShrink: 1 }, iconPlaceholder: size };
+obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
+createStyles = createStyles.createStyles;
+size = { alignItems: "center", justifyContent: "center", width: nativeDefault.space.PX_20, height: nativeDefault.space.PX_20, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
+let closure_8 = createStyles(obj);
+size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/native/ConjureLinkedAppsTab.tsx");
 
 export default function ConjureLinkedAppsTab(linkedApps) {
@@ -76,242 +221,223 @@ export default function ConjureLinkedAppsTab(linkedApps) {
   let c3;
   let c4;
   let c5;
+  let c6;
+  let c7;
   let callers;
   let failed;
   let intl;
+  let intl10;
   let intl2;
-  let items;
+  let intl3;
+  let intl5;
+  let intl6;
+  let intl7;
+  let intl8;
+  let intl9;
   let items1;
   let items2;
-  let obj4;
-  let obj7;
+  let items4;
+  let onConnectApp;
   let str2;
   let str3;
   let string;
   let targets;
-  let tmp10Result;
-  let tmp4Result;
+  let tmp16;
+  let tmp5Result;
   linkedApps = linkedApps.linkedApps;
-  const onOpenSettings = linkedApps.onOpenSettings;
+  ({ onOpenSettings: importDefault, onConnectApp } = linkedApps);
   dependencyMap = undefined;
   c3 = undefined;
   c4 = undefined;
   c5 = undefined;
-  ({ callers, targets, projects: c2, names: c3, failed, setBuild: c4, remove: c5 } = linkedApps);
-  let tmp = c5;
-  const tmp2 = linkedApps;
-  const tmp3 = dependencyMap;
+  c6 = undefined;
+  c7 = undefined;
+  ({ callers, targets, projects: c2, names: c3, failed, setBuild: c4, remove: c5, setTargetBuild: c6, removeTarget: c7 } = linkedApps);
+  let tmp = 0 === callers.length;
   const saved = linkedApps.saved;
-  let obj = { spacing: onOpenSettings(575).space.PX_24, children: items1 };
-  const tmp4 = onOpenSettings;
-  let Stack = linkedApps(5761).Stack;
-  let tmpResult = null;
-  if (callers.length > 0) {
-    let obj2 = { spacing: tmp4(575).space.PX_16, children: items };
-    const Stack2 = tmp2(5761).Stack;
-    let obj3 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl.formatToPlainString(tmp4(4381).uLPdNT, obj4) };
-    const Text = tmp2(5762).Text;
-    intl = tmp2(1113).intl;
-    obj4 = { name: linkedApps.name };
-    items = [
-      c4(Text, obj3),
-      callers.map((project_id) => {
-          let flow;
-          let intl;
-          let items;
-          project_id = project_id.project_id;
-          let tmp = _undefined2[project_id];
-          const name = tmp;
-          const linkedAppSettings = linkedApps(c2[12]).linkedAppSettings;
-          linkedApps(c2[12]);
-          let obj = linkedApps(c2[12]);
-          const linkedAppSettingsResult = linkedAppSettings(obj.linkedAppCallerSides(project_id, project_id), project_id.build);
-          let obj2 = linkedApps(c2[12]);
-          const linkedAppPurposeResult = obj2.linkedAppPurpose(project_id.purpose);
-          let obj3 = { spacing: onOpenSettings(c2[10]).space.PX_8, children: items };
-          const Stack = linkedApps(c2[9]).Stack;
-          const obj4 = { caller: tmp, target: project_id.name, callerProject: c2[project_id], targetProject: project_id.project, flow };
-          flow = project_id.flow;
-          const tmp10 = onOpenSettings(c2[13]);
-          const tmp8 = onOpenSettings;
-          if (flow == null) {
-            flow = null;
-          }
-          items = [_undefined(tmp10, obj4), , , ];
-          let tmp9Result = null;
-          if (null != linkedAppPurposeResult) {
-            const obj5 = { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: linkedAppPurposeResult };
-            tmp9Result = tmp9(tmp2(tmp3[11]).Text, obj5);
-          }
-          items[1] = tmp9Result;
-          let preview;
-          const TableRowGroup = tmp2(tmp3[14]).TableRowGroup;
-          if (linkedAppSettingsResult != null) {
-            preview = linkedAppSettingsResult.preview;
-          }
-          function onBuildChange(arg0) {
-            return c4(project_id, arg0);
-          }
-          let tmp9Result4 = null;
-          if (null != preview) {
-            const obj6 = { name: tmp, setting: linkedAppSettingsResult.preview, onBuildChange };
-            tmp9Result4 = tmp9(SettingRow, obj6);
-          }
-          const items1 = [tmp9Result4, , ];
-          let tmp9Result5 = null;
-          if (null != linkedAppSettingsResult) {
-            const obj7 = { name: tmp, setting: linkedAppSettingsResult.live, onBuildChange };
-            tmp9Result5 = tmp9(SettingRow, obj7);
-          }
-          const obj8 = { hasIcons: false, children: items1 };
-          items1[1] = tmp9Result5;
-          const obj9 = {
-            label: intl.string(tmp8(c2[8]).bN1S9T),
-            variant: "danger",
-            onPress() {
-              let intl;
-              let intl2;
-              let intl3;
+  if (tmp) {
+    tmp = 0 === targets.length;
+  }
+  let tmp2 = c6;
+  let tmp3 = linkedApps;
+  let obj = { spacing: null, children: null };
+  const Stack = linkedApps(5761).Stack;
+  const space = nativeDefault.space;
+  if (tmp) {
+    obj.spacing = space.PX_16;
+    let obj2 = { variant: "body-sm/normal", color: "text-subtle", children: intl5.string(tmp5(4381).HLPZMu) };
+    const Text4 = tmp3(5762).Text;
+    intl5 = tmp3(1113).intl;
+    const items = [c5(Text4, obj2), , ];
+    const obj3 = { hasIcons: false, children: items1 };
+    const TableRowGroup = tmp3(6948).TableRowGroup;
+    const obj4 = { label: intl6.string(_modDef4381.fRTWn2), subLabel: intl7.string(_modDef4381.p7G7PQ) };
+    const TableRow = tmp3(6857).TableRow;
+    intl6 = tmp3(1113).intl;
+    intl7 = tmp3(1113).intl;
+    items1 = [c5(TableRow, obj4), ];
+    const obj5 = { label: intl8.string(_modDef4381["5/XYee"]), subLabel: intl9.string(_modDef4381.rdQhKP) };
+    const TableRow2 = tmp3(6857).TableRow;
+    intl8 = tmp3(1113).intl;
+    intl9 = tmp3(1113).intl;
+    items1[1] = c5(TableRow2, obj5);
+    items[1] = tmp2(TableRowGroup, obj3);
+    let tmp17Result = null;
+    const tmp17 = c5;
+    if (null != onConnectApp) {
+      const obj6 = { variant: "primary", size: "sm", text: intl10.string(_modDef4381["6ZzPbr"]), onPress: onConnectApp };
+      const Button2 = tmp3(5776).Button;
+      intl10 = tmp3(1113).intl;
+      tmp17Result = tmp17(Button2, obj6);
+    }
+    items[2] = tmp17Result;
+    obj.children = items;
+    tmp16 = obj;
+  } else {
+    let tmp14Result;
+    obj.spacing = space.PX_24;
+    let tmp6 = null;
+    let tmp2Result = null;
+    if (callers.length > 0) {
+      const obj7 = { spacing: nativeDefault.space.PX_16, children: items2 };
+      const Stack2 = tmp3(5761).Stack;
+      const obj8 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl.string(_modDef4381.uLPdNT) };
+      const Text = tmp3(5762).Text;
+      intl = tmp3(1113).intl;
+      items2 = [
+        c5(Text, obj8),
+        callers.map((project_id) => {
               let obj2;
-              let obj3;
-              let closure_0 = project_id;
-              const tmp = AlertModal;
-              const showConfirmModal = tmp.showConfirmModal;
+              let tmp3;
               const obj = {
-                key: "ConjureRemoveLinkedApp-" + project_id,
-                title: intl.formatToPlainString(_modDef4381.zSfIvv, obj2),
-                content: intl2.formatToPlainString(_modDef4381["7TX+mR"], obj3),
-                confirmText: intl3.string(_modDef4381.vDZEGQ),
-                variant: "destructive",
-                onConfirm() {
-                  return closure_2_5(closure_0);
+                id: "caller-" + project_id.project_id,
+                otherName: _undefined2[project_id.project_id],
+                otherProject: tmp3,
+                sides: obj2.linkedAppCallerSides(project_id, project_id),
+                build: null,
+                purpose: null,
+                editable: true,
+                onBuildChange(arg0) {
+                  return c4(project_id.project_id, arg0);
+                },
+                onRemove() {
+                  return c5(project_id.project_id);
                 }
               };
-              intl = intl4.intl;
-              obj2 = { name };
-              intl2 = intl4.intl;
-              obj3 = { name };
-              intl3 = intl4.intl;
-              showConfirmModal(obj);
-            }
-          };
-          const TableRow = tmp2(tmp3[3]).TableRow;
-          intl = tmp2(tmp3[7]).intl;
-          items1[2] = _undefined(TableRow, obj9);
-          items[2] = _undefined3(TableRowGroup, obj8);
-          let note;
-          if (linkedAppSettingsResult != null) {
-            note = linkedAppSettingsResult.note;
-          }
-          let tmp9Result6 = null;
-          if (null != note) {
-            const obj10 = { variant: "body-sm/normal", color: "text-muted", children: linkedAppSettingsResult.note };
-            tmp9Result6 = tmp9(tmp2(tmp3[11]).Text, obj10);
-          }
-          items[3] = tmp9Result6;
-          return _undefined3(Stack, obj3, project_id);
-        })
-    ];
-    tmpResult = tmp(Stack2, obj2);
-  }
-  items1 = [tmpResult, , ];
-  let tmpResult2 = null;
-  if (targets.length > 0) {
-    let obj5 = { spacing: tmp4(575).space.PX_16, children: items2 };
-    const Stack3 = tmp2(5761).Stack;
-    let tmp8 = c4;
-    let obj6 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl2.formatToPlainString(tmp4(4381).L3Bf1s, obj7) };
-    const Text2 = tmp2(5762).Text;
-    intl2 = tmp2(1113).intl;
-    obj7 = { name: linkedApps.name };
-    items2 = [
-      c4(Text2, obj6),
-      targets.map((project_id) => {
-          let TableRow;
-          let flow;
-          let intl;
-          let items;
-          let obj10;
-          let obj9;
-          project_id = project_id.project_id;
-          const obj = linkedApps(_undefined[12]);
-          const linkedAppTargetSidesResult = obj.linkedAppTargetSides(project_id, project_id);
-          const obj2 = linkedApps(_undefined[12]);
-          const linkedAppPurposeResult = obj2.linkedAppPurpose(project_id.purpose);
-          const obj3 = linkedApps(_undefined[12]);
-          const linkedAppDataSummaryResult = obj3.linkedAppDataSummary(linkedAppTargetSidesResult, project_id.build);
-          const obj4 = { spacing: onOpenSettings(_undefined[10]).space.PX_8, children: items };
-          const Stack = linkedApps(_undefined[9]).Stack;
-          const obj5 = { caller: linkedAppTargetSidesResult.caller, target: linkedAppTargetSidesResult.target, callerProject: project_id.project, targetProject: _undefined[project_id], flow };
-          flow = project_id.flow;
-          const tmp10 = onOpenSettings(_undefined[13]);
-          const tmp7 = c5;
-          const tmp8 = onOpenSettings;
-          if (flow == null) {
-            flow = null;
-          }
-          items = [_undefined(tmp10, obj5), , , ];
-          let tmp9Result = null;
-          if (null != linkedAppPurposeResult) {
-            const obj6 = { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: linkedAppPurposeResult };
-            tmp9Result = tmp9(tmp2(tmp3[11]).Text, obj6);
-          }
-          items[1] = tmp9Result;
-          let tmp9Result3 = null;
-          if (null != linkedAppDataSummaryResult) {
-            const obj7 = { variant: "body-sm/normal", color: "text-subtle", children: linkedAppDataSummaryResult };
-            tmp9Result3 = tmp9(tmp2(tmp3[11]).Text, obj7);
-          }
-          items[2] = tmp9Result3;
-          let tmp9Result4 = null;
-          if (null != _undefined[project_id]) {
-            tmp9Result4 = null;
-            if (_undefined2(_undefined[project_id])) {
-              const obj8 = { hasIcons: false, children: _undefined(TableRow, obj9) };
-              const TableRowGroup = tmp2(tmp3[14]).TableRowGroup;
-              obj9 = {
-                label: intl.formatToPlainString(tmp8(_undefined[8]).DfBXSF, obj10),
-                arrow: true,
-                onPress() {
-                      return onOpenSettings(project_id);
-                    }
+              tmp3 = _undefined[project_id.project_id];
+              const tmp = c5;
+              const tmp2 = ConnectionSection;
+              if (tmp3 == null) {
+                tmp3 = null;
+              }
+              ({ build: obj.build, purpose: obj.purpose } = project_id);
+              obj2 = linkedApps(_undefined[6]);
+              return tmp(tmp2, obj, project_id.project_id);
+            })
+      ];
+      tmp2Result = tmp2(Stack2, obj7);
+    }
+    const items3 = [tmp2Result, , , ];
+    let tmp2Result2 = null;
+    if (targets.length > 0) {
+      const obj9 = { spacing: nativeDefault.space.PX_16, children: items4 };
+      const Stack3 = tmp3(5761).Stack;
+      const obj10 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: intl2.string(_modDef4381.L3Bf1s) };
+      const Text2 = tmp3(5762).Text;
+      intl2 = tmp3(1113).intl;
+      items4 = [
+        c5(Text2, obj10),
+        targets.map((project_id) => {
+              let fn;
+              let obj2;
+              let tmp = _undefined[project_id.project_id];
+              if (tmp == null) {
+                tmp = null;
+              }
+              let tmp2 = null != tmp;
+              if (tmp2) {
+                tmp2 = _undefined3(tmp);
+              }
+              if (tmp2) {
+                tmp2 = null != c6;
+              }
+              if (tmp2) {
+                tmp2 = null != c7;
+              }
+              const obj = {
+                id: "target-" + project_id.project_id,
+                otherName: _undefined2[project_id.project_id],
+                otherProject: tmp,
+                sides: obj2.linkedAppTargetSides(project_id, project_id),
+                build: null,
+                purpose: null,
+                editable: tmp2,
+                onBuildChange(arg0) {
+                  let tmpResult;
+                  if (c6 != null) {
+                    tmpResult = tmp(project_id.project_id, arg0);
+                  }
+                  return tmpResult;
+                },
+                onRemove() {
+                  let tmpResult;
+                  if (c7 != null) {
+                    tmpResult = tmp(project_id.project_id);
+                  }
+                  return tmpResult;
+                },
+                onOpenTargetSettings: fn
               };
-              TableRow = tmp2(tmp3[3]).TableRow;
-              intl = tmp2(tmp3[7]).intl;
-              obj10 = { target: linkedAppTargetSidesResult.target };
-              tmp9Result4 = tmp9(TableRowGroup, obj8);
-            }
-          }
-          items[3] = tmp9Result4;
-          return tmp7(Stack, obj4, project_id);
-        })
-    ];
-    tmpResult2 = tmp(Stack3, obj5);
+              ({ build: obj.build, purpose: obj.purpose } = project_id);
+              fn = undefined;
+              obj2 = linkedApps(_undefined[6]);
+              const tmp6 = c5;
+              const tmp7 = ConnectionSection;
+              if (null != tmp) {
+                if (_undefined3(tmp)) {
+                  fn = () => importDefault(project_id.project_id);
+                }
+              }
+              return tmp6(tmp7, obj, project_id.project_id);
+            })
+      ];
+      tmp2Result2 = tmp2(Stack3, obj9);
+    }
+    items3[1] = tmp2Result2;
+    let tmp11 = null;
+    if (null != onConnectApp) {
+      const obj11 = { variant: "secondary", size: "sm", text: intl3.string(_modDef4381.v3ACTL), onPress: onConnectApp };
+      const Button = tmp3(5776).Button;
+      intl3 = tmp3(1113).intl;
+      tmp11 = c5(Button, obj11);
+    }
+    items3[2] = tmp11;
+    if (failed) {
+      let str = "text-muted";
+      const Text3 = tmp3(5762).Text;
+      const tmp14 = c5;
+      if (failed) {
+        str = "text-feedback-critical";
+      }
+      const obj12 = { variant: "body-sm/normal", color: str, accessibilityRole: str2, accessibilityLiveRegion: str3, children: string(failed ? tmp5Result.dIEOrl : tmp5Result["/d6saK"]) };
+      str2 = undefined;
+      if (failed) {
+        str2 = "alert";
+      }
+      str3 = "polite";
+      if (failed) {
+        str3 = "assertive";
+      }
+      const intl4 = tmp3(1113).intl;
+      string = intl4.string;
+      tmp5Result = _modDef4381;
+      tmp14Result = tmp14(Text3, obj12);
+    } else {
+      tmp14Result = null;
+    }
+    items3[3] = tmp14Result;
+    obj.children = items3;
+    tmp16 = obj;
   }
-  items1[1] = tmpResult2;
-  if (failed) {
-    let tmp10 = c4;
-    let str = "text-muted";
-    const Text3 = tmp2(5762).Text;
-    if (failed) {
-      str = "text-feedback-critical";
-    }
-    let obj8 = { variant: "body-sm/normal", color: str, accessibilityRole: str2, accessibilityLiveRegion: str3, children: string(failed ? tmp4Result.dIEOrl : tmp4Result["/d6saK"]) };
-    str2 = undefined;
-    if (failed) {
-      str2 = "alert";
-    }
-    str3 = "polite";
-    if (failed) {
-      str3 = "assertive";
-    }
-    let intl3 = tmp2(1113).intl;
-    string = intl3.string;
-    tmp4Result = tmp4(4381);
-    tmp10Result = tmp10(Text3, obj8);
-  } else {
-    tmp10Result = null;
-  }
-  items1[2] = tmp10Result;
-  return tmp(Stack, obj);
+  return tmp2(Stack, tmp16);
 };

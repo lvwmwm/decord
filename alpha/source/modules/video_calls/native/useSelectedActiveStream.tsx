@@ -1,10 +1,10 @@
-// Module ID: 14704
-// Function ID: 14705
+// Module ID: 14709
+// Function ID: 14710
 // Name: useSelectedActiveStream
 // Dependencies: [5433, 5822, 504, 2]
 // Exports: default
 
-// Module 14704 (useSelectedActiveStream)
+// Module 14709 (useSelectedActiveStream)
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import size from "module_2" /* 2 */;

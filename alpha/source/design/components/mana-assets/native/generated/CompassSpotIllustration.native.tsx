@@ -1,26 +1,26 @@
-// Module ID: 19742
-// Function ID: 19743
+// Module ID: 19755
+// Function ID: 19756
 // Name: CompassSpotIllustration
-// Dependencies: [19, 21, 19743, 19744, 19745, 6957, 5958, 2]
+// Dependencies: [19, 21, 19756, 19757, 19758, 6957, 5958, 2]
 // Exports: CompassSpotIllustration
 
-// Module 19742 (CompassSpotIllustration)
+// Module 19755 (CompassSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef19743 from "module_19743" /* 19743 */;
-import _modDef19744 from "module_19744" /* 19744 */;
-import _modDef19745 from "module_19745" /* 19745 */;
+import _modDef19756 from "module_19756" /* 19756 */;
+import _modDef19757 from "module_19757" /* 19757 */;
+import _modDef19758 from "module_19758" /* 19758 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19743 };
+let obj2 = { uri: _modDef19756 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19744 };
+let obj3 = { uri: _modDef19757 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef19745 };
-({ uri: _modDef19745 });
+obj[3] = { uri: _modDef19758 };
+({ uri: _modDef19758 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CompassSpotIllustration.native.tsx");
 

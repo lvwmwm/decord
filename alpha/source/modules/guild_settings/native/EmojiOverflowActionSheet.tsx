@@ -1,13 +1,13 @@
-// Module ID: 20671
-// Function ID: 20672
+// Module ID: 20684
+// Function ID: 20685
 // Name: EmojiOverflowActionSheet
-// Dependencies: [5, 19, 17, 21, 5244, 7709, 5958, 1416, 5762, 6948, 6857, 5978, 1113, 11162, 10051, 5915, 5952, 6941, 2]
+// Dependencies: [5, 19, 17, 21, 5244, 7709, 5958, 1416, 5762, 6948, 6857, 5978, 1113, 11169, 10051, 5915, 5952, 6941, 2]
 // Exports: default
 
-// Module 20671 (EmojiOverflowActionSheet)
+// Module 20684 (EmojiOverflowActionSheet)
 import react_native from "react-native" /* 17 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11162 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11169 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -105,7 +105,7 @@ export default function EmojiOverflowActionSheet(emoji) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             let c4;
@@ -177,7 +177,7 @@ export default function EmojiOverflowActionSheet(emoji) {
                 }
                 closure_130_4();
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp38) {
               closure_3 = tmp38;

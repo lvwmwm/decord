@@ -1,7 +1,7 @@
 // Module ID: 10612
 // Function ID: 10613
 // Name: useUserListData
-// Dependencies: [109, 32, 19, 9823, 9821, 8637, 1408, 5186, 1389, 1071, 5171, 9820, 9034, 572, 9822, 6634, 12, 1113, 10613, 2]
+// Dependencies: [109, 32, 19, 9823, 9821, 8638, 1408, 5186, 1389, 1071, 5171, 9820, 9034, 572, 9822, 6634, 12, 1113, 10613, 2]
 // Exports: default
 
 // Module 10612 (useUserListData)
@@ -18,7 +18,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FriendSuggestionStore from "FriendSuggestionStore" /* 9823 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -131,7 +131,7 @@ function parseUserSearchResults(affinitySuggestionsLimit) {
   let withFriendSuggestions;
   let withFriends;
   let withGuildMembers;
-  const f99979 = (items) => items.items;
+  const f100029 = (items) => items.items;
   ({ data, withFriends, excludeCurrentUser } = affinitySuggestionsLimit);
   ({ withGuildMembers, withAffinitySuggestions, withFriendSuggestions, withFriendRequests, withFriendRequestsIncoming, withFriendRequestsOutgoing, withFriendRequestsSpam } = affinitySuggestionsLimit);
   if (excludeCurrentUser === undefined) {
@@ -198,8 +198,8 @@ function parseUserSearchResults(affinitySuggestionsLimit) {
   } else {
     items11 = [];
   }
-  let items9 = [{ title: null, items: items11.flatMap(f99979) }];
-  const obj = { title: null, items: items11.flatMap(f99979) };
+  let items9 = [{ title: null, items: items11.flatMap(f100029) }];
+  const obj = { title: null, items: items11.flatMap(f100029) };
   const obj2 = { title: intl.string(intl6.t.HbJ7eD), items: valueResult2 };
   intl = intl6.intl;
   if (withAffinitySuggestions) {

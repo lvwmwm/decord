@@ -1,7 +1,7 @@
 // Module ID: 9895
 // Function ID: 9896
 // Name: openAppStoreOverlayMediaModal
-// Dependencies: [32, 5, 5672, 1071, 1500, 8915, 2125, 8916, 8917, 9896, 1113, 5671, 5809, 9897, 2]
+// Dependencies: [32, 5, 5672, 1071, 1500, 8916, 2125, 8917, 8918, 9896, 1113, 5671, 5809, 9897, 2]
 // Exports: openAppStoreOverlayMediaModal
 
 // Module 9895 (openAppStoreOverlayMediaModal)

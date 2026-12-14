@@ -1,10 +1,10 @@
 // Module ID: 10774
 // Function ID: 10775
 // Name: QRCodeSvg
-// Dependencies: [10771, 19, 8108]
+// Dependencies: [10771, 19, 8109]
 
 // Module 10774 (QRCodeSvg)
-import inlineStyles from "inlineStyles" /* 8108 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
 import module_10771 from "module_10771" /* 10771 */;
 import react_mod from "react" /* 19 */;
 

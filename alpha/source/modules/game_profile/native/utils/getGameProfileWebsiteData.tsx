@@ -1,7 +1,7 @@
 // Module ID: 9598
 // Function ID: 9599
 // Name: getGameProfileWebsiteData
-// Dependencies: [19, 21, 9416, 9225, 9413, 1113, 8586, 9599, 8588, 8590, 9601, 9603, 9605, 9607, 9609, 8088, 9462, 9425, 2]
+// Dependencies: [19, 21, 9416, 9225, 9413, 1113, 8587, 9599, 8589, 8591, 9601, 9603, 9605, 9607, 9609, 8089, 9462, 9425, 2]
 // Exports: default
 
 // Module 9598 (getGameProfileWebsiteData)

@@ -1,16 +1,16 @@
-// Module ID: 18769
-// Function ID: 18770
+// Module ID: 18775
+// Function ID: 18776
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5245, 7802, 1389, 17239, 1071, 21, 5244, 575, 504, 1188, 5304, 1659, 9939, 8842, 5773, 1712, 5753, 8841, 8713, 5673, 8273, 2125, 7024, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 7802, 1389, 17244, 1071, 21, 5244, 575, 504, 1188, 5304, 1659, 9939, 8843, 5773, 1712, 5753, 8842, 8714, 5673, 8274, 2125, 7024, 2]
 
-// Module 18769 (YouBarAvatar)
+// Module 18775 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import native2 from "native" /* 5304 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import ClipView from "ClipView" /* 8842 */;
+import ClipView from "ClipView" /* 8843 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -18,7 +18,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17239 */;
+import YouBarConstants from "YouBarConstants" /* 17244 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -264,7 +264,7 @@ function YouBarAvatarLarge(transitionState) {
     items7[2] = animatedStyle;
     const View = tmp40(1659).View;
     let nativeCutouts;
-    const tmp40Result = OFFLINE(8842);
+    const tmp40Result = OFFLINE(8843);
     const tmp45 = closure_23;
     if (memo != null) {
       nativeCutouts = memo.nativeCutouts;
@@ -283,7 +283,7 @@ function YouBarAvatarLarge(transitionState) {
     rect = { right: closure_14 - closure_19, bottom: closure_14 - closure_19 };
     items8[1] = closure_22(Avatar, obj6);
     let mapped;
-    const tmp40Result3 = OFFLINE(8842);
+    const tmp40Result3 = OFFLINE(8843);
     if (memo != null) {
       const nativeCutouts1 = memo.nativeCutouts;
       if (nativeCutouts1 != null) {
@@ -302,14 +302,14 @@ function YouBarAvatarLarge(transitionState) {
     let tmp46Result = null != avatarDecoration;
     if (tmp46Result) {
       const obj9 = { size: tmp2Result20.getDecorationSizeForAvatarSize(size), avatarDecoration, decorationStyle: rect1, animate: stateFromStores1 && "always", cutout: getDecorationCutoutForAvatarCutout(memo, (tmp2Result24.getDecorationSizeForAvatarSize(size) - tmp5) / 2) };
-      const tmp40Result4 = OFFLINE(8841);
-      tmp2Result20 = tmp2(8713);
+      const tmp40Result4 = OFFLINE(8842);
+      tmp2Result20 = tmp2(8714);
       rect1 = { position: "absolute", top: -tmp2Result21.getDecorationSizeForAvatarSize(size) - tmp5 / 2, left: -tmp2Result22.getDecorationSizeForAvatarSize(size) - tmp5 / 2 };
-      tmp2Result21 = tmp2(8713);
-      tmp2Result22 = tmp2(8713);
-      getDecorationCutoutForAvatarCutout = tmp2(8713).getDecorationCutoutForAvatarCutout;
-      tmp2(8713);
-      tmp2Result24 = tmp2(8713);
+      tmp2Result21 = tmp2(8714);
+      tmp2Result22 = tmp2(8714);
+      getDecorationCutoutForAvatarCutout = tmp2(8714).getDecorationCutoutForAvatarCutout;
+      tmp2(8714);
+      tmp2Result24 = tmp2(8714);
       tmp46Result = tmp46(tmp40Result4, obj9, avatarDecoration.asset);
     }
     items8[3] = tmp46Result;
@@ -540,7 +540,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -572,7 +572,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
           value.openUserSettings();
           closure_128_2(false);
           _undefined = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp11) {
         _undefined = 3;

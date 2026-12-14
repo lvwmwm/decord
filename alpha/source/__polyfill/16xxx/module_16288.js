@@ -1,15 +1,18 @@
 // Module ID: 16288
 // Function ID: 16289
-// Dependencies: [16267]
+// Dependencies: [16289]
 
 // Module 16288
-import _mod16267 from "module_16267" /* 16267 */;
+import prop_mod from "module_16289" /* 16289 */;
 
-const tmp = _mod16267.navigator && _mod16267.navigator.userAgent;
-let str = "";
-if (tmp) {
-  const _String = String;
-  str = String(tmp);
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
+}
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
 }
 
-export default str;
+export default prop;

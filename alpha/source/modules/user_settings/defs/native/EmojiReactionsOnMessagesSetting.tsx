@@ -1,13 +1,13 @@
-// Module ID: 17654
-// Function ID: 17655
+// Module ID: 17659
+// Function ID: 17660
 // Name: EmojiReactionsOnMessagesSetting
-// Dependencies: [8485, 11882, 1113, 5068, 2]
+// Dependencies: [8486, 11884, 1113, 5068, 2]
 
-// Module 17654 (EmojiReactionsOnMessagesSetting)
+// Module 17659 (EmojiReactionsOnMessagesSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8485 */;
-import SettingBuilders from "SettingBuilders" /* 11882 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

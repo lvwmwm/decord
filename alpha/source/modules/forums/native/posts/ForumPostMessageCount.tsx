@@ -1,15 +1,15 @@
-// Module ID: 12482
-// Function ID: 12483
+// Module ID: 12484
+// Function ID: 12485
 // Name: ForumPostMessageCount
-// Dependencies: [19, 17, 21, 5244, 575, 1381, 9120, 1113, 6796, 5762, 11598, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1381, 9120, 1113, 6796, 5762, 11605, 2]
 // Exports: default
 
-// Module 12482 (ForumPostMessageCount)
+// Module 12484 (ForumPostMessageCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import ForumHooks from "ForumHooks" /* 9120 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11598 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 11605 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

@@ -1,18 +1,18 @@
-// Module ID: 12166
-// Function ID: 12167
+// Module ID: 12168
+// Function ID: 12169
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 11585, 5093, 5176, 5186, 1389, 10619, 1071, 11582, 21, 5244, 563, 12167, 12168, 9205, 12170, 12175, 7420, 12176, 12187, 12188, 1113, 10891, 10890, 5275, 5076, 12190, 12197, 10750, 12198, 2024, 10728, 5761, 8254, 12202, 12204, 2685, 2]
+// Dependencies: [32, 19, 17, 11592, 5093, 5176, 5186, 1389, 10619, 1071, 11589, 21, 5244, 563, 12169, 12170, 9205, 12172, 12177, 7420, 12178, 12189, 12190, 1113, 10898, 10897, 5275, 5076, 12192, 12199, 10750, 12200, 2024, 10728, 5761, 8255, 12204, 12206, 2685, 2]
 // Exports: default
 
-// Module 12166 (useMemberListAction)
+// Module 12168 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
 import UsersFastListConstants from "UsersFastListConstants" /* 10619 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11582 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12167 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12176 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12169 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12178 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11585 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import PermissionStore_mod from "PermissionStore" /* 5176 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
@@ -37,7 +37,7 @@ const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PA
 ({ Permissions: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14 } = Constants);
 let closure_15 = GameOrganizationInviteConstants.GameOrganizationInviteSources;
 ({ jsx: closure_16, jsxs: closure_17 } = Fragment);
-let closure_18 = { listActionRenderer: "find", listActionHeight: "AnalyticEvents" };
+let closure_18 = { listActionRenderer: "t", listActionHeight: "formatToPlainString" };
 let closure_19 = [];
 let obj = { wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } };
 let closure_20 = createStyles.createStyles(obj);

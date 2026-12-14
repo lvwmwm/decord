@@ -1,12 +1,12 @@
-// Module ID: 19674
-// Function ID: 19675
+// Module ID: 19687
+// Function ID: 19688
 // Name: SearchHistoricalIndexingHeader
-// Dependencies: [19, 2196, 9111, 21, 5244, 13344, 6859, 5762, 1113, 2]
+// Dependencies: [19, 2196, 9111, 21, 5244, 13350, 6859, 5762, 1113, 2]
 // Exports: default
 
-// Module 19674 (SearchHistoricalIndexingHeader)
+// Module 19687 (SearchHistoricalIndexingHeader)
 import Fragment from "Fragment" /* 21 */;
-import TrackingDefault from "Tracking" /* 13344 */;
+import TrackingDefault from "Tracking" /* 13350 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import SearchConstants from "SearchConstants" /* 9111 */;

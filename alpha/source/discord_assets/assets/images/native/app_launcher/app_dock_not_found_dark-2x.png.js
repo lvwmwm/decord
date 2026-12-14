@@ -1,0 +1,11 @@
+// Module ID: 13159
+// Function ID: 13160
+// Dependencies: [2]
+
+// Module 13159
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/images/native/app_launcher/app_dock_not_found_dark-2x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/534937c8d623db9af448747a5856f4ca62184dddf540e6b8d0a92df2ad605119.png";
+export const metadata = { fileBytes: 10518 };

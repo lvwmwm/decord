@@ -1,16 +1,16 @@
-// Module ID: 13828
-// Function ID: 13829
+// Module ID: 13834
+// Function ID: 13835
 // Name: DiscoverabilityLanding
-// Dependencies: [19, 17, 13710, 1071, 21, 5244, 575, 5846, 1634, 5671, 13829, 2125, 6943, 5958, 13830, 5762, 1113, 8252, 13738, 5776, 2]
+// Dependencies: [19, 17, 13716, 1071, 21, 5244, 575, 5846, 1634, 5671, 13835, 2125, 6943, 5958, 13836, 5762, 1113, 8253, 13744, 5776, 2]
 // Exports: default
 
-// Module 13828 (DiscoverabilityLanding)
+// Module 13834 (DiscoverabilityLanding)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13710 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13716 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -66,7 +66,7 @@ export default function DiscoverabilityLanding(onNext) {
   react = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { allowPhone, allowEmail };
-    obj.openLazy(asyncRequire(13829, dependencyMap.paths), "Discoverability Landing", obj2);
+    obj.openLazy(asyncRequire(13835, dependencyMap.paths), "Discoverability Landing", obj2);
   }, items);
   let obj = { style: tmp.container, contentContainerStyle: obj2, children: items2 };
   obj2 = { paddingTop: onNext(allowPhone[12]).NAV_BAR_HEIGHT + 32, paddingBottom: bottom + 16 };

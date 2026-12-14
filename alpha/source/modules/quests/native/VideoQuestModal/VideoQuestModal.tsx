@@ -1,15 +1,15 @@
-// Module ID: 17274
-// Function ID: 17275
+// Module ID: 17279
+// Function ID: 17280
 // Name: VideoQuestModal
-// Dependencies: [32, 19, 17, 17236, 1071, 21, 5244, 575, 17275, 14616, 9741, 17237, 8922, 1659, 5773, 1634, 17276, 7625, 17279, 17306, 9732, 9735, 14609, 6109, 12161, 2]
+// Dependencies: [32, 19, 17, 17241, 1071, 21, 5244, 575, 17280, 14621, 9741, 17242, 8923, 1659, 5773, 1634, 17281, 7625, 17284, 17311, 9732, 9735, 14614, 6109, 12163, 2]
 
-// Module 17274 (VideoQuestModal)
+// Module 17279 (VideoQuestModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import QuestUtils from "QuestUtils" /* 9732 */;
 import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import applyOrientationLock2 from "applyOrientationLock" /* 14616 */;
-import QuestDockConstants from "QuestDockConstants" /* 17236 */;
+import applyOrientationLock2 from "applyOrientationLock" /* 14621 */;
+import QuestDockConstants from "QuestDockConstants" /* 17241 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

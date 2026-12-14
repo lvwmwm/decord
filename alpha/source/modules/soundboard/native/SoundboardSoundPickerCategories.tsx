@@ -1,19 +1,19 @@
-// Module ID: 18868
-// Function ID: 18869
+// Module ID: 18874
+// Function ID: 18875
 // Name: SoundboardSoundPickerCategories
-// Dependencies: [19, 17, 1389, 1071, 21, 8842, 5244, 575, 6747, 6708, 1113, 11224, 5980, 18866, 9451, 6866, 1188, 6820, 8825, 7024, 504, 2180, 10095, 1634, 5834, 10776, 7627, 2]
+// Dependencies: [19, 17, 1389, 1071, 21, 8843, 5244, 575, 6747, 6708, 1113, 11231, 5980, 18872, 9451, 6866, 1188, 6820, 8826, 7024, 504, 2180, 10095, 1634, 5834, 10776, 7627, 2]
 
-// Module 18868 (SoundboardSoundPickerCategories)
+// Module 18874 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import SoundboardTypes from "SoundboardTypes" /* 6747 */;
 import LockIcon from "LockIcon" /* 6820 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import IndicatorDot from "IndicatorDot" /* 8825 */;
-import ClipView from "ClipView" /* 8842 */;
+import IndicatorDot from "IndicatorDot" /* 8826 */;
+import ClipView from "ClipView" /* 8843 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10095 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11224 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18866 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11231 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18872 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -74,7 +74,7 @@ function SoundCategoryItem(style) {
     const tmp15 = importDefault;
     if (flag) {
       const obj3 = { style: tmp.guildItem, cutouts: items, children: tmp16 };
-      tmp18Result = tmp14(tmp15(8842), obj3);
+      tmp18Result = tmp14(tmp15(8843), obj3);
       tmp5 = null;
       tmp6 = null;
       stringResult = name;

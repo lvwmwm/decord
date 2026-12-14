@@ -1,10 +1,10 @@
-// Module ID: 10877
-// Function ID: 10878
+// Module ID: 10835
+// Function ID: 10836
 // Name: openFrame
 // Dependencies: [5434, 5435, 1071, 9913, 5436, 1099, 2]
 // Exports: default, shouldOpenAppChannel
 
-// Module 10877 (openFrame)
+// Module 10835 (openFrame)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;

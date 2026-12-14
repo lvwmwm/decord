@@ -1,10 +1,10 @@
-// Module ID: 20998
-// Function ID: 20999
+// Module ID: 21011
+// Function ID: 21012
 // Name: InviteSettingsModal
-// Dependencies: [32, 19, 5093, 10729, 5115, 5176, 1071, 21, 5244, 575, 1506, 504, 38, 12, 20999, 10734, 5669, 1113, 5771, 7919, 8252, 21000, 10730, 1266, 6885, 7369, 2]
+// Dependencies: [32, 19, 5093, 10729, 5115, 5176, 1071, 21, 5244, 575, 1506, 504, 38, 12, 21012, 10734, 5669, 1113, 5771, 7919, 8253, 21013, 10730, 1266, 6885, 7369, 2]
 // Exports: default
 
-// Module 20998 (InviteSettingsModal)
+// Module 21011 (InviteSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import Navigator from "Navigator" /* 7369 */;
 import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10734 */;
-import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20999 */;
+import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 21012 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -162,9 +162,9 @@ function AdvancedInstantInviteScreen() {
     const obj2 = { roleIds };
     obj.updateSettings(obj2);
   }, []);
-  const Form = tmp2(8252).Form;
+  const Form = tmp2(8253).Form;
   ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10730).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
-  channel(21000);
+  channel(21013);
   ({ temporary: obj7.temporary, flags: obj7.flags, roleIds: obj7.roleIds } = settings);
   return <Form contentContainerStyle={tmp.formContainer}>{null}</Form>;
 }

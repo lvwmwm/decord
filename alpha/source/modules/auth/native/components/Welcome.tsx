@@ -1,10 +1,10 @@
-// Module ID: 18229
-// Function ID: 18230
+// Module ID: 18235
+// Function ID: 18236
 // Name: Welcome
-// Dependencies: [19, 17, 18230, 5660, 6066, 1408, 5860, 9519, 1071, 6067, 5873, 21, 5244, 575, 13698, 1113, 38, 1188, 5299, 5762, 5958, 14941, 7326, 15329, 1506, 1634, 504, 18231, 5771, 9759, 1258, 510, 5910, 6719, 18232, 18226, 1507, 6092, 5776, 5304, 6943, 12233, 2]
+// Dependencies: [19, 17, 18236, 5660, 6066, 1408, 5860, 9519, 1071, 6067, 5873, 21, 5244, 575, 13704, 1113, 38, 1188, 5299, 5762, 5958, 14944, 7326, 15332, 1506, 1634, 504, 18237, 5771, 9759, 1258, 510, 5910, 6719, 18238, 18232, 1507, 6092, 5776, 5304, 6943, 12235, 2]
 // Exports: default
 
-// Module 18229 (Welcome)
+// Module 18235 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -18,13 +18,13 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6067 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9759 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13698 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14941 */;
-import AssetRegistry from "AssetRegistry" /* 15329 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18226 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13704 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14944 */;
+import AssetRegistry from "AssetRegistry" /* 15332 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18232 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AgeGateStore from "AgeGateStore" /* 18230 */;
+import AgeGateStore from "AgeGateStore" /* 18236 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6066 */;
 import UserRecord from "UserRecord" /* 1408 */;
@@ -82,7 +82,7 @@ function InviteCard(invite) {
       _modDef38(null != inviter, "Null inviter");
       const self = this;
       const self2 = this;
-      const obj = { user: tmp10, guildId: "t" };
+      const obj = { user: tmp10, guildId: "isArray" };
       const Avatar = native.Avatar;
       tmp10 = new UserRecord(inviter);
       tmp12 = closure_19(Avatar, obj);
@@ -97,7 +97,7 @@ function InviteCard(invite) {
     } else {
       const self3 = this;
       const self4 = this;
-      const obj4 = { user: tmp29, guildId: "t" };
+      const obj4 = { user: tmp29, guildId: "isArray" };
       const Avatar2 = native.Avatar;
       tmp29 = new UserRecord(inviter);
       const tmp31 = closure_19(Avatar2, obj4);

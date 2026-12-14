@@ -1,10 +1,10 @@
-// Module ID: 11873
-// Function ID: 11874
+// Module ID: 11875
+// Function ID: 11876
 // Name: GiftCodeRedeemError
-// Dependencies: [19, 17, 21, 5244, 575, 1507, 7625, 5958, 11874, 11875, 5762, 1113, 5776, 5809, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1507, 7625, 5958, 11876, 11877, 5762, 1113, 5776, 5809, 2]
 // Exports: default
 
-// Module 11873 (GiftCodeRedeemError)
+// Module 11875 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Link from "Link" /* 1507 */;
@@ -48,9 +48,9 @@ export default function GiftCodeRedeemError(message) {
   const tmp6 = React3;
   const tmp9 = FastImageDefault;
   if (theme.dark) {
-    tmp8Result = tmp8(11874);
+    tmp8Result = tmp8(11876);
   } else {
-    tmp8Result = tmp8(11875);
+    tmp8Result = tmp8(11877);
   }
   items = [hasOwnProperty(tmp9, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.formatToMarkdownString(intl3.t.JUvC0s, {}) };

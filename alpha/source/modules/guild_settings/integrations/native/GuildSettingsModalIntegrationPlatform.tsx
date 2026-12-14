@@ -1,17 +1,17 @@
-// Module ID: 20720
-// Function ID: 20721
+// Module ID: 20733
+// Function ID: 20734
 // Name: GuildSettingsModalIntegrationPlatform
-// Dependencies: [19, 17, 9252, 1071, 21, 5244, 575, 20652, 20624, 7478, 5958, 1416, 5251, 6948, 6857, 7712, 1113, 9251, 5670, 5794, 5753, 1506, 504, 6050, 8273, 2195, 8252, 5761, 5762, 7410, 2]
+// Dependencies: [19, 17, 9252, 1071, 21, 5244, 575, 20665, 20637, 7478, 5958, 1416, 5251, 6948, 6857, 7712, 1113, 9251, 5670, 5794, 5753, 1506, 504, 6050, 8274, 2195, 8253, 5761, 5762, 7410, 2]
 // Exports: default
 
-// Module 20720 (GuildSettingsModalIntegrationPlatform)
+// Module 20733 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import AlertDefault from "Alert" /* 5794 */;
 import PlatformsDefault from "Platforms" /* 7478 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20652 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20665 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
@@ -39,7 +39,7 @@ const shared = tmp(5251);
 const TableRow2 = tmp(6857);
 const TableRowGroup2 = tmp(6948);
 const TableSwitchRow2 = tmp(7712);
-const IntegrationTypes = tmp(20624);
+const IntegrationTypes = tmp(20637);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = react_native);
 ({ GuildSettingsSections: metroImportDefault, HelpdeskArticles: metroImportAll, PlatformTypes: c9, UserSettingsSections: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
@@ -275,7 +275,7 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
       formatResult = format2(ro1jEN, obj6);
     }
     const obj7 = { style: tmp5.form, contentContainerStyle, children: closure_12(Stack, obj8) };
-    const Form = tmp(8252).Form;
+    const Form = tmp(8253).Form;
     obj8 = { style: obj9, spacing: closeGuildSettings(575).space.PX_24, children: items3 };
     obj9 = { paddingHorizontal: token };
     Stack = tmp(5761).Stack;

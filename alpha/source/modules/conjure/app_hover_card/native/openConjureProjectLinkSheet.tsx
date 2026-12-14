@@ -1,12 +1,12 @@
-// Module ID: 15157
-// Function ID: 15158
+// Module ID: 15160
+// Function ID: 15161
 // Name: openConjureProjectLinkSheet
-// Dependencies: [5276, 5809, 15158, 2]
+// Dependencies: [5276, 5809, 15161, 2]
 // Exports: default
 
-// Module 15157 (openConjureProjectLinkSheet)
+// Module 15160 (openConjureProjectLinkSheet)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 15158 */;
+import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 15161 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 10624
 // Function ID: 10625
 // Name: UserRow
-// Dependencies: [5, 19, 17, 5245, 2171, 9823, 5093, 5623, 5186, 9028, 1071, 21, 1361, 5244, 575, 8017, 38, 10625, 6637, 5952, 10626, 10627, 8020, 9824, 504, 1188, 5762, 5299, 10631, 7667, 9939, 1113, 10652, 10653, 6880, 5776, 2160, 9115, 6796, 5813, 2125, 10655, 10656, 10144, 6734, 8472, 6547, 9371, 10470, 9301, 10658, 9382, 10659, 6856, 10678, 6857, 2]
+// Dependencies: [5, 19, 17, 5245, 2171, 9823, 5093, 5623, 5186, 9028, 1071, 21, 1361, 5244, 575, 8017, 38, 10625, 6637, 5952, 10626, 10627, 8020, 9824, 504, 1188, 5762, 5299, 10631, 7667, 9939, 1113, 10652, 10653, 6880, 5776, 2160, 9115, 6796, 5813, 2125, 10655, 10656, 10144, 6734, 8473, 6547, 9371, 10470, 9301, 10658, 9382, 10659, 6856, 10678, 6857, 2]
 
 // Module 10624 (UserRow)
 import react_native from "react-native" /* 17 */;
@@ -75,7 +75,7 @@ let obj = function _handleCall() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp44;
@@ -160,7 +160,7 @@ let obj = function _handleCall() {
               v0 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp44) {
           if (0 === v0) {
@@ -237,7 +237,7 @@ const UserRowModes = UserRowConstants.UserRowModes;
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = Fragment);
 obj = undefined;
 if (PlatformUtils.isIOS()) {
-  obj = { lineHeight: "isArray" };
+  obj = { lineHeight: "fileFinishedImporting" };
 }
 let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = createStyles_mod;
@@ -415,7 +415,7 @@ const memoResult = react.memo(function UserRow(type) {
     let zFfSFQ2;
     const items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "t" };
+      let obj2 = { accessibilityActions: items, actions: "isArray" };
       return obj2;
     } else {
       let tmp9;

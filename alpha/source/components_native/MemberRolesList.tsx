@@ -1,10 +1,10 @@
-// Module ID: 12553
-// Function ID: 12554
+// Module ID: 12555
+// Function ID: 12556
 // Name: MemberRolesList
 // Dependencies: [19, 17, 5150, 21, 5244, 504, 10795, 2]
 // Exports: default
 
-// Module 12553 (MemberRolesList)
+// Module 12555 (MemberRolesList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import RolePillDefault from "RolePill" /* 10795 */;

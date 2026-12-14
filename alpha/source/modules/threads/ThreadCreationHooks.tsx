@@ -1,15 +1,15 @@
 // Module ID: 9985
 // Function ID: 9986
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9121, 502, 5093, 8281, 6168, 9986, 1112, 1071, 5249, 7775, 8649, 9212, 1113, 9987, 11, 1287, 8304, 9988, 8651, 1407, 6571, 9990, 8280, 5621, 6063, 5669, 572, 5251, 1088, 10827, 14267, 2]
+// Dependencies: [32, 5, 19, 9121, 502, 5093, 8282, 6168, 9986, 1112, 1071, 5249, 7775, 8650, 9212, 1113, 9987, 11, 1287, 8305, 9988, 8652, 1407, 6571, 9990, 8281, 5621, 6063, 5669, 572, 5251, 1088, 10827, 14272, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
 // Module 9985 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import MessageConstants from "MessageConstants" /* 5249 */;
 import ThreadHooks from "ThreadHooks" /* 7775 */;
-import DraftStore from "DraftStore" /* 8281 */;
-import MessageParserDefault from "MessageParser" /* 8649 */;
+import DraftStore from "DraftStore" /* 8282 */;
+import MessageParserDefault from "MessageParser" /* 8650 */;
 import SlowmodeStore from "SlowmodeStore" /* 9986 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -174,7 +174,7 @@ let obj = function _createThread_() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -588,7 +588,7 @@ export function useCreateThreadCommon(parentChannel) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -688,7 +688,7 @@ export function useCreateThreadCommon(parentChannel) {
             obj = parentMessageId(threadSettings[20]);
             obj.clearAll(user.id, closure_2_9.FirstThreadMessage);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp41) {
           c7 = 3;
@@ -773,7 +773,7 @@ export function useCreateForumPostCommon(parentChannel) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp90;

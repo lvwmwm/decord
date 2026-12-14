@@ -1,7 +1,7 @@
 // Module ID: 9534
 // Function ID: 9535
 // Name: GameProfileShopCarousel
-// Dependencies: [19, 17, 21, 5244, 575, 9535, 9511, 9521, 9576, 9577, 9413, 8350, 7694, 1113, 7627, 9459, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 9535, 9511, 9521, 9576, 9577, 9413, 8351, 7694, 1113, 7627, 9459, 2]
 // Exports: default
 
 // Module 9534 (GameProfileShopCarousel)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import GameProfileSection from "GameProfileSection" /* 9511 */;
 import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9521 */;

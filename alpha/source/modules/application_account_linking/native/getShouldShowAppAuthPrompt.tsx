@@ -1,10 +1,10 @@
-// Module ID: 12276
-// Function ID: 12277
+// Module ID: 12278
+// Function ID: 12279
 // Name: getShouldShowAppAuthPrompt
 // Dependencies: [7609, 7672, 7675, 2]
 // Exports: getShouldShowAppAuthPrompt
 
-// Module 12276 (getShouldShowAppAuthPrompt)
+// Module 12278 (getShouldShowAppAuthPrompt)
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7609 */;
 import useAuthorizationApp from "useAuthorizationApp" /* 7672 */;
 import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7675 */;

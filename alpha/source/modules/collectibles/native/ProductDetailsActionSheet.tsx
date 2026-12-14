@@ -1,10 +1,10 @@
-// Module ID: 8733
-// Function ID: 8734
+// Module ID: 8734
+// Function ID: 8735
 // Name: ProductDetailsActionSheet
-// Dependencies: [32, 19, 17, 8351, 1073, 1071, 1082, 21, 3, 5244, 575, 5781, 5304, 5251, 1113, 6986, 2118, 8734, 5813, 8732, 8362, 8735, 8736, 8737, 7667, 7694, 8749, 8754, 8750, 5769, 1266, 1258, 504, 8755, 8763, 8765, 8363, 8767, 8768, 8770, 8782, 6996, 8783, 8874, 8876, 14854, 14863, 1188, 14864, 14880, 7653, 9578, 10498, 9552, 10132, 11562, 5776, 14883, 8730, 2]
+// Dependencies: [32, 19, 17, 8352, 1073, 1071, 1082, 21, 3, 5244, 575, 5781, 5304, 5251, 1113, 6986, 2118, 8735, 5813, 8733, 8363, 8736, 8737, 8738, 7667, 7694, 8750, 8755, 8751, 5769, 1266, 1258, 504, 8756, 8764, 8766, 8364, 8768, 8769, 8771, 8783, 6996, 8784, 8875, 8877, 14857, 14866, 1188, 14867, 14883, 7653, 9578, 10498, 9552, 10132, 11569, 5776, 14886, 8731, 2]
 // Exports: default
 
-// Module 8733 (ProductDetailsActionSheet)
+// Module 8734 (ProductDetailsActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -12,15 +12,15 @@ import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ButtonConstants from "ButtonConstants" /* 5781 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
-import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8730 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8750 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
+import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8731 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8751 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import "react";
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -117,7 +117,7 @@ function ProductDetailsActionSheetContent(product) {
   let tmp55;
   let tmp57;
   let type;
-  const f96024 = () => {
+  const f96075 = () => {
     let tmp;
     if (closure_6) {
       const first = require.items[0];
@@ -258,8 +258,8 @@ function ProductDetailsActionSheetContent(product) {
   }, items3);
   const tmp39 = product.type === require("CollectiblesItemType").CollectiblesItemType.BUNDLE;
   closure_6 = tmp39;
-  [type, c7] = selectedProduct(obj2.useState(f96024), 2);
-  selectedProduct(obj2.useState(f96024), 2);
+  [type, c7] = selectedProduct(obj2.useState(f96075), 2);
+  selectedProduct(obj2.useState(f96075), 2);
   const tmp41 = c5((type) => {
     _undefined(type);
     _undefined2(type.type);
@@ -525,7 +525,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
   }
   if ("error" === state) {
-    const obj7 = { Illustration: tmp(11562).NoResults, body: intl.string(tmp(1113).t.eAn6z2), children: closure_14(Button, obj8) };
+    const obj7 = { Illustration: tmp(11569).NoResults, body: intl.string(tmp(1113).t.eAn6z2), children: closure_14(Button, obj8) };
     const EmptyState = tmp(1188).EmptyState;
     intl = tmp(1113).intl;
     obj8 = { text: intl2.string(tmp(1113).t["+hivLW"]), onPress: retry };
@@ -535,7 +535,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(14883), {});
+    tmp11 = closure_14(tmp5(14886), {});
   }
 }
 function ProductDetailsActionSheetWithOrderCTX(skuId) {

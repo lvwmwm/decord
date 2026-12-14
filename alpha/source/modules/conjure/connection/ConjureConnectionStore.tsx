@@ -1,7 +1,7 @@
 // Module ID: 7863
 // Function ID: 7864
 // Name: ConjureConnectionStore
-// Dependencies: [32, 5, 1389, 7807, 7864, 5423, 7867, 7868, 7869, 7871, 7872, 7873, 7874, 7827, 7875, 7876, 7877, 7878, 572, 7879, 7881, 7882, 7883, 7886, 7888, 7889, 7890, 7891, 10848, 10868, 15198, 10826, 15200, 15202, 15203, 15204, 15205, 7880, 15206, 15195, 7824, 10835, 559, 15207, 7823, 15208, 7894, 15209, 10827, 15192, 504, 2]
+// Dependencies: [32, 5, 1389, 7807, 7864, 5423, 7867, 7868, 7869, 7871, 7872, 7873, 7874, 7827, 7875, 7876, 7877, 7878, 572, 7879, 7881, 7882, 7883, 7886, 7888, 7889, 7890, 7891, 10839, 10878, 15201, 10826, 15203, 15205, 15206, 15207, 15208, 7880, 15209, 15198, 7824, 10861, 559, 15210, 7823, 15211, 7894, 15212, 10827, 15195, 504, 2]
 // Exports: closeConnection, interruptTurn, loadOlderHistory, openConjureBuilder, optimisticMessageId, resetHistoryPaging, sendUserMessage, showUserMessage, stageModelSettings, subscribeDebugBacklog, withdrawUserMessage
 
 // Module 7863 (ConjureConnectionStore)
@@ -21,17 +21,17 @@ import conjurePreviewConnection from "conjurePreviewConnection" /* 7891 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7894 */;
 import conjureRemixConnection from "conjureRemixConnection" /* 10826 */;
 import createNonce from "createNonce" /* 10827 */;
-import conjurePublishConnection from "conjurePublishConnection" /* 10848 */;
-import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10868 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 15192 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15195 */;
-import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 15198 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 15200 */;
-import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15202 */;
-import conjureProjectConnection from "conjureProjectConnection" /* 15203 */;
-import conjureUsageConnection from "conjureUsageConnection" /* 15204 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15205 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15209 */;
+import conjurePublishConnection from "conjurePublishConnection" /* 10839 */;
+import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10878 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 15195 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15198 */;
+import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 15201 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 15203 */;
+import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15205 */;
+import conjureProjectConnection from "conjureProjectConnection" /* 15206 */;
+import conjureUsageConnection from "conjureUsageConnection" /* 15207 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15208 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15212 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -452,7 +452,7 @@ let obj = function _openWithFreshTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -504,7 +504,7 @@ let obj = function _openWithFreshTicket() {
               let closure_7 = closure_5;
               if (closure_1.disposed) {
                 c8 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 mintWorkerTicketResult = undefined;
                 if (closure_7 != null) {
@@ -573,7 +573,7 @@ let obj = function _openWithFreshTicket() {
               if (closure_1.disposed) {
                 c6 = 0;
                 c8 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const ws = closure_1.ws;
                 obj = {
@@ -601,7 +601,7 @@ let obj = function _openWithFreshTicket() {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp83) {
           closure_5 = tmp83;
@@ -644,7 +644,7 @@ function connect(projectId) {
     const self3 = this;
     const self4 = this;
     tmp7 = new conjureWebSocket(559)(1000, 30000);
-    conjureSocketHeartbeat = new tmp22(15207).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    conjureSocketHeartbeat = new tmp22(15210).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       const value = map.get(projectId);
       const tmp = projectId;
       if (null != value) {

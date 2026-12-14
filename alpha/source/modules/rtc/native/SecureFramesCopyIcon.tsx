@@ -1,7 +1,7 @@
 // Module ID: 9365
 // Function ID: 9366
 // Name: SecureFramesCopyIcon
-// Dependencies: [19, 21, 5952, 7701, 8105, 5971, 1113, 2]
+// Dependencies: [19, 21, 5952, 7701, 8106, 5971, 1113, 2]
 // Exports: default
 
 // Module 9365 (SecureFramesCopyIcon)

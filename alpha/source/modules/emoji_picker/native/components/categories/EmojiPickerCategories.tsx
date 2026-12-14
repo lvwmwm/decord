@@ -1,16 +1,16 @@
-// Module ID: 11172
-// Function ID: 11173
+// Module ID: 11179
+// Function ID: 11180
 // Name: EmojiPickerCategories
-// Dependencies: [19, 6121, 1071, 1229, 21, 5244, 575, 1659, 1712, 1258, 5673, 5674, 11173, 11187, 7024, 11188, 7426, 11189, 11190, 2]
+// Dependencies: [19, 6121, 1071, 1229, 21, 5244, 575, 1659, 1712, 1258, 5673, 5674, 11180, 11194, 7024, 11195, 7426, 11196, 11197, 2]
 
-// Module 11172 (EmojiPickerCategories)
+// Module 11179 (EmojiPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
 import EmojiPickerConstants from "EmojiPickerConstants" /* 6121 */;
-import EmojiPickerCategoriesItemDefault from "EmojiPickerCategoriesItem" /* 11173 */;
+import EmojiPickerCategoriesItemDefault from "EmojiPickerCategoriesItem" /* 11180 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

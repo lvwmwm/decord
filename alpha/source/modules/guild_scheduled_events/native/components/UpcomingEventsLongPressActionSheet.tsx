@@ -1,10 +1,10 @@
-// Module ID: 13374
-// Function ID: 13375
+// Module ID: 13380
+// Function ID: 13381
 // Name: UpcomingEventsLongPressActionSheet
-// Dependencies: [19, 17, 5115, 6100, 6101, 21, 5244, 504, 7709, 7652, 6708, 1113, 8252, 1188, 13375, 7612, 5671, 13376, 13377, 7621, 7616, 2]
+// Dependencies: [19, 17, 5115, 6100, 6101, 21, 5244, 504, 7709, 7652, 6708, 1113, 8253, 1188, 13381, 7612, 5671, 13382, 13383, 7621, 7616, 2]
 // Exports: default
 
-// Module 13374 (UpcomingEventsLongPressActionSheet)
+// Module 13380 (UpcomingEventsLongPressActionSheet)
 import react_native from "react-native" /* 17 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
@@ -66,14 +66,14 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       obj2.hideActionSheet();
     }
   };
-  const FormRow = guildId(8252).FormRow;
-  obj7 = { source: stateFromStores1(13375) };
+  const FormRow = guildId(8253).FormRow;
+  obj7 = { source: stateFromStores1(13381) };
   Icon = guildId(1188).Icon;
   obj8 = { text: intl2.string(guildId(1113).t.e6RscS) };
-  FormLabel = guildId(8252).FormLabel;
+  FormLabel = guildId(8253).FormLabel;
   intl2 = guildId(1113).intl;
   items2[1] = closure_7(FormRow, obj6);
-  const FormRow2 = guildId(8252).FormRow;
+  const FormRow2 = guildId(8253).FormRow;
   const obj9 = {
     leading: closure_7(Icon2, obj10),
     label: closure_7(FormLabel2, { text: stringResult }),
@@ -85,9 +85,9 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       const result = updateGuildNotificationSettings(guildId, obj, NotificationLabel.mutedEvents(!stateFromStores1));
     }
   };
-  obj10 = { source: stateFromStores1(stateFromStores1 ? 13376 : 13377) };
+  obj10 = { source: stateFromStores1(stateFromStores1 ? 13382 : 13383) };
   Icon2 = guildId(1188).Icon;
-  FormLabel2 = tmp2(8252).FormLabel;
+  FormLabel2 = tmp2(8253).FormLabel;
   const intl3 = tmp2(1113).intl;
   const string = intl3.string;
   const t = tmp2(1113).t;

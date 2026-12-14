@@ -1,7 +1,7 @@
 // Module ID: 8986
 // Function ID: 8987
 // Name: ICYMIStore
-// Dependencies: [32, 8987, 5660, 1248, 5872, 502, 5093, 8988, 5115, 6168, 5176, 5432, 5186, 6100, 1389, 8990, 8992, 1071, 8994, 1088, 8995, 8996, 8997, 8991, 9008, 8701, 8705, 8814, 9009, 9010, 8993, 9005, 9011, 6170, 504, 572, 2]
+// Dependencies: [32, 8987, 5660, 1248, 5872, 502, 5093, 8988, 5115, 6168, 5176, 5432, 5186, 6100, 1389, 8990, 8992, 1071, 8994, 1088, 8995, 8996, 8997, 8991, 9008, 8702, 8706, 8815, 9009, 9010, 8993, 9005, 9011, 6170, 504, 572, 2]
 
 // Module 8986 (ICYMIStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -41,7 +41,7 @@ let closure_24;
 let closure_25;
 let metroImportAll;
 let metroImportDefault;
-const f96466 = (id) => id.id;
+const f96516 = (id) => id.id;
 function handleDiscoverSessionReset() {
   const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
   discoverRequestGuard.resetSession();
@@ -517,7 +517,7 @@ function getNewUnreadItems(arr10, channelId) {
 }
 function maybeFilterChannelItems(channelId, score) {
   let closure_30;
-  const f96481 = (data) => {
+  const f96531 = (data) => {
     obj = channelId(dependencyMap[22]);
     const isGuildItemResult = obj.isGuildItem(data);
     let tmp2 = !isGuildItemResult;
@@ -530,17 +530,17 @@ function maybeFilterChannelItems(channelId, score) {
   const numberToCustomScoreResult = obj.numberToCustomScore(score);
   if (numberToCustomScoreResult === require("ICYMIUtils").ICYMICustomScore.MUTED) {
     let tmp2 = channelId;
-    dehydratedItems = dehydratedItems.filter(f96481);
-    closure_48 = closure_48.filter(f96481);
-    closure_49 = closure_49.filter(f96481);
-    closure_33 = closure_33.filter(f96481);
+    dehydratedItems = dehydratedItems.filter(f96531);
+    closure_48 = closure_48.filter(f96531);
+    closure_49 = closure_49.filter(f96531);
+    closure_33 = closure_33.filter(f96531);
     _require = channelId;
-    closure_34 = closure_34.filter(f96481);
+    closure_34 = closure_34.filter(f96531);
   }
 }
 function maybeFilterGuildItems(guildId, guildScore) {
   let closure_30;
-  const f96482 = (data) => {
+  const f96532 = (data) => {
     obj = guildId(dependencyMap[22]);
     const isGuildItemResult = obj.isGuildItem(data);
     let tmp2 = !isGuildItemResult;
@@ -553,12 +553,12 @@ function maybeFilterGuildItems(guildId, guildScore) {
   const numberToCustomScoreResult = obj.numberToCustomScore(guildScore);
   if (numberToCustomScoreResult === require("ICYMIUtils").ICYMICustomScore.MUTED) {
     let tmp2 = guildId;
-    dehydratedItems = dehydratedItems.filter(f96482);
-    closure_48 = closure_48.filter(f96482);
-    closure_49 = closure_49.filter(f96482);
-    closure_33 = closure_33.filter(f96482);
+    dehydratedItems = dehydratedItems.filter(f96532);
+    closure_48 = closure_48.filter(f96532);
+    closure_49 = closure_49.filter(f96532);
+    closure_33 = closure_33.filter(f96532);
     _require = guildId;
-    closure_34 = closure_34.filter(f96482);
+    closure_34 = closure_34.filter(f96532);
   }
 }
 function handleReaction(colors) {
@@ -658,7 +658,7 @@ function handleAck(channelId) {
         const _Set = Set;
         const self = this;
         const self2 = this;
-        new Set(items1.map(f96466));
+        new Set(items1.map(f96516));
         const substr = arr9.slice(0, 20);
         flag = substr.filter((id) => set1.has(id.id)).length >= 3;
       }
@@ -1375,7 +1375,7 @@ obj = {
           const _Set = Set;
           const self2 = this;
           const self3 = this;
-          const set1 = new Set(arr10.map(f96466));
+          const set1 = new Set(arr10.map(f96516));
           const substr = arr14.slice(0, 20);
           flag2 = substr.filter((id) => set1.has(id.id)).length >= 3;
         }

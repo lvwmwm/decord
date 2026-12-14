@@ -1,10 +1,10 @@
-// Module ID: 11596
-// Function ID: 11597
+// Module ID: 11603
+// Function ID: 11604
 // Name: useReactionPermissions
-// Dependencies: [32, 5177, 5156, 6076, 5176, 1071, 504, 5182, 8487, 7775, 11597, 2]
+// Dependencies: [32, 5177, 5156, 6076, 5176, 1071, 504, 5182, 8488, 7775, 11604, 2]
 // Exports: default
 
-// Module 11596 (useReactionPermissions)
+// Module 11603 (useReactionPermissions)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LurkingStore from "LurkingStore" /* 5177 */;

@@ -1,25 +1,25 @@
-// Module ID: 17539
-// Function ID: 17540
+// Module ID: 17544
+// Function ID: 17545
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5245, 8716, 21, 5244, 575, 8722, 2115, 504, 8725, 8882, 1113, 3375, 10469, 17540, 5762, 10470, 9939, 8715, 5065, 1188, 8892, 10471, 2]
+// Dependencies: [19, 17, 5245, 8717, 21, 5244, 575, 8723, 2115, 504, 8726, 8883, 1113, 3375, 10469, 17545, 5762, 10470, 9939, 8716, 5065, 1188, 8893, 10471, 2]
 // Exports: default
 
-// Module 17539 (DisplayNameStylesEditPreview)
+// Module 17544 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import DateUtils from "DateUtils" /* 5065 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8715 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8725 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8892 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8716 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8726 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8893 */;
 import useAvatarDecoration from "useAvatarDecoration" /* 9939 */;
 import UsernameWithEffects from "UsernameWithEffects" /* 10470 */;
 import types from "types" /* 10471 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

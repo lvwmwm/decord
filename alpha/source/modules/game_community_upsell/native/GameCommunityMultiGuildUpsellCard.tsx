@@ -1,17 +1,17 @@
-// Module ID: 18579
-// Function ID: 18580
+// Module ID: 18585
+// Function ID: 18586
 // Name: GameCommunityMultiGuildUpsellCard
-// Dependencies: [5, 32, 19, 17, 5245, 5177, 5115, 1071, 21, 5244, 575, 504, 1416, 1450, 1500, 9012, 9011, 6635, 6639, 1113, 8842, 5958, 9394, 1188, 5762, 5776, 10052, 8105, 7913, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 5177, 5115, 1071, 21, 5244, 575, 504, 1416, 1450, 1500, 9012, 9011, 6635, 6639, 1113, 8843, 5958, 9394, 1188, 5762, 5776, 10052, 8106, 7913, 2]
 // Exports: default
 
-// Module 18579 (GameCommunityMultiGuildUpsellCard)
+// Module 18585 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7913 */;
-import IconButton2 from "IconButton" /* 8105 */;
+import IconButton2 from "IconButton" /* 8106 */;
 import transitionToGuild from "transitionToGuild" /* 9012 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -191,7 +191,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -262,7 +262,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
           closure_129_4(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp37) {
         onDismiss = tmp37;
         if (0 === c3) {

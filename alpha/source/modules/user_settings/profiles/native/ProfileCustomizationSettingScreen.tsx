@@ -1,23 +1,23 @@
-// Module ID: 16693
-// Function ID: 16694
+// Module ID: 16696
+// Function ID: 16697
 // Name: ProfileCustomizationSettingScreen
-// Dependencies: [109, 19, 17, 10447, 8716, 14993, 1081, 1071, 8790, 21, 5244, 575, 1113, 16694, 16731, 16587, 15036, 5753, 5304, 8877, 16592, 7364, 9286, 16593, 16598, 504, 16601, 5621, 10448, 16602, 14582, 16606, 13646, 13649, 2]
+// Dependencies: [109, 19, 17, 10447, 8717, 14996, 1081, 1071, 8791, 21, 5244, 575, 1113, 16697, 16734, 16590, 15039, 5753, 5304, 8878, 16595, 7364, 9286, 16596, 16601, 504, 16604, 5621, 10448, 16605, 14587, 16609, 13652, 13655, 2]
 
-// Module 16693 (ProfileCustomizationSettingScreen)
+// Module 16696 (ProfileCustomizationSettingScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1113 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import Constants2 from "Constants" /* 8790 */;
+import Constants2 from "Constants" /* 8791 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10448 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16694 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16731 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16697 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16734 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10447 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
-import WidgetStore from "WidgetStore" /* 14993 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
+import WidgetStore from "WidgetStore" /* 14996 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

@@ -1,9 +1,9 @@
-// Module ID: 15709
-// Function ID: 15710
+// Module ID: 15712
+// Function ID: 15713
 // Name: NetworkTtlCache
 // Dependencies: [2]
 
-// Module 15709 (NetworkTtlCache)
+// Module 15712 (NetworkTtlCache)
 import size from "module_2" /* 2 */;
 
 const React = { IDLE: "idle", LOADING: "loading", SUCCESS: "success", ERROR: "error" };

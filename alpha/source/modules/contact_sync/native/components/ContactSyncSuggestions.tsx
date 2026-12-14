@@ -1,10 +1,10 @@
-// Module ID: 13732
-// Function ID: 13733
+// Module ID: 13738
+// Function ID: 13739
 // Name: ContactSyncSuggestions
-// Dependencies: [32, 19, 17, 1071, 13733, 21, 5244, 575, 6943, 5783, 5762, 5299, 1416, 6856, 1188, 1113, 5753, 5241, 11, 8252, 7627, 5789, 1091, 5776, 1258, 2]
+// Dependencies: [32, 19, 17, 1071, 13739, 21, 5244, 575, 6943, 5783, 5762, 5299, 1416, 6856, 1188, 1113, 5753, 5241, 11, 8253, 7627, 5789, 1091, 5776, 1258, 2]
 // Exports: default
 
-// Module 13732 (ContactSyncSuggestions)
+// Module 13738 (ContactSyncSuggestions)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import UserUtils from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import _mod8252 from "module_8252" /* 8252 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13733 */;
+import _mod8253 from "module_8253" /* 8253 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13739 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
@@ -210,7 +210,7 @@ export default function ContactSyncSuggestions(friendSuggestions) {
       const tmp31 = authStore;
       if (index < friendSuggestions.length) {
         const obj = { iconPush: true, style: closure_2.divider };
-        tmp5 = metroImportAll(_mod8252.FormDivider, obj);
+        tmp5 = metroImportAll(_mod8253.FormDivider, obj);
       }
       const obj8 = { children: items2 };
       items2[1] = tmp5;

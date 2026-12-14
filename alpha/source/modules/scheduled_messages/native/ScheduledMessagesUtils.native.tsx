@@ -1,7 +1,7 @@
 // Module ID: 10043
 // Function ID: 10044
 // Name: ScheduledMessagesUtils
-// Dependencies: [5, 8304, 5827, 1113, 2175, 10044, 5809, 10046, 2125, 10080, 10045, 10048, 10081, 7706, 5671, 10083, 2]
+// Dependencies: [5, 8305, 5827, 1113, 2175, 10044, 5809, 10046, 2125, 10080, 10045, 10048, 10081, 7706, 5671, 10083, 2]
 // Exports: cancelScheduledMessage, openRescheduleMessageActionSheet, openScheduleMessageActionSheet, openScheduledMessageEditContentModal, pickScheduledMessageTime, sendScheduledMessageNow, showScheduledMessagesModal
 
 // Module 10043 (ScheduledMessagesUtils)
@@ -11,7 +11,7 @@ import _modDef2175 from "module_2175" /* 2175 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8304 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -42,7 +42,7 @@ let obj = function _editScheduledMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -119,7 +119,7 @@ obj = function _cancelScheduledMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -160,7 +160,7 @@ obj = function _cancelScheduledMessage() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           closure_3 = tmp20;
@@ -193,7 +193,7 @@ obj = function _sendScheduledMessageNow() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -234,7 +234,7 @@ obj = function _sendScheduledMessageNow() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           closure_3 = tmp20;

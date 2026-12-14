@@ -1,10 +1,10 @@
-// Module ID: 10983
-// Function ID: 10984
+// Module ID: 10990
+// Function ID: 10991
 // Name: ChannelSettingsNotifications
-// Dependencies: [19, 5097, 5093, 5622, 5186, 6100, 1389, 1071, 6101, 1081, 21, 1113, 10984, 5244, 575, 5304, 5621, 7621, 5671, 10985, 2125, 7616, 5858, 6948, 6857, 10989, 7712, 6946, 6949, 5762, 8252, 5761, 504, 10990, 2]
+// Dependencies: [19, 5097, 5093, 5622, 5186, 6100, 1389, 1071, 6101, 1081, 21, 1113, 10991, 5244, 575, 5304, 5621, 7621, 5671, 10992, 2125, 7616, 5858, 6948, 6857, 10996, 7712, 6946, 6949, 5762, 8253, 5761, 504, 10997, 2]
 // Exports: default
 
-// Module 10983 (ChannelSettingsNotifications)
+// Module 10990 (ChannelSettingsNotifications)
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl16 from "intl" /* 1113 */;
@@ -19,8 +19,8 @@ import TableRowGroup2 from "TableRowGroup" /* 6948 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7712 */;
-import _mod8252 from "module_8252" /* 8252 */;
-import MutedUntilTextDefault from "MutedUntilText" /* 10989 */;
+import _mod8253 from "module_8253" /* 8253 */;
+import MutedUntilTextDefault from "MutedUntilText" /* 10996 */;
 import react from "react" /* 19 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -222,9 +222,9 @@ class ChannelSettingsNotifications extends PureComponent {
       const obj6 = { muteConfig, type: CHANNEL };
       const tmp10 = MutedUntilTextDefault;
       if (channel.type === map1.GUILD_CATEGORY) {
-        CHANNEL = tmp(10989).MuteSettingType.CATEGORY;
+        CHANNEL = tmp(10996).MuteSettingType.CATEGORY;
       } else {
-        CHANNEL = tmp(10989).MuteSettingType.CHANNEL;
+        CHANNEL = tmp(10996).MuteSettingType.CHANNEL;
       }
       tmp6Result = tmp6(tmp10, obj6);
     }
@@ -442,7 +442,7 @@ class ChannelSettingsNotifications extends PureComponent {
         tmp5 = closure_18(Text2, obj3);
       }
       const obj5 = { style: tmp.screenContainer, children: tmp12(Stack, obj6) };
-      const Form = _mod8252.Form;
+      const Form = _mod8253.Form;
       obj6 = { spacing: nativeDefault.space.PX_24, style: tmp.stackPadding, children: items };
       Stack = Stack_Stack.Stack;
       let renderMuteSectionResult = null;

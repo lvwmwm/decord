@@ -1,10 +1,10 @@
-// Module ID: 8081
-// Function ID: 8082
+// Module ID: 8082
+// Function ID: 8083
 // Name: AgeVerificationExpressiveV2Modal
-// Dependencies: [5, 32, 19, 17, 5897, 1071, 21, 1402, 8082, 8084, 8086, 1381, 8088, 8090, 7339, 5244, 575, 8092, 8093, 8077, 8094, 5898, 8064, 8065, 5888, 8097, 8047, 8049, 5761, 8098, 5762, 8039, 2195, 8102, 8106, 1113, 3603, 6948, 6857, 8107, 8222, 7720, 5809, 6885, 8224, 8225, 1271, 7369, 2]
+// Dependencies: [5, 32, 19, 17, 5897, 1071, 21, 1402, 8083, 8085, 8087, 1381, 8089, 8091, 7339, 5244, 575, 8093, 8094, 8078, 8095, 5898, 8065, 8066, 5888, 8098, 8048, 8050, 5761, 8099, 5762, 8040, 2195, 8103, 8107, 1113, 3603, 6948, 6857, 8108, 8223, 7720, 5809, 6885, 8225, 8226, 1271, 7369, 2]
 // Exports: default
 
-// Module 8081 (AgeVerificationExpressiveV2Modal)
+// Module 8082 (AgeVerificationExpressiveV2Modal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,9 +14,9 @@ import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
 import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
-import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8064 */;
-import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8065 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
+import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8065 */;
+import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8066 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -109,7 +109,7 @@ function MethodsScreen(onClose) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -174,7 +174,7 @@ function MethodsScreen(onClose) {
           closure_1_10(null);
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp37) {
         closure_4 = tmp37;
         if (0 === c5) {

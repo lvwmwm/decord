@@ -1,16 +1,16 @@
-// Module ID: 8710
-// Function ID: 8711
+// Module ID: 8711
+// Function ID: 8712
 // Name: createMessageFailedEmbed
-// Dependencies: [8416, 1071, 8447, 8711, 1113, 8712, 6577, 2]
+// Dependencies: [8417, 1071, 8448, 8712, 1113, 8713, 6577, 2]
 // Exports: createAutomodBlockedMessageEmbed, default
 
-// Module 8710 (createMessageFailedEmbed)
+// Module 8711 (createMessageFailedEmbed)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8447 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8711 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8712 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8712 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8713 */;
 import size from "module_2" /* 2 */;
 
 const MessageFailureState = RowGeneratorConstants.MessageFailureState;

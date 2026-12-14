@@ -1,23 +1,23 @@
-// Module ID: 19700
-// Function ID: 19701
+// Module ID: 19713
+// Function ID: 19714
 // Name: AutocompleteScreen
-// Dependencies: [32, 19, 5093, 5186, 1389, 19701, 13337, 9111, 1071, 21, 504, 19598, 13322, 13352, 13344, 5299, 5858, 13330, 19702, 13328, 13331, 19660, 19658, 1113, 19602, 2]
+// Dependencies: [32, 19, 5093, 5186, 1389, 19714, 13343, 9111, 1071, 21, 504, 19611, 13328, 13358, 13350, 5299, 5858, 13336, 19715, 13334, 13337, 19673, 19671, 1113, 19615, 2]
 
-// Module 19700 (AutocompleteScreen)
+// Module 19713 (AutocompleteScreen)
 import Fragment from "Fragment" /* 21 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13322 */;
-import TrackingDefault from "Tracking" /* 13344 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13352 */;
-import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 19702 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13328 */;
+import TrackingDefault from "Tracking" /* 13350 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
+import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 19715 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchAutocompleteStore from "SearchAutocompleteStore" /* 19701 */;
-import SearchQueryStore from "SearchQueryStore" /* 13337 */;
+import SearchAutocompleteStore from "SearchAutocompleteStore" /* 19714 */;
+import SearchQueryStore from "SearchQueryStore" /* 13343 */;
 import SearchConstants from "SearchConstants" /* 9111 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -1,17 +1,17 @@
-// Module ID: 15443
-// Function ID: 15444
+// Module ID: 15446
+// Function ID: 15447
 // Name: GameOrganizationActionCreators
-// Dependencies: [5, 2148, 1071, 11585, 11840, 572, 1287, 11583, 5915, 2]
+// Dependencies: [5, 2148, 1071, 11592, 11842, 572, 1287, 11590, 5915, 2]
 // Exports: fetchGameOrganization, fetchLinkableGameOrganizations, linkGameOrganization, unlinkGameOrganization
 
-// Module 15443 (GameOrganizationActionCreators)
+// Module 15446 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11585 */;
-import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11840 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11842 */;
 import size from "module_2" /* 2 */;
 
 let application, channel_link_options, closure_3, gameOrganization, game_organization_id, guild_id;
@@ -31,7 +31,7 @@ let obj = function _fetchGameOrganization() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _fetchGameOrganization() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp26) {
           closure_3 = tmp26;
           if (0 === c4) {
@@ -134,7 +134,7 @@ obj = function _fetchLinkableGameOrganizations() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -225,7 +225,7 @@ obj = function _linkGameOrganization() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -295,7 +295,7 @@ obj = function _linkGameOrganization() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           closure_3 = tmp15;
@@ -331,7 +331,7 @@ obj = function _unlinkGameOrganization() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -393,7 +393,7 @@ obj = function _unlinkGameOrganization() {
         } else {
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp15) {
         closure_3 = tmp15;

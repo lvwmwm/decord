@@ -1,10 +1,10 @@
-// Module ID: 18343
-// Function ID: 18344
+// Module ID: 18349
+// Function ID: 18350
 // Name: useMessagesScrollToTop
-// Dependencies: [19, 5245, 5415, 12243, 1507, 2]
+// Dependencies: [19, 5245, 5415, 12245, 1507, 2]
 // Exports: default
 
-// Module 18343 (useMessagesScrollToTop)
+// Module 18349 (useMessagesScrollToTop)
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;

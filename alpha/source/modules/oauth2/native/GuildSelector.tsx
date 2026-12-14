@@ -1,10 +1,10 @@
-// Module ID: 15177
-// Function ID: 15178
+// Module ID: 15180
+// Function ID: 15181
 // Name: GuildSelector
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 5671, 9178, 2125, 1113, 1083, 5762, 1188, 8252, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 5671, 9178, 2125, 1113, 1083, 5762, 1188, 8253, 2]
 // Exports: default
 
-// Module 15177 (GuildSelector)
+// Module 15180 (GuildSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -90,7 +90,7 @@ export default function GuildSelector(onGuildChange) {
   }
   items1[1] = tmp6Result;
   let name;
-  const FormRow = tmp7(8252).FormRow;
+  const FormRow = tmp7(8253).FormRow;
   if (found != null) {
     name = found.name;
   }
@@ -98,7 +98,7 @@ export default function GuildSelector(onGuildChange) {
     const intl2 = tmp7(1113).intl;
     name = intl2.string(tmp7(1113).t.oM4E1A);
   }
-  const obj4 = { label: name, disabled, trailing: closure_7(selectedGuildId(8252).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback };
+  const obj4 = { label: name, disabled, trailing: closure_7(selectedGuildId(8253).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback };
   items1[2] = closure_7(FormRow, obj4);
   const obj5 = { style: tmp.label, children: intl3.format(selectedGuildId(1113).t.t9Jm9o, {}) };
   const LegacyText = tmp7(1188).LegacyText;

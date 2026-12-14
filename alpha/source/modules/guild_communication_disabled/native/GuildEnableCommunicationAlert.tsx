@@ -1,10 +1,10 @@
-// Module ID: 12530
-// Function ID: 12531
+// Module ID: 12532
+// Function ID: 12533
 // Name: GuildEnableCommunicationAlert
-// Dependencies: [5, 32, 19, 17, 1389, 5158, 1071, 21, 5244, 8487, 5771, 1258, 12529, 5953, 1113, 5794, 5762, 5857, 10709, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 5158, 1071, 21, 5244, 8488, 5771, 1258, 12531, 5953, 1113, 5794, 5762, 5857, 10709, 2]
 // Exports: default
 
-// Module 12530 (GuildEnableCommunicationAlert)
+// Module 12532 (GuildEnableCommunicationAlert)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import CountDownDefault from "CountDown" /* 10709 */;
@@ -69,7 +69,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
             intl = tmp3(c2[14]).intl;
             open("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj6);
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c2 = 3;
@@ -116,7 +116,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   const tmp2 = closure_12();
   dependencyMap = tmp2;
   const tmp3 = userId;
-  let closure_3 = obj(userId(8487)(userId, guildId), 1)[0];
+  let closure_3 = obj(userId(8488)(userId, guildId), 1)[0];
   userId(5771)(() => {
     obj = AnalyticsUtilsDefault;
     const obj2 = { type: metroImportDefault, guild_id: guildId, other_user_id: userId };

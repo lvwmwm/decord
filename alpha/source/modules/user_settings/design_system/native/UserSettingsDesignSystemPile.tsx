@@ -1,19 +1,19 @@
-// Module ID: 18028
-// Function ID: 18029
+// Module ID: 18034
+// Function ID: 18035
 // Name: UserSettingsDesignSystemPile
-// Dependencies: [19, 17, 21, 5244, 1188, 6708, 5761, 6859, 5762, 15551, 1418, 15555, 13651, 13652, 13654, 8842, 2]
+// Dependencies: [19, 17, 21, 5244, 1188, 6708, 5761, 6859, 5762, 15554, 1418, 15558, 13657, 13658, 13660, 8843, 2]
 // Exports: default
 
-// Module 18028 (UserSettingsDesignSystemPile)
+// Module 18034 (UserSettingsDesignSystemPile)
 import native from "native" /* 1188 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import GuildIcon from "GuildIcon" /* 6708 */;
 import Card_Card from "Card/Card" /* 6859 */;
-import ClipView from "ClipView" /* 8842 */;
-import ListUtils from "ListUtils" /* 13654 */;
-import AvatarDuoPile2 from "AvatarDuoPile" /* 15555 */;
+import ClipView from "ClipView" /* 8843 */;
+import ListUtils from "ListUtils" /* 13660 */;
+import AvatarDuoPile2 from "AvatarDuoPile" /* 15558 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

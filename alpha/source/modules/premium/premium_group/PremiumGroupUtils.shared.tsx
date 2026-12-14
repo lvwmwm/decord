@@ -1,9 +1,9 @@
-// Module ID: 8616
-// Function ID: 8617
+// Module ID: 8617
+// Function ID: 8618
 // Dependencies: [2184, 2180, 6030, 2]
 // Exports: getPriceString
 
-// Module 8616
+// Module 8617
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;

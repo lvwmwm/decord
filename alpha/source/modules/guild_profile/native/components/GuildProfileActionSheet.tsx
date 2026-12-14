@@ -1,7 +1,7 @@
 // Module ID: 9383
 // Function ID: 9384
 // Name: GuildProfileActionSheet
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 6050, 5753, 8726, 671, 9384, 14671, 14664, 7653, 5789, 6996, 7658, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 6050, 5753, 8727, 671, 9384, 14676, 14669, 7653, 5789, 6996, 7658, 2]
 // Exports: default
 
 // Module 9383 (GuildProfileActionSheet)
@@ -15,7 +15,7 @@ import BottomSheetModal from "BottomSheetModal" /* 6996 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7658 */;
 import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9384 */;
-import GuildProfileCTADefault from "GuildProfileCTA" /* 14671 */;
+import GuildProfileCTADefault from "GuildProfileCTA" /* 14676 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -25,7 +25,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp4;
-const GuildProfileCreateTagUpsellDefault = tmp4(14664);
+const GuildProfileCreateTagUpsellDefault = tmp4(14669);
 let react = react_mod;
 const View = react_native.View;
 const VerticalGradient = Constants.VerticalGradient;
@@ -51,7 +51,7 @@ export default function GuildProfileActionSheet(guildId) {
   let tmp = useThemeDefault();
   let obj = guildId(5753);
   const backgroundColor = obj.useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
-  let obj2 = guildId(8726);
+  let obj2 = guildId(8727);
   const bottomSheetRef = obj2.useBottomSheetRef();
   ({ bottomSheetRef: c5, bottomSheetClose } = bottomSheetRef);
   let obj3 = guildId(5753);

@@ -1,17 +1,17 @@
-// Module ID: 13388
-// Function ID: 13389
+// Module ID: 13394
+// Function ID: 13395
 // Name: GamePlatformBadgeRow
-// Dependencies: [19, 21, 13389, 9590, 7341, 7924, 9425, 5244, 13390, 5761, 575, 2]
+// Dependencies: [19, 21, 13395, 9590, 7341, 7924, 9425, 5244, 13396, 5761, 575, 2]
 
-// Module 13388 (GamePlatformBadgeRow)
+// Module 13394 (GamePlatformBadgeRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import MobilePhoneIcon from "MobilePhoneIcon" /* 7341 */;
 import GameControllerIcon from "GameControllerIcon" /* 7924 */;
 import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9425 */;
 import ScreenIcon from "ScreenIcon" /* 9590 */;
-import GamePlatformAvailability from "GamePlatformAvailability" /* 13389 */;
-import GamePlatformBadges from "GamePlatformBadges" /* 13390 */;
+import GamePlatformAvailability from "GamePlatformAvailability" /* 13395 */;
+import GamePlatformBadges from "GamePlatformBadges" /* 13396 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

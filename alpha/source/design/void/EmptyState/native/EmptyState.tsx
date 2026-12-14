@@ -1,10 +1,10 @@
-// Module ID: 16145
-// Function ID: 16146
+// Module ID: 16148
+// Function ID: 16149
 // Name: EmptyState
 // Dependencies: [19, 17, 21, 5244, 575, 5251, 5958, 5762, 2]
 // Exports: default
 
-// Module 16145 (EmptyState)
+// Module 16148 (EmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import shared from "shared" /* 5251 */;

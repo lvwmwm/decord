@@ -1,7 +1,7 @@
 // Module ID: 9800
 // Function ID: 9801
 // Name: NewChannelsStore
-// Dependencies: [1233, 502, 5093, 5174, 5156, 5115, 5432, 6100, 1071, 1088, 8310, 7612, 11, 504, 5932, 572, 2]
+// Dependencies: [1233, 502, 5093, 5174, 5156, 5115, 5432, 6100, 1071, 1088, 8311, 7612, 11, 504, 5932, 572, 2]
 
 // Module 9800 (NewChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -11,7 +11,7 @@ import DurationsDefault from "Durations" /* 1088 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
 import NSFWContentGate from "NSFWContentGate" /* 5932 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7612 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8310 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8311 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -142,11 +142,11 @@ function pruneNewChannels() {
   const obj = SnowflakeUtilsDefault;
   const keys = obj.keys(closure_16);
   const item = keys.forEach((item) => {
-    const f130499 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
+    const f130564 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
     let closure_0 = item;
     const items = [...closure_16[item]];
-    closure_16[item] = new Set(items.filter(f130499));
-    new Set(items.filter(f130499));
+    closure_16[item] = new Set(items.filter(f130564));
+    new Set(items.filter(f130564));
   });
 }
 let closure_7 = GuildChannelStore2.GUILD_SELECTABLE_CHANNELS_KEY;

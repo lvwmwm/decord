@@ -1,15 +1,15 @@
-// Module ID: 8307
-// Function ID: 8308
+// Module ID: 8308
+// Function ID: 8309
 // Name: ApplicationCommandStore
-// Dependencies: [32, 8308, 5147, 8313, 12, 504, 572, 2]
+// Dependencies: [32, 8309, 5147, 8314, 12, 504, 572, 2]
 
-// Module 8307 (ApplicationCommandStore)
+// Module 8308 (ApplicationCommandStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import size from "module_2" /* 2 */;
 
@@ -19,12 +19,12 @@ function handleInit() {
   closure_5 = {};
   return true;
 }
-function getOrCreateChannelState(channelId) {
-  if (!(channelId in closure_5)) {
+function getOrCreateChannelState(arg0) {
+  if (!(arg0 in closure_5)) {
     const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
-    closure_5[channelId] = obj;
+    closure_5[arg0] = obj;
   }
-  return closure_5[channelId];
+  return closure_5[arg0];
 }
 function handleSetActiveCommand(arg0) {
   let _location;
@@ -201,12 +201,12 @@ class ApplicationCommandStore extends Store {
       }
     });
   }
-  getActiveCommand(channelId) {
-    if (!(channelId in closure_5)) {
+  getActiveCommand(id) {
+    if (!(id in closure_5)) {
       const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
-      closure_5[channelId] = obj;
+      closure_5[id] = obj;
     }
-    return closure_5[channelId].activeCommand;
+    return closure_5[id].activeCommand;
   }
   getActiveCommandSection(id) {
     if (!(id in closure_5)) {

@@ -1,13 +1,13 @@
-// Module ID: 13030
-// Function ID: 13031
+// Module ID: 13032
+// Function ID: 13033
 // Name: AppLauncherOnboardingStore
-// Dependencies: [1389, 11, 13028, 8315, 504, 572, 2]
+// Dependencies: [1389, 11, 13030, 8316, 504, 572, 2]
 
-// Module 13030 (AppLauncherOnboardingStore)
+// Module 13032 (AppLauncherOnboardingStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 10818
 // Function ID: 10819
 // Name: LazyLoadedThreadManager
-// Dependencies: [5816, 5097, 5093, 5147, 1071, 5100, 572, 8459, 5281, 5294, 1287, 2]
+// Dependencies: [5816, 5097, 5093, 5147, 1071, 5100, 572, 8460, 5281, 5294, 1287, 2]
 
 // Module 10818 (LazyLoadedThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -20,7 +20,7 @@ let c9;
 let closure_4;
 let hasOwnProperty;
 let metroImportAll;
-const f100300 = () => {
+const f100350 = () => {
   closure_11 = {};
   channelId = channelId.getChannelId();
   const tmp2 = null != channelId && null == channel.getChannel(channelId);
@@ -33,7 +33,7 @@ function initialize() {
   if (!tmp) {
     c12 = true;
     const obj = DispatcherDefault;
-    const subscription = obj.subscribe("CONNECTION_OPEN", f100300);
+    const subscription = obj.subscribe("CONNECTION_OPEN", f100350);
   }
 }
 function dispatchLoadedThread(nextResult, arg1) {
@@ -64,7 +64,7 @@ function loadThread(c1) {
       c12 = true;
       let tmp2 = importDefault;
       let obj = DispatcherDefault;
-      const subscription = obj.subscribe("CONNECTION_OPEN", f100300);
+      const subscription = obj.subscribe("CONNECTION_OPEN", f100350);
     }
     if (GatewayConnectionStore.isConnected()) {
       if (null != closure_11[c1]) {
@@ -109,7 +109,7 @@ function loadThread(c1) {
         const catchPromise = nextPromise.catch(() => {
           let guildId;
           closure_11[id] = { type: "NOT_FOUND" };
-          const obj = { id, guild_id: guildId, parent_id: "fileFinishedImporting" };
+          const obj = { id, guild_id: guildId, parent_id: "t" };
           guildId = undefined;
           const dispatch = DispatcherDefault.dispatch;
           DispatcherDefault;
@@ -159,7 +159,7 @@ let obj = {
       let nextResult = iter.next();
       while (iter !== undefined) {
         let tmp10 = nextResult;
-        if (nextResult !== items1(8459).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+        if (nextResult !== items1(8460).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
           if (!isStaticChannelRoute(tmp10)) {
             if (null == ChannelStore.getChannel(tmp10)) {
               let tmp19 = closure_11[tmp10];

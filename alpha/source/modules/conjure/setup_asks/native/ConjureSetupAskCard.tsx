@@ -1,15 +1,15 @@
-// Module ID: 19346
-// Function ID: 19347
+// Module ID: 19354
+// Function ID: 19355
 // Name: ConjureSetupAskCard
-// Dependencies: [5, 19, 17, 5245, 21, 5244, 575, 19347, 504, 1659, 5773, 5779, 15530, 7339, 19138, 5762, 7683, 5776, 1113, 19348, 19139, 19147, 19140, 4381, 2]
+// Dependencies: [5, 19, 17, 5245, 21, 5244, 575, 19355, 504, 1659, 5773, 5779, 15533, 7339, 19144, 5762, 7683, 5776, 1113, 19356, 19145, 19153, 19146, 4381, 2]
 // Exports: default
 
-// Module 19346 (ConjureSetupAskCard)
+// Module 19354 (ConjureSetupAskCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import springPresets from "springPresets" /* 5779 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19348 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19356 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -44,7 +44,7 @@ function InlineSettingsForm(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -75,7 +75,7 @@ function InlineSettingsForm(projectId) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp4) {
           c0 = 3;
           throw tmp4;
@@ -86,7 +86,7 @@ function InlineSettingsForm(projectId) {
   };
   ({ onSaved, onInputFocusChange } = projectId);
   obj = { projectId: projectId.projectId, scopeKeys: projectId.form.request.keys, notifyAgent: true, onSaved, isPreview: true, onInputFocusChange };
-  const tmp = obj(19140)(obj);
+  const tmp = obj(19146)(obj);
   _require = tmp;
   const obj2 = { children: items };
   items = [tmp.fields, ];

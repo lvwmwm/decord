@@ -1,14 +1,14 @@
-// Module ID: 17567
-// Function ID: 17568
+// Module ID: 17572
+// Function ID: 17573
 // Name: EmojiMoneyMouthFaceIcon
-// Dependencies: [19, 21, 575, 5957, 17568, 2]
+// Dependencies: [19, 21, 575, 5957, 17573, 2]
 // Exports: EmojiMoneyMouthFaceIcon
 
-// Module 17567 (EmojiMoneyMouthFaceIcon)
+// Module 17572 (EmojiMoneyMouthFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17568 */;
+import AssetRegistry from "AssetRegistry" /* 17573 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

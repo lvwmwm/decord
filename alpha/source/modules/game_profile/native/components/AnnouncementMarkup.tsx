@@ -1,7 +1,7 @@
 // Module ID: 9527
 // Function ID: 9528
 // Name: AnnouncementMarkup
-// Dependencies: [19, 21, 1381, 12, 5795, 6724, 2074, 8568, 8596, 1244, 5798, 2]
+// Dependencies: [19, 21, 1381, 12, 5795, 6724, 2074, 8569, 8597, 1244, 5798, 2]
 // Exports: default
 
 // Module 9527 (AnnouncementMarkup)
@@ -11,7 +11,7 @@ import _modDef2074 from "module_2074" /* 2074 */;
 import CustomMarkup from "CustomMarkup" /* 5795 */;
 import Spoiler from "Spoiler" /* 5798 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8596 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8597 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import module_12_mod from "module_12" /* 12 */;

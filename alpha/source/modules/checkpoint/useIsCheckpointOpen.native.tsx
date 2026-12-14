@@ -1,12 +1,12 @@
-// Module ID: 18744
-// Function ID: 18745
+// Module ID: 18750
+// Function ID: 18751
 // Name: useIsCheckpointOpen
-// Dependencies: [12643, 5415, 2]
+// Dependencies: [12645, 5415, 2]
 // Exports: useIsCheckpointOpen
 
-// Module 18744 (useIsCheckpointOpen)
+// Module 18750 (useIsCheckpointOpen)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
-import CheckpointModalConstants from "CheckpointModalConstants" /* 12643 */;
+import CheckpointModalConstants from "CheckpointModalConstants" /* 12645 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_MODAL_KEY = CheckpointModalConstants.CHECKPOINT_MODAL_KEY;

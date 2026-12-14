@@ -1,10 +1,10 @@
-// Module ID: 11084
-// Function ID: 11085
+// Module ID: 11091
+// Function ID: 11092
 // Name: autocompleter/AutocompleteUtils
-// Dependencies: [19, 17, 5097, 5174, 5186, 1389, 1071, 11085, 6731, 21, 5244, 575, 5858, 6750, 6104, 5299, 8258, 2]
+// Dependencies: [19, 17, 5097, 5174, 5186, 1389, 1071, 11092, 6731, 21, 5244, 575, 5858, 6750, 6104, 5299, 8259, 2]
 // Exports: findAutoInsertOnSpaceToken, findWordStart, getAutocompleteResultText, getItemLayout, getItemSeparator, getMentionTextWithUser, getPrefix, getQuery, isSingleLineRun, isSpaceJustTypedAtCaret, isUnbrokenRun, isWhitespaceSeparatingBoundary
 
-// Module 11084 (autocompleter/AutocompleteUtils)
+// Module 11091 (autocompleter/AutocompleteUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,13 +12,13 @@ import ChannelRecord from "ChannelRecord" /* 5097 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6104 */;
 import TimestampUtils from "TimestampUtils" /* 6750 */;
-import FormDividerDefault from "FormDivider" /* 8258 */;
+import FormDividerDefault from "FormDivider" /* 8259 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11085 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11092 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

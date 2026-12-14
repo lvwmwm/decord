@@ -1,13 +1,13 @@
-// Module ID: 8892
-// Function ID: 8893
+// Module ID: 8893
+// Function ID: 8894
 // Name: profile_customization/ProfileCustomizationUtils
-// Dependencies: [1416, 8893, 1089, 2]
+// Dependencies: [1416, 8894, 1089, 2]
 // Exports: getAvatarSource, useUserProfileBannerBackgroundColor
 
-// Module 8892 (profile_customization/ProfileCustomizationUtils)
+// Module 8893 (profile_customization/ProfileCustomizationUtils)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import VideoBackground from "VideoBackground" /* 8893 */;
+import VideoBackground from "VideoBackground" /* 8894 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/profile_customization/native/ProfileCustomizationUtils.tsx");

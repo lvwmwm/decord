@@ -1,9 +1,9 @@
-// Module ID: 12425
-// Function ID: 12426
+// Module ID: 12427
+// Function ID: 12428
 // Name: GuildRoleConnectionEligibilityStore
 // Dependencies: [504, 572, 2]
 
-// Module 12425 (GuildRoleConnectionEligibilityStore)
+// Module 12427 (GuildRoleConnectionEligibilityStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

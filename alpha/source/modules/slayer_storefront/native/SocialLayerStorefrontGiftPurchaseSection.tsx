@@ -1,10 +1,10 @@
-// Module ID: 13942
-// Function ID: 13943
+// Module ID: 13947
+// Function ID: 13948
 // Name: SocialLayerStorefrontGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 6026, 1389, 1071, 1391, 21, 5244, 575, 7353, 7673, 504, 1258, 13943, 10566, 1381, 572, 10555, 1113, 10571, 5762, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 6026, 1389, 1071, 1391, 21, 5244, 575, 7353, 7673, 504, 1258, 13948, 10566, 1381, 572, 10555, 1113, 10571, 5762, 5776, 2]
 // Exports: default
 
-// Module 13942 (SocialLayerStorefrontGiftPurchaseSection)
+// Module 13947 (SocialLayerStorefrontGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -187,7 +187,7 @@ export default function SocialLayerStorefrontGiftPurchaseSection(skuId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -224,7 +224,7 @@ export default function SocialLayerStorefrontGiftPurchaseSection(skuId) {
               closure_128_10();
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp14) {
           c2 = 3;

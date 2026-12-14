@@ -1,14 +1,14 @@
-// Module ID: 8334
-// Function ID: 8335
+// Module ID: 8335
+// Function ID: 8336
 // Name: Arrow
-// Dependencies: [19, 21, 5244, 575, 1188, 8335, 2]
+// Dependencies: [19, 21, 5244, 575, 1188, 8336, 2]
 // Exports: default
 
-// Module 8334 (Arrow)
+// Module 8335 (Arrow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8335 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8336 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

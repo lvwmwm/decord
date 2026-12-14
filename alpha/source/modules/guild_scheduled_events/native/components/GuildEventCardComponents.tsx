@@ -1,7 +1,7 @@
 // Module ID: 9264
 // Function ID: 9265
 // Name: GuildEventCardComponents
-// Dependencies: [5, 32, 19, 17, 502, 5093, 5156, 5115, 5176, 1389, 5872, 5099, 1071, 1082, 21, 5244, 575, 9265, 9267, 8105, 1113, 9153, 7701, 5952, 9268, 5968, 504, 9151, 7914, 6880, 9269, 9270, 9146, 6635, 9012, 6639, 9271, 5670, 9158, 5794, 9129, 1257, 1500, 1416, 9272, 5958, 9273, 1188, 6814, 6050, 9150, 9149, 9275, 6866, 5762, 9278, 9263, 5858, 9160, 9261, 9262, 6708, 2]
+// Dependencies: [5, 32, 19, 17, 502, 5093, 5156, 5115, 5176, 1389, 5872, 5099, 1071, 1082, 21, 5244, 575, 9265, 9267, 8106, 1113, 9153, 7701, 5952, 9268, 5968, 504, 9151, 7914, 6880, 9269, 9270, 9146, 6635, 9012, 6639, 9271, 5670, 9158, 5794, 9129, 1257, 1500, 1416, 9272, 5958, 9273, 1188, 6814, 6050, 9150, 9149, 9275, 6866, 5762, 9278, 9263, 5858, 9160, 9261, 9262, 6708, 2]
 // Exports: GuildEventCardGuildInfo, GuildEventCardHeader, GuildEventCardImageHeader, GuildEventCardMetaInfo, GuildEventCardSimpleGuildInfo, GuildEventIndicateInterestAction, GuildEventModeratorAction, GuildEventShareAction, GuildEventSimpleLocation, useEventRsvpState
 
 // Module 9264 (GuildEventCardComponents)
@@ -188,7 +188,7 @@ class GuildEventJoinAndRSVPAction {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -244,7 +244,7 @@ class GuildEventJoinAndRSVPAction {
               c3 = 0;
               closure_129_3(false);
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp42) {
             closure_2 = tmp42;
@@ -587,7 +587,7 @@ export function GuildEventShareAction(event) {
     icon: tmp(tmp3 ? 9268 : 5968),
     variant: "secondary"
   };
-  const IconButton = event(8105).IconButton;
+  const IconButton = event(8106).IconButton;
   intl = event(1113).intl;
   return closure_21(IconButton, obj3);
 }

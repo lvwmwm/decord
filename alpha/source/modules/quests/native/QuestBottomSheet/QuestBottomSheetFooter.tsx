@@ -1,10 +1,10 @@
-// Module ID: 17271
-// Function ID: 17272
+// Module ID: 17276
+// Function ID: 17277
 // Name: QuestBottomSheetFooter
-// Dependencies: [32, 19, 17, 5245, 1389, 9702, 7654, 21, 575, 5244, 6109, 9735, 9856, 9861, 11859, 504, 5753, 8361, 9732, 17272, 5776, 9907, 9878, 17230, 14606, 17264, 17266, 8105, 1113, 6889, 9876, 13927, 9740, 9842, 6113, 9752, 1634, 1659, 5788, 5781, 2]
+// Dependencies: [32, 19, 17, 5245, 1389, 9702, 7654, 21, 575, 5244, 6109, 9735, 9856, 9861, 11861, 504, 5753, 8362, 9732, 17277, 5776, 9907, 9878, 17235, 14611, 17269, 17271, 8106, 1113, 6889, 9876, 13932, 9740, 9842, 6113, 9752, 1634, 1659, 5788, 5781, 2]
 // Exports: default
 
-// Module 17271 (QuestBottomSheetFooter)
+// Module 17276 (QuestBottomSheetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -21,8 +21,8 @@ import QuestCopyUtils from "QuestCopyUtils" /* 9861 */;
 import ContentImpressionTrackerHooks from "ContentImpressionTrackerHooks" /* 9876 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
 import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 9907 */;
-import RefreshIcon from "RefreshIcon" /* 13927 */;
-import QuestBottomSheetHooks from "QuestBottomSheetHooks" /* 17272 */;
+import RefreshIcon from "RefreshIcon" /* 13932 */;
+import QuestBottomSheetHooks from "QuestBottomSheetHooks" /* 17277 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -402,16 +402,16 @@ export default function QuestBottomSheetFooter(quest) {
       return null != xboxAndPlaystationAccounts.find((type) => type.type === closure_0);
     });
   }, items);
-  const obj5 = quest(17230);
+  const obj5 = quest(17235);
   const hasWatchVideoOnMobileTasks = obj5.useHasWatchVideoOnMobileTasks(quest.config);
-  const obj6 = quest(17230);
+  const obj6 = quest(17235);
   const mobileActivityQuest = obj6.useMobileActivityQuest(quest);
   ({ isMobileActivityQuest, launchMobileActivity, questApplication } = mobileActivityQuest);
-  const obj7 = quest(14606);
+  const obj7 = quest(14611);
   const primaryCtaCopy = obj7.usePrimaryCtaCopy({ quest, application: questApplication });
   const userStatus = quest.userStatus;
   let completedAt;
-  const obj8 = quest(17272);
+  const obj8 = quest(17277);
   const obj9 = { questId: quest.id, sourceQuestContent, launchMobileActivity };
   const mobileActivityPressHandler = obj8.useMobileActivityPressHandler(obj9);
   if (userStatus != null) {
@@ -425,17 +425,17 @@ export default function QuestBottomSheetFooter(quest) {
   }
   const tmp2Result = quest(9735);
   const isQuestAccessSuspended = tmp2Result.useIsQuestAccessSuspended();
-  const obj10 = { disabled: true, onPressDisabled: xboxAndPlaystationAccounts(17264) };
+  const obj10 = { disabled: true, onPressDisabled: xboxAndPlaystationAccounts(17269) };
   let tmp41Result6 = null;
-  if (step !== quest(17266).QuestBottomSheetStep.TASK_SELECT) {
+  if (step !== quest(17271).QuestBottomSheetStep.TASK_SELECT) {
     const obj11 = { onLayout, ctaButton: tmp41Result, backButton: tmp41Result5, style, withSafeArea };
     const tmp42 = AnimatedFooter;
-    if (quest(17266).QuestBottomSheetStep.CONSOLE_CONNECT === step) {
+    if (quest(17271).QuestBottomSheetStep.CONSOLE_CONNECT === step) {
       const obj12 = { onPress: onConnectConsoleNext, disabled: 0 === memo.length };
       tmp41Result = tmp41(NextButton, obj12);
     } else {
       tmp41Result = null;
-      if (quest(17266).QuestBottomSheetStep.TASK_STATUS === step) {
+      if (quest(17271).QuestBottomSheetStep.TASK_STATUS === step) {
         let tmp41Result4;
         if (tmp12) {
           const obj13 = { questId: quest.id, onPress: tmp.claim, disabled: null != claimedAt, loading: isClaiming, sourceQuestContent };
@@ -494,7 +494,7 @@ export default function QuestBottomSheetFooter(quest) {
     tmp41Result5 = null != onBack;
     if (tmp41Result5) {
       const obj18 = { accessibilityLabel: intl.string(quest(1113).t["13/7kX"]), variant: "secondary", icon: closure_10(quest(6889).ArrowLargeLeftIcon, {}), onPress: onBack, size: "lg" };
-      const IconButton = tmp2(8105).IconButton;
+      const IconButton = tmp2(8106).IconButton;
       intl = tmp2(1113).intl;
       tmp41Result5 = tmp41(IconButton, obj18);
     }

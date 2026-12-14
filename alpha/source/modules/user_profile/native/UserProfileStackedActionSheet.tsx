@@ -1,17 +1,17 @@
-// Module ID: 13636
-// Function ID: 13637
+// Module ID: 13642
+// Function ID: 13643
 // Name: UserProfileStackedActionSheet
-// Dependencies: [19, 17, 21, 5244, 575, 1634, 7627, 8252, 1381, 6996, 7653, 6866, 1113, 6889, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1634, 7627, 8253, 1381, 6996, 7653, 6866, 1113, 6889, 5762, 2]
 // Exports: UserProfileStackedActionSheetList, UserProfileStackedActionSheetSectionList, default
 
-// Module 13636 (UserProfileStackedActionSheet)
+// Module 13642 (UserProfileStackedActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6889 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import _mod8252 from "module_8252" /* 8252 */;
+import _mod8253 from "module_8253" /* 8253 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -89,7 +89,7 @@ export function UserProfileStackedActionSheetList(data) {
     style: tmp2.list,
     ItemSeparatorComponent() {
       const obj = { style: divider.divider };
-      return React3(_mod8252.FormDivider, obj);
+      return React3(_mod8253.FormDivider, obj);
     },
     contentContainerStyle: items,
     renderItem(index) {
@@ -126,7 +126,7 @@ export function UserProfileStackedActionSheetSectionList(renderItem) {
     },
     ItemSeparatorComponent() {
       const obj = { style: divider.divider };
-      return React3(_mod8252.FormDivider, obj);
+      return React3(_mod8253.FormDivider, obj);
     }
   };
   const BottomSheetSectionList = renderItem(6996).BottomSheetSectionList;

@@ -1,7 +1,7 @@
 // Module ID: 10080
 // Function ID: 10081
 // Name: ScheduledMessageEditContentModal
-// Dependencies: [5, 32, 19, 17, 5093, 21, 5244, 575, 1634, 9984, 504, 8649, 10044, 10043, 5809, 1113, 6892, 9089, 1381, 6885, 6866, 5762, 7455, 2]
+// Dependencies: [5, 32, 19, 17, 5093, 21, 5244, 575, 1634, 9984, 504, 8650, 10044, 10043, 5809, 1113, 6892, 9089, 1381, 6885, 6866, 5762, 7455, 2]
 // Exports: default
 
 // Module 10080 (ScheduledMessageEditContentModal)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import Pressables from "Pressables" /* 6866 */;
-import MessageParserDefault from "MessageParser" /* 8649 */;
+import MessageParserDefault from "MessageParser" /* 8650 */;
 import HeaderShared from "HeaderShared" /* 9089 */;
 import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10044 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -84,7 +84,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
             arr.pop();
           }
           stateFromStores = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp8) {
         stateFromStores = 3;

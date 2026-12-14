@@ -1,7 +1,7 @@
 // Module ID: 10681
 // Function ID: 10682
 // Name: ChannelRow
-// Dependencies: [19, 17, 5093, 5115, 5432, 5186, 1389, 9028, 6101, 21, 5244, 575, 504, 5858, 10682, 13936, 6813, 6805, 5762, 5065, 2175, 9262, 5405, 6856, 6857, 2]
+// Dependencies: [19, 17, 5093, 5115, 5432, 5186, 1389, 9028, 6101, 21, 5244, 575, 504, 5858, 10682, 13941, 6813, 6805, 5762, 5065, 2175, 9262, 5405, 6856, 6857, 2]
 
 // Module 10681 (ChannelRow)
 import react_native from "react-native" /* 17 */;
@@ -14,7 +14,7 @@ import ReadStateConstants from "ReadStateConstants" /* 6101 */;
 import UserRowConstants from "UserRowConstants" /* 9028 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9262 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
-import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 13936 */;
+import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 13941 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;

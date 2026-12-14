@@ -1,18 +1,18 @@
-// Module ID: 16944
-// Function ID: 16945
+// Module ID: 16947
+// Function ID: 16948
 // Name: FamilyCenterLockedParent
-// Dependencies: [19, 17, 8347, 21, 5244, 575, 8039, 5898, 16939, 16945, 16940, 8103, 5762, 6092, 5776, 1113, 3635, 2881, 2]
+// Dependencies: [19, 17, 8348, 21, 5244, 575, 8040, 5898, 16942, 16948, 16943, 8104, 5762, 6092, 5776, 1113, 3635, 2881, 2]
 // Exports: default
 
-// Module 16944 (FamilyCenterLockedParent)
+// Module 16947 (FamilyCenterLockedParent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3635 from "module_3635" /* 3635 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8347 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 16939 */;
-import useSelectedTabDefault from "useSelectedTab" /* 16940 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 16942 */;
+import useSelectedTabDefault from "useSelectedTab" /* 16943 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -50,7 +50,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   let handleTabChange;
   const tmp = closure_8();
   const tmp4 = useUserAgeGroupDefault();
-  const obj = handleTabChange(16945);
+  const obj = handleTabChange(16948);
   const parentAgeLockoutCopy = obj.getParentAgeLockoutCopy("teen" === tmp4);
   ({ title, description } = parentAgeLockoutCopy);
   handleTabChange = useSelectedTabDefault().handleTabChange;
@@ -60,7 +60,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
     handleTabChange(FamilyCenterSubPages.REQUESTS);
   }, items);
   const obj3 = { size: "lg", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-  const WarningIcon = handleTabChange(8103).WarningIcon;
+  const WarningIcon = handleTabChange(8104).WarningIcon;
   items1 = [closure_6(WarningIcon, obj3), , , ];
   const obj4 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp.text, children: title };
   items1[1] = closure_6(handleTabChange(5762).Heading, obj4);

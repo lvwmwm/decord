@@ -1,11 +1,11 @@
-// Module ID: 12882
-// Function ID: 12883
+// Module ID: 12884
+// Function ID: 12885
 // Name: useCheckpointPressSound
-// Dependencies: [19, 12685, 2]
+// Dependencies: [19, 12687, 2]
 // Exports: default
 
-// Module 12882 (useCheckpointPressSound)
-import useCheckpointSoundDefault from "useCheckpointSound" /* 12685 */;
+// Module 12884 (useCheckpointPressSound)
+import useCheckpointSoundDefault from "useCheckpointSound" /* 12687 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 11613
-// Function ID: 11614
+// Module ID: 11620
+// Function ID: 11621
 // Name: SavedMessagesConstants
 // Dependencies: [2]
 
-// Module 11613 (SavedMessagesConstants)
+// Module 11620 (SavedMessagesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SavedMessagesConstants.tsx");

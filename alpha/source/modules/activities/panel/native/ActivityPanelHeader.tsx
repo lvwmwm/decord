@@ -1,10 +1,10 @@
-// Module ID: 20080
-// Function ID: 20081
+// Module ID: 20093
+// Function ID: 20094
 // Name: ActivityPanelHeader
-// Dependencies: [32, 19, 17, 5092, 5437, 1082, 21, 5244, 575, 1634, 1712, 20077, 5304, 7024, 20081, 504, 7673, 20082, 20086, 20087, 19915, 20072, 2]
+// Dependencies: [32, 19, 17, 5092, 5437, 1082, 21, 5244, 575, 1634, 1712, 20090, 5304, 7024, 20094, 504, 7673, 20095, 20099, 20100, 19928, 20085, 2]
 // Exports: useBaseActivityPanelHeader
 
-// Module 20080 (ActivityPanelHeader)
+// Module 20093 (ActivityPanelHeader)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -12,10 +12,10 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import native from "native" /* 5304 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7673 */;
-import LeaveActivityButtonDefault from "LeaveActivityButton" /* 19915 */;
-import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20081 */;
-import InviteActivityButtonDefault from "InviteActivityButton" /* 20082 */;
-import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20086 */;
+import LeaveActivityButtonDefault from "LeaveActivityButton" /* 19928 */;
+import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20094 */;
+import InviteActivityButtonDefault from "InviteActivityButton" /* 20095 */;
+import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20099 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -38,7 +38,7 @@ let obj2;
 let obj4;
 let size;
 let tmp2;
-const useMorphablePanelGestureDefault = tmp2(20077);
+const useMorphablePanelGestureDefault = tmp2(20090);
 function useBaseActivityPanelHeaderContent(landscape) {
   let closure_1;
   let closure_2;
@@ -120,7 +120,7 @@ function useBaseActivityPanelHeaderContent(landscape) {
   const items4 = [setMode];
   let obj = { gesture: tmp2Result(obj2), headerWrapperStyles: memo, headerStyles: memo1, styles: tmp };
   const callback = useCallback(ActivityPanelHeaderTsx1, items4);
-  obj2 = { mode: tmp8(20077).MorphablePanelModes.PANEL, panGestureEnabled: true, pipState, swipeRequiresPop: true, wrapperOffset, onPanMinimizeGestureEnd: callback, disableHorizontalSafeAreas: true };
+  obj2 = { mode: tmp8(20090).MorphablePanelModes.PANEL, panGestureEnabled: true, pipState, swipeRequiresPop: true, wrapperOffset, onPanMinimizeGestureEnd: callback, disableHorizontalSafeAreas: true };
   tmp2Result = useMorphablePanelGestureDefault;
   return obj;
 }
@@ -225,7 +225,7 @@ let closure_19 = react.memo(function ActivityPanelHeaderContentInner(wrapperOffs
   let tmp8Result2 = null != applicationId;
   if (tmp8Result2) {
     const obj5 = { applicationId };
-    tmp8Result2 = tmp8(tmp5(20087), obj5);
+    tmp8Result2 = tmp8(tmp5(20100), obj5);
   }
   items3[1] = tmp8Result2;
   let tmp20 = null;
@@ -249,7 +249,7 @@ const memoResult = react.memo(function ActivityPanelHeader() {
   let setMode;
   let wrapperOffset;
   let wrapperDimensions;
-  let tmp = wrapperDimensions(20072);
+  let tmp = wrapperDimensions(20085);
   const tmp2 = closure_14();
   const headerContainer = tmp2;
   const context = react.useContext(tmp);

@@ -1,10 +1,10 @@
-// Module ID: 17318
-// Function ID: 17319
+// Module ID: 17323
+// Function ID: 17324
 // Name: QuestOrbMultiplierPerkInfoActionSheet
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 5671, 8273, 10076, 5950, 2195, 5776, 1113, 1634, 7658, 5394, 5762, 9859, 4155, 7653, 17315, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 5671, 8274, 10076, 5950, 2195, 5776, 1113, 1634, 7658, 5394, 5762, 9859, 4155, 7653, 17320, 2]
 // Exports: default
 
-// Module 17318 (QuestOrbMultiplierPerkInfoActionSheet)
+// Module 17323 (QuestOrbMultiplierPerkInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -17,7 +17,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7658 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9859 */;
 import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10076 */;
 import react from "react" /* 19 */;
@@ -188,6 +188,6 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
   let obj2 = { scrollable: false, handleDisabled: true, startExpanded: true, contentStyles, children: closure_8(tmp7, obj3) };
   const BottomSheet = tmp(7653).BottomSheet;
   obj3 = { visible: tmp4, children: closure_8(SheetContent, { title: memo, body: memo1, eligibleToReceivePremiumRewards: result }) };
-  tmp7 = orbMultiplierEligibility(17315);
+  tmp7 = orbMultiplierEligibility(17320);
   return closure_8(BottomSheet, obj2);
 };

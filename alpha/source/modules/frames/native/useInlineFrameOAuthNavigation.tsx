@@ -1,15 +1,15 @@
-// Module ID: 19248
-// Function ID: 19249
+// Module ID: 19255
+// Function ID: 19256
 // Name: useInlineFrameOAuthNavigation
-// Dependencies: [5, 19, 5434, 5435, 1071, 12412, 5809, 7898, 2125, 1108, 2]
+// Dependencies: [5, 19, 5434, 5435, 1071, 12414, 5809, 7898, 2125, 1108, 2]
 // Exports: default
 
-// Module 19248 (useInlineFrameOAuthNavigation)
+// Module 19255 (useInlineFrameOAuthNavigation)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import Constants2 from "Constants" /* 12412 */;
+import Constants2 from "Constants" /* 12414 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5434 */;
@@ -54,7 +54,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -98,7 +98,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
                 }
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp20) {
               c3 = 3;
               throw tmp20;

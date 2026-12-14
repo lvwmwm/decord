@@ -1,24 +1,24 @@
-// Module ID: 13164
-// Function ID: 13165
+// Module ID: 13172
+// Function ID: 13173
 // Name: AppLauncherCommandOption
-// Dependencies: [19, 17, 1505, 21, 5244, 575, 2123, 13165, 13171, 13173, 13176, 13178, 13179, 13181, 6631, 13184, 13185, 13191, 6866, 6980, 2]
+// Dependencies: [19, 17, 1505, 21, 5244, 575, 2123, 13173, 13179, 13181, 13184, 13186, 13187, 13189, 6631, 13192, 13193, 13199, 6866, 6980, 2]
 // Exports: default
 
-// Module 13164 (AppLauncherCommandOption)
+// Module 13172 (AppLauncherCommandOption)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6631 */;
-import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13165 */;
-import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13171 */;
-import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13173 */;
-import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13176 */;
-import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13178 */;
-import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13179 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13181 */;
-import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13184 */;
-import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13185 */;
-import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13191 */;
+import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13173 */;
+import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13179 */;
+import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13181 */;
+import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13184 */;
+import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13186 */;
+import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13187 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13189 */;
+import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13192 */;
+import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13193 */;
+import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13199 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

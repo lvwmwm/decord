@@ -1,15 +1,15 @@
-// Module ID: 15101
-// Function ID: 15102
+// Module ID: 15104
+// Function ID: 15105
 // Name: UserProfileApplicationWidgetBottomProgressLayout
-// Dependencies: [19, 17, 21, 5244, 575, 15094, 15051, 5958, 15095, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 15097, 15054, 5958, 15098, 5762, 2]
 // Exports: default
 
-// Module 15101 (UserProfileApplicationWidgetBottomProgressLayout)
+// Module 15104 (UserProfileApplicationWidgetBottomProgressLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import _mod15051 from "module_15051" /* 15051 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15094 */;
+import _mod15054 from "module_15054" /* 15054 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15097 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -67,27 +67,27 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
   if (objective != null) {
     image = objective.fields.image;
   }
-  const items = [_mod15051.ResolvedValueType.MEDIA];
+  const items = [_mod15054.ResolvedValueType.MEDIA];
   const fieldValue = resolveFieldValue(image, items);
-  const tmp2Result = _mod15051;
+  const tmp2Result = _mod15054;
   const singleStringOrSkeleton = tmp2Result.resolveSingleStringOrSkeleton(objective, "name", resolveFieldValue);
-  const tmp2Result4 = _mod15051;
+  const tmp2Result4 = _mod15054;
   const singleStringOrSkeleton1 = tmp2Result4.resolveSingleStringOrSkeleton(objective, "description", resolveFieldValue);
   const progress = bottomConfig.components.progress;
   let current;
   if (progress != null) {
     current = progress.fields.current;
   }
-  const items1 = [_mod15051.ResolvedValueType.NUMBER];
+  const items1 = [_mod15054.ResolvedValueType.NUMBER];
   const iter = resolveFieldValue(current, items1);
   let max;
   if (progress != null) {
     max = progress.fields.max;
   }
-  const items2 = [_mod15051.ResolvedValueType.NUMBER];
+  const items2 = [_mod15054.ResolvedValueType.NUMBER];
   const iter2 = resolveFieldValue(max, items2);
   const obj3 = { style: tmp.root, children: items3 };
-  const tmp2Result5 = _mod15051;
+  const tmp2Result5 = _mod15054;
   const progressPercentage = tmp2Result5.resolveProgressPercentage(iter, iter2);
   if (null != fieldValue) {
     const obj4 = { source: obj5, style: tmp.image, resizeMode: "contain" };
@@ -96,7 +96,7 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
     tmp17 = React3;
   } else {
     const obj6 = { style: tmp.image };
-    tmp16 = React3(tmp2(15095).ImageSkeleton, obj6);
+    tmp16 = React3(tmp2(15098).ImageSkeleton, obj6);
     tmp17 = React3;
   }
   items3 = [tmp16, ];
@@ -127,14 +127,14 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
     const obj13 = { variant: "heading-xs/medium", lineClamp: 2, style: emojiOverflowStyle, children: singleStringOrSkeleton.text };
     tmp17Result = tmp17(tmp2(5762).Text, obj13);
   } else {
-    tmp17Result = tmp17(tmp2(15095).TextSkeleton, { variant: "heading-xs/medium" });
+    tmp17Result = tmp17(tmp2(15098).TextSkeleton, { variant: "heading-xs/medium" });
   }
   items6 = [tmp17Result, ];
   if ("value" === singleStringOrSkeleton1.status) {
     const obj14 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 2, style: emojiOverflowStyle1, children: singleStringOrSkeleton1.text };
     tmp17Result3 = tmp17(tmp2(5762).Text, obj14);
   } else {
-    tmp17Result3 = tmp17(tmp2(15095).TextSkeleton, { variant: "body-xs/medium" });
+    tmp17Result3 = tmp17(tmp2(15098).TextSkeleton, { variant: "body-xs/medium" });
   }
   items6[1] = tmp17Result3;
   items7 = [hasOwnProperty(View, obj12), ];
@@ -146,12 +146,12 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
       combined = "" + iter.value + "/" + iter2.value;
     } else {
       const _HermesInternal = HermesInternal;
-      const tmp2Result6 = _mod15051;
+      const tmp2Result6 = _mod15054;
       combined = "" + tmp2Result6.decimalToClampedPercentage(iter.value) + "%";
     }
     tmp17Result4 = tmp17(Text, obj15);
   } else {
-    tmp17Result4 = tmp17(tmp2(15095).TextSkeleton, { variant: "body-sm/medium", widthChars: 4 });
+    tmp17Result4 = tmp17(tmp2(15098).TextSkeleton, { variant: "body-sm/medium", widthChars: 4 });
   }
   items7[1] = tmp17Result4;
   items5[1] = hasOwnProperty(View, obj11);

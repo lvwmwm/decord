@@ -1,10 +1,10 @@
-// Module ID: 16688
-// Function ID: 16689
+// Module ID: 16691
+// Function ID: 16692
 // Name: FloatingNavBar
 // Dependencies: [19, 17, 21, 575, 5244, 9168, 5762, 1634, 5304, 9699, 5789, 2]
 // Exports: FloatingNavBarButton, FloatingNavBarTabButton, FloatingNavBarTabList, default
 
-// Module 16688 (FloatingNavBar)
+// Module 16691 (FloatingNavBar)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import native from "native" /* 5304 */;

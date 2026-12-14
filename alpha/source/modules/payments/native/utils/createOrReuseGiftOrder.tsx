@@ -1,7 +1,7 @@
 // Module ID: 10496
 // Function ID: 10497
 // Name: createOrReuseGiftOrder
-// Dependencies: [5, 19, 5988, 1391, 1082, 3, 1381, 8735, 10132, 6036, 2175, 5056, 2]
+// Dependencies: [5, 19, 5988, 1391, 1082, 3, 1381, 8736, 10132, 6036, 2175, 5056, 2]
 // Exports: useCreateOrReuseGiftOrder
 
 // Module 10496 (createOrReuseGiftOrder)
@@ -61,7 +61,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

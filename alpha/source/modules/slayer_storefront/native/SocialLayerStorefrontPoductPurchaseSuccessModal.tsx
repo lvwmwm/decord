@@ -1,10 +1,10 @@
-// Module ID: 13944
-// Function ID: 13945
+// Module ID: 13949
+// Function ID: 13950
 // Name: SocialLayerStorefrontPoductPurchaseSuccessModal
-// Dependencies: [32, 717, 19, 17, 5245, 6629, 7754, 1071, 21, 5244, 575, 1659, 5773, 5788, 5673, 1500, 504, 9966, 7751, 5762, 5776, 1113, 5958, 5789, 7625, 6892, 6941, 8868, 7673, 7670, 11860, 7694, 1258, 5771, 10555, 4251, 9514, 5299, 2]
+// Dependencies: [32, 717, 19, 17, 5245, 6629, 7754, 1071, 21, 5244, 575, 1659, 5773, 5788, 5673, 1500, 504, 9966, 7751, 5762, 5776, 1113, 5958, 5789, 7625, 6892, 6941, 8869, 7673, 7670, 11862, 7694, 1258, 5771, 10555, 4251, 9514, 5299, 2]
 // Exports: SocialLayerStorefrontProductGiftPurchaseSuccessModal, SocialLayerStorefrontProductSelfPurchaseSuccessModal
 
-// Module 13944 (SocialLayerStorefrontPoductPurchaseSuccessModal)
+// Module 13949 (SocialLayerStorefrontPoductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

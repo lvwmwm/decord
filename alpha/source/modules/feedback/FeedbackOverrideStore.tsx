@@ -1,12 +1,12 @@
-// Module ID: 20387
-// Function ID: 20388
+// Module ID: 20400
+// Function ID: 20401
 // Name: FeedbackOverrideStore
-// Dependencies: [20388, 504, 572, 2]
+// Dependencies: [20401, 504, 572, 2]
 
-// Module 20387 (FeedbackOverrideStore)
+// Module 20400 (FeedbackOverrideStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FeedbackConfig from "FeedbackConfig" /* 20388 */;
+import FeedbackConfig from "FeedbackConfig" /* 20401 */;
 import size from "module_2" /* 2 */;
 
 const React2 = {};

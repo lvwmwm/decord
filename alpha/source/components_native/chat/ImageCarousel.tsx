@@ -1,9 +1,9 @@
-// Module ID: 11480
-// Function ID: 11481
+// Module ID: 11487
+// Function ID: 11488
 // Name: ImageCarousel
-// Dependencies: [19, 17, 8281, 8288, 11481, 21, 5244, 575, 1659, 5788, 1188, 5773, 504, 11482, 11487, 38, 6570, 1113, 11526, 10776, 5762, 7966, 6986, 6866, 11029, 7321, 1500, 9988, 11488, 6569, 2]
+// Dependencies: [19, 17, 8282, 8289, 11488, 21, 5244, 575, 1659, 5788, 1188, 5773, 504, 11489, 11494, 38, 6570, 1113, 11533, 10776, 5762, 7966, 6986, 6866, 11036, 7321, 1500, 9988, 11495, 6569, 2]
 
-// Module 11480 (ImageCarousel)
+// Module 11487 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
@@ -18,17 +18,17 @@ import Pressables from "Pressables" /* 6866 */;
 import EyeIcon from "EyeIcon" /* 6986 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7321 */;
 import PlayIcon from "PlayIcon" /* 7966 */;
-import DraftStore from "DraftStore" /* 8281 */;
+import DraftStore from "DraftStore" /* 8282 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11029 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11482 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11487 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11488 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11526 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11036 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11489 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11494 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11533 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11481 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11488 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

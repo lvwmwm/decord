@@ -1,10 +1,10 @@
-// Module ID: 17276
-// Function ID: 17277
+// Module ID: 17281
+// Function ID: 17282
 // Name: QuestModalContentCloudBackground
-// Dependencies: [19, 17, 21, 5244, 5266, 6050, 5789, 5958, 17277, 17278, 2]
+// Dependencies: [19, 17, 21, 5244, 5266, 6050, 5789, 5958, 17282, 17283, 2]
 // Exports: default
 
-// Module 17276 (QuestModalContentCloudBackground)
+// Module 17281 (QuestModalContentCloudBackground)
 import themes from "themes" /* 5266 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
@@ -30,11 +30,11 @@ let closure_7 = createStyles.createStyles((arg0) => {
   const obj = { height: 380, zIndex: 1 };
   const merged = Object.assign(absoluteFillObject.absoluteFillObject);
   const obj2 = { wrapper: obj, cloudsImage: obj3, cloudsImageLight: obj5, gradient: obj6, solidBackground: obj7 };
-  const tmp3 = arg0 ? { top: "isArray" } : { bottom: "isArray" };
+  const tmp3 = arg0 ? { top: "fileFinishedImporting" } : { bottom: "fileFinishedImporting" };
   const merged1 = Object.assign(tmp3);
   obj3 = { width: "100%" };
   const merged2 = Object.assign(tmp.absoluteFillObject);
-  const tmp6 = arg0 ? { top: "isArray" } : { bottom: "isArray" };
+  const tmp6 = arg0 ? { top: "fileFinishedImporting" } : { bottom: "fileFinishedImporting" };
   const merged3 = Object.assign(tmp6);
   if (arg0) {
     obj4 = {};
@@ -92,7 +92,7 @@ export default function QuestModalContentCloudBackground(align) {
     tmp9 = tmp7;
   }
   items1 = [tmp7Result, ];
-  const obj5 = { style: items2, source: importDefault(isThemeDarkResult ? 17277 : 17278), resizeMode: str2 };
+  const obj5 = { style: items2, source: importDefault(isThemeDarkResult ? 17282 : 17283), resizeMode: str2 };
   items2 = [isThemeDarkResult ? tmp.cloudsImage : tmp.cloudsImageLight, imgStyle];
   const tmp12 = FastImageDefault;
   items1[1] = tmp9(tmp12, obj5);

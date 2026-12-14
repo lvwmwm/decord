@@ -1,15 +1,15 @@
-// Module ID: 14265
-// Function ID: 14266
+// Module ID: 14270
+// Function ID: 14271
 // Name: UserSettingsGiftingBadgeProgress
-// Dependencies: [32, 19, 17, 8906, 21, 5244, 575, 7667, 7694, 504, 8791, 5762, 1113, 2977, 10505, 10506, 5776, 12614, 10478, 13991, 12953, 2]
+// Dependencies: [32, 19, 17, 8907, 21, 5244, 575, 7667, 7694, 504, 8792, 5762, 1113, 2977, 10505, 10506, 5776, 12616, 10478, 13996, 12955, 2]
 // Exports: default
 
-// Module 14265 (UserSettingsGiftingBadgeProgress)
+// Module 14270 (UserSettingsGiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import _modDef2977 from "module_2977" /* 2977 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8907 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10478 */;
 import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10505 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
@@ -305,7 +305,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     };
     const Button = tmp7(5776).Button;
     obj19 = { size: "sm", color: nativeDefault.unsafe_rawColors.WHITE };
-    GiftIcon = tmp7(12614).GiftIcon;
+    GiftIcon = tmp7(12616).GiftIcon;
     intl4 = tmp7(1113).intl;
     items5[1] = closure_9(Button, obj18);
     const obj20 = { style: tmp.divider };
@@ -323,9 +323,9 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     items6 = [closure_9(Text2, obj22), ];
     const tmp20 = closure_5;
     if (tmp11Result) {
-      ChevronSmallDownIcon = tmp7(13991).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp7(13996).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp7(12953).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp7(12955).ChevronSmallDownIcon;
     }
     const obj23 = { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
     items6[1] = closure_9(ChevronSmallDownIcon, obj23);

@@ -1,9 +1,9 @@
-// Module ID: 21093
-// Function ID: 21094
+// Module ID: 21106
+// Function ID: 21107
 // Name: LocalMessageCacheStatsManager
 // Dependencies: [1071, 9772, 1258, 7620, 2]
 
-// Module 21093 (LocalMessageCacheStatsManager)
+// Module 21106 (LocalMessageCacheStatsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import MessageCacheStatsDefault from "MessageCacheStats" /* 9772 */;
 import Constants from "Constants" /* 1071 */;

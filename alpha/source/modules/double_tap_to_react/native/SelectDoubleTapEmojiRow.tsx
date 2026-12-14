@@ -1,16 +1,16 @@
-// Module ID: 13382
-// Function ID: 13383
+// Module ID: 13388
+// Function ID: 13389
 // Name: SelectDoubleTapEmojiRow
-// Dependencies: [19, 17, 5245, 7654, 1392, 21, 5244, 1381, 575, 504, 6866, 7633, 1416, 11108, 1500, 5194, 8479, 11546, 8457, 9528, 2]
+// Dependencies: [19, 17, 5245, 7654, 1392, 21, 5244, 1381, 575, 504, 6866, 7633, 1416, 11115, 1500, 5194, 8480, 11553, 8458, 9528, 2]
 
-// Module 13382 (SelectDoubleTapEmojiRow)
+// Module 13388 (SelectDoubleTapEmojiRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import EmojiDefault from "Emoji" /* 7633 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11546 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11553 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
@@ -146,8 +146,8 @@ const memoResult = react.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   const items = [onPressEmoji];
   const stateFromStores = obj2.useStateFromStores(items, () => onPressEmoji.useReducedMotion);
   const found = frequentlyUsedReactionEmojis.filter((emoji) => {
-    const obj = onPressEmoji(substr[15]);
     const obj2 = { emoji, channel: "t", intention: constants.DEFAULT_REACT_EMOJI };
+    const obj = onPressEmoji(substr[15]);
     return !obj.isEmojiFilteredOrLocked(obj2);
   });
   substr = found.slice(0, rounded - 1);

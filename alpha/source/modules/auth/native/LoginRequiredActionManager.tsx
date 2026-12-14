@@ -1,9 +1,9 @@
-// Module ID: 20442
-// Function ID: 20443
+// Module ID: 20455
+// Function ID: 20456
 // Name: LoginRequiredActionManager
-// Dependencies: [1389, 5085, 1071, 7620, 8273, 5910, 2]
+// Dependencies: [1389, 5085, 1071, 7620, 8274, 5910, 2]
 
-// Module 20442 (LoginRequiredActionManager)
+// Module 20455 (LoginRequiredActionManager)
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import UserStore from "UserStore" /* 1389 */;
 import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5085 */;
@@ -40,7 +40,7 @@ class LoginRequiredActionManager extends AutomaticLifecycleManager {
                     }
                   }
           };
-          const obj2 = currentUser(8273);
+          const obj2 = currentUser(8274);
           obj2.openUserSettings(obj3);
         }
       }

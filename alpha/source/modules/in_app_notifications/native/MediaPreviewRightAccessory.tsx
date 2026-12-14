@@ -1,10 +1,10 @@
-// Module ID: 10995
-// Function ID: 10996
+// Module ID: 11002
+// Function ID: 11003
 // Name: MediaPreviewRightAccessory
-// Dependencies: [19, 17, 5245, 10936, 21, 5244, 575, 7966, 5762, 5753, 1381, 5748, 6806, 6986, 563, 8672, 10996, 10974, 8696, 8920, 1499, 5958, 8666, 8671, 8953, 10997, 1188, 8842, 2]
+// Dependencies: [19, 17, 5245, 10943, 21, 5244, 575, 7966, 5762, 5753, 1381, 5748, 6806, 6986, 563, 8673, 11003, 10981, 8697, 8921, 1499, 5958, 8667, 8672, 8953, 11004, 1188, 8843, 2]
 // Exports: MediaPreviewRightAccessory
 
-// Module 10995 (MediaPreviewRightAccessory)
+// Module 11002 (MediaPreviewRightAccessory)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -15,17 +15,17 @@ import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import EyeIcon from "EyeIcon" /* 6986 */;
 import PlayIcon from "PlayIcon" /* 7966 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8666 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8671 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8672 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8696 */;
-import ClipView from "ClipView" /* 8842 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8920 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8667 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8672 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8673 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8697 */;
+import ClipView from "ClipView" /* 8843 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
 import common_VideoDefault from "common/Video" /* 8953 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10936 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10974 */;
-import useContentHarmTypes from "useContentHarmTypes" /* 10996 */;
-import StickerDefault from "Sticker" /* 10997 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10943 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10981 */;
+import useContentHarmTypes from "useContentHarmTypes" /* 11003 */;
+import StickerDefault from "Sticker" /* 11004 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;

@@ -1,17 +1,17 @@
-// Module ID: 13470
-// Function ID: 13471
+// Module ID: 13476
+// Function ID: 13477
 // Name: ChatInputGuard
-// Dependencies: [19, 17, 9944, 21, 5244, 575, 669, 9106, 13254, 13253, 10621, 1381, 13259, 6857, 8105, 10714, 10709, 5762, 5776, 6092, 9168, 2]
+// Dependencies: [19, 17, 9944, 21, 5244, 575, 669, 9106, 13260, 13259, 10621, 1381, 13265, 6857, 8106, 10714, 10709, 5762, 5776, 6092, 9168, 2]
 // Exports: ChatInputGuardContainer, default
 
-// Module 13470 (ChatInputGuard)
+// Module 13476 (ChatInputGuard)
 import nativeDefault from "native" /* 575 */;
 import Radius from "Radius" /* 669 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9106 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9944 */;
-import getChatInputPositionStyleDefault from "getChatInputPositionStyle" /* 13253 */;
+import getChatInputPositionStyleDefault from "getChatInputPositionStyle" /* 13259 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -85,7 +85,7 @@ export default function ChatInputGuard(type) {
     if (null != actionLabel) {
       if (null != actionOnPress) {
         const obj4 = { accessibilityLabel: actionLabel, icon: actionIcon, size: "sm", onPress: actionOnPress };
-        const IconButton = tmp9(8105).IconButton;
+        const IconButton = tmp9(8106).IconButton;
         if (actionIcon == null) {
           const obj5 = { color: nativeDefault.colors.WHITE };
           const ArrowSmallRightIcon = tmp9(10714).ArrowSmallRightIcon;
@@ -166,7 +166,7 @@ export function ChatInputGuardContainer(screenIndex) {
   const channelId = screenIndex.channelId;
   ({ onJumpToPresent, children } = screenIndex);
   const tmp3 = useIsUsingClientThemeDefault();
-  const obj = screenIndex(13254);
+  const obj = screenIndex(13260);
   const chatInputFloatingOverlayStyle = obj.useChatInputFloatingOverlayStyle();
   const tmp6 = closure_9(tmp3);
   const items = [screenIndex];
@@ -175,7 +175,7 @@ export function ChatInputGuardContainer(screenIndex) {
     closure_6(screenIndex, nativeEvent.nativeEvent.layout.height);
   }, items);
   items1 = [getChatInputPositionStyleDefault({ isCreatingThread: false }), chatInputFloatingOverlayStyle];
-  items2 = [closure_7(screenIndex(13254).ChatInputScrimGradient, {}), ];
+  items2 = [closure_7(screenIndex(13260).ChatInputScrimGradient, {}), ];
   let tmp10Result = null;
   const obj3 = { style: tmp6.container, children: items3 };
   const tmp4 = screenIndex;
@@ -197,7 +197,7 @@ export function ChatInputGuardContainer(screenIndex) {
     tmp10Result4 = null;
     if (null != channelId) {
       const obj6 = { channelId, screenIndex, onJumpToPresent };
-      tmp10Result4 = tmp10(tmp(13259), obj6);
+      tmp10Result4 = tmp10(tmp(13265), obj6);
     }
   }
   items3[2] = tmp10Result4;

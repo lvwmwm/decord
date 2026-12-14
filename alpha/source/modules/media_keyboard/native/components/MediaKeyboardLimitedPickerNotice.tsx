@@ -1,10 +1,10 @@
-// Module ID: 11510
-// Function ID: 11511
+// Module ID: 11517
+// Function ID: 11518
 // Name: MediaKeyboardLimitedPickerNotice
 // Dependencies: [19, 17, 21, 5244, 5762, 1113, 5776, 2]
 // Exports: default
 
-// Module 11510 (MediaKeyboardLimitedPickerNotice)
+// Module 11517 (MediaKeyboardLimitedPickerNotice)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;

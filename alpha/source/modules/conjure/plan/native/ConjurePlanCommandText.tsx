@@ -1,10 +1,10 @@
-// Module ID: 19435
-// Function ID: 19436
+// Module ID: 19443
+// Function ID: 19444
 // Name: ConjurePlanCommandText
-// Dependencies: [19, 6731, 21, 5244, 575, 5762, 19419, 2]
+// Dependencies: [19, 6731, 21, 5244, 575, 5762, 19427, 2]
 // Exports: ConjurePlanCommandMarkup, ConjurePlanCommandText
 
-// Module 19435 (ConjurePlanCommandText)
+// Module 19443 (ConjurePlanCommandText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -50,9 +50,9 @@ export function ConjurePlanCommandText(text) {
   let commandNames;
   text = text.text;
   ({ commandNames, size } = text);
-  const obj = size(19419);
+  const obj = size(19427);
   const conjurePlanCommandPattern = obj.useConjurePlanCommandPattern(commandNames);
-  const obj2 = size(19419);
+  const obj2 = size(19427);
   const result = obj2.splitConjurePlanCommandText(text, conjurePlanCommandPattern);
   if (null != result) {
     text = result.map((kind) => {
@@ -78,7 +78,7 @@ export function ConjurePlanCommandMarkup(markup) {
   return conjurePlanCommandPattern.useMemo(() => {
     let mapped;
     let validElement;
-    const f119591 = (icon) => {
+    const f119652 = (icon) => {
       let Children;
       let cloneElement;
       let cloneElementResult;
@@ -107,7 +107,7 @@ export function ConjurePlanCommandMarkup(markup) {
           cloneElementResult = mapped;
           if (null != mapped.props.children) {
             ({ Children, cloneElement } = tmp11);
-            cloneElementResult = cloneElement(mapped, undefined, Children.map(mapped.props.children, f119591));
+            cloneElementResult = cloneElement(mapped, undefined, Children.map(mapped.props.children, f119652));
           }
         }
       }
@@ -119,7 +119,7 @@ export function ConjurePlanCommandMarkup(markup) {
       let closure_0 = tmp;
       let closure_1 = size;
       const Children = react.Children;
-      mapped = Children.map(markup, f119591);
+      mapped = Children.map(markup, f119652);
     }
     return mapped;
   }, items);

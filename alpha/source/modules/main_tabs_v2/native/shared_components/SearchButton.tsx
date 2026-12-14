@@ -1,10 +1,10 @@
-// Module ID: 13369
-// Function ID: 13370
+// Module ID: 13375
+// Function ID: 13376
 // Name: SearchButton
 // Dependencies: [19, 17, 21, 5244, 575, 7422, 5762, 1113, 2]
 // Exports: SearchButtonContent
 
-// Module 13369 (SearchButton)
+// Module 13375 (SearchButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;

@@ -1,10 +1,10 @@
-// Module ID: 13190
-// Function ID: 13191
+// Module ID: 13198
+// Function ID: 13199
 // Name: GroupDMNitroCapInfoActionSheet
-// Dependencies: [19, 17, 12179, 21, 5244, 575, 5671, 7653, 5762, 1113, 5776, 2]
+// Dependencies: [19, 17, 12181, 21, 5244, 575, 5671, 7653, 5762, 1113, 5776, 2]
 // Exports: default
 
-// Module 13190 (GroupDMNitroCapInfoActionSheet)
+// Module 13198 (GroupDMNitroCapInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -12,7 +12,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import GroupDMConstants from "GroupDMConstants" /* 12179 */;
+import GroupDMConstants from "GroupDMConstants" /* 12181 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

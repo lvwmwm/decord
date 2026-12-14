@@ -1,10 +1,10 @@
-// Module ID: 13983
-// Function ID: 13984
+// Module ID: 13988
+// Function ID: 13989
 // Name: PremiumGiftPurchaseButton
-// Dependencies: [19, 17, 8906, 9634, 1071, 21, 5244, 575, 7353, 1506, 10481, 10262, 504, 9638, 10509, 8791, 10292, 10479, 11859, 1113, 10510, 10512, 2945, 10051, 10514, 10505, 7694, 5762, 5776, 5827, 2]
+// Dependencies: [19, 17, 8907, 9634, 1071, 21, 5244, 575, 7353, 1506, 10481, 10262, 504, 9638, 10509, 8792, 10292, 10479, 11861, 1113, 10510, 10512, 2945, 10051, 10514, 10505, 7694, 5762, 5776, 5827, 2]
 // Exports: default
 
-// Module 13983 (PremiumGiftPurchaseButton)
+// Module 13988 (PremiumGiftPurchaseButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
@@ -12,7 +12,7 @@ import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAwar
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 import PromotionsStore from "PromotionsStore" /* 9634 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -125,7 +125,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
       setSelectedGiftingPromotionReward(claimableRewards[0]);
     }
   }, items2);
-  const tmp4Result4 = tmp4(11859);
+  const tmp4Result4 = tmp4(11861);
   const product = tmp4Result4.useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
   const tmp14 = null != product && product.items.length > 0;
   const intl = tmp4(1113).intl;

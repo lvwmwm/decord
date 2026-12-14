@@ -1,10 +1,10 @@
-// Module ID: 10967
-// Function ID: 10968
+// Module ID: 10974
+// Function ID: 10975
 // Name: MarkupReactGameMentionRule
-// Dependencies: [19, 17, 5799, 21, 575, 5244, 5762, 5800, 6832, 10968, 5783, 2158, 1113, 6853, 5761, 2159, 8222, 5958, 9408, 9413, 9379, 2]
+// Dependencies: [19, 17, 5799, 21, 575, 5244, 5762, 5800, 6832, 10975, 5783, 2158, 1113, 6853, 5761, 2159, 8223, 5958, 9408, 9413, 9379, 2]
 // Exports: createFetchingGameMentionRule
 
-// Module 10967 (MarkupReactGameMentionRule)
+// Module 10974 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import useGame from "useGame" /* 9379 */;
@@ -42,7 +42,7 @@ class MarkupGameMention {
     const muted = state.muted;
     let obj = state(6832);
     const gameMentionData = obj.useGameMentionData(gameId);
-    let obj2 = state(10968);
+    let obj2 = state(10975);
     const previewMentionLayout = obj2.usePreviewMentionLayout();
     let variant;
     const obj3 = state(5783);
@@ -129,7 +129,7 @@ class MarkupGameMention {
     const tmpResult2 = state(2159);
     if (tmpResult2.isNullOrEmpty(tmp13Result)) {
       const obj8 = { size: "custom", color: str, style: tmp11.icon, accessible: false };
-      tmp21Result = tmp21(tmp(8222).UnknownGameIcon, obj8);
+      tmp21Result = tmp21(tmp(8223).UnknownGameIcon, obj8);
       tmp23 = tmp21;
     } else {
       const obj9 = { source: obj10, resizeMode: "contain", style: tmp11.icon, accessible: false };

@@ -1,10 +1,10 @@
-// Module ID: 12057
-// Function ID: 12058
+// Module ID: 12059
+// Function ID: 12060
 // Name: ExecutedApplicationCommandPopout
-// Dependencies: [19, 17, 5245, 5093, 5150, 5115, 6168, 5186, 1389, 9971, 6730, 1071, 1505, 6731, 21, 5244, 575, 2123, 1188, 5671, 5813, 5299, 5762, 5858, 1113, 7667, 504, 6547, 9371, 8472, 5958, 1418, 6859, 12058, 5952, 6857, 1632, 8315, 5761, 6948, 7694, 8687, 7653, 2]
+// Dependencies: [19, 17, 5245, 5093, 5150, 5115, 6168, 5186, 1389, 9971, 6730, 1071, 1505, 6731, 21, 5244, 575, 2123, 1188, 5671, 5813, 5299, 5762, 5858, 1113, 7667, 504, 6547, 9371, 8473, 5958, 1418, 6859, 12060, 5952, 6857, 1632, 8316, 5761, 6948, 7694, 8688, 7653, 2]
 // Exports: default
 
-// Module 12057 (ExecutedApplicationCommandPopout)
+// Module 12059 (ExecutedApplicationCommandPopout)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
@@ -19,9 +19,9 @@ import useChannelName from "useChannelName" /* 5858 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8687 */;
-import react_nativeDefault from "react-native" /* 12058 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8688 */;
+import react_nativeDefault from "react-native" /* 12060 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;

@@ -1,12 +1,12 @@
 // Module ID: 10149
 // Function ID: 10150
 // Name: useDiscountedPremiumProductInfo
-// Dependencies: [19, 1082, 10150, 8620, 6030, 2]
+// Dependencies: [19, 1082, 10150, 8621, 6030, 2]
 // Exports: useDiscountedPremiumProductInfo
 
 // Module 10149 (useDiscountedPremiumProductInfo)
 import Constants from "Constants" /* 1082 */;
-import ProductIds from "ProductIds" /* 8620 */;
+import ProductIds from "ProductIds" /* 8621 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

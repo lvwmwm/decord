@@ -1,18 +1,18 @@
-// Module ID: 20753
-// Function ID: 20754
+// Module ID: 20766
+// Function ID: 20767
 // Name: GuildSettingsModalIntegrationCommand
-// Dependencies: [5, 32, 19, 5156, 20725, 21, 5244, 575, 1506, 504, 20726, 20728, 20727, 5916, 6885, 20729, 7919, 1113, 8252, 5761, 5958, 1416, 2123, 5762, 8314, 8102, 20731, 7410, 20722, 2]
+// Dependencies: [5, 32, 19, 5156, 20738, 21, 5244, 575, 1506, 504, 20739, 20741, 20740, 5916, 6885, 20742, 7919, 1113, 8253, 5761, 5958, 1416, 2123, 5762, 8315, 8103, 20744, 7410, 20735, 2]
 // Exports: default
 
-// Module 20753 (GuildSettingsModalIntegrationCommand)
+// Module 20766 (GuildSettingsModalIntegrationCommand)
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20722 */;
+import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20735 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20725 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20738 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -107,7 +107,7 @@ function CommandPermissions(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -156,7 +156,7 @@ function CommandPermissions(guildId) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp21) {
         if (0 === c3) {

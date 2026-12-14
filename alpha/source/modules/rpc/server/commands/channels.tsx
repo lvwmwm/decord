@@ -1,17 +1,17 @@
-// Module ID: 16422
-// Function ID: 16423
+// Module ID: 16425
+// Function ID: 16426
 // Name: channels
-// Dependencies: [32, 5, 5097, 5093, 5115, 5176, 5449, 5147, 6081, 5445, 5920, 1071, 16401, 5436, 7791, 10849, 16404, 14358, 16408, 5878, 7794, 12, 7785, 5442, 6074, 5849, 1099, 7988, 2]
+// Dependencies: [32, 5, 5097, 5093, 5115, 5176, 5449, 5147, 6081, 5445, 5920, 1071, 16404, 5436, 7791, 10840, 16407, 14363, 16411, 5878, 7794, 12, 7785, 5442, 6074, 5849, 1099, 7988, 2]
 
-// Module 16422 (channels)
+// Module 16425 (channels)
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7785 */;
 import RPCErrorDefault from "RPCError" /* 7791 */;
 import botScopedAccess from "botScopedAccess" /* 7794 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
-import RPCHelpers from "RPCHelpers" /* 14358 */;
-import guildVoice from "guildVoice" /* 16404 */;
+import RPCHelpers from "RPCHelpers" /* 14363 */;
+import guildVoice from "guildVoice" /* 16407 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
@@ -24,7 +24,7 @@ import SpeakingStore from "SpeakingStore" /* 6081 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16408 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16411 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, speaking_available, state;
@@ -90,7 +90,7 @@ obj = function _getGuildVoiceSnapshot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -271,7 +271,7 @@ let obj4 = {
     const socket = args.socket;
     let guild;
     const botScopeOnly = args.botScopeOnly;
-    obj = socket(16404);
+    obj = socket(16407);
     if (obj.isGuildVoiceSocket(socket)) {
       const self3 = this;
       const self4 = this;
@@ -393,7 +393,7 @@ let obj8 = {
   handler(args) {
     let server;
     let socket;
-    const f112242 = function(type) {
+    const f112277 = function(type) {
       if (null == type) {
         const _HermesInternal = HermesInternal;
         const self5 = this;
@@ -611,8 +611,8 @@ let obj8 = {
           const tmp = new channel_id(flag2[14])(obj, "Request to select voice channel timed out.");
           throw tmp;
         });
-        const then = catchPromise.then(f112242).then;
-        catchPromise.then(f112242);
+        const then = catchPromise.then(f112277).then;
+        catchPromise.then(f112277);
         let closure_0 = obj9(function*(arg0, value) {
           function validateUserAllowsJoiningVoice() {
             return closure_1_18(...arguments);
@@ -628,7 +628,7 @@ let obj8 = {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {

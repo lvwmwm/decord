@@ -1,14 +1,14 @@
-// Module ID: 13337
-// Function ID: 13338
+// Module ID: 13343
+// Function ID: 13344
 // Name: SearchQueryStore
-// Dependencies: [5093, 5186, 1389, 9111, 9110, 1071, 5858, 1113, 13330, 13338, 2167, 504, 572, 2]
+// Dependencies: [5093, 5186, 1389, 9111, 9110, 1071, 5858, 1113, 13336, 13344, 2167, 504, 572, 2]
 
-// Module 13337 (SearchQueryStore)
+// Module 13343 (SearchQueryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TrackingConstants from "TrackingConstants" /* 9110 */;
-import SearchUtils from "SearchUtils" /* 13330 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13338 */;
+import SearchUtils from "SearchUtils" /* 13336 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13344 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -205,7 +205,7 @@ class SearchQueryStateManager {
         let str = ": ";
         stringResult = intl.string(obj(1113).t.WNpFHa);
         items1 = [obj3];
-        obj4 = obj(13330);
+        obj4 = obj(13336);
       }
       items = items1;
     }

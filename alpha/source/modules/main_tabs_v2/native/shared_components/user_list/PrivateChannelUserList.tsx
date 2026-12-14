@@ -1,15 +1,15 @@
-// Module ID: 13187
-// Function ID: 13188
+// Module ID: 13195
+// Function ID: 13196
 // Name: PrivateChannelUserList
-// Dependencies: [32, 19, 17, 5093, 5186, 1389, 1071, 21, 7667, 504, 12, 1257, 12166, 12178, 12177, 5753, 575, 13188, 1113, 8764, 13189, 5813, 10618, 2]
+// Dependencies: [32, 19, 17, 5093, 5186, 1389, 1071, 21, 7667, 504, 12, 1257, 12168, 12180, 12179, 5753, 575, 13196, 1113, 8765, 13197, 5813, 10618, 2]
 
-// Module 13187 (PrivateChannelUserList)
+// Module 13195 (PrivateChannelUserList)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13189 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13197 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -24,7 +24,7 @@ let c9;
 let closure_12;
 let tmp;
 let unpackModuleId;
-const NitroWheelIcon2 = tmp(8764);
+const NitroWheelIcon2 = tmp(8765);
 const View = react_native.View;
 ({ RelationshipTypes: c9, MAX_GROUP_DM_PARTICIPANTS: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);

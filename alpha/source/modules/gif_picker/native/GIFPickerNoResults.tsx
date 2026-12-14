@@ -1,14 +1,14 @@
-// Module ID: 11208
-// Function ID: 11209
+// Module ID: 11215
+// Function ID: 11216
 // Name: GIFPickerNoResults
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 11106, 11139, 1113, 5253, 11143, 6996, 1188, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 11113, 11146, 1113, 5253, 11150, 6996, 1188, 2]
 
-// Module 11208 (GIFPickerNoResults)
+// Module 11215 (GIFPickerNoResults)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 11106 */;
+import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 11113 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ const memoResult = react.memo(function GIFPickerNoResults(inActionSheet) {
   const safeAreaBottomKeyboardAware = useExpressionPickerInsetsDefault({ hasCategories: false }).safeAreaBottomKeyboardAware;
   const items = [safeAreaBottomKeyboardAware];
   const memo = react.useMemo(() => ({ paddingBottom: safeAreaBottomKeyboardAware, flex: 1 }), items);
-  const obj2 = safeAreaBottomKeyboardAware(11139);
+  const obj2 = safeAreaBottomKeyboardAware(11146);
   const searchEmptySource = obj2.useSearchEmptySource();
   const obj = react;
   if (categoryType === GIFPickerResultTypes.FAVORITES) {
@@ -58,7 +58,7 @@ const memoResult = react.memo(function GIFPickerNoResults(inActionSheet) {
     }, 1000);
     return () => clearTimeout(closure_0);
   }, items1);
-  const tmp4Result = safeAreaBottomKeyboardAware(11143);
+  const tmp4Result = safeAreaBottomKeyboardAware(11150);
   const modalDismissGuardRefreshControl = tmp4Result.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
     let BottomSheetScrollView = tmp4(6996).BottomSheetScrollView;

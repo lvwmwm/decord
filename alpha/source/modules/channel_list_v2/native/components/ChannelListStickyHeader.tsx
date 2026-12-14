@@ -1,18 +1,18 @@
-// Module ID: 18429
-// Function ID: 18430
+// Module ID: 18435
+// Function ID: 18436
 // Name: ChannelListStickyHeader
-// Dependencies: [19, 17, 1071, 21, 1659, 5244, 575, 18400, 5118, 1113, 18430, 15382, 18428, 9392, 6868, 5753, 9891, 5762, 9394, 1188, 7720, 18446, 13280, 18450, 18451, 2]
+// Dependencies: [19, 17, 1071, 21, 1659, 5244, 575, 18406, 5118, 1113, 18436, 15385, 18434, 9392, 6868, 5753, 9891, 5762, 9394, 1188, 7720, 18452, 13286, 18456, 18457, 2]
 // Exports: default
 
-// Module 18429 (ChannelListStickyHeader)
+// Module 18435 (ChannelListStickyHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 9394 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15382 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18400 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18428 */;
-import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18430 */;
-import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18450 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15385 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18406 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18434 */;
+import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18436 */;
+import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18456 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -201,14 +201,14 @@ export default function ChannelListStickyHeader(guild) {
   items6 = [tmp16Result2, ];
   let tmp25Result5 = null;
   if (isFavoritesGuildIdResult) {
-    tmp25Result5 = tmp25(tmp6(18446).FavoritesGuildHeaderActionButton, {});
+    tmp25Result5 = tmp25(tmp6(18452).FavoritesGuildHeaderActionButton, {});
   }
   items6[1] = tmp25Result5;
   items7 = [closure_7(closure_4, obj15), , , , ];
   let tmp25Result6 = null;
   if (flag) {
     const obj16 = { guild, useButtonComponent: true, useEventsButton: true };
-    tmp25Result6 = tmp25(tmp2(13280), obj16);
+    tmp25Result6 = tmp25(tmp2(13286), obj16);
   }
   items7[1] = tmp25Result6;
   if (tmp25Result7) {
@@ -222,7 +222,7 @@ export default function ChannelListStickyHeader(guild) {
   let tmp25Result8 = null;
   if (flag3) {
     const obj20 = { targetRef: ref, guild };
-    tmp25Result8 = tmp25(tmp2(18451), obj20);
+    tmp25Result8 = tmp25(tmp2(18457), obj20);
   }
   items7[4] = tmp25Result8;
   return closure_7(closure_4, obj14);

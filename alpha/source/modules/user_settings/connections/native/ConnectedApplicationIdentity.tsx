@@ -1,10 +1,10 @@
-// Module ID: 17021
-// Function ID: 17022
+// Module ID: 17026
+// Function ID: 17027
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5244, 17022, 1113, 1188, 5762, 11867, 5669, 17029, 5794, 1416, 5778, 7846, 8105, 9368, 6858, 6857, 7712, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 17027, 1113, 1188, 5762, 11869, 5669, 17034, 5794, 1416, 5778, 7846, 8106, 9368, 6858, 6857, 7712, 2]
 // Exports: default
 
-// Module 17021 (ConnectedApplicationIdentity)
+// Module 17026 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -13,7 +13,7 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import Icon from "Icon" /* 5778 */;
 import AlertDefault from "Alert" /* 5794 */;
-import InfoBoxDefault from "InfoBox" /* 11867 */;
+import InfoBoxDefault from "InfoBox" /* 11869 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -164,7 +164,7 @@ export default function ConnectedApplicationIdentity(identity) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ export default function ConnectedApplicationIdentity(identity) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           if (0 === c3) {

@@ -1,14 +1,18 @@
 // Module ID: 16322
 // Function ID: 16323
-// Dependencies: [16270, 16271]
+// Dependencies: [16295]
 
 // Module 16322
-import _mod16270 from "module_16270" /* 16270 */;
-import _mod16271 from "module_16271" /* 16271 */;
+import _mod16295 from "module_16295" /* 16295 */;
 
-const f68132 = () => 42 !== Object.defineProperty(() => {
 
-}, "prototype", { value: 42, writable: false }).prototype;
-_mod16270 && _mod16271(f68132);
-
-export default _mod16270 && _mod16271(f68132);
+export default function(arg0) {
+  if (_mod16295(arg0)) {
+    return arg0;
+  } else {
+    const self = this;
+    const self2 = this;
+    const tmp3 = new TypeError(String(arg0) + " is not an object");
+    throw tmp3;
+  }
+};

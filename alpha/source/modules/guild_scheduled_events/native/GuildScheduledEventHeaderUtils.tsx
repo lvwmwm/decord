@@ -1,7 +1,7 @@
 // Module ID: 9275
 // Function ID: 9276
 // Name: GuildScheduledEventHeaderUtils
-// Dependencies: [5872, 5099, 9146, 575, 9276, 1113, 8271, 9277, 2]
+// Dependencies: [5872, 5099, 9146, 575, 9276, 1113, 8272, 9277, 2]
 // Exports: getGuildScheduledEventHeaderProps
 
 // Module 9275 (GuildScheduledEventHeaderUtils)
@@ -52,7 +52,7 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     const intl4 = tmp(1113).intl;
     let stringResult = intl4.string(tmp(1113).t["X2K3/4"]);
     if (isStage) {
-      tmp8Result = tmp8(8271);
+      tmp8Result = tmp8(8272);
     }
     let entity_type;
     if (event != null) {

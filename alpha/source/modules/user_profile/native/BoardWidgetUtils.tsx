@@ -1,13 +1,13 @@
-// Module ID: 15116
-// Function ID: 15117
+// Module ID: 15119
+// Function ID: 15120
 // Name: BoardWidgetUtils
-// Dependencies: [7856, 7854, 14998, 7857, 2]
+// Dependencies: [7856, 7854, 15001, 7857, 2]
 // Exports: hasClipsGalleryWidget, reorderBoardWidgets
 
-// Module 15116 (BoardWidgetUtils)
+// Module 15119 (BoardWidgetUtils)
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7856 */;
 import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7857 */;
-import WidgetUtils from "WidgetUtils" /* 14998 */;
+import WidgetUtils from "WidgetUtils" /* 15001 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

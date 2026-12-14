@@ -1,7 +1,7 @@
 // Module ID: 10050
 // Function ID: 10051
 // Name: ScheduledMessageCardActionButtons
-// Dependencies: [17, 21, 1113, 5969, 10043, 10051, 5980, 6980, 10052, 8105, 7914, 2]
+// Dependencies: [17, 21, 1113, 5969, 10043, 10051, 5980, 6980, 10052, 8106, 7914, 2]
 // Exports: default, useScheduledMessageCardMenuItems
 
 // Module 10050 (ScheduledMessageCardActionButtons)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1113 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7914 */;
-import IconButton2 from "IconButton" /* 8105 */;
+import IconButton2 from "IconButton" /* 8106 */;
 import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10043 */;
 import size from "module_2" /* 2 */;
 

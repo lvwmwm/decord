@@ -1,41 +1,25 @@
 // Module ID: 16311
 // Function ID: 16312
-// Dependencies: [16274, 16272, 16290, 16312, 16313]
+// Dependencies: [16277, 16298, 16312, 16322, 16323]
 
 // Module 16311
-import _mod16272 from "module_16272" /* 16272 */;
-import _mod16274 from "module_16274" /* 16274 */;
-import _mod16290 from "module_16290" /* 16290 */;
-import _mod16312 from "module_16312" /* 16312 */;
+import _mod16277 from "module_16277" /* 16277 */;
+import _mod16298 from "module_16298" /* 16298 */;
+import f2 from "f" /* 16312 */;
+import _mod16322 from "module_16322" /* 16322 */;
+import _mod16323 from "module_16323" /* 16323 */;
 
-let closure_2 = _mod16274([].push);
+function ownKeys(arg0) {
+  const obj = f2;
+  const fResult = obj.f(_mod16322(arg0));
+  const f = _mod16323.f;
+  let tmp2 = fResult;
+  if (f) {
+    tmp2 = closure_2(fResult, f(arg0));
+  }
+  return tmp2;
+}
+let closure_2 = _mod16277([].concat);
+_mod16298("Reflect", "ownKeys") || ownKeys;
 
-export default (arg0, arg1) => {
-  let num;
-  const tmp = _mod16272(arg0);
-  const items = [];
-  for (const key10010 in tmp) {
-    let tmp12 = require;
-    let tmp14 = _mod16290;
-    let tmp14Result = tmp14(_mod16312, key10010);
-    let tmp2 = !tmp14Result && tmp12(16290)(tmp, key10010);
-    if (!tmp2) {
-      continue;
-    } else {
-      let tmp4 = closure_2(items, key10010);
-      continue;
-    }
-    continue;
-  }
-  for (let num = 0; arg1.length > num; num = num + 1) {
-    let tmp5 = require;
-    let tmp7 = arg1[num];
-    if (_mod16290(tmp, tmp7)) {
-      let tmp5Result = tmp5(16313);
-      if (!(~tmp5Result.indexOf(items, tmp7))) {
-        let tmp10 = closure_2(items, tmp7);
-      }
-    }
-  }
-  return items;
-};
+export default _mod16298("Reflect", "ownKeys") || ownKeys;

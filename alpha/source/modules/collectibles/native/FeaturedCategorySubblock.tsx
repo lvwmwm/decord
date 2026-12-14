@@ -1,18 +1,18 @@
-// Module ID: 18096
-// Function ID: 18097
+// Module ID: 18102
+// Function ID: 18103
 // Name: FeaturedCategorySubblock
-// Dependencies: [19, 8351, 1073, 1071, 21, 5244, 1506, 8750, 9568, 504, 18087, 18091, 6866, 1113, 575, 1258, 8350, 7694, 5958, 8363, 8763, 2]
+// Dependencies: [19, 8352, 1073, 1071, 21, 5244, 1506, 8751, 9568, 504, 18093, 18097, 6866, 1113, 575, 1258, 8351, 7694, 5958, 8364, 8764, 2]
 // Exports: default
 
-// Module 18096 (FeaturedCategorySubblock)
+// Module 18102 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 18091 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 18097 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -47,7 +47,7 @@ export default function _default(subblock) {
   const tmp = closure_9();
   let obj = subblock(1506);
   importDefault = obj.useNavigation();
-  const obj2 = subblock(8750);
+  const obj2 = subblock(8751);
   dependencyMap = obj2.useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
   let obj3 = subblock(9568);
@@ -56,7 +56,7 @@ export default function _default(subblock) {
   let items = [closure_3];
   const stateFromStores = obj4.useStateFromStores(items, () => CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId));
   let unpublishedAt = subblock.unpublishedAt;
-  const obj5 = subblock(18087);
+  const obj5 = subblock(18093);
   const handleCardVisibilityChange = obj5.useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange;
   if (unpublishedAt == null) {
     let unpublishedAt1;
@@ -146,11 +146,11 @@ export default function _default(subblock) {
     tmp9Result = tmp9(FastImageDefault, obj10);
   }
   items1 = [tmp9Result, ];
-  const tmp2Result = subblock(8363);
+  const tmp2Result = subblock(8364);
   let result = tmp2Result.shouldShowLimitedTimeBadge(date);
   if (result) {
     const obj12 = { style: tmp.limitedTimeBadge };
-    result = tmp9(tmp2(8763).LimitedTimeBadge, obj12);
+    result = tmp9(tmp2(8764).LimitedTimeBadge, obj12);
   }
   items1[1] = result;
   return closure_7(tmp11, obj6);

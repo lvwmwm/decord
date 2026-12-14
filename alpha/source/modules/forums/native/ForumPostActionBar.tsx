@@ -1,17 +1,17 @@
-// Module ID: 11824
-// Function ID: 11825
+// Module ID: 11826
+// Function ID: 11827
 // Name: ForumPostActionBar
-// Dependencies: [19, 17, 5177, 5178, 5093, 1071, 21, 5244, 575, 504, 11593, 11533, 9105, 11825, 6866, 1113, 6880, 5762, 9269, 5967, 6063, 11, 6559, 11826, 2]
+// Dependencies: [19, 17, 5177, 5178, 5093, 1071, 21, 5244, 575, 504, 11600, 11540, 9105, 11827, 6866, 1113, 6880, 5762, 9269, 5967, 6063, 11, 6559, 11828, 2]
 // Exports: default
 
-// Module 11824 (ForumPostActionBar)
+// Module 11826 (ForumPostActionBar)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import flow_Client from "flow/Client" /* 6559 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11533 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11540 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
@@ -56,7 +56,7 @@ export default function ForumPostActionBar(channel) {
   let obj = channel(504);
   const items = [ChannelStore];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channel.parent_id));
-  let obj2 = channel(11593);
+  let obj2 = channel(11600);
   const firstMessage = obj2.useFirstForumPostMessage(channel).firstMessage;
   const items1 = [JoinedThreadsStore];
   const obj3 = channel(504);
@@ -74,7 +74,7 @@ export default function ForumPostActionBar(channel) {
   items3[1] = obj5.useGradientTop();
   let tmp9 = null != firstMessage;
   if (tmp9) {
-    const obj7 = { style: tmp.reactionRow, children: closure_8(channel(11825).ForumPostActionBarReactions, obj8) };
+    const obj7 = { style: tmp.reactionRow, children: closure_8(channel(11827).ForumPostActionBarReactions, obj8) };
     obj8 = { thread: channel, parentChannel: stateFromStores, firstMessage };
     tmp9 = closure_8(tmp8, obj7);
   }
@@ -150,7 +150,7 @@ export default function ForumPostActionBar(channel) {
       obj2 = SnowflakeUtilsDefault;
       jumpToMessage(obj);
     },
-    children: closure_8(channel(11826).ArrowLargeUpIcon, { size: "xs" })
+    children: closure_8(channel(11828).ArrowLargeUpIcon, { size: "xs" })
   };
   const PressableOpacity3 = tmp2(6866).PressableOpacity;
   intl5 = tmp2(1113).intl;

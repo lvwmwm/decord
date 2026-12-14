@@ -1,14 +1,14 @@
-// Module ID: 15840
-// Function ID: 15841
+// Module ID: 15843
+// Function ID: 15844
 // Name: UserProfileActivityVoiceChannelUsers
-// Dependencies: [19, 5623, 21, 9939, 504, 6857, 5857, 1188, 13636, 1113, 2]
+// Dependencies: [19, 5623, 21, 9939, 504, 6857, 5857, 1188, 13642, 1113, 2]
 // Exports: default
 
-// Module 15840 (UserProfileActivityVoiceChannelUsers)
+// Module 15843 (UserProfileActivityVoiceChannelUsers)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 13636 */;
+import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 13642 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
 import size from "module_2" /* 2 */;

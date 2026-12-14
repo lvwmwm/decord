@@ -1,20 +1,20 @@
-// Module ID: 10966
-// Function ID: 10967
+// Module ID: 10973
+// Function ID: 10974
 // Name: MarkupMessagePreviewReactRules
-// Dependencies: [19, 5799, 21, 6850, 10960, 6989, 10967, 5796, 6729, 10969, 5958, 1361, 5798, 10970, 1188, 10971, 2]
+// Dependencies: [19, 5799, 21, 6850, 10967, 6989, 10974, 5796, 6729, 10976, 5958, 1361, 5798, 10977, 1188, 10978, 2]
 // Exports: default
 
-// Module 10966 (MarkupMessagePreviewReactRules)
+// Module 10973 (MarkupMessagePreviewReactRules)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import SpoilerDefault from "Spoiler" /* 5798 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import MarkupRulesDefault from "MarkupRules" /* 6729 */;
 import MarkupRulesUtils from "MarkupRulesUtils" /* 6850 */;
-import ChannelListLayout from "ChannelListLayout" /* 10960 */;
-import MarkupReactGameMentionRule from "MarkupReactGameMentionRule" /* 10967 */;
-import HighlightTextDefault from "HighlightText" /* 10969 */;
-import TimestampDefault from "Timestamp" /* 10971 */;
+import ChannelListLayout from "ChannelListLayout" /* 10967 */;
+import MarkupReactGameMentionRule from "MarkupReactGameMentionRule" /* 10974 */;
+import HighlightTextDefault from "HighlightText" /* 10976 */;
+import TimestampDefault from "Timestamp" /* 10978 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -186,7 +186,7 @@ function createMessagePreviewReactRules(customEmojiSize) {
   const MENTION = num(5796).AST_KEY.MENTION;
   const merged12 = Object.assign(MarkupRulesDefault.RULES[num(undefined, 5796).AST_KEY.MENTION]);
   obj[MENTION] = obj15;
-  const obj16 = { react: num(10970).inlineChannelMentionReact };
+  const obj16 = { react: num(10977).inlineChannelMentionReact };
   const CHANNEL_MENTION = num(5796).AST_KEY.CHANNEL_MENTION;
   const merged13 = Object.assign(MarkupRulesDefault.RULES[num(undefined, 5796).AST_KEY.CHANNEL_MENTION]);
   obj[CHANNEL_MENTION] = obj16;
@@ -212,7 +212,7 @@ function createMessagePreviewReactRules(customEmojiSize) {
   const obj19 = { react: obj20.createInlineChannelReact("\u{1F4AC}") };
   const CHANNEL = num(5796).AST_KEY.CHANNEL;
   obj[CHANNEL] = obj19;
-  obj20 = num(10970);
+  obj20 = num(10977);
   const obj21 = {
     react(node, output, key) {
       let items;

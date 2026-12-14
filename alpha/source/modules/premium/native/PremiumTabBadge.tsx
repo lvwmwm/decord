@@ -1,10 +1,10 @@
-// Module ID: 17057
-// Function ID: 17058
+// Module ID: 17062
+// Function ID: 17063
 // Name: PremiumTabBadge
-// Dependencies: [32, 19, 17, 2185, 1391, 6043, 21, 5244, 575, 5251, 6050, 5762, 5769, 1266, 1188, 17058, 6054, 8627, 2180, 5275, 5076, 504, 9720, 8623, 8622, 10420, 9638, 17059, 1113, 5789, 1091, 1381, 2]
+// Dependencies: [32, 19, 17, 2185, 1391, 6043, 21, 5244, 575, 5251, 6050, 5762, 5769, 1266, 1188, 17063, 6054, 8628, 2180, 5275, 5076, 504, 9720, 8624, 8623, 10420, 9638, 17064, 1113, 5789, 1091, 1381, 2]
 // Exports: default
 
-// Module 17057 (PremiumTabBadge)
+// Module 17062 (PremiumTabBadge)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -24,12 +24,12 @@ import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import ColorConstants from "ColorConstants" /* 6043 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6054 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 8622 */;
-import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8623 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8627 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8623 */;
+import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8624 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8628 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10420 */;
-import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17059 */;
+import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17064 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
@@ -48,7 +48,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const AssetRegistryDefault = tmp2(17058);
+const AssetRegistryDefault = tmp2(17063);
 function ThemedTabBadge(label) {
   let Text;
   let items1;

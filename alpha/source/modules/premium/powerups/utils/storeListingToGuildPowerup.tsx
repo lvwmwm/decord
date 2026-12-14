@@ -1,12 +1,12 @@
-// Module ID: 13516
-// Function ID: 13517
+// Module ID: 13522
+// Function ID: 13523
 // Name: storeListingToGuildPowerup
-// Dependencies: [1391, 8525, 1392, 2]
+// Dependencies: [1391, 8526, 1392, 2]
 // Exports: default
 
-// Module 13516 (storeListingToGuildPowerup)
+// Module 13522 (storeListingToGuildPowerup)
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8525 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 

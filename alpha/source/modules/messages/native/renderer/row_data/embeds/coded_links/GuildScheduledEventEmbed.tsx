@@ -1,10 +1,10 @@
-// Module ID: 14934
-// Function ID: 14935
+// Module ID: 14937
+// Function ID: 14938
 // Name: GuildScheduledEventEmbed
-// Dependencies: [5, 32, 17, 5872, 5111, 5093, 5115, 5186, 1389, 12959, 5099, 5873, 6724, 8445, 8447, 9265, 9149, 9146, 9275, 1113, 8450, 10754, 8419, 575, 14935, 9160, 5858, 9261, 9274, 14936, 9158, 5107, 9161, 9162, 2]
+// Dependencies: [5, 32, 17, 5872, 5111, 5093, 5115, 5186, 1389, 12961, 5099, 5873, 6724, 8446, 8448, 9265, 9149, 9146, 9275, 1113, 8451, 10754, 8420, 575, 14938, 9160, 5858, 9261, 9274, 14939, 9158, 5107, 9161, 9162, 2]
 // Exports: createGuildScheduledEventInviteEmbed, createGuildScheduledEventLinkEmbed
 
-// Module 14934 (GuildScheduledEventEmbed)
+// Module 14937 (GuildScheduledEventEmbed)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
@@ -12,9 +12,9 @@ import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
 import GuildRecord from "GuildRecord" /* 5111 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import Constants from "Constants" /* 5873 */;
-import react_native2 from "react-native" /* 8419 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8445 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8447 */;
+import react_native2 from "react-native" /* 8420 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
 import ScheduleUtils from "ScheduleUtils" /* 9146 */;
 import useEventSchedule from "useEventSchedule" /* 9149 */;
 import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9158 */;
@@ -23,8 +23,8 @@ import GuildEventUtils from "GuildEventUtils" /* 9261 */;
 import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9265 */;
 import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9274 */;
 import GuildScheduledEventHeaderUtils from "GuildScheduledEventHeaderUtils" /* 9275 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12959 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14936 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12961 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14939 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5872 */;
@@ -113,7 +113,7 @@ function createGuildScheduledEventEmbed(type) {
   const intl = tmp7(1113).intl;
   const stringResult = intl.string(intl5.t.DlcqlU);
   const tmp7Result12 = renderer_EmbedUtils;
-  const assetUriForEmbed1 = tmp7Result12.getAssetUriForEmbed(tmp(8450));
+  const assetUriForEmbed1 = tmp7Result12.getAssetUriForEmbed(tmp(8451));
   const tmp7Result13 = renderer_EmbedUtils;
   const assetUriForEmbed2 = tmp7Result13.getAssetUriForEmbed(tmp(10754));
   if (null != guild) {
@@ -135,7 +135,7 @@ function createGuildScheduledEventEmbed(type) {
     } else if (result1) {
       acceptLabelActiveBackgroundColor = colors.backgroundColor;
       const tmp7Result14 = renderer_EmbedUtils;
-      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(14935));
+      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(14938));
       acceptLabelGreenColor = colors.acceptLabelDisabledTextColor;
       tmp22 = assetUriForEmbed2;
       stringResult2 = stringResult;
@@ -353,7 +353,7 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

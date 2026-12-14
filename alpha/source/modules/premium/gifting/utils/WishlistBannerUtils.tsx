@@ -1,7 +1,7 @@
 // Module ID: 10554
 // Function ID: 10555
 // Name: WishlistBannerUtils
-// Dependencies: [19, 1113, 6683, 4989, 8796, 7751, 2]
+// Dependencies: [19, 1113, 6683, 4989, 8797, 7751, 2]
 // Exports: getBannerMode, useWishlistBannerConfig
 
 // Module 10554 (WishlistBannerUtils)

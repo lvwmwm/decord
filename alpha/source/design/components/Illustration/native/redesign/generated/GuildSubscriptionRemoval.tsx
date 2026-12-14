@@ -1,10 +1,10 @@
-// Module ID: 15272
-// Function ID: 15273
+// Module ID: 15275
+// Function ID: 15276
 // Name: GuildSubscriptionRemoval
-// Dependencies: [19, 21, 9244, 15273, 15274, 15275, 5251, 5958, 2]
+// Dependencies: [19, 21, 9244, 15276, 15277, 15278, 5251, 5958, 2]
 // Exports: GuildSubscriptionRemoval, getGuildSubscriptionRemovalSource, useGuildSubscriptionRemovalSource
 
-// Module 15272 (GuildSubscriptionRemoval)
+// Module 15275 (GuildSubscriptionRemoval)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;

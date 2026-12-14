@@ -1,10 +1,10 @@
-// Module ID: 18340
-// Function ID: 18341
+// Module ID: 18346
+// Function ID: 18347
 // Name: useMessagesData
-// Dependencies: [32, 19, 5816, 502, 5186, 5429, 504, 18341, 5068, 2]
+// Dependencies: [32, 19, 5816, 502, 5186, 5429, 504, 18347, 5068, 2]
 // Exports: default
 
-// Module 18340 (useMessagesData)
+// Module 18346 (useMessagesData)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;

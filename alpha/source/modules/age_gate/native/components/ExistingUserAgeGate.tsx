@@ -1,13 +1,13 @@
-// Module ID: 20321
-// Function ID: 20322
+// Module ID: 20334
+// Function ID: 20335
 // Name: ExistingUserAgeGate
-// Dependencies: [5, 32, 19, 17, 5086, 1096, 20317, 1071, 21, 5244, 1506, 504, 1258, 1113, 2195, 38, 18241, 5809, 2175, 18263, 7625, 5762, 20322, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 5086, 1096, 20330, 1071, 21, 5244, 1506, 504, 1258, 1113, 2195, 38, 18247, 5809, 2175, 18269, 7625, 5762, 20335, 5776, 2]
 // Exports: default
 
-// Module 20321 (ExistingUserAgeGate)
+// Module 20334 (ExistingUserAgeGate)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20317 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20330 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -77,7 +77,7 @@ export default function ExistingUserAgeGate(source) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -178,7 +178,7 @@ export default function ExistingUserAgeGate(source) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -221,7 +221,7 @@ export default function ExistingUserAgeGate(source) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp9) {
           c0 = 3;
           throw tmp9;

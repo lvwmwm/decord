@@ -1,7 +1,7 @@
 // Module ID: 9252
 // Function ID: 9253
 // Name: GuildSettingsStore
-// Dependencies: [5108, 9221, 5097, 5111, 7990, 1408, 5115, 1389, 1071, 9253, 8559, 11, 9254, 1287, 572, 9255, 5107, 9256, 2175, 9257, 504, 12, 510, 2]
+// Dependencies: [5108, 9221, 5097, 5111, 7990, 1408, 5115, 1389, 1071, 9253, 8560, 11, 9254, 1287, 572, 9255, 5107, 9256, 2175, 9257, 504, 12, 510, 2]
 
 // Module 9252 (GuildSettingsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -26,7 +26,7 @@ import UserRecord from "UserRecord" /* 1408 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8559 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8560 */;
 import size from "module_2" /* 2 */;
 
 let c11, c12, closure_56, closure_9, defaultGuildSettingsSection, map;

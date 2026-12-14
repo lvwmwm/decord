@@ -1,9 +1,9 @@
-// Module ID: 16986
-// Function ID: 16987
+// Module ID: 16991
+// Function ID: 16992
 // Name: SubscriptionParentalConsentExperiment
 // Dependencies: [1453, 2]
 
-// Module 16986 (SubscriptionParentalConsentExperiment)
+// Module 16991 (SubscriptionParentalConsentExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

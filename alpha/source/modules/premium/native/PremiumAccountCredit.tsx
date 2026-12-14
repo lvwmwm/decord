@@ -1,7 +1,7 @@
 // Module ID: 10359
 // Function ID: 10360
 // Name: PremiumAccountCredit
-// Dependencies: [19, 17, 8399, 1071, 21, 5244, 575, 7677, 2180, 1113, 3795, 10144, 5762, 504, 12, 2]
+// Dependencies: [19, 17, 8400, 1071, 21, 5244, 575, 7677, 2180, 1113, 3795, 10144, 5762, 504, 12, 2]
 // Exports: default
 
 // Module 10359 (PremiumAccountCredit)
@@ -12,7 +12,7 @@ import intl6 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import GameIcon from "GameIcon" /* 7677 */;
 import react from "react" /* 19 */;
-import EntitlementStore from "EntitlementStore" /* 8399 */;
+import EntitlementStore from "EntitlementStore" /* 8400 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

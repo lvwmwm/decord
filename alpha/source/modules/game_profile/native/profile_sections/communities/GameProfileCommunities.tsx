@@ -1,7 +1,7 @@
 // Module ID: 9620
 // Function ID: 9621
 // Name: GameProfileCommunities
-// Dependencies: [32, 5, 19, 17, 5115, 5147, 9443, 1071, 5100, 21, 5244, 575, 5107, 504, 9408, 9438, 9413, 5421, 9011, 7694, 6639, 9517, 1113, 9621, 9624, 5671, 9626, 5762, 8105, 9628, 12, 9512, 2]
+// Dependencies: [32, 5, 19, 17, 5115, 5147, 9443, 1071, 5100, 21, 5244, 575, 5107, 504, 9408, 9438, 9413, 5421, 9011, 7694, 6639, 9517, 1113, 9621, 9624, 5671, 9626, 5762, 8106, 9628, 12, 9512, 2]
 // Exports: default
 
 // Module 9620 (GameProfileCommunities)
@@ -95,7 +95,7 @@ let closure_14 = react.memo(function GameProfileCommunityCard(gameId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -193,7 +193,7 @@ let closure_14 = react.memo(function GameProfileCommunityCard(gameId) {
             closure_130_7(currentlySelectedChannelId2, channelId);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp62) {
         if (0 === c4) {
@@ -263,7 +263,7 @@ export default function GameProfileCommunities(game) {
   items1 = [closure_11(Heading, obj3), ];
   if (showLocaleFilter) {
     const obj4 = { size: "sm", variant: "secondary", icon: closure_11(game(9628).LanguageIcon, { size: "sm" }), accessibilityLabel: intl2.string(game(1113).t.OlOHDH), onPress: callback };
-    const IconButton = tmp12(8105).IconButton;
+    const IconButton = tmp12(8106).IconButton;
     intl2 = tmp12(1113).intl;
     showLocaleFilter = tmp11(IconButton, obj4);
   }

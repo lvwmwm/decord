@@ -1,13 +1,13 @@
-// Module ID: 14018
-// Function ID: 14019
+// Module ID: 14023
+// Function ID: 14024
 // Name: useShowBadgePersonalizationNotice
-// Dependencies: [5912, 1071, 504, 14011, 2]
+// Dependencies: [5912, 1071, 504, 14016, 2]
 // Exports: default
 
-// Module 14018 (useShowBadgePersonalizationNotice)
+// Module 14023 (useShowBadgePersonalizationNotice)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import BadgeUtils from "BadgeUtils" /* 14011 */;
+import BadgeUtils from "BadgeUtils" /* 14016 */;
 import ConsentStore from "ConsentStore" /* 5912 */;
 import size from "module_2" /* 2 */;
 

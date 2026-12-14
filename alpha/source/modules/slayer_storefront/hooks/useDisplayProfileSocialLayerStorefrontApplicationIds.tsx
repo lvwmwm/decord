@@ -1,10 +1,10 @@
-// Module ID: 8808
-// Function ID: 8809
+// Module ID: 8809
+// Function ID: 8810
 // Name: useDisplayProfileSocialLayerStorefrontApplicationIds
-// Dependencies: [19, 7753, 8809, 8811, 504, 7854, 7856, 12, 2]
+// Dependencies: [19, 7753, 8810, 8812, 504, 7854, 7856, 12, 2]
 // Exports: default
 
-// Module 8808 (useDisplayProfileSocialLayerStorefrontApplicationIds)
+// Module 8809 (useDisplayProfileSocialLayerStorefrontApplicationIds)
 import _mod12 from "module_12" /* 12 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7854 */;
 import react from "react" /* 19 */;

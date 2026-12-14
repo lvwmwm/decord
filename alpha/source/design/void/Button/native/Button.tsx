@@ -1,7 +1,7 @@
 // Module ID: 1191
 // Function ID: 1192
 // Name: Button/Button
-// Dependencies: [19, 17, 1071, 1192, 21, 5244, 575, 5241, 6103, 1381, 16108, 8269, 5251, 6947, 5776, 2]
+// Dependencies: [19, 17, 1071, 1192, 21, 5244, 575, 5241, 6103, 1381, 16111, 8270, 5251, 6947, 5776, 2]
 // Exports: getRedesignSize, getRedesignVariant
 
 // Module 1191 (Button/Button)
@@ -11,8 +11,8 @@ import FormConstants from "FormConstants" /* 1192 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import shared from "shared" /* 5251 */;
 import LegacyTokens from "LegacyTokens" /* 6103 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8269 */;
-import StylesheetUtils from "StylesheetUtils" /* 16108 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8270 */;
+import StylesheetUtils from "StylesheetUtils" /* 16111 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

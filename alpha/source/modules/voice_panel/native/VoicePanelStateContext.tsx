@@ -1,16 +1,16 @@
-// Module ID: 11683
-// Function ID: 11684
+// Module ID: 11690
+// Function ID: 11691
 // Name: VoicePanelStateContext
-// Dependencies: [19, 11684, 11682, 11685, 7444, 11686, 1636, 11692, 2]
+// Dependencies: [19, 11691, 11689, 11692, 7444, 11693, 1636, 11699, 2]
 
-// Module 11683 (VoicePanelStateContext)
+// Module 11690 (VoicePanelStateContext)
 import SafeAreaConstants from "SafeAreaConstants" /* 1636 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11685 */;
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11686 */;
-import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11692 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11693 */;
+import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11699 */;
 import react from "react" /* 19 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11682 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
 import "ReanimatedHelperTypes";
 import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7444 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
 const obj = {
   channelId: "context-not-initialized",
-  channelType: "globalThis",
+  channelType: "getId",
   connected: ReanimatedHelperTypes.createFakeSharedValue(false),
   contentDimensions: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0 }),
   controlsSpecs: ReanimatedHelperTypes.createFakeSharedValue(obj2),
@@ -51,7 +51,7 @@ const obj = {
   dockPressed: ReanimatedHelperTypes.createFakeSharedValue(false),
   dockPTTPortalHostName: null,
   dockPTTMeasureHostRef: { current: null },
-  dismissToPIPGestureRef: { current: "isArray" },
+  dismissToPIPGestureRef: { current: "fileFinishedImporting" },
   dragScrolling: ReanimatedHelperTypes.createFakeSharedValue(false),
   focused: ReanimatedHelperTypes.createFakeSharedValue(null),
   generateStateLocker() {

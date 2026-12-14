@@ -1,13 +1,13 @@
-// Module ID: 13604
-// Function ID: 13605
+// Module ID: 13610
+// Function ID: 13611
 // Name: useGameServerFeaturedGameNames
-// Dependencies: [8526, 9379, 1113, 3439, 2]
+// Dependencies: [8527, 9379, 1113, 3439, 2]
 // Exports: default
 
-// Module 13604 (useGameServerFeaturedGameNames)
+// Module 13610 (useGameServerFeaturedGameNames)
 import _modDef3439 from "module_3439" /* 3439 */;
 import useGame from "useGame" /* 9379 */;
-import GameServerConstants from "GameServerConstants" /* 8526 */;
+import GameServerConstants from "GameServerConstants" /* 8527 */;
 import size from "module_2" /* 2 */;
 
 let c3;

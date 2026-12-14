@@ -1,20 +1,20 @@
-// Module ID: 19889
-// Function ID: 19890
+// Module ID: 19902
+// Function ID: 19903
 // Name: RestrictedMessagePreviewActions
-// Dependencies: [19, 17, 5186, 1071, 11757, 21, 5244, 575, 13622, 504, 8020, 10626, 13655, 5299, 5671, 11758, 2125, 8322, 8017, 5776, 1113, 5762, 2]
+// Dependencies: [19, 17, 5186, 1071, 11764, 21, 5244, 575, 13628, 504, 8020, 10626, 13661, 5299, 5671, 11765, 2125, 8323, 8017, 5776, 1113, 5762, 2]
 // Exports: default
 
-// Module 19889 (RestrictedMessagePreviewActions)
+// Module 19902 (RestrictedMessagePreviewActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import ReportModals from "ReportModals" /* 8322 */;
+import ReportModals from "ReportModals" /* 8323 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10626 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11757 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13655 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11764 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13661 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import Constants from "Constants" /* 1071 */;
@@ -111,7 +111,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   const callback4 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { userId: user.id, channelId: channel.id };
-    obj.openLazy(asyncRequire(11758, dependencyMap.paths), closure_8, obj2);
+    obj.openLazy(asyncRequire(11765, dependencyMap.paths), closure_8, obj2);
   }, items6);
   const items8 = [message, channel.id];
   const callback5 = react.useCallback(() => {

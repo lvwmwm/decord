@@ -1,16 +1,16 @@
-// Module ID: 18095
-// Function ID: 18096
+// Module ID: 18101
+// Function ID: 18102
 // Name: FeaturedBlock
-// Dependencies: [19, 17, 21, 575, 5244, 8750, 18096, 7667, 7694, 2]
+// Dependencies: [19, 17, 21, 575, 5244, 8751, 18102, 7667, 7694, 2]
 // Exports: default
 
-// Module 18095 (FeaturedBlock)
+// Module 18101 (FeaturedBlock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8750 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8751 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

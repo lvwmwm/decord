@@ -1,17 +1,17 @@
-// Module ID: 18264
-// Function ID: 18265
+// Module ID: 18270
+// Function ID: 18271
 // Name: PrivacyHint
-// Dependencies: [19, 17, 5911, 18227, 1071, 21, 5244, 5762, 1113, 5305, 6876, 8252, 18265, 2]
+// Dependencies: [19, 17, 5911, 18233, 1071, 21, 5244, 5762, 1113, 5305, 6876, 8253, 18271, 2]
 // Exports: default
 
-// Module 18264 (PrivacyHint)
+// Module 18270 (PrivacyHint)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import react_native from "react-native" /* 5305 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5911 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18227 */;
-import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18265 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18233 */;
+import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18271 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -58,7 +58,7 @@ function PrivacyPolicyCheckbox(onToggleConsent) {
     tmp9 = tmp7;
   } else {
     const obj4 = { selected: consent };
-    tmp7Result = tmp7(tmp2(8252).FormRow.Radio, obj4);
+    tmp7Result = tmp7(tmp2(8253).FormRow.Radio, obj4);
     tmp9 = tmp7;
   }
   items = [tmp7Result, ];

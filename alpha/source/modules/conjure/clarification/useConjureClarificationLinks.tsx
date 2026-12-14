@@ -1,10 +1,12 @@
-// Module ID: 19443
-// Function ID: 19444
+// Module ID: 19451
+// Function ID: 19452
 // Name: useConjureClarificationLinks
-// Dependencies: [5, 32, 19, 5423, 19276, 19174, 504, 5424, 19181, 2]
+// Dependencies: [5, 32, 19, 5423, 19283, 19180, 504, 5424, 19207, 2]
 // Exports: default
 
-// Module 19443 (useConjureClarificationLinks)
+// Module 19451 (useConjureClarificationLinks)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 19207 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -14,12 +16,12 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c6, c7, closure_0, closure_1, dependencyMap, set;
 
+let builds = {};
 const result = size.fileFinishedImporting("modules/conjure/clarification/useConjureClarificationLinks.tsx");
 
 export default function useConjureClarificationLinks(arg0, arg1, arg2) {
   let first;
-  let items4;
-  let items5;
+  let ref;
   _require = arg0;
   dependencyMap = arg1;
   let closure_2 = arg2;
@@ -48,12 +50,9 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
   let tmp2 = memo(first.useState({}), 2);
   first = tmp2[0];
   let closure_5 = tmp2[1];
-  let tmp4 = memo(first.useState({}), 2);
-  const first1 = tmp4[0];
-  let closure_7 = tmp4[1];
   const useRef = first.useRef;
   set = new Set();
-  const ref = useRef(set);
+  builds = useRef(set);
   let items1 = [memo];
   const effect = first.useEffect(() => {
     let obj = function _readStart() {
@@ -73,7 +72,7 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c5;
@@ -121,7 +120,7 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
                 c5 = 0;
               }
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp14) {
             if (0 === c5) {
@@ -167,35 +166,18 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
       });
     }));
   }, items3);
+  const items4 = [arg1, arg2, memo, arg0, stateFromStoresObject, first];
   let obj2 = {
-    builds: first.useMemo(() => {
-      const entries = Object.entries(memo);
-      return fromEntries(entries.flatMap((item) => {
-        let items;
-        let tmp;
-        let tmp2;
-        [tmp, tmp2] = item;
-        if (null == first1[tmp2.key]) {
-          items = [];
-        } else {
-          const items1 = [tmp, first1[tmp2.key]];
-          items = [items1];
-        }
-        return items;
-      }));
-    }, items4),
+    builds,
     linkFor: first.useCallback((arg0) => {
       let link_flow;
       let link_purpose;
       let linkedAppPurpose;
       let name;
       let name2;
-      let obj4;
-      let obj5;
-      let tmp17;
+      let tmp16;
       let usesPreviewAppResult;
       closure_0 = arg0;
-      closure_1 = tmp;
       let tmp2 = null;
       if (null != memo[arg0]) {
         tmp2 = first[tmp.key];
@@ -213,53 +195,30 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
         if (null != tmp2) {
           if (null != name) {
             if (null != name2) {
-              let tmp16 = tmp6[tmp.caller];
+              let tmp15 = tmp6[tmp.caller];
               let tmp9 = name;
               if (memo[arg0].caller === closure_0) {
                 tmp9 = name2;
               }
-              let obj = { caller: tmp9, target: name2, targetLive: null, targetHasPreview: null, callerHasPreview: usesPreviewAppResult, callerHostedExternally: false };
+              const obj = { caller: tmp9, target: name2, targetLive: null, targetHasPreview: null, callerHasPreview: usesPreviewAppResult, callerHostedExternally: false };
               if (memo[arg0].caller === closure_0) {
                 name2 = name;
               }
               ({ live: obj.targetLive, hasPreview: obj.targetHasPreview } = tmp2);
-              usesPreviewAppResult = null == tmp16;
+              usesPreviewAppResult = null == tmp15;
               if (!usesPreviewAppResult) {
-                const obj2 = closure_0(closure_1[7]);
-                usesPreviewAppResult = obj2.usesPreviewApp(tmp16);
-              }
-              let build = first1[tmp.key];
-              if (build == null) {
-                build = tmp2.build;
+                const obj2 = ConjureProjectTypes;
+                usesPreviewAppResult = obj2.usesPreviewApp(tmp15);
               }
               const questions = closure_1.questions;
               const found = questions.find((id) => id.id === closure_0);
-              const obj3 = {
-                sides: obj,
-                callerProject: tmp16,
-                targetProject: tmp17,
-                flow: link_flow,
-                purpose: linkedAppPurpose(link_purpose),
-                data: obj4.linkedAppChatData(obj, build),
-                value: build,
-                aria: obj5.linkedAppChatAria(obj),
-                onChange(arg0) {
-                          let key;
-                          closure_0 = arg0;
-                          return closure_1_7((arg0) => {
-                            const obj = {};
-                            const merged = Object.assign(arg0);
-                            obj[key.key] = closure_0;
-                            return obj;
-                          });
-                        }
-              };
+              const obj3 = { sides: obj, callerProject: tmp15, targetProject: tmp16, flow: link_flow, purpose: linkedAppPurpose(link_purpose) };
+              if (tmp15 == null) {
+                tmp15 = null;
+              }
+              tmp16 = tmp6[tmp.target];
               if (tmp16 == null) {
                 tmp16 = null;
-              }
-              tmp17 = tmp6[tmp.target];
-              if (tmp17 == null) {
-                tmp17 = null;
               }
               link_flow = undefined;
               if (found != null) {
@@ -269,25 +228,21 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
                 link_flow = tmp2.flow;
               }
               link_purpose = undefined;
-              linkedAppPurpose = closure_0(closure_1[8]).linkedAppPurpose;
-              closure_0(closure_1[8]);
+              linkedAppPurpose = conjureLinkedAppData.linkedAppPurpose;
+              conjureLinkedAppData;
               if (found != null) {
                 link_purpose = found.link_purpose;
               }
               if (link_purpose == null) {
                 link_purpose = tmp2.purpose;
               }
-              obj4 = closure_0(closure_1[8]);
-              obj5 = closure_0(closure_1[8]);
               return obj3;
             }
           }
         }
       }
       return null;
-    }, items5)
+    }, items4)
   };
-  items4 = [first1, memo];
-  items5 = [first1, arg1, arg2, memo, arg0, stateFromStoresObject, first];
   return obj2;
 };

@@ -1,24 +1,24 @@
-// Module ID: 18221
-// Function ID: 18222
+// Module ID: 18227
+// Function ID: 18228
 // Name: MainNavigator
-// Dependencies: [32, 19, 17, 502, 18222, 1071, 21, 5244, 1381, 5201, 15548, 18223, 18224, 18289, 19716, 19723, 19755, 19787, 11995, 19852, 19853, 19856, 19860, 19862, 19894, 19900, 19901, 5827, 1504, 1632, 19902, 19912, 5621, 9089, 19916, 20002, 563, 9942, 5418, 7369, 11928, 19768, 20005, 20036, 14402, 20038, 10704, 2]
+// Dependencies: [32, 19, 17, 502, 18228, 1071, 21, 5244, 1381, 5201, 15551, 18229, 18230, 18295, 19729, 19736, 19768, 19800, 11997, 19865, 19866, 19869, 19873, 19875, 19907, 19913, 19914, 5827, 1504, 1632, 19915, 19925, 5621, 9089, 19929, 20015, 563, 9942, 5418, 7369, 11930, 19781, 20018, 20049, 14407, 20051, 10704, 2]
 // Exports: getChannelScreen
 
-// Module 18221 (MainNavigator)
+// Module 18227 (MainNavigator)
 import react_native from "react-native" /* 17 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import DeviceUtils from "DeviceUtils" /* 5201 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import StartupProfiler from "StartupProfiler" /* 11928 */;
-import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14402 */;
-import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15548 */;
-import NavigationConstants from "NavigationConstants" /* 18222 */;
-import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18223 */;
-import AutoAnalytics from "AutoAnalytics" /* 19716 */;
-import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 19768 */;
-import LaunchPadContainerDefault from "LaunchPadContainer" /* 20005 */;
-import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20036 */;
+import StartupProfiler from "StartupProfiler" /* 11930 */;
+import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14407 */;
+import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15551 */;
+import NavigationConstants from "NavigationConstants" /* 18228 */;
+import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18229 */;
+import AutoAnalytics from "AutoAnalytics" /* 19729 */;
+import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 19781 */;
+import LaunchPadContainerDefault from "LaunchPadContainer" /* 20018 */;
+import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20049 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -227,7 +227,7 @@ const memoResult = react.memo(function StackNavigator() {
       tmpResult = tmp(WrappedAutoAnalytics, {});
     }
     let items = [tmpResult, ];
-    let obj3 = { profile: tmp5(11928).Profiles.StackNavigator, children: tmp6(Navigator, obj4) };
+    let obj3 = { profile: tmp5(11930).Profiles.StackNavigator, children: tmp6(Navigator, obj4) };
     obj4 = {
       id: "root",
       screenOptions() {
@@ -477,7 +477,7 @@ const memoResult = react.memo(function StackNavigator() {
     };
     items1[15] = tmp(closure_16.Screen, obj26);
     items[1] = tmp(tmp2Result, obj3);
-    items2 = [tmp(tmp8, obj17), tmp5(20038).APP_EXTRA_COMPONENTS, tmp5(20038).APP_EXTRA_COMPONENTS_NEVER_FREEZE, tmp5(20038).APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
+    items2 = [tmp(tmp8, obj17), tmp5(20051).APP_EXTRA_COMPONENTS, tmp5(20051).APP_EXTRA_COMPONENTS_NEVER_FREEZE, tmp5(20051).APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
     return tmp(tmp4, obj);
   }, items1);
 });

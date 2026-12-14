@@ -1,10 +1,10 @@
-// Module ID: 16742
-// Function ID: 16743
+// Module ID: 16745
+// Function ID: 16746
 // Name: SettingsAccountUtils
 // Dependencies: [502, 1389, 563, 2]
 // Exports: useIs2FAEnabled, useIsTOTPEnabled, useIsUserVerified
 
-// Module 16742 (SettingsAccountUtils)
+// Module 16745 (SettingsAccountUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;

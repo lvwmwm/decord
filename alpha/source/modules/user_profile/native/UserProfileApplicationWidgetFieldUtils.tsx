@@ -1,16 +1,16 @@
-// Module ID: 15094
-// Function ID: 15095
+// Module ID: 15097
+// Function ID: 15098
 // Name: UserProfileApplicationWidgetFieldUtils
-// Dependencies: [19, 17, 21, 5244, 575, 5783, 1381, 5762, 1113, 15095, 15096, 5958, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5783, 1381, 5762, 1113, 15098, 15099, 5958, 2]
 // Exports: FieldText, formatDurationNarrow, useEmojiOverflowStyle
 
-// Module 15094 (UserProfileApplicationWidgetFieldUtils)
+// Module 15097 (UserProfileApplicationWidgetFieldUtils)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useFontScale from "useFontScale" /* 5783 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15096 */;
+import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15099 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -133,7 +133,7 @@ export function FieldText(arg0) {
     let tmp16Result;
     if ("skeleton" === field.status) {
       const obj3 = { variant, widthChars: skeletonWidthChars };
-      tmp16Result = hasOwnProperty(tmp2(15095).TextSkeleton, obj3);
+      tmp16Result = hasOwnProperty(tmp2(15098).TextSkeleton, obj3);
     } else {
       const obj4 = { style: tmp.fieldTextRow, children: items };
       const obj5 = { variant, color, lineClamp: 2, style: text, children: result1 };

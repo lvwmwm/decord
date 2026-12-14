@@ -1,10 +1,10 @@
-// Module ID: 16971
-// Function ID: 16972
+// Module ID: 16976
+// Function ID: 16977
 // Name: FamilyCenterTopUsersBottomSheet
-// Dependencies: [19, 1389, 21, 5244, 8410, 6857, 5299, 1188, 7709, 5762, 1113, 2881, 6948, 2]
+// Dependencies: [19, 1389, 21, 5244, 8411, 6857, 5299, 1188, 7709, 5762, 1113, 2881, 6948, 2]
 // Exports: default
 
-// Module 16971 (FamilyCenterTopUsersBottomSheet)
+// Module 16976 (FamilyCenterTopUsersBottomSheet)
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef2881 from "module_2881" /* 2881 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import TableRow2 from "TableRow" /* 6857 */;
 import TableRowGroup2 from "TableRowGroup" /* 6948 */;
 import ActionSheet2 from "ActionSheet" /* 7709 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8410 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,7 +36,7 @@ function UserRow(userActivity) {
     const obj2 = { label: obj3.getName(user), subLabel: topUserOrGuildDescription, icon: React3(Avatar, obj4) };
     const TableRow = TableRow2.TableRow;
     obj3 = UserUtilsDefault;
-    obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "fileFinishedImporting" };
+    obj4 = { size: native.AvatarSizes.SMALL, user, guildId: "t" };
     Avatar = native.Avatar;
     return React3(TableRow, obj2);
   }

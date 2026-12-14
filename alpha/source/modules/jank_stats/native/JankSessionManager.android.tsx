@@ -1,15 +1,15 @@
-// Module ID: 20434
-// Function ID: 20435
+// Module ID: 20447
+// Function ID: 20448
 // Name: JankSessionManager
-// Dependencies: [6071, 1071, 3, 7620, 18304, 1356, 18298, 20435, 18305, 20436, 9759, 2]
+// Dependencies: [6071, 1071, 3, 7620, 18310, 1356, 18304, 20448, 18311, 20449, 9759, 2]
 
-// Module 20434 (JankSessionManager)
+// Module 20447 (JankSessionManager)
 import LoggerDefault from "Logger" /* 3 */;
 import clientLaunchId from "clientLaunchId" /* 1356 */;
-import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18298 */;
-import react_nativeDefault from "react-native" /* 18304 */;
-import JankNavigationReporterDefault from "JankNavigationReporter" /* 20435 */;
-import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20436 */;
+import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18304 */;
+import react_nativeDefault from "react-native" /* 18310 */;
+import JankNavigationReporterDefault from "JankNavigationReporter" /* 20448 */;
+import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20449 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6071 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
@@ -20,7 +20,7 @@ let screens;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const getJankSurfaceName = tmp(18305);
+const getJankSurfaceName = tmp(18311);
 ({ AnalyticEvents: closure_4, AppStates: hasOwnProperty } = Constants);
 let closure_6 = new LoggerDefault("JankSessionManager");
 const tmp3 = new LoggerDefault("JankSessionManager");
@@ -65,7 +65,7 @@ class JankSessionManager extends AutomaticLifecycleManager {
   deliverPendingSessions() {
     const self = this;
     if (!this._isDelivering) {
-      let obj = self(18304);
+      let obj = self(18310);
       tmp._isDelivering = true;
       const pendingReports = obj.getPendingReports();
       const nextPromise = pendingReports.then((arr) => {

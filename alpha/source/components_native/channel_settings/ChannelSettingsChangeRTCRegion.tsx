@@ -1,10 +1,10 @@
-// Module ID: 19842
-// Function ID: 19843
+// Module ID: 19855
+// Function ID: 19856
 // Name: ChannelSettingsChangeRTCRegion
-// Dependencies: [717, 19, 5093, 19790, 21, 5244, 575, 5304, 1113, 8276, 6949, 6946, 8252, 504, 38, 2]
+// Dependencies: [717, 19, 5093, 19803, 21, 5244, 575, 5304, 1113, 8277, 6949, 6946, 8253, 504, 38, 2]
 // Exports: default
 
-// Module 19842 (ChannelSettingsChangeRTCRegion)
+// Module 19855 (ChannelSettingsChangeRTCRegion)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,12 +12,12 @@ import intl2 from "intl" /* 1113 */;
 import native from "native" /* 5304 */;
 import TableRadioGroup from "TableRadioGroup" /* 6946 */;
 import TableRadioRow from "TableRadioRow" /* 6949 */;
-import _mod8252 from "module_8252" /* 8252 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8276 */;
+import _mod8253 from "module_8253" /* 8253 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8277 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import RegionStore from "RegionStore" /* 19790 */;
+import RegionStore from "RegionStore" /* 19803 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -73,7 +73,7 @@ class ChannelSettingsChangeRTCRegion extends PureComponent {
       c0 = null;
       tmp = null;
     }
-    let obj = self(8276);
+    let obj = self(8277);
     obj.updateChannel({ rtcRegion: tmp });
     self.setState({ submitting: true }, () => {
       const obj = ChannelSettingsActionCreatorsDefault;
@@ -99,7 +99,7 @@ class ChannelSettingsChangeRTCRegion extends PureComponent {
     });
   }
   render() {
-    const Form = _mod8252.Form;
+    const Form = _mod8253.Form;
     return <Form style={closure_8(this.context).form}>{this.renderRegions()}</Form>;
   }
 }

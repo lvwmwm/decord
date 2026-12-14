@@ -1,10 +1,10 @@
-// Module ID: 14471
-// Function ID: 14472
+// Module ID: 14476
+// Function ID: 14477
 // Name: VoiceSensitivity
-// Dependencies: [5, 32, 19, 17, 2137, 6081, 2124, 1071, 6582, 21, 5244, 575, 5241, 1500, 504, 6589, 5472, 5253, 1113, 1188, 8252, 8932, 1381, 2]
+// Dependencies: [5, 32, 19, 17, 2137, 6081, 2124, 1071, 6582, 21, 5244, 575, 5241, 1500, 504, 6589, 5472, 5253, 1113, 1188, 8253, 8933, 1381, 2]
 // Exports: default
 
-// Module 14471 (VoiceSensitivity)
+// Module 14476 (VoiceSensitivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -141,7 +141,7 @@ export default function VoiceSensitivity(auto) {
             obj = { value, done: true };
             return obj;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -176,7 +176,7 @@ export default function VoiceSensitivity(auto) {
                 mediaEngine.on(_true(first[16]).MediaEngineEvent.VoiceActivity, closure_1_12);
               }
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp16) {
             c2 = 3;

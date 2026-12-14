@@ -1,9 +1,9 @@
-// Module ID: 14513
-// Function ID: 14514
+// Module ID: 14518
+// Function ID: 14519
 // Name: game_console/GameConsoleAlertUtils
-// Dependencies: [19, 2137, 7935, 1071, 21, 5275, 5076, 1113, 5670, 14514, 7915, 2]
+// Dependencies: [19, 2137, 7935, 1071, 21, 5275, 5076, 1113, 5670, 14519, 7915, 2]
 
-// Module 14513 (game_console/GameConsoleAlertUtils)
+// Module 14518 (game_console/GameConsoleAlertUtils)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
@@ -89,7 +89,7 @@ let obj = {
     };
     const show = tmp.show;
     ({ body, errorCodeMessage, dismissCallback: actions_AlertActionCreatorsDefault.close });
-    const SelfDismissibleAlertBody = reconnectPlatformType(14514).SelfDismissibleAlertBody;
+    const SelfDismissibleAlertBody = reconnectPlatformType(14519).SelfDismissibleAlertBody;
     show(obj);
   }
 };

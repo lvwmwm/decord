@@ -1,10 +1,10 @@
-// Module ID: 14259
-// Function ID: 14260
+// Module ID: 14264
+// Function ID: 14265
 // Name: PremiumTierCard
-// Dependencies: [19, 17, 1391, 6043, 21, 5244, 575, 5789, 1091, 5958, 2180, 14260, 14261, 8633, 10157, 10156, 6859, 2]
+// Dependencies: [19, 17, 1391, 6043, 21, 5244, 575, 5789, 1091, 5958, 2180, 14265, 14266, 8634, 10157, 10156, 6859, 2]
 // Exports: default
 
-// Module 14259 (PremiumTierCard)
+// Module 14264 (PremiumTierCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -60,11 +60,11 @@ export default function _default(premiumType) {
     textLogoTier2 = tmp.textLogoTier2;
   }
   if (PremiumTypes.TIER_0 === premiumType) {
-    tmp5Result = tmp5(14260);
+    tmp5Result = tmp5(14265);
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = tmp5(14261);
+    tmp5Result = tmp5(14266);
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = tmp5(8633);
+    tmp5Result = tmp5(8634);
   }
   const items = [metroRequire(tmp7, obj), , ];
   const items1 = [tmp.wumpusLogo, ];

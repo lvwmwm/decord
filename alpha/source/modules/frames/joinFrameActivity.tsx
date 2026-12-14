@@ -1,14 +1,14 @@
-// Module ID: 12299
-// Function ID: 12300
+// Module ID: 12301
+// Function ID: 12302
 // Name: joinFrameActivity
-// Dependencies: [5, 2171, 5093, 5445, 5435, 1071, 12279, 572, 12268, 5436, 12300, 9923, 1113, 12296, 12301, 11886, 9918, 5916, 12303, 10877, 7782, 8017, 12256, 2]
+// Dependencies: [5, 2171, 5093, 5445, 5435, 1071, 12281, 572, 12270, 5436, 12302, 9923, 1113, 12298, 12303, 11888, 9918, 5916, 12305, 10835, 7782, 8017, 12258, 2]
 // Exports: default
 
-// Module 12299 (joinFrameActivity)
+// Module 12301 (joinFrameActivity)
 import FramesConstants from "FramesConstants" /* 5435 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12256 */;
-import Constants2 from "Constants" /* 12279 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12258 */;
+import Constants2 from "Constants" /* 12281 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -48,7 +48,7 @@ let obj = function _joinFrameActivity() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c8;
@@ -474,7 +474,7 @@ obj = function _getVoiceChannelAppChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -564,7 +564,7 @@ obj = function _getActivityChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -591,7 +591,7 @@ obj = function _getActivityChannelId() {
         } else if (1 === c3) {
           c4 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;

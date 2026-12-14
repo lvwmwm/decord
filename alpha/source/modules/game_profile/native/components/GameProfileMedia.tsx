@@ -1,15 +1,15 @@
 // Module ID: 9453
 // Function ID: 9454
 // Name: GameProfileMedia
-// Dependencies: [32, 19, 17, 5245, 1082, 21, 575, 9454, 5244, 9413, 8914, 5958, 8953, 1113, 9455, 9441, 504, 8877, 9458, 8915, 7627, 9459, 2]
+// Dependencies: [32, 19, 17, 5245, 1082, 21, 575, 9454, 5244, 9413, 8915, 5958, 8953, 1113, 9455, 9441, 504, 8878, 9458, 8916, 7627, 9459, 2]
 // Exports: default
 
 // Module 9453 (GameProfileMedia)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1113 */;
-import openMediaModal from "openMediaModal" /* 8914 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8915 */;
+import openMediaModal from "openMediaModal" /* 8915 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8916 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import GameProfileMediaSources from "GameProfileMediaSources" /* 9454 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

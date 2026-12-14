@@ -1,9 +1,9 @@
-// Module ID: 19507
-// Function ID: 19508
+// Module ID: 19520
+// Function ID: 19521
 // Name: ConjureHomeFeatureList
-// Dependencies: [19, 17, 21, 5244, 575, 7683, 5789, 9451, 5762, 8786, 12141, 1113, 4381, 5753, 5980, 10886, 671, 19508, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 7683, 5789, 9451, 5762, 8787, 12143, 1113, 4381, 5753, 5980, 10895, 671, 19521, 2]
 
-// Module 19507 (ConjureHomeFeatureList)
+// Module 19520 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl3 from "intl" /* 1113 */;
@@ -11,8 +11,8 @@ import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import CircleCheckIcon2 from "CircleCheckIcon" /* 7683 */;
-import ShieldIcon2 from "ShieldIcon" /* 10886 */;
-import RobotIcon2 from "RobotIcon" /* 12141 */;
+import ShieldIcon2 from "ShieldIcon" /* 10895 */;
+import RobotIcon2 from "RobotIcon" /* 12143 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -203,13 +203,13 @@ let closure_14 = {
     items5 = [styles.pill, { right: nativeDefault.space.PX_6 }];
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
     ({ right: nativeDefault.space.PX_6 });
-    const HeartIcon = styles(8786).HeartIcon;
+    const HeartIcon = styles(8787).HeartIcon;
     items6 = [closure_5(HeartIcon, obj10), , ];
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    const HeartIcon2 = styles(8786).HeartIcon;
+    const HeartIcon2 = styles(8787).HeartIcon;
     items6[1] = closure_5(HeartIcon2, obj11);
     const obj12 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-    const HeartIcon3 = styles(8786).HeartIcon;
+    const HeartIcon3 = styles(8787).HeartIcon;
     items6[2] = closure_5(HeartIcon3, obj12);
     items1[5] = closure_6(closure_4, obj8);
     return closure_6(tmp, obj);

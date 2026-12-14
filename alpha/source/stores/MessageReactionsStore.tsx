@@ -1,12 +1,12 @@
-// Module ID: 8455
-// Function ID: 8456
+// Module ID: 8456
+// Function ID: 8457
 // Name: MessageReactionsStore
-// Dependencies: [5177, 1408, 5093, 1389, 504, 8456, 572, 2]
+// Dependencies: [5177, 1408, 5093, 1389, 504, 8457, 572, 2]
 
-// Module 8455 (MessageReactionsStore)
+// Module 8456 (MessageReactionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8456 */;
+import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8457 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

@@ -1,13 +1,13 @@
-// Module ID: 20715
-// Function ID: 20716
+// Module ID: 20728
+// Function ID: 20729
 // Name: getGuildTagPalettePresetColorPairLabel
-// Dependencies: [8443, 1113, 1257, 2]
+// Dependencies: [8444, 1113, 1257, 2]
 // Exports: default
 
-// Module 20715 (getGuildTagPalettePresetColorPairLabel)
+// Module 20728 (getGuildTagPalettePresetColorPairLabel)
 import intl27 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildTagConstants from "GuildTagConstants" /* 8443 */;
+import GuildTagConstants from "GuildTagConstants" /* 8444 */;
 import size from "module_2" /* 2 */;
 
 function getGuildTagPalettePresetColorLabel(primary) {

@@ -1,13 +1,13 @@
-// Module ID: 16598
-// Function ID: 16599
+// Module ID: 16601
+// Function ID: 16602
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8716, 7852, 5156, 5115, 6097, 1389, 1071, 5269, 504, 12565, 5087, 10448, 16599, 10442, 5272, 7359, 16595, 6109, 16596, 5915, 1113, 8723, 2]
+// Dependencies: [109, 5, 19, 8717, 7852, 5156, 5115, 6097, 1389, 1071, 5269, 504, 12567, 5087, 10448, 16602, 10442, 5272, 7359, 16598, 6109, 16599, 5915, 1113, 8724, 2]
 // Exports: default
 
-// Module 16598 (useGuildProfileEditForm)
+// Module 16601 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
-import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8717 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -142,7 +142,7 @@ export default function useGuildProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -241,7 +241,7 @@ export default function useGuildProfileEditForm() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

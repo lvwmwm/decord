@@ -1,10 +1,10 @@
-// Module ID: 11074
-// Function ID: 11075
+// Module ID: 11081
+// Function ID: 11082
 // Name: shouldCheckUploadSizeOnlyAfterCompression
 // Dependencies: [1389, 2114, 2]
 // Exports: shouldCheckUploadSizeOnlyAfterCompression
 
-// Module 11074 (shouldCheckUploadSizeOnlyAfterCompression)
+// Module 11081 (shouldCheckUploadSizeOnlyAfterCompression)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

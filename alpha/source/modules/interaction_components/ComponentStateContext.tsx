@@ -1,10 +1,10 @@
-// Module ID: 8683
-// Function ID: 8684
+// Module ID: 8684
+// Function ID: 8685
 // Name: ComponentStateContext
-// Dependencies: [32, 19, 8435, 5177, 5093, 5156, 6076, 1389, 8684, 21, 2123, 6181, 6178, 6177, 504, 8487, 7775, 8686, 8689, 572, 5771, 6172, 2]
+// Dependencies: [32, 19, 8436, 5177, 5093, 5156, 6076, 1389, 8685, 21, 2123, 6181, 6178, 6177, 504, 8488, 7775, 8687, 8690, 572, 5771, 6172, 2]
 // Exports: ComponentStateContextProvider, useComponentContainerId, useComponentError, useComponentState, useComponentStateContext, useExecuteComponentInteraction, useGetActionComponentState
 
-// Module 8683 (ComponentStateContext)
+// Module 8684 (ComponentStateContext)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2123 */;
@@ -13,13 +13,13 @@ import InteractionTypes from "InteractionTypes" /* 6177 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6181 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8435 */;
+import InteractionStore from "InteractionStore" /* 8436 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8684 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8685 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -141,8 +141,8 @@ function useShouldDisableInteractiveComponents(channel_id) {
     return flag;
   });
   let guild_id;
-  const useCurrentUserCommunicationDisabled = channel(8487).useCurrentUserCommunicationDisabled;
-  channel(8487);
+  const useCurrentUserCommunicationDisabled = channel(8488).useCurrentUserCommunicationDisabled;
+  channel(8488);
   if (channel != null) {
     guild_id = channel.guild_id;
   }

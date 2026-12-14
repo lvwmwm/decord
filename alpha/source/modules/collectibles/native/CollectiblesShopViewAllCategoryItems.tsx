@@ -1,20 +1,20 @@
-// Module ID: 18114
-// Function ID: 18115
+// Module ID: 18120
+// Function ID: 18121
 // Name: CollectiblesShopViewAllCategoryItems
-// Dependencies: [5, 32, 19, 17, 5765, 8779, 6040, 1073, 1071, 21, 5244, 575, 1506, 504, 18115, 2193, 9552, 10133, 7694, 9568, 18116, 1113, 5762, 5776, 18075, 10432, 7667, 1634, 17173, 1659, 5773, 5779, 1258, 8403, 8750, 10573, 18117, 18094, 18109, 2]
+// Dependencies: [5, 32, 19, 17, 5765, 8780, 6040, 1073, 1071, 21, 5244, 575, 1506, 504, 18121, 2193, 9552, 10133, 7694, 9568, 18122, 1113, 5762, 5776, 18081, 10432, 7667, 1634, 17178, 1659, 5773, 5779, 1258, 8404, 8751, 10573, 18123, 18100, 18115, 2]
 
-// Module 18114 (CollectiblesShopViewAllCategoryItems)
+// Module 18120 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import spring_spring from "spring/spring" /* 5773 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8403 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8404 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8779 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8780 */;
 import IAPStore from "IAPStore" /* 6040 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
@@ -191,7 +191,7 @@ function CategoryItemsBySku(categorySkuId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -237,7 +237,7 @@ function CategoryItemsBySku(categorySkuId) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp17) {
             if (0 === c2) {

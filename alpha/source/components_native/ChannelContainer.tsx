@@ -1,10 +1,10 @@
-// Module ID: 10914
-// Function ID: 10915
+// Module ID: 10921
+// Function ID: 10922
 // Name: ChannelContainer
-// Dependencies: [19, 17, 5177, 5093, 5147, 1071, 5090, 21, 5244, 5418, 10915, 504, 9965, 5902, 5275, 5076, 11649, 11650, 11670, 2]
+// Dependencies: [19, 17, 5177, 5093, 5147, 1071, 5090, 21, 5244, 5418, 10922, 504, 9965, 5902, 5275, 5076, 11656, 11657, 11677, 2]
 // Exports: ChannelContainer
 
-// Module 10914 (ChannelContainer)
+// Module 10921 (ChannelContainer)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
@@ -26,8 +26,8 @@ let c10;
 let tmp;
 let tmp2;
 let unpackModuleId;
-const NotificationsDefault = tmp2(10915);
-const useChannelStylesShared = tmp(11649);
+const NotificationsDefault = tmp2(10922);
+const useChannelStylesShared = tmp(11656);
 function NotificationsContainer() {
   let tmp4 = null;
   const tmp = closure_12();
@@ -128,13 +128,13 @@ export function ChannelContainer(children) {
     tmp15 = null;
     if (stateFromStores) {
       const obj4 = { channel };
-      tmp15 = closure_10(tmp4(11650), obj4);
+      tmp15 = closure_10(tmp4(11657), obj4);
     }
   }
   items3 = [tmp15, children, ];
   if (tmp5) {
     const obj5 = { style: channelStyles.callPTTButton };
-    tmp5 = closure_10(tmp4(11670), obj5);
+    tmp5 = closure_10(tmp4(11677), obj5);
   }
   items3[2] = tmp5;
   items4 = [closure_11(closure_4, obj3), closure_10(NotificationsContainer, {})];

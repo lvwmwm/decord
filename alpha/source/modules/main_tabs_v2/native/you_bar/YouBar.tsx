@@ -1,9 +1,9 @@
-// Module ID: 18739
-// Function ID: 18740
+// Module ID: 18745
+// Function ID: 18746
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5268, 18740, 5276, 1389, 17239, 1071, 5090, 21, 5244, 575, 17230, 11711, 11707, 11720, 11911, 17238, 17243, 1659, 5773, 8996, 9004, 9728, 18741, 16776, 504, 10655, 18750, 5416, 5673, 1257, 12, 18751, 2125, 5415, 12243, 9012, 5076, 1113, 8273, 11714, 7024, 1712, 1188, 18765, 18766, 18767, 18772, 18774, 18776, 13446, 5304, 18777, 18778, 2]
+// Dependencies: [5, 19, 17, 5268, 18746, 5276, 1389, 17244, 1071, 5090, 21, 5244, 575, 17235, 11718, 11714, 11727, 11913, 17243, 17248, 1659, 5773, 8996, 9004, 9728, 18747, 16779, 504, 10655, 18756, 5416, 5673, 1257, 12, 18757, 2125, 5415, 12245, 9012, 5076, 1113, 8274, 11721, 7024, 1712, 1188, 18771, 18772, 18773, 18778, 18780, 18782, 13452, 5304, 18783, 18784, 2]
 
-// Module 18739 (YouBar)
+// Module 18745 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,19 +15,19 @@ import native from "native" /* 5304 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import transitionToGuild from "transitionToGuild" /* 9012 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12243 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 18740 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18777 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18778 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12245 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 18746 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18783 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18784 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17239 */;
+import YouBarConstants from "YouBarConstants" /* 17244 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -285,7 +285,7 @@ let closure_27 = react.memo(function YouBar() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -321,7 +321,7 @@ let closure_27 = react.memo(function YouBar() {
           const result1 = tmp.showYouAccountActionSheet();
           const result2 = closure_129_2.set(false);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         c3 = 3;

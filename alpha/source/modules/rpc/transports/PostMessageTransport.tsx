@@ -1,15 +1,15 @@
-// Module ID: 14351
-// Function ID: 14352
+// Module ID: 14356
+// Function ID: 14357
 // Name: PostMessageTransport
-// Dependencies: [5, 32, 5092, 5434, 5920, 1071, 5435, 1088, 14352, 568, 1108, 1258, 5165, 7791, 7843, 7841, 5441, 14353, 7844, 5442, 7787, 2125, 14355, 14356, 2]
+// Dependencies: [5, 32, 5092, 5434, 5920, 1071, 5435, 1088, 14357, 568, 1108, 1258, 5165, 7791, 7843, 7841, 5441, 14358, 7844, 5442, 7787, 2125, 14360, 14361, 2]
 
-// Module 14351 (PostMessageTransport)
+// Module 14356 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
 import RPCErrorDefault from "RPCError" /* 7791 */;
 import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7843 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14352 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14357 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
@@ -193,7 +193,7 @@ class PostMessageTransport extends EventEmitter {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c7;
@@ -351,7 +351,7 @@ class PostMessageTransport extends EventEmitter {
               logger2.info("Socket Validated: " + user.id);
               c7 = 0;
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               logger = closure_133_1.logger;
               const _HermesInternal = HermesInternal;
@@ -399,7 +399,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -446,7 +446,7 @@ class PostMessageTransport extends EventEmitter {
               c5 = 0;
               closure_131_1.disconnectSocket(closure_0, closure_1);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             c5 = 0;
@@ -631,7 +631,7 @@ class PostMessageTransport extends EventEmitter {
                                     const obj2 = { value, done: true };
                                     return obj2;
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "JSON", done: "JSON" };
                                   }
                                 } else {
                                   let c3;
@@ -697,7 +697,7 @@ class PostMessageTransport extends EventEmitter {
                                           const pendingTicketRefreshes2 = tmp56.pendingTicketRefreshes;
                                           pendingTicketRefreshes2.delete(ticket.iframeId);
                                           c5 = 3;
-                                          return { value: "JSON", done: null };
+                                          return { value: "JSON", done: "JSON" };
                                         }
                                       } else if (arg0 === 1) {
                                         c5 = 3;
@@ -724,7 +724,7 @@ class PostMessageTransport extends EventEmitter {
                                       const pendingTicketRefreshes4 = tmp56.pendingTicketRefreshes;
                                       pendingTicketRefreshes4.delete(ticket.iframeId);
                                       c5 = 3;
-                                      return { value: "JSON", done: null };
+                                      return { value: "JSON", done: "JSON" };
                                     }
                                   } catch (tmp56) {
                                     if (0 === c3) {

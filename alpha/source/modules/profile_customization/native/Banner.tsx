@@ -1,10 +1,10 @@
-// Module ID: 8899
-// Function ID: 8900
+// Module ID: 8900
+// Function ID: 8901
 // Name: Banner
 // Dependencies: [19, 17, 1071, 21, 5244, 1089, 5958, 2]
 // Exports: default
 
-// Module 8899 (Banner)
+// Module 8900 (Banner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

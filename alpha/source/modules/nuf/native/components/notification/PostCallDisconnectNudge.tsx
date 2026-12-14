@@ -1,22 +1,22 @@
-// Module ID: 19005
-// Function ID: 19006
+// Module ID: 19011
+// Function ID: 19012
 // Name: PostCallDisconnectNudge
-// Dependencies: [32, 19, 5147, 5445, 13414, 13419, 21, 19004, 1113, 17670, 13420, 504, 9720, 5076, 13421, 5671, 19005, 2125, 2]
+// Dependencies: [32, 19, 5147, 5445, 13420, 13425, 21, 19010, 1113, 17675, 13426, 504, 9720, 5076, 13427, 5671, 19011, 2125, 2]
 // Exports: default, usePostCallDisconnectNudge
 
-// Module 19005 (PostCallDisconnectNudge)
+// Module 19011 (PostCallDisconnectNudge)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13414 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13421 */;
-import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 19004 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13420 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13427 */;
+import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 19010 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13419 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13425 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -50,10 +50,10 @@ export function usePostCallDisconnectNudge() {
   let stateFromStores;
   let stateFromStores1;
   let tmp = dependencyMap;
-  let obj = stateFromStores1(17670);
+  let obj = stateFromStores1(17675);
   const inHoldout = obj.useConfig({ location: "usePostCallDisconnectNudge" }).inHoldout;
   let tmp2 = stateFromStores;
-  let obj2 = stateFromStores(13420);
+  let obj2 = stateFromStores(13426);
   const canSeePushNotificationNudge = obj2.useCanSeePushNotificationNudge();
   let obj3 = stateFromStores(504);
   const items = [VoiceStateStore];
@@ -101,7 +101,7 @@ export function usePostCallDisconnectNudge() {
       const result = obj.setPushPermissionReactivationSeen(PermissionPromptType.CALL_DISCONNECT_BOTTOM_SHEET);
       const obj3 = { markAsDismissed };
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequire(19005, dependencyMap.paths), c11, obj3);
+      obj2.openLazy(asyncRequire(19011, dependencyMap.paths), c11, obj3);
     }
   }, items3);
 }

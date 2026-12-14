@@ -1,13 +1,13 @@
-// Module ID: 16384
-// Function ID: 16385
+// Module ID: 16387
+// Function ID: 16388
 // Name: NotificationSettingsConstants
-// Dependencies: [3279, 16385, 1113, 16386, 2]
+// Dependencies: [3279, 16388, 1113, 16389, 2]
 
-// Module 16384 (NotificationSettingsConstants)
+// Module 16387 (NotificationSettingsConstants)
 import intl from "intl" /* 1113 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import NotifSettings from "NotifSettings" /* 16385 */;
-import NotifTypes from "NotifTypes" /* 16386 */;
+import NotifSettings from "NotifSettings" /* 16388 */;
+import NotifTypes from "NotifTypes" /* 16389 */;
 import size from "module_2" /* 2 */;
 
 const obj = { badge: true, visibility: "popup", vibrate: true, sound: true };

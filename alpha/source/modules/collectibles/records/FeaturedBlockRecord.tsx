@@ -1,15 +1,15 @@
-// Module ID: 8384
-// Function ID: 8385
+// Module ID: 8385
+// Function ID: 8386
 // Name: FeaturedBlockRecord
-// Dependencies: [8385, 8381, 8386, 2]
+// Dependencies: [8386, 8382, 8387, 2]
 
-// Module 8384 (FeaturedBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8381 */;
-import FeaturedCategorySubblockRecord from "FeaturedCategorySubblockRecord" /* 8385 */;
-import FeaturedSubblockType from "FeaturedSubblockType" /* 8386 */;
+// Module 8385 (FeaturedBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8382 */;
+import FeaturedCategorySubblockRecord from "FeaturedCategorySubblockRecord" /* 8386 */;
+import FeaturedSubblockType from "FeaturedSubblockType" /* 8387 */;
 import size from "module_2" /* 2 */;
 
-const f95625 = (type) => {
+const f95676 = (type) => {
   let fromServerResult;
   if (type.type === FeaturedSubblockType.FeaturedSubblockType.CATEGORY) {
     fromServerResult = closure_1_2.fromServer(type);
@@ -25,7 +25,7 @@ class FeaturedBlockRecord {
     const obj = Object.create(new.target.prototype);
     obj.type = ShopBlockType.ShopBlockType.FEATURED;
     subblocks = subblocks.subblocks;
-    obj.subblocks = subblocks.map(f95625);
+    obj.subblocks = subblocks.map(f95676);
     return obj;
   }
   static fromServer(subblocks) {
@@ -33,7 +33,7 @@ class FeaturedBlockRecord {
       const obj = Object.create(tmp.prototype);
       obj.type = ShopBlockType.ShopBlockType.FEATURED;
       subblocks = subblocks.subblocks;
-      obj.subblocks = subblocks.map(f95625);
+      obj.subblocks = subblocks.map(f95676);
       return obj;
     } else {
       throw new TypeError("Trying to call a non-function");

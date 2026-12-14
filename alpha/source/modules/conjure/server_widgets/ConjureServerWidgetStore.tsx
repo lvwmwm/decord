@@ -1,9 +1,9 @@
-// Module ID: 10876
-// Function ID: 10877
+// Module ID: 10834
+// Function ID: 10835
 // Name: ConjureServerWidgetStore
 // Dependencies: [5424, 504, 572, 2]
 
-// Module 10876 (ConjureServerWidgetStore)
+// Module 10834 (ConjureServerWidgetStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;

@@ -1,9 +1,9 @@
-// Module ID: 14697
-// Function ID: 14698
+// Module ID: 14702
+// Function ID: 14703
 // Name: VoiceMemberUser
-// Dependencies: [19, 17, 5448, 1193, 502, 8034, 5093, 5156, 2137, 5623, 1071, 21, 5244, 575, 9318, 7798, 504, 5251, 14698, 14699, 1188, 14700, 14701, 14702, 14703, 12515, 5762, 1113, 8252, 9373, 14566, 5415, 9129, 5671, 6866, 8019, 5857, 8033, 5299, 2]
+// Dependencies: [19, 17, 5448, 1193, 502, 8035, 5093, 5156, 2137, 5623, 1071, 21, 5244, 575, 9318, 7798, 504, 5251, 14703, 14704, 1188, 14705, 14706, 14707, 14708, 12517, 5762, 1113, 8253, 9373, 14571, 5415, 9129, 5671, 6866, 8019, 5857, 8034, 5299, 2]
 
-// Module 14697 (VoiceMemberUser)
+// Module 14702 (VoiceMemberUser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
@@ -17,7 +17,7 @@ import react_native from "react-native" /* 17 */;
 import SoundboardStore from "SoundboardStore" /* 5448 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8034 */;
+import CallStore from "CallStore" /* 8035 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
@@ -77,7 +77,7 @@ function StreamingUserRow(user) {
   const merged = Object.assign(user);
   obj4 = { text: formatResult, style: labelCallScreen };
   labelCallScreen = null;
-  FormSubLabel = tmp3(8252).FormSubLabel;
+  FormSubLabel = tmp3(8253).FormSubLabel;
   const tmp11 = closure_17;
   const tmp8 = closure_13;
   const tmp9 = closure_14;
@@ -90,7 +90,7 @@ function StreamingUserRow(user) {
     let guildId;
     const obj5 = { style: tmp.streamPreview, children: tmp10(tmp17, obj6) };
     const tmp15 = closure_3;
-    tmp17 = channel(14566);
+    tmp17 = channel(14571);
     if (channel != null) {
       guildId = channel.getGuildId();
     }
@@ -330,7 +330,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       const tmp26 = closure_13;
       const tmp27 = id;
       if (isSpectating) {
-        const obj11 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14703), style: tmp22 };
+        const obj11 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14708), style: tmp22 };
         const Icon = tmp2(1188).Icon;
         tmp23Result = tmp23(Icon, obj11);
       }
@@ -340,9 +340,9 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
         let tmp8Result;
         const tmp2Result = user(5251);
         if (tmp2Result.isThemeDark(stateFromStores1)) {
-          tmp8Result = tmp8(14698);
+          tmp8Result = tmp8(14703);
         } else {
-          tmp8Result = tmp8(14699);
+          tmp8Result = tmp8(14704);
         }
         const obj12 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: tmp8Result, style: tmp5.voiceStatusIconMargin, color: tmp22.tintColor, disableColor: localMute };
         const Icon2 = tmp2(1188).Icon;
@@ -351,7 +351,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       items4[1] = tmp23Result5;
       let tmp23Result6 = null;
       if (tmp16) {
-        const obj13 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14700), style: tmp22 };
+        const obj13 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14705), style: tmp22 };
         const Icon3 = tmp2(1188).Icon;
         tmp23Result6 = tmp23(Icon3, obj13);
       }
@@ -361,10 +361,10 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
         let obj15;
         const Icon4 = tmp2(1188).Icon;
         if (localVideoDisabled) {
-          obj15 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14701), style: tmp5.voiceStatusIconMargin, disableColor: true };
-          const obj14 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14701), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          obj15 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14706), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          const obj14 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14706), style: tmp5.voiceStatusIconMargin, disableColor: true };
         } else {
-          obj15 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14702), style: tmp22 };
+          obj15 = { size: user(1188).Icon.Sizes.REFRESH_SMALL_16, source: channel(14707), style: tmp22 };
         }
         tmp23Result7 = tmp23(Icon4, obj15);
       }
@@ -379,11 +379,11 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
     }
   }
   const obj17 = { disabled: flag5, label: closure_12(Label, obj20), subLabel: stringResult };
-  const FormRow = tmp2(8252).FormRow;
+  const FormRow = tmp2(8253).FormRow;
   const merged1 = Object.assign(merged);
   const merged2 = Object.assign(obj4);
   let tmp36 = name;
-  Label = tmp2(8252).FormRow.Label;
+  Label = tmp2(8253).FormRow.Label;
   if (stateFromStores2) {
     const obj18 = { children: items5 };
     items5 = [name, ];
@@ -401,7 +401,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
   }
   if (localVideoAutoDisabled) {
     const obj21 = { style: tmp5.autoDisabledVideo, children: items7 };
-    const obj22 = { source: channel(12515), size: user(1188).Icon.Sizes.EXTRA_SMALL, disableColor: true };
+    const obj22 = { source: channel(12517), size: user(1188).Icon.Sizes.EXTRA_SMALL, disableColor: true };
     const Icon5 = tmp2(1188).Icon;
     items7 = [closure_12(Icon5, obj22), ];
     const obj23 = { variant: "body-xs/medium", color: "text-default", style: tmp5.autoDisabledVideoLabel, children: intl3.string(user(1113).t.m2Hyj0) };
@@ -452,11 +452,11 @@ const memoResult = react.memo(function DisconnectedUserRow(user) {
     leading: closure_12(Avatar, obj6),
     trailing: tmp7Result
   };
-  const obj3 = user(8033);
+  const obj3 = user(8034);
   const canRing = obj3.useCanRing(user);
   obj5 = { text: name, style: labelCallScreen };
   labelCallScreen = null;
-  Label = user(8252).FormRow.Label;
+  Label = user(8253).FormRow.Label;
   if (isActionSheet) {
     labelCallScreen = tmp.labelCallScreen;
   }
@@ -468,7 +468,7 @@ const memoResult = react.memo(function DisconnectedUserRow(user) {
     tmp7Result = tmp7(stateFromStores ? StopRingButton : RingButton, obj7);
   }
   const obj8 = {};
-  const FormRow = tmp2(8252).FormRow;
+  const FormRow = tmp2(8253).FormRow;
   const merged = Object.assign(obj4);
   return closure_12(FormRow, obj8);
 });

@@ -1,10 +1,10 @@
-// Module ID: 13535
-// Function ID: 13536
+// Module ID: 13541
+// Function ID: 13542
 // Name: useHasAllocateBoostPermission
 // Dependencies: [5115, 5176, 1082, 504, 2]
 // Exports: default, getHasAllocateBoostPermission
 
-// Module 13535 (useHasAllocateBoostPermission)
+// Module 13541 (useHasAllocateBoostPermission)
 import Constants from "Constants" /* 1082 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

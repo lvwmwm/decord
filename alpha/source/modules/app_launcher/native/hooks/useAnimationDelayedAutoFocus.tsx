@@ -1,11 +1,11 @@
-// Module ID: 13170
-// Function ID: 13171
+// Module ID: 13178
+// Function ID: 13179
 // Name: useAnimationDelayedAutoFocus
-// Dependencies: [19, 13163, 2]
+// Dependencies: [19, 13171, 2]
 // Exports: useAnimationDelayedAutoFocus
 
-// Module 13170 (useAnimationDelayedAutoFocus)
-import useAwaitAnimationComplete from "useAwaitAnimationComplete" /* 13163 */;
+// Module 13178 (useAnimationDelayedAutoFocus)
+import useAwaitAnimationComplete from "useAwaitAnimationComplete" /* 13171 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

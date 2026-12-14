@@ -1,17 +1,17 @@
-// Module ID: 17142
-// Function ID: 17143
+// Module ID: 17147
+// Function ID: 17148
 // Name: BountiesModalAdvertiserCta
-// Dependencies: [19, 5245, 6106, 21, 5788, 6696, 17143, 9876, 9878, 6113, 9752, 6111, 17144, 17105, 504, 1659, 17106, 8761, 2]
+// Dependencies: [19, 5245, 6106, 21, 5788, 6696, 17148, 9876, 9878, 6113, 9752, 6111, 17149, 17110, 504, 1659, 17111, 8762, 2]
 // Exports: default
 
-// Module 17142 (BountiesModalAdvertiserCta)
+// Module 17147 (BountiesModalAdvertiserCta)
 import Fragment from "Fragment" /* 21 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
 import QuestContent from "QuestContent" /* 6111 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
 import timingPresets from "timingPresets" /* 6696 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8761 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8762 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
 import react from "react" /* 19 */;
@@ -103,7 +103,7 @@ export default function BountiesModalAdvertiserCta(visible) {
   visible = visible.visible;
   let merged = Object.assign(visible, Object.assign({ visible: 0 }));
   let animatedStyle;
-  let obj = animatedStyle(17105);
+  let obj = animatedStyle(17110);
   const isBountiesModalTransitionsRefactorEnabled = obj.useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
   const obj2 = animatedStyle(504);
   let items = [AccessibilityStore];
@@ -147,7 +147,7 @@ export default function BountiesModalAdvertiserCta(visible) {
     const merged = Object.assign(arg0);
     return <BountiesModalAdvertiserCtaContent opacityStyle={arg1} transformStyle={animatedStyle} />;
   }, items3);
-  const tmp2Result2 = animatedStyle(17106);
+  const tmp2Result2 = animatedStyle(17111);
   const obj3 = { visible, entranceTiming: animatedStyle(6696).timingStandard, exitTiming: animatedStyle(6696).timingFast };
   const visibilityTransition = tmp2Result2.useVisibilityTransition(obj3);
   let shouldRender = visibilityTransition.shouldRender;

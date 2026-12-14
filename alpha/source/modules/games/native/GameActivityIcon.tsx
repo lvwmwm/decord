@@ -1,7 +1,7 @@
 // Module ID: 9381
 // Function ID: 9382
 // Name: GameActivityIcon
-// Dependencies: [19, 17, 21, 5244, 575, 5304, 8222, 5251, 5958, 1416, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5304, 8223, 5251, 5958, 1416, 2]
 
 // Module 9381 (GameActivityIcon)
 import react_native from "react-native" /* 17 */;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function GameActivityIcon(style) {
     } else {
       const obj2 = { size: "custom", style: items1, color: isThemeDarkResult ? colors.WHITE : colors.BLACK };
       items1 = [tmp.icon, size1];
-      const UnknownGameIcon = tmp2(8222).UnknownGameIcon;
+      const UnknownGameIcon = tmp2(8223).UnknownGameIcon;
       const tmp2Result = shared;
       isThemeDarkResult = tmp2Result.isThemeDark(theme);
       colors = nativeDefault.colors;

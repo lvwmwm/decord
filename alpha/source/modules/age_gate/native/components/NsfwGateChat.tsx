@@ -1,17 +1,17 @@
-// Module ID: 11674
-// Function ID: 11675
+// Module ID: 11681
+// Function ID: 11682
 // Name: NsfwGateChat
-// Dependencies: [19, 17, 21, 11675, 11676, 5244, 575, 5958, 6957, 5762, 1113, 2]
+// Dependencies: [19, 17, 21, 11682, 11683, 5244, 575, 5958, 6957, 5762, 1113, 2]
 // Exports: default
 
-// Module 11674 (NsfwGateChat)
+// Module 11681 (NsfwGateChat)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import react_native from "react-native" /* 6957 */;
-import _modDef11675 from "module_11675" /* 11675 */;
-import _modDef11676 from "module_11676" /* 11676 */;
+import _modDef11682 from "module_11682" /* 11682 */;
+import _modDef11683 from "module_11683" /* 11683 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -27,11 +27,11 @@ let obj6;
 ({ View: c3, StyleSheet } = react_native2);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef11675 };
+let obj2 = { uri: _modDef11682 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef11675 };
+let obj3 = { uri: _modDef11682 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef11676 };
+let obj4 = { uri: _modDef11683 };
 obj[3] = obj4;
 let createStyles = createStyles_mod;
 let obj5 = { container: obj6, border: { height: StyleSheet.hairlineWidth, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, image: { width: 274.5, height: 110 }, description: { marginTop: 16, textAlign: "center" } };

@@ -1,25 +1,25 @@
-// Module ID: 15967
-// Function ID: 15968
+// Module ID: 15970
+// Function ID: 15971
 // Name: EditWishlistActionSheet
-// Dependencies: [5, 32, 19, 17, 5245, 8797, 8798, 1389, 7852, 8790, 7654, 21, 5244, 575, 1659, 5788, 504, 1634, 7667, 7694, 15785, 15936, 15869, 8804, 8905, 5953, 1113, 13636, 6996, 6948, 7712, 13971, 8105, 8786, 5978, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 8798, 8799, 1389, 7852, 8791, 7654, 21, 5244, 575, 1659, 5788, 504, 1634, 7667, 7694, 15788, 15939, 15872, 8805, 8906, 5953, 1113, 13642, 6996, 6948, 7712, 13976, 8106, 8787, 5978, 2]
 // Exports: default
 
-// Module 15967 (EditWishlistActionSheet)
+// Module 15970 (EditWishlistActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import Constants from "Constants" /* 8790 */;
-import WishlistRecord from "WishlistRecord" /* 8798 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8804 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 15936 */;
+import Constants from "Constants" /* 8791 */;
+import WishlistRecord from "WishlistRecord" /* 8799 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8805 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 15939 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import WishlistStore from "WishlistStore" /* 8797 */;
+import WishlistStore from "WishlistStore" /* 8798 */;
 import UserStore from "UserStore" /* 1389 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
 import Fragment from "Fragment" /* 21 */;
@@ -214,7 +214,7 @@ export default function EditWishlistActionSheet(wishlistId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -257,7 +257,7 @@ export default function EditWishlistActionSheet(wishlistId) {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         if (0 === c3) {

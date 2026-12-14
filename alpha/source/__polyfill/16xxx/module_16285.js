@@ -3,16 +3,19 @@
 // Dependencies: [16286]
 
 // Module 16285
-import prop_mod from "module_16286" /* 16286 */;
+import _mod16286 from "module_16286" /* 16286 */;
 
-let prop = prop_mod;
-if (prop) {
-  const _Symbol = Symbol;
-  prop = !Symbol.sham;
-}
-if (prop) {
-  const _Symbol2 = Symbol;
-  prop = typeof Symbol.iterator === "symbol";
-}
 
-export default prop;
+export default (arg0, arg1) => {
+  let tmp3 = _mod16286[arg0];
+  if (!tmp3) {
+    let obj = arg1;
+    const tmpResult = _mod16286;
+    if (!arg1) {
+      obj = {};
+    }
+    tmpResult[arg0] = obj;
+    tmp3 = obj;
+  }
+  return tmp3;
+};

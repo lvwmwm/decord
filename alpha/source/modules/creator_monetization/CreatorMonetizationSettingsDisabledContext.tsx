@@ -1,10 +1,10 @@
-// Module ID: 20934
-// Function ID: 20935
+// Module ID: 20947
+// Function ID: 20948
 // Name: CreatorMonetizationSettingsDisabledContext
 // Dependencies: [19, 21, 7742, 2]
 // Exports: CreatorMonetizationSettingsDisabledContextProvider, useCreatorMonetizationSettingsDisabled
 
-// Module 20934 (CreatorMonetizationSettingsDisabledContext)
+// Module 20947 (CreatorMonetizationSettingsDisabledContext)
 import Fragment from "Fragment" /* 21 */;
 import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7742 */;
 import react from "react" /* 19 */;

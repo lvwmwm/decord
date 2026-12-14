@@ -1,19 +1,19 @@
-// Module ID: 18079
-// Function ID: 18080
+// Module ID: 18085
+// Function ID: 18086
 // Name: HeroBlock
-// Dependencies: [19, 17, 8351, 1073, 21, 5244, 575, 9576, 9535, 17087, 18080, 18083, 18086, 504, 9727, 18087, 18088, 17173, 7667, 7694, 8750, 18089, 18091, 7661, 18092, 1113, 7627, 2]
+// Dependencies: [19, 17, 8352, 1073, 21, 5244, 575, 9576, 9535, 17092, 18086, 18089, 18092, 504, 9727, 18093, 18094, 17178, 7667, 7694, 8751, 18095, 18097, 7661, 18098, 1113, 7627, 2]
 // Exports: default
 
-// Module 18079 (HeroBlock)
+// Module 18085 (HeroBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8750 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8751 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9535 */;
 import SkeletonCardDefault from "SkeletonCard" /* 9576 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17087 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17092 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -23,7 +23,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp2;
-const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(18089);
+const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(18095);
 function SkeletonLoading(accessibilityLabel) {
   let arr;
   let obj = {
@@ -48,10 +48,10 @@ function OrbsExclusiveHeroHeader(heroBlock) {
   const OrbsArcadeExperiment = OrbsArcadeExperiment2.OrbsArcadeExperiment;
   if (OrbsArcadeExperiment.useConfig({ location: "HeroBlock" }).enabled) {
     const obj2 = { productsTitle: heroBlock.mobileProductsTitle };
-    tmp2Result = tmp2(tmp3(18083), obj2);
+    tmp2Result = tmp2(tmp3(18089), obj2);
   } else {
     const obj = { heroBlock, category };
-    tmp2Result = tmp2(tmp3(18080), obj);
+    tmp2Result = tmp2(tmp3(18086), obj);
   }
   return tmp2Result;
 }

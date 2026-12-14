@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/avatar/images", width: 1024, height: 1024, scales: [1], hash: "6ddb8a3145abb60d9fdb294ddee3b83e", name: "defaultAvatar7", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "71edbf43dc7b4d94780b9aa2b20aeca2", name: "ArrowsLeftRightIcon", type: "png" });

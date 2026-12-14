@@ -1,15 +1,15 @@
-// Module ID: 8513
-// Function ID: 8514
+// Module ID: 8514
+// Function ID: 8515
 // Name: UserPremiumGuildSubscriptionTierAchievedSystemMessage
-// Dependencies: [5093, 5115, 8511, 8512, 8471, 8473, 1113, 8514, 8475, 2]
+// Dependencies: [5093, 5115, 8512, 8513, 8472, 8474, 1113, 8515, 8476, 2]
 // Exports: createUserPremiumGuildSubscriptionTierAchievedSystemMessage
 
-// Module 8513 (UserPremiumGuildSubscriptionTierAchievedSystemMessage)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
-import UserPremiumGuildSubscriptionSystemMessage from "UserPremiumGuildSubscriptionSystemMessage" /* 8511 */;
-import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8512 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8514 */;
+// Module 8514 (UserPremiumGuildSubscriptionTierAchievedSystemMessage)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
+import UserPremiumGuildSubscriptionSystemMessage from "UserPremiumGuildSubscriptionSystemMessage" /* 8512 */;
+import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8513 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8515 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
@@ -54,7 +54,7 @@ export function createUserPremiumGuildSubscriptionTierAchievedSystemMessage(mess
         formatToParts2Result = formatToParts(oAYAP7, obj3);
       }
       const obj4 = { content: formatToParts2Result };
-      const merged = Object.assign(tmp11(8475)(message));
+      const merged = Object.assign(tmp11(8476)(message));
       return obj4;
     }
   }

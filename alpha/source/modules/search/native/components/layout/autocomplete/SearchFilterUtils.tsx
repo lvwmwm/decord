@@ -1,23 +1,23 @@
-// Module ID: 19579
-// Function ID: 19580
+// Module ID: 19592
+// Function ID: 19593
 // Name: SearchFilterUtils
-// Dependencies: [9111, 9110, 1071, 1113, 12433, 10064, 15992, 6815, 9278, 19580, 10067, 12141, 13331, 13352, 13322, 5671, 9185, 2125, 13344, 2]
+// Dependencies: [9111, 9110, 1071, 1113, 12435, 10064, 15995, 6815, 9278, 19593, 10067, 12143, 13337, 13358, 13328, 5671, 9185, 2125, 13350, 2]
 // Exports: getSearchFilterSuggestions, getSearchTokenIcon, getSearchTokenLabel, getSearchTokenPressHandler, getSearchTokenSubLabel
 
-// Module 19579 (SearchFilterUtils)
+// Module 19592 (SearchFilterUtils)
 import intl10 from "intl" /* 1113 */;
 import AtIcon from "AtIcon" /* 6815 */;
 import TrackingConstants from "TrackingConstants" /* 9110 */;
 import CalendarIcon from "CalendarIcon" /* 9278 */;
 import AttachmentIcon from "AttachmentIcon" /* 10064 */;
 import CalendarPlusIcon from "CalendarPlusIcon" /* 10067 */;
-import RobotIcon from "RobotIcon" /* 12141 */;
-import UserIcon from "UserIcon" /* 12433 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13322 */;
-import SearchTokens from "SearchTokens" /* 13331 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13352 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15992 */;
-import CalendarMinusIcon from "CalendarMinusIcon" /* 19580 */;
+import RobotIcon from "RobotIcon" /* 12143 */;
+import UserIcon from "UserIcon" /* 12435 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13328 */;
+import SearchTokens from "SearchTokens" /* 13337 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15995 */;
+import CalendarMinusIcon from "CalendarMinusIcon" /* 19593 */;
 import SearchConstants from "SearchConstants" /* 9111 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -247,7 +247,7 @@ export function getSearchTokenPressHandler(arg0, token, CONTEXT_MENU) {
 export function getSearchFilterSuggestions(textInputValue) {
   let closure_0 = textInputValue;
   const items = [];
-  const keys = Object.keys(items(13331));
+  const keys = Object.keys(items(13337));
   const item = keys.forEach(function(token) {
     const obj = SearchTokens;
     if (obj.isSearchFilterTokenType(token)) {

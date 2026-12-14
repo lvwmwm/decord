@@ -1,7 +1,7 @@
 // Module ID: 9918
 // Function ID: 9919
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 9919, 5440, 1071, 21, 1113, 6683, 4989, 7840, 5068, 9920, 6176, 8686, 5910, 2195, 9921, 2]
+// Dependencies: [5, 19, 9919, 5440, 1071, 21, 1113, 6683, 4989, 7840, 5068, 9920, 6176, 8687, 5910, 2195, 9921, 2]
 // Exports: getActivityLaunchErrorInfo
 
 // Module 9918 (activityLaunchErrorUtils)
@@ -14,7 +14,7 @@ import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5440 *
 import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6176 */;
 import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
 import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7840 */;
-import InteractionUtils from "InteractionUtils" /* 8686 */;
+import InteractionUtils from "InteractionUtils" /* 8687 */;
 import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9920 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -46,7 +46,7 @@ let obj = function _getActivityLaunchErrorInfo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

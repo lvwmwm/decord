@@ -1,9 +1,9 @@
-// Module ID: 8309
-// Function ID: 8310
+// Module ID: 8310
+// Function ID: 8311
 // Name: SearchMessageStore
 // Dependencies: [502, 5093, 5186, 1071, 5915, 6170, 5188, 504, 572, 2]
 
-// Module 8309 (SearchMessageStore)
+// Module 8310 (SearchMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

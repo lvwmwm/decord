@@ -1,10 +1,10 @@
-// Module ID: 20793
-// Function ID: 20794
+// Module ID: 20806
+// Function ID: 20807
 // Name: SelectConnectionActionSheet
-// Dependencies: [32, 19, 17, 21, 11965, 6857, 1188, 6050, 7652, 1113, 9786, 1416, 5251, 5671, 9286, 7709, 9287, 6996, 7625, 6948, 2]
+// Dependencies: [32, 19, 17, 21, 11967, 6857, 1188, 6050, 7652, 1113, 9786, 1416, 5251, 5671, 9286, 7709, 9287, 6996, 7625, 6948, 2]
 // Exports: default
 
-// Module 20793 (SelectConnectionActionSheet)
+// Module 20806 (SelectConnectionActionSheet)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -14,7 +14,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import useThemeDefault from "useTheme" /* 6050 */;
 import TableRow2 from "TableRow" /* 6857 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
-import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11965 */;
+import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11967 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -47,7 +47,7 @@ function IdentityApplicationRow(arg0) {
     let tmp6Result = null;
     const TableRow = tmp(6857).TableRow;
     if (null != bot) {
-      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "fileFinishedImporting" };
+      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "t" };
       const Avatar = tmp(1188).Avatar;
       tmp6Result = tmp6(Avatar, obj2);
     }
@@ -147,7 +147,7 @@ export default function SelectConnectionActionSheet(arg0) {
             }
         };
         const TableRow = TableRow2.TableRow;
-        obj2 = { user: application.bot, size: native.AvatarSizes.XSMALL, guildId: "fileFinishedImporting" };
+        obj2 = { user: application.bot, size: native.AvatarSizes.XSMALL, guildId: "t" };
         Avatar = native.Avatar;
         description = undefined;
         const tmp2 = closure_1_6;

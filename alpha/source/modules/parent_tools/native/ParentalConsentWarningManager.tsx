@@ -1,18 +1,18 @@
-// Module ID: 20506
-// Function ID: 20507
+// Module ID: 20519
+// Function ID: 20520
 // Name: ParentalConsentWarningManager
-// Dependencies: [5672, 8346, 16936, 8347, 1071, 16937, 5671, 20507, 2125, 7620, 20513, 2]
+// Dependencies: [5672, 8347, 16939, 8348, 1071, 16940, 5671, 20520, 2125, 7620, 20526, 2]
 
-// Module 20506 (ParentalConsentWarningManager)
+// Module 20519 (ParentalConsentWarningManager)
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 16937 */;
-import ParentalConsentWarningActionCreators from "ParentalConsentWarningActionCreators" /* 20513 */;
+import ParentalConsentWarningTypes from "ParentalConsentWarningTypes" /* 16940 */;
+import ParentalConsentWarningActionCreators from "ParentalConsentWarningActionCreators" /* 20526 */;
 import ActionSheetStore from "ActionSheetStore" /* 5672 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
-import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 16936 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8347 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
+import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 16939 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ let c3;
 
 let metroImportAll;
 let metroImportDefault;
-const f122659 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
+const f122724 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
 function maybePresentModal(daysRemaining) {
   daysRemaining = undefined;
   if (daysRemaining != null) {
@@ -37,7 +37,7 @@ function maybePresentModal(daysRemaining) {
   if (tmp5) {
     const _Object = Object;
     const values = Object.values(FamilyCenterStore.getLinkedUsers());
-    tmp5 = !values.some(f122659);
+    tmp5 = !values.some(f122724);
   }
   if (tmp5) {
     tmp5 = !ActionSheetStore.isOpen();
@@ -45,7 +45,7 @@ function maybePresentModal(daysRemaining) {
   if (tmp5) {
     const obj = { daysRemaining };
     const obj2 = ActionSheetActionCreatorsDefault;
-    obj2.openLazy(asyncRequire(20507, dependencyMap.paths), "ParentalConsentWarningModal", obj);
+    obj2.openLazy(asyncRequire(20520, dependencyMap.paths), "ParentalConsentWarningModal", obj);
   }
 }
 ({ UserLinkStatus: metroImportDefault, UserLinkType: metroImportAll } = FamilyCenterConstants);
@@ -61,7 +61,7 @@ class ParentalConsentWarningManager extends AutomaticLifecycleManager {
       },
       POST_CONNECTION_OPEN() {
         const values = Object.values(linkedUsers.getLinkedUsers());
-        c3 = values.some(f122659);
+        c3 = values.some(f122724);
         const obj2 = ParentalConsentWarningActionCreators;
         obj2.maybeFetchWarning();
         const obj3 = ParentalConsentWarningStore;
@@ -84,7 +84,7 @@ class ParentalConsentWarningManager extends AutomaticLifecycleManager {
         user = user.user;
         if (undefined !== user.linked_users) {
           const linked_users = user.linked_users;
-          const someResult = linked_users.some(f122659);
+          const someResult = linked_users.some(f122724);
           c3 = someResult;
           const tmp = undefined !== c3 && c3 !== someResult;
           if (tmp) {

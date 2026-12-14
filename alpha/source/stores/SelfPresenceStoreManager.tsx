@@ -1,9 +1,9 @@
-// Module ID: 20536
-// Function ID: 20537
+// Module ID: 20549
+// Function ID: 20550
 // Name: SelfPresenceStoreManager
 // Dependencies: [7802, 7620, 572, 2]
 
-// Module 20536 (SelfPresenceStoreManager)
+// Module 20549 (SelfPresenceStoreManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;

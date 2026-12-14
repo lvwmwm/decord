@@ -1,10 +1,10 @@
-// Module ID: 8463
-// Function ID: 8464
+// Module ID: 8464
+// Function ID: 8465
 // Name: GuildLeaderboardSystemMessageCopy
 // Dependencies: [5164, 2753, 1088, 1113, 2]
 // Exports: getLeaderboardSystemMessage, getMobileLeaderboardSystemMessage, resolveGuildSpaceLeaderboardMessage
 
-// Module 8463 (GuildLeaderboardSystemMessageCopy)
+// Module 8464 (GuildLeaderboardSystemMessageCopy)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2753 from "module_2753" /* 2753 */;

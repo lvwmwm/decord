@@ -1,9 +1,9 @@
-// Module ID: 16739
-// Function ID: 16740
+// Module ID: 16742
+// Function ID: 16743
 // Name: SettingsAccountScreen
-// Dependencies: [32, 19, 17, 16740, 8485, 1071, 21, 5244, 575, 1506, 6859, 5958, 16741, 5762, 1113, 5776, 504, 16742, 7332, 5925, 6948, 16743, 11882, 16744, 16747, 5771, 12575, 2]
+// Dependencies: [32, 19, 17, 16743, 8486, 1071, 21, 5244, 575, 1506, 6859, 5958, 16744, 5762, 1113, 5776, 504, 16745, 7332, 5925, 6948, 16746, 11884, 16747, 16750, 5771, 12577, 2]
 
-// Module 16739 (SettingsAccountScreen)
+// Module 16742 (SettingsAccountScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,14 +13,14 @@ import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5925 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import TableRowGroup from "TableRowGroup" /* 6948 */;
 import MFAUtils from "MFAUtils" /* 7332 */;
-import SettingsConstants from "SettingsConstants" /* 8485 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12575 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16743 */;
-import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 16744 */;
-import SettingLayoutDefault from "SettingLayout" /* 16747 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12577 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16746 */;
+import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 16747 */;
+import SettingLayoutDefault from "SettingLayout" /* 16750 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 16740 */;
+import WebAuthnStore from "WebAuthnStore" /* 16743 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -95,7 +95,7 @@ function AccountTwoFALabel() {
   }), 2);
   first = tmp3[0];
   let closure_1 = tmp5;
-  const obj2 = first(16742);
+  const obj2 = first(16745);
   const isUserVerified = obj2.useIsUserVerified();
   const items1 = [tmp3[1], first, isUserVerified];
   const memo = react.useMemo(() => {

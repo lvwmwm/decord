@@ -1,19 +1,19 @@
-// Module ID: 16973
-// Function ID: 16974
+// Module ID: 16978
+// Function ID: 16979
 // Name: FamilyCenterActivitySection
-// Dependencies: [32, 19, 17, 8347, 21, 5244, 575, 12611, 8410, 16968, 5762, 5952, 1113, 2881, 12607, 16974, 6866, 2]
+// Dependencies: [32, 19, 17, 8348, 21, 5244, 575, 12613, 8411, 16973, 5762, 5952, 1113, 2881, 12609, 16979, 6866, 2]
 // Exports: default
 
-// Module 16973 (FamilyCenterActivitySection)
+// Module 16978 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8410 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12611 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16968 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12613 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16973 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8347 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -101,9 +101,9 @@ export default function FamilyCenterActivitySection(displayType) {
   let tmp20Result;
   displayType = displayType.displayType;
   const tmp = closure_13();
-  let obj = displayType(16968);
+  let obj = displayType(16973);
   const actionsForDisplayType = obj.useActionsForDisplayType(displayType);
-  const obj2 = displayType(16968);
+  const obj2 = displayType(16973);
   const actionTotalsForDisplayType = obj2.useActionTotalsForDisplayType(displayType);
   const callback = react.useCallback(() => {
     const presentFailedToast = displayType(closure_2[11]).presentFailedToast;
@@ -111,7 +111,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const intl = displayType(closure_2[12]).intl;
     presentFailedToast(intl.string(loadMore(closure_2[13]).Wu8BK2));
   }, []);
-  const obj3 = displayType(12607);
+  const obj3 = displayType(12609);
   const familyCenterActions = obj3.useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const isMoreLoading = familyCenterActions.isMoreLoading;

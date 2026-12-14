@@ -1,10 +1,10 @@
-// Module ID: 14413
-// Function ID: 14414
+// Module ID: 14418
+// Function ID: 14419
 // Name: GuildScheduledEventPrompts
-// Dependencies: [19, 21, 5244, 575, 9151, 8252, 9153, 9279, 1113, 9276, 5065, 2175, 2]
+// Dependencies: [19, 21, 5244, 575, 9151, 8253, 9153, 9279, 1113, 9276, 5065, 2175, 2]
 // Exports: ScheduleEventPrompt, StartEventPrompt
 
-// Module 14413 (GuildScheduledEventPrompts)
+// Module 14418 (GuildScheduledEventPrompts)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
@@ -38,7 +38,7 @@ export function ScheduleEventPrompt(isLive) {
   let obj = useManageResourcePermissions;
   let tmp4 = null;
   if (obj.useManageResourcePermissions(channel).canCreateGuildEvent) {
-    const FormCTA = tmp2(8252).FormCTA;
+    const FormCTA = tmp2(8253).FormCTA;
     const intl = tmp2(1113).intl;
     const intl2 = tmp2(1113).intl;
     tmp4 = <FormCTA style={tmp.actionBarCTAContainer} onPress={function handleScheduleEvent() {
@@ -63,7 +63,7 @@ export function StartEventPrompt(event) {
   let obj = event(9151);
   let tmp4 = null;
   if (obj.useManageResourcePermissions(channel).canManageGuildEvent(event)) {
-    const FormCTA = tmp2(8252).FormCTA;
+    const FormCTA = tmp2(8253).FormCTA;
     const items = [, ];
     ({ iconContainerStyle: arr[0], greenIcon: arr[1] } = tmp);
     const intl = tmp2(1113).intl;

@@ -1,24 +1,24 @@
-// Module ID: 10843
-// Function ID: 10844
+// Module ID: 10866
+// Function ID: 10867
 // Name: publishConjureCopy
-// Dependencies: [5, 5115, 5176, 5423, 1071, 10844, 7814, 7817, 10830, 10846, 10848, 10861, 1113, 4381, 572, 10858, 10872, 10873, 2]
-// Exports: openConjureCopy, publishConjureCopy
+// Dependencies: [5, 502, 5115, 5176, 5423, 1071, 10867, 7814, 7817, 10830, 10869, 10839, 10871, 1113, 4381, 572, 10849, 10882, 10831, 2]
+// Exports: publishConjureCopy, resolveConjureCopyDestination
 
-// Module 10843 (publishConjureCopy)
+// Module 10866 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10844 */;
-import pickPrimaryRemixDestination from "pickPrimaryRemixDestination" /* 10872 */;
+import openConjureDestination from "openConjureDestination" /* 10831 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10867 */;
+import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 10882 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
-let c5, closure_5, closure_7, message2;
+let c1, c3, c5, c6, closure_6, message, ok;
 
-let tmp8;
-const openConjureDestination = tmp8(10873);
 function needsInstallConsent(arg0) {
   let preview_ready;
   let prop;
@@ -71,7 +71,7 @@ let obj = function _allowConjureRemixPermissions() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -112,14 +112,14 @@ let obj = function _allowConjureRemixPermissions() {
               const obj8 = { value, done: true };
               return obj8;
             } else {
-              const obj10 = closure_131_0(closure_131_2[7]);
-              closure_2 = obj10.conjurePendingBotPermissions(closure_131_6.getIntegrationStatus(closure_0));
-              closure_3 = closure_131_1(closure_131_2[8])(closure_1);
+              const obj10 = closure_131_0(closure_131_2[8]);
+              closure_2 = obj10.conjurePendingBotPermissions(closure_131_7.getIntegrationStatus(closure_0));
+              closure_3 = closure_131_1(closure_131_2[9])(closure_1);
               let result = null;
               if (null != closure_2) {
                 result = null;
                 if (null != closure_3) {
-                  const obj2 = closure_131_0(closure_131_2[7]);
+                  const obj2 = closure_131_0(closure_131_2[8]);
                   result = obj2.conjureBotPermissionsWithin(closure_2, closure_3);
                 }
               }
@@ -128,7 +128,7 @@ let obj = function _allowConjureRemixPermissions() {
                 c5 = 3;
                 c6 = 1;
                 const obj9 = { value: obj3.approveConjureBotPermissions(closure_0, c4), done: false };
-                obj3 = closure_131_0(closure_131_2[6]);
+                obj3 = closure_131_0(closure_131_2[7]);
                 return obj9;
               }
             }
@@ -157,19 +157,162 @@ let obj = function _allowConjureRemixPermissions() {
   });
   return obj(...arguments);
 };
+function waitForPreviewReady(arg0, aborted) {
+  let resolved;
+  let closure_0 = arg0;
+  let closure_1 = aborted;
+  let integrationStatus = ConjureProjectStore.getIntegrationStatus(arg0);
+  let preview_ready;
+  if (integrationStatus != null) {
+    preview_ready = integrationStatus.preview_ready;
+  }
+  if (true === preview_ready) {
+    resolved = Promise.resolve(true);
+  } else {
+    aborted = undefined;
+    if (aborted != null) {
+      aborted = aborted.aborted;
+    }
+    if (true === aborted) {
+      resolved = Promise.resolve(false);
+    } else {
+      const tmp4 = globalThis;
+      const self = this;
+      const self2 = this;
+      resolved = new Promise((arg0) => {
+        let closure_3;
+        function refresh() {
+          return closure_0(...arguments);
+        }
+        closure_0 = arg0;
+        function check() {
+          const integrationStatus = ConjureProjectStore.getIntegrationStatus(closure_0);
+          let preview_ready;
+          obj = ConjureProjectStore;
+          if (integrationStatus != null) {
+            preview_ready = integrationStatus.preview_ready;
+          }
+          if (true === preview_ready) {
+            const _clearTimeout = clearTimeout;
+            clearTimeout(closure_3);
+            obj.removeChangeListener(check);
+            const obj2 = aborted;
+            if (aborted != null) {
+              const removed = obj2.removeEventListener("abort", onAbort);
+            }
+            closure_0(true);
+          }
+        }
+        function onAbort() {
+          clearTimeout(closure_3);
+          ConjureProjectStore.removeChangeListener(check);
+          obj = aborted;
+          if (aborted != null) {
+            const removed = obj.removeEventListener("abort", onAbort);
+          }
+          closure_0(false);
+        }
+        const timeout = setTimeout(() => {
+          const integrationStatus = ConjureProjectStore.getIntegrationStatus(closure_0);
+          let preview_ready;
+          obj = ConjureProjectStore;
+          if (integrationStatus != null) {
+            preview_ready = integrationStatus.preview_ready;
+          }
+          clearTimeout(closure_3);
+          obj.removeChangeListener(check);
+          const obj2 = aborted;
+          if (aborted != null) {
+            const removed = obj2.removeEventListener("abort", onAbort);
+          }
+          closure_0(true === preview_ready);
+        }, 45000);
+        ConjureProjectStore.addChangeListener(check);
+        obj = check;
+        if (check != null) {
+          const listener = obj.addEventListener("abort", onAbort, { once: true });
+        }
+        closure_0 = _asyncToGenerator(async (arg0, value) => {
+          let obj2;
+          let v1;
+          if (c3 === 2) {
+            c3 = 3;
+            throw new TypeError("Generator functions may not be called on executing generators");
+          } else if (tmp3 === 3) {
+            if (arg0 === 1) {
+              throw value;
+            } else if (arg0 === 2) {
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              return { value: "JSON", done: "JSON" };
+            }
+          } else {
+            let c2;
+            try {
+              c3 = 2;
+              if (0 === c1) {
+                if (arg0 === 1) {
+                  c3 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c3 = 3;
+                  const obj4 = { value, done: true };
+                  return obj4;
+                } else {
+                  c2 = 1;
+                  c1 = 2;
+                  c3 = 1;
+                  const obj5 = { value: obj2.getProject(tmp), done: false };
+                  obj2 = tmp(onAbort[7]);
+                  return obj5;
+                }
+              } else {
+                if (1 === tmp4) {
+                  c2 = 0;
+                } else if (arg0 === 1) {
+                  c3 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c2 = 0;
+                  c3 = 3;
+                  obj = { value, done: true };
+                  return obj;
+                } else {
+                  c2 = 0;
+                }
+                c1();
+                c3 = 3;
+                return { value: "JSON", done: "JSON" };
+              }
+            } catch (tmp11) {
+              if (0 === c2) {
+                c3 = 3;
+                throw tmp11;
+              } else {
+                c1 = 1;
+              }
+            }
+          }
+        });
+        const tmp3 = refresh();
+      });
+    }
+  }
+  return resolved;
+}
 obj = function _publishConjureCopy() {
-  obj = _asyncToGenerator(async (projectId, arg1, message) => {
+  let id;
+  obj = _asyncToGenerator(async (projectId, arg1, arg2, arg3) => {
     let closure_1 = arg1;
-    let c8 = 0;
+    let closure_2 = arg2;
+    let closure_3 = arg3;
     let c9 = 0;
-    let c6 = 0;
-    return (async (arg0, value, arg2) => {
-      let obj13;
-      let obj15;
-      let obj4;
-      let obj8;
-      if (c9 === 2) {
-        c9 = 3;
+    let c10 = 0;
+    let c7 = 0;
+    return (async (arg0, value, arg2, arg3) => {
+      if (c10 === 2) {
+        c10 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -177,185 +320,312 @@ obj = function _publishConjureCopy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
-          c9 = 2;
-          if (0 === c8) {
-            if (arg0 === 1) {
-              c9 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c9 = 3;
-              return { value, done: true };
-            } else {
-              closure_5 = tmp;
-              message2 = tmp4;
-              message = undefined;
-              value = undefined;
-              integrationStatus = integrationStatus.getIntegrationStatus(projectId);
-              let preview_ready;
-              const tmp89 = projectId;
-              const tmp91 = message;
-              if (integrationStatus != null) {
-                preview_ready = integrationStatus.preview_ready;
-              }
-              if (true !== preview_ready) {
-                c9 = 3;
-                return { value: null, done: true };
-              } else {
-                c8 = 1;
-                c9 = 1;
-                const obj5 = { value: allowConjureRemixPermissions(tmp89, tmp91), done: false };
-                return obj5;
-              }
-            }
-          } else {
-            if (1 === c8) {
+          let closure_7;
+          let sameAccount;
+          c10 = 2;
+          switch (c9) {
+            case 0:
+            {
               if (arg0 === 1) {
-                c9 = 3;
+                c10 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c9 = 3;
+                c10 = 3;
                 return { value, done: true };
-              } else if (value) {
-                const obj12 = closure_133_0(closure_133_2[7]);
-                if (null != obj12.conjurePendingBotPermissions(closure_133_6.getIntegrationStatus(projectId))) {
-                  c9 = 3;
-                  return { value: null, done: true };
+              } else {
+                closure_6 = tmp;
+                integrationStatus = undefined;
+                closure_7 = undefined;
+                ok = undefined;
+                sameAccount = function sameAccount() {
+                  return id.getId() === closure_5;
+                };
+                const id2 = id.getId();
+                integrationStatus = integrationStatus.getIntegrationStatus(projectId);
+                let preview_ready;
+                const tmp114 = projectId;
+                if (integrationStatus != null) {
+                  preview_ready = integrationStatus.preview_ready;
+                }
+                if (true !== preview_ready) {
+                  if (closure_3 != null) {
+                    const onPreviewWaiting2 = tmp117.onPreviewWaiting;
+                    if (onPreviewWaiting2 != null) {
+                      onPreviewWaiting2(true);
+                    }
+                  }
+                  integrationStatus = waitForPreviewReady;
+                  let signal;
+                  if (closure_3 != null) {
+                    signal = tmp117.signal;
+                  }
+                  integrationStatus = integrationStatus(tmp114, signal);
+                  c9 = 2;
+                  c10 = 1;
+                  return { value: integrationStatus, done: false };
                 } else {
-                  const obj21 = closure_133_0(closure_133_2[7]);
-                  if (!obj21.approvesConjureProjectPermissions(closure_133_6.getIntegrationStatus(projectId))) {
-                    if (closure_133_8(projectId)) {
-                      c6 = 1;
-                      c8 = 4;
-                      c9 = 1;
-                      const obj7 = { value: obj13.requestConjureInstallConsent(projectId, closure_1), done: false };
-                      obj13 = closure_133_0(closure_133_2[9]);
-                      return obj7;
+                  integrationStatus = closure_134_10(projectId, closure_2);
+                  c9 = 1;
+                  c10 = 1;
+                  return { value: integrationStatus, done: false };
+                }
+              }
+              break;
+            }
+            case 1:
+            {
+              if (arg0 === 1) {
+                c10 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c10 = 3;
+                return { value, done: true };
+              } else {
+                if (value) {
+                  if (sameAccount()) {
+                    integrationStatus = closure_134_0(closure_134_2[8]).conjurePendingBotPermissions;
+                    closure_134_0(closure_134_2[8]);
+                    if (null != integrationStatus(closure_134_7.getIntegrationStatus(projectId))) {
+                      c10 = 3;
+                      return { value: null, done: true };
+                    } else {
+                      integrationStatus = closure_134_0(closure_134_2[8]).approvesConjureProjectPermissions;
+                      closure_134_0(closure_134_2[8]);
+                      if (!integrationStatus(closure_134_7.getIntegrationStatus(projectId))) {
+                        integrationStatus = closure_134_9;
+                        if (closure_134_9(projectId)) {
+                          integrationStatus = closure_3;
+                          if (closure_3 != null) {
+                            const onConsentWaiting2 = integrationStatus.onConsentWaiting;
+                            if (onConsentWaiting2 != null) {
+                              onConsentWaiting2(true);
+                            }
+                          }
+                          c7 = 3;
+                          const obj10 = closure_134_0(closure_134_2[10]);
+                          integrationStatus = obj10.requestConjureInstallConsent(projectId, closure_1);
+                          c9 = 6;
+                          c10 = 1;
+                          return { value: integrationStatus, done: false };
+                        }
+                      }
+                      c7 = 1;
+                      const obj12 = closure_134_0(closure_134_2[11]);
+                      integrationStatus = obj12.publishProject(projectId);
+                      c9 = 7;
+                      c10 = 1;
+                      return { value: integrationStatus, done: false };
                     }
                   }
                 }
-              } else {
-                c9 = 3;
+                c10 = 3;
                 return { value: null, done: true };
               }
-            } else if (2 === c8) {
-              c6 = 0;
-              c9 = 3;
-              return { value: null, done: true };
-            } else {
-              if (3 === c8) {
-                c6 = 0;
-                message2 = closure_7;
-                const _Error = Error;
-                if (message2 instanceof Error) {
-                  message = message2.message;
-                } else {
-                  const intl = closure_133_0(closure_133_2[12]).intl;
-                  message = intl.string(closure_133_1(closure_133_2[13]).gMWZeG);
+              break;
+            }
+            case 2:
+            {
+              if (arg0 === 1) {
+                c10 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c10 = 3;
+                return { value, done: true };
+              } else {
+                closure_7 = value;
+                integrationStatus = closure_3;
+                if (closure_3 != null) {
+                  const onPreviewWaiting = integrationStatus.onPreviewWaiting;
+                  if (onPreviewWaiting != null) {
+                    onPreviewWaiting(false);
+                  }
                 }
-              } else if (4 === c8) {
-                if (arg0 === 1) {
-                  c9 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c6 = 0;
-                  c9 = 3;
-                  return { value, done: true };
-                } else if ("approved" !== value) {
-                  c6 = 0;
-                  c9 = 3;
+                integrationStatus = closure_7;
+                c10 = 3;
+                return { value: null, done: true };
+              }
+              break;
+            }
+            case 3:
+            {
+              c7 = 0;
+              message = ok;
+              const _Error = Error;
+              integrationStatus = message instanceof Error;
+              if (integrationStatus) {
+                integrationStatus = message;
+                const messageValue = message.message;
+              } else {
+                const intl = closure_134_0(closure_134_2[13]).intl;
+                const string = intl.string;
+                message = string(closure_134_1(closure_134_2[14]).gMWZeG);
+              }
+              integrationStatus = message;
+              if (sameAccount()) {
+                if (null != integrationStatus) {
+                  const obj14 = { type: "CONJURE_PROJECT_PUBLISH_FAILED", projectId, message: integrationStatus };
+                  const obj7 = closure_134_1(closure_134_2[15]);
+                  obj7.dispatch(obj14);
+                  c10 = 3;
                   return { value: null, done: true };
                 } else {
-                  c6 = 0;
-                  if (closure_133_8(projectId)) {
-                    c9 = 3;
-                    return { value: null, done: true };
-                  }
-                }
-              } else if (5 === c8) {
-                if (arg0 === 1) {
-                  c9 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c6 = 0;
-                  c9 = 3;
-                  return { value, done: true };
-                } else {
-                  let tmp15 = null;
-                  if (true !== value.ok) {
-                    tmp15 = closure_133_1(closure_133_2[11])(value);
-                  }
-                  message = tmp15;
-                  c6 = 0;
+                  c7 = 4;
+                  const obj5 = closure_134_0(closure_134_2[16]);
+                  integrationStatus = obj5.refreshPublishedProject(projectId, { isPreview: false });
+                  c9 = 10;
+                  c10 = 1;
+                  return { value: integrationStatus, done: false };
                 }
               } else {
-                if (6 === c8) {
-                  c6 = 0;
-                } else if (7 === c8) {
-                  if (arg0 === 1) {
-                    c9 = 3;
-                    throw value;
-                  } else if (arg0 === 2) {
-                    c9 = 3;
-                    return { value, done: true };
-                  } else {
-                    value.appChannelId = value;
-                    c9 = 3;
-                    return { value, done: true };
-                  }
-                } else if (arg0 === 1) {
-                  c9 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c6 = 0;
-                  c9 = 3;
-                  return { value, done: true };
-                } else {
-                  c6 = 0;
-                }
-                value = {};
-                c8 = 7;
-                c9 = 1;
-                const obj17 = { value: obj4.waitForAppChannel(projectId, closure_1), done: false };
-                obj4 = closure_133_0(closure_133_2[9]);
-                return obj17;
+                c10 = 3;
+                return { value: null, done: true };
               }
-              if (null != message) {
-                const obj18 = { type: "CONJURE_PROJECT_PUBLISH_FAILED", projectId, message };
-                const obj10 = closure_133_1(closure_133_2[14]);
-                obj10.dispatch(obj18);
-                c9 = 3;
+              break;
+            }
+            case 4:
+            {
+              integrationStatus = ok;
+              c7 = 0;
+              const tmp28 = closure_3;
+              if (closure_3 != null) {
+                const onConsentWaiting = tmp28.onConsentWaiting;
+                if (onConsentWaiting != null) {
+                  onConsentWaiting(false);
+                }
+              }
+              throw integrationStatus;
+            }
+            case 5:
+            {
+              c7 = 0;
+              const tmp25 = closure_3;
+              if (closure_3 != null) {
+                integrationStatus = tmp25.onConsentWaiting;
+                if (integrationStatus != null) {
+                  integrationStatus = integrationStatus(false);
+                }
+              }
+              c10 = 3;
+              return { value: null, done: true };
+            }
+            case 6:
+            {
+              if (arg0 === 1) {
+                c10 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c7 = 0;
+                const tmp24 = closure_3;
+                if (closure_3 != null) {
+                  integrationStatus = tmp24.onConsentWaiting;
+                  if (integrationStatus != null) {
+                    integrationStatus = integrationStatus(false);
+                  }
+                }
+                c10 = 3;
+                return { value, done: true };
+              } else if ("approved" !== value) {
+                c7 = 0;
+                const tmp23 = closure_3;
+                if (closure_3 != null) {
+                  integrationStatus = tmp23.onConsentWaiting;
+                  if (integrationStatus != null) {
+                    integrationStatus = integrationStatus(false);
+                  }
+                }
+                c10 = 3;
                 return { value: null, done: true };
               } else {
-                c6 = 3;
-                c8 = 8;
-                c9 = 1;
-                const obj19 = { value: obj8.refreshPublishedProject(projectId, { isPreview: false }), done: false };
-                obj8 = closure_133_0(closure_133_2[15]);
-                return obj19;
+                c7 = 0;
+                const tmp16 = closure_3;
+                if (closure_3 != null) {
+                  integrationStatus = tmp16.onConsentWaiting;
+                  if (integrationStatus != null) {
+                    integrationStatus = integrationStatus(false);
+                  }
+                }
+                integrationStatus = sameAccount() && closure_134_9(projectId);
+                c10 = 3;
+                return { value: null, done: true };
               }
+              break;
             }
-            c6 = 2;
-            c8 = 5;
-            c9 = 1;
-            const obj20 = { value: obj15.publishProject(projectId), done: false };
-            obj15 = closure_133_0(closure_133_2[10]);
-            return obj20;
+            case 7:
+            {
+              if (arg0 === 1) {
+                c10 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c7 = 0;
+                c10 = 3;
+                return { value, done: true };
+              } else {
+                ok = value;
+                integrationStatus = null;
+                if (true !== ok.ok) {
+                  integrationStatus = closure_134_1(closure_134_2[12])(ok);
+                }
+                c7 = 0;
+              }
+              break;
+            }
+            case 8:
+            {
+              c7 = 0;
+              value = {};
+              const obj18 = closure_134_0(closure_134_2[10]);
+              integrationStatus = obj18.waitForAppChannel(projectId, closure_1);
+              c9 = 9;
+              c10 = 1;
+              return { value: integrationStatus, done: false };
+            }
+            case 9:
+            {
+              if (arg0 === 1) {
+                c10 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c10 = 3;
+                return { value, done: true };
+              } else {
+                value.appChannelId = value;
+                c10 = 3;
+                return { value, done: true };
+              }
+              break;
+            }
+            default:
+            {
+              if (arg0 === 1) {
+                c10 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c7 = 0;
+                c10 = 3;
+                return { value, done: true };
+              } else {
+                c7 = 0;
+              }
+              break;
+            }
           }
-        } catch (tmp75) {
-          closure_7 = tmp75;
-          if (0 === c6) {
+        } catch (tmp99) {
+          ok = tmp99;
+          if (0 === c7) {
+            c10 = 3;
+            throw tmp99;
+          } else if (1 === c7) {
             c9 = 3;
-            throw tmp75;
-          } else if (1 === c6) {
-            c8 = 2;
-          } else if (2 === c6) {
-            c8 = 3;
+          } else if (2 === c7) {
+            c9 = 4;
+          } else if (3 === c7) {
+            c9 = 5;
           } else {
-            c8 = 6;
+            c9 = 8;
           }
         }
       }
@@ -370,25 +640,21 @@ export { allowConjureRemixPermissions };
 export function publishConjureCopy() {
   return obj(...arguments);
 }
-export function openConjureCopy(projectId, guildId, appChannelId) {
+export function resolveConjureCopyDestination(projectId, c16, appChannelId) {
+  let obj2;
   let tmp = appChannelId;
   if (appChannelId === undefined) {
     tmp = null;
   }
   let guild = null;
   const project = ConjureProjectStore.getProject(projectId);
-  if (null != guildId) {
-    guild = GuildStore.getGuild(guildId);
+  if (null != c16) {
+    guild = GuildStore.getGuild(c16);
   }
   const canResult = null != guild && PermissionStore.can(Permissions.MANAGE_GUILD, guild);
-  obj = pickPrimaryRemixDestination;
-  const obj2 = { project, guildId, appChannelId: tmp, canManageGuild: canResult };
-  const result = obj.pickPrimaryRemixDestination(obj2);
-  let flag = null != result;
-  if (flag) {
-    const tmp8Result = openConjureDestination;
-    const result1 = tmp8Result.openConjureDestination(result, { transitionToGuildFirst: true });
-    flag = true;
-  }
-  return flag;
+  obj = { project, guildId: c16, appChannelId: tmp, canManageGuild: canResult, canOpenOverlay: obj2.canOpenConjureOverlay() };
+  const pickPrimaryRemixDestination = pickPrimaryRemixDestination2.pickPrimaryRemixDestination;
+  pickPrimaryRemixDestination2;
+  obj2 = openConjureDestination;
+  return pickPrimaryRemixDestination(obj);
 }

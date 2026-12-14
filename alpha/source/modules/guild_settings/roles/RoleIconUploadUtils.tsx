@@ -1,10 +1,10 @@
-// Module ID: 20781
-// Function ID: 20782
+// Module ID: 20794
+// Function ID: 20795
 // Name: RoleIconUploadUtils
 // Dependencies: [5, 1071, 1392, 1416, 1497, 2]
 // Exports: fetchCustomEmojiAsPngDataUri
 
-// Module 20781 (RoleIconUploadUtils)
+// Module 20794 (RoleIconUploadUtils)
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
@@ -28,7 +28,7 @@ let obj = function _fetchCustomEmojiAsPngDataUri() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

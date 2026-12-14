@@ -1,7 +1,7 @@
 // Module ID: 9123
 // Function ID: 9124
 // Name: ForumActionCreators
-// Dependencies: [5, 1071, 5669, 1113, 572, 1287, 8278, 9124, 9125, 9126, 8280, 2]
+// Dependencies: [5, 1071, 5669, 1113, 572, 1287, 8279, 9124, 9125, 9126, 8281, 2]
 
 // Module 9123 (ForumActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -190,7 +190,7 @@ body = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ body = {
               c2 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp10) {
           if (0 === c2) {

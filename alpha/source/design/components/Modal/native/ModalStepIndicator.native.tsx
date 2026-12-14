@@ -1,10 +1,10 @@
-// Module ID: 12393
-// Function ID: 12394
+// Module ID: 12395
+// Function ID: 12396
 // Name: ModalStepIndicator
 // Dependencies: [19, 17, 21, 5244, 575, 1659, 5753, 5773, 1113, 2265, 2]
 // Exports: ModalStepIndicator
 
-// Module 12393 (ModalStepIndicator)
+// Module 12395 (ModalStepIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;

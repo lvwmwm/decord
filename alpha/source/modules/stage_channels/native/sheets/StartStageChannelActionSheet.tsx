@@ -1,7 +1,7 @@
 // Module ID: 8008
 // Function ID: 8009
 // Name: StartStageChannelActionSheet
-// Dependencies: [5, 32, 19, 17, 5098, 6077, 1071, 5099, 21, 5244, 575, 504, 6083, 5771, 1258, 2024, 8009, 5671, 5915, 5762, 1113, 7653, 7625, 6970, 8038, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 5098, 6077, 1071, 5099, 21, 5244, 575, 504, 6083, 5771, 1258, 2024, 8009, 5671, 5915, 5762, 1113, 7653, 7625, 6970, 8039, 5776, 2]
 // Exports: default
 
 // Module 8008 (StartStageChannelActionSheet)
@@ -77,7 +77,7 @@ export default function StartStageChannelEventActionSheet(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -152,7 +152,7 @@ export default function StartStageChannelEventActionSheet(channel) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp40) {
           if (0 === c3) {
             c5 = 3;
@@ -247,7 +247,7 @@ export default function StartStageChannelEventActionSheet(channel) {
     style: tmp.ageVerificationNotice,
     channelId: channel.id
   };
-  items2[2] = closure_13(tmp12(8038), obj9);
+  items2[2] = closure_13(tmp12(8039), obj9);
   let tmp16Result = null;
   if (null != obj3) {
     const obj10 = { style: tmp.error, variant: "body-xs/medium", color: "text-feedback-critical", children: obj3.getAnyErrorMessage() };

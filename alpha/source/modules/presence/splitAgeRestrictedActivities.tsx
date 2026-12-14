@@ -1,10 +1,10 @@
-// Module ID: 15751
-// Function ID: 15752
+// Module ID: 15754
+// Function ID: 15755
 // Name: splitAgeRestrictedActivities
 // Dependencies: [9938, 2]
 // Exports: default
 
-// Module 15751 (splitAgeRestrictedActivities)
+// Module 15754 (splitAgeRestrictedActivities)
 import ContentClassificationReference from "ContentClassificationReference" /* 9938 */;
 import size from "module_2" /* 2 */;
 

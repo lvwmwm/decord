@@ -1,10 +1,10 @@
-// Module ID: 18323
-// Function ID: 18324
+// Module ID: 18329
+// Function ID: 18330
 // Name: MessagesHeader
-// Dependencies: [19, 17, 1071, 21, 575, 13188, 5800, 5781, 5244, 1659, 5773, 5779, 18318, 5416, 13322, 6886, 8105, 10074, 1113, 5762, 7423, 18324, 5776, 5962, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 13196, 5800, 5781, 5244, 1659, 5773, 5779, 18324, 5416, 13328, 6886, 8106, 10074, 1113, 5762, 7423, 18330, 5776, 5962, 2]
 // Exports: getMessagesHeaderHeight
 
-// Module 18323 (MessagesHeader)
+// Module 18329 (MessagesHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef1659 from "module_1659" /* 1659 */;
@@ -13,8 +13,8 @@ import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
 import AssetRegistryDefault from "AssetRegistry" /* 5962 */;
 import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6886 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 7423 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13188 */;
-import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18324 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13196 */;
+import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18330 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -101,7 +101,7 @@ const memoResult = react.memo(function MessagesHeader(height) {
   MessagesHeaderTsx1.__workletHash = 7032090280260;
   MessagesHeaderTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(MessagesHeaderTsx1);
-  const tmp3Result = height(18318);
+  const tmp3Result = height(18324);
   const isHomeDrawerEnabled = tmp3Result.useIsHomeDrawerEnabled();
   const callback = obj.useCallback(() => {
     const obj = height(dependencyMap[13]);
@@ -141,7 +141,7 @@ const memoResult = react.memo(function MessagesHeader(height) {
   }, []);
   let obj2 = { variant: "primary", icon: closure_6(PlusLargeIcon, obj3), size: "sm", accessibilityLabel: intl.string(tmp3(1113).t.jD1qzM), onPress: callback3 };
   const tmp17 = HeaderDebugOverlayDefault("bespoke");
-  const IconButton = tmp3(8105).IconButton;
+  const IconButton = tmp3(8106).IconButton;
   obj3 = { size: "sm", color: nativeDefault.colors.WHITE };
   PlusLargeIcon = tmp3(10074).PlusLargeIcon;
   intl = tmp3(1113).intl;
@@ -160,7 +160,7 @@ const memoResult = react.memo(function MessagesHeader(height) {
   items3 = [closure_6(closure_4, obj5), , , ];
   const obj6 = { style: tmp.headerPanelButtons, children: items4 };
   const obj7 = { onPress: callback2, variant: "secondary", size: "sm", icon: AssetRegistryDefault2, accessibilityLabel: intl3.string(height(1113).t["5h0QOP"]) };
-  const IconButton2 = tmp3(8105).IconButton;
+  const IconButton2 = tmp3(8106).IconButton;
   intl3 = tmp3(1113).intl;
   items4 = [closure_6(IconButton2, obj7), closure_6(MessageRequestsButtonDefault, { noMargin: true, onPress: callback, alternateVariant: true }), , ];
   const obj8 = { variant: "secondary", grow: true, shrink: true, size: "sm", icon: AssetRegistryDefault, onPress: callback1, maxFontSizeMultiplier: 1, text: intl4.string(height(1113).t.zIJnA6) };

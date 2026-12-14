@@ -1,14 +1,14 @@
-// Module ID: 15484
-// Function ID: 15485
+// Module ID: 15487
+// Function ID: 15488
 // Name: MenuItem
-// Dependencies: [19, 21, 5244, 15478, 5778, 7640, 7642, 2]
+// Dependencies: [19, 21, 5244, 15481, 5778, 7640, 7642, 2]
 // Exports: MenuItem
 
-// Module 15484 (MenuItem)
+// Module 15487 (MenuItem)
 import Fragment from "Fragment" /* 21 */;
 import IconDefault from "Icon" /* 5778 */;
 import FormRowDefault from "FormRow" /* 7640 */;
-import Menu from "Menu" /* 15478 */;
+import Menu from "Menu" /* 15481 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

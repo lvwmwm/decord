@@ -1,17 +1,17 @@
-// Module ID: 19976
-// Function ID: 19977
+// Module ID: 19989
+// Function ID: 19990
 // Name: ReferralProgramEntryPointActionSheet
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 5671, 14084, 2125, 7653, 5958, 8621, 5762, 1113, 5776, 2]
+// Dependencies: [19, 17, 5090, 21, 5244, 575, 5671, 14089, 2125, 7653, 5958, 8622, 5762, 1113, 5776, 2]
 // Exports: default
 
-// Module 19976 (ReferralProgramEntryPointActionSheet)
+// Module 19989 (ReferralProgramEntryPointActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import _modDef8621 from "module_8621" /* 8621 */;
+import _modDef8622 from "module_8622" /* 8622 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -53,7 +53,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const callback = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.PRIMARY);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(14084, dependencyMap.paths), "referral-program-share-action-sheet");
+    obj.openLazy(asyncRequire(14089, dependencyMap.paths), "referral-program-share-action-sheet");
   }, items);
   const callback1 = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.USER_DISMISS);
@@ -62,7 +62,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   obj2 = { style: tmp.container, children: items2 };
   const BottomSheet = markAsDismissed(7653).BottomSheet;
   const obj3 = { source: obj4, style: tmp.image };
-  obj4 = { uri: _modDef8621 };
+  obj4 = { uri: _modDef8622 };
   const tmp4 = FastImageDefault;
   items2 = [closure_6(tmp4, obj3), , , ];
   const obj5 = { style: tmp.header, color: "mobile-text-heading-primary", variant: "heading-lg/semibold", children: intl.string(markAsDismissed(1113).t.u1CFbS) };

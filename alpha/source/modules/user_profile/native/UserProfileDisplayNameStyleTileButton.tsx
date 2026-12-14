@@ -1,16 +1,16 @@
-// Module ID: 16683
-// Function ID: 16684
+// Module ID: 16686
+// Function ID: 16687
 // Name: UserProfileDisplayNameStyleTileButton
-// Dependencies: [19, 17, 5245, 8716, 21, 5244, 575, 504, 8722, 5068, 6866, 1113, 16616, 10470, 10471, 6870, 2]
+// Dependencies: [19, 17, 5245, 8717, 21, 5244, 575, 504, 8723, 5068, 6866, 1113, 16619, 10470, 10471, 6870, 2]
 // Exports: default
 
-// Module 16683 (UserProfileDisplayNameStyleTileButton)
+// Module 16686 (UserProfileDisplayNameStyleTileButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8722 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8723 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -60,7 +60,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   const PressableHighlight = user(6866).PressableHighlight;
   intl = user(1113).intl;
   obj4 = { text: obj5.getDisplayNameStyleAccessibleValue(displayNameStyles) };
-  obj5 = user(16616);
+  obj5 = user(16619);
   intl2 = user(1113).intl;
   const obj6 = { style: tmp.previewContainer, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj7 = { userId: user.id, userName: displayName, pendingDisplayNameStyles: displayNameStyles, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };

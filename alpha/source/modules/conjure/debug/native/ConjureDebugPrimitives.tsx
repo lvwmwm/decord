@@ -1,16 +1,16 @@
-// Module ID: 19540
-// Function ID: 19541
+// Module ID: 19553
+// Function ID: 19554
 // Name: ConjureDebugPrimitives
-// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 4381, 19538, 5776, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 4381, 19551, 5776, 2]
 // Exports: DebugMeter, DebugNote, DebugSection, DebugSnapshotToolbar, DebugStatRow, DebugTab
 
-// Module 19540 (ConjureDebugPrimitives)
+// Module 19553 (ConjureDebugPrimitives)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19538 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19551 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

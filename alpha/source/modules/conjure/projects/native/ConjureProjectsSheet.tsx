@@ -1,10 +1,10 @@
-// Module ID: 14639
-// Function ID: 14640
+// Module ID: 14644
+// Function ID: 14645
 // Name: ConjureProjectsSheet
-// Dependencies: [32, 19, 21, 5244, 575, 14640, 1634, 9728, 5771, 7814, 7709, 7652, 1113, 4381, 8105, 10893, 6996, 7421, 6948, 6857, 13920, 10839, 14643, 2]
+// Dependencies: [32, 19, 21, 5244, 575, 14645, 1634, 9728, 5771, 7814, 7709, 7652, 1113, 4381, 8106, 10900, 6996, 7421, 6948, 6857, 10886, 10864, 14648, 2]
 // Exports: default
 
-// Module 14639 (ConjureProjectsSheet)
+// Module 14644 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -14,11 +14,11 @@ import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
 import ActionSheet2 from "ActionSheet" /* 7709 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9728 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10839 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10893 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 13920 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14640 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14643 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10864 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 10886 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10900 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14645 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14648 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -73,7 +73,7 @@ export default function ConjureProjectsSheet() {
   tmp10Result = undefined;
   if ("you_screen" === placement) {
     const obj2 = { icon: AssetRegistryDefault, variant: "tertiary", size: "sm", accessibilityLabel: intl2.string(_modDef4381.qCBh6V), onPress: confirmPin };
-    const IconButton = tmp11(8105).IconButton;
+    const IconButton = tmp11(8106).IconButton;
     intl2 = tmp11(1113).intl;
     tmp10Result = tmp10(IconButton, obj2);
   }

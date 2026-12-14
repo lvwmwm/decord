@@ -1,10 +1,10 @@
-// Module ID: 15792
-// Function ID: 15793
+// Module ID: 15795
+// Function ID: 15796
 // Name: UserProfileOverflowMenuItems
-// Dependencies: [1071, 11757, 1113, 8020, 5671, 11761, 2125, 1266, 8015, 11758, 15793, 15793, 8322, 1381, 13655, 1258, 7701, 5299, 5952, 7707, 2]
+// Dependencies: [1071, 11764, 1113, 8020, 5671, 11768, 2125, 1266, 8015, 11765, 15796, 15796, 8323, 1381, 13661, 1258, 7701, 5299, 5952, 7707, 2]
 // Exports: getBlockMenuItem, getDeveloperCopyMenuItem, getIgnoreMenuItem, getReportMenuItem
 
-// Module 15792 (UserProfileOverflowMenuItems)
+// Module 15795 (UserProfileOverflowMenuItems)
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
@@ -16,11 +16,11 @@ import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import ReportModals from "ReportModals" /* 8322 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13655 */;
-import BotReportChooser from "BotReportChooser" /* 15793 */;
+import ReportModals from "ReportModals" /* 8323 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13661 */;
+import BotReportChooser from "BotReportChooser" /* 15796 */;
 import Constants from "Constants" /* 1071 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11757 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11764 */;
 import size from "module_2" /* 2 */;
 
 let avatarURL;
@@ -64,7 +64,7 @@ export function getIgnoreMenuItem(arg0, isBlocked) {
       obj.action = function action() {
         const openLazy = ActionSheetActionCreatorsDefault.openLazy;
         ActionSheetActionCreatorsDefault;
-        const tmp2 = asyncRequire(11761, dependencyMap.paths);
+        const tmp2 = asyncRequire(11768, dependencyMap.paths);
         let obj = {
           userId: require.id,
           channelId: importDefault,
@@ -122,7 +122,7 @@ export function getBlockMenuItem(arg0, isBlocked) {
       action() {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
-          const tmp2 = asyncRequire(11758, dependencyMap.paths);
+          const tmp2 = asyncRequire(11765, dependencyMap.paths);
           let obj = {
             userId: require.id,
             channelId: importDefault,
@@ -171,7 +171,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
           if (user.bot) {
             const openLazy = ActionSheetActionCreatorsDefault.openLazy;
             const obj4 = { user, entrypoint, contextualGuildId: tmp3, contextualChannelId: importDefault };
-            const tmp19 = asyncRequire(15793, dependencyMap.paths);
+            const tmp19 = asyncRequire(15796, dependencyMap.paths);
             openLazy(tmp19, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj4, "replaceAll");
           } else {
             const obj2 = ReportModals;

@@ -1,16 +1,16 @@
-// Module ID: 20229
-// Function ID: 20230
+// Module ID: 20242
+// Function ID: 20243
 // Name: VoicePanelMicButton
-// Dependencies: [32, 19, 5443, 5149, 502, 5093, 2137, 5176, 1389, 5445, 21, 3, 5244, 504, 13451, 13450, 14531, 11683, 1659, 20126, 5673, 11671, 18876, 20214, 7345, 7024, 1712, 20230, 20231, 1113, 12662, 5762, 9324, 14502, 2]
+// Dependencies: [32, 19, 5443, 5149, 502, 5093, 2137, 5176, 1389, 5445, 21, 3, 5244, 504, 13457, 13456, 14536, 11690, 1659, 20139, 5673, 11678, 18882, 20227, 7345, 7024, 1712, 20243, 20244, 1113, 12664, 5762, 9324, 14507, 2]
 // Exports: MicButton, PTTButton
 
-// Module 20229 (VoicePanelMicButton)
+// Module 20242 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11671 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13450 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11678 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13456 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;
@@ -358,7 +358,7 @@ export function MicButton(arg0) {
       tmp3Result = map1(tmp(9324).MicrophoneDenyIcon, obj2);
     } else {
       let color;
-      const VoicePanelRiveMicButton = tmp(14502).VoicePanelRiveMicButton;
+      const VoicePanelRiveMicButton = tmp(14507).VoicePanelRiveMicButton;
       const tmp3 = map1;
       if (mute) {
         color = tmp5.iconFillRed.color;

@@ -1,10 +1,10 @@
-// Module ID: 18018
-// Function ID: 18019
+// Module ID: 18024
+// Function ID: 18025
 // Name: UserSettingsDesignSystemStack
 // Dependencies: [19, 17, 21, 5244, 575, 5761, 6859, 5762, 2]
 // Exports: default
 
-// Module 18018 (UserSettingsDesignSystemStack)
+// Module 18024 (UserSettingsDesignSystemStack)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;

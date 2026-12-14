@@ -1,9 +1,9 @@
-// Module ID: 19926
-// Function ID: 19927
+// Module ID: 19939
+// Function ID: 19940
 // Name: PermissionActionCreators
 // Dependencies: [572, 2]
 
-// Module 19926 (PermissionActionCreators)
+// Module 19939 (PermissionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

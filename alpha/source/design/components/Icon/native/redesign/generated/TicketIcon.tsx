@@ -1,14 +1,14 @@
-// Module ID: 17382
-// Function ID: 17383
+// Module ID: 17387
+// Function ID: 17388
 // Name: TicketIcon
-// Dependencies: [19, 21, 575, 5957, 17383, 2]
+// Dependencies: [19, 21, 575, 5957, 17388, 2]
 // Exports: TicketIcon
 
-// Module 17382 (TicketIcon)
+// Module 17387 (TicketIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17383 */;
+import AssetRegistry from "AssetRegistry" /* 17388 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 17891
-// Function ID: 17892
+// Module ID: 17897
+// Function ID: 17898
 // Name: DevToolsRevenuePlaygroundScreen
-// Dependencies: [5, 32, 19, 17, 8645, 8637, 1233, 5093, 5147, 1389, 5765, 1391, 21, 572, 563, 1287, 5953, 6857, 6870, 6948, 7707, 6063, 1188, 575, 10501, 5244, 6054, 5671, 17892, 2125, 7712, 17899, 10262, 11016, 5809, 17900, 6024, 7694, 17903, 17908, 17910, 17913, 2]
+// Dependencies: [5, 32, 19, 17, 8646, 8638, 1233, 5093, 5147, 1389, 5765, 1391, 21, 572, 563, 1287, 5953, 6857, 6870, 6948, 7707, 6063, 1188, 575, 10501, 5244, 6054, 5671, 17898, 2125, 7712, 17905, 10262, 11023, 5809, 17906, 6024, 7694, 17909, 17914, 17916, 17919, 2]
 // Exports: default
 
-// Module 17891 (DevToolsRevenuePlaygroundScreen)
+// Module 17897 (DevToolsRevenuePlaygroundScreen)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -20,13 +20,13 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7712 */;
 import IAPUtils from "IAPUtils" /* 10262 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 11016 */;
-import DevSettingsActions from "DevSettingsActions" /* 17899 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 11023 */;
+import DevSettingsActions from "DevSettingsActions" /* 17905 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8645 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8646 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
@@ -246,7 +246,7 @@ function FriendAnniversary() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -317,7 +317,7 @@ function FriendAnniversary() {
           c4 = 0;
           closure_130_7(false);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp49) {
         closure_3 = tmp49;
@@ -353,7 +353,7 @@ function FriendAnniversary() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -420,7 +420,7 @@ function FriendAnniversary() {
             c5 = 0;
             closure_1_8(false);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp40) {
           closure_4 = tmp40;
@@ -701,7 +701,7 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(17892, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(17898, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };
@@ -716,7 +716,7 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(17892, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(17898, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };

@@ -1,22 +1,22 @@
-// Module ID: 17968
-// Function ID: 17969
+// Module ID: 17974
+// Function ID: 17975
 // Name: ExperimentOverrideActiveSetting
-// Dependencies: [5660, 1248, 21, 16560, 504, 17969, 16911, 11882, 17781, 2]
+// Dependencies: [5660, 1248, 21, 16563, 504, 17975, 16914, 11884, 17786, 2]
 
-// Module 17968 (ExperimentOverrideActiveSetting)
+// Module 17974 (ExperimentOverrideActiveSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 16560 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16911 */;
-import BeakerIcon from "BeakerIcon" /* 17781 */;
-import DevToolsContent from "DevToolsContent" /* 17969 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 16563 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16914 */;
+import BeakerIcon from "BeakerIcon" /* 17786 */;
+import DevToolsContent from "DevToolsContent" /* 17975 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import SettingBuilders from "SettingBuilders" /* 11882 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
-const f115502 = () => Object.keys(allExperimentOverrideDescriptors.getAllExperimentOverrideDescriptors()).length;
-const f115503 = () => Object.keys(clientOverrides.getClientOverrides()).length;
+const f115542 = () => Object.keys(allExperimentOverrideDescriptors.getAllExperimentOverrideDescriptors()).length;
+const f115543 = () => Object.keys(clientOverrides.getClientOverrides()).length;
 const jsx = Fragment.jsx;
 let obj = {
   useTitle() {
@@ -27,10 +27,10 @@ let obj = {
   useDescription: function useExperimentOverrideActiveDescription() {
     const items = [ExperimentStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f115502);
+    const stateFromStores = obj.useStateFromStores(items, f115542);
     const items1 = [ApexExperimentStore];
     const obj2 = get_initialized;
-    const str = stateFromStores + obj2.useStateFromStores(items1, f115503);
+    const str = stateFromStores + obj2.useStateFromStores(items1, f115543);
     const DevToolsContentSubLabel = DevToolsContent.DevToolsContentSubLabel;
     return <DevToolsContentSubLabel label="Experiments overridden: " value={str.toString()} />;
   },
@@ -41,10 +41,10 @@ let obj = {
     const staffOrDeveloperSettingPredicate = obj.useStaffOrDeveloperSettingPredicate();
     const items = [ExperimentStore];
     const obj2 = get_initialized;
-    const stateFromStores = obj2.useStateFromStores(items, f115502);
+    const stateFromStores = obj2.useStateFromStores(items, f115542);
     const items1 = [ApexExperimentStore];
     const obj3 = get_initialized;
-    const tmp3 = stateFromStores + obj3.useStateFromStores(items1, f115503) > 0 && staffOrDeveloperSettingPredicate;
+    const tmp3 = stateFromStores + obj3.useStateFromStores(items1, f115543) > 0 && staffOrDeveloperSettingPredicate;
     return tmp3;
   },
   onPress: function handleExperimentOverrideActivePress() {

@@ -1,14 +1,14 @@
-// Module ID: 13351
-// Function ID: 13352
+// Module ID: 13357
+// Function ID: 13358
 // Name: SmartSearchAnalyticsManager
-// Dependencies: [13323, 1071, 558, 13330, 5621, 2]
+// Dependencies: [13329, 1071, 558, 13336, 5621, 2]
 
-// Module 13351 (SmartSearchAnalyticsManager)
+// Module 13357 (SmartSearchAnalyticsManager)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import SearchUtils from "SearchUtils" /* 13330 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13323 */;
+import SearchUtils from "SearchUtils" /* 13336 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13329 */;
 import size from "module_2" /* 2 */;
 
 let set;

@@ -1,7 +1,7 @@
 // Module ID: 10077
 // Function ID: 10078
 // Name: NitroLimitUpsellBar
-// Dependencies: [17, 21, 5244, 575, 8103, 5958, 10078, 5762, 1113, 10079, 5776, 2]
+// Dependencies: [17, 21, 5244, 575, 8104, 5958, 10078, 5762, 1113, 10079, 5776, 2]
 // Exports: default
 
 // Module 10077 (NitroLimitUpsellBar)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import WarningIcon from "WarningIcon" /* 8103 */;
+import WarningIcon from "WarningIcon" /* 8104 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10078 */;
 import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10079 */;
 import Fragment from "Fragment" /* 21 */;

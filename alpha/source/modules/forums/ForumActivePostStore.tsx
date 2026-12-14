@@ -1,7 +1,7 @@
 // Module ID: 9121
 // Function ID: 9122
 // Name: ForumActivePostStore
-// Dependencies: [6165, 8287, 502, 5093, 5432, 5147, 5102, 5104, 12, 8292, 11, 504, 5110, 572, 2]
+// Dependencies: [6165, 8288, 502, 5093, 5432, 5147, 5102, 5104, 12, 8293, 11, 504, 5110, 572, 2]
 // Exports: computeThreadIdsSnapshot
 
 // Module 9121 (ForumActivePostStore)
@@ -11,9 +11,9 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
 import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5104 */;
 import SetUtils from "SetUtils" /* 5110 */;
-import ForumUtils from "ForumUtils" /* 8292 */;
+import ForumUtils from "ForumUtils" /* 8293 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6165 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8287 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8288 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;

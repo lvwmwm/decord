@@ -1,17 +1,17 @@
-// Module ID: 10926
-// Function ID: 10927
+// Module ID: 10933
+// Function ID: 10934
 // Name: isChannelFocused
-// Dependencies: [32, 19, 5433, 10927, 8005, 5417, 5415, 5416, 5418, 10928, 10929, 2]
+// Dependencies: [32, 19, 5433, 10934, 8005, 5417, 5415, 5416, 5418, 10935, 10936, 2]
 // Exports: isChannelFocused, isChannelFocusedForReadStateAck, useIsChannelFocused
 
-// Module 10926 (isChannelFocused)
+// Module 10933 (isChannelFocused)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5417 */;
 import useChatLayout from "useChatLayout" /* 5418 */;
-import NavigationHistoryStore2 from "NavigationHistoryStore" /* 10927 */;
-import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 10928 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 10929 */;
+import NavigationHistoryStore2 from "NavigationHistoryStore" /* 10934 */;
+import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 10935 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 10936 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;

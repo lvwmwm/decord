@@ -1,10 +1,10 @@
-// Module ID: 13138
-// Function ID: 13139
+// Module ID: 13142
+// Function ID: 13143
 // Name: ActivityDetailContent
-// Dependencies: [5, 32, 19, 17, 5440, 2148, 1071, 21, 575, 5244, 5762, 12239, 13139, 13042, 13036, 8315, 12269, 1113, 1258, 12240, 5776, 12278, 13115, 7667, 7694, 13078, 9966, 504, 6854, 7712, 12309, 6970, 7673, 13141, 13142, 13143, 8102, 13079, 13145, 6814, 13147, 2]
+// Dependencies: [5, 32, 19, 17, 5440, 2148, 1071, 21, 575, 5244, 5762, 12241, 13143, 13044, 13038, 8316, 12271, 1113, 1258, 12242, 5776, 12280, 13119, 7667, 7694, 13080, 9966, 504, 6854, 7712, 12311, 6970, 7673, 13145, 13146, 13147, 8103, 13081, 13149, 6814, 13151, 2]
 // Exports: default
 
-// Module 13138 (ActivityDetailContent)
+// Module 13142 (ActivityDetailContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,17 +12,17 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import AppLauncherContext from "AppLauncherContext" /* 12239 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12240 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12269 */;
-import DeveloperActivityShelfActionCreatorsAll from "DeveloperActivityShelfActionCreators" /* 12309 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 13042 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13078 */;
-import HeroMediaDefault from "HeroMedia" /* 13079 */;
-import useIsPrimaryEntryPointDisabledDefault from "useIsPrimaryEntryPointDisabled" /* 13142 */;
-import useShowTryItOutButtonInAppLauncherDefault from "useShowTryItOutButtonInAppLauncher" /* 13143 */;
-import DetailsHeaderDefault from "DetailsHeader" /* 13145 */;
-import getItemSubtitleForMaxPlayersDefault from "getItemSubtitleForMaxPlayers" /* 13147 */;
+import AppLauncherContext from "AppLauncherContext" /* 12241 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12242 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12271 */;
+import DeveloperActivityShelfActionCreatorsAll from "DeveloperActivityShelfActionCreators" /* 12311 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 13044 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13080 */;
+import HeroMediaDefault from "HeroMedia" /* 13081 */;
+import useIsPrimaryEntryPointDisabledDefault from "useIsPrimaryEntryPointDisabled" /* 13146 */;
+import useShowTryItOutButtonInAppLauncherDefault from "useShowTryItOutButtonInAppLauncher" /* 13147 */;
+import DetailsHeaderDefault from "DetailsHeader" /* 13149 */;
+import getItemSubtitleForMaxPlayersDefault from "getItemSubtitleForMaxPlayers" /* 13151 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -148,7 +148,7 @@ function TryItOutButton(applicationId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -197,7 +197,7 @@ function TryItOutButton(applicationId) {
           clearTimeout(closure_128_3.current);
           closure_128_2(false);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp11) {
         closure_2 = tmp11;
@@ -276,9 +276,9 @@ export default function ActivityDetailContent(application) {
   importDefault = undefined;
   ({ sectionName, onActivityItemSelected, hasCommands } = application);
   const tmp = closure_15();
-  let obj = application(12239);
+  let obj = application(12241);
   const width = obj.useRequiredAppLauncherContext().width;
-  let obj2 = application(13115);
+  let obj2 = application(13119);
   const getPrimaryAppCommand = obj2.useGetPrimaryAppCommand(context, application.id);
   const tmp6 = useAnalyticsLocationsDefault;
   const analyticsLocations = tmp6(AnalyticsLocationDefault.APP_DETAIL).analyticsLocations;
@@ -289,7 +289,7 @@ export default function ActivityDetailContent(application) {
   }, []);
   const obj3 = application(9966);
   const isScreenLandscape = obj3.useIsScreenLandscape();
-  let detailsContainerLandscape = entrypoint !== application(12240).AppLauncherEntrypoint.VOICE && isScreenLandscape;
+  let detailsContainerLandscape = entrypoint !== application(12242).AppLauncherEntrypoint.VOICE && isScreenLandscape;
   const items = [DeveloperActivityShelfStore];
   const tmp2Result = application(504);
   const stateFromStoresObject = tmp2Result.useStateFromStoresObject(items, () => {
@@ -297,7 +297,7 @@ export default function ActivityDetailContent(application) {
     return obj;
   });
   ({ isDeveloperOfThisApp, activityUrlOverride, useActivityUrlOverride } = stateFromStoresObject);
-  const tmp2Result7 = application(12269);
+  const tmp2Result7 = application(12271);
   if (tmp2Result7.isRealApplication(application)) {
     let tmp35Result;
     let tmp31;
@@ -323,7 +323,7 @@ export default function ActivityDetailContent(application) {
       const tmp21 = importAll;
       if (useActivityUrlOverride) {
         const obj7 = { style: tmp.activityUrlOverrideInputContainer, children: closure_11(TextInput, obj8) };
-        obj8 = { placeholder: intl2.string(application(1113).t["4cDvUT"]), value: activityUrlOverride, onChange: tmp21(12309).setActivityUrlOverride };
+        obj8 = { placeholder: intl2.string(application(1113).t["4cDvUT"]), value: activityUrlOverride, onChange: tmp21(12311).setActivityUrlOverride };
         TextInput = tmp2(6970).TextInput;
         intl2 = tmp2(1113).intl;
         tmp20Result = tmp20(tmp19, obj7);
@@ -338,9 +338,9 @@ export default function ActivityDetailContent(application) {
       bot = getOrFetchApplication.bot;
     }
     const obj9 = { context, applicationId: application.id };
-    const tmp2Result9 = application(13042);
+    const tmp2Result9 = application(13044);
     const activityAction = tmp2Result9.useActivityAction(obj9);
-    const tmp2Result10 = application(13141);
+    const tmp2Result10 = application(13145);
     const delayedSwapToActivityActionLeave = tmp2Result10.useDelayedSwapToActivityActionLeave(activityAction);
     const obj10 = { context, application, activityAction: delayedSwapToActivityActionLeave };
     ({ reason, disabled } = useIsPrimaryEntryPointDisabledDefault(obj10));
@@ -384,13 +384,13 @@ export default function ActivityDetailContent(application) {
         isDeveloperOfThisApp = !hasCommands;
       }
       if (isDeveloperOfThisApp) {
-        const tmp2Result11 = application(12269);
+        const tmp2Result11 = application(12271);
         isDeveloperOfThisApp = tmp2Result11.isActivityApp(application);
       }
       if (isDeveloperOfThisApp) {
         const obj18 = { style: tmp.buttonContainer, children: closure_11(InlineNotice, obj19) };
         obj19 = { type: "warning", message: intl3.format(application(1113).t["s/3hjE"], {}), role: "none" };
-        InlineNotice = tmp2(8102).InlineNotice;
+        InlineNotice = tmp2(8103).InlineNotice;
         intl3 = tmp2(1113).intl;
         tmp31 = closure_11(View, obj18);
       }
@@ -425,8 +425,8 @@ export default function ActivityDetailContent(application) {
     const obj29 = { icon: closure_11(application(6814).GroupIcon, obj30), tagName: getItemSubtitleForMaxPlayersShort(num5), accessibilityLabel: tmp5Result4(num) };
     num5 = num;
     obj30 = { style: tmp.tagIcon, size: "xs" };
-    getItemSubtitleForMaxPlayersShort = application(13147).getItemSubtitleForMaxPlayersShort;
-    application(13147);
+    getItemSubtitleForMaxPlayersShort = application(13151).getItemSubtitleForMaxPlayersShort;
+    application(13151);
     const tmp51 = Tag;
     if (num == null) {
       num5 = 0;

@@ -1,12 +1,12 @@
-// Module ID: 18003
-// Function ID: 18004
+// Module ID: 18009
+// Function ID: 18010
 // Name: UserSettingsDesignSystemTabs
-// Dependencies: [32, 19, 17, 21, 5244, 575, 5762, 5753, 5241, 8877, 9286, 5761, 13646, 13840, 13649, 5776, 7712, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 5762, 5753, 5241, 8878, 9286, 5761, 13652, 13846, 13655, 5776, 7712, 2]
 // Exports: default
 
-// Module 18003 (UserSettingsDesignSystemTabs)
+// Module 18009 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -101,17 +101,17 @@ export default function UserSettingsDesignSystemTabs() {
   items1[1] = obj3.hexWithOpacity(token, 0);
   const obj4 = { style: tmp15.container, ref, onLayout, children: closure_7(Stack, obj7) };
   Stack = first(5761).Stack;
-  const items2 = [closure_8(first(13646).Tabs, { state: segmentedControlState, grow: first1 }), ];
+  const items2 = [closure_8(first(13652).Tabs, { state: segmentedControlState, grow: first1 }), ];
   let tmp21Result = first2;
   const tmp22 = closure_6;
   if (tmp21Result) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp21Result = tmp21(tmp(13840), obj5);
+    tmp21Result = tmp21(tmp(13846), obj5);
   }
   obj7 = { spacing: 24, children: items3 };
   items2[1] = tmp21Result;
   const obj6 = { children: closure_8(closure_5, obj4) };
-  items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13649).SegmentedControlPages, { state: segmentedControlState }), , ];
+  items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13655).SegmentedControlPages, { state: segmentedControlState }), , ];
   const obj8 = { spacing: 8, direction: "horizontal", children: items4 };
   const Stack2 = tmp18(5761).Stack;
   items4 = [, ];

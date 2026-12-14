@@ -1,10 +1,10 @@
-// Module ID: 13946
-// Function ID: 13947
+// Module ID: 13951
+// Function ID: 13952
 // Name: CollectiblesShopGiftModal
-// Dependencies: [19, 17, 8351, 1071, 1082, 21, 8735, 1381, 2193, 13947, 13945, 10573, 10563, 10577, 13948, 13951, 7369, 1113, 6885, 1188, 11562, 8911, 8791, 504, 9578, 7667, 7694, 2159, 8350, 10576, 2]
+// Dependencies: [19, 17, 8352, 1071, 1082, 21, 8736, 1381, 2193, 13952, 13950, 10573, 10563, 10577, 13953, 13956, 7369, 1113, 6885, 1188, 11569, 8912, 8792, 504, 9578, 7667, 7694, 2159, 8351, 10576, 2]
 // Exports: default
 
-// Module 13946 (CollectiblesShopGiftModal)
+// Module 13951 (CollectiblesShopGiftModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -13,19 +13,19 @@ import native from "native" /* 1188 */;
 import StringUtils from "StringUtils" /* 2159 */;
 import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import Navigator2 from "Navigator" /* 7369 */;
-import NoResults from "NoResults" /* 11562 */;
-import openGiftModal from "openGiftModal" /* 13945 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 13948 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 13951 */;
+import NoResults from "NoResults" /* 11569 */;
+import openGiftModal from "openGiftModal" /* 13950 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 13953 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 13956 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const CollectiblesActionCreators = tmp(8350);
+const CollectiblesActionCreators = tmp(8351);
 function CollectiblesShopGiftModalContent(product) {
   let GOOGLE;
   let analyticsLocations;

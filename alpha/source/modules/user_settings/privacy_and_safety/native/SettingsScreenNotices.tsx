@@ -1,20 +1,20 @@
-// Module ID: 16880
-// Function ID: 16881
+// Module ID: 16883
+// Function ID: 16884
 // Name: SettingsScreenNotices
-// Dependencies: [19, 17, 1389, 21, 5244, 575, 8410, 16881, 16882, 5901, 5900, 5888, 16891, 16892, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 8411, 16884, 16885, 5901, 5900, 5888, 16894, 16895, 2]
 // Exports: default
 
-// Module 16880 (SettingsScreenNotices)
+// Module 16883 (SettingsScreenNotices)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AgeGatedFeature from "AgeGatedFeature" /* 5900 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8410 */;
-import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 16881 */;
-import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 16882 */;
-import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 16891 */;
-import SensitiveContentFiltersNotices from "SensitiveContentFiltersNotices" /* 16892 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
+import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 16884 */;
+import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 16885 */;
+import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 16894 */;
+import SensitiveContentFiltersNotices from "SensitiveContentFiltersNotices" /* 16895 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import createStyles_mod from "createStyles" /* 5244 */;

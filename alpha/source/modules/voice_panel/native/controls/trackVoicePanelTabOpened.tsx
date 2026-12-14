@@ -1,10 +1,10 @@
-// Module ID: 18801
-// Function ID: 18802
+// Module ID: 18807
+// Function ID: 18808
 // Name: trackVoicePanelTabOpened
 // Dependencies: [5432, 1071, 1258, 2]
 // Exports: default
 
-// Module 18801 (trackVoicePanelTabOpened)
+// Module 18807 (trackVoicePanelTabOpened)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;

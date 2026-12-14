@@ -1,34 +1,76 @@
 // Module ID: 16269
 // Function ID: 16270
-// Dependencies: [16270, 16272, 16279, 16302, 16290, 16304, 16300, 16305]
+// Dependencies: [16270, 16271, 16272, 16309, 16310, 16326, 16327]
 
 // Module 16269
 import _mod16270 from "module_16270" /* 16270 */;
 import _mod16272 from "module_16272" /* 16272 */;
-import _mod16279 from "module_16279" /* 16279 */;
-import _mod16290 from "module_16290" /* 16290 */;
-import _mod16300 from "module_16300" /* 16300 */;
-import _mod16302 from "module_16302" /* 16302 */;
-import _mod16304 from "module_16304" /* 16304 */;
-import propertyIsEnumerable from "propertyIsEnumerable" /* 16305 */;
+import isForced from "isForced" /* 16309 */;
 
-if (!_mod16270) {
-  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
-    const tmp3 = _mod16272(arg0);
-    const tmp4 = _mod16279(arg1);
-    if (!_mod16302) {
-      if (_mod16290(tmp3, tmp4)) {
-        const tmpResult = _mod16304;
-        const tmpResult2 = _mod16300;
-        return tmpResult(!tmpResult2(propertyIsEnumerable.f, tmp3, tmp4), tmp3[tmp4]);
+
+export default (dontCallGetSet, obj) => {
+  let _global;
+  let stat;
+  let target;
+  let tmp5;
+  ({ target, global: _global, stat } = dontCallGetSet);
+  const tmp3 = _mod16270;
+  if (_global) {
+    tmp5 = tmp3;
+  } else {
+    let tmp4 = tmp3[target];
+    if (stat) {
+      if (!tmp4) {
+        tmp4 = tmp(16271)(target, {});
       }
+      tmp5 = tmp4;
     } else {
-      try {
-        return getOwnPropertyDescriptor(tmp3, tmp4);
-      } catch (err) {
-      }
+      tmp5 = tmp4 && tmp(16270)[target].prototype;
     }
-  };
-}
-
-export const f = getOwnPropertyDescriptor;
+  }
+  if (tmp5) {
+    for (const key10024 in obj) {
+      let tmp8;
+      let tmp22 = obj[key10024];
+      let tmp21 = key10024;
+      if (dontCallGetSet.dontCallGetSet) {
+        obj = _mod16272;
+        let iter = obj.f(tmp5, key10024);
+        let value = iter && iter.value;
+        tmp8 = value;
+      } else {
+        tmp8 = tmp5[key10024];
+      }
+      let tmp11 = require;
+      let sum = key10024;
+      let tmp13 = isForced;
+      if (!_global) {
+        let str4 = "#";
+        if (stat) {
+          str4 = ".";
+        }
+        sum = target + str4 + key10024;
+      }
+      if (!tmp13(sum, dontCallGetSet.forced)) {
+        if (undefined !== tmp8) {
+          if (typeof tmp22 === typeof tmp8) {
+            continue;
+          } else {
+            let tmp23 = tmp11(16310)(tmp22, tmp8);
+          }
+        }
+        continue;
+      }
+      let sham = dontCallGetSet.sham;
+      if (!sham) {
+        let sham2 = tmp8 && tmp8.sham;
+        sham = sham2;
+      }
+      if (sham) {
+        let tmp15 = tmp11(16326)(tmp22, "sham", true);
+      }
+      let tmp20 = tmp11(16327)(tmp5, tmp21, tmp22, dontCallGetSet);
+      continue;
+    }
+  }
+};

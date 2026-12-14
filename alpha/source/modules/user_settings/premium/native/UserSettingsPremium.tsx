@@ -1,7 +1,7 @@
 // Module ID: 10254
 // Function ID: 10255
 // Name: UserSettingsPremium
-// Dependencies: [32, 19, 17, 1389, 2184, 2185, 8399, 2124, 6040, 1071, 1391, 21, 5244, 10255, 1634, 7667, 7694, 7364, 5771, 1258, 504, 1506, 5110, 10256, 10258, 10260, 8402, 10133, 6054, 10311, 6053, 10312, 8629, 7361, 7365, 2180, 5056, 10313, 10353, 10359, 10360, 10129, 14118, 10289, 1381, 2]
+// Dependencies: [32, 19, 17, 1389, 2184, 2185, 8400, 2124, 6040, 1071, 1391, 21, 5244, 10255, 1634, 7667, 7694, 7364, 5771, 1258, 504, 1506, 5110, 10256, 10258, 10260, 8403, 10133, 6054, 10311, 6053, 10312, 8630, 7361, 7365, 2180, 5056, 10313, 10353, 10359, 10360, 10129, 14123, 10289, 1381, 2]
 // Exports: default
 
 // Module 10254 (UserSettingsPremium)
@@ -11,7 +11,7 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8629 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8630 */;
 import useStoreConnectionErrorAlertDefault from "useStoreConnectionErrorAlert" /* 10255 */;
 import BillingActionCreatorsDefault from "BillingActionCreators" /* 10260 */;
 import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10312 */;
@@ -21,7 +21,7 @@ import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import EntitlementStore from "EntitlementStore" /* 8399 */;
+import EntitlementStore from "EntitlementStore" /* 8400 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import IAPStore from "IAPStore" /* 6040 */;
 import Constants from "Constants" /* 1071 */;
@@ -48,7 +48,7 @@ const PremiumSubscriptionDetailsDefault = tmp2(10313);
 const PremiumBillingInfoDefault = tmp2(10353);
 const PremiumAccountCreditDefault = tmp2(10359);
 const PremiumNitroHomeDefault = tmp2(10360);
-const PremiumMarketingPageDefault = tmp2(14118);
+const PremiumMarketingPageDefault = tmp2(14123);
 ({ ActivityIndicator: hasOwnProperty, View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ AnalyticEvents: closure_14, AppStates: closure_15, UserSettingsSections: closure_16, USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING } = Constants);
 ({ PremiumTypes: closure_17, PREMIUM_SUBSCRIPTION_APPLICATION: closure_18 } = PremiumConstants);
@@ -73,7 +73,7 @@ export default function UserSettingsPremium(applicationId) {
   let tmp30Result;
   let tmp30Result5;
   let tmp9;
-  const f99438 = () => {
+  const f99488 = () => {
     const items = [premiumTrialOffer.getPremiumTypeSubscription(), premiumTrialOffer.hasFetchedSubscriptions()];
     return items;
   };
@@ -134,8 +134,8 @@ export default function UserSettingsPremium(applicationId) {
   });
   let obj2 = applicationId(504);
   const items3 = [premiumTrialOffer];
-  [tmp9, tmp10] = obj2.useStateFromStoresArray(items3, f99438);
-  _slicedToArray(obj2.useStateFromStoresArray(items3, f99438), 2);
+  [tmp9, tmp10] = obj2.useStateFromStoresArray(items3, f99488);
+  _slicedToArray(obj2.useStateFromStoresArray(items3, f99488), 2);
   let obj3 = applicationId(1506);
   state = obj3.useNavigation();
   const items4 = [state2];

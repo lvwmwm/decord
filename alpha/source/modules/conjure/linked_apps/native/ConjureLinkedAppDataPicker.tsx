@@ -1,116 +1,39 @@
-// Module ID: 19452
-// Function ID: 19453
+// Module ID: 19460
+// Function ID: 19461
 // Name: ConjureLinkedAppDataPicker
-// Dependencies: [32, 19, 17, 21, 5244, 575, 5761, 19182, 5762, 5776, 1113, 4381, 6946, 6949, 2]
+// Dependencies: [19, 21, 5761, 575, 19461, 5762, 2]
 // Exports: default
 
-// Module 19452 (ConjureLinkedAppDataPicker)
-import react_native from "react-native" /* 17 */;
+// Module 19460 (ConjureLinkedAppDataPicker)
 import nativeDefault from "native" /* 575 */;
-import TableRadioRow from "TableRadioRow" /* 6949 */;
-import ConjureLinkedAppHeaderDefault from "ConjureLinkedAppHeader" /* 19182 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import ConjureLinkedAppHeaderDefault from "ConjureLinkedAppHeader" /* 19461 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
-let importDefault;
-
-let metroImportDefault;
-let metroRequire;
-let obj2;
-let obj3;
-let tmp8;
-const _modDef4381 = tmp8(4381);
-const View = react_native.View;
-({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let createStyles = createStyles_mod;
-let obj = { sentence: obj2, choices: obj3 };
-obj2 = { flexDirection: "row", flexWrap: "wrap", alignItems: "center", columnGap: nativeDefault.space.PX_8 };
-createStyles = createStyles.createStyles;
-obj3 = { marginTop: nativeDefault.space.PX_8 };
-let closure_8 = createStyles(obj);
+let c3;
+let closure_4;
+let tmp2;
+const Text_Text = tmp2(5762);
+({ jsx: c3, jsxs: closure_4 } = Fragment);
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/native/ConjureLinkedAppDataPicker.tsx");
 
-export default function ConjureLinkedAppDataPicker(arg0) {
-  let TableRadioGroup;
-  let _undefined;
-  let c1;
-  let disabled;
-  let intl;
+export default function ConjureLinkedAppDataPicker(link) {
   let items;
-  let items1;
-  let link;
-  let obj15;
-  let options;
-  let sentence;
-  let tmp3;
-  ({ link, disabled } = arg0);
-  importDefault = undefined;
-  const tmp = closure_8();
-  [tmp3, c1] = react.useState(false);
-  ({ sentence, options } = link.data);
-  let obj = { spacing: nativeDefault.space.PX_4, children: items };
-  _slicedToArray(react.useState(false), 2);
-  const Stack = disabled(5761).Stack;
-  items = [, , , ];
+  link = link.link;
+  const obj = { spacing: nativeDefault.space.PX_4, children: items };
+  const Stack = Stack_Stack.Stack;
+  items = [, ];
   const obj2 = { caller: link.sides.caller, target: link.sides.target, callerProject: link.callerProject, targetProject: link.targetProject, flow: link.flow };
-  items[0] = closure_6(ConjureLinkedAppHeaderDefault, obj2);
-  let tmp9Result = null;
+  items[0] = _false(ConjureLinkedAppHeaderDefault, obj2);
+  let tmp4Result = null;
+  const tmp = React3;
+  const tmp4 = _false;
   if (null != link.purpose) {
     const obj3 = { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: link.purpose };
-    tmp9Result = tmp9(tmp6(5762).Text, obj3);
+    tmp4Result = tmp4(Text_Text.Text, obj3);
   }
-  items[1] = tmp9Result;
-  let tmp5Result = null;
-  if (null != sentence) {
-    const obj4 = { style: tmp.sentence, children: items1 };
-    const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: sentence };
-    items1 = [closure_6(disabled(5762).Text, obj5), ];
-    let tmp9Result3 = null;
-    const tmp12 = View;
-    if (options.length > 1) {
-      tmp9Result3 = null;
-      if (!tmp3) {
-        const obj6 = {
-          variant: "tertiary",
-          size: "sm",
-          text: intl.string(_modDef4381.I5F6YX),
-          disabled,
-          onPress() {
-                  return _undefined(true);
-                }
-        };
-        const Button = tmp6(5776).Button;
-        intl = tmp6(1113).intl;
-        tmp9Result3 = tmp9(Button, obj6);
-      }
-    }
-    items1[1] = tmp9Result3;
-    tmp5Result = tmp5(tmp12, obj4);
-  }
-  items[2] = tmp5Result;
-  let tmp9Result4 = null;
-  if (tmp3) {
-    tmp9Result4 = null;
-    if (options.length > 1) {
-      const obj7 = { style: tmp.choices, children: closure_6(TableRadioGroup, obj15) };
-      ({ aria: obj8.accessibilityLabel, value: obj8.value, onChange: obj8.onChange } = link);
-      obj15 = {
-        hasIcons: false,
-        accessibilityLabel: null,
-        value: null,
-        onChange: null,
-        children: options.map((build) => {
-              const obj = { value: build.build, label: build.label, disabled };
-              return metroRequire(TableRadioRow.TableRadioRow, obj, build.build);
-            })
-      };
-      TableRadioGroup = tmp6(6946).TableRadioGroup;
-      tmp9Result4 = tmp9(View, obj7);
-    }
-  }
-  items[3] = tmp9Result4;
-  return closure_7(Stack, obj);
+  items[1] = tmp4Result;
+  return tmp(Stack, obj);
 };

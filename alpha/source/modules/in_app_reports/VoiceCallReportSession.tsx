@@ -1,10 +1,10 @@
-// Module ID: 8325
-// Function ID: 8326
+// Module ID: 8326
+// Function ID: 8327
 // Name: VoiceCallReportSession
 // Dependencies: [5147, 2]
 // Exports: getVoiceCallReportSession, markVoiceCallReported
 
-// Module 8325 (VoiceCallReportSession)
+// Module 8326 (VoiceCallReportSession)
 import SelectedChannelStore_mod from "SelectedChannelStore" /* 5147 */;
 import size from "module_2" /* 2 */;
 

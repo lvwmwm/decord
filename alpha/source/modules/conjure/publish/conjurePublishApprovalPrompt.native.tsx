@@ -1,12 +1,12 @@
-// Module ID: 10855
-// Function ID: 10856
+// Module ID: 10846
+// Function ID: 10847
 // Name: conjurePublishApprovalPrompt
-// Dependencies: [10853, 10856, 5950, 2]
+// Dependencies: [10844, 10847, 5950, 2]
 // Exports: promptPublishApproval
 
-// Module 10855 (conjurePublishApprovalPrompt)
+// Module 10846 (conjurePublishApprovalPrompt)
 import LinkingDefault from "Linking" /* 5950 */;
-import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 10856 */;
+import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 10847 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ export function promptPublishApproval(approval_url, c4) {
   const tmp = _require;
   if (obj2.validPublishApproval(approval_url, publishApprovalKindResult)) {
     const tmp6 = ConjurePublishBlockedSheetDefault;
-    tmp6(tmp(10853).PUBLISH_APPROVAL_BLOCKED_REASONS[publishApprovalKindResult], c4, () => {
+    tmp6(tmp(10844).PUBLISH_APPROVAL_BLOCKED_REASONS[publishApprovalKindResult], c4, () => {
       const obj = LinkingDefault;
       obj.openURL(approval_url);
     });

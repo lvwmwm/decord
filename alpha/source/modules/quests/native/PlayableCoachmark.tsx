@@ -1,10 +1,10 @@
-// Module ID: 19910
-// Function ID: 19911
+// Module ID: 19923
+// Function ID: 19924
 // Name: PlayableCoachmark
-// Dependencies: [32, 19, 17, 2124, 17231, 1071, 5090, 21, 5244, 575, 572, 9865, 6891, 1113, 4829, 19911, 11552, 504, 1091, 16491, 9720, 5076, 7661, 2]
+// Dependencies: [32, 19, 17, 2124, 17236, 1071, 5090, 21, 5244, 575, 572, 9865, 6891, 1113, 4829, 19924, 11559, 504, 1091, 16494, 9720, 5076, 7661, 2]
 // Exports: default
 
-// Module 19910 (PlayableCoachmark)
+// Module 19923 (PlayableCoachmark)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,13 +13,13 @@ import intl4 from "intl" /* 1113 */;
 import _modDef4829 from "module_4829" /* 4829 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import PlayableTypes from "PlayableTypes" /* 9865 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16491 */;
-import _modDef19911 from "module_19911" /* 19911 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16494 */;
+import _modDef19924 from "module_19924" /* 19924 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import PlayableStore from "PlayableStore" /* 17231 */;
+import PlayableStore from "PlayableStore" /* 17236 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -68,8 +68,8 @@ function SelectedCoachmark(frameId) {
     intl = intl4.intl;
     intl2 = intl4.intl;
     intl3 = intl4.intl;
-    obj2 = { type: "image", src: { uri: _modDef19911 }, aspectRatio: "16/9" };
-    ({ uri: _modDef19911 });
+    obj2 = { type: "image", src: { uri: _modDef19924 }, aspectRatio: "16/9" };
+    ({ uri: _modDef19924 });
     return obj;
   }, items2);
   let obj2 = frameId(onPresentationChange[16]);

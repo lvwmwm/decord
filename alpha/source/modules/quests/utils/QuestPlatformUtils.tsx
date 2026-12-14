@@ -1,7 +1,7 @@
 // Module ID: 9878
 // Function ID: 9879
 // Name: QuestPlatformUtils
-// Dependencies: [6106, 1071, 9749, 6114, 9740, 9842, 6113, 7915, 1113, 1381, 9861, 5982, 9879, 9741, 1108, 9874, 5946, 9880, 9883, 1271, 9899, 9901, 9902, 9752, 8273, 572, 2]
+// Dependencies: [6106, 1071, 9749, 6114, 9740, 9842, 6113, 7915, 1113, 1381, 9861, 5982, 9879, 9741, 1108, 9874, 5946, 9880, 9883, 1271, 9899, 9901, 9902, 9752, 8274, 572, 2]
 // Exports: getExpiredCredentialsHintMessage, getPlatformTypeForHintMessage, isQuestSupportedOnWeb, openAdGameLinkDirectly, openAddConsoleConnectionModal, openAuthorizationConnectionModal, openConsoleConnectionSettings, openGameLinkDirectly, openSingleConsoleConnectionModal, supportedTaskPlatforms
 
 // Module 9878 (QuestPlatformUtils)
@@ -13,7 +13,7 @@ import QuestConstants from "QuestConstants" /* 6106 */;
 import AdCreativeType from "AdCreativeType" /* 6113 */;
 import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6114 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import captureAdUserAction3 from "captureAdUserAction" /* 9740 */;
 import AnalyticsActions from "AnalyticsActions" /* 9741 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;

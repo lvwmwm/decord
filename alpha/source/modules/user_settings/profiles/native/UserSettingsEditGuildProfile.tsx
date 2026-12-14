@@ -1,17 +1,17 @@
-// Module ID: 16731
-// Function ID: 16732
+// Module ID: 16734
+// Function ID: 16735
 // Name: UserSettingsEditGuildProfile
-// Dependencies: [19, 17, 8716, 1389, 21, 5244, 575, 7667, 7694, 504, 16598, 10448, 8806, 16732, 6857, 6708, 14829, 5671, 16734, 2125, 16735, 2]
+// Dependencies: [19, 17, 8717, 1389, 21, 5244, 575, 7667, 7694, 504, 16601, 10448, 8807, 16735, 6857, 6708, 14832, 5671, 16737, 2125, 16738, 2]
 // Exports: default
 
-// Module 16731 (UserSettingsEditGuildProfile)
+// Module 16734 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8806 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8807 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10448 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14829 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14832 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -67,7 +67,7 @@ export default function UserSettingsEditGuildProfile(arg0) {
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const tmp7 = guild(16598)();
+  const tmp7 = guild(16601)();
   guild = tmp7.guild;
   ({ resetPending: c2, handleSubmit: c3 } = tmp7);
   let obj2 = stateFromStores(504);
@@ -128,12 +128,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
       items3 = [showGuildSelector, ];
       const _HermesInternal = HermesInternal;
       const obj7 = { currentUser: stateFromStores, header };
-      const tmp2Result2 = tmp2(16735);
+      const tmp2Result2 = tmp2(16738);
       items3[1] = tmp11(tmp2Result2, obj7, "" + stateFromStores.id + "-" + guild.id);
       return tmp15(AnalyticsLocationProvider, obj6);
     }
   }
   const obj8 = { children: items4 };
-  items4 = [header, closure_7(tmp2(16732), {})];
+  items4 = [header, closure_7(tmp2(16735), {})];
   return closure_9(closure_8, obj8);
 };

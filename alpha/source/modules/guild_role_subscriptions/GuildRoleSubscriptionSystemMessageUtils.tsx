@@ -1,17 +1,17 @@
-// Module ID: 8500
-// Function ID: 8501
+// Module ID: 8501
+// Function ID: 8502
 // Name: GuildRoleSubscriptionSystemMessageUtils
-// Dependencies: [5115, 1389, 8501, 1071, 11, 1113, 7740, 5621, 2]
+// Dependencies: [5115, 1389, 8502, 1071, 11, 1113, 7740, 5621, 2]
 // Exports: getRoleSubscriptionPurchaseStickerCTA, getRoleSubscriptionPurchaseSystemMessageAstFormattedContent, getRoleSubscriptionPurchaseSystemMessageContentMobile, getRoleSubscriptionPurchaseSystemMessageEventProperties, getRoleSubscriptionPurchaseSystemMessageFormattedContent, isEligibleForRoleSubscriptionPurchaseSystemMessageSettings, pickRoleSubscriptionPurchaseSticker, trackRoleSubscriptionPurchaseMessageTierClick
 
-// Module 8500 (GuildRoleSubscriptionSystemMessageUtils)
+// Module 8501 (GuildRoleSubscriptionSystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl2 from "intl" /* 1113 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
 import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7740 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildRoleSubscriptionSystemMessageConstants from "GuildRoleSubscriptionSystemMessageConstants" /* 8501 */;
+import GuildRoleSubscriptionSystemMessageConstants from "GuildRoleSubscriptionSystemMessageConstants" /* 8502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 16969
-// Function ID: 16970
+// Module ID: 16974
+// Function ID: 16975
 // Name: FamilyCenterActivityTotal
-// Dependencies: [19, 17, 21, 5244, 575, 16968, 8410, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 16973, 8411, 5762, 2]
 // Exports: default
 
-// Module 16969 (FamilyCenterActivityTotal)
+// Module 16974 (FamilyCenterActivityTotal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8410 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16968 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 16973 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

@@ -1,14 +1,14 @@
-// Module ID: 11792
-// Function ID: 11793
+// Module ID: 11799
+// Function ID: 11800
 // Name: notficationSettingsChannelFlagUtils
-// Dependencies: [6100, 6101, 1081, 7621, 10984, 7616, 2]
+// Dependencies: [6100, 6101, 1081, 7621, 10991, 7616, 2]
 // Exports: updateChannelUnreadSetting
 
-// Module 11792 (notficationSettingsChannelFlagUtils)
+// Module 11799 (notficationSettingsChannelFlagUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10984 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10991 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import size from "module_2" /* 2 */;
 

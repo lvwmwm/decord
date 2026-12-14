@@ -1,12 +1,12 @@
-// Module ID: 12979
-// Function ID: 12980
+// Module ID: 12981
+// Function ID: 12982
 // Name: ChatTTITracker
-// Dependencies: [21, 12234, 9, 2]
+// Dependencies: [21, 12236, 9, 2]
 // Exports: ChatTTITracker
 
-// Module 12979 (ChatTTITracker)
+// Module 12981 (ChatTTITracker)
 import TTITrackerDefault from "TTITracker" /* 9 */;
-import TTIMeasurementView from "TTIMeasurementView" /* 12234 */;
+import TTIMeasurementView from "TTIMeasurementView" /* 12236 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

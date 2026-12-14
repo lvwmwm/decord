@@ -1,10 +1,10 @@
-// Module ID: 14366
-// Function ID: 14367
+// Module ID: 14371
+// Function ID: 14372
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5440, 1071, 21, 5244, 3, 14367, 14368, 8055, 14369, 13897, 1380, 14354, 14370, 14371, 1382, 14372, 14373, 1258, 563, 5669, 1113, 14379, 14345, 5902, 2]
+// Dependencies: [32, 5, 19, 5440, 1071, 21, 5244, 3, 14372, 14373, 8056, 14374, 13903, 1380, 14359, 14375, 14376, 1382, 14377, 14378, 1258, 563, 5669, 1113, 14384, 14350, 5902, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14366 (BaseEmbeddedAppWebView)
+// Module 14371 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,8 +12,8 @@ import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import WebView2 from "WebView" /* 8055 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14367 */;
+import WebView2 from "WebView" /* 8056 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14372 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -353,7 +353,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               let c7;
@@ -461,7 +461,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
                   c7 = 0;
                 }
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp31) {
                 closure_6 = tmp31;
                 if (0 === c7) {

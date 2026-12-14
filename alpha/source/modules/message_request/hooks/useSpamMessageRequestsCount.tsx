@@ -1,10 +1,10 @@
-// Module ID: 19874
-// Function ID: 19875
+// Module ID: 19887
+// Function ID: 19888
 // Name: useSpamMessageRequestsCount
 // Dependencies: [5431, 504, 2]
 // Exports: useSpamMessageRequestCount
 
-// Module 19874 (useSpamMessageRequestsCount)
+// Module 19887 (useSpamMessageRequestsCount)
 import get_initialized from "get initialized" /* 504 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
 import size from "module_2" /* 2 */;

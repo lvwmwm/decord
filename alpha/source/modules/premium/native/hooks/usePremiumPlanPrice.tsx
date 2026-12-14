@@ -1,7 +1,7 @@
 // Module ID: 10131
 // Function ID: 10132
 // Name: usePremiumPlanPrice
-// Dependencies: [19, 2184, 6040, 1071, 1082, 8735, 10132, 504, 10135, 8620, 1381, 6719, 559, 7746, 6030, 2]
+// Dependencies: [19, 2184, 6040, 1071, 1082, 8736, 10132, 504, 10135, 8621, 1381, 6719, 559, 7746, 6030, 2]
 // Exports: default
 
 // Module 10131 (usePremiumPlanPrice)

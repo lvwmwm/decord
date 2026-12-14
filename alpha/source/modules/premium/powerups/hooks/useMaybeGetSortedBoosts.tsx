@@ -1,16 +1,16 @@
-// Module ID: 13607
-// Function ID: 13608
+// Module ID: 13613
+// Function ID: 13614
 // Name: useMaybeGetSortedBoosts
-// Dependencies: [32, 19, 13589, 6085, 5156, 5115, 504, 13608, 8517, 11, 1113, 2]
+// Dependencies: [32, 19, 13595, 6085, 5156, 5115, 504, 13614, 8518, 11, 1113, 2]
 // Exports: default, useGetBoostUserConfig
 
-// Module 13607 (useMaybeGetSortedBoosts)
+// Module 13613 (useMaybeGetSortedBoosts)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl2 from "intl" /* 1113 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8517 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8518 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13589 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13595 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6085 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;

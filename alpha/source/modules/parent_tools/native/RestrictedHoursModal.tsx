@@ -1,10 +1,10 @@
-// Module ID: 20306
-// Function ID: 20307
+// Module ID: 20319
+// Function ID: 20320
 // Name: RestrictedHoursModal
-// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 6702, 1634, 20307, 504, 1659, 5788, 1113, 2881, 8047, 5958, 20308, 5398, 5762, 7369, 20309, 5910, 20305, 5756, 12161, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 6702, 1634, 20320, 504, 1659, 5788, 1113, 2881, 8048, 5958, 20321, 5398, 5762, 7369, 20322, 5910, 20318, 5756, 12163, 2]
 // Exports: default
 
-// Module 20306 (RestrictedHoursModal)
+// Module 20319 (RestrictedHoursModal)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5756 */;
@@ -12,8 +12,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6702 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20305 */;
-import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20309 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20318 */;
+import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20322 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

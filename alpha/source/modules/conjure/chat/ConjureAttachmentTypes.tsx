@@ -1,10 +1,10 @@
-// Module ID: 19121
-// Function ID: 19122
+// Module ID: 19127
+// Function ID: 19128
 // Name: ConjureAttachmentTypes
 // Dependencies: [5921, 2]
 // Exports: conjureAttachmentLimit, formatConjureAttachmentLimit, isConjureAttachmentWithinLimit
 
-// Module 19121 (ConjureAttachmentTypes)
+// Module 19127 (ConjureAttachmentTypes)
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import size from "module_2" /* 2 */;
 

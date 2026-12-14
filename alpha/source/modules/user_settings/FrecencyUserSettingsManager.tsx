@@ -1,9 +1,9 @@
-// Module ID: 20403
-// Function ID: 20404
+// Module ID: 20416
+// Function ID: 20417
 // Name: FrecencyUserSettingsManager
 // Dependencies: [5, 9973, 9972, 6118, 5448, 6158, 6167, 1233, 1081, 1366, 1088, 7620, 5073, 1234, 1235, 12, 2]
 
-// Module 20403 (FrecencyUserSettingsManager)
+// Module 20416 (FrecencyUserSettingsManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
@@ -76,7 +76,7 @@ let actions = function _saveProtos() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -108,12 +108,12 @@ let actions = function _saveProtos() {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp4) {
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;

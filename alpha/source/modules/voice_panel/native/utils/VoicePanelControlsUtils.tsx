@@ -1,13 +1,13 @@
-// Module ID: 13263
-// Function ID: 13264
+// Module ID: 13269
+// Function ID: 13270
 // Name: VoicePanelControlsUtils
-// Dependencies: [11684, 11687, 11682, 2]
+// Dependencies: [11691, 11694, 11689, 2]
 // Exports: getControlsDefaultWidth, getControlsDrawerOpenWidth
 
-// Module 13263 (VoicePanelControlsUtils)
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11682 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11687 */;
+// Module 13269 (VoicePanelControlsUtils)
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11694 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

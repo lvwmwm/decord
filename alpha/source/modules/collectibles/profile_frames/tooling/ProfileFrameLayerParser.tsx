@@ -1,13 +1,13 @@
-// Module ID: 8857
-// Function ID: 8858
+// Module ID: 8858
+// Function ID: 8859
 // Name: ProfileFrameLayerParser
-// Dependencies: [717, 8858, 8859, 8860, 2]
+// Dependencies: [717, 8859, 8860, 8861, 2]
 // Exports: compareLayerFiles, isPreviewFilename, parseLayerFilename
 
-// Module 8857 (ProfileFrameLayerParser)
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8858 */;
-import ProfileFrameLayerType from "ProfileFrameLayerType" /* 8859 */;
-import ProfileFrameLayerAnchor from "ProfileFrameLayerAnchor" /* 8860 */;
+// Module 8858 (ProfileFrameLayerParser)
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8859 */;
+import ProfileFrameLayerType from "ProfileFrameLayerType" /* 8860 */;
+import ProfileFrameLayerAnchor from "ProfileFrameLayerAnchor" /* 8861 */;
 import _toArray from "_toArray" /* 717 */;
 import size from "module_2" /* 2 */;
 

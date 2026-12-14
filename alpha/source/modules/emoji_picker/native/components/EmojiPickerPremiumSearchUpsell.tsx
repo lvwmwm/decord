@@ -1,15 +1,15 @@
-// Module ID: 11135
-// Function ID: 11136
+// Module ID: 11142
+// Function ID: 11143
 // Name: EmojiPickerPremiumSearchUpsell
-// Dependencies: [19, 1389, 1071, 1391, 21, 5244, 1258, 9995, 10095, 10034, 10076, 2180, 11136, 1113, 8764, 575, 2]
+// Dependencies: [19, 1389, 1071, 1391, 21, 5244, 1258, 9995, 10095, 10034, 10076, 2180, 11143, 1113, 8765, 575, 2]
 // Exports: useEmojiPickerPremiumSearchUpsellClick, useEmojiPickerPremiumSearchUpsellViewed
 
-// Module 11135 (EmojiPickerPremiumSearchUpsell)
+// Module 11142 (EmojiPickerPremiumSearchUpsell)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10076 */;
-import PremiumExpressionPickerSearchUpsellDefault from "PremiumExpressionPickerSearchUpsell" /* 11136 */;
+import PremiumExpressionPickerSearchUpsellDefault from "PremiumExpressionPickerSearchUpsell" /* 11143 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -108,7 +108,7 @@ const memoResult = react.memo(function EmojiPickerListPremiumSearchUpsell(guildI
     stringResult = string(t.pj0XBN);
   }
   obj4 = { size: "sm", color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, style: tmp.nitroIcon };
-  NitroWheelIcon = tmp2(8764).NitroWheelIcon;
+  NitroWheelIcon = tmp2(8765).NitroWheelIcon;
   return jsx(tmp11, obj3);
 });
 let result = size.fileFinishedImporting("modules/emoji_picker/native/components/EmojiPickerPremiumSearchUpsell.tsx");

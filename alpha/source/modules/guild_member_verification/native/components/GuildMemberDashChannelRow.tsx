@@ -1,10 +1,10 @@
-// Module ID: 18506
-// Function ID: 18507
+// Module ID: 18512
+// Function ID: 18513
 // Name: GuildMemberDashChannelRow
-// Dependencies: [19, 1071, 5100, 5799, 21, 5244, 575, 18507, 6655, 5279, 1099, 13378, 1113, 6814, 1188, 2]
+// Dependencies: [19, 1071, 5100, 5799, 21, 5244, 575, 18513, 6655, 5279, 1099, 13384, 1113, 6814, 1188, 2]
 // Exports: default
 
-// Module 18506 (GuildMemberDashChannelRow)
+// Module 18512 (GuildMemberDashChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -43,7 +43,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   let tmp = closure_8();
   const id = guild.id;
-  let obj = id(18507);
+  let obj = id(18513);
   let num = obj.useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;
@@ -65,15 +65,15 @@ export default function GuildMemberDashChannelRow(arg0) {
     const obj = router_utils;
     obj.transitionTo(hasOwnProperty.CHANNEL(id, StaticChannelRoute.MEMBER_SAFETY));
   }, items1);
-  const ChannelModes = tmp2(13378).ChannelModes;
+  const ChannelModes = tmp2(13384).ChannelModes;
   const tmp7 = selected ? ChannelModes.SELECTED : ChannelModes.DEFAULT;
-  hasItem(13378);
+  hasItem(13384);
   const intl = tmp2(1113).intl;
   ({ name: intl2.string(id(1113).t["9Oq93m"]), mode: tmp7 });
-  const BaseChannelName = tmp2(13378).BaseChannelName;
+  const BaseChannelName = tmp2(13384).BaseChannelName;
   intl2 = tmp2(1113).intl;
   ({ mode: tmp7, IconComponent: id(6814).GroupIcon });
-  const BaseChannelIcon = tmp2(13378).BaseChannelIcon;
+  const BaseChannelIcon = tmp2(13384).BaseChannelIcon;
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: num };

@@ -1,10 +1,10 @@
-// Module ID: 18731
-// Function ID: 18732
+// Module ID: 18737
+// Function ID: 18738
 // Name: UnreadBars
-// Dependencies: [19, 17, 5245, 1071, 21, 5244, 5846, 575, 5241, 5304, 5673, 5674, 1188, 1113, 504, 13432, 2]
+// Dependencies: [19, 17, 5245, 1071, 21, 5244, 5846, 575, 5241, 5304, 5673, 5674, 1188, 1113, 504, 13438, 2]
 // Exports: default
 
-// Module 18731 (UnreadBars)
+// Module 18737 (UnreadBars)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import native from "native" /* 1188 */;
 import native2 from "native" /* 5304 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import TransitionGroup2 from "TransitionGroup" /* 13432 */;
+import TransitionGroup2 from "TransitionGroup" /* 13438 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;

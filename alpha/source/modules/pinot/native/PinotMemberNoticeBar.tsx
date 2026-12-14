@@ -1,18 +1,18 @@
-// Module ID: 11819
-// Function ID: 11820
+// Module ID: 11821
+// Function ID: 11822
 // Name: PinotMemberNoticeBar
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 11820, 11809, 5950, 2195, 5762, 1113, 3667, 6866, 6941, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 11822, 11816, 5950, 2195, 5762, 1113, 3667, 6866, 6941, 2]
 // Exports: PinotMemberNoticeBar
 
-// Module 11819 (PinotMemberNoticeBar)
+// Module 11821 (PinotMemberNoticeBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import PinotAnalytics from "PinotAnalytics" /* 11809 */;
-import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11820 */;
+import PinotAnalytics from "PinotAnalytics" /* 11816 */;
+import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11822 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

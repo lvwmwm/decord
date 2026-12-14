@@ -1,20 +1,20 @@
-// Module ID: 13054
-// Function ID: 13055
+// Module ID: 13056
+// Function ID: 13057
 // Name: AppLauncherSearchUtils
-// Dependencies: [32, 19, 9973, 9971, 9972, 13055, 6730, 6731, 9976, 2123, 12269, 11267, 13024, 13057, 12, 12240, 504, 7896, 13056, 13058, 2]
+// Dependencies: [32, 19, 9973, 9971, 9972, 13057, 6730, 6731, 9976, 2123, 12271, 11274, 13026, 13059, 12, 12242, 504, 7896, 13058, 13060, 2]
 // Exports: bucketApplicationDescriptionContains, bucketApplicationDescriptionStartsWith, bucketApplicationNameContains, bucketApplicationNameStartsWith, bucketCommandNameContains, bucketCommandOptionNameContains, bucketCommandSectionNameContains, bucketCommandSectionNameStartsWith, bucketFullCommandNameStartsWith, bucketOptionNameStartsWithOrCommandAndOptionStartsWith, bucketRootCommandNameStartsWith, defaultApplicationBucketing, defaultCommandBucketing, defaultCommandsSort, filterApplicationAllowed, filterCommandAllowed, sortCommandsByFreceny, useApplicationCommandsInContext, useGlobalSearchResults, useLocalSearchResults
 
-// Module 13054 (AppLauncherSearchUtils)
+// Module 13056 (AppLauncherSearchUtils)
 import Server from "Server" /* 2123 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7896 */;
 import CommandPermissionContext from "CommandPermissionContext" /* 9976 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12269 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13055 */;
-import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13056 */;
-import ArraySearch from "ArraySearch" /* 13057 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13058 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12271 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13057 */;
+import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13058 */;
+import ArraySearch from "ArraySearch" /* 13059 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13060 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9973 */;
@@ -127,7 +127,7 @@ function useApplicationsInContext(allowFetch) {
     includeNonEmbeddedApps = includeBuiltIn;
   }
   if (includeNonEmbeddedApps) {
-    items2.push(onlyWithCommands(12269).FAKE_BUILT_IN_APP);
+    items2.push(onlyWithCommands(12271).FAKE_BUILT_IN_APP);
   }
   let obj = { apps: items2, loading: tmp28 };
   let fetching;
@@ -742,7 +742,7 @@ export function bucketCommandSectionNameStartsWith(arg0, arg1) {
       AppLauncherUtils;
       const tmp3 = require;
       if (FAKE_BUILT_IN_APP == null) {
-        FAKE_BUILT_IN_APP = tmp3(12269).FAKE_BUILT_IN_APP;
+        FAKE_BUILT_IN_APP = tmp3(12271).FAKE_BUILT_IN_APP;
       }
       const sectionName = getSectionName(FAKE_BUILT_IN_APP);
       const toLocaleLowerCaseResult = sectionName.toLocaleLowerCase();
@@ -766,7 +766,7 @@ export function bucketCommandSectionNameContains(arg0, arg1) {
       AppLauncherUtils;
       const tmp3 = require;
       if (FAKE_BUILT_IN_APP == null) {
-        FAKE_BUILT_IN_APP = tmp3(12269).FAKE_BUILT_IN_APP;
+        FAKE_BUILT_IN_APP = tmp3(12271).FAKE_BUILT_IN_APP;
       }
       const sectionName = getSectionName(FAKE_BUILT_IN_APP);
       const toLocaleLowerCaseResult = sectionName.toLocaleLowerCase();
@@ -1357,7 +1357,7 @@ export function useGlobalSearchResults(fetches) {
     tmp = substr;
   }
   const tmp3 = query;
-  const tmp5 = entrypoint === query(12240).AppLauncherEntrypoint.VOICE;
+  const tmp5 = entrypoint === query(12242).AppLauncherEntrypoint.VOICE;
   dependencyMap = tmp5;
   guild_id = undefined;
   if ("channel" === context.type) {

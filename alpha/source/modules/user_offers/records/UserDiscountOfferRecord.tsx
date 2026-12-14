@@ -1,9 +1,9 @@
-// Module ID: 8630
-// Function ID: 8631
+// Module ID: 8631
+// Function ID: 8632
 // Name: UserDiscountOfferRecord
 // Dependencies: [1409, 6058, 2]
 
-// Module 8630 (UserDiscountOfferRecord)
+// Module 8631 (UserDiscountOfferRecord)
 import Record from "Record" /* 1409 */;
 import DiscountRecord from "DiscountRecord" /* 6058 */;
 import size from "module_2" /* 2 */;

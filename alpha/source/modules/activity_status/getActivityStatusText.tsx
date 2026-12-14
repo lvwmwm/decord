@@ -1,14 +1,14 @@
 // Module ID: 10644
 // Function ID: 10645
 // Name: getActivityStatusText
-// Dependencies: [5624, 10645, 9374, 5625, 10646, 1113, 10647, 10648, 8817, 2]
+// Dependencies: [5624, 10645, 9374, 5625, 10646, 1113, 10647, 10648, 8818, 2]
 // Exports: default
 
 // Module 10644 (getActivityStatusText)
 import intl9 from "intl" /* 1113 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 5625 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8817 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8818 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9374 */;
 import StatusDisplayTypes from "StatusDisplayTypes" /* 10645 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10647 */;

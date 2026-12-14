@@ -1,10 +1,10 @@
-// Module ID: 14717
-// Function ID: 14718
+// Module ID: 14722
+// Function ID: 14723
 // Name: conjureFrameSound
 // Dependencies: [2]
 // Exports: showsFrameSoundToggle
 
-// Module 14717 (conjureFrameSound)
+// Module 14722 (conjureFrameSound)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/background_frames/conjureFrameSound.tsx");

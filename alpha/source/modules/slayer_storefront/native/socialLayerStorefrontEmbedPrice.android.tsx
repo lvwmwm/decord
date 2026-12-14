@@ -1,10 +1,10 @@
-// Module ID: 11916
-// Function ID: 11917
+// Module ID: 11918
+// Function ID: 11919
 // Name: socialLayerStorefrontEmbedPrice
 // Dependencies: [19, 502, 6629, 1071, 6040, 504, 2193, 10133, 2]
 // Exports: getSocialLayerStorefrontEmbedPrice, useFetchSocialLayerStorefrontEmbedPrices
 
-// Module 11916 (socialLayerStorefrontEmbedPrice)
+// Module 11918 (socialLayerStorefrontEmbedPrice)
 import Constants from "Constants" /* 1071 */;
 import IAPStoreDefault from "IAPStore" /* 6040 */;
 import GPlayActionCreators from "GPlayActionCreators" /* 10133 */;
@@ -51,7 +51,7 @@ export function useFetchSocialLayerStorefrontEmbedPrices(singleSkuIds) {
   let items = [SKUStore];
   let items1 = [singleSkuIds];
   const stateFromStoresArray = obj.useStateFromStoresArray(items, () => {
-    const f131805 = (item) => {
+    const f131879 = (item) => {
       let items1;
       const value = closure_1_5.get(item);
       let tmp2;
@@ -69,8 +69,8 @@ export function useFetchSocialLayerStorefrontEmbedPrices(singleSkuIds) {
       }
       return items1;
     };
-    let items = [...new Set(singleSkuIds.flatMap(f131805))];
-    new Set(singleSkuIds.flatMap(f131805));
+    let items = [...new Set(singleSkuIds.flatMap(f131879))];
+    new Set(singleSkuIds.flatMap(f131879));
     return items;
   }, items1);
   let tmp2 = require("get initialized");

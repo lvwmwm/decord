@@ -1,10 +1,10 @@
-// Module ID: 20374
-// Function ID: 20375
+// Module ID: 20387
+// Function ID: 20388
 // Name: passThrough
 // Dependencies: [2]
 // Exports: asIterable, captureMessageData, protectConstructors, protectPrototype, protectStatics, protectWindow
 
-// Module 20374 (passThrough)
+// Module 20387 (passThrough)
 import size from "module_2" /* 2 */;
 
 function passThrough(arg0) {

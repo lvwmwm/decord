@@ -1,15 +1,15 @@
-// Module ID: 8806
-// Function ID: 8807
+// Module ID: 8807
+// Function ID: 8808
 // Name: maybeFetchUserProfile
-// Dependencies: [5, 5093, 5156, 7852, 8350, 8702, 7691, 7862, 8807, 5363, 2]
+// Dependencies: [5, 5093, 5156, 7852, 8351, 8703, 7691, 7862, 8808, 5363, 2]
 // Exports: default, hasRecentProfileFetchFailure
 
-// Module 8806 (maybeFetchUserProfile)
+// Module 8807 (maybeFetchUserProfile)
 import ConnectionsUtils from "ConnectionsUtils" /* 7691 */;
 import UserActionCreators from "UserActionCreators" /* 7862 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import useAvatarColor from "useAvatarColor" /* 8702 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8807 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+import useAvatarColor from "useAvatarColor" /* 8703 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8808 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

@@ -1,10 +1,10 @@
-// Module ID: 14611
-// Function ID: 14612
+// Module ID: 14616
+// Function ID: 14617
 // Name: ContentImpressionTracker
-// Dependencies: [5, 19, 9702, 14610, 1071, 21, 1271, 6113, 9746, 9899, 9900, 9904, 9902, 9753, 9752, 9709, 9738, 9842, 9740, 9710, 9741, 5998, 6003, 9876, 504, 5771, 9877, 2]
+// Dependencies: [5, 19, 9702, 14615, 1071, 21, 1271, 6113, 9746, 9899, 9900, 9904, 9902, 9753, 9752, 9709, 9738, 9842, 9740, 9710, 9741, 5998, 6003, 9876, 504, 5771, 9877, 2]
 // Exports: QuestContentImpressionTracker
 
-// Module 14611 (ContentImpressionTracker)
+// Module 14616 (ContentImpressionTracker)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
@@ -21,7 +21,7 @@ import IosAttributionMetrics from "IosAttributionMetrics" /* 9904 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import QuestStore from "QuestStore" /* 9702 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14610 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14615 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -119,7 +119,7 @@ class QuestContentImpression {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -228,7 +228,7 @@ class QuestContentImpression {
               closure_129_0.onImpressionCallback();
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c3 = 3;

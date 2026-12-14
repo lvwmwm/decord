@@ -1,21 +1,21 @@
-// Module ID: 16977
-// Function ID: 16978
+// Module ID: 16982
+// Function ID: 16983
 // Name: FamilyCenterActivityItemPreview
-// Dependencies: [19, 17, 8863, 21, 5244, 16976, 575, 5958, 8848, 8887, 8851, 13136, 10144, 8764, 2118, 2115, 2]
+// Dependencies: [19, 17, 8864, 21, 5244, 16981, 575, 5958, 8849, 8888, 8852, 13140, 10144, 8765, 2118, 2115, 2]
 // Exports: default
 
-// Module 16977 (FamilyCenterActivityItemPreview)
+// Module 16982 (FamilyCenterActivityItemPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2115 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import NameplateUtils from "NameplateUtils" /* 8848 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8851 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 8863 */;
-import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8887 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16976 */;
+import NameplateUtils from "NameplateUtils" /* 8849 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8852 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 8864 */;
+import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8888 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16981 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ function SubscriptionPreview(arg0) {
     if (obj4.isGuildBoostSubscription(subscriptionPlanId)) {
       let NitroWheelIcon = tmp5(10144).BoostGemIcon;
     } else {
-      NitroWheelIcon = tmp5(8764).NitroWheelIcon;
+      NitroWheelIcon = tmp5(8765).NitroWheelIcon;
     }
     return <tmp8 style={styles.purchasePlaceholder}>{null}</tmp8>;
   }

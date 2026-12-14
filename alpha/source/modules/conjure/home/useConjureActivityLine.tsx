@@ -1,13 +1,13 @@
-// Module ID: 19513
-// Function ID: 19514
+// Module ID: 19526
+// Function ID: 19527
 // Name: useConjureActivityLine
-// Dependencies: [7807, 504, 7808, 19278, 19297, 2]
+// Dependencies: [7807, 504, 7808, 19285, 19305, 2]
 // Exports: default
 
-// Module 19513 (useConjureActivityLine)
+// Module 19526 (useConjureActivityLine)
 import conjureChatTurns from "conjureChatTurns" /* 7808 */;
-import ConjureTimelineTree from "ConjureTimelineTree" /* 19278 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19297 */;
+import ConjureTimelineTree from "ConjureTimelineTree" /* 19285 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19305 */;
 import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 import size from "module_2" /* 2 */;
 

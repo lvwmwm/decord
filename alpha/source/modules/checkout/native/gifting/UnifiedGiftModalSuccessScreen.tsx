@@ -1,15 +1,15 @@
-// Module ID: 13953
-// Function ID: 13954
+// Module ID: 13958
+// Function ID: 13959
 // Name: UnifiedGiftModalSuccessScreen
-// Dependencies: [19, 1071, 21, 5244, 575, 13954, 5809, 13965, 2125, 8273, 5794, 5958, 5762, 1113, 5777, 2]
+// Dependencies: [19, 1071, 21, 5244, 575, 13959, 5809, 13970, 2125, 8274, 5794, 5958, 5762, 1113, 5777, 2]
 // Exports: default
 
-// Module 13953 (UnifiedGiftModalSuccessScreen)
+// Module 13958 (UnifiedGiftModalSuccessScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -43,13 +43,13 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   const tmp = closure_7();
   const tmp2 = giftBadgeProgress;
   const items = [giftBadgeProgress, onClose];
-  const tmp4 = giftBadgeProgress(13954).GIFT_STYLE_IMG[giftStyle];
+  const tmp4 = giftBadgeProgress(13959).GIFT_STYLE_IMG[giftStyle];
   const callback = react.useCallback(() => {
     onClose();
     if (null != giftBadgeProgress) {
       const obj2 = { giftBadgeProgress: tmp2 };
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(13965, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
+      obj.pushLazy(asyncRequire(13970, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
     }
   }, items);
   const items1 = [onClose];

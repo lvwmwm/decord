@@ -1,10 +1,10 @@
-// Module ID: 20283
-// Function ID: 20284
+// Module ID: 20296
+// Function ID: 20297
 // Name: updateRules
 // Dependencies: [19, 1071, 21, 5258, 5753, 575, 5950, 2074, 1188, 2]
 // Exports: default
 
-// Module 20283 (updateRules)
+// Module 20296 (updateRules)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;

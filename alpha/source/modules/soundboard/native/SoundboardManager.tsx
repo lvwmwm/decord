@@ -1,18 +1,18 @@
-// Module ID: 16521
-// Function ID: 16522
+// Module ID: 16524
+// Function ID: 16525
 // Name: SoundboardManager
-// Dependencies: [5, 2137, 5147, 5448, 3, 16522, 11861, 16523, 16524, 10943, 2]
+// Dependencies: [5, 2137, 5147, 5448, 3, 16525, 11863, 16526, 16527, 10950, 2]
 
-// Module 16521 (SoundboardManager)
+// Module 16524 (SoundboardManager)
 import LoggerDefault from "Logger" /* 3 */;
-import SoundUtils from "SoundUtils" /* 10943 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11861 */;
-import getVolumeForSoundDefault from "getVolumeForSound" /* 16523 */;
+import SoundUtils from "SoundUtils" /* 10950 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11863 */;
+import getVolumeForSoundDefault from "getVolumeForSound" /* 16526 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import SoundboardStore from "SoundboardStore" /* 5448 */;
-import BaseSoundboardManager from "BaseSoundboardManager" /* 16522 */;
+import BaseSoundboardManager from "BaseSoundboardManager" /* 16525 */;
 import size from "module_2" /* 2 */;
 
 let closure_2;
@@ -58,7 +58,7 @@ class SoundboardManager extends BaseSoundboardManager {
             if (null != value) {
               value.stop();
             }
-            const tmp14 = tmp6(16524)(soundId);
+            const tmp14 = tmp6(16527)(soundId);
             const obj2 = SoundUtils;
             const sound = obj2.createSound(tmp14, "soundboard_sound", tmp8);
             sound.volume = tmp8;

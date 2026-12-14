@@ -1,16 +1,16 @@
-// Module ID: 18593
-// Function ID: 18594
+// Module ID: 18599
+// Function ID: 18600
 // Name: useWaterwheelsDiscoverAnalytics
-// Dependencies: [32, 19, 17, 502, 5276, 1071, 18591, 1507, 18594, 18595, 9001, 18582, 572, 2]
+// Dependencies: [32, 19, 17, 502, 5276, 1071, 18597, 1507, 18600, 18601, 9001, 18588, 572, 2]
 // Exports: default, useWaterwheelsDiscoverVisibility
 
-// Module 18593 (useWaterwheelsDiscoverAnalytics)
+// Module 18599 (useWaterwheelsDiscoverAnalytics)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9001 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18591 */;
-import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18595 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18597 */;
+import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18601 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -21,7 +21,7 @@ const require = globalThis.__r;
 let _require, navigation;
 
 let tmp;
-const WaterwheelsDiscoverJoinAttribution = tmp(18582);
+const WaterwheelsDiscoverJoinAttribution = tmp(18588);
 function toAnalyticsItems(arg0) {
   const items = [];
   const iter = arg0[Symbol.iterator]();
@@ -62,7 +62,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
   [tmp4, c2] = tmp3;
   let items = [navigation, first];
   const effect = react.useEffect(() => {
-    const f144050 = (initialized) => {
+    const f144149 = (initialized) => {
       let tmp = initialized;
       if (!initialized.initialized) {
         tmp = { visible, initialized: true };
@@ -77,7 +77,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       if (first != null) {
         obj.setVisible(tmp);
       }
-      update(f144050);
+      update(f144149);
     }
     let c0 = navigation.isFocused();
     navigation = "active" === closure_1_5.currentState;
@@ -89,7 +89,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       if (first != null) {
         obj.setVisible(tmp);
       }
-      update(f144050);
+      update(f144149);
     });
     let closure_4 = navigation.addListener("blur", () => {
       c0 = false;
@@ -97,7 +97,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       if (first != null) {
         obj.setVisible(false);
       }
-      update(f144050);
+      update(f144149);
     });
     let closure_5 = closure_1_5.addEventListener("change", (event) => {
       let tmp = "active" === event;
@@ -112,7 +112,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       if (first != null) {
         obj.setVisible(tmp2);
       }
-      update(f144050);
+      update(f144149);
     });
     let obj = closure_1_7;
     closure_1_7.addChangeListener(update);
@@ -126,7 +126,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
     if (c0 != null) {
       obj2.setVisible(tmp2);
     }
-    update(f144050);
+    update(f144149);
     return () => {
       closure_3();
       closure_4();
@@ -194,7 +194,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
   [first, dependencyMap] = react.useState({ visible: false, initialized: false });
   const items = [navigation, arg0];
   const effect = react.useEffect(() => {
-    const f144050 = (initialized) => {
+    const f144149 = (initialized) => {
       let tmp = initialized;
       if (!initialized.initialized) {
         tmp = { visible, initialized: true };
@@ -209,7 +209,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
       if (first != null) {
         obj.setVisible(tmp);
       }
-      update(f144050);
+      update(f144149);
     }
     let c0 = navigation.isFocused();
     navigation = "active" === closure_1_5.currentState;
@@ -221,7 +221,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
       if (first != null) {
         obj.setVisible(tmp);
       }
-      update(f144050);
+      update(f144149);
     });
     let closure_4 = navigation.addListener("blur", () => {
       c0 = false;
@@ -229,7 +229,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
       if (first != null) {
         obj.setVisible(false);
       }
-      update(f144050);
+      update(f144149);
     });
     let closure_5 = closure_1_5.addEventListener("change", (event) => {
       let tmp = "active" === event;
@@ -244,7 +244,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
       if (first != null) {
         obj.setVisible(tmp2);
       }
-      update(f144050);
+      update(f144149);
     });
     let obj = closure_1_7;
     closure_1_7.addChangeListener(update);
@@ -258,7 +258,7 @@ export function useWaterwheelsDiscoverVisibility(arg0) {
     if (c0 != null) {
       obj2.setVisible(tmp2);
     }
-    update(f144050);
+    update(f144149);
     return () => {
       closure_3();
       closure_4();

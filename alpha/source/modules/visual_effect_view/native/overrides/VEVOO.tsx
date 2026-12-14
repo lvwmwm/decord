@@ -1,9 +1,9 @@
-// Module ID: 18215
-// Function ID: 18216
+// Module ID: 18221
+// Function ID: 18222
 // Name: VEVOO
-// Dependencies: [19, 17, 5765, 573, 21, 5244, 575, 1659, 5773, 5779, 8252, 18216, 18218, 18219, 10652, 6941, 504, 17899, 2]
+// Dependencies: [19, 17, 5765, 573, 21, 5244, 575, 1659, 5773, 5779, 8253, 18222, 18224, 18225, 10652, 6941, 504, 17905, 2]
 
-// Module 18215 (VEVOO)
+// Module 18221 (VEVOO)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 573 */;
@@ -13,9 +13,9 @@ import spring_spring from "spring/spring" /* 5773 */;
 import springPresets from "springPresets" /* 5779 */;
 import XSmallIcon from "XSmallIcon" /* 6941 */;
 import ActionButtonDefault from "ActionButton" /* 10652 */;
-import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18216 */;
-import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18218 */;
-import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18219 */;
+import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18222 */;
+import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18224 */;
+import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18225 */;
 import react from "react" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 import Fragment from "Fragment" /* 21 */;
@@ -81,7 +81,7 @@ function VisualEffectViewOverrideOverlay_(arg0) {
   const obj2 = { style: tmp.scrollView, children: metroImportDefault(FormSection, obj3) };
   const View = tmp2(1659).View;
   obj3 = { title: "Blur View Global Overrides", sectionBodyStyle: tmp.scrollViewContent, children: items3 };
-  FormSection = tmp4(8252).FormSection;
+  FormSection = tmp4(8253).FormSection;
   items3 = [metroRequire(VEVOOPropBlurAmountDefault, {}), metroRequire(VEVOOPropTintColorDefault, {}), metroRequire(VEVOOPropBlurEffectNameDefault, {})];
   items4 = [metroRequire(ScrollView, obj2), ];
   const obj4 = { styles: tmp.close, type: "neutral", IconComponent: XSmallIcon.XSmallIcon, onPress: onClose, accessibilityLabel: "Close" };

@@ -1,10 +1,10 @@
-// Module ID: 11189
-// Function ID: 11190
+// Module ID: 11196
+// Function ID: 11197
 // Name: EmojiPickerCategoriesUnicodeShortcutItem
-// Dependencies: [32, 19, 17, 1071, 21, 5244, 1659, 9954, 1712, 6866, 1113, 11174, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 1659, 9954, 1712, 6866, 1113, 11181, 2]
 // Exports: default
 
-// Module 11189 (EmojiPickerCategoriesUnicodeShortcutItem)
+// Module 11196 (EmojiPickerCategoriesUnicodeShortcutItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;

@@ -1,9 +1,9 @@
-// Module ID: 8034
-// Function ID: 8035
+// Module ID: 8035
+// Function ID: 8036
 // Name: CallStore
 // Dependencies: [5093, 5147, 5276, 1071, 572, 1287, 12, 504, 2]
 
-// Module 8034 (CallStore)
+// Module 8035 (CallStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

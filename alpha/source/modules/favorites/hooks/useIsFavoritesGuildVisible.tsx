@@ -1,10 +1,10 @@
-// Module ID: 17508
-// Function ID: 17509
+// Module ID: 17513
+// Function ID: 17514
 // Name: useIsFavoritesGuildVisible
 // Dependencies: [5276, 5096, 5118, 504, 2]
 // Exports: default, isFavoritesGuildVisible
 
-// Module 17508 (useIsFavoritesGuildVisible)
+// Module 17513 (useIsFavoritesGuildVisible)
 import FavoritesUtils from "FavoritesUtils" /* 5118 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import FavoriteStore from "FavoriteStore" /* 5096 */;

@@ -1,10 +1,10 @@
-// Module ID: 8905
-// Function ID: 8906
+// Module ID: 8906
+// Function ID: 8907
 // Name: UserProfileAnalyticsUtils
-// Dependencies: [8906, 7609, 8637, 5822, 5156, 5623, 5186, 1389, 7852, 8790, 1071, 1082, 1416, 5624, 8809, 1258, 5621, 8912, 2]
+// Dependencies: [8907, 7609, 8638, 5822, 5156, 5623, 5186, 1389, 7852, 8791, 1071, 1082, 1416, 5624, 8810, 1258, 5621, 8913, 2]
 // Exports: getActivityType, getTrackUserRelationshipProperties, getUserStatus, maybeTrackUserProfileUiViewed, trackDmProfileToggled, trackUserProfileActivityAction, trackUserProfileActivityJoined, trackUserProfileBadgeAction, trackUserProfileEditAction, trackUserProfileEditSaved, trackUserProfileWishlistAction
 
-// Module 8905 (UserProfileAnalyticsUtils)
+// Module 8906 (UserProfileAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -12,11 +12,11 @@ import AvatarUtils from "AvatarUtils" /* 1416 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7609 */;
-import Constants3 from "Constants" /* 8790 */;
-import useDisplayProfile from "useDisplayProfile" /* 8809 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8912 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import Constants3 from "Constants" /* 8791 */;
+import useDisplayProfile from "useDisplayProfile" /* 8810 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8913 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import PresenceStore from "PresenceStore" /* 5623 */;

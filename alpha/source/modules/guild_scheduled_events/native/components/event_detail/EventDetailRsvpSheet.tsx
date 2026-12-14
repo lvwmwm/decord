@@ -1,7 +1,7 @@
 // Module ID: 9295
 // Function ID: 9296
 // Name: EventDetailRsvpSheet
-// Dependencies: [19, 17, 5623, 1389, 1082, 21, 5244, 575, 5846, 9296, 9299, 5762, 1113, 8252, 5958, 7667, 504, 1188, 9300, 5299, 5813, 9303, 6996, 6702, 7627, 2]
+// Dependencies: [19, 17, 5623, 1389, 1082, 21, 5244, 575, 5846, 9296, 9299, 5762, 1113, 8253, 5958, 7667, 504, 1188, 9300, 5299, 5813, 9303, 6996, 6702, 7627, 2]
 // Exports: default
 
 // Module 9295 (EventDetailRsvpSheet)
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5762 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import _mod8252 from "module_8252" /* 8252 */;
+import _mod8253 from "module_8253" /* 8253 */;
 import StageSparkleDefault from "StageSparkle" /* 9296 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9299 */;
 import EventDetailTypes from "EventDetailTypes" /* 9303 */;
@@ -76,7 +76,7 @@ function RemainingUsersRow(remainingUsersGroup) {
   const tmp = closure_9();
   const obj = { DEPRECATED_style: tmp.userListRow, leading: metroImportDefault(View, obj2), label: intl.formatToPlainString(intl2.t.BdQTfR, obj4) };
   obj2 = { style: tmp.remainingUsersIconContainer, children: metroImportDefault(tmp2, obj3) };
-  const FormRow = _mod8252.FormRow;
+  const FormRow = _mod8253.FormRow;
   obj3 = { source: AssetRegistryDefault, style: tmp.remainingUsersIcon };
   tmp2 = FastImageDefault;
   intl = intl2.intl;
@@ -141,7 +141,7 @@ const memoResult = react.memo(function UserRow(eventUser) {
     }
   };
   tmp7Result = null;
-  const FormRow = eventUser(8252).FormRow;
+  const FormRow = eventUser(8253).FormRow;
   if (null != stateFromStores) {
     const obj4 = { user: stateFromStores, guildId, isMobileOnline, isVROnline, status, size: eventUser(1188).AvatarSizes.REFRESH_MEDIUM_32, autoStatusCutout: true };
     const Avatar = tmp4(1188).Avatar;
@@ -278,7 +278,7 @@ export default function EventDetailRsvpSheet(arg0) {
     }
     tmp8 = closure_7(StaticMessageContainer, obj6);
   } else {
-    let obj = { contentContainerStyle: items4, data: userListItems, renderItem: callback, ItemSeparatorComponent: guildId(8252).FormDivider, keyExtractor };
+    let obj = { contentContainerStyle: items4, data: userListItems, renderItem: callback, ItemSeparatorComponent: guildId(8253).FormDivider, keyExtractor };
     items4 = [tmp.userList, ];
     class StaticMessageContainer {
       constructor(children) {

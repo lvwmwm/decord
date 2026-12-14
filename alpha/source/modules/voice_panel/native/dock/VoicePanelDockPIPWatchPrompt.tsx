@@ -1,10 +1,10 @@
-// Module ID: 20198
-// Function ID: 20199
+// Module ID: 20211
+// Function ID: 20212
 // Name: VoicePanelDockPIPWatchPrompt
-// Dependencies: [19, 17, 5822, 1389, 1071, 21, 5244, 575, 11683, 7667, 7694, 12023, 1258, 20199, 504, 5857, 5304, 1659, 5788, 1712, 6711, 6873, 1113, 5762, 3503, 5776, 8105, 6941, 2]
+// Dependencies: [19, 17, 5822, 1389, 1071, 21, 5244, 575, 11690, 7667, 7694, 12025, 1258, 20212, 504, 5857, 5304, 1659, 5788, 1712, 6711, 6873, 1113, 5762, 3503, 5776, 8106, 6941, 2]
 // Exports: useVoicePanelDockWatchPromptActions
 
-// Module 20198 (VoicePanelDockPIPWatchPrompt)
+// Module 20211 (VoicePanelDockPIPWatchPrompt)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import native from "native" /* 5304 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -61,7 +61,7 @@ function WatchPrompt(ownerId) {
   let tmp = closure_10();
   const tmp2 = cleanUp;
   let tmp3 = dependencyMap;
-  const context = sharedValue.useContext(cleanUp(11683));
+  const context = sharedValue.useContext(cleanUp(11690));
   const tmp5 = ownerId;
   ({ channelId, guildId } = context);
   let obj = ownerId(504);
@@ -70,7 +70,7 @@ function WatchPrompt(ownerId) {
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(ownerId), items1);
   let obj2 = cleanUp(5857);
   const name = obj2.useName(guildId, channelId, stateFromStores);
-  const context1 = sharedValue.useContext(cleanUp(11683));
+  const context1 = sharedValue.useContext(cleanUp(11690));
   const channelId2 = context1.channelId;
   const guildId2 = context1.guildId;
   const tmp9 = cleanUp(7667);
@@ -203,7 +203,7 @@ function WatchPrompt(ownerId) {
   items11[1] = hidden1;
   const obj13 = { style: items11, children: closure_7(IconButton, obj14) };
   obj14 = { size: "sm", variant: "tertiary", icon: closure_7(tmp5(6941).XSmallIcon, { size: "sm" }), onPress: callback1, accessibilityLabel: intl4.string(tmp5(1113).t.WAI6xu) };
-  IconButton = tmp5(8105).IconButton;
+  IconButton = tmp5(8106).IconButton;
   intl4 = tmp5(1113).intl;
   items8[2] = closure_7(tmp2Result2, obj13);
   return closure_8(View, obj5);

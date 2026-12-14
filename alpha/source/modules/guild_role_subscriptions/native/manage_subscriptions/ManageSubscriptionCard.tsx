@@ -1,10 +1,10 @@
-// Module ID: 17391
-// Function ID: 17392
+// Module ID: 17396
+// Function ID: 17397
 // Name: ManageSubscriptionCard
-// Dependencies: [32, 5, 19, 17, 1071, 5100, 21, 5244, 575, 1113, 5762, 6866, 6708, 12953, 17392, 5670, 17393, 2125, 10132, 7667, 17389, 17395, 5993, 6974, 1188, 17396, 5975, 5952, 6948, 6857, 5950, 2180, 1099, 11121, 17397, 1506, 6859, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 5100, 21, 5244, 575, 1113, 5762, 6866, 6708, 12955, 17397, 5670, 17398, 2125, 10132, 7667, 17394, 17400, 5993, 6974, 1188, 17401, 5975, 5952, 6948, 6857, 5950, 2180, 1099, 11128, 17402, 1506, 6859, 2]
 // Exports: default
 
-// Module 17391 (ManageSubscriptionCard)
+// Module 17396 (ManageSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -16,8 +16,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import Pressables from "Pressables" /* 6866 */;
-import FormSeparatorDefault from "FormSeparator" /* 17392 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17397 */;
+import FormSeparatorDefault from "FormSeparator" /* 17397 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17402 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -123,7 +123,7 @@ function Header(guild) {
   items2[1] = unpackModuleId(Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name });
   items1[1] = authStore2(View, obj3);
   let expandIconExpanded;
-  const ChevronSmallDownIcon = tmp3(12953).ChevronSmallDownIcon;
+  const ChevronSmallDownIcon = tmp3(12955).ChevronSmallDownIcon;
   if (expanded) {
     expandIconExpanded = tmp.expandIconExpanded;
   }
@@ -211,7 +211,7 @@ function CardBody(isTrial) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -302,7 +302,7 @@ function CardBody(isTrial) {
             closure_129_4(false);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp28) {
           if (0 === c3) {
             c5 = 3;

@@ -1,12 +1,12 @@
-// Module ID: 20736
-// Function ID: 20737
+// Module ID: 20749
+// Function ID: 20750
 // Name: CommandPermissionLockout
-// Dependencies: [5150, 9205, 8315, 1113, 2]
+// Dependencies: [5150, 9205, 8316, 1113, 2]
 // Exports: getCommandPermissionLockout, getCommandPermissionLockoutMessage
 
-// Module 20736 (CommandPermissionLockout)
+// Module 20749 (CommandPermissionLockout)
 import intl4 from "intl" /* 1113 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9205 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import size from "module_2" /* 2 */;

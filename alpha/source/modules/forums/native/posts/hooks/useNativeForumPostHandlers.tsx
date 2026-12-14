@@ -1,10 +1,10 @@
-// Module ID: 11050
-// Function ID: 11051
+// Module ID: 11057
+// Function ID: 11058
 // Name: useNativeForumPostHandlers
-// Dependencies: [19, 5672, 5093, 5186, 1389, 8283, 11051, 1071, 1112, 8457, 38, 5858, 6755, 1382, 9082, 1496, 8914, 1381, 5673, 5674, 8280, 5802, 5827, 11052, 11534, 11533, 2]
+// Dependencies: [19, 5672, 5093, 5186, 1389, 8284, 11058, 1071, 1112, 8458, 38, 5858, 6755, 1382, 9082, 1496, 8915, 1381, 5673, 5674, 8281, 5802, 5827, 11059, 11541, 11540, 2]
 // Exports: default
 
-// Module 11050 (useNativeForumPostHandlers)
+// Module 11057 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -14,18 +14,18 @@ import transitionToChannel from "transitionToChannel" /* 5802 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
-import Tracking from "Tracking" /* 8280 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
-import openMediaModal from "openMediaModal" /* 8914 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11533 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11534 */;
+import Tracking from "Tracking" /* 8281 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
+import openMediaModal from "openMediaModal" /* 8915 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11540 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11541 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5672 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8283 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11051 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8284 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11058 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let closure_14;
 let map1;
 let tmp2;
 let unpackModuleId;
-const showLongPressForumPostActionSheetDefault = tmp2(11052);
+const showLongPressForumPostActionSheetDefault = tmp2(11059);
 ({ AnalyticsObjectTypes: unpackModuleId, AnalyticsPages: closure_12, AnalyticsSections: map1, EMPTY_STRING_SNOWFLAKE_ID: closure_14 } = Constants);
 let closure_15 = ThreadConstants.OpenThreadAnalyticsLocations;
 let size = size_mod;
@@ -48,7 +48,7 @@ export default function useNativeForumPostHandlers(threadId) {
   if (NORMAL === undefined) {
     let tmp = threadId;
     let tmp2 = dependencyMap;
-    NORMAL = threadId(8457).ReactionTypes.NORMAL;
+    NORMAL = threadId(8458).ReactionTypes.NORMAL;
   }
   const items = [threadId];
   const items1 = [threadId];

@@ -1,10 +1,10 @@
-// Module ID: 14606
-// Function ID: 14607
+// Module ID: 14611
+// Function ID: 14612
 // Name: QuestCopyHooks
-// Dependencies: [5, 32, 19, 2196, 1389, 6106, 1071, 1391, 1113, 9856, 9749, 9747, 2195, 14607, 2114, 504, 9735, 14608, 9404, 9413, 6109, 9861, 2031, 14334, 9907, 9878, 9752, 9751, 2]
+// Dependencies: [5, 32, 19, 2196, 1389, 6106, 1071, 1391, 1113, 9856, 9749, 9747, 2195, 14612, 2114, 504, 9735, 14613, 9404, 9413, 6109, 9861, 2031, 14339, 9907, 9878, 9752, 9751, 2]
 // Exports: getQuestsInstructionsToWinReward, getRewardCodeRedemptionInstructions, useModalCtaConfig, usePrimaryCtaCopy, useQuestBarSubtitle, useQuestBarTitle, useQuestDescription
 
-// Module 14606 (QuestCopyHooks)
+// Module 14611 (QuestCopyHooks)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -18,8 +18,8 @@ import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import QuestType from "QuestType" /* 9751 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 9856 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 9861 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14334 */;
-import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14608 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14339 */;
+import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14613 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -38,7 +38,7 @@ let tmp2;
 const intl14 = tmp(1113);
 const GameProfileAnalyticUtils = tmp2(9413);
 const utils_QuestUtils = tmp(9747);
-const SponsoredQuestUtils = tmp(14607);
+const SponsoredQuestUtils = tmp(14612);
 function _getQuestsInstructionsToWinReward(arg0) {
   let applications;
   let currentUser;
@@ -978,7 +978,7 @@ export function useModalCtaConfig(quest) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1019,7 +1019,7 @@ export function useModalCtaConfig(quest) {
             }
             openGameLinkDirectly(tmp18, obj5);
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp10) {
           c2 = 3;

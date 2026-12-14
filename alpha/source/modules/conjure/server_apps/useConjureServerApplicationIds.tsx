@@ -1,12 +1,12 @@
-// Module ID: 20655
-// Function ID: 20656
+// Module ID: 20668
+// Function ID: 20669
 // Name: useConjureServerApplicationIds
-// Dependencies: [19, 2171, 504, 1453, 5627, 11818, 2]
+// Dependencies: [19, 2171, 504, 1453, 5627, 10888, 2]
 // Exports: default
 
-// Module 20655 (useConjureServerApplicationIds)
+// Module 20668 (useConjureServerApplicationIds)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
-import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 11818 */;
+import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 10888 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;

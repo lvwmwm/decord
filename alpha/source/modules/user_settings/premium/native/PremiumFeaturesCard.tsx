@@ -1,7 +1,7 @@
 // Module ID: 10130
 // Function ID: 10131
 // Name: PremiumFeaturesCard
-// Dependencies: [32, 19, 17, 5245, 2184, 2185, 1071, 1391, 1082, 21, 5244, 575, 5846, 10131, 2180, 6030, 5762, 1113, 8615, 3795, 1402, 38, 6054, 8627, 10136, 8398, 6053, 10097, 7667, 504, 10138, 1631, 10148, 10149, 6049, 10151, 10152, 10153, 10155, 10250, 5776, 8764, 6024, 2]
+// Dependencies: [32, 19, 17, 5245, 2184, 2185, 1071, 1391, 1082, 21, 5244, 575, 5846, 10131, 2180, 6030, 5762, 1113, 8616, 3795, 1402, 38, 6054, 8628, 10136, 8399, 6053, 10097, 7667, 504, 10138, 1631, 10148, 10149, 6049, 10151, 10152, 10153, 10155, 10250, 5776, 8765, 6024, 2]
 // Exports: default
 
 // Module 10130 (PremiumFeaturesCard)
@@ -14,8 +14,8 @@ import PremiumUtils from "PremiumUtils" /* 2180 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8398 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8615 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8399 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8616 */;
 import usePremiumPlanPrice from "usePremiumPlanPrice" /* 10131 */;
 import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10138 */;
 import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10151 */;
@@ -352,7 +352,7 @@ export default function PremiumFeaturesCard(premiumType) {
   tmp6(set.has(premiumType), "only Tier 0 and Tier 2 are supported");
   let obj = premiumType(6054);
   const premiumTrialOffer = obj.usePremiumTrialOffer();
-  const obj2 = premiumType(8627);
+  const obj2 = premiumType(8628);
   const premiumDiscountOffer = obj2.usePremiumDiscountOffer();
   const obj3 = premiumType(10136);
   const discountInfo = obj3.useActiveDiscountState().discountInfo;
@@ -541,7 +541,7 @@ export default function PremiumFeaturesCard(premiumType) {
       };
       if (null != premiumDiscountOffer) {
         const obj19 = { style: tmp3.buttonIcon, color: nativeDefault.colors.CONTROL_OVERLAY_PRIMARY_TEXT_DEFAULT, size: "sm" };
-        const NitroWheelIcon = tmp8(8764).NitroWheelIcon;
+        const NitroWheelIcon = tmp8(8765).NitroWheelIcon;
         tmp43Result6 = closure_20(NitroWheelIcon, obj19);
       }
       str = undefined;

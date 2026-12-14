@@ -1,12 +1,12 @@
-// Module ID: 15432
-// Function ID: 15433
+// Module ID: 15435
+// Function ID: 15436
 // Name: GuildBadgeWiltedFlower
-// Dependencies: [19, 21, 15396, 8108, 2]
+// Dependencies: [19, 21, 15399, 8109, 2]
 // Exports: GuildBadgeWiltedFlower
 
-// Module 15432 (GuildBadgeWiltedFlower)
-import inlineStyles from "inlineStyles" /* 8108 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15396 */;
+// Module 15435 (GuildBadgeWiltedFlower)
+import inlineStyles from "inlineStyles" /* 8109 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15399 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -61,7 +61,7 @@ export function GuildBadgeWiltedFlower(width) {
   const obj6 = { d: "M14 10v-1h1v2H12v-1h2ZM11 6h-1v2h-1v1h-1v-2h1V4h1v-1h1v3ZM13 4h1v5h-2v-1h-1v-2h1V3h1v1Z", fill: primaryColorsTransformed[2] };
   items[4] = React2(inlineStyles.Path, obj6);
   let first;
-  const Path2 = tmp2(8108).Path;
+  const Path2 = tmp2(8109).Path;
   if (secondaryColorsTransformed != null) {
     first = secondaryColorsTransformed[0];
   }

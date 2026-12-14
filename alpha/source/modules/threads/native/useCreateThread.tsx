@@ -1,15 +1,15 @@
-// Module ID: 11066
-// Function ID: 11067
+// Module ID: 11073
+// Function ID: 11074
 // Name: useCreateThread
-// Dependencies: [5, 19, 8281, 5249, 7667, 9985, 6063, 8649, 9990, 9988, 11067, 6577, 6606, 9991, 2]
+// Dependencies: [5, 19, 8282, 5249, 7667, 9985, 6063, 8650, 9990, 9988, 11074, 6577, 6606, 9991, 2]
 // Exports: default, useCreateForumPost
 
-// Module 11066 (useCreateThread)
+// Module 11073 (useCreateThread)
 import MessageConstants from "MessageConstants" /* 5249 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import DraftStore from "DraftStore" /* 8281 */;
-import MessageParserDefault from "MessageParser" /* 8649 */;
+import DraftStore from "DraftStore" /* 8282 */;
+import MessageParserDefault from "MessageParser" /* 8650 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
 import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 9990 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

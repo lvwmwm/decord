@@ -1,9 +1,9 @@
-// Module ID: 17757
-// Function ID: 17758
+// Module ID: 17762
+// Function ID: 17763
 // Name: ViewDebugLogsSetting
-// Dependencies: [19, 17, 21, 5671, 7711, 5809, 10693, 7709, 7652, 1113, 17758, 17760, 5980, 17763, 1381, 10907, 17764, 11882, 15992, 5068, 2]
+// Dependencies: [19, 17, 21, 5671, 7711, 5809, 10693, 7709, 7652, 1113, 17763, 17765, 5980, 17768, 1381, 10914, 17769, 11884, 15995, 5068, 2]
 
-// Module 17757 (ViewDebugLogsSetting)
+// Module 17762 (ViewDebugLogsSetting)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1113 */;
@@ -16,14 +16,14 @@ import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
 import ActionSheet2 from "ActionSheet" /* 7709 */;
 import ActionSheetRow from "ActionSheetRow" /* 7711 */;
 import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10693 */;
-import ChannelNotificationIcon from "ChannelNotificationIcon" /* 10907 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15992 */;
-import WrenchIcon from "WrenchIcon" /* 17758 */;
-import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 17760 */;
-import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 17763 */;
-import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 17764 */;
+import ChannelNotificationIcon from "ChannelNotificationIcon" /* 10914 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15995 */;
+import WrenchIcon from "WrenchIcon" /* 17763 */;
+import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 17765 */;
+import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 17768 */;
+import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 17769 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11882 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

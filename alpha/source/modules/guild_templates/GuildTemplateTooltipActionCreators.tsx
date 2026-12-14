@@ -1,9 +1,9 @@
-// Module ID: 8035
-// Function ID: 8036
+// Module ID: 8036
+// Function ID: 8037
 // Name: GuildTemplateTooltipActionCreators
-// Dependencies: [5, 5176, 1071, 8036, 572, 2]
+// Dependencies: [5, 5176, 1071, 8037, 572, 2]
 
-// Module 8035 (GuildTemplateTooltipActionCreators)
+// Module 8036 (GuildTemplateTooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -26,7 +26,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -59,7 +59,7 @@ let obj = {
             return obj;
           }
           guildId = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp6) {
           guildId = 3;
           throw tmp6;

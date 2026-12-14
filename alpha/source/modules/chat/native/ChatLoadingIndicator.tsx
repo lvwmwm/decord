@@ -1,10 +1,10 @@
-// Module ID: 14744
-// Function ID: 14745
+// Module ID: 14749
+// Function ID: 14750
 // Name: ChatLoadingIndicator
-// Dependencies: [32, 19, 17, 5245, 5816, 6168, 5147, 1389, 2124, 1071, 21, 5244, 575, 5670, 5794, 2125, 504, 5762, 14745, 1659, 5788, 1113, 6866, 2]
+// Dependencies: [32, 19, 17, 5245, 5816, 6168, 5147, 1389, 2124, 1071, 21, 5244, 575, 5670, 5794, 2125, 504, 5762, 14750, 1659, 5788, 1113, 6866, 2]
 // Exports: ChannelHeaderLoadingIndicator, useShouldChannelShowLoadingIndicator
 
-// Module 14744 (ChatLoadingIndicator)
+// Module 14749 (ChatLoadingIndicator)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

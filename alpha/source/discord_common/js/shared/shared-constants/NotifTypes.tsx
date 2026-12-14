@@ -1,9 +1,9 @@
-// Module ID: 16386
-// Function ID: 16387
+// Module ID: 16389
+// Function ID: 16390
 // Name: NotifTypes
 // Dependencies: [2]
 
-// Module 16386 (NotifTypes)
+// Module 16389 (NotifTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/NotifTypes.tsx");

@@ -1,22 +1,22 @@
-// Module ID: 14390
-// Function ID: 14391
+// Module ID: 14395
+// Function ID: 14396
 // Name: StageChannelCallNavigator
-// Dependencies: [32, 19, 17, 1082, 21, 14391, 1659, 5773, 575, 14392, 14453, 14394, 9929, 9928, 9051, 11689, 5805, 14454, 14526, 5304, 9933, 14534, 14535, 14397, 14540, 14548, 14550, 14580, 14581, 5244, 14582, 14414, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 14396, 1659, 5773, 575, 14397, 14458, 14399, 9929, 9928, 9051, 11696, 5805, 14459, 14531, 5304, 9933, 14539, 14540, 14402, 14545, 14553, 14555, 14585, 14586, 5244, 14587, 14419, 2]
 // Exports: default
 
-// Module 14390 (StageChannelCallNavigator)
+// Module 14395 (StageChannelCallNavigator)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import MessageManagerDefault from "MessageManager" /* 9051 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11689 */;
-import ModeratorOverlayState from "ModeratorOverlayState" /* 14391 */;
-import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14392 */;
-import StageActionBarButtons from "StageActionBarButtons" /* 14414 */;
-import JoinStageViewDefault from "JoinStageView" /* 14453 */;
-import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14582 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11696 */;
+import ModeratorOverlayState from "ModeratorOverlayState" /* 14396 */;
+import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14397 */;
+import StageActionBarButtons from "StageActionBarButtons" /* 14419 */;
+import JoinStageViewDefault from "JoinStageView" /* 14458 */;
+import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14587 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

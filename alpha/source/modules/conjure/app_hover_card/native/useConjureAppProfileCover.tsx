@@ -1,10 +1,10 @@
-// Module ID: 13906
-// Function ID: 13907
+// Module ID: 13912
+// Function ID: 13913
 // Name: useConjureAppProfileCover
 // Dependencies: [32, 19, 2]
 // Exports: default
 
-// Module 13906 (useConjureAppProfileCover)
+// Module 13912 (useConjureAppProfileCover)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

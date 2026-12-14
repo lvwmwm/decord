@@ -1,9 +1,9 @@
-// Module ID: 13673
-// Function ID: 13674
+// Module ID: 13679
+// Function ID: 13680
 // Name: NonRecycledViewNativeComponent
 // Dependencies: [17, 65, 2]
 
-// Module 13673 (NonRecycledViewNativeComponent)
+// Module 13679 (NonRecycledViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

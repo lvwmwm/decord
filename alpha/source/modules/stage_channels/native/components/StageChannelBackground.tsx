@@ -1,10 +1,10 @@
-// Module ID: 14552
-// Function ID: 14553
+// Module ID: 14557
+// Function ID: 14558
 // Name: StageChannelBackground
 // Dependencies: [19, 17, 21, 5244, 575, 2]
 // Exports: default
 
-// Module 14552 (StageChannelBackground)
+// Module 14557 (StageChannelBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

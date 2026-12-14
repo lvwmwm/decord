@@ -1,10 +1,10 @@
-// Module ID: 18257
-// Function ID: 18258
+// Module ID: 18263
+// Function ID: 18264
 // Name: AccountDisabledOrDeletionScheduled
-// Dependencies: [19, 17, 502, 1071, 21, 5244, 575, 1506, 504, 5910, 7325, 1113, 7347, 18258, 5762, 6092, 5776, 2]
+// Dependencies: [19, 17, 502, 1071, 21, 5244, 575, 1506, 504, 5910, 7325, 1113, 7347, 18264, 5762, 6092, 5776, 2]
 // Exports: default
 
-// Module 18257 (AccountDisabledOrDeletionScheduled)
+// Module 18263 (AccountDisabledOrDeletionScheduled)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

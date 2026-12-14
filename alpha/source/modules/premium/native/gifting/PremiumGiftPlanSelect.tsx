@@ -1,7 +1,7 @@
 // Module ID: 10480
 // Function ID: 10481
 // Name: PremiumGiftPlanSelect
-// Dependencies: [32, 19, 17, 8906, 9634, 1391, 1071, 21, 5244, 575, 671, 1506, 1634, 1500, 10481, 5745, 6891, 504, 10502, 8791, 10479, 10503, 10507, 9127, 1659, 1188, 5788, 10514, 10505, 7694, 10515, 10549, 9940, 1113, 6941, 5958, 13977, 5789, 6943, 5762, 2]
+// Dependencies: [32, 19, 17, 8907, 9634, 1391, 1071, 21, 5244, 575, 671, 1506, 1634, 1500, 10481, 5745, 6891, 504, 10502, 8792, 10479, 10503, 10507, 9127, 1659, 1188, 5788, 10514, 10505, 7694, 10515, 10549, 9940, 1113, 6941, 5958, 13982, 5789, 6943, 5762, 2]
 // Exports: default
 
 // Module 10480 (PremiumGiftPlanSelect)
@@ -13,7 +13,7 @@ import PremiumGiftFeaturesCardDefault from "PremiumGiftFeaturesCard" /* 10507 */
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 import PromotionsStore from "PromotionsStore" /* 9634 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

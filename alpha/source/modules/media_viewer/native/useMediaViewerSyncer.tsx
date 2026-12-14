@@ -1,56 +1,40 @@
-// Module ID: 8945
-// Function ID: 8946
+// Module ID: 8946
+// Function ID: 8947
 // Name: useMediaViewerSyncer
-// Dependencies: [32, 19, 8946, 1381, 8916, 1659, 8947, 1634, 1712, 8948, 8920, 5773, 5779, 8949, 2]
+// Dependencies: [19, 8947, 8917, 1659, 5773, 5779, 8948, 1634, 1712, 8921, 8949, 2]
 // Exports: useMediaViewerSyncer
 
-// Module 8945 (useMediaViewerSyncer)
+// Module 8946 (useMediaViewerSyncer)
 import _mod1659 from "module_1659" /* 1659 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8920 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 8946 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import Constants from "Constants" /* 8947 */;
 import size_mod from "module_2" /* 2 */;
 
-let c9;
+let closure_4;
 let hasOwnProperty;
-let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-({ THUMBNAIL_MARGIN: hasOwnProperty, THUMBNAIL_HEIGHT: metroRequire, THUMBNAIL_MAX_WIDTH: metroImportDefault, THUMBNAIL_MIN_WIDTH: metroImportAll, THUMBNAIL_WIDTH_MARGIN: c9 } = Constants);
-let closure_10 = PlatformUtils.isAndroid();
-let closure_11 = { code: "(function useMediaViewerSyncerTsx1(){let[thumbnailsScrolling,SCROLLING_DRAG,swipeSource]=this.__closure;thumbnailsScrolling.set(thumbnailsScrolling.get()|SCROLLING_DRAG);swipeSource.set('thumbnails');})" };
-let closure_12 = { code: "(function useMediaViewerSyncerTsx2(){let[thumbnailsScrolling,SCROLLING_DRAG]=this.__closure;thumbnailsScrolling.set(thumbnailsScrolling.get()&~SCROLLING_DRAG);})" };
-let closure_13 = { code: "(function useMediaViewerSyncerTsx3(event){let[variableWidthThumbnailsEnabled,thumbnailScrollPositions,thumbnailSize,swipeSource,maxIndex,thumbnailsIndex,thumbnailsAnimateTo,selectedIndex,viewerScrolling,thumbnailsScrolling,scheduleOnRN,onSelectedIndexChange]=this.__closure;let thumbnails=0;if(variableWidthThumbnailsEnabled){if(event.contentOffset.x<0){thumbnails=0;}else if(event.contentOffset.x>=thumbnailScrollPositions[thumbnailScrollPositions.length-1].end){thumbnails=thumbnailScrollPositions.length-1;}else{for(let i=0;i<thumbnailScrollPositions.length;i++){const startPos=thumbnailScrollPositions[i].scrollStart;let endPos=i<thumbnailScrollPositions.length-1?thumbnailScrollPositions[i+1].scrollStart:startPos;if(i===thumbnailScrollPositions.length-1){endPos=thumbnailScrollPositions[i].end;}if(event.contentOffset.x>=startPos&&event.contentOffset.x<endPos){thumbnails=i+(event.contentOffset.x-startPos)/(endPos-startPos);break;}}}}else{thumbnails=event.contentOffset.x/thumbnailSize;}if(swipeSource.get()==='thumbnails'||Math.abs(Math.round(thumbnails)-thumbnails)<0.01){const index=Math.max(0,Math.min(Math.round(thumbnails),maxIndex));thumbnailsIndex.set(index);}if(thumbnailsAnimateTo.get()>=0){if(thumbnailsIndex.get()===thumbnailsAnimateTo.get()){thumbnailsAnimateTo.set(-1);selectedIndex.set(thumbnailsIndex.get());}return;}const wasTouched=viewerScrolling.get()!==0||thumbnailsScrolling.get()!==0;if(swipeSource.get()==='thumbnails'&&wasTouched&&thumbnailsIndex.get()!==selectedIndex.get()){selectedIndex.set(thumbnailsIndex.get());scheduleOnRN(onSelectedIndexChange);}})" };
-let closure_14 = { code: "(function useMediaViewerSyncerTsx4(){let[thumbnailsScrolling,SCROLLING_MOMENTUM,swipeSource]=this.__closure;thumbnailsScrolling.set(thumbnailsScrolling.get()|SCROLLING_MOMENTUM);swipeSource.set('thumbnails');})" };
-let closure_15 = { code: "(function useMediaViewerSyncerTsx5(){let[thumbnailsScrolling,SCROLLING_MOMENTUM]=this.__closure;thumbnailsScrolling.set(thumbnailsScrolling.get()&~SCROLLING_MOMENTUM);})" };
-let closure_16 = { code: "(function useMediaViewerSyncerTsx6(){let[thumbnailsAnimateTo,variableWidthThumbnailsEnabled,scheduleOnRN,scrollVarWidthThumbnails,scrollTo,ref,thumbnailSize]=this.__closure;if(thumbnailsAnimateTo.get()<0)return;if(variableWidthThumbnailsEnabled){scheduleOnRN(scrollVarWidthThumbnails,thumbnailsAnimateTo.get());}else{scrollTo(ref,thumbnailsAnimateTo.get()*thumbnailSize,0,true);}})" };
-let closure_17 = { code: "(function useMediaViewerSyncerTsx7(){let[viewerScrolling,thumbnailsIndex,viewerPos,variableWidthThumbnailsEnabled,scheduleOnRN,lerpScrollVarWidthThumbnails,scrollTo,ref,thumbnailSize]=this.__closure;if(viewerScrolling.get()===0)return;else if(thumbnailsIndex.get()!==viewerPos.get()){if(variableWidthThumbnailsEnabled){scheduleOnRN(lerpScrollVarWidthThumbnails,viewerPos.get());}else{scrollTo(ref,viewerPos.get()*thumbnailSize,0,false);}}})" };
-let closure_18 = { code: "(function useMediaViewerSyncerTsx8(){let[thumbnailsScrolling,interpolate,viewerPos,interpolateInput,interpolateOutput]=this.__closure;return thumbnailsScrolling.get()>0?0:-interpolate(viewerPos.get(),interpolateInput,interpolateOutput,'clamp');})" };
-let closure_19 = { code: "(function useMediaViewerSyncerTsx9(){let[viewerScrolling,headerBufferSize,margin,withSpring,Reanimated3DefaultSpringConfig]=this.__closure;return{width:viewerScrolling.get()>0?headerBufferSize+margin.get():withSpring(headerBufferSize+margin.get(),{...Reanimated3DefaultSpringConfig,overshootClamping:true})};})" };
-let closure_20 = { code: "(function useMediaViewerSyncerTsx10(){let[viewerScrolling,footerBufferSize,margin,withSpring,Reanimated3DefaultSpringConfig]=this.__closure;return{width:viewerScrolling.get()>0?footerBufferSize+margin.get():withSpring(footerBufferSize+margin.get(),{...Reanimated3DefaultSpringConfig,overshootClamping:true})};})" };
-let closure_21 = { code: "(function useMediaViewerSyncerTsx11(){let[interpolate,viewerPos,index]=this.__closure;return interpolate(viewerPos.get(),[index-1,index,index+1],[0.4,1,0.4],'clamp');})" };
-let closure_22 = { code: "(function useMediaViewerSyncerTsx13(){let[thumbnailsScrolling,THUMBNAIL_MIN_WIDTH,interpolate,viewerPos,index,sourceWidth]=this.__closure;return thumbnailsScrolling.get()>0?THUMBNAIL_MIN_WIDTH:interpolate(viewerPos.get(),[index-1,index,index+1],[THUMBNAIL_MIN_WIDTH,sourceWidth,THUMBNAIL_MIN_WIDTH],'clamp');})" };
-let closure_23 = { code: "(function useMediaViewerSyncerTsx14(){let[viewerScrolling,_width,withSpring,Reanimated3DefaultSpringConfig,THUMBNAIL_HEIGHT,opacity]=this.__closure;return{width:viewerScrolling.get()>0?_width.get():withSpring(_width.get(),{...Reanimated3DefaultSpringConfig,overshootClamping:true}),height:THUMBNAIL_HEIGHT,opacity:opacity.get()};})" };
-let closure_24 = { code: "(function useMediaViewerSyncerTsx15(){let[zoomed]=this.__closure;return!zoomed.get();})" };
-let closure_25 = { code: "(function useMediaViewerSyncerTsx16(){let[gesturePagerEnabled,thumbnailsAnimateTo,scrollTo,ref,screenWidth]=this.__closure;if(gesturePagerEnabled||thumbnailsAnimateTo.get()===-1)return;scrollTo(ref,thumbnailsAnimateTo.get()*screenWidth,0,false);})" };
-let closure_26 = { code: "(function useMediaViewerSyncerTsx17(){let[gesturePagerEnabled,thumbnailsScrolling,viewerScrolling,thumbnailsAnimateTo,scrollTo,ref,thumbnailsIndex,screenWidth]=this.__closure;if(gesturePagerEnabled||thumbnailsScrolling.get()===0||viewerScrolling.get()>0||thumbnailsAnimateTo.get()!==-1)return;scrollTo(ref,thumbnailsIndex.get()*screenWidth,0,false);})" };
-let closure_27 = { code: "(function useMediaViewerSyncerTsx18(){let[selectedIndex]=this.__closure;return selectedIndex.get();})" };
-let closure_28 = { code: "(function useMediaViewerSyncerTsx19(index){let[pagerIndex]=this.__closure;return pagerIndex.set(index);})" };
-let closure_29 = { code: "(function useMediaViewerSyncerTsx20(){let[thumbnailsAnimateTo]=this.__closure;return thumbnailsAnimateTo.get();})" };
-let closure_30 = { code: "(function useMediaViewerSyncerTsx21(target,previous){let[pagerIndex]=this.__closure;if(previous!==null&&target!==-1)pagerIndex.set(target);})" };
-let closure_31 = { code: "(function useMediaViewerSyncerTsx22(){let[viewerScrolling,SCROLLING_DRAG,swipeSource,gesturePagerEnabled,thumbnailsAnimateTo]=this.__closure;viewerScrolling.set(viewerScrolling.get()|SCROLLING_DRAG);swipeSource.set('viewer');if(gesturePagerEnabled)thumbnailsAnimateTo.set(-1);})" };
-let closure_32 = { code: "(function useMediaViewerSyncerTsx23(){let[viewerScrolling,SCROLLING_DRAG]=this.__closure;viewerScrolling.set(viewerScrolling.get()&~SCROLLING_DRAG);})" };
-let closure_33 = { code: "(function useMediaViewerSyncerTsx24(offsetX){let[viewerPos,screenWidth,swipeSource,resolveSelectedIndex,maxIndex,gesturePagerEnabled,pagerIndex,selectedIndex,scheduleOnRN,onSelectedIndexChange]=this.__closure;viewerPos.set(offsetX/screenWidth);if(swipeSource.get()!=='viewer')return;const nearest=resolveSelectedIndex({offsetX:offsetX,pageSize:screenWidth,maxIndex:maxIndex});if(nearest==null)return;if(gesturePagerEnabled)pagerIndex.set(nearest);if(selectedIndex.get()===nearest)return;selectedIndex.set(nearest);scheduleOnRN(onSelectedIndexChange);})" };
-let closure_34 = { code: "(function useMediaViewerSyncerTsx25(){let[viewerScrolling,SCROLLING_MOMENTUM,swipeSource]=this.__closure;viewerScrolling.set(viewerScrolling.get()|SCROLLING_MOMENTUM);swipeSource.set('viewer');})" };
-let closure_35 = { code: "(function useMediaViewerSyncerTsx26(){let[viewerScrolling,SCROLLING_MOMENTUM]=this.__closure;viewerScrolling.set(viewerScrolling.get()&~SCROLLING_MOMENTUM);})" };
-let closure_36 = { code: "(function isSpuriousContentSizeReset_useMediaViewerSyncerTsx27(offsetX){let[IS_ANDROID,contentSizeLastChangedAt,selectedIndex]=this.__closure;return IS_ANDROID&&Date.now()-contentSizeLastChangedAt.get()<500&&offsetX===0&&selectedIndex.get()!==0;})" };
-let closure_37 = { code: "(function useMediaViewerSyncerTsx28(event){let[onScrollWorklets]=this.__closure;onScrollWorklets.onEndDrag();onScrollWorklets.onScroll(event.contentOffset.x);})" };
-let closure_38 = { code: "(function useMediaViewerSyncerTsx29(event){let[isSpuriousContentSizeReset,scrollTo,ref,selectedIndex,screenWidth,viewerScrolling,thumbnailsScrolling,thumbnailsAnimateTo,onScrollWorklets]=this.__closure;if(isSpuriousContentSizeReset(event.contentOffset.x)){scrollTo(ref,selectedIndex.get()*screenWidth,event.contentOffset.y,false);return;}if(viewerScrolling.get()===0&&thumbnailsScrolling.get()===0&&thumbnailsAnimateTo.get()===-1)return;onScrollWorklets.onScroll(event.contentOffset.x);})" };
-let closure_39 = { code: "(function useMediaViewerSyncerTsx30(event){let[isSpuriousContentSizeReset,onScrollWorklets]=this.__closure;if(!isSpuriousContentSizeReset(event.contentOffset.x)){onScrollWorklets.onScroll(event.contentOffset.x);}onScrollWorklets.onMomentumEnd();})" };
-let closure_40 = { code: "(function useMediaViewerSyncerTsx31(){let[index,selectedIndex]=this.__closure;return index===selectedIndex.get();})" };
-let closure_41 = { code: "(function useMediaViewerSyncerTsx32(result,previous){let[scheduleOnRN,setVisible]=this.__closure;if(previous==null||previous===result)return;scheduleOnRN(setVisible,result);})" };
+({ THUMBNAIL_HEIGHT: closure_4, THUMBNAIL_MAX_WIDTH: hasOwnProperty, THUMBNAIL_MIN_WIDTH: metroRequire, THUMBNAIL_WIDTH_MARGIN: metroImportDefault } = Constants);
+let closure_8 = { code: "(function useMediaViewerSyncerTsx1(){let[thumbnailsScrolling,SCROLLING_DRAG,swipeSource]=this.__closure;thumbnailsScrolling.set(thumbnailsScrolling.get()|SCROLLING_DRAG);swipeSource.set('thumbnails');})" };
+let closure_9 = { code: "(function useMediaViewerSyncerTsx2(){let[thumbnailsScrolling,SCROLLING_DRAG]=this.__closure;thumbnailsScrolling.set(thumbnailsScrolling.get()&~SCROLLING_DRAG);})" };
+let closure_10 = { code: "(function useMediaViewerSyncerTsx3(event){let[THUMBNAIL_WIDTH_MARGIN,swipeSource,maxIndex,thumbnailsIndex,thumbnailsAnimateTo,selectedIndex,viewerScrolling,thumbnailsScrolling,scheduleOnRN,onSelectedIndexChange]=this.__closure;const thumbnails=event.contentOffset.x/THUMBNAIL_WIDTH_MARGIN;if(swipeSource.get()==='thumbnails'||Math.abs(Math.round(thumbnails)-thumbnails)<0.01){const index=Math.max(0,Math.min(Math.round(thumbnails),maxIndex));thumbnailsIndex.set(index);}if(thumbnailsAnimateTo.get()>=0){if(thumbnailsIndex.get()===thumbnailsAnimateTo.get()){thumbnailsAnimateTo.set(-1);selectedIndex.set(thumbnailsIndex.get());}return;}const wasTouched=viewerScrolling.get()!==0||thumbnailsScrolling.get()!==0;if(swipeSource.get()==='thumbnails'&&wasTouched&&thumbnailsIndex.get()!==selectedIndex.get()){selectedIndex.set(thumbnailsIndex.get());scheduleOnRN(onSelectedIndexChange);}})" };
+let closure_11 = { code: "(function useMediaViewerSyncerTsx4(){let[thumbnailsScrolling,SCROLLING_MOMENTUM,swipeSource]=this.__closure;thumbnailsScrolling.set(thumbnailsScrolling.get()|SCROLLING_MOMENTUM);swipeSource.set('thumbnails');})" };
+let closure_12 = { code: "(function useMediaViewerSyncerTsx5(){let[thumbnailsScrolling,SCROLLING_MOMENTUM]=this.__closure;thumbnailsScrolling.set(thumbnailsScrolling.get()&~SCROLLING_MOMENTUM);})" };
+let closure_13 = { code: "(function useMediaViewerSyncerTsx6(){let[thumbnailsAnimateTo,scrollTo,ref,THUMBNAIL_WIDTH_MARGIN]=this.__closure;const target=thumbnailsAnimateTo.get();if(target>=0)scrollTo(ref,target*THUMBNAIL_WIDTH_MARGIN,0,true);})" };
+let closure_14 = { code: "(function useMediaViewerSyncerTsx7(){let[viewerScrolling,thumbnailsIndex,viewerPos,scrollTo,ref,THUMBNAIL_WIDTH_MARGIN]=this.__closure;if(viewerScrolling.get()===0||thumbnailsIndex.get()===viewerPos.get())return;scrollTo(ref,viewerPos.get()*THUMBNAIL_WIDTH_MARGIN,0,false);})" };
+let closure_15 = { code: "(function useMediaViewerSyncerTsx8(){let[thumbnailsScrolling,interpolate,viewerPos,interpolateInput,interpolateOutput,viewerScrolling,withSpring,Reanimated3DefaultSpringConfig]=this.__closure;const margin=thumbnailsScrolling.get()>0?0:-interpolate(viewerPos.get(),interpolateInput,interpolateOutput,'clamp');return{marginEnd:viewerScrolling.get()>0?margin:withSpring(margin,{...Reanimated3DefaultSpringConfig,overshootClamping:true})};})" };
+let closure_16 = { code: "(function useMediaViewerSyncerTsx9(){let[zoomed]=this.__closure;return!zoomed.get();})" };
+let closure_17 = { code: "(function useMediaViewerSyncerTsx10(){let[thumbnailsScrolling,THUMBNAIL_MIN_WIDTH,interpolate,viewerPos,index,sourceWidth]=this.__closure;return thumbnailsScrolling.get()>0?THUMBNAIL_MIN_WIDTH:interpolate(viewerPos.get(),[index-1,index,index+1],[THUMBNAIL_MIN_WIDTH,sourceWidth,THUMBNAIL_MIN_WIDTH],'clamp');})" };
+let closure_18 = { code: "(function useMediaViewerSyncerTsx11(){let[viewerScrolling,width,withSpring,Reanimated3DefaultSpringConfig,THUMBNAIL_HEIGHT,interpolate,viewerPos,index]=this.__closure;return{width:viewerScrolling.get()>0?width.get():withSpring(width.get(),{...Reanimated3DefaultSpringConfig,overshootClamping:true}),height:THUMBNAIL_HEIGHT,opacity:interpolate(viewerPos.get(),[index-1,index,index+1],[0.4,1,0.4],'clamp')};})" };
+let closure_19 = { code: "(function useMediaViewerSyncerTsx12(){let[selectedIndex]=this.__closure;return selectedIndex.get();})" };
+let closure_20 = { code: "(function useMediaViewerSyncerTsx13(index){let[pagerIndex]=this.__closure;return pagerIndex.set(index);})" };
+let closure_21 = { code: "(function useMediaViewerSyncerTsx14(){let[thumbnailsAnimateTo]=this.__closure;return thumbnailsAnimateTo.get();})" };
+let closure_22 = { code: "(function useMediaViewerSyncerTsx15(target,previous){let[pagerIndex]=this.__closure;if(previous!==null&&target!==-1)pagerIndex.set(target);})" };
+let closure_23 = { code: "(function useMediaViewerSyncerTsx16(){let[viewerScrolling,SCROLLING_DRAG,swipeSource,thumbnailsAnimateTo]=this.__closure;viewerScrolling.set(viewerScrolling.get()|SCROLLING_DRAG);swipeSource.set('viewer');thumbnailsAnimateTo.set(-1);})" };
+let closure_24 = { code: "(function useMediaViewerSyncerTsx17(){let[viewerScrolling,SCROLLING_DRAG]=this.__closure;viewerScrolling.set(viewerScrolling.get()&~SCROLLING_DRAG);})" };
+let closure_25 = { code: "(function useMediaViewerSyncerTsx18(offsetX){let[viewerPos,screenWidth,swipeSource,resolveSelectedIndex,maxIndex,pagerIndex,selectedIndex,scheduleOnRN,onSelectedIndexChange]=this.__closure;viewerPos.set(offsetX/screenWidth);if(swipeSource.get()!=='viewer')return;const nearest=resolveSelectedIndex({offsetX:offsetX,pageSize:screenWidth,maxIndex:maxIndex});if(nearest==null)return;pagerIndex.set(nearest);if(selectedIndex.get()===nearest)return;selectedIndex.set(nearest);scheduleOnRN(onSelectedIndexChange);})" };
+let closure_26 = { code: "(function useMediaViewerSyncerTsx19(){let[viewerScrolling,SCROLLING_MOMENTUM,swipeSource]=this.__closure;viewerScrolling.set(viewerScrolling.get()|SCROLLING_MOMENTUM);swipeSource.set('viewer');})" };
+let closure_27 = { code: "(function useMediaViewerSyncerTsx20(){let[viewerScrolling,SCROLLING_MOMENTUM]=this.__closure;viewerScrolling.set(viewerScrolling.get()&~SCROLLING_MOMENTUM);})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/media_viewer/native/useMediaViewerSyncer.tsx");
 
@@ -59,9 +43,8 @@ export function useMediaViewerSyncer(sources) {
   const initialIndex = sources.initialIndex;
   const onEndReached = sources.onEndReached;
   const onEndReachedThreshold = sources.onEndReachedThreshold;
-  let memo;
   let items = [initialIndex];
-  memo = memo.useMemo(() => {
+  const memo = onEndReachedThreshold.useMemo(() => {
     let obj2;
     let obj3;
     let obj4;
@@ -82,84 +65,119 @@ export function useMediaViewerSyncer(sources) {
     return obj;
   }, items);
   let items1 = [sources, memo, onEndReached, onEndReachedThreshold];
-  return memo.useMemo(() => {
+  return onEndReachedThreshold.useMemo(() => {
+    let closure_129_2;
     let closure_129_3;
     let closure_129_4;
     let closure_129_5;
     let closure_129_6;
-    let closure_129_7;
     let zoomed;
-    const arr = sources;
-    let items = [];
-    let num = 0;
-    let num2 = 0;
-    if (0 < sources.length) {
-      do {
-        let tmp6;
-        let tmp = require;
-        let tmp2 = dependencyMap;
-        let obj = MediaSourceUtil;
-        size = obj.flattenSource(arr[num]);
-        let tmp3 = num;
-        let tmp4 = num2;
-        if (null != size) {
-          let _Math = Math;
-          let _Math2 = Math;
-          let tmp7 = metroRequire;
-          let tmp8 = metroImportDefault;
-          let tmp9 = metroImportAll;
-          let tmp10 = hasOwnProperty;
-          let sum = num2 + (Math.max(Math.min(size.width * (metroRequire / size.height), metroImportDefault), metroImportAll) + 2 * hasOwnProperty);
-          let num3 = 0;
-          if (0 !== num) {
-            let _Math3 = Math;
-            num3 = Math.floor(num2 + (sum - num2 - (items[0].end - items[0].start)) / 2);
-          }
-          let obj2 = { start: num2, end: sum, scrollStart: num3 };
-          let arr2 = items.push(obj2);
-          tmp6 = sum;
-        } else {
-          let obj3 = { start: num2, end: num2, scrollStart: num2 };
-          let arr4 = items.push(obj3);
-          tmp6 = num2;
-        }
-        num = num + 1;
-        num2 = tmp6;
-      } while (num < arr.length);
-    }
     function onSelectedIndexChange() {
       const obj = swipeSource;
       if ("thumbnails" === swipeSource.get()) {
-        const MediaViewerAnalytics = sources(onEndReached[4]).MediaViewerAnalytics;
-        MediaViewerAnalytics.markActionPerformed(sources(onEndReached[4]).IncrementableMediaViewerActions.THUMBNAIL_SWIPE);
+        const MediaViewerAnalytics = sources(onEndReached[2]).MediaViewerAnalytics;
+        MediaViewerAnalytics.markActionPerformed(sources(onEndReached[2]).IncrementableMediaViewerActions.THUMBNAIL_SWIPE);
       } else if ("viewer" === obj.get()) {
-        const MediaViewerAnalytics3 = sources(onEndReached[4]).MediaViewerAnalytics;
-        MediaViewerAnalytics3.markActionPerformed(sources(onEndReached[4]).IncrementableMediaViewerActions.VIEWER_SWIPE);
+        const MediaViewerAnalytics3 = sources(onEndReached[2]).MediaViewerAnalytics;
+        MediaViewerAnalytics3.markActionPerformed(sources(onEndReached[2]).IncrementableMediaViewerActions.VIEWER_SWIPE);
       }
-      const MediaViewerAnalytics2 = sources(onEndReached[4]).MediaViewerAnalytics;
-      MediaViewerAnalytics2.markActionPerformed(sources(onEndReached[4]).IncrementableMediaViewerActions.SELECTED_ITEM_CHANGE);
+      const MediaViewerAnalytics2 = sources(onEndReached[2]).MediaViewerAnalytics;
+      MediaViewerAnalytics2.markActionPerformed(sources(onEndReached[2]).IncrementableMediaViewerActions.SELECTED_ITEM_CHANGE);
+    }
+    function useThumbnailStyle(width, index) {
+      let tmp10;
+      let tmp11;
+      let tmp12;
+      let tmp13;
+      let tmp16;
+      let tmp17;
+      let tmp18;
+      let tmp19;
+      let tmp20;
+      let tmp21;
+      let tmp22;
+      let tmp23;
+      let tmp24;
+      let tmp7;
+      let tmp8;
+      let tmp9;
+      const bound = Math.max(Math.min(width.width * (memo / width.height), closure_2_5), closure_2_6);
+      let items = [closure_2_17, React, closure_2_6, , , , ];
+      const useDerivedValue = sources(onEndReached[3]).useDerivedValue;
+      const tmp5 = sources(onEndReached[3]);
+      items[3] = sources(onEndReached[3]).interpolate;
+      items[4] = closure_1_5;
+      items[5] = index;
+      items[6] = bound;
+      [tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13] = items;
+      function useMediaViewerSyncerTsx10() {
+        let tmp8;
+        if (_undefined.get() > 0) {
+          tmp8 = c1;
+        } else {
+          const items = [c4 - 1, c4, c4 + 1];
+          const items1 = [c1, c5, c1];
+          tmp8 = _undefined2(_undefined3.get(), items, items1, "clamp");
+        }
+        return tmp8;
+      }
+      let items1 = [tmp8, tmp9, tmp10, tmp11, tmp12, tmp13];
+      useMediaViewerSyncerTsx10.__closure = items1;
+      useMediaViewerSyncerTsx10.__workletHash = 11768159525626;
+      useMediaViewerSyncerTsx10.__initData = tmp7;
+      const derivedValue = useDerivedValue(useMediaViewerSyncerTsx10);
+      const items2 = [closure_2_18, closure_1_6, derivedValue, , , , , , ];
+      const useAnimatedStyle = tmp3(tmp4[3]).useAnimatedStyle;
+      sources(onEndReached[3]);
+      items2[3] = sources(onEndReached[4]).withSpring;
+      items2[4] = sources(onEndReached[5]).Reanimated3DefaultSpringConfig;
+      items2[5] = memo;
+      items2[6] = sources(onEndReached[3]).interpolate;
+      items2[7] = closure_1_5;
+      items2[8] = index;
+      let c0;
+      let c1;
+      let c2;
+      let c3;
+      let c4;
+      let c5;
+      let c6;
+      let c7;
+      [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24] = items2;
+      function useMediaViewerSyncerTsx11() {
+        let items;
+        let value;
+        if (_undefined.get() > 0) {
+          value = _undefined2.get();
+        } else {
+          const obj = { overshootClamping: true };
+          const value2 = _undefined2.get();
+          const merged = Object.assign(c3);
+          value = _undefined3(value2, obj);
+        }
+        size = { width: value, height, opacity: _undefined4(_undefined5.get(), items, [0.4, 1, 0.4], "clamp") };
+        items = [c7 - 1, c7, c7 + 1];
+        return size;
+      }
+      const items3 = [tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24];
+      useMediaViewerSyncerTsx11.__closure = items3;
+      useMediaViewerSyncerTsx11.__workletHash = 15952100298439;
+      useMediaViewerSyncerTsx11.__initData = tmp16;
+      return useAnimatedStyle(useMediaViewerSyncerTsx11);
     }
     const selectedIndex = memo.selectedIndex;
-    ({ thumbnailsIndex: closure_129_3, thumbnailsScrolling: closure_129_4, thumbnailsAnimateTo: closure_129_5, viewerPos: closure_129_6, viewerScrolling: closure_129_7, zoomed } = memo);
+    ({ thumbnailsIndex: closure_129_2, thumbnailsScrolling: closure_129_3, thumbnailsAnimateTo: closure_129_4, viewerPos: closure_129_5, viewerScrolling: closure_129_6, zoomed } = memo);
     const swipeSource = memo.swipeSource;
-    let c11 = false;
-    const tmp13 = onEndReached;
-    let tmp14 = onEndReachedThreshold;
-    if (items.length > 0) {
-      let end = items[0].end;
-      const start = items[0].start;
-    }
-    let obj4 = {
+    let obj = {
       index: selectedIndex,
-      sources: arr,
+      sources,
       zoomed,
-      thumbnailScrollPositions: items,
-      variableWidthThumbnailsEnabled: false,
-      useThumbnailsProps(useThumbnailStyle, arg1) {
+      useThumbnailsProps() {
         let tmp10;
         let tmp11;
         let tmp12;
         let tmp13;
+        let tmp14;
         let tmp19;
         let tmp20;
         let tmp21;
@@ -178,514 +196,11 @@ export function useMediaViewerSyncer(sources) {
         let tmp34;
         let tmp35;
         let tmp36;
-        let tmp37;
-        let tmp38;
-        let tmp43;
-        let tmp44;
-        let tmp45;
-        let tmp46;
-        let tmp47;
-        let tmp48;
-        let tmp49;
-        let tmp50;
-        let tmp55;
-        let tmp56;
-        let tmp57;
-        let tmp58;
-        let tmp59;
-        let tmp60;
-        let tmp61;
-        let tmp62;
-        let tmp63;
-        let tmp64;
-        let tmp69;
-        let tmp7;
-        let tmp70;
-        let tmp71;
-        let tmp72;
-        let tmp73;
-        let tmp74;
-        let tmp78;
-        let tmp79;
-        let tmp8;
-        let tmp80;
-        let tmp81;
-        let tmp82;
-        let tmp83;
-        let tmp87;
-        let tmp88;
-        let tmp89;
-        let tmp9;
-        let tmp90;
-        let tmp91;
-        let tmp92;
-        let tmp95;
-        let tmp96;
-        let useMediaViewerSyncerTsx1;
-        let useMediaViewerSyncerTsx2;
-        let useMediaViewerSyncerTsx3;
-        let useMediaViewerSyncerTsx4;
-        let useMediaViewerSyncerTsx5;
-        let tmp = arr;
-        let tmp2 = selectedIndex;
-        let obj = arr(selectedIndex[5]);
-        const animatedRef = obj.useAnimatedRef();
-        let obj2 = arr(selectedIndex[6]);
-        size = obj2.useMediaViewerDimensions();
-        let width = size.width;
-        const height = size.height;
-        const rect = items(selectedIndex[7])();
-        const tmp4 = arr(selectedIndex[5]);
-        items = [c11, , , ];
-        let tmp5 = closure_4;
-        items[1] = closure_4;
-        items[2] = 2;
-        const tmp6 = swipeSource;
-        items[3] = swipeSource;
-        [tmp7, tmp8, tmp9, tmp10] = items;
-        let obj3 = { onBeginDrag: useMediaViewerSyncerTsx1, onEndDrag: useMediaViewerSyncerTsx2, onScroll: useMediaViewerSyncerTsx3, onMomentumBegin: useMediaViewerSyncerTsx4, onMomentumEnd: useMediaViewerSyncerTsx5 };
-        useMediaViewerSyncerTsx1 = function useMediaViewerSyncerTsx1() {
-          const result = _undefined.set(_undefined.get() | c1);
-          const result1 = _undefined2.set("thumbnails");
-        };
-        let items1 = [tmp8, tmp9, tmp10];
-        useMediaViewerSyncerTsx1.__closure = items1;
-        useMediaViewerSyncerTsx1.__workletHash = 3578295959116;
-        useMediaViewerSyncerTsx1.__initData = tmp7;
-        let items2 = [closure_1_12, tmp5, 2];
-        [tmp11, tmp12, tmp13] = items2;
-        useMediaViewerSyncerTsx2 = function useMediaViewerSyncerTsx2() {
-          const result = _undefined.set(_undefined.get() & ~c1);
-        };
-        let items3 = [tmp12, tmp13];
-        useMediaViewerSyncerTsx2.__closure = items3;
-        useMediaViewerSyncerTsx2.__workletHash = 5863096789454;
-        useMediaViewerSyncerTsx2.__initData = tmp11;
-        let items4 = [closure_1_13, , , , , , , , , , , , ];
-        const tmp14 = c11;
-        items4[1] = c11;
-        const tmp15 = items;
-        items4[2] = items;
-        items4[3] = useThumbnailStyle;
-        items4[4] = tmp6;
-        items4[5] = arg1;
-        items4[6] = closure_3;
-        items4[7] = closure_5;
-        items4[8] = selectedIndex;
-        const tmp18 = closure_7;
-        items4[9] = closure_7;
-        items4[10] = tmp5;
-        const tmp16 = closure_3;
-        const tmp17 = closure_5;
-        const useAnimatedScrollHandler = tmp4.useAnimatedScrollHandler;
-        items4[11] = tmp(tmp2[8]).scheduleOnRN;
-        items4[12] = onSelectedIndexChange;
-        let c9;
-        let c10;
-        c11 = undefined;
-        [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31] = items4;
-        useMediaViewerSyncerTsx3 = function useMediaViewerSyncerTsx3(contentOffset) {
-          let end;
-          let num;
-          let scrollStart;
-          const x = contentOffset.contentOffset.x;
-          if (c0) {
-            num = 0;
-            if (x >= 0) {
-              if (contentOffset.contentOffset.x >= _undefined[_undefined.length - 1].end) {
-                num = arr.length - 1;
-              } else {
-                let num4 = 0;
-                num = 0;
-                if (0 < _undefined.length) {
-                  while (true) {
-                    let arr2 = _undefined;
-                    scrollStart = _undefined[num4].scrollStart;
-                    end = scrollStart;
-                    if (num4 < _undefined.length - 1) {
-                      end = arr2[num4 + 1].scrollStart;
-                    }
-                    if (num4 === arr2.length - 1) {
-                      end = arr2[num4].end;
-                    }
-                    if (contentOffset.contentOffset.x >= scrollStart) {
-                      if (contentOffset.contentOffset.x < end) {
-                        break;
-                      }
-                    }
-                    let sum = num4 + 1;
-                    num4 = sum;
-                    num = 0;
-                  }
-                  num = num4 + (contentOffset.contentOffset.x - scrollStart) / (end - scrollStart);
-                }
-              }
-            }
-          } else {
-            num = x / c2;
-          }
-          const obj = _undefined2;
-          if ("thumbnails" === _undefined2.get()) {
-            const _Math3 = Math;
-            const _Math4 = Math;
-            const _Math5 = Math;
-            const result = _undefined3.set(Math.max(0, Math.min(Math.round(num), c4)));
-          } else {
-            const _Math = Math;
-            const _Math2 = Math;
-          }
-          if (_undefined4.get() >= 0) {
-            const value = _undefined3.get();
-            const obj3 = _undefined3;
-            if (value === _undefined4.get()) {
-              const result1 = obj2.set(-1);
-              const result2 = _undefined5.set(obj3.get());
-            }
-          } else {
-            const tmp10 = 0 !== _undefined6.get() || 0 !== _undefined7.get();
-            let tmp11 = "thumbnails" === obj.get() && tmp10;
-            if (tmp11) {
-              const value2 = _undefined3.get();
-              tmp11 = value2 !== _undefined5.get();
-            }
-            if (tmp11) {
-              const result3 = _undefined5.set(_undefined3.get());
-              _undefined8(c11);
-            }
-          }
-        };
-        let items5 = [tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31];
-        useMediaViewerSyncerTsx3.__closure = items5;
-        useMediaViewerSyncerTsx3.__workletHash = 9053422816345;
-        useMediaViewerSyncerTsx3.__initData = tmp19;
-        const items6 = [closure_1_14, tmp5, 4, tmp6];
-        [tmp32, tmp33, tmp34, tmp35] = items6;
-        useMediaViewerSyncerTsx4 = function useMediaViewerSyncerTsx4() {
-          const result = _undefined.set(_undefined.get() | c1);
-          const result1 = _undefined2.set("thumbnails");
-        };
-        const items7 = [tmp33, tmp34, tmp35];
-        useMediaViewerSyncerTsx4.__closure = items7;
-        useMediaViewerSyncerTsx4.__workletHash = 5839468219817;
-        useMediaViewerSyncerTsx4.__initData = tmp32;
-        const items8 = [closure_1_15, tmp5, 4];
-        [tmp36, tmp37, tmp38] = items8;
-        useMediaViewerSyncerTsx5 = function useMediaViewerSyncerTsx5() {
-          const result = _undefined.set(_undefined.get() & ~c1);
-        };
-        const items9 = [tmp37, tmp38];
-        useMediaViewerSyncerTsx5.__closure = items9;
-        useMediaViewerSyncerTsx5.__workletHash = 1652224521449;
-        useMediaViewerSyncerTsx5.__initData = tmp36;
-        const items10 = [animatedRef];
-        const animatedScrollHandler = useAnimatedScrollHandler(obj3);
-        const callback = React.useCallback((arg0) => {
-          if (!zoomed.get()) {
-            const result = closure_1_5.set(arg0);
-            const result1 = swipeSource.set("thumbnails");
-          }
-        }, []);
-        const callback1 = React.useCallback((arg0) => {
-          const scrollStart = items[arg0].scrollStart;
-          const obj = sources(onEndReached[5]);
-          obj.scrollTo(animatedRef, scrollStart, 0, true);
-        }, items10);
-        const tmpResult = tmp(tmp2[5]);
-        const items11 = [closure_1_16, tmp17, tmp14, , , , , ];
-        let useDerivedValue = tmpResult.useDerivedValue;
-        items11[3] = tmp(tmp2[8]).scheduleOnRN;
-        items11[4] = callback1;
-        items11[5] = tmp(tmp2[5]).scrollTo;
-        items11[6] = animatedRef;
-        items11[7] = useThumbnailStyle;
-        [tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50] = items11;
-        function useMediaViewerSyncerTsx6() {
-          if (_undefined.get() >= 0) {
-            const tmp = c1;
-            if (tmp) {
-              _undefined2(c3, _undefined.get());
-            } else {
-              _undefined3(c5, _undefined.get() * c6, 0, true);
-            }
-          }
-        }
-        const items12 = [tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50];
-        useMediaViewerSyncerTsx6.__closure = items12;
-        useMediaViewerSyncerTsx6.__workletHash = 15708245169556;
-        useMediaViewerSyncerTsx6.__initData = tmp43;
-        let derivedValue = useDerivedValue(useMediaViewerSyncerTsx6);
-        const items13 = [animatedRef];
-        const callback2 = obj4.useCallback((arg0) => {
-          const obj = sources(onEndReached[9]);
-          const result = obj.lerpVarWidthThumbnailScrollBounds(items, arg0);
-          const obj2 = sources(onEndReached[5]);
-          obj2.scrollTo(animatedRef, result, 0, false);
-        }, items13);
-        const items14 = [closure_1_17, tmp18, tmp16, closure_6, tmp14, , , , , ];
-        let useDerivedValue2 = tmp(tmp2[5]).useDerivedValue;
-        tmp(tmp2[5]);
-        items14[5] = tmp(tmp2[8]).scheduleOnRN;
-        items14[6] = callback2;
-        items14[7] = tmp(tmp2[5]).scrollTo;
-        items14[8] = animatedRef;
-        items14[9] = useThumbnailStyle;
-        let c5;
-        let c6;
-        let c7;
-        let c8;
-        [tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64] = items14;
-        function useMediaViewerSyncerTsx7() {
-          let tmp = 0 !== _undefined.get();
-          if (tmp) {
-            const value = _undefined2.get();
-            tmp = value !== _undefined3.get();
-          }
-          if (tmp) {
-            const tmp5 = c3;
-            if (tmp5) {
-              _undefined4(c5, _undefined3.get());
-            } else {
-              _undefined5(c7, _undefined3.get() * c8, 0, false);
-            }
-          }
-        }
-        const items15 = [tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64];
-        useMediaViewerSyncerTsx7.__closure = items15;
-        useMediaViewerSyncerTsx7.__workletHash = 12994437734345;
-        useMediaViewerSyncerTsx7.__initData = tmp55;
-        let derivedValue2 = useDerivedValue2(useMediaViewerSyncerTsx7);
-        const mapped = animatedRef.map((item, index) => index);
-        const mapped1 = animatedRef.map((item) => {
-          const obj = animatedRef(selectedIndex[10]);
-          size = obj.flattenSource(item);
-          let num = 0;
-          if (null != size) {
-            const _Math = Math;
-            const _Math2 = Math;
-            num = (Math.max(Math.min(size.width * (closure_1_6 / size.height), closure_1_7), zoomed) - zoomed) / 2;
-          }
-          return num;
-        });
-        const items16 = [closure_1_18, tmp5, , , , ];
-        const useDerivedValue3 = tmp(tmp2[5]).useDerivedValue;
-        tmp(tmp2[5]);
-        items16[2] = tmp(tmp2[5]).interpolate;
-        items16[3] = closure_6;
-        items16[4] = mapped;
-        items16[5] = mapped1;
-        [tmp69, tmp70, tmp71, tmp72, tmp73, tmp74] = items16;
-        function useMediaViewerSyncerTsx8() {
-          let num = 0;
-          if (_undefined.get() <= 0) {
-            num = -_undefined2(_undefined3.get(), c3, c4, "clamp");
-          }
-          return num;
-        }
-        const items17 = [tmp70, tmp71, tmp72, tmp73, tmp74];
-        useMediaViewerSyncerTsx8.__closure = items17;
-        useMediaViewerSyncerTsx8.__workletHash = 12401398180532;
-        useMediaViewerSyncerTsx8.__initData = tmp69;
-        const derivedValue3 = useDerivedValue3(useMediaViewerSyncerTsx8);
-        const diff = (width - useThumbnailStyle) / 2 - rect.left;
-        const items18 = [closure_1_19, tmp18, diff, derivedValue3, , ];
-        let useAnimatedStyle = tmp(tmp2[5]).useAnimatedStyle;
-        tmp(tmp2[5]);
-        items18[4] = tmp(tmp2[11]).withSpring;
-        items18[5] = tmp(tmp2[12]).Reanimated3DefaultSpringConfig;
-        [tmp78, tmp79, tmp80, tmp81, tmp82, tmp83] = items18;
-        function useMediaViewerSyncerTsx9() {
-          let width;
-          if (_undefined.get() > 0) {
-            width = c1 + _undefined2.get();
-          } else {
-            const obj = { overshootClamping: true };
-            const sum1 = c1 + _undefined2.get();
-            const merged = Object.assign(c4);
-            width = _undefined3(sum1, obj);
-          }
-          return { width };
-        }
-        const items19 = [tmp79, tmp80, tmp81, tmp82, tmp83];
-        useMediaViewerSyncerTsx9.__closure = items19;
-        useMediaViewerSyncerTsx9.__workletHash = 4710683641318;
-        useMediaViewerSyncerTsx9.__initData = tmp78;
-        const diff1 = (width - useThumbnailStyle) / 2 - rect.right;
-        const animatedStyle = useAnimatedStyle(useMediaViewerSyncerTsx9);
-        const items20 = [closure_1_20, tmp18, diff1, derivedValue3, , ];
-        const useAnimatedStyle2 = tmp(tmp2[5]).useAnimatedStyle;
-        tmp(tmp2[5]);
-        items20[4] = tmp(tmp2[11]).withSpring;
-        items20[5] = tmp(tmp2[12]).Reanimated3DefaultSpringConfig;
-        let c1;
-        let c2;
-        let c3;
-        let c4;
-        [tmp87, tmp88, tmp89, tmp90, tmp91, tmp92] = items20;
-        function useMediaViewerSyncerTsx10() {
-          let width;
-          if (_undefined.get() > 0) {
-            width = c1 + _undefined2.get();
-          } else {
-            const obj = { overshootClamping: true };
-            const sum1 = c1 + _undefined2.get();
-            const merged = Object.assign(c4);
-            width = _undefined3(sum1, obj);
-          }
-          return { width };
-        }
-        const items21 = [tmp88, tmp89, tmp90, tmp91, tmp92];
-        useMediaViewerSyncerTsx10.__closure = items21;
-        useMediaViewerSyncerTsx10.__workletHash = 411530805476;
-        useMediaViewerSyncerTsx10.__initData = tmp87;
-        const animatedStyle2 = useAnimatedStyle2(useMediaViewerSyncerTsx10);
-        const callback3 = obj4.useCallback((width, arg1) => {
-          let tmp13;
-          let tmp14;
-          let tmp15;
-          let tmp16;
-          let tmp17;
-          let tmp18;
-          let tmp19;
-          let tmp22;
-          let tmp23;
-          let tmp24;
-          let tmp25;
-          let tmp26;
-          let tmp27;
-          let tmp28;
-          let tmp5;
-          let tmp6;
-          let tmp7;
-          let tmp8;
-          items = [closure_2_21, , , ];
-          const useDerivedValue = arr(selectedIndex[5]).useDerivedValue;
-          const tmp3 = arr(selectedIndex[5]);
-          items[1] = arr(selectedIndex[5]).interpolate;
-          items[2] = closure_1_6;
-          items[3] = arg1;
-          [tmp5, tmp6, tmp7, tmp8] = items;
-          function useMediaViewerSyncerTsx11() {
-            items = [c2 - 1, c2, c2 + 1];
-            return _undefined(_undefined2.get(), items, [0.4, 1, 0.4], "clamp");
-          }
-          let items1 = [tmp6, tmp7, tmp8];
-          useMediaViewerSyncerTsx11.__closure = items1;
-          useMediaViewerSyncerTsx11.__workletHash = 11429815859380;
-          useMediaViewerSyncerTsx11.__initData = tmp5;
-          const derivedValue = useDerivedValue(useMediaViewerSyncerTsx11);
-          const bound = Math.max(Math.min(width.width * (closure_2_6 / width.height), closure_2_7), zoomed);
-          const items2 = [closure_2_22, React, zoomed, , , , ];
-          const useDerivedValue2 = tmp(tmp2[5]).useDerivedValue;
-          arr(selectedIndex[5]);
-          items2[3] = arr(selectedIndex[5]).interpolate;
-          items2[4] = closure_1_6;
-          items2[5] = arg1;
-          items2[6] = bound;
-          [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19] = items2;
-          function useMediaViewerSyncerTsx13() {
-            let tmp8;
-            if (_undefined.get() > 0) {
-              tmp8 = c1;
-            } else {
-              items = [c4 - 1, c4, c4 + 1];
-              const items1 = [c1, c5, c1];
-              tmp8 = _undefined2(_undefined3.get(), items, items1, "clamp");
-            }
-            return tmp8;
-          }
-          const items3 = [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19];
-          useMediaViewerSyncerTsx13.__closure = items3;
-          useMediaViewerSyncerTsx13.__workletHash = 8664414579897;
-          useMediaViewerSyncerTsx13.__initData = tmp13;
-          const derivedValue2 = useDerivedValue2(useMediaViewerSyncerTsx13);
-          const items4 = [closure_2_23, closure_1_7, derivedValue2, , , , ];
-          const useAnimatedStyle = tmp(tmp2[5]).useAnimatedStyle;
-          arr(selectedIndex[5]);
-          items4[3] = arr(selectedIndex[11]).withSpring;
-          items4[4] = arr(selectedIndex[12]).Reanimated3DefaultSpringConfig;
-          items4[5] = closure_2_6;
-          items4[6] = derivedValue;
-          let c0;
-          let c1;
-          let c2;
-          let c3;
-          let c4;
-          let c5;
-          [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28] = items4;
-          function useMediaViewerSyncerTsx14() {
-            let value;
-            if (_undefined.get() > 0) {
-              value = _undefined2.get();
-            } else {
-              const obj = { overshootClamping: true };
-              const value2 = _undefined2.get();
-              const merged = Object.assign(c3);
-              value = _undefined3(value2, obj);
-            }
-            size = { width: value, height, opacity: _undefined4.get() };
-            return size;
-          }
-          const items5 = [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28];
-          useMediaViewerSyncerTsx14.__closure = items5;
-          useMediaViewerSyncerTsx14.__workletHash = 17583136742612;
-          useMediaViewerSyncerTsx14.__initData = tmp22;
-          return useAnimatedStyle(useMediaViewerSyncerTsx14);
-        }, []);
-        const items22 = [closure_1_24, zoomed];
-        let c0;
-        [tmp95, tmp96] = items22;
-        function useMediaViewerSyncerTsx15() {
-          return !_undefined.get();
-        }
-        const items23 = [tmp96];
-        useMediaViewerSyncerTsx15.__closure = items23;
-        useMediaViewerSyncerTsx15.__workletHash = 2105233452792;
-        useMediaViewerSyncerTsx15.__initData = tmp95;
-        const tmpResult10 = tmp(tmp2[5]);
-        const obj5 = {
-          ref: animatedRef,
-          headerBufferStyle: animatedStyle,
-          headerBufferSize: diff,
-          footerBufferStyle: animatedStyle2,
-          footerBufferSize: diff1,
-          scrollEnabled: tmpResult10.useDerivedValue(useMediaViewerSyncerTsx15),
-          onScroll: animatedScrollHandler,
-          onSelect: callback,
-          useThumbnailStyle: callback3,
-          screenWidth: width,
-          screenHeight: height,
-          itemSize(arg0, arg1) {
-            return swipeSource;
-          }
-        };
-        return obj5;
-      },
-      useViewerProps(isMediaViewerImprovementsEnabled) {
-        let tmp10;
-        let tmp11;
-        let tmp16;
-        let tmp17;
-        let tmp18;
-        let tmp19;
-        let tmp20;
-        let tmp21;
-        let tmp22;
-        let tmp23;
-        let tmp24;
-        let tmp28;
-        let tmp29;
-        let tmp30;
-        let tmp31;
-        let tmp33;
-        let tmp34;
-        let tmp35;
-        let tmp36;
+        let tmp40;
         let tmp41;
         let tmp42;
         let tmp43;
         let tmp44;
-        let tmp46;
-        let tmp47;
         let tmp48;
         let tmp49;
         let tmp50;
@@ -693,399 +208,407 @@ export function useMediaViewerSyncer(sources) {
         let tmp52;
         let tmp53;
         let tmp54;
-        let tmp55;
-        let tmp56;
-        let tmp57;
-        let tmp58;
         let tmp59;
-        let tmp6;
         let tmp60;
-        let tmp7;
+        let tmp61;
+        let tmp62;
+        let tmp63;
+        let tmp64;
+        let tmp65;
+        let tmp66;
+        let tmp67;
+        let tmp71;
+        let tmp72;
         let tmp8;
         let tmp9;
-        let useMediaViewerSyncerTsx28;
-        let useMediaViewerSyncerTsx29;
-        let useMediaViewerSyncerTsx30;
-        let flag = isMediaViewerImprovementsEnabled;
-        if (isMediaViewerImprovementsEnabled === undefined) {
-          flag = false;
-        }
-        let sharedValue;
-        let sharedValue1;
-        let tmp = arr;
-        let tmp2 = selectedIndex;
-        let obj = arr(selectedIndex[5]);
+        let useMediaViewerSyncerTsx1;
+        let useMediaViewerSyncerTsx2;
+        let useMediaViewerSyncerTsx3;
+        let useMediaViewerSyncerTsx4;
+        let useMediaViewerSyncerTsx5;
+        const diff = closure_0.length - 1;
+        let obj = sources(onEndReached[3]);
         const animatedRef = obj.useAnimatedRef();
-        let obj2 = arr(selectedIndex[6]);
-        size = obj2.useMediaViewerDimensions();
-        const width = size.width;
-        const height = size.height;
-        const tmp4 = arr(selectedIndex[5]);
-        items = [closure_1_25, flag, , , , ];
-        let tmp5 = sharedValue1;
-        items[2] = sharedValue1;
-        const useDerivedValue = tmp4.useDerivedValue;
-        items[3] = arr(selectedIndex[5]).scrollTo;
-        items[4] = animatedRef;
-        items[5] = width;
+        const obj2 = sources(onEndReached[6]);
+        const width = obj2.useMediaViewerDimensions().width;
+        const rect = initialIndex(onEndReached[7])();
+        const items = [closure_2_8, , , ];
+        items[1] = closure_1_3;
+        items[2] = 2;
+        items[3] = swipeSource;
+        [tmp8, tmp9, tmp10, tmp11] = items;
+        let obj3 = { onBeginDrag: useMediaViewerSyncerTsx1, onEndDrag: useMediaViewerSyncerTsx2, onScroll: useMediaViewerSyncerTsx3, onMomentumBegin: useMediaViewerSyncerTsx4, onMomentumEnd: useMediaViewerSyncerTsx5 };
+        useMediaViewerSyncerTsx1 = function useMediaViewerSyncerTsx1() {
+          const result = _undefined.set(_undefined.get() | c1);
+          const result1 = _undefined2.set("thumbnails");
+        };
+        const items1 = [tmp9, tmp10, tmp11];
+        useMediaViewerSyncerTsx1.__closure = items1;
+        useMediaViewerSyncerTsx1.__workletHash = 3578295959116;
+        useMediaViewerSyncerTsx1.__initData = tmp8;
+        const items2 = [closure_2_9, tmp6, 2];
+        [tmp12, tmp13, tmp14] = items2;
+        useMediaViewerSyncerTsx2 = function useMediaViewerSyncerTsx2() {
+          const result = _undefined.set(_undefined.get() & ~c1);
+        };
+        const items3 = [tmp13, tmp14];
+        useMediaViewerSyncerTsx2.__closure = items3;
+        useMediaViewerSyncerTsx2.__workletHash = 5863096789454;
+        useMediaViewerSyncerTsx2.__initData = tmp12;
+        const items4 = [closure_2_10, closure_2_7, tmp7, diff, closure_1_2, closure_1_4, selectedIndex, , , , ];
+        items4[7] = closure_1_6;
+        items4[8] = closure_1_3;
+        const useAnimatedScrollHandler = sources(onEndReached[3]).useAnimatedScrollHandler;
+        items4[9] = sources(onEndReached[8]).scheduleOnRN;
+        items4[10] = onSelectedIndexChange;
+        let c8;
+        let c9;
+        [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29] = items4;
+        useMediaViewerSyncerTsx3 = function useMediaViewerSyncerTsx3(contentOffset) {
+          const result = contentOffset.contentOffset.x / c0;
+          const obj = _undefined;
+          if ("thumbnails" === _undefined.get()) {
+            const _Math3 = Math;
+            const _Math4 = Math;
+            const _Math5 = Math;
+            const result1 = _undefined2.set(Math.max(0, Math.min(Math.round(result), c2)));
+          } else {
+            const _Math = Math;
+            const _Math2 = Math;
+          }
+          if (_undefined3.get() >= 0) {
+            const value = _undefined2.get();
+            const obj3 = _undefined2;
+            if (value === _undefined3.get()) {
+              const result2 = obj2.set(-1);
+              const result3 = _undefined4.set(obj3.get());
+            }
+          } else {
+            const tmp8 = 0 !== _undefined5.get() || 0 !== _undefined6.get();
+            let tmp9 = "thumbnails" === obj.get() && tmp8;
+            if (tmp9) {
+              const value2 = _undefined2.get();
+              tmp9 = value2 !== _undefined4.get();
+            }
+            if (tmp9) {
+              const result4 = _undefined4.set(_undefined2.get());
+              _undefined7(c9);
+            }
+          }
+        };
+        const items5 = [tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29];
+        useMediaViewerSyncerTsx3.__closure = items5;
+        useMediaViewerSyncerTsx3.__workletHash = 8441412083345;
+        useMediaViewerSyncerTsx3.__initData = tmp19;
+        const items6 = [closure_2_11, tmp6, 4, tmp7];
+        [tmp30, tmp31, tmp32, tmp33] = items6;
+        useMediaViewerSyncerTsx4 = function useMediaViewerSyncerTsx4() {
+          const result = _undefined.set(_undefined.get() | c1);
+          const result1 = _undefined2.set("thumbnails");
+        };
+        const items7 = [tmp31, tmp32, tmp33];
+        useMediaViewerSyncerTsx4.__closure = items7;
+        useMediaViewerSyncerTsx4.__workletHash = 5839468219817;
+        useMediaViewerSyncerTsx4.__initData = tmp30;
+        const items8 = [closure_2_12, tmp6, 4];
+        [tmp34, tmp35, tmp36] = items8;
+        useMediaViewerSyncerTsx5 = function useMediaViewerSyncerTsx5() {
+          const result = _undefined.set(_undefined.get() & ~c1);
+        };
+        const items9 = [tmp35, tmp36];
+        useMediaViewerSyncerTsx5.__closure = items9;
+        useMediaViewerSyncerTsx5.__workletHash = 1652224521449;
+        useMediaViewerSyncerTsx5.__initData = tmp34;
+        const animatedScrollHandler = useAnimatedScrollHandler(obj3);
+        const callback = React.useCallback((arg0) => {
+          if (!zoomed.get()) {
+            const result = closure_1_4.set(arg0);
+            const result1 = swipeSource.set("thumbnails");
+          }
+        }, []);
+        const items10 = [closure_2_13, closure_1_4, , , ];
+        const useDerivedValue = tmp2(tmp3[3]).useDerivedValue;
+        sources(onEndReached[3]);
+        items10[2] = sources(onEndReached[3]).scrollTo;
+        items10[3] = animatedRef;
+        items10[4] = closure_2_7;
+        [tmp40, tmp41, tmp42, tmp43, tmp44] = items10;
+        function useMediaViewerSyncerTsx6() {
+          const value = _undefined.get();
+          if (value >= 0) {
+            _undefined2(c2, value * c3, 0, true);
+          }
+        }
+        const items11 = [tmp41, tmp42, tmp43, tmp44];
+        useMediaViewerSyncerTsx6.__closure = items11;
+        useMediaViewerSyncerTsx6.__workletHash = 393427562179;
+        useMediaViewerSyncerTsx6.__initData = tmp40;
+        const derivedValue = useDerivedValue(useMediaViewerSyncerTsx6);
+        const items12 = [closure_2_14, tmp18, closure_1_2, closure_1_5, , , ];
+        const useDerivedValue2 = tmp2(tmp3[3]).useDerivedValue;
+        sources(onEndReached[3]);
+        items12[4] = sources(onEndReached[3]).scrollTo;
+        items12[5] = animatedRef;
+        items12[6] = closure_2_7;
+        [tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54] = items12;
+        function useMediaViewerSyncerTsx7() {
+          let tmp = 0 !== _undefined.get();
+          if (tmp) {
+            const value = _undefined2.get();
+            tmp = value !== _undefined3.get();
+          }
+          if (tmp) {
+            _undefined4(c4, _undefined3.get() * c5, 0, false);
+          }
+        }
+        const items13 = [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54];
+        useMediaViewerSyncerTsx7.__closure = items13;
+        useMediaViewerSyncerTsx7.__workletHash = 2484694466982;
+        useMediaViewerSyncerTsx7.__initData = tmp48;
+        const derivedValue2 = useDerivedValue2(useMediaViewerSyncerTsx7);
+        const mapped = arr.map((item, index) => index);
+        const mapped1 = arr.map((item) => {
+          const obj = closure_1_0(closure_1_2[9]);
+          size = obj.flattenSource(item);
+          let num = 0;
+          if (null != size) {
+            const _Math = Math;
+            const _Math2 = Math;
+            num = (Math.max(Math.min(size.width * (closure_1_4 / size.height), closure_1_5), closure_1_6) - closure_1_6) / 2;
+          }
+          return num;
+        });
+        const items14 = [closure_2_15, tmp6, , , , , , , ];
+        const useAnimatedStyle = tmp2(tmp3[3]).useAnimatedStyle;
+        sources(onEndReached[3]);
+        items14[2] = sources(onEndReached[3]).interpolate;
+        items14[3] = closure_1_5;
+        items14[4] = mapped;
+        items14[5] = mapped1;
+        items14[6] = closure_1_6;
+        items14[7] = sources(onEndReached[4]).withSpring;
+        items14[8] = sources(onEndReached[5]).Reanimated3DefaultSpringConfig;
+        let c1;
+        let c2;
+        let c3;
         let c4;
-        [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11] = items;
-        function useMediaViewerSyncerTsx16() {
-          const tmp = c0 || -1 === _undefined.get();
-          if (!tmp) {
-            _undefined2(c3, _undefined.get() * c4, 0, false);
+        let c5;
+        let c6;
+        let c7;
+        [tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66, tmp67] = items14;
+        function useMediaViewerSyncerTsx8() {
+          let num = 0;
+          if (_undefined.get() <= 0) {
+            num = -_undefined2(_undefined3.get(), c3, c4, "clamp");
           }
-        }
-        let items1 = [tmp7, tmp8, tmp9, tmp10, tmp11];
-        useMediaViewerSyncerTsx16.__closure = items1;
-        useMediaViewerSyncerTsx16.__workletHash = 6573013391362;
-        useMediaViewerSyncerTsx16.__initData = tmp6;
-        const derivedValue = useDerivedValue(useMediaViewerSyncerTsx16);
-        let items2 = [closure_1_26, flag, c4, closure_7, tmp5, , , , ];
-        const useDerivedValue2 = tmp(tmp2[5]).useDerivedValue;
-        const tmp14 = c4;
-        const tmp15 = closure_7;
-        tmp(tmp2[5]);
-        items2[5] = tmp(tmp2[5]).scrollTo;
-        items2[6] = animatedRef;
-        items2[7] = sharedValue;
-        items2[8] = width;
-        [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24] = items2;
-        function useMediaViewerSyncerTsx17() {
-          const tmp = c0 || 0 === _undefined.get() || _undefined2.get() > 0 || -1 !== _undefined3.get();
-          if (!tmp) {
-            _undefined4(c5, _undefined5.get() * c7, 0, false);
+          let marginEnd = num;
+          if (_undefined4.get() <= 0) {
+            const obj = { overshootClamping: true };
+            const merged = Object.assign(c7);
+            marginEnd = _undefined5(num, obj);
           }
+          return { marginEnd };
         }
-        let items3 = [tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24];
-        useMediaViewerSyncerTsx17.__closure = items3;
-        useMediaViewerSyncerTsx17.__workletHash = 2187986676335;
-        useMediaViewerSyncerTsx17.__initData = tmp16;
-        const derivedValue2 = useDerivedValue2(useMediaViewerSyncerTsx17);
-        const tmp26 = width;
-        const tmpResult6 = tmp(tmp2[5]);
-        sharedValue = tmpResult6.useSharedValue(width.get());
-        let items4 = [closure_1_27, width];
-        [tmp28, tmp29] = items4;
-        function useMediaViewerSyncerTsx18() {
+        const items15 = [tmp60, tmp61, tmp62, tmp63, tmp64, tmp65, tmp66, tmp67];
+        useMediaViewerSyncerTsx8.__closure = items15;
+        useMediaViewerSyncerTsx8.__workletHash = 12668615773325;
+        useMediaViewerSyncerTsx8.__initData = tmp59;
+        const animatedStyle = useAnimatedStyle(useMediaViewerSyncerTsx8);
+        const diff1 = (width - tmp15) / 2 - rect.left;
+        const diff2 = (width - tmp15) / 2 - rect.right;
+        const items16 = [closure_2_16, zoomed];
+        let c0;
+        [tmp71, tmp72] = items16;
+        function useMediaViewerSyncerTsx9() {
+          return !_undefined.get();
+        }
+        const items17 = [tmp72];
+        useMediaViewerSyncerTsx9.__closure = items17;
+        useMediaViewerSyncerTsx9.__workletHash = 12971898453893;
+        useMediaViewerSyncerTsx9.__initData = tmp71;
+        const tmp2Result6 = sources(onEndReached[3]);
+        const obj4 = { ref: animatedRef, bufferStyle: animatedStyle, headerBufferSize: diff1, footerBufferSize: diff2, scrollEnabled: tmp2Result6.useDerivedValue(useMediaViewerSyncerTsx9), onScroll: animatedScrollHandler, onSelect: callback, useThumbnailStyle, screenWidth: width };
+        return obj4;
+      },
+      usePagerProps() {
+        let sharedValue;
+        let tmp10;
+        let tmp11;
+        let tmp12;
+        let tmp4;
+        let tmp5;
+        let tmp6;
+        let tmp7;
+        let tmp9;
+        let tmp = closure_0;
+        let obj = closure_0(closure_1_2[6]);
+        const width = obj.useMediaViewerDimensions().width;
+        let obj2 = closure_0(closure_1_2[3]);
+        sharedValue = obj2.useSharedValue(sharedValue.get());
+        let items = [closure_1_19, sharedValue];
+        [tmp4, tmp5] = items;
+        function useMediaViewerSyncerTsx12() {
           return _undefined.get();
         }
-        let items5 = [tmp29];
-        useMediaViewerSyncerTsx18.__closure = items5;
-        useMediaViewerSyncerTsx18.__workletHash = 1549933561716;
-        useMediaViewerSyncerTsx18.__initData = tmp28;
-        let items6 = [closure_1_28, sharedValue];
-        [tmp30, tmp31] = items6;
-        function useMediaViewerSyncerTsx19(arg0) {
+        let items1 = [tmp5];
+        useMediaViewerSyncerTsx12.__closure = items1;
+        useMediaViewerSyncerTsx12.__workletHash = 16320079824126;
+        useMediaViewerSyncerTsx12.__initData = tmp4;
+        let items2 = [closure_1_20, sharedValue];
+        [tmp6, tmp7] = items2;
+        function useMediaViewerSyncerTsx13(arg0) {
           return _undefined.set(arg0);
         }
-        let items7 = [tmp31];
-        useMediaViewerSyncerTsx19.__closure = items7;
-        useMediaViewerSyncerTsx19.__workletHash = 15115490811137;
-        useMediaViewerSyncerTsx19.__initData = tmp30;
-        const tmpResult7 = tmp(tmp2[5]);
-        let animatedReaction = tmpResult7.useAnimatedReaction(useMediaViewerSyncerTsx18, useMediaViewerSyncerTsx19);
-        let items8 = [closure_1_29, tmp5];
-        [tmp33, tmp34] = items8;
-        function useMediaViewerSyncerTsx20() {
+        let items3 = [tmp7];
+        useMediaViewerSyncerTsx13.__closure = items3;
+        useMediaViewerSyncerTsx13.__workletHash = 16212024556939;
+        useMediaViewerSyncerTsx13.__initData = tmp6;
+        const obj3 = closure_0(closure_1_2[3]);
+        const animatedReaction = obj3.useAnimatedReaction(useMediaViewerSyncerTsx12, useMediaViewerSyncerTsx13);
+        let items4 = [closure_1_21, closure_4];
+        [tmp9, tmp10] = items4;
+        function useMediaViewerSyncerTsx14() {
           return _undefined.get();
         }
-        let items9 = [tmp34];
-        useMediaViewerSyncerTsx20.__closure = items9;
-        useMediaViewerSyncerTsx20.__workletHash = 8312319312479;
-        useMediaViewerSyncerTsx20.__initData = tmp33;
-        const items10 = [closure_1_30, sharedValue];
-        [tmp35, tmp36] = items10;
-        function useMediaViewerSyncerTsx21(arg0, arg1) {
+        let items5 = [tmp10];
+        useMediaViewerSyncerTsx14.__closure = items5;
+        useMediaViewerSyncerTsx14.__workletHash = 2804036142520;
+        useMediaViewerSyncerTsx14.__initData = tmp9;
+        let items6 = [closure_1_22, sharedValue];
+        let c0;
+        [tmp11, tmp12] = items6;
+        function useMediaViewerSyncerTsx15(arg0, arg1) {
           const tmp = null !== arg1 && -1 !== arg0;
           if (tmp) {
             const result = _undefined.set(arg0);
           }
         }
-        const items11 = [tmp36];
-        useMediaViewerSyncerTsx21.__closure = items11;
-        useMediaViewerSyncerTsx21.__workletHash = 13508749823092;
-        useMediaViewerSyncerTsx21.__initData = tmp35;
-        const tmpResult8 = tmp(tmp2[5]);
-        const animatedReaction1 = tmpResult8.useAnimatedReaction(useMediaViewerSyncerTsx20, useMediaViewerSyncerTsx21);
-        const diff = flag.length - 1;
-        const items12 = [flag, diff, sharedValue, width];
-        memo = React.useMemo(() => {
-          let tmp10;
-          let tmp11;
-          let tmp12;
-          let tmp13;
-          let tmp14;
-          let tmp15;
-          let tmp16;
-          let tmp17;
-          let tmp18;
-          let tmp19;
-          let tmp20;
-          let tmp21;
-          let tmp22;
-          let tmp23;
-          let tmp24;
-          let tmp25;
-          let tmp26;
-          let tmp27;
-          let tmp28;
-          let tmp29;
-          let tmp30;
-          let tmp4;
-          let tmp5;
-          let tmp6;
-          let tmp7;
-          let tmp8;
-          let tmp9;
-          let useMediaViewerSyncerTsx22;
-          let useMediaViewerSyncerTsx23;
-          let useMediaViewerSyncerTsx24;
-          let useMediaViewerSyncerTsx25;
-          let useMediaViewerSyncerTsx26;
-          items = [closure_3_31, , , , , ];
-          let tmp = closure_2_7;
-          items[1] = closure_2_7;
-          items[2] = 2;
-          items[3] = swipeSource;
-          items[4] = flag;
-          items[5] = closure_2_5;
-          [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9] = items;
-          let obj = { onBeginDrag: useMediaViewerSyncerTsx22, onEndDrag: useMediaViewerSyncerTsx23, onScroll: useMediaViewerSyncerTsx24, onMomentumBegin: useMediaViewerSyncerTsx25, onMomentumEnd: useMediaViewerSyncerTsx26 };
-          useMediaViewerSyncerTsx22 = function useMediaViewerSyncerTsx22() {
-            const result = closure_1_0.set(closure_1_0.get() | closure_1_1);
-            const result1 = closure_1_2.set("viewer");
-            const tmp3 = closure_1_3;
-            if (tmp3) {
-              const result2 = closure_1_4.set(-1);
-            }
-          };
-          const items1 = [tmp5, tmp6, tmp7, tmp8, tmp9];
-          useMediaViewerSyncerTsx22.__closure = items1;
-          useMediaViewerSyncerTsx22.__workletHash = 3795573056345;
-          useMediaViewerSyncerTsx22.__initData = tmp4;
-          const items2 = [closure_3_32, tmp, 2];
-          [tmp10, tmp11, tmp12] = items2;
-          useMediaViewerSyncerTsx23 = function useMediaViewerSyncerTsx23() {
-            const result = _undefined.set(_undefined.get() & ~c1);
-          };
-          const items3 = [tmp11, tmp12];
-          useMediaViewerSyncerTsx23.__closure = items3;
-          useMediaViewerSyncerTsx23.__workletHash = 15194033235480;
-          useMediaViewerSyncerTsx23.__initData = tmp10;
-          const items4 = [closure_3_33, closure_2_6, width, swipeSource, , , , , , , ];
-          let tmp3 = flag;
-          items4[4] = sources(onEndReached[13]).resolveSelectedIndex;
-          items4[5] = c4;
-          items4[6] = tmp3;
-          items4[7] = sharedValue;
-          items4[8] = selectedIndex;
-          items4[9] = sources(onEndReached[8]).scheduleOnRN;
-          items4[10] = onSelectedIndexChange;
-          let c3;
-          c4 = undefined;
-          let c5;
-          let c6;
-          let c7;
-          let c8;
-          let c9;
-          [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23] = items4;
-          useMediaViewerSyncerTsx24 = function useMediaViewerSyncerTsx24(offsetX) {
-            const result = _undefined.set(offsetX / c1);
-            const tmp = c1;
-            if ("viewer" === _undefined2.get()) {
-              const obj = { offsetX, pageSize: tmp, maxIndex };
-              const tmp5 = _undefined3(obj);
-              if (null != tmp5) {
-                const tmp7 = c5;
-                if (tmp7) {
-                  const result1 = _undefined4.set(tmp5);
-                }
-                const obj2 = _undefined5;
-                if (_undefined5.get() !== tmp5) {
-                  const result2 = obj2.set(tmp5);
-                  _undefined6(c9);
-                }
-              }
-            }
-          };
-          const items5 = [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23];
-          useMediaViewerSyncerTsx24.__closure = items5;
-          useMediaViewerSyncerTsx24.__workletHash = 5987632270997;
-          useMediaViewerSyncerTsx24.__initData = tmp13;
-          const items6 = [closure_3_34, tmp, 4, swipeSource];
-          let c2;
-          [tmp24, tmp25, tmp26, tmp27] = items6;
-          useMediaViewerSyncerTsx25 = function useMediaViewerSyncerTsx25() {
-            const result = _undefined.set(_undefined.get() | c1);
-            const result1 = _undefined2.set("viewer");
-          };
-          const items7 = [tmp25, tmp26, tmp27];
-          useMediaViewerSyncerTsx25.__closure = items7;
-          useMediaViewerSyncerTsx25.__workletHash = 1223666194298;
-          useMediaViewerSyncerTsx25.__initData = tmp24;
-          const items8 = [closure_3_35, tmp, 4];
-          let c0;
-          let c1;
-          [tmp28, tmp29, tmp30] = items8;
-          useMediaViewerSyncerTsx26 = function useMediaViewerSyncerTsx26() {
-            const result = _undefined.set(_undefined.get() & ~c1);
-          };
-          const items9 = [tmp29, tmp30];
-          useMediaViewerSyncerTsx26.__closure = items9;
-          useMediaViewerSyncerTsx26.__workletHash = 10664405077789;
-          useMediaViewerSyncerTsx26.__initData = tmp28;
-          return obj;
-        }, items12);
-        const tmpResult9 = tmp(tmp2[5]);
-        sharedValue1 = tmpResult9.useSharedValue(0);
-        const items13 = [closure_1_36, onSelectedIndexChange, sharedValue1, tmp26];
-        [tmp41, tmp42, tmp43, tmp44] = items13;
-        function isSpuriousContentSizeReset(arg0) {
-          let tmp = c0;
-          if (tmp) {
-            const _Date = Date;
-            const timestamp = Date.now();
-            tmp = timestamp - _undefined.get() < 500;
-          }
-          if (tmp) {
-            tmp = 0 === arg0;
-          }
-          if (tmp) {
-            tmp = 0 !== _undefined2.get();
-          }
-          return tmp;
-        }
-        const items14 = [tmp42, tmp43, tmp44];
-        isSpuriousContentSizeReset.__closure = items14;
-        isSpuriousContentSizeReset.__workletHash = 11879649291948;
-        isSpuriousContentSizeReset.__initData = tmp41;
-        const items15 = [closure_1_37, memo];
-        const obj3 = { onBeginDrag: memo.onBeginDrag, onEndDrag: useMediaViewerSyncerTsx28, onScroll: useMediaViewerSyncerTsx29, onMomentumBegin: memo.onMomentumBegin, onMomentumEnd: useMediaViewerSyncerTsx30 };
-        [tmp46, tmp47] = items15;
-        useMediaViewerSyncerTsx28 = function useMediaViewerSyncerTsx28(contentOffset) {
-          _undefined.onEndDrag();
-          _undefined.onScroll(contentOffset.contentOffset.x);
-        };
-        const items16 = [tmp47];
-        useMediaViewerSyncerTsx28.__closure = items16;
-        useMediaViewerSyncerTsx28.__workletHash = 5917142690034;
-        useMediaViewerSyncerTsx28.__initData = tmp46;
-        const items17 = [closure_1_38, isSpuriousContentSizeReset, , , , , , , , ];
-        const useAnimatedScrollHandler = tmp(tmp2[5]).useAnimatedScrollHandler;
-        items17[2] = tmp(tmp2[5]).scrollTo;
-        items17[3] = animatedRef;
-        items17[4] = tmp26;
-        items17[5] = width;
-        items17[6] = tmp15;
-        items17[7] = tmp14;
-        items17[8] = tmp5;
-        items17[9] = memo;
-        let c2;
-        let c3;
-        c4 = undefined;
-        let c5;
-        let c6;
-        let c7;
-        let c8;
-        [tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57] = items17;
-        useMediaViewerSyncerTsx29 = function useMediaViewerSyncerTsx29(contentOffset) {
-          if (_undefined(contentOffset.contentOffset.x)) {
-            _undefined2(c2, _undefined3.get() * c4, contentOffset.contentOffset.y, false);
-          } else {
-            const tmp2 = 0 === _undefined4.get() && 0 === _undefined5.get() && -1 === _undefined6.get();
-            if (!tmp2) {
-              _undefined7.onScroll(contentOffset.contentOffset.x);
-            }
-          }
-        };
-        const items18 = [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57];
-        useMediaViewerSyncerTsx29.__closure = items18;
-        useMediaViewerSyncerTsx29.__workletHash = 5643521676828;
-        useMediaViewerSyncerTsx29.__initData = tmp48;
-        const items19 = [closure_1_39, isSpuriousContentSizeReset, memo];
-        let c0;
-        let c1;
-        [tmp58, tmp59, tmp60] = items19;
-        useMediaViewerSyncerTsx30 = function useMediaViewerSyncerTsx30(contentOffset) {
-          if (!_undefined(contentOffset.contentOffset.x)) {
-            _undefined2.onScroll(contentOffset.contentOffset.x);
-          }
-          _undefined2.onMomentumEnd();
-        };
-        const items20 = [tmp59, tmp60];
-        useMediaViewerSyncerTsx30.__closure = items20;
-        useMediaViewerSyncerTsx30.__workletHash = 6974344984471;
-        useMediaViewerSyncerTsx30.__initData = tmp58;
-        const items21 = [animatedRef, width, sharedValue1];
-        const items22 = [width, height, animatedRef];
-        const animatedScrollHandler = useAnimatedScrollHandler(obj3);
-        const callback = obj6.useCallback(() => {
-          const current = animatedRef.current;
-          if (current != null) {
-            current.scrollTo(tmp, false);
-          }
-          const result = sharedValue1.set(Date.now());
-        }, items21);
-        const effect = obj6.useEffect(() => {
-          const current = animatedRef.current;
-          if (current != null) {
-            current.reset();
-          }
-        }, items22);
+        let items7 = [tmp12];
+        useMediaViewerSyncerTsx15.__closure = items7;
+        useMediaViewerSyncerTsx15.__workletHash = 7045323632403;
+        useMediaViewerSyncerTsx15.__initData = tmp11;
+        const tmpResult = tmp(closure_1_2[3]);
+        const animatedReaction1 = tmpResult.useAnimatedReaction(useMediaViewerSyncerTsx14, useMediaViewerSyncerTsx15);
+        const diff = width.length - 1;
+        let closure_2 = diff;
+        let items8 = [diff, sharedValue, width];
         const obj4 = {
-          ref: animatedRef,
-          onScroll: animatedScrollHandler,
-          onScrollWorklets: memo,
-          pagerIndex: sharedValue,
-          onContentSizeChange: callback,
-          useItemVisible: React.useCallback((arg0) => {
+          onScrollWorklets: React.useMemo(() => {
             let tmp10;
             let tmp11;
             let tmp12;
-            let tmp2;
+            let tmp13;
+            let tmp14;
+            let tmp15;
+            let tmp16;
+            let tmp17;
+            let tmp18;
+            let tmp19;
+            let tmp20;
+            let tmp21;
+            let tmp22;
+            let tmp23;
+            let tmp24;
+            let tmp25;
+            let tmp26;
+            let tmp27;
             let tmp3;
+            let tmp4;
+            let tmp5;
+            let tmp6;
             let tmp7;
             let tmp8;
             let tmp9;
-            let tmp = closure_2_3(React.useState(arg0 === width.get()), 2);
-            [tmp2, tmp3] = tmp;
-            items = [closure_2_40, arg0, width];
-            [tmp7, tmp8, tmp9] = items;
-            function useMediaViewerSyncerTsx31() {
-              return c0 === _undefined.get();
-            }
-            const items1 = [tmp8, tmp9];
-            useMediaViewerSyncerTsx31.__closure = items1;
-            useMediaViewerSyncerTsx31.__workletHash = 13896134316430;
-            useMediaViewerSyncerTsx31.__initData = tmp7;
-            const items2 = [closure_2_41, , ];
-            const useAnimatedReaction = arr(selectedIndex[5]).useAnimatedReaction;
-            arr(selectedIndex[5]);
-            items2[1] = arr(selectedIndex[8]).scheduleOnRN;
-            items2[2] = tmp3;
+            let useMediaViewerSyncerTsx16;
+            let useMediaViewerSyncerTsx17;
+            let useMediaViewerSyncerTsx18;
+            let useMediaViewerSyncerTsx19;
+            let useMediaViewerSyncerTsx20;
+            const items = [closure_3_23, , , , ];
+            let tmp = closure_2_6;
+            items[1] = closure_2_6;
+            items[2] = 2;
+            items[3] = swipeSource;
+            items[4] = closure_2_4;
+            [tmp3, tmp4, tmp5, tmp6, tmp7] = items;
+            let obj = { onBeginDrag: useMediaViewerSyncerTsx16, onEndDrag: useMediaViewerSyncerTsx17, onScroll: useMediaViewerSyncerTsx18, onMomentumBegin: useMediaViewerSyncerTsx19, onMomentumEnd: useMediaViewerSyncerTsx20 };
+            useMediaViewerSyncerTsx16 = function useMediaViewerSyncerTsx16() {
+              const result = closure_1_0.set(closure_1_0.get() | closure_1_1);
+              const result1 = closure_1_2.set("viewer");
+              const result2 = closure_1_3.set(-1);
+            };
+            const items1 = [tmp4, tmp5, tmp6, tmp7];
+            useMediaViewerSyncerTsx16.__closure = items1;
+            useMediaViewerSyncerTsx16.__workletHash = 4195941003452;
+            useMediaViewerSyncerTsx16.__initData = tmp3;
+            const items2 = [closure_3_24, tmp, 2];
+            [tmp8, tmp9, tmp10] = items2;
+            useMediaViewerSyncerTsx17 = function useMediaViewerSyncerTsx17() {
+              const result = _undefined.set(_undefined.get() & ~c1);
+            };
+            const items3 = [tmp9, tmp10];
+            useMediaViewerSyncerTsx17.__closure = items3;
+            useMediaViewerSyncerTsx17.__workletHash = 13199463155903;
+            useMediaViewerSyncerTsx17.__initData = tmp8;
+            const items4 = [closure_3_25, closure_2_5, width, swipeSource, sources(onEndReached[10]).resolveSelectedIndex, closure_2, sharedValue, selectedIndex, sources(onEndReached[8]).scheduleOnRN, onSelectedIndexChange];
+            let c3;
+            let c4;
+            let c5;
+            let c6;
+            let c7;
+            let c8;
+            [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items4;
+            useMediaViewerSyncerTsx18 = function useMediaViewerSyncerTsx18(offsetX) {
+              const result = _undefined.set(offsetX / c1);
+              const tmp = c1;
+              if ("viewer" === _undefined2.get()) {
+                const obj = { offsetX, pageSize: tmp, maxIndex };
+                const tmp5 = _undefined3(obj);
+                if (null != tmp5) {
+                  const result1 = _undefined4.set(tmp5);
+                  const obj2 = _undefined5;
+                  if (_undefined5.get() !== tmp5) {
+                    const result2 = obj2.set(tmp5);
+                    _undefined6(c8);
+                  }
+                }
+              }
+            };
+            const items5 = [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20];
+            useMediaViewerSyncerTsx18.__closure = items5;
+            useMediaViewerSyncerTsx18.__workletHash = 2123802283768;
+            useMediaViewerSyncerTsx18.__initData = tmp11;
+            const items6 = [closure_3_26, tmp, 4, swipeSource];
+            let c2;
+            [tmp21, tmp22, tmp23, tmp24] = items6;
+            useMediaViewerSyncerTsx19 = function useMediaViewerSyncerTsx19() {
+              const result = _undefined.set(_undefined.get() | c1);
+              const result1 = _undefined2.set("viewer");
+            };
+            const items7 = [tmp22, tmp23, tmp24];
+            useMediaViewerSyncerTsx19.__closure = items7;
+            useMediaViewerSyncerTsx19.__workletHash = 4763744104597;
+            useMediaViewerSyncerTsx19.__initData = tmp21;
+            const items8 = [closure_3_27, tmp, 4];
             let c0;
             let c1;
-            [tmp10, tmp11, tmp12] = items2;
-            function useMediaViewerSyncerTsx32(arg0, arg1) {
-              const tmp = null != arg1 && arg1 !== arg0;
-              if (tmp) {
-                _undefined(c1, arg0);
-              }
-            }
-            const items3 = [tmp11, tmp12];
-            useMediaViewerSyncerTsx32.__closure = items3;
-            useMediaViewerSyncerTsx32.__workletHash = 13069678655971;
-            useMediaViewerSyncerTsx32.__initData = tmp10;
-            const animatedReaction = useAnimatedReaction(useMediaViewerSyncerTsx31, useMediaViewerSyncerTsx32);
-            return tmp2;
-          }, [])
+            [tmp25, tmp26, tmp27] = items8;
+            useMediaViewerSyncerTsx20 = function useMediaViewerSyncerTsx20() {
+              const result = _undefined.set(_undefined.get() & ~c1);
+            };
+            const items9 = [tmp26, tmp27];
+            useMediaViewerSyncerTsx20.__closure = items9;
+            useMediaViewerSyncerTsx20.__workletHash = 14512240995099;
+            useMediaViewerSyncerTsx20.__initData = tmp25;
+            return obj;
+          }, items8),
+          pagerIndex: sharedValue
         };
         return obj4;
       },
-      onEndReached: tmp13,
-      onEndReachedThreshold: tmp14
+      onEndReached,
+      onEndReachedThreshold
     };
-    return obj4;
+    return obj;
   }, items1);
 }

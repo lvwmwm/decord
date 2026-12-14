@@ -1,10 +1,10 @@
-// Module ID: 15171
-// Function ID: 15172
+// Module ID: 15174
+// Function ID: 15175
 // Name: IntegrationTypeSelector
-// Dependencies: [19, 17, 21, 5244, 575, 1416, 7896, 5961, 1113, 10799, 5958, 5762, 13145, 6948, 6857, 1188, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1416, 7896, 5961, 1113, 10799, 5958, 5762, 13149, 6948, 6857, 1188, 2]
 // Exports: default
 
-// Module 15171 (IntegrationTypeSelector)
+// Module 15174 (IntegrationTypeSelector)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;

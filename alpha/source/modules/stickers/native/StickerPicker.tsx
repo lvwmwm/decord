@@ -1,9 +1,9 @@
-// Module ID: 11217
-// Function ID: 11218
+// Module ID: 11224
+// Function ID: 11225
 // Name: StickerPicker
-// Dependencies: [32, 19, 17, 1389, 6159, 5071, 1071, 21, 5244, 575, 1258, 11218, 11221, 504, 7667, 7694, 11106, 1265, 11226, 11220, 6555, 11227, 9995, 5953, 1113, 11236, 7421, 11246, 11247, 11253, 2]
+// Dependencies: [32, 19, 17, 1389, 6159, 5071, 1071, 21, 5244, 575, 1258, 11225, 11228, 504, 7667, 7694, 11113, 1265, 11233, 11227, 6555, 11234, 9995, 5953, 1113, 11243, 7421, 11253, 11254, 11260, 2]
 
-// Module 11217 (StickerPicker)
+// Module 11224 (StickerPicker)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -11,10 +11,10 @@ import react_native from "react-native" /* 1265 */;
 import StickersConstants from "StickersConstants" /* 5071 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
-import StickerSendability from "StickerSendability" /* 11220 */;
-import StickersSearchUtils from "StickersSearchUtils" /* 11226 */;
-import openStickerPackDetailActionSheet from "openStickerPackDetailActionSheet" /* 11227 */;
-import showStickerDetailActionSheet from "showStickerDetailActionSheet" /* 11236 */;
+import StickerSendability from "StickerSendability" /* 11227 */;
+import StickersSearchUtils from "StickersSearchUtils" /* 11233 */;
+import openStickerPackDetailActionSheet from "openStickerPackDetailActionSheet" /* 11234 */;
+import showStickerDetailActionSheet from "showStickerDetailActionSheet" /* 11243 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
@@ -74,9 +74,9 @@ const memoResult = react.memo(function StickerPicker(channel) {
   ({ bottomSheetRef, bottomSheetIndex, paddingTop, stickerFormats, inPortalKeyboard } = channel);
   const tmp = closure_17();
   const tmp2 = channel;
-  let obj = channel(11218);
+  let obj = channel(11225);
   const fetchStickerPacks = obj.useFetchStickerPacks();
-  let obj2 = channel(11221);
+  let obj2 = channel(11228);
   const stickerCategories = obj2.useStickerCategories(channel);
   let obj3 = channel(504);
   let items = [StickersStore];
@@ -90,7 +90,7 @@ const memoResult = react.memo(function StickerPicker(channel) {
   analyticsLocations = tmp10(onPressSticker(7694).STICKER_PICKER).analyticsLocations;
   let tmp11 = analyticsLocations(react.useState(null), 2);
   [tmp12, c4] = tmp11;
-  let tmp13 = onPressSticker(11106)({ hasCategories: true });
+  let tmp13 = onPressSticker(11113)({ hasCategories: true });
   let items1 = [channel];
   ({ safeAreaStyle, safeAreaBottomKeyboardAware } = tmp13);
   const items2 = [, ];
@@ -218,11 +218,11 @@ const memoResult = react.memo(function StickerPicker(channel) {
   if (stateFromStores) {
     let tmp19Result3;
     if (0 === stickerCategories.length) {
-      let obj8 = { style: tmp.emptyState, children: tmp19(tmp9(11246), {}) };
+      let obj8 = { style: tmp.emptyState, children: tmp19(tmp9(11253), {}) };
       tmp19Result3 = tmp19(tmp21, obj8);
     } else {
       const obj9 = { bottomSheetRef, bottomSheetIndex, setCategoryIndex: tmp8, onPressSticker: callback1, onLongPressStickerDetail: callback3, insetBottom: safeAreaBottomKeyboardAware, insetTop: paddingTop, channel, stickerFormats, searchResults: tmp12, inPortalKeyboard };
-      tmp19Result3 = tmp19(tmp9(11247), obj9);
+      tmp19Result3 = tmp19(tmp9(11254), obj9);
     }
     tmp19Result4 = tmp19Result3;
   } else {
@@ -231,7 +231,7 @@ const memoResult = react.memo(function StickerPicker(channel) {
     tmp19Result4 = tmp19(closure_6, obj10);
   }
   items6[1] = tmp19Result4;
-  items6[2] = tmp19(tmp9(11253), { categories: stickerCategories, categoryIndex: first, style: safeAreaStyle });
+  items6[2] = tmp19(tmp9(11260), { categories: stickerCategories, categoryIndex: first, style: safeAreaStyle });
   return tmp19(AnalyticsLocationProvider, obj4);
 });
 let result = size.fileFinishedImporting("modules/stickers/native/StickerPicker.tsx");

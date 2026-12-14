@@ -1,10 +1,10 @@
-// Module ID: 18661
-// Function ID: 18662
+// Module ID: 18667
+// Function ID: 18668
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 5115, 6097, 18662, 18659, 1659, 551, 5673, 5251, 12, 1244, 1113, 7443, 18318, 5753, 575, 5159, 13078, 1265, 6635, 5630, 10054, 1381, 1634, 5745, 18663, 18664, 10054, 17240, 7024, 1712, 2]
+// Dependencies: [5, 19, 17, 5115, 6097, 18668, 18665, 1659, 551, 5673, 5251, 12, 1244, 1113, 7443, 18324, 5753, 575, 5159, 13080, 1265, 6635, 5630, 10054, 1381, 1634, 5745, 18669, 18670, 10054, 17245, 7024, 1712, 2]
 // Exports: default
 
-// Module 18661 (useGuildsBarGesture)
+// Module 18667 (useGuildsBarGesture)
 import react_native from "react-native" /* 17 */;
 import intl15 from "intl" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
@@ -20,8 +20,8 @@ import ContextMenuState from "ContextMenuState" /* 10054 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18662 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18659 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18668 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18665 */;
 import "module_1659";
 import module_1659_mod from "module_1659" /* 1659 */;
 import debounce from "debounce" /* 551 */;
@@ -268,7 +268,7 @@ function getItemAndNodeFromTouchEvent(arg0, arg1, fastListRef, map) {
     sectionItemFromPosition = current.getSectionItemFromPosition(bound, map);
   }
   if (sectionItemFromPosition == null) {
-    sectionItemFromPosition = { item: "fileFinishedImporting", positionPercentage: false };
+    sectionItemFromPosition = { item: "fileBytes", positionPercentage: false };
   }
   const item = sectionItemFromPosition.item;
   let tmp6;
@@ -594,7 +594,7 @@ export default function useGuildsBarGesture() {
                             const obj3 = { value, done: true };
                             return obj3;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "JSON" };
                           }
                         } else {
                           let c3;
@@ -631,7 +631,7 @@ export default function useGuildsBarGesture() {
                                 c3 = 0;
                               }
                               c0 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "JSON", done: "JSON" };
                             }
                           } catch (tmp8) {
                             closure_2 = tmp8;
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "find", overSpecs: "AnalyticEvents" });
+    setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };

@@ -1,9 +1,9 @@
-// Module ID: 20476
-// Function ID: 20477
+// Module ID: 20489
+// Function ID: 20490
 // Name: NewUserModalTypes
 // Dependencies: [2]
 
-// Module 20476 (NewUserModalTypes)
+// Module 20489 (NewUserModalTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/nuf/native/components/NewUserModalTypes.tsx");

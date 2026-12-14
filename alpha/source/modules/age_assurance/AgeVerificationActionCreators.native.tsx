@@ -1,9 +1,9 @@
-// Module ID: 8039
-// Function ID: 8040
+// Module ID: 8040
+// Function ID: 8041
 // Name: AgeVerificationActionCreators
-// Dependencies: [5, 1389, 5897, 8040, 6582, 8010, 21, 6589, 5809, 8041, 2125, 8015, 8064, 8065, 1631, 5684, 8066, 1402, 1381, 8067, 8068, 572, 8069, 8081, 5950, 5898, 8244, 8245, 8246, 2]
+// Dependencies: [5, 1389, 5897, 8041, 6582, 8010, 21, 6589, 5809, 8042, 2125, 8015, 8065, 8066, 1631, 5684, 8067, 1402, 1381, 8068, 8069, 572, 8070, 8082, 5950, 5898, 8245, 8246, 8247, 2]
 
-// Module 8039 (AgeVerificationActionCreators)
+// Module 8040 (AgeVerificationActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
@@ -11,10 +11,10 @@ import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 589
 import LinkingDefault from "Linking" /* 5950 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
 import Constants from "Constants" /* 8010 */;
-import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8040 */;
-import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8244 */;
-import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8245 */;
-import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8246 */;
+import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8041 */;
+import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8245 */;
+import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8246 */;
+import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8247 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
@@ -82,7 +82,7 @@ function openIncodeAgeVerificationModal(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -151,7 +151,7 @@ function openIncodeAgeVerificationModal(arg0) {
               combined = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp21) {
           if (0 === combined) {
@@ -356,7 +356,7 @@ let obj = {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -412,7 +412,7 @@ let obj = {
                   }), {}, closure_1_6);
                 }
                 c3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp19) {
               c3 = 3;

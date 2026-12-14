@@ -1,11 +1,11 @@
-// Module ID: 14794
-// Function ID: 14795
+// Module ID: 14799
+// Function ID: 14800
 // Name: MediaModalYoutube
-// Dependencies: [32, 19, 2124, 1071, 21, 8951, 5902, 8916, 8920, 14795, 1381, 2]
+// Dependencies: [32, 19, 2124, 1071, 21, 8951, 5902, 8917, 8921, 14800, 1381, 2]
 
-// Module 14794 (MediaModalYoutube)
+// Module 14799 (MediaModalYoutube)
 import Fragment from "Fragment" /* 21 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8916 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8917 */;
 import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8951 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -158,10 +158,10 @@ const memoResult = react.memo(function MediaModalYoutube(visible) {
       ref.current = null;
     }
   }, items1);
-  let obj = visible(8920);
+  let obj = visible(8921);
   let youtubeVideoIdFromURI = obj.getYoutubeVideoIdFromURI(source.uri);
   if (youtubeVideoIdFromURI == null) {
-    const tmpResult = tmp(8920);
+    const tmpResult = tmp(8921);
     youtubeVideoIdFromURI = tmpResult.getYoutubeClipVideoIdFromURI(source.uri);
   }
   if (null == youtubeVideoIdFromURI) {
@@ -169,7 +169,7 @@ const memoResult = react.memo(function MediaModalYoutube(visible) {
   } else {
     if (playerState === tmp(8951).PlayerState.ERRORED) {
       if ("embed_not_allowed" === first1) {
-        return jsx(tmp7(14795), { videoId: youtubeVideoIdFromURI.videoId });
+        return jsx(tmp7(14800), { videoId: youtubeVideoIdFromURI.videoId });
       }
     }
     const tmpResult2 = tmp(1381);

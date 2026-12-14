@@ -1,12 +1,12 @@
-// Module ID: 19208
-// Function ID: 19209
+// Module ID: 19193
+// Function ID: 19194
 // Name: conjureHistoryRestore
-// Dependencies: [5, 19209, 19205, 1113, 4381, 2]
+// Dependencies: [5, 19192, 19188, 1113, 4381, 2]
 // Exports: rewindDataAfterVersionRestore
 
-// Module 19208 (conjureHistoryRestore)
-import conjureHistoryRequests from "conjureHistoryRequests" /* 19205 */;
-import conjureDatabaseLock from "conjureDatabaseLock" /* 19209 */;
+// Module 19193 (conjureHistoryRestore)
+import conjureHistoryRequests from "conjureHistoryRequests" /* 19188 */;
+import conjureDatabaseLock from "conjureDatabaseLock" /* 19192 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _runConjureDataRewind() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

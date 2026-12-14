@@ -1,17 +1,17 @@
-// Module ID: 8329
-// Function ID: 8330
+// Module ID: 8330
+// Function ID: 8331
 // Name: InAppReportModal
-// Dependencies: [5, 32, 19, 8330, 21, 7919, 7920, 1113, 8331, 5771, 8410, 8328, 8324, 8325, 7369, 2]
+// Dependencies: [5, 32, 19, 8331, 21, 7919, 7920, 1113, 8332, 5771, 8411, 8329, 8325, 8326, 7369, 2]
 // Exports: default
 
-// Module 8329 (InAppReportModal)
+// Module 8330 (InAppReportModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import Navigator2 from "Navigator" /* 7369 */;
-import showReportModal from "showReportModal" /* 8324 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8328 */;
-import InAppReportsConstants from "InAppReportsConstants" /* 8330 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8410 */;
+import showReportModal from "showReportModal" /* 8325 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8329 */;
+import InAppReportsConstants from "InAppReportsConstants" /* 8331 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -41,7 +41,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
   let menu;
   let name;
   let screens;
-  const f129378 = (fn) => fn();
+  const f129443 = (fn) => fn();
   ({ reportType: require, menu } = isEligibleForFeedback);
   ({ afterSubmit: dependencyMap, voiceCallSession: _asyncToGenerator, initialReportId } = isEligibleForFeedback);
   isEligibleForFeedback = isEligibleForFeedback.isEligibleForFeedback;
@@ -70,7 +70,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
     }
     const obj2 = showReportModal;
     obj2.hideReportModal();
-    const item = _undefined.forEach(f129378);
+    const item = _undefined.forEach(f129443);
     const tmp9 = isEligibleForFeedback;
     if (tmp9) {
       const obj3 = in_app_reports_ReportUtils;
@@ -113,7 +113,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -164,7 +164,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp32) {
               c4 = 3;
               throw tmp32;
@@ -183,7 +183,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
       }
       const obj2 = showReportModal;
       obj2.hideReportModal();
-      const item = _undefined.forEach(f129378);
+      const item = _undefined.forEach(f129443);
       const tmp15 = isEligibleForFeedback;
       if (tmp15) {
         let obj3 = in_app_reports_ReportUtils;

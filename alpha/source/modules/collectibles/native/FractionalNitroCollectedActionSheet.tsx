@@ -1,10 +1,10 @@
-// Module ID: 14873
-// Function ID: 14874
+// Module ID: 14876
+// Function ID: 14877
 // Name: FractionalNitroCollectedActionSheet
-// Dependencies: [19, 17, 1071, 1391, 21, 5244, 575, 9542, 5958, 14874, 6050, 8396, 5251, 10296, 10297, 5762, 1113, 2195, 5950, 7653, 6042, 6866, 10465, 5776, 5671, 7658, 2]
+// Dependencies: [19, 17, 1071, 1391, 21, 5244, 575, 9542, 5958, 14877, 6050, 8397, 5251, 10296, 10297, 5762, 1113, 2195, 5950, 7653, 6042, 6866, 10465, 5776, 5671, 7658, 2]
 // Exports: default
 
-// Module 14873 (FractionalNitroCollectedActionSheet)
+// Module 14876 (FractionalNitroCollectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
@@ -12,7 +12,7 @@ import shared from "shared" /* 5251 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9542 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14874 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14877 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -95,7 +95,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   const tmp4 = consumed(6050)();
   react = tmp4;
   let tmp5 = skuId;
-  let obj = skuId(8396);
+  let obj = skuId(8397);
   const fetchFractionalPremiumInfo = obj.useFetchFractionalPremiumInfo();
   const isFractionalPremiumActive = fetchFractionalPremiumInfo.isFractionalPremiumActive;
   const expiresAt = fetchFractionalPremiumInfo.expiresAt;

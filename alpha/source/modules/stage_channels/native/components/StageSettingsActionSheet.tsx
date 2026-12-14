@@ -1,18 +1,18 @@
-// Module ID: 8251
-// Function ID: 8252
+// Module ID: 8252
+// Function ID: 8253
 // Name: StageSettingsActionSheet
-// Dependencies: [19, 17, 5433, 5093, 5176, 5098, 6077, 1071, 21, 5244, 575, 5671, 504, 5101, 6083, 7709, 8252, 1113, 1188, 8271, 8004, 8272, 8273, 8275, 8276, 8320, 8321, 8322, 2]
+// Dependencies: [19, 17, 5433, 5093, 5176, 5098, 6077, 1071, 21, 5244, 575, 5671, 504, 5101, 6083, 7709, 8253, 1113, 1188, 8272, 8004, 8273, 8274, 8276, 8277, 8321, 8322, 8323, 2]
 // Exports: default
 
-// Module 8251 (StageSettingsActionSheet)
+// Module 8252 (StageSettingsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
 import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8004 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8276 */;
-import ReportModals from "ReportModals" /* 8322 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8277 */;
+import ReportModals from "ReportModals" /* 8323 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

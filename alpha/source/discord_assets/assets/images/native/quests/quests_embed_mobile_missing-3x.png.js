@@ -1,8 +1,8 @@
-// Module ID: 14951
-// Function ID: 14952
+// Module ID: 14954
+// Function ID: 14955
 // Dependencies: [2]
 
-// Module 14951
+// Module 14954
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/quests/quests_embed_mobile_missing-3x.png.js");

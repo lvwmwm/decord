@@ -1,10 +1,10 @@
-// Module ID: 19901
-// Function ID: 19902
+// Module ID: 19914
+// Function ID: 19915
 // Name: SuspendedUserPage
-// Dependencies: [19, 17, 8071, 8045, 21, 5244, 575, 504, 5809, 572, 7625, 8105, 1113, 5910, 7920, 5762, 5950, 16801, 2]
+// Dependencies: [19, 17, 8072, 8046, 21, 5244, 575, 504, 5809, 572, 7625, 8106, 1113, 5910, 7920, 5762, 5950, 16804, 2]
 // Exports: default
 
-// Module 19901 (SuspendedUserPage)
+// Module 19914 (SuspendedUserPage)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,10 +14,10 @@ import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /
 import LinkingDefault from "Linking" /* 5950 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7920 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 16801 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 16804 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8071 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8045 */;
+import SafetyHubStore from "SafetyHubStore" /* 8072 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8046 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -77,7 +77,7 @@ export default function SuspendedUserSafetyHubPage() {
         },
       icon: AssetRegistryDefault
     };
-    const IconButton = tmp2(8105).IconButton;
+    const IconButton = tmp2(8106).IconButton;
     intl = tmp2(1113).intl;
     items1 = [metroImportAll(IconButton, obj4), ];
     const obj5 = {

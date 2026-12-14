@@ -1,10 +1,10 @@
-// Module ID: 13979
-// Function ID: 13980
+// Module ID: 13984
+// Function ID: 13985
 // Name: GiftingSKUCardsGrid
-// Dependencies: [19, 17, 8356, 2116, 8357, 8358, 1071, 8828, 21, 575, 5244, 8734, 8867, 8839, 5958, 8866, 8831, 8851, 5753, 5241, 5789, 8823, 5305, 11859, 6866, 5762, 1113, 1500, 12, 2]
+// Dependencies: [19, 17, 8357, 2116, 8358, 8359, 1071, 8829, 21, 575, 5244, 8735, 8868, 8840, 5958, 8867, 8832, 8852, 5753, 5241, 5789, 8824, 5305, 11861, 6866, 5762, 1113, 1500, 12, 2]
 // Exports: default
 
-// Module 13979 (GiftingSKUCardsGrid)
+// Module 13984 (GiftingSKUCardsGrid)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,12 +15,12 @@ import react_native from "react-native" /* 5305 */;
 import useToken from "useToken" /* 5753 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8356 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8357 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8358 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8823 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8828 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11859 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8357 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8358 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8359 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8824 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8829 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11861 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -48,7 +48,7 @@ function GiftingSKUCardItemPreview(arg0) {
   let tmp8;
   ({ item, isSelected } = arg0);
   const tmp = closure_18();
-  const obj = isSelected(8734);
+  const obj = isSelected(8735);
   const currentUser = obj.useCurrentUser();
   const items = [isSelected, currentUser];
   const memo = react.useMemo(() => {
@@ -60,25 +60,25 @@ function GiftingSKUCardItemPreview(arg0) {
   }, items);
   if (isNameplateRecord(item)) {
     const obj2 = { item, animate: isSelected };
-    tmp8 = closure_10(currentUser(8867), obj2);
+    tmp8 = closure_10(currentUser(8868), obj2);
   } else if (isAvatarDecorationRecord(item)) {
     const obj3 = { item, size, animate: isSelected, avatarSource: memo };
-    tmp8 = closure_10(currentUser(8839), obj3);
+    tmp8 = closure_10(currentUser(8840), obj3);
   } else if (isProfileEffectRecord(item)) {
     const obj4 = { style: tmp.profileEffect, children: items1 };
     const obj5 = { source: obj6, style: tmp.sampleProfile, resizeMode: "cover" };
-    obj6 = { uri: currentUser(8866) };
+    obj6 = { uri: currentUser(8867) };
     const tmp19 = currentUser(5958);
     items1 = [closure_10(tmp19, obj5), ];
     const obj7 = { skuId: item.skuId, useThumbnail: !isSelected };
-    items1[1] = closure_10(currentUser(8831), obj7);
+    items1[1] = closure_10(currentUser(8832), obj7);
     tmp8 = closure_11(closure_4, obj4);
   } else {
     tmp8 = null;
     if (isProfileFrameRecord(item)) {
       const obj8 = { style: tmp.profileFrame, children: closure_10(tmp12, obj9) };
       obj9 = { profileFrame: item, previewWidth, previewHeight, profileBackgroundColor: currentUser(575).colors.BACKGROUND_BASE_LOW };
-      tmp12 = currentUser(8851);
+      tmp12 = currentUser(8852);
       tmp8 = closure_10(closure_4, obj8);
     }
   }

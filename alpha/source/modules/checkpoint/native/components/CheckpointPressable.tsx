@@ -1,10 +1,10 @@
-// Module ID: 12885
-// Function ID: 12886
+// Module ID: 12887
+// Function ID: 12888
 // Name: CheckpointPressable
 // Dependencies: [17, 6173, 21, 575, 5244, 2]
 // Exports: default
 
-// Module 12885 (CheckpointPressable)
+// Module 12887 (CheckpointPressable)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 17 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;

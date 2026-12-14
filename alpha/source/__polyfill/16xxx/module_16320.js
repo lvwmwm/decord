@@ -3,5 +3,8 @@
 // Dependencies: []
 
 // Module 16320
+const tmp = Math.trunc || (function trunc(arg0) {
+  return 0 < +arg0 ? floor : ceil(+arg0);
+});
 
-export const f = Object.getOwnPropertySymbols;
+export default tmp;

@@ -1,17 +1,17 @@
-// Module ID: 20837
-// Function ID: 20838
+// Module ID: 20850
+// Function ID: 20851
 // Name: ChannelSetupScreen
-// Dependencies: [19, 17, 9252, 5093, 5174, 5186, 1389, 8559, 1071, 21, 5753, 575, 20826, 504, 5858, 1113, 20827, 5671, 9178, 2125, 9251, 20824, 5762, 5958, 5761, 6948, 6857, 2]
+// Dependencies: [19, 17, 9252, 5093, 5174, 5186, 1389, 8560, 1071, 21, 5753, 575, 20839, 504, 5858, 1113, 20840, 5671, 9178, 2125, 9251, 20837, 5762, 5958, 5761, 6948, 6857, 2]
 // Exports: default
 
-// Module 20837 (ChannelSetupScreen)
+// Module 20850 (ChannelSetupScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl13 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8559 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8560 */;
 import react from "react" /* 19 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -58,7 +58,7 @@ export default function ChannelSetupScreen() {
   const ref = react.useRef(null);
   let obj = guild(5753);
   const token = obj.useToken(callback(575).modules.mobile.TABLE_ROW_PADDING);
-  let obj2 = guild(20826);
+  let obj2 = guild(20839);
   const enableCommunitySharedStyles = obj2.useEnableCommunitySharedStyles();
   let obj3 = guild(504);
   let items = [GuildSettingsStore];
@@ -116,7 +116,7 @@ export default function ChannelSetupScreen() {
     tmp12 = stringResult1;
   }
   let id;
-  const tmp16 = callback(20827)();
+  const tmp16 = callback(20840)();
   const useCallback = tmp.useCallback;
   if (guild != null) {
     id = guild.id;
@@ -230,8 +230,8 @@ export default function ChannelSetupScreen() {
     }
     openLazy(tmp2, "SelectUpdatesChannel", obj);
   }, items4);
-  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(20824).EnableCommunityModalSteps.STEP_2, children: items6 };
-  const EnableCommunityModalScreen = tmp3(20824).EnableCommunityModalScreen;
+  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(20837).EnableCommunityModalSteps.STEP_2, children: items6 };
+  const EnableCommunityModalScreen = tmp3(20837).EnableCommunityModalScreen;
   const obj6 = { style: enableCommunitySharedStyles.content, children: items5 };
   const obj7 = { ref, accessibilityRole: "header", variant: "body-md/semibold", color: "text-subtle", children: intl4.formatToPlainString(guild(1113).t.tInpJj, { number: 2, total: 3 }) };
   const Text = tmp3(5762).Text;

@@ -1,19 +1,19 @@
-// Module ID: 20284
-// Function ID: 20285
+// Module ID: 20297
+// Function ID: 20298
 // Name: superagentPatch
-// Dependencies: [5, 5660, 1071, 1288, 20285, 1382, 1453, 572, 1287, 502, 1363, 2196, 1389, 1258, 1381, 20286, 1114, 20287, 20288, 20290, 7, 1244, 20293, 2125, 5996, 17865, 8023, 6637, 20304, 5826, 20305, 1482, 2]
+// Dependencies: [5, 5660, 1071, 1288, 20298, 1382, 1453, 572, 1287, 502, 1363, 2196, 1389, 1258, 1381, 20299, 1114, 20300, 20301, 20303, 7, 1244, 20306, 2125, 5996, 17871, 8023, 6637, 20317, 5826, 20318, 1482, 2]
 
-// Module 20284 (superagentPatch)
+// Module 20297 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import RequestDefault from "Request" /* 1288 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8023 */;
-import IdGenerator from "IdGenerator" /* 20285 */;
-import getTimeZoneDefault from "getTimeZone" /* 20287 */;
-import trackHttpRequestDefault from "trackHttpRequest" /* 20290 */;
-import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 20304 */;
+import IdGenerator from "IdGenerator" /* 20298 */;
+import getTimeZoneDefault from "getTimeZone" /* 20300 */;
+import trackHttpRequestDefault from "trackHttpRequest" /* 20303 */;
+import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 20317 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
@@ -164,7 +164,7 @@ let obj3 = {
       const trafficContextHeaderValue = tmpResult4.getTrafficContextHeaderValue();
       const tmp27 = null != trafficContextHeaderValue && "" !== trafficContextHeaderValue;
       if (tmp27) {
-        const result10 = promise.set(tmp(20288).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+        const result10 = promise.set(tmp(20301).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
       }
       if (_default2.isTracingRequests) {
         const currentUser = _default4.getCurrentUser();
@@ -302,7 +302,7 @@ let obj3 = {
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        const items = [asyncRequire(20293, dependencyMap.paths), asyncRequire(5996, dependencyMap.paths)];
+        const items = [asyncRequire(20306, dependencyMap.paths), asyncRequire(5996, dependencyMap.paths)];
         const allResult = all(items);
         const nextPromise = allResult.then((result) => {
           const iter = result[Symbol.iterator]();
@@ -357,7 +357,7 @@ let obj3 = {
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = asyncRequire(17865, dependencyMap.paths);
+          const promise4 = asyncRequire(17871, dependencyMap.paths);
           const nextPromise2 = promise4.then((openMFAModal) => {
             openMFAModal.openMFAModal(closure_0.body.mfa, closure_1, closure_2);
           });
@@ -383,7 +383,7 @@ let obj3 = {
     } else {
       const body5 = statusCode.body;
       let code2;
-      const isLimitedAccessErrorCode2 = tmp7(20304).isLimitedAccessErrorCode;
+      const isLimitedAccessErrorCode2 = tmp7(20317).isLimitedAccessErrorCode;
       const statusCode2 = statusCode.statusCode;
       GuildLimitedAccessUtils;
       if (body5 != null) {
@@ -409,7 +409,7 @@ let obj3 = {
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            const promise = asyncRequire(20305, dependencyMap.paths);
+            const promise = asyncRequire(20318, dependencyMap.paths);
             promise.then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });
@@ -451,7 +451,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -491,7 +491,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         obj.report("Network", "Network detected online, retrying " + closure_0);
       }
       c4 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp13) {
       c4 = 3;
       throw tmp13;

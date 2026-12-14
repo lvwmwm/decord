@@ -1,10 +1,10 @@
-// Module ID: 15176
-// Function ID: 15177
+// Module ID: 15179
+// Function ID: 15180
 // Name: AuthorizeScopes
 // Dependencies: [19, 17, 21, 5244, 1113, 6980, 575, 7683, 5762, 6719, 5877, 7896, 5878, 2]
 // Exports: default
 
-// Module 15176 (AuthorizeScopes)
+// Module 15179 (AuthorizeScopes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

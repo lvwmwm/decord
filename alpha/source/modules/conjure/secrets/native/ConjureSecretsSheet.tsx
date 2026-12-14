@@ -1,15 +1,15 @@
-// Module ID: 19349
-// Function ID: 19350
+// Module ID: 19357
+// Function ID: 19358
 // Name: ConjureSecretsSheet
-// Dependencies: [5, 32, 19, 17, 7863, 7876, 21, 5244, 575, 8877, 504, 7701, 19145, 19279, 19350, 1113, 4381, 5954, 19170, 7709, 7652, 7710, 5762, 7625, 5776, 19147, 19171, 2]
+// Dependencies: [5, 32, 19, 17, 7863, 7876, 21, 5244, 575, 8878, 504, 7701, 19151, 19286, 19358, 1113, 4381, 5954, 19176, 7709, 7652, 7710, 5762, 7625, 5776, 19153, 19177, 2]
 // Exports: default
 
-// Module 19349 (ConjureSecretsSheet)
+// Module 19357 (ConjureSecretsSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
-import conjureSetupForm from "conjureSetupForm" /* 19145 */;
+import conjureSetupForm from "conjureSetupForm" /* 19151 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -119,7 +119,7 @@ export default function ConjureSecretsSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -236,7 +236,7 @@ export default function ConjureSecretsSheet(arg0) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp78) {
           closure_2 = tmp78;
           if (0 === c3) {
@@ -252,7 +252,7 @@ export default function ConjureSecretsSheet(arg0) {
   };
   let tmp = request;
   let tmp2 = dependencyMap;
-  let tmp3 = request(8877)();
+  let tmp3 = request(8878)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -441,7 +441,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp20Result3 = null;
     if ("" !== request.note) {
       let obj11 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp20Result3 = tmp20(tmp(19147), obj11);
+      tmp20Result3 = tmp20(tmp(19153), obj11);
     }
   }
   items2 = [tmp20Result3, , , ];
@@ -497,7 +497,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp21Result = tmp21(tmp22, obj12);
   }
   items2[1] = tmp21Result;
-  const tmpResult = tmp(19171);
+  const tmpResult = tmp(19177);
   const intl6 = intl8.intl;
   let string = intl6.string;
   if (copy_values.length > 0) {

@@ -1,7 +1,7 @@
 // Module ID: 10710
 // Function ID: 10711
 // Name: GroupDMInviteManagementScreen
-// Dependencies: [5, 32, 19, 17, 7990, 8277, 1071, 21, 5244, 575, 5771, 1287, 12, 10711, 7409, 1188, 10797, 10798, 1113, 7627, 6885, 1266, 7369, 2]
+// Dependencies: [5, 32, 19, 17, 7990, 8278, 1071, 21, 5244, 575, 5771, 1287, 12, 10711, 7409, 1188, 10797, 10798, 1113, 7627, 6885, 1266, 7369, 2]
 
 // Module 10710 (GroupDMInviteManagementScreen)
 import _modDef12 from "module_12" /* 12 */;
@@ -15,7 +15,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import InviteRecord from "InviteRecord" /* 7990 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8277 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8278 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -58,7 +58,7 @@ function GroupDMInviteManagement(channelId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -102,7 +102,7 @@ function GroupDMInviteManagement(channelId) {
               c2(closure_0);
               c3(false);
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp12) {
             c3 = 3;

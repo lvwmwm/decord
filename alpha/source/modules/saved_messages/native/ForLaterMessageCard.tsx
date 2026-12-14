@@ -1,12 +1,12 @@
-// Module ID: 11611
-// Function ID: 11612
+// Module ID: 11618
+// Function ID: 11619
 // Name: ForLaterMessageCard
-// Dependencies: [5, 19, 17, 5176, 1071, 21, 5244, 575, 6859, 6974, 5762, 1113, 8105, 5979, 11612, 11616, 5809, 1258, 11602, 2175, 11617, 11618, 504, 11626, 10057, 10059, 2]
+// Dependencies: [5, 19, 17, 5176, 1071, 21, 5244, 575, 6859, 6974, 5762, 1113, 8106, 5979, 11619, 11623, 5809, 1258, 11609, 2175, 11624, 11625, 504, 11633, 10057, 10059, 2]
 
-// Module 11611 (ForLaterMessageCard)
+// Module 11618 (ForLaterMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11612 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11619 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
@@ -54,7 +54,7 @@ class ForLaterDeletedMessageCard {
     }
     items1[1] = closure_10(Text, obj3);
     const obj4 = { style: tmp.deletedActionButton, children: closure_10(IconButton, obj5) };
-    IconButton = tmp3(8105).IconButton;
+    IconButton = tmp3(8106).IconButton;
     const intl3 = tmp3(1113).intl;
     const string = intl3.string;
     const tmp8 = View;
@@ -108,7 +108,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -144,7 +144,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -195,7 +195,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
                       }
                       track(FOR_LATER_SAVED_MESSAGE_JUMP, obj7);
                       c2 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp25) {
                     c2 = 3;
@@ -221,7 +221,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp7) {
         c0 = 3;
         throw tmp7;

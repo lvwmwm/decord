@@ -1,17 +1,17 @@
-// Module ID: 16718
-// Function ID: 16719
+// Module ID: 16721
+// Function ID: 16722
 // Name: UserProfileEffectEditButton
-// Dependencies: [19, 17, 7719, 8828, 1082, 21, 5244, 575, 8722, 11859, 5671, 16626, 2125, 1113, 16638, 6702, 5958, 13949, 8831, 1188, 14892, 2]
+// Dependencies: [19, 17, 7719, 8829, 1082, 21, 5244, 575, 8723, 11861, 5671, 16629, 2125, 1113, 16641, 6702, 5958, 13954, 8832, 1188, 14895, 2]
 // Exports: default
 
-// Module 16718 (UserProfileEffectEditButton)
+// Module 16721 (UserProfileEffectEditButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Constants2 from "Constants" /* 7719 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8828 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8829 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -93,7 +93,7 @@ export default function UserProfileEffectEditButton(isTryItOut) {
   const callback = userProfileEffect.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileEffect: userProfileEffect, guildId, isTryItOut };
-    obj.openLazy(asyncRequire(16626, dependencyMap.paths), "Profile Effect", obj2);
+    obj.openLazy(asyncRequire(16629, dependencyMap.paths), "Profile Effect", obj2);
   }, items);
   if (product != null) {
     name = product.name;

@@ -1,10 +1,10 @@
-// Module ID: 19120
-// Function ID: 19121
+// Module ID: 19126
+// Function ID: 19127
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 575, 5244, 6571, 6583, 19121, 1113, 4381, 1497, 19107, 10140, 10888, 10052, 16586, 6859, 19122, 5958, 5761, 6970, 5424, 5762, 7455, 2]
+// Dependencies: [32, 5, 19, 17, 21, 575, 5244, 6571, 6583, 19127, 1113, 4381, 1497, 19113, 10140, 10892, 10052, 16589, 6859, 19128, 5958, 5761, 6970, 5424, 5762, 7455, 2]
 // Exports: ConjureAppIdentitySection
 
-// Module 19120 (ConjureAppIdentity)
+// Module 19126 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -13,7 +13,7 @@ import FastImageDefault from "FastImage" /* 5958 */;
 import ImagePickerDefault from "ImagePicker" /* 6583 */;
 import Card_Card from "Card/Card" /* 6859 */;
 import UploadIcon from "UploadIcon" /* 10140 */;
-import MagicWandIcon from "MagicWandIcon" /* 10888 */;
+import MagicWandIcon from "MagicWandIcon" /* 10892 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -72,7 +72,7 @@ let value = function _pickConjureAppIcon() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ class ConjureAppIconTile {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -230,7 +230,7 @@ class ConjureAppIconTile {
           } else if (1 === c3) {
             c2 = 0;
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
@@ -251,7 +251,7 @@ class ConjureAppIconTile {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           if (0 === c2) {
@@ -338,7 +338,7 @@ function IconTileCard(arg0) {
   t = tmp4(1113).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(19122).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(19128).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };

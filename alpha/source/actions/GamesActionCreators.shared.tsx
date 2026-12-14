@@ -1,17 +1,17 @@
-// Module ID: 12283
-// Function ID: 12284
+// Module ID: 12285
+// Function ID: 12286
 // Name: tryJoinAsFrame
-// Dependencies: [5, 5092, 5433, 5093, 5623, 1071, 5435, 9375, 12268, 12280, 12284, 5165, 12299, 2157, 5436, 12304, 12306, 9913, 9935, 12307, 12308, 8017, 2]
+// Dependencies: [5, 5092, 5433, 5093, 5623, 1071, 5435, 9375, 12270, 12282, 12286, 5165, 12301, 2157, 5436, 12306, 12308, 9913, 9935, 12309, 12310, 8017, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
-// Module 12283 (tryJoinAsFrame)
+// Module 12285 (tryJoinAsFrame)
 import Constants from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12268 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12280 */;
-import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12284 */;
-import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12308 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12270 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12282 */;
+import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12286 */;
+import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12310 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
@@ -48,7 +48,7 @@ let obj = function _tryJoinAsFrame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -195,7 +195,7 @@ obj = function _startFrame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -349,7 +349,7 @@ obj = function _startActivity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

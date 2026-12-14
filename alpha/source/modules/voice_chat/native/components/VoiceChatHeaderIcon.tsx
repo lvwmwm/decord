@@ -1,10 +1,10 @@
-// Module ID: 14499
-// Function ID: 14500
+// Module ID: 14504
+// Function ID: 14505
 // Name: VoiceChatHeaderIcon
-// Dependencies: [19, 17, 5432, 1071, 21, 5244, 575, 6943, 504, 14438, 12, 5304, 6866, 1188, 2]
+// Dependencies: [19, 17, 5432, 1071, 21, 5244, 575, 6943, 504, 14443, 12, 5304, 6866, 1188, 2]
 // Exports: VoiceChatCallScreenHeaderIcon, default, useVoiceChatMentions
 
-// Module 14499 (VoiceChatHeaderIcon)
+// Module 14504 (VoiceChatHeaderIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import native from "native" /* 1188 */;
 import native2 from "native" /* 5304 */;
 import Pressables from "Pressables" /* 6866 */;
 import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14438 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14443 */;
 import react from "react" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
 import Fragment from "Fragment" /* 21 */;

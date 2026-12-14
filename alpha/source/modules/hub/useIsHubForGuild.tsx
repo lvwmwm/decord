@@ -1,10 +1,10 @@
-// Module ID: 13372
-// Function ID: 13373
+// Module ID: 13378
+// Function ID: 13379
 // Name: useIsHubForGuild
 // Dependencies: [5115, 1071, 504, 2]
 // Exports: default
 
-// Module 13372 (useIsHubForGuild)
+// Module 13378 (useIsHubForGuild)
 import Constants from "Constants" /* 1071 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;

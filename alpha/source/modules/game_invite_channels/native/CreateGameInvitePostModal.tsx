@@ -1,10 +1,10 @@
-// Module ID: 13851
-// Function ID: 13852
+// Module ID: 13857
+// Function ID: 13858
 // Name: CreateGameInvitePostModal
-// Dependencies: [32, 19, 17, 5093, 9986, 21, 5244, 575, 7667, 504, 6891, 13850, 7353, 13852, 5802, 5671, 11529, 2125, 1113, 6866, 6941, 5762, 4317, 7455, 12488, 6948, 6857, 7712, 7661, 13003, 5776, 2]
+// Dependencies: [32, 19, 17, 5093, 9986, 21, 5244, 575, 7667, 504, 6891, 13856, 7353, 13858, 5802, 5671, 11536, 2125, 1113, 6866, 6941, 5762, 4317, 7455, 12490, 6948, 6857, 7712, 7661, 13005, 5776, 2]
 // Exports: default
 
-// Module 13851 (CreateGameInvitePostModal)
+// Module 13857 (CreateGameInvitePostModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
@@ -82,7 +82,7 @@ function CreateGameInvitePostContent(parentChannel) {
     set = new Set(first.map((id) => id.id));
     return set;
   }, items);
-  let obj = parentChannel(13852);
+  let obj = parentChannel(13858);
   let obj2 = {
     parentChannel,
     description: tmp5,
@@ -124,7 +124,7 @@ function CreateGameInvitePostContent(parentChannel) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { parentChannel, onSave, title: intl.string(intl10.t.HPu3kq), tags };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(11529, dependencyMap.paths);
+    const tmp2 = asyncRequire(11536, dependencyMap.paths);
     intl = intl10.intl;
     openLazy(tmp2, "ForumPostTagsActionSheet", obj);
   }, items2);
@@ -147,7 +147,7 @@ function CreateGameInvitePostContent(parentChannel) {
   items4[1] = closure_8(Text, obj6);
   items5 = [closure_9(View, obj4), , ];
   const obj7 = { style: tmp.body, children: items6 };
-  const obj8 = { label: intl3.string(tmp2(4317)["/mEbGf"]), placeholder: intl4.string(tmp2(4317)["SU/IAE"]), value: tmp5, onChange: tmp6, maxLength: parentChannel(12488).GAME_INVITE_POST_MESSAGE_MAX_LENGTH, autoFocus: true };
+  const obj8 = { label: intl3.string(tmp2(4317)["/mEbGf"]), placeholder: intl4.string(tmp2(4317)["SU/IAE"]), value: tmp5, onChange: tmp6, maxLength: parentChannel(12490).GAME_INVITE_POST_MESSAGE_MAX_LENGTH, autoFocus: true };
   const TextArea = parentChannel(7455).TextArea;
   intl3 = parentChannel(1113).intl;
   intl4 = parentChannel(1113).intl;
@@ -189,7 +189,7 @@ function CreateGameInvitePostContent(parentChannel) {
   let tmp15Result4 = null;
   const LayerScope = tmp9(7661).LayerScope;
   if (isSlowmodeEnabled) {
-    const obj16 = { style: tmp.slowmodeRow, children: closure_8(tmp2(13003), obj17) };
+    const obj16 = { style: tmp.slowmodeRow, children: closure_8(tmp2(13005), obj17) };
     obj17 = { channel: parentChannel, hasTypingText: false, slowmodeType: SlowmodeType.CreateThread };
     tmp15Result4 = tmp15(tmp14, obj16);
   }

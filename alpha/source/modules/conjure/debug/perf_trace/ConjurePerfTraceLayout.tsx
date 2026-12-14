@@ -10,9 +10,9 @@ import size from "module_2" /* 2 */;
 
 let map, marker, set, set2;
 
-const f94409 = (parent) => null == parent.parent;
-const f94410 = (end) => null != end.end;
-const f944112 = (depth) => {
+const f94460 = (parent) => null == parent.parent;
+const f94461 = (end) => null != end.end;
+const f944622 = (depth) => {
   let tmp = depth.depth > 0;
   if (tmp) {
     const children = depth.children;
@@ -20,7 +20,7 @@ const f944112 = (depth) => {
   }
   return tmp;
 };
-const f94412 = (item) => {
+const f94463 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -98,7 +98,7 @@ function foldKey(attrs) {
   if (null != attrs) {
     const _Object = Object;
     const entries = Object.entries(attrs);
-    const mapped = entries.map(f94412);
+    const mapped = entries.map(f94463);
     str = mapped.join(" ");
   }
   return "" + name + " " + str;
@@ -167,7 +167,7 @@ let result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/Conjur
 
 export function perfTraceRoot(spans) {
   spans = spans.spans;
-  let found = spans.find(f94409);
+  let found = spans.find(f94460);
   if (found == null) {
     found = null;
   }
@@ -192,7 +192,7 @@ export function perfTraceStatus(trace) {
   let str = "error";
   if (!spans.some((error) => null != error.error)) {
     const spans1 = trace.spans;
-    let found = spans1.find(f94409);
+    let found = spans1.find(f94460);
     if (found == null) {
       found = null;
     }
@@ -208,13 +208,13 @@ export function perfTraceStatus(trace) {
       let tmp4 = !trace.live;
       if (tmp4) {
         const spans2 = trace.spans;
-        tmp4 = !spans2.every(f94410);
+        tmp4 = !spans2.every(f94461);
       }
       str = "error";
       if (!tmp4) {
         const spans3 = trace.spans;
         let str2 = "running";
-        if (spans3.every(f94410)) {
+        if (spans3.every(f94461)) {
           str2 = "ok";
         }
         str = str2;
@@ -225,13 +225,13 @@ export function perfTraceStatus(trace) {
 }
 export function perfTraceFinished(timingTrace) {
   const spans = timingTrace.spans;
-  return spans.every(f94410);
+  return spans.every(f94461);
 }
 export function perfTraceInterrupted(live) {
   let tmp = !live.live;
   if (tmp) {
     const spans = live.spans;
-    tmp = !spans.every(f94410);
+    tmp = !spans.every(f94461);
   }
   return tmp;
 }
@@ -243,7 +243,7 @@ export function perfTraceTree(spans, arg1) {
   }
   map = childrenByParent(spans);
   spans = spans.spans;
-  let found = spans.find(f94409);
+  let found = spans.find(f94460);
   if (found == null) {
     found = null;
   }
@@ -489,10 +489,10 @@ export function visiblePerfTraceRows(key, arg1) {
   return items;
 }
 export function overviewView(children) {
-  const f94411 = f944112;
+  const f94462 = f944622;
   const obj = { collapsed: set, revealed: new Set() };
   function walk(children) {
-    const tmp = children.children.length > 0 && f94427(children);
+    const tmp = children.children.length > 0 && f94478(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -508,9 +508,9 @@ export function overviewView(children) {
   return obj;
 }
 export function extendView(collapsed, memo, current) {
-  const f94411 = f944112;
+  const f94462 = f944622;
   function walk(children) {
-    const tmp = children.children.length > 0 && f94427(children);
+    const tmp = children.children.length > 0 && f94478(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -547,12 +547,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   let set1;
-  const f94426 = () => true;
+  const f94477 = () => true;
   const obj = { collapsed: new Set(), revealed: set1 };
   new Set();
   set1 = new Set();
   function walk(children) {
-    const tmp = children.children.length > 0 && f94427(children);
+    const tmp = children.children.length > 0 && f94478(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -566,11 +566,11 @@ export function expandedView(children) {
   return obj;
 }
 export function collapsedView(children) {
-  const f94427 = (depth) => depth.depth > 0;
+  const f94478 = (depth) => depth.depth > 0;
   const obj = { collapsed: set, revealed: new Set() };
   set = new Set();
   function walk(children) {
-    const tmp = children.children.length > 0 && f94427(children);
+    const tmp = children.children.length > 0 && f94478(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -685,7 +685,7 @@ export function formatSpanAttrs(attrs) {
   if (null != attrs) {
     const _Object = Object;
     const entries = Object.entries(attrs);
-    const mapped = entries.map(f94412);
+    const mapped = entries.map(f94463);
     str = mapped.join(" ");
   }
   return str;

@@ -1,17 +1,17 @@
-// Module ID: 13430
-// Function ID: 13431
+// Module ID: 13436
+// Function ID: 13437
 // Name: ChatInputContextBar
-// Dependencies: [19, 17, 5245, 8281, 1389, 1071, 21, 1188, 5244, 575, 5753, 5762, 1113, 6866, 7321, 504, 5305, 6547, 9371, 8472, 13431, 5409, 1659, 5788, 1712, 12097, 1258, 12096, 1099, 6546, 13432, 8304, 10043, 10045, 2]
+// Dependencies: [19, 17, 5245, 8282, 1389, 1071, 21, 1188, 5244, 575, 5753, 5762, 1113, 6866, 7321, 504, 5305, 6547, 9371, 8473, 13437, 5409, 1659, 5788, 1712, 12099, 1258, 12098, 1099, 6546, 13438, 8305, 10043, 10045, 2]
 
-// Module 13430 (ChatInputContextBar)
+// Module 13436 (ChatInputContextBar)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import useToken from "useToken" /* 5753 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import Pressables from "Pressables" /* 6866 */;
-import DraftStore2 from "DraftStore" /* 8281 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8304 */;
+import DraftStore2 from "DraftStore" /* 8282 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
 import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10043 */;
 import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10045 */;
 import react from "react" /* 19 */;

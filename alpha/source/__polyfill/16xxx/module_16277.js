@@ -3,16 +3,21 @@
 // Dependencies: [16278]
 
 // Module 16277
-import _mod16278 from "module_16278" /* 16278 */;
+import module_16278_mod from "module_16278" /* 16278 */;
 
+const call = prototype.call;
+let module_16278 = module_16278_mod;
+if (module_16278) {
+  const bind = prototype.bind;
+  module_16278 = bind.bind(call, call);
+}
+if (!module_16278) {
+  module_16278 = (arg0) => {
+    let closure_0 = arg0;
+    return function() {
+      return call(...arguments);
+    };
+  };
+}
 
-export default function(arg0) {
-  if (_mod16278(arg0)) {
-    const self = this;
-    const self2 = this;
-    const tmp2 = new TypeError("Can't call method on " + arg0);
-    throw tmp2;
-  } else {
-    return arg0;
-  }
-};
+export default module_16278;

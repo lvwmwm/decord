@@ -1,17 +1,17 @@
-// Module ID: 19193
-// Function ID: 19194
+// Module ID: 19217
+// Function ID: 19218
 // Name: useConjureLandingModelCatalog
-// Dependencies: [5, 19, 1389, 7873, 1071, 19194, 572, 1287, 504, 2]
+// Dependencies: [5, 19, 1389, 7873, 1071, 19218, 572, 1287, 504, 2]
 // Exports: default
 
-// Module 19193 (useConjureLandingModelCatalog)
+// Module 19217 (useConjureLandingModelCatalog)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7873 */;
-import ConjureLandingModelChoices_mod from "ConjureLandingModelChoices" /* 19194 */;
+import ConjureLandingModelChoices_mod from "ConjureLandingModelChoices" /* 19218 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = function _loadConjureLandingModelCatalog() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -88,7 +88,7 @@ let obj = function _loadConjureLandingModelCatalog() {
                 c9 = null;
               }
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               const obj7 = { type: "CONJURE_MODEL_CATALOG_SET", catalog: body };
               obj = closure_130_1(closure_130_2[6]);
@@ -101,7 +101,7 @@ let obj = function _loadConjureLandingModelCatalog() {
             c9 = null;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp33) {
         closure_3 = tmp33;

@@ -1,10 +1,10 @@
-// Module ID: 19141
-// Function ID: 19142
+// Module ID: 19147
+// Function ID: 19148
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 2171, 5093, 5174, 5156, 5150, 5115, 5186, 5300, 1389, 5423, 1071, 1083, 504, 7737, 5181, 6635, 19142, 5858, 5857, 2]
+// Dependencies: [19, 2171, 5093, 5174, 5156, 5150, 5115, 5186, 5300, 1389, 5423, 1071, 1083, 504, 7737, 5181, 6635, 19148, 5858, 5857, 2]
 // Exports: conjureBotCanAccessChannel, conjureSettingPickedIds, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 19141 (useConjureSettingPickerOptions)
+// Module 19147 (useConjureSettingPickerOptions)
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import ConjureUtils from "ConjureUtils" /* 7737 */;

@@ -1,17 +1,17 @@
-// Module ID: 17902
-// Function ID: 17903
+// Module ID: 17908
+// Function ID: 17909
 // Name: SimpleRequestOTPActionSheet
-// Dependencies: [5, 32, 19, 17, 1389, 6629, 1071, 1391, 21, 3, 1634, 10481, 504, 11859, 8350, 2114, 10133, 13952, 5671, 5670, 8363, 5761, 5762, 6859, 5776, 10580, 1271, 10292, 7653, 10573, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 6629, 1071, 1391, 21, 3, 1634, 10481, 504, 11861, 8351, 2114, 10133, 13957, 5671, 5670, 8364, 5761, 5762, 6859, 5776, 10580, 1271, 10292, 7653, 10573, 2]
 // Exports: default
 
-// Module 17902 (SimpleRequestOTPActionSheet)
+// Module 17908 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
 import NativePaymentContext from "NativePaymentContext" /* 10573 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -41,7 +41,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj7;
   let tmp16;
   let tmp17;
-  const f115263 = () => {
+  const f115303 = () => {
     let items;
     if (null == c5) {
       items = ["Loading...", "Loading..."];
@@ -129,7 +129,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj3 = selectedSkuId(504);
   let items = [closure_8];
   const stateFromStores = obj3.useStateFromStores(items, () => SKUStore.get(selectedSkuId));
-  let obj4 = selectedSkuId(11859);
+  let obj4 = selectedSkuId(11861);
   const fetchCollectiblesProduct = obj4.useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   react = product;
@@ -190,7 +190,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -244,7 +244,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp30) {
             if (0 === c3) {
               c5 = 3;
@@ -279,10 +279,10 @@ function GiftPurchaseSKUView(selectedSkuId) {
     giftParams: obj7
   };
   obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
-  closure_8 = tmp(13952)(obj6);
+  closure_8 = tmp(13957)(obj6);
   const items5 = [product];
-  [tmp16, tmp17] = tmp3(obj.useMemo(f115263, items5), 2);
-  tmp3(obj.useMemo(f115263, items5), 2);
+  [tmp16, tmp17] = tmp3(obj.useMemo(f115303, items5), 2);
+  tmp3(obj.useMemo(f115303, items5), 2);
   if (!isFetching) {
     isFetching = first;
   }

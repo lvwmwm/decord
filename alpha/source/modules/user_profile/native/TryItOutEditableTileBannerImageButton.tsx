@@ -1,15 +1,15 @@
-// Module ID: 16685
-// Function ID: 16686
+// Module ID: 16688
+// Function ID: 16689
 // Name: TryItOutEditableTileBannerImageButton
-// Dependencies: [19, 8716, 7852, 21, 8809, 504, 16623, 16616, 2]
+// Dependencies: [19, 8717, 7852, 21, 8810, 504, 16626, 16619, 2]
 // Exports: default
 
-// Module 16685 (TryItOutEditableTileBannerImageButton)
+// Module 16688 (TryItOutEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8809 */;
-import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16623 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8810 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16626 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
 import size from "module_2" /* 2 */;
 
@@ -36,6 +36,6 @@ export default function TryItOutEditableTileBannerImageButton(user) {
   const tryItOutBanner = stateFromStoresObject.tryItOutBanner;
   const currentProfileBanner = stateFromStoresObject.currentProfileBanner;
   EditableTileBannerImageButtonDefault;
-  const obj3 = user(16616);
+  const obj3 = user(16619);
   return <tmp3 displayProfile={tmp} bannerChange={tryItOutBanner} accessibilityValue={obj3.getBannerAccessibleValue(tryItOutBanner, currentProfileBanner)} onPress={onPress} />;
 };

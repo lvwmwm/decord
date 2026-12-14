@@ -1,10 +1,10 @@
-// Module ID: 11604
-// Function ID: 11605
+// Module ID: 11611
+// Function ID: 11612
 // Name: ForLaterModal
-// Dependencies: [19, 17, 21, 5244, 575, 1634, 1113, 11602, 6892, 9089, 1381, 6885, 5809, 11605, 5411, 10621, 5304, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1634, 1113, 11609, 6892, 9089, 1381, 6885, 5809, 11612, 5411, 10621, 5304, 2]
 // Exports: default
 
-// Module 11604 (ForLaterModal)
+// Module 11611 (ForLaterModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -13,7 +13,7 @@ import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import HeaderShared from "HeaderShared" /* 9089 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
-import ForLaterScreenDefault from "ForLaterScreen" /* 11605 */;
+import ForLaterScreenDefault from "ForLaterScreen" /* 11612 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

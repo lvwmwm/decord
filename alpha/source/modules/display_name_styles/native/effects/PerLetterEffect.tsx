@@ -73,6 +73,6 @@ export default function PerLetterEffect(name) {
   if (accessibilityLabel == null) {
     accessibilityLabel = name;
   }
-  items2 = [textStyle, { lineHeight: "isArray" }];
+  items2 = [textStyle, { lineHeight: "fileFinishedImporting" }];
   return jsx(tmp4, obj);
 };

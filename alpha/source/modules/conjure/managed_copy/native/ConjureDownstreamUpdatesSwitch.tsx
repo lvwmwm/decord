@@ -1,10 +1,10 @@
-// Module ID: 19134
-// Function ID: 19135
+// Module ID: 19140
+// Function ID: 19141
 // Name: ConjureDownstreamUpdatesSwitch
-// Dependencies: [32, 19, 17, 21, 5244, 575, 19108, 7889, 6948, 7712, 1113, 4381, 5762, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 19114, 7889, 6948, 7712, 1113, 4381, 5762, 2]
 // Exports: default
 
-// Module 19134 (ConjureDownstreamUpdatesSwitch)
+// Module 19140 (ConjureDownstreamUpdatesSwitch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -41,7 +41,7 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   importDefault = undefined;
   const tmp = closure_8();
-  let obj = projectId(19108);
+  let obj = projectId(19114);
   const conjureDownstreamUpdates = obj.useConjureDownstreamUpdates(projectId);
   [first, importDefault] = react.useState(false);
   [][0] = projectId;

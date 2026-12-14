@@ -1,9 +1,9 @@
-// Module ID: 18395
-// Function ID: 18396
+// Module ID: 18401
+// Function ID: 18402
 // Name: MessagesItemAddFriendsWidget
-// Dependencies: [5, 19, 17, 1071, 21, 14719, 575, 5244, 7988, 5952, 1113, 10728, 10727, 5416, 6866, 5762, 15322, 18396, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 14724, 575, 5244, 7988, 5952, 1113, 10728, 10727, 5416, 6866, 5762, 15325, 18402, 2]
 
-// Module 18395 (MessagesItemAddFriendsWidget)
+// Module 18401 (MessagesItemAddFriendsWidget)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,9 +12,9 @@ import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import Pressables from "Pressables" /* 6866 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
-import IconActionButton from "IconActionButton" /* 14719 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15322 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18396 */;
+import IconActionButton from "IconActionButton" /* 14724 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15325 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18402 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -47,7 +47,7 @@ let obj = function _getFriendInviteCode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -125,7 +125,7 @@ obj = function _handleShare() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -164,7 +164,7 @@ obj = function _handleShare() {
           const PJf9P9 = closure_129_0(closure_129_2[10]).t.PJf9P9;
           handleOpenShareSheet(closure_0, null, formatToPlainString(PJf9P9, obj5), closure_129_6.ADD_FRIENDS_WIDGET);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp6) {
         c3 = 3;
@@ -189,7 +189,7 @@ obj = function _handleLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -223,7 +223,7 @@ obj = function _handleLink() {
           obj = closure_129_0(closure_129_2[11]);
           obj.handleCopy(closure_0, null, closure_129_6.ADD_FRIENDS_WIDGET);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp14) {
         c3 = 3;

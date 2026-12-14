@@ -1,10 +1,10 @@
-// Module ID: 17329
-// Function ID: 17330
+// Module ID: 17334
+// Function ID: 17335
 // Name: ClientThemesBackgroundActionCreators
 // Dependencies: [572, 2]
 // Exports: resetBackgroundGradientPreset, resetPreviewClientTheme, updateBackgroundGradientPreset, updateMobilePendingThemeIndex
 
-// Module 17329 (ClientThemesBackgroundActionCreators)
+// Module 17334 (ClientThemesBackgroundActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

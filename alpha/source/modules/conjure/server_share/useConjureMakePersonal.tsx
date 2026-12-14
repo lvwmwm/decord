@@ -1,12 +1,12 @@
-// Module ID: 19463
-// Function ID: 19464
+// Module ID: 19475
+// Function ID: 19476
 // Name: useConjureMakePersonal
-// Dependencies: [5, 32, 19, 5423, 7827, 7814, 12542, 504, 19199, 10837, 1113, 4381, 10832, 2]
+// Dependencies: [5, 32, 19, 5423, 7827, 7814, 12544, 504, 19223, 10862, 1113, 4381, 10858, 2]
 // Exports: default
 
-// Module 19463 (useConjureMakePersonal)
+// Module 19475 (useConjureMakePersonal)
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjureChangeRows from "conjureChangeRows" /* 19199 */;
+import conjureChangeRows from "conjureChangeRows" /* 19223 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -131,7 +131,7 @@ export default function useConjureMakePersonal(id) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -216,7 +216,7 @@ export default function useConjureMakePersonal(id) {
   }
   result = null;
   if (null != target) {
-    const tmp6Result = tmp6(12542);
+    const tmp6Result = tmp6(12544);
     result = tmp6Result.conjureRemoveAppKeptChannels(target);
   }
   return obj4;

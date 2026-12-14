@@ -1,10 +1,10 @@
-// Module ID: 16737
-// Function ID: 16738
+// Module ID: 16740
+// Function ID: 16741
 // Name: EditGuildIdentityAvatar
-// Dependencies: [19, 5156, 1389, 1071, 1391, 21, 5244, 504, 7667, 7694, 8715, 16583, 8725, 2180, 8722, 9995, 5671, 16584, 2125, 16576, 16576, 8713, 6866, 1113, 8901, 16586, 2]
+// Dependencies: [19, 5156, 1389, 1071, 1391, 21, 5244, 504, 7667, 7694, 8716, 16586, 8726, 2180, 8723, 9995, 5671, 16587, 2125, 16579, 16579, 8714, 6866, 1113, 8902, 16589, 2]
 // Exports: default
 
-// Module 16737 (EditGuildIdentityAvatar)
+// Module 16740 (EditGuildIdentityAvatar)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;

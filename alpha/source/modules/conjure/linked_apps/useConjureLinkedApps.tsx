@@ -1,10 +1,10 @@
-// Module ID: 19173
-// Function ID: 19174
+// Module ID: 19179
+// Function ID: 19180
 // Name: useConjureLinkedApps
-// Dependencies: [5, 32, 19, 5423, 504, 7814, 19174, 1113, 4381, 2]
+// Dependencies: [5, 32, 19, 5423, 504, 7814, 19180, 1113, 4381, 2]
 // Exports: default
 
-// Module 19173 (useConjureLinkedApps)
+// Module 19179 (useConjureLinkedApps)
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -13,7 +13,7 @@ import ConjureProjectStore_mod from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_1, importDefault, project_id;
+let _require, closure_1, closure_3, importDefault, project_id;
 
 let _asyncToGenerator = _asyncToGenerator_mod;
 let react = react_mod;
@@ -24,7 +24,6 @@ let closure_9 = { live: false, hasPreview: true };
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/useConjureLinkedApps.tsx");
 
 export default function useConjureLinkedApps(projectId, arg1) {
-  let closure_3;
   let closure_5;
   let closure_6;
   let current;
@@ -98,10 +97,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f137474 = (id) => id.id;
+    const f137543 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f137474))];
-    new Set(items.map(f137474));
+    const items1 = [...new Set(items.map(f137543))];
+    new Set(items.map(f137543));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);
@@ -125,7 +124,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -172,11 +171,11 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 } else {
                   c2 = 0;
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp15) {
             if (0 === c2) {
@@ -217,7 +216,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -262,7 +261,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp15) {
             if (0 === c2) {
@@ -341,7 +340,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -413,7 +412,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
     return closure_0(...arguments);
   }, items13);
   const useCallback2 = obj.useCallback;
-  _require = _asyncToGenerator(async (arg0, value) => {
+  _asyncToGenerator(async (arg0, value) => {
     let obj2;
     let v0;
     closure_0 = arg0;
@@ -427,7 +426,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -488,10 +487,180 @@ export default function useConjureLinkedApps(projectId, arg1) {
     }
   });
   const items14 = [projectId];
-  let name;
   const callback2 = useCallback2(function(arg0) {
     return closure_0(...arguments);
   }, items14);
+  const useCallback3 = obj.useCallback;
+  _asyncToGenerator(async (arg0, build) => {
+    let ref;
+    closure_0 = arg0;
+    let c5 = 0;
+    let c6 = 0;
+    let c4 = 0;
+    return (async (arg0, value) => {
+      let obj5;
+      let tmp;
+      if (c6 === 2) {
+        c6 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        try {
+          c6 = 2;
+          if (0 === v1) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              closure_3 = tmp;
+              closure_2 = tmp4;
+              closure_1_7(false);
+              closure_1_8(false);
+              c4 = 1;
+              v1 = 2;
+              c6 = 1;
+              const obj4 = { build };
+              const obj6 = { value: obj5.linkConjureApp(closure_0, closure_0, obj4), done: false };
+              obj5 = closure_0(callers[6]);
+              return obj6;
+            }
+          } else if (1 === v1) {
+            c4 = 0;
+            if (ref.current === closure_0) {
+              closure_1_7(true);
+            }
+            c6 = 3;
+            return { value: false, done: true };
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            c6 = 3;
+            let obj = { value, done: true };
+            return obj;
+          } else {
+            c4 = 0;
+            if (ref.current === closure_0) {
+              closure_1_8(true);
+              v1((arr) => arr.map((project_id) => {
+                let tmp = project_id;
+                if (project_id.project_id === closure_1_0) {
+                  const obj = { build };
+                  const merged = Object.assign(project_id);
+                  tmp = obj;
+                }
+                return tmp;
+              }));
+            }
+            c6 = 3;
+            return { value: true, done: true };
+          }
+        } catch (tmp20) {
+          if (0 === c4) {
+            c6 = 3;
+            throw tmp20;
+          } else {
+            v1 = 1;
+          }
+        }
+      }
+    })();
+  });
+  const items15 = [projectId];
+  const callback3 = useCallback3(function(arg0, arg1) {
+    return closure_0(...arguments);
+  }, items15);
+  const useCallback4 = obj.useCallback;
+  _require = _asyncToGenerator(async (arg0, value) => {
+    let obj2;
+    let v3;
+    closure_0 = arg0;
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      let c3;
+      try {
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            let closure_2 = tmp;
+            closure_1 = tmp4;
+            closure_1_7(false);
+            closure_1_8(false);
+            c3 = 1;
+            c4 = 2;
+            c5 = 1;
+            const obj5 = { value: obj2.unlinkConjureApp(closure_0, closure_0), done: false };
+            obj2 = closure_0(callers[6]);
+            return obj5;
+          }
+        } else if (1 === c4) {
+          c3 = 0;
+          if (ref.current === closure_0) {
+            closure_1_7(true);
+          }
+          c5 = 3;
+          return { value: false, done: true };
+        } else if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c3 = 0;
+          c5 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          c3 = 0;
+          if (ref.current === closure_0) {
+            closure_1_8(true);
+            c5((arr) => arr.filter((project_id) => project_id.project_id !== closure_1_0));
+          }
+          c5 = 3;
+          return { value: true, done: true };
+        }
+      } catch (tmp28) {
+        if (0 === c3) {
+          c5 = 3;
+          throw tmp28;
+        } else {
+          c4 = 1;
+        }
+      }
+    }
+  });
+  const items16 = [projectId];
+  let name;
+  const callback4 = useCallback4(function(arg0) {
+    return closure_0(...arguments);
+  }, items16);
   if (stateFromStores1 != null) {
     name = stateFromStores1.name;
   }
@@ -500,7 +669,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
     let obj6 = { projectId };
     name = intl.formatToPlainString(require("module_4381").HHCa93, obj6);
   }
-  const obj9 = { name, project: stateFromStores1, live: null, hasPreview: null, callers, targets: first1, projects: stateFromStoresObject, names: memo, failed: first2, saved: first3, setBuild: callback, remove: callback2 };
+  const obj9 = { name, project: stateFromStores1, live: null, hasPreview: null, callers, targets: first1, projects: stateFromStoresObject, names: memo, failed: first2, saved: first3, setBuild: callback, remove: callback2, setTargetBuild: callback3, removeTarget: callback4 };
   if (stateFromStores1 == null) {
     stateFromStores1 = null;
   }

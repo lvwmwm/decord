@@ -1,7 +1,7 @@
 // Module ID: 10555
 // Function ID: 10556
 // Name: SocialLayerStorefrontNativeActionCreators
-// Dependencies: [5, 7852, 8797, 502, 6629, 1071, 21, 5670, 1113, 4251, 8804, 2193, 10427, 10428, 5809, 10556, 2125, 10560, 10575, 13944, 2]
+// Dependencies: [5, 7852, 8798, 502, 6629, 1071, 21, 5670, 1113, 4251, 8805, 2193, 10427, 10428, 5809, 10556, 2125, 10560, 10575, 13949, 2]
 // Exports: closeSocialLayerStorefrontGiftModal, closeSocialLayerStorefrontProductDetailsModal, openSocialLayerStorefrontGiftModal, openSocialLayerStorefrontProductDetailsModal, openSocialLayerStorefrontProductGiftPurchaseSuccessModal, openSocialLayerStorefrontProductSelfPurchaseSuccessModal, openSocialLayerStorefrontUnsupportedOnMobileAlert, toggleSocialLayerStorefrontWishlist
 
 // Module 10555 (SocialLayerStorefrontNativeActionCreators)
@@ -13,13 +13,13 @@ import BillingPlatformUtils from "BillingPlatformUtils" /* 2193 */;
 import _modDef4251 from "module_4251" /* 4251 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8804 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8805 */;
 import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10427 */;
 import getStorefrontSkuFetchOptionsDefault from "getStorefrontSkuFetchOptions" /* 10428 */;
 import redirectToSlayerStorefrontWebDefault from "redirectToSlayerStorefrontWeb" /* 10560 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserProfileStore from "UserProfileStore" /* 7852 */;
-import WishlistStore from "WishlistStore" /* 8797 */;
+import WishlistStore from "WishlistStore" /* 8798 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SKUStore from "SKUStore" /* 6629 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ let obj = function _toggleSocialLayerStorefrontWishlist() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -94,7 +94,7 @@ let obj = function _toggleSocialLayerStorefrontWishlist() {
             return obj;
           }
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp11) {
         c1 = 3;
@@ -212,7 +212,7 @@ export function openSocialLayerStorefrontProductSelfPurchaseSuccessModal(arg0) {
   obj = actions_AlertActionCreatorsDefault;
   const obj2 = {
     importer() {
-      const promise = asyncRequire(13944, dependencyMap.paths);
+      const promise = asyncRequire(13949, dependencyMap.paths);
       return promise.then((SocialLayerStorefrontProductSelfPurchaseSuccessModal) => {
         closure_0 = SocialLayerStorefrontProductSelfPurchaseSuccessModal.SocialLayerStorefrontProductSelfPurchaseSuccessModal;
         return (arg0) => {
@@ -231,7 +231,7 @@ export function openSocialLayerStorefrontProductGiftPurchaseSuccessModal(arg0) {
   obj = actions_AlertActionCreatorsDefault;
   const obj2 = {
     importer() {
-      const promise = asyncRequire(13944, dependencyMap.paths);
+      const promise = asyncRequire(13949, dependencyMap.paths);
       return promise.then((SocialLayerStorefrontProductGiftPurchaseSuccessModal) => {
         closure_0 = SocialLayerStorefrontProductGiftPurchaseSuccessModal.SocialLayerStorefrontProductGiftPurchaseSuccessModal;
         return (arg0) => {

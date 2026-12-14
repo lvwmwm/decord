@@ -1,10 +1,10 @@
-// Module ID: 19427
-// Function ID: 19428
+// Module ID: 19435
+// Function ID: 19436
 // Name: useConjureProjectGuild
 // Dependencies: [5115, 5423, 504, 2]
 // Exports: default
 
-// Module 19427 (useConjureProjectGuild)
+// Module 19435 (useConjureProjectGuild)
 import GuildStore from "GuildStore" /* 5115 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;

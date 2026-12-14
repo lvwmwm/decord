@@ -1,17 +1,17 @@
-// Module ID: 20194
-// Function ID: 20195
+// Module ID: 20207
+// Function ID: 20208
 // Name: VoicePanelAccessibilityView
-// Dependencies: [19, 11684, 20056, 21, 5742, 11694, 11683, 8922, 2]
+// Dependencies: [19, 11691, 20069, 21, 5742, 11701, 11690, 8923, 2]
 // Exports: default
 
-// Module 20194 (VoicePanelAccessibilityView)
+// Module 20207 (VoicePanelAccessibilityView)
 import Fragment from "Fragment" /* 21 */;
 import AccessibilityView from "AccessibilityView" /* 5742 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8922 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11694 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20056 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8923 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11701 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20069 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

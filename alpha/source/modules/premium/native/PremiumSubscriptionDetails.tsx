@@ -1,7 +1,7 @@
 // Module ID: 10313
 // Function ID: 10314
 // Name: PremiumSubscriptionDetails
-// Dependencies: [32, 5, 19, 17, 1389, 6040, 1391, 1071, 21, 575, 5244, 2180, 10294, 10156, 10314, 10315, 10316, 10317, 10318, 10319, 10320, 10321, 10322, 10323, 8633, 10324, 10325, 10292, 10262, 10326, 10327, 10148, 8620, 10344, 10260, 1271, 5993, 1506, 504, 38, 10345, 7667, 6030, 10157, 1188, 5776, 1113, 5762, 8103, 10348, 7694, 10349, 10351, 2]
+// Dependencies: [32, 5, 19, 17, 1389, 6040, 1391, 1071, 21, 575, 5244, 2180, 10294, 10156, 10314, 10315, 10316, 10317, 10318, 10319, 10320, 10321, 10322, 10323, 8634, 10324, 10325, 10292, 10262, 10326, 10327, 10148, 8621, 10344, 10260, 1271, 5993, 1506, 504, 38, 10345, 7667, 6030, 10157, 1188, 5776, 1113, 5762, 8104, 10348, 7694, 10349, 10351, 2]
 // Exports: default, onCancelClick
 
 // Module 10313 (PremiumSubscriptionDetails)
@@ -10,7 +10,7 @@ import intl7 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8633 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8634 */;
 import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10148 */;
 import PremiumImages from "PremiumImages" /* 10156 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
@@ -83,7 +83,7 @@ let obj = function _handleCancelSubscription() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -130,7 +130,7 @@ let obj = function _handleCancelSubscription() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp8) {
           c3 = 3;
           throw tmp8;
@@ -223,7 +223,7 @@ obj = function _onResubscribeClick() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -288,7 +288,7 @@ obj = function _onResubscribeClick() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp19) {
           c3 = 3;
           throw tmp19;
@@ -447,7 +447,7 @@ class PremiumSubscriptionHeader {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   let c3;
@@ -487,7 +487,7 @@ class PremiumSubscriptionHeader {
                       c3 = 0;
                       closure_128_2(false);
                       c4 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp20) {
                     closure_2 = tmp20;
@@ -590,7 +590,7 @@ class PremiumSubscriptionHeader {
     if (isMismatchResult) {
       const obj24 = { accessibilityRole: "alert", style: tmp.appleAccountMismatchNotice, children: items8 };
       const obj25 = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-      const WarningIcon = tmp2(8103).WarningIcon;
+      const WarningIcon = tmp2(8104).WarningIcon;
       items8 = [closure_16(WarningIcon, obj25), ];
       const obj26 = { variant: "body-sm/medium", color: "text-strong", style: tmp.appleAccountMismatchNoticeText, children: intl6.string(tmp2(1113).t.meauFg) };
       const Text2 = tmp2(5762).Text;

@@ -1,10 +1,10 @@
-// Module ID: 12881
-// Function ID: 12882
+// Module ID: 12883
+// Function ID: 12884
 // Name: CheckpointNavigationControls
-// Dependencies: [5, 17, 12637, 6173, 12648, 1071, 21, 560, 5244, 575, 5753, 12880, 12882, 12883, 12884, 1113, 7966, 12872, 3599, 5950, 2195, 12886, 12887, 10999, 10714, 6218, 12645, 5952, 12889, 12890, 504, 6198, 12891, 12684, 6541, 6543, 1634, 12689, 2]
+// Dependencies: [5, 17, 12639, 6173, 12650, 1071, 21, 560, 5244, 575, 5753, 12882, 12884, 12885, 12886, 1113, 7966, 12874, 3599, 5950, 2195, 12888, 12889, 11006, 10714, 6218, 12647, 5952, 12891, 12892, 504, 6198, 12893, 12686, 6541, 6543, 1634, 12691, 2]
 // Exports: default, useCheckpointHomeControlsHeight
 
-// Module 12881 (CheckpointNavigationControls)
+// Module 12883 (CheckpointNavigationControls)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,22 +14,22 @@ import _modDef3599 from "module_3599" /* 3599 */;
 import useToken from "useToken" /* 5753 */;
 import CheckpointCardColors from "CheckpointCardColors" /* 6198 */;
 import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 10714 */;
-import RetryIcon from "RetryIcon" /* 10999 */;
-import CheckpointFadeLayerDefault from "CheckpointFadeLayer" /* 12689 */;
-import CheckpointTextDefault from "CheckpointText" /* 12872 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12880 */;
-import useCheckpointPressSoundDefault from "useCheckpointPressSound" /* 12882 */;
-import _modDef12883 from "module_12883" /* 12883 */;
-import CheckpointButton2 from "CheckpointButton" /* 12884 */;
-import _modDef12886 from "module_12886" /* 12886 */;
-import ArrowSmallLeftIcon from "ArrowSmallLeftIcon" /* 12887 */;
-import showNitroLockedToastDefault from "showNitroLockedToast" /* 12890 */;
-import ShareIcon from "ShareIcon" /* 12891 */;
+import RetryIcon from "RetryIcon" /* 11006 */;
+import CheckpointFadeLayerDefault from "CheckpointFadeLayer" /* 12691 */;
+import CheckpointTextDefault from "CheckpointText" /* 12874 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12882 */;
+import useCheckpointPressSoundDefault from "useCheckpointPressSound" /* 12884 */;
+import _modDef12885 from "module_12885" /* 12885 */;
+import CheckpointButton2 from "CheckpointButton" /* 12886 */;
+import _modDef12888 from "module_12888" /* 12888 */;
+import ArrowSmallLeftIcon from "ArrowSmallLeftIcon" /* 12889 */;
+import showNitroLockedToastDefault from "showNitroLockedToast" /* 12892 */;
+import ShareIcon from "ShareIcon" /* 12893 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointStore from "CheckpointStore" /* 12637 */;
+import CheckpointStore from "CheckpointStore" /* 12639 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12648 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12650 */;
 import Fragment from "Fragment" /* 21 */;
 import module_560 from "module_560" /* 560 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -76,7 +76,7 @@ function HomeControls(onStart) {
   const tmp = closure_16();
   _require = tmp;
   const tmp4 = useIsCheckpointWideDefault();
-  let obj = { source: _modDef12883, onPress: onStart };
+  let obj = { source: _modDef12885, onPress: onStart };
   const tmp5 = useCheckpointPressSoundDefault;
   const items = [tmp.homeControls, ];
   let wideHomeControls = tmp4;
@@ -153,12 +153,12 @@ function BackButton(disabled) {
   if (flag) {
     color = obj.useToken("text-subtle");
   }
-  const obj2 = { source: _modDef12886, onPress, disabled: flag };
+  const obj2 = { source: _modDef12888, onPress, disabled: flag };
   const tmp4 = useCheckpointPressSoundDefault;
   ({ onPressIn, onPressWithSound } = tmp4(obj2));
   const obj3 = { onPressIn, onPress: onPressWithSound, accessibilityLabel: intl.string(intl4.t["13/7kX"]), disabled: flag, hitSlop, style, children: unpackModuleId(ArrowSmallLeftIcon.ArrowSmallLeftIcon, obj4) };
   tmp4(obj2);
-  const CheckpointButton = tmp2(12884).CheckpointButton;
+  const CheckpointButton = tmp2(12886).CheckpointButton;
   intl = tmp2(1113).intl;
   obj4 = { size: "custom", color, style: tmp.icon };
   return unpackModuleId(CheckpointButton, obj3);
@@ -172,7 +172,7 @@ function ReplayButton(arg0) {
   let onPressWithSound;
   let style;
   ({ onPress, color, style } = arg0);
-  const obj = { source: _modDef12883, onPress };
+  const obj = { source: _modDef12885, onPress };
   const tmp = closure_16();
   const tmp2 = useCheckpointPressSoundDefault;
   ({ onPressIn, onPressWithSound } = tmp2(obj));
@@ -198,12 +198,12 @@ function NextButton(disabled) {
   if (disabled) {
     token = obj.useToken("text-subtle");
   }
-  const obj2 = { source: _modDef12883, onPress, disabled };
+  const obj2 = { source: _modDef12885, onPress, disabled };
   const tmp5 = useCheckpointPressSoundDefault;
   ({ onPressIn, onPressWithSound } = tmp5(obj2));
   const obj3 = { onPressIn, onPress: onPressWithSound, accessibilityLabel: intl.string(intl4.t.PDTjLN), accessibilityHint, disabled, style: tmp.iconButton, children: unpackModuleId(ArrowSmallRightIcon.ArrowSmallRightIcon, obj4) };
   tmp5(obj2);
-  const CheckpointShadowButton = tmp3(12884).CheckpointShadowButton;
+  const CheckpointShadowButton = tmp3(12886).CheckpointShadowButton;
   intl = tmp3(1113).intl;
   obj4 = { size: "custom", color: token, style: tmp.icon };
   return unpackModuleId(CheckpointShadowButton, obj3);
@@ -217,7 +217,7 @@ function DoneButton(onPress) {
   let onPressWithSound;
   onPress = onPress.onPress;
   const tmp = closure_16();
-  const obj = { source: _modDef12883, onPress };
+  const obj = { source: _modDef12885, onPress };
   const tmp2 = useCheckpointPressSoundDefault;
   ({ onPressIn, onPressWithSound } = tmp2(obj));
   const obj2 = { onPressIn, onPress: onPressWithSound, accessibilityLabel: intl.string(intl4.t.i4jeWR), style: tmp.labelButton, children: items1 };
@@ -259,7 +259,7 @@ function FinalizeCharacterSaveButton(blockedTrait) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -298,7 +298,7 @@ function FinalizeCharacterSaveButton(blockedTrait) {
               presentError(intl.string(tmp3(c2[15]).t.fEptJP));
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           c2 = 3;
@@ -420,7 +420,7 @@ function RouteControls(arg0) {
   let checkpointRouteBlockedTrait;
   ({ isLastRoute, onSave, onReplay, onShare } = arg0);
   const tmp = closure_16();
-  const tmp4 = checkpointRouteBlockedTrait(12684)();
+  const tmp4 = checkpointRouteBlockedTrait(12686)();
   const obj = onNext(6541);
   checkpointRouteBlockedTrait = obj.getCheckpointRouteBlockedTrait(activeRoute, tmp4);
   if (null != checkpointRouteBlockedTrait) {

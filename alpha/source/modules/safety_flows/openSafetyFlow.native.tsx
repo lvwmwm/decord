@@ -1,10 +1,10 @@
-// Module ID: 21068
-// Function ID: 21069
+// Module ID: 21081
+// Function ID: 21082
 // Name: openSafetyFlow
-// Dependencies: [5, 5086, 1071, 21069, 20474, 20564, 5809, 20505, 21070, 8226, 21071, 2125, 2]
+// Dependencies: [5, 5086, 1071, 21082, 20487, 20577, 5809, 20518, 21083, 8227, 21084, 2125, 2]
 // Exports: openSafetyFlow
 
-// Module 21068 (openSafetyFlow)
+// Module 21081 (openSafetyFlow)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
@@ -87,7 +87,7 @@ let obj = function _openSafetyFlow() {
       } else {
         c5 = 0;
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let task;
@@ -105,7 +105,7 @@ let obj = function _openSafetyFlow() {
           if (null == task) {
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const obj20 = closure_131_0(closure_131_2[7]);
             if (!obj20.isAppStoreConsentReinstatementEnabledForSession()) {
@@ -148,7 +148,7 @@ let obj = function _openSafetyFlow() {
         if (null == value) {
           c5 = 0;
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       }
       let initialScreen = getInitialScreenForTask(task);

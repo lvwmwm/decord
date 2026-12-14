@@ -1,24 +1,24 @@
-// Module ID: 11174
-// Function ID: 11175
+// Module ID: 11181
+// Function ID: 11182
 // Name: EmojiPickerCategoryIcon
-// Dependencies: [19, 6121, 21, 9451, 9891, 5980, 11175, 9528, 11177, 11179, 7924, 11181, 11183, 8786, 11185, 8764, 2]
+// Dependencies: [19, 6121, 21, 9451, 9891, 5980, 11182, 9528, 11184, 11186, 7924, 11188, 11190, 8787, 11192, 8765, 2]
 
-// Module 11174 (EmojiPickerCategoryIcon)
+// Module 11181 (EmojiPickerCategoryIcon)
 import Fragment from "Fragment" /* 21 */;
 import ClockIcon from "ClockIcon" /* 5980 */;
 import EmojiPickerConstants from "EmojiPickerConstants" /* 6121 */;
 import GameControllerIcon from "GameControllerIcon" /* 7924 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
-import HeartIcon from "HeartIcon" /* 8786 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
+import HeartIcon from "HeartIcon" /* 8787 */;
 import TrophyIcon from "TrophyIcon" /* 9451 */;
 import ReactionIcon from "ReactionIcon" /* 9528 */;
 import StarIcon from "StarIcon" /* 9891 */;
-import LightbulbIcon from "LightbulbIcon" /* 11175 */;
-import NatureIcon from "NatureIcon" /* 11177 */;
-import FoodIcon from "FoodIcon" /* 11179 */;
-import BicycleIcon from "BicycleIcon" /* 11181 */;
-import ObjectIcon from "ObjectIcon" /* 11183 */;
-import FlagIcon from "FlagIcon" /* 11185 */;
+import LightbulbIcon from "LightbulbIcon" /* 11182 */;
+import NatureIcon from "NatureIcon" /* 11184 */;
+import FoodIcon from "FoodIcon" /* 11186 */;
+import BicycleIcon from "BicycleIcon" /* 11188 */;
+import ObjectIcon from "ObjectIcon" /* 11190 */;
+import FlagIcon from "FlagIcon" /* 11192 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

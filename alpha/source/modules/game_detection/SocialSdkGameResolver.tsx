@@ -1,10 +1,10 @@
-// Module ID: 15212
-// Function ID: 15213
+// Module ID: 15215
+// Function ID: 15216
 // Name: SocialSdkGameResolver
 // Dependencies: [2165, 2]
 // Exports: withProcessIdentity
 
-// Module 15212 (SocialSdkGameResolver)
+// Module 15215 (SocialSdkGameResolver)
 import DetectableGameStore from "DetectableGameStore" /* 2165 */;
 import size from "module_2" /* 2 */;
 

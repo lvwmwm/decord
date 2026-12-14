@@ -1,10 +1,10 @@
-// Module ID: 11591
-// Function ID: 11592
+// Module ID: 11598
+// Function ID: 11599
 // Name: threadActionSheets
-// Dependencies: [5671, 11592, 2125, 2]
+// Dependencies: [5671, 11599, 2125, 2]
 // Exports: showThreadNotificationsBottomSheet
 
-// Module 11591 (threadActionSheets)
+// Module 11598 (threadActionSheets)
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/threads/native/threadActionSh
 export function showThreadNotificationsBottomSheet(channel) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(11592, dependencyMap.paths), "ThreadNotificationsBottomSheet", obj2);
+  obj.openLazy(asyncRequire(11599, dependencyMap.paths), "ThreadNotificationsBottomSheet", obj2);
 }

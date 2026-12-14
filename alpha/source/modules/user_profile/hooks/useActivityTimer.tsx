@@ -1,12 +1,12 @@
-// Module ID: 8929
-// Function ID: 8930
+// Module ID: 8930
+// Function ID: 8931
 // Name: useActivityTimer
-// Dependencies: [32, 19, 1088, 8705, 5087, 2]
+// Dependencies: [32, 19, 1088, 8706, 5087, 2]
 // Exports: default, formatTime, formatTimeForA11yLabel
 
-// Module 8929 (useActivityTimer)
+// Module 8930 (useActivityTimer)
 import DurationsDefault from "Durations" /* 1088 */;
-import utils from "utils" /* 8705 */;
+import utils from "utils" /* 8706 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

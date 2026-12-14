@@ -1,7 +1,7 @@
 // Module ID: 9051
 // Function ID: 9052
 // Name: MessageManager
-// Dependencies: [32, 5433, 5816, 5097, 8308, 5093, 5115, 5432, 5147, 5276, 1071, 5100, 1088, 3, 9052, 6557, 9082, 6559, 7984, 6063, 9083, 510, 5281, 1099, 8310, 5669, 1113, 572, 7620, 2]
+// Dependencies: [32, 5433, 5816, 5097, 8309, 5093, 5115, 5432, 5147, 5276, 1071, 5100, 1088, 3, 9052, 6557, 9082, 6559, 7984, 6063, 9083, 510, 5281, 1099, 8311, 5669, 1113, 572, 7620, 2]
 
 // Module 9051 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
@@ -17,14 +17,14 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6557 */;
 import flow_Client from "flow/Client" /* 6559 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8310 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8311 */;
 import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9052 */;
 import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9082 */;
 import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9083 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;

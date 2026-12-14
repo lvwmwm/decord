@@ -1,14 +1,14 @@
-// Module ID: 20752
-// Function ID: 20753
+// Module ID: 20765
+// Function ID: 20766
 // Name: GuildSettingsModalIntegrationBotPermissions
-// Dependencies: [19, 21, 5244, 575, 20748, 20744, 1113, 1506, 20722, 6885, 8252, 5761, 7410, 2]
+// Dependencies: [19, 21, 5244, 575, 20761, 20757, 1113, 1506, 20735, 6885, 8253, 5761, 7410, 2]
 // Exports: default
 
-// Module 20752 (GuildSettingsModalIntegrationBotPermissions)
+// Module 20765 (GuildSettingsModalIntegrationBotPermissions)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 20744 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20748 */;
+import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 20757 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20761 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -67,9 +67,9 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   const tmp = closure_7();
   let obj = navigation(1506);
   navigation = obj.useNavigation();
-  ({ guild, integration } = name(20722)(applicationId));
+  ({ guild, integration } = name(20735)(applicationId));
   let application;
-  name(20722)(applicationId);
+  name(20735)(applicationId);
   const tmp5 = name;
   if (integration != null) {
     application = integration.application;
@@ -99,7 +99,7 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
       const obj2 = { children: items2 };
       const obj3 = { style: tmp.form, contentContainerStyle: items1, children: closure_4(Stack, obj4) };
       items1 = [tmp.formContent, contentContainerStyle];
-      const Form = tmp2(8252).Form;
+      const Form = tmp2(8253).Form;
       obj4 = { spacing: tmp5(575).space.PX_24, children: closure_4(BotPermissions, obj5) };
       Stack = tmp2(5761).Stack;
       obj5 = { guild, application };

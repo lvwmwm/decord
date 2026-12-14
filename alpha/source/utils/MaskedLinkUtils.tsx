@@ -1,7 +1,7 @@
 // Module ID: 7980
 // Function ID: 7981
 // Name: MaskedLinkUtils
-// Dependencies: [7981, 5093, 5115, 7982, 6168, 5186, 5147, 1071, 2074, 5669, 1113, 1258, 7983, 7984, 7985, 7987, 5946, 15162, 15166, 15167, 6732, 15168, 15170, 2]
+// Dependencies: [7981, 5093, 5115, 7982, 6168, 5186, 5147, 1071, 2074, 5669, 1113, 1258, 7983, 7984, 7985, 7987, 5946, 15165, 15169, 15170, 6732, 15171, 15173, 2]
 // Exports: handleClick, isLinkTrusted
 
 // Module 7980 (MaskedLinkUtils)
@@ -244,7 +244,7 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
       if (preventDefault != null) {
         preventDefault.preventDefault();
       }
-      const tmpResult11 = tmp(15162);
+      const tmpResult11 = tmp(15165);
       tmpResult11.show(tmp6);
       onCancel();
     } else {
@@ -257,7 +257,7 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         trustedResult = TRUSTED_URLS.has(tmp6);
       }
       if (!trustedResult) {
-        trustedResult = tmp(15167)(tmp6);
+        trustedResult = tmp(15170)(tmp6);
       }
       const obj9 = require("MaskedLinkStoreMethodsAdditional");
       const protocol = obj9.getProtocol(tmp6);
@@ -280,8 +280,8 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         }
         if (!("http:" === protocol || "https:" === protocol)) {
           const obj8 = { url: tmp6, trustUrl: require("MaskedLinkActionCreators").trustProtocol, onConfirm: handleConfirm, onCancel, isProtocol: true, contextKey };
-          const show2 = tmp(15168).show;
-          tmp(15168);
+          const show2 = tmp(15171).show;
+          tmp(15171);
           show2(obj8);
         } else {
           const tmp52Result = require("MarkupLinkRule");
@@ -291,8 +291,8 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
             displayTarget = punycodeLinkResult.displayTarget;
           }
           const obj10 = { url: displayTarget, trustUrl: require("MaskedLinkActionCreators").trustDomain, onConfirm: handleConfirm, onCancel, isProtocol: false, contextKey };
-          const show = tmp(15168).show;
-          tmp(15168);
+          const show = tmp(15171).show;
+          tmp(15171);
           show(obj10);
         }
       }

@@ -1,7 +1,7 @@
 // Module ID: 9935
 // Function ID: 9936
 // Name: ChannelRTCParticipants
-// Dependencies: [5092, 5434, 5448, 6082, 5822, 502, 8034, 5093, 2137, 6081, 1389, 9936, 5445, 5447, 1071, 5435, 5451, 6087, 5171, 7798, 12, 9937, 9938, 5624, 5857, 9939, 5823, 2]
+// Dependencies: [5092, 5434, 5448, 6082, 5822, 502, 8035, 5093, 2137, 6081, 1389, 9936, 5445, 5447, 1071, 5435, 5451, 6087, 5171, 7798, 12, 9937, 9938, 5624, 5857, 9939, 5823, 2]
 // Exports: activityParticipantIdToApplicationId, areParticipantsEqual, getEmbeddedActivityParticipantId, getFrameParticipantId
 
 // Module 9935 (ChannelRTCParticipants)
@@ -20,7 +20,7 @@ import SoundboardStore from "SoundboardStore" /* 5448 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8034 */;
+import CallStore from "CallStore" /* 8035 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import SpeakingStore from "SpeakingStore" /* 6081 */;

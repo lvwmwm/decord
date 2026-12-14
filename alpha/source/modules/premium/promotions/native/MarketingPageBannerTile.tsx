@@ -1,7 +1,7 @@
 // Module ID: 10424
 // Function ID: 10425
 // Name: MarketingPageBannerTile
-// Dependencies: [19, 17, 21, 5244, 575, 7667, 10425, 5769, 1266, 14041, 5958, 5762, 5950, 10079, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 7667, 10425, 5769, 1266, 14046, 5958, 5762, 5950, 10079, 2]
 // Exports: default
 
 // Module 10424 (MarketingPageBannerTile)
@@ -89,9 +89,9 @@ export default function MarketingPageBannerTile(bannerFields) {
   const buttonActionHandler = getButtonActionHandler(obj);
   const tmp2Result = useTrackImpressionDefault;
   tmp2Result(obj2);
-  const tmp4Result = helpArticleLinkProps(14041);
+  const tmp4Result = helpArticleLinkProps(14046);
   const formatStringWithCommonPremiumParams = tmp4Result.useFormatStringWithCommonPremiumParams(bannerFields.body);
-  const tmp4Result2 = helpArticleLinkProps(14041);
+  const tmp4Result2 = helpArticleLinkProps(14046);
   helpArticleLinkProps = tmp4Result2.getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
   const obj3 = { style: items, children: closure_5(View, obj4) };
   items = [tmp.container, style];

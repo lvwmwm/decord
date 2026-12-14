@@ -1,10 +1,10 @@
-// Module ID: 19569
-// Function ID: 19570
+// Module ID: 19582
+// Function ID: 19583
 // Name: useChannelAppFrameTeardown
 // Dependencies: [19, 5093, 5176, 5434, 5435, 1071, 504, 7850, 2]
 // Exports: default
 
-// Module 19569 (useChannelAppFrameTeardown)
+// Module 19582 (useChannelAppFrameTeardown)
 import Constants from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
 import leaveFrame from "leaveFrame" /* 7850 */;

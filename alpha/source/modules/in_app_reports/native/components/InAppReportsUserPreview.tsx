@@ -1,10 +1,10 @@
-// Module ID: 14983
-// Function ID: 14984
+// Module ID: 14986
+// Function ID: 14987
 // Name: InAppReportsUserPreview
 // Dependencies: [19, 17, 21, 5244, 575, 5241, 5762, 1113, 1188, 2]
 // Exports: default
 
-// Module 14983 (InAppReportsUserPreview)
+// Module 14986 (InAppReportsUserPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -47,7 +47,7 @@ export default function UserPreview(user) {
   items = [_false(Text, obj3), ];
   const obj4 = { style: items1, children: items2 };
   items1 = [tmp.userContainer, { borderColor: hexWithOpacityResult }];
-  const obj5 = { size: native.AvatarSizes.LARGE_48, user, guildId: "fileFinishedImporting" };
+  const obj5 = { size: native.AvatarSizes.LARGE_48, user, guildId: "t" };
   const Avatar = native.Avatar;
   items2 = [_false(Avatar, obj5), ];
   let tmp7Result = null != user.globalName;

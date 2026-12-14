@@ -1,7 +1,7 @@
 // Module ID: 10553
 // Function ID: 10554
 // Name: useWishlistSkuFilter
-// Dependencies: [19, 7752, 1071, 8820, 7756, 2]
+// Dependencies: [19, 7752, 1071, 8821, 7756, 2]
 // Exports: useWishlistSkuFilter
 
 // Module 10553 (useWishlistSkuFilter)

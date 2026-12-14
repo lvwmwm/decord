@@ -1,7 +1,7 @@
 // Module ID: 9698
 // Function ID: 9699
 // Name: PromotionsActionCreators
-// Dependencies: [5, 2196, 1389, 9634, 1391, 1071, 572, 9689, 1287, 8402, 5073, 1228, 9697, 2]
+// Dependencies: [5, 2196, 1389, 9634, 1391, 1071, 572, 9689, 1287, 8403, 5073, 1228, 9697, 2]
 // Exports: addClaimedOutboundPromotionCode, clearActivePromotions, dismissOutboundPromotionNotice, fetchClaimedOutboundPromotionCodes, maybeFetchActivePromotions
 
 // Module 9698 (PromotionsActionCreators)
@@ -39,7 +39,7 @@ let obj = function _fetchActivePromotions() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -126,7 +126,7 @@ let obj = function _fetchActivePromotions() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp25) {
           let closure_3 = tmp25;
@@ -174,7 +174,7 @@ obj = function _fetchClaimedOutboundPromotionCodes() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;

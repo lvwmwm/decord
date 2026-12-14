@@ -1,26 +1,26 @@
-// Module ID: 18669
-// Function ID: 18670
+// Module ID: 18675
+// Function ID: 18676
 // Name: useGuildsBarProps
-// Dependencies: [19, 5816, 5177, 5430, 5431, 15734, 6099, 5156, 5115, 15742, 5276, 6097, 18662, 18659, 21, 18670, 18684, 18685, 18687, 18690, 18714, 18717, 18719, 18720, 18721, 18723, 18724, 18725, 18726, 18727, 18729, 18730, 5753, 575, 1634, 17230, 17242, 8996, 17508, 12646, 504, 16001, 18732, 18733, 5745, 1500, 18735, 7443, 2]
+// Dependencies: [19, 5816, 5177, 5430, 5431, 15737, 6099, 5156, 5115, 15745, 5276, 6097, 18668, 18665, 21, 18676, 18690, 18691, 18693, 18696, 18720, 18723, 18725, 18726, 18727, 18729, 18730, 18731, 18732, 18733, 18735, 18736, 5753, 575, 1634, 17235, 17247, 8996, 17513, 12648, 504, 16004, 18738, 18739, 5745, 1500, 18741, 7443, 2]
 // Exports: default
 
-// Module 18669 (useGuildsBarProps)
+// Module 18675 (useGuildsBarProps)
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
 import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18723 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18729 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import MessageRequestStore from "MessageRequestStore" /* 5430 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15734 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15737 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15742 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15745 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18662 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18659 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18668 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18665 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -319,19 +319,19 @@ export default function useGuildsBarProps(arg0) {
           }
           return num;
         },
-        itemSize(arg0, arg1) {
+        itemSize(SPEAKER, arg1) {
           num = closure_1_1;
-          if (guildsNFolders.MESSAGES !== arg0) {
+          if (guildsNFolders.MESSAGES !== SPEAKER) {
             num = tmp4;
-            if (guildsNFolders.FAVORITES !== arg0) {
+            if (guildsNFolders.FAVORITES !== SPEAKER) {
               num = tmp4;
-              if (guildsNFolders.LURKING_GUILDS !== arg0) {
+              if (guildsNFolders.LURKING_GUILDS !== SPEAKER) {
                 num = tmp4;
-                if (guildsNFolders.GUEST_GUILDS !== arg0) {
+                if (guildsNFolders.GUEST_GUILDS !== SPEAKER) {
                   num = tmp4;
-                  if (guildsNFolders.CHECKPOINT_INTRO !== arg0) {
+                  if (guildsNFolders.CHECKPOINT_INTRO !== SPEAKER) {
                     let num6 = arg1;
-                    if (guildsNFolders.UNREAD_PRIVATE_CHANNELS === arg0) {
+                    if (guildsNFolders.UNREAD_PRIVATE_CHANNELS === SPEAKER) {
                       if (num6 == null) {
                         num6 = -1;
                       }
@@ -340,9 +340,9 @@ export default function useGuildsBarProps(arg0) {
                         num7 = tmp4;
                       }
                       num = num7;
-                    } else if (guildsNFolders.SEPARATOR === arg0) {
+                    } else if (guildsNFolders.SEPARATOR === SPEAKER) {
                       num = 1 + 2 * tmp5;
-                    } else if (guildsNFolders.PENDING_JOIN_REQUESTS === arg0) {
+                    } else if (guildsNFolders.PENDING_JOIN_REQUESTS === SPEAKER) {
                       let num3 = 0;
                       if (null != num6) {
                         num3 = 0;
@@ -360,7 +360,7 @@ export default function useGuildsBarProps(arg0) {
                     } else {
                       num = 0;
                       if (null != num6) {
-                        const diff = arg0 - tmp6.GUILDS;
+                        const diff = SPEAKER - tmp6.GUILDS;
                         if (guildsNFolders.length < diff) {
                           const element = arr[diff];
                           let num2 = 0;

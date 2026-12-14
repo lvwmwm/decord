@@ -1,16 +1,16 @@
-// Module ID: 8705
-// Function ID: 8706
+// Module ID: 8706
+// Function ID: 8707
 // Name: utils
-// Dependencies: [1088, 11, 1113, 2175, 8706, 8701, 2]
+// Dependencies: [1088, 11, 1113, 2175, 8707, 8702, 2]
 // Exports: calculateActiveTimestampDurations, formatActiveA11yTimestamp, formatEntryTimestamp, getAggregateRange, getEntryDuration, getEpisodeBadgeA11yText, getEpisodeBadgeText, getFullResurrectedBadgeText, getMarathonDescription, getResurrectedEntryLastPlayTime, getRichGameStateBadgeText, getStreakCount, getTrait, getTrendingType, isEntryActive, isEntryExpired, isEntryLive, isEntryMarathon, isEntryNew, isEntryRecent, isEntryTopGame, isValidStreak
 
-// Module 8705 (utils)
+// Module 8706 (utils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8701 */;
-import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8706 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8702 */;
+import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8707 */;
 import size_mod from "module_2" /* 2 */;
 
 function calculateTimestampDurations(end, now) {

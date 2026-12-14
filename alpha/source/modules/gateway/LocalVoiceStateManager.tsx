@@ -1,16 +1,16 @@
-// Module ID: 15617
-// Function ID: 15618
+// Module ID: 15620
+// Function ID: 15621
 // Name: LocalVoiceStateManager
-// Dependencies: [5817, 5641, 502, 5093, 5115, 2137, 5545, 1071, 5819, 15615, 5068, 1407, 15561, 5823, 15618, 15620, 2]
+// Dependencies: [5817, 5641, 502, 5093, 5115, 2137, 5545, 1071, 5819, 15618, 5068, 1407, 15564, 5823, 15621, 15623, 2]
 
-// Module 15617 (LocalVoiceStateManager)
+// Module 15620 (LocalVoiceStateManager)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import Constants2 from "Constants" /* 5819 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import isClipsEnabled from "isClipsEnabled" /* 15561 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15618 */;
-import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15620 */;
+import isClipsEnabled from "isClipsEnabled" /* 15564 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15621 */;
+import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15623 */;
 import PassTheControllerStore from "PassTheControllerStore" /* 5817 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -19,7 +19,7 @@ import GuildStore from "GuildStore" /* 5115 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import RTCRegionStore from "RTCRegionStore" /* 5545 */;
 import Constants from "Constants" /* 1071 */;
-import StateManager from "StateManager" /* 15615 */;
+import StateManager from "StateManager" /* 15618 */;
 import size from "module_2" /* 2 */;
 
 let c10;

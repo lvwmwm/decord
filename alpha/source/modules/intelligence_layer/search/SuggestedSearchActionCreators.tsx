@@ -1,16 +1,16 @@
-// Module ID: 13368
-// Function ID: 13369
+// Module ID: 13374
+// Function ID: 13375
 // Name: SuggestedSearchActionCreators
-// Dependencies: [5, 13323, 13324, 1071, 559, 13348, 13351, 572, 1287, 2]
+// Dependencies: [5, 13329, 13330, 1071, 559, 13354, 13357, 572, 1287, 2]
 // Exports: advanceSuggestedSearches, fetchInitialSuggestedSearches
 
-// Module 13368 (SuggestedSearchActionCreators)
+// Module 13374 (SuggestedSearchActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchExperiments from "SmartSearchExperiments" /* 13348 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 13354 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13323 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13324 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13329 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13330 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -124,7 +124,7 @@ obj = function _fetchInitialSuggestedSearches() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -157,7 +157,7 @@ obj = function _fetchInitialSuggestedSearches() {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp9) {
         c2 = 3;
         throw tmp9;

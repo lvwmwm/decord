@@ -1,7 +1,7 @@
 // Module ID: 9167
 // Function ID: 9168
 // Name: GuildEventModalComponents
-// Dependencies: [19, 17, 5099, 1071, 21, 5244, 6970, 1113, 9146, 5762, 9168, 2024, 5671, 9178, 2125, 9179, 9180, 9181, 6826, 9182, 9183, 8271, 6822, 6946, 6949, 7455, 2175, 9185, 5761, 2]
+// Dependencies: [19, 17, 5099, 1071, 21, 5244, 6970, 1113, 9146, 5762, 9168, 2024, 5671, 9178, 2125, 9179, 9180, 9181, 6826, 9182, 9183, 8272, 6822, 6946, 6949, 7455, 2175, 9185, 5761, 2]
 // Exports: GuildEventDatetime, GuildEventDescription, GuildEventEntityTypeSelection, GuildEventLocation, GuildEventRecurrence, GuildEventTopic
 
 // Module 9167 (GuildEventModalComponents)
@@ -36,7 +36,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp4;
 let unpackModuleId;
-const AssetRegistryDefault = tmp4(8271);
+const AssetRegistryDefault = tmp4(8272);
 const View = react_native.View;
 ({ GuildScheduledEventEntityTypes: metroRequire, GUILD_EVENT_MAX_DESCRIPTION_LENGTH: metroImportDefault, MAX_EVENT_LOCATION_LENGTH: metroImportAll, GUILD_EVENT_MAX_NAME_LENGTH: c9 } = GuildScheduledEventsConstants);
 const GuildFeatures = Constants.GuildFeatures;

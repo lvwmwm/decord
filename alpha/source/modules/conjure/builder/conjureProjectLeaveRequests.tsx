@@ -1,10 +1,10 @@
-// Module ID: 10884
-// Function ID: 10885
+// Module ID: 19225
+// Function ID: 19226
 // Name: conjureProjectLeaveRequests
 // Dependencies: [19, 2]
 // Exports: requestConjureProjectLeave, useConjureProjectLeaveRequests
 
-// Module 10884 (conjureProjectLeaveRequests)
+// Module 19225 (conjureProjectLeaveRequests)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -12,10 +12,10 @@ let react = react_mod;
 const set = new Set();
 const result = size.fileFinishedImporting("modules/conjure/builder/conjureProjectLeaveRequests.tsx");
 
-export function requestConjureProjectLeave(c0, arg1) {
+export function requestConjureProjectLeave(id, arg1) {
   const items = [...set];
   for (const item10011 of items) {
-    let item10011Result = item10011(c0, arg1);
+    let item10011Result = item10011(id, arg1);
     continue;
   }
 }

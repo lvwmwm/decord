@@ -1,16 +1,16 @@
-// Module ID: 11168
-// Function ID: 11169
+// Module ID: 11175
+// Function ID: 11176
 // Name: ExpressionGuildDetails
-// Dependencies: [19, 17, 6709, 21, 5244, 575, 6708, 1416, 5958, 5762, 1113, 6866, 11167, 6712, 1188, 2]
+// Dependencies: [19, 17, 6709, 21, 5244, 575, 6708, 1416, 5958, 5762, 1113, 6866, 11174, 6712, 1188, 2]
 
-// Module 11168 (ExpressionGuildDetails)
+// Module 11175 (ExpressionGuildDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
 import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6709 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11167 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11174 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

@@ -1,10 +1,10 @@
-// Module ID: 13591
-// Function ID: 13592
+// Module ID: 13597
+// Function ID: 13598
 // Name: MarketingCardsScroller
-// Dependencies: [32, 19, 17, 5245, 21, 5244, 5241, 575, 504, 5745, 1113, 1361, 1659, 6866, 11206, 13360, 2]
+// Dependencies: [32, 19, 17, 5245, 21, 5244, 5241, 575, 504, 5745, 1113, 1361, 1659, 6866, 11213, 13366, 2]
 // Exports: MarketingCardsScroller
 
-// Module 13591 (MarketingCardsScroller)
+// Module 13597 (MarketingCardsScroller)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;

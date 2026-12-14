@@ -1,10 +1,10 @@
-// Module ID: 15977
-// Function ID: 15978
+// Module ID: 15980
+// Function ID: 15981
 // Name: UserProfileIncomingFriendRequest
-// Dependencies: [19, 17, 21, 5244, 575, 8885, 8904, 7667, 15978, 5857, 7673, 5762, 1113, 1188, 1416, 15979, 5776, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 8886, 8905, 7667, 15981, 5857, 7673, 5762, 1113, 1188, 1416, 15982, 5776, 2]
 // Exports: default
 
-// Module 15977 (UserProfileIncomingFriendRequest)
+// Module 15980 (UserProfileIncomingFriendRequest)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;

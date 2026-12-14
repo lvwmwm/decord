@@ -1,7 +1,7 @@
 // Module ID: 1193
 // Function ID: 1194
 // Name: ThemeStore
-// Dependencies: [1194, 1195, 1233, 1196, 1081, 1071, 582, 1232, 1239, 16107, 504, 5073, 572, 2]
+// Dependencies: [1194, 1195, 1233, 1196, 1081, 1071, 582, 1232, 1239, 16110, 504, 5073, 572, 2]
 
 // Module 1193 (ThemeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -24,7 +24,7 @@ let THEME_PREFERENCES_MOBILE;
 let THEME_PREFERENCES_WEB_REFRESH;
 let metroRequire;
 let tmp;
-const updateBackgroundColorDefault = tmp(16107);
+const updateBackgroundColorDefault = tmp(16110);
 function handleThemeChange() {
   const tmp3 = resolveThemeDefault(systemTheme, obj2, c17);
   DARK = ThemeTypes.DARK;
@@ -252,7 +252,7 @@ const obj3 = {
       }
       let flag = DARK !== DARK;
       if (flag) {
-        tmp2(16107)(DARK);
+        tmp2(16110)(DARK);
         flag = true;
       }
       tmp = flag;

@@ -1,10 +1,10 @@
-// Module ID: 14992
-// Function ID: 14993
+// Module ID: 14995
+// Function ID: 14996
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 14993, 8790, 21, 5244, 575, 2158, 6857, 2159, 8222, 5958, 13388, 7353, 7420, 504, 14994, 7854, 14995, 9619, 15002, 14996, 14997, 14998, 5253, 1113, 5755, 8905, 9686, 5671, 14991, 7653, 7652, 7421, 6702, 5762, 7426, 2]
+// Dependencies: [32, 19, 17, 502, 14996, 8791, 21, 5244, 575, 2158, 6857, 2159, 8223, 5958, 13394, 7353, 7420, 504, 14997, 7854, 14998, 9619, 15005, 14999, 15000, 15001, 5253, 1113, 5755, 8906, 9686, 5671, 14994, 7653, 7652, 7421, 6702, 5762, 7426, 2]
 // Exports: default
 
-// Module 14992 (UserProfileAddGameActionSheet)
+// Module 14995 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
@@ -14,16 +14,16 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import TableRow2 from "TableRow" /* 6857 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7854 */;
-import Constants from "Constants" /* 8790 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
+import Constants from "Constants" /* 8791 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
 import _extends from "_extends" /* 9686 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13388 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 14991 */;
-import WidgetUtils from "WidgetUtils" /* 14998 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13394 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 14994 */;
+import WidgetUtils from "WidgetUtils" /* 15001 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 14993 */;
+import WidgetStore from "WidgetStore" /* 14996 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -39,7 +39,7 @@ let obj5;
 let obj6;
 let size;
 let tmp8;
-const UnknownGameIcon = tmp8(8222);
+const UnknownGameIcon = tmp8(8223);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;

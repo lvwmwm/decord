@@ -1,20 +1,20 @@
-// Module ID: 11831
-// Function ID: 11832
+// Module ID: 11833
+// Function ID: 11834
 // Name: ChatBanner
-// Dependencies: [19, 17, 5816, 5432, 11832, 1071, 21, 5244, 575, 11833, 11834, 504, 11, 1258, 5621, 7615, 5762, 1113, 5776, 7775, 8278, 6866, 7612, 11836, 2]
+// Dependencies: [19, 17, 5816, 5432, 11834, 1071, 21, 5244, 575, 11835, 11836, 504, 11, 1258, 5621, 7615, 5762, 1113, 5776, 7775, 8279, 6866, 7612, 11838, 2]
 // Exports: default
 
-// Module 11831 (ChatBanner)
+// Module 11833 (ChatBanner)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7612 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7615 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8278 */;
-import ChatOverlayConstants from "ChatOverlayConstants" /* 11832 */;
-import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11833 */;
-import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11834 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8279 */;
+import ChatOverlayConstants from "ChatOverlayConstants" /* 11834 */;
+import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11835 */;
+import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11836 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
@@ -268,7 +268,7 @@ function NewMessagesChatBar(channel) {
       const PressableOpacity2 = tmp2(6866).PressableOpacity;
       intl2 = tmp2(1113).intl;
       obj7 = { size: "sm", color: nativeDefault.colors.WHITE };
-      XSmallBoldIcon = tmp2(11836).XSmallBoldIcon;
+      XSmallBoldIcon = tmp2(11838).XSmallBoldIcon;
       items1[1] = closure_12(PressableOpacity2, obj6);
       tmp5 = closure_13(closure_4, obj2);
     }

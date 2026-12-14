@@ -1,10 +1,10 @@
-// Module ID: 14131
-// Function ID: 14132
+// Module ID: 14136
+// Function ID: 14137
 // Name: PremiumFeaturesCarouselSection
-// Dependencies: [32, 19, 17, 1071, 6043, 1391, 21, 575, 5244, 5789, 1091, 5762, 1113, 14132, 14135, 14138, 14141, 5745, 1631, 10515, 1188, 7667, 8877, 1500, 1258, 2]
+// Dependencies: [32, 19, 17, 1071, 6043, 1391, 21, 575, 5244, 5789, 1091, 5762, 1113, 14137, 14140, 14143, 14146, 5745, 1631, 10515, 1188, 7667, 8878, 1500, 1258, 2]
 // Exports: default
 
-// Module 14131 (PremiumFeaturesCarouselSection)
+// Module 14136 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -213,8 +213,8 @@ export default function PremiumFeaturesCarouselSection(style) {
   const analyticsLocations = first(7667)().analyticsLocations;
   let obj = react;
   [first, dependencyMap] = react.useState(false);
-  ({ width, ref, onLayout } = first(8877)());
-  const tmp5 = first(8877)();
+  ({ width, ref, onLayout } = first(8878)());
+  const tmp5 = first(8878)();
   if (undefined === width) {
     let obj2 = analyticsLocations(1500);
     width = obj2.getWindowDimensions().width;

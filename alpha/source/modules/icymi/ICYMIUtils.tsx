@@ -1,14 +1,14 @@
 // Module ID: 8997
 // Function ID: 8998
 // Name: ICYMIUtils
-// Dependencies: [5, 5872, 5097, 5093, 5115, 8992, 1071, 8991, 8998, 9005, 6170, 9006, 8701, 9007, 1113, 2]
+// Dependencies: [5, 5872, 5097, 5093, 5115, 8992, 1071, 8991, 8998, 9005, 6170, 9006, 8702, 9007, 1113, 2]
 // Exports: compareGravityUnreadIds, contentTypeToText, createGravityMessageFromServer, customScoreToNumber, customStatusToContentInventoryEntry, determineContentType, hydrateItems, isChannelCustomScoreEligible, isGuildItem, isItemNSFW, itemToType, numberToCustomScore
 
 // Module 8997 (ICYMIUtils)
 import intl11 from "intl" /* 1113 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8701 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8702 */;
 import ICYMITypes from "ICYMITypes" /* 8991 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
 import generateHydrationId from "generateHydrationId" /* 9005 */;
@@ -43,7 +43,7 @@ let obj = function _hydrateItems() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -125,7 +125,7 @@ let obj = function _hydrateItems() {
           return obj;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp19) {
         c4 = 3;
         throw tmp19;

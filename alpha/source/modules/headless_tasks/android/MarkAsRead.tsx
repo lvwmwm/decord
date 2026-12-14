@@ -1,9 +1,9 @@
-// Module ID: 21142
-// Function ID: 21143
+// Module ID: 21155
+// Function ID: 21156
 // Name: MarkAsRead
 // Dependencies: [1071, 7612, 2]
 
-// Module 21142 (MarkAsRead)
+// Module 21155 (MarkAsRead)
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7612 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

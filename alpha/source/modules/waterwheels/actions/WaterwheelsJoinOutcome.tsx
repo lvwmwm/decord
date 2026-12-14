@@ -1,10 +1,10 @@
-// Module ID: 18584
-// Function ID: 18585
+// Module ID: 18590
+// Function ID: 18591
 // Name: WaterwheelsJoinOutcome
 // Dependencies: [1071, 6639, 2]
 // Exports: classifyWaterwheelsJoinFailure
 
-// Module 18584 (WaterwheelsJoinOutcome)
+// Module 18590 (WaterwheelsJoinOutcome)
 import Constants from "Constants" /* 1071 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6639 */;
 import size from "module_2" /* 2 */;

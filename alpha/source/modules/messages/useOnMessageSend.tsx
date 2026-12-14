@@ -1,10 +1,10 @@
-// Module ID: 19731
-// Function ID: 19732
+// Module ID: 19744
+// Function ID: 19745
 // Name: useOnMessageSend
 // Dependencies: [19, 1071, 572, 2]
 // Exports: default
 
-// Module 19731 (useOnMessageSend)
+// Module 19744 (useOnMessageSend)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;

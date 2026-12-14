@@ -1,10 +1,10 @@
-// Module ID: 11986
-// Function ID: 11987
+// Module ID: 11988
+// Function ID: 11989
 // Name: UserProfileSection
-// Dependencies: [19, 17, 21, 5244, 575, 5304, 7696, 5241, 8258, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5304, 7696, 5241, 8259, 5762, 2]
 // Exports: default
 
-// Module 11986 (UserProfileSection)
+// Module 11988 (UserProfileSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
@@ -53,7 +53,7 @@ export default function UserProfileSection(title) {
     let borderColor;
     if (null != profileThemeValues) {
       const tmp3Result = ColorUtils;
-      borderColor = tmp3Result.hexOpacityToRgba(tmp3(8258).DIVIDER_COLORS[theme], profileThemeValues.dividerOpacity);
+      borderColor = tmp3Result.hexOpacityToRgba(tmp3(8259).DIVIDER_COLORS[theme], profileThemeValues.dividerOpacity);
     }
     obj3.borderColor = borderColor;
     const obj4 = { style: items, children: items3 };

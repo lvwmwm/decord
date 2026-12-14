@@ -1,19 +1,19 @@
-// Module ID: 17509
-// Function ID: 17510
+// Module ID: 17514
+// Function ID: 17515
 // Name: AccessibilitySetting
-// Dependencies: [32, 19, 1071, 5090, 21, 5076, 9720, 6873, 11882, 1113, 17510, 17512, 2]
+// Dependencies: [32, 19, 1071, 5090, 21, 5076, 9720, 6873, 11884, 1113, 17515, 17517, 2]
 
-// Module 17509 (AccessibilitySetting)
+// Module 17514 (AccessibilitySetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
-import AccessibilityIcon from "AccessibilityIcon" /* 17510 */;
+import AccessibilityIcon from "AccessibilityIcon" /* 17515 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11882 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

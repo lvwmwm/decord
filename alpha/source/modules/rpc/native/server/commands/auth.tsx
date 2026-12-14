@@ -1,12 +1,12 @@
-// Module ID: 16476
-// Function ID: 16477
+// Module ID: 16479
+// Function ID: 16480
 // Name: auth
-// Dependencies: [2171, 1071, 7791, 2157, 1108, 16477, 2]
+// Dependencies: [2171, 1071, 7791, 2157, 1108, 16480, 2]
 
-// Module 16476 (auth)
+// Module 16479 (auth)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
-import AuthCommandsFactoryDefault from "AuthCommandsFactory" /* 16477 */;
+import AuthCommandsFactoryDefault from "AuthCommandsFactory" /* 16480 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

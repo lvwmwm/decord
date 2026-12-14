@@ -1,10 +1,10 @@
-// Module ID: 13713
-// Function ID: 13714
+// Module ID: 13719
+// Function ID: 13720
 // Name: ContactSyncUtils
-// Dependencies: [5, 17, 7476, 13712, 13711, 1071, 1361, 5914, 1266, 572, 13714, 5068, 1244, 504, 1407, 2195, 5950, 5809, 2]
+// Dependencies: [5, 17, 7476, 13718, 13717, 1071, 1361, 5914, 1266, 572, 13720, 5068, 1244, 504, 1407, 2195, 5950, 5809, 2]
 // Exports: adminDeleteContactSync, bulkAddFriends, checkContactPermissions, getContacts, getImageForContactId, getOpenLearnMoreUrl, getStoredContacts, handleOpenLearnMoreLink, isContactSyncAvailable, isContactSyncEnabled, transitionToAddFriendsLandingPage, uploadContacts, useContactSyncAccount, useContactSyncEnabled, useContactSyncUserIsDiscoverable
 
-// Module 13713 (ContactSyncUtils)
+// Module 13719 (ContactSyncUtils)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
@@ -16,11 +16,11 @@ import UserSettings from "UserSettings" /* 5068 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import ContactSyncManager from "ContactSyncManager" /* 13714 */;
+import ContactSyncManager from "ContactSyncManager" /* 13720 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13712 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13711 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13718 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13717 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = function _uploadContacts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

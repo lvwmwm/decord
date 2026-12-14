@@ -1,10 +1,10 @@
-// Module ID: 20162
-// Function ID: 20163
+// Module ID: 20175
+// Function ID: 20176
 // Name: useTapGestures
-// Dependencies: [19, 11683, 7024, 1712, 5788, 5773, 5673, 2]
+// Dependencies: [19, 11690, 7024, 1712, 5788, 5773, 5673, 2]
 // Exports: default
 
-// Module 20162 (useTapGestures)
+// Module 20175 (useTapGestures)
 import _mod1712 from "module_1712" /* 1712 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import spring_spring from "spring/spring" /* 5773 */;
@@ -29,7 +29,7 @@ export default function useTapGestures(onSingleTap) {
   let closure_3;
   let isFocusedVideoZoomed;
   let current = onSingleTap;
-  isFocusedVideoZoomed = react.useContext(isFocusedVideoZoomed(11683)).isFocusedVideoZoomed;
+  isFocusedVideoZoomed = react.useContext(isFocusedVideoZoomed(11690)).isFocusedVideoZoomed;
   dependencyMap = react.useRef(onSingleTap);
   const tmp = null != onSingleTap.onSingleTap;
   react = tmp;

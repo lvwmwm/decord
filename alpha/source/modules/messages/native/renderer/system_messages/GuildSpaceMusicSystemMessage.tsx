@@ -1,19 +1,19 @@
-// Module ID: 8662
-// Function ID: 8663
+// Module ID: 8663
+// Function ID: 8664
 // Name: GuildSpaceMusicSystemMessage
-// Dependencies: [5093, 6085, 1389, 5244, 575, 8461, 8462, 5857, 8471, 1113, 8473, 8447, 8663, 8475, 2]
+// Dependencies: [5093, 6085, 1389, 5244, 575, 8462, 8463, 5857, 8472, 1113, 8474, 8448, 8664, 8476, 2]
 // Exports: createGuildSpaceMusicSystemMessage
 
-// Module 8662 (GuildSpaceMusicSystemMessage)
+// Module 8663 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8447 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8461 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8462 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8663 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8462 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8463 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8664 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6085 */;
 import UserStore from "UserStore" /* 1389 */;

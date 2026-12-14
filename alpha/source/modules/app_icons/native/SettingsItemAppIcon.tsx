@@ -1,16 +1,16 @@
-// Module ID: 17720
-// Function ID: 17721
+// Module ID: 17725
+// Function ID: 17726
 // Name: SettingsItemAppIcon
-// Dependencies: [19, 10100, 21, 5244, 575, 14101, 5270, 10569, 17540, 2]
+// Dependencies: [19, 10100, 21, 5244, 575, 14106, 5270, 10569, 17545, 2]
 // Exports: default
 
-// Module 17720 (SettingsItemAppIcon)
+// Module 17725 (SettingsItemAppIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AppIconTypes from "AppIconTypes" /* 5270 */;
 import AppIconConstants from "AppIconConstants" /* 10100 */;
-import AppIconUtils from "AppIconUtils" /* 14101 */;
-import AppIconDefault from "AppIcon" /* 17540 */;
+import AppIconUtils from "AppIconUtils" /* 14106 */;
+import AppIconDefault from "AppIcon" /* 17545 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

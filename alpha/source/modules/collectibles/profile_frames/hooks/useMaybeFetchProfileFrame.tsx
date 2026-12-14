@@ -1,13 +1,13 @@
-// Module ID: 8887
-// Function ID: 8888
+// Module ID: 8888
+// Function ID: 8889
 // Name: useMaybeFetchProfileFrame
-// Dependencies: [19, 8888, 8889, 8350, 2]
+// Dependencies: [19, 8889, 8890, 8351, 2]
 // Exports: default
 
-// Module 8887 (useMaybeFetchProfileFrame)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import useFramePreviewOverrideFrameDefault from "useFramePreviewOverrideFrame" /* 8888 */;
-import useProfileFrameDefault from "useProfileFrame" /* 8889 */;
+// Module 8888 (useMaybeFetchProfileFrame)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+import useFramePreviewOverrideFrameDefault from "useFramePreviewOverrideFrame" /* 8889 */;
+import useProfileFrameDefault from "useProfileFrame" /* 8890 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

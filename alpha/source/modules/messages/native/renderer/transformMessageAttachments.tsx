@@ -1,10 +1,10 @@
-// Module ID: 14900
-// Function ID: 14901
+// Module ID: 14903
+// Function ID: 14904
 // Name: transformMessageAttachments
-// Dependencies: [8416, 1071, 1407, 11579, 5854, 8676, 5856, 1381, 8675, 1113, 12160, 8698, 8921, 6578, 8696, 2]
+// Dependencies: [8417, 1071, 1407, 11586, 5854, 8677, 5856, 1381, 8676, 1113, 12162, 8699, 8922, 6578, 8697, 2]
 // Exports: default
 
-// Module 14900 (transformMessageAttachments)
+// Module 14903 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -12,14 +12,14 @@ import FlagUtils from "FlagUtils" /* 1407 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
 import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5856 */;
 import _modDef6578 from "module_6578" /* 6578 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
-import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8675 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8676 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8696 */;
-import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8698 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8921 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11579 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12160 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
+import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8676 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8677 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8697 */;
+import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8699 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8922 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11586 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12162 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;

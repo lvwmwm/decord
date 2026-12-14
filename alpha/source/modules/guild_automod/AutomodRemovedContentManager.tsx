@@ -1,10 +1,10 @@
-// Module ID: 20327
-// Function ID: 20328
+// Module ID: 20340
+// Function ID: 20341
 // Name: AutomodRemovedContentManager
-// Dependencies: [6168, 5147, 20328, 7620, 2]
+// Dependencies: [6168, 5147, 20341, 7620, 2]
 
-// Module 20327 (AutomodRemovedContentManager)
-import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20328 */;
+// Module 20340 (AutomodRemovedContentManager)
+import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20341 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;

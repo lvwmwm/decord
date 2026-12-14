@@ -1,10 +1,10 @@
-// Module ID: 17308
-// Function ID: 17309
+// Module ID: 17313
+// Function ID: 17314
 // Name: QuestServerBlock
-// Dependencies: [32, 19, 17, 1389, 1071, 21, 5244, 575, 5753, 8361, 8702, 8108, 5762, 5107, 1416, 504, 5958, 6708, 9394, 1113, 2]
+// Dependencies: [32, 19, 17, 1389, 1071, 21, 5244, 575, 5753, 8362, 8703, 8109, 5762, 5107, 1416, 504, 5958, 6708, 9394, 1113, 2]
 // Exports: default
 
-// Module 17308 (QuestServerBlock)
+// Module 17313 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -13,9 +13,9 @@ import useToken from "useToken" /* 5753 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import GuildIconDefault from "GuildIcon" /* 6708 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
-import _modDef8361 from "module_8361" /* 8361 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8702 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
+import _modDef8362 from "module_8362" /* 8362 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8703 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 9394 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -44,14 +44,14 @@ function IconGlow(iconUrl) {
   const tmp = closure_11(false);
   const obj = useToken;
   const token = obj.useToken(nativeDefault.colors.CARD_BACKGROUND_DEFAULT);
-  const tmp3 = _modDef8361;
+  const tmp3 = _modDef8362;
   const tmp3Result = tmp3(useAvatarColorDefault(iconUrl, token));
   ({ h, s } = tmp3Result.toHsl());
   const obj2 = { h, s: Math.min(s, 0.5), l: min(obj4.toHsl().l, 0.8) };
   tmp3Result.toHsl();
   min = Math.min;
-  const tmp5 = _modDef8361;
-  obj4 = _modDef8361(token);
+  const tmp5 = _modDef8362;
+  obj4 = _modDef8362(token);
   const tmp5Result = tmp5(obj2);
   const toHexStringResult = tmp5Result.toHexString();
   const id = react.useId();
@@ -212,19 +212,19 @@ export default function QuestServerBlock(profile) {
   if (tmp17Result) {
     const size1 = { style: tmp6.edge, width: null, height: null, accessible: false, importantForAccessibility: "no-hide-descendants", children: items4 };
     ({ width: obj12.width, height: obj12.height } = size);
-    const Svg = tmp10(8108).Svg;
+    const Svg = tmp10(8109).Svg;
     const obj14 = { children: closure_10(LinearGradient, obj15) };
-    const Defs = tmp10(8108).Defs;
+    const Defs = tmp10(8109).Defs;
     obj15 = { id, x1: "0", y1: "0", x2: "0", y2: "1", children: items3 };
-    LinearGradient = tmp10(8108).LinearGradient;
+    LinearGradient = tmp10(8109).LinearGradient;
     const obj16 = { offset: "0", stopColor: token };
-    items3 = [closure_9(profile(8108).Stop, obj16), ];
+    items3 = [closure_9(profile(8109).Stop, obj16), ];
     const obj17 = { offset: "1", stopColor: token, stopOpacity: 0 };
-    items3[1] = closure_9(profile(8108).Stop, obj17);
+    items3[1] = closure_9(profile(8109).Stop, obj17);
     items4 = [closure_9(Defs, obj14), ];
     const size2 = { x: 0.5, y: 0.5, width: Math.max(0, size.width - 1), height: Math.max(0, size.height - 1), rx: nativeDefault.space.PX_20 - 0.5, stroke: "url(#" + id + ")", strokeWidth: 1, fill: "none" };
     const _Math = Math;
-    const Rect = tmp10(8108).Rect;
+    const Rect = tmp10(8109).Rect;
     const _Math2 = Math;
     const _HermesInternal = HermesInternal;
     items4[1] = closure_9(Rect, size2);

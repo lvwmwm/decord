@@ -1,17 +1,17 @@
-// Module ID: 17372
-// Function ID: 17373
+// Module ID: 17377
+// Function ID: 17378
 // Name: QuestDockPlayableHeader
-// Dependencies: [19, 17, 6106, 17236, 21, 575, 5244, 17270, 17237, 1659, 5773, 8922, 17363, 17233, 17255, 6109, 9752, 17349, 17344, 1381, 5958, 5762, 6866, 1113, 2]
+// Dependencies: [19, 17, 6106, 17241, 21, 575, 5244, 17275, 17242, 1659, 5773, 8923, 17368, 17238, 17260, 6109, 9752, 17354, 17349, 1381, 5958, 5762, 6866, 1113, 2]
 
-// Module 17372 (QuestDockPlayableHeader)
+// Module 17377 (QuestDockPlayableHeader)
 import nativeDefault from "native" /* 575 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17255 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17260 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestDockConstants from "QuestDockConstants" /* 17236 */;
+import QuestDockConstants from "QuestDockConstants" /* 17241 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

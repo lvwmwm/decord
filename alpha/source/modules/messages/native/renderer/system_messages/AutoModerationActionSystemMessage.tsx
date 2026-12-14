@@ -1,19 +1,19 @@
-// Module ID: 8536
-// Function ID: 8537
+// Module ID: 8537
+// Function ID: 8538
 // Name: AutoModerationActionSystemMessage
-// Dependencies: [17, 5093, 5156, 5176, 5186, 1389, 1071, 12, 5251, 575, 8419, 8423, 6546, 1113, 8499, 2175, 8537, 8538, 1416, 8541, 6976, 1418, 8542, 8543, 8475, 5858, 5163, 5065, 8544, 8545, 2]
+// Dependencies: [17, 5093, 5156, 5176, 5186, 1389, 1071, 12, 5251, 575, 8420, 8424, 6546, 1113, 8500, 2175, 8538, 8539, 1416, 8542, 6976, 1418, 8543, 8544, 8476, 5858, 5163, 5065, 8545, 8546, 2]
 // Exports: createAutoModerationActionSystemMessage
 
-// Module 8536 (AutoModerationActionSystemMessage)
+// Module 8537 (AutoModerationActionSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import shared from "shared" /* 5251 */;
 import AssetRegistryDefault from "AssetRegistry" /* 6976 */;
-import react_native from "react-native" /* 8419 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8423 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8542 */;
+import react_native from "react-native" /* 8420 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8424 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8543 */;
 import react_native2 from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
@@ -33,10 +33,10 @@ const DateUtils = tmp(5065);
 const CommunicationDisabledUtils = tmp(5163);
 const useChannelName = tmp(5858);
 const useMessageAuthor = tmp(6546);
-const AutomodNotificationEmbedTypeKeys = tmp(8499);
-const AutomodRaidAlertTypes = tmp(8537);
-const GuildAntiRaidUtils = tmp(8538);
-const getRoleIcon = tmp(8543);
+const AutomodNotificationEmbedTypeKeys = tmp(8500);
+const AutomodRaidAlertTypes = tmp(8538);
+const GuildAntiRaidUtils = tmp(8539);
+const getRoleIcon = tmp(8544);
 ({ processColor: c3, Image: closure_4 } = react_native2);
 const Permissions = Constants.Permissions;
 let closure_11 = module_12.memoize((arg0) => {
@@ -316,7 +316,7 @@ export function createAutoModerationActionSystemMessage(message) {
         const obj8 = { joinCount: result2.joinAttempts };
         formatToPlainStringResult = formatToPlainString(t["4ylIiu"], obj8);
       }
-      const obj9 = { subtitleLeft: formatToPlainStringResult, severity: formatToPlainStringResult, subtitleRight: fromNowResult1, startTime: fromNowResult1, header: stringResult1, headerColor: processColorOrThrow7(internal7.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), headerIconURL: resolveAssetSource4(tmpResult55.makeSource(importDefault(raidType === DM_RAID ? 8541 : 6976))).uri, headerIconColor: processColorOrThrow8(internal8.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), body: intl11.formatToPlainString(intl21.t["4QIIZl"], obj10), shouldShowActions: true };
+      const obj9 = { subtitleLeft: formatToPlainStringResult, severity: formatToPlainStringResult, subtitleRight: fromNowResult1, startTime: fromNowResult1, header: stringResult1, headerColor: processColorOrThrow7(internal7.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), headerIconURL: resolveAssetSource4(tmpResult55.makeSource(importDefault(raidType === DM_RAID ? 8542 : 6976))).uri, headerIconColor: processColorOrThrow8(internal8.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), body: intl11.formatToPlainString(intl21.t["4QIIZl"], obj10), shouldShowActions: true };
       const intl10 = intl21.intl;
       const string = intl10.string;
       const t2 = intl21.t;
@@ -375,7 +375,7 @@ export function createAutoModerationActionSystemMessage(message) {
     makeSource = AvatarUtils.makeSource;
     AvatarUtils;
     tmpResult63 = utils_AvatarUtils;
-    obj14 = { headerText: str, headerBadgeText: intl14.string(intl21.t["70CJbT"]), keywordDisplayText: str3, message: obj18, notification: tmp14, ruleDisplayText: intl16.formatToPlainString(intl21.t.ZoOyKB, obj19), reasonDisplayText: formatToPlainString2Result, actionsIconURL: resolveAssetSource5(tmpResult68.makeSource(importDefault(result1 ? 8544 : 8545))).uri, actionsText: string2Result, feedbackText: raidAlertResolveCTAText };
+    obj14 = { headerText: str, headerBadgeText: intl14.string(intl21.t["70CJbT"]), keywordDisplayText: str3, message: obj18, notification: tmp14, ruleDisplayText: intl16.formatToPlainString(intl21.t.ZoOyKB, obj19), reasonDisplayText: formatToPlainString2Result, actionsIconURL: resolveAssetSource5(tmpResult68.makeSource(importDefault(result1 ? 8545 : 8546))).uri, actionsText: string2Result, feedbackText: raidAlertResolveCTAText };
     intl14 = intl21.intl;
     str3 = "";
     tmp70 = colorString;

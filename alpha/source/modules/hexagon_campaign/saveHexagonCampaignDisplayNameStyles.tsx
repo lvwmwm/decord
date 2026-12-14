@@ -1,10 +1,10 @@
-// Module ID: 19986
-// Function ID: 19987
+// Module ID: 19999
+// Function ID: 20000
 // Name: saveHexagonCampaignDisplayNameStyles
 // Dependencies: [5, 7356, 2]
 // Exports: saveHexagonCampaignDisplayNameStyles
 
-// Module 19986 (saveHexagonCampaignDisplayNameStyles)
+// Module 19999 (saveHexagonCampaignDisplayNameStyles)
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7356 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let obj = function _saveHexagonCampaignDisplayNameStyles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

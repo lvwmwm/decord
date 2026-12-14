@@ -1,10 +1,10 @@
-// Module ID: 18110
-// Function ID: 18111
+// Module ID: 18116
+// Function ID: 18117
 // Name: ShopTwelveDaysPromoExperiment
 // Dependencies: [1453, 2]
 // Exports: useShopTwelveDaysPromoConfig
 
-// Module 18110 (ShopTwelveDaysPromoExperiment)
+// Module 18116 (ShopTwelveDaysPromoExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

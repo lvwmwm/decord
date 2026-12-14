@@ -1,10 +1,10 @@
-// Module ID: 8248
-// Function ID: 8249
+// Module ID: 8249
+// Function ID: 8250
 // Name: StageBlockedUsersActionSheet
-// Dependencies: [32, 19, 17, 5186, 6082, 6077, 21, 5244, 575, 504, 1113, 1188, 8249, 5762, 5671, 8250, 7625, 5776, 7653, 7443, 2]
+// Dependencies: [32, 19, 17, 5186, 6082, 6077, 21, 5244, 575, 504, 1113, 1188, 8250, 5762, 5671, 8251, 7625, 5776, 7653, 7443, 2]
 // Exports: default
 
-// Module 8248 (StageBlockedUsersActionSheet)
+// Module 8249 (StageBlockedUsersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -72,7 +72,7 @@ function RestrictedUser(guildId) {
   items2 = [closure_9(CutoutableAvatarImage, obj5), ];
   if (speaker) {
     const obj6 = { style: tmp.iconContainer, children: closure_9(Icon, obj7) };
-    obj7 = { style: tmp.icon, source: user(8249), color: user(575).unsafe_rawColors.WHITE };
+    obj7 = { style: tmp.icon, source: user(8250), color: user(575).unsafe_rawColors.WHITE };
     Icon = tmp2(1188).Icon;
     speaker = tmp11(tmp10, obj6);
   }
@@ -203,9 +203,9 @@ export default function StageBlockedUsersActionSheet(channel) {
   const tmp3 = items1(react.useState(0), 2);
   dependencyMap = tmp3[1];
   const first = tmp3[0];
-  let obj = channel(8250);
+  let obj = channel(8251);
   const stageBlockedUsers = obj.useStageBlockedUsers(channel.id);
-  const obj2 = channel(8250);
+  const obj2 = channel(8251);
   const stageIgnoredUsers = obj2.useStageIgnoredUsers(channel.id);
   const length = stageBlockedUsers.length;
   const length2 = stageIgnoredUsers.length;

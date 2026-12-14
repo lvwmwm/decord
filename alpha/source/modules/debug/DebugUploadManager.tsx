@@ -1,10 +1,10 @@
-// Module ID: 11007
-// Function ID: 11008
+// Module ID: 11014
+// Function ID: 11015
 // Name: DebugUploadManager
-// Dependencies: [5, 5093, 3, 17, 5915, 5648, 11008, 7, 11009, 11011, 1367, 9832, 11012, 11013, 11014, 11015, 2]
+// Dependencies: [5, 5093, 3, 17, 5915, 5648, 11015, 7, 11016, 11018, 1367, 9832, 11019, 11020, 11021, 11022, 2]
 // Exports: uploadDebugLogFiles
 
-// Module 11007 (DebugUploadManager)
+// Module 11014 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import react_native from "react-native" /* 17 */;
@@ -45,7 +45,7 @@ let obj = function _uploadDebugLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _uploadDebugLogFiles() {
           } else {
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp33) {
           closure_4 = tmp33;
@@ -149,7 +149,7 @@ obj = function _uploadAppLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp80;
@@ -308,7 +308,7 @@ obj = function _uploadAppLogFiles() {
               return obj13;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           c5 = 3;
           appFirstVisibleTimestamp = closure_131_8;

@@ -1,13 +1,13 @@
-// Module ID: 8891
-// Function ID: 8892
+// Module ID: 8892
+// Function ID: 8893
 // Name: UserProfileBanner
-// Dependencies: [32, 19, 17, 1071, 21, 5244, 5068, 8892, 1416, 8899, 6866, 1113, 8585, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 5068, 8893, 1416, 8900, 6866, 1113, 8586, 2]
 // Exports: default
 
-// Module 8891 (UserProfileBanner)
+// Module 8892 (UserProfileBanner)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import BannerDefault from "Banner" /* 8899 */;
+import BannerDefault from "Banner" /* 8900 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,7 +1,7 @@
 // Module ID: 9884
 // Function ID: 9885
 // Name: AppStoreOverlayBottomSheet
-// Dependencies: [32, 19, 21, 5244, 1500, 8726, 5771, 9741, 5946, 9880, 9885, 7653, 7658, 6996, 2]
+// Dependencies: [32, 19, 21, 5244, 1500, 8727, 5771, 9741, 5946, 9880, 9885, 7653, 7658, 6996, 2]
 // Exports: default
 
 // Module 9884 (AppStoreOverlayBottomSheet)

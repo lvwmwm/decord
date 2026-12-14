@@ -1,9 +1,9 @@
-// Module ID: 8580
-// Function ID: 8581
+// Module ID: 8581
+// Function ID: 8582
 // Name: ChangeLogActionCreators
 // Dependencies: [5, 8018, 5146, 572, 5068, 1287, 2]
 
-// Module 8580 (ChangeLogActionCreators)
+// Module 8581 (ChangeLogActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import UserSettings from "UserSettings" /* 5068 */;

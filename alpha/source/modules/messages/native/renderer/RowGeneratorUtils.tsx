@@ -1,15 +1,15 @@
-// Module ID: 8676
-// Function ID: 8677
+// Module ID: 8677
+// Function ID: 8678
 // Name: RowGeneratorUtils
-// Dependencies: [5245, 5093, 5115, 5249, 8416, 1071, 5244, 5241, 575, 7773, 6170, 1499, 2]
+// Dependencies: [5245, 5093, 5115, 5249, 8417, 1071, 5244, 5241, 575, 7773, 6170, 1499, 2]
 
-// Module 8676 (RowGeneratorUtils)
+// Module 8677 (RowGeneratorUtils)
 import nativeDefault from "native" /* 575 */;
 import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1499 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
 import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7773 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;

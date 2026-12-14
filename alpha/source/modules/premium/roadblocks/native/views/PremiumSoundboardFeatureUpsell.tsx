@@ -1,17 +1,17 @@
-// Module ID: 18867
-// Function ID: 18868
+// Module ID: 18873
+// Function ID: 18874
 // Name: PremiumSoundboardFeatureUpsell
-// Dependencies: [19, 17, 21, 5244, 575, 1634, 1091, 11150, 10034, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1634, 1091, 11157, 10034, 2]
 // Exports: default
 
-// Module 18867 (PremiumSoundboardFeatureUpsell)
+// Module 18873 (PremiumSoundboardFeatureUpsell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10034 */;
-import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11150 */;
+import PremiumFeatureUpsellDefault from "PremiumFeatureUpsell" /* 11157 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

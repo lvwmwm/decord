@@ -1,7 +1,7 @@
 // Module ID: 10752
 // Function ID: 10753
 // Name: InstantInviteShareApps
-// Dependencies: [32, 19, 17, 10753, 21, 5244, 575, 5783, 7024, 10787, 8105, 9268, 2]
+// Dependencies: [32, 19, 17, 10753, 21, 5244, 575, 5783, 7024, 10787, 8106, 9268, 2]
 
 // Module 10752 (InstantInviteShareApps)
 import Fragment from "Fragment" /* 21 */;

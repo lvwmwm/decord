@@ -1,15 +1,15 @@
-// Module ID: 19571
-// Function ID: 19572
+// Module ID: 19584
+// Function ID: 19585
 // Name: NavTTISurfaceProvider
-// Dependencies: [109, 19, 17, 5765, 21, 19019, 19017, 19020, 19010, 12228, 504, 12227, 2]
+// Dependencies: [109, 19, 17, 5765, 21, 19025, 19023, 19026, 19016, 12230, 504, 12229, 2]
 // Exports: NavTTISurfaceProvider
 
-// Module 19571 (NavTTISurfaceProvider)
+// Module 19584 (NavTTISurfaceProvider)
 import react_native from "react-native" /* 17 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12228 */;
-import useComponentRenderSpan from "useComponentRenderSpan" /* 19017 */;
-import NavigationTTIRegionHierarchy from "NavigationTTIRegionHierarchy" /* 19019 */;
-import NavigationTTIRegionDebugOverlay from "NavigationTTIRegionDebugOverlay" /* 19020 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12230 */;
+import useComponentRenderSpan from "useComponentRenderSpan" /* 19023 */;
+import NavigationTTIRegionHierarchy from "NavigationTTIRegionHierarchy" /* 19025 */;
+import NavigationTTIRegionDebugOverlay from "NavigationTTIRegionDebugOverlay" /* 19026 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;

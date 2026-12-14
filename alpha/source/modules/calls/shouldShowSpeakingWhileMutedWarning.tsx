@@ -1,10 +1,10 @@
-// Module ID: 20105
-// Function ID: 20106
+// Module ID: 20118
+// Function ID: 20119
 // Name: shouldShowSpeakingWhileMutedWarning
 // Dependencies: [5851, 2]
 // Exports: default
 
-// Module 20105 (shouldShowSpeakingWhileMutedWarning)
+// Module 20118 (shouldShowSpeakingWhileMutedWarning)
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5851 */;
 import size from "module_2" /* 2 */;
 

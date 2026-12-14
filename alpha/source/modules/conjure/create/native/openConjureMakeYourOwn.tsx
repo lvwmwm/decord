@@ -1,16 +1,16 @@
-// Module ID: 12399
-// Function ID: 12400
+// Module ID: 12401
+// Function ID: 12402
 // Name: openConjureMakeYourOwn
-// Dependencies: [12400, 12401, 10839, 2]
+// Dependencies: [12402, 12403, 10864, 2]
 // Exports: default
 
-// Module 12399 (openConjureMakeYourOwn)
-import conjureMakeYourOwnServerIdDefault from "conjureMakeYourOwnServerId" /* 12400 */;
-import openConjureProject from "openConjureProject" /* 12401 */;
+// Module 12401 (openConjureMakeYourOwn)
+import conjureMakeYourOwnServerIdDefault from "conjureMakeYourOwnServerId" /* 12402 */;
+import openConjureProject from "openConjureProject" /* 12403 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const openConjureHomeScreenDefault = tmp(10839);
+const openConjureHomeScreenDefault = tmp(10864);
 const result = size.fileFinishedImporting("modules/conjure/create/native/openConjureMakeYourOwn.tsx");
 
 export default function openConjureMakeYourOwn(arg0) {

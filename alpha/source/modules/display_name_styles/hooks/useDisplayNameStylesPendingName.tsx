@@ -1,12 +1,12 @@
-// Module ID: 16711
-// Function ID: 16712
+// Module ID: 16714
+// Function ID: 16715
 // Name: useDisplayNameStylesPendingName
-// Dependencies: [8716, 5156, 5299, 504, 2]
+// Dependencies: [8717, 5156, 5299, 504, 2]
 // Exports: useDisplayNameStylesPendingName
 
-// Module 16711 (useDisplayNameStylesPendingName)
+// Module 16714 (useDisplayNameStylesPendingName)
 import UserUtilsDefault from "UserUtils" /* 5299 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import size from "module_2" /* 2 */;
 

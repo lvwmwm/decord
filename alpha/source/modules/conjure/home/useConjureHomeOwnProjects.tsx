@@ -1,11 +1,11 @@
-// Module ID: 14627
-// Function ID: 14628
+// Module ID: 14632
+// Function ID: 14633
 // Name: useConjureHomeOwnProjects
-// Dependencies: [7807, 5423, 504, 14628, 7808, 14629, 2]
+// Dependencies: [7807, 5423, 504, 14633, 7808, 14634, 2]
 // Exports: default, useConjureProjectsByActivity
 
-// Module 14627 (useConjureHomeOwnProjects)
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 14628 */;
+// Module 14632 (useConjureHomeOwnProjects)
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 14633 */;
 import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
@@ -17,14 +17,14 @@ const result = size.fileFinishedImporting("modules/conjure/home/useConjureHomeOw
 
 export default function useConjureHomeOwnProjects() {
   let ownedProjects;
-  const f108518 = () => ownedProjects.getOwnedProjects();
-  let obj = f108518(504);
+  const f108574 = () => ownedProjects.getOwnedProjects();
+  let obj = f108574(504);
   const items = [ConjureProjectStore, ConjureChatStore];
   return obj.useStateFromStoresArray(items, () => {
     let messages;
     let tmp = conjureHomeProjectOrder;
     const sortConjureProjectsByActivity = tmp.sortConjureProjectsByActivity;
-    const arr = f108518();
+    const arr = f108574();
     return sortConjureProjectsByActivity(arr.map((id) => {
       let conjureTurnStartedAtResult;
       let obj2;
@@ -54,7 +54,7 @@ export function useConjureProjectsByActivity(getListedConjureProjects, items) {
     let messages;
     let tmp = conjureHomeProjectOrder;
     const sortConjureProjectsByActivity = tmp.sortConjureProjectsByActivity;
-    const arr = f108518();
+    const arr = f108574();
     return sortConjureProjectsByActivity(arr.map((id) => {
       let conjureTurnStartedAtResult;
       let obj2;

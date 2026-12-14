@@ -1,7 +1,7 @@
 // Module ID: 10293
 // Function ID: 10294
 // Name: PremiumActivatedAlert
-// Dependencies: [19, 17, 1071, 21, 5244, 6103, 2180, 10156, 10294, 8633, 10295, 5251, 10296, 10297, 1113, 6050, 5794, 10157, 5958, 10298, 10299, 1188, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 6103, 2180, 10156, 10294, 8634, 10295, 5251, 10296, 10297, 1113, 6050, 5794, 10157, 5958, 10298, 10299, 1188, 2]
 // Exports: default
 
 // Module 10293 (PremiumActivatedAlert)
@@ -157,7 +157,7 @@ export default function PremiumActivatedAlert(subscription) {
         }
       }
     }
-    tier1Logo = tmp4(8633);
+    tier1Logo = tmp4(8634);
   }
   const obj9 = { image: tier1Logo, style: tmp9.logo };
   items[1] = hasOwnProperty(PremiumImage2, obj9);

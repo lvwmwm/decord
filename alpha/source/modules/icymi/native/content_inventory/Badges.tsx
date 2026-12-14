@@ -1,24 +1,24 @@
-// Module ID: 15817
-// Function ID: 15818
+// Module ID: 15820
+// Function ID: 15821
 // Name: Badges
-// Dependencies: [19, 17, 2196, 21, 575, 5244, 15815, 8705, 5762, 504, 7924, 12195, 15818, 1113, 15820, 15822, 14658, 10999, 9451, 1088, 2]
+// Dependencies: [19, 17, 2196, 21, 575, 5244, 15818, 8706, 5762, 504, 7924, 12197, 15821, 1113, 15823, 15825, 14663, 11006, 9451, 1088, 2]
 // Exports: BadgesContainer, CustomStatusTimestampBadge, GameTimestampBadge, MarathonBadge, NewGameBadge, ResurrectedBadge, StreakBadge, TopGameBadge, TrendingBadge
 
-// Module 15817 (Badges)
+// Module 15820 (Badges)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import utils from "utils" /* 8705 */;
+import utils from "utils" /* 8706 */;
 import TrophyIcon from "TrophyIcon" /* 9451 */;
-import RetryIcon from "RetryIcon" /* 10999 */;
-import TimerIcon2 from "TimerIcon" /* 12195 */;
-import FireIcon from "FireIcon" /* 14658 */;
-import NewUserIcon from "NewUserIcon" /* 15818 */;
-import FlashIcon from "FlashIcon" /* 15820 */;
-import TrendingType from "TrendingType" /* 15822 */;
+import RetryIcon from "RetryIcon" /* 11006 */;
+import TimerIcon2 from "TimerIcon" /* 12197 */;
+import FireIcon from "FireIcon" /* 14663 */;
+import NewUserIcon from "NewUserIcon" /* 15821 */;
+import FlashIcon from "FlashIcon" /* 15823 */;
+import TrendingType from "TrendingType" /* 15825 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,7 +36,7 @@ class ActiveTimestamp {
   constructor(entry) {
     entry = entry.entry;
     const style = entry.style;
-    obj = entry(15815);
+    obj = entry(15818);
     const now = obj.useTimestampTickedNow().now;
     const items = [entry, now];
     const children = react.useMemo(() => {

@@ -1,10 +1,10 @@
-// Module ID: 13548
-// Function ID: 13549
+// Module ID: 13554
+// Function ID: 13555
 // Name: GuildPowerupsCardFooter
-// Dependencies: [17, 21, 5244, 7683, 575, 5762, 6974, 1113, 2913, 13549, 13523, 10144, 2]
+// Dependencies: [17, 21, 5244, 7683, 575, 5762, 6974, 1113, 2913, 13555, 13529, 10144, 2]
 // Exports: GuildPowerupsCardFooter
 
-// Module 13548 (GuildPowerupsCardFooter)
+// Module 13554 (GuildPowerupsCardFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5762 */;
 import CircleErrorIcon2 from "CircleErrorIcon" /* 6974 */;
 import CircleCheckIcon2 from "CircleCheckIcon" /* 7683 */;
 import BoostGemIcon2 from "BoostGemIcon" /* 10144 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13523 */;
-import entitlementExpirationDateToStringDefault from "entitlementExpirationDateToString" /* 13549 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13529 */;
+import entitlementExpirationDateToStringDefault from "entitlementExpirationDateToString" /* 13555 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

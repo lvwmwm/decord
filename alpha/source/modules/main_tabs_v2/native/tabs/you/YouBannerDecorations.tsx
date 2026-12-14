@@ -1,7 +1,7 @@
 // Module ID: 9632
 // Function ID: 9633
 // Name: YouBannerDecorations
-// Dependencies: [19, 17, 2197, 1389, 5090, 1391, 21, 1361, 575, 5244, 9633, 6056, 5275, 5076, 1113, 504, 8809, 8883, 9699, 9700, 9727, 9728, 9731, 9732, 6109, 14623, 14630, 14650, 14652, 8764, 10750, 14632, 5789, 2]
+// Dependencies: [19, 17, 2197, 1389, 5090, 1391, 21, 1361, 575, 5244, 9633, 6056, 5275, 5076, 1113, 504, 8810, 8884, 9699, 9700, 9727, 9728, 9731, 9732, 6109, 14628, 14635, 14655, 14657, 8765, 10750, 14637, 5789, 2]
 // Exports: getFloatingNavBottomMargin, useHasSettingsBadge
 
 // Module 9632 (YouBannerDecorations)
@@ -98,13 +98,13 @@ const memoResult = react.memo(function YouBannerDecorations(navigateToSettings) 
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   let tmp5 = navigateToPremium;
   let id;
-  const tmp6 = navigateToPremium(8809);
+  const tmp6 = navigateToPremium(8810);
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
   const tmp6Result = tmp6(id);
-  ({ theme, primaryColor, secondaryColor } = tmp5(8883)({ user: stateFromStores, displayProfile: tmp6Result }));
-  tmp5(8883)({ user: stateFromStores, displayProfile: tmp6Result });
+  ({ theme, primaryColor, secondaryColor } = tmp5(8884)({ user: stateFromStores, displayProfile: tmp6Result }));
+  tmp5(8884)({ user: stateFromStores, displayProfile: tmp6Result });
   const tmp10 = tmp5(9699)({ theme, primaryColor, secondaryColor });
   const gradientProps = tmp10.gradientProps;
   const tmp11 = closure_12(num, tmp10.baseColor, tmp10.borderColor);
@@ -167,28 +167,28 @@ const memoResult = react.memo(function YouBannerDecorations(navigateToSettings) 
     obj.openQuestHome(obj2);
   }, items3);
   if ("you_screen" === placement) {
-    tmp25 = closure_10(tmp5(14623), {}, "conjure");
+    tmp25 = closure_10(tmp5(14628), {}, "conjure");
   }
   const items4 = [tmp25, , , , ];
   let tmp27 = null;
   if (isEligibleForQuests) {
-    let obj2 = { IconComponent: tmp2(14650).QuestsIcon, accessibilityLabel: intl.string(tmp2(1113).t.JALI2K), onPress: callback2, showRedDot: showBadge };
-    const tmp5Result = tmp5(14630);
+    let obj2 = { IconComponent: tmp2(14655).QuestsIcon, accessibilityLabel: intl.string(tmp2(1113).t.JALI2K), onPress: callback2, showRedDot: showBadge };
+    const tmp5Result = tmp5(14635);
     intl = tmp2(1113).intl;
     tmp27 = closure_10(tmp5Result, obj2, "quests");
   }
   items4[1] = tmp27;
-  items4[2] = closure_10(tmp5(14652), { shopButtonRef, navigateToShop }, "shop");
-  const obj3 = { IconComponent: navigateToSettings(8764).NitroWheelIcon, accessibilityLabel: intl2.string(navigateToSettings(1113).t.Ipxkog), label: intl3.string(navigateToSettings(1113).t.Ipxkog), onPress: callback1 };
-  const tmp5Result4 = tmp5(14630);
+  items4[2] = closure_10(tmp5(14657), { shopButtonRef, navigateToShop }, "shop");
+  const obj3 = { IconComponent: navigateToSettings(8765).NitroWheelIcon, accessibilityLabel: intl2.string(navigateToSettings(1113).t.Ipxkog), label: intl3.string(navigateToSettings(1113).t.Ipxkog), onPress: callback1 };
+  const tmp5Result4 = tmp5(14635);
   intl2 = tmp2(1113).intl;
   intl3 = tmp2(1113).intl;
   items4[3] = closure_10(tmp5Result4, obj3, "nitro");
   const obj4 = { ref: settingsButtonRef, IconComponent: navigateToSettings(10750).SettingsIcon, accessibilityLabel: intl4.string(navigateToSettings(1113).t["3D5yo/"]), onPress: callback, showRedDot: tmp12, testID: "you_tab_settings_button" };
-  const tmp5Result5 = tmp5(14630);
+  const tmp5Result5 = tmp5(14635);
   intl4 = tmp2(1113).intl;
   items4[4] = closure_10(tmp5Result5, obj4, "settings");
-  const obj5 = { style: tmp11.buttonsFloating, pointerEvents: "box-none", children: closure_10(navigateToSettings(14632).YouScreenNavIconMeasurer, { children: found }, tmp) };
+  const obj5 = { style: tmp11.buttonsFloating, pointerEvents: "box-none", children: closure_10(navigateToSettings(14637).YouScreenNavIconMeasurer, { children: found }, tmp) };
   found = items4.filter((item) => null != item);
   const obj6 = { style: tmp11.containerFloatingWrap, pointerEvents: "box-none", children: items5 };
   const obj7 = { style: tmp11.containerFloatingGradient, pointerEvents: "none" };

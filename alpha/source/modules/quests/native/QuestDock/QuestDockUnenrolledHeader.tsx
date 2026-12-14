@@ -1,9 +1,9 @@
-// Module ID: 17343
-// Function ID: 17344
+// Module ID: 17348
+// Function ID: 17349
 // Name: QuestDockUnenrolledHeader
-// Dependencies: [19, 17, 6106, 17236, 1082, 21, 575, 5244, 17270, 17233, 17255, 6109, 9752, 6050, 5251, 17230, 17344, 5762, 1113, 17298, 9851, 5958, 17347, 17348, 17349, 17237, 1659, 5773, 14602, 2]
+// Dependencies: [19, 17, 6106, 17241, 1082, 21, 575, 5244, 17275, 17238, 17260, 6109, 9752, 6050, 5251, 17235, 17349, 5762, 1113, 17303, 9851, 5958, 17352, 17353, 17354, 17242, 1659, 5773, 14607, 2]
 
-// Module 17343 (QuestDockUnenrolledHeader)
+// Module 17348 (QuestDockUnenrolledHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -16,14 +16,14 @@ import useThemeDefault from "useTheme" /* 6050 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
 import QuestTypes from "QuestTypes" /* 6109 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 14602 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17237 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17255 */;
-import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17270 */;
-import QuestGameLogotypeDefault from "QuestGameLogotype" /* 17298 */;
-import QuestDockBackgroundBlurHeaderDefault from "QuestDockBackgroundBlurHeader" /* 17349 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 14607 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17242 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17260 */;
+import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17275 */;
+import QuestGameLogotypeDefault from "QuestGameLogotype" /* 17303 */;
+import QuestDockBackgroundBlurHeaderDefault from "QuestDockBackgroundBlurHeader" /* 17354 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 17236 */;
+import QuestDockConstants from "QuestDockConstants" /* 17241 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -189,11 +189,11 @@ const memoResult = react.memo(function QuestDockUnenrolledHeader(squareAsset) {
   }
   const orbCount = squareAsset.orbCount;
   let questCreative;
-  let obj = questCreative(17270);
+  let obj = questCreative(17275);
   const questDockQuest = obj.useQuestDockQuest();
-  let obj2 = questCreative(17270);
+  let obj2 = questCreative(17275);
   questCreative = obj2.useQuestCreative(questDockQuest);
-  const obj3 = questCreative(17233);
+  const obj3 = questCreative(17238);
   const items = [questCreative];
   const actionSheetPressHandler = obj3.useActionSheetPressHandler(questCreative);
   const callback = react.useCallback(() => {
@@ -212,10 +212,10 @@ const memoResult = react.memo(function QuestDockUnenrolledHeader(squareAsset) {
     tmp10 = tmp9;
   }
   const tmp11 = closure_13();
-  const tmpResult = questCreative(17230);
+  const tmpResult = questCreative(17235);
   const questGameLogotypeAssetUrl = tmpResult.useQuestGameLogotypeAssetUrl(questDockQuest);
   if ("bountyIllustration" === str2) {
-    tmp16 = closure_8(tmp7(17344), {});
+    tmp16 = closure_8(tmp7(17349), {});
     tmp15 = closure_8;
   } else {
     if ("orbAmount" === str2) {
@@ -248,9 +248,9 @@ const memoResult = react.memo(function QuestDockUnenrolledHeader(squareAsset) {
     let tmp7Result3;
     const tmp7Result = FastImageDefault;
     if (LIGHT === tmp10.DARK) {
-      tmp7Result3 = tmp7(17347);
+      tmp7Result3 = tmp7(17352);
     } else {
-      tmp7Result3 = tmp7(17348);
+      tmp7Result3 = tmp7(17353);
     }
     const obj12 = { source: tmp7Result3, resizeMode: "contain", style: tmp11.wreathImage };
     tmp15Result3 = tmp15(tmp7Result, obj12);
@@ -261,7 +261,7 @@ const memoResult = react.memo(function QuestDockUnenrolledHeader(squareAsset) {
   const obj13 = { blurHash: questBarHeroBlurhash, collapsedContent: tmp16, secondaryContentWidth: prop, secondaryContentLayout: str5, withPressableDisclosure: true, onDisclosurePress: callback, onSubmenuPress: actionSheetPressHandler, children: tmp32(tmp33, obj14) };
   prop = undefined;
   if ("bountyIllustration" === str2) {
-    prop = tmp(17344).QUEST_DOCK_BOUNTY_ILLUSTRATION_RESERVED_WIDTH;
+    prop = tmp(17349).QUEST_DOCK_BOUNTY_ILLUSTRATION_RESERVED_WIDTH;
   }
   str5 = "overlay";
   if ("advertiser" === str) {

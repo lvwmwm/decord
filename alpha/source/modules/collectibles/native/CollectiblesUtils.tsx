@@ -1,7 +1,7 @@
 // Module ID: 9552
 // Function ID: 9553
 // Name: collectibles/CollectiblesUtils
-// Dependencies: [1071, 6030, 2193, 6040, 8363, 2180, 8362, 8910, 9553, 2]
+// Dependencies: [1071, 6030, 2193, 6040, 8364, 2180, 8363, 8911, 9553, 2]
 // Exports: createOrbProfileBadge, extractPriceByPurchaseTypes, filterGPlaySyncedCategories, filterHiddenCategories, getCollectibleGoogleSkuId, getFormattedPriceForCollectiblesProduct, getGoogleSkuIds, isGPlaySynced
 
 // Module 9552 (collectibles/CollectiblesUtils)
@@ -10,21 +10,21 @@ import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2193 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
 import IAPStoreDefault from "IAPStore" /* 6040 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
-import types from "types" /* 8910 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
+import types from "types" /* 8911 */;
 import _modDef9553 from "module_9553" /* 9553 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const CollectiblesUtils = tmp(8363);
-const f98037 = (variants) => {
+const CollectiblesUtils = tmp(8364);
+const f98087 = (variants) => {
   let everyResult;
   const obj = closure_1_0(closure_1_2[6]);
   if (obj.getIsVariantProduct(variants)) {
     variants = variants.variants;
-    everyResult = variants.every(f98037);
+    everyResult = variants.every(f98087);
   } else {
     const googleSkuIds = variants.googleSkuIds;
     let tmp5;
@@ -52,7 +52,7 @@ function hasAtLeastOneGPlaySynced(nextResult) {
     let obj = CollectiblesProductUtils;
     if (obj.getIsVariantProduct(variants)) {
       variants = variants.variants;
-      everyResult = variants.every(f98037);
+      everyResult = variants.every(f98087);
     } else {
       const tmp2 = importDefault;
       const tmp3 = require("IAPStore");
@@ -219,7 +219,7 @@ export function isGPlaySynced(variants) {
   const obj = CollectiblesProductUtils;
   if (obj.getIsVariantProduct(variants)) {
     variants = variants.variants;
-    return variants.every(f98037);
+    return variants.every(f98087);
   } else {
     const googleSkuIds = variants.googleSkuIds;
     let tmp5;

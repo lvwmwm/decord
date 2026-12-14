@@ -1,15 +1,15 @@
-// Module ID: 12130
-// Function ID: 12131
+// Module ID: 12132
+// Function ID: 12133
 // Name: DoubleTapEmojiEditNudge
-// Dependencies: [5, 19, 17, 5245, 1501, 1071, 1392, 21, 5244, 575, 5068, 8479, 1503, 504, 1416, 11546, 1258, 11549, 5762, 1113, 7633, 6866, 2]
+// Dependencies: [5, 19, 17, 5245, 1501, 1071, 1392, 21, 5244, 575, 5068, 8480, 1503, 504, 1416, 11553, 1258, 11556, 5762, 1113, 7633, 6866, 2]
 // Exports: DoubleTapEmojiEditNudge
 
-// Module 12130 (DoubleTapEmojiEditNudge)
+// Module 12132 (DoubleTapEmojiEditNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8479 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8480 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -85,7 +85,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
             const obj = emoji(closure_2_2[17]);
             const result = obj.showDoubleTapEmojiUpdatedToast(obj17);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c4 = 3;

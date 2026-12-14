@@ -1,24 +1,24 @@
-// Module ID: 10955
-// Function ID: 10956
+// Module ID: 10962
+// Function ID: 10963
 // Name: ChannelRowPreview
-// Dependencies: [19, 17, 5186, 21, 6812, 10956, 10643, 10064, 5967, 10958, 9115, 9117, 5783, 10934, 10960, 5800, 10965, 10973, 6050, 5244, 575, 5753, 5068, 8415, 10060, 8697, 8419, 504, 2]
+// Dependencies: [19, 17, 5186, 21, 6812, 10963, 10643, 10064, 5967, 10965, 9115, 9117, 5783, 10941, 10967, 5800, 10972, 10980, 6050, 5244, 575, 5753, 5068, 8416, 10060, 8698, 8420, 504, 2]
 
-// Module 10955 (ChannelRowPreview)
+// Module 10962 (ChannelRowPreview)
 import react_native from "react-native" /* 17 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import createStyles from "createStyles" /* 5244 */;
 import useToken from "useToken" /* 5753 */;
 import LinkIcon2 from "LinkIcon" /* 5967 */;
 import ImageIcon2 from "ImageIcon" /* 6812 */;
-import RowGeneratorDefault from "RowGenerator" /* 8415 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8697 */;
+import RowGeneratorDefault from "RowGenerator" /* 8416 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8698 */;
 import PhoneCallIcon2 from "PhoneCallIcon" /* 9115 */;
 import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9117 */;
 import AttachmentIcon2 from "AttachmentIcon" /* 10064 */;
 import MusicIcon2 from "MusicIcon" /* 10643 */;
-import VideoIcon2 from "VideoIcon" /* 10956 */;
-import StickerIcon2 from "StickerIcon" /* 10958 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10965 */;
+import VideoIcon2 from "VideoIcon" /* 10963 */;
+import StickerIcon2 from "StickerIcon" /* 10965 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10972 */;
 import react_mod from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ let _require, dependencyMap;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const react_native2 = tmp2(8419);
+const react_native2 = tmp2(8420);
 function PreviewIcon(icon) {
   icon = icon.icon;
   const merged = Object.assign(icon, Object.assign({ icon: 0 }));

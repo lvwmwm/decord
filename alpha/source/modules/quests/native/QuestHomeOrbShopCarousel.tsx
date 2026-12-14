@@ -1,20 +1,20 @@
-// Module ID: 17182
-// Function ID: 17183
+// Module ID: 17187
+// Function ID: 17188
 // Name: QuestHomeOrbShopCarousel
-// Dependencies: [32, 19, 17, 9737, 6106, 21, 575, 17170, 9735, 504, 5762, 1113, 9576, 7627, 9535, 9741, 9752, 8750, 17183, 5304, 16706, 2]
+// Dependencies: [32, 19, 17, 9737, 6106, 21, 575, 17175, 9735, 504, 5762, 1113, 9576, 7627, 9535, 9741, 9752, 8751, 17188, 5304, 16709, 2]
 // Exports: default, useQuestHomeOrbShopCarouselData
 
-// Module 17182 (QuestHomeOrbShopCarousel)
+// Module 17187 (QuestHomeOrbShopCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8750 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8751 */;
 import SkeletonCardDefault from "SkeletonCard" /* 9576 */;
 import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import useRecentOrbShopProducts from "useRecentOrbShopProducts" /* 17170 */;
-import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17183 */;
+import useRecentOrbShopProducts from "useRecentOrbShopProducts" /* 17175 */;
+import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17188 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import BountyStore from "BountyStore" /* 9737 */;
@@ -190,7 +190,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
   }, items5);
   let tmp17Result2 = null;
   if (tmp10) {
-    let obj2 = { theme: tmp2(16706).ThemeTypes.ONYX, children: tmp18(c5, obj7) };
+    let obj2 = { theme: tmp2(16709).ThemeTypes.ONYX, children: tmp18(c5, obj7) };
     const ThemeContextProvider = tmp2(5304).ThemeContextProvider;
     const obj3 = { orbRewardAmount: obtainableOrbRewards };
     const items6 = [length(QuestHomeOrbShopCarouselHeading, obj3), ];

@@ -1,10 +1,10 @@
 // Module ID: 10311
 // Function ID: 10312
 // Name: hooks/usePremiumDiscountOffer
-// Dependencies: [2, 8627]
+// Dependencies: [2, 8628]
 
 // Module 10311 (hooks/usePremiumDiscountOffer)
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8627 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8628 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/hooks/usePremiumDiscountOffer.native.tsx");

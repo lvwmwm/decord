@@ -1,13 +1,13 @@
-// Module ID: 18421
-// Function ID: 18422
+// Module ID: 18427
+// Function ID: 18428
 // Name: VoiceGuildTag
-// Dependencies: [19, 17, 1389, 8443, 21, 1381, 5244, 575, 504, 8721, 9382, 5762, 2]
+// Dependencies: [19, 17, 1389, 8444, 21, 1381, 5244, 575, 504, 8722, 9382, 5762, 2]
 // Exports: default
 
-// Module 18421 (VoiceGuildTag)
+// Module 18427 (VoiceGuildTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildTagConstants from "GuildTagConstants" /* 8443 */;
+import GuildTagConstants from "GuildTagConstants" /* 8444 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -52,8 +52,8 @@ export default function VoiceGuildTagChiplet(userId) {
   const obj = userId(504);
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(userId), items1);
   let primaryGuild;
-  const getUserPrimaryGuild = userId(8721).getUserPrimaryGuild;
-  userId(8721);
+  const getUserPrimaryGuild = userId(8722).getUserPrimaryGuild;
+  userId(8722);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }
@@ -63,7 +63,7 @@ export default function VoiceGuildTagChiplet(userId) {
     if (null != tag) {
       const obj2 = { style: tmp.gapContainer, children: closure_6(View, obj3) };
       obj3 = { style: tmp.tagContainer, children: items2 };
-      const tmp2Result = userId(8721);
+      const tmp2Result = userId(8722);
       const guildTagBadgeUrl = tmp2Result.getGuildTagBadgeUrl(guildId, tmp8, GuildTagBadgeSize.SIZE_12);
       const obj4 = { source: obj5, size: GuildTagBadgeSize.SIZE_12 };
       obj5 = { uri: guildTagBadgeUrl };

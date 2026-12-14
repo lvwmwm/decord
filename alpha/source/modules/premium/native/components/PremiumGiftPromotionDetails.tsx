@@ -1,7 +1,7 @@
 // Module ID: 10512
 // Function ID: 10513
 // Name: PremiumGiftPromotionDetails
-// Dependencies: [19, 17, 5245, 21, 575, 5244, 5762, 504, 5958, 2118, 8792, 6820, 2]
+// Dependencies: [19, 17, 5245, 21, 575, 5244, 5762, 504, 5958, 2118, 8793, 6820, 2]
 // Exports: PremiumGiftPromotionCollectibleRewardDetails, default
 
 // Module 10512 (PremiumGiftPromotionDetails)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import SKUPreview from "SKUPreview" /* 8792 */;
+import SKUPreview from "SKUPreview" /* 8793 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;

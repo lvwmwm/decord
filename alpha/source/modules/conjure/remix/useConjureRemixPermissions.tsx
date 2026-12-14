@@ -58,7 +58,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -102,7 +102,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp14) {
             if (0 === c3) {
@@ -160,7 +160,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -202,7 +202,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp13) {
             if (0 === c2) {

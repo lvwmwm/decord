@@ -1,10 +1,10 @@
-// Module ID: 14906
-// Function ID: 14907
+// Module ID: 14909
+// Function ID: 14910
 // Name: SurveyIndication
-// Dependencies: [5913, 1113, 8447, 5251, 14907, 14908, 2]
+// Dependencies: [5913, 1113, 8448, 5251, 14910, 14911, 2]
 // Exports: createSurveyIndication
 
-// Module 14906 (SurveyIndication)
+// Module 14909 (SurveyIndication)
 import intl2 from "intl" /* 1113 */;
 import PushNotificationConstants from "PushNotificationConstants" /* 5913 */;
 import size from "module_2" /* 2 */;
@@ -33,13 +33,13 @@ export function createSurveyIndication(message, forcedTheme, pushFeedbackType) {
     TOP_MESSAGE_PUSH = tmp.TOP_MESSAGE_PUSH;
   }
   const obj2 = { content: formatToParts(GwWhce, { handleMessage: obj }), feedbackIconUrl: getAssetUriForEmbed(tmp8Result) };
-  getAssetUriForEmbed = tmp2(8447).getAssetUriForEmbed;
-  tmp2(8447);
+  getAssetUriForEmbed = tmp2(8448).getAssetUriForEmbed;
+  tmp2(8448);
   const tmp2Result2 = tmp2(5251);
   if (tmp2Result2.isThemeDark(forcedTheme)) {
-    tmp8Result = tmp8(14907);
+    tmp8Result = tmp8(14910);
   } else {
-    tmp8Result = tmp8(14908);
+    tmp8Result = tmp8(14911);
   }
   return obj2;
 }

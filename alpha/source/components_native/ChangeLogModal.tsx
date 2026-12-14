@@ -1,10 +1,10 @@
-// Module ID: 17738
-// Function ID: 17739
+// Module ID: 17743
+// Function ID: 17744
 // Name: ChangeLogModal
-// Dependencies: [19, 17, 1071, 5146, 21, 5244, 575, 5304, 1258, 8914, 17739, 5958, 8953, 1113, 6866, 12573, 11230, 1188, 8578, 1500, 8579, 1507, 6885, 2175, 8580, 5762, 5809, 7369, 2]
+// Dependencies: [19, 17, 1071, 5146, 21, 5244, 575, 5304, 1258, 8915, 17744, 5958, 8953, 1113, 6866, 12575, 11237, 1188, 8579, 1500, 8580, 1507, 6885, 2175, 8581, 5762, 5809, 7369, 2]
 // Exports: default
 
-// Module 17738 (ChangeLogModal)
+// Module 17743 (ChangeLogModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,12 +14,12 @@ import native from "native" /* 5304 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 6885 */;
 import Navigator from "Navigator" /* 7369 */;
-import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8578 */;
-import openMediaModal2 from "openMediaModal" /* 8914 */;
+import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8579 */;
+import openMediaModal2 from "openMediaModal" /* 8915 */;
 import common_VideoDefault from "common/Video" /* 8953 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11230 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12573 */;
-import _modDef17739 from "module_17739" /* 17739 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11237 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12575 */;
+import _modDef17744 from "module_17744" /* 17744 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -306,7 +306,7 @@ class ChangeLog extends PureComponent2 {
               },
           useLocalHTML: true
         };
-        items = [closure_7(_modDef17739, obj4), ];
+        items = [closure_7(_modDef17744, obj4), ];
         let tmp6Result = null;
         const tmp4 = closure_8;
         const tmp5 = View;

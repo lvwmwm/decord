@@ -1,9 +1,9 @@
-// Module ID: 16554
-// Function ID: 16555
+// Module ID: 16557
+// Function ID: 16558
 // Name: components_native/ErrorBoundary
-// Dependencies: [5, 32, 19, 17, 11838, 21, 5244, 504, 12342, 5776, 1113, 5304, 1244, 572, 1188, 10744, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 11840, 21, 5244, 504, 12344, 5776, 1113, 5304, 1244, 572, 1188, 10744, 5762, 2]
 
-// Module 16554 (components_native/ErrorBoundary)
+// Module 16557 (components_native/ErrorBoundary)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -15,7 +15,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11838 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11840 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -45,7 +45,7 @@ function MaybeClearBuildOverride() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -84,7 +84,7 @@ function MaybeClearBuildOverride() {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           closure_2 = tmp13;

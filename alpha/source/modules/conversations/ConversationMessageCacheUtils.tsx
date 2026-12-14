@@ -1,10 +1,10 @@
-// Module ID: 8440
-// Function ID: 8441
+// Module ID: 8441
+// Function ID: 8442
 // Name: ConversationMessageCacheUtils
 // Dependencies: [502, 5186, 6170, 5188, 2]
 // Exports: applyHydratedMessages, applyReaction, applyRelationshipFlags, removeHydratedMessage, replaceHydratedMessage
 
-// Module 8440 (ConversationMessageCacheUtils)
+// Module 8441 (ConversationMessageCacheUtils)
 import ReactionUtils from "ReactionUtils" /* 5188 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,25 +1,29 @@
-// Module ID: 10872
-// Function ID: 10873
+// Module ID: 10882
+// Function ID: 10883
 // Name: pickPrimaryRemixDestination
 // Dependencies: [5424, 7851, 2]
 // Exports: pickPrimaryRemixDestination
 
-// Module 10872 (pickPrimaryRemixDestination)
+// Module 10882 (pickPrimaryRemixDestination)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/destinations/pickPrimaryRemixDestination.tsx");
 
-export function pickPrimaryRemixDestination(arg0) {
+export function pickPrimaryRemixDestination(canOpenOverlay) {
   let appChannelId;
   let canManageGuild;
   let guildId;
+  let obj;
   let project;
   let tmp3Result;
-  let tmp7;
-  ({ project, guildId, appChannelId, canManageGuild } = arg0);
+  ({ project, guildId, appChannelId, canManageGuild } = canOpenOverlay);
   if (canManageGuild === undefined) {
     canManageGuild = false;
+  }
+  let flag = canOpenOverlay.canOpenOverlay;
+  if (flag === undefined) {
+    flag = false;
   }
   if (null != guildId) {
     if (null != appChannelId) {
@@ -44,29 +48,34 @@ export function pickPrimaryRemixDestination(arg0) {
       }
       const obj5 = { type: "profile_widget", applicationId: project.application_id };
       const merged = Object.assign(obj4);
-      tmp7 = obj5;
+      obj = obj5;
     }
-    return tmp7;
+    return obj;
   }
   if (null != project) {
     const tmp3 = require;
     if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.BOT)) {
       const obj6 = { type: "bot_dm", botUserId: tmp3Result.conjureProductionBotUserId(project) };
-      tmp7 = obj6;
+      obj = obj6;
       tmp3Result = tmp3(7851);
     }
   }
   if (null != guildId) {
     if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD)) {
       if (canManageGuild) {
-        tmp7 = { type: "automod", guildId };
+        obj = { type: "automod", guildId };
         const obj7 = { type: "automod", guildId };
       }
     }
   }
-  tmp7 = null;
-  if (null != guildId) {
-    tmp7 = { type: "server", guildId };
-    const obj = { type: "server", guildId };
+  obj = null;
+  if (flag) {
+    obj = null;
+    if (null != project) {
+      obj = null;
+      if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.OVERLAY)) {
+        obj = { type: "overlay" };
+      }
+    }
   }
 }

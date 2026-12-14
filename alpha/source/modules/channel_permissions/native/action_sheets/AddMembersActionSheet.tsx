@@ -1,7 +1,7 @@
 // Module ID: 9233
 // Function ID: 9234
 // Name: AddMembersActionSheet
-// Dependencies: [5, 109, 32, 19, 17, 5156, 5150, 5115, 1389, 8012, 1082, 21, 5244, 575, 5181, 7353, 5808, 504, 9205, 5253, 1113, 1188, 5762, 9234, 6996, 7627, 9238, 6634, 8102, 9243, 5858, 5849, 9206, 5952, 5671, 7653, 7652, 5776, 2]
+// Dependencies: [5, 109, 32, 19, 17, 5156, 5150, 5115, 1389, 8012, 1082, 21, 5244, 575, 5181, 7353, 5808, 504, 9205, 5253, 1113, 1188, 5762, 9234, 6996, 7627, 9238, 6634, 8103, 9243, 5858, 5849, 9206, 5952, 5671, 7653, 7652, 5776, 2]
 // Exports: default
 
 // Module 9233 (AddMembersActionSheet)
@@ -259,7 +259,7 @@ class AddMembersBody {
     if (canEveryoneRoleResult) {
       const obj11 = { style: tmp4.adminWarning, children: closure_17(InlineNotice, obj12) };
       obj12 = { type: "warning", message: intl7.string(tmp12(1113).t["5f3HIC"]), role: "status" };
-      InlineNotice = tmp12(8102).InlineNotice;
+      InlineNotice = tmp12(8103).InlineNotice;
       intl7 = tmp12(1113).intl;
       canEveryoneRoleResult = tmp34(tmp35, obj11);
     }
@@ -417,7 +417,7 @@ export default function AddMembersActionSheet(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -484,7 +484,7 @@ export default function AddMembersActionSheet(channel) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           let closure_2 = tmp16;

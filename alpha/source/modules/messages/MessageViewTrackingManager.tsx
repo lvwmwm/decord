@@ -1,9 +1,9 @@
-// Module ID: 11587
-// Function ID: 11588
+// Module ID: 11594
+// Function ID: 11595
 // Name: MessageViewTrackingManager
 // Dependencies: [1071, 1266, 7694, 1257, 7620, 1457, 1258, 2]
 
-// Module 11587 (MessageViewTrackingManager)
+// Module 11594 (MessageViewTrackingManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

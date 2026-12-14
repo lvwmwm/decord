@@ -1,10 +1,10 @@
-// Module ID: 10932
-// Function ID: 10933
+// Module ID: 10939
+// Function ID: 10940
 // Name: setUserStatus
-// Dependencies: [5, 7617, 7802, 1071, 5299, 1113, 10933, 5073, 1228, 5252, 1258, 2]
+// Dependencies: [5, 7617, 7802, 1071, 5299, 1113, 10940, 5073, 1228, 5252, 1258, 2]
 // Exports: default
 
-// Module 10932 (setUserStatus)
+// Module 10939 (setUserStatus)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7617 */;

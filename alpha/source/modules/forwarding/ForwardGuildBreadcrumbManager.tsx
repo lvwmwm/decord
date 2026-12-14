@@ -1,13 +1,13 @@
-// Module ID: 21029
-// Function ID: 21030
+// Module ID: 21042
+// Function ID: 21043
 // Name: ForwardGuildBreadcrumbManager
-// Dependencies: [8466, 5115, 1071, 13063, 21030, 7620, 20449, 2]
+// Dependencies: [8467, 5115, 1071, 13065, 21043, 7620, 20462, 2]
 
-// Module 21029 (ForwardGuildBreadcrumbManager)
+// Module 21042 (ForwardGuildBreadcrumbManager)
 import Constants from "Constants" /* 1071 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20449 */;
-import BasicGuildActionCreators from "BasicGuildActionCreators" /* 21030 */;
-import BasicGuildStore from "BasicGuildStore" /* 8466 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20462 */;
+import BasicGuildActionCreators from "BasicGuildActionCreators" /* 21043 */;
+import BasicGuildStore from "BasicGuildStore" /* 8467 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ function fetchForwardReferencedGuilds(message_reference) {
     const guild_id = message_reference.message_reference.guild_id;
     const tmp2 = null != guild_id && null == GuildStore.getGuild(guild_id) && null == BasicGuildStore.getGuildOrStatus(guild_id);
     if (tmp2) {
-      let obj = guild_id(13063);
+      let obj = guild_id(13065);
       const result = obj.queueMessageLinkFetch(() => {
         const obj = BasicGuildActionCreators;
         return obj.fetchBasicGuild(guild_id);

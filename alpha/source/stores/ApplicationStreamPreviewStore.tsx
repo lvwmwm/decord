@@ -1,9 +1,9 @@
-// Module ID: 12025
-// Function ID: 12026
+// Module ID: 12027
+// Function ID: 12028
 // Name: ApplicationStreamPreviewStore
 // Dependencies: [5819, 12, 5823, 504, 572, 2]
 
-// Module 12025 (ApplicationStreamPreviewStore)
+// Module 12027 (ApplicationStreamPreviewStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

@@ -1,10 +1,10 @@
-// Module ID: 18075
-// Function ID: 18076
+// Module ID: 18081
+// Function ID: 18082
 // Name: ShopCategory
-// Dependencies: [19, 17, 1073, 1071, 21, 9535, 5244, 575, 1659, 5788, 1113, 7667, 1506, 17173, 18073, 7627, 18076, 8750, 9568, 5671, 8732, 8350, 7694, 6866, 5958, 7720, 2]
+// Dependencies: [19, 17, 1073, 1071, 21, 9535, 5244, 575, 1659, 5788, 1113, 7667, 1506, 17178, 18079, 7627, 18082, 8751, 9568, 5671, 8733, 8351, 7694, 6866, 5958, 7720, 2]
 // Exports: ShopCategory, ShopCategorySkeleton
 
-// Module 18075 (ShopCategory)
+// Module 18081 (ShopCategory)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,9 +13,9 @@ import _mod1659 from "module_1659" /* 1659 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
-import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8732 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8750 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8733 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8751 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9535 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -143,11 +143,11 @@ export function ShopCategory(category) {
   dependencyMap = obj.useNavigation();
   const unpublishedAt = category.unpublishedAt;
   const products = category.products;
-  let obj2 = category(17173);
+  let obj2 = category(17178);
   const obj3 = { products, bypassAndroidUnsyncedFilter: category.isOrbsExclusive };
   const filteredAndSortedProducts = obj2.useFilteredAndSortedProducts(obj3);
   const mobileBannerUrl = category.mobileBannerUrl;
-  const obj4 = category(18073);
+  const obj4 = category(18079);
   const collectiblesShopDeepLinkProps = obj4.useCollectiblesShopDeepLinkProps({ products: filteredAndSortedProducts });
   ({ productIndex, initialProductSkuId } = collectiblesShopDeepLinkProps);
   const initialVariantIndex = collectiblesShopDeepLinkProps.initialVariantIndex;
@@ -161,14 +161,14 @@ export function ShopCategory(category) {
     }
   });
   let tmp10 = null != productIndex;
-  const useScrollToInitialIndexOnce = category(18076).useScrollToInitialIndexOnce;
-  const tmp9 = category(18076);
+  const useScrollToInitialIndexOnce = category(18082).useScrollToInitialIndexOnce;
+  const tmp9 = category(18082);
   if (tmp10) {
     tmp10 = productIndex > 0;
   }
-  const obj7 = { shouldScroll: tmp10, initialScrollIndex: productIndex, flashListRef: ref, afterMs: category(18076).INITIAL_SCROLL_DELAY_MS, resetKey: category.storeListingId };
+  const obj7 = { shouldScroll: tmp10, initialScrollIndex: productIndex, flashListRef: ref, afterMs: category(18082).INITIAL_SCROLL_DELAY_MS, resetKey: category.storeListingId };
   const scrollToInitialIndexOnce = useScrollToInitialIndexOnce(obj7);
-  const tmp4Result = category(8750);
+  const tmp4Result = category(8751);
   collectiblesAnalyticsContext = tmp4Result.useCollectiblesAnalyticsContext();
   const tmp4Result2 = category(9568);
   isInImprovedMobileShopLoading = tmp4Result2.useIsInImprovedMobileShopLoading();
@@ -205,7 +205,7 @@ export function ShopCategory(category) {
   }, items2);
   const obj8 = { newValue: { categoryPosition: index }, children: collectiblesAnalyticsContext(filteredAndSortedProducts, obj9) };
   obj9 = { style: tmp3.categoryContainer, children: items5 };
-  let CollectiblesAnalyticsProvider = tmp4(8750).CollectiblesAnalyticsProvider;
+  let CollectiblesAnalyticsProvider = tmp4(8751).CollectiblesAnalyticsProvider;
   const items3 = [tmp3.categoryHeader, ];
   items3[1] = isDarkTheme ? tmp3.categoryHeaderBorderDark : tmp3.categoryHeaderBorderLight;
   const obj10 = {

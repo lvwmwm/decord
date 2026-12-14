@@ -1,12 +1,12 @@
-// Module ID: 12670
-// Function ID: 12671
+// Module ID: 12672
+// Function ID: 12673
 // Name: useCheckpointForegroundTracking
-// Dependencies: [19, 2124, 1071, 504, 12636, 2]
+// Dependencies: [19, 2124, 1071, 504, 12638, 2]
 // Exports: default
 
-// Module 12670 (useCheckpointForegroundTracking)
+// Module 12672 (useCheckpointForegroundTracking)
 import Constants from "Constants" /* 1071 */;
-import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12636 */;
+import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12638 */;
 import react from "react" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import size from "module_2" /* 2 */;

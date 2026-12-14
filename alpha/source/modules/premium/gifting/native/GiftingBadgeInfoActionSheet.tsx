@@ -1,7 +1,7 @@
 // Module ID: 10504
 // Function ID: 10505
 // Name: GiftingBadgeInfoActionSheet
-// Dependencies: [19, 17, 5245, 8906, 1071, 21, 5244, 575, 1634, 504, 8791, 1258, 7653, 5762, 1113, 2977, 10505, 10506, 2]
+// Dependencies: [19, 17, 5245, 8907, 1071, 21, 5244, 575, 1634, 504, 8792, 1258, 7653, 5762, 1113, 2977, 10505, 10506, 2]
 // Exports: default
 
 // Module 10504 (GiftingBadgeInfoActionSheet)
@@ -11,7 +11,7 @@ import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef2977 from "module_2977" /* 2977 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8906 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8907 */;
 import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10505 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
 import react from "react" /* 19 */;

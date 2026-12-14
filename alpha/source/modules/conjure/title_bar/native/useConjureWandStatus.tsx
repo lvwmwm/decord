@@ -1,14 +1,14 @@
-// Module ID: 14624
-// Function ID: 14625
+// Module ID: 14629
+// Function ID: 14630
 // Name: useConjureWandStatus
-// Dependencies: [5423, 14625, 5771, 7814, 1113, 4381, 2]
+// Dependencies: [5423, 14630, 5771, 7814, 1113, 4381, 2]
 // Exports: default
 
-// Module 14624 (useConjureWandStatus)
+// Module 14629 (useConjureWandStatus)
 import intl5 from "intl" /* 1113 */;
 import useMountEffectDefault from "useMountEffect" /* 5771 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import useConjureTitleBarStatusDefault from "useConjureTitleBarStatus" /* 14625 */;
+import useConjureTitleBarStatusDefault from "useConjureTitleBarStatus" /* 14630 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 

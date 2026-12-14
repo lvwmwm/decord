@@ -1,7 +1,7 @@
 // Module ID: 10486
 // Function ID: 10487
 // Name: handlePremiumPurchase
-// Dependencies: [109, 5, 19, 10134, 502, 2185, 6040, 1071, 1082, 1287, 10487, 5915, 10300, 1113, 5917, 5669, 8620, 504, 6054, 10311, 10488, 10292, 10494, 6031, 5056, 10133, 1258, 2]
+// Dependencies: [109, 5, 19, 10134, 502, 2185, 6040, 1071, 1082, 1287, 10487, 5915, 10300, 1113, 5917, 5669, 8621, 504, 6054, 10311, 10488, 10292, 10494, 6031, 5056, 10133, 1258, 2]
 // Exports: useHandlePremiumPurchase
 
 // Module 10486 (handlePremiumPurchase)
@@ -45,7 +45,7 @@ let obj = function _validatePurchase() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -110,7 +110,7 @@ let obj = function _validatePurchase() {
             } else {
               price = 0;
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp19) {

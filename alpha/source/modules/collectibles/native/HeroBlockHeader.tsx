@@ -1,10 +1,10 @@
-// Module ID: 18080
-// Function ID: 18081
+// Module ID: 18086
+// Function ID: 18087
 // Name: HeroBlockHeader
-// Dependencies: [19, 17, 1071, 21, 9535, 5244, 575, 9732, 6111, 1506, 8750, 6050, 5753, 5241, 9727, 5251, 18081, 18082, 5789, 5958, 5762, 5776, 1113, 6866, 1258, 7720, 2]
+// Dependencies: [19, 17, 1071, 21, 9535, 5244, 575, 9732, 6111, 1506, 8751, 6050, 5753, 5241, 9727, 5251, 18087, 18088, 5789, 5958, 5762, 5776, 1113, 6866, 1258, 7720, 2]
 // Exports: default
 
-// Module 18080 (HeroBlockHeader)
+// Module 18086 (HeroBlockHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -72,7 +72,7 @@ export default function HeroBlockHeader(heroBlock) {
   const tmp2 = dependencyMap;
   let obj = heroBlock(1506);
   dependencyMap = obj.useNavigation();
-  let obj2 = heroBlock(8750);
+  let obj2 = heroBlock(8751);
   const analyticsContext = obj2.useCollectiblesAnalyticsContext();
   const tmp4 = category(6050)();
   const tmp5 = closure_10();
@@ -98,9 +98,9 @@ export default function HeroBlockHeader(heroBlock) {
     let tmp3Result;
     const tmpResult = tmp(5251);
     if (tmpResult.isThemeDark(tmp4)) {
-      tmp3Result = tmp3(18081);
+      tmp3Result = tmp3(18087);
     } else {
-      tmp3Result = tmp3(18082);
+      tmp3Result = tmp3(18088);
     }
     heroBannerUrl = tmp3Result;
   }

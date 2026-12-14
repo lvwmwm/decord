@@ -1,10 +1,10 @@
-// Module ID: 11836
-// Function ID: 11837
+// Module ID: 11838
+// Function ID: 11839
 // Name: XSmallBoldIcon
 // Dependencies: [19, 21, 575, 5957, 7714, 2]
 // Exports: XSmallBoldIcon
 
-// Module 11836 (XSmallBoldIcon)
+// Module 11838 (XSmallBoldIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 5957 */;

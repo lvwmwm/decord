@@ -1,10 +1,10 @@
-// Module ID: 20999
-// Function ID: 21000
+// Module ID: 21012
+// Function ID: 21013
 // Name: CreateInstantInviteUtils
 // Dependencies: [5174, 5176, 1071, 2]
 // Exports: getInvitableChannelForGuild
 
-// Module 20999 (CreateInstantInviteUtils)
+// Module 21012 (CreateInstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

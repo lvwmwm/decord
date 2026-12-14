@@ -1,10 +1,10 @@
-// Module ID: 12493
-// Function ID: 12494
+// Module ID: 12495
+// Function ID: 12496
 // Name: GameInviteVoiceCount
 // Dependencies: [19, 17, 5450, 21, 5244, 504, 6826, 575, 5762, 2]
 // Exports: default
 
-// Module 12493 (GameInviteVoiceCount)
+// Module 12495 (GameInviteVoiceCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

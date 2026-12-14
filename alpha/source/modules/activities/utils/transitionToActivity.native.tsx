@@ -1,7 +1,7 @@
 // Module ID: 9924
 // Function ID: 9925
 // Name: transitionToActivity
-// Dependencies: [9925, 5092, 5437, 9926, 5165, 5415, 9931, 11835, 12302, 5805, 9935, 5671, 9970, 2]
+// Dependencies: [9925, 5092, 5437, 9926, 5165, 5415, 9931, 11837, 12304, 5805, 9935, 5671, 9970, 2]
 // Exports: default
 
 // Module 9924 (transitionToActivity)
@@ -15,8 +15,8 @@ import ChannelCallConstants from "ChannelCallConstants" /* 9926 */;
 import ChannelCallModalDefault from "ChannelCallModal" /* 9931 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9935 */;
 import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9970 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11835 */;
-import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12302 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11837 */;
+import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12304 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import size from "module_2" /* 2 */;
 

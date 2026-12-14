@@ -1,10 +1,10 @@
-// Module ID: 19177
-// Function ID: 19178
+// Module ID: 19204
+// Function ID: 19205
 // Name: useConjurePublishSchedule
-// Dependencies: [5, 32, 19, 7863, 504, 15198, 1113, 4381, 15199, 2]
+// Dependencies: [5, 32, 19, 7863, 504, 15201, 1113, 4381, 15202, 2]
 // Exports: default
 
-// Module 19177 (useConjurePublishSchedule)
+// Module 19204 (useConjurePublishSchedule)
 import intl3 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7863 */;
@@ -120,7 +120,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -207,7 +207,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
                   closure_129_7(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 closure_129_3(tmp);
                 result = closure_129_9;
@@ -224,7 +224,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp72) {
           message = tmp72;
           if (0 === c3) {

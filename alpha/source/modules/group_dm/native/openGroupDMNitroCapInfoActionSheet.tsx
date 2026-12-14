@@ -1,10 +1,10 @@
-// Module ID: 13189
-// Function ID: 13190
+// Module ID: 13197
+// Function ID: 13198
 // Name: openGroupDMNitroCapInfoActionSheet
-// Dependencies: [5671, 13190, 2125, 2]
+// Dependencies: [5671, 13198, 2125, 2]
 // Exports: default
 
-// Module 13189 (openGroupDMNitroCapInfoActionSheet)
+// Module 13197 (openGroupDMNitroCapInfoActionSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
@@ -13,5 +13,5 @@ const result = size.fileFinishedImporting("modules/group_dm/native/openGroupDMNi
 
 export default function openGroupDMNitroCapInfoActionSheet() {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(13190, dependencyMap.paths), "GroupDMNitroCapInfoActionSheet");
+  obj.openLazy(asyncRequire(13198, dependencyMap.paths), "GroupDMNitroCapInfoActionSheet");
 };

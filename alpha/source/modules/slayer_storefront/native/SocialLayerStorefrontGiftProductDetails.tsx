@@ -1,15 +1,15 @@
-// Module ID: 13941
-// Function ID: 13942
+// Module ID: 13946
+// Function ID: 13947
 // Name: SocialLayerStorefrontGiftProductDetails
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 7673, 10559, 1416, 8868, 5958, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 7673, 10559, 1416, 8869, 5958, 5762, 2]
 // Exports: default
 
-// Module 13941 (SocialLayerStorefrontGiftProductDetails)
+// Module 13946 (SocialLayerStorefrontGiftProductDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8868 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8869 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

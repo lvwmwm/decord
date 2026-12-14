@@ -1,12 +1,12 @@
-// Module ID: 8070
-// Function ID: 8071
+// Module ID: 8071
+// Function ID: 8072
 // Name: ManualAgeAssuranceFallbackExperiment
-// Dependencies: [8071, 1453, 8044, 2]
+// Dependencies: [8072, 1453, 8045, 2]
 // Exports: isManualAgeAssuranceFallbackEnabled
 
-// Module 8070 (ManualAgeAssuranceFallbackExperiment)
-import SafetyHubUtils from "SafetyHubUtils" /* 8044 */;
-import SafetyHubStore from "SafetyHubStore" /* 8071 */;
+// Module 8071 (ManualAgeAssuranceFallbackExperiment)
+import SafetyHubUtils from "SafetyHubUtils" /* 8045 */;
+import SafetyHubStore from "SafetyHubStore" /* 8072 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

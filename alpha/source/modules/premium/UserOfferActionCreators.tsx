@@ -1,16 +1,16 @@
-// Module ID: 8629
-// Function ID: 8630
+// Module ID: 8630
+// Function ID: 8631
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8630, 6061, 6057, 1391, 1071, 1381, 572, 1258, 1287, 1244, 5275, 5076, 5073, 2]
+// Dependencies: [5, 8631, 6061, 6057, 1391, 1071, 1381, 572, 1258, 1287, 1244, 5275, 5076, 5073, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8629 (UserOfferActionCreators)
+// Module 8630 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8630 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8631 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6061 */;
 import UserOfferStore from "UserOfferStore" /* 6057 */;
 import Constants from "Constants" /* 1071 */;
@@ -58,7 +58,7 @@ let obj = function _fetchUserOffer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "isArray" };
+                obj5 = { offerId: "fileFinishedImporting" };
               }
               offerId = undefined;
               payment_gateway = undefined;

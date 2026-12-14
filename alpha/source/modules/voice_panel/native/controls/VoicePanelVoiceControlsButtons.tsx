@@ -1,10 +1,10 @@
-// Module ID: 20259
-// Function ID: 20260
+// Module ID: 20272
+// Function ID: 20273
 // Name: VoicePanelVoiceControlsButtons
-// Dependencies: [32, 19, 5092, 5433, 1195, 9945, 5822, 502, 2137, 5176, 5445, 1071, 20260, 5451, 21, 5670, 20261, 2125, 1113, 14505, 6948, 14451, 504, 5953, 14675, 14676, 6857, 6869, 11683, 18801, 6831, 6796, 18869, 13552, 12313, 1258, 14530, 14473, 5602, 7712, 9322, 18816, 9305, 9312, 6870, 18796, 18797, 10890, 14500, 5805, 10956, 14458, 20262, 10146, 11743, 9917, 20263, 8320, 572, 14463, 10750, 18815, 9965, 14394, 5101, 6083, 8007, 14428, 11647, 6822, 8004, 2]
+// Dependencies: [32, 19, 5092, 5433, 1195, 9945, 5822, 502, 2137, 5176, 5445, 1071, 20273, 5451, 21, 5670, 20274, 2125, 1113, 14510, 6948, 14456, 504, 5953, 14680, 14681, 6857, 6869, 11690, 18807, 6831, 6796, 18875, 13558, 12315, 1258, 14535, 14478, 5602, 7712, 9322, 18822, 9305, 9312, 6870, 18802, 18803, 10897, 14505, 5805, 10963, 14463, 20275, 10146, 11750, 9917, 20276, 8321, 572, 14468, 10750, 18821, 9965, 14399, 5101, 6083, 8007, 14433, 11654, 6822, 8004, 2]
 // Exports: ActivitiesButton, AudioRouteButton, DeafenSwitch, GameConsoles, HideNonVideoParticipants, HideSelfVideo, InviteButton, LeaveActivitiesButton, RTCDebugPanelButton, ReportStreamIssueButton, ShareActivityLogsButton, SoundboardButton, StageButtons, StreamVolumeItem, ToggleShowActivitiesDebugOverlay, VoiceSettingsButton
 
-// Module 20259 (VoicePanelVoiceControlsButtons)
+// Module 20272 (VoicePanelVoiceControlsButtons)
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1113 */;
@@ -21,26 +21,26 @@ import TableRowArrow from "TableRowArrow" /* 6870 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7712 */;
 import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8004 */;
 import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 8007 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8320 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8321 */;
 import CallsUtils from "CallsUtils" /* 9305 */;
 import showAudioOutputSelector from "showAudioOutputSelector" /* 9312 */;
 import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9322 */;
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9965 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10890 */;
-import speakOnStageDefault from "speakOnStage" /* 11647 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11743 */;
-import SoundboardIcon from "SoundboardIcon" /* 13552 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14451 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14463 */;
-import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14530 */;
-import useCanInviteMembers from "useCanInviteMembers" /* 18796 */;
-import useInviteMembersCallback from "useInviteMembersCallback" /* 18797 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 18815 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 18816 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18869 */;
-import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 20260 */;
-import useHideSelfVideoDefault from "useHideSelfVideo" /* 20262 */;
-import ChannelCallUtils from "ChannelCallUtils" /* 20263 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 10897 */;
+import speakOnStageDefault from "speakOnStage" /* 11654 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11750 */;
+import SoundboardIcon from "SoundboardIcon" /* 13558 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14456 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14468 */;
+import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14535 */;
+import useCanInviteMembers from "useCanInviteMembers" /* 18802 */;
+import useInviteMembersCallback from "useInviteMembersCallback" /* 18803 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18821 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 18822 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18875 */;
+import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 20273 */;
+import useHideSelfVideoDefault from "useHideSelfVideo" /* 20275 */;
+import ChannelCallUtils from "ChannelCallUtils" /* 20276 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
@@ -65,8 +65,8 @@ let closure_15;
 let closure_18;
 let closure_19;
 let tmp4;
-const VolumeSliderDefault = tmp4(14473);
-const AssetRegistryDefault3 = tmp4(14500);
+const VolumeSliderDefault = tmp4(14478);
+const AssetRegistryDefault3 = tmp4(14505);
 class GameConsoleAccountButton {
   constructor(channel) {
     let account;
@@ -180,7 +180,7 @@ class ChatButton {
     let obj2;
     openTab = openTab.openTab;
     let dismissPanel;
-    dismissPanel = react.useContext(dismissPanel(11683)).dismissPanel;
+    dismissPanel = react.useContext(dismissPanel(11690)).dismissPanel;
     const items = [dismissPanel, openTab];
     const callback = react.useCallback(() => {
       dismissPanel();
@@ -203,7 +203,7 @@ class ScreenshareButton {
     let isFeatureEnabled;
     let text;
     let isActive;
-    const tmp = isActive(12313)(channel.channel);
+    const tmp = isActive(12315)(channel.channel);
     const onPress = tmp.onPress;
     isActive = tmp.isActive;
     const items = [isActive, onPress];
@@ -233,7 +233,7 @@ export function GameConsoles(channel) {
   let intl;
   channel = channel.channel;
   const connected = channel.connected;
-  const arr = connected(14505)();
+  const arr = connected(14510)();
   let tmp2 = null;
   if (!channel.isGuildStageVoice()) {
     let tmp3 = null;
@@ -261,7 +261,7 @@ export function ActivitiesButton(openTab) {
   let obj2;
   openTab = openTab.openTab;
   let dismissPanel;
-  dismissPanel = react.useContext(dismissPanel(11683)).dismissPanel;
+  dismissPanel = react.useContext(dismissPanel(11690)).dismissPanel;
   const items = [dismissPanel, openTab];
   const callback = react.useCallback(() => {
     dismissPanel();
@@ -422,7 +422,7 @@ export function HideNonVideoParticipants(channelId) {
   }, items1);
   const obj2 = { icon: closure_18(TableRowIcon, obj3), accessibilityHint: intl.string(channelId(1113).t.ZMTRyc), value: stateFromStores, onValueChange: callback, label: intl2.string(channelId(1113).t.ZMTRyc), subLabel: intl3.string(channelId(1113).t.MlpCFS) };
   const TableSwitchRow = channelId(7712).TableSwitchRow;
-  obj3 = { IconComponent: channelId(10956).VideoIcon, source: stateFromStores(14458) };
+  obj3 = { IconComponent: channelId(10963).VideoIcon, source: stateFromStores(14463) };
   TableRowIcon = channelId(6869).TableRowIcon;
   intl = channelId(1113).intl;
   intl2 = channelId(1113).intl;
@@ -455,7 +455,7 @@ export function HideSelfVideo() {
             const tmp2 = closure_0;
             if (!tmp2) {
               const VIDEO = constants.VIDEO;
-              const f138919 = () => f138919(!VIDEO);
+              const f139013 = () => f139013(!VIDEO);
               let obj = actions_AlertActionCreatorsDefault;
               const obj2 = {
                 importer() {
@@ -620,7 +620,7 @@ export function StageButtons(channel) {
   channel = channel.channel;
   const openTab = channel.openTab;
   const tmp2 = useCanSpeakInChannelDefault(channel.id);
-  let obj = channel(14394);
+  let obj = channel(14399);
   const isModerator = obj.useStageChannelStartEvent(channel.id).isModerator;
   const items = [PermissionStore];
   const obj2 = channel(504);
@@ -646,7 +646,7 @@ export function StageButtons(channel) {
                 }
         };
         const TableRow = tmp3(6857).TableRow;
-        obj6 = { IconComponent: channel(14428).MicrophoneArrowRightIcon };
+        obj6 = { IconComponent: channel(14433).MicrophoneArrowRightIcon };
         TableRowIcon = tmp3(6869).TableRowIcon;
         intl = tmp3(1113).intl;
         tmp8 = closure_18(TableRow, obj5);

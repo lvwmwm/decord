@@ -1,10 +1,10 @@
-// Module ID: 14762
-// Function ID: 14763
+// Module ID: 14767
+// Function ID: 14768
 // Name: ForwardPreview
-// Dependencies: [19, 17, 21, 5244, 575, 6050, 8697, 8415, 10060, 14763, 6195, 12, 14764, 1113, 13557, 9455, 6812, 10064, 5958, 1499, 8842, 5762, 14765, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 6050, 8698, 8416, 10060, 14768, 6195, 12, 14769, 1113, 13563, 9455, 6812, 10064, 5958, 1499, 8843, 5762, 14770, 2]
 // Exports: ForwardPreview
 
-// Module 14762 (ForwardPreview)
+// Module 14767 (ForwardPreview)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,13 +14,13 @@ import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6195 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8697 */;
-import ClipView from "ClipView" /* 8842 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8698 */;
+import ClipView from "ClipView" /* 8843 */;
 import CirclePlayIcon from "CirclePlayIcon" /* 9455 */;
 import ChatItemDefault from "ChatItem" /* 10060 */;
-import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14763 */;
-import MosaicMediaType from "MosaicMediaType" /* 14764 */;
-import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14765 */;
+import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14768 */;
+import MosaicMediaType from "MosaicMediaType" /* 14769 */;
+import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14770 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -149,7 +149,7 @@ export function ForwardPreview(message) {
         const intl4 = tmp2(1113).intl;
         const obj3 = { image_count: num, video_count: num2 };
         formatToPlainStringResult = intl4.formatToPlainString(tmp2(1113).t.Lr0Top, obj3);
-        AttachmentIcon = tmp2(13557).ImagesIcon;
+        AttachmentIcon = tmp2(13563).ImagesIcon;
       }
       if (num2 > 0) {
         if (attachments.length === num2) {
@@ -214,7 +214,7 @@ export function ForwardPreview(message) {
       if (1 === num) {
         ImagesIcon = tmp2(6812).ImageIcon;
       } else {
-        ImagesIcon = tmp2(13557).ImagesIcon;
+        ImagesIcon = tmp2(13563).ImagesIcon;
       }
       AttachmentIcon = ImagesIcon;
       formatToPlainStringResult = formatToPlainStringResult1;

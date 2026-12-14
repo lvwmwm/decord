@@ -1,10 +1,10 @@
-// Module ID: 17266
-// Function ID: 17267
+// Module ID: 17271
+// Function ID: 17272
 // Name: QuestBottomSheet
-// Dependencies: [32, 19, 17, 9702, 6106, 21, 5244, 575, 9710, 9738, 5953, 1113, 9735, 9878, 6109, 17230, 504, 14609, 9749, 17267, 7653, 17309, 17271, 9876, 9752, 9740, 9842, 6113, 17311, 17313, 17314, 9747, 8103, 5762, 2]
+// Dependencies: [32, 19, 17, 9702, 6106, 21, 5244, 575, 9710, 9738, 5953, 1113, 9735, 9878, 6109, 17235, 504, 14614, 9749, 17272, 7653, 17314, 17276, 9876, 9752, 9740, 9842, 6113, 17316, 17318, 17319, 9747, 8104, 5762, 2]
 // Exports: default
 
-// Module 17266 (QuestBottomSheet)
+// Module 17271 (QuestBottomSheet)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,10 +14,10 @@ import hooks_QuestHooks from "hooks/QuestHooks" /* 9735 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 9747 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import QuestHooks from "QuestHooks" /* 17230 */;
-import QuestJoinServerSheetDefault from "QuestJoinServerSheet" /* 17267 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17309 */;
-import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 17311 */;
+import QuestHooks from "QuestHooks" /* 17235 */;
+import QuestJoinServerSheetDefault from "QuestJoinServerSheet" /* 17272 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17314 */;
+import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 17316 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import QuestStore from "QuestStore" /* 9702 */;
 import QuestConstants from "QuestConstants" /* 6106 */;
@@ -38,7 +38,7 @@ let obj4;
 let obj5;
 let tmp11;
 let unpackModuleId;
-const QuestBottomSheetFooterDefault = tmp11(17271);
+const QuestBottomSheetFooterDefault = tmp11(17276);
 function QuestBottomSheet(initialStep) {
   let BottomSheet;
   let closure_0;
@@ -153,7 +153,7 @@ function useEnrolledQuestContentProps(quest) {
   }
   const userStatus = quest.userStatus;
   let completedAt;
-  const obj5 = quest(17230);
+  const obj5 = quest(17235);
   const hasWatchVideoOnMobileTasks = obj5.useHasWatchVideoOnMobileTasks(quest.config);
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
@@ -247,9 +247,9 @@ function useEnrolledQuestContentProps(quest) {
     items[2] = obj3;
     return items;
   }, items3);
-  const tmpResult10 = tmp(17230);
+  const tmpResult10 = tmp(17235);
   hasWatchVideoOnMobileTasks1 = tmpResult10.useHasWatchVideoOnMobileTasks(quest.config);
-  const tmpResult11 = tmp(17230);
+  const tmpResult11 = tmp(17235);
   isMobileActivityQuest = tmpResult11.useMobileActivityQuest(quest).isMobileActivityQuest;
   const items4 = [tmp5Result[1], memo3, memo1, memo2, hasWatchVideoOnMobileTasks1, isMobileActivityQuest];
   const memo4 = obj7.useMemo(() => {
@@ -455,7 +455,7 @@ function MicrophoneUnit(arg0) {
     let str = "text-feedback-warning";
     const obj2 = { style: tmp2.microphoneUnit, children: items2 };
     const obj3 = { style: tmp2.microphoneUnitHeader, children: items1 };
-    const WarningIcon = tmp3(8103).WarningIcon;
+    const WarningIcon = tmp3(8104).WarningIcon;
     if (num > 0) {
       str = "text-feedback-critical";
     }

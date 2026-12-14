@@ -1,10 +1,10 @@
-// Module ID: 14679
-// Function ID: 14680
+// Module ID: 14684
+// Function ID: 14685
 // Name: GuildEventsNoContent
 // Dependencies: [19, 17, 5176, 1071, 1082, 21, 5244, 575, 5846, 504, 5762, 1113, 9251, 2]
 // Exports: default
 
-// Module 14679 (GuildEventsNoContent)
+// Module 14684 (GuildEventsNoContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;

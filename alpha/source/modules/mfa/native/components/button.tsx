@@ -1,10 +1,10 @@
-// Module ID: 17874
-// Function ID: 17875
+// Module ID: 17880
+// Function ID: 17881
 // Name: button
 // Dependencies: [19, 21, 5776, 2]
 // Exports: default
 
-// Module 17874 (button)
+// Module 17880 (button)
 import Fragment from "Fragment" /* 21 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import react from "react" /* 19 */;

@@ -1,12 +1,12 @@
-// Module ID: 11494
-// Function ID: 11495
+// Module ID: 11501
+// Function ID: 11502
 // Name: MediaKeyboardBottomSheetHandle
-// Dependencies: [19, 21, 8922, 1113, 9168, 2]
+// Dependencies: [19, 21, 8923, 1113, 9168, 2]
 
-// Module 11494 (MediaKeyboardBottomSheetHandle)
+// Module 11501 (MediaKeyboardBottomSheetHandle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8922 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8923 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

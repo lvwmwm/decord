@@ -1,20 +1,20 @@
-// Module ID: 20249
-// Function ID: 20250
+// Module ID: 20262
+// Function ID: 20263
 // Name: VoicePanelRaiseHandButton
-// Dependencies: [19, 5093, 21, 20230, 14443, 14449, 11645, 20231, 1113, 11683, 504, 2]
+// Dependencies: [19, 5093, 21, 20243, 14448, 14454, 11652, 20244, 1113, 11690, 504, 2]
 // Exports: default
 
-// Module 20249 (VoicePanelRaiseHandButton)
+// Module 20262 (VoicePanelRaiseHandButton)
 import Fragment from "Fragment" /* 21 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
-import useRaiseHandControlDefault from "useRaiseHandControl" /* 14443 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20230 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
+import useRaiseHandControlDefault from "useRaiseHandControl" /* 14448 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20243 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const VoicePanelAnimatedButtonWrapperDefault = tmp4(20231);
+const VoicePanelAnimatedButtonWrapperDefault = tmp4(20244);
 function RaiseHandButtonInner(arg0) {
   let channel;
   let disabled;
@@ -29,9 +29,9 @@ function RaiseHandButtonInner(arg0) {
   const tmp5 = useRaiseHandControlDefault(channel);
   ({ hasRequestedToSpeak, disabled, handlePress } = tmp5);
   if (tmp5.shouldAgeVerifyToSpeak) {
-    let HandRequestSpeakIcon = tmp(14449).HandRequestDenyIcon;
+    let HandRequestSpeakIcon = tmp(14454).HandRequestDenyIcon;
   } else {
-    HandRequestSpeakIcon = tmp(11645).HandRequestSpeakIcon;
+    HandRequestSpeakIcon = tmp(11652).HandRequestSpeakIcon;
   }
   let color = voicePanelButtonStyles.iconFill.color;
   if (disabled) {

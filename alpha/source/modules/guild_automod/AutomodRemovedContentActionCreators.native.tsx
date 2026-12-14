@@ -1,10 +1,10 @@
-// Module ID: 20328
-// Function ID: 20329
+// Module ID: 20341
+// Function ID: 20342
 // Name: AutomodRemovedContentActionCreators
-// Dependencies: [5093, 5953, 1113, 5671, 20329, 2125, 2]
+// Dependencies: [5093, 5953, 1113, 5671, 20342, 2125, 2]
 // Exports: openRemovedContentModal, showRemovedMessageToast
 
-// Module 20328 (AutomodRemovedContentActionCreators)
+// Module 20341 (AutomodRemovedContentActionCreators)
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -40,5 +40,5 @@ export function showRemovedMessageToast(arg0, channel_id) {
 export function openRemovedContentModal(action) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { action };
-  obj.openLazy(asyncRequire(20329, dependencyMap.paths), "AutomodRemovedContentSheet", obj2);
+  obj.openLazy(asyncRequire(20342, dependencyMap.paths), "AutomodRemovedContentSheet", obj2);
 }

@@ -1,10 +1,10 @@
-// Module ID: 11150
-// Function ID: 11151
+// Module ID: 11157
+// Function ID: 11158
 // Name: PremiumFeatureUpsell
-// Dependencies: [19, 17, 5449, 1391, 1071, 6043, 21, 10034, 2180, 1113, 5244, 575, 9995, 10095, 10139, 1258, 10031, 10076, 1188, 11151, 10078, 5762, 8764, 5789, 1091, 5773, 5779, 7667, 11152, 8922, 1659, 8761, 2]
+// Dependencies: [19, 17, 5449, 1391, 1071, 6043, 21, 10034, 2180, 1113, 5244, 575, 9995, 10095, 10139, 1258, 10031, 10076, 1188, 11158, 10078, 5762, 8765, 5789, 1091, 5773, 5779, 7667, 11159, 8923, 1659, 8762, 2]
 // Exports: default
 
-// Module 11150 (PremiumFeatureUpsell)
+// Module 11157 (PremiumFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -148,7 +148,7 @@ function PremiumFeatureUpsellPill(featureName) {
       let tmpResult;
       if (c4) {
         const obj2 = { size: "xxs", color: nativeDefault.colors.WHITE, style: items };
-        const NitroWheelIcon = tmp2(8764).NitroWheelIcon;
+        const NitroWheelIcon = tmp2(8765).NitroWheelIcon;
         items = [closure_3.nitroWheelIcon, loading && closure_3.nitroWheelDisabled];
         tmpResult = tmp(NitroWheelIcon, obj2);
       } else {

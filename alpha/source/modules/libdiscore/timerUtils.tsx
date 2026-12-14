@@ -1,10 +1,10 @@
-// Module ID: 21133
-// Function ID: 21134
+// Module ID: 21146
+// Function ID: 21147
 // Name: timerUtils
 // Dependencies: [1071, 3, 1258, 551, 1372, 2]
 // Exports: setupLibdiscoreTimersMonitor
 
-// Module 21133 (timerUtils)
+// Module 21146 (timerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import Constants from "Constants" /* 1071 */;

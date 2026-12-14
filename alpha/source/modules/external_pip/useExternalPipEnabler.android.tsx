@@ -1,11 +1,11 @@
-// Module ID: 20048
-// Function ID: 20049
+// Module ID: 20061
+// Function ID: 20062
 // Name: useExternalPipEnabler
-// Dependencies: [5433, 502, 5449, 504, 20049, 2]
+// Dependencies: [5433, 502, 5449, 504, 20062, 2]
 // Exports: default
 
-// Module 20048 (useExternalPipEnabler)
-import ExternalPipEnablerState from "ExternalPipEnablerState" /* 20049 */;
+// Module 20061 (useExternalPipEnabler)
+import ExternalPipEnablerState from "ExternalPipEnablerState" /* 20062 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;

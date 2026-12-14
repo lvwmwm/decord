@@ -1,9 +1,9 @@
-// Module ID: 20169
-// Function ID: 20170
+// Module ID: 20182
+// Function ID: 20183
 // Name: VoicePanelAnimatedActivityCard
-// Dependencies: [32, 19, 5092, 9945, 5093, 11684, 11682, 1071, 2150, 12279, 21, 5244, 575, 11683, 19078, 504, 20170, 9963, 7673, 13047, 7667, 7694, 11152, 16010, 1659, 1712, 9935, 7024, 2151, 1500, 9930, 20171, 14337, 20172, 20173, 20177, 5304, 2]
+// Dependencies: [32, 19, 5092, 9945, 5093, 11691, 11689, 1071, 2150, 12281, 21, 5244, 575, 11690, 19084, 504, 20183, 9963, 7673, 13049, 7667, 7694, 11159, 16013, 1659, 1712, 9935, 7024, 2151, 1500, 9930, 20184, 14342, 20185, 20186, 20190, 5304, 2]
 
-// Module 20169 (VoicePanelAnimatedActivityCard)
+// Module 20182 (VoicePanelAnimatedActivityCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
@@ -13,14 +13,14 @@ import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLoc
 import native from "native" /* 5304 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import fetchShelf from "fetchShelf" /* 9963 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11682 */;
-import Constants3 from "Constants" /* 12279 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
+import Constants3 from "Constants" /* 12281 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9945 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

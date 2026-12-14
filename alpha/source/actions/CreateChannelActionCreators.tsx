@@ -1,7 +1,7 @@
 // Module ID: 9204
 // Function ID: 9205
 // Name: CreateChannelActionCreators
-// Dependencies: [6100, 1071, 1081, 572, 5914, 1266, 5105, 1287, 7621, 7616, 8035, 2]
+// Dependencies: [6100, 1071, 1081, 572, 5914, 1266, 5105, 1287, 7621, 7616, 8036, 2]
 
 // Module 9204 (CreateChannelActionCreators)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
@@ -11,7 +11,7 @@ import TypeUtils from "TypeUtils" /* 5105 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8035 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8036 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

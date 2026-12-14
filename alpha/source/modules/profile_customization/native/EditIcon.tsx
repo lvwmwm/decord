@@ -1,10 +1,10 @@
-// Module ID: 16586
-// Function ID: 16587
+// Module ID: 16589
+// Function ID: 16590
 // Name: EditIcon
 // Dependencies: [19, 17, 21, 5244, 575, 10051, 2]
 // Exports: default
 
-// Module 16586 (EditIcon)
+// Module 16589 (EditIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

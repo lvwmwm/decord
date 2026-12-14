@@ -1,7 +1,7 @@
 // Module ID: 10363
 // Function ID: 10364
 // Name: PremiumPerkCard
-// Dependencies: [19, 17, 1391, 1071, 21, 5783, 10364, 2180, 10365, 10366, 8273, 7694, 1113, 10368, 10417, 5762, 2195, 5244, 575, 10157, 5958, 10418, 5776, 2]
+// Dependencies: [19, 17, 1391, 1071, 21, 5783, 10364, 2180, 10365, 10366, 8274, 7694, 1113, 10368, 10417, 5762, 2195, 5244, 575, 10157, 5958, 10418, 5776, 2]
 // Exports: default, usePerkCardHeight, usePremiumPerkCard
 
 // Module 10363 (PremiumPerkCard)
@@ -13,7 +13,7 @@ import components_Button_Button from "components/Button/Button" /* 5776 */;
 import useFontScale from "useFontScale" /* 5783 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import openUserSettings from "openUserSettings" /* 8273 */;
+import openUserSettings from "openUserSettings" /* 8274 */;
 import _modDef10417 from "module_10417" /* 10417 */;
 import PillTextDefault from "PillText" /* 10418 */;
 import react from "react" /* 19 */;

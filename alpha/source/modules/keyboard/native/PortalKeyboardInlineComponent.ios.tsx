@@ -1,9 +1,9 @@
-// Module ID: 13674
-// Function ID: 13675
+// Module ID: 13680
+// Function ID: 13681
 // Name: PortalKeyboardInlineComponent
-// Dependencies: [19, 17, 5245, 5829, 2027, 6994, 1632, 5771, 5830, 5827, 5833, 11718, 2]
+// Dependencies: [19, 17, 5245, 5829, 2027, 6994, 1632, 5771, 5830, 5827, 5833, 11725, 2]
 
-// Module 13674 (PortalKeyboardInlineComponent)
+// Module 13680 (PortalKeyboardInlineComponent)
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;

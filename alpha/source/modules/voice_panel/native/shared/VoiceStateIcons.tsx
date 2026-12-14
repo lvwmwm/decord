@@ -1,14 +1,14 @@
 // Module ID: 9319
 // Function ID: 9320
 // Name: VoiceStateIcons
-// Dependencies: [19, 17, 21, 5244, 575, 9317, 9320, 9322, 9324, 9326, 1257, 1188, 8108, 9328, 9329, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 9317, 9320, 9322, 9324, 9326, 1257, 1188, 8109, 9328, 9329, 2]
 
 // Module 9319 (VoiceStateIcons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import inlineStyles from "inlineStyles" /* 8108 */;
+import inlineStyles from "inlineStyles" /* 8109 */;
 import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9317 */;
 import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9322 */;
 import MicrophoneDenyIcon2 from "MicrophoneDenyIcon" /* 9324 */;
@@ -58,7 +58,7 @@ function VideoDisabledSvgIcon(size) {
 const StyleSheet = react_native.StyleSheet;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { redTint: obj2, defaultTint: obj3, noTint: { tintColor: "isArray" } };
+let obj = { redTint: obj2, defaultTint: obj3, noTint: { tintColor: "fileFinishedImporting" } };
 obj2 = { tintColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
 createStyles = createStyles.createStyles;
 obj3 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };

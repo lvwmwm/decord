@@ -1,7 +1,7 @@
 // Module ID: 9461
 // Function ID: 9462
 // Name: GameProfileReviews
-// Dependencies: [19, 17, 21, 5244, 575, 8088, 9462, 5258, 9411, 5950, 9464, 9465, 9413, 1113, 9421, 5762, 2168, 9467, 5958, 9473, 9417, 9474, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 8089, 9462, 5258, 9411, 5950, 9464, 9465, 9413, 1113, 9421, 5762, 2168, 9467, 5958, 9473, 9417, 9474, 2]
 // Exports: default
 
 // Module 9461 (GameProfileReviews)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import react2 from "react" /* 5258 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import AppleNeutralIcon from "AppleNeutralIcon" /* 8088 */;
+import AppleNeutralIcon from "AppleNeutralIcon" /* 8089 */;
 import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9411 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import GooglePlayNeutralIcon from "GooglePlayNeutralIcon" /* 9462 */;
@@ -139,7 +139,7 @@ function OpenCriticReview(url) {
     opencritic = reviews.opencritic;
   }
   if (opencritic == null) {
-    opencritic = { topCriticRating: "t", topCriticRatingCount: "color", tier: "category" };
+    opencritic = { topCriticRating: "t", topCriticRatingCount: "code", tier: "applicationId" };
   }
   ({ tier, topCriticRating } = opencritic);
   if (topCriticRating == null) {

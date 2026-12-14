@@ -1,10 +1,10 @@
-// Module ID: 18750
-// Function ID: 18751
+// Module ID: 18756
+// Function ID: 18757
 // Name: useYouBarAccessibilityLabel
-// Dependencies: [5822, 5093, 5176, 5623, 5186, 7802, 5445, 1071, 5299, 5068, 10635, 8721, 504, 10633, 10634, 10641, 1113, 5624, 10644, 2]
+// Dependencies: [5822, 5093, 5176, 5623, 5186, 7802, 5445, 1071, 5299, 5068, 10635, 8722, 504, 10633, 10634, 10641, 1113, 5624, 10644, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 18750 (useYouBarAccessibilityLabel)
+// Module 18756 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
 import UserUtils from "UserUtils" /* 5299 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10633 */;
@@ -52,8 +52,8 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
   }
   dependencyMap = useGameMentionsAsPlainText(tmp7);
   let primaryGuild;
-  const getUserPrimaryGuild = tmp3(8721).getUserPrimaryGuild;
-  tmp3(8721);
+  const getUserPrimaryGuild = tmp3(8722).getUserPrimaryGuild;
+  tmp3(8722);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }

@@ -1,10 +1,10 @@
-// Module ID: 8861
-// Function ID: 8862
+// Module ID: 8862
+// Function ID: 8863
 // Name: computeProfileFrameDimensions
-// Dependencies: [8862, 8859, 8860, 2]
+// Dependencies: [8863, 8860, 8861, 2]
 // Exports: computeProfileFrameDimensions
 
-// Module 8861 (computeProfileFrameDimensions)
+// Module 8862 (computeProfileFrameDimensions)
 import size from "module_2" /* 2 */;
 
 let layer;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/collectibles/profile_frames/t
 
 export function computeProfileFrameDimensions(arr) {
   let innerWidth;
-  innerWidth = innerWidth(8862).DefaultProfileFrameDimensions.INNER_WIDTH;
+  innerWidth = innerWidth(8863).DefaultProfileFrameDimensions.INNER_WIDTH;
   const mapped = arr.map((dims) => Math.round(Math.max(0, (dims.dims.width - innerWidth) / 2)));
   let overflowHorizontal = 0;
   if (mapped.length > 0) {

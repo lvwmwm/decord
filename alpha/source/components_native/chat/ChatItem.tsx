@@ -1,7 +1,7 @@
 // Module ID: 10060
 // Function ID: 10061
 // Name: ChatItem
-// Dependencies: [32, 19, 17, 5245, 1071, 8416, 21, 575, 10061, 1087, 10062, 6627, 10063, 5244, 1381, 8697, 5753, 671, 5789, 2]
+// Dependencies: [32, 19, 17, 5245, 1071, 8417, 21, 575, 10061, 1087, 10062, 6627, 10063, 5244, 1381, 8698, 5753, 671, 5789, 2]
 // Exports: default
 
 // Module 10060 (ChatItem)
@@ -18,7 +18,7 @@ import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" 
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore_mod from "AccessibilityStore" /* 5245 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ let c9;
 let metroImportAll;
 let tmp;
 let unpackModuleId;
-const RowGeneratorTypes = tmp(8697);
+const RowGeneratorTypes = tmp(8698);
 function DCDChatItem(message) {
   let tmp3Result;
   message = message.message;

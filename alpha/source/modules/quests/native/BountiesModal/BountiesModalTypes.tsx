@@ -1,9 +1,9 @@
-// Module ID: 17101
-// Function ID: 17102
+// Module ID: 17106
+// Function ID: 17107
 // Name: BountiesModalTypes
 // Dependencies: [2]
 
-// Module 17101 (BountiesModalTypes)
+// Module 17106 (BountiesModalTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/BountiesModal/BountiesModalTypes.tsx");

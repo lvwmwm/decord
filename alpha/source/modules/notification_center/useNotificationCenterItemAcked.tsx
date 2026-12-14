@@ -1,11 +1,11 @@
-// Module ID: 18897
-// Function ID: 18898
+// Module ID: 18903
+// Function ID: 18904
 // Name: useNotificationCenterItemAcked
-// Dependencies: [18890, 504, 9097, 2]
+// Dependencies: [18896, 504, 9097, 2]
 // Exports: useNotificationCenterItemAcked
 
-// Module 18897 (useNotificationCenterItemAcked)
-import NotificationCenterStore from "NotificationCenterStore" /* 18890 */;
+// Module 18903 (useNotificationCenterItemAcked)
+import NotificationCenterStore from "NotificationCenterStore" /* 18896 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 20916
-// Function ID: 20917
+// Module ID: 20929
+// Function ID: 20930
 // Name: useOnboardingMonetizationEnableFlow
-// Dependencies: [19, 5111, 1389, 1071, 7750, 563, 20917, 20918, 20919, 7742, 1113, 2195, 20920, 2]
+// Dependencies: [19, 5111, 1389, 1071, 7750, 563, 20930, 20931, 20932, 7742, 1113, 2195, 20933, 2]
 // Exports: default
 
-// Module 20916 (useOnboardingMonetizationEnableFlow)
+// Module 20929 (useOnboardingMonetizationEnableFlow)
 import GuildRecord from "GuildRecord" /* 5111 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -57,23 +57,23 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     return tmp3;
   });
   let id;
-  const tmp10 = refresh(20917);
+  const tmp10 = refresh(20930);
   if (features != null) {
     id = features.id;
   }
   ({ submittedRequest, error, loading, createEnableRequest } = tmp10(id));
   let id1;
   tmp10(id);
-  const tmp9Result = refresh(20918);
+  const tmp9Result = refresh(20931);
   if (features != null) {
     id1 = features.id;
   }
   const tmp9ResultResult = tmp9Result(id1);
   refresh = tmp9ResultResult.refresh;
   ({ eligibility, loading: loading2, error: error2 } = tmp9ResultResult);
-  ({ isApplicationRejected, requestCooldownDuration } = refresh(20919)(eligibility));
+  ({ isApplicationRejected, requestCooldownDuration } = refresh(20932)(eligibility));
   let hasItem2;
-  refresh(20919)(eligibility);
+  refresh(20932)(eligibility);
   if (features != null) {
     const features3 = features.features;
     hasItem2 = features3.has(constants.CREATOR_MONETIZABLE_RESTRICTED);
@@ -129,7 +129,7 @@ export default function useOnboardingMonetizationEnableFlow(features) {
       isExpeditedOnboardingGuild = false === hasItem;
     }
     let formatResult1;
-    const tmpResult4 = tmp(20920);
+    const tmpResult4 = tmp(20933);
     const creatorMonetizationAcceptTermsCheckboxText = tmpResult4.getCreatorMonetizationAcceptTermsCheckboxText();
     if (isApplicationRejected) {
       if (true === canApply) {

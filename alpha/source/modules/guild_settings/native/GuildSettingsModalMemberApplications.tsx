@@ -1,15 +1,15 @@
-// Module ID: 19067
-// Function ID: 19068
+// Module ID: 19073
+// Function ID: 19074
 // Name: GuildSettingsModalMemberApplications
-// Dependencies: [19, 17, 6065, 21, 5244, 575, 5299, 5762, 19068, 1416, 6857, 1188, 1634, 19073, 5279, 19074, 504, 1113, 7627, 11562, 7410, 2]
+// Dependencies: [19, 17, 6065, 21, 5244, 575, 5299, 5762, 19074, 1416, 6857, 1188, 1634, 19079, 5279, 19080, 504, 1113, 7627, 11569, 7410, 2]
 
-// Module 19067 (GuildSettingsModalMemberApplications)
+// Module 19073 (GuildSettingsModalMemberApplications)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19068 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19074 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6065 */;
@@ -98,10 +98,10 @@ const memoResult1 = react.memo(function GuildSettingsModalMemberApplications(gui
   let tmp = closure_10();
   dependencyMap = tmp;
   const bottom = applicationStatus(1634)().bottom;
-  let obj = guildId(19073);
+  let obj = guildId(19079);
   let obj2 = { guildId, applicationStatus, sortOrder: guildId(5279).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
   const guildJoinRequests = obj.useSortedMemberApplications(obj2).guildJoinRequests;
-  const obj3 = guildId(19074);
+  const obj3 = guildId(19080);
   const fetchNextPage = obj3.usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
   const items = [onEndReached];
   const items1 = [guildId, applicationStatus];
@@ -168,7 +168,7 @@ const memoResult1 = react.memo(function GuildSettingsModalMemberApplications(gui
     const FlashList = tmp4(7627).FlashList;
     tmp13Result = tmp13(FlashList, obj8);
   } else {
-    const obj10 = { Illustration: guildId(11562).NoResults, body: stringResult };
+    const obj10 = { Illustration: guildId(11569).NoResults, body: stringResult };
     const EmptyState = tmp4(1188).EmptyState;
     tmp13Result = tmp13(EmptyState, obj10);
   }

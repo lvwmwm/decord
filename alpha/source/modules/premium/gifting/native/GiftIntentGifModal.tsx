@@ -1,10 +1,10 @@
-// Module ID: 12419
-// Function ID: 12420
+// Module ID: 12421
+// Function ID: 12422
 // Name: GiftIntentGifModal
-// Dependencies: [32, 5, 19, 17, 5093, 1071, 5249, 21, 5244, 575, 6063, 8649, 1258, 7694, 7353, 504, 7455, 1113, 12420, 11193, 5776, 5809, 6719, 6885, 7369, 2]
+// Dependencies: [32, 5, 19, 17, 5093, 1071, 5249, 21, 5244, 575, 6063, 8650, 1258, 7694, 7353, 504, 7455, 1113, 12422, 11200, 5776, 5809, 6719, 6885, 7369, 2]
 // Exports: default
 
-// Module 12419 (GiftIntentGifModal)
+// Module 12421 (GiftIntentGifModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -50,7 +50,7 @@ let obj = function _sendGiftIntentGif() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -120,7 +120,7 @@ let obj = function _sendGiftIntentGif() {
               items[0] = closure_130_1(closure_130_2[13]).PREMIUM_GIFT_INTENT_CARD;
               track(GIFT_INTENT_MESSAGE_SENT, obj10);
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
             const id = user.id;
             const sendMessage = closure_130_1(closure_130_2[10]).sendMessage;
@@ -264,7 +264,7 @@ const result = size.fileFinishedImporting("modules/premium/gifting/native/GiftIn
 
 export default function GiftIntentGifModal(arg0) {
   let onDismiss;
-  const f104063 = () => {
+  const f104119 = () => {
     let channelId;
     let giftIntentType;
     let intl;
@@ -293,7 +293,7 @@ export default function GiftIntentGifModal(arg0) {
       onDismiss();
     }
   }, items);
-  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f104063) };
-  require("react")(f104063);
+  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f104119) };
+  require("react")(f104119);
   return closure_10(require("Navigator").Navigator, obj);
 };

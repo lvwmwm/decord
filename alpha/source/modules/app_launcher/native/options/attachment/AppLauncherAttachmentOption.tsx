@@ -1,17 +1,17 @@
-// Module ID: 13176
-// Function ID: 13177
+// Module ID: 13184
+// Function ID: 13185
 // Name: AppLauncherAttachmentOption
-// Dependencies: [19, 17, 8281, 8288, 21, 5244, 575, 11029, 10977, 2123, 12453, 504, 9988, 13177, 1113, 6570, 11515, 2]
+// Dependencies: [19, 17, 8282, 8289, 21, 5244, 575, 11036, 10984, 2123, 12455, 504, 9988, 13185, 1113, 6570, 11522, 2]
 // Exports: default
 
-// Module 13176 (AppLauncherAttachmentOption)
+// Module 13184 (AppLauncherAttachmentOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import DraftStore from "DraftStore" /* 8281 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11029 */;
+import DraftStore from "DraftStore" /* 8282 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11036 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 

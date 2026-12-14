@@ -1,11 +1,11 @@
-// Module ID: 8096
-// Function ID: 8097
+// Module ID: 8097
+// Function ID: 8098
 // Name: AgeVerificationRateLimitExperiment
-// Dependencies: [1453, 8044, 2]
+// Dependencies: [1453, 8045, 2]
 // Exports: isAgeVerificationRateLimitUxEnabled
 
-// Module 8096 (AgeVerificationRateLimitExperiment)
-import SafetyHubUtils from "SafetyHubUtils" /* 8044 */;
+// Module 8097 (AgeVerificationRateLimitExperiment)
+import SafetyHubUtils from "SafetyHubUtils" /* 8045 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

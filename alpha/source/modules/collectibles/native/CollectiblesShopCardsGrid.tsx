@@ -1,16 +1,16 @@
-// Module ID: 18094
-// Function ID: 18095
+// Module ID: 18100
+// Function ID: 18101
 // Name: CollectiblesShopCardsGrid
-// Dependencies: [19, 17, 8351, 21, 5244, 9535, 8750, 18093, 12, 2]
+// Dependencies: [19, 17, 8352, 21, 5244, 9535, 8751, 18099, 12, 2]
 // Exports: default
 
-// Module 18094 (CollectiblesShopCardsGrid)
+// Module 18100 (CollectiblesShopCardsGrid)
 import _modDef12 from "module_12" /* 12 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8750 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8751 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9535 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -68,7 +68,7 @@ export default function CollectiblesShopCardsGrid(products) {
   ({ disableBundleStaticBackground: react, muteBundleStaticBackground: closure_4 } = products);
   ({ onScroll, paddingTop, paddingBottom, header } = products);
   const rowContainer = closure_9();
-  let obj = products(18093);
+  let obj = products(18099);
   const cardLayout = obj.useCardLayout();
   const columns = cardLayout.columns;
   const cardWidth = cardLayout.cardWidth;

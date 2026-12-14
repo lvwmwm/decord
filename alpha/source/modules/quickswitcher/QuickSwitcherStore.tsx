@@ -1,7 +1,7 @@
 // Module ID: 9030
 // Function ID: 9031
 // Name: QuickSwitcherStore
-// Dependencies: [6833, 6164, 1193, 502, 8308, 5093, 8281, 5174, 5156, 5115, 5176, 5432, 5147, 5276, 6100, 1071, 9031, 12, 9043, 6104, 1113, 9044, 1257, 8310, 510, 504, 572, 2]
+// Dependencies: [6833, 6164, 1193, 502, 8309, 5093, 8282, 5174, 5156, 5115, 5176, 5432, 5147, 5276, 6100, 1071, 9031, 12, 9043, 6104, 1113, 9044, 1257, 8311, 510, 504, 572, 2]
 
 // Module 9030 (QuickSwitcherStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -10,8 +10,8 @@ import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl8 from "intl" /* 1113 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
-import DraftStore2 from "DraftStore" /* 8281 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8310 */;
+import DraftStore2 from "DraftStore" /* 8282 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8311 */;
 import _mod9031 from "module_9031" /* 9031 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9043 */;
 import ReadStateUtils from "ReadStateUtils" /* 9044 */;
@@ -19,7 +19,7 @@ import GameAutocompleteStore from "GameAutocompleteStore" /* 6833 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -662,7 +662,7 @@ let obj = {
         if (queryMode === tmp6(9031).AutocompleterResultTypes.VOICE_CHANNEL) {
           _null.setOptions({ voiceChannelGuildFilter: null }, true);
         } else {
-          _null.setOptions({ userFilters: null, voiceChannelGuildFilter: "t" }, true);
+          _null.setOptions({ userFilters: null, voiceChannelGuildFilter: "isArray" }, true);
         }
       }
       if (queryMode === _mod9031.AutocompleterResultTypes.USER) {
@@ -707,7 +707,7 @@ let obj = {
       if (sidebarState != null) {
         type = sidebarState.type;
       }
-      if (type === obj2(8310).SidebarType.VIEW_CHANNEL) {
+      if (type === obj2(8311).SidebarType.VIEW_CHANNEL) {
         if (sidebarState.channelId !== channelId) {
           if (null != ChannelSectionStore.getCurrentSidebarChannelId(channelId)) {
             if (null == ChannelSectionStore.getGuildSidebarState(tmp)) {

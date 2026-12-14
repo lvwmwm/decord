@@ -1,9 +1,9 @@
-// Module ID: 17184
-// Function ID: 17185
+// Module ID: 17189
+// Function ID: 17190
 // Name: QuestHomeOrbShopRewardCardAssetTile
-// Dependencies: [32, 19, 17, 1073, 21, 9535, 575, 5244, 8727, 2118, 8827, 5958, 9541, 1074, 9542, 8839, 8829, 8851, 8867, 9536, 8362, 5241, 5753, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 9535, 575, 5244, 8728, 2118, 8828, 5958, 9541, 1074, 9542, 8840, 8830, 8852, 8868, 9536, 8363, 5241, 5753, 2]
 
-// Module 17184 (QuestHomeOrbShopRewardCardAssetTile)
+// Module 17189 (QuestHomeOrbShopRewardCardAssetTile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -11,12 +11,12 @@ import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import useToken from "useToken" /* 5753 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
-import useShopProductItems from "useShopProductItems" /* 8727 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 8827 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8839 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8851 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 8867 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
+import useShopProductItems from "useShopProductItems" /* 8728 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 8828 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8840 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8852 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 8868 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9535 */;
 import useDefaultVariantIndex from "useDefaultVariantIndex" /* 9536 */;
 import _modDef9541 from "module_9541" /* 9541 */;

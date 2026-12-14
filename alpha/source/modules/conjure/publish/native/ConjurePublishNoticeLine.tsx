@@ -1,18 +1,18 @@
-// Module ID: 19351
-// Function ID: 19352
+// Module ID: 19359
+// Function ID: 19360
 // Name: ConjurePublishNoticeLine
-// Dependencies: [19, 21, 19343, 19352, 19353, 5762, 1113, 19272, 9012, 19155, 4381, 5671, 10878, 2]
+// Dependencies: [19, 21, 19351, 19360, 19361, 5762, 1113, 19279, 10831, 19161, 4381, 5671, 10836, 2]
 // Exports: default
 
-// Module 19351 (ConjurePublishNoticeLine)
+// Module 19359 (ConjurePublishNoticeLine)
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import transitionToGuild from "transitionToGuild" /* 9012 */;
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 10878 */;
-import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19155 */;
-import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19343 */;
-import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19352 */;
-import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19353 */;
+import openConjureDestination from "openConjureDestination" /* 10831 */;
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 10836 */;
+import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19161 */;
+import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19351 */;
+import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19360 */;
+import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19361 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -117,8 +117,9 @@ export default function ConjurePublishNoticeLine(arg0) {
     server: str,
     onOpenServer() {
       if (null != closure_0) {
-        const obj = transitionToGuild;
-        obj.transitionToGuild(tmp.guildId);
+        const obj2 = { type: "server", guildId: tmp.guildId };
+        const obj = openConjureDestination;
+        const result = obj.openConjureDestination(obj2);
       }
     }
   };
@@ -132,8 +133,8 @@ export default function ConjurePublishNoticeLine(arg0) {
   }
   const children = [format(publishNoticeMessageResult, obj), ];
   if (null != tmp4.guildId) {
-    const obj2 = { guildId: tmp4.guildId, update: notice.update };
-    tmp10 = closure_3(tmp6(19353).ConjureAutomodSettingsLink, obj2);
+    let obj2 = { guildId: tmp4.guildId, update: notice.update };
+    tmp10 = closure_3(tmp6(19361).ConjureAutomodSettingsLink, obj2);
   } else {
     tmp10 = null;
     if (!tmp4.automod) {

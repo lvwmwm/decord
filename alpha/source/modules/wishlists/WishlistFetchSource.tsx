@@ -1,9 +1,9 @@
-// Module ID: 8803
-// Function ID: 8804
+// Module ID: 8804
+// Function ID: 8805
 // Name: WishlistFetchSource
 // Dependencies: [2]
 
-// Module 8803 (WishlistFetchSource)
+// Module 8804 (WishlistFetchSource)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/wishlists/WishlistFetchSource.tsx");

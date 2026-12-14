@@ -1,10 +1,10 @@
-// Module ID: 19717
-// Function ID: 19718
+// Module ID: 19730
+// Function ID: 19731
 // Name: GuildThemeAnalyticsUtils
 // Dependencies: [5115, 2]
 // Exports: collectGuildThemeAnalyticsMetadata
 
-// Module 19717 (GuildThemeAnalyticsUtils)
+// Module 19730 (GuildThemeAnalyticsUtils)
 import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 8895
-// Function ID: 8896
+// Module ID: 8896
+// Function ID: 8897
 // Name: VideoBackgroundManager
 // Dependencies: [5147, 7620, 2]
 
-// Module 8895 (VideoBackgroundManager)
+// Module 8896 (VideoBackgroundManager)
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;

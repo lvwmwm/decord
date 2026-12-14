@@ -1,10 +1,10 @@
-// Module ID: 13874
-// Function ID: 13875
+// Module ID: 13880
+// Function ID: 13881
 // Name: useFavoritesGuildChannelFilter
 // Dependencies: [19, 5093, 5176, 5096, 1071, 504, 9031, 5118, 1257, 2]
 // Exports: default
 
-// Module 13874 (useFavoritesGuildChannelFilter)
+// Module 13880 (useFavoritesGuildChannelFilter)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import FavoritesUtils from "FavoritesUtils" /* 5118 */;

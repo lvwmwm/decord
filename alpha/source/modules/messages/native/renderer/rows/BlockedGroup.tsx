@@ -1,16 +1,16 @@
-// Module ID: 8418
-// Function ID: 8419
+// Module ID: 8419
+// Function ID: 8420
 // Name: BlockedGroup
-// Dependencies: [8416, 1082, 12, 5251, 575, 5241, 8419, 2]
+// Dependencies: [8417, 1082, 12, 5251, 575, 5241, 8420, 2]
 // Exports: generateBlockedGroupRowData
 
-// Module 8418 (BlockedGroup)
+// Module 8419 (BlockedGroup)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import shared from "shared" /* 5251 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
-import react_native from "react-native" /* 8419 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
+import react_native from "react-native" /* 8420 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

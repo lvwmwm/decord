@@ -1,10 +1,10 @@
-// Module ID: 19666
-// Function ID: 19667
+// Module ID: 19679
+// Function ID: 19680
 // Name: GroupDMNitroCapBanner
-// Dependencies: [19, 17, 21, 5244, 575, 5753, 10419, 5789, 8764, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5753, 10419, 5789, 8765, 2]
 // Exports: default
 
-// Module 19666 (GroupDMNitroCapBanner)
+// Module 19679 (GroupDMNitroCapBanner)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5753 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
@@ -25,7 +25,7 @@ let obj4;
 let obj5;
 let obj6;
 let tmp2;
-const NitroWheelIcon2 = tmp2(8764);
+const NitroWheelIcon2 = tmp2(8765);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const locations = [0.0065, 0.5046, 0.9196];

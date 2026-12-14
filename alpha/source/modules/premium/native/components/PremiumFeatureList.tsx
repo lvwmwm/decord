@@ -1,14 +1,14 @@
 // Module ID: 10250
 // Function ID: 10251
 // Name: PremiumFeatureList
-// Dependencies: [19, 17, 1071, 21, 5244, 5846, 575, 10251, 8252, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 5846, 575, 10251, 8253, 2]
 // Exports: default
 
 // Module 10250 (PremiumFeatureList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod8252 from "module_8252" /* 8252 */;
+import _mod8253 from "module_8253" /* 8253 */;
 import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10251 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
@@ -55,7 +55,7 @@ export default function PremiumFeatureList(style) {
       items1 = [closure_4.iconMargin, dependencyMap];
       const Fragment = react.Fragment;
       items2 = [React3(View, obj2), ];
-      const obj4 = { showBadge: true === color.showBetaBadge, children: React3(_mod8252.FormRow.Label, obj5) };
+      const obj4 = { showBadge: true === color.showBetaBadge, children: React3(_mod8253.FormRow.Label, obj5) };
       const WithUploadLimitBetaBadge = UploadLimitBetaBadge.WithUploadLimitBetaBadge;
       obj5 = { numberOfLines: 2, style: items3, text: color.label };
       items3 = [closure_4.label, react];

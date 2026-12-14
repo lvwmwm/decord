@@ -1,10 +1,10 @@
-// Module ID: 14209
-// Function ID: 14210
+// Module ID: 14214
+// Function ID: 14215
 // Name: PremiumSubscriptionPricingUpsell
-// Dependencies: [32, 19, 17, 2196, 1389, 2184, 2185, 6040, 1071, 1391, 21, 5244, 504, 2180, 10364, 10260, 8620, 5762, 1381, 6031, 6030, 1113, 2031, 2]
+// Dependencies: [32, 19, 17, 2196, 1389, 2184, 2185, 6040, 1071, 1391, 21, 5244, 504, 2180, 10364, 10260, 8621, 5762, 1381, 6031, 6030, 1113, 2031, 2]
 // Exports: default
 
-// Module 14209 (PremiumSubscriptionPricingUpsell)
+// Module 14214 (PremiumSubscriptionPricingUpsell)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
@@ -65,7 +65,7 @@ function PricingSubheadingCopy() {
   let tmp16;
   let tmp2Result17;
   let tmp2Result18;
-  const f107821 = () => {
+  const f107877 = () => {
     const items = [IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_GUILD_1_MONTHLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_MONTHLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_PREMIUM_GUILD_1_MONTHLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_YEARLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_PREMIUM_GUILD_1_YEARLY)];
     return items;
   };
@@ -101,8 +101,8 @@ function PricingSubheadingCopy() {
   }, []);
   const items4 = [IAPStore];
   const obj7 = require("get initialized");
-  [tmp12, tmp13, tmp14, tmp15, tmp16] = str2(obj7.useStateFromStoresArray(items4, f107821), 5);
-  str2(obj7.useStateFromStoresArray(items4, f107821), 5);
+  [tmp12, tmp13, tmp14, tmp15, tmp16] = str2(obj7.useStateFromStoresArray(items4, f107877), 5);
+  str2(obj7.useStateFromStoresArray(items4, f107877), 5);
   const obj8 = IAPStore;
   if (stateFromStores2 == null) {
     stateFromStores2 = closure_13[constants.PREMIUM_MONTH_GUILD];

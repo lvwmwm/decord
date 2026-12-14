@@ -1,15 +1,15 @@
-// Module ID: 17596
-// Function ID: 17597
+// Module ID: 17601
+// Function ID: 17602
 // Name: YouBarAvatarDecoAccessibilitySetting
-// Dependencies: [5245, 8485, 11882, 1113, 504, 16375, 2]
+// Dependencies: [5245, 8486, 11884, 1113, 504, 16378, 2]
 
-// Module 17596 (YouBarAvatarDecoAccessibilitySetting)
+// Module 17601 (YouBarAvatarDecoAccessibilitySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8485 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16375 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16378 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import SettingBuilders from "SettingBuilders" /* 11882 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

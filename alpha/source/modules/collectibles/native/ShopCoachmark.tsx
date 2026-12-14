@@ -1,10 +1,10 @@
-// Module ID: 19766
-// Function ID: 19767
+// Module ID: 19779
+// Function ID: 19780
 // Name: ShopCoachmark
-// Dependencies: [19, 5090, 21, 5244, 1188, 575, 1113, 11552, 2]
+// Dependencies: [19, 5090, 21, 5244, 1188, 575, 1113, 11559, 2]
 // Exports: default
 
-// Module 19766 (ShopCoachmark)
+// Module 19779 (ShopCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;

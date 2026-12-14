@@ -1,16 +1,16 @@
-// Module ID: 18329
-// Function ID: 18330
+// Module ID: 18335
+// Function ID: 18336
 // Name: ChannelUnreadBadge
-// Dependencies: [19, 17, 5799, 6101, 21, 5244, 10960, 5783, 9102, 2]
+// Dependencies: [19, 17, 5799, 6101, 21, 5244, 10967, 5783, 9102, 2]
 
-// Module 18329 (ChannelUnreadBadge)
+// Module 18335 (ChannelUnreadBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useFontScale from "useFontScale" /* 5783 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import ReadStateConstants from "ReadStateConstants" /* 6101 */;
 import shared_components_Badge from "shared_components/Badge" /* 9102 */;
-import ChannelListLayout from "ChannelListLayout" /* 10960 */;
+import ChannelListLayout from "ChannelListLayout" /* 10967 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

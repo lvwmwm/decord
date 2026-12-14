@@ -1,14 +1,14 @@
 // Module ID: 10300
 // Function ID: 10301
 // Name: showSpendingLimitReachedAlert
-// Dependencies: [5915, 5917, 8345, 5670, 1113, 10301, 8395, 5952, 2881, 2]
+// Dependencies: [5915, 5917, 8346, 5670, 1113, 10301, 8396, 5952, 2881, 2]
 // Exports: isSpendingLimitError, showSpendingLimitReachedAlert
 
 // Module 10300 (showSpendingLimitReachedAlert)
 import _modDef2881 from "module_2881" /* 2881 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
-import LayerActionCreators from "LayerActionCreators" /* 8395 */;
+import LayerActionCreators from "LayerActionCreators" /* 8396 */;
 import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10301 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ export function showSpendingLimitReachedAlert() {
   let intl4;
   let obj4;
   let tmp = activeLinkUserIds;
-  let obj = activeLinkUserIds(8345);
+  let obj = activeLinkUserIds(8346);
   activeLinkUserIds = obj.getActiveLinkUserIds();
   const obj2 = { title: intl.string(activeLinkUserIds(1113).t.QJKKrT), body: intl2.string(activeLinkUserIds(1113).t["73Islf"]), isDismissable: true };
   const show = actions_AlertActionCreatorsDefault.show;

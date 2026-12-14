@@ -1,10 +1,10 @@
-// Module ID: 12084
-// Function ID: 12085
+// Module ID: 12086
+// Function ID: 12087
 // Name: FeedbackModal
-// Dependencies: [32, 19, 17, 21, 5244, 8252, 1113, 5762, 2195, 5776, 5809, 7369, 6885, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 8253, 1113, 5762, 2195, 5776, 5809, 7369, 6885, 2]
 // Exports: default
 
-// Module 12084 (FeedbackModal)
+// Module 12086 (FeedbackModal)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -41,9 +41,9 @@ function FeedbackForm(result) {
   const tmp = closure_9();
   const reason = result.reason;
   [value, tmp4] = react.useState("");
-  const FormSection = require("module_8252").FormSection;
+  const FormSection = require("module_8253").FormSection;
   let label;
-  const FormInput = require("module_8252").FormInput;
+  const FormInput = require("module_8253").FormInput;
   const tmp6 = closure_6;
   if (reason != null) {
     label = reason.label;
@@ -53,7 +53,7 @@ function FeedbackForm(result) {
     const intl = tmp7(tmp8[6]).intl;
     titleLabel = intl.string(tmp7(tmp8[6]).t.vcqwCj);
   }
-  const items = [closure_7(FormInput, obj, "channel-input"), closure_7(require("module_8252").FormDivider, {}), ];
+  const items = [closure_7(FormInput, obj, "channel-input"), closure_7(require("module_8253").FormDivider, {}), ];
   const obj2 = { value, title: descriptionLabel, onChange: tmp4, multiline: true, numberOfLines: 4, autoCorrect: true };
   const FormInput2 = tmp7(tmp8[5]).FormInput;
   if (descriptionLabel == null) {

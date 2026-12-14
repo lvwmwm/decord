@@ -1,14 +1,14 @@
-// Module ID: 20714
-// Function ID: 20715
+// Module ID: 20727
+// Function ID: 20728
 // Name: GuildSettingsServerTagColorGrid
-// Dependencies: [19, 17, 8443, 21, 575, 5244, 1113, 5761, 5762, 20712, 20715, 15394, 13927, 17534, 2]
+// Dependencies: [19, 17, 8444, 21, 575, 5244, 1113, 5761, 5762, 20725, 20728, 15397, 13932, 17539, 2]
 // Exports: default
 
-// Module 20714 (GuildSettingsServerTagColorGrid)
+// Module 20727 (GuildSettingsServerTagColorGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import GuildTagConstants from "GuildTagConstants" /* 8443 */;
+import GuildTagConstants from "GuildTagConstants" /* 8444 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

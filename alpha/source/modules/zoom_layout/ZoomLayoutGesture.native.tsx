@@ -1,9 +1,9 @@
-// Module ID: 14816
-// Function ID: 14817
+// Module ID: 14819
+// Function ID: 14820
 // Name: ZoomLayoutGesture
 // Dependencies: [19, 17, 21, 5775, 5773, 1659, 5244, 7024, 1712, 2]
 
-// Module 14816 (ZoomLayoutGesture)
+// Module 14819 (ZoomLayoutGesture)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;
@@ -113,7 +113,7 @@ let items3 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
 releaseTranslation.__closure = items3;
 releaseTranslation.__workletHash = 13668627211373;
 releaseTranslation.__initData = tmp4;
-let closure_9 = createStyles.createStyles({ container: { flex: 1, overflow: "hidden" }, content: { flex: 1 } });
+let closure_9 = createStyles.createStyles({ container: { flex: 1, overflow: "hidden" }, content: { flex: 1, justifyContent: "center" } });
 let closure_10 = { code: "(function ZoomLayoutGestureNativeTsx4(){let[cancelAnimation,scale,translateX,translateY]=this.__closure;cancelAnimation(scale);cancelAnimation(translateX);cancelAnimation(translateY);})" };
 let closure_11 = { code: "(function ZoomLayoutGestureNativeTsx5(zoom){let[contentWidth,containerWidth,contentHeight,containerHeight]=this.__closure;return{x:Math.max(0,(contentWidth*zoom-containerWidth.get())/2),y:Math.max(0,(contentHeight*zoom-containerHeight.get())/2)};})" };
 let closure_12 = { code: "(function ZoomLayoutGestureNativeTsx6(x,y,zoom){let[getTranslationBounds]=this.__closure;const bounds=getTranslationBounds(zoom);return{x:Math.max(-bounds.x,Math.min(bounds.x,x)),y:Math.max(-bounds.y,Math.min(bounds.y,y))};})" };
@@ -767,7 +767,7 @@ const memoResult = react.memo(function ZoomLayoutGesture(onCreateGesture) {
   }, items17);
   const imperativeHandle = obj11.useImperativeHandle(ref, () => {
     obj = {
-      zoomTo(scale) {
+      zoomTo(point) {
         let tmp10;
         let tmp11;
         let tmp12;
@@ -788,12 +788,12 @@ const memoResult = react.memo(function ZoomLayoutGesture(onCreateGesture) {
         let tmp9;
         let x;
         let y;
-        num = scale.scale;
-        ({ x, y } = scale);
+        num = point.scale;
+        ({ x, y } = point);
         if (num === undefined) {
           num = 2;
         }
-        flag = scale.animated;
+        flag = point.animated;
         if (flag === undefined) {
           flag = true;
         }
