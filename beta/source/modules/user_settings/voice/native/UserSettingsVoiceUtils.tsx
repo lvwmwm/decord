@@ -1,14 +1,14 @@
-// Module ID: 14380
-// Function ID: 14381
+// Module ID: 14493
+// Function ID: 14494
 // Name: UserSettingsVoiceUtils
-// Dependencies: [2136, 1071, 5550, 14381, 504, 2]
+// Dependencies: [2137, 1071, 5602, 14494, 504, 2]
 // Exports: getSelectedNoiseSuppressionOption, handleAutomaticGainControlChange, handleEchoCancellationChange, handleNoiseSuppressionChange, useSelectedNoiseSuppressionOption
 
-// Module 14380 (UserSettingsVoiceUtils)
+// Module 14493 (UserSettingsVoiceUtils)
 import get_initialized from "get initialized" /* 504 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5550 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14381 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14494 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

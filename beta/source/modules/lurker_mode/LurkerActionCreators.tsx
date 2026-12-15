@@ -1,18 +1,18 @@
-// Module ID: 15028
-// Function ID: 15029
+// Module ID: 15145
+// Function ID: 15146
 // Name: LurkerActionCreators
-// Dependencies: [5, 5398, 5121, 1071, 572, 1287, 1257, 2]
+// Dependencies: [5, 5449, 5177, 1071, 572, 1287, 1257, 2]
 // Exports: stopLurking
 
-// Module 15028 (LurkerActionCreators)
+// Module 15145 (LurkerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
-import LurkingStore from "LurkingStore" /* 5121 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import LurkingStore from "LurkingStore" /* 5177 */;
 import size from "module_2" /* 2 */;
 
-let c0, c2, c3, closure_3, closure_4, length, lurkingSource, map;
+let c2, c3, c4, closure_3, closure_4, length, lurkingSource, map;
 
 function stopLurkingAll() {
   return obj(...arguments);
@@ -31,7 +31,7 @@ let obj = function _stopLurkingAll() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -80,7 +80,7 @@ let obj = function _stopLurkingAll() {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "JSON", done: "JSON" };
                                   }
                                 } else {
                                   try {
@@ -127,7 +127,7 @@ let obj = function _stopLurkingAll() {
                                         c5 = 0;
                                       }
                                       c7 = 3;
-                                      return { value: "JSON", done: null };
+                                      return { value: "JSON", done: "JSON" };
                                     }
                                   } catch (tmp18) {
                                     closure_4 = tmp18;
@@ -159,7 +159,7 @@ let obj = function _stopLurkingAll() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp10) {
         c1 = 3;
         throw tmp10;
@@ -170,43 +170,83 @@ let obj = function _stopLurkingAll() {
 };
 obj = function _stopLurking() {
   obj = _asyncToGenerator(async (arg0, value) => {
-    let c1;
     let closure_0 = arg0;
-    if (1 === c3) {
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp2 === 3) {
       if (arg0 === 1) {
-        let c4 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c4 = 3;
-        const obj4 = { value, done: true };
-        return obj4;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        length = closure_130_5.lurkingGuildIds();
-        if (0 !== length.length) {
-          const items = [c0, closure_130_4.getGuildId()];
-          let closure_2 = items.filter(closure_130_0(closure_130_2[6]).isNotNullish);
-          c3 = 2;
-          c4 = 1;
-          const obj5 = { value: closure_130_7(closure_2), done: false };
-          return obj5;
-        }
+        return { value: "JSON", done: "JSON" };
       }
-    } else if (arg0 === 1) {
-      c4 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c4 = 3;
-      obj = { value, done: true };
-      return obj;
+    } else {
+      try {
+        let closure_2;
+        let c0;
+        c4 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_2 = tmp3;
+            let c1 = 0;
+            c0 = undefined;
+            let tmp18 = closure_0;
+            if (closure_0 === undefined) {
+              tmp18 = null;
+            }
+            c0 = tmp18;
+            length = undefined;
+            closure_2 = undefined;
+            c3 = 1;
+            c4 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          if (1 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              const obj4 = { value, done: true };
+              return obj4;
+            } else {
+              length = closure_130_5.lurkingGuildIds();
+              if (0 !== length.length) {
+                const items = [c0, closure_130_4.getGuildId()];
+                closure_2 = items.filter(closure_130_0(closure_130_2[6]).isNotNullish);
+                c3 = 2;
+                c4 = 1;
+                const obj5 = { value: closure_130_7(closure_2), done: false };
+                return obj5;
+              }
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            obj = { value, done: true };
+            return obj;
+          }
+          c4 = 3;
+          return { value: "JSON", done: "JSON" };
+        }
+      } catch (tmp19) {
+        c4 = 3;
+        throw tmp19;
+      }
     }
-    await "JSON";
-    closure_2 = tmp3;
-    let tmp18 = closure_0;
-    if (closure_0 === undefined) {
-      tmp18 = null;
-    }
-    c0 = tmp18;
-    return "formatToPlainString";
   });
   return obj(...arguments);
 };

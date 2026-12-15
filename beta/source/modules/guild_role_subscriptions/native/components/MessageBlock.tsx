@@ -1,16 +1,16 @@
-// Module ID: 13103
-// Function ID: 13104
+// Module ID: 13217
+// Function ID: 13218
 // Name: MessageBlock
-// Dependencies: [19, 17, 21, 575, 5188, 5710, 2]
+// Dependencies: [19, 17, 21, 575, 5244, 5762, 2]
 // Exports: default
 
-// Module 13103 (MessageBlock)
+// Module 13217 (MessageBlock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5710 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

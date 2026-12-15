@@ -1,15 +1,15 @@
-// Module ID: 19567
-// Function ID: 19568
+// Module ID: 19771
+// Function ID: 19772
 // Name: ConsoleConnectionCoachmarkExperiment
-// Dependencies: [7421, 5860, 1071, 1454, 504, 2]
+// Dependencies: [7476, 5912, 1071, 1453, 504, 2]
 // Exports: useIsConsoleConnectionCoachmarkEligible
 
-// Module 19567 (ConsoleConnectionCoachmarkExperiment)
+// Module 19771 (ConsoleConnectionCoachmarkExperiment)
 import get_initialized from "get initialized" /* 504 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7421 */;
-import ConsentStore from "ConsentStore" /* 5860 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
+import ConsentStore from "ConsentStore" /* 5912 */;
 import Constants from "Constants" /* 1071 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let PlatformTypes;
@@ -26,6 +26,7 @@ let closure_6 = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/connections/console_coachmark/ConsoleConnectionCoachmarkExperiment.tsx");
 
 export function useIsConsoleConnectionCoachmarkEligible(YouSettingsCoachmark) {
+  let constants;
   let fetching;
   let obj = { location: YouSettingsCoachmark };
   let enabled = closure_6.useConfig(obj).enabled;

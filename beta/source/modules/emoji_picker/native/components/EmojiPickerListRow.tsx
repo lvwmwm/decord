@@ -1,24 +1,24 @@
-// Module ID: 11042
-// Function ID: 11043
+// Module ID: 11138
+// Function ID: 11139
 // Name: EmojiPickerListRow
-// Dependencies: [19, 17, 1193, 11024, 1229, 21, 5188, 575, 1381, 671, 6765, 11043, 6811, 5906, 5195, 7579, 7580, 1188, 11044, 2]
+// Dependencies: [19, 17, 1193, 11120, 1229, 21, 5244, 575, 1381, 671, 6820, 11139, 6866, 5958, 5251, 7634, 7635, 1188, 11140, 2]
 
-// Module 11042 (EmojiPickerListRow)
+// Module 11138 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import shared from "shared" /* 5195 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import LockIcon from "LockIcon" /* 6765 */;
-import Pressables from "Pressables" /* 6811 */;
-import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 11043 */;
-import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 11044 */;
+import shared from "shared" /* 5251 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import LockIcon from "LockIcon" /* 6820 */;
+import Pressables from "Pressables" /* 6866 */;
+import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 11139 */;
+import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 11140 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11024 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11120 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -84,9 +84,9 @@ class EmojiItem {
       const tmp2Result = FastImageDefault;
       const tmp6Result = shared;
       if (tmp6Result.isThemeDark(ThemeStore.theme)) {
-        tmp2Result2 = tmp2(7579);
+        tmp2Result2 = tmp2(7634);
       } else {
-        tmp2Result2 = tmp2(7580);
+        tmp2Result2 = tmp2(7635);
       }
       obj3 = { uri: tmp4 };
       tmp10Result = tmp10(tmp2Result, obj2);

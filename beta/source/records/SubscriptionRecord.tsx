@@ -1,17 +1,17 @@
-// Module ID: 2185
-// Function ID: 2186
+// Module ID: 2186
+// Function ID: 2187
 // Name: SubscriptionRecord
-// Dependencies: [1409, 2186, 2187, 2188, 1071, 2190, 1391, 2191, 38, 1381, 2192, 2113, 2]
+// Dependencies: [1409, 2187, 2188, 2189, 1071, 2191, 1391, 2192, 38, 1381, 2193, 2114, 2]
 
-// Module 2185 (SubscriptionRecord)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import PremiumSubscription from "PremiumSubscription" /* 2191 */;
+// Module 2186 (SubscriptionRecord)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+import PremiumSubscription from "PremiumSubscription" /* 2192 */;
 import Record from "Record" /* 1409 */;
-import SubscriptionActiveDiscountRecord from "SubscriptionActiveDiscountRecord" /* 2186 */;
-import GooglePlayPriceChangeRecord from "GooglePlayPriceChangeRecord" /* 2187 */;
-import InvoiceRecord from "InvoiceRecord" /* 2188 */;
+import SubscriptionActiveDiscountRecord from "SubscriptionActiveDiscountRecord" /* 2187 */;
+import GooglePlayPriceChangeRecord from "GooglePlayPriceChangeRecord" /* 2188 */;
+import InvoiceRecord from "InvoiceRecord" /* 2189 */;
 import Constants from "Constants" /* 1071 */;
-import BillingConstants from "BillingConstants" /* 2190 */;
+import BillingConstants from "BillingConstants" /* 2191 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ class SubscriptionRecord extends Record {
       tmp9 = basePlanIdForSubscriptionItems;
       const tmp11 = require;
       if (null != renewalMutations) {
-        const tmp11Result = tmp11(2191);
+        const tmp11Result = tmp11(2192);
         const basePlanIdForSubscriptionItems1 = tmp11Result.getBasePlanIdForSubscriptionItems(renewalMutations.items, interval, intervalCount);
         planId2 = basePlanIdForSubscriptionItems1;
         tmp8 = basePlanIdForSubscriptionItems1;

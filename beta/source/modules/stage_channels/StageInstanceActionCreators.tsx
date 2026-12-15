@@ -1,16 +1,17 @@
-// Module ID: 7975
-// Function ID: 7976
+// Module ID: 8038
+// Function ID: 8039
 // Name: StageInstanceActionCreators
 // Dependencies: [5, 1071, 1287, 2]
 // Exports: endStageInstance, startStageInstance, updateStageInstance
 
-// Module 7975 (StageInstanceActionCreators)
+// Module 8038 (StageInstanceActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _startStageInstance() {
+  let constants;
   obj = _asyncToGenerator(async (channel_id, topic, privacy_level, send_start_notification, guild_scheduled_event_id) => {
     let c6 = 0;
     let c5 = 0;

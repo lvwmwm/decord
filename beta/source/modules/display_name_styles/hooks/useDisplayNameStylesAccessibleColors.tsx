@@ -1,13 +1,13 @@
-// Module ID: 10398
-// Function ID: 10399
+// Module ID: 10472
+// Function ID: 10473
 // Name: useDisplayNameStylesAccessibleColors
-// Dependencies: [19, 5189, 504, 1400, 10399, 1397, 5185, 671, 2]
+// Dependencies: [19, 5245, 504, 1400, 10473, 1397, 5241, 671, 2]
 // Exports: useDisplayNameStylesAccessibleColors
 
-// Module 10398 (useDisplayNameStylesAccessibleColors)
+// Module 10472 (useDisplayNameStylesAccessibleColors)
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1397 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/display_name_styles/hooks/useDisplayNameStylesAccessibleColors.tsx");

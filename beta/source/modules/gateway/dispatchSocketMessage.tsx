@@ -1,43 +1,44 @@
-// Module ID: 15500
-// Function ID: 15501
+// Module ID: 15624
+// Function ID: 15625
 // Name: dispatchSocketMessage
-// Dependencies: [109, 5041, 8453, 1408, 5037, 5100, 1389, 5394, 2183, 2184, 3, 5572, 15471, 15458, 9, 504, 15501, 1235, 15502, 9703, 15518, 15618, 572, 1411, 12, 8252, 2110, 1397, 5108, 11510, 8391, 15620, 5941, 7690, 7799, 8837, 5960, 6120, 11917, 2109, 15621, 2]
+// Dependencies: [109, 5097, 8520, 1408, 502, 5093, 5156, 1389, 5445, 2184, 2185, 3, 5624, 15595, 15582, 9, 504, 15625, 1235, 15626, 9776, 15642, 15751, 572, 1411, 12, 8320, 2111, 1397, 5164, 11609, 8458, 15753, 5993, 7746, 7862, 8912, 6012, 6172, 12033, 2110, 15754, 2]
 // Exports: default
 
-// Module 15500 (dispatchSocketMessage)
+// Module 15624 (dispatchSocketMessage)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore2 from "ChannelStore" /* 5037 */;
-import ChannelRecord from "ChannelRecord" /* 5041 */;
-import SubscriptionPlanActionCreatorsAll from "SubscriptionPlanActionCreators" /* 7690 */;
-import UserActionCreatorsAll from "UserActionCreators" /* 7799 */;
-import convertServerThreadMemberDefault from "convertServerThreadMember" /* 8252 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8837 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15458 */;
-import ReadyPayloadUtilsAll from "ReadyPayloadUtils" /* 15501 */;
-import isUserSettingsOpen from "isUserSettingsOpen" /* 15620 */;
-import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15621 */;
+import ChannelStore2 from "ChannelStore" /* 5093 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import SubscriptionPlanActionCreatorsAll from "SubscriptionPlanActionCreators" /* 7746 */;
+import UserActionCreatorsAll from "UserActionCreators" /* 7862 */;
+import convertServerThreadMemberDefault from "convertServerThreadMember" /* 8320 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15582 */;
+import ReadyPayloadUtilsAll from "ReadyPayloadUtils" /* 15625 */;
+import isUserSettingsOpen from "isUserSettingsOpen" /* 15753 */;
+import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15754 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8453 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8520 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5394 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import ActionBatcher_mod from "ActionBatcher" /* 15471 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import ActionBatcher_mod from "ActionBatcher" /* 15595 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const ChannelStore = ChannelStore2;
-let _require, importDefault, op, purchase_token_hash, timestamps;
+let _require, from_session_id, importDefault, op, purchase_token_hash, timestamps;
 
-let tmp;
-const actions_BillingActionCreators = tmp(5941);
-const f109476 = (sessionId) => {
+let tmp3;
+const actions_BillingActionCreators = tmp3(5993);
+const f110534 = (sessionId) => {
   let activities;
   let hidden_activities;
   const obj = {
@@ -61,7 +62,7 @@ const f109476 = (sessionId) => {
           obj2 = { isCountDown: tmp8 };
           const merged1 = Object.assign(timestamps.timestamps);
           tmp2 = obj;
-          tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[11]).ActivityTypes.LISTENING;
+          tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[12]).ActivityTypes.LISTENING;
         }
       }
       return tmp2;
@@ -89,7 +90,7 @@ function defineSimpleDispatch(arg0, dispatch) {
         },
       dispatch
     };
-    closure_21[tmp2] = obj;
+    closure_22[tmp2] = obj;
     continue;
   }
 }
@@ -97,7 +98,7 @@ function definePreloadableDispatch(arg0, preload, dispatch) {
   const tmp = arg0[Symbol.iterator]();
   while (tmp !== undefined) {
     let obj = { preload, dispatch };
-    closure_21[tmp2] = obj;
+    closure_22[tmp2] = obj;
     continue;
   }
 }
@@ -139,7 +140,7 @@ function dispatchOrResetSocket(arg0) {
   const dispatchResult = obj.dispatch(arg0);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -162,11 +163,11 @@ function dispatchGuildMemberAdd(guild_id, author, member) {
   ({ roles, nick, avatar, avatar_decoration_data, flags, premium_since, pending, joined_at, communication_disabled_until, unusual_dm_activity_until } = member);
   ({ collectibles, display_name_styles, member_gaming_leaderboard_data } = member);
   member = GuildMemberStore.getMember(guild_id, author.id);
-  const obj = obj5(2110);
+  const obj = obj5(2111);
   const result = obj.parseServerUserCollectibles(collectibles);
   const obj2 = obj5(1397);
   const result1 = obj2.parseServerDisplayNameStyles(display_name_styles);
-  const obj3 = obj5(5108);
+  const obj3 = obj5(5164);
   const result2 = obj3.parseServerMemberGamingLeaderboardData(member_gaming_leaderboard_data);
   let isEqualResult = null != member && member.nick === nick && member.avatar === avatar;
   if (isEqualResult) {
@@ -175,8 +176,8 @@ function dispatchGuildMemberAdd(guild_id, author, member) {
   }
   if (isEqualResult) {
     let avatarDecoration = member.avatarDecoration;
-    const isEqualAvatarDecoration = tmp2(2109).isEqualAvatarDecoration;
-    obj5(2109);
+    const isEqualAvatarDecoration = tmp2(2110).isEqualAvatarDecoration;
+    obj5(2110);
     if (avatarDecoration == null) {
       avatarDecoration = null;
     }
@@ -257,7 +258,7 @@ function dispatchGuildMemberAdd(guild_id, author, member) {
     const dispatchResult = obj6.dispatch(obj5);
     dispatchResult.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -270,7 +271,7 @@ let closure_4 = ["newly_created"];
 let closure_6 = ChannelRecord.createChannelRecordFromServer;
 const ChannelLoader = ChannelStore2.ChannelLoader;
 let tmp2 = new LoggerDefault("ConnectionStore");
-let closure_16 = tmp2;
+let closure_17 = tmp2;
 let ActionBatcher = ActionBatcher_mod;
 const importDefaultResult4 = new ActionBatcher(GatewaySocketSingleton.socket, (arg0, id) => {
   let bitrate;
@@ -337,7 +338,7 @@ const importDefaultResult31 = new ActionBatcher(GatewaySocketSingleton.socket, (
   updates.push(arg1);
   return tmp;
 }, (arg0) => "PRESENCE_UPDATE" !== arg0 && "GUILD_MEMBERS_CHUNK" !== arg0);
-let closure_21 = {};
+let closure_22 = {};
 let result = definePreloadableDispatch(["INITIAL_GUILD"], (data_mode) => {
   let guildIds = null;
   if ("full" !== data_mode.data_mode) {
@@ -347,7 +348,6 @@ let result = definePreloadableDispatch(["INITIAL_GUILD"], (data_mode) => {
   return guildIds;
 }, (arg0) => {
   let currentUser;
-  let logger;
   let closure_0 = arg0;
   const initialGuild = TTITrackerDefault.initialGuild;
   initialGuild.measure(() => {
@@ -355,7 +355,7 @@ let result = definePreloadableDispatch(["INITIAL_GUILD"], (data_mode) => {
     Emitter.batched(() => {
       let voice_states;
       let obj = ReadyPayloadUtilsAll;
-      const hydrateInitialGuildResult = obj.hydrateInitialGuild(closure_1_0, closure_0(dependencyMap[13]).socket.identifyStartTime);
+      const hydrateInitialGuildResult = obj.hydrateInitialGuild(closure_1_0, closure_0(dependencyMap[14]).socket.identifyStartTime);
       const tmp2 = closure_1_0;
       if (null != currentUser.getCurrentUser()) {
         const obj2 = { type: "GUILD_CREATE", guild: hydrateInitialGuildResult };
@@ -363,7 +363,7 @@ let result = definePreloadableDispatch(["INITIAL_GUILD"], (data_mode) => {
         const dispatchResult = obj3.dispatch(obj2);
         dispatchResult.catch((error) => {
           logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-          const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+          const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
           obj = { error, action: obj.type };
           result = socket.resetSocketOnDispatchError(obj);
         });
@@ -389,7 +389,7 @@ let result = definePreloadableDispatch(["INITIAL_GUILD"], (data_mode) => {
         const dispatchResult1 = obj5.dispatch(obj4);
         dispatchResult1.catch((error) => {
           logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-          const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+          const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
           obj = { error, action: obj.type };
           result = socket.resetSocketOnDispatchError(obj);
         });
@@ -407,10 +407,10 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
     Emitter.batched(() => {
       let tmp = closure_1_1;
       let tmp2 = closure_1_3;
-      const hydrateReadySupplemental = closure_1_1(closure_1_3[14]).hydrateReadySupplemental;
+      const hydrateReadySupplemental = closure_1_1(closure_1_3[15]).hydrateReadySupplemental;
       const measureResult = hydrateReadySupplemental.measure(() => {
-        const obj = closure_2_2(closure_2_3[16]);
-        return obj.hydrateReadySupplementalPayload(found, closure_2_0(closure_2_3[13]).socket.identifyStartTime);
+        const obj = closure_2_2(closure_2_3[17]);
+        return obj.hydrateReadySupplementalPayload(found, closure_2_0(closure_2_3[14]).socket.identifyStartTime);
       });
       const guilds = measureResult.guilds;
       const found = guilds.filter((unavailable) => true !== unavailable.unavailable);
@@ -421,7 +421,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
           let activities1;
           activities = activities.activities;
           const tmp = id;
-          const tmp2 = presences(items[40]);
+          const tmp2 = presences(items[41]);
           if (activities == null) {
             activities = [];
           }
@@ -452,7 +452,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
                   obj2 = { isCountDown: tmp8 };
                   const merged1 = Object.assign(timestamps.timestamps);
                   tmp2 = obj;
-                  tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[11]).ActivityTypes.LISTENING;
+                  tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[12]).ActivityTypes.LISTENING;
                 }
               }
               return tmp2;
@@ -473,7 +473,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
         let activities1;
         activities = activities.activities;
         const tmp = id;
-        const tmp2 = presences(items[40]);
+        const tmp2 = presences(items[41]);
         if (activities == null) {
           activities = [];
         }
@@ -504,7 +504,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
                 obj2 = { isCountDown: tmp8 };
                 const merged1 = Object.assign(timestamps.timestamps);
                 tmp2 = obj;
-                tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[11]).ActivityTypes.LISTENING;
+                tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[12]).ActivityTypes.LISTENING;
               }
             }
             return tmp2;
@@ -521,14 +521,14 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
         prop = [];
       }
       const lazyPrivateChannels = prop.map((item) => closure_1_6(item));
-      const dispatchReadySupplemental = tmp(tmp2[14]).dispatchReadySupplemental;
+      const dispatchReadySupplemental = tmp(tmp2[15]).dispatchReadySupplemental;
       dispatchReadySupplemental.measure(() => {
         const obj = { type: "CONNECTION_OPEN_SUPPLEMENTAL", guilds: found, presences, lazyPrivateChannels };
         const obj2 = DispatcherDefault;
         const dispatchResult = obj2.dispatch(obj);
         dispatchResult.catch((error) => {
           logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-          const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+          const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
           obj = { error, action: obj.type };
           result = socket.resetSocketOnDispatchError(obj);
         });
@@ -558,25 +558,25 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
         });
       });
       let obj = { type: "VOICE_STATE_UPDATES", voiceStates: items, initial: true };
-      const tmpResult = tmp(tmp2[22]);
+      const tmpResult = tmp(tmp2[23]);
       let dispatchResult = tmpResult.dispatch(obj);
       dispatchResult.catch((error) => {
         logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-        const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+        const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
         obj = { error, action: obj.type };
         result = socket.resetSocketOnDispatchError(obj);
       });
-      const localVoiceState = closure_1_0(tmp2[13]).localVoiceState;
+      const localVoiceState = closure_1_0(tmp2[14]).localVoiceState;
       localVoiceState.update();
     });
   });
   const timerId = setTimeout(() => {
     const obj = { type: "POST_CONNECTION_OPEN" };
-    const obj2 = closure_1(closure_3[22]);
+    const obj2 = closure_1(closure_3[23]);
     const dispatchResult = obj2.dispatch(obj);
     dispatchResult.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -630,7 +630,7 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
     let dispatchResult = obj2.dispatch(obj);
     const catchPromise = dispatchResult.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -641,10 +641,10 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
     let measureResult = ready.measure(() => {
       const Emitter = get_initializedDefault.Emitter;
       Emitter.batched(() => {
-        const hydrateReady = closure_1_1(closure_1_3[14]).hydrateReady;
+        const hydrateReady = closure_1_1(closure_1_3[15]).hydrateReady;
         const measureResult = hydrateReady.measure(() => {
-          const obj = closure_2_2(closure_2_3[16]);
-          return obj.hydrateReadyPayloadPrioritized(initialPrivateChannels, user(closure_2_3[13]).socket.identifyStartTime, unavailableGuilds);
+          const obj = closure_2_2(closure_2_3[17]);
+          return obj.hydrateReadyPayloadPrioritized(initialPrivateChannels, user(closure_2_3[14]).socket.identifyStartTime, unavailableGuilds);
         });
         const private_channels = measureResult.private_channels;
         const initialPrivateChannels = private_channels.map((item) => closure_1_6(item));
@@ -657,7 +657,7 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
         const geoRestrictedGuilds = guilds2.filter((geo_restricted) => true === geo_restricted.geo_restricted);
         let result;
         if (null != initialPrivateChannels.user_settings_proto) {
-          let obj = user(tmp2[17]);
+          let obj = user(tmp2[18]);
           result = obj.b64ToPreloadedUserSettingsProto(initialPrivateChannels.user_settings_proto);
         }
         const notification_settings = initialPrivateChannels.notification_settings;
@@ -667,23 +667,22 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
         }
         let result1;
         if (null != prop) {
-          let obj2 = user(tmp2[18]);
+          let obj2 = user(tmp2[19]);
           result1 = obj2.b64ToDeclarativeSettingsProto(initialPrivateChannels.notification_settings.declarative_settings_proto);
         }
-        closure_1_1(closure_1_3[19])("AllGatewayConnectionStores", () => initialPrivateChannels(geoRestrictedGuilds[20]));
-        const dispatchReady = tmp(tmp2[14]).dispatchReady;
+        closure_1_1(closure_1_3[20])("AllGatewayConnectionStores", () => initialPrivateChannels(geoRestrictedGuilds[21]));
+        const dispatchReady = tmp(tmp2[15]).dispatchReady;
         dispatchReady.measure(() => {
           let apex_experiments;
           let country_code;
           let guild_join_requests;
           let linked_users;
-          let logger;
           let obj2;
           let qos_token;
           let regional_feature_config;
           let relationships;
           let sessions;
-          let obj = { type: "CONNECTION_OPEN", sessionId: user.session_id, authSessionIdHash: user.auth_session_id_hash, staticAuthSessionId: user.static_client_session_id, user: user.user, users: user.users, guilds, initialPrivateChannels, unavailableGuilds, readState: user.read_state, userGuildSettings: user.user_guild_settings, tutorial: user.tutorial, relationships, gameRelationships: user.game_relationships, friendSuggestionCount: user.friend_suggestion_count, analyticsToken: user.analytics_token, experiments: user.experiments, connectedAccounts: user.connected_accounts, guildExperiments: user.guild_experiments, apexExperiments: apex_experiments, requiredAction: user.required_action, consents: user.consents, sessions: sessions.map(f109476), pendingPayments: user.pending_payments, countryCode: country_code, guildJoinRequests: guild_join_requests, userSettingsProto: result, apiCodeVersion: user.api_code_version, auth: user.auth, notificationSettings: obj2, geoRestrictedGuilds, explicitContentScanVersion: user.explicit_content_scan_version, failedStates: user.failed_states, linkedUsers: linked_users, regionalFeatureConfig: regional_feature_config, qosToken: qos_token };
+          let obj = { type: "CONNECTION_OPEN", sessionId: user.session_id, authSessionIdHash: user.auth_session_id_hash, staticAuthSessionId: user.static_client_session_id, user: user.user, users: user.users, guilds, initialPrivateChannels, unavailableGuilds, readState: user.read_state, userGuildSettings: user.user_guild_settings, tutorial: user.tutorial, relationships, gameRelationships: user.game_relationships, friendSuggestionCount: user.friend_suggestion_count, analyticsToken: user.analytics_token, experiments: user.experiments, connectedAccounts: user.connected_accounts, guildExperiments: user.guild_experiments, apexExperiments: apex_experiments, requiredAction: user.required_action, consents: user.consents, sessions: sessions.map(f110534), pendingPayments: user.pending_payments, countryCode: country_code, guildJoinRequests: guild_join_requests, userSettingsProto: result, apiCodeVersion: user.api_code_version, auth: user.auth, notificationSettings: obj2, geoRestrictedGuilds, explicitContentScanVersion: user.explicit_content_scan_version, failedStates: user.failed_states, linkedUsers: linked_users, regionalFeatureConfig: regional_feature_config, qosToken: qos_token };
           relationships = user.relationships;
           if (relationships == null) {
             relationships = [];
@@ -702,50 +701,50 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
           regional_feature_config = user.regional_feature_config;
           qos_token = user.qos_token;
           obj2 = { flags: user.notification_settings.flags, declarativeSettings: result1 };
-          const obj3 = unavailableGuilds(dependencyMap[22]);
+          const obj3 = unavailableGuilds(dependencyMap[23]);
           const dispatchResult = obj3.dispatch(obj);
           dispatchResult.catch((error) => {
             logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-            const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+            const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
             obj = { error, action: obj.type };
             result = socket.resetSocketOnDispatchError(obj);
           });
         });
         if (null != initialPrivateChannels.auth_token) {
           let obj3 = { type: "UPDATE_TOKEN", token: initialPrivateChannels.auth_token, userId: initialPrivateChannels.user.id };
-          const tmpResult = closure_1_1(closure_1_3[22]);
+          const tmpResult = closure_1_1(closure_1_3[23]);
           let dispatchResult = tmpResult.dispatch(obj3);
           dispatchResult.catch((error) => {
             logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-            const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+            const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
             obj = { error, action: obj.type };
             result = socket.resetSocketOnDispatchError(obj);
           });
         }
         if (null != initialPrivateChannels.ad_personalization_toggles_disabled) {
           const obj4 = { type: "AD_PERSONALIZATION_TOGGLES_RESTRICTED", disabled: initialPrivateChannels.ad_personalization_toggles_disabled };
-          const tmpResult3 = closure_1_1(closure_1_3[22]);
+          const tmpResult3 = closure_1_1(closure_1_3[23]);
           const dispatchResult1 = tmpResult3.dispatch(obj4);
           dispatchResult1.catch((error) => {
             logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-            const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+            const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
             obj = { error, action: obj.type };
             result = socket.resetSocketOnDispatchError(obj);
           });
         }
-        const obj7 = user(closure_1_3[21]);
+        const obj7 = user(closure_1_3[22]);
         const pinotReadyAction = obj7.getPinotReadyAction(initialPrivateChannels);
-        const tmpResult4 = closure_1_1(closure_1_3[22]);
+        const tmpResult4 = closure_1_1(closure_1_3[23]);
         const dispatchResult2 = tmpResult4.dispatch(pinotReadyAction);
         dispatchResult2.catch((error) => {
           logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-          const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+          const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
           obj = { error, action: obj.type };
           result = socket.resetSocketOnDispatchError(obj);
         });
-        const localPresenceState = user(tmp2[13]).localPresenceState;
+        const localPresenceState = user(tmp2[14]).localPresenceState;
         localPresenceState.update();
-        const localVoiceState = user(tmp2[13]).localVoiceState;
+        const localVoiceState = user(tmp2[14]).localVoiceState;
         localVoiceState.update();
       });
     });
@@ -758,7 +757,7 @@ defineSimpleDispatch(["STATE_UPDATE"], (apex_experiments) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -775,16 +774,16 @@ defineSimpleDispatch(["EXPERIMENT_SESSION_OVERRIDE_DELETE"], (experimentName) =>
 });
 defineSimpleDispatch(["RESUMED"], () => {
   let obj;
-  const localPresenceState = obj(15458).localPresenceState;
+  const localPresenceState = obj(15582).localPresenceState;
   localPresenceState.forceUpdate();
-  const localVoiceState = obj(15458).localVoiceState;
+  const localVoiceState = obj(15582).localVoiceState;
   localVoiceState.forceUpdate();
   obj = { type: "CONNECTION_RESUMED" };
   const obj2 = DispatcherDefault;
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -800,7 +799,7 @@ defineSimpleDispatch(["TYPING_START"], (guildId) => {
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -811,7 +810,7 @@ defineSimpleDispatch(["ACTIVITY_START"], (userId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -822,7 +821,7 @@ defineSimpleDispatch(["ACTIVITY_USER_ACTION"], (actionType) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -861,7 +860,7 @@ let result2 = definePreloadableDispatch(["MESSAGE_CREATE"], (guild_id) => {
     const dispatchResult = obj2.dispatch(obj);
     dispatchResult.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -900,7 +899,7 @@ const result3 = definePreloadableDispatch(["MESSAGE_UPDATE"], (guild_id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -914,7 +913,7 @@ const result4 = definePreloadableDispatch(["MESSAGE_DELETE"], (guild_id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -928,7 +927,7 @@ const result5 = definePreloadableDispatch(["MESSAGE_DELETE_BULK"], (guild_id) =>
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -939,7 +938,7 @@ const result6 = definePreloadableDispatch(["MESSAGE_ACK"], (channel_id) => Chann
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -950,7 +949,7 @@ defineSimpleDispatch(["GUILD_FEATURE_ACK"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -961,7 +960,7 @@ defineSimpleDispatch(["USER_NON_CHANNEL_ACK"], (ackType) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -972,7 +971,7 @@ defineSimpleDispatch(["CONJURING_PROJECT_CREATE_PROGRESS"], (nonce) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -988,7 +987,7 @@ defineSimpleDispatch(["CONJURING_PROJECT_UPDATE"], (projectId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -999,7 +998,7 @@ defineSimpleDispatch(["APPLICATION_FRAME_UPDATE"], (projectId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1020,7 +1019,7 @@ defineSimpleDispatch(["CONJURING_TURN_SETTLED"], (projectId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1034,7 +1033,7 @@ const result7 = definePreloadableDispatch(["CHANNEL_PINS_ACK"], (guild_id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1048,7 +1047,7 @@ const result8 = definePreloadableDispatch(["CHANNEL_PINS_UPDATE"], (guild_id) =>
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1062,7 +1061,7 @@ const result9 = definePreloadableDispatch(["CHANNEL_CREATE", "CHANNEL_DELETE"], 
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1073,7 +1072,7 @@ defineSimpleDispatch(["VOICE_CHANNEL_STATUS_UPDATE"], (id, type) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1086,7 +1085,7 @@ defineSimpleDispatch(["VOICE_CHANNEL_START_TIME_UPDATE"], (id, type) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1099,7 +1098,7 @@ defineSimpleDispatch(["CHANNEL_INFO"], (guildId, type) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1110,7 +1109,7 @@ defineSimpleDispatch(["CHANNEL_MEMBER_COUNT_UPDATE"], (guildId, type) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1130,7 +1129,7 @@ const result11 = definePreloadableDispatch(["THREAD_CREATE", "THREAD_UPDATE", "T
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1165,7 +1164,7 @@ const result12 = definePreloadableDispatch(["THREAD_LIST_SYNC"], (guild_id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1176,7 +1175,7 @@ defineSimpleDispatch(["THREAD_MEMBER_UPDATE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1195,7 +1194,7 @@ defineSimpleDispatch(["THREAD_MEMBERS_UPDATE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1209,7 +1208,7 @@ defineSimpleDispatch(["FORUM_UNREADS"], (permission_denied) => {
     const dispatchResult = obj2.dispatch(obj);
     dispatchResult.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1224,7 +1223,7 @@ defineSimpleDispatch(["CHANNEL_RECIPIENT_ADD", "CHANNEL_RECIPIENT_REMOVE"], (cha
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1244,7 +1243,7 @@ const result13 = definePreloadableDispatch(["GUILD_CREATE"], (data_mode) => {
     const dispatchResult = obj7.dispatch(obj2);
     dispatchResult.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1256,7 +1255,7 @@ const result13 = definePreloadableDispatch(["GUILD_CREATE"], (data_mode) => {
     const dispatchResult1 = obj3.dispatch(obj4);
     dispatchResult1.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1282,7 +1281,7 @@ const result13 = definePreloadableDispatch(["GUILD_CREATE"], (data_mode) => {
     const dispatchResult2 = obj5.dispatch(obj6);
     dispatchResult2.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1294,7 +1293,7 @@ defineSimpleDispatch(["GUILD_UPDATE"], (guild) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1304,7 +1303,7 @@ defineSimpleDispatch(["GUILD_UPDATE"], (guild) => {
     const dispatchResult1 = tmpResult.dispatch(obj3);
     dispatchResult1.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1316,7 +1315,7 @@ defineSimpleDispatch(["GUILD_PRUNE_UPDATE"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1346,7 +1345,7 @@ defineSimpleDispatch(["GUILD_BULK_BAN_UPDATE"], (guildId) => {
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1357,7 +1356,7 @@ defineSimpleDispatch(["GUILD_DELETE"], (guild) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1368,7 +1367,7 @@ defineSimpleDispatch(["GUILD_DELETE"], (guild) => {
     const dispatchResult1 = tmpResult.dispatch(obj3);
     dispatchResult1.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1378,7 +1377,7 @@ defineSimpleDispatch(["GUILD_DELETE"], (guild) => {
     const dispatchResult2 = tmpResult2.dispatch(obj4);
     dispatchResult2.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1399,7 +1398,7 @@ defineSimpleDispatch(["GUILD_MEMBERS_CHUNK"], (arg0) => {
         let activities1;
         activities = activities.activities;
         const tmp = id;
-        const tmp2 = presences(items[40]);
+        const tmp2 = presences(items[41]);
         if (activities == null) {
           activities = [];
         }
@@ -1430,7 +1429,7 @@ defineSimpleDispatch(["GUILD_MEMBERS_CHUNK"], (arg0) => {
                 obj2 = { isCountDown: tmp8 };
                 const merged1 = Object.assign(timestamps.timestamps);
                 tmp2 = obj;
-                tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[11]).ActivityTypes.LISTENING;
+                tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[12]).ActivityTypes.LISTENING;
               }
             }
             return tmp2;
@@ -1459,7 +1458,7 @@ defineSimpleDispatch(["THREAD_MEMBER_LIST_UPDATE"], (arg0) => {
     const dispatchResult = obj2.dispatch(obj);
     dispatchResult.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1470,7 +1469,7 @@ defineSimpleDispatch(["THREAD_MEMBER_LIST_UPDATE"], (arg0) => {
         let activities1;
         activities = activities.activities;
         const tmp = id;
-        const tmp2 = presences(items[40]);
+        const tmp2 = presences(items[41]);
         if (activities == null) {
           activities = [];
         }
@@ -1501,7 +1500,7 @@ defineSimpleDispatch(["THREAD_MEMBER_LIST_UPDATE"], (arg0) => {
                 obj2 = { isCountDown: tmp8 };
                 const merged1 = Object.assign(timestamps.timestamps);
                 tmp2 = obj;
-                tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[11]).ActivityTypes.LISTENING;
+                tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[12]).ActivityTypes.LISTENING;
               }
             }
             return tmp2;
@@ -1524,14 +1523,14 @@ defineSimpleDispatch(["GUILD_BAN_ADD", "GUILD_BAN_REMOVE", "GUILD_MEMBER_ADD", "
   let obj3;
   let obj4;
   const obj = { type, guildId: guildId.guild_id, user: guildId.user, avatar: guildId.avatar, avatarDecoration: guildId.avatar_decoration_data, roles: guildId.roles, nick: guildId.nick, premiumSince: guildId.premium_since, isPending: guildId.pending, joinedAt: guildId.joined_at, communicationDisabledUntil: guildId.communication_disabled_until, unusualDMActivityUntil: guildId.unusual_dm_activity_until, flags: guildId.flags, collectibles: obj2.parseServerUserCollectibles(guildId.collectibles), displayNameStyles: obj3.parseServerDisplayNameStyles(guildId.display_name_styles), gamingLeaderboardData: obj4.parseServerMemberGamingLeaderboardData(guildId.member_gaming_leaderboard_data) };
-  obj2 = obj(2110);
+  obj2 = obj(2111);
   obj3 = obj(1397);
-  obj4 = obj(5108);
+  obj4 = obj(5164);
   const obj5 = DispatcherDefault;
   const dispatchResult = obj5.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1545,7 +1544,7 @@ const result14 = definePreloadableDispatch(["GUILD_ROLE_CREATE", "GUILD_ROLE_UPD
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1559,7 +1558,7 @@ const result15 = definePreloadableDispatch(["GUILD_ROLE_DELETE"], (guild_id) => 
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1570,7 +1569,7 @@ defineSimpleDispatch(["GUILD_EMOJIS_UPDATE"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1581,7 +1580,7 @@ defineSimpleDispatch(["GUILD_STICKERS_UPDATE"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1592,7 +1591,7 @@ defineSimpleDispatch(["GUILD_INTEGRATIONS_UPDATE"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1603,7 +1602,7 @@ defineSimpleDispatch(["INTEGRATION_CREATE"], (application) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1614,7 +1613,7 @@ defineSimpleDispatch(["INTEGRATION_UPDATE"], (application) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1625,7 +1624,7 @@ defineSimpleDispatch(["INTEGRATION_DELETE"], (applicationId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1636,7 +1635,7 @@ defineSimpleDispatch(["USER_UPDATE"], (user) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1657,7 +1656,7 @@ defineSimpleDispatch(["USER_SETTINGS_PROTO_UPDATE"], (settings) => {
       const dispatchResult = obj4.dispatch(obj2);
       dispatchResult.catch((error) => {
         logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-        const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+        const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
         obj = { error, action: obj.type };
         result = socket.resetSocketOnDispatchError(obj);
       });
@@ -1672,7 +1671,7 @@ defineSimpleDispatch(["USER_GUILD_SETTINGS_UPDATE"], (arg0) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1683,7 +1682,7 @@ defineSimpleDispatch(["USER_CONNECTIONS_UPDATE"], () => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1694,7 +1693,7 @@ defineSimpleDispatch(["USER_REQUIRED_ACTION_UPDATE"], (requiredAction) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1706,7 +1705,7 @@ defineSimpleDispatch(["USER_NOTE_UPDATE"], (arg0) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1719,7 +1718,7 @@ defineSimpleDispatch(["RELATIONSHIP_ADD"], (id) => {
   const dispatchResult = obj3.dispatch(obj2);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1735,7 +1734,7 @@ defineSimpleDispatch(["RELATIONSHIP_REMOVE"], (user_ignored) => {
   const dispatchResult = obj3.dispatch(obj2);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1748,7 +1747,7 @@ defineSimpleDispatch(["RELATIONSHIP_UPDATE"], (id) => {
   const dispatchResult = obj3.dispatch(obj2);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1759,7 +1758,7 @@ defineSimpleDispatch(["GAME_RELATIONSHIP_ADD"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1770,7 +1769,7 @@ defineSimpleDispatch(["GAME_RELATIONSHIP_REMOVE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1811,7 +1810,7 @@ defineSimpleDispatch(["PRESENCE_UPDATE"], (hidden_activities) => {
           obj2 = { isCountDown: tmp8 };
           const merged1 = Object.assign(timestamps.timestamps);
           tmp2 = obj;
-          tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[11]).ActivityTypes.LISTENING;
+          tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[12]).ActivityTypes.LISTENING;
         }
       }
       return tmp2;
@@ -1830,7 +1829,7 @@ defineSimpleDispatch(["PRESENCES_REPLACE"], (arr) => {
       let activities1;
       activities = activities.activities;
       const tmp = id;
-      const tmp2 = presences(items[40]);
+      const tmp2 = presences(items[41]);
       if (activities == null) {
         activities = [];
       }
@@ -1861,7 +1860,7 @@ defineSimpleDispatch(["PRESENCES_REPLACE"], (arr) => {
               obj2 = { isCountDown: tmp8 };
               const merged1 = Object.assign(timestamps.timestamps);
               tmp2 = obj;
-              tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[11]).ActivityTypes.LISTENING;
+              tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[12]).ActivityTypes.LISTENING;
             }
           }
           return tmp2;
@@ -1878,18 +1877,18 @@ defineSimpleDispatch(["PRESENCES_REPLACE"], (arr) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
 });
 defineSimpleDispatch(["SESSIONS_REPLACE"], (arr) => {
-  const obj = { type: "SESSIONS_REPLACE", sessions: arr.map(f109476) };
+  const obj = { type: "SESSIONS_REPLACE", sessions: arr.map(f110534) };
   const obj2 = DispatcherDefault;
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1907,7 +1906,7 @@ defineSimpleDispatch(["VOICE_SERVER_UPDATE"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1918,7 +1917,7 @@ defineSimpleDispatch(["CALL_CREATE"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1945,7 +1944,7 @@ defineSimpleDispatch(["CALL_CREATE"], (channelId) => {
     const dispatchResult1 = tmpResult.dispatch(obj3);
     dispatchResult1.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1957,7 +1956,7 @@ defineSimpleDispatch(["CALL_UPDATE"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1968,7 +1967,7 @@ defineSimpleDispatch(["CALL_DELETE"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1979,7 +1978,7 @@ defineSimpleDispatch(["OAUTH2_TOKEN_CREATE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1990,7 +1989,7 @@ defineSimpleDispatch(["OAUTH2_TOKEN_DELETE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2001,7 +2000,7 @@ defineSimpleDispatch(["OAUTH2_TOKEN_REVOKE"], (accessToken) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2012,7 +2011,7 @@ defineSimpleDispatch(["RECENT_MENTION_DELETE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2023,13 +2022,13 @@ defineSimpleDispatch(["SAVED_MESSAGE_CREATE"], (body) => {
   let obj3;
   const obj = { type: "SAVED_MESSAGE_CREATE", savedMessage: obj2.savedMessageCreateObjectToClient(body), messages: obj3.getSavedMessagesRawMessages(items) };
   items = [body];
-  obj2 = obj(11510);
-  obj3 = obj(11510);
+  obj2 = obj(11609);
+  obj3 = obj(11609);
   const obj4 = DispatcherDefault;
   const dispatchResult = obj4.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2037,12 +2036,12 @@ defineSimpleDispatch(["SAVED_MESSAGE_CREATE"], (body) => {
 defineSimpleDispatch(["SAVED_MESSAGE_DELETE"], (channelId) => {
   let obj2;
   const obj = { type: "SAVED_MESSAGE_DELETE", savedMessageData: obj2.savedMessageDeleteObjectToClient(channelId) };
-  obj2 = obj(11510);
+  obj2 = obj(11609);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2053,7 +2052,7 @@ defineSimpleDispatch(["FRIEND_SUGGESTION_CREATE"], (suggestion) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2064,7 +2063,7 @@ defineSimpleDispatch(["FRIEND_SUGGESTION_DELETE"], (suggestedUserId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2075,17 +2074,17 @@ defineSimpleDispatch(["WEBHOOKS_UPDATE"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
 });
 defineSimpleDispatch(["MESSAGE_REACTION_ADD", "MESSAGE_REACTION_REMOVE"], (type, type2) => {
   let obj;
-  let hasItem = type.type !== obj(8391).ReactionTypes.SOUND;
+  let hasItem = type.type !== obj(8458).ReactionTypes.SOUND;
   const tmp = obj;
   if (hasItem) {
-    const SUPPORTED_REACTION_TYPES = tmp(8391).SUPPORTED_REACTION_TYPES;
+    const SUPPORTED_REACTION_TYPES = tmp(8458).SUPPORTED_REACTION_TYPES;
     hasItem = SUPPORTED_REACTION_TYPES.has(type.type);
   }
   if (hasItem) {
@@ -2095,7 +2094,7 @@ defineSimpleDispatch(["MESSAGE_REACTION_ADD", "MESSAGE_REACTION_REMOVE"], (type,
     const dispatchResult = obj2.dispatch(obj);
     dispatchResult.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -2107,12 +2106,12 @@ defineSimpleDispatch(["MESSAGE_POLL_VOTE_ADD", "MESSAGE_POLL_VOTE_REMOVE"], (cha
   if ("MESSAGE_POLL_VOTE_ADD" === arg1) {
     str = "MESSAGE_REACTION_ADD";
   }
-  obj = { type: str, channelId: channelId.channel_id, messageId: channelId.message_id, userId: channelId.user_id, emoji: { id: channelId.answer_id, name: "" }, reactionType: obj(8391).ReactionTypes.VOTE };
+  obj = { type: str, channelId: channelId.channel_id, messageId: channelId.message_id, userId: channelId.user_id, emoji: { id: channelId.answer_id, name: "" }, reactionType: obj(8458).ReactionTypes.VOTE };
   const obj2 = DispatcherDefault;
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2124,7 +2123,7 @@ defineSimpleDispatch(["MESSAGE_POLL_VOTE_ADD_MANY"], (channelId) => {
     channelId: channelId.channel_id,
     messageId: channelId.message_id,
     reactions: votes.map((answer_id) => {
-      obj = { emoji: { id: answer_id.answer_id, name: "" }, reactionType: obj(dependencyMap[30]).ReactionTypes.VOTE };
+      obj = { emoji: { id: answer_id.answer_id, name: "" }, reactionType: obj(dependencyMap[31]).ReactionTypes.VOTE };
       const merged = Object.assign(answer_id);
       return obj;
     })
@@ -2134,7 +2133,7 @@ defineSimpleDispatch(["MESSAGE_POLL_VOTE_ADD_MANY"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2145,7 +2144,7 @@ defineSimpleDispatch(["MESSAGE_REACTION_REMOVE_ALL"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2156,7 +2155,7 @@ defineSimpleDispatch(["MESSAGE_REACTION_REMOVE_EMOJI"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2167,7 +2166,7 @@ defineSimpleDispatch(["MESSAGE_REACTION_ADD_MANY"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2178,7 +2177,7 @@ defineSimpleDispatch(["PAYMENT_UPDATE"], (payment) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2189,7 +2188,7 @@ defineSimpleDispatch(["ORDER_UPDATE"], (orderId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2200,18 +2199,28 @@ defineSimpleDispatch(["ENTITLEMENT_CREATE", "ENTITLEMENT_UPDATE", "ENTITLEMENT_D
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
 });
 defineSimpleDispatch(["USER_PAYMENT_SOURCES_UPDATE"], () => {
-  const obj = isUserSettingsOpen;
-  if (obj.isUserSettingsOpen()) {
-    const tmpResult = actions_BillingActionCreators;
-    const paymentSources = tmpResult.fetchPaymentSources();
-    const obj3 = SubscriptionPlanActionCreatorsAll;
-    const subscriptionPlansBySKUs = obj3.fetchSubscriptionPlansBySKUs(SubscriptionPlanStore.getFetchedSKUIDs());
+  const obj = { type: "USER_PAYMENT_SOURCES_UPDATE" };
+  const obj2 = DispatcherDefault;
+  const dispatchResult = obj2.dispatch(obj);
+  dispatchResult.catch((error) => {
+    logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
+    obj = { error, action: obj.type };
+    result = socket.resetSocketOnDispatchError(obj);
+  });
+  const obj3 = obj(15753);
+  const tmp3 = obj;
+  if (obj3.isUserSettingsOpen()) {
+    const tmp3Result = tmp3(5993);
+    const paymentSources = tmp3Result.fetchPaymentSources();
+    const obj5 = SubscriptionPlanActionCreatorsAll;
+    const subscriptionPlansBySKUs = obj5.fetchSubscriptionPlansBySKUs(SubscriptionPlanStore.getFetchedSKUIDs());
   }
 });
 defineSimpleDispatch(["USER_SUBSCRIPTIONS_UPDATE"], () => {
@@ -2229,7 +2238,7 @@ defineSimpleDispatch(["WISHLIST_ITEM_PURCHASED"], (recipientId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2244,7 +2253,7 @@ defineSimpleDispatch(["USER_PREMIUM_GUILD_SUBSCRIPTION_SLOT_CREATE"], (subscript
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2255,7 +2264,7 @@ defineSimpleDispatch(["USER_PREMIUM_GUILD_SUBSCRIPTION_SLOT_UPDATE"], (subscript
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2266,7 +2275,7 @@ defineSimpleDispatch(["BILLING_POPUP_BRIDGE_CALLBACK"], (paymentSourceType) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2277,7 +2286,7 @@ defineSimpleDispatch(["USER_PAYMENT_BROWSER_CHECKOUT_DONE"], (loadId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2294,7 +2303,7 @@ defineSimpleDispatch(["USER_PAYMENT_CLIENT_ADD"], (arg0) => {
       const dispatchResult = obj2.dispatch(obj);
       dispatchResult.catch((error) => {
         logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-        const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+        const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
         obj = { error, action: obj.type };
         result = socket.resetSocketOnDispatchError(obj);
       });
@@ -2347,7 +2356,7 @@ defineSimpleDispatch(["GUILD_MEMBER_LIST_UPDATE"], (arg0) => {
                       obj2 = { isCountDown: tmp8 };
                       const merged1 = Object.assign(timestamps.timestamps);
                       tmp2 = obj;
-                      tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[11]).ActivityTypes.LISTENING;
+                      tmp8 = end > created_at && timestamps.type !== handleItem(closure_1_3[12]).ActivityTypes.LISTENING;
                     }
                   }
                   return tmp2;
@@ -2380,7 +2389,7 @@ defineSimpleDispatch(["GUILD_MEMBER_LIST_UPDATE"], (arg0) => {
     const dispatchResult = obj3.dispatch(obj2);
     dispatchResult.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -2392,7 +2401,7 @@ defineSimpleDispatch(["GIFT_CODE_UPDATE"], (uses) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2403,7 +2412,7 @@ defineSimpleDispatch(["GIFT_CODE_CREATE"], (giftCode) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2414,7 +2423,7 @@ defineSimpleDispatch(["LIBRARY_APPLICATION_UPDATE"], (libraryApplication) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2425,7 +2434,7 @@ defineSimpleDispatch(["STREAM_CREATE"], (streamKey) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2436,7 +2445,7 @@ defineSimpleDispatch(["STREAM_SERVER_UPDATE"], (streamKey) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2447,7 +2456,7 @@ defineSimpleDispatch(["STREAM_UPDATE"], (streamKey) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2458,7 +2467,7 @@ defineSimpleDispatch(["STREAM_DELETE"], (streamKey) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2469,7 +2478,7 @@ defineSimpleDispatch(["GENERIC_PUSH_NOTIFICATION_SENT"], (title) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2480,7 +2489,7 @@ defineSimpleDispatch(["REACTION_NOTIFICATION_SENT"], (route) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2491,7 +2500,7 @@ defineSimpleDispatch(["NOTIFICATION_CENTER_ITEM_CREATE"], (item) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2502,7 +2511,7 @@ defineSimpleDispatch(["NOTIFICATION_CENTER_ITEM_DELETE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2515,7 +2524,7 @@ defineSimpleDispatch(["NOTIFICATION_CENTER_ITEMS_ACK"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2526,7 +2535,7 @@ defineSimpleDispatch(["NOTIFICATION_CENTER_ITEM_COMPLETED"], (item_enum) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2537,7 +2546,7 @@ defineSimpleDispatch(["QUESTS_USER_STATUS_UPDATE"], (user_status) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2548,7 +2557,7 @@ defineSimpleDispatch(["ORBS_ARCADE_GAME_STATE_UPDATE"], (game_id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2559,7 +2568,7 @@ defineSimpleDispatch(["QUESTS_USER_COMPLETION_UPDATE"], (quest_enrollment_blocke
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2570,7 +2579,7 @@ defineSimpleDispatch(["QUEST_PREVIEW_UPDATE"], (quest_id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2581,7 +2590,7 @@ defineSimpleDispatch(["APPLICATION_COMMAND_PERMISSIONS_UPDATE"], (guildId, type)
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2592,7 +2601,7 @@ defineSimpleDispatch(["GUILD_APPLICATION_COMMAND_INDEX_UPDATE"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2603,7 +2612,7 @@ defineSimpleDispatch(["GUILD_JOIN_REQUEST_CREATE"], (request) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2614,7 +2623,7 @@ defineSimpleDispatch(["GUILD_JOIN_REQUEST_UPDATE"], (request) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2625,7 +2634,7 @@ defineSimpleDispatch(["GUILD_JOIN_REQUEST_DELETE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2636,7 +2645,7 @@ defineSimpleDispatch(["INTERACTION_CREATE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2647,7 +2656,7 @@ defineSimpleDispatch(["INTERACTION_SUCCESS"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2658,7 +2667,7 @@ defineSimpleDispatch(["INTERACTION_FAILURE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2669,7 +2678,7 @@ defineSimpleDispatch(["APPLICATION_COMMAND_AUTOCOMPLETE_RESPONSE"], (choices) =>
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2678,12 +2687,12 @@ defineSimpleDispatch(["INTERACTION_MODAL_CREATE"], (id) => {
   let obj2;
   const obj = { type: "INTERACTION_MODAL_CREATE", id: id.id, channelId: id.channel_id, customId: id.custom_id, application: id.application, title: id.title, components: obj2.transformComponents(id.components), nonce: null, resolved: null };
   ({ nonce: obj.nonce, resolved: obj.resolved } = id);
-  obj2 = obj(6120);
+  obj2 = obj(6172);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2694,7 +2703,7 @@ defineSimpleDispatch(["INTERACTION_IFRAME_MODAL_CREATE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2705,7 +2714,7 @@ defineSimpleDispatch(["STAGE_INSTANCE_CREATE"], (instance) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2716,7 +2725,7 @@ defineSimpleDispatch(["STAGE_INSTANCE_UPDATE"], (instance) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2727,7 +2736,7 @@ defineSimpleDispatch(["STAGE_INSTANCE_DELETE"], (instance) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2738,7 +2747,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_CREATE"], (guildScheduledEvent) => 
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2749,7 +2758,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_UPDATE"], (guildScheduledEvent) => 
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2760,7 +2769,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_DELETE"], (guildScheduledEvent) => 
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2771,7 +2780,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_EXCEPTION_CREATE"], (eventException
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2782,7 +2791,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_EXCEPTION_UPDATE"], (eventException
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2793,7 +2802,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_EXCEPTION_DELETE"], (eventException
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2804,7 +2813,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_USER_ADD"], (userId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2815,7 +2824,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_USER_REMOVE"], (userId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2826,7 +2835,7 @@ defineSimpleDispatch(["GUILD_DIRECTORY_ENTRY_CREATE"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2837,7 +2846,7 @@ defineSimpleDispatch(["GUILD_DIRECTORY_ENTRY_UPDATE"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2848,7 +2857,7 @@ defineSimpleDispatch(["GUILD_DIRECTORY_ENTRY_DELETE"], (channelId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2859,7 +2868,7 @@ defineSimpleDispatch(["AUTO_MODERATION_MENTION_RAID_DETECTION"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2870,7 +2879,7 @@ defineSimpleDispatch(["AUTO_MODERATION_CONTENT_DELETED"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2881,7 +2890,7 @@ defineSimpleDispatch(["VOICE_CHANNEL_EFFECT_SEND"], (emoji) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2897,10 +2906,31 @@ defineSimpleDispatch(["CLIPS_REMOTE_TRIGGER"], (userId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
+});
+defineSimpleDispatch(["REMOTE_COMMAND"], (from_session_id) => {
+  from_session_id = undefined;
+  if (from_session_id != null) {
+    from_session_id = from_session_id.from_session_id;
+  }
+  let tmp2 = typeof from_session_id === "string";
+  if (typeof from_session_id === "string") {
+    tmp2 = from_session_id !== AuthenticationStore.getSessionId();
+  }
+  if (tmp2) {
+    const action = { type: "REMOTE_COMMAND_RECEIVED", payload: from_session_id };
+    const obj2 = DispatcherDefault;
+    const dispatchResult = obj2.dispatch(action);
+    dispatchResult.catch((error) => {
+      logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
+      const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
+      obj = { error, action: obj.type };
+      result = socket.resetSocketOnDispatchError(obj);
+    });
+  }
 });
 defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUND_CREATE"], (guildId) => {
   let obj4;
@@ -2912,7 +2942,7 @@ defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUND_CREATE"], (guildId) => {
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2927,7 +2957,7 @@ defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUND_UPDATE"], (guildId) => {
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2938,7 +2968,7 @@ defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUND_DELETE"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2952,7 +2982,7 @@ defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUNDS_UPDATE"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2972,7 +3002,7 @@ const result16 = definePreloadableDispatch(["EMBEDDED_ACTIVITY_UPDATE_V2"], (gui
   const dispatchResult = obj3.dispatch(obj2);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2983,7 +3013,7 @@ defineSimpleDispatch(["AUTH_SESSION_CHANGE"], (authSessionIdHash) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2994,7 +3024,7 @@ defineSimpleDispatch(["USER_CONNECTIONS_LINK_CALLBACK"], (provider) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3005,7 +3035,7 @@ defineSimpleDispatch(["USER_CONNECTIONS_CALLBACK"], (provider) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3017,7 +3047,7 @@ defineSimpleDispatch(["DELETED_ENTITY_IDS"], (arg0) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3037,7 +3067,7 @@ const result17 = definePreloadableDispatch(["CHANNEL_SYNC"], (guild_id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3048,7 +3078,7 @@ defineSimpleDispatch(["CONSOLE_COMMAND_UPDATE"], (id) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3086,7 +3116,7 @@ const result18 = definePreloadableDispatch(["PASSIVE_UPDATE_V2"], (guild_id) => 
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3097,7 +3127,7 @@ defineSimpleDispatch(["CREATOR_MONETIZATION_RESTRICTIONS_UPDATE"], (guildId) => 
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3108,7 +3138,7 @@ defineSimpleDispatch(["BILLING_REFERRAL_TRIAL_OFFER_UPDATE"], (userTrialOfferId)
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3119,7 +3149,7 @@ defineSimpleDispatch(["LAST_MESSAGES"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3130,7 +3160,7 @@ defineSimpleDispatch(["AUTHENTICATOR_UPDATE"], (credential) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3141,7 +3171,7 @@ defineSimpleDispatch(["AUTHENTICATOR_CREATE"], (credential) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3152,7 +3182,7 @@ defineSimpleDispatch(["AUTHENTICATOR_DELETE"], (credential) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3165,7 +3195,7 @@ defineSimpleDispatch(["NOTIFICATION_SETTINGS_UPDATE"], (flags) => {
   }
   let result;
   if (null != prop) {
-    const obj = obj2(15502);
+    const obj = obj2(15626);
     result = obj.b64ToDeclarativeSettingsProto(flags.declarative_settings_proto);
   }
   obj2 = { type: "NOTIFICATION_SETTINGS_UPDATE", settings: { flags: flags.flags, declarativeSettings: result } };
@@ -3173,7 +3203,7 @@ defineSimpleDispatch(["NOTIFICATION_SETTINGS_UPDATE"], (flags) => {
   const dispatchResult = obj3.dispatch(obj2);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3185,7 +3215,7 @@ defineSimpleDispatch(["CONVERSATION_SUMMARY_UPDATE"], (arg0) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3196,7 +3226,7 @@ defineSimpleDispatch(["PREMIUM_MARKETING_PREVIEW"], (data) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3207,7 +3237,7 @@ defineSimpleDispatch(["USER_APPLICATION_UPDATE"], (applicationId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3218,7 +3248,7 @@ defineSimpleDispatch(["USER_APPLICATION_REMOVE"], (applicationId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3229,7 +3259,7 @@ defineSimpleDispatch(["DM_SETTINGS_UPSELL_SHOW"], (guildId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3240,7 +3270,7 @@ defineSimpleDispatch(["CONTENT_INVENTORY_INBOX_STALE"], (refreshAfterMs) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3251,7 +3281,7 @@ defineSimpleDispatch(["VIRTUAL_CURRENCY_BALANCE_UPDATE"], (balance) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3262,7 +3292,7 @@ defineSimpleDispatch(["USER_DISCORD_ACHIEVEMENT_STATE_UPDATE"], (payload) => {
   const dispatchResult = obj2.dispatch(action);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3273,7 +3303,7 @@ defineSimpleDispatch(["WALLET_BALANCE_UPDATE"], (paymentSourceId) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3284,7 +3314,7 @@ defineSimpleDispatch(["GUILD_POWERUP_ENTITLEMENTS_CREATE", "GUILD_POWERUP_ENTITL
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3295,7 +3325,7 @@ defineSimpleDispatch(["GAME_SERVER_CREATE", "GAME_SERVER_UPDATE"], (guildId, typ
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3306,7 +3336,7 @@ defineSimpleDispatch(["GAME_SERVER_DELETE"], (guildId, type) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3317,7 +3347,7 @@ defineSimpleDispatch(["GUILD_APPLIED_BOOSTS_UPDATE"], (guildId, type) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3328,7 +3358,7 @@ defineSimpleDispatch(["USER_APPLICATION_IDENTITY_UPDATE"], (user_id, type) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3339,7 +3369,7 @@ defineSimpleDispatch(["USER_APPLICATION_IDENTITY_REMOVE"], (user_id, type) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3350,7 +3380,7 @@ defineSimpleDispatch(["SOCIAL_LAYER_SKU_PURCHASE_ELIGIBILITY_RESPONSE"], (intera
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3358,12 +3388,12 @@ defineSimpleDispatch(["SOCIAL_LAYER_SKU_PURCHASE_ELIGIBILITY_RESPONSE"], (intera
 defineSimpleDispatch(["GUILD_ROOM_CONNECT"], (body, type) => {
   let obj2;
   const obj = { type, room: obj2.serverGuildRoomToClient(body) };
-  obj2 = obj(11917);
+  obj2 = obj(12033);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3374,7 +3404,7 @@ defineSimpleDispatch(["GUILD_ROOM_DISCONNECT"], (userId, type) => {
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3382,12 +3412,12 @@ defineSimpleDispatch(["GUILD_ROOM_DISCONNECT"], (userId, type) => {
 defineSimpleDispatch(["GUILD_ROOM_UPDATE"], (body, type) => {
   let obj2;
   const obj = { type, room: obj2.serverGuildRoomToClient(body) };
-  obj2 = obj(11917);
+  obj2 = obj(12033);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3398,7 +3428,7 @@ defineSimpleDispatch(["GUILD_OFFICIAL_GAME_APPLICATIONS_UPDATE"], (gameApplicati
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3409,7 +3439,7 @@ defineSimpleDispatch(["MESSAGE_REQUEST_NOTIFICATION_SENT"], (triggeringUserId) =
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = initialPrivateChannels(geoRestrictedGuilds[13]).socket;
+    const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -3417,5 +3447,5 @@ defineSimpleDispatch(["MESSAGE_REQUEST_NOTIFICATION_SENT"], (triggeringUserId) =
 const result19 = size.fileFinishedImporting("modules/gateway/dispatchSocketMessage.tsx");
 
 export default function getDispatchHandler(type) {
-  return closure_21[type];
+  return closure_22[type];
 };

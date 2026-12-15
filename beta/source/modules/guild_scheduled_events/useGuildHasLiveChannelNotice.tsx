@@ -1,21 +1,21 @@
-// Module ID: 18332
-// Function ID: 18333
+// Module ID: 18482
+// Function ID: 18483
 // Name: useGuildHasLiveChannelNotice
-// Dependencies: [19, 6028, 5042, 5770, 5037, 5120, 5399, 18333, 5043, 1082, 18334, 504, 9069, 18335, 6038, 6032, 2]
+// Dependencies: [19, 6080, 5098, 5822, 5093, 5176, 5450, 18483, 5099, 1082, 18484, 504, 9143, 18485, 6090, 6084, 2]
 // Exports: useGuildHasLiveChannelNotice, useGuildLiveChannelNoticeInfo
 
-// Module 18332 (useGuildHasLiveChannelNotice)
+// Module 18482 (useGuildHasLiveChannelNotice)
 import Constants from "Constants" /* 1082 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5043 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6032 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
 import react from "react" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6028 */;
-import StageInstanceStore from "StageInstanceStore" /* 5042 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5399 */;
-import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18333 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18483 */;
 import size from "module_2" /* 2 */;
 
 let closure_11 = GuildScheduledEventsConstants.GuildScheduledEventEntityTypes;
@@ -77,6 +77,7 @@ export function useGuildHasLiveChannelNotice(id) {
 }
 export function useGuildLiveChannelNoticeInfo(id) {
   let activeEventOrStageInstanceChannel;
+  let constants;
   let entity_type;
   let flag;
   let stateFromStores2;

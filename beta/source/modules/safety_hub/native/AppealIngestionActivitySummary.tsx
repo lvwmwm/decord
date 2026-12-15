@@ -1,15 +1,15 @@
-// Module ID: 12473
-// Function ID: 12474
+// Module ID: 12584
+// Function ID: 12585
 // Name: AppealIngestionActivitySummary
-// Dependencies: [19, 17, 21, 5188, 12474, 2]
+// Dependencies: [19, 17, 21, 5244, 12585, 2]
 // Exports: default
 
-// Module 12473 (AppealIngestionActivitySummary)
+// Module 12584 (AppealIngestionActivitySummary)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ClassificationEvidenceDefault from "ClassificationEvidence" /* 12474 */;
+import ClassificationEvidenceDefault from "ClassificationEvidence" /* 12585 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

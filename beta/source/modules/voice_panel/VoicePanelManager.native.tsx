@@ -1,38 +1,71 @@
-// Module ID: 20797
-// Function ID: 20798
+// Module ID: 21015
+// Function ID: 21016
 // Name: VoicePanelManager
-// Dependencies: [5037, 5398, 7943, 11552, 7565, 2]
+// Dependencies: [8035, 5093, 5449, 8005, 18825, 11651, 7620, 11718, 2]
 
-// Module 20797 (VoicePanelManager)
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11552 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
-import VoicePanelStore from "VoicePanelStore" /* 7943 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+// Module 21015 (VoicePanelManager)
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11651 */;
+import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 11718 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18825 */;
+import CallStore from "CallStore" /* 8035 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import VoicePanelStore from "VoicePanelStore" /* 8005 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
+const queueSelfJoinMoment = VoicePanelDockStatusStore.queueSelfJoinMoment;
 class VoicePanelManager extends AutomaticLifecycleManager {
   constructor() {
+    let callActive;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     applyArgumentsResult.actions = {
-      VOICE_CHANNEL_SELECT() {
-        const channelId = RTCConnectionStore.getChannelId();
-        if (null != channelId) {
+      VOICE_CHANNEL_SELECT(channelId) {
+        channelId = channelId.channelId;
+        if (channelId === undefined) {
+          channelId = null;
+        }
+        const obj = MobileRTCV2Experiment;
+        const tmp2 = require;
+        const tmp3 = dependencyMap;
+        if (obj.isMobileRTCV2Enabled("VoicePanelManager")) {
+          let channel = null;
+          if (null != channelId) {
+            channel = ChannelStore.getChannel(channelId);
+          }
+          null != channelId && callActive.isCallActive(channelId);
+          let tmp11 = null;
+          const tmp9 = queueSelfJoinMoment;
+          if (RTCConnectionStore.getChannelId() !== channelId) {
+            let guildId;
+            if (channel != null) {
+              guildId = channel.getGuildId();
+            }
+            if (null != guildId) {
+              tmp11 = channelId;
+            } else {
+              tmp11 = null;
+            }
+          }
+          tmp9(tmp11);
+        }
+        const channelId1 = RTCConnectionStore.getChannelId();
+        if (null != channelId1) {
           const state = VoicePanelStore.getState();
-          const channel = ChannelStore.getChannel(channelId);
+          const channel1 = ChannelStore.getChannel(channelId1);
           let isGuildStageVoiceResult;
-          if (channel != null) {
-            isGuildStageVoiceResult = channel.isGuildStageVoice();
+          if (channel1 != null) {
+            isGuildStageVoiceResult = channel1.isGuildStageVoice();
           }
           if (isGuildStageVoiceResult) {
-            const obj = StageChannelUnifiedCallExperiment;
-            if (!obj.isStageUnifiedCall(channel, "VoicePanelManager")) {
-              state.closeChannel(channelId);
+            const tmp2Result = tmp2(tmp3[5]);
+            if (!tmp2Result.isStageUnifiedCall(channel1, "VoicePanelManager")) {
+              state.closeChannel(channelId1);
             }
           }
           const channels = state.channels;
-          if (!channels.has(channelId)) {
-            state.openChannel(channelId);
+          if (!channels.has(channelId1)) {
+            state.openChannel(channelId1);
           }
         }
       },

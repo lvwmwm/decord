@@ -1,44 +1,47 @@
-// Module ID: 18706
-// Function ID: 18707
+// Module ID: 18886
+// Function ID: 18887
 // Name: useVoicePanelDockMicLive
-// Dependencies: [19, 5037, 504, 13342, 13343, 1658, 5736, 2]
+// Dependencies: [19, 5093, 504, 11717, 13456, 13457, 1659, 5788, 2]
 // Exports: default
 
-// Module 18706 (useVoicePanelDockMicLive)
-import timing_timing from "timing/timing" /* 5736 */;
+// Module 18886 (useVoicePanelDockMicLive)
+import timing_timing from "timing/timing" /* 5788 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, set;
+let _require, importDefault, set;
 
 let result = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockMicLive.tsx");
 
-export default function useVoicePanelDockMicLive(arg0) {
-  let closure_0;
-  let mute;
+export default function useVoicePanelDockMicLive(channelId) {
+  let closure_1;
   let sharedValue;
-  _require = arg0;
+  _require = channelId;
+  const tmp2 = sharedValue;
   const items = [ChannelStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(closure_0));
-  const obj2 = require("VoiceActionUtils");
-  mute = obj2.createMuteHandler(mute(sharedValue[4])(stateFromStores)).mute;
-  const tmp2 = require("module_1658");
+  const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
+  const obj2 = require("CallTransferDockedCall");
+  const isHeldElsewhere = obj2.useIsHeldElsewhere(channelId);
+  const obj3 = require("VoiceActionUtils");
+  const tmp5 = obj3.createMuteHandler(require("useMuteStates")(stateFromStores)).mute || isHeldElsewhere;
+  importDefault = tmp5;
   let num = 1;
-  const useSharedValue = tmp2.useSharedValue;
-  if (mute) {
+  const useSharedValue = tmp(tmp2[6]).useSharedValue;
+  require("module_1659");
+  if (tmp5) {
     num = 0;
   }
   sharedValue = useSharedValue(num);
-  const items1 = [mute, sharedValue];
+  const items1 = [tmp5, sharedValue];
   const effect = react.useEffect(() => {
     let num = 1;
     set = sharedValue.set;
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    if (mute) {
+    if (closure_1) {
       num = 0;
     }
     const result = set(withTiming(num, { duration: 200 }));

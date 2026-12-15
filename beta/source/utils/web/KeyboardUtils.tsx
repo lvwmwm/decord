@@ -1,15 +1,15 @@
-// Module ID: 15960
-// Function ID: 15961
+// Module ID: 16091
+// Function ID: 16092
 // Name: KeyboardUtils
-// Dependencies: [32, 9714, 1381, 12, 15961, 15962, 15963, 1257, 2]
-// Exports: areKeyCombosEqual, codeToKey, getEnv, getRawCodeFromKey, isKeyboardActivatedMouseEvent, toBrowserEvents, toCombo, toKeyNames, toString
+// Dependencies: [32, 9787, 1381, 12, 16092, 16093, 16094, 1257, 2]
+// Exports: areKeyCombosEqual, codeToKey, getEnv, getRawCodeFromKey, isKeyboardActivatedMouseEvent, normalizeModifierDeviceTypes, toBrowserEvents, toCombo, toKeyNames, toString
 
-// Module 15960 (KeyboardUtils)
+// Module 16091 (KeyboardUtils)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import keyCodeDefault from "keyCode" /* 15961 */;
-import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 15962 */;
+import keyCodeDefault from "keyCode" /* 16092 */;
+import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16093 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import KeyboardConstants from "KeyboardConstants" /* 9714 */;
+import KeyboardConstants from "KeyboardConstants" /* 9787 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -43,7 +43,7 @@ function _codeToKey(items1) {
   }
   return tmp14;
 }
-const f110639 = (item) => {
+const f111719 = (item) => {
   let combined;
   let items1;
   let tmp;
@@ -353,7 +353,7 @@ function codeToKey(items1) {
   }
 }
 function toKeyNames(arr) {
-  const mapped = arr.map(f110639);
+  const mapped = arr.map(f111719);
   return mapped.filter(GlobalUtils.isNotNullish);
 }
 const frozen2 = Object.freeze(invertResult2);
@@ -478,7 +478,7 @@ export function toCombo(shortcut) {
   }
   let str = shortcut.replace(/numpad plus/i, "");
   const str2 = str.replace(/NUMPAD \+/i, "numpad plus");
-  const str3 = str2.replace(/mod/i, KEYBOARD_KEY(15963).modKey);
+  const str3 = str2.replace(/mod/i, KEYBOARD_KEY(16094).modKey);
   const parts = str3.split("+");
   const mapped = parts.map((item) => {
     const str = item.trim();
@@ -510,6 +510,44 @@ export function toCombo(shortcut) {
     return arr;
   }, []);
 }
+export function normalizeModifierDeviceTypes(arr) {
+  if (Array.isArray(arr)) {
+    let num3 = 0;
+    let tmp3 = null;
+    let tmp4 = null;
+    if (0 < arr.length) {
+      do {
+        let tmp5 = arr[num3];
+        let _Array = Array;
+        let isArray = Array.isArray(tmp5);
+        if (isArray) {
+          isArray = tmp5[0] === hasOwnProperty.KEYBOARD_MODIFIER_KEY;
+        }
+        let tmp10 = tmp3;
+        if (isArray) {
+          let substr = tmp3;
+          if (tmp3 == null) {
+            substr = arr.slice();
+          }
+          items = [];
+          let arraySpreadResult = HermesBuiltin.arraySpread(items, tmp5, 0);
+          substr[num3] = items;
+          substr[num3][0] = hasOwnProperty.KEYBOARD_KEY;
+          tmp10 = substr;
+        }
+        num3 = num3 + 1;
+        tmp3 = tmp10;
+        tmp4 = tmp10;
+      } while (num3 < arr.length);
+    }
+    if (tmp4 == null) {
+      tmp4 = arr;
+    }
+    return tmp4;
+  } else {
+    return arr;
+  }
+}
 export { toKeyNames };
 export function toString(arr) {
   let constants2;
@@ -518,7 +556,7 @@ export function toString(arr) {
   if (arg1 === undefined) {
     flag = false;
   }
-  const mapped = arr.map(f110639);
+  const mapped = arr.map(f111719);
   const found = mapped.filter(GlobalUtils.isNotNullish);
   if (flag) {
     const tmp2 = global;

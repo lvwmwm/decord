@@ -1,13 +1,13 @@
-// Module ID: 8229
-// Function ID: 8230
+// Module ID: 8297
+// Function ID: 8298
 // Name: notificationSettingsPresetUtils
-// Dependencies: [1071, 6049, 5963, 2]
+// Dependencies: [1071, 6101, 6015, 2]
 // Exports: presetFromSettings
 
-// Module 8229 (notificationSettingsPresetUtils)
+// Module 8297 (notificationSettingsPresetUtils)
 import Constants from "Constants" /* 1071 */;
-import merged5 from "merged5" /* 5963 */;
-import ReadStateConstants from "ReadStateConstants" /* 6049 */;
+import merged5 from "merged5" /* 6015 */;
+import ReadStateConstants from "ReadStateConstants" /* 6101 */;
 import size from "module_2" /* 2 */;
 
 const UserNotificationSettings = Constants.UserNotificationSettings;
@@ -17,6 +17,7 @@ const result = size.fileFinishedImporting("modules/notifications/settings/utils/
 
 export { Presets };
 export function presetFromSettings(unreadSetting, UserGuildSettingsStore) {
+  let constants;
   const items = [UserGuildSettingsStore, unreadSetting];
   const str = merged5;
   const match = str.match(items);

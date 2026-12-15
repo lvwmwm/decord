@@ -1,12 +1,12 @@
-// Module ID: 19273
-// Function ID: 19274
+// Module ID: 19470
+// Function ID: 19471
 // Name: ConjureServerChangeButtons
-// Dependencies: [19, 21, 19274, 5709, 5724, 19275, 19278, 5710, 2]
+// Dependencies: [19, 21, 19471, 5761, 5776, 19472, 19475, 5762, 2]
 // Exports: default
 
-// Module 19273 (ConjureServerChangeButtons)
-import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19275 */;
-import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19278 */;
+// Module 19470 (ConjureServerChangeButtons)
+import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19472 */;
+import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19475 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -24,38 +24,41 @@ export default function ConjureServerChangeButtons(projectId) {
   let change;
   let current;
   let onReply;
-  let str;
   let tmp6Result;
   projectId = projectId.projectId;
   ({ change, current, onReply } = projectId);
   dependencyMap = undefined;
   action = undefined;
   const tmp = dependencyMap;
-  const iter = onReply(19274)(projectId, change);
+  const iter = onReply(19471)(projectId, change);
   ({ project: c2, action } = iter);
   let done = iter.done;
   const keep_label = change.keep_label;
-  let tmp2 = current;
+  let latest = current;
   const note = iter.note;
-  if (current) {
+  if (!current) {
+    latest = iter.latest;
+  }
+  let tmp2 = latest;
+  if (tmp2) {
     tmp2 = null != action;
   }
   if (done == null) {
     let tmp4 = null;
-    if (current) {
+    if (latest) {
       tmp4 = note;
     }
     done = tmp4;
   }
   if (null != done) {
-    let tmp9Result = null;
-    const Stack = projectId(5709).Stack;
+    let tmp8 = null;
+    const Stack = projectId(5761).Stack;
     const tmp6 = keep_label;
     if (tmp2) {
       let obj = {
-        text: action.label,
-        variant: str,
-        disabled: action.disabled,
+        text: null,
+        variant: "primary",
+        disabled: null,
         onPress() {
               if (null != c2) {
                 let kind;
@@ -72,29 +75,27 @@ export default function ConjureServerChangeButtons(projectId) {
               }
             }
       };
-      str = "primary";
-      const Button = tmp7(5724).Button;
-      const tmp9 = action;
-      if ("remove_from_server" === action.kind) {
-        str = "critical-secondary";
-      }
-      tmp9Result = tmp9(Button, obj);
+      ({ label: obj.text, disabled: obj.disabled } = action);
+      tmp8 = action(tmp7(5776).Button, obj);
     }
-    const items = [tmp9Result, , ];
+    const items = [tmp8, , ];
     let tmp10 = null;
-    if (tmp2) {
+    if (current) {
       tmp10 = null;
-      if (null != keep_label) {
+      if (tmp2) {
         tmp10 = null;
-        if (null != onReply) {
-          let obj2 = {
-            text: keep_label,
-            variant: "secondary",
-            onPress() {
-                      return onReply(keep_label);
-                    }
-          };
-          tmp10 = action(tmp7(5724).Button, obj2);
+        if (null != keep_label) {
+          tmp10 = null;
+          if (null != onReply) {
+            let obj2 = {
+              text: keep_label,
+              variant: "secondary",
+              onPress() {
+                          return onReply(keep_label);
+                        }
+            };
+            tmp10 = action(tmp7(5776).Button, obj2);
+          }
         }
       }
     }
@@ -102,7 +103,7 @@ export default function ConjureServerChangeButtons(projectId) {
     let tmp12 = null;
     if (null != done) {
       const obj3 = { variant: "body-sm/normal", color: "text-muted", children: done };
-      tmp12 = action(tmp7(5710).Text, obj3);
+      tmp12 = action(tmp7(5762).Text, obj3);
     }
     const obj4 = { direction: "vertical", spacing: 8, children: items };
     items[2] = tmp12;

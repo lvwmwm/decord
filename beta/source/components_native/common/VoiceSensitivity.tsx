@@ -1,26 +1,26 @@
-// Module ID: 14363
-// Function ID: 14364
+// Module ID: 14476
+// Function ID: 14477
 // Name: VoiceSensitivity
-// Dependencies: [5, 32, 19, 17, 2136, 6029, 2123, 1071, 6529, 21, 5188, 575, 5185, 1499, 504, 6536, 5421, 5197, 1113, 1188, 8185, 8858, 1381, 2]
+// Dependencies: [5, 32, 19, 17, 2137, 6081, 2124, 1071, 6582, 21, 5244, 575, 5241, 1500, 504, 6589, 5472, 5253, 1113, 1188, 8253, 8933, 1381, 2]
 // Exports: default
 
-// Module 14363 (VoiceSensitivity)
+// Module 14476 (VoiceSensitivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5197 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5421 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6529 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SpeakingStore from "SpeakingStore" /* 6029 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
-import ColorUtils_mod from "ColorUtils" /* 5185 */;
+import createStyles_mod from "createStyles" /* 5244 */;
+import ColorUtils_mod from "ColorUtils" /* 5241 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -128,6 +128,7 @@ export default function VoiceSensitivity(auto) {
       return obj(...arguments);
     }
     let obj = function _listenOnlyIfWeHavePermission() {
+      let constants;
       obj = _asyncToGenerator(async (arg0, value) => {
         let obj3;
         if (c2 === 2) {
@@ -140,7 +141,7 @@ export default function VoiceSensitivity(auto) {
             obj = { value, done: true };
             return obj;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -175,7 +176,7 @@ export default function VoiceSensitivity(auto) {
                 mediaEngine.on(_true(first[16]).MediaEngineEvent.VoiceActivity, closure_1_12);
               }
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp16) {
             c2 = 3;

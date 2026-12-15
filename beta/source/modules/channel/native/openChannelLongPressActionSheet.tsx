@@ -1,11 +1,11 @@
-// Module ID: 10608
-// Function ID: 10609
+// Module ID: 10682
+// Function ID: 10683
 // Name: openChannelLongPressActionSheet
-// Dependencies: [5619, 10609, 2124, 2]
+// Dependencies: [5671, 10683, 2125, 2]
 // Exports: openChannelLongPressActionSheet
 
-// Module 10608 (openChannelLongPressActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+// Module 10682 (openChannelLongPressActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/native/openChannelLongPressActionSheet.tsx");
@@ -20,5 +20,5 @@ export function openChannelLongPressActionSheet(id) {
       obj.hideActionSheet(combined);
     }
   };
-  obj.openLazy(combined(2124)(10609, dependencyMap.paths), combined, obj2);
+  obj.openLazy(combined(2125)(10683, dependencyMap.paths), combined, obj2);
 }

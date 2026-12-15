@@ -1,21 +1,21 @@
-// Module ID: 15661
-// Function ID: 15662
+// Module ID: 15794
+// Function ID: 15795
 // Name: AddFriendNicknameModal
-// Dependencies: [5, 32, 19, 17, 5130, 1389, 21, 5188, 575, 10632, 504, 1113, 5757, 7958, 6648, 5742, 5710, 6922, 5244, 2]
+// Dependencies: [5, 32, 19, 17, 5186, 1389, 21, 5244, 575, 10706, 504, 1113, 5809, 8020, 6703, 5794, 5762, 6977, 5299, 2]
 // Exports: default
 
-// Module 15661 (AddFriendNicknameModal)
+// Module 15794 (AddFriendNicknameModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, dependencyMap;
@@ -70,7 +70,7 @@ export default function AddFriendNicknameModal(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -151,7 +151,7 @@ export default function AddFriendNicknameModal(arg0) {
             closure_130_3(false);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp42) {
           closure_3 = tmp42;
           if (0 === c4) {
@@ -171,7 +171,7 @@ export default function AddFriendNicknameModal(arg0) {
   const tmp3 = showUserProfile;
   const tmp4 = dependencyMap;
   const tmp2 = _slicedToArray(react.useState(false), 2);
-  _slicedToArray = showUserProfile(10632)();
+  _slicedToArray = showUserProfile(10706)();
   let obj2 = get_initialized;
   const items = [obj];
   const stateFromStores = obj2.useStateFromStores(items, () => RelationshipStore.getNickname(require));
@@ -213,20 +213,20 @@ export default function AddFriendNicknameModal(arg0) {
     onCancel: callback1,
     children: items3
   };
-  tmp3Result = tmp3(6648);
-  tmp3Result3 = tmp3(5742);
+  tmp3Result = tmp3(6703);
+  tmp3Result3 = tmp3(5794);
   intl3 = tmp5(1113).intl;
   intl4 = tmp5(1113).intl;
   let obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: stringResult };
-  items3 = [closure_9(tmp5(5710).Text, obj6), , ];
+  items3 = [closure_9(tmp5(5762).Text, obj6), , ];
   let obj7 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl5.string(tmp5(1113).t["NdQ+lP"]) };
-  const Text = tmp5(5710).Text;
+  const Text = tmp5(5762).Text;
   intl5 = tmp5(1113).intl;
   items3[1] = closure_9(Text, obj7);
   let obj8 = { onChange: callback, autoFocus: true, accessibilityLabel: intl6.string(tmp5(1113).t.pqG6GS), placeholder: tmp3Result4.getName(stateFromStores1), defaultValue: stateFromStores, maxLength: 32, clearable: true };
-  const TextField = tmp5(6922).TextField;
+  const TextField = tmp5(6977).TextField;
   intl6 = tmp5(1113).intl;
-  tmp3Result4 = tmp3(5244);
+  tmp3Result4 = tmp3(5299);
   items3[2] = closure_9(TextField, obj8);
   return closure_9(callback1, obj3);
 };

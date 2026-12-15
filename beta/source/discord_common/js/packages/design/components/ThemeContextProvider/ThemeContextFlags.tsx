@@ -1,11 +1,11 @@
-// Module ID: 5208
-// Function ID: 5209
+// Module ID: 5264
+// Function ID: 5265
 // Name: ThemeContextFlags
-// Dependencies: [5205, 2]
+// Dependencies: [5261, 2]
 // Exports: hasThemeFlag, setThemeFlag, useThemeFlag
 
-// Module 5208 (ThemeContextFlags)
-import ThemeContext from "ThemeContext" /* 5205 */;
+// Module 5264 (ThemeContextFlags)
+import ThemeContext from "ThemeContext" /* 5261 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/ThemeContextProvider/ThemeContextFlags.tsx");

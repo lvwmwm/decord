@@ -1,11 +1,11 @@
-// Module ID: 14003
-// Function ID: 14004
+// Module ID: 14112
+// Function ID: 14113
 // Name: GiftCardsExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 // Exports: useGiftCardsExperimentConfig
 
-// Module 14003 (GiftCardsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 14112 (GiftCardsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

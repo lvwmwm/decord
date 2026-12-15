@@ -1,13 +1,13 @@
-// Module ID: 13435
-// Function ID: 13436
+// Module ID: 13549
+// Function ID: 13550
 // Name: useCalculatePowerupCardStatus
-// Dependencies: [19, 8459, 1113, 2908, 2]
+// Dependencies: [19, 8526, 1113, 2913, 2]
 // Exports: useCalculatePowerupCardStatus
 
-// Module 13435 (useCalculatePowerupCardStatus)
+// Module 13549 (useCalculatePowerupCardStatus)
 import intl4 from "intl" /* 1113 */;
-import _modDef2908 from "module_2908" /* 2908 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8459 */;
+import _modDef2913 from "module_2913" /* 2913 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ export function useCalculatePowerupCardStatus(powerup, arg1, arg2) {
         const formatToPlainString = intl2.formatToPlainString;
         const sourcePowerup = tmp.sourcePowerup;
         let title;
-        const WRRYUT = _modDef2908.WRRYUT;
+        const WRRYUT = _modDef2913.WRRYUT;
         if (sourcePowerup != null) {
           title = sourcePowerup.title;
         }
@@ -55,7 +55,7 @@ export function useCalculatePowerupCardStatus(powerup, arg1, arg2) {
         tmp5 = obj4;
         obj5 = { perkName: title };
       } else if (sourceEntitlement.type !== tmp4.INACTIVE) {
-        const obj = { type: "active", statusText: intl.string(_modDef2908.FFLkmx) };
+        const obj = { type: "active", statusText: intl.string(_modDef2913.FFLkmx) };
         intl = intl4.intl;
         tmp5 = obj;
       }

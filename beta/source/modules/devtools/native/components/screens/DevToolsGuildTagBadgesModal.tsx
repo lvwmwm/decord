@@ -1,15 +1,15 @@
-// Module ID: 17773
-// Function ID: 17774
+// Module ID: 17919
+// Function ID: 17920
 // Name: DevToolsGuildTagBadgesModal
-// Dependencies: [19, 21, 10620, 7314, 9015, 10630, 17774, 2]
+// Dependencies: [19, 21, 10694, 7369, 9089, 10704, 17920, 2]
 
-// Module 17773 (DevToolsGuildTagBadgesModal)
+// Module 17919 (DevToolsGuildTagBadgesModal)
 import Fragment from "Fragment" /* 21 */;
-import HeaderShared from "HeaderShared" /* 9015 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10630 */;
-import DevToolsGuildTagBadgesScreenDefault from "DevToolsGuildTagBadgesScreen" /* 17774 */;
+import HeaderShared from "HeaderShared" /* 9089 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10704 */;
+import DevToolsGuildTagBadgesScreenDefault from "DevToolsGuildTagBadgesScreen" /* 17920 */;
 import react from "react" /* 19 */;
-import NativeStackView from "NativeStackView" /* 10620 */;
+import NativeStackView from "NativeStackView" /* 10694 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

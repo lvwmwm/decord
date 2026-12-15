@@ -1,16 +1,16 @@
-// Module ID: 19561
-// Function ID: 19562
+// Module ID: 19765
+// Function ID: 19766
 // Name: IgnoredUserRequestsScreen
-// Dependencies: [19, 5130, 1389, 8954, 1071, 21, 7612, 7639, 504, 19559, 5761, 10544, 2]
+// Dependencies: [19, 5186, 1389, 9028, 1071, 21, 7667, 7694, 504, 19763, 5813, 10618, 2]
 // Exports: default
 
-// Module 19561 (IgnoredUserRequestsScreen)
+// Module 19765 (IgnoredUserRequestsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
-import UserRowConstants from "UserRowConstants" /* 8954 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import UserRowConstants from "UserRowConstants" /* 9028 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

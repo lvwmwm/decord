@@ -1,8 +1,8 @@
-// Module ID: 10312
-// Function ID: 10313
+// Module ID: 10385
+// Function ID: 10386
 // Dependencies: [2]
 
-// Module 10312
+// Module 10385
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/early_access-2x.png.js");

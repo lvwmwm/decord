@@ -1,29 +1,30 @@
-// Module ID: 19490
-// Function ID: 19491
+// Module ID: 19691
+// Function ID: 19692
 // Name: ThreadsScreen
-// Dependencies: [19, 17, 5037, 1071, 1112, 21, 5188, 575, 7719, 7298, 11420, 5750, 19491, 563, 1506, 2]
+// Dependencies: [19, 17, 5093, 1071, 1112, 21, 5244, 575, 7775, 7353, 11521, 5802, 19692, 563, 1507, 2]
 
-// Module 19490 (ThreadsScreen)
+// Module 19691 (ThreadsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7298 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11420 */;
-import ThreadListDefault from "ThreadList" /* 19491 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11521 */;
+import ThreadListDefault from "ThreadList" /* 19692 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import createStyles from "createStyles" /* 5188 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 function ThreadsScreen(channel) {
+  let constants;
   let tmp10;
   channel = channel.channel;
   const style = channel.style;
   const tmp = closure_9();
-  let obj = channel(7719);
+  let obj = channel(7775);
   const canStartThread = obj.useCanStartThread(channel);
   const items = [channel];
   const insets = useSafeAreaInsetsKeyboardAwareDefault({ includeKeyboardHeight: true }).insets;
@@ -75,7 +76,7 @@ const memoResult = react.memo(function SearchTabsThreadScreen(searchContext) {
 });
 const memoResult1 = react.memo(function ConnectedThreadsScreen() {
   let channelId;
-  const obj = channelId(1506);
+  const obj = channelId(1507);
   channelId = obj.useRoute().params.channelId;
   const items = [ChannelStore];
   const obj2 = channelId(563);

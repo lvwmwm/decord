@@ -1,21 +1,21 @@
-// Module ID: 19646
-// Function ID: 19647
+// Module ID: 19850
+// Function ID: 19851
 // Name: IconLabelBlock
-// Dependencies: [109, 19, 17, 21, 5188, 575, 5249, 1188, 5710, 10633, 5906, 5195, 2]
+// Dependencies: [109, 19, 17, 21, 5244, 575, 5304, 1188, 5762, 10707, 5958, 5251, 2]
 
-// Module 19646 (IconLabelBlock)
+// Module 19850 (IconLabelBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import shared from "shared" /* 5195 */;
-import native2 from "native" /* 5249 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import IconUploaderDefault from "IconUploader" /* 10633 */;
+import shared from "shared" /* 5251 */;
+import native2 from "native" /* 5304 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import IconUploaderDefault from "IconUploader" /* 10707 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

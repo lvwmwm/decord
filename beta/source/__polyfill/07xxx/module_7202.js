@@ -1,43 +1,13 @@
 // Module ID: 7202
 // Function ID: 7203
-// Dependencies: [7182, 19, 7203, 7223]
-// Exports: useRecyclerViewManager
+// Dependencies: [7203, 7205]
 
 // Module 7202
-import RecyclerViewManager from "RecyclerViewManager" /* 7203 */;
-import _slicedToArray from "_slicedToArray" /* 7182 */;
-import react from "react" /* 19 */;
+import BottomSheetFooter from "BottomSheetFooter" /* 7203 */;
+import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7205 */;
 
-let c3;
-let closure_4;
-let hasOwnProperty;
-({ useEffect: c3, useMemo: closure_4, useState: hasOwnProperty } = react);
+const BottomSheetFooter_export = BottomSheetFooter.BottomSheetFooter;
+const BottomSheetFooterContainer_export = BottomSheetFooterContainer.BottomSheetFooterContainer;
 
-export const useRecyclerViewManager = (data) => {
-  let velocityTracker;
-  let recyclerViewManager = velocityTracker(closure_5(() => {
-    recyclerViewManager = new RecyclerViewManager.RecyclerViewManager(data);
-    return recyclerViewManager;
-  }), 1)[0];
-  velocityTracker = velocityTracker(closure_5(() => {
-    velocityTracker = new data(recyclerViewManager[3]).VelocityTracker();
-    return velocityTracker;
-  }), 1)[0];
-  const items = [data];
-  data = data.data;
-  closure_4(() => {
-    recyclerViewManager.updateProps(data);
-  }, items);
-  const items1 = [data];
-  closure_4(() => {
-    recyclerViewManager.processDataUpdate();
-  }, items1);
-  closure_3(() => {
-    recyclerViewManager.restoreIfNeeded();
-    return () => {
-      recyclerViewManager.dispose();
-      velocityTracker.cleanUp();
-    };
-  }, []);
-  return { recyclerViewManager, velocityTracker };
-};
+export { BottomSheetFooter_export as BottomSheetFooter };
+export { BottomSheetFooterContainer_export as BottomSheetFooterContainer };

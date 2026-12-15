@@ -1,11 +1,11 @@
-// Module ID: 16839
-// Function ID: 16840
+// Module ID: 16988
+// Function ID: 16989
 // Name: useLoadTeenSettings
-// Dependencies: [19, 16823, 8281, 2]
+// Dependencies: [19, 16972, 8349, 2]
 // Exports: default
 
-// Module 16839 (useLoadTeenSettings)
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8281 */;
+// Module 16988 (useLoadTeenSettings)
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8349 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -14,15 +14,15 @@ let _require, dependencyMap;
 
 let result = size.fileFinishedImporting("modules/parent_tools/hooks/useLoadTeenSettings.tsx");
 
-export default function useLoadTeenSettings(id1, impl) {
+export default function useLoadTeenSettings(id2, impl) {
   let closure_2;
-  _require = id1;
+  _require = id2;
   let obj = require("useSelectedTeenUser");
-  const hasLoadedSettingsForTeen = obj.useHasLoadedSettingsForTeen(id1);
+  const hasLoadedSettingsForTeen = obj.useHasLoadedSettingsForTeen(id2);
   dependencyMap = react.useEffectEvent(impl);
-  const items = [id1, hasLoadedSettingsForTeen];
+  const items = [id2, hasLoadedSettingsForTeen];
   const effect = react.useEffect(() => {
-    if (null != id1) {
+    if (null != id2) {
       const tmp2 = hasLoadedSettingsForTeen;
       if (!tmp2) {
         const obj = FamilyCenterActionCreatorsDefault;

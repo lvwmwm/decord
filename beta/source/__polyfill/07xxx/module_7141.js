@@ -1,37 +1,19 @@
 // Module ID: 7141
 // Function ID: 7142
-// Dependencies: [19, 17, 21, 7142, 7143]
+// Dependencies: [7140, 7086]
+// Exports: useExclusiveGestures
 
 // Module 7141
-import react_native from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
-import react_native2 from "react-native" /* 7142 */;
-import react_mod from "react" /* 19 */;
+import ComposedGestureName from "ComposedGestureName" /* 7086 */;
+import _mod7140 from "module_7140" /* 7140 */;
 
-let react = react_mod;
-const useMemo = react.useMemo;
-const memo = react.memo;
-react = react_mod;
-const StyleSheet = react_native.StyleSheet;
-const jsx = Fragment.jsx;
-const memoResult = memo((arg0) => {
-  let animatedIndex;
-  let animatedPosition;
-  let backgroundComponent;
-  let backgroundStyle;
-  ({ backgroundComponent, backgroundStyle } = arg0);
-  let items = [backgroundStyle];
-  ({ animatedIndex, animatedPosition } = arg0);
-  const style = useMemo(() => {
-    const flatten = StyleSheet.flatten;
-    const items = [react_native2.styles.container, backgroundStyle];
-    return flatten(items);
-  }, items);
-  if (backgroundComponent == null) {
-    backgroundComponent = backgroundStyle(7143).BottomSheetBackground;
-  }
-  return <backgroundComponent pointerEvents="none" animatedIndex={animatedIndex} animatedPosition={animatedPosition} style={style} />;
-});
-memoResult.displayName = "BottomSheetBackgroundContainer";
 
-export const BottomSheetBackgroundContainer = memoResult;
+export function useExclusiveGestures() {
+  const items = [...arguments];
+  const useComposedGesture = _mod7140.useComposedGesture;
+  _mod7140;
+  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
+  const applyResult = useComposedGesture.apply(items1);
+  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
+  return applyResult;
+}

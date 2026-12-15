@@ -1,31 +1,31 @@
-// Module ID: 13687
-// Function ID: 13688
+// Module ID: 13798
+// Function ID: 13799
 // Name: InviteDetails
-// Dependencies: [32, 19, 17, 13314, 1408, 1389, 1071, 13688, 21, 5188, 575, 6051, 5819, 1188, 13593, 5244, 1113, 6657, 5710, 1416, 5906, 1258, 504, 13689, 9190, 5724, 6040, 2]
+// Dependencies: [32, 19, 17, 13428, 1408, 1389, 1071, 13799, 21, 5244, 575, 6103, 5871, 1188, 13704, 5299, 1113, 6712, 5762, 1416, 5958, 1258, 504, 13800, 9264, 5776, 6092, 2]
 // Exports: default
 
-// Module 13687 (InviteDetails)
+// Module 13798 (InviteDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserUtilsDefault from "UserUtils" /* 5244 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5819 */;
-import LegacyTokens from "LegacyTokens" /* 6051 */;
-import GuildBadgeDefault from "GuildBadge" /* 6657 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13593 */;
-import HubConstants from "HubConstants" /* 13688 */;
-import InviteRolesListDefault from "InviteRolesList" /* 13689 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5871 */;
+import LegacyTokens from "LegacyTokens" /* 6103 */;
+import GuildBadgeDefault from "GuildBadge" /* 6712 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13704 */;
+import HubConstants from "HubConstants" /* 13799 */;
+import InviteRolesListDefault from "InviteRolesList" /* 13800 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13314 */;
+import MultiAccountStore from "MultiAccountStore" /* 13428 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -184,16 +184,16 @@ function InviteJoinContext(invite) {
   }, items);
   const intl = invite(1113).intl;
   const stringResult = intl.string(invite(1113).t["3rE1P8"]);
-  let obj = invite(5819);
+  let obj = invite(5871);
   if (obj.isFriendInvite(invite)) {
     const intl7 = tmp3(1113).intl;
     const format3 = intl7.format;
     let obj2 = { username: obj11.getFormattedName(invite.inviter) };
     const Quj7HX = tmp3(1113).t.Quj7HX;
-    obj11 = isGuildMember(5244);
+    obj11 = isGuildMember(5299);
     format3Result = format3(Quj7HX, obj2);
   } else {
-    const tmp3Result = invite(5819);
+    const tmp3Result = invite(5871);
     if (tmp3Result.isGroupDMInvite(invite)) {
       if (null != invite.channel) {
         let format2Result;
@@ -202,7 +202,7 @@ function InviteJoinContext(invite) {
           const format2 = intl6.format;
           let obj3 = { username: obj9.getFormattedName(invite.inviter) };
           const Lu4h18 = tmp3(1113).t.Lu4h18;
-          obj9 = isGuildMember(5244);
+          obj9 = isGuildMember(5299);
           format2Result = format2(Lu4h18, obj3);
         }
         format3Result = format2Result;
@@ -210,14 +210,14 @@ function InviteJoinContext(invite) {
       const intl5 = tmp3(1113).intl;
       format2Result = intl5.string(tmp3(1113).t.OsdY8B);
     } else {
-      const tmp3Result3 = invite(5819);
+      const tmp3Result3 = invite(5871);
       if (tmp3Result3.isStreamInvite(invite)) {
         if (null != invite.target_user) {
           const intl4 = tmp3(1113).intl;
           const formatToPlainString = intl4.formatToPlainString;
           const obj4 = { username: obj7.getFormattedName(invite.target_user) };
           const x2L32Q = tmp3(1113).t.x2L32Q;
-          obj7 = isGuildMember(5244);
+          obj7 = isGuildMember(5299);
           format3Result = formatToPlainString(x2L32Q, obj4);
         }
       }
@@ -241,7 +241,7 @@ function InviteJoinContext(invite) {
           const format = intl2.format;
           const obj6 = { username: obj5.getFormattedName(invite.inviter) };
           const spU2mI = tmp3(1113).t.spU2mI;
-          obj5 = isGuildMember(5244);
+          obj5 = isGuildMember(5299);
           format3Result = format(spU2mI, obj6);
         }
       }
@@ -252,16 +252,16 @@ function InviteJoinContext(invite) {
   const tmp20 = closure_13;
   if (null != memo) {
     tmp22 = null;
-    const tmp3Result4 = invite(5819);
+    const tmp3Result4 = invite(5871);
     if (!tmp3Result4.isFriendInvite(invite)) {
-      const obj10 = { style: tmp.inviterIconWrapper, children: closure_12(isGuildMember(5906), obj12) };
+      const obj10 = { style: tmp.inviterIconWrapper, children: closure_12(isGuildMember(5958), obj12) };
       obj12 = { source: memo, style: tmp.inviterIcon };
       tmp22 = closure_12(tmp21, obj10);
     }
   }
   items1 = [tmp22, ];
   const obj13 = { style: tmp.inviteJoinText, variant: "body-sm/normal", color: "text-default", children: format3Result };
-  items1[1] = closure_12(invite(5710).Text, obj13);
+  items1[1] = closure_12(invite(5762).Text, obj13);
   return tmp20(View, obj8);
 }
 function InviteMemberCounts(invite) {
@@ -403,11 +403,11 @@ export default function InviteDetails(invite) {
   if (tmp8Result) {
     const obj10 = { event: guild_scheduled_event };
     const obj9 = { style: tmp.embedDetailsCard, children: items3 };
-    items3 = [closure_12(invite(9190).GuildEventCardHeader, obj10), , ];
+    items3 = [closure_12(invite(9264).GuildEventCardHeader, obj10), , ];
     const obj11 = { event: guild_scheduled_event };
-    items3[1] = closure_12(invite(9190).GuildEventCardMetaInfo, obj11);
+    items3[1] = closure_12(invite(9264).GuildEventCardMetaInfo, obj11);
     const obj12 = { event: guild_scheduled_event };
-    items3[2] = closure_12(invite(9190).GuildEventCardGuildInfo, obj12);
+    items3[2] = closure_12(invite(9264).GuildEventCardGuildInfo, obj12);
     tmp8Result = tmp8(View, obj9);
   }
   items2[5] = tmp8Result;
@@ -422,7 +422,7 @@ export default function InviteDetails(invite) {
   let tmp10Result;
   if (null != userAvatarSource) {
     const obj13 = { source: userAvatarSource, variant: "entity" };
-    tmp10Result = tmp10(tmp4(5724).Button.Icon, obj13);
+    tmp10Result = tmp10(tmp4(5776).Button.Icon, obj13);
   }
   if (null != stateFromStores) {
     const intl = tmp4(1113).intl;
@@ -460,11 +460,11 @@ export default function InviteDetails(invite) {
     _undefined(constants.ACCEPT);
     importDefault();
   }
-  const ButtonGroup = tmp4(6040).ButtonGroup;
+  const ButtonGroup = tmp4(6092).ButtonGroup;
   const items4 = [, ];
   const obj15 = { icon: tmp10Result, variant: "primary", size: "lg", text: tmp24, accessibilityLabel: stringResult, onPress: handleAcceptInvitePress, loading: tmp3 === constants3.ACCEPT, disabled: tmp3 === constants3.ACCEPT };
-  items4[0] = closure_12(invite(5724).Button, obj15);
-  const Button = tmp4(5724).Button;
+  items4[0] = closure_12(invite(5776).Button, obj15);
+  const Button = tmp4(5776).Button;
   const intl4 = tmp4(1113).intl;
   const string = intl4.string;
   const t = tmp4(1113).t;

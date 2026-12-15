@@ -1,23 +1,22 @@
-// Module ID: 18396
-// Function ID: 18397
+// Module ID: 18546
+// Function ID: 18547
 // Name: GuildRoleSubscriptionsUpsellActionSheet
-// Dependencies: [19, 17, 1071, 5034, 21, 5188, 7598, 5906, 18397, 5710, 1113, 5724, 9177, 2]
+// Dependencies: [19, 17, 1071, 5090, 21, 5244, 7653, 18547, 5762, 1113, 5776, 9251, 2]
 // Exports: default
 
-// Module 18396 (GuildRoleSubscriptionsUpsellActionSheet)
+// Module 18546 (GuildRoleSubscriptionsUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7598 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9177 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18397 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18547 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -36,7 +35,7 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
   let intl3;
   let intl4;
   let items;
-  let obj7;
+  let obj6;
   ({ guildId: require, markAsDismissed: importDefault } = arg0);
   const tmp = closure_8();
   let obj = {
@@ -47,18 +46,16 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
     children: items
   };
   const BottomSheet = Sheet_BottomSheet.BottomSheet;
-  const obj2 = { source: AssetRegistryDefault };
-  const tmp2 = FastImageDefault;
-  items = [closure_6(tmp2, obj2), , , , ];
-  const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(intl5.t.C0m4rQ) };
+  items = [closure_6(PremiumRoleUnavailableImage.PremiumRoleUnavailableImage, {}), , , , ];
+  const obj2 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(intl5.t.C0m4rQ) };
   const Text = Text_Text.Text;
   intl = intl5.intl;
-  items[1] = closure_6(Text, obj3);
-  const obj4 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(intl5.t.zOHfEX) };
+  items[1] = closure_6(Text, obj2);
+  const obj3 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(intl5.t.zOHfEX) };
   const Text2 = Text_Text.Text;
   intl2 = intl5.intl;
-  items[2] = closure_6(Text2, obj4);
-  const obj5 = {
+  items[2] = closure_6(Text2, obj3);
+  const obj4 = {
     onPress: function handleCheckItOut() {
       importDefault(ContentDismissActionType.UNKNOWN);
       const obj = GuildSettingsActionCreatorsDefault;
@@ -68,9 +65,9 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
   };
   const Button = components_Button_Button.Button;
   intl3 = intl5.intl;
-  items[3] = closure_6(Button, obj5);
-  const obj6 = { style: tmp.dismissButton, children: closure_6(Button2, obj7) };
-  obj7 = {
+  items[3] = closure_6(Button, obj4);
+  const obj5 = { style: tmp.dismissButton, children: closure_6(Button2, obj6) };
+  obj6 = {
     onPress() {
       return importDefault(ContentDismissActionType.UNKNOWN);
     },
@@ -79,6 +76,6 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
   };
   Button2 = components_Button_Button.Button;
   intl4 = intl5.intl;
-  items[4] = closure_6(View, obj6);
+  items[4] = closure_6(View, obj5);
   return closure_7(BottomSheet, obj);
 };

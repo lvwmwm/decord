@@ -1,10 +1,10 @@
-// Module ID: 5032
-// Function ID: 5033
+// Module ID: 5087
+// Function ID: 5088
 // Name: Timers
 // Dependencies: [5, 2]
 // Exports: timeoutPromise
 
-// Module 5032 (Timers)
+// Module 5087 (Timers)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -237,7 +237,7 @@ class BatchInvocationManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c6;
@@ -317,7 +317,7 @@ class BatchInvocationManager {
             closure_132_0._flush();
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp34) {
           closure_5 = tmp34;
           if (0 === c6) {
@@ -338,10 +338,10 @@ const prototype4 = BatchInvocationManager.prototype;
 export { Timeout };
 export { DelayedCall };
 export { Interval };
-export function timeoutPromise(result) {
-  let closure_0 = result;
+export function timeoutPromise(arg0) {
+  let closure_0 = arg0;
   const promise = new Promise((arg0) => {
-    let closure_0 = arg0;
+    closure_0 = arg0;
     const timerId = setTimeout(() => closure_0(), closure_0);
   });
   return promise;

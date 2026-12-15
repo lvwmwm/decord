@@ -1,22 +1,23 @@
-// Module ID: 13612
-// Function ID: 13613
+// Module ID: 13723
+// Function ID: 13724
 // Name: ContactSyncActionCreators
-// Dependencies: [5, 7421, 1071, 5013, 1407, 1258, 13608, 7635, 2]
+// Dependencies: [5, 7476, 1071, 5068, 1407, 1258, 13719, 7690, 2]
 
-// Module 13612 (ContactSyncActionCreators)
+// Module 13723 (ContactSyncActionCreators)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5013 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7421 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let am_discoverable_email, c5, c6, constants;
+let am_discoverable_email, c5, c6;
 
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let obj = function _updateDiscoverability() {
+  let constants;
   let constants2;
   obj = _asyncToGenerator(async (arg0, value) => {
     let discoverable_email;
@@ -33,7 +34,7 @@ let obj = function _updateDiscoverability() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -103,7 +104,7 @@ let obj = function _updateDiscoverability() {
           obj3 = closure_132_0(closure_132_2[6]);
           track(USER_DISCOVERY_UPDATED, obj10);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp38) {
         c6 = 3;
@@ -116,6 +117,7 @@ let obj = function _updateDiscoverability() {
 ({ AnalyticEvents: hasOwnProperty, FriendDiscoveryFlags: metroRequire, PlatformTypes: metroImportDefault } = Constants);
 _asyncToGenerator(async (name) => {
   let closure_1;
+  let constants;
   let constants2;
   let c3 = 0;
   let c4 = 0;
@@ -131,7 +133,7 @@ _asyncToGenerator(async (name) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -174,7 +176,7 @@ _asyncToGenerator(async (name) => {
             }
             track(NAME_SUBMITTED, obj);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp17) {
@@ -202,7 +204,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -319,7 +321,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
         const obj7 = closure_1(setting[5]);
         obj7.track(constants.CONTACT_SYNC_TOGGLED, obj19);
         constants = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp47) {
       constants = 3;

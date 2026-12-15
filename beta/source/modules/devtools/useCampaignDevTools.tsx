@@ -1,19 +1,19 @@
-// Module ID: 17776
-// Function ID: 17777
+// Module ID: 17922
+// Function ID: 17923
 // Name: useCampaignDevTools
-// Dependencies: [32, 5, 19, 1390, 9561, 2195, 1389, 1391, 560, 1287, 504, 17777, 9611, 572, 17746, 2]
+// Dependencies: [32, 5, 19, 1390, 9634, 2196, 1389, 1391, 560, 1287, 504, 17923, 9685, 572, 17892, 2]
 // Exports: default
 
-// Module 17776 (useCampaignDevTools)
+// Module 17922 (useCampaignDevTools)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9611 */;
-import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17746 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9685 */;
+import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17892 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
-import PromotionsStore from "PromotionsStore" /* 9561 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import PromotionsStore from "PromotionsStore" /* 9634 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -65,7 +65,7 @@ let closure_13 = module_560.create((arg0) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -137,7 +137,7 @@ let closure_13 = module_560.create((arg0) => {
             closure_129_0({ campaignsLoading: false });
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp29) {
         closure_2 = tmp29;
@@ -181,7 +181,7 @@ export default function useCampaignDevTools() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -308,7 +308,7 @@ export default function useCampaignDevTools() {
   const obj3 = campaigns(504);
   const items1 = [closure_7];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items1, () => closure_7.campaignOverrideRows);
-  const tmp9 = reload(17777)(stateFromStores, stateFromStoresArray);
+  const tmp9 = reload(17923)(stateFromStores, stateFromStoresArray);
   let obj4 = campaigns(504);
   const items2 = [obj];
   stateFromStores1 = obj4.useStateFromStores(items2, () => obj.locale);
@@ -323,7 +323,7 @@ export default function useCampaignDevTools() {
   if (componentsLoading) {
     items4 = [];
   } else {
-    const tmp4Result = campaigns(9611);
+    const tmp4Result = campaigns(9685);
     items4 = tmp4Result.campaignPreviewActions(tmp12, stateFromStoresArray, found);
   }
   const items5 = [end_date];
@@ -364,7 +364,7 @@ export default function useCampaignDevTools() {
   }
   if (!componentsLoading) {
     if (null != found) {
-      const tmp4Result4 = campaigns(9611);
+      const tmp4Result4 = campaigns(9685);
       tmp4Result4.campaignDetails(found, stateFromStoresArray);
     }
     obj5.details = [];

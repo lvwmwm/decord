@@ -1,13 +1,13 @@
-// Module ID: 8176
-// Function ID: 8177
+// Module ID: 8244
+// Function ID: 8245
 // Name: AppStoreUserInitiatedAgeSignal
-// Dependencies: [32, 5, 8171, 8160, 8016, 8172, 8165, 8175, 2]
+// Dependencies: [32, 5, 8239, 8228, 8079, 8240, 8233, 8243, 2]
 // Exports: submitUserInitiatedAgeSignal
 
-// Module 8176 (AppStoreUserInitiatedAgeSignal)
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8016 */;
-import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8160 */;
-import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8171 */;
+// Module 8244 (AppStoreUserInitiatedAgeSignal)
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8079 */;
+import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8228 */;
+import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8239 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ let obj = function _submitUserInitiatedAgeSignal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

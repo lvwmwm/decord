@@ -1,11 +1,11 @@
-// Module ID: 7281
-// Function ID: 7282
+// Module ID: 7336
+// Function ID: 7337
 // Name: useWithPostLoginRouting
-// Dependencies: [5, 32, 19, 502, 1071, 504, 1113, 7282, 5858, 2]
+// Dependencies: [5, 32, 19, 502, 1071, 504, 1113, 7337, 5910, 2]
 // Exports: default
 
-// Module 7281 (useWithPostLoginRouting)
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5858 */;
+// Module 7336 (useWithPostLoginRouting)
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -22,6 +22,7 @@ let metroImportDefault;
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/useWithPostLoginRouting.tsx");
 
 export default function useWithPostLoginRouting(arg0, handleLogin) {
+  let constants;
   let constants2;
   let loginStatus;
   _require = arg0;
@@ -123,7 +124,7 @@ export default function useWithPostLoginRouting(arg0, handleLogin) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -162,7 +163,7 @@ export default function useWithPostLoginRouting(arg0, handleLogin) {
                 closure_0.pop();
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp16) {
             c4 = 3;

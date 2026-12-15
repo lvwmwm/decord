@@ -1,26 +1,26 @@
-// Module ID: 5725
-// Function ID: 5726
+// Module ID: 5777
+// Function ID: 5778
 // Name: BaseTextButton
-// Dependencies: [32, 19, 17, 21, 5188, 575, 1658, 5726, 5721, 5727, 5729, 1381, 5730, 5710, 5202, 5621, 5732, 5353, 5734, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 5778, 5773, 5779, 5781, 1381, 5782, 5762, 5258, 5673, 5784, 5404, 5786, 2]
 
-// Module 5725 (BaseTextButton)
+// Module 5777 (BaseTextButton)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import HapticUtils from "HapticUtils" /* 5621 */;
-import spring_spring from "spring/spring" /* 5721 */;
-import IconDefault from "Icon" /* 5726 */;
-import springPresets from "springPresets" /* 5727 */;
-import ButtonConstants from "ButtonConstants" /* 5729 */;
-import ButtonHooks from "ButtonHooks" /* 5730 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import IconDefault from "Icon" /* 5778 */;
+import springPresets from "springPresets" /* 5779 */;
+import ButtonConstants from "ButtonConstants" /* 5781 */;
+import ButtonHooks from "ButtonHooks" /* 5782 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1658 = _mod1658;
+const module_1659 = _mod1659;
 let nativeEvent, num2, obj1;
 
 let hasOwnProperty;
@@ -47,7 +47,7 @@ function CollapsingText(collapseText) {
   collapseText = collapseText.collapseText;
   const children = collapseText.children;
   let tmp2 = closure_10();
-  let obj = _mod1658;
+  let obj = _mod1659;
   const sharedValue = obj.useSharedValue(0);
   const items = [closure_14, sharedValue];
   let c0;
@@ -70,8 +70,8 @@ function CollapsingText(collapseText) {
   const items2 = [sharedValue];
   const callback = react.useCallback(BaseTextButtonNativeTsx1, items2);
   const items3 = [closure_16, sharedValue, , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items3[2] = spring_spring.withSpring;
   items3[3] = collapseText;
   items3[4] = springPresets.SUBTLE_SPRING;
@@ -116,7 +116,7 @@ function CollapsingText(collapseText) {
   c1 = undefined;
   c2 = undefined;
   [tmp16, tmp17, tmp18, tmp19] = items5;
-  const tmp3Result2 = _mod1658;
+  const tmp3Result2 = _mod1659;
   class BaseTextButtonNativeTsx3 {
     constructor() {
       if (0 === closure_0.get()) {
@@ -137,9 +137,9 @@ function CollapsingText(collapseText) {
   BaseTextButtonNativeTsx3.__workletHash = 8150809859497;
   BaseTextButtonNativeTsx3.__initData = tmp16;
   const animatedStyle1 = tmp3Result2.useAnimatedStyle(BaseTextButtonNativeTsx3);
-  let obj2 = { style: items7, onLayout: callback, children: metroImportDefault(module_1658.View, { style: animatedStyle1, children }) };
+  let obj2 = { style: items7, onLayout: callback, children: metroImportDefault(module_1659.View, { style: animatedStyle1, children }) };
   items7 = [tmp2.container, animatedStyle];
-  const View = module_1658.View;
+  const View = module_1659.View;
   return metroImportDefault(View, obj2);
 }
 function BaseTextButtonIcon(arg0) {
@@ -422,7 +422,7 @@ createStyles = createStyles_mod;
 let obj = { entityWrapper: obj2 };
 obj2 = { borderWidth: 1, borderRadius: nativeDefault.radii.round, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden" };
 let closure_11 = createStyles.createStyles(obj);
-const Icon = module_1658.createAnimatedComponent(IconDefault);
+const Icon = module_1659.createAnimatedComponent(IconDefault);
 react.createContext("md");
 let closure_14 = { code: "(function BaseTextButtonNativeTsx1({nativeEvent:nativeEvent}){let[containerWidth]=this.__closure;if(containerWidth.get()!==0)return;const{width:width}=nativeEvent.layout;containerWidth.set(width);})" };
 let closure_16 = { code: "(function BaseTextButtonNativeTsx2(){let[containerWidth,withSpring,collapsed,SUBTLE_SPRING]=this.__closure;if(containerWidth.get()===0)return{};return{width:withSpring(collapsed.get()===1?0:containerWidth.get(),SUBTLE_SPRING,'animate-always'),opacity:withSpring(collapsed.get()===1?0:1,SUBTLE_SPRING,'animate-always')};})" };

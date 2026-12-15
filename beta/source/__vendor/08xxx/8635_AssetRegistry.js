@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 16, height: 16, scales: [2, 3], hash: "0f6b20d64ea2c11c7a61bdc865e0643b", name: "ic_spotify_white_16px", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/premium/backgrounds", width: 195, height: 95, scales: [2, 3], hash: "6767aee50457385555e7e15b59dff5c6", name: "img_nitro_ticket_bg", type: "png" });

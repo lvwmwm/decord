@@ -1,17 +1,17 @@
-// Module ID: 9747
-// Function ID: 9748
+// Module ID: 9820
+// Function ID: 9821
 // Name: UserSearchItems
-// Dependencies: [5, 9748, 8564, 5130, 1389, 1071, 3, 5066, 9749, 2]
+// Dependencies: [5, 9821, 8638, 5186, 1389, 1071, 3, 5122, 9822, 2]
 
-// Module 9747 (UserSearchItems)
+// Module 9820 (UserSearchItems)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5066 */;
-import UserSearchUtils from "UserSearchUtils" /* 9749 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
+import UserSearchUtils from "UserSearchUtils" /* 9822 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9748 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8564 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -57,6 +57,7 @@ class UserSearchItems {
     c10 = true;
   }
   handleWriteCaches(database) {
+    let constants;
     let num;
     const friendIDs = RelationshipStore.getFriendIDs();
     const obj = {};

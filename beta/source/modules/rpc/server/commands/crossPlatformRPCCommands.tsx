@@ -1,49 +1,51 @@
-// Module ID: 16286
-// Function ID: 16287
+// Module ID: 16417
+// Function ID: 16418
 // Name: crossPlatformRPCCommands
-// Dependencies: [1071, 16287, 16288, 16292, 16294, 16295, 16296, 16300, 16301, 16304, 16305, 16306, 16308, 16317, 16318, 16319, 16320, 16321, 16322, 16323, 16330, 16332, 16335, 16336, 16337, 16338, 16339, 16340, 16341, 16342, 16343, 16344, 2]
+// Dependencies: [1071, 16418, 16419, 16423, 16425, 16426, 16427, 16431, 16432, 16435, 16436, 16437, 16439, 16448, 16449, 16450, 16451, 16452, 16453, 16454, 16461, 16463, 16466, 16467, 16468, 16469, 16470, 16471, 16472, 16473, 16474, 16475, 2]
 
-// Module 16286 (crossPlatformRPCCommands)
+// Module 16417 (crossPlatformRPCCommands)
 import Constants from "Constants" /* 1071 */;
-import unavailableCommand from "unavailableCommand" /* 16287 */;
-import applicationDefault from "application" /* 16288 */;
-import certifiedDevicesDefault from "certifiedDevices" /* 16292 */;
-import channelsDefault from "channels" /* 16294 */;
-import commands_configDefault from "commands/config" /* 16295 */;
-import commands_confirmModalDefault from "commands/confirmModal" /* 16296 */;
-import contextDefault from "context" /* 16300 */;
-import gameProfileDefault from "gameProfile" /* 16301 */;
-import guildsDefault from "guilds" /* 16304 */;
-import imagesDefault from "images" /* 16305 */;
-import invitesDefault from "invites" /* 16306 */;
-import linksDefault from "links" /* 16308 */;
-import logsDefault from "logs" /* 16317 */;
-import networkingDefault from "networking" /* 16318 */;
-import providersDefault from "providers" /* 16319 */;
-import relationshipsDefault from "relationships" /* 16320 */;
-import setActivityDefault from "setActivity" /* 16321 */;
-import setOrientationLockStateDefault from "setOrientationLockState" /* 16322 */;
-import merged17Default from "merged17" /* 16323 */;
-import subscriptionsDefault from "subscriptions" /* 16330 */;
-import commands_userProfileDefault from "commands/userProfile" /* 16332 */;
-import usersDefault from "users" /* 16335 */;
-import userSettingsDefault from "userSettings" /* 16336 */;
-import platformBehaviorsDefault from "platformBehaviors" /* 16337 */;
-import soundboardDefault from "soundboard" /* 16338 */;
-import commands_conjureDevicePermissionsDefault from "commands/conjureDevicePermissions" /* 16339 */;
-import conjureLivePreviewDefault from "conjureLivePreview" /* 16340 */;
-import conjureVoiceDefault from "conjureVoice" /* 16341 */;
-import activitiesDefault from "activities" /* 16342 */;
-import questsDefault from "quests" /* 16343 */;
-import voiceChannelChatDefault from "voiceChannelChat" /* 16344 */;
+import unavailableCommand from "unavailableCommand" /* 16418 */;
+import applicationDefault from "application" /* 16419 */;
+import certifiedDevicesDefault from "certifiedDevices" /* 16423 */;
+import channelsDefault from "channels" /* 16425 */;
+import commands_configDefault from "commands/config" /* 16426 */;
+import commands_confirmModalDefault from "commands/confirmModal" /* 16427 */;
+import contextDefault from "context" /* 16431 */;
+import gameProfileDefault from "gameProfile" /* 16432 */;
+import guildsDefault from "guilds" /* 16435 */;
+import imagesDefault from "images" /* 16436 */;
+import invitesDefault from "invites" /* 16437 */;
+import linksDefault from "links" /* 16439 */;
+import logsDefault from "logs" /* 16448 */;
+import networkingDefault from "networking" /* 16449 */;
+import providersDefault from "providers" /* 16450 */;
+import relationshipsDefault from "relationships" /* 16451 */;
+import setActivityDefault from "setActivity" /* 16452 */;
+import setOrientationLockStateDefault from "setOrientationLockState" /* 16453 */;
+import merged17Default from "merged17" /* 16454 */;
+import subscriptionsDefault from "subscriptions" /* 16461 */;
+import commands_userProfileDefault from "commands/userProfile" /* 16463 */;
+import usersDefault from "users" /* 16466 */;
+import userSettingsDefault from "userSettings" /* 16467 */;
+import platformBehaviorsDefault from "platformBehaviors" /* 16468 */;
+import soundboardDefault from "soundboard" /* 16469 */;
+import commands_conjureDevicePermissionsDefault from "commands/conjureDevicePermissions" /* 16470 */;
+import conjureLivePreviewDefault from "conjureLivePreview" /* 16471 */;
+import conjureVoiceDefault from "conjureVoice" /* 16472 */;
+import activitiesDefault from "activities" /* 16473 */;
+import questsDefault from "quests" /* 16474 */;
+import voiceChannelChatDefault from "voiceChannelChat" /* 16475 */;
 import size from "module_2" /* 2 */;
 
+let CREATE_LOCAL_CLIP;
+let END_LOCAL_CLIPS_SESSION;
 let GET_LOCAL_CLIPS;
 let READ_LOCAL_CLIP_VIDEO;
 let REQUEST_LOCAL_CLIPS_ACCESS;
 const RPCCommands = Constants.RPCCommands;
-const obj = { [GET_LOCAL_CLIPS]: unavailableCommand.unsupportedCommand, [REQUEST_LOCAL_CLIPS_ACCESS]: unavailableCommand.unsupportedCommand, [READ_LOCAL_CLIP_VIDEO]: unavailableCommand.unsupportedCommand };
-({ GET_LOCAL_CLIPS, REQUEST_LOCAL_CLIPS_ACCESS, READ_LOCAL_CLIP_VIDEO } = RPCCommands);
+const obj = { [GET_LOCAL_CLIPS]: unavailableCommand.unsupportedCommand, [REQUEST_LOCAL_CLIPS_ACCESS]: unavailableCommand.unsupportedCommand, [READ_LOCAL_CLIP_VIDEO]: unavailableCommand.unsupportedCommand, [CREATE_LOCAL_CLIP]: unavailableCommand.unsupportedCommand, [END_LOCAL_CLIPS_SESSION]: unavailableCommand.unsupportedCommand };
+({ GET_LOCAL_CLIPS, REQUEST_LOCAL_CLIPS_ACCESS, READ_LOCAL_CLIP_VIDEO, CREATE_LOCAL_CLIP, END_LOCAL_CLIPS_SESSION } = RPCCommands);
 const application = Object.assign(applicationDefault);
 const certifiedDevices = Object.assign(certifiedDevicesDefault);
 const channels = Object.assign(channelsDefault);

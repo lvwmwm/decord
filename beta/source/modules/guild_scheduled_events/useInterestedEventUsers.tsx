@@ -1,13 +1,13 @@
-// Module ID: 9211
-// Function ID: 9212
+// Module ID: 9285
+// Function ID: 9286
 // Name: useInterestedEventUsers
-// Dependencies: [19, 5820, 5043, 504, 2]
+// Dependencies: [19, 5872, 5099, 504, 2]
 // Exports: default
 
-// Module 9211 (useInterestedEventUsers)
+// Module 9285 (useInterestedEventUsers)
 import react from "react" /* 19 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5043 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5820 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,6 +32,7 @@ export default function useInterestedEventUsers(arg0, arg1) {
   stateFromStoresArray1 = obj2.useStateFromStoresArray(items2, () => Object.values(GuildScheduledEventStore.getUsersForGuildEvent(closure_0, closure_1)), items3);
   const items4 = [stateFromStoresArray, stateFromStoresArray1];
   return stateFromStoresArray(() => {
+    let constants;
     function addUserToAllInterested(user_id) {
       const obj = set;
       if (!set.has(user_id.user_id)) {

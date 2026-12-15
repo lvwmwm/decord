@@ -1,10 +1,10 @@
-// Module ID: 19018
-// Function ID: 19019
+// Module ID: 19188
+// Function ID: 19189
 // Name: databaseRestoreResultFromStatus
 // Dependencies: [2]
 // Exports: databaseRestoreResultFromStatus
 
-// Module 19018 (databaseRestoreResultFromStatus)
+// Module 19188 (databaseRestoreResultFromStatus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/history/ConjureDatabaseRestoreResult.tsx");

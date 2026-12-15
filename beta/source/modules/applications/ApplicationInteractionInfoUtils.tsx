@@ -1,15 +1,15 @@
-// Module ID: 11941
-// Function ID: 11942
+// Module ID: 12057
+// Function ID: 12058
 // Name: ApplicationInteractionInfoUtils
-// Dependencies: [6125, 2122, 2]
+// Dependencies: [6177, 2123, 2]
 // Exports: canViewInteractionInfo, isPrimaryEntryPointCommandMessage
 
-// Module 11941 (ApplicationInteractionInfoUtils)
-import InteractionTypes from "InteractionTypes" /* 6125 */;
+// Module 12057 (ApplicationInteractionInfoUtils)
+import InteractionTypes from "InteractionTypes" /* 6177 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const Server = tmp2(2122);
+const Server = tmp2(2123);
 const result = size.fileFinishedImporting("modules/applications/ApplicationInteractionInfoUtils.tsx");
 
 export function canViewInteractionInfo(message) {

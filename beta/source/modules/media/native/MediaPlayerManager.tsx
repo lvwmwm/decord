@@ -1,29 +1,29 @@
-// Module ID: 16391
-// Function ID: 16392
+// Module ID: 16522
+// Function ID: 16523
 // Name: MediaPlayerManager
-// Dependencies: [17, 5036, 7943, 5037, 6116, 5120, 2123, 1071, 5386, 16392, 1082, 3, 560, 1265, 2126, 5365, 572, 1381, 558, 6011, 10839, 2]
+// Dependencies: [17, 5092, 8005, 5093, 6168, 5176, 2124, 1071, 5437, 16523, 1082, 3, 560, 1265, 2127, 5416, 572, 1381, 558, 6063, 10933, 2]
 // Exports: isPlaybackComplete
 
-// Module 16391 (MediaPlayerManager)
+// Module 16522 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import react_native from "react-native" /* 1265 */;
-import RootNavigationRef from "RootNavigationRef" /* 5365 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5386 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import react_native2 from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
-import VoicePanelStore from "VoicePanelStore" /* 7943 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import MessageStore from "MessageStore" /* 6116 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16392 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import VoicePanelStore from "VoicePanelStore" /* 8005 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16523 */;
 import module_560 from "module_560" /* 560 */;
-import LifecycleManager from "LifecycleManager" /* 2126 */;
+import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,18 +48,18 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
   let obj = {
     activeMediaPlayerSource: "JSON",
     mediaSourceMessage: "String",
-    canAccessMedia: "fileFinishedImporting",
+    canAccessMedia: "fileBytes",
     isPlaying: false,
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: "absolute",
+    showPip: "children",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: 26
+    currentlyDisplayedChannelId: "keyboardShouldPersistTaps"
   };
   return obj;
 });
@@ -90,6 +90,7 @@ class MediaPlayerManager extends LifecycleManager {
     return tmp2;
   }
   _initialize() {
+    let constants;
     let state;
     const self = this;
     const obj = new _false(React3.MediaPlayerManager);
@@ -320,7 +321,7 @@ class MediaPlayerManager extends LifecycleManager {
       const tmp8 = source;
       if (!tmp7(activeMediaPlayerSource, tmp8)) {
         const setState = tmp.setState;
-        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileFinishedImporting", rate: false, isPlaying: false, wasPipClosedByUser: "response" };
+        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "KeyboardBackgroundView" };
         orFetchMediaSourceMessage = undefined;
         if (null != source) {
           orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(tmp4);

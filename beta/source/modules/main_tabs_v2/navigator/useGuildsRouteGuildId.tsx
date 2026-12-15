@@ -1,11 +1,11 @@
-// Module ID: 18172
-// Function ID: 18173
+// Module ID: 18320
+// Function ID: 18321
 // Name: useGuildsRouteGuildId
-// Dependencies: [1506, 2]
+// Dependencies: [1507, 2]
 // Exports: default, useGuildsRouteGuildAndChannelId
 
-// Module 18172 (useGuildsRouteGuildId)
-import Link from "Link" /* 1506 */;
+// Module 18320 (useGuildsRouteGuildId)
+import Link from "Link" /* 1507 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/navigator/useGuildsRouteGuildId.tsx");

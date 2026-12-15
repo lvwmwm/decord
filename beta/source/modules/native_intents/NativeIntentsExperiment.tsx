@@ -1,10 +1,10 @@
-// Module ID: 20856
-// Function ID: 20857
+// Module ID: 21075
+// Function ID: 21076
 // Name: NativeIntentsExperiment
-// Dependencies: [5606, 2]
+// Dependencies: [5658, 2]
 
-// Module 20856 (NativeIntentsExperiment)
-import createExperiment from "module_5606" /* 5606 */;
+// Module 21075 (NativeIntentsExperiment)
+import createExperiment from "module_5658" /* 5658 */;
 import size from "module_2" /* 2 */;
 
 let items;

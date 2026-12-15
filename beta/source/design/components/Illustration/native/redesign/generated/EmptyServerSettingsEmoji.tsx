@@ -1,14 +1,14 @@
-// Module ID: 20470
-// Function ID: 20471
+// Module ID: 20685
+// Function ID: 20686
 // Name: EmptyServerSettingsEmoji
-// Dependencies: [19, 21, 9170, 20471, 20472, 20473, 5195, 5906, 2]
+// Dependencies: [19, 21, 9244, 20686, 20687, 20688, 5251, 5958, 2]
 // Exports: EmptyServerSettingsEmoji, getEmptyServerSettingsEmojiSource, useEmptyServerSettingsEmojiSource
 
-// Module 20470 (EmptyServerSettingsEmoji)
+// Module 20685 (EmptyServerSettingsEmoji)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5195 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import _mod9170 from "module_9170" /* 9170 */;
+import shared from "shared" /* 5251 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import _mod9244 from "module_9244" /* 9244 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/EmptyServerSettingsEmoji.tsx");
 
 export function getEmptyServerSettingsEmojiSource(theme) {
-  const obj = _mod9170;
+  const obj = _mod9244;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useEmptyServerSettingsEmojiSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9170;
+  const obj2 = _mod9244;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function EmptyServerSettingsEmoji(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9170;
+  const obj2 = _mod9244;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

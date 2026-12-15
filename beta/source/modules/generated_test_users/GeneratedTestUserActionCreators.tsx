@@ -1,20 +1,20 @@
-// Module ID: 17669
-// Function ID: 17670
+// Module ID: 17814
+// Function ID: 17815
 // Name: GeneratedTestUserActionCreators
-// Dependencies: [5, 1408, 17646, 1071, 7948, 5858, 7953, 5862, 1266, 572, 17670, 2]
+// Dependencies: [5, 1408, 17791, 1071, 8010, 5910, 8015, 5914, 1266, 572, 17815, 2]
 // Exports: getGeneratedPoolById, loginAsGeneratedUser, removeGeneratedPoolFromList
 
-// Module 17669 (GeneratedTestUserActionCreators)
+// Module 17814 (GeneratedTestUserActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5858 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5862 */;
-import Constants2 from "Constants" /* 7948 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7953 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import Constants2 from "Constants" /* 8010 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17646 */;
+import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17791 */;
 import size from "module_2" /* 2 */;
 
 let body, c2, c3;
@@ -35,7 +35,7 @@ let obj = function _getGeneratedPoolById() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -116,6 +116,7 @@ const SafetyToastType = Constants2.SafetyToastType;
 const result = size.fileFinishedImporting("modules/generated_test_users/GeneratedTestUserActionCreators.tsx");
 
 export function loginAsGeneratedUser(id, arg1) {
+  let constants;
   obj = GeneratedTestUsersStore;
   const user = GeneratedTestUsersStore.getUser(arg1);
   if (null == user) {

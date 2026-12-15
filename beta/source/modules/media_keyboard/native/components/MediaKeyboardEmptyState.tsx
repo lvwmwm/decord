@@ -1,25 +1,29 @@
-// Module ID: 11417
-// Function ID: 11418
+// Module ID: 11518
+// Function ID: 11519
 // Name: MediaKeyboardEmptyState
-// Dependencies: [19, 17, 6529, 21, 5188, 575, 5906, 5710, 5724, 10676, 1113, 11418, 11412, 11419, 2]
+// Dependencies: [19, 17, 6582, 21, 5244, 575, 6996, 1659, 5958, 5762, 5776, 10750, 1113, 11519, 11513, 11520, 2]
 // Exports: getMediaEmptyStateComponentOrNull
 
-// Module 11417 (MediaKeyboardEmptyState)
+// Module 11518 (MediaKeyboardEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6529 */;
-import SettingsIcon from "SettingsIcon" /* 10676 */;
-import CameraIcon from "CameraIcon" /* 11412 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11418 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11419 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
+import BottomSheetModal from "BottomSheetModal" /* 6996 */;
+import SettingsIcon from "SettingsIcon" /* 10750 */;
+import CameraIcon from "CameraIcon" /* 11513 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11519 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11520 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
+
+const _modDef1659 = _mod1659;
 
 let hasOwnProperty;
 let metroRequire;
@@ -30,28 +34,83 @@ class MediaKeyboardEmptyState {
     let actionIcon;
     let actionLabel;
     let actionPress;
+    let animatedContainerHeight;
+    let animatedPosition;
     let imageSource;
-    let items;
+    let items2;
+    let items3;
+    let items4;
     let label;
+    let tmp10;
+    let tmp6;
+    let tmp7;
+    let tmp8;
+    let tmp9;
     ({ actionIcon, actionLabel, actionPress, imageSource, label } = arg0);
     const tmp = closure_7();
-    const obj = { style: tmp.container, children: items };
-    items = [hasOwnProperty(FastImageDefault, { source: imageSource }), , ];
-    const obj2 = { variant: "body-sm/semibold", color: "text-muted", style: tmp.label, children: label };
-    items[1] = hasOwnProperty(Text_Text.Text, obj2);
-    items[2] = hasOwnProperty(components_Button_Button.Button, { icon: actionIcon, size: "sm", text: actionLabel, onPress: actionPress });
-    return metroRequire(View, obj);
+    const obj = BottomSheetModal;
+    const bottomSheetInternal = obj.useBottomSheetInternal();
+    ({ animatedContainerHeight, animatedPosition } = bottomSheetInternal);
+    const obj2 = _mod1659;
+    const sharedValue = obj2.useSharedValue(0);
+    const items = [closure_8, animatedContainerHeight, animatedPosition, sharedValue, 240];
+    let c0;
+    let c1;
+    let c2;
+    let c3;
+    [tmp6, tmp7, tmp8, tmp9, tmp10] = items;
+    const obj3 = _mod1659;
+    class MediaKeyboardEmptyStateTsx1 {
+      constructor() {
+        const value = _undefined.get();
+        const diff = value - _undefined2.get();
+        const value2 = _undefined3.get();
+        let display = "none";
+        if (value2 > 0) {
+          display = "none";
+          if (diff >= value2 + c3) {
+            display = "flex";
+          }
+        }
+        return { display };
+      }
+    }
+    const items1 = [tmp7, tmp8, tmp9, tmp10];
+    MediaKeyboardEmptyStateTsx1.__closure = items1;
+    MediaKeyboardEmptyStateTsx1.__workletHash = 354344232588;
+    MediaKeyboardEmptyStateTsx1.__initData = tmp6;
+    const obj4 = { style: items2, children: items3 };
+    items2 = [, ];
+    ({ container: arr3[0], stack: arr3[1] } = tmp);
+    const animatedStyle = obj3.useAnimatedStyle(MediaKeyboardEmptyStateTsx1);
+    const obj5 = { style: animatedStyle, children: hasOwnProperty(FastImageDefault, { source: imageSource }) };
+    const View = _modDef1659.View;
+    items3 = [hasOwnProperty(View, obj5), ];
+    const obj6 = {
+      style: tmp.stack,
+      onLayout(nativeEvent) {
+        return sharedValue.set(nativeEvent.nativeEvent.layout.height);
+      },
+      children: items4
+    };
+    items4 = [, ];
+    const obj7 = { variant: "body-sm/semibold", color: "text-muted", style: tmp.label, children: label };
+    items4[0] = hasOwnProperty(Text_Text.Text, obj7);
+    items4[1] = hasOwnProperty(components_Button_Button.Button, { icon: actionIcon, size: "sm", text: actionLabel, onPress: actionPress });
+    items3[1] = metroRequire(View2, obj6);
+    return metroRequire(View2, obj4);
   }
 }
-const View = react_native.View;
+const View2 = react_native.View;
 const NativePermissionStatus = NativePermissionConstants.NativePermissionStatus;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { container: obj2, label: obj3 };
-obj2 = { marginHorizontal: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_32, justifyContent: "center", alignItems: "center" };
+let obj = { container: obj2, stack: obj3, label: { textAlign: "center" } };
+obj2 = { marginHorizontal: nativeDefault.space.PX_8, marginVertical: nativeDefault.space.PX_24 };
 createStyles = createStyles.createStyles;
-obj3 = { textAlign: "center", marginVertical: nativeDefault.space.PX_16 };
+obj3 = { gap: nativeDefault.space.PX_16, alignItems: "center" };
 const metroImportDefault = createStyles(obj);
+let closure_8 = { code: "(function MediaKeyboardEmptyStateTsx1(){let[animatedContainerHeight,animatedPosition,contentHeight,FIXED_HEIGHT_WITH_ILLUSTRATION]=this.__closure;const sheetHeight=animatedContainerHeight.get()-animatedPosition.get();const height=contentHeight.get();return{display:height>0&&sheetHeight>=height+FIXED_HEIGHT_WITH_ILLUSTRATION?'flex':'none'};})" };
 const result = size.fileFinishedImporting("modules/media_keyboard/native/components/MediaKeyboardEmptyState.tsx");
 
 export default MediaKeyboardEmptyState;

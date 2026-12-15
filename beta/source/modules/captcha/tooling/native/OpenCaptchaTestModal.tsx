@@ -1,12 +1,12 @@
-// Module ID: 17747
-// Function ID: 17748
+// Module ID: 17893
+// Function ID: 17894
 // Name: OpenCaptchaTestModal
-// Dependencies: [5, 19, 21, 5757, 17748, 2124, 2]
+// Dependencies: [5, 19, 21, 5809, 17894, 2125, 2]
 // Exports: showCaptchaTestModal
 
-// Module 17747 (OpenCaptchaTestModal)
+// Module 17893 (OpenCaptchaTestModal)
 import Fragment from "Fragment" /* 21 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

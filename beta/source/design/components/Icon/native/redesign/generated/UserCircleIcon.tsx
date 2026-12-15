@@ -1,14 +1,14 @@
-// Module ID: 10612
-// Function ID: 10613
+// Module ID: 10686
+// Function ID: 10687
 // Name: UserCircleIcon
-// Dependencies: [19, 21, 575, 5905, 10613, 2]
+// Dependencies: [19, 21, 575, 5957, 10687, 2]
 // Exports: UserCircleIcon
 
-// Module 10612 (UserCircleIcon)
+// Module 10686 (UserCircleIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 10613 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 10687 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

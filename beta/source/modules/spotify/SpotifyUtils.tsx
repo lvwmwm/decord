@@ -1,20 +1,20 @@
-// Module ID: 12136
-// Function ID: 12137
+// Module ID: 12257
+// Function ID: 12258
 // Name: SpotifyUtils
-// Dependencies: [5, 2144, 7725, 7722, 7723, 1071, 1088, 7423, 7724, 12137, 2]
+// Dependencies: [5, 2145, 7781, 7778, 7779, 1071, 1088, 7478, 7780, 12258, 2]
 // Exports: ensureSpotifyPlayable, ensureSpotifyPremium, getSpotifyMetadataFromActivity, isSpotifyPlayable, isSpotifyPremium
 
-// Module 12136 (SpotifyUtils)
+// Module 12257 (SpotifyUtils)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import PlatformsDefault from "Platforms" /* 7423 */;
-import SpotifyActionCreators from "SpotifyActionCreators" /* 7724 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12137 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import SpotifyActionCreators from "SpotifyActionCreators" /* 7780 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12258 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RunningGameStore from "RunningGameStore" /* 2144 */;
-import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7725 */;
-import SpotifyStore from "SpotifyStore" /* 7722 */;
-import SpotifyConstants from "SpotifyConstants" /* 7723 */;
+import RunningGameStore from "RunningGameStore" /* 2145 */;
+import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7781 */;
+import SpotifyStore from "SpotifyStore" /* 7778 */;
+import SpotifyConstants from "SpotifyConstants" /* 7779 */;
 import size from "module_2" /* 2 */;
 
 let TRACK, closure_3, closure_4;
@@ -52,7 +52,7 @@ let value = function _getSpotifyMetadataFromActivity() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -157,7 +157,7 @@ export function ensureSpotifyPlayable() {
     if (isObservedAppRunning(obj2.get(PlatformTypes.SPOTIFY).name)) {
       if (playableComputerDevices.length > 0) {
         ({ socket, device } = playableComputerDevices[0]);
-        const obj3 = playableComputerDevices(7724);
+        const obj3 = playableComputerDevices(7780);
         obj3.setActiveDevice(socket.accountId, device.id);
         const obj4 = { socket, device };
         return Promise.resolve(obj4);

@@ -1,21 +1,21 @@
-// Module ID: 8220
-// Function ID: 8221
+// Module ID: 8288
+// Function ID: 8289
 // Name: ThreadMessageStore
-// Dependencies: [5041, 5131, 1408, 5037, 6116, 1112, 1071, 12, 11, 6118, 504, 572, 2]
+// Dependencies: [5097, 5187, 1408, 5093, 6168, 1112, 1071, 12, 11, 6170, 504, 572, 2]
 
-// Module 8220 (ThreadMessageStore)
+// Module 8288 (ThreadMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6118 */;
-import ChannelRecord from "ChannelRecord" /* 5041 */;
-import MessageRecord from "MessageRecord" /* 5131 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import MessageRecord from "MessageRecord" /* 5187 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import MessageStore from "MessageStore" /* 6116 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import MessageStore from "MessageStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 
 let closure_13, thread;
@@ -411,6 +411,7 @@ let obj = {
   THREAD_CREATE: handleThreadCreateOrUpdate,
   THREAD_UPDATE: handleThreadCreateOrUpdate,
   THREAD_LIST_SYNC: function handleThreadListSync(arg0) {
+    let constants;
     let mostRecentMessages;
     let threads;
     ({ threads, mostRecentMessages } = arg0);

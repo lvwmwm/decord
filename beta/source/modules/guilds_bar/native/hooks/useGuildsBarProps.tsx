@@ -1,26 +1,26 @@
-// Module ID: 18524
-// Function ID: 18525
+// Module ID: 18675
+// Function ID: 18676
 // Name: useGuildsBarProps
-// Dependencies: [19, 5764, 5121, 5379, 5380, 15604, 6047, 5100, 5059, 15612, 5221, 6045, 18517, 18514, 21, 18525, 18539, 18540, 18542, 18545, 18569, 18572, 18574, 18575, 18576, 18578, 18579, 18580, 18581, 18582, 18584, 18585, 5701, 575, 1633, 17108, 17120, 8922, 17370, 12537, 504, 15873, 18587, 18588, 5693, 1499, 18590, 7388, 2]
+// Dependencies: [19, 5816, 5177, 5430, 5431, 15737, 6099, 5156, 5115, 15745, 5276, 6097, 18668, 18665, 21, 18676, 18690, 18691, 18693, 18696, 18720, 18723, 18725, 18726, 18727, 18729, 18730, 18731, 18732, 18733, 18735, 18736, 5753, 575, 1634, 17235, 17247, 8996, 17513, 12648, 504, 16004, 18738, 18739, 5745, 1500, 18741, 7443, 2]
 // Exports: default
 
-// Module 18524 (useGuildsBarProps)
-import useWindowDimensions from "useWindowDimensions" /* 1499 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6045 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18578 */;
+// Module 18675 (useGuildsBarProps)
+import useWindowDimensions from "useWindowDimensions" /* 1500 */;
+import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18729 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
-import LurkingStore from "LurkingStore" /* 5121 */;
-import MessageRequestStore from "MessageRequestStore" /* 5379 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5380 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15604 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6047 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15612 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18517 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18514 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import LurkingStore from "LurkingStore" /* 5177 */;
+import MessageRequestStore from "MessageRequestStore" /* 5430 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15737 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15745 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18668 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18665 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -319,19 +319,19 @@ export default function useGuildsBarProps(arg0) {
           }
           return num;
         },
-        itemSize(arg0, arg1) {
+        itemSize(SPEAKER, arg1) {
           num = closure_1_1;
-          if (guildsNFolders.MESSAGES !== arg0) {
+          if (guildsNFolders.MESSAGES !== SPEAKER) {
             num = tmp4;
-            if (guildsNFolders.FAVORITES !== arg0) {
+            if (guildsNFolders.FAVORITES !== SPEAKER) {
               num = tmp4;
-              if (guildsNFolders.LURKING_GUILDS !== arg0) {
+              if (guildsNFolders.LURKING_GUILDS !== SPEAKER) {
                 num = tmp4;
-                if (guildsNFolders.GUEST_GUILDS !== arg0) {
+                if (guildsNFolders.GUEST_GUILDS !== SPEAKER) {
                   num = tmp4;
-                  if (guildsNFolders.CHECKPOINT_INTRO !== arg0) {
+                  if (guildsNFolders.CHECKPOINT_INTRO !== SPEAKER) {
                     let num6 = arg1;
-                    if (guildsNFolders.UNREAD_PRIVATE_CHANNELS === arg0) {
+                    if (guildsNFolders.UNREAD_PRIVATE_CHANNELS === SPEAKER) {
                       if (num6 == null) {
                         num6 = -1;
                       }
@@ -340,9 +340,9 @@ export default function useGuildsBarProps(arg0) {
                         num7 = tmp4;
                       }
                       num = num7;
-                    } else if (guildsNFolders.SEPARATOR === arg0) {
+                    } else if (guildsNFolders.SEPARATOR === SPEAKER) {
                       num = 1 + 2 * tmp5;
-                    } else if (guildsNFolders.PENDING_JOIN_REQUESTS === arg0) {
+                    } else if (guildsNFolders.PENDING_JOIN_REQUESTS === SPEAKER) {
                       let num3 = 0;
                       if (null != num6) {
                         num3 = 0;
@@ -360,7 +360,7 @@ export default function useGuildsBarProps(arg0) {
                     } else {
                       num = 0;
                       if (null != num6) {
-                        const diff = arg0 - tmp6.GUILDS;
+                        const diff = SPEAKER - tmp6.GUILDS;
                         if (guildsNFolders.length < diff) {
                           const element = arr[diff];
                           let num2 = 0;

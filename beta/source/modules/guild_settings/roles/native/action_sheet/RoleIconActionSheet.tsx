@@ -1,17 +1,17 @@
-// Module ID: 20576
-// Function ID: 20577
+// Module ID: 20791
+// Function ID: 20792
 // Name: RoleIconActionSheet
-// Dependencies: [5, 19, 20559, 1071, 1392, 21, 504, 5619, 6528, 1496, 20577, 5900, 1113, 20573, 7653, 7597, 5710, 6893, 6802, 11454, 2]
+// Dependencies: [5, 19, 20774, 1071, 1392, 21, 504, 5671, 6581, 1497, 20792, 5952, 1113, 20788, 7709, 7652, 5762, 6948, 6857, 11553, 2]
 // Exports: default
 
-// Module 20576 (RoleIconActionSheet)
+// Module 20791 (RoleIconActionSheet)
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20573 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20788 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20559 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20774 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -26,6 +26,7 @@ let closure_9 = ["image/png", "image/jpeg"];
 let result = size.fileFinishedImporting("modules/guild_settings/roles/native/action_sheet/RoleIconActionSheet.tsx");
 
 export default function RoleIconActionSheet(arg0) {
+  let constants;
   let guildId;
   let intl;
   let intl2;
@@ -50,7 +51,7 @@ export default function RoleIconActionSheet(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -112,7 +113,7 @@ export default function RoleIconActionSheet(arg0) {
               presentError(intl.string(_var(closure_2[12]).t.HFyKsa));
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp30) {
           c4 = 3;
@@ -189,7 +190,7 @@ export default function RoleIconActionSheet(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c6;
@@ -250,7 +251,7 @@ export default function RoleIconActionSheet(arg0) {
               c6 = 0;
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp29) {
             if (0 === c6) {
               c8 = 3;

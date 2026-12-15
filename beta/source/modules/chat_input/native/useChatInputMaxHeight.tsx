@@ -1,23 +1,23 @@
-// Module ID: 12908
-// Function ID: 12909
+// Module ID: 13018
+// Function ID: 13019
 // Name: useChatInputMaxHeight
-// Dependencies: [32, 19, 1501, 12875, 2026, 6649, 5777, 1631, 1499, 12909, 12910, 12911, 5736, 6641, 1658, 2]
+// Dependencies: [32, 19, 1502, 12986, 2027, 6704, 5829, 1632, 1500, 13019, 13020, 13021, 5788, 6696, 1659, 2]
 // Exports: default, getChatInputHeightAnimationTiming, getChatInputHeightAnimationTimingWorklet, getChatInputMaxHeightWorklet, getChatInputMinHeight
 
-// Module 12908 (useChatInputMaxHeight)
-import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2026 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import useKeyboardType from "useKeyboardType" /* 5777 */;
-import timingPresets from "timingPresets" /* 6641 */;
-import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6649 */;
-import ChatInputConstants from "ChatInputConstants" /* 12875 */;
-import useKeyboardStateSharedValue from "useKeyboardStateSharedValue" /* 12909 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 12910 */;
+// Module 13018 (useChatInputMaxHeight)
+import KeyboardTypes from "KeyboardTypes" /* 1632 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2027 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import useKeyboardType from "useKeyboardType" /* 5829 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6704 */;
+import ChatInputConstants from "ChatInputConstants" /* 12986 */;
+import useKeyboardStateSharedValue from "useKeyboardStateSharedValue" /* 13019 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13020 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -32,7 +32,7 @@ let tmp6;
 let tmp7;
 let tmp8;
 let tmp9;
-const useWindowDimensions = tmp(1499);
+const useWindowDimensions = tmp(1500);
 function getChatInputMaxHeight() {
   const obj = useSystemKeyboardHeight;
   let systemKeyboardHeight = obj.getSystemKeyboardHeight();
@@ -62,7 +62,7 @@ const items1 = [tmp3, tmp4, tmp5, tmp6, tmp7];
 getChatInputMaxHeightWorklet.__closure = items1;
 getChatInputMaxHeightWorklet.__workletHash = 12937272049735;
 getChatInputMaxHeightWorklet.__initData = tmp2;
-const items2 = [{ code: "(function getChatInputHeightAnimationTimingWorklet_useChatInputMaxHeightTsx2(contentSize,minHeight){let[getChatInputMaxHeightWorklet,withTiming,timingFastDuration,Easing]=this.__closure;const value=Math.min(Math.max(contentSize,minHeight),getChatInputMaxHeightWorklet());return withTiming(value,{duration:timingFastDuration,easing:Easing.linear});})" }, getChatInputMaxHeightWorklet, timing_timing.withTiming, timingPresets.timingFastDuration, _mod1658.Easing];
+const items2 = [{ code: "(function getChatInputHeightAnimationTimingWorklet_useChatInputMaxHeightTsx2(contentSize,minHeight){let[getChatInputMaxHeightWorklet,withTiming,timingFastDuration,Easing]=this.__closure;const value=Math.min(Math.max(contentSize,minHeight),getChatInputMaxHeightWorklet());return withTiming(value,{duration:timingFastDuration,easing:Easing.linear});})" }, getChatInputMaxHeightWorklet, timing_timing.withTiming, timingPresets.timingFastDuration, _mod1659.Easing];
 let c0;
 let c1;
 let c2;
@@ -141,7 +141,7 @@ export function getChatInputHeightAnimationTiming(height, arg1) {
   const tmp2Result = useWindowDimensions;
   const minResult = min(bound, Math.min(200, Math.max(2 * CHAT_INPUT_PILL_CONTENT_SIZE, tmp2Result.getWindowDimensions({ ignoreKeyboard: true }).height - systemKeyboardHeight - 200)));
   const tmp2Result2 = timing_timing;
-  const obj4 = { duration: timingPresets.timingFastDuration, easing: _mod1658.Easing.linear };
+  const obj4 = { duration: timingPresets.timingFastDuration, easing: _mod1659.Easing.linear };
   return tmp2Result2.withTiming(minResult, obj4);
 }
 export { getChatInputHeightAnimationTimingWorklet };

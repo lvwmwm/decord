@@ -1,30 +1,30 @@
-// Module ID: 16290
-// Function ID: 16291
+// Module ID: 16421
+// Function ID: 16422
 // Name: ActivitySessionAnalytics
-// Dependencies: [5, 2170, 5382, 9628, 5037, 5398, 1389, 16291, 5036, 1071, 12152, 1381, 14162, 7844, 9836, 5946, 12171, 1271, 12168, 5603, 1258, 9903, 5951, 9845, 2]
+// Dependencies: [5, 2171, 5433, 9702, 5093, 5449, 1389, 16422, 5092, 1071, 12273, 1381, 14275, 7906, 9909, 5998, 12292, 1271, 12289, 5655, 1258, 9976, 6003, 9918, 2]
 // Exports: getActiveAnalyticsSessionIDs, getShelfItemTrackingProperties, trackFrameSessionEnd, trackFrameSessionStart, trackFrameSessionStartFailed
 
-// Module 16290 (ActivitySessionAnalytics)
+// Module 16421 (ActivitySessionAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5603 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5946 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7844 */;
-import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 9845 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 9903 */;
-import getPlatformDefault from "getPlatform" /* 12152 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12168 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14162 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5655 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
+import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 9918 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9976 */;
+import getPlatformDefault from "getPlatform" /* 12273 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12289 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14275 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
-import QuestStore from "QuestStore" /* 9628 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import QuestStore from "QuestStore" /* 9702 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import UserStore from "UserStore" /* 1389 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16291 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16422 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -33,8 +33,8 @@ let embedded_activity_location_kind, location_stack;
 let closure_12;
 let map1;
 let tmp2;
-const QuestMatchingUtils = tmp2(9836);
-const f111175 = (userStatus) => {
+const QuestMatchingUtils = tmp2(9909);
+const f112255 = (userStatus) => {
   userStatus = userStatus.userStatus;
   let enrolledAt;
   if (userStatus != null) {
@@ -90,7 +90,7 @@ function maybeEmitFrameSessionMetricsForQuest(applicationId, name) {
     if (eligibleQuestsForApplicationId.length > 0) {
       const _HermesInternal2 = HermesInternal;
       const items = ["application_id:" + applicationId];
-      const found = eligibleQuestsForApplicationId.find(f111175);
+      const found = eligibleQuestsForApplicationId.find(f112255);
       let id;
       if (found != null) {
         id = found.id;
@@ -128,7 +128,7 @@ let obj = function _trackFrameSessionStartFailed() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ let obj = function _trackFrameSessionStartFailed() {
             closure_133_17(application_id, closure_133_0(closure_133_2[22]).MetricEvents.FRAME_SESSION_JOIN_FAILED);
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp34) {
           c7 = 3;
           throw tmp34;
@@ -312,9 +312,9 @@ export function trackFrameSessionStart(applicationId, analyticsContext) {
         if (null != channel) {
           let PRIVATE_CHANNEL;
           if (null != guildId) {
-            PRIVATE_CHANNEL = tmp2(12171).EmbeddedActivityLocationKind.GUILD_CHANNEL;
+            PRIVATE_CHANNEL = tmp2(12292).EmbeddedActivityLocationKind.GUILD_CHANNEL;
           } else {
-            PRIVATE_CHANNEL = tmp2(12171).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
+            PRIVATE_CHANNEL = tmp2(12292).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
           }
           tmp17 = PRIVATE_CHANNEL;
         }
@@ -379,7 +379,7 @@ export function trackFrameSessionStart(applicationId, analyticsContext) {
         commandContextType = tmp2Result6.computeCommandContextType(channel, applicationId);
       }
       track(ACTIVITY_SESSION_JOINED, obj5);
-      const FRAME_SESSION_JOIN = tmp2(5951).MetricEvents.FRAME_SESSION_JOIN;
+      const FRAME_SESSION_JOIN = tmp2(6003).MetricEvents.FRAME_SESSION_JOIN;
       const application = ApplicationStore.getApplication(applicationId);
       const tmp2Result7 = ApplicationFlagUtils;
       if (tmp2Result7.hasApplicationFlag(application, map1.QUEST)) {
@@ -388,7 +388,7 @@ export function trackFrameSessionStart(applicationId, analyticsContext) {
         if (eligibleQuestsForApplicationId.length > 0) {
           const _HermesInternal2 = HermesInternal;
           const items2 = ["application_id:" + applicationId];
-          const found = eligibleQuestsForApplicationId.find(f111175);
+          const found = eligibleQuestsForApplicationId.find(f112255);
           let id;
           if (found != null) {
             id = found.id;

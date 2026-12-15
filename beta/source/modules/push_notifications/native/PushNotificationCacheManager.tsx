@@ -1,14 +1,14 @@
-// Module ID: 20318
-// Function ID: 20319
+// Module ID: 20535
+// Function ID: 20536
 // Name: PushNotificationCacheManager
-// Dependencies: [13314, 1389, 5244, 7565, 13307, 2]
+// Dependencies: [13428, 1389, 5299, 7620, 13421, 2]
 
-// Module 20318 (PushNotificationCacheManager)
-import UserUtilsDefault from "UserUtils" /* 5244 */;
-import PushNotificationDefault from "PushNotification" /* 13307 */;
-import MultiAccountStore from "MultiAccountStore" /* 13314 */;
+// Module 20535 (PushNotificationCacheManager)
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import PushNotificationDefault from "PushNotification" /* 13421 */;
+import MultiAccountStore from "MultiAccountStore" /* 13428 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, id, importDefault;

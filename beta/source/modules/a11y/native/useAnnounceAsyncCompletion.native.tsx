@@ -1,10 +1,10 @@
-// Module ID: 10632
-// Function ID: 10633
+// Module ID: 10706
+// Function ID: 10707
 // Name: useAnnounceAsyncCompletion
-// Dependencies: [19, 17, 5195, 1381, 5693, 2]
+// Dependencies: [19, 17, 5251, 1381, 5745, 2]
 // Exports: default
 
-// Module 10632 (useAnnounceAsyncCompletion)
+// Module 10706 (useAnnounceAsyncCompletion)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 8606
-// Function ID: 8607
+// Module ID: 8680
+// Function ID: 8681
 // Name: NativeChatCapabilities
-// Dependencies: [17, 1381, 8607, 2]
+// Dependencies: [17, 1381, 8681, 2]
 // Exports: nativeChatSupportsAudioEmbeds, nativeChatSupportsUserProfileEmbed
 
-// Module 8606 (NativeChatCapabilities)
+// Module 8680 (NativeChatCapabilities)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import react_nativeDefault from "react-native" /* 8607 */;
+import react_nativeDefault from "react-native" /* 8681 */;
 import size from "module_2" /* 2 */;
 
-let closure_3, constants, isAndroidResult;
+let closure_3, closure_4;
 
 const NativeModules = react_native.NativeModules;
 const result = size.fileFinishedImporting("modules/chat/native/NativeChatCapabilities.tsx");
@@ -25,7 +25,7 @@ export function nativeChatSupportsAudioEmbeds() {
       let supportsAudioEmbeds;
       react_nativeDefault;
       if (getConstants != null) {
-        constants = getConstants();
+        const constants = getConstants();
         if (constants != null) {
           supportsAudioEmbeds = constants.supportsAudioEmbeds;
         }
@@ -45,21 +45,31 @@ export function nativeChatSupportsAudioEmbeds() {
   return tmp;
 }
 export function nativeChatSupportsUserProfileEmbed() {
-  if (null == isAndroidResult) {
+  let tmp = closure_4;
+  if (null == closure_4) {
+    let tmp4;
     const obj = PlatformUtils;
-    isAndroidResult = obj.isAndroid();
-    if (isAndroidResult) {
+    if (obj.isAndroid()) {
       const getConstants = react_nativeDefault.getConstants;
       let prop;
       react_nativeDefault;
       if (getConstants != null) {
-        constants = getConstants();
+        const constants = getConstants();
         if (constants != null) {
           prop = constants.supportsUserProfileEmbed;
         }
       }
-      isAndroidResult = true === prop;
+      tmp4 = true === prop;
+    } else {
+      const DCDChatManager = NativeModules.DCDChatManager;
+      let prop1;
+      if (DCDChatManager != null) {
+        prop1 = DCDChatManager.supportsUserProfileEmbed;
+      }
+      tmp4 = true === prop1;
     }
+    closure_4 = tmp4;
+    tmp = tmp4;
   }
-  return isAndroidResult;
+  return tmp;
 }

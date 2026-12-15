@@ -1,10 +1,10 @@
-// Module ID: 14556
-// Function ID: 14557
+// Module ID: 14671
+// Function ID: 14672
 // Name: ServerTagUpsellOnProfileExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 14556 (ServerTagUpsellOnProfileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 14671 (ServerTagUpsellOnProfileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

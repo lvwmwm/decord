@@ -1,16 +1,16 @@
-// Module ID: 9357
-// Function ID: 9358
+// Module ID: 9431
+// Function ID: 9432
 // Name: MinecraftNeutralIcon
-// Dependencies: [19, 17, 21, 575, 5905, 9358, 9359, 9360, 2]
+// Dependencies: [19, 17, 21, 575, 5957, 9432, 9433, 9434, 2]
 // Exports: MinecraftNeutralIcon
 
-// Module 9357 (MinecraftNeutralIcon)
+// Module 9431 (MinecraftNeutralIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage4 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 9358 */;
-import AssetRegistry2 from "AssetRegistry" /* 9359 */;
-import AssetRegistry3 from "AssetRegistry" /* 9360 */;
+import BaseIconImage4 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 9432 */;
+import AssetRegistry2 from "AssetRegistry" /* 9433 */;
+import AssetRegistry3 from "AssetRegistry" /* 9434 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

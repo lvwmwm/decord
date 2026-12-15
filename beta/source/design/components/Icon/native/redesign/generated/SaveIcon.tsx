@@ -1,14 +1,14 @@
-// Module ID: 19360
-// Function ID: 19361
+// Module ID: 19560
+// Function ID: 19561
 // Name: SaveIcon
-// Dependencies: [19, 21, 575, 5905, 19361, 2]
+// Dependencies: [19, 21, 575, 5957, 19561, 2]
 // Exports: SaveIcon
 
-// Module 19360 (SaveIcon)
+// Module 19560 (SaveIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 19361 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 19561 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

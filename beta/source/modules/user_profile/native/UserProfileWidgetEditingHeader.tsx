@@ -1,20 +1,20 @@
-// Module ID: 16586
-// Function ID: 16587
+// Module ID: 16650
+// Function ID: 16651
 // Name: UserProfileWidgetEditingHeader
-// Dependencies: [19, 17, 502, 8716, 21, 5188, 575, 504, 15001, 5710, 1113, 5724, 9498, 8831, 5619, 15795, 2124, 8041, 13044, 16587, 2]
+// Dependencies: [19, 17, 502, 8791, 21, 5244, 575, 504, 15118, 5762, 1113, 5776, 9571, 8906, 5671, 15925, 2125, 8106, 13156, 16651, 2]
 // Exports: default
 
-// Module 16586 (UserProfileWidgetEditingHeader)
+// Module 16650 (UserProfileWidgetEditingHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import Constants from "Constants" /* 8716 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8831 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Constants from "Constants" /* 8791 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -31,6 +31,7 @@ let result = size.fileFinishedImporting("modules/user_profile/native/UserProfile
 export default function UserProfileWidgetEditingHeader() {
   let ArrowsUpDownIcon;
   let PlusSmallIcon;
+  let constants;
   let id;
   let intl;
   let intl2;
@@ -43,12 +44,12 @@ export default function UserProfileWidgetEditingHeader() {
   let obj = stateFromStores(504);
   const items = [AuthenticationStore];
   stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  let obj2 = stateFromStores(15001);
+  let obj2 = stateFromStores(15118);
   const length = obj2.useBoardWidgets(stateFromStores).length;
   const ref = react.useRef(null);
   let obj3 = { style: tmp.header, children: items1 };
   const obj4 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.heading, children: intl.string(stateFromStores(1113).t.OYlggR) };
-  const Heading = stateFromStores(5710).Heading;
+  const Heading = stateFromStores(5762).Heading;
   intl = stateFromStores(1113).intl;
   items1 = [closure_7(Heading, obj4), , ];
   const obj5 = {
@@ -61,12 +62,12 @@ export default function UserProfileWidgetEditingHeader() {
       const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
       const result = obj.trackUserProfileEditAction(obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(15795, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+      obj3.openLazy(asyncRequire(15925, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
     }
   };
-  const Button = stateFromStores(5724).Button;
+  const Button = stateFromStores(5776).Button;
   obj6 = { size: "xs", color: ref(575).colors.ICON_DEFAULT };
-  PlusSmallIcon = stateFromStores(9498).PlusSmallIcon;
+  PlusSmallIcon = stateFromStores(9571).PlusSmallIcon;
   intl2 = stateFromStores(1113).intl;
   items1[1] = closure_7(Button, obj5);
   const obj7 = {
@@ -79,12 +80,12 @@ export default function UserProfileWidgetEditingHeader() {
     onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { returnFocusRef: ref };
-      return obj.openLazy(asyncRequire(16587, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", obj2);
+      return obj.openLazy(asyncRequire(16651, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", obj2);
     }
   };
-  const IconButton = stateFromStores(8041).IconButton;
+  const IconButton = stateFromStores(8106).IconButton;
   obj8 = { size: "sm", color: ref(575).colors.ICON_DEFAULT };
-  ArrowsUpDownIcon = stateFromStores(13044).ArrowsUpDownIcon;
+  ArrowsUpDownIcon = stateFromStores(13156).ArrowsUpDownIcon;
   intl3 = stateFromStores(1113).intl;
   items1[2] = closure_7(IconButton, obj7);
   return closure_8(View, obj3);

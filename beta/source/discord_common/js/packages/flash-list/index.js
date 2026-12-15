@@ -1,16 +1,16 @@
-// Module ID: 7572
-// Function ID: 7573
+// Module ID: 7627
+// Function ID: 7628
 // Name: defaultMVCPConfig
-// Dependencies: [19, 17, 21, 1381, 7177, 1658, 7176, 6941, 2]
+// Dependencies: [19, 17, 21, 1381, 7232, 1659, 7231, 6996, 2]
 // Exports: AnimatedFlashList, BottomSheetFlashList, BottomSheetMasonryFlashList, FlashList, MasonryFlashList
 
-// Module 7572 (defaultMVCPConfig)
+// Module 7627 (defaultMVCPConfig)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod7177 from "module_7177" /* 7177 */;
+import _mod7232 from "module_7232" /* 7232 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import module_1658_mod from "module_1658" /* 1658 */;
+import module_1659_mod from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 
 let obj;
@@ -24,13 +24,13 @@ if (PlatformUtils.isAndroid()) {
 function noop() {
 
 }
-let module_1658 = module_1658_mod;
-let closure_8 = module_1658.createAnimatedComponent(_mod7177.FlashList);
-module_1658 = module_1658_mod;
-let closure_9 = module_1658.createAnimatedComponent(_mod7177.FlashList);
+let module_1659 = module_1659_mod;
+let closure_8 = module_1659.createAnimatedComponent(_mod7232.FlashList);
+module_1659 = module_1659_mod;
+let closure_9 = module_1659.createAnimatedComponent(_mod7232.FlashList);
 const result = size.fileFinishedImporting("../discord_common/js/packages/flash-list/index.js");
-for (const key10048 in _mod7177) {
-  exports[key10048] = _mod7177[key10048];
+for (const key10048 in _mod7232) {
+  exports[key10048] = _mod7232[key10048];
   continue;
 }
 
@@ -39,7 +39,7 @@ export const FlashList = (ref) => {
   let maintainVisibleContentPosition;
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   maintainVisibleContentPosition = { maintainVisibleContentPosition, ref };
-  const FlashList = _mod7177.FlashList;
+  const FlashList = _mod7232.FlashList;
   const merged1 = Object.assign(merged);
   return <FlashList maintainVisibleContentPosition={maintainVisibleContentPosition} ref={arg0.ref} />;
 };
@@ -53,7 +53,7 @@ export const MasonryFlashList = (ref) => {
   let maintainVisibleContentPosition;
   const merged = Object.assign(ref, Object.assign({ preventNativeModalDismiss: 0, ref: 0 }));
   maintainVisibleContentPosition = { ref, maintainVisibleContentPosition, masonry: true };
-  const FlashList = _mod7177.FlashList;
+  const FlashList = _mod7232.FlashList;
   const merged1 = Object.assign(merged);
   return <FlashList ref={arg0.ref} maintainVisibleContentPosition={maintainVisibleContentPosition} masonry />;
 };
@@ -79,7 +79,7 @@ export const BottomSheetFlashList = (ref) => {
     return tmp2;
   }, items);
   maintainVisibleContentPosition = { ref, maintainVisibleContentPosition, refreshControl: memo };
-  refreshControl(7176);
+  refreshControl(7231);
   const merged1 = Object.assign(merged);
   return <tmp3 ref={arg0.ref} maintainVisibleContentPosition={maintainVisibleContentPosition} refreshControl={memo} />;
 };
@@ -91,7 +91,7 @@ export const BottomSheetMasonryFlashList = (ref) => {
   ({ preventNativeModalDismiss, refreshControl } = ref);
   const merged = Object.assign(ref, Object.assign({ preventNativeModalDismiss: 0, refreshControl: 0, ref: 0 }));
   const items = [preventNativeModalDismiss, refreshControl];
-  maintainVisibleContentPosition = { ref, maintainVisibleContentPosition, masonry: true, renderScrollComponent: preventNativeModalDismiss(6941).BottomSheetScrollView, refreshControl: memo };
+  maintainVisibleContentPosition = { ref, maintainVisibleContentPosition, masonry: true, renderScrollComponent: preventNativeModalDismiss(6996).BottomSheetScrollView, refreshControl: memo };
   memo = react.useMemo(() => {
     let tmp2 = refreshControl;
     if (null == refreshControl) {
@@ -107,5 +107,5 @@ export const BottomSheetMasonryFlashList = (ref) => {
     return tmp2;
   }, items);
   const merged1 = Object.assign(merged);
-  return <closure_9 ref={arg0.ref} maintainVisibleContentPosition={maintainVisibleContentPosition} masonry renderScrollComponent={preventNativeModalDismiss(6941).BottomSheetScrollView} refreshControl={memo} />;
+  return <closure_9 ref={arg0.ref} maintainVisibleContentPosition={maintainVisibleContentPosition} masonry renderScrollComponent={preventNativeModalDismiss(6996).BottomSheetScrollView} refreshControl={memo} />;
 };

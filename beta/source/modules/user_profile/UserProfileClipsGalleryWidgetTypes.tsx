@@ -1,11 +1,11 @@
-// Module ID: 7794
-// Function ID: 7795
+// Module ID: 7857
+// Function ID: 7858
 // Name: UserProfileClipsGalleryWidgetTypes
-// Dependencies: [7790, 1346, 2]
+// Dependencies: [7853, 1346, 2]
 
-// Module 7794 (UserProfileClipsGalleryWidgetTypes)
+// Module 7857 (UserProfileClipsGalleryWidgetTypes)
 import _modDef1346 from "module_1346" /* 1346 */;
-import WidgetType from "WidgetType" /* 7790 */;
+import WidgetType from "WidgetType" /* 7853 */;
 import size from "module_2" /* 2 */;
 
 function isUploadedWidgetClip(status) {
@@ -13,7 +13,7 @@ function isUploadedWidgetClip(status) {
 }
 function convertClip(gameId) {
   let obj6;
-  const obj = { game_id: gameId.gameId, title: gameId.title, tags: gameId.tags, clip_events_timeline: gameId.clipEventsTimeline };
+  const obj = { game_id: gameId.gameId, title: gameId.title, clip_events_timeline: gameId.clipEventsTimeline };
   if ("saved" === gameId.status) {
     const obj5 = {};
     const merged = Object.assign(obj);

@@ -1,9 +1,9 @@
-// Module ID: 10760
-// Function ID: 10761
+// Module ID: 10861
+// Function ID: 10862
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 10760 (ConjureWebSocket)
+// Module 10861 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -17,12 +17,10 @@ class ConjureWebSocket {
     let closure_2;
     let closure_3;
     let closure_4;
-    let obj3;
     let str2;
-    let templateId;
     let url;
     const self = this;
-    ({ url, templateId, builder } = ticket);
+    ({ url, builder } = ticket);
     ticket = ticket.ticket;
     if (builder === undefined) {
       builder = false;
@@ -30,18 +28,11 @@ class ConjureWebSocket {
     ({ onEvent: closure_1, onPong: closure_2, onClose: closure_3, onError: closure_4 } = ticket);
     let webSocket;
     self.close();
-    const obj = { ticket, debug: "on_demand", preview_add_bot_prompt: "1", builder: str2 };
+    const obj = { ticket, debug: "on_demand", builder: str2 };
+    str2 = "0";
     const str = url.replace(/^https:/i, "wss:");
     const replaced = str.replace(/^http:/i, "ws:");
     const _URLSearchParams = URLSearchParams;
-    if (null != templateId) {
-      obj3 = { template: templateId };
-      const obj2 = { template: templateId };
-    } else {
-      obj3 = {};
-    }
-    const merged = Object.assign(obj3);
-    str2 = "0";
     if (builder) {
       str2 = "1";
     }
@@ -113,7 +104,7 @@ class ConjureWebSocket {
       if (self.socket.readyState === WebSocket.OPEN) {
         const socket = self.socket;
         const _JSON = JSON;
-        const obj2 = { type: "user_message", content, nonce, attachment_ids, template_id: tmp, remix: tmp2, copy: tmp3, clarification_answers: tmp4, link_embeds: tmp5 };
+        const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, clarification_answers: tmp3, link_embeds: tmp4 };
         socket.send(JSON.stringify(obj2));
       }
     }
@@ -196,7 +187,21 @@ class ConjureWebSocket {
       if (self.socket.readyState === WebSocket.OPEN) {
         const socket = self.socket;
         const _JSON = JSON;
-        const obj = { type: "publish_options", nonce: combined };
+        const obj = { type: "publish_options", nonce: combined, app_name: true };
+        socket.send(JSON.stringify(obj));
+      }
+    }
+    const error = new Error("Not connected");
+    throw error;
+  }
+  sendCaptureCover(combined) {
+    const self = this;
+    if (null != this.socket) {
+      const _WebSocket = WebSocket;
+      if (self.socket.readyState === WebSocket.OPEN) {
+        const socket = self.socket;
+        const _JSON = JSON;
+        const obj = { type: "capture_cover", nonce: combined };
         socket.send(JSON.stringify(obj));
       }
     }
@@ -226,7 +231,24 @@ class ConjureWebSocket {
           obj4 = {};
         }
         const merged1 = Object.assign(obj4);
-        send(stringify(obj2));
+        if (null != obj.removedAppChannelIds) {
+          let obj8;
+          let obj7;
+          if (obj.removedAppChannelIds.length > 0) {
+            obj8 = { removed_app_channel_ids: obj.removedAppChannelIds };
+            const obj5 = { removed_app_channel_ids: obj.removedAppChannelIds };
+          }
+          const merged2 = Object.assign(obj8);
+          if (null != obj.externalAppName) {
+            obj7 = { external_app: obj.externalAppName };
+            const obj6 = { external_app: obj.externalAppName };
+          } else {
+            obj7 = {};
+          }
+          const merged3 = Object.assign(obj7);
+          send(stringify(obj2));
+        }
+        obj8 = {};
       }
     }
     const error = new Error("WebSocket not open");
@@ -328,20 +350,6 @@ class ConjureWebSocket {
         const socket = self.socket;
         const _JSON = JSON;
         const obj = { type: "set_overlay_background_blur", enabled };
-        socket.send(JSON.stringify(obj));
-      }
-    }
-    const error = new Error("WebSocket not open");
-    throw error;
-  }
-  sendPrepareTemplate(template_id) {
-    const self = this;
-    if (null != this.socket) {
-      const _WebSocket = WebSocket;
-      if (self.socket.readyState === WebSocket.OPEN) {
-        const socket = self.socket;
-        const _JSON = JSON;
-        const obj = { type: "prepare_template", template_id };
         socket.send(JSON.stringify(obj));
       }
     }
@@ -488,27 +496,14 @@ class ConjureWebSocket {
     const error = new Error("WebSocket not open");
     throw error;
   }
-  sendPreviewBotAnswer(id, answer, items) {
-    if (items === undefined) {
-      items = [];
-    }
+  sendBuilderClosed() {
     const self = this;
     if (null != this.socket) {
       const _WebSocket = WebSocket;
       if (self.socket.readyState === WebSocket.OPEN) {
-        let obj3;
         const socket = self.socket;
-        const send = socket.send;
         const _JSON = JSON;
-        const obj = { type: "preview_bot_answer", id, answer };
-        if (items.length > 0) {
-          obj3 = { allowed: items };
-          const obj2 = { allowed: items };
-        } else {
-          obj3 = {};
-        }
-        const merged = Object.assign(obj3);
-        send(stringify(obj));
+        socket.send(JSON.stringify({ type: "builder_closed" }));
       }
     }
     const error = new Error("WebSocket not open");

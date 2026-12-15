@@ -1,8 +1,8 @@
-// Module ID: 12626
-// Function ID: 12627
+// Module ID: 12737
+// Function ID: 12738
 // Dependencies: [2]
 
-// Module 12626
+// Module 12737
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_07_anxious_textureAtlas.webp.js");

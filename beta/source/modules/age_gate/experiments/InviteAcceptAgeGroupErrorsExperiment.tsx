@@ -1,11 +1,11 @@
-// Module ID: 11908
-// Function ID: 11909
+// Module ID: 12024
+// Function ID: 12025
 // Name: InviteAcceptAgeGroupErrorsExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 // Exports: getIsInviteAcceptAgeGroupErrorsEnabled
 
-// Module 11908 (InviteAcceptAgeGroupErrorsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 12024 (InviteAcceptAgeGroupErrorsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-09-invite-accept-age-group-errors", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

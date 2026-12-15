@@ -1,10 +1,10 @@
-// Module ID: 12985
-// Function ID: 12986
+// Module ID: 13095
+// Function ID: 13096
 // Name: useBottomSheetFlashListBottomViewabilityInset
-// Dependencies: [19, 1499, 12120, 11617, 12, 1658, 1711, 2]
+// Dependencies: [19, 1500, 12241, 11725, 12, 1659, 1712, 2]
 // Exports: useBottomSheetFlashListBottomViewabilityInset
 
-// Module 12985 (useBottomSheetFlashListBottomViewabilityInset)
+// Module 13095 (useBottomSheetFlashListBottomViewabilityInset)
 import _modDef12 from "module_12" /* 12 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -23,14 +23,14 @@ export function useBottomSheetFlashListBottomViewabilityInset() {
   let tmp16;
   let tmp17;
   let obj = react;
-  const tmp3 = bottomVisibilityInsetRef(1499)();
-  const context = react.useContext(flashListRef(12120).AppLauncherContext);
+  const tmp3 = bottomVisibilityInsetRef(1500)();
+  const context = react.useContext(flashListRef(12241).AppLauncherContext);
   let bottomSheetPosition;
   const tmp = bottomVisibilityInsetRef;
   if (context != null) {
     bottomSheetPosition = context.bottomSheetPosition;
   }
-  const maximum = tmp(11617)().maximum;
+  const maximum = tmp(11725)().maximum;
   flashListRef = obj.useRef(null);
   const diff = tmp3.height - maximum;
   bottomVisibilityInsetRef = obj.useRef(9999);
@@ -63,9 +63,9 @@ export function useBottomSheetFlashListBottomViewabilityInset() {
   useBottomSheetFlashListBottomViewabilityInsetTsx1.__workletHash = 15442314305075;
   useBottomSheetFlashListBottomViewabilityInsetTsx1.__initData = tmp12;
   const items2 = [closure_5, diff, , ];
-  const useAnimatedReaction = flashListRef(1658).useAnimatedReaction;
-  flashListRef(1658);
-  items2[2] = flashListRef(1711).scheduleOnRN;
+  const useAnimatedReaction = flashListRef(1659).useAnimatedReaction;
+  flashListRef(1659);
+  items2[2] = flashListRef(1712).scheduleOnRN;
   items2[3] = memo;
   let c0;
   let c1;

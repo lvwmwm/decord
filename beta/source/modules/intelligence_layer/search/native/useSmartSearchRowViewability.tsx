@@ -1,62 +1,44 @@
-// Module ID: 19453
-// Function ID: 19454
+// Module ID: 19650
+// Function ID: 19651
 // Name: useSmartSearchRowViewability
-// Dependencies: [19, 2123, 5364, 13336, 1506, 5367, 13242, 13237, 504, 1091, 2]
+// Dependencies: [19, 2124, 19597, 13357, 13351, 504, 1091, 2]
 // Exports: useSmartSearchRowViewability
 
-// Module 19453 (useSmartSearchRowViewability)
-import useChatLayoutDefault from "useChatLayout" /* 5367 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13237 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13242 */;
+// Module 19650 (useSmartSearchRowViewability)
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13351 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13357 */;
 import react from "react" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
 import size from "module_2" /* 2 */;
 
-let state;
+const require = globalThis.__r;
+let _require, state;
 
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/native/useSmartSearchRowViewability.tsx");
 
 export function useSmartSearchRowViewability() {
+  let closure_0;
   let stateFromStores;
-  let obj = stateFromStores(5364);
-  const currentNavigationRouteName = obj.useCurrentNavigationRouteName();
-  const context = react.useContext(stateFromStores(13336).SwipeForMemberListContext);
-  const obj3 = stateFromStores(1506);
-  const isFocused = obj3.useIsFocused();
-  let isChatLockedOpen = useChatLayoutDefault().isChatLockedOpen;
-  const obj4 = stateFromStores(5364);
-  let tmp6 = null != obj4.coerceChannelRoute({ name: currentNavigationRouteName });
-  if (!tmp6) {
-    if (isChatLockedOpen) {
-      const obj5 = { name: currentNavigationRouteName };
-      const tmpResult = stateFromStores(5364);
-      isChatLockedOpen = null != tmpResult.coerceGuildsRoute(obj5);
-    }
-    tmp6 = isChatLockedOpen;
-  }
-  let tmp7 = isFocused;
-  if (null != context) {
-    tmp7 = context.isPanelActive && tmp6;
-  }
-  let closure_0 = tmp7;
-  const items = [tmp7];
-  const effect = obj2.useEffect(() => {
+  const tmp = stateFromStores(19597)();
+  _require = tmp;
+  const items = [tmp];
+  const effect = react.useEffect(() => {
     const obj = SmartSearchAnalyticsManagerDefault;
     const result = obj.setIsNavigationFocused(closure_0, SearchSessionAnalyticsManagerDefault);
   }, items);
+  let obj = require("get initialized");
   const items1 = [AppStateStore];
-  const tmpResult2 = stateFromStores(504);
-  stateFromStores = tmpResult2.useStateFromStores(items1, () => {
+  stateFromStores = obj.useStateFromStores(items1, () => {
     state = state.getState();
-    return state === stateFromStores(dependencyMap[9]).AppStates.ACTIVE;
+    return state === closure_0(dependencyMap[6]).AppStates.ACTIVE;
   });
   const items2 = [stateFromStores];
-  const effect1 = obj2.useEffect(() => {
+  const effect1 = react.useEffect(() => {
     const obj = SmartSearchAnalyticsManagerDefault;
     obj.setIsAppActive(stateFromStores, SearchSessionAnalyticsManagerDefault);
   }, items2);
-  const effect2 = obj2.useEffect(() => () => {
-    const obj = closure_1_1(closure_1_2[6]);
-    obj.setIsRowViewable(false, closure_1_1(closure_1_2[7]));
+  const effect2 = react.useEffect(() => () => {
+    const obj = stateFromStores(closure_1_2[3]);
+    obj.setIsRowViewable(false, stateFromStores(closure_1_2[4]));
   }, []);
 }

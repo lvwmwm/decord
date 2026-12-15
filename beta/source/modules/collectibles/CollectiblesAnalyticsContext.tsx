@@ -1,12 +1,12 @@
-// Module ID: 8676
-// Function ID: 8677
+// Module ID: 8751
+// Function ID: 8752
 // Name: CollectiblesAnalyticsContext
-// Dependencies: [19, 21, 8677, 2]
+// Dependencies: [19, 21, 8752, 2]
 // Exports: CollectiblesAnalyticsProvider, useCollectiblesAnalyticsContext
 
-// Module 8676 (CollectiblesAnalyticsContext)
+// Module 8751 (CollectiblesAnalyticsContext)
 import Fragment from "Fragment" /* 21 */;
-import useShallowObjectMemoDefault from "useShallowObjectMemo" /* 8677 */;
+import useShallowObjectMemoDefault from "useShallowObjectMemo" /* 8752 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

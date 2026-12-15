@@ -1,14 +1,14 @@
-// Module ID: 13347
-// Function ID: 13348
+// Module ID: 13461
+// Function ID: 13462
 // Name: ScheduledMessageDraftCoachmark
-// Dependencies: [19, 5034, 21, 1113, 9997, 11460, 2]
+// Dependencies: [19, 5090, 21, 1113, 10070, 11559, 2]
 // Exports: default
 
-// Module 13347 (ScheduledMessageDraftCoachmark)
+// Module 13461 (ScheduledMessageDraftCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
-import useCoachmark from "useCoachmark" /* 11460 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import useCoachmark from "useCoachmark" /* 11559 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,6 +25,7 @@ const result = size.fileFinishedImporting("modules/scheduled_messages/native/Sch
 
 export default function ScheduledMessageDraftCoachmark(onDismiss) {
   let buttonRef;
+  let constants;
   let isVisible;
   onDismiss = onDismiss.onDismiss;
   const items = [onDismiss];

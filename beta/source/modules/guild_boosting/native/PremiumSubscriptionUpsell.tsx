@@ -1,31 +1,31 @@
-// Module ID: 14103
-// Function ID: 14104
+// Module ID: 14216
+// Function ID: 14217
 // Name: PremiumSubscriptionUpsell
-// Dependencies: [19, 17, 2195, 1389, 1071, 5991, 1391, 21, 5188, 575, 6825, 1113, 2030, 504, 2179, 5737, 1091, 5710, 5906, 14104, 14105, 10178, 5724, 2]
+// Dependencies: [19, 17, 2196, 1389, 1071, 6043, 1391, 21, 5244, 575, 6880, 1113, 2031, 504, 2180, 5789, 1091, 5762, 5958, 14217, 14218, 10250, 5776, 2]
 // Exports: default
 
-// Module 14103 (PremiumSubscriptionUpsell)
+// Module 14216 (PremiumSubscriptionUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl7 from "intl" /* 1113 */;
-import NumberUtils from "NumberUtils" /* 2030 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import ColorConstants from "ColorConstants" /* 5991 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6825 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10178 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14104 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14105 */;
+import NumberUtils from "NumberUtils" /* 2031 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import ColorConstants from "ColorConstants" /* 6043 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6880 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10250 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14217 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14218 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -97,18 +97,18 @@ export default function PremiumSubscriptionUpsell(arg0) {
     if (tmp5Result5.isPremium(stateFromStores)) {
       const obj5 = { children: items2 };
       const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "text-overlay-light", children: intl2.string(intl7.t.YYfHlx) };
-      const Text2 = tmp2(5710).Text;
+      const Text2 = tmp2(5762).Text;
       intl2 = tmp2(1113).intl;
       items2 = [React4(Text2, obj6), ];
       const obj7 = { style: tmp.subtitle, variant: "body-md/semibold", color: "text-overlay-light", children: intl3.format(intl7.t.Af0zEZ, obj8) };
-      const Text3 = tmp2(5710).Text;
+      const Text3 = tmp2(5762).Text;
       intl3 = tmp2(1113).intl;
       obj8 = { numFreeGuildSubscriptions: metroImportDefault };
       items2[1] = React4(Text3, obj7);
       tmp7Result1 = tmp9(authStore, obj5);
     } else {
       const obj9 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "text-overlay-light", children: intl.string(intl7.t["qUl+K4"]) };
-      const Text = tmp2(5710).Text;
+      const Text = tmp2(5762).Text;
       intl = tmp2(1113).intl;
       tmp7Result1 = tmp7(Text, obj9);
     }
@@ -138,7 +138,7 @@ export default function PremiumSubscriptionUpsell(arg0) {
     items3[1] = unpackModuleId(_false, obj10);
     const obj19 = { style: tmp.upsellButton, children: React4(Button, obj20) };
     obj20 = { variant: "experimental_premium-secondary", text: intl6.string(intl7.t.fJOECn), onPress: onLearnMorePremium };
-    Button = tmp2(5724).Button;
+    Button = tmp2(5776).Button;
     intl6 = tmp2(1113).intl;
     items3[2] = React4(_false, obj19);
     tmp7Result = tmp7(tmp8, obj3);

@@ -1,21 +1,21 @@
-// Module ID: 16625
-// Function ID: 16626
+// Module ID: 16767
+// Function ID: 16768
 // Name: UserSettingsChangeUsername
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5188, 575, 5963, 16626, 5710, 1113, 1505, 504, 2179, 16627, 7306, 7301, 1287, 1506, 9015, 6915, 7312, 7264, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5244, 575, 6015, 16768, 5762, 1113, 1506, 504, 2180, 16769, 7361, 7356, 1287, 1507, 9089, 6970, 7367, 7319, 2]
 // Exports: default
 
-// Module 16625 (UserSettingsChangeUsername)
+// Module 16767 (UserSettingsChangeUsername)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5710 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, importAll, navigation;
@@ -32,18 +32,18 @@ function UsernameStatusMessage(showHint) {
   let P2;
   showHint = showHint.showHint;
   const usernameStatus = showHint.usernameStatus;
-  const str = showHint(5963);
+  const str = showHint(6015);
   const match = str.match(usernameStatus);
-  let obj = { type: showHint(16626).NameValidationState.ERROR, message: P.select() };
+  let obj = { type: showHint(16768).NameValidationState.ERROR, message: P.select() };
   const _with = match.with;
-  P = showHint(5963).P;
+  P = showHint(6015).P;
   const _withResult = _with(obj, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-critical", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);
   });
   const _with2 = _withResult.with;
-  const obj2 = { type: showHint(16626).NameValidationState.AVAILABLE, message: P2.select() };
-  P2 = showHint(5963).P;
+  const obj2 = { type: showHint(16768).NameValidationState.AVAILABLE, message: P2.select() };
+  P2 = showHint(6015).P;
   const _with2Result = _with2(obj2, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-positive", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);
@@ -73,6 +73,7 @@ let closure_13 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_settings/account/native/UserSettingsChangeUsername.tsx");
 
 export default function UserSettingsChangeUsername() {
+  let constants;
   let first1;
   let intl;
   let intl2;
@@ -203,7 +204,7 @@ export default function UserSettingsChangeUsername() {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {

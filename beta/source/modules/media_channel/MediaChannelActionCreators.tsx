@@ -1,10 +1,10 @@
-// Module ID: 12449
-// Function ID: 12450
+// Module ID: 12570
+// Function ID: 12571
 // Name: MediaChannelActionCreators
-// Dependencies: [5, 1071, 572, 1287, 5863, 2]
+// Dependencies: [5, 1071, 572, 1287, 5915, 2]
 // Exports: dismissMediaPostSharePrompt, fetchMediaPostEmbed, unfurlEmbedUrl
 
-// Module 12449 (MediaChannelActionCreators)
+// Module 12570 (MediaChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -28,7 +28,7 @@ let obj = function _fetchMediaPostEmbed() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -78,7 +78,7 @@ let obj = function _fetchMediaPostEmbed() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp19) {
           closure_3 = tmp19;
@@ -95,6 +95,7 @@ let obj = function _fetchMediaPostEmbed() {
   return obj(...arguments);
 };
 obj = function _unfurlEmbedUrl() {
+  let constants;
   obj = _asyncToGenerator(async (urls) => {
     let c5 = 0;
     let c6 = 0;
@@ -110,7 +111,7 @@ obj = function _unfurlEmbedUrl() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

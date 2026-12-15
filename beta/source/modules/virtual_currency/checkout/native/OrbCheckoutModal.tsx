@@ -1,17 +1,17 @@
-// Module ID: 14753
-// Function ID: 14754
+// Module ID: 14868
+// Function ID: 14869
 // Name: OrbCheckoutModal
-// Dependencies: [19, 1071, 1082, 21, 14754, 5709, 14756, 14758, 9769, 10235, 1258, 5757, 7985, 7987, 12245, 38, 1271, 14759, 1113, 6830, 12046, 2]
+// Dependencies: [19, 1071, 1082, 21, 14869, 5761, 14871, 14873, 9843, 10307, 1258, 5809, 8048, 8050, 12366, 38, 1271, 14874, 1113, 6885, 12163, 2]
 // Exports: default
 
-// Module 14753 (OrbCheckoutModal)
+// Module 14868 (OrbCheckoutModal)
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Stack_Stack from "Stack/Stack" /* 5709 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9769 */;
-import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 14754 */;
-import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 14756 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9843 */;
+import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 14869 */;
+import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 14871 */;
 import "react";
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -40,12 +40,12 @@ function OrbCheckoutModalContent(orbBalance) {
   const tmp4 = authStore2;
   if (tmp5) {
     const obj2 = { error: orbCheckoutErrorMessage };
-    tmp5 = unpackModuleId(tmp(14756).OrbCheckoutErrorCard, obj2);
+    tmp5 = unpackModuleId(tmp(14871).OrbCheckoutErrorCard, obj2);
   }
   const items = [tmp5, , ];
   const obj3 = { skuId, orbPriceAmount };
   orbPriceAmount = undefined;
-  const OrbCheckoutOrderSummary = tmp(14756).OrbCheckoutOrderSummary;
+  const OrbCheckoutOrderSummary = tmp(14871).OrbCheckoutOrderSummary;
   if (orbProductContext != null) {
     orbPriceAmount = orbProductContext.orbPriceAmount;
   }
@@ -209,7 +209,6 @@ function OrbCheckoutModalScreen(arg0) {
 let result = size.fileFinishedImporting("modules/virtual_currency/checkout/native/OrbCheckoutModal.tsx");
 
 export default function _default(skuId) {
-  let c10;
   let c6;
   let c7;
   let c8;
@@ -220,7 +219,6 @@ export default function _default(skuId) {
   let intl;
   let intl2;
   let isCreatingOrder;
-  let isOrdersCheckout;
   let markCheckoutSucceeded;
   let onSignFailure;
   let order;
@@ -231,7 +229,6 @@ export default function _default(skuId) {
   c7 = undefined;
   c8 = undefined;
   c9 = undefined;
-  c10 = undefined;
   markCheckoutSucceeded = undefined;
   let onCheckoutSuccess;
   onCheckoutSuccess(analyticsLocations[15])(null != skuId, "SKU ID is required");
@@ -243,7 +240,7 @@ export default function _default(skuId) {
   const virtualCurrencyBalance = obj2.useVirtualCurrencyBalance();
   const obj3 = skuId(analyticsLocations[17]);
   const orbCheckoutOrder = obj3.useOrbCheckoutOrder({ skuId });
-  ({ isOrdersCheckout: c6, order: c7, isCreatingOrder: c8, createOrderError: c9, onSignFailure: c10, markCheckoutSucceeded } = orbCheckoutOrder);
+  ({ order: c6, isCreatingOrder: c7, createOrderError: c8, onSignFailure: c9, markCheckoutSucceeded } = orbCheckoutOrder);
   const items = [markCheckoutSucceeded, onCheckoutSuccess];
   onCheckoutSuccess = current.useCallback((arg0) => {
     markCheckoutSucceeded();
@@ -263,23 +260,16 @@ export default function _default(skuId) {
     headerLeft: getHeaderTextButton(intl2.string(skuId(analyticsLocations[18]).t["ETE/oC"]), callback),
     render() {
       let obj2;
-      let tmp3;
-      let tmp4;
-      const obj = { skuId, loadId: current, onCheckoutSuccess, onSignFailure, order, isOrdersCheckout, isCreatingOrder, createOrderError, analyticsLocations, children: unpackModuleId(tmp3, obj2) };
-      obj2 = { startTime: current2, canEmitPaymentFlowStarted: tmp4 };
-      tmp4 = !isOrdersCheckout;
+      const obj = { skuId, loadId: current, onCheckoutSuccess, onSignFailure, order, isCreatingOrder, createOrderError, analyticsLocations, children: unpackModuleId(OrbCheckoutModalScreen, obj2) };
+      obj2 = { startTime: current2, canEmitPaymentFlowStarted: null != order };
       const OrbCheckoutModalContextProvider = OrbCheckoutModalContext.OrbCheckoutModalContextProvider;
-      tmp3 = OrbCheckoutModalScreen;
-      if (isOrdersCheckout) {
-        tmp4 = null != tmp2;
-      }
       return unpackModuleId(OrbCheckoutModalContextProvider, obj);
     }
   };
   callback = current.useCallback(() => {
     let obj2;
     const timestamp = Date.now();
-    const obj = { load_id: current, application_id: obj2.get1PShopApplicationIdForSKU(skuId), location_stack: analyticsLocations, payment_gateway: InternalPaymentGateways.VIRTUAL_CURRENCY, sku_id: skuId, currency: createOrderError.DISCORD_ORB, duration_ms: timestamp - current2, virtual_currency_balance: virtualCurrencyBalance };
+    const obj = { load_id: current, application_id: obj2.get1PShopApplicationIdForSKU(skuId), location_stack: analyticsLocations, payment_gateway: InternalPaymentGateways.VIRTUAL_CURRENCY, sku_id: skuId, currency: onSignFailure.DISCORD_ORB, duration_ms: timestamp - current2, virtual_currency_balance: virtualCurrencyBalance };
     const track = AnalyticsUtilsDefault.track;
     const PAYMENT_FLOW_CANCELED = metroImportAll.PAYMENT_FLOW_CANCELED;
     AnalyticsUtilsDefault;
@@ -295,5 +285,5 @@ export default function _default(skuId) {
   intl2 = skuId(analyticsLocations[18]).intl;
   obj4[MAIN] = obj5;
   const obj6 = { screens: obj4, initialRouteName: constants3.MAIN, headerTitleAlign: "center" };
-  return markCheckoutSucceeded(skuId(analyticsLocations[20]).Modal, obj6);
+  return onCheckoutSuccess(skuId(analyticsLocations[20]).Modal, obj6);
 };

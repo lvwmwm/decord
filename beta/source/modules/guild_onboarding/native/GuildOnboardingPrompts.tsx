@@ -1,36 +1,36 @@
-// Module ID: 7569
-// Function ID: 7570
+// Module ID: 7624
+// Function ID: 7625
 // Name: GuildOnboardingPrompts
-// Dependencies: [32, 5, 19, 17, 5189, 6634, 5037, 5059, 5091, 7414, 7415, 7411, 1071, 21, 1099, 5188, 6888, 575, 1496, 5185, 5906, 5737, 1091, 504, 1633, 1505, 1658, 7419, 7420, 1416, 2027, 1258, 5569, 5736, 6830, 7570, 7571, 1257, 6590, 5710, 1113, 2]
+// Dependencies: [32, 5, 19, 17, 5245, 6689, 5093, 5115, 5147, 7469, 7470, 7466, 1071, 21, 1099, 5244, 6943, 575, 1497, 5241, 5958, 5789, 1091, 504, 1634, 1506, 1659, 7474, 7475, 1416, 2028, 1258, 5621, 5788, 6885, 7625, 7626, 1257, 6643, 5762, 1113, 2]
 // Exports: default
 
-// Module 7569 (GuildOnboardingPrompts)
+// Module 7624 (GuildOnboardingPrompts)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ColorUtils from "ColorUtils" /* 5185 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import NavigatorHeader from "NavigatorHeader" /* 6830 */;
-import NavigatorConstants from "NavigatorConstants" /* 6888 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7411 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7415 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7419 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7420 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import NavigatorConstants from "NavigatorConstants" /* 6943 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7466 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7470 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7474 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7475 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6634 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7414 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6689 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7469 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -63,7 +63,7 @@ let obj = function _getBackgroundGradientColor() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

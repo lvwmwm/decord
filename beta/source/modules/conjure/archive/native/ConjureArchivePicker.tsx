@@ -1,22 +1,18 @@
-// Module ID: 19050
-// Function ID: 19051
+// Module ID: 19242
+// Function ID: 19243
 // Name: ConjureArchivePicker
-// Dependencies: [5, 7802, 10930, 18942, 1113, 4340, 18973, 2]
-// Exports: describeConjureArchiveRejection, pickConjureArchive, sendConjureArchiveImport
+// Dependencies: [5, 11024, 19127, 1113, 4381, 2]
+// Exports: describeConjureArchiveRejection, pickConjureArchive
 
-// Module 19050 (ConjureArchivePicker)
-import _modDef4340 from "module_4340" /* 4340 */;
-import FilePickerUtils from "FilePickerUtils" /* 10930 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18942 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18973 */;
+// Module 19242 (ConjureArchivePicker)
+import _modDef4381 from "module_4381" /* 4381 */;
+import FilePickerUtils from "FilePickerUtils" /* 11024 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19127 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7802 */;
 import size from "module_2" /* 2 */;
 
-let c3, c4, c5, c6;
+let c3, c4;
 
-let closure_4;
-let hasOwnProperty;
 let obj = function _pickConjureArchive() {
   let extensions;
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -31,7 +27,7 @@ let obj = function _pickConjureArchive() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -130,70 +126,7 @@ let obj = function _pickConjureArchive() {
   });
   return obj(...arguments);
 };
-obj = function _sendConjureArchiveImport() {
-  obj = _asyncToGenerator(async (arg0, value, arg2) => {
-    let closure_0 = arg0;
-    let closure_1 = value;
-    let closure_2 = arg2;
-    if (c6 === 2) {
-      c6 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp4 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        c6 = 2;
-        if (0 === c5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_4 = tmp;
-            let closure_3 = tmp2;
-            closure_1 = closure_2;
-            closure_2 = undefined;
-            React32(closure_0);
-            const obj5 = conjureAttachmentRequests;
-            c5 = 1;
-            c6 = 1;
-            const obj4 = { value: obj5.uploadAttachmentBytes(closure_0, closure_1.bytes, closure_1.name, closure_1.contentType), done: false };
-            return obj4;
-          }
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c6 = 3;
-          obj = { value, done: true };
-          return obj;
-        } else {
-          closure_2 = value;
-          const items = [closure_2];
-          closure_132_5(closure_0, closure_1, items);
-          c6 = 3;
-          return { value: "JSON", done: null };
-        }
-      } catch (tmp13) {
-        c6 = 3;
-        throw tmp13;
-      }
-    }
-  });
-  return obj(...arguments);
-};
-({ ensureConnection: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
-let closure_6 = ["zip", "tar", "gz", "tgz", "bz2", "xz"];
+let closure_4 = ["zip", "tar", "gz", "tgz", "bz2", "xz"];
 const result = size.fileFinishedImporting("modules/conjure/archive/native/ConjureArchivePicker.tsx");
 
 export function pickConjureArchive() {
@@ -208,14 +141,11 @@ export function describeConjureArchiveRejection(bytes) {
     const intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj2 = { size: formatConjureAttachmentLimit(tmpResult2.conjureAttachmentLimit(bytes.contentType)) };
-    const ThxcOX = _modDef4340.ThxcOX;
+    const ThxcOX = _modDef4381.ThxcOX;
     formatConjureAttachmentLimit = ConjureAttachmentTypes.formatConjureAttachmentLimit;
     ConjureAttachmentTypes;
     tmpResult2 = ConjureAttachmentTypes;
     formatToPlainStringResult = formatToPlainString(ThxcOX, obj2);
   }
   return formatToPlainStringResult;
-}
-export function sendConjureArchiveImport() {
-  return obj(...arguments);
 }

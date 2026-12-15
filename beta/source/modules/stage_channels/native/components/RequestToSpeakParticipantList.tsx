@@ -1,18 +1,18 @@
-// Module ID: 14328
-// Function ID: 14329
+// Module ID: 14441
+// Function ID: 14442
 // Name: RequestToSpeakParticipantList
-// Dependencies: [19, 17, 1071, 21, 5188, 575, 7612, 6811, 5761, 14329, 1188, 5710, 14330, 1113, 14331, 5799, 7858, 6038, 7947, 7388, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 7667, 6866, 5813, 14442, 1188, 5762, 14443, 1113, 14444, 5851, 7920, 6090, 8009, 7443, 2]
 // Exports: default
 
-// Module 14328 (RequestToSpeakParticipantList)
+// Module 14441 (RequestToSpeakParticipantList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7947 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

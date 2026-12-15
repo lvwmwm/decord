@@ -1,15 +1,15 @@
-// Module ID: 10929
-// Function ID: 10930
+// Module ID: 11023
+// Function ID: 11024
 // Name: BundleUpdater
-// Dependencies: [5, 17, 1071, 3, 1381, 81, 2124, 5963, 1258, 5946, 2]
+// Dependencies: [5, 17, 1071, 3, 1381, 81, 2125, 6015, 1258, 5998, 2]
 
-// Module 10929 (BundleUpdater)
+// Module 11023 (BundleUpdater)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5946 */;
-import merged5 from "merged5" /* 5963 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
+import merged5 from "merged5" /* 6015 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -68,7 +68,7 @@ class BundleUpdater {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -123,7 +123,7 @@ class BundleUpdater {
             });
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp15) {
           c3 = 3;
           throw tmp15;
@@ -132,6 +132,7 @@ class BundleUpdater {
     })();
   }
   static emitOtaMetric(item10010) {
+    let constants;
     const str = merged5;
     const match = str.match(item10010);
     const withResult = match.with({ type: "OtaCheckAttempt" }, (result) => {

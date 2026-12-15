@@ -1,23 +1,23 @@
-// Module ID: 8924
-// Function ID: 8925
+// Module ID: 8998
+// Function ID: 8999
 // Name: ICYMIActionCreators
-// Dependencies: [5, 8925, 502, 1389, 1071, 559, 8921, 572, 1244, 8922, 8926, 8928, 1287, 8929, 5946, 5951, 8930, 8931, 5013, 2]
+// Dependencies: [5, 8999, 502, 1389, 1071, 559, 8995, 572, 1244, 8996, 9000, 9002, 1287, 9003, 5998, 6003, 9004, 9005, 5068, 2]
 
-// Module 8924 (ICYMIActionCreators)
+// Module 8998 (ICYMIActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import Constants from "Constants" /* 1071 */;
-import DiscoverRequestState from "DiscoverRequestState" /* 8921 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8922 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 8930 */;
+import DiscoverRequestState from "DiscoverRequestState" /* 8995 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8996 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 9004 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8925 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8999 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore_mod from "UserStore" /* 1389 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let c8, closure_10, constants, identity;
+let c8, closure_10, identity;
 
 function notifyDiscoverRequestListeners() {
   for (const item10005 of set) {
@@ -87,7 +87,7 @@ let timeout = function _dispatchDiscoverPickerCommit() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -127,7 +127,7 @@ let timeout = function _dispatchDiscoverPickerCommit() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           closure_4 = tmp17;
@@ -226,7 +226,7 @@ function fetchDiscoverDehydrated(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -299,7 +299,7 @@ function fetchDiscoverDehydrated(arg0) {
                   }
                 }
                 c11 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else if (2 === c10) {
               if (arg0 === 1) {
@@ -399,7 +399,7 @@ function fetchDiscoverDehydrated(arg0) {
                     obj4.dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
                   }
                   c11 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               }
             } else if (8 === c10) {
@@ -585,7 +585,7 @@ function fetchDiscoverDehydrated(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;
@@ -644,7 +644,7 @@ function fetchDiscoverDehydrated(arg0) {
               closure_10 = closure_10 - 1;
               closure_1_24();
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else if (3 === c5) {
               if (arg0 === 1) {
                 c6 = 3;
@@ -981,7 +981,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -1096,7 +1096,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1174,7 +1174,7 @@ timeout = {
                 if (tmp34Result.getWaterwheelsDiscoverEnabled("fetchDehydrated")) {
                   if (obj.isDiscoverBackground) {
                     c8 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                   c8 = 3;
                   const obj10 = { value: fetchDiscoverDehydrated(obj), done: true };
@@ -1232,7 +1232,7 @@ timeout = {
             currentUser = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp44) {
           authSessionIdHash = tmp44;
           if (0 === currentUser) {
@@ -1260,7 +1260,7 @@ timeout = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -1293,7 +1293,7 @@ timeout = {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (1 === c4) {
             c3 = 0;
@@ -1343,7 +1343,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -1393,7 +1393,7 @@ timeout = {
             if (0 === channel_id.body.message_items.length) {
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               const obj9 = { type: "LOAD_ICYMI_FROM_NOTIFICATION", messageItem: channel_id.body.message_items[0] };
               const obj = message_id(closure_2[7]);
@@ -1402,7 +1402,7 @@ timeout = {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp23) {
           closure_2 = tmp23;
           if (0 === c3) {
@@ -1439,7 +1439,7 @@ timeout = {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp30;
@@ -1513,7 +1513,7 @@ timeout = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp30) {
           if (0 === c3) {
             c5 = 3;
@@ -1526,6 +1526,7 @@ timeout = {
     })();
   },
   getGuildChannelScores() {
+    let constants;
     return (async (arg0, value) => {
       if (c5 === 2) {
         c5 = 3;
@@ -1537,7 +1538,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -1589,7 +1590,7 @@ timeout = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp21) {
           closure_2 = tmp21;
           if (0 === c3) {
@@ -1603,6 +1604,7 @@ timeout = {
     })();
   },
   getRecommendedGuilds() {
+    let constants;
     return (async (arg0, value) => {
       if (c5 === 2) {
         c5 = 3;
@@ -1614,7 +1616,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -1666,7 +1668,7 @@ timeout = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp21) {
           closure_2 = tmp21;
           if (0 === c3) {
@@ -1680,6 +1682,7 @@ timeout = {
     })();
   },
   getMediaForCurrentStatus() {
+    let constants;
     return (async (arg0, value) => {
       if (c5 === 2) {
         c5 = 3;
@@ -1691,7 +1694,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -1750,7 +1753,7 @@ timeout = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp24) {
           closure_2 = tmp24;
           if (0 === c3) {

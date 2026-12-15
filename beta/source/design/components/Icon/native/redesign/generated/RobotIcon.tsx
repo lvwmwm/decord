@@ -1,14 +1,14 @@
-// Module ID: 12028
-// Function ID: 12029
+// Module ID: 12143
+// Function ID: 12144
 // Name: RobotIcon
-// Dependencies: [19, 21, 575, 5905, 12029, 2]
+// Dependencies: [19, 21, 575, 5957, 12144, 2]
 // Exports: RobotIcon
 
-// Module 12028 (RobotIcon)
+// Module 12143 (RobotIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 12029 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 12144 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

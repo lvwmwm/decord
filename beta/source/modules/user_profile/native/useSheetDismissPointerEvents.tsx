@@ -1,13 +1,13 @@
-// Module ID: 15648
-// Function ID: 15649
+// Module ID: 15781
+// Function ID: 15782
 // Name: useSheetDismissPointerEvents
-// Dependencies: [6941, 1658, 6969, 2]
+// Dependencies: [6996, 1659, 7024, 2]
 // Exports: default
 
-// Module 15648 (useSheetDismissPointerEvents)
-import _mod1658 from "module_1658" /* 1658 */;
-import BottomSheetModal from "BottomSheetModal" /* 6941 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
+// Module 15781 (useSheetDismissPointerEvents)
+import _mod1659 from "module_1659" /* 1659 */;
+import BottomSheetModal from "BottomSheetModal" /* 6996 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useSheetDismissPointerEventsTsx1(){let[contentGestureState,State,handleGestureState]=this.__closure;var _contentGestureState,_handleGestureState;const isDragging=((_contentGestureState=contentGestureState)===null||_contentGestureState===void 0?void 0:_contentGestureState.get())===State.ACTIVE||((_handleGestureState=handleGestureState)===null||_handleGestureState===void 0?void 0:_handleGestureState.get())===State.ACTIVE;return{pointerEvents:isDragging?'none':'box-none'};})" };
@@ -29,8 +29,8 @@ export default function useSheetDismissPointerEvents() {
     prop1 = bottomSheetInternal.animatedHandleGestureState;
   }
   const items = [closure_2, prop, , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items[2] = LegacyBaseButton.State;
   items[3] = prop1;
   let c0;

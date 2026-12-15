@@ -1,16 +1,16 @@
-// Module ID: 18550
-// Function ID: 18551
+// Module ID: 18701
+// Function ID: 18702
 // Name: useHomeDrawerGuildTyping
-// Dependencies: [5122, 5041, 5037, 12362, 558, 18547, 18548, 504, 11, 2]
+// Dependencies: [5178, 5097, 5093, 12483, 558, 18698, 18699, 504, 11, 2]
 // Exports: useHomeDrawerGuildTyping
 
-// Module 18550 (useHomeDrawerGuildTyping)
+// Module 18701 (useHomeDrawerGuildTyping)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import shallowEqual from "shallowEqual" /* 558 */;
-import ChannelRecord from "ChannelRecord" /* 5041 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5122 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import TypingStore from "TypingStore" /* 12362 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import TypingStore from "TypingStore" /* 12483 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

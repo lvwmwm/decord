@@ -1,18 +1,19 @@
-// Module ID: 15421
-// Function ID: 15422
+// Module ID: 15542
+// Function ID: 15543
 // Name: Toast
-// Dependencies: [19, 17, 21, 575, 7628, 6919, 5188, 5701, 15422, 15423, 15424, 5710, 2]
+// Dependencies: [19, 17, 1082, 21, 575, 7683, 6974, 5244, 15543, 15544, 15545, 5762, 2]
 // Exports: Toast
 
-// Module 15421 (Toast)
+// Module 15542 (Toast)
 import nativeDefault from "native" /* 575 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6919 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7628 */;
-import _mod15422 from "module_15422" /* 15422 */;
+import Constants from "Constants" /* 1082 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6974 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
+import _mod15543 from "module_15543" /* 15543 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -22,11 +23,12 @@ let metroRequire;
 let obj2;
 let obj3;
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
+const NOOP = Constants.NOOP;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let wrapper = { success: obj2, critical: obj3 };
 obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: CircleCheckIcon.CircleCheckIcon };
 obj3 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, icon: CircleErrorIcon.CircleErrorIcon };
-let closure_9 = createStyles.createStyles((arg0) => {
+let closure_10 = createStyles.createStyles((arg0) => {
   let BACKGROUND_BASE_LOW;
   let obj3;
   wrapper = { flexDirection: "row", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.md, justifyContent: "center", alignItems: "center", maxWidth: nativeDefault.modules.toast.MAX_WIDTH, backgroundColor: BACKGROUND_BASE_LOW };
@@ -58,24 +60,22 @@ export function Toast(variant) {
   ({ text, icon } = variant);
   const iconColor = variant.iconColor;
   const secondaryIconColor = variant.secondaryIconColor;
-  const tmp = closure_9(str);
+  const tmp = closure_10(str);
   icon = tmp;
-  let tmp2 = str;
-  let obj = str(iconColor[7]);
+  let tmp2 = NOOP(text);
   const items = [icon, iconColor, secondaryIconColor, tmp.icon, str];
-  const token = obj.useToken(icon(iconColor[3]).modules.toast.TEXT_LINE_COUNT);
-  let obj2 = { style: tmp.wrapper, children: items2 };
-  let obj3 = { style: items1 };
+  let obj = { style: tmp.wrapper, children: items2 };
+  let obj2 = { style: items1 };
   items1 = [tmp.baselayer, tmp[str]];
   const memo = secondaryIconColor.useMemo(() => {
     let obj;
     if (null == obj[str]) {
-      obj = _mod15422;
+      obj = _mod15543;
       const tmp2 = require;
       const tmp4 = icon;
       if (obj.isToastEntity(icon)) {
         const obj3 = { entity: tmp4 };
-        return metroRequire(tmp2(15423).ToastEntity, obj3);
+        return metroRequire(tmp2(15544).ToastEntity, obj3);
       }
     }
     icon = undefined;
@@ -84,7 +84,7 @@ export function Toast(variant) {
     }
     if (icon == null) {
       let tmp9;
-      const obj2 = _mod15422;
+      const obj2 = _mod15543;
       const tmp8 = icon;
       if (!obj2.isToastEntity(icon)) {
         tmp9 = tmp8;
@@ -113,17 +113,17 @@ export function Toast(variant) {
       return metroRequire(icon, obj5);
     }
   }, items);
-  let tmp8 = closure_6;
-  items2 = [closure_6(closure_5, obj3), memo, ];
-  let tmp9 = icon(iconColor[10])(text);
-  let tmp8Result = !tmp9;
-  const tmp3 = iconColor;
-  const tmp6 = closure_7;
-  const tmp7 = closure_5;
-  if (tmp8Result) {
-    let obj4 = { variant: "body-md/normal", color: "text-strong", lineClamp: token, style: tmp.text, children: text };
-    tmp8Result = tmp8(tmp2(tmp3[11]).Text, obj4);
+  let tmp4 = closure_7;
+  items2 = [closure_6(closure_5, obj2), memo, ];
+  let tmp8 = icon(iconColor[10])(text);
+  let tmp6Result = !tmp8;
+  const tmp5 = closure_5;
+  const tmp6 = closure_6;
+  const tmp7 = iconColor;
+  if (tmp6Result) {
+    let obj3 = { variant: "body-md/normal", color: "text-strong", style: tmp.text, children: text };
+    tmp6Result = tmp6(str(tmp7[11]).Text, obj3);
   }
-  items2[2] = tmp8Result;
-  return tmp6(tmp7, obj2);
+  items2[2] = tmp6Result;
+  return tmp4(tmp5, obj);
 }

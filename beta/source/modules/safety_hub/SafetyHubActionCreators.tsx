@@ -1,17 +1,17 @@
-// Module ID: 12456
-// Function ID: 12457
+// Module ID: 12577
+// Function ID: 12578
 // Name: SafetyHubActionCreators
-// Dependencies: [5, 502, 8009, 7983, 1071, 572, 1287, 5802, 7982, 2]
+// Dependencies: [5, 502, 8072, 8046, 1071, 572, 1287, 5854, 8045, 2]
 // Exports: getSafetyHubDataForClassification, requestReview, requestSuspendedUserAgeVerification, resetAgeCheckStatus
 
-// Module 12456 (SafetyHubActionCreators)
+// Module 12577 (SafetyHubActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubStore from "SafetyHubStore" /* 8009 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7983 */;
+import SafetyHubStore from "SafetyHubStore" /* 8072 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8046 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,7 +20,7 @@ let c0, c3, c4, signal, suspendedUserToken, user_input;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f103481 = (filename) => {
+const f104558 = (filename) => {
   filename = filename.filename;
   obj = closure_1_0(closure_1_2[7]);
   let isImageFileResult = obj.isImageFile(filename);
@@ -36,6 +36,7 @@ function getSafetyHubData() {
   return obj(...arguments);
 }
 let obj = function _getSafetyHubData() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let nextPromise;
     let obj3;
@@ -53,7 +54,7 @@ let obj = function _getSafetyHubData() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -115,7 +116,6 @@ let obj = function _getSafetyHubData() {
               let account_standing;
               let appeal_eligibility;
               let classifications;
-              let expressive_modal_v2_enabled;
               let guild_classifications;
               let is_appeal_eligible;
               let is_dsa_eligible;
@@ -123,14 +123,14 @@ let obj = function _getSafetyHubData() {
               let manual_review_fallback_enabled;
               let show_expressive_modal_subtitle_alt;
               let username;
-              ({ classifications, guild_classifications, appeal_eligibility, expressive_modal_v2_enabled, show_expressive_modal_subtitle_alt, manual_review_fallback_enabled, manual_review_decided_underage, account_standing, is_dsa_eligible, username, is_appeal_eligible } = body.body);
+              ({ classifications, guild_classifications, appeal_eligibility, show_expressive_modal_subtitle_alt, manual_review_fallback_enabled, manual_review_decided_underage, account_standing, is_dsa_eligible, username, is_appeal_eligible } = body.body);
               const mapped = classifications.map((flagged_content) => {
                 if (null != flagged_content.flagged_content) {
                   if (flagged_content.flagged_content.length > 0) {
                     let items;
                     const first = flagged_content.flagged_content[0];
                     const attachments = first.attachments;
-                    first.attachments = attachments.filter(f103481);
+                    first.attachments = attachments.filter(f104558);
                     let tmp2 = closure_1_0;
                     obj = closure_1_0(closure_1_2[8]);
                     if (obj.isFlaggedContentEmpty(first)) {
@@ -149,12 +149,9 @@ let obj = function _getSafetyHubData() {
               if (guild_classifications == null) {
                 guild_classifications = [];
               }
-              obj = { type: "SAFETY_HUB_FETCH_SUCCESS", classifications: concat(guild_classifications), accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible, appealEligibility: appeal_eligibility, expressiveModalV2Enabled: expressive_modal_v2_enabled, showExpressiveModalSubtitleAlt: show_expressive_modal_subtitle_alt, manualReviewFallbackEnabled: manual_review_fallback_enabled, manualReviewDecidedUnderage: manual_review_decided_underage };
+              obj = { type: "SAFETY_HUB_FETCH_SUCCESS", classifications: concat(guild_classifications), accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible, appealEligibility: appeal_eligibility, showExpressiveModalSubtitleAlt: show_expressive_modal_subtitle_alt, manualReviewFallbackEnabled: manual_review_fallback_enabled, manualReviewDecidedUnderage: manual_review_decided_underage };
               if (appeal_eligibility == null) {
                 appeal_eligibility = [];
-              }
-              if (expressive_modal_v2_enabled == null) {
-                expressive_modal_v2_enabled = false;
               }
               if (show_expressive_modal_subtitle_alt == null) {
                 show_expressive_modal_subtitle_alt = false;
@@ -178,7 +175,7 @@ let obj = function _getSafetyHubData() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp8) {
         c0 = 3;
@@ -189,6 +186,7 @@ let obj = function _getSafetyHubData() {
   return obj(...arguments);
 };
 obj = function _getSafetyHubDataForClassification() {
+  let constants;
   obj = _asyncToGenerator(async (classificationId) => {
     let c2 = 0;
     let c1 = 0;
@@ -208,7 +206,7 @@ obj = function _getSafetyHubDataForClassification() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -282,7 +280,7 @@ obj = function _getSafetyHubDataForClassification() {
                       let items;
                       const first = found.flagged_content[0];
                       const attachments = first.attachments;
-                      first.attachments = attachments.filter(f103481);
+                      first.attachments = attachments.filter(f104558);
                       const obj3 = closure_2_0(closure_2_2[8]);
                       if (obj3.isFlaggedContentEmpty(first)) {
                         items = [];
@@ -312,7 +310,7 @@ obj = function _getSafetyHubDataForClassification() {
             return obj;
           } else {
             c1 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp8) {
           c1 = 3;
@@ -346,7 +344,7 @@ obj = function _requestReview() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -425,7 +423,7 @@ obj = function _requestReview() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c3 = 3;
@@ -436,6 +434,7 @@ obj = function _requestReview() {
   return obj(...arguments);
 };
 obj = function _requestSuspendedUserAgeVerification() {
+  let constants;
   obj = _asyncToGenerator(async (from_classification_id) => {
     let c2 = 0;
     let c1 = 0;
@@ -453,7 +452,7 @@ obj = function _requestSuspendedUserAgeVerification() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -514,7 +513,7 @@ obj = function _requestSuspendedUserAgeVerification() {
             return obj;
           } else {
             c1 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp4) {
           c1 = 3;
@@ -530,6 +529,7 @@ function checkSuspendedUserAgeVerification() {
 }
 obj = function _checkSuspendedUserAgeVerification() {
   let ageCheckAttempts;
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let nextPromise;
     let obj4;
@@ -545,7 +545,7 @@ obj = function _checkSuspendedUserAgeVerification() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -611,7 +611,7 @@ obj = function _checkSuspendedUserAgeVerification() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp4) {
         c0 = 3;
@@ -630,6 +630,7 @@ obj = function _checkSuspendedUserAgeVerificationV() {
     let c2 = 0;
     let c1 = 0;
     return (async (arg0, value) => {
+      let constants;
       let nextPromise;
       let obj4;
       let obj8;
@@ -644,7 +645,7 @@ obj = function _checkSuspendedUserAgeVerificationV() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -719,7 +720,7 @@ obj = function _checkSuspendedUserAgeVerificationV() {
             return obj;
           } else {
             c1 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp4) {
           c1 = 3;

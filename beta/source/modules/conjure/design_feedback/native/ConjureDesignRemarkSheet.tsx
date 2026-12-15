@@ -1,19 +1,19 @@
-// Module ID: 19067
-// Function ID: 19068
+// Module ID: 19259
+// Function ID: 19260
 // Name: ConjureDesignRemarkSheet
-// Dependencies: [32, 19, 17, 7802, 21, 5188, 575, 5619, 19045, 7653, 7597, 7400, 1113, 4340, 5724, 2]
+// Dependencies: [32, 19, 17, 7863, 21, 5244, 575, 5671, 19260, 7709, 7652, 7455, 1113, 4381, 5776, 2]
 // Exports: default
 
-// Module 19067 (ConjureDesignRemarkSheet)
+// Module 19259 (ConjureDesignRemarkSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7802 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19045 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19260 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

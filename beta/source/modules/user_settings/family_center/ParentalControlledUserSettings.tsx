@@ -1,17 +1,17 @@
-// Module ID: 16744
-// Function ID: 16745
+// Module ID: 16889
+// Function ID: 16890
 // Name: ParentalControlledUserSettings
-// Dependencies: [5015, 1071, 16745, 5013, 558, 1228, 1197, 16746, 2]
+// Dependencies: [5070, 1071, 16890, 5068, 558, 1228, 1197, 16891, 2]
 
-// Module 16744 (ParentalControlledUserSettings)
+// Module 16889 (ParentalControlledUserSettings)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 5015 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16746 */;
-import ParentalControlledUserSettingsDefinitions_mod from "ParentalControlledUserSettingsDefinitions" /* 16745 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5070 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16891 */;
+import ParentalControlledUserSettingsDefinitions_mod from "ParentalControlledUserSettingsDefinitions" /* 16890 */;
 import size from "module_2" /* 2 */;
 
 let oneTimePurchaseLimit;
@@ -156,7 +156,19 @@ const result9 = ParentalControlledUserSettingsDefinitions.defineParentalControll
     return create(obj);
   }
 }, obj3);
-const result10 = size.fileFinishedImporting("modules/user_settings/family_center/ParentalControlledUserSettings.tsx");
+ParentalControlledUserSettingsDefinitions = ParentalControlledUserSettingsDefinitions_mod;
+const result10 = ParentalControlledUserSettingsDefinitions.defineParentalControlledSetting("safetySettings", "subscriptionPurchasesAllowed", (value) => {
+  value = undefined;
+  if (value != null) {
+    value = value.value;
+  }
+  return value;
+}, (value) => {
+  const BoolValue = wrappers.BoolValue;
+  const obj = { value };
+  return BoolValue.create(obj);
+});
+const result11 = size.fileFinishedImporting("modules/user_settings/family_center/ParentalControlledUserSettings.tsx");
 
 export const ParentalControlledExplicitContent = result;
 export const ParentalControlledLegacyExplicitContent = result1;
@@ -168,3 +180,4 @@ export const ParentalControlledFriendSourceFlags = result6;
 export const ParentalControlledDropsOptedOut = result7;
 export const ParentalControlledQuests3PDataOptedOut = result8;
 export const ParentalControlledSpendingLimit = result9;
+export const ParentalControlledSubscriptionPurchasesAllowed = result10;

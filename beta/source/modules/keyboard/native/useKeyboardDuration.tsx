@@ -1,13 +1,13 @@
-// Module ID: 6651
-// Function ID: 6652
+// Module ID: 6706
+// Function ID: 6707
 // Name: useKeyboardDuration
-// Dependencies: [1502, 1381, 1503, 2]
+// Dependencies: [1503, 1381, 1504, 2]
 // Exports: getKeyboardDuration
 
-// Module 6651 (useKeyboardDuration)
+// Module 6706 (useKeyboardDuration)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1502 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1503 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1504 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/useKeyboardDuration.tsx");

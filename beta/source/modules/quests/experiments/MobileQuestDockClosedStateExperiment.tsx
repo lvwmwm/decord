@@ -1,10 +1,10 @@
-// Module ID: 17119
-// Function ID: 17120
+// Module ID: 17246
+// Function ID: 17247
 // Name: MobileQuestDockClosedStateExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 17119 (MobileQuestDockClosedStateExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17246 (MobileQuestDockClosedStateExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-mobile-quest-bar-closed-state", kind: "user", defaultConfig: { autoCloseEnabled: true }, variations: { 0: { autoCloseEnabled: true }, 1: { autoCloseEnabled: false } } };

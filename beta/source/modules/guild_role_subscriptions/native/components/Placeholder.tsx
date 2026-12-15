@@ -1,14 +1,14 @@
-// Module ID: 20656
-// Function ID: 20657
+// Module ID: 20874
+// Function ID: 20875
 // Name: Placeholder
-// Dependencies: [19, 17, 21, 5188, 2]
+// Dependencies: [19, 17, 21, 5244, 2]
 // Exports: default
 
-// Module 20656 (Placeholder)
+// Module 20874 (Placeholder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const ActivityIndicator = react_native.ActivityIndicator;

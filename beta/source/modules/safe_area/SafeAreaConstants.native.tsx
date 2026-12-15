@@ -1,13 +1,13 @@
-// Module ID: 1635
-// Function ID: 1636
+// Module ID: 1636
+// Function ID: 1637
 // Name: SafeAreaConstants
-// Dependencies: [1636, 2]
+// Dependencies: [1637, 2]
 
-// Module 1635 (SafeAreaConstants)
-import _mod1636 from "module_1636" /* 1636 */;
+// Module 1636 (SafeAreaConstants)
+import _mod1637 from "module_1637" /* 1637 */;
 import size from "module_2" /* 2 */;
 
-const initialWindowMetrics = _mod1636.initialWindowMetrics;
+const initialWindowMetrics = _mod1637.initialWindowMetrics;
 let insets;
 if (initialWindowMetrics != null) {
   insets = initialWindowMetrics.insets;

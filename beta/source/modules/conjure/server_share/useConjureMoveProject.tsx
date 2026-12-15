@@ -1,14 +1,14 @@
-// Module ID: 19008
-// Function ID: 19009
+// Module ID: 19218
+// Function ID: 19219
 // Name: useConjureMoveProject
-// Dependencies: [5, 32, 19, 5372, 1113, 4340, 504, 19009, 10761, 7758, 19012, 10757, 2]
+// Dependencies: [5, 32, 19, 5423, 1113, 4381, 504, 19219, 10862, 7814, 19222, 10858, 2]
 // Exports: default
 
-// Module 19008 (useConjureMoveProject)
+// Module 19218 (useConjureMoveProject)
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -80,8 +80,9 @@ export default function useConjureMoveProject(arg0) {
     }
     return value;
   });
-  [tmp9, _asyncToGenerator] = fromServer(guilds.useState(null), 2);
-  const tmp8 = fromServer(guilds.useState(null), 2);
+  let tmp7 = fromServer;
+  let tmp8 = fromServer(guilds.useState(null), 2);
+  [tmp9, _asyncToGenerator] = tmp8;
   const syncExternalStore1 = guilds.useSyncExternalStore(subscribeToMoves, () => {
     let num = map1.get(closure_0);
     if (num == null) {
@@ -112,7 +113,7 @@ export default function useConjureMoveProject(arg0) {
   }
   fromServer = tmp14.fromServer;
   guilds = tmp14.guilds;
-  const tmp7Result = fromServer(obj3.useState(null), 2);
+  const tmp7Result = tmp7(obj3.useState(null), 2);
   first1 = tmp7Result[0];
   let closure_7 = tmp7Result[1];
   const syncExternalStore2 = obj3.useSyncExternalStore(tmp5, () => {
@@ -122,7 +123,7 @@ export default function useConjureMoveProject(arg0) {
     }
     return value;
   });
-  const tmp7Result2 = fromServer(obj3.useState(syncExternalStore2), 2);
+  const tmp7Result2 = tmp7(obj3.useState(syncExternalStore2), 2);
   let closure_8 = tmp7Result2[1];
   let tmp19 = null;
   if (syncExternalStore2 !== tmp7Result2[0]) {
@@ -166,6 +167,7 @@ export default function useConjureMoveProject(arg0) {
     let obj12;
     let obj14;
     let obj16;
+    let tmp3;
     function setMoveFailed(arg0, message) {
       const obj = { message };
       const result = closure_1_10.set(arg0, obj);
@@ -195,7 +197,7 @@ export default function useConjureMoveProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -204,6 +206,7 @@ export default function useConjureMoveProject(arg0) {
         let found;
         let _null;
         first1 = 2;
+        let tmp4 = c5;
         if (0 === c5) {
           if (arg0 === 1) {
             first1 = 3;
@@ -253,7 +256,7 @@ export default function useConjureMoveProject(arg0) {
             first1 = 3;
             return { value: null, done: true };
           }
-        } else if (1 === c5) {
+        } else if (1 === tmp4) {
           c4 = 0;
           const obj9 = _null(conjureProjectServerCandidates[8]);
           const result1 = obj9.cancelConjureMoveSettling(closure_130_0);
@@ -262,7 +265,7 @@ export default function useConjureMoveProject(arg0) {
           first1 = 3;
           return { value: null, done: true };
         } else {
-          if (2 === c5) {
+          if (2 === tmp4) {
             if (arg0 === 1) {
               first1 = 3;
               throw value;
@@ -283,19 +286,33 @@ export default function useConjureMoveProject(arg0) {
           }
           c4 = 0;
           let tmp5 = stateFromStores;
-          setMoveInFlight(closure_130_0, null, true);
-          open = function open() {
-            let id;
-            const tmp = open(conjureProjectServerCandidates[10]);
-            const tmp2 = closure_2_1;
-            if (found != null) {
-              id = found.id;
+          let tmp9 = setMoveInFlight(closure_130_0, null, true);
+          open = function open(arg0) {
+            if (null != arg0) {
+              let id;
+              const tmp10 = closure_2_1;
+              const tmp9 = open(conjureProjectServerCandidates[10]);
+              if (found != null) {
+                id = found.id;
+              }
+              if (id == null) {
+                id = null;
+              }
+              tmp9(tmp10, id, arg0);
+            } else {
+              let id1;
+              const tmp3 = open(conjureProjectServerCandidates[10]);
+              const tmp4 = closure_2_1;
+              if (found != null) {
+                id1 = found.id;
+              }
+              if (id1 == null) {
+                id1 = null;
+              }
+              tmp3(tmp4, id1);
             }
-            if (id == null) {
-              id = null;
-            }
-            return tmp(tmp2, id);
           };
+          let tmp10 = found;
           if (null == found) {
             let fMcCGp;
             const obj5 = _null(conjureProjectServerCandidates[11]);

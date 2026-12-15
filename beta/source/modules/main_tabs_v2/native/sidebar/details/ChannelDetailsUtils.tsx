@@ -1,18 +1,19 @@
-// Module ID: 12084
-// Function ID: 12085
+// Module ID: 12203
+// Function ID: 12204
 // Name: ChannelDetailsUtils
-// Dependencies: [10611, 1092, 2]
+// Dependencies: [10685, 1092, 2]
 // Exports: getChannelDetailsButtons, navigateToChannelDetailsScreen
 
-// Module 12084 (ChannelDetailsUtils)
+// Module 12203 (ChannelDetailsUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10611 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10685 */;
 import size from "module_2" /* 2 */;
 
 const ChannelDetailsButtonTypes = ChannelDetailsConstants.ChannelDetailsButtonTypes;
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/details/ChannelDetailsUtils.tsx");
 
 export function getChannelDetailsButtons(channel, stateFromStores) {
+  let constants;
   let items;
   let flag = stateFromStores;
   if (stateFromStores === undefined) {

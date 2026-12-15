@@ -1,22 +1,22 @@
-// Module ID: 14746
-// Function ID: 14747
+// Module ID: 14861
+// Function ID: 14862
 // Name: ShopNitroUpsellPromoSheet
-// Dependencies: [19, 1071, 21, 7612, 9922, 10022, 9959, 10003, 10734, 14747, 6040, 10006, 1113, 5724, 2]
+// Dependencies: [19, 1071, 21, 7667, 9995, 10095, 10034, 10076, 10808, 14862, 6092, 10079, 1113, 5776, 2]
 // Exports: default
 
-// Module 14746 (ShopNitroUpsellPromoSheet)
+// Module 14861 (ShopNitroUpsellPromoSheet)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
-import ButtonGroup2 from "ButtonGroup" /* 6040 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7612 */;
-import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9922 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9959 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10003 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10006 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10022 */;
-import PromoSheet2 from "PromoSheet" /* 10734 */;
-import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14747 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import ButtonGroup2 from "ButtonGroup" /* 6092 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9995 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10034 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10076 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10079 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10095 */;
+import PromoSheet2 from "PromoSheet" /* 10808 */;
+import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14862 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

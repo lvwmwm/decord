@@ -1,9 +1,9 @@
-// Module ID: 14236
-// Function ID: 14237
+// Module ID: 14349
+// Function ID: 14350
 // Name: EmbeddedAppConstants
 // Dependencies: [2]
 
-// Module 14236 (EmbeddedAppConstants)
+// Module 14349 (EmbeddedAppConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/EmbeddedAppConstants.tsx");

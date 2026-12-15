@@ -1,13 +1,13 @@
-// Module ID: 16242
-// Function ID: 16243
+// Module ID: 16373
+// Function ID: 16374
 // Name: ICYMIAnalytics
-// Dependencies: [8912, 1071, 8628, 1258, 8935, 2]
+// Dependencies: [8986, 1071, 8702, 1258, 9009, 2]
 
-// Module 16242 (ICYMIAnalytics)
+// Module 16373 (ICYMIAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8628 */;
-import ICYMIAnalyticsItemId from "ICYMIAnalyticsItemId" /* 8935 */;
-import ICYMIStore from "ICYMIStore" /* 8912 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8702 */;
+import ICYMIAnalyticsItemId from "ICYMIAnalyticsItemId" /* 9009 */;
+import ICYMIStore from "ICYMIStore" /* 8986 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -23,6 +23,7 @@ let obj = {
     obj.track(hasOwnProperty.FEED_ITEM_INTERACTED, obj2);
   },
   trackItemShortImpression(viewableItems, arr2, stateFromStores) {
+    let constants;
     let obj = AnalyticsUtilsDefault;
     const obj2 = {
       load_id: ICYMIStore.getLoadId(),
@@ -81,6 +82,7 @@ let obj = {
     obj.track(hasOwnProperty.FEED_ITEM_SEEN_BATCH, obj2);
   },
   trackItemLongImpression(viewableItems, arr2, stateFromStores) {
+    let constants;
     let obj = AnalyticsUtilsDefault;
     const obj2 = {
       load_id: ICYMIStore.getLoadId(),

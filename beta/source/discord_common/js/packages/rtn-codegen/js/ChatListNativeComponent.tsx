@@ -1,14 +1,16 @@
-// Module ID: 12113
-// Function ID: 12114
+// Module ID: 12234
+// Function ID: 12235
 // Name: ChatListNativeComponent
-// Dependencies: [106, 65, 2]
+// Dependencies: [17, 106, 65, 2]
 
-// Module 12113 (ChatListNativeComponent)
+// Module 12234 (ChatListNativeComponent)
+import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "DCDChatList", directEventTypes: { topContentPaintStateChange: { registrationName: "onContentPaintStateChange" } }, validAttributes: obj2 };
 obj2 = { floatingChatInputEnabled: true };
 const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onContentPaintStateChange: true }));

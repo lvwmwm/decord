@@ -1,13 +1,13 @@
-// Module ID: 20192
-// Function ID: 20193
+// Module ID: 20408
+// Function ID: 20409
 // Name: trackVoiceFeedback
-// Dependencies: [109, 5, 2136, 5525, 1258, 5557, 2]
+// Dependencies: [109, 5, 2137, 5578, 1258, 5609, 2]
 // Exports: default
 
-// Module 20192 (trackVoiceFeedback)
+// Module 20408 (trackVoiceFeedback)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _trackVoiceFeedback() {
@@ -39,7 +39,7 @@ let obj = function _trackVoiceFeedback() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -95,7 +95,7 @@ let obj = function _trackVoiceFeedback() {
             closure_21 = undefined;
             feedback = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === feedback) {
           if (arg0 === 1) {
@@ -173,7 +173,7 @@ let obj = function _trackVoiceFeedback() {
           const merged = Object.assign(closure_21);
           track(tmp15, obj);
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp60) {
         c7 = 3;

@@ -1,18 +1,18 @@
-// Module ID: 19052
-// Function ID: 19053
+// Module ID: 19245
+// Function ID: 19246
 // Name: ConjureChatHeader
-// Dependencies: [19, 17, 9016, 21, 5188, 575, 1633, 9031, 9017, 2]
+// Dependencies: [19, 17, 9090, 21, 5244, 575, 1634, 9105, 9091, 2]
 // Exports: default
 
-// Module 19052 (ConjureChatHeader)
+// Module 19245 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import react_native from "react-native" /* 9016 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9031 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import react_native from "react-native" /* 9090 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9105 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -20,7 +20,7 @@ let closure_4;
 let metroImportDefault;
 let metroRequire;
 let tmp3;
-const PressableNavigatorBackIcon = tmp3(9017);
+const PressableNavigatorBackIcon = tmp3(9091);
 ({ StyleSheet: c3, View: closure_4 } = react_native2);
 const MIN_HEADER_HEIGHT = react_native.MIN_HEADER_HEIGHT;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);

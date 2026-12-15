@@ -1,18 +1,18 @@
-// Module ID: 17840
-// Function ID: 17841
+// Module ID: 17986
+// Function ID: 17987
 // Name: UserSettingsDesignSystemText
-// Dependencies: [19, 17, 21, 5701, 575, 5709, 6893, 5711, 6802, 5710, 2]
+// Dependencies: [19, 17, 21, 5753, 575, 5761, 6948, 5763, 6857, 5762, 2]
 // Exports: default
 
-// Module 17840 (UserSettingsDesignSystemText)
+// Module 17986 (UserSettingsDesignSystemText)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5701 */;
-import Stack_Stack from "Stack/Stack" /* 5709 */;
-import TextVariants from "TextVariants" /* 5711 */;
-import TableRow2 from "TableRow" /* 6802 */;
-import TableRowGroup2 from "TableRowGroup" /* 6893 */;
+import useToken from "useToken" /* 5753 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import TextVariants from "TextVariants" /* 5763 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import TableRowGroup2 from "TableRowGroup" /* 6948 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

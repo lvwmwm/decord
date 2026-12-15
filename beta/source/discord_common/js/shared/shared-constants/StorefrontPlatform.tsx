@@ -1,9 +1,9 @@
-// Module ID: 10498
-// Function ID: 10499
+// Module ID: 10572
+// Function ID: 10573
 // Name: StorefrontPlatform
 // Dependencies: [2]
 
-// Module 10498 (StorefrontPlatform)
+// Module 10572 (StorefrontPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/StorefrontPlatform.tsx");

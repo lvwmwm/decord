@@ -1,25 +1,25 @@
-// Module ID: 6682
-// Function ID: 6683
+// Module ID: 6737
+// Function ID: 6738
 // Name: MarkupChannelMentionRule
-// Dependencies: [5092, 5037, 5059, 5120, 5130, 1389, 1071, 2158, 1416, 1113, 6683, 5797, 5806, 6684, 5754, 6681, 2073, 2]
+// Dependencies: [5148, 5093, 5115, 5176, 5186, 1389, 1071, 2159, 1416, 1113, 6738, 5849, 5858, 6739, 5806, 6736, 2074, 2]
 // Exports: getGuildIdFromChannelId
 
-// Module 6682 (MarkupChannelMentionRule)
+// Module 6737 (MarkupChannelMentionRule)
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _modDef2073 from "module_2073" /* 2073 */;
-import StringUtils from "StringUtils" /* 2158 */;
-import LinkUtils from "LinkUtils" /* 5754 */;
-import ChannelUtils from "ChannelUtils" /* 5797 */;
-import useChannelName from "useChannelName" /* 5806 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6681 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6683 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6684 */;
-import GatedChannelStore from "GatedChannelStore" /* 5092 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import _modDef2074 from "module_2074" /* 2074 */;
+import StringUtils from "StringUtils" /* 2159 */;
+import LinkUtils from "LinkUtils" /* 5806 */;
+import ChannelUtils from "ChannelUtils" /* 5849 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6736 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6738 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6739 */;
+import GatedChannelStore from "GatedChannelStore" /* 5148 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -157,7 +157,7 @@ function parseChannel(channel, messageId, guildIdFromChannelId, url) {
           obj11 = obj4;
           obj20 = StringUtils;
         } else if (null != url) {
-          const obj9 = { type: "link", content: items4, target: url, title: "color" };
+          const obj9 = { type: "link", content: items4, target: url, title: "code" };
           items4 = [{ type: "text", content: url }];
           obj11 = obj9;
           const obj10 = { type: "text", content: url };
@@ -313,7 +313,7 @@ obj2 = {
   }
 };
 obj3 = {
-  order: _modDef2073.defaultRules.url.order - 0.5,
+  order: _modDef2074.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = LinkUtils.CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
@@ -343,7 +343,7 @@ obj3 = {
     [tmp, tmp2, tmp3, tmp4] = arg0;
     LinkUtils;
     if (null == tmp3) {
-      const obj = { type: "link", content: items, target: tmp, title: "color" };
+      const obj = { type: "link", content: items, target: tmp, title: "code" };
       items = [{ type: "text", content: tmp }];
       return obj;
     } else {
@@ -377,7 +377,7 @@ obj3 = {
   }
 };
 obj4 = {
-  order: _modDef2073.defaultRules.url.order - 0.5,
+  order: _modDef2074.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const MEDIA_POST_URL_RE = LinkUtils.MEDIA_POST_URL_RE;
@@ -427,7 +427,7 @@ obj4 = {
         }
       }
     }
-    const obj = { type: "link", content: items, target: tmp, title: "color" };
+    const obj = { type: "link", content: items, target: tmp, title: "code" };
     items = [{ type: "text", content: tmp }];
     return obj;
   }

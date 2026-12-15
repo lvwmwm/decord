@@ -1,8 +1,8 @@
-// Module ID: 16509
-// Function ID: 16510
+// Module ID: 16672
+// Function ID: 16673
 // Dependencies: [2]
 
-// Module 16509
+// Module 16672
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/headers/future_galaxy_header.png.js");

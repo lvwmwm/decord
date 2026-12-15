@@ -1,24 +1,24 @@
-// Module ID: 19921
-// Function ID: 19922
+// Module ID: 20140
+// Function ID: 20141
 // Name: useVoicePanelDockStatus
-// Dependencies: [32, 19, 5382, 5397, 502, 5398, 6029, 1389, 5394, 18669, 5396, 6690, 11586, 504, 1088, 572, 2]
+// Dependencies: [32, 19, 5433, 5448, 502, 5449, 6081, 1389, 5445, 18825, 5447, 6745, 11690, 504, 1088, 572, 2]
 // Exports: default
 
-// Module 19921 (useVoicePanelDockStatus)
+// Module 20140 (useVoicePanelDockStatus)
 import DurationsDefault from "Durations" /* 1088 */;
-import CallConstants from "CallConstants" /* 5396 */;
-import SoundboardConstants from "SoundboardConstants" /* 6690 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
+import CallConstants from "CallConstants" /* 5447 */;
+import SoundboardConstants from "SoundboardConstants" /* 6745 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
-import SoundboardStore from "SoundboardStore" /* 5397 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import SoundboardStore from "SoundboardStore" /* 5448 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
-import SpeakingStore from "SpeakingStore" /* 6029 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5394 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18669 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18825 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, map, set, speakers, streamParticipants;
@@ -27,11 +27,12 @@ let closure_12;
 let closure_14;
 let closure_15;
 let closure_16;
+let closure_17;
 let map1;
-({ releaseDockStatus: closure_12, initDockStatus: map1, setDockActiveSpeakers: closure_14, setDockHasStreamers: closure_15, showVoiceMoment: closure_16 } = VoicePanelDockStatusStore);
+({ releaseDockStatus: closure_12, initDockStatus: map1, setDockActiveSpeakers: closure_14, setDockHasStreamers: closure_15, showVoiceMoment: closure_16, showSelfJoinMoment: closure_17 } = VoicePanelDockStatusStore);
 const ParticipantTypes = CallConstants.ParticipantTypes;
 let result = SoundboardConstants.MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
-let closure_18 = result + 3 * DurationsDefault.Millis.SECOND;
+let closure_19 = result + 3 * DurationsDefault.Millis.SECOND;
 let result1 = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockStatus.tsx");
 
 export default function useVoicePanelDockStatus() {
@@ -122,16 +123,20 @@ export default function useVoicePanelDockStatus() {
       let items = [voiceStatesForChannel];
       const self = this;
       const self2 = this;
-      let tmp5 = update;
+      let tmp5 = items;
+      let tmp6 = update;
       const batchedStoreListener = new tmp3(closure_1_2[13]).BatchedStoreListener(items, update);
-      let tmp6 = batchedStoreListener;
+      let tmp7 = batchedStoreListener;
       batchedStoreListener.attach("useVoicePanelDockStatus.voiceState");
       update();
+      let tmp10 = closure_1_17;
+      closure_1_17(tmp, batchedStoreListener);
       return () => batchedStoreListener.detach();
     }
   }, items2);
   const items3 = [tmp3, stateFromStores];
   const effect2 = react.useEffect(function() {
+    let constants;
     if (null != set) {
       set = null;
       function update() {
@@ -255,7 +260,7 @@ export default function useVoicePanelDockStatus() {
             } else {
               throw new TypeError("Trying to call a non-function");
             }
-          }, closure_2_18));
+          }, closure_2_19));
           update();
         }
       }

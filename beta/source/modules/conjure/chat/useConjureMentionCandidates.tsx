@@ -1,20 +1,20 @@
-// Module ID: 19293
-// Function ID: 19294
+// Module ID: 19493
+// Function ID: 19494
 // Name: useConjureMentionCandidates
-// Dependencies: [19, 502, 5100, 5059, 1389, 5372, 1071, 504, 15046, 5373, 6581, 19135, 11, 5125, 2]
+// Dependencies: [19, 502, 5156, 5115, 1389, 5423, 1071, 504, 15164, 5424, 6634, 19333, 11, 5181, 2]
 // Exports: default
 
-// Module 19293 (useConjureMentionCandidates)
+// Module 19493 (useConjureMentionCandidates)
 import Constants from "Constants" /* 1071 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5125 */;
-import GuildUtilsDefault from "GuildUtils" /* 6581 */;
-import conjureMentions from "conjureMentions" /* 19135 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
+import GuildUtilsDefault from "GuildUtils" /* 6634 */;
+import conjureMentions from "conjureMentions" /* 19333 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,7 +39,7 @@ export default function useConjureMentionCandidates(arg0, str) {
   let items = [ConjureProjectStore];
   let items1 = [arg0];
   const stateFromStores = obj.useStateFromStores(items, () => ConjureProjectStore.getProject(closure_0), items1);
-  let obj2 = require("useConjureProjectCreator");
+  let obj2 = require("useConjureProjectPeople");
   const conjureProjectPeople = obj2.useConjureProjectPeople(stateFromStores);
   creator = conjureProjectPeople.creator;
   const collaborators = conjureProjectPeople.collaborators;

@@ -1,18 +1,18 @@
-// Module ID: 18726
-// Function ID: 18727
+// Module ID: 18906
+// Function ID: 18907
 // Name: getNotificationCenterItemBody
-// Dependencies: [5820, 5059, 5130, 1389, 1071, 1113, 5244, 9022, 2158, 38, 2]
+// Dependencies: [5872, 5115, 5186, 1389, 1071, 1113, 5299, 9096, 2159, 38, 2]
 // Exports: default, getFriendRequestSentBody
 
-// Module 18726 (getNotificationCenterItemBody)
+// Module 18906 (getNotificationCenterItemBody)
 import _modDef38 from "module_38" /* 38 */;
 import intl13 from "intl" /* 1113 */;
-import StringUtils from "StringUtils" /* 2158 */;
-import UserUtilsDefault from "UserUtils" /* 5244 */;
-import GuildScheduledEventStore2 from "GuildScheduledEventStore" /* 5820 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9022 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import StringUtils from "StringUtils" /* 2159 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import GuildScheduledEventStore2 from "GuildScheduledEventStore" /* 5872 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9096 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

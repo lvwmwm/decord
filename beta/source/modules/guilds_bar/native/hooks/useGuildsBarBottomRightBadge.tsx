@@ -1,16 +1,16 @@
-// Module ID: 18529
-// Function ID: 18530
+// Module ID: 18680
+// Function ID: 18681
 // Name: useGuildsBarBottomRightBadge
-// Dependencies: [32, 19, 21, 5188, 1188, 5701, 575, 18530, 18531, 18535, 2]
+// Dependencies: [32, 19, 21, 5244, 1188, 5753, 575, 18681, 18682, 18686, 2]
 // Exports: default
 
-// Module 18529 (useGuildsBarBottomRightBadge)
+// Module 18680 (useGuildsBarBottomRightBadge)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18530 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18681 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;

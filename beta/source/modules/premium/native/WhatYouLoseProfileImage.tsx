@@ -1,27 +1,27 @@
-// Module ID: 10268
-// Function ID: 10269
+// Module ID: 10341
+// Function ID: 10342
 // Name: WhatYouLoseProfileImage
-// Dependencies: [19, 21, 10269, 10270, 5906, 6902, 2]
+// Dependencies: [19, 21, 10342, 10343, 5958, 6957, 2]
 // Exports: WhatYouLoseProfileImage
 
-// Module 10268 (WhatYouLoseProfileImage)
+// Module 10341 (WhatYouLoseProfileImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import react_native from "react-native" /* 6902 */;
-import _modDef10269 from "module_10269" /* 10269 */;
-import _modDef10270 from "module_10270" /* 10270 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef10342 from "module_10342" /* 10342 */;
+import _modDef10343 from "module_10343" /* 10343 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10269 };
+let obj2 = { uri: _modDef10342 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef10269 };
-({ uri: _modDef10269 });
-obj[3] = { uri: _modDef10270 };
+obj[2] = { uri: _modDef10342 };
+({ uri: _modDef10342 });
+obj[3] = { uri: _modDef10343 };
 let closure_5 = { width: 180, height: 108 };
-({ uri: _modDef10270 });
+({ uri: _modDef10343 });
 const result = size.fileFinishedImporting("modules/premium/native/WhatYouLoseProfileImage.tsx");
 
 export function WhatYouLoseProfileImage(style) {

@@ -1,42 +1,42 @@
-// Module ID: 6118
-// Function ID: 6119
+// Module ID: 6170
+// Function ID: 6171
 // Name: MessageRecordUtils
-// Dependencies: [6119, 5131, 1408, 502, 5130, 1389, 1071, 6120, 5807, 6494, 11, 6499, 5938, 6500, 2174, 6501, 6503, 2]
+// Dependencies: [6171, 5187, 1408, 502, 5186, 1389, 1071, 6172, 5859, 6546, 11, 6551, 5990, 6552, 2175, 6553, 6555, 2]
 // Exports: canEditMessageWithStickers, hasEphemeralAppearance, updateMessageRecord, updateServerMessage
 
-// Module 6118 (MessageRecordUtils)
+// Module 6170 (MessageRecordUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import _modDef2174 from "module_2174" /* 2174 */;
-import findCodedLinksDefault from "findCodedLinks" /* 5807 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5938 */;
-import useMessageAuthor from "useMessageAuthor" /* 6494 */;
-import isMessageMentioned from "isMessageMentioned" /* 6499 */;
-import transformMessagPollDefault from "transformMessagPoll" /* 6500 */;
-import EmbedUtils from "EmbedUtils" /* 6501 */;
-import StickersUtils from "StickersUtils" /* 6503 */;
-import InteractionRecord from "InteractionRecord" /* 6119 */;
-import MessageRecord_mod from "MessageRecord" /* 5131 */;
+import _modDef2175 from "module_2175" /* 2175 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5859 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5990 */;
+import useMessageAuthor from "useMessageAuthor" /* 6546 */;
+import isMessageMentioned from "isMessageMentioned" /* 6551 */;
+import transformMessagPollDefault from "transformMessagPoll" /* 6552 */;
+import EmbedUtils from "EmbedUtils" /* 6553 */;
+import StickersUtils from "StickersUtils" /* 6555 */;
+import InteractionRecord from "InteractionRecord" /* 6171 */;
+import MessageRecord_mod from "MessageRecord" /* 5187 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const isMessageMentionedDefault = isMessageMentioned;
-let _require, results, set, set2, set3, set4;
+let _require, results, set, set2, set3;
 
 let closure_12;
 let closure_4;
 let hasOwnProperty;
 let map1;
 let unpackModuleId;
-const f91124 = (item) => {
+const f92086 = (item) => {
   const obj = EmbedUtils;
   return obj.sanitizeEmbed(message2.channel_id, message2.id, item);
 };
-const f91126 = (item) => {
+const f92088 = (item) => {
   const obj = {};
   const merged = Object.assign(item);
   if (null != obj.count_details) {
@@ -59,7 +59,7 @@ const f91126 = (item) => {
   }
   return obj;
 };
-const f91127 = (message) => {
+const f92089 = (message) => {
   const obj = { message: createMinimalMessageRecord(message.message), moderator_report: message.moderator_report };
   const tmp = new closure_1_4(obj);
   return tmp;
@@ -91,7 +91,7 @@ function createMinimalMessageRecord(timestamp) {
     items = [];
   } else {
     const embeds = timestamp.embeds;
-    const mapped = embeds.map(f91124);
+    const mapped = embeds.map(f92086);
     const obj2 = require("EmbedUtils");
     items = obj2.mergeEmbedsOnURL(mapped);
   }
@@ -258,13 +258,13 @@ function createMessageRecord(message, arg1) {
       const _Date = Date;
       const self5 = this;
       self2 = this;
-      const tmp42 = _modDef2174;
+      const tmp42 = _modDef2175;
       const date = new Date(call.ended_timestamp);
       tmp42Result = tmp42(date);
     }
     let durationResult = null;
     if (null != tmp42Result) {
-      const obj11 = _modDef2174;
+      const obj11 = _modDef2175;
       durationResult = obj11.duration(tmp42Result.diff(tmp38));
     }
     tmp39 = { participants: call.participants, endedTimestamp: tmp42Result, duration: durationResult };
@@ -274,7 +274,7 @@ function createMessageRecord(message, arg1) {
     items = [];
   } else {
     const message_snapshots = message.message_snapshots;
-    items = message_snapshots.map(f91127);
+    items = message_snapshots.map(f92089);
   }
   if (reactions == null) {
     reactions = message.reactions;
@@ -335,7 +335,7 @@ function createMessageRecord(message, arg1) {
     mapped1 = [];
   }
   HermesBuiltin.arraySpread(items2, mapped1, tmp49);
-  items1 = items2.map(f91126);
+  items1 = items2.map(f92088);
 }
 function isCurrentReactionType(count_details) {
   count_details = count_details.count_details;
@@ -396,13 +396,13 @@ export function updateMessageRecord(message, message2) {
           const _Date = Date;
           const self = this;
           let self2 = this;
-          const tmp4 = _modDef2174;
+          const tmp4 = _modDef2175;
           const date = new Date(call.ended_timestamp);
           tmp = tmp4(date);
         }
         let durationResult = null;
         if (null != tmp) {
-          let obj = _modDef2174;
+          let obj = _modDef2175;
           durationResult = obj.duration(tmp.diff(tmp43));
         }
         tmp11 = { participants: call.participants, endedTimestamp: tmp, duration: durationResult };
@@ -436,7 +436,7 @@ export function updateMessageRecord(message, message2) {
         items = [];
       } else {
         const embeds = message2.embeds;
-        const mapped = embeds.map(f91124);
+        const mapped = embeds.map(f92086);
         const obj7 = require("EmbedUtils");
         items = obj7.mergeEmbedsOnURL(mapped);
       }
@@ -450,7 +450,7 @@ export function updateMessageRecord(message, message2) {
         items1 = [];
       } else {
         const message_snapshots = message2.message_snapshots;
-        items1 = message_snapshots.map(f91127);
+        items1 = message_snapshots.map(f92089);
       }
       set2Result = set2("messageSnapshots", items1);
     }
@@ -474,7 +474,7 @@ export function updateMessageRecord(message, message2) {
     }
     let set4Result = result6;
     if (null != message2.components) {
-      set4 = result6.set;
+      const set4 = result6.set;
       const obj11 = require("InteractionComponentUtils");
       set4Result = set4("components", obj11.transformComponents(message2.components));
     }
@@ -500,7 +500,7 @@ export function updateMessageRecord(message, message2) {
         let num = 0;
         const arraySpreadResult = HermesBuiltin.arraySpread(items3, reactions.filter(isCurrentReactionType), 0);
         HermesBuiltin.arraySpread(items3, [], arraySpreadResult);
-        items2 = items3.map(f91126);
+        items2 = items3.map(f92088);
       }
       set5Result = set5("reactions", items2);
     }

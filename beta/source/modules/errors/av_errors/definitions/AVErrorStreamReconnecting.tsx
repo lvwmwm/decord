@@ -1,18 +1,19 @@
-// Module ID: 20841
-// Function ID: 20842
+// Module ID: 21060
+// Function ID: 21061
 // Name: AVErrorStreamReconnecting
-// Dependencies: [1071, 5596, 20831, 5771, 2]
+// Dependencies: [1071, 5648, 21050, 5823, 2]
 
-// Module 20841 (AVErrorStreamReconnecting)
+// Module 21060 (AVErrorStreamReconnecting)
 import Constants from "Constants" /* 1071 */;
-import AVError from "AVError" /* 5596 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5771 */;
-import AVErrorContext from "AVErrorContext" /* 20831 */;
+import AVError from "AVError" /* 5648 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
+import AVErrorContext from "AVErrorContext" /* 21050 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationStreamStates = Constants.ApplicationStreamStates;
 let obj = {
   getActiveErrors(activeStreams) {
+    let constants;
     activeStreams = activeStreams.activeStreams;
     const found = activeStreams.filter((state) => state.state === constants.RECONNECTING);
     return found.map((item) => {

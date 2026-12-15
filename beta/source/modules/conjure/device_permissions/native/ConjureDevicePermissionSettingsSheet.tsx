@@ -1,17 +1,17 @@
-// Module ID: 14615
-// Function ID: 14616
+// Module ID: 14730
+// Function ID: 14731
 // Name: ConjureDevicePermissionSettingsSheet
-// Dependencies: [19, 17, 21, 5188, 575, 14616, 7653, 7597, 1113, 4340, 6893, 7656, 10774, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 14731, 7709, 7652, 1113, 4381, 6948, 7712, 10842, 2]
 // Exports: default
 
-// Module 14615 (ConjureDevicePermissionSettingsSheet)
+// Module 14730 (ConjureDevicePermissionSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import useConjureDevicePermissionSettingsDefault from "useConjureDevicePermissionSettings" /* 14616 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import useConjureDevicePermissionSettingsDefault from "useConjureDevicePermissionSettings" /* 14731 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,7 +39,7 @@ export default function ConjureDevicePermissionSettingsSheet(arg0) {
   let tmp2 = useConjureDevicePermissionSettingsDefault(applicationId);
   ({ settings, setAllowed: c0 } = tmp2);
   const ActionSheet = require("ActionSheet").ActionSheet;
-  let obj2 = { title: intl.string(_modDef4340["7a+RNP"]), subtitle: intl2.formatToPlainString(_modDef4340.IJY15p, { app: appName }) };
+  let obj2 = { title: intl.string(_modDef4381["7a+RNP"]), subtitle: intl2.formatToPlainString(_modDef4381.IJY15p, { app: appName }) };
   const BottomSheetTitleHeader = require("BottomSheetTitleHeader").BottomSheetTitleHeader;
   intl = require("intl").intl;
   intl2 = require("intl").intl;
@@ -65,7 +65,7 @@ export default function ConjureDevicePermissionSettingsSheet(arg0) {
       const tmp2 = _undefined;
       if (null == decision) {
         const intl = tmp2(tmp3[8]).intl;
-        stringResult = intl.string(require("module_4340")["wyav+H"]);
+        stringResult = intl.string(require("module_4381")["wyav+H"]);
       }
       return tmp(TableSwitchRow, obj, permission);
     })

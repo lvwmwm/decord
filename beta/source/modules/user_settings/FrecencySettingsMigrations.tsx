@@ -1,9 +1,9 @@
-// Module ID: 16268
-// Function ID: 16269
+// Module ID: 16399
+// Function ID: 16400
 // Name: FrecencySettingsMigrations
 // Dependencies: [1081, 1071, 504, 1234, 12, 1235, 510, 11, 2]
 
-// Module 16268 (FrecencySettingsMigrations)
+// Module 16399 (FrecencySettingsMigrations)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
@@ -21,6 +21,7 @@ let closure_4;
 let tmp;
 const _modDef12 = tmp(12);
 function readFavoriteGIFs(arg0) {
+  let constants;
   let state;
   let c0 = 1;
   importDefault = { IMAGE: "IMAGE", VIDEO: "VIDEO" };

@@ -1,23 +1,25 @@
-// Module ID: 12055
-// Function ID: 12056
+// Module ID: 12172
+// Function ID: 12173
 // Name: useInvitableGameOrganizations
-// Dependencies: [5, 12056, 1071, 504, 1088, 12057, 12058, 12053, 2]
-// Exports: default
+// Dependencies: [5, 12173, 1071, 504, 1088, 12174, 12175, 12170, 12171, 2]
+// Exports: default, useIsLinkedGameOrganizationInvitable
 
-// Module 12055 (useInvitableGameOrganizations)
+// Module 12172 (useInvitableGameOrganizations)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12053 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12057 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12058 */;
+import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12170 */;
+import useCanInviteToLinkedGameOrganizationDefault from "useCanInviteToLinkedGameOrganization" /* 12171 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12174 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12175 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12056 */;
+import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12173 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
 
 let obj2;
+let closure_4 = [];
 const QueryIds = Constants.QueryIds;
 let obj = {
   getQueryId: QueryIds.INVITABLE_GAME_ORGANIZATIONS,
@@ -46,7 +48,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -75,7 +77,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp7) {
       c1 = 3;
@@ -90,3 +92,19 @@ export default function useInvitableGameOrganizations(arg0) {
   return fetchStore(useCanInviteGuildIdsDefault(arg0));
 };
 export const useInvitableGameOrganizationsFetch = fetchStore;
+export function useIsLinkedGameOrganizationInvitable(guild, guild_action_sheet) {
+  const f103838 = (organization) => organization.organization.guildId === id.id;
+  let closure_0 = guild;
+  let tmp = useCanInviteToLinkedGameOrganizationDefault(guild, guild_action_sheet);
+  let tmp2 = useCanInviteGuildIdsDefault(guild_action_sheet);
+  const tmp3 = fetchStore;
+  if (!tmp) {
+    tmp2 = closure_4;
+  }
+  const data = tmp3(tmp2).data;
+  if (tmp) {
+    tmp = null == data || data.some(f103838);
+    null == data || data.some(f103838);
+  }
+  return tmp;
+}

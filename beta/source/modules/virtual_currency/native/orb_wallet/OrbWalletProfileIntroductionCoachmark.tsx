@@ -1,13 +1,13 @@
-// Module ID: 19588
-// Function ID: 19589
+// Module ID: 19792
+// Function ID: 19793
 // Name: OrbWalletProfileIntroductionCoachmark
-// Dependencies: [19, 5034, 1113, 19589, 11460, 2]
+// Dependencies: [19, 5090, 1113, 19793, 11559, 2]
 // Exports: default
 
-// Module 19588 (OrbWalletProfileIntroductionCoachmark)
+// Module 19792 (OrbWalletProfileIntroductionCoachmark)
 import intl4 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
-import _modDef19589 from "module_19589" /* 19589 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import _modDef19793 from "module_19793" /* 19793 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -15,6 +15,7 @@ const ContentDismissActionType = DismissibleContentConstants.ContentDismissActio
 const result = size.fileFinishedImporting("modules/virtual_currency/native/orb_wallet/OrbWalletProfileIntroductionCoachmark.tsx");
 
 export default function OrbWalletProfileIntroductionCoachmark(visible) {
+  let constants;
   visible = visible.visible;
   const markAsDismissed = visible.markAsDismissed;
   const onSeeChallenges = visible.onSeeChallenges;
@@ -43,8 +44,8 @@ export default function OrbWalletProfileIntroductionCoachmark(visible) {
     };
     intl = intl4.intl;
     intl2 = intl4.intl;
-    obj2 = { type: "image", src: { uri: _modDef19589 }, aspectRatio: "16/9" };
-    ({ uri: _modDef19589 });
+    obj2 = { type: "image", src: { uri: _modDef19793 }, aspectRatio: "16/9" };
+    ({ uri: _modDef19793 });
     intl3 = intl4.intl;
     return obj;
   }, items);

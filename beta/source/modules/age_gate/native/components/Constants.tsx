@@ -1,9 +1,9 @@
-// Module ID: 7674
-// Function ID: 7675
+// Module ID: 7730
+// Function ID: 7731
 // Name: Constants
 // Dependencies: [2]
 
-// Module 7674 (Constants)
+// Module 7730 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_gate/native/components/Constants.tsx");

@@ -1,20 +1,20 @@
-// Module ID: 15190
-// Function ID: 15191
+// Module ID: 15308
+// Function ID: 15309
 // Name: PoggermodeStore
-// Dependencies: [502, 5091, 15178, 15179, 1071, 5115, 5032, 15191, 1108, 504, 572, 2]
+// Dependencies: [502, 5147, 15296, 15297, 1071, 5171, 5087, 15309, 1108, 504, 572, 2]
 // Exports: getComboId, isComboing, shouldTrackMessage
 
-// Module 15190 (PoggermodeStore)
+// Module 15308 (PoggermodeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5115 */;
-import PoggermodeUtils from "PoggermodeUtils" /* 15191 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5171 */;
+import PoggermodeUtils from "PoggermodeUtils" /* 15309 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15178 */;
-import PoggermodeConstants from "PoggermodeConstants" /* 15179 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15296 */;
+import PoggermodeConstants from "PoggermodeConstants" /* 15297 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -61,7 +61,7 @@ function updateCombo(userId) {
   if (decayInterval1 == null) {
     const self = this;
     const self2 = this;
-    decayInterval1 = new obj2(5032).Interval();
+    decayInterval1 = new obj2(5087).Interval();
   }
   const result = obj.set("" + userId.userId + "-" + userId.channelId, obj2);
   if (flag) {

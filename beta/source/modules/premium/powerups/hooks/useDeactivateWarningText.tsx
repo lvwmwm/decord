@@ -1,16 +1,16 @@
-// Module ID: 13461
-// Function ID: 13462
+// Module ID: 13575
+// Function ID: 13576
 // Name: useDeactivateWarningText
-// Dependencies: [19, 5570, 5094, 5059, 504, 7575, 8378, 1113, 2908, 2]
+// Dependencies: [19, 5622, 5150, 5115, 504, 7630, 8445, 1113, 2913, 2]
 // Exports: default
 
-// Module 13461 (useDeactivateWarningText)
-import _modDef2908 from "module_2908" /* 2908 */;
-import Powerups from "Powerups" /* 8378 */;
+// Module 13575 (useDeactivateWarningText)
+import _modDef2913 from "module_2913" /* 2913 */;
+import Powerups from "Powerups" /* 8445 */;
 import react_mod from "react" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5570 */;
-import GuildRoleStore from "GuildRoleStore" /* 5094 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -84,13 +84,13 @@ export default function useDeactivateWarningText(arg0, skuId) {
       if (stateFromStores2 > 0) {
         const intl5 = tmp2(1113).intl;
         const obj2 = { perk: skuId.title, memberCount: tmp15 };
-        formatToPlainStringResult = intl5.formatToPlainString(_modDef2908["4jSvr1"], obj2);
+        formatToPlainStringResult = intl5.formatToPlainString(_modDef2913["4jSvr1"], obj2);
         tmp16 = importDefault;
       } else {
         const intl4 = tmp2(1113).intl;
         tmp16 = importDefault;
         const obj3 = { perk: skuId.title };
-        formatToPlainStringResult = intl4.formatToPlainString(_modDef2908.cavtEo, obj3);
+        formatToPlainStringResult = intl4.formatToPlainString(_modDef2913.cavtEo, obj3);
       }
       tmp8 = tmp16;
       formatToPlainStringResult1 = formatToPlainStringResult;
@@ -99,7 +99,7 @@ export default function useDeactivateWarningText(arg0, skuId) {
       let tmp14;
       const intl3 = tmp2(1113).intl;
       const string = intl3.string;
-      const tmp12 = _modDef2908;
+      const tmp12 = _modDef2913;
       if (stateFromStores1) {
         stringResult = string(tmp12.hN75yb);
         tmp14 = tmp11;
@@ -118,7 +118,7 @@ export default function useDeactivateWarningText(arg0, skuId) {
               const formatToPlainString = intl.formatToPlainString;
               const obj = { perk: skuId.title, memberCount: num };
               num = stateFromStores;
-              const v4jSvr1 = _modDef2908["4jSvr1"];
+              const v4jSvr1 = _modDef2913["4jSvr1"];
               const tmp4 = importDefault;
               if (stateFromStores == null) {
                 num = 0;
@@ -130,18 +130,18 @@ export default function useDeactivateWarningText(arg0, skuId) {
         }
       }
       const intl2 = tmp2(1113).intl;
-      formatToPlainStringResult1 = intl2.string(_modDef2908.Vf2ZcR);
+      formatToPlainStringResult1 = intl2.string(_modDef2913.Vf2ZcR);
       tmp8 = importDefault;
     }
     const items = [{ text: formatToPlainStringResult1, critical: skuId.skuId === Powerups.VANITY_URL_POWERUP_SKU_ID }];
     let tmp19 = stateFromStores1;
     ({ text: formatToPlainStringResult1, critical: skuId.skuId === Powerups.VANITY_URL_POWERUP_SKU_ID });
     if (tmp19) {
-      tmp19 = tmp.skuId === tmp2(8378).GUILD_POWERUP_LEVEL_3_SKU_ID;
+      tmp19 = tmp.skuId === tmp2(8445).GUILD_POWERUP_LEVEL_3_SKU_ID;
     }
     if (tmp19) {
       const push = items.push;
-      const obj5 = { text: intl6.string(tmp8(2908).M4XL5n), critical: true };
+      const obj5 = { text: intl6.string(tmp8(2913).M4XL5n), critical: true };
       intl6 = tmp2(1113).intl;
       push(obj5);
     }

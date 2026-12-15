@@ -1,12 +1,12 @@
-// Module ID: 7614
-// Function ID: 7615
+// Module ID: 7669
+// Function ID: 7670
 // Name: ApplicationDirectoryApplicationsStore
-// Dependencies: [2147, 504, 572, 2]
+// Dependencies: [2148, 504, 572, 2]
 
-// Module 7614 (ApplicationDirectoryApplicationsStore)
+// Module 7669 (ApplicationDirectoryApplicationsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
 import size from "module_2" /* 2 */;
 
 let obj = { FETCHING: 0, [0]: "FETCHING", FETCHED: 1, [1]: "FETCHED", ERROR: 2, [2]: "ERROR" };

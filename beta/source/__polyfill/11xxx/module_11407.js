@@ -1,0 +1,106 @@
+// Module ID: 11407
+// Function ID: 11408
+// Dependencies: [11323, 11281, 11288, 11290, 11398, 11399, 11401, 11402, 11403, 11404, 11405, 11406, 11321]
+// Exports: createCasualConfiguration, parse, parseDate
+
+// Module 11407
+import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11321 */;
+import _mod11323 from "module_11323" /* 11323 */;
+import _mod11398 from "module_11398" /* 11398 */;
+import _mod11399 from "module_11399" /* 11399 */;
+import _mod11401 from "module_11401" /* 11401 */;
+import _mod11402 from "module_11402" /* 11402 */;
+import _mod11403 from "module_11403" /* 11403 */;
+import _mod11404 from "module_11404" /* 11404 */;
+import _mod11405 from "module_11405" /* 11405 */;
+import _mod11406 from "module_11406" /* 11406 */;
+import { Chrono } from "module_11281" /* 11281 */;
+
+const require = globalThis.__r;
+
+function createConfiguration() {
+  let items;
+  let items1;
+  const obj = { parsers: items, refiners: items1 };
+  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
+  items = [new module_11399.default(), , , , ];
+  new module_11399.default();
+  items[1] = new module_11402.default();
+  new module_11402.default();
+  items[2] = new module_11404.default();
+  new module_11404.default();
+  items[3] = new module_11403.default();
+  new module_11403.default();
+  items[4] = new module_11401.default();
+  new module_11401.default();
+  items1 = [new module_11405.default(), ];
+  new module_11405.default();
+  items1[1] = new module_11406.default();
+  new module_11406.default();
+  const result = includeCommonConfiguration(obj);
+  const refiners = result.refiners;
+  result.refiners = refiners.filter((item) => !(item instanceof module_11323.default));
+  return result;
+}
+const fn = this && this.__importDefault || ((__esModule) => {
+  let tmp2;
+  const tmp = __esModule;
+  if (!tmp) {
+    tmp2 = { default: __esModule };
+    const obj = { default: __esModule };
+  } else {
+    tmp2 = __esModule;
+  }
+  return tmp2;
+});
+function createCasualConfiguration() {
+  const tmp = createConfiguration();
+  const parsers = tmp.parsers;
+  const unshift = parsers.unshift;
+  const _default = new module_11398.default();
+  unshift(_default);
+  return tmp;
+}
+const module_11323 = fn(_mod11323);
+const module_11398 = fn(_mod11398);
+const module_11399 = fn(_mod11399);
+const module_11401 = fn(_mod11401);
+const module_11402 = fn(_mod11402);
+const module_11403 = fn(_mod11403);
+const module_11404 = fn(_mod11404);
+const module_11405 = fn(_mod11405);
+const module_11406 = fn(_mod11406);
+const configuration = createConfiguration();
+let parsers = configuration.parsers;
+let unshift = parsers.unshift;
+let _default = new module_11398.default();
+unshift(_default);
+const chrono = new Chrono(configuration);
+const configuration1 = createConfiguration();
+const parsers1 = configuration1.parsers;
+const unshift2 = parsers1.unshift;
+const _default1 = new module_11398.default();
+unshift2(_default1);
+const chrono2 = new Chrono(configuration1);
+const chrono1 = new require("module_11281").Chrono(createConfiguration());
+const Chrono_export = require("module_11281").Chrono;
+
+export function parse(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parse(arg0, arg1, arg2);
+}
+export function parseDate(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parseDate(arg0, arg1, arg2);
+}
+export { createCasualConfiguration };
+export { createConfiguration };
+export { Chrono_export as Chrono };
+export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
+export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
+export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
+export const Meridiem = require("Meridiem").Meridiem;
+export const Weekday = require("Meridiem").Weekday;
+export const hant = chrono;
+export const casual = chrono2;
+export const strict = chrono1;

@@ -1,14 +1,14 @@
-// Module ID: 19371
-// Function ID: 19372
+// Module ID: 19571
+// Function ID: 19572
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 5384, 9840, 19372, 19373, 7613, 2156, 5387, 2]
+// Dependencies: [32, 5, 19, 5435, 9913, 19572, 19573, 7668, 2157, 5438, 2]
 // Exports: default
 
-// Module 19371 (useFrameLifecycle)
+// Module 19571 (useFrameLifecycle)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FramesConstants from "FramesConstants" /* 5384 */;
+import FramesConstants from "FramesConstants" /* 5435 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -67,8 +67,8 @@ export default function useFrameLifecycle(applicationId) {
       obj10 = { state: obj.Loading, frame: tmp3 };
       const obj7 = { state: obj.Loading, frame: tmp3 };
     } else if (isLoading) {
-      obj10 = { state: obj.Loading, frame: "isArray" };
-      const obj8 = { state: obj.Loading, frame: "isArray" };
+      obj10 = { state: obj.Loading, frame: "t" };
+      const obj8 = { state: obj.Loading, frame: "t" };
     } else {
       if (null != data) {
         if (tmp7) {
@@ -108,7 +108,7 @@ export default function useFrameLifecycle(applicationId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -148,7 +148,7 @@ export default function useFrameLifecycle(applicationId) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp12) {
             if (0 === c2) {

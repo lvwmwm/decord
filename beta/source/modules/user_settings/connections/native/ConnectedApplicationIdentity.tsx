@@ -1,19 +1,19 @@
-// Module ID: 16873
-// Function ID: 16874
+// Module ID: 17026
+// Function ID: 17027
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5188, 16874, 1113, 1188, 5710, 11763, 5617, 16881, 5742, 1416, 5726, 14990, 8041, 9294, 6803, 6802, 7656, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 17027, 1113, 1188, 5762, 11869, 5669, 17034, 5794, 1416, 5778, 7846, 8106, 9368, 6858, 6857, 7712, 2]
 // Exports: default
 
-// Module 16873 (ConnectedApplicationIdentity)
+// Module 17026 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import Icon from "Icon" /* 5726 */;
-import AlertDefault from "Alert" /* 5742 */;
-import InfoBoxDefault from "InfoBox" /* 11763 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import Icon from "Icon" /* 5778 */;
+import AlertDefault from "Alert" /* 5794 */;
+import InfoBoxDefault from "InfoBox" /* 11869 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -25,7 +25,7 @@ let closure_1, v3;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const IconDefault = tmp(5726);
+const IconDefault = tmp(5778);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;
@@ -164,7 +164,7 @@ export default function ConnectedApplicationIdentity(identity) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ export default function ConnectedApplicationIdentity(identity) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           if (0 === c3) {

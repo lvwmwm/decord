@@ -1,12 +1,12 @@
-// Module ID: 8736
-// Function ID: 8737
+// Module ID: 8811
+// Function ID: 8812
 // Name: DisplayProfile
-// Dependencies: [1391, 7791, 2179, 1416, 8648, 2]
+// Dependencies: [1391, 7854, 2180, 1416, 8723, 2]
 
-// Module 8736 (DisplayProfile)
+// Module 8811 (DisplayProfile)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8648 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8723 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -168,7 +168,7 @@ class DisplayProfile {
     const obj6 = { id: self.userId, banner: self.banner, canAnimate, size };
     guildMemberBannerURL = obj.getUserBannerURL(obj6);
   }
-  getPreviewBanner(bannerChange, setting, arg2) {
+  getPreviewBanner(bannerChange, canAnimate, arg2) {
     let bannerURL;
     let num = arg2;
     if (arg2 === undefined) {
@@ -176,7 +176,7 @@ class DisplayProfile {
     }
     if (null != bannerChange) {
       let imageUri;
-      if (setting) {
+      if (canAnimate) {
         imageUri = bannerChange.imageUri;
       } else {
         imageUri = bannerChange.staticImageUri;
@@ -190,13 +190,13 @@ class DisplayProfile {
       if (null === bannerChange) {
         let userBannerURL = null;
         if (self.isUsingGuildMemberBanner()) {
-          const obj3 = { id: self.userId, banner: self._userProfile.banner, canAnimate: setting, size: num };
+          const obj3 = { id: self.userId, banner: self._userProfile.banner, canAnimate, size: num };
           const obj2 = AvatarUtils;
           userBannerURL = obj2.getUserBannerURL(obj3);
         }
         bannerURL = userBannerURL;
       } else {
-        const obj = { canAnimate: setting, size: num };
+        const obj = { canAnimate, size: num };
         bannerURL = self.getBannerURL(obj);
       }
     }

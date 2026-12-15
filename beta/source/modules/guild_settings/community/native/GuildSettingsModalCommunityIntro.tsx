@@ -1,23 +1,23 @@
-// Module ID: 20610
-// Function ID: 20611
+// Module ID: 20825
+// Function ID: 20826
 // Name: GuildSettingsModalCommunityIntro
-// Dependencies: [19, 17, 5059, 5120, 9178, 1071, 21, 5188, 575, 11126, 1113, 5710, 11086, 5923, 1505, 504, 9177, 20611, 5906, 2194, 5724, 20615, 5900, 7355, 2]
+// Dependencies: [19, 17, 5115, 5176, 9252, 1071, 21, 5244, 575, 11222, 1113, 5762, 11182, 5975, 1506, 504, 9251, 20826, 2195, 5776, 20833, 5952, 7410, 2]
 // Exports: default
 
-// Module 20610 (GuildSettingsModalCommunityIntro)
+// Module 20825 (GuildSettingsModalCommunityIntro)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import ToastUtils from "ToastUtils" /* 5900 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9177 */;
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20615 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20833 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9178 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,10 +77,10 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
   let items5;
   let items6;
   let items7;
+  let obj10;
   let obj11;
-  let obj12;
-  let obj17;
-  let obj19;
+  let obj16;
+  let obj18;
   let onClose;
   let submitting;
   let v52EgsM;
@@ -120,27 +120,25 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
       const replaced = navigation.replace(unpackModuleId.COMMUNITY, obj2);
     }
   }, items3);
-  const obj7 = { style: tmp.container, contentContainerStyle: items4, children: items5 };
+  const obj6 = { style: tmp.container, contentContainerStyle: items4, children: items5 };
   items4 = [tmp.contentPadding, contentContainerStyle];
-  const obj6 = { children: items7 };
-  const obj5 = require("IntroHeader");
-  const introHeaderSource = obj5.useIntroHeaderSource();
   items5 = [, , , , , ];
-  const obj8 = { resizeMode: "contain", source: introHeaderSource, style: tmp.headerImage };
-  items5[0] = closure_13(onClose(navigation[18]), obj8);
-  const obj9 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(require("intl").t["M/gBcA"]) };
+  const obj5 = { children: items7 };
+  const obj7 = { resizeMode: "contain", style: tmp.headerImage };
+  items5[0] = closure_13(require("IntroHeaderIllustration").IntroHeaderIllustration, obj7);
+  const obj8 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(require("intl").t["M/gBcA"]) };
   const Heading = require("Text/Text").Heading;
   intl = require("intl").intl;
-  items5[1] = closure_13(Heading, obj9);
-  const obj10 = { style: tmp.body, variant: "body-md/medium", color: "text-default", children: format(v52EgsM, obj11) };
+  items5[1] = closure_13(Heading, obj8);
+  const obj9 = { style: tmp.body, variant: "body-md/medium", color: "text-default", children: format(v52EgsM, obj10) };
   const Text = require("Text/Text").Text;
   const intl2 = require("intl").intl;
   format = intl2.format;
-  obj11 = { helpdeskArticle: obj12.getArticleURL(constants.FRIEND_COMMUNITY_DISCOVERABLE_GUILD_TYPES) };
+  obj10 = { helpdeskArticle: obj11.getArticleURL(constants.FRIEND_COMMUNITY_DISCOVERABLE_GUILD_TYPES) };
   v52EgsM = require("intl").t["52EgsM"];
-  obj12 = onClose(navigation[19]);
-  items5[2] = closure_13(Text, obj10);
-  const obj13 = {
+  obj11 = onClose(navigation[18]);
+  items5[2] = closure_13(Text, obj9);
+  const obj12 = {
     text: intl3.string(require("intl").t.LhlgY9),
     onPress: function handlePress() {
       const tmp = stateFromStores1;
@@ -156,12 +154,12 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
   };
   const Button = require("components/Button/Button").Button;
   intl3 = require("intl").intl;
-  items5[3] = closure_13(Button, obj13);
-  const obj14 = { style: tmp.details, variant: "body-sm/medium", color: "text-default", children: intl4.string(require("intl").t.HgTI2N) };
+  items5[3] = closure_13(Button, obj12);
+  const obj13 = { style: tmp.details, variant: "body-sm/medium", color: "text-default", children: intl4.string(require("intl").t.HgTI2N) };
   const Text2 = require("Text/Text").Text;
   intl4 = require("intl").intl;
-  items5[4] = closure_13(Text2, obj14);
-  const obj15 = {
+  items5[4] = closure_13(Text2, obj13);
+  const obj14 = {
     style: tmp.features,
     children: items6.map((item, index) => {
       const obj = {};
@@ -169,36 +167,36 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
       return closure_1_13(FeatureCard, obj, index);
     })
   };
-  const obj16 = {
+  const obj15 = {
     icon() {
       const obj = { color: onClose(navigation[8]).unsafe_rawColors.GREEN_360 };
       const AnalyticsIcon = require("AnalyticsIcon").AnalyticsIcon;
       return closure_1_13(AnalyticsIcon, obj);
     },
     header: intl5.string(require("intl").t.oVQF2y),
-    body: intl6.format(require("intl").t.A6G7ak, obj17)
+    body: intl6.format(require("intl").t.A6G7ak, obj16)
   };
   intl5 = require("intl").intl;
   intl6 = require("intl").intl;
-  items6 = [obj16, , ];
-  obj17 = {
+  items6 = [obj15, , ];
+  obj16 = {
     featureHook(children, arg1) {
       const obj = { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children };
       return closure_1_13(require("Text/Text").Text, obj, arg1);
     }
   };
-  const obj18 = {
+  const obj17 = {
     icon() {
       const obj = { color: onClose(navigation[8]).unsafe_rawColors.YELLOW_300 };
       const LightbulbIcon = require("LightbulbIcon").LightbulbIcon;
       return closure_1_13(LightbulbIcon, obj);
     },
     header: intl7.string(require("intl").t["0rJl9y"]),
-    body: intl8.format(require("intl").t.XsCNky, obj19)
+    body: intl8.format(require("intl").t.XsCNky, obj18)
   };
   intl7 = require("intl").intl;
   intl8 = require("intl").intl;
-  obj19 = {
+  obj18 = {
     infoHook() {
       return null;
     },
@@ -207,8 +205,8 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
       return closure_1_13(require("Text/Text").Text, obj, arg1);
     }
   };
-  items6[1] = obj18;
-  const obj20 = {
+  items6[1] = obj17;
+  const obj19 = {
     icon() {
       const obj = { color: onClose(navigation[8]).unsafe_rawColors.PLATFORM_PARTNER };
       const CircleInformationIcon = require("CircleInformationIcon").CircleInformationIcon;
@@ -219,8 +217,8 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
   };
   intl9 = require("intl").intl;
   intl10 = require("intl").intl;
-  items6[2] = obj20;
-  items5[5] = closure_13(stateFromStores1, obj15);
-  items7 = [closure_14(stateFromStores2, obj7), closure_13(require("NavScrim").NavScrim, {})];
-  return closure_14(closure_15, obj6);
+  items6[2] = obj19;
+  items5[5] = closure_13(stateFromStores1, obj14);
+  items7 = [closure_14(stateFromStores2, obj6), closure_13(require("NavScrim").NavScrim, {})];
+  return closure_14(closure_15, obj5);
 };

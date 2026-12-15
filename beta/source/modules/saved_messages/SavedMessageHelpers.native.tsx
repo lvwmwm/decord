@@ -1,14 +1,14 @@
-// Module ID: 11520
-// Function ID: 11521
+// Module ID: 11619
+// Function ID: 11620
 // Name: SavedMessageHelpers
-// Dependencies: [5, 11514, 1071, 11521, 11517, 5617, 1113, 11509, 11510, 5901, 5928, 11522, 5197, 1381, 2]
+// Dependencies: [5, 11613, 1071, 11620, 11616, 5669, 1113, 11608, 11609, 5953, 5980, 11621, 5253, 1381, 2]
 // Exports: addOrUpdateSavedMessage, removeSavedMessage
 
-// Module 11520 (SavedMessageHelpers)
+// Module 11619 (SavedMessageHelpers)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11514 */;
-import SavedMessagesConstants from "SavedMessagesConstants" /* 11521 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11613 */;
+import SavedMessagesConstants from "SavedMessagesConstants" /* 11620 */;
 import size from "module_2" /* 2 */;
 
 let text;
@@ -18,6 +18,7 @@ let metroRequire;
 let obj = function _addOrUpdateSavedMessage() {
   obj = _asyncToGenerator(async (arg0) => {
     let closure_1;
+    let constants;
     let displayToast = arg0;
     let c3 = 0;
     let c4 = 0;
@@ -33,7 +34,7 @@ let obj = function _addOrUpdateSavedMessage() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -56,7 +57,7 @@ let obj = function _addOrUpdateSavedMessage() {
               BookmarkIcon = undefined;
               text = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === text) {
             if (arg0 === 1) {
@@ -180,7 +181,7 @@ let obj = function _addOrUpdateSavedMessage() {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp43) {
           c4 = 3;
@@ -209,7 +210,7 @@ obj = function _removeSavedMessage() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -234,7 +235,7 @@ obj = function _removeSavedMessage() {
             ClockIcon = undefined;
             text = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -316,7 +317,7 @@ obj = function _removeSavedMessage() {
             stringResult = intl2.string(closure_130_0(closure_130_2[6]).t.D0tS02);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp51) {
         c4 = 3;

@@ -1,11 +1,11 @@
-// Module ID: 18101
-// Function ID: 18102
+// Module ID: 18249
+// Function ID: 18250
 // Name: useAuthFlowBackHandler
-// Dependencies: [19, 18086, 18082, 6836, 2]
+// Dependencies: [19, 18234, 18230, 6891, 2]
 // Exports: default
 
-// Module 18101 (useAuthFlowBackHandler)
-import RegistrationConstants from "RegistrationConstants" /* 18086 */;
+// Module 18249 (useAuthFlowBackHandler)
+import RegistrationConstants from "RegistrationConstants" /* 18234 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,6 +17,7 @@ const result = size.fileFinishedImporting("modules/auth/native/components/utils/
 
 export default function useAuthFlowBackHandler(step) {
   let closure_1;
+  let constants;
   _require = step;
   dependencyMap = react.useContext(require("Auth").TrackRegistrationContext);
   let obj = require("useNavigatorBackPressHandler");

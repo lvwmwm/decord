@@ -1,14 +1,14 @@
-// Module ID: 12178
-// Function ID: 12179
+// Module ID: 12299
+// Function ID: 12300
 // Name: ActivitiesInTextUtils
-// Dependencies: [5037, 5120, 1082, 1092, 504, 2]
+// Dependencies: [5093, 5176, 1082, 1092, 504, 2]
 // Exports: getIsAppLauncherEnabled, isActivitiesInTextEnabled, useIsActivitiesInTextEnabled, useIsAppLauncherEnabled
 
-// Module 12178 (ActivitiesInTextUtils)
+// Module 12299 (ActivitiesInTextUtils)
 import Constants from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,13 +1,13 @@
-// Module ID: 14824
-// Function ID: 14825
+// Module ID: 14941
+// Function ID: 14942
 // Name: useEmbeddedActivityParticipantAvatarUris
-// Dependencies: [19, 5036, 1389, 1257, 563, 2]
+// Dependencies: [19, 5092, 1389, 1257, 563, 2]
 // Exports: default, getEmbeddedActivityParticipantAvatarUris
 
-// Module 14824 (useEmbeddedActivityParticipantAvatarUris)
+// Module 14941 (useEmbeddedActivityParticipantAvatarUris)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

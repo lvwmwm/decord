@@ -1,13 +1,13 @@
-// Module ID: 6014
-// Function ID: 6015
+// Module ID: 6066
+// Function ID: 6067
 // Name: GuildTemplateStore
-// Dependencies: [6015, 6016, 504, 572, 2]
+// Dependencies: [6067, 6068, 504, 572, 2]
 
-// Module 6014 (GuildTemplateStore)
+// Module 6066 (GuildTemplateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6015 */;
-import createResolvedGuildTemplateDefault from "createResolvedGuildTemplate" /* 6016 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6067 */;
+import createResolvedGuildTemplateDefault from "createResolvedGuildTemplate" /* 6068 */;
 import size from "module_2" /* 2 */;
 
 function handleGuildTemplateResolveSuccess(guildTemplate) {
@@ -104,6 +104,7 @@ let obj = {
   GUILD_TEMPLATE_SYNC_SUCCESS: handleGuildTemplateResolveSuccess,
   GUILD_TEMPLATE_RESOLVE_SUCCESS: handleGuildTemplateResolveSuccess,
   GUILD_TEMPLATE_LOAD_FOR_GUILD_SUCCESS: function handleGuildTemplateLoadForGuildSuccess(guildTemplates) {
+    let constants;
     guildTemplates = guildTemplates.guildTemplates;
     const item = guildTemplates.forEach(function(code) {
       code = code.code;

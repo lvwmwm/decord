@@ -1,28 +1,28 @@
-// Module ID: 17787
-// Function ID: 17788
+// Module ID: 17933
+// Function ID: 17934
 // Name: CollectiblesTool
-// Dependencies: [32, 19, 17, 10408, 1389, 8284, 8300, 8780, 1071, 1391, 21, 5188, 575, 9461, 5710, 5725, 11747, 563, 10424, 17788, 1188, 10357, 2]
+// Dependencies: [32, 19, 17, 10482, 1389, 8352, 8368, 8855, 1071, 1391, 21, 5244, 575, 9535, 5762, 5777, 11852, 563, 10498, 17934, 1188, 10430, 2]
 // Exports: default
 
-// Module 17787 (CollectiblesTool)
+// Module 17933 (CollectiblesTool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import BaseTextButton from "BaseTextButton" /* 5725 */;
-import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 8780 */;
-import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9461 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10357 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11747 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import BaseTextButton from "BaseTextButton" /* 5777 */;
+import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 8855 */;
+import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9535 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10430 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11852 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10408 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10482 */;
 import UserStore from "UserStore" /* 1389 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8284 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8300 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8368 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

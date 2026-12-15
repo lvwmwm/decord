@@ -1,18 +1,18 @@
-// Module ID: 13597
-// Function ID: 13598
+// Module ID: 13708
+// Function ID: 13709
 // Name: HubProgressBarUtils
-// Dependencies: [19, 1233, 7421, 10665, 1071, 504, 1197, 1113, 1257, 1407, 2]
+// Dependencies: [19, 1233, 7476, 10739, 1071, 504, 1197, 1113, 1257, 1407, 2]
 // Exports: getHubProgressTitleForStep, getNextHubProgressStep, useHubProgressBarCompletedSteps
 
-// Module 13597 (HubProgressBarUtils)
+// Module 13708 (HubProgressBarUtils)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import HubProgressBarConstants from "HubProgressBarConstants" /* 10665 */;
+import HubProgressBarConstants from "HubProgressBarConstants" /* 10739 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7421 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -39,6 +39,7 @@ export function getHubProgressTitleForStep(nextHubProgressStep) {
   }
 }
 export function useHubProgressBarCompletedSteps(guild) {
+  let constants;
   let localAccount;
   let memo;
   let settings;

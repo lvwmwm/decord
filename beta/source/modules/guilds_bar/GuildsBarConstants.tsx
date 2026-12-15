@@ -1,10 +1,10 @@
-// Module ID: 18522
-// Function ID: 18523
+// Module ID: 18673
+// Function ID: 18674
 // Name: guilds_bar/GuildsBarConstants
 // Dependencies: [1089, 574, 2]
 // Exports: isDefaultFolderColor, normalizeFolderColor
 
-// Module 18522 (guilds_bar/GuildsBarConstants)
+// Module 18673 (guilds_bar/GuildsBarConstants)
 import ColorUtils from "utils/ColorUtils" /* 1089 */;
 import shims from "shims" /* 574 */;
 import size from "module_2" /* 2 */;

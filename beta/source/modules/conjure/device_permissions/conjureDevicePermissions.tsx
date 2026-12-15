@@ -1,18 +1,18 @@
-// Module ID: 10774
-// Function ID: 10775
+// Module ID: 10842
+// Function ID: 10843
 // Name: conjureDevicePermissions
-// Dependencies: [1381, 1113, 4340, 2]
+// Dependencies: [1381, 1113, 4381, 2]
 // Exports: getConjureDevicePermissionLabel, getConjureDevicePermissionPromptTitle, isConjureDevicePermissionName, isConjureDevicePermissionSupported
 
-// Module 10774 (conjureDevicePermissions)
+// Module 10842 (conjureDevicePermissions)
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef4340 from "module_4340" /* 4340 */;
+import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;
 
 function getLabel() {
   const intl = intl2.intl;
-  return intl.string(_modDef4340["2KIefJ"]);
+  return intl.string(_modDef4381["2KIefJ"]);
 }
 let obj = {
   screen_capture: { isSupported: PlatformUtils.isDesktop, getLabel },
@@ -22,7 +22,7 @@ let obj = {
     },
     getLabel() {
       const intl = intl2.intl;
-      return intl.string(_modDef4340["5Hp3Nx"]);
+      return intl.string(_modDef4381["5Hp3Nx"]);
     }
   }
 };
@@ -48,5 +48,5 @@ export function getConjureDevicePermissionLabel(permission) {
 export function getConjureDevicePermissionPromptTitle(app) {
   const intl = intl2.intl;
   obj = { app };
-  return intl.formatToPlainString(_modDef4340.vBSfKU, obj);
+  return intl.formatToPlainString(_modDef4381.vBSfKU, obj);
 }

@@ -1,8 +1,8 @@
-// Module ID: 6247
-// Function ID: 6248
+// Module ID: 6299
+// Function ID: 6300
 // Dependencies: [2]
 
-// Module 6247
+// Module 6299
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/jester.png.js");

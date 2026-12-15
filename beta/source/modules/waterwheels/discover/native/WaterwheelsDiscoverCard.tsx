@@ -1,33 +1,33 @@
-// Module ID: 18455
-// Function ID: 18456
+// Module ID: 18607
+// Function ID: 18608
 // Name: WaterwheelsDiscoverCard
-// Dependencies: [32, 19, 17, 5222, 5059, 18456, 1071, 21, 575, 5188, 5051, 504, 8927, 18457, 18437, 1113, 2684, 5724, 7572, 18458, 5748, 5701, 1381, 2162, 5906, 5710, 9320, 10725, 5737, 671, 18459, 18460, 18466, 18443, 18468, 1244, 2]
+// Dependencies: [32, 19, 17, 5277, 5115, 18608, 1071, 21, 575, 5244, 5107, 504, 9001, 18609, 18589, 1113, 2689, 5776, 7627, 18610, 5800, 5753, 1381, 2163, 5958, 5762, 9394, 10799, 5789, 671, 18611, 18612, 18618, 18595, 12153, 1244, 2]
 // Exports: default
 
-// Module 18455 (WaterwheelsDiscoverCard)
+// Module 18607 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2162 */;
-import _modDef2684 from "module_2684" /* 2684 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5051 */;
-import useToken from "useToken" /* 5701 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5748 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7572 */;
-import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 18456 */;
-import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18458 */;
-import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18459 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2163 */;
+import _modDef2689 from "module_2689" /* 2689 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
+import useToken from "useToken" /* 5753 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7627 */;
+import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 18608 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18610 */;
+import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18611 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5222 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -204,11 +204,11 @@ function ServerRowCard(server) {
   }
   let num2 = 140;
   if (num <= 1) {
-    num2 = tmp11(18458).SERVER_IMAGE_HEIGHT;
+    num2 = tmp11(18610).SERVER_IMAGE_HEIGHT;
   }
   let DISCOVER_SHORT_WINDOW_ART_HEIGHT = num2;
   if (discoverShortWindow) {
-    DISCOVER_SHORT_WINDOW_ART_HEIGHT = tmp11(18458).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
+    DISCOVER_SHORT_WINDOW_ART_HEIGHT = tmp11(18610).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
   }
   const diff = tmp19(575).space.PX_192 + (scaledTextLineHeight - 18) * num + scaledTextLineHeight1 - 16;
   let tmp24 = items[Math.max(Math, 0, num - 1)];
@@ -294,7 +294,7 @@ function ServerRowCard(server) {
     style: tmp.identity,
     accessibilityRole: "button",
     accessibilityLabel: items4.join(", "),
-    accessibilityHint: intl4.string(_modDef2684.nkweXX),
+    accessibilityHint: intl4.string(_modDef2689.nkweXX),
     onPress() {
       return onProfileOpen(server);
     },
@@ -303,14 +303,14 @@ function ServerRowCard(server) {
   items4 = [server.name, ];
   const joined = found.join(", ");
   const intl3 = tmp11(1113).intl;
-  items4[1] = intl3.string(_modDef2684.xDj1c6);
+  items4[1] = intl3.string(_modDef2689.xDj1c6);
   intl4 = tmp11(1113).intl;
   if (null != sizedImageAssetURL) {
     const obj17 = { accessible: false, source: obj18, style: items5 };
     items5 = [, ];
     obj18 = { uri: sizedImageAssetURL };
     ({ icon: arr7[0], serverIcon: arr7[1] } = tmp);
-    tmp48 = authStore2(tmp19(5906), obj17);
+    tmp48 = authStore2(tmp19(5958), obj17);
     tmp47 = authStore2;
   } else {
     tmp47 = authStore2;
@@ -328,16 +328,16 @@ function ServerRowCard(server) {
   let tmp47Result = null;
   if (null != result) {
     const obj23 = { guild: result, style: tmp.badge };
-    tmp47Result = tmp47(tmp19(9320), obj23);
+    tmp47Result = tmp47(tmp19(9394), obj23);
   }
   items8[1] = tmp47Result;
   items9 = [map1(metroImportDefault, obj21), ];
   const obj24 = { style: tmp.subtitle, children: items10 };
   const obj25 = { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false };
-  const ServerIcon = tmp11(10725).ServerIcon;
+  const ServerIcon = tmp11(10799).ServerIcon;
   items10 = [tmp47(ServerIcon, obj25), ];
-  const obj26 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: intl5.string(_modDef2684.xDj1c6) };
-  const Text = tmp11(5710).Text;
+  const obj26 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: intl5.string(_modDef2689.xDj1c6) };
+  const Text = tmp11(5762).Text;
   intl5 = tmp11(1113).intl;
   items10[1] = tmp47(Text, obj26);
   items9[1] = map1(metroImportDefault, obj24);
@@ -356,7 +356,7 @@ function ServerRowCard(server) {
     style: items13,
     accessibilityRole: "button",
     accessibilityLabel: joined,
-    accessibilityHint: intl6.string(_modDef2684.nkweXX),
+    accessibilityHint: intl6.string(_modDef2689.nkweXX),
     onPress() {
       return onProfileOpen(server);
     },
@@ -376,7 +376,7 @@ function ServerRowCard(server) {
     if (null != sizedImageAssetURL1) {
       const obj32 = { accessible: false, source: obj33, style: tmp.bannerImage, resizeMode: "cover" };
       obj33 = { uri: sizedImageAssetURL1 };
-      tmp47Result3 = tmp47(tmp19(5906), obj32);
+      tmp47Result3 = tmp47(tmp19(5958), obj32);
     }
     items15 = [tmp47Result3, ];
     const obj34 = { pointerEvents: "none", colors: items16, locations: result1, style: tmp.image };
@@ -399,7 +399,7 @@ function ServerRowCard(server) {
   let tmp47Result4 = null;
   if (tmp21) {
     const obj36 = { variant: "body-sm/normal", color: "text-default", lineClamp: 3, onTextLayout: callback, children: server.description };
-    tmp47Result4 = tmp47(tmp11(5710).Text, obj36);
+    tmp47Result4 = tmp47(tmp11(5762).Text, obj36);
   }
   items19 = [tmp47Result4, ];
   const obj37 = { members: server.members, online: server.online };
@@ -434,7 +434,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return dependencyMap(entry, arg0);
         }
     };
-    return closure_12(onAction(18460), obj2);
+    return closure_12(onAction(18612), obj2);
   } else if ("server_row" === type) {
     const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_12(ServerRowCard, obj3);
@@ -442,7 +442,7 @@ function WaterwheelsDiscoverCardContent(entry) {
     if ("connection" === card.type) {
       const actions = card.actions;
       value = actions.find((type) => type.type === entry(dependencyMap[12]).WaterwheelsActionType.OPEN_CONNECTION);
-      const obj4 = { style: items2, children: closure_12(onAction(18466), obj5) };
+      const obj4 = { style: items2, children: closure_12(onAction(18618), obj5) };
       items2 = [, ];
       ({ row: arr4[0], connectionRow: arr4[1] } = tmp);
       obj5 = {
@@ -458,7 +458,7 @@ function WaterwheelsDiscoverCardContent(entry) {
       };
       return closure_12(closure_7, obj4);
     } else {
-      const obj = { style: tmp.row, children: closure_12(onAction(18443), obj6) };
+      const obj = { style: tmp.row, children: closure_12(onAction(18595), obj6) };
       obj6 = {
         post: card.layout,
         discoverSectionLabel: true,
@@ -524,7 +524,7 @@ export default function WaterwheelsDiscoverCard(entry) {
   };
   items = [entry.entry.key];
   obj2 = {};
-  const ErrorBoundary = require("module_18468").ErrorBoundary;
+  const ErrorBoundary = require("module_12153").ErrorBoundary;
   const merged = Object.assign(entry);
   return closure_12(ErrorBoundary, obj);
 };

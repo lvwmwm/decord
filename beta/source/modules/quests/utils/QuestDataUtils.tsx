@@ -1,21 +1,21 @@
-// Module ID: 9673
-// Function ID: 9674
+// Module ID: 9746
+// Function ID: 9747
 // Name: QuestDataUtils
-// Dependencies: [9662, 2195, 9663, 9628, 6054, 6057, 1407, 9635, 6061, 9645, 1244, 2]
+// Dependencies: [9736, 2196, 9737, 9702, 6106, 6109, 1407, 9709, 6113, 9719, 1244, 2]
 // Exports: captureQuestsException, earnedDecisionIsValid, findQuestOrReplacement, getAdContext, getAdDecisionData, getAdMetadataSealed, getAdProvenanceMetadataSealed, getAdTrafficMetadataSealed, getBountyByPlacementAndId, getIsQuestExpiredButWithinThirtyDayLookback, getQuestFormattedDate, getQuestPlacementFromQuestContent, hasUnclaimedReward, isBillableQuestContent, isBountyQuestHomePlacement, isDismissed, isDismissible
 
-// Module 9673 (QuestDataUtils)
+// Module 9746 (QuestDataUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import QuestTypes from "QuestTypes" /* 6057 */;
-import AdCreativeType from "AdCreativeType" /* 6061 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9635 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9645 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9662 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import BountyStore from "BountyStore" /* 9663 */;
-import QuestStore from "QuestStore" /* 9628 */;
-import QuestConstants from "QuestConstants" /* 6054 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9709 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9719 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9736 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import BountyStore from "BountyStore" /* 9737 */;
+import QuestStore from "QuestStore" /* 9702 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -273,11 +273,9 @@ export function getAdDecisionData(adCreativeId, questContent) {
 export function getAdMetadataSealed(sourceQuestContent, adCreativeId) {
   if (null != obj[sourceQuestContent]) {
     const tmp4 = getQuestDeliveryDataForPlacement(obj[sourceQuestContent], adCreativeId);
-    let metadataSealed;
-    if (tmp4 != null) {
-      metadataSealed = tmp4.metadataSealed;
+    if (null != tmp4) {
+      return tmp4.metadataSealed;
     }
-    return metadataSealed;
   }
 }
 export function getAdProvenanceMetadataSealed(sourceQuestContent, item) {

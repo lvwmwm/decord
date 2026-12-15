@@ -1,15 +1,15 @@
-// Module ID: 15073
-// Function ID: 15074
+// Module ID: 15192
+// Function ID: 15193
 // Name: conjurePreviewGameCapture
-// Dependencies: [5, 5372, 15074, 15075, 15076, 1496, 2]
+// Dependencies: [5, 5423, 15193, 15194, 15195, 1497, 2]
 // Exports: hasConjurePreviewGameCapture, readConjurePreviewGameCapture
 
-// Module 15073 (conjurePreviewGameCapture)
-import conjureMediaTickets from "conjureMediaTickets" /* 15076 */;
+// Module 15192 (conjurePreviewGameCapture)
+import conjureMediaTickets from "conjureMediaTickets" /* 15195 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15074 */;
-import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 15075 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15193 */;
+import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 15194 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c4, c6;
@@ -32,7 +32,7 @@ let obj = function _getGameCaptureUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -135,7 +135,7 @@ obj = function _loadGameCapture() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -244,7 +244,7 @@ obj = function _readConjurePreviewGameCapture() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

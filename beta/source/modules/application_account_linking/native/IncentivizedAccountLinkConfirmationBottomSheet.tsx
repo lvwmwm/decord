@@ -1,21 +1,21 @@
-// Module ID: 19773
-// Function ID: 19774
+// Module ID: 19984
+// Function ID: 19985
 // Name: IncentivizedAccountLinkConfirmationBottomSheet
-// Dependencies: [19, 1071, 21, 19774, 1113, 3822, 5724, 14643, 575, 5619, 5898, 2194, 2]
+// Dependencies: [19, 1071, 21, 19985, 1113, 3861, 5776, 14760, 575, 5671, 5950, 2195, 2]
 // Exports: default
 
-// Module 19773 (IncentivizedAccountLinkConfirmationBottomSheet)
+// Module 19984 (IncentivizedAccountLinkConfirmationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import _modDef3822 from "module_3822" /* 3822 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
-import LinkingDefault from "Linking" /* 5898 */;
-import WindowLaunchIcon2 from "WindowLaunchIcon" /* 14643 */;
-import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19774 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import _modDef3861 from "module_3861" /* 3861 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import WindowLaunchIcon2 from "WindowLaunchIcon" /* 14760 */;
+import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19985 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -24,6 +24,7 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/application_account_linking/native/IncentivizedAccountLinkConfirmationBottomSheet.tsx");
 
 export default function IncentivizedAccountLinkConfirmationBottomSheet(orbCount) {
+  let constants;
   let intl3;
   orbCount = orbCount.orbCount;
   IncentivizedAccountLinkConfirmationPromoSheetDefault;
@@ -47,5 +48,5 @@ export default function IncentivizedAccountLinkConfirmationBottomSheet(orbCount)
   intl3 = intl4.intl;
   ({ size: "sm", color: nativeDefault.colors.WHITE });
   const WindowLaunchIcon = WindowLaunchIcon2.WindowLaunchIcon;
-  return <tmp title={intl.formatToPlainString(_modDef3822.g56Cg0, { orbCount })} description={intl2.string(_modDef3822["Mh/Ooc"])} actions={null} />;
+  return <tmp title={intl.formatToPlainString(_modDef3861.g56Cg0, { orbCount })} description={intl2.string(_modDef3861["Mh/Ooc"])} actions={null} />;
 };

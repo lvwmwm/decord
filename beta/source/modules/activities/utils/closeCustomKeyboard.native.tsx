@@ -1,11 +1,11 @@
-// Module ID: 12179
-// Function ID: 12180
+// Module ID: 12300
+// Function ID: 12301
 // Name: closeCustomKeyboard
-// Dependencies: [5775, 2]
+// Dependencies: [5827, 2]
 // Exports: default
 
-// Module 12179 (closeCustomKeyboard)
-import ChatInputUtils from "ChatInputUtils" /* 5775 */;
+// Module 12300 (closeCustomKeyboard)
+import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/closeCustomKeyboard.native.tsx");

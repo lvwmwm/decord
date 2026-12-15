@@ -1,17 +1,17 @@
-// Module ID: 20520
-// Function ID: 20521
+// Module ID: 20735
+// Function ID: 20736
 // Name: GuildSettingsModalIntegrationCommandPermissions
-// Dependencies: [5, 32, 19, 20521, 1071, 21, 1505, 504, 20522, 20524, 20523, 5864, 6830, 20525, 7857, 1113, 5709, 575, 20526, 12118, 5710, 8038, 20527, 20541, 2]
+// Dependencies: [5, 32, 19, 20736, 1071, 21, 1506, 504, 20737, 20739, 20738, 5916, 6885, 20740, 7919, 1113, 5761, 575, 20741, 12239, 5762, 8103, 20742, 20756, 2]
 // Exports: default
 
-// Module 20520 (GuildSettingsModalIntegrationCommandPermissions)
+// Module 20735 (GuildSettingsModalIntegrationCommandPermissions)
 import Constants from "Constants" /* 1071 */;
-import NavigatorHeader from "NavigatorHeader" /* 6830 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20524 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20739 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20521 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20736 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -102,7 +102,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -155,7 +155,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
           closure_129_5(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp31) {
         if (0 === hasChanges) {
           c5 = 3;

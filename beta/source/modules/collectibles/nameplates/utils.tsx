@@ -1,15 +1,15 @@
-// Module ID: 2114
-// Function ID: 2115
+// Module ID: 2115
+// Function ID: 2116
 // Name: utils
-// Dependencies: [2115, 1082, 2118, 2120, 1113, 2]
+// Dependencies: [2116, 1082, 2119, 2121, 1113, 2]
 // Exports: getBackgroundGradientColors, getNameplateData, getNameplateDataFromProductRecord, getNameplatePalette, getNameplateSampleUsers, isValidPalette, parseFirstFrame
 
-// Module 2114 (utils)
+// Module 2115 (utils)
 import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1113 */;
-import NameplateRecord from "NameplateRecord" /* 2115 */;
-import nameplates_constants from "nameplates/constants" /* 2118 */;
-import _modDef2120 from "module_2120" /* 2120 */;
+import NameplateRecord from "NameplateRecord" /* 2116 */;
+import nameplates_constants from "nameplates/constants" /* 2119 */;
+import _modDef2121 from "module_2121" /* 2121 */;
 import size_mod from "module_2" /* 2 */;
 
 const isNameplateRecord = NameplateRecord.isNameplateRecord;
@@ -26,7 +26,7 @@ export function getNameplateData(nameplate) {
     INVALID_NAMEPLATE_PALETTE = nameplates_constants.NAMEPLATE_PALETTES[nameplate.palette];
     const tmp2 = require;
     if (INVALID_NAMEPLATE_PALETTE == null) {
-      INVALID_NAMEPLATE_PALETTE = tmp2(2118).INVALID_NAMEPLATE_PALETTE;
+      INVALID_NAMEPLATE_PALETTE = tmp2(2119).INVALID_NAMEPLATE_PALETTE;
     }
     tmp = obj;
   }
@@ -48,7 +48,7 @@ export function getNameplateDataFromProductRecord(product) {
         INVALID_NAMEPLATE_PALETTE = nameplates_constants.NAMEPLATE_PALETTES[palette];
         const tmp2 = require;
         if (INVALID_NAMEPLATE_PALETTE == null) {
-          INVALID_NAMEPLATE_PALETTE = tmp2(2118).INVALID_NAMEPLATE_PALETTE;
+          INVALID_NAMEPLATE_PALETTE = tmp2(2119).INVALID_NAMEPLATE_PALETTE;
         }
         tmp = obj;
       }
@@ -105,9 +105,9 @@ export function getNameplatePalette(arg0) {
   return INVALID_NAMEPLATE_PALETTE;
 }
 export function parseFirstFrame(arg0) {
-  const decoder = _modDef2120;
+  const decoder = _modDef2121;
   size = decoder.decode(arg0);
-  const obj = _modDef2120;
+  const obj = _modDef2121;
   const first = obj.toRGBA8(size)[0];
   const element = <canvas />;
   ({ width: obj2.width, height: obj2.height } = size);

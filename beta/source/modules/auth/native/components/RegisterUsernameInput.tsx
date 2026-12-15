@@ -1,22 +1,22 @@
-// Module ID: 18110
-// Function ID: 18111
+// Module ID: 18258
+// Function ID: 18259
 // Name: RegisterUsernameInput
-// Dependencies: [109, 32, 19, 18085, 21, 5188, 1658, 16626, 5709, 6919, 575, 5710, 1113, 15431, 6915, 1381, 2]
+// Dependencies: [109, 32, 19, 18233, 21, 5244, 1659, 16768, 5761, 6974, 575, 5762, 1113, 15552, 6970, 1381, 2]
 // Exports: RegisterUsernameInput
 
-// Module 18110 (RegisterUsernameInput)
+// Module 18258 (RegisterUsernameInput)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15431 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16626 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15552 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16768 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18085 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18233 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -44,12 +44,12 @@ function UsernameStatusMessage(arg0) {
   }
   if (type === UniqueUsernamesTypes.NameValidationState.ERROR) {
     obj2 = { direction: "horizontal", spacing: 4, align: "flex-start", children: items };
-    const Stack = tmp3(5709).Stack;
+    const Stack = tmp3(5761).Stack;
     const obj3 = { size: "xs", color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
-    const CircleErrorIcon = tmp3(6919).CircleErrorIcon;
+    const CircleErrorIcon = tmp3(6974).CircleErrorIcon;
     items = [React4(CircleErrorIcon, obj3), ];
     const obj4 = { variant: "body-xs/medium", color: "text-feedback-critical", style: tmp.status, animated: true, children: usernameStatus.message };
-    const Text3 = tmp3(5710).Text;
+    const Text3 = tmp3(5762).Text;
     const merged = Object.assign(obj);
     const merged1 = Object.assign(obj2);
     items[1] = React4(Text3, obj4);
@@ -62,7 +62,7 @@ function UsernameStatusMessage(arg0) {
       }
       if (type1 === UniqueUsernamesTypes.NameValidationState.AVAILABLE) {
         const obj5 = { style: tmp.status, variant: "body-xs/medium", animated: true, children: React4(Text_Text.Text, obj6) };
-        const Text2 = tmp3(5710).Text;
+        const Text2 = tmp3(5762).Text;
         const merged2 = Object.assign(obj);
         const merged3 = Object.assign(obj2);
         obj6 = { variant: "body-xs/medium", color: "text-feedback-positive", children: usernameStatus.message };
@@ -72,7 +72,7 @@ function UsernameStatusMessage(arg0) {
     tmp6 = null;
     if (isUsernameFocused) {
       obj = { style: tmp.inputHint, variant: "body-xs/medium", color: "text-muted", animated: true, children: intl.string(intl3.t.y7LSyU) };
-      const Text = tmp3(5710).Text;
+      const Text = tmp3(5762).Text;
       const merged4 = Object.assign(obj);
       const merged5 = Object.assign(obj2);
       intl = tmp3(1113).intl;
@@ -86,13 +86,13 @@ let closure_3 = ["username"];
 ({ jsx: c9, jsxs: c10, Fragment: unpackModuleId } = Fragment);
 let closure_12 = createStyles.createStyles({ status: { width: "90%" }, inputHint: { width: "100%" } });
 let obj = { entering: FadeIn.duration(300), exiting: FadeOut.duration(300) };
-FadeIn = _mod1658.FadeIn;
-FadeOut = _mod1658.FadeOut;
+FadeIn = _mod1659.FadeIn;
+FadeOut = _mod1659.FadeOut;
 let obj2 = { layout: easingResult.duration(300) };
-const LinearTransition = _mod1658.LinearTransition;
+const LinearTransition = _mod1659.LinearTransition;
 const easing = LinearTransition.easing;
-const Easing = _mod1658.Easing;
-easingResult = easing(Easing.inOut(_mod1658.Easing.quad));
+const Easing = _mod1659.Easing;
+easingResult = easing(Easing.inOut(_mod1659.Easing.quad));
 const result = size.fileFinishedImporting("modules/auth/native/components/RegisterUsernameInput.tsx");
 
 export function RegisterUsernameInput(setUsername) {
@@ -143,7 +143,7 @@ export function RegisterUsernameInput(setUsername) {
     closure_1(false);
   }, items2);
   const obj3 = { ref, label: intl.string(setUsername(1113).t.IEpCBQ), accessibilityHint: intl2.string(setUsername(1113).t["47dcUZ"]), onChange: callback, autoCorrect: false, secureTextEntry: obj4.isAndroid(), keyboardType: str, value: username, onSubmitEditing, returnKeyType: "next", autoComplete: "username", textContentType: "username", autoCapitalize: "none", onFocus: callback1, onBlur: callback2, clearable: true, status: str2, submitBehavior };
-  const TextInput = setUsername(6915).TextInput;
+  const TextInput = setUsername(6970).TextInput;
   intl = setUsername(1113).intl;
   intl2 = setUsername(1113).intl;
   str = "default";
@@ -160,7 +160,7 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   str2 = undefined;
-  if (type === tmp15(16626).NameValidationState.ERROR) {
+  if (type === tmp15(16768).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: items3 };

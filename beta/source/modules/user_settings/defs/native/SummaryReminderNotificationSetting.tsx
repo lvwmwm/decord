@@ -1,15 +1,15 @@
-// Module ID: 17576
-// Function ID: 17577
+// Module ID: 17721
+// Function ID: 17722
 // Name: SummaryReminderNotificationSetting
-// Dependencies: [8419, 17577, 11778, 1113, 5013, 17578, 2]
+// Dependencies: [8486, 17722, 11884, 1113, 5068, 17723, 2]
 
-// Module 17576 (SummaryReminderNotificationSetting)
+// Module 17721 (SummaryReminderNotificationSetting)
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
-import SummaryReminderNotificationExperiment from "SummaryReminderNotificationExperiment" /* 17577 */;
-import SummaryReminderNotificationUtils from "SummaryReminderNotificationUtils" /* 17578 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import SummaryReminderNotificationExperiment from "SummaryReminderNotificationExperiment" /* 17722 */;
+import SummaryReminderNotificationUtils from "SummaryReminderNotificationUtils" /* 17723 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

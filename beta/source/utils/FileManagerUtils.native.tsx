@@ -1,10 +1,10 @@
-// Module ID: 8782
-// Function ID: 8783
+// Module ID: 8857
+// Function ID: 8858
 // Name: FileManagerUtils
 // Dependencies: [5, 3, 1149, 1381, 2]
 // Exports: clearFolder, moveFile, readFile, removeFile, writeFile
 
-// Module 8782 (FileManagerUtils)
+// Module 8857 (FileManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_nativeDefault from "react-native" /* 1149 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -49,7 +49,7 @@ let obj = function _readFile() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;

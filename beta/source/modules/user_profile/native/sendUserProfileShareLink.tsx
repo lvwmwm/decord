@@ -1,16 +1,16 @@
-// Module ID: 15660
-// Function ID: 15661
+// Module ID: 15793
+// Function ID: 15794
 // Name: sendUserProfileShareLink
-// Dependencies: [5, 5037, 5193, 8955, 6011, 8576, 2]
+// Dependencies: [5, 5093, 5249, 9029, 6063, 8650, 2]
 // Exports: default, resolveUserProfileShareDestinations
 
-// Module 15660 (sendUserProfileShareLink)
-import MessageConstants from "MessageConstants" /* 5193 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
-import MessageParserDefault from "MessageParser" /* 8576 */;
-import formatResults from "formatResults" /* 8955 */;
+// Module 15793 (sendUserProfileShareLink)
+import MessageConstants from "MessageConstants" /* 5249 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
+import MessageParserDefault from "MessageParser" /* 8650 */;
+import formatResults from "formatResults" /* 9029 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 let channel;
@@ -39,6 +39,7 @@ let obj = function _resolveUserProfileShareDestinations() {
   return obj(...arguments);
 };
 obj = function _sendToChannel() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_1;
     let obj3;
@@ -53,7 +54,7 @@ obj = function _sendToChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

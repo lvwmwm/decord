@@ -1,14 +1,16 @@
-// Module ID: 18968
-// Function ID: 18969
+// Module ID: 19154
+// Function ID: 19155
 // Name: conjureMarkup
-// Dependencies: [19, 21, 12, 6669, 18969, 18970, 2]
+// Dependencies: [19, 21, 12, 6724, 19155, 19157, 19158, 19162, 2]
 // Exports: parseConjureMarkup
 
-// Module 18968 (conjureMarkup)
+// Module 19154 (conjureMarkup)
 import Fragment from "Fragment" /* 21 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6669 */;
-import conjureFileMentions from "conjureFileMentions" /* 18969 */;
-import ConjureFileMentionDefault from "ConjureFileMention" /* 18970 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
+import conjureDeepLinks from "conjureDeepLinks" /* 19155 */;
+import ConjureDeepLinkDefault from "ConjureDeepLink" /* 19157 */;
+import conjureFileMentions from "conjureFileMentions" /* 19158 */;
+import ConjureFileMentionDefault from "ConjureFileMention" /* 19162 */;
 import react from "react" /* 19 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -16,11 +18,13 @@ import size from "module_2" /* 2 */;
 const jsx = Fragment.jsx;
 let closure_4 = module_12.once(() => {
   let obj2;
-  const obj = { conjureFile: obj2.createConjureFileMentionRule((attachmentId, arg1) => jsx(ConjureFileMentionDefault, { attachmentId }, arg1)) };
+  let obj3;
+  const obj = { conjureDeepLink: obj2.createConjureDeepLinkRule((target, label, arg2) => jsx(ConjureDeepLinkDefault, { target, label }, arg2)), conjureFile: obj3.createConjureFileMentionRule((attachmentId, arg1) => jsx(ConjureFileMentionDefault, { attachmentId }, arg1)) };
   const reactParserFor = MarkupUtilsDefault.reactParserFor;
   MarkupUtilsDefault;
   const merged = Object.assign(MarkupUtilsDefault.defaultRules);
-  obj2 = conjureFileMentions;
+  obj2 = conjureDeepLinks;
+  obj3 = conjureFileMentions;
   return reactParserFor(obj);
 });
 const result = size.fileFinishedImporting("modules/conjure/chat/native/conjureMarkup.tsx");

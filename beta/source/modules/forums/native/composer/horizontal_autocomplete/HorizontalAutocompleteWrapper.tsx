@@ -1,10 +1,10 @@
-// Module ID: 11166
-// Function ID: 11167
+// Module ID: 11262
+// Function ID: 11263
 // Name: HorizontalAutocompleteWrapper
-// Dependencies: [19, 1071, 21, 11167, 11380, 11383, 1658, 5736, 7572, 2]
+// Dependencies: [19, 1071, 21, 11263, 11477, 11480, 1659, 5788, 7627, 2]
 // Exports: default
 
-// Module 11166 (HorizontalAutocompleteWrapper)
+// Module 11262 (HorizontalAutocompleteWrapper)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
@@ -70,16 +70,19 @@ export default function HorizontalAutocompleteWrapper(channel) {
     }
   }, items);
   let items1 = [results];
-  const memo = obj2.useMemo(() => results.flatMap((type) => {
-    let items1;
-    if (type.type === constants.USER) {
-      const items = [type.user.id];
-      items1 = items;
-    } else {
-      items1 = [];
-    }
-    return items1;
-  }), items1);
+  const memo = obj2.useMemo(() => {
+    let constants;
+    return results.flatMap((type) => {
+      let items1;
+      if (type.type === constants.USER) {
+        const items = [type.user.id];
+        items1 = items;
+      } else {
+        items1 = [];
+      }
+      return items1;
+    });
+  }, items1);
   onPressAutocompleteItem(tmp2[4])(channel.guild_id, memo);
   const items2 = [onPressAutocompleteItem, autocompleteSelectionStart, query];
   keyExtractor = obj2.useCallback((stopPropagation, arg1) => {

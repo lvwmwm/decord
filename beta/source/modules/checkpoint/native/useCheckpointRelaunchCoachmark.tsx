@@ -1,12 +1,12 @@
-// Module ID: 18597
-// Function ID: 18598
+// Module ID: 18748
+// Function ID: 18749
 // Name: useCheckpointRelaunchCoachmark
-// Dependencies: [5, 19, 5034, 1113, 3560, 5021, 12533, 18598, 2]
+// Dependencies: [5, 19, 5090, 1113, 3599, 5076, 12644, 18749, 2]
 // Exports: useCheckpointRelaunchCoachmarkProps
 
-// Module 18597 (useCheckpointRelaunchCoachmark)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
-import useIsCheckpointRelaunchCoachmarkEligible from "useIsCheckpointRelaunchCoachmarkEligible" /* 18598 */;
+// Module 18748 (useCheckpointRelaunchCoachmark)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import useIsCheckpointRelaunchCoachmarkEligible from "useIsCheckpointRelaunchCoachmarkEligible" /* 18749 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -19,6 +19,7 @@ const useIsCheckpointRelaunchCoachmarkEligible_export = useIsCheckpointRelaunchC
 
 export { useIsCheckpointRelaunchCoachmarkEligible_export as useIsCheckpointRelaunchCoachmarkEligible };
 export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
+  let constants;
   visibleContent = visibleContent.visibleContent;
   const markAsDismissed = visibleContent.markAsDismissed;
   const items = [markAsDismissed, visibleContent];
@@ -56,7 +57,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -88,7 +89,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
               c1(constants.TAKE_ACTION);
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp10) {
           c2 = 3;

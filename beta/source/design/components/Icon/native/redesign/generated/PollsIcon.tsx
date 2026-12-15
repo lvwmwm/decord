@@ -1,14 +1,14 @@
-// Module ID: 11397
-// Function ID: 11398
+// Module ID: 11498
+// Function ID: 11499
 // Name: PollsIcon
-// Dependencies: [19, 21, 575, 5905, 11398, 2]
+// Dependencies: [19, 21, 575, 5957, 11499, 2]
 // Exports: PollsIcon
 
-// Module 11397 (PollsIcon)
+// Module 11498 (PollsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 11398 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 11499 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

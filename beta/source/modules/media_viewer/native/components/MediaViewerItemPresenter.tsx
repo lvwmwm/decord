@@ -1,14 +1,14 @@
-// Module ID: 14699
-// Function ID: 14700
+// Module ID: 14816
+// Function ID: 14817
 // Name: MediaViewerItemPresenter
-// Dependencies: [19, 17, 21, 1381, 5145, 14698, 8845, 14697, 1658, 14679, 14700, 2]
+// Dependencies: [19, 17, 21, 1381, 5201, 14817, 8920, 14813, 8923, 1659, 14796, 14818, 2]
 // Exports: default
 
-// Module 14699 (MediaViewerItemPresenter)
+// Module 14816 (MediaViewerItemPresenter)
 import Fragment from "Fragment" /* 21 */;
-import DeviceUtils from "DeviceUtils" /* 5145 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14679 */;
-import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 14700 */;
+import DeviceUtils from "DeviceUtils" /* 5201 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14796 */;
+import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 14818 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -17,7 +17,7 @@ import size_mod from "module_2" /* 2 */;
 let StyleSheet;
 let closure_4;
 let tmp;
-const MediaViewerItemTransformPresenter = tmp(14700);
+const MediaViewerItemTransformPresenter = tmp(14818);
 function MediaViewerItemPresenter(windowHeight) {
   let diff;
   let diff1;
@@ -30,7 +30,6 @@ function MediaViewerItemPresenter(windowHeight) {
   let loads;
   let num3;
   let originLayout;
-  let panGestureConfig;
   let renderMedia;
   let source;
   let str5;
@@ -46,52 +45,51 @@ function MediaViewerItemPresenter(windowHeight) {
   let tmp32;
   let tmp33;
   let tmp34;
-  let useItemVisible;
   let width2;
   let windowWidth;
   ({ source, originLayout, renderMedia, windowWidth } = windowHeight);
   windowHeight = windowHeight.windowHeight;
   ({ entranceAnimationDriver, index } = windowHeight);
-  let width;
-  ({ useItemVisible, panGestureConfig } = windowHeight);
-  let obj = windowWidth(width[5]);
+  const overlayEnabled = windowHeight.overlayEnabled;
+  const selectedIndex = windowHeight.selectedIndex;
+  let obj = windowWidth(index[5]);
   const entranceAnimation = obj.useEntranceAnimation(entranceAnimationDriver);
   ({ loads, handleLoad, handleError, handleLoadStart } = entranceAnimation);
-  const obj2 = windowWidth(width[6]);
+  const obj2 = windowWidth(index[6]);
   const mediaItemHasSpoiler = obj2.useMediaItemHasSpoiler(index);
-  size = windowHeight(width[7])(windowWidth, windowHeight, source);
-  width = size.width;
+  size = windowHeight(index[7])(windowWidth, windowHeight, source);
+  const width = size.width;
   const height = size.height;
-  const itemVisible = useItemVisible(index);
-  const overlayEnabled = panGestureConfig.overlayEnabled;
+  const obj3 = windowWidth(index[8]);
+  const derivedStateFromSharedValue = obj3.useDerivedStateFromSharedValue(selectedIndex, (arg0) => arg0 === index);
   let items = [overlayEnabled];
-  const callback = height.useCallback(() => {
+  const callback = overlayEnabled.useCallback(() => {
     const result = overlayEnabled.set(!overlayEnabled.get());
   }, items);
   let items1 = [];
-  const obj3 = height;
+  const obj4 = overlayEnabled;
   if (Array.isArray(source)) {
     if (loads <= 1) {
       const _HermesInternal2 = HermesInternal;
       const push2 = items1.push;
-      const obj4 = { key: "0:" + index + ":" + source[0].uri, onLoadStart: handleLoadStart, onLoad: handleLoad, onError: handleError, source: source[0], style: closure_7.platformStyles, index, hasSpoiler: mediaItemHasSpoiler, visible: itemVisible, onToggleOverlay: callback };
-      push2(renderMedia(obj4));
+      const obj5 = { key: "0:" + index + ":" + source[0].uri, onLoadStart: handleLoadStart, onLoad: handleLoad, onError: handleError, source: source[0], style: closure_7.platformStyles, index, hasSpoiler: mediaItemHasSpoiler, visible: derivedStateFromSharedValue, onToggleOverlay: callback };
+      push2(renderMedia(obj5));
     }
     if (loads >= 1) {
       const _HermesInternal3 = HermesInternal;
       const push3 = items1.push;
-      const obj5 = { key: "1:" + index + ":" + source[0].uri, source: source[1], style: closure_7.platformStyles, onLoad: handleLoad, onError: handleError, pointerEvents: str5, fadeDuration: 0, index, hasSpoiler: mediaItemHasSpoiler, visible: itemVisible, onToggleOverlay: callback };
+      const obj6 = { key: "1:" + index + ":" + source[0].uri, source: source[1], style: closure_7.platformStyles, onLoad: handleLoad, onError: handleError, pointerEvents: str5, fadeDuration: 0, index, hasSpoiler: mediaItemHasSpoiler, visible: derivedStateFromSharedValue, onToggleOverlay: callback };
       str5 = "auto";
       if (loads <= 1) {
         str5 = "none";
       }
-      push3(renderMedia(obj5));
+      push3(renderMedia(obj6));
     }
   } else {
     const _HermesInternal = HermesInternal;
     const push = items1.push;
-    const obj6 = { key: "0:" + index + ":" + source.uri, onLoadStart: handleLoadStart, onLoad: handleLoad, onError: handleError, source, style: closure_7.platformStyles, index, hasSpoiler: mediaItemHasSpoiler, visible: itemVisible, onToggleOverlay: callback };
-    push(renderMedia(obj6));
+    const obj7 = { key: "0:" + index + ":" + source.uri, onLoadStart: handleLoadStart, onLoad: handleLoad, onError: handleError, source, style: closure_7.platformStyles, index, hasSpoiler: mediaItemHasSpoiler, visible: derivedStateFromSharedValue, onToggleOverlay: callback };
+    push(renderMedia(obj7));
   }
   let result = width / height;
   const result1 = (windowHeight - height) / 2;
@@ -112,10 +110,10 @@ function MediaViewerItemPresenter(windowHeight) {
     width2 = width;
   }
   let items2 = [closure_9, entranceAnimationDriver, , , , , , , , , , ];
-  const useAnimatedStyle = windowWidth(width[8]).useAnimatedStyle;
-  windowWidth(width[8]);
-  items2[2] = windowWidth(width[8]).interpolate;
-  items2[3] = windowWidth(width[8]).Extrapolation;
+  const useAnimatedStyle = windowWidth(index[9]).useAnimatedStyle;
+  windowWidth(index[9]);
+  items2[2] = windowWidth(index[9]).interpolate;
+  items2[3] = windowWidth(index[9]).Extrapolation;
   items2[4] = height2;
   items2[5] = height;
   items2[6] = width2;
@@ -164,7 +162,7 @@ function MediaViewerItemPresenter(windowHeight) {
   MediaViewerItemPresenterTsx1.__initData = tmp23;
   let items4 = [windowWidth, windowHeight, width, height];
   const animatedStyle = useAnimatedStyle(MediaViewerItemPresenterTsx1);
-  const memo = obj3.useMemo(() => {
+  const memo = obj4.useMemo(() => {
     let size1;
     const obj = { container: size, child: size1, presenter: { position: "relative", overflow: "hidden", opacity: 1 } };
     size = { width: windowWidth, height: windowHeight, alignItems: "center", justifyContent: "center" };
@@ -172,7 +170,7 @@ function MediaViewerItemPresenter(windowHeight) {
     return StyleSheet.create(obj);
   }, items4);
   let items5 = [memo.presenter, animatedStyle];
-  return <overlayEnabled collapsable={false} style={memo.container}>{null}</overlayEnabled>;
+  return <width style={memo.container}>{null}</width>;
 }
 ({ View: closure_4, StyleSheet } = react_native);
 const jsx = Fragment.jsx;

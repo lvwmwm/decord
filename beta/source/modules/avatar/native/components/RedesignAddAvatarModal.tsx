@@ -1,20 +1,20 @@
-// Module ID: 20275
-// Function ID: 20276
+// Module ID: 20492
+// Function ID: 20493
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 8642, 1071, 21, 5188, 575, 1633, 504, 20256, 16442, 8651, 8819, 6528, 8646, 8648, 5710, 1113, 20265, 5724, 20253, 2]
+// Dependencies: [5, 32, 19, 17, 8717, 1071, 21, 5244, 575, 1634, 504, 20473, 16574, 8726, 8894, 6581, 8721, 8723, 5762, 1113, 20482, 5776, 20470, 2]
 // Exports: default
 
-// Module 20275 (RedesignAddAvatarModal)
+// Module 20492 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20253 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20470 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8642 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function RedesignAddAvatarModal(route) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ export default function RedesignAddAvatarModal(route) {
                 closure_129_1(true);
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
             pendingImage = undefined;
             if (null != base64) {

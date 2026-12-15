@@ -1,16 +1,16 @@
-// Module ID: 15446
-// Function ID: 15447
+// Module ID: 15569
+// Function ID: 15570
 // Name: InputConnection
-// Dependencies: [5424, 3, 15447, 15449, 15453, 2]
+// Dependencies: [5475, 3, 15570, 15572, 15576, 2]
 
-// Module 15446 (InputConnection)
+// Module 15569 (InputConnection)
 import LoggerDefault from "Logger" /* 3 */;
-import DatagramEvent from "DatagramEvent" /* 15449 */;
-import InputEvent from "InputEvent" /* 15453 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5424 */;
+import DatagramEvent from "DatagramEvent" /* 15572 */;
+import InputEvent from "InputEvent" /* 15576 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5475 */;
 import size from "module_2" /* 2 */;
 
-let _instance_members_initializer_InputConnection_;
+let _instance_members_initializer_InputConnection_, logger;
 
 _instance_members_initializer_InputConnection_ = function() {
   this.detach = [];
@@ -42,7 +42,7 @@ class InputConnection extends TypedEventEmitter {
       return transport.off(DatagramEvent.DatagramEvent.Connect, connected);
     });
     obj.on(connected(starting[4]).InputEvent.Log, (arg0) => {
-      const logger = obj.logger;
+      logger = obj.logger;
       return logger.log(arg0);
     });
     const values = Object.values(connected(starting[4]).InputEvent);
@@ -51,11 +51,11 @@ class InputConnection extends TypedEventEmitter {
       continue;
     }
     function missingAddress() {
-      const logger = obj.logger;
+      logger = obj.logger;
       return logger.info("Failed to get SFU address");
     }
     starting = function starting(arg0, arg1) {
-      const logger = obj.logger;
+      logger = obj.logger;
       return logger.info("Starting WebTransport connection to " + arg0 + ":" + arg1);
     };
     failure = function failure(arg0, arg1) {
@@ -63,11 +63,11 @@ class InputConnection extends TypedEventEmitter {
       if (arg1 === undefined) {
         tmp = arg0;
       }
-      const logger = obj.logger;
+      logger = obj.logger;
       return logger.log(tmp);
     };
     timeout = function timeout() {
-      const logger = obj.logger;
+      logger = obj.logger;
       return logger.info("Timed out connecting");
     };
     function readStarted(arg0) {

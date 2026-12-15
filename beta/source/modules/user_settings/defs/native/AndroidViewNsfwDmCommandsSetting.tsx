@@ -1,19 +1,19 @@
-// Module ID: 16767
-// Function ID: 16768
+// Module ID: 16912
+// Function ID: 16913
 // Name: AndroidViewNsfwDmCommandsSetting
-// Dependencies: [8419, 7675, 5852, 7676, 5836, 1381, 7977, 5846, 5013, 11778, 1113, 2]
+// Dependencies: [8486, 7731, 5904, 7732, 5888, 1381, 8040, 5898, 5068, 11884, 1113, 2]
 
-// Module 16767 (AndroidViewNsfwDmCommandsSetting)
+// Module 16912 (AndroidViewNsfwDmCommandsSetting)
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5836 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5846 */;
-import AgeGateUtils from "AgeGateUtils" /* 5852 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7675 */;
-import useNSFWAllowed from "useNSFWAllowed" /* 7676 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7977 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
+import AgeGateUtils from "AgeGateUtils" /* 5904 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7731 */;
+import useNSFWAllowed from "useNSFWAllowed" /* 7732 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -41,7 +41,7 @@ let obj = {
         const result = showAgeVerificationGetStartedModal(obj2);
       }
     }
-    const ViewNsfwCommands = tmp(5013).ViewNsfwCommands;
+    const ViewNsfwCommands = tmp(5068).ViewNsfwCommands;
     ViewNsfwCommands.updateSetting(arg0);
   },
   usePredicate() {

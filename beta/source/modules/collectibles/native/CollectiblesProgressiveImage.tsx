@@ -1,19 +1,19 @@
-// Module ID: 17975
-// Function ID: 17976
+// Module ID: 18123
+// Function ID: 18124
 // Name: CollectiblesProgressiveImage
-// Dependencies: [19, 17, 21, 1658, 5906, 5736, 2]
+// Dependencies: [19, 17, 21, 1659, 5958, 5788, 2]
 // Exports: CollectiblesProgressiveImage
 
-// Module 17975 (CollectiblesProgressiveImage)
+// Module 18123 (CollectiblesProgressiveImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import FastImageDefault from "FastImage" /* 5906 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import FastImageDefault from "FastImage" /* 5958 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 const StyleSheet = react_native.StyleSheet;
 const jsx = Fragment.jsx;
@@ -28,12 +28,12 @@ export function CollectiblesProgressiveImage(arg0) {
   ({ source, style } = arg0);
   const merged = Object.assign(arg0, Object.assign({ source: 0, style: 0 }));
   let sharedValue;
-  let obj = sharedValue(1658);
+  let obj = sharedValue(1659);
   sharedValue = obj.useSharedValue(0);
   const items = [closure_5, sharedValue];
   let c0;
   [tmp4, tmp5] = items;
-  const obj2 = sharedValue(1658);
+  const obj2 = sharedValue(1659);
   class CollectiblesProgressiveImageTsx1 {
     constructor() {
       obj = { opacity: closure_0.get() };
@@ -46,7 +46,7 @@ export function CollectiblesProgressiveImage(arg0) {
   CollectiblesProgressiveImageTsx1.__initData = tmp4;
   const animatedStyle = obj2.useAnimatedStyle(CollectiblesProgressiveImageTsx1);
   const items2 = [style, animatedStyle];
-  const View = _modDef1658.View;
+  const View = _modDef1659.View;
   FastImageDefault;
   const merged1 = Object.assign(merged);
   return <View style={items2}>{null}</View>;

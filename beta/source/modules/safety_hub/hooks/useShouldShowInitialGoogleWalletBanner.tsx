@@ -1,15 +1,15 @@
-// Module ID: 16664
-// Function ID: 16665
+// Module ID: 16806
+// Function ID: 16807
 // Name: useShouldShowInitialGoogleWalletBanner
-// Dependencies: [5, 32, 19, 8009, 7983, 504, 1381, 7982, 8014, 1402, 8017, 2]
+// Dependencies: [5, 32, 19, 8072, 8046, 504, 1381, 8045, 8077, 1402, 8080, 2]
 // Exports: useShouldShowInitialGoogleWalletBanner
 
-// Module 16664 (useShouldShowInitialGoogleWalletBanner)
-import SafetyHubConstants from "SafetyHubConstants" /* 7983 */;
+// Module 16806 (useShouldShowInitialGoogleWalletBanner)
+import SafetyHubConstants from "SafetyHubConstants" /* 8046 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8009 */;
+import SafetyHubStore from "SafetyHubStore" /* 8072 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,6 +19,7 @@ const AgeCheckStatus = SafetyHubConstants.AgeCheckStatus;
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useShouldShowInitialGoogleWalletBanner.tsx");
 
 export function useShouldShowInitialGoogleWalletBanner() {
+  let constants;
   let stateFromStores;
   let tmp6;
   let tmp = require;
@@ -62,7 +63,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -140,7 +141,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp24) {
             if (0 === c2) {

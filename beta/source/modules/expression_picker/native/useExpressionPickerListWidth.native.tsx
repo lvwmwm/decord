@@ -1,14 +1,14 @@
-// Module ID: 11025
-// Function ID: 11026
+// Module ID: 11121
+// Function ID: 11122
 // Name: useExpressionPickerListWidth
-// Dependencies: [1229, 7599, 1499, 1633, 2]
+// Dependencies: [1229, 7654, 1500, 1634, 2]
 // Exports: default
 
-// Module 11025 (useExpressionPickerListWidth)
+// Module 11121 (useExpressionPickerListWidth)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7599 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
 import size from "module_2" /* 2 */;
 
 const PADDING_HORIZONTAL = ExpressionPickerConstants.PADDING_HORIZONTAL;

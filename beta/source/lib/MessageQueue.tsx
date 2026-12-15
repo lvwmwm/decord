@@ -1,26 +1,26 @@
-// Module ID: 6513
-// Function ID: 6514
+// Module ID: 6565
+// Function ID: 6566
 // Name: MessageQueue
-// Dependencies: [109, 5713, 502, 5535, 1071, 5193, 1088, 6514, 3, 5569, 6515, 6018, 1287, 6125, 38, 6516, 6519, 6553, 6524, 2]
+// Dependencies: [109, 5765, 502, 5588, 1071, 5249, 1088, 6566, 3, 5621, 6567, 6070, 1287, 6177, 38, 6568, 6571, 6606, 6577, 2]
 // Exports: getFailedMessageId, isMessageDataCommand, isMessageDataEdit, isMessageDataSend
 
-// Module 6513 (MessageQueue)
+// Module 6565 (MessageQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageConstants from "MessageConstants" /* 5193 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
-import NetStats from "NetStats" /* 6018 */;
-import getOverlayMessageAnaylticsLocationDefault from "getOverlayMessageAnaylticsLocation" /* 6515 */;
+import MessageConstants from "MessageConstants" /* 5249 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import NetStats from "NetStats" /* 6070 */;
+import getOverlayMessageAnaylticsLocationDefault from "getOverlayMessageAnaylticsLocation" /* 6567 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import DevSettingsStore from "DevSettingsStore" /* 5713 */;
+import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NetworkStore from "NetworkStore" /* 5535 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
 import Constants from "Constants" /* 1071 */;
-import Queue from "Queue" /* 6514 */;
+import Queue from "Queue" /* 6566 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let obj, total;
+let logger, obj, total;
 
 let c10;
 let c9;
@@ -83,7 +83,7 @@ class MessageQueue extends Queue {
   }
   drain(type, fn) {
     const self = this;
-    const logger = this.logger;
+    logger = this.logger;
     logger.log("Draining Message Queue with: ", type.type);
     type = type.type;
     if (obj.SEND === type) {
@@ -99,7 +99,7 @@ class MessageQueue extends Queue {
   cancelRequest(StringResult1) {
     const self = this;
     let closure_0 = StringResult1;
-    const logger = this.logger;
+    logger = this.logger;
     logger.log("Cancel message send: ", StringResult1);
     const requests = this.requests;
     const value = requests.get(StringResult1);
@@ -134,7 +134,7 @@ class MessageQueue extends Queue {
     const queue1 = self.queue;
     const items2 = [...items1];
     queue1.push.apply(items2);
-    const logger = self.logger;
+    logger = self.logger;
     logger.log("Cancel pending send requests", items.length);
     return items;
   }
@@ -225,7 +225,7 @@ class MessageQueue extends Queue {
     const self = this;
     const merged1 = Object.assign(tmp8);
     if (DevSettingsStore.get("send_fail_100")) {
-      const logger = self.logger;
+      logger = self.logger;
       logger.log("Skipping message send because send_fail_100 is enabled");
       const response = { ok: false, hasErr: false, status: 500, headers: {}, body: "{}", text: "Simulated failure" };
       fn(null, response);
@@ -272,7 +272,7 @@ class MessageQueue extends Queue {
     const self = this;
     const merged1 = Object.assign(tmp8);
     if (DevSettingsStore.get("send_fail_100")) {
-      const logger = self.logger;
+      logger = self.logger;
       logger.log("Skipping message send because send_fail_100 is enabled");
       const response = { ok: false, hasErr: false, status: 500, headers: {}, body: "{}", text: "Simulated failure" };
       fn(null, response);

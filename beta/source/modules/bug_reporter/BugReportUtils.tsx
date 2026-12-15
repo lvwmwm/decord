@@ -1,15 +1,15 @@
-// Module ID: 10919
-// Function ID: 10920
+// Module ID: 11013
+// Function ID: 11014
 // Name: bug_reporter/BugReportUtils
-// Dependencies: [5, 1193, 1071, 1287, 1113, 10920, 1381, 5862, 1266, 2]
+// Dependencies: [5, 1193, 1071, 1287, 1113, 11014, 1381, 5914, 1266, 2]
 // Exports: fetchBugReportConfig, getFeatureId, getPriorities, submitReport
 
-// Module 10919 (bug_reporter/BugReportUtils)
+// Module 11013 (bug_reporter/BugReportUtils)
 import intl9 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5862 */;
-import DebugUploadManager from "DebugUploadManager" /* 10920 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import DebugUploadManager from "DebugUploadManager" /* 11014 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Constants from "Constants" /* 1071 */;
@@ -20,6 +20,7 @@ let c3, c4;
 let hasOwnProperty;
 let metroRequire;
 let obj = function _fetchBugReportConfig() {
+  let constants;
   obj = _asyncToGenerator(async () => {
     let c0;
     let c1;
@@ -31,6 +32,7 @@ let obj = function _fetchBugReportConfig() {
   return obj(...arguments);
 };
 obj = function _submitReport() {
+  let constants;
   let theme;
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let mapped;
@@ -49,7 +51,7 @@ obj = function _submitReport() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;

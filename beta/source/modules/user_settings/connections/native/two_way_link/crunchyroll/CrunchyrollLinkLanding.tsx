@@ -1,17 +1,17 @@
-// Module ID: 7903
-// Function ID: 7904
+// Module ID: 7965
+// Function ID: 7966
 // Name: CrunchyrollLinkLanding
-// Dependencies: [19, 7902, 1071, 21, 5188, 1113, 7904, 1505, 7865, 7906, 2194, 2]
+// Dependencies: [19, 7964, 1071, 21, 5244, 1113, 7966, 1506, 7927, 7968, 2195, 2]
 // Exports: default
 
-// Module 7903 (CrunchyrollLinkLanding)
+// Module 7965 (CrunchyrollLinkLanding)
 import Fragment from "Fragment" /* 21 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7902 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7906 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7964 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7968 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -26,7 +26,7 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 
 export default function CrunchyrollLinkLanding() {
   const tmp = closure_8();
-  let obj = navigation(1505);
+  let obj = navigation(1506);
   navigation = obj.useNavigation();
   let items = [navigation];
   const memo = react.useMemo(() => {
@@ -39,7 +39,7 @@ export default function CrunchyrollLinkLanding() {
   const callback = react.useCallback(() => {
     navigation.push(constants.PRE_CONNECT);
   }, items);
-  const TwoWayLinkLanding = navigation(7865).TwoWayLinkLanding;
+  const TwoWayLinkLanding = navigation(7927).TwoWayLinkLanding;
   let intl = navigation(1113).intl;
   const intl2 = navigation(1113).intl;
   const obj3 = HelpdeskUtilsDefault;

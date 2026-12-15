@@ -1,18 +1,18 @@
-// Module ID: 12254
-// Function ID: 12255
+// Module ID: 12375
+// Function ID: 12376
 // Name: GameOrganizationJoinOutcomeChecklist
-// Dependencies: [19, 17, 21, 5188, 575, 12249, 7628, 5928, 6919, 5709, 5710, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 12370, 7683, 5980, 6974, 5761, 5762, 2]
 // Exports: default
 
-// Module 12254 (GameOrganizationJoinOutcomeChecklist)
+// Module 12375 (GameOrganizationJoinOutcomeChecklist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5709 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12249 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12370 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, subtitle;
@@ -25,15 +25,15 @@ function RowIcon(status) {
   status = status.status;
   if (useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeRowStatus.SUCCESS === status) {
     const obj2 = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const CircleCheckIcon = tmp(7628).CircleCheckIcon;
+    const CircleCheckIcon = tmp(7683).CircleCheckIcon;
     return React3(CircleCheckIcon, obj2);
   } else if (useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeRowStatus.PENDING === status) {
     const obj3 = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-    const ClockIcon = tmp(5928).ClockIcon;
+    const ClockIcon = tmp(5980).ClockIcon;
     return React3(ClockIcon, obj3);
   } else if (useGameOrganizationJoinOutcome.GameOrganizationJoinOutcomeRowStatus.ERROR === status) {
     const obj = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    const CircleErrorIcon = tmp(6919).CircleErrorIcon;
+    const CircleErrorIcon = tmp(6974).CircleErrorIcon;
     return React3(CircleErrorIcon, obj);
   }
 }
@@ -75,7 +75,7 @@ export default function GameOrganizationJoinOutcomeChecklist(rows) {
       let tmp4Result = null;
       const tmp5 = content;
       if (null != subtitle) {
-        const obj4 = { variant: "body-md/normal", color: "text-default", children: subtitle };
+        const obj4 = { variant: "body-md/normal", color: "text-subtle", children: subtitle };
         tmp4Result = tmp4(Text_Text.Text, obj4);
       }
       items1[1] = tmp4Result;
@@ -90,6 +90,6 @@ export default function GameOrganizationJoinOutcomeChecklist(rows) {
       return hasOwnProperty(Stack, obj, key);
     })
   };
-  let Stack = rows(5709).Stack;
+  let Stack = rows(5761).Stack;
   return closure_4(Stack, obj);
 };

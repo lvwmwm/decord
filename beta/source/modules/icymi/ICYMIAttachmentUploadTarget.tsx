@@ -1,10 +1,10 @@
-// Module ID: 6568
-// Function ID: 6569
+// Module ID: 6621
+// Function ID: 6622
 // Name: ICYMIAttachmentUploadTarget
-// Dependencies: [1071, 6519, 2]
+// Dependencies: [1071, 6571, 2]
 
-// Module 6568 (ICYMIAttachmentUploadTarget)
-import UploadUtils from "UploadUtils" /* 6519 */;
+// Module 6621 (ICYMIAttachmentUploadTarget)
+import UploadUtils from "UploadUtils" /* 6571 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

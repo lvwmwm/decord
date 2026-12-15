@@ -1,12 +1,12 @@
-// Module ID: 20179
-// Function ID: 20180
+// Module ID: 20395
+// Function ID: 20396
 // Name: reportMalformedStorageValues
-// Dependencies: [5067, 1244, 2]
+// Dependencies: [5123, 1244, 2]
 // Exports: default
 
-// Module 20179 (reportMalformedStorageValues)
+// Module 20395 (reportMalformedStorageValues)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import _mod5067 from "module_5067" /* 5067 */;
+import _mod5123 from "module_5123" /* 5123 */;
 import size from "module_2" /* 2 */;
 
 let c3 = false;
@@ -16,9 +16,9 @@ export default function reportMalformedStorageValues(source) {
   let obj3;
   const tmp = c3;
   if (!tmp) {
-    const Stats = _mod5067.Stats;
+    const Stats = _mod5123.Stats;
     const malformedValueCountResult = Stats.malformedValueCount();
-    const Stats2 = _mod5067.Stats;
+    const Stats2 = _mod5123.Stats;
     const malformedEntryCountResult = Stats2.malformedEntryCount();
     const tmp6 = 0 === malformedValueCountResult && 0 === malformedEntryCountResult;
     if (!tmp6) {

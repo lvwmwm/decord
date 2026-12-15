@@ -1,11 +1,11 @@
-// Module ID: 13135
-// Function ID: 13136
+// Module ID: 13249
+// Function ID: 13250
 // Name: MobileMarkdownPreviewExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 // Exports: useIsMobileMarkdownPreviewEnabled
 
-// Module 13135 (MobileMarkdownPreviewExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 13249 (MobileMarkdownPreviewExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-12-mobile-markdown-preview", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

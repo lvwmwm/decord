@@ -1,14 +1,14 @@
-// Module ID: 12906
-// Function ID: 12907
+// Module ID: 13016
+// Function ID: 13017
 // Name: openCustomKeyboard
-// Dependencies: [1503, 7353, 5778, 12901, 2]
+// Dependencies: [1504, 7408, 5830, 13011, 2]
 // Exports: default
 
-// Module 12906 (openCustomKeyboard)
-import KeyboardUIStore from "KeyboardUIStore" /* 1503 */;
-import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5778 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7353 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12901 */;
+// Module 13016 (openCustomKeyboard)
+import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
+import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5830 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7408 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13011 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/openCustomKeyboard.android.tsx");

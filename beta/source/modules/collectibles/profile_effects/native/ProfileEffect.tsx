@@ -1,24 +1,24 @@
-// Module ID: 8757
-// Function ID: 8758
+// Module ID: 8832
+// Function ID: 8833
 // Name: ProfileEffect
-// Dependencies: [32, 19, 17, 5189, 2123, 21, 5188, 1499, 8758, 8759, 8760, 8762, 504, 1091, 8763, 8761, 5906, 8764, 2]
+// Dependencies: [32, 19, 17, 5245, 2124, 21, 5244, 1500, 8833, 8834, 8835, 8837, 504, 1091, 8838, 8836, 5958, 8839, 2]
 // Exports: default, usePreloadProfileEffect
 
-// Module 8757 (ProfileEffect)
+// Module 8832 (ProfileEffect)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import utils from "utils" /* 8758 */;
-import profile_effects_constants from "profile_effects/constants" /* 8759 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 8760 */;
-import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8763 */;
-import useProfileEffectDefault from "useProfileEffect" /* 8764 */;
+import utils from "utils" /* 8833 */;
+import profile_effects_constants from "profile_effects/constants" /* 8834 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 8835 */;
+import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8838 */;
+import useProfileEffectDefault from "useProfileEffect" /* 8839 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
-import createStyles from "createStyles" /* 5188 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -51,7 +51,7 @@ function StaticEffect(useThumbnail) {
   ({ thumbnailPreviewSrc, accessibilityLabel } = profileEffect);
   [tmp3, c0] = thumbnailUrlOverride.useState(0);
   _slicedToArray(thumbnailUrlOverride.useState(0), 2);
-  const height = reducedMotionSrc(1499)().height;
+  const height = reducedMotionSrc(1500)().height;
   const callback = thumbnailUrlOverride.useCallback((nativeEvent) => {
     closure_0(nativeEvent.nativeEvent.layout.width);
   }, []);
@@ -78,7 +78,7 @@ function StaticEffect(useThumbnail) {
     const obj2 = { style: tmp.profileEffects, pointerEvents: "none", onLayout: callback };
   } else {
     obj3 = { style: tmp.profileEffects, pointerEvents: "none", onLayout: callback, children: null };
-    tmp4(5906);
+    tmp4(5958);
     if (useThumbnail) {
       reducedMotionSrc = thumbnailUrlOverride;
     }

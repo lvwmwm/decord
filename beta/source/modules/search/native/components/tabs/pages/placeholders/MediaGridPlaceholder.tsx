@@ -1,23 +1,23 @@
-// Module ID: 19414
-// Function ID: 19415
+// Module ID: 19610
+// Function ID: 19611
 // Name: MediaGridPlaceholder
-// Dependencies: [19, 17, 9037, 21, 5188, 575, 19413, 1658, 19415, 12, 5710, 1113, 13214, 19416, 2]
+// Dependencies: [19, 17, 9111, 21, 5244, 575, 19609, 1659, 19611, 12, 5762, 1113, 13328, 19612, 2]
 // Exports: RecentsMediaGridPlaceholder, default
 
-// Module 19414 (MediaGridPlaceholder)
+// Module 19610 (MediaGridPlaceholder)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13214 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19413 */;
-import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19415 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13328 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19609 */;
+import GridItemPlaceholderDefault from "GridItemPlaceholder" /* 19611 */;
 import react from "react" /* 19 */;
-import SearchConstants from "SearchConstants" /* 9037 */;
+import SearchConstants from "SearchConstants" /* 9111 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -47,7 +47,7 @@ export default function MediaGridPlaceholderItem(arg0) {
   const placeholderAnimatedStyle = obj.usePlaceholderAnimatedStyle(true);
   const obj2 = { style: items, pointerEvents: "none", children: metroImportDefault(GridItemPlaceholderDefault, { height: size, width: size, style: containerStyle }) };
   items = [containerStyle, placeholderAnimatedStyle];
-  View = _modDef1658.View;
+  View = _modDef1659.View;
   return metroImportDefault(View, obj2);
 };
 export function RecentsMediaGridPlaceholder(visible) {
@@ -85,7 +85,7 @@ export function RecentsMediaGridPlaceholder(visible) {
   items2[2] = placeholderAnimatedStyle;
   const obj3 = { style: tmp.section, children: items3 };
   const obj4 = { style: tmp.sectionItem, children: closure_7(Text, obj5) };
-  View = numRows(1658).View;
+  View = numRows(1659).View;
   obj5 = { style: tmp.sectionText, maxFontSizeMultiplier: 2, accessibilityRole: "header", variant: "body-sm/semibold", color: "interactive-text-default", children: intl.string(intl3.t.LBYpDH) };
   Text = Text_Text.Text;
   intl = intl3.intl;

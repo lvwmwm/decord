@@ -1,27 +1,27 @@
-// Module ID: 18433
-// Function ID: 18434
+// Module ID: 18585
+// Function ID: 18586
 // Name: GameCommunityMultiGuildUpsellCard
-// Dependencies: [5, 32, 19, 17, 5189, 5121, 5059, 1071, 21, 5188, 575, 504, 1416, 1451, 1499, 8938, 8937, 6582, 6586, 1113, 8768, 5906, 9320, 1188, 5710, 5724, 9991, 8041, 7851, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 5177, 5115, 1071, 21, 5244, 575, 504, 1416, 1450, 1500, 9012, 9011, 6635, 6639, 1113, 8843, 5958, 9394, 1188, 5762, 5776, 10052, 8106, 7913, 2]
 // Exports: default
 
-// Module 18433 (GameCommunityMultiGuildUpsellCard)
+// Module 18585 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7851 */;
-import IconButton2 from "IconButton" /* 8041 */;
-import transitionToGuild from "transitionToGuild" /* 8938 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7913 */;
+import IconButton2 from "IconButton" /* 8106 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import LurkingStore from "LurkingStore" /* 5121 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import LurkingStore from "LurkingStore" /* 5177 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;
@@ -36,7 +36,6 @@ let obj5;
 let obj6;
 let obj7;
 let obj8;
-let obj9;
 let size;
 let size1;
 let size2;
@@ -47,17 +46,16 @@ const View = react_native.View;
 ({ GuildFeatures: c10, JoinGuildSources: unpackModuleId } = Constants);
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { card: obj2, bannerContainer: obj3, banner: { flex: 1 }, content: obj4, guildIconContainer: { position: "absolute", top: 58, left: 16 }, guildIcon: size, guildNameRow: obj5, guildBadge: obj6, guildName: { flex: 1, minWidth: 0 }, description: obj7, memberCounts: obj8, memberCount: obj9, dot: size1, dotOnline: size2, dismissButton: size3 };
+let obj = { card: obj2, bannerContainer: obj3, banner: { flex: 1 }, content: obj4, guildIconContainer: { position: "absolute", top: 58, left: 16 }, guildIcon: size, guildNameRow: obj5, guildBadge: obj6, guildName: { flex: 1, minWidth: 0 }, description: obj7, memberCounts: obj8, memberCount: { display: "flex", flexDirection: "row", alignItems: "center", flexShrink: 1, minWidth: 0, gap: 6 }, memberCountText: { flexShrink: 1 }, dot: size1, dotOnline: size2, dismissButton: size3 };
 obj2 = { backgroundColor: nativeDefault.colors.BG_SURFACE_RAISED, borderColor: nativeDefault.colors.BORDER_MUTED, borderWidth: 1, borderRadius: nativeDefault.radii.lg, overflow: "hidden", flex: 1, marginBottom: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
 obj3 = { height: 88, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT };
-obj4 = { flex: 1, justifyContent: "space-between", marginTop: 32, marginBottom: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_12 };
+obj4 = { flexGrow: 1, justifyContent: "space-between", marginTop: 32, marginBottom: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_12 };
 size = { width: 56, height: 56, borderRadius: nativeDefault.radii.lg };
 obj5 = { flexDirection: "row", alignItems: "center", marginBottom: nativeDefault.space.PX_4 };
 obj6 = { marginRight: nativeDefault.space.PX_8 };
 obj7 = { marginBottom: nativeDefault.space.PX_8 };
-obj8 = { flexDirection: "row", gap: nativeDefault.space.PX_16 };
-obj9 = { display: "flex", flexDirection: "row", alignItems: "center", marginBottom: nativeDefault.space.PX_12, gap: 6 };
+obj8 = { flexDirection: "row", flexWrap: "wrap", columnGap: nativeDefault.space.PX_16, rowGap: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_12 };
 size1 = { width: 12, height: 12, borderRadius: 6, backgroundColor: nativeDefault.colors.TEXT_STATUS_OFFLINE };
 size2 = { width: 12, height: 12, borderRadius: 6, backgroundColor: nativeDefault.colors.TEXT_STATUS_ONLINE };
 size3 = { position: "absolute", top: 8, right: 8, width: 2 * nativeDefault.radii.lg, height: 2 * nativeDefault.radii.lg, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, alignItems: "center", justifyContent: "center" };
@@ -193,7 +191,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -264,7 +262,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
           closure_129_4(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp37) {
         onDismiss = tmp37;
         if (0 === c3) {
@@ -342,34 +340,38 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
   }
   items11[1] = tmp16Result3;
   items12 = [tmp14(tmp15, { children: items11 }), ];
-  let tmp14Result = num > 0;
-  const obj16 = { style: tmp.memberCounts, children: items14 };
-  if (tmp14Result) {
-    const obj17 = { style: tmp.memberCount, children: items13 };
-    const obj18 = { style: tmp.dotOnline };
-    items13 = [tmp16(tmp15, obj18), ];
-    const obj19 = { variant: "body-xs/medium", color: "text-subtle", children: intl.format(tmp4(onDismiss[19]).t["LC+S+m"], obj20) };
-    const Text = tmp4(tmp5[24]).Text;
-    intl = tmp4(tmp5[19]).intl;
-    obj20 = { membersOnline: num };
-    items13[1] = closure_12(Text, obj19);
-    tmp14Result = tmp14(tmp15, obj17);
+  let tmp14Result4 = num > 0 || num2 > 0;
+  if (tmp14Result4) {
+    let tmp14Result = num > 0;
+    const obj16 = { style: tmp.memberCounts, children: items14 };
+    if (tmp14Result) {
+      const obj17 = { style: tmp.memberCount, children: items13 };
+      const obj18 = { style: tmp.dotOnline };
+      items13 = [tmp16(tmp15, obj18), ];
+      const obj19 = { variant: "body-xs/medium", color: "text-subtle", style: tmp.memberCountText, children: intl.format(tmp4(onDismiss[19]).t["LC+S+m"], obj20) };
+      const Text = tmp4(tmp5[24]).Text;
+      intl = tmp4(tmp5[19]).intl;
+      obj20 = { membersOnline: num };
+      items13[1] = closure_12(Text, obj19);
+      tmp14Result = tmp14(tmp15, obj17);
+    }
+    items14 = [tmp14Result, ];
+    let tmp14Result3 = num2 > 0;
+    if (tmp14Result3) {
+      const obj21 = { style: tmp.memberCount, children: items15 };
+      const obj22 = { style: tmp.dot };
+      items15 = [tmp16(tmp15, obj22), ];
+      const obj23 = { variant: "body-xs/medium", color: "text-subtle", style: tmp.memberCountText, children: intl2.format(tmp4(onDismiss[19]).t.zRl6XR, obj24) };
+      const Text2 = tmp4(tmp5[24]).Text;
+      intl2 = tmp4(tmp5[19]).intl;
+      obj24 = { count: num2 };
+      items15[1] = closure_12(Text2, obj23);
+      tmp14Result3 = tmp14(tmp15, obj21);
+    }
+    items14[1] = tmp14Result3;
+    tmp14Result4 = tmp14(tmp15, obj16);
   }
-  items14 = [tmp14Result, ];
-  let tmp14Result2 = num2 > 0;
-  if (tmp14Result2) {
-    const obj21 = { style: tmp.memberCount, children: items15 };
-    const obj22 = { style: tmp.dot };
-    items15 = [tmp16(tmp15, obj22), ];
-    const obj23 = { variant: "body-xs/medium", color: "text-subtle", children: intl2.format(tmp4(onDismiss[19]).t.zRl6XR, obj24) };
-    const Text2 = tmp4(tmp5[24]).Text;
-    intl2 = tmp4(tmp5[19]).intl;
-    obj24 = { count: num2 };
-    items15[1] = closure_12(Text2, obj23);
-    tmp14Result2 = tmp14(tmp15, obj21);
-  }
-  items14[1] = tmp14Result2;
-  const items16 = [tmp14(tmp15, obj16), ];
+  const items16 = [tmp14Result4, ];
   const Button = tmp4(tmp5[25]).Button;
   if (stateFromStores1) {
     const obj25 = { variant: "active", size: "md", text: intl5.string(tmp4(onDismiss[19]).t.KLOhbO), accessibilityLabel: intl6.formatToPlainString(tmp4(onDismiss[19]).t["3IpLLa"], obj26), onPress: callback, grow: true };

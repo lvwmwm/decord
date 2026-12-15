@@ -1,12 +1,12 @@
-// Module ID: 14854
-// Function ID: 14855
+// Module ID: 14972
+// Function ID: 14973
 // Name: MessageActivityInviteCoverImageStore
-// Dependencies: [1458, 504, 572, 2]
+// Dependencies: [1457, 504, 572, 2]
 
-// Module 14854 (MessageActivityInviteCoverImageStore)
+// Module 14972 (MessageActivityInviteCoverImageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1458 */;
+import LRUCacheDefault from "LRUCache" /* 1457 */;
 import size from "module_2" /* 2 */;
 
 const React = new LRUCacheDefault({ max: 500 });

@@ -1,17 +1,17 @@
-// Module ID: 14602
-// Function ID: 14603
+// Module ID: 14717
+// Function ID: 14718
 // Name: useConversationsHeaderButton
-// Dependencies: [5, 19, 8372, 5755, 11878, 1092, 11896, 11876, 504, 14603, 11879, 11881, 1113, 2]
+// Dependencies: [5, 19, 11992, 5807, 11994, 1092, 12012, 11991, 504, 14718, 11995, 11997, 1113, 2]
 // Exports: useConversationsHeaderButton
 
-// Module 14602 (useConversationsHeaderButton)
+// Module 14717 (useConversationsHeaderButton)
 import intl2 from "intl" /* 1113 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 11876 */;
-import PaperIcon from "PaperIcon" /* 14603 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 11991 */;
+import PaperIcon from "PaperIcon" /* 14718 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8372 */;
-import ConversationConstants from "ConversationConstants" /* 5755 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 11992 */;
+import ConversationConstants from "ConversationConstants" /* 5807 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,7 +53,7 @@ export function useConversationsHeaderButton(channel) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -98,7 +98,7 @@ export function useConversationsHeaderButton(channel) {
           ref = 0;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp17) {
         if (0 === ref) {
           c3 = 3;
@@ -156,10 +156,10 @@ export function useConversationsHeaderButton(channel) {
   const items7 = [channel.id];
   const tmpResult4 = tmp(tmp2[8]);
   const stateFromStores1 = tmpResult4.useStateFromStores(items6, () => {
-    const channelConversations = ChannelConversationsStore.getChannelConversations(channel.id);
+    const conversationIds = ChannelConversationsStore.getConversationIds(channel.id);
     let num;
-    if (channelConversations != null) {
-      num = channelConversations.length;
+    if (conversationIds != null) {
+      num = conversationIds.length;
     }
     if (num == null) {
       num = 0;

@@ -1,21 +1,23 @@
-// Module ID: 15327
-// Function ID: 15328
+// Module ID: 15448
+// Function ID: 15449
 // Name: GameOrganizationInviteActionSheet
-// Dependencies: [19, 17, 15269, 5059, 21, 5188, 575, 10663, 15328, 15329, 504, 5717, 1266, 15325, 1113, 2680, 7653, 5709, 5710, 7366, 15330, 15331, 2]
+// Dependencies: [19, 17, 5115, 11589, 21, 5244, 575, 10737, 15449, 15450, 504, 5769, 1266, 15444, 15447, 1113, 2685, 7709, 5761, 5762, 7421, 15451, 15452, 2]
 // Exports: default
 
-// Module 15327 (GameOrganizationInviteActionSheet)
+// Module 15448 (GameOrganizationInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5717 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10663 */;
-import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15328 */;
-import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15329 */;
+import _modDef2685 from "module_2685" /* 2685 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10737 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15447 */;
+import useGameOrganizationInviteSuggestionsDefault from "useGameOrganizationInviteSuggestions" /* 15449 */;
+import useLinkedGameOrganizationInviteSenderDefault from "useLinkedGameOrganizationInviteSender" /* 15450 */;
 import react from "react" /* 19 */;
-import GameOrganizationStore from "GameOrganizationStore" /* 15269 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -34,6 +36,7 @@ function Loading() {
   return tmp(View, { children });
 }
 const View = react_native.View;
+const days = GameOrganizationInviteConstants.GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let obj = { header: obj2, centeredText: { textAlign: "center" } };
 obj2 = { paddingTop: nativeDefault.space.PX_16 };
@@ -41,33 +44,31 @@ let closure_8 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationInviteActionSheet.tsx");
 
 export default function GameOrganizationInviteActionSheet(guildId) {
-  let EnTIIr;
   let Stack;
   let applicationId;
-  let cRK6SQ;
-  let formatToPlainString2Result;
-  let formatToPlainString3;
-  let formatToPlainString4;
+  let formatToPlainStringResult;
   let gameOrganizationId;
   let getSendState;
   let handleInvite;
   let hasNoFriends;
   let intl3;
+  let intl4;
+  let intl5;
+  let intl6;
   let isLoading;
+  let items1;
+  let items2;
   let items3;
-  let items4;
+  let obj14;
   let obj3;
   let obj7;
   let search;
-  let str2;
-  let str3;
-  let str4;
-  let tmp14Result;
+  let tmp14Result2;
   let users;
   guildId = guildId.guildId;
   const source = guildId.source;
   const tmp = closure_8();
-  ({ users, isLoading, hasNoFriends, search } = useGameOrganizationInviteSuggestionsDefault());
+  ({ isLoading, hasNoFriends, users, search } = useGameOrganizationInviteSuggestionsDefault());
   useGameOrganizationInviteSuggestionsDefault();
   ({ getSendState, handleInvite } = useLinkedGameOrganizationInviteSenderDefault(guildId, source));
   useLinkedGameOrganizationInviteSenderDefault(guildId, source);
@@ -96,71 +97,59 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     gameOrganizationId = stateFromStores.gameOrganizationId;
   }
   tmp8(obj2);
-  const tmp6Result = guildId(15325);
+  const tmp6Result = guildId(15444);
   const data = tmp6Result.useLinkedGameOrganization(guildId).data;
-  const items1 = [GameOrganizationStore];
-  const items2 = [guildId];
-  const tmp6Result2 = guildId(504);
-  const stateFromStores1 = tmp6Result2.useStateFromStores(items1, () => GameOrganizationStore.getDisplayNounByGuildId(guildId), items2);
+  const tmp12 = useLinkedGameOrganizationDisplayNounDefault(guildId);
   if (null != data) {
     const intl2 = tmp6(1113).intl;
-    const formatToPlainString2 = intl2.formatToPlainString;
-    const obj4 = { orgName: data.name, displayNoun: str2 };
-    str2 = stateFromStores1;
-    const VGOQ4v = tmp2(2680).VGOQ4v;
-    if (stateFromStores1 == null) {
-      str2 = "other";
-    }
-    formatToPlainString2Result = formatToPlainString2(VGOQ4v, obj4);
+    const obj4 = { orgName: data.name, displayNoun: tmp12 };
+    formatToPlainStringResult = intl2.formatToPlainString(tmp2(2685).VGOQ4v, obj4);
   } else {
     const intl = tmp6(1113).intl;
-    const formatToPlainString = intl.formatToPlainString;
-    let str = stateFromStores1;
-    const BBk7Qw = tmp2(2680).BBk7Qw;
-    if (stateFromStores1 == null) {
-      str = "other";
-    }
-    const obj5 = { displayNoun: str };
-    formatToPlainString2Result = formatToPlainString(BBk7Qw, obj5);
+    const obj5 = { displayNoun: tmp12 };
+    formatToPlainStringResult = intl.formatToPlainString(tmp2(2685).BBk7Qw, obj5);
   }
-  const obj6 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: intl3.string(guildId(1113).t.cpT0Cq), header: closure_7(Stack, obj7), children: tmp14Result };
-  const ActionSheet = tmp6(7653).ActionSheet;
+  const obj6 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: intl3.string(guildId(1113).t.cpT0Cq), header: closure_7(Stack, obj7), children: tmp14Result2 };
+  const ActionSheet = tmp6(7709).ActionSheet;
   intl3 = tmp6(1113).intl;
-  obj7 = { spacing: nativeDefault.space.PX_16, style: tmp.header, children: items4 };
-  Stack = tmp6(5709).Stack;
-  const obj8 = { spacing: nativeDefault.space.PX_4, children: items3 };
-  const Stack2 = tmp6(5709).Stack;
-  const obj9 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: formatToPlainString3(EnTIIr, { displayNoun: str3 }) };
-  const Heading = tmp6(5710).Heading;
-  const intl4 = tmp6(1113).intl;
-  formatToPlainString3 = intl4.formatToPlainString;
-  str3 = stateFromStores1;
-  EnTIIr = tmp2(2680).EnTIIr;
-  if (stateFromStores1 == null) {
-    str3 = "other";
+  obj7 = { spacing: nativeDefault.space.PX_16, style: tmp.header, children: items2 };
+  Stack = tmp6(5761).Stack;
+  const obj8 = { spacing: nativeDefault.space.PX_4, children: items1 };
+  const Stack2 = tmp6(5761).Stack;
+  const obj9 = { variant: "heading-md/semibold", color: "text-strong", style: tmp.centeredText, children: intl4.formatToPlainString(_modDef2685.EnTIIr, { displayNoun: tmp12 }) };
+  const Heading = tmp6(5762).Heading;
+  intl4 = tmp6(1113).intl;
+  items1 = [closure_6(Heading, obj9), ];
+  const obj10 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.centeredText, children: formatToPlainStringResult };
+  items1[1] = closure_6(guildId(5762).Text, obj10);
+  items2 = [closure_7(Stack2, obj8), ];
+  const obj11 = { spacing: nativeDefault.space.PX_8, children: items3 };
+  const Stack3 = tmp6(5761).Stack;
+  const obj12 = { size: "md", round: true, onChange: search, placeholder: intl5.formatToPlainString(_modDef2685.cRK6SQ, { displayNoun: tmp12 }) };
+  const SearchBar = tmp6(7421).SearchBar;
+  intl5 = tmp6(1113).intl;
+  items3 = [closure_6(SearchBar, obj12), ];
+  let tmp14Result = null;
+  if (!isLoading) {
+    tmp14Result = null;
+    if (!hasNoFriends) {
+      const obj13 = { variant: "body-sm/normal", color: "text-subtle", children: intl6.formatToPlainString(_modDef2685.yKyx41, obj14) };
+      const Text = tmp6(5762).Text;
+      intl6 = tmp6(1113).intl;
+      obj14 = { days };
+      tmp14Result = tmp14(Text, obj13);
+    }
   }
-  items3 = [closure_6(Heading, obj9), ];
-  const obj10 = { variant: "body-sm/medium", color: "text-muted", style: tmp.centeredText, children: formatToPlainString2Result };
-  items3[1] = closure_6(guildId(5710).Text, obj10);
-  items4 = [closure_7(Stack2, obj8), ];
-  const obj11 = { size: "md", round: true, onChange: search, placeholder: formatToPlainString4(cRK6SQ, { displayNoun: str4 }) };
-  const SearchBar = tmp6(7366).SearchBar;
-  const intl5 = tmp6(1113).intl;
-  formatToPlainString4 = intl5.formatToPlainString;
-  str4 = stateFromStores1;
-  cRK6SQ = tmp2(2680).cRK6SQ;
-  if (stateFromStores1 == null) {
-    str4 = "other";
-  }
-  items4[1] = closure_6(SearchBar, obj11);
+  items3[1] = tmp14Result;
+  items2[1] = closure_7(Stack3, obj11);
   if (isLoading) {
-    tmp14Result = tmp14(Loading, {});
+    tmp14Result2 = tmp14(Loading, {});
   } else if (hasNoFriends) {
-    const obj12 = { displayNoun: stateFromStores1 };
-    tmp14Result = tmp14(tmp2(15330), obj12);
+    const obj15 = { displayNoun: tmp12 };
+    tmp14Result2 = tmp14(tmp2(15451), obj15);
   } else {
-    const obj13 = { users, getSendState, onInvite: handleInvite };
-    tmp14Result = tmp14(tmp2(15331), obj13);
+    const obj16 = { users, getSendState, onInvite: handleInvite };
+    tmp14Result2 = tmp14(tmp2(15452), obj16);
   }
   return closure_6(ActionSheet, obj6);
 };

@@ -1,16 +1,16 @@
-// Module ID: 16245
-// Function ID: 16246
+// Module ID: 16376
+// Function ID: 16377
 // Name: AccessibilitySystemFeatures
-// Dependencies: [17, 5189, 1365, 16246, 11591, 1258, 16247, 2]
+// Dependencies: [17, 5245, 1365, 16377, 11695, 1258, 16378, 2]
 
-// Module 16245 (AccessibilitySystemFeatures)
+// Module 16376 (AccessibilitySystemFeatures)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AccessibilityConstants from "AccessibilityConstants" /* 1365 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11591 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16246 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16247 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16377 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16378 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 let closure_8;
@@ -265,6 +265,7 @@ let obj = {
     }
   },
   handleAppStateChange(arg0) {
+    let constants;
     if ("active" === arg0) {
       const tmp = _false;
       let result = _false.isReduceMotionEnabled();

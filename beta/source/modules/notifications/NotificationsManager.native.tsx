@@ -1,25 +1,25 @@
-// Module ID: 20293
-// Function ID: 20294
+// Module ID: 20510
+// Function ID: 20511
 // Name: NotificationsManager
-// Dependencies: [5, 5122, 502, 5037, 6048, 13306, 1071, 6529, 13311, 5619, 20294, 2124, 1266, 2174, 6543, 13313, 10835, 1258, 1381, 7565, 17530, 1091, 2]
+// Dependencies: [5, 5178, 502, 5093, 6100, 13420, 1071, 6582, 13425, 5671, 20511, 2125, 1266, 2175, 6596, 13427, 10929, 1258, 1381, 7620, 17675, 1091, 2]
 
-// Module 20293 (NotificationsManager)
+// Module 20510 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import _modDef2174 from "module_2174" /* 2174 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6529 */;
-import react_nativeDefault from "react-native" /* 6543 */;
-import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13306 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13313 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import _modDef2175 from "module_2175" /* 2175 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
+import react_nativeDefault from "react-native" /* 6596 */;
+import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13420 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13427 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5122 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6048 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13311 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13425 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 const PushNotificationPermissionStore = PushNotificationPermissionStore2;
@@ -36,7 +36,7 @@ function haveNotSeenPromptSince(arg0, arg1) {
   if (!tmp2) {
     let tmp4;
     if (items.includes(arg0)) {
-      obj = _modDef2174();
+      obj = _modDef2175();
       tmp4 = obj.diff(tmp, "days") >= 1;
     }
     tmp2 = tmp4;
@@ -60,7 +60,7 @@ let obj = function _shouldShowPrompt() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -122,7 +122,7 @@ obj = function _shouldShowReactivationPrompt() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -180,7 +180,7 @@ function showPrompt(arg0, arg1, arg2) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj2 = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT, impressionProperties: { action_location: location }, location };
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(20294, dependencyMap.paths);
+    const tmp3 = asyncRequire(20511, dependencyMap.paths);
     openLazy(tmp3, gesture, obj2);
   }, arg2);
 }
@@ -202,7 +202,7 @@ obj = function _logNotificationPermissionStatus2() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -248,7 +248,7 @@ obj = function _logNotificationPermissionStatus2() {
           }
           track(NOTIFICATION_PERMISSION_STATUS, obj7);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         c3 = 3;
@@ -302,7 +302,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -345,7 +345,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
             return obj;
           } else {
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp7) {
           c2 = 3;
@@ -354,6 +354,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
       }
     });
     _asyncToGenerator(async (arg0) => {
+      let constants;
       let constants2;
       let author = arg0;
       let c3 = 0;
@@ -371,7 +372,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -392,7 +393,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
                 ({ message: c0, optimistic: c1, isPushNotification: c2, sendMessageOptions: c3 } = closure_0);
                 c3 = 1;
                 c4 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
             } else {
               let tmp5;
@@ -422,7 +423,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
                     }
                   }
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else if (arg0 === 1) {
                 c4 = 3;
@@ -451,6 +452,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
       return closure_0(...arguments);
     };
     _asyncToGenerator(async (arg0) => {
+      let constants;
       let constants2;
       let constants3;
       let invite = arg0;
@@ -466,7 +468,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -485,7 +487,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
                 invite = invite.invite;
                 c4 = 1;
                 c5 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
             } else {
               let tmp5;
@@ -516,7 +518,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
                     }
                   }
                   c5 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else if (2 === c4) {
                 if (arg0 === 1) {
@@ -561,63 +563,98 @@ class NotificationsManager extends AutomaticLifecycleManager {
       return closure_0(...arguments);
     };
     _asyncToGenerator(async (arg0) => {
-      let closure_1;
-      let closure_2;
+      let constants;
       let constants2;
       let constants3;
       let relationship = arg0;
       let c3 = 0;
       let c4 = 0;
       const iter = (async (arg0, value) => {
-        let tmp5;
-        if (1 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            return { value, done: true };
-          } else {
-            tmp5 = relationship.type === constants2.PENDING_OUTGOING;
-            if (tmp5) {
-              c3 = 2;
-              c4 = 1;
-              const obj5 = { value: closure_1_18(constants.FRIEND_REQUEST_SENT), done: false };
-              return obj5;
-            }
-          }
-        } else if (2 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            return { value, done: true };
-          } else {
-            tmp5 = value;
-            if (!tmp5) {
-              c3 = 3;
-              c4 = 1;
-              const obj7 = { value: closure_1_20(constants.FRIEND_REQUEST_SENT), done: false };
-              return obj7;
-            }
-          }
-        } else if (arg0 === 1) {
+        if (c4 === 2) {
           c4 = 3;
-          throw value;
-        } else {
-          tmp5 = value;
-          if (arg0 === 2) {
-            c4 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
             return { value, done: true };
+          } else {
+            return { value: "JSON", done: "JSON" };
+          }
+        } else {
+          try {
+            c4 = 2;
+            if (0 === c3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                return { value, done: true };
+              } else {
+                closure_2 = tmp4;
+                closure_1 = tmp;
+                relationship = undefined;
+                relationship = relationship.relationship;
+                c3 = 1;
+                c4 = 1;
+                return { value: "formatToPlainString", done: null };
+              }
+            } else {
+              let tmp5;
+              if (1 === c3) {
+                if (arg0 === 1) {
+                  c4 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c4 = 3;
+                  return { value, done: true };
+                } else {
+                  tmp5 = relationship.type === constants2.PENDING_OUTGOING;
+                  if (tmp5) {
+                    c3 = 2;
+                    c4 = 1;
+                    const obj5 = { value: closure_1_18(constants.FRIEND_REQUEST_SENT), done: false };
+                    return obj5;
+                  }
+                }
+              } else if (2 === c3) {
+                if (arg0 === 1) {
+                  c4 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c4 = 3;
+                  return { value, done: true };
+                } else {
+                  tmp5 = value;
+                  if (!tmp5) {
+                    c3 = 3;
+                    c4 = 1;
+                    const obj7 = { value: closure_1_20(constants.FRIEND_REQUEST_SENT), done: false };
+                    return obj7;
+                  }
+                }
+              } else if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else {
+                tmp5 = value;
+                if (arg0 === 2) {
+                  c4 = 3;
+                  return { value, done: true };
+                }
+              }
+              if (tmp5) {
+                closure_1_23(constants.FRIEND_REQUEST_SENT, constants3.FRIEND_REQUEST_SENT, 100);
+              }
+              c4 = 3;
+              return { value: "JSON", done: "JSON" };
+            }
+          } catch (tmp18) {
+            c4 = 3;
+            throw tmp18;
           }
         }
-        if (tmp5) {
-          closure_1_23(constants.FRIEND_REQUEST_SENT, constants3.FRIEND_REQUEST_SENT, 100);
-        }
-        await "JSON";
-        relationship = relationship.relationship;
-        return "formatToPlainString";
       })();
       iter.next();
       return iter;
@@ -637,7 +674,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -659,7 +696,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
               closure_2 = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             if (1 === c3) {
@@ -701,7 +738,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
                 return obj;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
             if (state === closure_0(closure_2[21]).AppStates.ACTIVE) {
               c3 = 3;
@@ -732,7 +769,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -766,7 +803,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
             obj = tmp(c2[15]);
             const result = obj.updateNotificationAuthorizationStatus(tmp);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           c3 = 3;

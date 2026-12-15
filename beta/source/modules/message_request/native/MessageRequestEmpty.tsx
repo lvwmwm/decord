@@ -1,13 +1,13 @@
-// Module ID: 19682
-// Function ID: 19683
+// Module ID: 19886
+// Function ID: 19887
 // Name: MessageRequestEmpty
-// Dependencies: [19, 21, 1188, 19683, 2]
+// Dependencies: [19, 21, 1188, 19887, 2]
 // Exports: default
 
-// Module 19682 (MessageRequestEmpty)
+// Module 19886 (MessageRequestEmpty)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
-import Pending from "Pending" /* 19683 */;
+import PendingIllustration from "PendingIllustration" /* 19887 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,5 +17,5 @@ const result = size.fileFinishedImporting("modules/message_request/native/Messag
 export default function MessageRequestEmpty(bodyText) {
   bodyText = bodyText.bodyText;
   const EmptyState = native.EmptyState;
-  return <EmptyState Illustration={Pending.Pending} body={bodyText} />;
+  return <EmptyState Illustration={PendingIllustration.PendingIllustration} body={bodyText} />;
 };

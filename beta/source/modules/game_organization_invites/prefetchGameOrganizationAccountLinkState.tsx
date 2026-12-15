@@ -1,21 +1,22 @@
-// Module ID: 12276
-// Function ID: 12277
+// Module ID: 12397
+// Function ID: 12398
 // Name: prefetchGameOrganizationAccountLinkState
-// Dependencies: [5, 2170, 7554, 11489, 11490, 7613, 7617, 7620, 2]
+// Dependencies: [5, 2171, 7609, 11588, 11589, 7668, 7672, 7675, 2]
 // Exports: default
 
-// Module 12276 (prefetchGameOrganizationAccountLinkState)
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7554 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7613 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11490 */;
+// Module 12397 (prefetchGameOrganizationAccountLinkState)
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7609 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11489 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11588 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, invite;
 
 let obj = function _prefetchGameOrganizationAccountLinkState() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj2;
     let closure_0 = arg0;
@@ -29,7 +30,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -70,7 +71,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         } else if (1 === c5) {
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -98,7 +99,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
           }
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp17) {
         if (0 === c4) {
           c6 = 3;

@@ -1,15 +1,15 @@
-// Module ID: 10022
-// Function ID: 10023
+// Module ID: 10095
+// Function ID: 10096
 // Name: PremiumFeatureUpsellUtils
-// Dependencies: [1071, 6692, 9959, 1244, 1091, 2]
+// Dependencies: [1071, 6747, 10034, 1244, 1091, 2]
 // Exports: getAnalyticsPage, getUpsellType, isExpressionPickerUpsellFeature, isSoundboardSectionNitroLocked
 
-// Module 10022 (PremiumFeatureUpsellUtils)
+// Module 10095 (PremiumFeatureUpsellUtils)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import SoundboardTypes from "SoundboardTypes" /* 6692 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9959 */;
+import SoundboardTypes from "SoundboardTypes" /* 6747 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10034 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsPages = Constants.AnalyticsPages;
@@ -36,10 +36,6 @@ export function getAnalyticsPage(featureName) {
     return AnalyticsPages.PREMIUM_UPSELL_FILE_UPLOAD;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.SOUNDBOARD_EVERYWHERE === featureName) {
     return AnalyticsPages.PREMIUM_UPSELL_SOUNDBOARD_EVERYWHERE;
-  } else if (EntitlementFeatureNames.EntitlementFeatureNames.CLIENT_THEMES === featureName) {
-    return AnalyticsPages.PREMIUM_UPSELL_CLIENT_THEMES;
-  } else if (EntitlementFeatureNames.EntitlementFeatureNames.APP_ICONS === featureName) {
-    return AnalyticsPages.PREMIUM_UPSELL_APP_ICONS;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.SCHEDULED_MESSAGES === featureName) {
     return AnalyticsPages.PREMIUM_UPSELL_SCHEDULED_MESSAGES;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.STREAM_HIGH_QUALITY === featureName) {
@@ -74,10 +70,6 @@ export function getUpsellType(EMOJIS_EVERYWHERE) {
     return ConstantsIOS.UpsellTypes.UPLOAD;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.SOUNDBOARD_EVERYWHERE === EMOJIS_EVERYWHERE) {
     return ConstantsIOS.UpsellTypes.SOUNDBOARD;
-  } else if (EntitlementFeatureNames.EntitlementFeatureNames.CLIENT_THEMES === EMOJIS_EVERYWHERE) {
-    return ConstantsIOS.UpsellTypes.CLIENT_THEMES;
-  } else if (EntitlementFeatureNames.EntitlementFeatureNames.APP_ICONS === EMOJIS_EVERYWHERE) {
-    return ConstantsIOS.UpsellTypes.APP_ICONS;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.SCHEDULED_MESSAGES === EMOJIS_EVERYWHERE) {
     return ConstantsIOS.UpsellTypes.SCHEDULED_MESSAGES;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.STREAM_HIGH_QUALITY === EMOJIS_EVERYWHERE) {

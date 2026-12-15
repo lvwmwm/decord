@@ -1,14 +1,14 @@
-// Module ID: 19532
-// Function ID: 19533
+// Module ID: 19736
+// Function ID: 19737
 // Name: useFriendRequestCounts
-// Dependencies: [32, 9748, 5130, 504, 2]
+// Dependencies: [32, 9821, 5186, 504, 2]
 // Exports: getIncomingFriendRequestCount, getOutgoingFriendRequestCount, useIncomingFriendRequestCount
 
-// Module 19532 (useFriendRequestCounts)
+// Module 19736 (useFriendRequestCounts)
 import get_initialized from "get initialized" /* 504 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9748 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/people/hooks/useFriendRequestCounts.tsx");

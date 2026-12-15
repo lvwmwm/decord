@@ -1,17 +1,17 @@
-// Module ID: 20548
-// Function ID: 20549
+// Module ID: 20763
+// Function ID: 20764
 // Name: GuildSettingsModalIntegrationBotPermissions
-// Dependencies: [19, 21, 5188, 575, 20544, 20540, 1113, 1505, 20518, 6830, 8185, 5709, 7355, 2]
+// Dependencies: [19, 21, 5244, 575, 20759, 20755, 1113, 1506, 20733, 6885, 8253, 5761, 7410, 2]
 // Exports: default
 
-// Module 20548 (GuildSettingsModalIntegrationBotPermissions)
+// Module 20763 (GuildSettingsModalIntegrationBotPermissions)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 20540 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20544 */;
+import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 20755 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20759 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -65,11 +65,11 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   let name;
   ({ contentContainerStyle, applicationId } = arg0);
   const tmp = closure_7();
-  let obj = navigation(1505);
+  let obj = navigation(1506);
   navigation = obj.useNavigation();
-  ({ guild, integration } = name(20518)(applicationId));
+  ({ guild, integration } = name(20733)(applicationId));
   let application;
-  name(20518)(applicationId);
+  name(20733)(applicationId);
   const tmp5 = name;
   if (integration != null) {
     application = integration.application;
@@ -99,11 +99,11 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
       const obj2 = { children: items2 };
       const obj3 = { style: tmp.form, contentContainerStyle: items1, children: closure_4(Stack, obj4) };
       items1 = [tmp.formContent, contentContainerStyle];
-      const Form = tmp2(8185).Form;
+      const Form = tmp2(8253).Form;
       obj4 = { spacing: tmp5(575).space.PX_24, children: closure_4(BotPermissions, obj5) };
-      Stack = tmp2(5709).Stack;
+      Stack = tmp2(5761).Stack;
       obj5 = { guild, application };
-      items2 = [closure_4(Form, obj3), closure_4(navigation(7355).NavScrim, {})];
+      items2 = [closure_4(Form, obj3), closure_4(navigation(7410).NavScrim, {})];
       tmp10 = closure_6(closure_5, obj2);
     }
   }

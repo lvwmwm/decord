@@ -1,9 +1,9 @@
-// Module ID: 16232
-// Function ID: 16233
+// Module ID: 16363
+// Function ID: 16364
 // Name: isTTITest
 // Dependencies: [2]
 
-// Module 16232 (isTTITest)
+// Module 16363 (isTTITest)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/tti_analytics/isTTITest.tsx");

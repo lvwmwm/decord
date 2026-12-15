@@ -1,20 +1,20 @@
-// Module ID: 19672
-// Function ID: 19673
+// Module ID: 19876
+// Function ID: 19877
 // Name: MessageRequestRowSenderDetails
-// Dependencies: [19, 17, 5130, 21, 5188, 1188, 575, 504, 5244, 19673, 1419, 5710, 1113, 19674, 19675, 2]
+// Dependencies: [19, 17, 5186, 21, 5244, 1188, 575, 504, 5299, 19877, 1418, 5762, 1113, 19878, 19879, 2]
 // Exports: default
 
-// Module 19672 (MessageRequestRowSenderDetails)
+// Module 19876 (MessageRequestRowSenderDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import utils_AvatarUtilsDefault from "utils/AvatarUtils" /* 1419 */;
-import UserUtilsDefault from "UserUtils" /* 5244 */;
-import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 19675 */;
+import utils_AvatarUtilsDefault from "utils/AvatarUtils" /* 1418 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 19879 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -65,7 +65,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     }
     return tmp2;
   });
-  const obj2 = otherUser(19673);
+  const obj2 = otherUser(19877);
   const messageRequestRelativeTimestampText = obj2.useMessageRequestRelativeTimestampText(channel);
   const random = Math.random();
   const obj3 = { style: tmp.avatarContainer, children: closure_5(Avatar, obj5) };
@@ -87,10 +87,10 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
   const obj6 = { style: tmp.detailsContainer, children: items5 };
   const obj7 = { style: tmp.messageDetails, children: items4 };
   const obj8 = { lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.usernameTextContainer, children: items2 };
-  const Text = tmp2(5710).Text;
+  const Text = tmp2(5762).Text;
   const obj9 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.username, children: stringResult };
   stringResult = stateFromStores;
-  const Text2 = tmp2(5710).Text;
+  const Text2 = tmp2(5762).Text;
   if (stateFromStores == null) {
     let username;
     if (otherUser != null) {
@@ -106,22 +106,22 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
   let tmp10Result = null != stateFromStores;
   if (tmp10Result) {
     const obj10 = { variant: "body-md/medium", color: "text-muted", children: items3 };
-    const Text3 = tmp2(5710).Text;
+    const Text3 = tmp2(5762).Text;
     items3 = [" "];
-    const tmp2Result = tmp2(5244);
+    const tmp2Result = tmp2(5299);
     items3[1] = tmp2Result.getUserTag(otherUser);
     tmp10Result = tmp10(Text3, obj10);
   }
   items2[1] = tmp10Result;
   items4 = [closure_6(Text, obj8), , ];
   const obj11 = { style: tmp.timestampSeparator, variant: "body-xs/medium", color: "text-muted", children: "\u00B7" };
-  items4[1] = closure_5(tmp2(5710).Text, obj11);
-  items4[2] = closure_5(tmp2(5710).Text, { variant: "body-xs/semibold", color: "text-muted", children: messageRequestRelativeTimestampText });
+  items4[1] = closure_5(tmp2(5762).Text, obj11);
+  items4[2] = closure_5(tmp2(5762).Text, { variant: "body-xs/semibold", color: "text-muted", children: messageRequestRelativeTimestampText });
   items5 = [closure_6(View, obj7), , ];
   let tmp12Result = !flag;
   if (tmp12Result) {
     const obj12 = { style: tmp.messagePreview, channel };
-    tmp12Result = tmp12(tmp7(19674), obj12);
+    tmp12Result = tmp12(tmp7(19878), obj12);
   }
   items5[1] = tmp12Result;
   if (flag) {

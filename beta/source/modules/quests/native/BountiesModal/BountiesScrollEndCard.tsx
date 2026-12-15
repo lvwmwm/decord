@@ -1,30 +1,30 @@
-// Module ID: 16997
-// Function ID: 16998
+// Module ID: 17151
+// Function ID: 17152
 // Name: BountiesScrollEndCard
-// Dependencies: [19, 17, 5189, 6054, 21, 5188, 575, 5736, 6641, 1658, 5737, 16998, 17000, 16957, 504, 16958, 8687, 2]
+// Dependencies: [19, 17, 5245, 6106, 21, 5244, 575, 5788, 6696, 1659, 5789, 17152, 17154, 17110, 504, 17111, 8762, 2]
 // Exports: default
 
-// Module 16997 (BountiesScrollEndCard)
+// Module 17151 (BountiesScrollEndCard)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import LinearGradientDefault from "LinearGradient" /* 5737 */;
-import QuestConstants from "QuestConstants" /* 6054 */;
-import timingPresets from "timingPresets" /* 6641 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8687 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16957 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 16958 */;
-import BountiesEndCardPressableCtaDefault from "BountiesEndCardPressableCta" /* 16998 */;
-import BountiesModalEndedCtaButtonsDefault from "BountiesModalEndedCtaButtons" /* 17000 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8762 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 17110 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 17111 */;
+import BountiesEndCardPressableCtaDefault from "BountiesEndCardPressableCta" /* 17152 */;
+import BountiesModalEndedCtaButtonsDefault from "BountiesModalEndedCtaButtons" /* 17154 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 let c9;
 let closure_4;
@@ -58,8 +58,8 @@ function BountiesScrollEndCardContent(arg0) {
   const tmp = closure_10();
   let tmp2 = dependencyMap;
   const items = [closure_13, isScrollingInBoundsSharedValue, , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items[2] = timing_timing.withTiming;
   items[3] = isActive;
   items[4] = timingPresets.timingStandard;
@@ -95,13 +95,13 @@ function BountiesScrollEndCardContent(arg0) {
   let obj = { style: items2, pointerEvents: "box-none", children: items3 };
   items2 = [tmp.container, opacityStyle];
   let obj2 = { style: tmp.backdropTint, pointerEvents: "none" };
-  const View = _modDef1658.View;
+  const View = _modDef1659.View;
   items3 = [metroImportAll(hasOwnProperty, obj2), , ];
   const obj3 = { colors: ["rgba(0, 0, 0, 0.48)", "rgba(0, 0, 0, 0.8)"], style: tmp.backdropGradient, pointerEvents: "none" };
   items3[1] = metroImportAll(LinearGradientDefault, obj3);
   const obj4 = { style: items4, pointerEvents: "box-none", children: items5 };
   items4 = [tmp.overlayContent, animatedStyle];
-  const View2 = _modDef1658.View;
+  const View2 = _modDef1659.View;
   items5 = [, ];
   const obj5 = { bounty, sourceQuestContent, disabled: !isActive };
   items5[0] = metroImportAll(BountiesEndCardPressableCtaDefault, obj5);

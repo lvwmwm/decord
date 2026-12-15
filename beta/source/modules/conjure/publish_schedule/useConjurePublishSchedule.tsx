@@ -1,13 +1,13 @@
-// Module ID: 18991
-// Function ID: 18992
+// Module ID: 19203
+// Function ID: 19204
 // Name: useConjurePublishSchedule
-// Dependencies: [5, 32, 19, 7802, 504, 15083, 1113, 4340, 15084, 2]
+// Dependencies: [5, 32, 19, 7863, 504, 15201, 1113, 4381, 15202, 2]
 // Exports: default
 
-// Module 18991 (useConjurePublishSchedule)
+// Module 19203 (useConjurePublishSchedule)
 import intl3 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7802 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7863 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -83,7 +83,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
         nextPromise.catch(() => {
           if (ref.current.value === closure_1) {
             const intl = intl3.intl;
-            closure_8(intl.string(_modDef4340.n25haz));
+            closure_8(intl.string(_modDef4381.n25haz));
             closure_4(false);
           }
         });
@@ -120,7 +120,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -207,7 +207,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
                   closure_129_7(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 closure_129_3(tmp);
                 result = closure_129_9;
@@ -224,7 +224,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp72) {
           message = tmp72;
           if (0 === c3) {

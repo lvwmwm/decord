@@ -1,10 +1,10 @@
-// Module ID: 5560
-// Function ID: 5561
+// Module ID: 5612
+// Function ID: 5613
 // Name: PerceptualVolumeUtils
-// Dependencies: [2, 5561]
+// Dependencies: [2, 5613]
 
-// Module 5560 (PerceptualVolumeUtils)
-import perceptual_volume_PerceptualVolumeUtils from "perceptual_volume/PerceptualVolumeUtils" /* 5561 */;
+// Module 5612 (PerceptualVolumeUtils)
+import perceptual_volume_PerceptualVolumeUtils from "perceptual_volume/PerceptualVolumeUtils" /* 5613 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/PerceptualVolumeUtils.tsx");

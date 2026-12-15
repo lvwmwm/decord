@@ -1,18 +1,18 @@
-// Module ID: 14225
-// Function ID: 14226
+// Module ID: 14338
+// Function ID: 14339
 // Name: getEmbeddedActivityJoinability
-// Dependencies: [5037, 5059, 5120, 1389, 5394, 1071, 14226, 5797, 9888, 504, 5852, 2]
+// Dependencies: [5093, 5115, 5176, 1389, 5445, 1071, 14339, 5849, 9961, 504, 5904, 2]
 // Exports: useEmbeddedActivityJoinability
 
-// Module 14225 (getEmbeddedActivityJoinability)
+// Module 14338 (getEmbeddedActivityJoinability)
 import Constants from "Constants" /* 1071 */;
-import ChannelUtils from "ChannelUtils" /* 5797 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14226 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
+import ChannelUtils from "ChannelUtils" /* 5849 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14339 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5394 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 
 function getEmbeddedActivityJoinability(arg0) {

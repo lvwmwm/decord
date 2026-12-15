@@ -1,21 +1,21 @@
-// Module ID: 19571
-// Function ID: 19572
+// Module ID: 19775
+// Function ID: 19776
 // Name: useReferralProgramCoachmark
-// Dependencies: [32, 19, 17, 1071, 5034, 21, 5188, 5906, 19572, 5220, 5021, 8550, 9646, 1113, 575, 8206, 2]
+// Dependencies: [32, 19, 17, 1071, 5090, 21, 5244, 5958, 19776, 5275, 5076, 8624, 9720, 1113, 575, 8274, 2]
 // Exports: useReferralProgramCoachmark
 
-// Module 19571 (useReferralProgramCoachmark)
+// Module 19775 (useReferralProgramCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19572 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19776 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,6 +36,7 @@ let result = size.fileFinishedImporting("modules/premium/referral_program/hooks/
 
 export function useReferralProgramCoachmark(disabled) {
   let closure_0;
+  let constants;
   let constants2;
   disabled = disabled.disabled;
   _require = undefined;
@@ -52,7 +53,7 @@ export function useReferralProgramCoachmark(disabled) {
   if (isEligibleSenderForReferralProgram) {
     let items;
     if (!disabled) {
-      items = [tmp(5021).DismissibleContent.REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK];
+      items = [tmp(5076).DismissibleContent.REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK];
     }
     const tmp9 = _slicedToArray(tmp7(items), 2);
     _require = tmp10;

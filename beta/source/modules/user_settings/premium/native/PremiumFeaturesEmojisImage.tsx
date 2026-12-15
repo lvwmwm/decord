@@ -1,27 +1,27 @@
-// Module ID: 14028
-// Function ID: 14029
+// Module ID: 14137
+// Function ID: 14138
 // Name: PremiumFeaturesEmojisImage
-// Dependencies: [19, 21, 14029, 14030, 5906, 6902, 2]
+// Dependencies: [19, 21, 14138, 14139, 5958, 6957, 2]
 // Exports: PremiumFeaturesEmojisImage
 
-// Module 14028 (PremiumFeaturesEmojisImage)
+// Module 14137 (PremiumFeaturesEmojisImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import react_native from "react-native" /* 6902 */;
-import _modDef14029 from "module_14029" /* 14029 */;
-import _modDef14030 from "module_14030" /* 14030 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef14138 from "module_14138" /* 14138 */;
+import _modDef14139 from "module_14139" /* 14139 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14029 };
+let obj2 = { uri: _modDef14138 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef14029 };
-({ uri: _modDef14029 });
-obj[3] = { uri: _modDef14030 };
+obj[2] = { uri: _modDef14138 };
+({ uri: _modDef14138 });
+obj[3] = { uri: _modDef14139 };
 let closure_5 = { width: 314, height: 195 };
-({ uri: _modDef14030 });
+({ uri: _modDef14139 });
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesEmojisImage.tsx");
 
 export function PremiumFeaturesEmojisImage(arg0) {

@@ -1,11 +1,11 @@
-// Module ID: 11912
-// Function ID: 11913
+// Module ID: 12028
+// Function ID: 12029
 // Name: GuildRoomActionCreators
-// Dependencies: [5, 11913, 2]
+// Dependencies: [5, 12029, 2]
 // Exports: guildRoomConnect, guildRoomUpdate
 
-// Module 11912 (GuildRoomActionCreators)
-import guildRoomConnect2 from "guildRoomConnect" /* 11913 */;
+// Module 12028 (GuildRoomActionCreators)
+import guildRoomConnect2 from "guildRoomConnect" /* 12029 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ let obj = function _guildRoomConnect() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c7;
@@ -65,7 +65,7 @@ let obj = function _guildRoomConnect() {
             c7 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         let closure_6 = tmp13;
@@ -96,7 +96,7 @@ obj = function _guildRoomUpdate() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -133,7 +133,7 @@ obj = function _guildRoomUpdate() {
             c6 = 0;
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp10) {
         let closure_5 = tmp10;

@@ -1,10 +1,10 @@
-// Module ID: 13627
-// Function ID: 13628
+// Module ID: 13738
+// Function ID: 13739
 // Name: ContactSyncSuggestions
-// Dependencies: [32, 19, 17, 1071, 13628, 21, 5188, 575, 6888, 5731, 5710, 5244, 1416, 6801, 1188, 1113, 5701, 5185, 11, 8185, 7572, 5737, 1091, 5724, 1258, 2]
+// Dependencies: [32, 19, 17, 1071, 13739, 21, 5244, 575, 6943, 5783, 5762, 5299, 1416, 6856, 1188, 1113, 5753, 5241, 11, 8253, 7627, 5789, 1091, 5776, 1258, 2]
 // Exports: default
 
-// Module 13627 (ContactSyncSuggestions)
+// Module 13738 (ContactSyncSuggestions)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,15 +12,15 @@ import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserUtils from "UserUtils" /* 5244 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import NavigatorConstants from "NavigatorConstants" /* 6888 */;
-import _mod8185 from "module_8185" /* 8185 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13628 */;
+import UserUtils from "UserUtils" /* 5299 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import NavigatorConstants from "NavigatorConstants" /* 6943 */;
+import _mod8253 from "module_8253" /* 8253 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13739 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -80,7 +80,7 @@ function SuggestionRow(suggestion) {
       return onSelect(suggestion.suggested_user.id);
     }
   };
-  const TableCheckboxRow = tmp3(6801).TableCheckboxRow;
+  const TableCheckboxRow = tmp3(6856).TableCheckboxRow;
   obj4 = { source: userAvatarSource, size: native.AvatarSizes.REFRESH_MEDIUM_32 };
   Avatar = tmp3(1188).Avatar;
   items = [metroImportAll(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", children: userTag }), ];
@@ -89,7 +89,7 @@ function SuggestionRow(suggestion) {
   tmp9 = authStore;
   if (tmp8Result) {
     const obj5 = { variant: "body-xs/medium", color: "text-muted", children: intl.format(intl4.t.z7y34b, obj6) };
-    const Text = tmp3(5710).Text;
+    const Text = tmp3(5762).Text;
     intl = tmp3(1113).intl;
     obj6 = { count: suggestion.mutual_friends_count };
     tmp8Result = tmp8(Text, obj5);
@@ -134,16 +134,16 @@ export default function ContactSyncSuggestions(friendSuggestions) {
     acc[suggested_user.suggested_user.id] = true;
     return acc;
   }, {});
-  let obj = friendSuggestions(5701);
+  let obj = friendSuggestions(5753);
   const token = obj.useToken(onSubmit(575).colors.BACKGROUND_BASE_LOW);
-  let obj2 = friendSuggestions(5185);
+  let obj2 = friendSuggestions(5241);
   let items = [obj2.hexOpacityToRgba(token, 0), ];
-  let obj3 = friendSuggestions(5185);
+  let obj3 = friendSuggestions(5241);
   items[1] = obj3.hexOpacityToRgba(token, 100);
   const tmp4 = first(react.useState(reduced), 2);
   first = tmp4[0];
   react = tmp4[1];
-  let obj4 = friendSuggestions(5731);
+  let obj4 = friendSuggestions(5783);
   const fontScale = obj4.useFontScale();
   const sum = onSubmit(575).space.PX_16 + onSubmit(575).space.PX_32 + 40;
   let items1 = [first];
@@ -210,7 +210,7 @@ export default function ContactSyncSuggestions(friendSuggestions) {
       const tmp31 = authStore;
       if (index < friendSuggestions.length) {
         const obj = { iconPush: true, style: closure_2.divider };
-        tmp5 = metroImportAll(_mod8185.FormDivider, obj);
+        tmp5 = metroImportAll(_mod8253.FormDivider, obj);
       }
       const obj8 = { children: items2 };
       items2[1] = tmp5;
@@ -219,10 +219,10 @@ export default function ContactSyncSuggestions(friendSuggestions) {
   }, items3);
   let obj7 = { contentContainerStyle: obj8, data: memo, renderItem: callback1 };
   obj8 = { paddingHorizontal: onSubmit(575).space.PX_16, paddingBottom: sum1 };
-  const FlashList = friendSuggestions(7572).FlashList;
+  const FlashList = friendSuggestions(7627).FlashList;
   items5 = [closure_8(FlashList, obj7), , ];
   const obj9 = { style: tmp.linearGradient, start: friendSuggestions(1091).VerticalGradient.START, end: friendSuggestions(1091).VerticalGradient.END, pointerEvents: "none", colors: items };
-  const tmp13 = onSubmit(5737);
+  const tmp13 = onSubmit(5789);
   items5[1] = closure_8(tmp13, obj9);
   const obj10 = { style: tmp.redesignButton, children: closure_8(Button, obj11) };
   obj11 = {
@@ -230,6 +230,7 @@ export default function ContactSyncSuggestions(friendSuggestions) {
     size: "lg",
     text: intl.string(friendSuggestions(1113).t["J5/69j"]),
     onPress: function handleSubmit() {
+      let constants;
       let constants2;
       let obj = SnowflakeUtilsDefault;
       const keys = obj.keys(first);
@@ -243,7 +244,7 @@ export default function ContactSyncSuggestions(friendSuggestions) {
     },
     disabled: !someResult
   };
-  Button = friendSuggestions(5724).Button;
+  Button = friendSuggestions(5776).Button;
   intl = friendSuggestions(1113).intl;
   items5[2] = closure_8(onSelect, obj10);
   return closure_10(onSelect, obj6);

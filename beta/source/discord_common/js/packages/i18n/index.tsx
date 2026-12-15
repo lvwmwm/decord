@@ -1,11 +1,11 @@
-// Module ID: 2032
-// Function ID: 2033
+// Module ID: 2033
+// Function ID: 2034
 // Name: I18N
-// Dependencies: [2033, 2, 2071]
+// Dependencies: [2034, 2, 2072]
 
-// Module 2032 (I18N)
-import i18n from "i18n" /* 2033 */;
-import parse from "parse" /* 2071 */;
+// Module 2033 (I18N)
+import i18n from "i18n" /* 2034 */;
+import parse from "parse" /* 2072 */;
 import size from "module_2" /* 2 */;
 
 const I18N = i18n.I18N;

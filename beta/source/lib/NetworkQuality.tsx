@@ -1,11 +1,11 @@
-// Module ID: 5534
-// Function ID: 5535
+// Module ID: 5587
+// Function ID: 5588
 // Name: NetworkQuality
-// Dependencies: [5535, 1071, 5404, 2]
+// Dependencies: [5588, 1071, 5455, 2]
 
-// Module 5534 (NetworkQuality)
-import TimeUtils from "TimeUtils" /* 5404 */;
-import NetworkStore from "NetworkStore" /* 5535 */;
+// Module 5587 (NetworkQuality)
+import TimeUtils from "TimeUtils" /* 5455 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

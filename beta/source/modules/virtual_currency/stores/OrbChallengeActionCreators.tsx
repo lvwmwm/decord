@@ -1,10 +1,10 @@
-// Module ID: 15599
-// Function ID: 15600
+// Module ID: 15731
+// Function ID: 15732
 // Name: OrbChallengeActionCreators
-// Dependencies: [5, 1071, 572, 1287, 5863, 1244, 2]
+// Dependencies: [5, 1071, 572, 1287, 5915, 1244, 2]
 // Exports: ackOrbChallengesUnread, claimOrbChallenge, fetchOrbChallenges, fetchOrbChallengesUnread
 
-// Module 15599 (OrbChallengeActionCreators)
+// Module 15731 (OrbChallengeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -51,6 +51,7 @@ let obj = function _claimOrbChallenge() {
   return obj(...arguments);
 };
 obj = function _fetchOrbChallenges() {
+  let constants;
   obj = _asyncToGenerator(async function(arg0) {
     let aPIError;
     let c4;
@@ -89,6 +90,7 @@ obj = function _fetchOrbChallenges() {
   return obj(...arguments);
 };
 obj = function _fetchOrbChallengesUnread() {
+  let constants;
   obj = _asyncToGenerator(async () => {
     let c3;
     let c4;
@@ -107,6 +109,7 @@ obj = function _fetchOrbChallengesUnread() {
   return obj(...arguments);
 };
 obj = function _ackOrbChallengesUnread() {
+  let constants;
   obj = _asyncToGenerator(async () => {
     let c3;
     let c4;

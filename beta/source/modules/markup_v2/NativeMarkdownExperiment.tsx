@@ -1,13 +1,13 @@
-// Module ID: 8502
-// Function ID: 8503
+// Module ID: 8569
+// Function ID: 8570
 // Name: NativeMarkdownExperiment
-// Dependencies: [8503, 1454, 8505, 2]
+// Dependencies: [8570, 1453, 8572, 2]
 // Exports: isNativeMarkdownEnabled, useNativeMarkdown
 
-// Module 8502 (NativeMarkdownExperiment)
-import useLabFeatureDefault from "useLabFeature" /* 8505 */;
-import LabFeatureStore from "LabFeatureStore" /* 8503 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1454 */;
+// Module 8569 (NativeMarkdownExperiment)
+import useLabFeatureDefault from "useLabFeature" /* 8572 */;
+import LabFeatureStore from "LabFeatureStore" /* 8570 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let ApexExperiment = ApexExperiment_mod;

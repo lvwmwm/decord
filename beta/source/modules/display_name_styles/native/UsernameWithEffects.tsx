@@ -1,18 +1,19 @@
-// Module ID: 10396
-// Function ID: 10397
+// Module ID: 10470
+// Function ID: 10471
 // Name: UsernameWithEffects
-// Dependencies: [19, 17, 1398, 21, 1400, 5188, 575, 1361, 10397, 6495, 6496, 9297, 5701, 10398, 1397, 5710, 5354, 10401, 1257, 2]
+// Dependencies: [19, 17, 1398, 21, 1400, 5244, 575, 1361, 10471, 6547, 6548, 9371, 5753, 10472, 1397, 5762, 5405, 10475, 1257, 2]
+// Exports: getMaxDisplayNameLineHeight
 
-// Module 10396 (UsernameWithEffects)
+// Module 10470 (UsernameWithEffects)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
-import getNodeText from "getNodeText" /* 5354 */;
+import getNodeText from "getNodeText" /* 5405 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -120,7 +121,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(10397).EffectDisplayType.STATIC;
+    STATIC = userName(10471).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -128,15 +129,15 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   }
   const merged = Object.assign(userName, Object.assign({ userId: 0, guildId: 0, userName: 0, effectDisplayType: 0, pendingDisplayNameStyles: 0, defaultColor: 0, containerStyle: 0, ignoreDisabledStylesSetting: 0 }));
   let num2;
-  const tmp7 = num2(6495)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
-  let obj = userName(6496);
+  const tmp7 = num2(6547)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
+  let obj = userName(6548);
   const displayNameStylesEnabled = obj.useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
-  const obj2 = userName(9297);
+  const obj2 = userName(9371);
   const displayNameStylesFont = obj2.useDisplayNameStylesFont({ displayNameStyles: tmp7, ignoreDisabledStylesSetting });
   let tmp11;
   if (null != displayNameStylesFont) {
-    tmp11 = { fontFamily: displayNameStylesFont, lineHeight: "isArray" };
-    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "isArray" };
+    tmp11 = { fontFamily: displayNameStylesFont, lineHeight: "t" };
+    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "t" };
   }
   let num = merged.lineClamp;
   if (num == null) {
@@ -151,11 +152,11 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
     }
     tmp12 = tmp13;
   }
-  const tmp8Result = userName(5701);
+  const tmp8Result = userName(5753);
   const token = tmp8Result.useToken(tmp5(575).colors.BACKGROUND_BASE_LOW);
-  const tmp8Result6 = userName(5701);
+  const tmp8Result6 = userName(5753);
   const token1 = tmp8Result6.useToken(tmp5(575).colors.WHITE);
-  const tmp8Result7 = userName(10398);
+  const tmp8Result7 = userName(10472);
   const displayNameStylesAccessibleColors = tmp8Result7.useDisplayNameStylesAccessibleColors({ displayNameStyles: tmp7, backgroundColor: token });
   let first;
   if (displayNameStylesAccessibleColors.length > 0) {
@@ -173,7 +174,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
     const tmp8Result8 = userName(1397);
     colorVariants = tmp8Result8.generateColorVariants(first);
   }
-  const tmp19 = userName(5710).TextStyleSheet[merged.variant];
+  const tmp19 = userName(5762).TextStyleSheet[merged.variant];
   const flattenResult = closure_7.flatten(merged.style);
   num2 = undefined;
   if (flattenResult != null) {
@@ -230,7 +231,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   const tmp27Result = tmp27(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp7) {
-      if (STATIC !== userName(10397).EffectDisplayType.PLAIN) {
+      if (STATIC !== userName(10471).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           let layoutImpact;
           const items1 = [merged.style, tmp12];
@@ -239,8 +240,8 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
             layoutImpact = tmp27Result.layoutImpact;
           }
           if (effectId === userName(1400).DisplayNameEffect.GUMMY) {
-            const tmp5Result = num2(10401);
-            const tmp8Result10 = userName(5354);
+            const tmp5Result = num2(10475);
+            const tmp8Result10 = userName(5405);
             let str3 = tmp8Result10.getNodeText(userName);
             const tmp65 = closure_9;
             if (str3 == null) {
@@ -293,7 +294,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
                     const obj7 = { style: items4, children: items6 };
                     items4 = [tmp27Result.popContainer, layoutImpact, containerStyle];
                     const obj8 = { textStrokeWidth: sum, textStrokeColor: tmp47, style: items5, children: userName };
-                    const Text = tmp8(5710).Text;
+                    const Text = tmp8(5762).Text;
                     const merged2 = Object.assign(merged);
                     tmp47 = undefined;
                     const tmp41 = closure_10;
@@ -304,7 +305,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
                     items5 = [items1, tmp27Result.popBackLayer];
                     items6 = [closure_9(Text, obj8), ];
                     const obj9 = { textStrokeWidth: sum, textStrokeColor: tmp51, style: items7, children: userName };
-                    const Text2 = tmp8(5710).Text;
+                    const Text2 = tmp8(5762).Text;
                     const merged3 = Object.assign(merged);
                     tmp51 = undefined;
                     if (null != tmp36Result) {
@@ -337,7 +338,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
                 }
               }
               const obj11 = { gradientColors: tmp32, gradientLength: bound, gradientMode: "clamp", style: items10, gradientAngle: num5, textStrokeWidth: tmp31, textStrokeColor: tmp30, children: userName };
-              const Text3 = tmp8(5710).Text;
+              const Text3 = tmp8(5762).Text;
               const merged4 = Object.assign(merged);
               return closure_9(Text3, obj11);
             }
@@ -368,14 +369,14 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
         }
       }
       const obj12 = { style: items12, color: defaultColor, children: userName };
-      const Text4 = tmp8(5710).Text;
+      const Text4 = tmp8(5762).Text;
       const merged5 = Object.assign(merged);
       items12 = [merged.style, tmp11];
       return closure_9(Text4, obj12);
     }
   }
   const obj13 = { color: defaultColor, children: userName };
-  const Text5 = tmp8(5710).Text;
+  const Text5 = tmp8(5762).Text;
   const merged6 = Object.assign(merged);
   return closure_9(Text5, obj13);
 });
@@ -383,3 +384,10 @@ let result = size.fileFinishedImporting("modules/display_name_styles/native/User
 
 export default memoResult;
 export const AVERAGE_FONT_WIDTH_RATIO = 0.6;
+export function getMaxDisplayNameLineHeight(arg0, lineHeight) {
+  let num = lineHeight;
+  if (lineHeight === undefined) {
+    num = 0;
+  }
+  return Math.max(num, Math.ceil(1.42 * arg0));
+}

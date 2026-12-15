@@ -1,11 +1,10 @@
 // Module ID: 1378
 // Function ID: 1379
 // Name: BuildOverrideUtils
-// Dependencies: [1379, 1071, 1380, 1381, 1257, 1382, 1287, 1384, 1386, 1387, 2]
+// Dependencies: [1379, 1380, 1381, 1257, 1382, 1287, 1384, 1386, 1387, 2]
 // Exports: getAPIEndpoint, getBuildOverride, getBuildOverrideExperiments, getBuildOverrideMeta, isBuildOverrideLink, isManualBuildOverrideLink, manualOverrideLinkMeta, probablyHasBuildOverride, validateURL
 
 // Module 1378 (BuildOverrideUtils)
-import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import BuildOverrideConstants from "BuildOverrideConstants" /* 1379 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
@@ -20,7 +19,6 @@ let Version;
 let tmp;
 const HTTPUtils = tmp(1287);
 let closure_4 = BuildOverrideConstants.BUILD_OVERRIDE_COOKIE_NAME;
-const PRIMARY_DOMAIN = Constants.PRIMARY_DOMAIN;
 let react_native = react_native_mod;
 react_native = react_native.getConstants();
 if (PlatformUtils.isAndroid()) {

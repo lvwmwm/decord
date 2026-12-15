@@ -1,13 +1,13 @@
-// Module ID: 10377
-// Function ID: 10378
+// Module ID: 10451
+// Function ID: 10452
 // Name: useVirtualCurrencyBalanceAnimationData
-// Dependencies: [32, 19, 5189, 504, 5850, 2]
+// Dependencies: [32, 19, 5245, 504, 5902, 2]
 // Exports: useVirtualCurrencyBalanceAnimationData
 
-// Module 10377 (useVirtualCurrencyBalanceAnimationData)
+// Module 10451 (useVirtualCurrencyBalanceAnimationData)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;

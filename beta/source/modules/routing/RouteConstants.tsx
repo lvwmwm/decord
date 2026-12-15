@@ -257,6 +257,9 @@ const obj = {
   CONJURE_PROJECT(arg0) {
     return "/conjure/" + arg0;
   },
+  CONJURE_APP(arg0) {
+    return "/conjure/app/" + arg0;
+  },
   GLOBAL_DISCOVERY_SERVERS: "/discovery/servers",
   GLOBAL_DISCOVERY_GAMES: "/discovery/games",
   GLOBAL_DISCOVERY_APPS: "/discovery/applications",

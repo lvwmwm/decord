@@ -1,8 +1,8 @@
-// Module ID: 6223
-// Function ID: 6224
+// Module ID: 6275
+// Function ID: 6276
 // Dependencies: [2]
 
-// Module 6223
+// Module 6275
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/shoes/clown.png.js");

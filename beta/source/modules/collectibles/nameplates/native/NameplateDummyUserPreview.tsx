@@ -1,20 +1,20 @@
-// Module ID: 8772
-// Function ID: 8773
+// Module ID: 8847
+// Function ID: 8848
 // Name: NameplateDummyUserPreview
-// Dependencies: [19, 17, 1193, 21, 1188, 575, 5188, 504, 5210, 8773, 8775, 8776, 2]
+// Dependencies: [19, 17, 1193, 21, 1188, 575, 5244, 504, 5266, 8848, 8850, 8851, 2]
 // Exports: NameplateDummyUserPreview
 
-// Module 8772 (NameplateDummyUserPreview)
+// Module 8847 (NameplateDummyUserPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import themes from "themes" /* 5210 */;
-import NameplateDefault from "Nameplate" /* 8773 */;
+import themes from "themes" /* 5266 */;
+import NameplateDefault from "Nameplate" /* 8848 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -26,9 +26,12 @@ let obj2 = { padding: nativeDefault.space.PX_4, avatarMarginRight: nativeDefault
 const XSMALL_20 = native.AvatarSizes.XSMALL_20;
 NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[XSMALL_20] = obj2;
 NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[native.AvatarSizes.XSMALL] = { padding: 6, avatarMarginRight: 6, placeholderBarHeight: 8 };
-let obj3 = { padding: nativeDefault.space.PX_8, avatarMarginRight: nativeDefault.space.PX_8, placeholderBarHeight: 14 };
+let obj3 = { padding: nativeDefault.space.PX_8, avatarMarginRight: nativeDefault.space.PX_8, placeholderBarHeight: 12 };
+const REFRESH_MEDIUM_32 = native.AvatarSizes.REFRESH_MEDIUM_32;
+NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[REFRESH_MEDIUM_32] = obj3;
+let obj4 = { padding: nativeDefault.space.PX_8, avatarMarginRight: nativeDefault.space.PX_8, placeholderBarHeight: 14 };
 let NORMAL = native.AvatarSizes.NORMAL;
-NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[NORMAL] = obj3;
+NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[NORMAL] = obj4;
 let closure_8 = createStyles.createStyles((arg0, arg1) => {
   let num;
   let obj;
@@ -88,7 +91,7 @@ export function NameplateDummyUserPreview(hideAvatar) {
   const obj3 = { nameplate, fullOpacity: true, style: tmp3.nameplate, animate };
   items2[0] = hasOwnProperty(NameplateDefault, obj3);
   const obj4 = { style: tmp3.avatarContainer, children: hasOwnProperty(Avatar, obj5) };
-  obj5 = { source: importDefault(stateFromStores ? 8775 : 8776), size: NORMAL, "aria-hidden": true, style: tmp3.avatar };
+  obj5 = { source: importDefault(stateFromStores ? 8850 : 8851), size: NORMAL, "aria-hidden": true, style: tmp3.avatar };
   Avatar = native.Avatar;
   items2[1] = hasOwnProperty(View, obj4);
   const obj6 = { style: items3 };

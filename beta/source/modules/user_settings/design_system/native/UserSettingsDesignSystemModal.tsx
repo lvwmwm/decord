@@ -1,25 +1,25 @@
-// Module ID: 17882
-// Function ID: 17883
+// Module ID: 18028
+// Function ID: 18029
 // Name: UserSettingsDesignSystemModal
-// Dependencies: [32, 19, 17, 21, 5188, 575, 7314, 6830, 5757, 7857, 1113, 6915, 5898, 12046, 12273, 7985, 7987, 5710, 12245, 15432, 13782, 13781, 6893, 7656, 5724, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 7369, 6885, 5809, 7919, 1113, 6970, 5950, 12163, 12394, 8048, 8050, 5762, 12366, 15553, 13893, 13892, 6948, 7712, 5776, 2]
 // Exports: default
 
-// Module 17882 (UserSettingsDesignSystemModal)
+// Module 18028 (UserSettingsDesignSystemModal)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
-import NavigatorHeader from "NavigatorHeader" /* 6830 */;
-import Navigator from "Navigator" /* 7314 */;
-import ModalScreen2 from "ModalScreen" /* 7985 */;
-import ModalContent2 from "ModalContent" /* 7987 */;
-import Modal from "Modal" /* 12046 */;
-import StepModal from "StepModal" /* 12273 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import Navigator from "Navigator" /* 7369 */;
+import ModalScreen2 from "ModalScreen" /* 8048 */;
+import ModalContent2 from "ModalContent" /* 8050 */;
+import Modal from "Modal" /* 12163 */;
+import StepModal from "StepModal" /* 12394 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -28,7 +28,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let size;
-const f114551 = () => {
+const f115659 = () => {
   let obj11;
   let obj12;
   let obj14;
@@ -173,13 +173,13 @@ const f114551 = () => {
 };
 function DemoModal() {
   const obj = Navigator;
-  const navigatorScreens = obj.useNavigatorScreens(f114551, []);
+  const navigatorScreens = obj.useNavigatorScreens(f115659, []);
   const obj2 = { screens: navigatorScreens, initialRouteName: constants.START };
   return metroImportDefault(Modal.Modal, obj2);
 }
 function DemoStepModal() {
   const obj = Navigator;
-  const navigatorScreens = obj.useNavigatorScreens(f114551, []);
+  const navigatorScreens = obj.useNavigatorScreens(f115659, []);
   const memo = react.useMemo(() => {
     const items = [, , , , ];
     ({ START: arr[0], WHO_DAT: arr[1], EVERYBODY: arr[2], JOCKIN: arr[3], LIMIT: arr[4] } = constants);
@@ -190,7 +190,7 @@ function DemoStepModal() {
 }
 function DemoGradientStepModal() {
   const obj = Navigator;
-  const navigatorScreens = obj.useNavigatorScreens(f114551, []);
+  const navigatorScreens = obj.useNavigatorScreens(f115659, []);
   const memo = react.useMemo(() => {
     const items = [, , , , ];
     ({ START: arr[0], WHO_DAT: arr[1], EVERYBODY: arr[2], JOCKIN: arr[3], LIMIT: arr[4] } = constants);
@@ -201,7 +201,7 @@ function DemoGradientStepModal() {
 }
 function DemoGradientModal() {
   let obj = Navigator;
-  const navigatorScreens = obj.useNavigatorScreens(f114551, []);
+  const navigatorScreens = obj.useNavigatorScreens(f115659, []);
   let obj2 = { screens: navigatorScreens, initialRouteName: constants.START, gradientColor: "blue" };
   return metroImportDefault(Modal.Modal, obj2);
 }
@@ -236,22 +236,22 @@ function DemoScreen(arg0) {
   const children1 = [metroImportAll(ModalContent, obj3), ];
   if (footer == null) {
     let tmp8Result = null != disclaimer;
-    const ModalFooter = tmp3(12245).ModalFooter;
+    const ModalFooter = tmp3(12366).ModalFooter;
     if (tmp8Result) {
       const obj5 = { children: disclaimer };
-      tmp8Result = tmp8(tmp3(15432).ModalDisclaimer, obj5);
+      tmp8Result = tmp8(tmp3(15553).ModalDisclaimer, obj5);
     }
     const items2 = [tmp8Result, , ];
     let tmp8Result3 = null != action;
     if (tmp8Result3) {
       const obj6 = { variant: "primary", text: action, onPress: onAction };
-      tmp8Result3 = tmp8(tmp3(13782).ModalActionButton, obj6);
+      tmp8Result3 = tmp8(tmp3(13893).ModalActionButton, obj6);
     }
     items2[1] = tmp8Result3;
     let tmp8Result4 = null != secondaryAction;
     if (tmp8Result4) {
       const obj7 = { variant: "secondary", text: secondaryAction, onPress: onSecondaryAction };
-      tmp8Result4 = tmp8(tmp3(13782).ModalActionButton, obj7);
+      tmp8Result4 = tmp8(tmp3(13893).ModalActionButton, obj7);
     }
     const obj8 = { children: items2 };
     items2[2] = tmp8Result4;
@@ -268,16 +268,16 @@ function SwitchesScreen(onAction) {
   let items;
   let obj2;
   let obj4;
-  const f114554 = () => false;
+  const f115662 = () => false;
   c1 = undefined;
   onAction = onAction.onAction;
   let tmp = closure_9();
   let parts = "I said ooh ah fhqwhgads, I said ooh ah fhqhgads!".split(" ");
-  [arr2, c1] = react.useState(parts.map(f114554));
+  [arr2, c1] = react.useState(parts.map(f115662));
   let obj = { title: "Everybody come on fhqwhgads.", emoji: "\u{1F44F}", footer: closure_7(ModalFloatingAction, obj2), children: items };
   obj2 = { isVisible: arr2.some((item) => item), floatingBackgroundColor: tmp.screen.backgroundColor, text: "Come on fhqwhgads", onPress: onAction };
-  _slicedToArray(react.useState(parts.map(f114554)), 2);
-  ModalFloatingAction = parts(13781).ModalFloatingAction;
+  _slicedToArray(react.useState(parts.map(f115662)), 2);
+  ModalFloatingAction = parts(13892).ModalFloatingAction;
   const obj3 = { style: tmp.tableRows, children: closure_7(TableRowGroup, obj4) };
   obj4 = {
     hasIcons: false,
@@ -300,8 +300,8 @@ function SwitchesScreen(onAction) {
       return closure_1_7(parts(dependencyMap[23]).TableSwitchRow, obj, index);
     })
   };
-  TableRowGroup = parts(6893).TableRowGroup;
-  items = [closure_7(closure_5, obj3), closure_7(parts(13781).ModalFloatingActionSpacer, {})];
+  TableRowGroup = parts(6948).TableRowGroup;
+  items = [closure_7(closure_5, obj3), closure_7(parts(13892).ModalFloatingActionSpacer, {})];
   return closure_8(DemoScreen, obj);
 }
 function openDemoModal() {

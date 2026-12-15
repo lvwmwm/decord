@@ -1,11 +1,11 @@
-// Module ID: 11989
-// Function ID: 11990
+// Module ID: 12104
+// Function ID: 12105
 // Name: ChannelPinActionCreators
-// Dependencies: [5, 11990, 1071, 8211, 1287, 5863, 1113, 5617, 572, 2]
+// Dependencies: [5, 12105, 1071, 8279, 1287, 5915, 1113, 5669, 572, 2]
 
-// Module 11989 (ChannelPinActionCreators)
+// Module 12104 (ChannelPinActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelPinsStore2 from "ChannelPinsStore" /* 11990 */;
+import ChannelPinsStore2 from "ChannelPinsStore" /* 12105 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -21,6 +21,7 @@ const FetchState = ChannelPinsStore2.FetchState;
 ({ AbortCodes: metroRequire, Endpoints: metroImportDefault, MAX_PINS_PER_CHANNEL: metroImportAll } = Constants);
 let obj = {
   pinMessage(channel, id) {
+    let constants;
     let maxPins;
     let closure_0 = channel;
     let closure_1 = id;
@@ -39,7 +40,7 @@ let obj = {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -145,7 +146,7 @@ let obj = {
               show(obj3);
             });
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           c3 = 3;
@@ -168,7 +169,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -218,7 +219,7 @@ let obj = {
               return show(obj);
             });
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp7) {
           c3 = 3;

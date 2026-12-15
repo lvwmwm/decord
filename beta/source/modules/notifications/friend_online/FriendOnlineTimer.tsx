@@ -1,24 +1,25 @@
-// Module ID: 20806
-// Function ID: 20807
+// Module ID: 21025
+// Function ID: 21026
 // Name: FriendOnlineTimer
-// Dependencies: [5, 502, 7746, 20807, 1071, 1082, 1088, 1287, 1244, 572, 7565, 5013, 2]
+// Dependencies: [5, 502, 7802, 21026, 1071, 1082, 1088, 1287, 1244, 572, 7620, 5068, 2]
 
-// Module 20806 (FriendOnlineTimer)
+// Module 21025 (FriendOnlineTimer)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import UserSettings from "UserSettings" /* 5013 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7746 */;
-import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 20807 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
+import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 21026 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
 
 let obj = function _reportSessionMeaningfullyOnline() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     if (c5 === 2) {
       c5 = 3;
@@ -30,7 +31,7 @@ let obj = function _reportSessionMeaningfullyOnline() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -83,7 +84,7 @@ let obj = function _reportSessionMeaningfullyOnline() {
           const tmp17 = closure_129_1(closure_129_2[9]);
           dispatch(obj9);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp28) {
         closure_2 = tmp28;

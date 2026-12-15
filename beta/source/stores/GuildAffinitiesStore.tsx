@@ -1,13 +1,13 @@
-// Module ID: 8914
-// Function ID: 8915
+// Module ID: 8988
+// Function ID: 8989
 // Name: GuildAffinitiesStore
-// Dependencies: [5059, 8915, 504, 572, 2]
+// Dependencies: [5115, 8989, 504, 572, 2]
 
-// Module 8914 (GuildAffinitiesStore)
+// Module 8988 (GuildAffinitiesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildAffinitiesActionCreators from "GuildAffinitiesActionCreators" /* 8915 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import GuildAffinitiesActionCreators from "GuildAffinitiesActionCreators" /* 8989 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;

@@ -1,11 +1,11 @@
-// Module ID: 18681
-// Function ID: 18682
+// Module ID: 18876
+// Function ID: 18877
 // Name: SoundboardMobileNUXExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 // Exports: useSoundboardMobileNUXConfig
 
-// Module 18681 (SoundboardMobileNUXExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18876 (SoundboardMobileNUXExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

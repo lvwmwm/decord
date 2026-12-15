@@ -1,21 +1,21 @@
-// Module ID: 16244
-// Function ID: 16245
+// Module ID: 16375
+// Function ID: 16376
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 5189, 1071, 1196, 16245, 572, 1258, 16248, 11591, 16246, 5248, 5195, 2]
+// Dependencies: [5, 17, 5245, 1071, 1196, 16376, 572, 1258, 16379, 11695, 16377, 5303, 5251, 2]
 
-// Module 16244 (AccessibilityManager)
+// Module 16375 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5248 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11591 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16245 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16246 */;
-import react_native from "react-native" /* 16248 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5303 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16376 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16377 */;
+import react_native from "react-native" /* 16379 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, set;
@@ -28,6 +28,7 @@ const SystemTheme = ThemeConstants.SystemTheme;
 let obj = {
   init() {
     let colorblindMode;
+    let constants;
     const self = this;
     let obj = AccessibilitySystemFeaturesDefault;
     obj.init();
@@ -71,7 +72,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -104,7 +105,7 @@ let obj = {
             closure_0 = value;
             const result = closure_129_0.updateScreenReaderEnabled(closure_0);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c3 = 3;

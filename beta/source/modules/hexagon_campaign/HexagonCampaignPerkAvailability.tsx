@@ -1,21 +1,21 @@
-// Module ID: 5218
-// Function ID: 5219
+// Module ID: 5273
+// Function ID: 5274
 // Name: HexagonCampaignPerkAvailability
-// Dependencies: [1389, 5219, 504, 5216, 2]
+// Dependencies: [1389, 5274, 504, 5272, 2]
 // Exports: getHexagonCampaignPerkAvailabilityForCurrentUser, isHexagonCampaignPerkExpiredForCurrentUser, useHexagonCampaignPerkAvailability, useHexagonCampaignPerkAvailabilityIgnoringExperiment
 
-// Module 5218 (HexagonCampaignPerkAvailability)
+// Module 5273 (HexagonCampaignPerkAvailability)
 import get_initialized from "get initialized" /* 504 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5216 */;
-import HexagonCampaignExperiment from "HexagonCampaignExperiment" /* 5219 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5272 */;
+import HexagonCampaignExperiment from "HexagonCampaignExperiment" /* 5274 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/hexagon_campaign/HexagonCampaignPerkAvailability.tsx");
 
-export function useHexagonCampaignPerkAvailability(DISPLAY_NAME_STYLE, HexagonCampaignSheet) {
+export function useHexagonCampaignPerkAvailability(DISPLAY_NAME_STYLE, HexagonCampaignAppIconSection) {
   const obj = HexagonCampaignExperiment;
-  const isHexagonCampaignEnabled = obj.useIsHexagonCampaignEnabled(HexagonCampaignSheet);
+  const isHexagonCampaignEnabled = obj.useIsHexagonCampaignEnabled(HexagonCampaignAppIconSection);
   const items = [UserStore];
   const obj2 = get_initialized;
   const stateFromStores = obj2.useStateFromStores(items, () => {

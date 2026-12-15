@@ -1,11 +1,11 @@
-// Module ID: 12562
-// Function ID: 12563
+// Module ID: 12673
+// Function ID: 12674
 // Name: useCheckpointScreenshotAnalytics
-// Dependencies: [19, 17, 12526, 2]
+// Dependencies: [19, 17, 12637, 2]
 // Exports: default
 
-// Module 12562 (useCheckpointScreenshotAnalytics)
-import Tracking from "Tracking" /* 12526 */;
+// Module 12673 (useCheckpointScreenshotAnalytics)
+import Tracking from "Tracking" /* 12637 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;

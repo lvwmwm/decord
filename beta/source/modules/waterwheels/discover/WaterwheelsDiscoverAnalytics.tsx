@@ -1,13 +1,13 @@
-// Module ID: 18449
-// Function ID: 18450
+// Module ID: 18601
+// Function ID: 18602
 // Name: WaterwheelsDiscoverAnalytics
-// Dependencies: [1071, 8927, 1258, 2]
+// Dependencies: [1071, 9001, 1258, 2]
 // Exports: getDiscoverActionParameters
 
-// Module 18449 (WaterwheelsDiscoverAnalytics)
+// Module 18601 (WaterwheelsDiscoverAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8927 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9001 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,31 +1,31 @@
-// Module ID: 12336
-// Function ID: 12337
+// Module ID: 12457
+// Function ID: 12458
 // Name: ChatInputSendUtils
-// Dependencies: [5, 8214, 9913, 8221, 1389, 1071, 5193, 1391, 9915, 8237, 1244, 12337, 12338, 8576, 6011, 11984, 9917, 9911, 2179, 9922, 5617, 1113, 1258, 10992, 8933, 5619, 12341, 2124, 6524, 7639, 12376, 11170, 12377, 8248, 2]
+// Dependencies: [5, 8282, 9986, 8289, 1389, 1071, 5249, 1391, 9988, 8305, 1244, 12458, 12459, 8650, 6063, 12099, 9990, 9984, 2180, 9995, 5669, 1113, 1258, 11086, 9007, 5671, 12462, 2125, 6577, 7694, 12497, 11266, 12498, 8316, 2]
 // Exports: chatInputCreateThread, chatInputHandleSendText, chatInputSendApplicationCommand
 
-// Module 12336 (ChatInputSendUtils)
+// Module 12457 (ChatInputSendUtils)
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import MessageConstants from "MessageConstants" /* 5193 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
-import FileUtils from "FileUtils" /* 6524 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7639 */;
-import DraftStore2 from "DraftStore" /* 8214 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8237 */;
-import MessageParserDefault from "MessageParser" /* 8576 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8933 */;
-import useMessageMaxLength from "useMessageMaxLength" /* 9911 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9915 */;
-import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 9917 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9922 */;
-import ChatRestrictions from "ChatRestrictions" /* 10992 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12338 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
+import MessageConstants from "MessageConstants" /* 5249 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import FileUtils from "FileUtils" /* 6577 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import DraftStore2 from "DraftStore" /* 8282 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
+import MessageParserDefault from "MessageParser" /* 8650 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9007 */;
+import useMessageMaxLength from "useMessageMaxLength" /* 9984 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
+import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 9990 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9995 */;
+import ChatRestrictions from "ChatRestrictions" /* 11086 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12459 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SlowmodeStore from "SlowmodeStore" /* 9913 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8221 */;
+import SlowmodeStore from "SlowmodeStore" /* 9986 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -89,7 +89,7 @@ function chatInputSendMessage(params) {
     const addBreadcrumb = tmp4.addBreadcrumb;
     addBreadcrumb(obj);
   }
-  let obj2 = chatInputRef(8237);
+  let obj2 = chatInputRef(8305);
   obj2.saveDraft(channel.id, "", scheduledTimestamp.ChannelMessage);
   const current = chatInputRef.current;
   if (current != null) {
@@ -99,7 +99,7 @@ function chatInputSendMessage(params) {
   if (current2 != null) {
     current2.showSideActions();
   }
-  let obj3 = channel(12337);
+  let obj3 = channel(12458);
   const handleLegacyCommandsResult = obj3.handleLegacyCommands(text, { channel, isEdit: false });
   let tmp15 = tts;
   parsed = parsedMessage;
@@ -131,17 +131,17 @@ function chatInputSendMessage(params) {
   if (null != mentionTimestamps) {
     result = tmp17;
     if (mentionTimestamps.size > 0) {
-      const tmp13Result = channel(12338);
+      const tmp13Result = channel(12459);
       result = tmp13Result.serializeComposerTimestampMentions(tmp17, mentionTimestamps);
     }
   }
   if (parsed == null) {
-    const tmp7Result = chatInputRef(8576);
+    const tmp7Result = chatInputRef(8650);
     parsed = tmp7Result.parse(channel, result, undefined, mentionGames);
   }
   parsed.tts = tmp15;
   const obj4 = { location: MessageSendLocation.CHAT_INPUT };
-  const tmp7Result5 = chatInputRef(6011);
+  const tmp7Result5 = chatInputRef(6063);
   const merged = Object.assign(tmp7Result5.getSendMessageOptionsForReply(pendingReply));
   const id = channel.id;
   if (hasAttachmentsToUpload) {
@@ -149,7 +149,7 @@ function chatInputSendMessage(params) {
     if (null == uploads) {
       uploads = [];
     } else {
-      const tmp7Result6 = chatInputRef(9915);
+      const tmp7Result6 = chatInputRef(9988);
       tmp7Result6.clearAll(id, scheduledTimestamp.ChannelMessage);
     }
     items = uploads;
@@ -170,7 +170,7 @@ function chatInputSendMessage(params) {
   if (scheduledMessage != null) {
     scheduledTimestamp = scheduledMessage.scheduledTimestamp;
   }
-  const tmp13Result2 = channel(11984);
+  const tmp13Result2 = channel(12099);
   tmp13Result2.deletePendingReply(channel.id);
   if (applicationCommandManager != null) {
     const result1 = applicationCommandManager.clearTimestampMentions();
@@ -189,8 +189,8 @@ function chatInputSendMessage(params) {
       }
     }
   };
-  const sendMessage = chatInputRef(6011).sendMessage;
-  chatInputRef(6011);
+  const sendMessage = chatInputRef(6063).sendMessage;
+  chatInputRef(6063);
   const merged1 = Object.assign(obj4);
   const sendMessageResult = sendMessage(id2, parsed, undefined, obj7);
   sendMessageResult.catch((error) => {
@@ -315,7 +315,7 @@ let obj = function _chatInputSendApplicationCommand() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -343,7 +343,7 @@ let obj = function _chatInputSendApplicationCommand() {
               closure_5 = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -399,7 +399,7 @@ let obj = function _chatInputSendApplicationCommand() {
               return obj13;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp36) {
           c4 = 3;
@@ -441,13 +441,13 @@ export function chatInputHandleSendText(text) {
         while (iter !== undefined) {
           let checkResult = iter.next().check(text, channel, null != channel.getGuildId());
           if (false !== checkResult) {
-            let tmp11 = params(5617);
+            let tmp11 = params(5669);
             let obj2 = {
               title: intl.string(intl4.t.mY3Y38),
               body: checkResult.body,
               confirmText: intl2.string(intl4.t.KJnHq3),
               onConfirm() {
-                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: "t", params };
+                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: false, params };
                           chatInputSendMessage(obj);
                         },
               cancelText: intl3.string(intl4.t.fsBWmS)
@@ -470,15 +470,15 @@ export function chatInputHandleSendText(text) {
               threadId: channel.id,
               attachments: uploads,
               sendMessage() {
-                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: null, params };
+                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: 19012790626443832000000000000000000000000000000000000000000000000000000000000000000, params };
                           chatInputSendMessage(obj);
                         }
             };
-            const obj5 = params(5619);
-            obj5.openLazy(tmp20(2124)(12341, tmp21.paths), "add-media-to-original-forum-post", obj4);
+            const obj5 = params(5671);
+            obj5.openLazy(tmp20(2125)(12462, tmp21.paths), "add-media-to-original-forum-post", obj4);
           }
         }
-        const obj6 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: null, params };
+        const obj6 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: "t", params };
         chatInputSendMessage(obj6);
       }
     }
@@ -496,7 +496,7 @@ export function chatInputCreateThread(text) {
     if (!obj2.canUseIncreasedMessageLength(UserStore.getCurrentUser())) {
       const obj3 = { initialUpsellKey: unpackModuleId.LONGER_MESSAGE, analyticsProperties: obj4 };
       obj4 = { type: PremiumUpsellTypes.MESSAGE_LENGTH_UPSELL };
-      const tmp2Result = tmp2(9922);
+      const tmp2Result = tmp2(9995);
       const result = tmp2Result.handleShowUpsellAlert(obj3);
     }
   }

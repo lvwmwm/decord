@@ -1,10 +1,10 @@
-// Module ID: 13906
-// Function ID: 13907
+// Module ID: 12183
+// Function ID: 12184
 // Name: ProductCatalog
 // Dependencies: [1390, 1391, 3, 1402, 1395, 2]
 // Exports: canUserUse
 
-// Module 13906 (ProductCatalog)
+// Module 12183 (ProductCatalog)
 import LoggerDefault from "Logger" /* 3 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PerksStateUtils from "PerksStateUtils" /* 1395 */;
@@ -34,7 +34,7 @@ items1[8] = user.Perk.INCREASED_FILE_UPLOAD_SIZE;
 items1[9] = user.Perk.APP_ICONS;
 obj[TIER_1] = new Set(items1);
 const TIER_2 = PremiumTypes.TIER_2;
-const items2 = [, , , , , , , , , , , , , , , , , , , , , , , ];
+const items2 = [, , , , , , , , , , , , , , , , , , , , , , , , ];
 new Set(items1);
 items2[0] = user.Perk.ANIMATED_EMOJIS;
 items2[1] = user.Perk.EMOJIS_EVERYWHERE;
@@ -60,6 +60,7 @@ items2[20] = user.Perk.INCREASED_FILE_UPLOAD_SIZE;
 items2[21] = user.Perk.APP_ICONS;
 items2[22] = user.Perk.PREMIUM_COLLECTIBLES;
 items2[23] = user.Perk.PREMIUM_TENURE_BADGE;
+items2[24] = user.Perk.CUSTOM_TYPING_INDICATOR;
 obj[TIER_2] = new Set(items2);
 const items3 = [, , ];
 new Set(items2);

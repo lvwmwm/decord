@@ -1,17 +1,17 @@
-// Module ID: 7294
-// Function ID: 7295
+// Module ID: 7349
+// Function ID: 7350
 // Name: AuthHeader
-// Dependencies: [19, 1071, 21, 5188, 5794, 575, 1188, 2]
+// Dependencies: [19, 1071, 21, 5244, 5846, 575, 1188, 2]
 // Exports: default
 
-// Module 7294 (AuthHeader)
+// Module 7349 (AuthHeader)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5188 */;
-import TextStyles from "TextStyles" /* 5794 */;
+import createStyles_mod from "createStyles" /* 5244 */;
+import TextStyles from "TextStyles" /* 5846 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,10 +1,10 @@
-// Module ID: 8250
-// Function ID: 8251
+// Module ID: 8318
+// Function ID: 8319
 // Name: getTimestampString
-// Dependencies: [1113, 2174, 2]
+// Dependencies: [1113, 2175, 2]
 // Exports: default
 
-// Module 8250 (getTimestampString)
+// Module 8318 (getTimestampString)
 import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
@@ -25,8 +25,8 @@ export default function getTimestampString(arg0, fn) {
   let time;
   const tmp2 = time;
   const tmp = importDefault;
-  let obj = require("module_2174")();
-  const diffResult = obj.diff(require("module_2174")(arg0), "s");
+  let obj = require("module_2175")();
+  const diffResult = obj.diff(require("module_2175")(arg0), "s");
   let tmp4;
   if (null != fn) {
     tmp4 = fn();

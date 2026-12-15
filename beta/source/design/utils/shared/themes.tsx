@@ -1,10 +1,10 @@
-// Module ID: 5210
-// Function ID: 5211
+// Module ID: 5266
+// Function ID: 5267
 // Name: themes
 // Dependencies: [1082, 2]
 // Exports: isThemeDark, isThemeLight
 
-// Module 5210 (themes)
+// Module 5266 (themes)
 import Constants from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 

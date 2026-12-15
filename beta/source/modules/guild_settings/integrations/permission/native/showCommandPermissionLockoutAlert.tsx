@@ -1,22 +1,23 @@
-// Module ID: 20533
-// Function ID: 20534
+// Module ID: 20748
+// Function ID: 20749
 // Name: showCommandPermissionLockoutAlert
-// Dependencies: [1071, 5618, 1113, 20532, 5898, 2194, 2]
+// Dependencies: [1071, 5670, 1113, 20747, 5950, 2195, 2]
 // Exports: default
 
-// Module 20533 (showCommandPermissionLockoutAlert)
+// Module 20748 (showCommandPermissionLockoutAlert)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
-import LinkingDefault from "Linking" /* 5898 */;
-import CommandPermissionLockout from "CommandPermissionLockout" /* 20532 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import CommandPermissionLockout from "CommandPermissionLockout" /* 20747 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/native/showCommandPermissionLockoutAlert.tsx");
 
 export default function showCommandPermissionLockoutAlert(arg0, name) {
+  let constants;
   let intl;
   let intl2;
   let obj2;

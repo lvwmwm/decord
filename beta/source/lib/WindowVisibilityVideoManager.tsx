@@ -1,20 +1,20 @@
-// Module ID: 5505
-// Function ID: 5506
+// Module ID: 5558
+// Function ID: 5559
 // Name: WindowVisibilityVideoManager
-// Dependencies: [5424, 5032, 3, 1088, 572, 5506, 5509, 5510, 2]
+// Dependencies: [5475, 5087, 3, 1088, 572, 5559, 5562, 5563, 2]
 
-// Module 5505 (WindowVisibilityVideoManager)
+// Module 5558 (WindowVisibilityVideoManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ExternalPipDefault from "ExternalPip" /* 5506 */;
-import WindowVisibilityUtilsDefault from "WindowVisibilityUtils" /* 5509 */;
-import DesktopGamePerfExperiment from "DesktopGamePerfExperiment" /* 5510 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5424 */;
+import ExternalPipDefault from "ExternalPip" /* 5559 */;
+import WindowVisibilityUtilsDefault from "WindowVisibilityUtils" /* 5562 */;
+import DesktopGamePerfExperiment from "DesktopGamePerfExperiment" /* 5563 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5475 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require;
+let _require, logger;
 
 const WindowVisibilityEvent = { WindowVisibilityChanged: "window-visibility-changed", IncomingVideoEnabledChanged: "incoming-video-enabled-changed" };
 class WindowVisibilityVideoManager extends TypedEventEmitter {
@@ -77,7 +77,7 @@ class WindowVisibilityVideoManager extends TypedEventEmitter {
     const self = this;
     this.incomingVideoEnabled = incomingVideoEnabled;
     if (this.incomingVideoEnabled !== incomingVideoEnabled) {
-      const logger = self.logger;
+      logger = self.logger;
       const _HermesInternal = HermesInternal;
       logger.info("Incoming video enabled changed, incomingVideoEnabled = " + self.incomingVideoEnabled);
       const _performance = performance;

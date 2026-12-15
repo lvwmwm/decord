@@ -1,33 +1,33 @@
-// Module ID: 20020
-// Function ID: 20021
+// Module ID: 20239
+// Function ID: 20240
 // Name: useControlsButtons
-// Dependencies: [19, 5037, 2136, 11585, 1071, 21, 20021, 20024, 20030, 20032, 20034, 20035, 20042, 20045, 20046, 20047, 20049, 19926, 1630, 11586, 20050, 504, 11552, 9892, 6027, 1658, 13155, 8848, 2]
+// Dependencies: [19, 5093, 2137, 11689, 1071, 21, 20240, 20243, 20244, 20246, 20248, 20249, 20256, 20259, 20260, 20261, 20263, 20145, 1631, 11690, 20264, 504, 11651, 9965, 6079, 1659, 13269, 8923, 2]
 // Exports: default
 
-// Module 20020 (useControlsButtons)
+// Module 20239 (useControlsButtons)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19926 */;
-import VoicePanelMicButton from "VoicePanelMicButton" /* 20021 */;
-import VoicePanelConnectButtonDefault from "VoicePanelConnectButton" /* 20024 */;
-import VoicePanelChatButtonDefault from "VoicePanelChatButton" /* 20030 */;
-import VoicePanelDisconnectCancelButtonDefault from "VoicePanelDisconnectCancelButton" /* 20032 */;
-import VoicePanelVideoButtonDefault from "VoicePanelVideoButton" /* 20034 */;
-import VoicePanelSoundboardButtonDefault from "VoicePanelSoundboardButton" /* 20035 */;
-import VoicePanelScreenshareButtonDefault from "VoicePanelScreenshareButton" /* 20042 */;
-import VoicePanelDrawerToggleButtonDefault from "VoicePanelDrawerToggleButton" /* 20045 */;
-import VoicePanelRaiseHandButtonDefault from "VoicePanelRaiseHandButton" /* 20046 */;
-import VoicePanelStageAudienceButtonDefault from "VoicePanelStageAudienceButton" /* 20047 */;
-import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 20049 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20145 */;
+import VoicePanelMicButton from "VoicePanelMicButton" /* 20240 */;
+import VoicePanelConnectButtonDefault from "VoicePanelConnectButton" /* 20243 */;
+import VoicePanelChatButtonDefault from "VoicePanelChatButton" /* 20244 */;
+import VoicePanelDisconnectCancelButtonDefault from "VoicePanelDisconnectCancelButton" /* 20246 */;
+import VoicePanelVideoButtonDefault from "VoicePanelVideoButton" /* 20248 */;
+import VoicePanelSoundboardButtonDefault from "VoicePanelSoundboardButton" /* 20249 */;
+import VoicePanelScreenshareButtonDefault from "VoicePanelScreenshareButton" /* 20256 */;
+import VoicePanelDrawerToggleButtonDefault from "VoicePanelDrawerToggleButton" /* 20259 */;
+import VoicePanelRaiseHandButtonDefault from "VoicePanelRaiseHandButton" /* 20260 */;
+import VoicePanelStageAudienceButtonDefault from "VoicePanelStageAudienceButton" /* 20261 */;
+import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 20263 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let closure_1, constants, importDefault;
+let closure_1, importDefault;
 
 let metroImportDefault;
 let metroRequire;
@@ -100,7 +100,7 @@ function getButtons(arg0, stateFromStores, treatment, memo) {
       const obj15 = { type: "icon-large", key: "connected-ptt", render: redux.ptt };
       items1.push(obj15);
     }
-    if (treatment === tmp11(19926).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_SOUNDBOARD) {
+    if (treatment === tmp11(20145).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_SOUNDBOARD) {
       const obj16 = { type: "icon-normal", key: "connected-screenshare", render: redux.screenshare };
       items1.push(obj16);
     } else {
@@ -263,7 +263,7 @@ export default function useControlsButtons() {
   useControlsButtonsTsx1.__initData = tmp15;
   const derivedValue = useDerivedValue(useControlsButtonsTsx1);
   const tmp20 = tmp(tmp2[27])(derivedValue);
-  constants = tmp20;
+  const constants = tmp20;
   const items6 = [tmp4, stateFromStores, tmp20, treatment, memo];
   return obj.useMemo(() => {
     let c0 = false;

@@ -1,10 +1,10 @@
-// Module ID: 20078
-// Function ID: 20079
+// Module ID: 20292
+// Function ID: 20293
 // Name: NativeAppStartup
-// Dependencies: [32, 5, 20079, 20081, 17, 20107, 2196, 5091, 2123, 6019, 20108, 1071, 9, 3, 20894, 1381, 9703, 20895, 10, 20897, 20898, 10929, 504, 1265, 1246, 20899, 2127, 20900, 16386, 572, 20901, 9686, 1244, 20902, 20903, 13307, 510, 1258, 16035, 5083, 8979, 9901, 2197, 1153, 20904, 2124, 8909, 20906, 16232, 9761, 20924, 20925, 20926, 8977, 9699, 9687, 5366, 1193, 5189, 16248, 19795, 19796, 1098, 16032, 6018, 16255, 16269, 9018, 20927, 6969, 6020, 9687, 2]
+// Dependencies: [32, 5, 20293, 20295, 17, 20321, 2197, 5147, 2124, 6071, 20322, 1071, 9, 3, 21112, 1381, 9776, 21113, 10, 21115, 21116, 11023, 504, 1265, 1246, 21117, 2128, 21118, 16517, 572, 21119, 9759, 1244, 21120, 21121, 13421, 510, 1258, 16166, 5139, 9053, 5201, 21122, 1248, 8983, 9974, 2198, 1153, 21123, 2125, 21125, 16363, 9834, 21142, 21143, 21144, 9051, 9772, 9760, 5417, 1193, 5245, 16379, 20014, 20015, 1098, 16163, 6070, 16386, 16400, 9092, 21145, 7024, 6072, 9760, 2]
 // Exports: init, initHeadlessTask
 
-// Module 20078 (NativeAppStartup)
+// Module 20292 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -13,23 +13,23 @@ import TokenManagerAll from "TokenManager" /* 1098 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2196 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5083 */;
-import timeRequireDefault from "timeRequire" /* 9703 */;
-import Future from "Future" /* 9901 */;
-import react_nativeDefault from "react-native" /* 16035 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 20897 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 20898 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5139 */;
+import timeRequireDefault from "timeRequire" /* 9776 */;
+import Future from "Future" /* 9974 */;
+import react_nativeDefault from "react-native" /* 16166 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21115 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21116 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_20079 from "module_20079" /* 20079 */;
-import superagentPatch from "superagentPatch" /* 20081 */;
+import module_20293 from "module_20293" /* 20293 */;
+import superagentPatch from "superagentPatch" /* 20295 */;
 import react_native from "react-native" /* 17 */;
-import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20107 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6019 */;
-import ManagerRegistry from "ManagerRegistry" /* 20108 */;
+import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20321 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6071 */;
+import ManagerRegistry from "ManagerRegistry" /* 20322 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -48,7 +48,6 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 function handleLinkingEventURL(url, arg1) {
-  let logger;
   let closure_1 = arg1;
   url = url.url;
   promise.then(() => {
@@ -156,7 +155,7 @@ let obj = function _getInitialURLs() {
 function sharedInit() {
   let _true;
   let closure_1;
-  const f137568 = () => closure_1_0(closure_1_3[33]);
+  const f139019 = () => closure_1_0(closure_1_3[33]);
   function handleLocalNotification(getData) {
     const tmp = c0;
     if (tmp) {
@@ -284,7 +283,7 @@ function sharedInit() {
     closure_20.log("Push notification received, the app state is " + state);
     const tmp3 = c0;
     if (tmp3) {
-      timeRequireDefault("receiveNotification", f137568).default(arg0, false, state === constants.ACTIVE);
+      timeRequireDefault("receiveNotification", f139019).default(arg0, false, state === constants.ACTIVE);
       const tmp7 = importDefault;
       if (state !== constants.ACTIVE) {
         tmp7(9).extraProperties.tapped_notification = true;
@@ -301,7 +300,7 @@ function sharedInit() {
       const item = closure_1.forEach((item) => {
         const tmp = _true;
         if (tmp) {
-          closure_1(handleLocalNotification[16])("receiveNotification", f137568).default(item, false, false);
+          closure_1(handleLocalNotification[16])("receiveNotification", f139019).default(item, false, false);
           closure_1(handleLocalNotification[12]).extraProperties.tapped_notification = true;
         } else {
           closure_1_1.push(item);
@@ -326,7 +325,7 @@ obj = function _trackFirstLaunched() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -382,7 +381,7 @@ obj = function _trackFirstLaunched() {
           const result = Storage.set(closure_130_15.APP_FIRST_LAUNCHED, false);
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp25) {
         c6 = 3;
         throw tmp25;
@@ -406,7 +405,7 @@ obj = function _loadStorage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -458,7 +457,7 @@ obj = function _loadStorage() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp20) {
         closure_2 = tmp20;
@@ -514,7 +513,7 @@ obj = function _initializeIntl() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -534,7 +533,7 @@ obj = function _initializeIntl() {
               tmp = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -547,7 +546,7 @@ obj = function _initializeIntl() {
               c3 = 2;
               c4 = 1;
               const obj7 = { value: obj8.preloadAllIntlMessageFiles(), done: false };
-              obj8 = closure_130_0(closure_130_3[42]);
+              obj8 = closure_130_0(closure_130_3[46]);
               return obj7;
             }
           } else if (2 === c3) {
@@ -561,7 +560,7 @@ obj = function _initializeIntl() {
               c3 = 3;
               c4 = 1;
               const obj10 = { value: obj5.waitForAllDefaultIntlMessagesLoaded(), done: false };
-              obj5 = closure_130_0(closure_130_3[43]);
+              obj5 = closure_130_0(closure_130_3[47]);
               return obj10;
             }
           } else if (3 === c3) {
@@ -579,7 +578,7 @@ obj = function _initializeIntl() {
               }
               c3 = 4;
               c4 = 1;
-              const obj12 = { value: closure_130_0(closure_130_3[45])(closure_130_3[44], closure_130_3.paths), done: false };
+              const obj12 = { value: closure_130_0(closure_130_3[49])(closure_130_3[48], closure_130_3.paths), done: false };
               return obj12;
             }
           } else if (arg0 === 1) {
@@ -593,7 +592,7 @@ obj = function _initializeIntl() {
             tmp();
             closure_130_11(() => closure_1_1());
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp28) {
           c4 = 3;
@@ -622,7 +621,7 @@ obj = function _init() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -667,7 +666,7 @@ obj = function _init() {
           closure_128_25.finishInitialUrls();
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp19) {
         closure_2 = tmp19;
         if (0 === c3) {
@@ -686,6 +685,19 @@ obj = function _initializeApp() {
     function trackFirstLaunched() {
       return closure_1_27(...arguments);
     }
+    function initializeMobileLandscapeOrientation() {
+      obj = closure_0(paths[15]);
+      if (obj.isIOS()) {
+        const tmpResult = closure_0(paths[41]);
+        if (!tmpResult.isIpadOS()) {
+          closure_0 = closure_1(tmp2[16])("MobileLandscapeExperiment", () => closure_0(paths[42])).getIsMobileLandscapeEnabled;
+          const _default = closure_1(paths[16])("ApexExperimentStore", () => closure_0(paths[43])).default;
+          const tmpResult2 = closure_0(paths[44]);
+          const result = tmpResult2.setLandscapeEnabledGetter(() => closure_0("mobile_landscape_orientation"));
+          _default.addChangeListener(closure_0(paths[44]).synchronizeDefaultOrientation);
+        }
+      }
+    }
     if (c3 === 2) {
       c3 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -696,7 +708,7 @@ obj = function _initializeApp() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -746,7 +758,7 @@ obj = function _initializeApp() {
             closure_17 = undefined;
             totalMentionCount = undefined;
             closure_19 = undefined;
-            closure_0 = tmp229;
+            closure_0 = tmp230;
             Full = closure_2_34.Full;
             onStorageInitialize = undefined;
             if (Full !== closure_2_34.HeadlessRan) {
@@ -770,7 +782,7 @@ obj = function _initializeApp() {
             items[1] = initialNotification.catch(() => null);
             items[2] = loadStorage();
             items[3] = loadKvStorage();
-            const promise3 = require("asyncRequire")(paths[47], paths.paths);
+            const promise3 = require("asyncRequire")(paths[50], paths.paths);
             items[4] = promise3.then((result) => result.default());
             c2 = 1;
             c3 = 1;
@@ -795,8 +807,8 @@ obj = function _initializeApp() {
               loadStorageEnd.record();
               const obj19 = closure_129_0(closure_129_3[15]);
               if (obj19.isAndroid()) {
-                if (closure_129_0(closure_129_3[48]).isTTITest) {
-                  currentState = closure_129_0(closure_129_3[49]).default;
+                if (closure_129_0(closure_129_3[51]).isTTITest) {
+                  currentState = closure_129_0(closure_129_3[52]).default;
                   c2 = 2;
                   c3 = 1;
                   const obj11 = { value: currentState.yieldConfig(), done: false };
@@ -831,19 +843,19 @@ obj = function _initializeApp() {
             const result1 = closure_16.registerNotificationCategories();
             closure_16.registerListener();
             const server = closure_17.loadServer();
-            totalMentionCount.addChangeListener(() => {
+            const addChangeListenerResult = totalMentionCount.addChangeListener(() => {
               obj = closure_1(paths[35]);
               const result = obj.setApplicationIconBadgeNumber(totalMentionCount.getTotalMentionCount());
             });
-            const tmp215 = closure_0;
-            if (!tmp215) {
+            const tmp216 = closure_0;
+            if (!tmp216) {
               closure_19.init();
             }
-            closure_129_0(closure_129_3[69]);
-            obj = closure_129_0(closure_129_3[70]);
+            closure_129_0(closure_129_3[72]);
+            obj = closure_129_0(closure_129_3[73]);
             const sessionHeartbeatScheduler = obj.initSessionHeartbeatScheduler();
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           const tmp20 = closure_0;
           if (tmp20) {
@@ -851,6 +863,8 @@ obj = function _initializeApp() {
           } else {
             resolved = closure_129_36({ log: true });
           }
+          const str = "The initial promise has resolved";
+          const str2 = "\u{1F3C3}";
           const obj4 = closure_129_1(closure_129_3[18]);
           obj4.markAndLog(closure_129_20, "\u{1F3C3}", "The initial promise has resolved");
           const tmp33 = null != closure_4 && closure_4.length > 0;
@@ -875,7 +889,7 @@ obj = function _initializeApp() {
             }
           }
           closure_129_1(closure_129_3[16])("DispatcherBridge", () => {
-            closure_1_0(paths[50]);
+            closure_1_0(paths[53]);
           });
           const tmp71 = closure_0;
           if (tmp71) {
@@ -890,8 +904,9 @@ obj = function _initializeApp() {
             });
           }
           closure_129_31();
-          closure_129_1(closure_129_3[51])();
-          const obj7 = closure_129_0(closure_129_3[52]);
+          initializeMobileLandscapeOrientation();
+          closure_129_1(closure_129_3[54])();
+          const obj7 = closure_129_0(closure_129_3[55]);
           const result3 = obj7.setupLibdiscoreTimersMonitor();
           const item = closure_4.forEach((item) => {
             closure_1_1(paths[16])("handleURL", () => closure_1_0(paths[17])).default(item, true);
@@ -903,13 +918,13 @@ obj = function _initializeApp() {
             closure_129_1(closure_129_3[12]).extraProperties.tapped_notification = true;
             closure_8 = closure_9(closure_5, true);
           }
-          const tmp106 = closure_8;
-          if (!tmp106) {
+          const tmp107 = closure_8;
+          if (!tmp107) {
             channelId = closure_129_12.getChannelId();
             if (null != channelId) {
-              const obj17 = { channelId, isPreload: true, skipLocalFetch: true, fetchKey: closure_129_0(closure_129_3[54]).INITIAL_MESSAGE_FETCH_KEY, useNativeMessagePrefetch: true };
-              const fetchMessages = closure_129_1(closure_129_3[53]).fetchMessages;
-              const tmp114 = closure_129_1(closure_129_3[53]);
+              const obj17 = { channelId, isPreload: true, skipLocalFetch: true, fetchKey: closure_129_0(closure_129_3[57]).INITIAL_MESSAGE_FETCH_KEY, useNativeMessagePrefetch: true };
+              const fetchMessages = closure_129_1(closure_129_3[56]).fetchMessages;
+              const tmp115 = closure_129_1(closure_129_3[56]);
               const messages = fetchMessages(obj17);
             }
           }
@@ -919,29 +934,29 @@ obj = function _initializeApp() {
           const self2 = this;
           promise = new Promise((arg0) => {
             closure_0 = arg0;
-            promise = closure_0(paths[45])(paths[55], paths.paths);
+            promise = closure_0(paths[49])(paths[58], paths.paths);
             promise.then((result) => {
               let _default = result.default;
-              obj = closure_2_0(paths[56]);
+              obj = closure_2_0(paths[59]);
               return _default.loadCacheAsync(closure_2_4(obj.computeInitialNavigationState(), 1)[0], async () => {
-                const _default = closure_0(paths[57]).default;
-                const _default2 = closure_0(paths[58]).default;
-                obj = closure_0(paths[59]);
+                const _default = closure_0(paths[60]).default;
+                const _default2 = closure_0(paths[61]).default;
+                obj = closure_0(paths[62]);
                 obj.updateSaturation(_default2.saturation);
-                const obj2 = closure_0(paths[60]);
+                const obj2 = closure_0(paths[63]);
                 obj2.updateVisualRefresh(true);
-                const obj3 = closure_0(paths[61]);
+                const obj3 = closure_0(paths[64]);
                 obj3.updateTheme(_default.theme);
                 closure_1_0();
               });
             });
           });
           promise2 = null;
-          const obj9 = closure_129_2(closure_129_3[62]);
+          const obj9 = closure_129_2(closure_129_3[65]);
           if (null != obj9.getToken()) {
             promise2 = Promise.resolve();
           } else {
-            closure_13 = closure_129_0(closure_129_3[63]);
+            closure_13 = closure_129_0(closure_129_3[66]);
             const result4 = closure_13.beginLoadedExperimentsTimeout();
             promise2 = closure_13.getPromise();
           }
@@ -950,15 +965,15 @@ obj = function _initializeApp() {
           const nextPromise = allPromises.then(() => {
             closure_1_33.resolve();
           });
-          const items2 = [closure_129_0(closure_129_3[45])(closure_129_3[64], closure_129_3.paths), closure_129_0(closure_129_3[45])(closure_129_3[65], closure_129_3.paths), closure_129_0(closure_129_3[45])(closure_129_3[66], closure_129_3.paths), closure_129_0(closure_129_3[45])(closure_129_3[67], closure_129_3.paths), closure_129_0(closure_129_3[45])(closure_129_3[68], closure_129_3.paths), resolved];
+          const items2 = [closure_129_0(closure_129_3[49])(closure_129_3[67], closure_129_3.paths), closure_129_0(closure_129_3[49])(closure_129_3[68], closure_129_3.paths), closure_129_0(closure_129_3[49])(closure_129_3[69], closure_129_3.paths), closure_129_0(closure_129_3[49])(closure_129_3[70], closure_129_3.paths), closure_129_0(closure_129_3[49])(closure_129_3[71], closure_129_3.paths), resolved];
           c2 = 3;
           c3 = 1;
           const obj18 = { value: all(items2), done: false };
           return obj18;
         }
-      } catch (tmp193) {
+      } catch (tmp194) {
         c3 = 3;
-        throw tmp193;
+        throw tmp194;
       }
     }
   });
@@ -976,7 +991,7 @@ obj = function _initHeadlessTask() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1016,12 +1031,12 @@ obj = function _initHeadlessTask() {
           } else {
             closure_129_42();
             onStorageInitialize();
-            closure_129_0(closure_129_3[71]);
-            closure_129_0(closure_129_3[50]);
+            closure_129_0(closure_129_3[74]);
+            closure_129_0(closure_129_3[53]);
             const obj8 = closure_129_1(closure_129_3[22]);
             obj8.initialize();
             closure_129_31();
-            promise = closure_129_0(closure_129_3[45])(closure_129_3[55], closure_129_3.paths);
+            promise = closure_129_0(closure_129_3[49])(closure_129_3[58], closure_129_3.paths);
             promise.then((result) => {
               const _default = result.default;
               const cacheAsync = _default.loadCacheAsync({ page: "other" }, async () => {
@@ -1029,7 +1044,7 @@ obj = function _initHeadlessTask() {
               });
             });
             const all2 = Promise.all;
-            const items1 = [closure_129_0(closure_129_3[45])(closure_129_3[68], closure_129_3.paths)];
+            const items1 = [closure_129_0(closure_129_3[49])(closure_129_3[71], closure_129_3.paths)];
             c2 = 2;
             c3 = 1;
             const obj5 = { value: all2(items1), done: false };
@@ -1046,10 +1061,10 @@ obj = function _initHeadlessTask() {
           closure_1 = value;
           const first = closure_129_4(closure_1, 1)[0];
           first.init();
-          closure_129_1(closure_129_3[51])();
+          closure_129_1(closure_129_3[54])();
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp19) {
         c3 = 3;
         throw tmp19;

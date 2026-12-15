@@ -1,32 +1,32 @@
-// Module ID: 12453
-// Function ID: 12454
+// Module ID: 12574
+// Function ID: 12575
 // Name: ClassificationDetail
-// Dependencies: [19, 17, 2195, 8009, 7983, 1071, 21, 5188, 575, 5710, 7984, 1113, 504, 3660, 12454, 5898, 10799, 6802, 5724, 12455, 12457, 12458, 5846, 1258, 12459, 5946, 5951, 12469, 7570, 12474, 7982, 2]
+// Dependencies: [19, 17, 2196, 8072, 8046, 1071, 21, 5244, 575, 5762, 8047, 1113, 504, 3699, 12575, 5950, 10895, 6857, 5776, 12576, 12578, 1258, 12579, 5998, 6003, 12580, 7625, 12585, 8045, 2]
 // Exports: default
 
-// Module 12453 (ClassificationDetail)
+// Module 12574 (ClassificationDetail)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef3660 from "module_3660" /* 3660 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import components_Button_Button from "components/Button/Button" /* 5724 */;
-import LinkingDefault from "Linking" /* 5898 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5946 */;
-import MetricEvents from "MetricEvents" /* 5951 */;
-import TableRow2 from "TableRow" /* 6802 */;
-import SafetyHubModels from "SafetyHubModels" /* 7984 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12454 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12459 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12469 */;
+import _modDef3699 from "module_3699" /* 3699 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
+import MetricEvents from "MetricEvents" /* 6003 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import SafetyHubModels from "SafetyHubModels" /* 8047 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12575 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12579 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12580 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import SafetyHubStore from "SafetyHubStore" /* 8009 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7983 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import SafetyHubStore from "SafetyHubStore" /* 8072 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8046 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ function ClassificationHeader(classificationTypeText) {
   guildMetadata = classificationTypeText.guildMetadata;
   const tmp = closure_16();
   const items = [classificationTypeText, guildMetadata];
-  let obj = { style: tmp.header, children: closure_13(classificationTypeText(5710).Text, obj2) };
+  let obj = { style: tmp.header, children: closure_13(classificationTypeText(5762).Text, obj2) };
   const memo = react.useMemo(() => {
     let formatResult;
     let name;
@@ -207,7 +207,7 @@ function ManualReviewDecidedUnderageActionsTaken() {
   intl = intl4.intl;
   items = [map1(SectionHeader, obj2), ];
   const obj3 = { style: tmp.actionsTaken, children: map1(BulletRow, obj4) };
-  obj4 = { large: true, children: intl2.string(_modDef3660.rn3Gto) };
+  obj4 = { large: true, children: intl2.string(_modDef3699.rn3Gto) };
   intl2 = intl4.intl;
   items[1] = map1(React3, obj3);
   return gesture(React3, obj);
@@ -235,7 +235,7 @@ function ManualReviewDecidedUnderageGuidance() {
   intl = intl4.intl;
   items = [map1(SectionHeader, obj2), ];
   const obj3 = { style: tmp.actionsTaken, children: map1(BulletRow, obj4) };
-  obj4 = { large: true, children: intl2.string(_modDef3660["yV/t/V"]) };
+  obj4 = { large: true, children: intl2.string(_modDef3699["yV/t/V"]) };
   intl2 = intl4.intl;
   items[1] = map1(React3, obj3);
   return gesture(React3, obj);
@@ -287,11 +287,11 @@ function ClassificationPolicyCard(policyExplainerLink) {
   const obj3 = { style: tmp.classificationPolicyCardIcon, children: closure_13(ShieldIcon, obj4) };
   obj4 = { size: "sm", color: nativeDefault.colors.TEXT_LINK };
   tmp2 = TouchableHitBoxDefault;
-  ShieldIcon = policyExplainerLink(10799).ShieldIcon;
+  ShieldIcon = policyExplainerLink(10895).ShieldIcon;
   items = [closure_13(closure_4, obj3), ];
   const obj5 = { style: tmp.classificationPolicyCardContent, children: closure_13(Text, obj6) };
   obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.format(policyExplainerLink(1113).t.zxUdpj, { classificationDescription: classificationTypeText }) };
-  Text = policyExplainerLink(5710).Text;
+  Text = policyExplainerLink(5762).Text;
   intl = policyExplainerLink(1113).intl;
   items[1] = closure_13(closure_4, obj5);
   return closure_13(closure_4, obj);
@@ -378,7 +378,7 @@ function ManualReviewDecidedUnderageFooter(arg0) {
   let intl;
   let tosLink;
   ({ tosLink, communityGuidelinesLink } = arg0);
-  const obj = { variant: "body-sm/normal", color: "text-muted", children: intl.format(_modDef3660.vPOpia, { tosLink, communityGuidelinesLink }) };
+  const obj = { variant: "body-sm/normal", color: "text-muted", children: intl.format(_modDef3699.vPOpia, { tosLink, communityGuidelinesLink }) };
   const Text = Text_Text.Text;
   intl = intl4.intl;
   return map1(Text, obj);
@@ -428,13 +428,13 @@ const result = size.fileFinishedImporting("modules/safety_hub/native/Classificat
 
 export default function ConnectedClassificationDetail(classificationId) {
   let SafeAreaPaddingView;
-  let hasItem;
+  let hasItem1;
   let items3;
-  let obj12;
+  let obj13;
   let obj5;
-  let tmp39Result;
-  let tmpResult7;
-  let tmpResult8;
+  let tmp38Result;
+  let tmpResult5;
+  let tmpResult6;
   classificationId = classificationId.classificationId;
   let source = classificationId.source;
   const onClose = classificationId.onClose;
@@ -445,10 +445,10 @@ export default function ConnectedClassificationDetail(classificationId) {
   const isAppealEligible = safetyHubClassification.isAppealEligible;
   const tmp4 = closure_16();
   let obj2 = classificationId(onClose[12]);
-  let items = [hasItem];
-  const stateFromStores = obj2.useStateFromStores(items, () => hasItem.getAppealEligibility());
+  let items = [hasItem1];
+  const stateFromStores = obj2.useStateFromStores(items, () => hasItem1.getAppealEligibility());
   let flagged_content;
-  const tmp5 = hasItem;
+  const tmp5 = hasItem1;
   if (classification != null) {
     flagged_content = classification.flagged_content;
   }
@@ -467,23 +467,21 @@ export default function ConnectedClassificationDetail(classificationId) {
   if (classification != null) {
     is_coppa = classification.is_coppa;
   }
-  hasItem = is_coppa && stateFromStores.includes(tmp(tmp2[10]).AppealEligibility.AGE_VERIFY_ELIGIBLE);
+  const hasItem = is_coppa && stateFromStores.includes(tmp(tmp2[10]).AppealEligibility.AGE_VERIFY_ELIGIBLE);
   let is_coppa1;
   if (classification != null) {
     is_coppa1 = classification.is_coppa;
   }
-  const hasItem1 = is_coppa1 && stateFromStores.includes(tmp(tmp2[10]).AppealEligibility.AGE_VERIFY_GLOBAL_ELIGIBLE);
-  let tmpResult5 = tmp(tmp2[21]);
-  const tmp14 = hasItem1 && tmpResult5.useIsExpressiveModalV2Enabled(classificationId(onClose[22]).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS);
-  const tmpResult6 = tmp(tmp2[12]);
+  hasItem1 = is_coppa1 && stateFromStores.includes(tmp(tmp2[10]).AppealEligibility.AGE_VERIFY_GLOBAL_ELIGIBLE);
+  const tmpResult4 = tmp(tmp2[12]);
   const items1 = [tmp5];
   let is_coppa2;
-  const stateFromStores1 = tmpResult6.useStateFromStores(items1, () => hasItem.getIsManualReviewDecidedUnderage());
+  const stateFromStores1 = tmpResult4.useStateFromStores(items1, () => hasItem1.getIsManualReviewDecidedUnderage());
   if (classification != null) {
     is_coppa2 = classification.is_coppa;
   }
   let obj3 = { accountStanding: safetyHubAccountStanding, classificationId, classificationState: safetyHubClassification, hasFlaggedContent: tmp7, source };
-  const tmp17 = is_coppa2 && stateFromStores1;
+  const tmp16 = is_coppa2 && stateFromStores1;
   const ref = safetyHubClassification.useRef(obj3);
   const effect = safetyHubClassification.useEffect(() => {
     ref.current = obj3;
@@ -513,37 +511,37 @@ export default function ConnectedClassificationDetail(classificationId) {
     }
   }, items2);
   if (null == classification) {
-    let tmp20Result8;
+    let tmp19Result8;
     if (safetyHubClassification.classificationRequestState === classificationId(onClose[10]).ClassificationRequestState.FAILED) {
       onError();
-      tmp20Result8 = null;
+      tmp19Result8 = null;
     }
-    return tmp20Result8;
+    return tmp19Result8;
   }
   const obj4 = { style: tmp4.root, children: closure_13(SafeAreaPaddingView, obj5) };
-  obj5 = { style: tmp4.container, bottom: true, children: tmp39Result };
-  SafeAreaPaddingView = tmp(tmp2[28]).SafeAreaPaddingView;
-  const tmp21 = is_violative_content_shown;
+  obj5 = { style: tmp4.container, bottom: true, children: tmp38Result };
+  SafeAreaPaddingView = tmp(tmp2[26]).SafeAreaPaddingView;
+  const tmp20 = is_violative_content_shown;
   if (null == classification) {
-    tmp39Result = tmp20(isAppealEligible, { size: "large" });
+    tmp38Result = tmp19(isAppealEligible, { size: "large" });
   } else {
-    let tmp20Result5;
+    let tmp19Result5;
     const obj6 = { style: tmp4.classificationDetailContainer, children: items3 };
     const obj7 = { classificationTypeText: null, guildMetadata: null };
-    ({ description: obj20.classificationTypeText, guild_metadata: obj20.guildMetadata } = classification);
+    ({ description: obj19.classificationTypeText, guild_metadata: obj19.guildMetadata } = classification);
     items3 = [closure_13(ClassificationHeader, obj7), , , ];
     let flagged_content1 = classification.flagged_content;
-    const tmp40 = classification;
-    const tmp43 = source(onClose[29]);
+    const tmp39 = classification;
+    const tmp42 = source(onClose[27]);
     if (flagged_content1 == null) {
       flagged_content1 = [];
     }
     const obj8 = { flaggedContent: flagged_content1 };
-    items3[1] = closure_13(tmp43, obj8);
-    if (tmp17) {
-      tmp20Result5 = tmp20(ManualReviewDecidedUnderageView, {});
+    items3[1] = closure_13(tmp42, obj8);
+    if (tmp16) {
+      tmp19Result5 = tmp19(ManualReviewDecidedUnderageView, {});
     } else {
-      let tmp20Result6;
+      let tmp19Result6;
       function onPressLetUsKnow() {
         let SystemDM;
         let items;
@@ -564,56 +562,50 @@ export default function ConnectedClassificationDetail(classificationId) {
           const tmpResult = AutomatedUnderageAppealModalActionCreatorsDefault;
           tmpResult.openV2(classificationId, onClose);
         } else {
-          const tmp8 = hasItem;
+          const tmp8 = isAppealEligible;
           if (tmp8) {
-            const tmpResult5 = AutomatedUnderageAppealModalActionCreatorsDefault;
-            tmpResult5.open(classificationId, onClose);
+            const obj2 = { name: MetricEvents.MetricEvents.APPEAL_INGESTION_VIEW };
+            const increment = MonitoringAgentDefault.increment;
+            MonitoringAgentDefault;
+            increment(obj2);
+            obj3 = { classificationId };
+            const tmpResult5 = AppealIngestionModalActionCreatorsDefault;
+            tmpResult5.open(obj3);
           } else {
-            const tmp9 = isAppealEligible;
-            if (tmp9) {
-              const obj2 = { name: MetricEvents.MetricEvents.APPEAL_INGESTION_VIEW };
-              const increment = MonitoringAgentDefault.increment;
-              MonitoringAgentDefault;
-              increment(obj2);
-              obj3 = { classificationId };
-              const tmpResult7 = AppealIngestionModalActionCreatorsDefault;
-              tmpResult7.open(obj3);
-            } else {
-              const tmpResult8 = LinkingDefault;
-              tmpResult8.openURL(unpackModuleId.APPEALS_LINK);
-            }
+            const tmpResult6 = LinkingDefault;
+            tmpResult6.openURL(unpackModuleId.APPEALS_LINK);
           }
         }
       }
-      const obj9 = { actions: classification.actions, classificationExpiration: tmpResult7.getClassificationAccountStatusExpiration(classification), redesigned: tmp14 };
-      tmpResult7 = tmp(tmp2[30]);
+      const obj9 = { actions: classification.actions, classificationExpiration: tmpResult5.getClassificationAccountStatusExpiration(classification), redesigned: hasItem1 };
+      tmpResult5 = tmp(tmp2[28]);
       const items4 = [closure_13(ClassificationActionsTaken, obj9), ];
-      const tmp22 = closure_15;
-      if (tmp14) {
+      const tmp21 = closure_15;
+      if (hasItem1) {
         const obj10 = { tosLink: null, communityGuidelinesLink: null, onPressLetUsKnow };
-        ({ TOS_LINK: obj16.tosLink, COMMUNITY_GUIDELINES: obj16.communityGuidelinesLink } = ref);
-        tmp20Result6 = tmp20(ConfirmMinimumAgeGuidance, obj10);
+        ({ TOS_LINK: obj15.tosLink, COMMUNITY_GUIDELINES: obj15.communityGuidelinesLink } = closure_11);
+        tmp19Result6 = tmp19(ConfirmMinimumAgeGuidance, obj10);
       } else {
-        ({ APPEALS_LINK: obj13.appealLink, COMMUNITY_GUIDELINES: obj13.communityGuidelinesLink, TOS_LINK: obj13.tosLink } = ref);
-        ({ description: obj13.classificationTypeText, explainer_link: obj13.policyExplainerLink } = classification);
-        const obj11 = { appealLink: null, communityGuidelinesLink: null, tosLink: null, classificationTypeText: null, policyExplainerLink: null, appealComponent: closure_13(AppealFooter, obj12) };
-        obj12 = { hasBeenAppealed: null != classification.appeal_status, isAppealWindowExpired: tmpResult8.isAppealWindowExpired(classificationId) && !hasItem && !hasItem1, onPressLetUsKnow };
-        tmpResult8 = tmp(tmp2[30]);
-        tmpResult8.isAppealWindowExpired(classificationId) && !hasItem && !hasItem1;
-        tmp20Result6 = tmp20(ClassificationGuidance, obj11);
+        ({ APPEALS_LINK: obj12.appealLink, COMMUNITY_GUIDELINES: obj12.communityGuidelinesLink, TOS_LINK: obj12.tosLink } = closure_11);
+        ({ description: obj12.classificationTypeText, explainer_link: obj12.policyExplainerLink } = classification);
+        const obj11 = { appealLink: null, communityGuidelinesLink: null, tosLink: null, classificationTypeText: null, policyExplainerLink: null, appealComponent: closure_13(AppealFooter, obj13) };
+        obj13 = { hasBeenAppealed: null != classification.appeal_status, isAppealWindowExpired: tmpResult6.isAppealWindowExpired(classificationId) && !hasItem, onPressLetUsKnow };
+        tmpResult6 = tmp(tmp2[28]);
+        tmpResult6.isAppealWindowExpired(classificationId) && !hasItem;
+        tmp19Result6 = tmp19(ClassificationGuidance, obj11);
       }
       const obj14 = { children: items4 };
-      items4[1] = tmp20Result6;
-      tmp20Result5 = tmp39(tmp22, obj14);
+      items4[1] = tmp19Result6;
+      tmp19Result5 = tmp38(tmp21, obj14);
     }
-    items3[2] = tmp20Result5;
-    let tmp20Result7 = !tmp14;
-    if (tmp20Result7) {
-      const obj15 = { onClose };
-      tmp20Result7 = tmp20(ClassificationDetailFooter, obj15);
+    items3[2] = tmp19Result5;
+    let tmp19Result7 = !hasItem1;
+    if (tmp19Result7) {
+      const obj16 = { onClose };
+      tmp19Result7 = tmp19(ClassificationDetailFooter, obj16);
     }
-    items3[3] = tmp20Result7;
-    tmp39Result = tmp39(tmp40, obj6);
+    items3[3] = tmp19Result7;
+    tmp38Result = tmp38(tmp39, obj6);
   }
-  tmp20Result8 = tmp20(tmp21, obj4);
+  tmp19Result8 = tmp19(tmp20, obj4);
 };

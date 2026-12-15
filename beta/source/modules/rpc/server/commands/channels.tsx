@@ -1,33 +1,33 @@
-// Module ID: 16294
-// Function ID: 16295
+// Module ID: 16425
+// Function ID: 16426
 // Name: channels
-// Dependencies: [32, 5, 5041, 5037, 5059, 5120, 5398, 5091, 6029, 5394, 5868, 1071, 16272, 5385, 7735, 10772, 16276, 14250, 16280, 5826, 7738, 12, 7729, 5391, 6022, 5797, 1099, 7926, 2]
+// Dependencies: [32, 5, 5097, 5093, 5115, 5176, 5449, 5147, 6081, 5445, 5920, 1071, 16404, 5436, 7791, 10840, 16407, 14363, 16411, 5878, 7794, 12, 7785, 5442, 6074, 5849, 1099, 7988, 2]
 
-// Module 16294 (channels)
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5391 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5826 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7729 */;
-import RPCErrorDefault from "RPCError" /* 7735 */;
-import botScopedAccess from "botScopedAccess" /* 7738 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7926 */;
-import RPCHelpers from "RPCHelpers" /* 14250 */;
-import guildVoice from "guildVoice" /* 16276 */;
+// Module 16425 (channels)
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7785 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import botScopedAccess from "botScopedAccess" /* 7794 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
+import RPCHelpers from "RPCHelpers" /* 14363 */;
+import guildVoice from "guildVoice" /* 16407 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelRecord from "ChannelRecord" /* 5041 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
-import SpeakingStore from "SpeakingStore" /* 6029 */;
-import VoiceStateStore from "VoiceStateStore" /* 5394 */;
-import Constants_mod from "Constants" /* 5868 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16280 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16411 */;
 import size from "module_2" /* 2 */;
 
-let c5, c6, speaking_available, state;
+let c5, iframeId, speaking_available, state;
 
 let RPCCommands;
 let RPC_EMBEDDED_APP_SCOPE;
@@ -45,30 +45,87 @@ let obj7;
 let obj9;
 let obj = function _validateUserAllowsJoiningVoice() {
   obj = _asyncToGenerator(async (arg0) => {
-    let iframeId;
-    const applicationId = arg0;
+    let applicationId = arg0;
     let c3 = 0;
     let c4 = 0;
-    const iter = (async function(arg0) {
+    const iter = (async function(arg0, value) {
       let c0;
       let c1;
-      const obj5 = { applicationId: applicationId.applicationId, iframeId, permissions: ["connect_user_to_voice"] };
-      closure_2 = await closure_130_1(closure_130_2[15])(obj5);
-      state = closure_130_3(closure_2, 1)[0];
-      if (state != null) {
-        state = state.state;
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        try {
+          c4 = 2;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              let closure_1 = tmp;
+              applicationId = undefined;
+              iframeId = undefined;
+              ({ frame: c0, iframeId: c1 } = closure_0);
+              closure_2 = undefined;
+              state = undefined;
+              c3 = 1;
+              c4 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else if (1 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              c3 = 2;
+              c4 = 1;
+              const obj5 = { applicationId: applicationId.applicationId, iframeId, permissions: ["connect_user_to_voice"] };
+              const obj6 = { value: closure_130_1(closure_130_2[15])(obj5), done: false };
+              return obj6;
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            closure_2 = value;
+            closure_130_3(closure_2, 1)[0];
+            state = undefined;
+            if (state != null) {
+              state = state.state;
+            }
+            if ("granted" !== state) {
+              const self = this;
+              const self2 = this;
+              obj = { errorCode: closure_130_16.UNAUTHORIZED_FOR_APPLICATION };
+              const tmp11 = new closure_130_1(closure_130_2[14])(obj, "The user has not allowed this app to join voice channels");
+              throw tmp11;
+            } else {
+              c4 = 3;
+              return { value: "JSON", done: "JSON" };
+            }
+          }
+        } catch (tmp20) {
+          c4 = 3;
+          throw tmp20;
+        }
       }
-      if ("granted" !== state) {
-        const self = this;
-        const self2 = this;
-        obj = { errorCode: closure_130_16.UNAUTHORIZED_FOR_APPLICATION };
-        const tmp11 = new closure_130_1(closure_130_2[14])(obj, "The user has not allowed this app to join voice channels");
-        throw tmp11;
-      }
-      await "JSON";
-      closure_2 = tmp4;
-      ({ frame: c0, iframeId: c1 } = closure_0);
-      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -90,7 +147,7 @@ obj = function _getGuildVoiceSnapshot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -271,12 +328,12 @@ let obj4 = {
     const socket = args.socket;
     let guild;
     const botScopeOnly = args.botScopeOnly;
-    obj = socket(16276);
+    obj = socket(16407);
     if (obj.isGuildVoiceSocket(socket)) {
       const self3 = this;
       const self4 = this;
       const obj3 = { errorCode: constants3.INVALID_GUILD };
-      const tmp15 = new guild(7735)(obj3, "Invalid guild");
+      const tmp15 = new guild(7791)(obj3, "Invalid guild");
       throw tmp15;
     }
     const obj2 = guild(12);
@@ -292,7 +349,7 @@ let obj4 = {
           const self = this;
           const self2 = this;
           const obj4 = { errorCode: constants3.INVALID_GUILD };
-          const tmp3Result = tmp3(7735);
+          const tmp3Result = tmp3(7791);
           const tmp3Result1 = new tmp3Result(obj4, "Invalid guild id: " + guild_id);
           throw tmp3Result1;
         } else {
@@ -363,7 +420,7 @@ let obj6 = {
     socket = socket.socket;
     let tmp3;
     if (isPostMessageSocketDefault(socket)) {
-      tmp3 = tmp(5391)(socket.context.surface);
+      tmp3 = tmp(5442)(socket.context.surface);
     }
     const channel = ChannelStore.getChannel(tmp3);
     if (null == channel) {
@@ -393,7 +450,7 @@ let obj8 = {
   handler(args) {
     let server;
     let socket;
-    const f111188 = function(type) {
+    const f112268 = function(type) {
       if (null == type) {
         const _HermesInternal = HermesInternal;
         const self5 = this;
@@ -500,7 +557,7 @@ let obj8 = {
           if (voiceChannelId !== guildVoiceChannel1.id) {
             const tmpResult5 = tmp(flag2[25]);
             if (tmpResult5.isChannelFull(guildVoiceChannel1, VoiceStateStore, GuildStore)) {
-              let obj5 = { errorCode: constants3.INVALID_CHANNEL };
+              const obj5 = { errorCode: constants3.INVALID_CHANNEL };
               const self13 = this;
               const self14 = this;
               const tmp62 = new channel_id(flag2[14])(obj5, "Channel is full");
@@ -512,7 +569,6 @@ let obj8 = {
           return null;
         } else {
           let obj6 = { errorCode: constants3.INVALID_PERMISSIONS };
-          const tmp51 = constants3;
           const self11 = this;
           const self12 = this;
           const tmp53 = new channel_id(flag2[14])(obj6, "Connect permission required to join channel");
@@ -521,7 +577,6 @@ let obj8 = {
       }
     } else {
       const scopes = socket.authorization.scopes;
-      const tmp3 = null;
       let tmp4 = null;
       if (!scopes.has(tmp(flag2[19]).OAuth2Scopes.RPC)) {
         let tmp5 = channel_id;
@@ -565,7 +620,7 @@ let obj8 = {
           }
           if ("guild" === obj9.kind) {
             if (guildId1 !== obj9.guildId) {
-              let obj11 = { errorCode: constants3.INVALID_CHANNEL };
+              const obj11 = { errorCode: constants3.INVALID_CHANNEL };
               const self7 = this;
               const self8 = this;
               const tmp34 = new channel_id(flag2[14])(obj11, "This app can only select a voice channel in the server it is installed in");
@@ -611,125 +666,86 @@ let obj8 = {
           const tmp = new channel_id(flag2[14])(obj, "Request to select voice channel timed out.");
           throw tmp;
         });
-        const then = catchPromise.then(f111188).then;
-        catchPromise.then(f111188);
+        const then = catchPromise.then(f112268).then;
+        catchPromise.then(f112268);
         let closure_0 = obj9(function*(arg0, value) {
+          let closure_2;
+          let closure_4;
           function validateUserAllowsJoiningVoice() {
             return closure_1_18(...arguments);
           }
           closure_0 = arg0;
-          if (c6 === 2) {
-            c6 = 3;
-            throw new TypeError("Generator functions may not be called on executing generators");
-          } else if (tmp3 === 3) {
-            if (arg0 === 1) {
-              throw value;
-            } else if (arg0 === 2) {
-              const obj2 = { value, done: true };
-              return obj2;
-            } else {
-              return { value: "JSON", done: null };
-            }
-          } else {
-            try {
-              let closure_2;
-              c6 = 2;
-              if (0 === c5) {
-                if (arg0 === 1) {
-                  c6 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c6 = 3;
-                  const obj5 = { value, done: true };
-                  return obj5;
-                } else {
-                  let closure_4 = tmp4;
-                  closure_3 = tmp;
-                  closure_0 = undefined;
-                  const iter = closure_0[Symbol.iterator]();
-                  value = closure_0;
-                  closure_2 = undefined;
-                  let tmp49 = iter === undefined;
-                  if (!tmp49) {
-                    closure_2 = iter.next();
-                  }
-                  closure_0 = closure_2;
-                  closure_2 = undefined;
-                  obj9 = tmp67;
-                  if (!tmp49) {
-                    tmp49 = tmp48;
-                    obj9 = iter2;
-                    if (iter !== undefined) {
-                      closure_2 = iter2.next();
-                      tmp49 = tmp48;
-                      obj9 = iter2;
-                    }
-                  }
-                  value = closure_2;
-                  if (!tmp49) {
-                    obj9.return();
-                  }
-                  c5 = 1;
-                  c6 = 1;
-                  return { value: "formatToPlainString", done: true };
-                }
-              } else {
-                if (1 === c5) {
-                  if (arg0 === 1) {
-                    c6 = 3;
-                    throw value;
-                  } else if (arg0 === 2) {
-                    c6 = 3;
-                    const obj6 = { value, done: true };
-                    return obj6;
-                  } else {
-                    if (null != value.guild_id) {
-                      const obj12 = closure_0(flag2[25]);
-                      if (obj12.isChannelFull(closure_0, VoiceStateStore, GuildStore)) {
-                        const obj7 = { errorCode: constants2.INVALID_CHANNEL };
-                        const self3 = this;
-                        const self4 = this;
-                        const tmp43 = new channel_id(flag2[14])(obj7, "Channel is full");
-                        throw tmp43;
-                      } else if (!PermissionStore.can(constants.CONNECT, closure_0)) {
-                        const obj8 = { errorCode: constants2.INVALID_PERMISSIONS };
-                        const self = this;
-                        const self2 = this;
-                        const tmp15 = new channel_id(flag2[14])(obj8, "Connect permission required to join channel");
-                        throw tmp15;
-                      }
-                    }
-                    if (null != closure_3) {
-                      c5 = 2;
-                      c6 = 1;
-                      const obj10 = { value: validateUserAllowsJoiningVoice(closure_3), done: false };
-                      return obj10;
-                    }
-                  }
-                } else if (arg0 === 1) {
-                  c6 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c6 = 3;
-                  obj = { value, done: true };
-                  return obj;
-                }
-                const obj3 = channel_id(flag2[24]);
-                const voiceChannel = obj3.selectVoiceChannel(closure_0.id);
-                const tmp25 = closure_2;
-                if (tmp25) {
-                  const obj4 = closure_0(flag2[26]);
-                  obj4.replaceWith(closure_2_14.CHANNEL(closure_0.guild_id, closure_0.id));
-                }
-                c6 = 3;
-                const obj11 = { value, done: true };
-                return obj11;
-              }
-            } catch (tmp51) {
-              c6 = 3;
-              throw tmp51;
+          closure_3 = tmp;
+          const iter = closure_0[Symbol.iterator]();
+          value = closure_0;
+          let tmp49 = iter === undefined;
+          if (!tmp49) {
+            closure_2 = iter.next();
+          }
+          closure_0 = closure_2;
+          obj9 = tmp67;
+          if (!tmp49) {
+            tmp49 = tmp48;
+            obj9 = iter2;
+            if (iter !== undefined) {
+              closure_2 = iter2.next();
+              tmp49 = tmp48;
+              obj9 = iter2;
             }
           }
+          value = closure_2;
+          if (!tmp49) {
+            obj9.return();
+          }
+          yield "formatToPlainString";
+          if (1 === c5) {
+            if (arg0 === 1) {
+              let c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj6 = { value, done: true };
+              return obj6;
+            } else {
+              if (null != value.guild_id) {
+                const obj12 = closure_0(flag2[25]);
+                if (obj12.isChannelFull(closure_0, VoiceStateStore, GuildStore)) {
+                  const obj7 = { errorCode: constants2.INVALID_CHANNEL };
+                  const self3 = this;
+                  const self4 = this;
+                  const tmp43 = new channel_id(flag2[14])(obj7, "Channel is full");
+                  throw tmp43;
+                } else if (!PermissionStore.can(constants.CONNECT, closure_0)) {
+                  const obj8 = { errorCode: constants2.INVALID_PERMISSIONS };
+                  const self = this;
+                  const self2 = this;
+                  const tmp15 = new channel_id(flag2[14])(obj8, "Connect permission required to join channel");
+                  throw tmp15;
+                }
+              }
+              if (null != closure_3) {
+                c5 = 2;
+                c6 = 1;
+                const obj10 = { value: validateUserAllowsJoiningVoice(closure_3), done: false };
+                return obj10;
+              }
+            }
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            obj = { value, done: true };
+            return obj;
+          }
+          const obj3 = channel_id(flag2[24]);
+          const voiceChannel = obj3.selectVoiceChannel(closure_0.id);
+          const tmp25 = closure_2;
+          if (tmp25) {
+            const obj4 = closure_0(flag2[26]);
+            obj4.replaceWith(closure_2_14.CHANNEL(closure_0.guild_id, closure_0.id));
+          }
+          return value;
         });
         return then(function() {
           return closure_0(...arguments);

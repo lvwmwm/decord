@@ -1,19 +1,19 @@
-// Module ID: 19671
-// Function ID: 19672
+// Module ID: 19875
+// Function ID: 19876
 // Name: MessageRequestList
-// Dependencies: [19, 17, 1071, 21, 5188, 575, 1113, 5901, 5750, 5757, 13356, 1258, 6811, 19672, 1188, 14821, 16856, 8185, 1633, 19677, 19679, 13355, 19682, 7572, 1381, 5710, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1113, 5953, 5802, 5809, 13470, 1258, 6866, 19876, 1188, 14938, 17009, 8253, 1634, 19881, 19883, 13469, 19886, 7627, 1381, 5762, 2]
 // Exports: default
 
-// Module 19671 (MessageRequestList)
+// Module 19875 (MessageRequestList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import transitionToChannel from "transitionToChannel" /* 5750 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import transitionToChannel from "transitionToChannel" /* 5802 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -216,20 +216,20 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   let tmp = closure_9();
   const tmp3 = dependencyMap;
   let tmp2 = data;
-  const bottom = data(1633)().bottom;
-  data = data(19677)();
-  let obj = goToMessageRequestPreview(19679);
+  const bottom = data(1634)().bottom;
+  data = data(19881)();
+  let obj = goToMessageRequestPreview(19883);
   dependencyMap = obj.useListHasSingleMessageRequest();
-  const obj2 = goToMessageRequestPreview(13355);
+  const obj2 = goToMessageRequestPreview(13469);
   const isRestricted = obj2.useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: intl2.string(goToMessageRequestPreview(1113).t.SXrqTf) };
-    const tmp2Result = tmp2(19682);
+    const tmp2Result = tmp2(19886);
     intl2 = tmp4(1113).intl;
     tmp9Result = closure_7(tmp2Result, obj3);
   } else {
     const items = [tmp.list, ];
-    const FlashList = tmp4(7572).FlashList;
+    const FlashList = tmp4(7627).FlashList;
     let num = 0;
     const tmp4Result = goToMessageRequestPreview(1381);
     if (tmp4Result.isAndroid()) {
@@ -272,7 +272,7 @@ export default function MessageRequestList(goToMessageRequestPreview) {
     obj6 = { paddingHorizontal: 16, paddingBottom: bottom, paddingTop: 12 };
     obj7 = { style: tmp.sectionContainer, children: closure_7(Text, obj8) };
     obj8 = { variant: "body-sm/medium", color: "text-default", children: intl.format(goToMessageRequestPreview(1113).t.evH4Yb, obj9) };
-    Text = tmp4(5710).Text;
+    Text = tmp4(5762).Text;
     intl = tmp4(1113).intl;
     obj9 = { pendingRequestNumber: data.length };
     tmp9Result = tmp9(FlashList, obj4);

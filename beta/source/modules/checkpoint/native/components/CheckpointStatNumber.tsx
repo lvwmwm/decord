@@ -1,16 +1,16 @@
-// Module ID: 12762
-// Function ID: 12763
+// Module ID: 12873
+// Function ID: 12874
 // Name: CheckpointStatNumber
-// Dependencies: [19, 17, 6121, 21, 5188, 5331, 12763, 2]
+// Dependencies: [19, 17, 6173, 21, 5244, 5386, 12874, 2]
 // Exports: default, getCheckpointStatNumberDigitHeight, getCheckpointStatNumberShrinkRatio, getCheckpointStatNumberWidth, isCheckpointStatNumberShrunk
 
-// Module 12762 (CheckpointStatNumber)
+// Module 12873 (CheckpointStatNumber)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import CheckpointNumbersRive2 from "CheckpointNumbersRive" /* 5331 */;
-import CheckpointConstants from "CheckpointConstants" /* 6121 */;
+import CheckpointNumbersRive2 from "CheckpointNumbersRive" /* 5386 */;
+import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 function getTextPixels(value) {

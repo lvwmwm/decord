@@ -1,11 +1,11 @@
-// Module ID: 14402
-// Function ID: 14403
+// Module ID: 14515
+// Function ID: 14516
 // Name: game_console/GameConsoleActionCreators
-// Dependencies: [5, 14403, 5617, 1113, 2]
+// Dependencies: [5, 14516, 5669, 1113, 2]
 // Exports: transferToPlaystationWithAlert
 
-// Module 14402 (game_console/GameConsoleActionCreators)
-import transferToPlayStation from "transferToPlayStation" /* 14403 */;
+// Module 14515 (game_console/GameConsoleActionCreators)
+import transferToPlayStation from "transferToPlayStation" /* 14516 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = function _transferToPlaystationWithAlert() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -75,7 +75,7 @@ let obj = function _transferToPlaystationWithAlert() {
               c6 = 0;
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp26) {
           closure_5 = tmp26;

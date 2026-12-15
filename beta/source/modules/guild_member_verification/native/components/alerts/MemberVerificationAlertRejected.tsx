@@ -1,15 +1,15 @@
-// Module ID: 6604
-// Function ID: 6605
+// Module ID: 6657
+// Function ID: 6658
 // Name: MemberVerificationAlertRejected
-// Dependencies: [5, 19, 5100, 1389, 5222, 21, 6605, 504, 6606, 6602, 6630, 1113, 6598, 6886, 5724, 2]
+// Dependencies: [5, 19, 5156, 1389, 5277, 21, 6658, 504, 6659, 6655, 6685, 1113, 6651, 6941, 5776, 2]
 // Exports: default
 
-// Module 6604 (MemberVerificationAlertRejected)
+// Module 6657 (MemberVerificationAlertRejected)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5222 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -90,7 +90,7 @@ export default function MemberVerificationAlertRejected(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -146,7 +146,7 @@ export default function MemberVerificationAlertRejected(guildId) {
           const obj2 = guildId(stateFromStores[10]);
           const result = obj2.openMemberVerificationModal(closure_128_0);
           stateFromStores = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         stateFromStores = 3;

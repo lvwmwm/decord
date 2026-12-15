@@ -1,15 +1,15 @@
-// Module ID: 8531
-// Function ID: 8532
+// Module ID: 8605
+// Function ID: 8606
 // Name: transformNativeMarkupMention
-// Dependencies: [6699, 6674, 5744, 6682, 8532, 2]
+// Dependencies: [6754, 6729, 5796, 6737, 8606, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8531 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5744 */;
-import MarkupRules from "MarkupRules" /* 6674 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6682 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6699 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8532 */;
+// Module 8605 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5796 */;
+import MarkupRules from "MarkupRules" /* 6729 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6737 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6754 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8606 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -37,10 +37,10 @@ export function transformNativeMention(value, allowGameMentions) {
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: 1090519490 }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
-    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
+    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: 1090519490 }, allowGameMentions);
   } else if ("role" === type) {
     const obj13 = MarkupRules;
     const str8 = value.value;

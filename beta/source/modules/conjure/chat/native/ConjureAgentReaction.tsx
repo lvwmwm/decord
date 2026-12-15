@@ -1,22 +1,22 @@
-// Module ID: 19148
-// Function ID: 19149
+// Module ID: 19346
+// Function ID: 19347
 // Name: ConjureAgentReaction
-// Dependencies: [19, 17, 21, 5188, 575, 5013, 1416, 7755, 7578, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5068, 1416, 7811, 7633, 2]
 // Exports: default
 
-// Module 19148 (ConjureAgentReaction)
+// Module 19346 (ConjureAgentReaction)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5013 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp2;
-const conjureAgentReaction = tmp2(7755);
+const conjureAgentReaction = tmp2(7811);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let obj = { pill: obj2, emoji: { width: 18, height: 18 } };

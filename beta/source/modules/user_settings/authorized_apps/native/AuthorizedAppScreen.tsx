@@ -1,14 +1,14 @@
-// Module ID: 16886
-// Function ID: 16887
+// Module ID: 17039
+// Function ID: 17040
 // Name: AuthorizedAppScreen
-// Dependencies: [19, 21, 7309, 1505, 16881, 2]
+// Dependencies: [19, 21, 7364, 1506, 17034, 2]
 // Exports: default
 
-// Module 16886 (AuthorizedAppScreen)
+// Module 17039 (AuthorizedAppScreen)
 import Fragment from "Fragment" /* 21 */;
-import useNavigation from "useNavigation" /* 1505 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7309 */;
-import UserSettingsAuthedAppDefault from "UserSettingsAuthedApp" /* 16881 */;
+import useNavigation from "useNavigation" /* 1506 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7364 */;
+import UserSettingsAuthedAppDefault from "UserSettingsAuthedApp" /* 17034 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

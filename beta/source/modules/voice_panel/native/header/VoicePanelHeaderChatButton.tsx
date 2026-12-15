@@ -1,21 +1,21 @@
-// Module ID: 19945
-// Function ID: 19946
+// Module ID: 20163
+// Function ID: 20164
 // Name: VoicePanelHeaderChatButton
-// Dependencies: [19, 1071, 21, 5188, 575, 1108, 19946, 6656, 19883, 6741, 1113, 2]
+// Dependencies: [19, 1071, 21, 5244, 575, 1108, 20164, 6711, 20102, 6796, 1113, 2]
 // Exports: default
 
-// Module 19945 (VoicePanelHeaderChatButton)
+// Module 20163 (VoicePanelHeaderChatButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl2 from "intl" /* 1113 */;
-import NativeViewDefault from "NativeView" /* 6656 */;
-import ChatIcon2 from "ChatIcon" /* 6741 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19883 */;
-import useChatBadgeDefault from "useChatBadge" /* 19946 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
+import ChatIcon2 from "ChatIcon" /* 6796 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20102 */;
+import useChatBadgeDefault from "useChatBadge" /* 20164 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -35,6 +35,7 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/header/Voi
 
 export default function VoicePanelHeaderChatButton(channelId) {
   let ChatIcon;
+  let constants;
   let intl;
   let items1;
   let obj2;

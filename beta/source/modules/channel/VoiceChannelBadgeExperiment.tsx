@@ -1,12 +1,12 @@
-// Module ID: 14793
-// Function ID: 14794
+// Module ID: 14907
+// Function ID: 14908
 // Name: VoiceChannelBadgeExperiment
-// Dependencies: [5609, 5606, 2]
+// Dependencies: [5661, 5658, 2]
 // Exports: getVoiceChannelBadgeExperiment, useVoiceChannelBadgeExperiment
 
-// Module 14793 (VoiceChannelBadgeExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5609 */;
-import createExperiment from "module_5606" /* 5606 */;
+// Module 14907 (VoiceChannelBadgeExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5661 */;
+import createExperiment from "module_5658" /* 5658 */;
 import size from "module_2" /* 2 */;
 
 let items;

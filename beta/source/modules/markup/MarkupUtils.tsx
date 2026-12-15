@@ -1,14 +1,14 @@
-// Module ID: 6669
-// Function ID: 6670
+// Module ID: 6724
+// Function ID: 6725
 // Name: MarkupUtils
-// Dependencies: [6670, 5745, 6673, 12, 6674, 6796, 2]
+// Dependencies: [6725, 5797, 6728, 12, 6729, 6851, 2]
 
-// Module 6669 (MarkupUtils)
-import MarkupReactRules from "MarkupReactRules" /* 5745 */;
-import reactParserFor2 from "reactParserFor" /* 6670 */;
-import combineMarkupRulesDefault from "combineMarkupRules" /* 6673 */;
-import MarkupRulesDefault from "MarkupRules" /* 6674 */;
-import markup_MarkupParserAll from "markup/MarkupParser" /* 6796 */;
+// Module 6724 (MarkupUtils)
+import MarkupReactRules from "MarkupReactRules" /* 5797 */;
+import reactParserFor2 from "reactParserFor" /* 6725 */;
+import combineMarkupRulesDefault from "combineMarkupRules" /* 6728 */;
+import MarkupRulesDefault from "MarkupRules" /* 6729 */;
+import markup_MarkupParserAll from "markup/MarkupParser" /* 6851 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

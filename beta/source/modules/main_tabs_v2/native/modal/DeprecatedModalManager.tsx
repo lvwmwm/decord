@@ -1,20 +1,20 @@
-// Module ID: 20356
-// Function ID: 20357
+// Module ID: 20573
+// Function ID: 20574
 // Name: DeprecatedModalManager
-// Dependencies: [9178, 10655, 20357, 5031, 1071, 5365, 5364, 5758, 20267, 20358, 20359, 20367, 7565, 20368, 20789, 20791, 2]
+// Dependencies: [9252, 10729, 20574, 5086, 1071, 5416, 5415, 5810, 20484, 20575, 20576, 20584, 7620, 20585, 21007, 21009, 2]
 
-// Module 20356 (DeprecatedModalManager)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5364 */;
-import RootNavigationRef from "RootNavigationRef" /* 5365 */;
-import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5758 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20267 */;
-import constants from "constants" /* 20358 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9178 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10655 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20357 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5031 */;
+// Module 20573 (DeprecatedModalManager)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5810 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20484 */;
+import constants from "constants" /* 20575 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10729 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20574 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

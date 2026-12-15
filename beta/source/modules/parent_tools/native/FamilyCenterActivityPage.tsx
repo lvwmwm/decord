@@ -1,22 +1,22 @@
-// Module ID: 16800
-// Function ID: 16801
+// Module ID: 16945
+// Function ID: 16946
 // Name: FamilyCenterActivityPage
-// Dependencies: [19, 17, 21, 5188, 575, 8278, 7570, 16801, 16803, 16805, 16815, 12500, 16819, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 8346, 16946, 7625, 16947, 16949, 16951, 16952, 16964, 12611, 16968, 2]
 // Exports: default
 
-// Module 16800 (FamilyCenterActivityPage)
+// Module 16945 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7570 */;
-import useUserLinks from "useUserLinks" /* 8278 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12500 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16801 */;
-import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 16803 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16805 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16815 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import useUserLinks from "useUserLinks" /* 8346 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12611 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 16946 */;
+import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 16951 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16952 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16964 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -41,25 +41,36 @@ export default function FamilyCenterActivityPage() {
   let items;
   let items1;
   let obj6;
-  let tmp3Result;
+  let tmp5Result;
   const tmp = closure_8();
-  const obj2 = { style: tmp.scrollView, children: hasOwnProperty(SafeAreaPaddingView, obj6) };
   const obj = useUserLinks;
   const activeLinkUserIds = obj.useActiveLinkUserIds();
+  const tmp4 = useShowParentAgeLockoutDefault();
+  const obj2 = { style: tmp.scrollView, children: hasOwnProperty(SafeAreaPaddingView, obj6) };
   const obj3 = { style: tmp.container, children: items };
   SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
-  items = [hasOwnProperty(FamilyCenterParentalConsentNoticeDefault, {}), ];
-  const tmp4 = React3;
-  if (0 === activeLinkUserIds.length) {
-    const obj4 = { children: items1 };
-    items1 = [hasOwnProperty(FamilyCenterParentVerificationNoticeDefault, {}), hasOwnProperty(FamilyCenterActivityBannerDefault, {}), hasOwnProperty(FamilyCenterFeatureRowDefault, {}), ];
-    const obj5 = { style: tmp.dataConfirmation, children: hasOwnProperty(FamilyCenterDataConfirmationDefault, {}) };
-    items1[3] = hasOwnProperty(_false, obj5);
-    tmp3Result = tmp5(metroRequire, obj4);
+  const tmp6 = React3;
+  if (tmp4) {
+    tmp5Result = tmp5(tmp3(16947), { showDisconnect: true });
   } else {
-    tmp3Result = tmp3(tmp7(16819), {});
+    tmp5Result = tmp5(tmp3(16949), {});
   }
-  items[1] = tmp3Result;
+  items = [tmp5Result, ];
+  let tmp10 = null;
+  if (!tmp4) {
+    let tmp5Result1;
+    if (0 === activeLinkUserIds.length) {
+      const obj4 = { children: items1 };
+      items1 = [hasOwnProperty(FamilyCenterParentVerificationNoticeDefault, {}), hasOwnProperty(FamilyCenterActivityBannerDefault, {}), hasOwnProperty(FamilyCenterFeatureRowDefault, {}), ];
+      const obj5 = { style: tmp.dataConfirmation, children: hasOwnProperty(FamilyCenterDataConfirmationDefault, {}) };
+      items1[3] = hasOwnProperty(_false, obj5);
+      tmp5Result1 = tmp7(metroRequire, obj4);
+    } else {
+      tmp5Result1 = tmp5(tmp3(16968), {});
+    }
+    tmp10 = tmp5Result1;
+  }
+  items[1] = tmp10;
   obj6 = { bottom: true, children: metroImportDefault(_false, obj3) };
-  return hasOwnProperty(tmp4, obj2);
+  return hasOwnProperty(tmp6, obj2);
 };

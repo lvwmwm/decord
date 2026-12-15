@@ -1,13 +1,13 @@
-// Module ID: 16467
-// Function ID: 16468
+// Module ID: 16602
+// Function ID: 16603
 // Name: useTabSelectedGuildId
-// Dependencies: [5221, 6045, 563, 2]
+// Dependencies: [5276, 6097, 563, 2]
 // Exports: default
 
-// Module 16467 (useTabSelectedGuildId)
+// Module 16602 (useTabSelectedGuildId)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
-import SortedGuildStore from "SortedGuildStore" /* 6045 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/utils/useTabSelectedGuildId.tsx");

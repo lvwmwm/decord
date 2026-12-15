@@ -1,10 +1,10 @@
-// Module ID: 2191
-// Function ID: 2192
+// Module ID: 2192
+// Function ID: 2193
 // Name: PremiumSubscription
 // Dependencies: [1391, 2]
 // Exports: getBasePlanIdForSubscriptionItems, getBaseSubscriptionItemForSubscriptionItems, getNonePlanIdForIntervalType, getNonePlanIdForSubscription
 
-// Module 2191 (PremiumSubscription)
+// Module 2192 (PremiumSubscription)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 

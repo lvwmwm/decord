@@ -1,26 +1,26 @@
-// Module ID: 20496
-// Function ID: 20497
+// Module ID: 20711
+// Function ID: 20712
 // Name: SoundboardSoundCreationPreview
-// Dependencies: [32, 5, 19, 17, 5189, 6690, 5556, 21, 575, 5188, 5729, 20497, 5701, 1658, 8885, 7290, 10860, 1381, 20489, 504, 5736, 8820, 16395, 5900, 1113, 6811, 6647, 19166, 7904, 20498, 5710, 2]
+// Dependencies: [32, 5, 19, 17, 5245, 6745, 5608, 21, 575, 5244, 5781, 20712, 5753, 1659, 8959, 7345, 10954, 1381, 20704, 504, 5788, 8895, 16526, 5952, 1113, 6866, 6702, 19360, 7966, 20713, 5762, 2]
 // Exports: default
 
-// Module 20496 (SoundboardSoundCreationPreview)
+// Module 20711 (SoundboardSoundCreationPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import Constants from "Constants" /* 5556 */;
-import useToken from "useToken" /* 5701 */;
-import ButtonConstants from "ButtonConstants" /* 5729 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import SoundboardConstants from "SoundboardConstants" /* 6690 */;
-import TextTrackTypeDefault from "TextTrackType" /* 8885 */;
-import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20497 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import Constants from "Constants" /* 5608 */;
+import useToken from "useToken" /* 5753 */;
+import ButtonConstants from "ButtonConstants" /* 5781 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import SoundboardConstants from "SoundboardConstants" /* 6745 */;
+import TextTrackTypeDefault from "TextTrackType" /* 8959 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20712 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let size;
 let size1;
 let tmp3;
 let unpackModuleId;
-const _modDef1658 = tmp3(1658);
+const _modDef1659 = tmp3(1659);
 function PlayheadLine(arg0) {
   let items2;
   let progress;
@@ -54,7 +54,7 @@ function PlayheadLine(arg0) {
   let c1;
   let c2;
   [tmp5, tmp6, tmp7, tmp8] = items;
-  const obj2 = _mod1658;
+  const obj2 = _mod1659;
   class SoundboardSoundCreationPreviewTsx1 {
     constructor() {
       obj = { left: null, opacity: null };
@@ -75,7 +75,7 @@ function PlayheadLine(arg0) {
   const animatedStyle = obj2.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
   const obj3 = { pointerEvents: "none", style: items2 };
   items2 = [tmp.playheadLine, animatedStyle, { backgroundColor: token }];
-  return authStore(_modDef1658.View, obj3);
+  return authStore(_modDef1659.View, obj3);
 }
 let react = react_mod;
 const View = react_native.View;
@@ -116,17 +116,18 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   };
   return authStore(TextTrackTypeDefault, obj);
 }) : (function MobileAudioSoundPreviewPlayer(uri) {
+  let constants;
   let onEnd;
   let onError;
   let onLoad;
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  let tmp = volume(7290)(onLoad);
+  let tmp = volume(7345)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7290)(onEnd);
+  const tmp2 = volume(7345)(onEnd);
   let closure_3 = tmp2;
-  const tmp3 = volume(7290)(onError);
+  const tmp3 = volume(7345)(onError);
   let closure_4 = tmp3;
   const items = [uri, volume, tmp, tmp2, tmp3];
   const effect = react.useEffect(() => {
@@ -149,7 +150,7 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -204,7 +205,7 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp17) {
             closure_2 = tmp17;
@@ -303,7 +304,7 @@ export default function SoundboardSoundCreationPreview(source) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -352,7 +353,7 @@ export default function SoundboardSoundCreationPreview(source) {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp18) {
             if (0 === c2) {
@@ -451,7 +452,7 @@ export default function SoundboardSoundCreationPreview(source) {
     if (!tmp2) {
       const result = sharedValue.set(tmp.fromRatio);
       set = sharedValue.set;
-      const obj = { duration: first2.durationMs, easing: _mod1658.Easing.linear };
+      const obj = { duration: first2.durationMs, easing: _mod1659.Easing.linear };
       const withTiming = timing_timing.withTiming;
       const toRatio = tmp.toRatio;
       timing_timing;
@@ -481,7 +482,7 @@ export default function SoundboardSoundCreationPreview(source) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -581,7 +582,7 @@ export default function SoundboardSoundCreationPreview(source) {
                 closure_129_12(false);
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
           c3 = 0;
@@ -590,7 +591,7 @@ export default function SoundboardSoundCreationPreview(source) {
           }
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp69) {
         onDurationChange = tmp69;
         if (0 === c3) {

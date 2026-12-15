@@ -1,13 +1,13 @@
-// Module ID: 14991
-// Function ID: 14992
+// Module ID: 15108
+// Function ID: 15109
 // Name: useApplicationWidgetConfigs
-// Dependencies: [19, 10783, 5013, 504, 1257, 10782, 2]
+// Dependencies: [19, 7815, 5068, 504, 1257, 7845, 2]
 // Exports: default
 
-// Module 14991 (useApplicationWidgetConfigs)
+// Module 15108 (useApplicationWidgetConfigs)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10782 */;
-import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 10783 */;
+import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7815 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7845 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -33,6 +33,7 @@ export default function useApplicationWidgetConfigs(arg0) {
   const items2 = [stateFromStores1];
   const obj3 = require("get initialized");
   const stateFromStoresArray = obj3.useStateFromStoresArray(items2, () => {
+    let constants;
     let fetchState;
     return closure_0.filter((item) => fetchState.getFetchState(item) === constants.NOT_FETCHED);
   });

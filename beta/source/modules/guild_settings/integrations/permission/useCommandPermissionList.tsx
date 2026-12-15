@@ -1,20 +1,20 @@
-// Module ID: 20528
-// Function ID: 20529
+// Module ID: 20743
+// Function ID: 20744
 // Name: useCommandPermissionList
-// Dependencies: [32, 19, 502, 5094, 1389, 5805, 11, 504, 8246, 8248, 8247, 6582, 1113, 2]
+// Dependencies: [32, 19, 502, 5150, 1389, 5857, 11, 504, 8314, 8316, 8315, 6635, 1113, 2]
 // Exports: default, getCommandPermissionEntryRestrictions
 
-// Module 20528 (useCommandPermissionList)
+// Module 20743 (useCommandPermissionList)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl6 from "intl" /* 1113 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5805 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8246 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8247 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8248 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8315 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoleStore from "GuildRoleStore" /* 5094 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

@@ -1,21 +1,21 @@
-// Module ID: 13332
-// Function ID: 13333
+// Module ID: 13446
+// Function ID: 13447
 // Name: useChatInputKeyboardOffset
-// Dependencies: [1647, 6649, 5777, 1633, 5701, 575, 1381, 1631, 2]
+// Dependencies: [1648, 6704, 5829, 1634, 5753, 575, 1381, 1632, 2]
 // Exports: default
 
-// Module 13332 (useChatInputKeyboardOffset)
+// Module 13446 (useChatInputKeyboardOffset)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1647 */;
-import useToken from "useToken" /* 5701 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5777 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6649 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1648 */;
+import useToken from "useToken" /* 5753 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5829 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6704 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const KeyboardTypes = tmp(1631);
+const KeyboardTypes = tmp(1632);
 const result = size.fileFinishedImporting("modules/chat_input/native/useChatInputKeyboardOffset.tsx");
 
 export default function useChatInputKeyboardOffset() {

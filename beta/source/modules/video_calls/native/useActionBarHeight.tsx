@@ -1,17 +1,17 @@
-// Module ID: 9882
-// Function ID: 9883
+// Module ID: 9955
+// Function ID: 9956
 // Name: useActionBarHeight
-// Dependencies: [2136, 1071, 7599, 9883, 9886, 9892, 504, 2]
+// Dependencies: [2137, 1071, 7654, 9956, 9959, 9965, 504, 2]
 // Exports: default
 
-// Module 9882 (useActionBarHeight)
+// Module 9955 (useActionBarHeight)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7599 */;
-import CallBarAction from "CallBarAction" /* 9883 */;
-import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 9886 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9892 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
+import CallBarAction from "CallBarAction" /* 9956 */;
+import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 9959 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9965 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import size from "module_2" /* 2 */;
 
 const InputModes = Constants.InputModes;
@@ -21,6 +21,7 @@ let metroRequire = sum;
 const result = size.fileFinishedImporting("modules/video_calls/native/useActionBarHeight.tsx");
 
 export default function useActionBarHeight(id) {
+  let constants;
   let mode;
   const obj = useIsFiveButtonLayout;
   const isFiveButtonLayout = obj.useIsFiveButtonLayout(id);

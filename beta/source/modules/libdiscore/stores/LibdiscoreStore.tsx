@@ -1,9 +1,9 @@
-// Module ID: 5060
-// Function ID: 5061
+// Module ID: 5116
+// Function ID: 5117
 // Name: LibdiscoreStore
-// Dependencies: [3, 504, 572, 5061, 2]
+// Dependencies: [3, 504, 572, 5117, 2]
 
-// Module 5060 (LibdiscoreStore)
+// Module 5116 (LibdiscoreStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -636,7 +636,6 @@ class LibdiscoreStore extends Store {
     }
   }
   setupDualReadValidation() {
-    let logger;
     const self = this;
     let closure_2 = Symbol("didValidatePartition");
     let obj = { root: {}, derived: { length: 0, memoized: {} } };

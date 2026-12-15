@@ -1,37 +1,37 @@
-// Module ID: 6674
-// Function ID: 6675
+// Module ID: 6729
+// Function ID: 6730
 // Name: MarkupRules
-// Dependencies: [32, 717, 5037, 5094, 5059, 1389, 1071, 6675, 6676, 6677, 1113, 6679, 5097, 5805, 5244, 6680, 2073, 6681, 6682, 6685, 5134, 6687, 6695, 6696, 6697, 6698, 6673, 6699, 12, 6795, 2]
+// Dependencies: [32, 717, 5093, 5150, 5115, 1389, 1071, 6730, 6731, 6732, 1113, 6734, 5153, 5857, 5299, 6735, 2074, 6736, 6737, 6740, 5190, 6742, 6750, 6751, 6752, 6753, 6728, 6754, 12, 6850, 2]
 // Exports: hydrateCommandMention
 
-// Module 6674 (MarkupRules)
+// Module 6729 (MarkupRules)
 import intl2 from "intl" /* 1113 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5134 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5805 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6675 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6676 */;
-import MarkupLinkRule from "MarkupLinkRule" /* 6677 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6679 */;
-import StaticRouteRendering from "StaticRouteRendering" /* 6680 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6681 */;
-import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6682 */;
-import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6685 */;
-import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6687 */;
-import TimestampUtils from "TimestampUtils" /* 6695 */;
-import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6696 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 6697 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6698 */;
-import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6699 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6795 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
+import MarkupLinkRule from "MarkupLinkRule" /* 6732 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6734 */;
+import StaticRouteRendering from "StaticRouteRendering" /* 6735 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6736 */;
+import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6737 */;
+import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6740 */;
+import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6742 */;
+import TimestampUtils from "TimestampUtils" /* 6750 */;
+import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6751 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 6752 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6753 */;
+import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6754 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6850 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildRoleStore from "GuildRoleStore" /* 5094 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import module_2073_mod from "module_2073" /* 2073 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 6673 */;
+import module_2074_mod from "module_2074" /* 2074 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6728 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ const getSoundmojiASTFromStringDefault = getSoundmojiASTFromString;
 
 let c10;
 let c9;
-let module_2073;
+let module_2074;
 let obj2;
 let obj21;
 let obj26;
@@ -146,7 +146,7 @@ const parse6 = function parse(arg0, arg1, returnMentionIds) {
     const items = [];
     const arr = _toArray(arg0[1].split(" "));
     HermesBuiltin.arraySpread(items, arr.slice(1), 0);
-    const mapped = items.map(f91530);
+    const mapped = items.map(f92504);
     const _HermesInternal = HermesInternal;
     obj2 = { type: "commandMention", channelId: returnMentionIds.channelId, commandId: arg0[2], commandName: arg0[1], commandKey: "" + arg0[2] + mapped.join(""), content: items1 };
     const _HermesInternal2 = HermesInternal;
@@ -246,7 +246,7 @@ const parse14 = function parse(arg0, arg1, guildId) {
   const tmp = _slicedToArray(arg0, 3);
   return hydrateStaticRouteLink(tmp[1], tmp[2], guildId);
 };
-const f91530 = (item) => "" + SUB_COMMAND_KEY_SEPARATOR + item;
+const f92504 = (item) => "" + SUB_COMMAND_KEY_SEPARATOR + item;
 function parseLink(arg0) {
   let items;
   let obj3;
@@ -256,7 +256,7 @@ function parseLink(arg0) {
     obj3 = { type: "text", content: arg0[1] };
     const obj2 = { type: "text", content: arg0[1] };
   } else {
-    obj3 = { type: "link", content: items, target: punycodeLinkResult.target, title: "color" };
+    obj3 = { type: "link", content: items, target: punycodeLinkResult.target, title: "code" };
     items = [{ type: "text", content: punycodeLinkResult.displayTarget }];
     const obj4 = { type: "text", content: punycodeLinkResult.displayTarget };
   }
@@ -303,7 +303,7 @@ function hydrateRoleMention(roleId, guildId) {
     }
     let hasEnhancedRoleColorsForRole = getHasEnhancedRoleColorsForRole(id, role);
     if (hasEnhancedRoleColorsForRole) {
-      const tmp19Result = tmp19(5097);
+      const tmp19Result = tmp19(5153);
       hasEnhancedRoleColorsForRole = !tmp19Result.getIsDefaultErc(role);
     }
     const obj2 = { type: "mention", channelId: guildId.channelId, guildId: id1, roleId, roleColor: role.color, roleColors: tmp11, roleName: "@" + role.name, color: null, colorString: null, content: items };
@@ -359,7 +359,7 @@ function hydrateUserMention(everyoneOrHere, channelId) {
       let nickname = obj2.getNickname(channel.getGuildId(), channelId.channelId, str);
       const tmp4 = importDefault;
       if (nickname == null) {
-        const tmp4Result = tmp4(5244);
+        const tmp4Result = tmp4(5299);
         nickname = tmp4Result.getName(str);
       }
       str1 = nickname;
@@ -441,18 +441,18 @@ const re15 = /^$|\n *$/;
 const re16 = /^ *>>> ?/;
 const re17 = /^ *> ?/gm;
 const re18 = /^((?:https?|steam):\/\/[^\s<]+[^<.,:;"'\]\s])/;
-let obj = { newline: module_2073.defaultRules.newline, paragraph: module_2073.defaultRules.paragraph, escape: obj2, blockQuote: obj3, link: MarkupLinkRuleDefault, autolink: obj4, mailto: obj5, tel: obj6, url: obj7, strong: module_2073.defaultRules.strong, em: module_2073.defaultRules.em, u: module_2073.defaultRules.u, br: module_2073.defaultRules.br, text: MarkupTextRuleDefault, inlineCode: obj8, emoticon: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["\u00AF"], match, parse }, codeBlock: { order: module_2073.defaultRules.codeBlock.order, requiredFirstCharacters: ["`"], match: match2, parse: parse2 }, roleMention: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match3, parse: parse3 }, mention: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<", "@"], match: match4, parse: parse4 }, silentPrefix: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["@"], match: match5, parse: parse5 }, channelMention: MarkupChannelMentionRuleDefault.channelMention, channelOrMessageUrl: MarkupChannelMentionRuleDefault.channelOrMessageUrl, mediaPostLink: MarkupChannelMentionRuleDefault.mediaPostLink, attachmentLink: MarkupAttachmentLinkRuleDefault.attachmentLink, commandMention: { order: module_2073.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match6, parse: parse6 }, timestampMentionInput: { order: module_2073.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match7, parse: parse7 }, gameMention: { order: module_2073.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match8, parse: parse8 }, emoji: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: [":"], match: match9, parse: parse9 }, soundboard: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match10, parse: parse10 }, customEmoji: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match11, parse: parse11 }, timestamp: { order: MarkupTextRuleDefault.order - 1, requiredFirstCharacters: ["<"], match: match12, parse: parse12 }, s: obj21, spoiler: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["|"], match: match13, parse: parse13 }, staticRouteLink: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match14, parse: parse14 }, heading: MarkupHeadingRuleDefault, list: MarkupListRuleDefault, subtext: MarkupSubtextRuleDefault };
+let obj = { newline: module_2074.defaultRules.newline, paragraph: module_2074.defaultRules.paragraph, escape: obj2, blockQuote: obj3, link: MarkupLinkRuleDefault, autolink: obj4, mailto: obj5, tel: obj6, url: obj7, strong: module_2074.defaultRules.strong, em: module_2074.defaultRules.em, u: module_2074.defaultRules.u, br: module_2074.defaultRules.br, text: MarkupTextRuleDefault, inlineCode: obj8, emoticon: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["\u00AF"], match, parse }, codeBlock: { order: module_2074.defaultRules.codeBlock.order, requiredFirstCharacters: ["`"], match: match2, parse: parse2 }, roleMention: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match3, parse: parse3 }, mention: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<", "@"], match: match4, parse: parse4 }, silentPrefix: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["@"], match: match5, parse: parse5 }, channelMention: MarkupChannelMentionRuleDefault.channelMention, channelOrMessageUrl: MarkupChannelMentionRuleDefault.channelOrMessageUrl, mediaPostLink: MarkupChannelMentionRuleDefault.mediaPostLink, attachmentLink: MarkupAttachmentLinkRuleDefault.attachmentLink, commandMention: { order: module_2074.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match6, parse: parse6 }, timestampMentionInput: { order: module_2074.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match7, parse: parse7 }, gameMention: { order: module_2074.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match8, parse: parse8 }, emoji: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: [":"], match: match9, parse: parse9 }, soundboard: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match10, parse: parse10 }, customEmoji: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match11, parse: parse11 }, timestamp: { order: MarkupTextRuleDefault.order - 1, requiredFirstCharacters: ["<"], match: match12, parse: parse12 }, s: obj21, spoiler: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["|"], match: match13, parse: parse13 }, staticRouteLink: { order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match14, parse: parse14 }, heading: MarkupHeadingRuleDefault, list: MarkupListRuleDefault, subtext: MarkupSubtextRuleDefault };
 obj2 = {
   match(arg0, allowEscape, arg2) {
     let match = null;
     if (false !== allowEscape.allowEscape) {
-      const str = module_2073.defaultRules.escape;
+      const str = module_2074.defaultRules.escape;
       match = str.match(arg0, allowEscape, arg2);
     }
     return match;
   }
 };
-let merged = Object.assign(module_2073.defaultRules.escape);
+let merged = Object.assign(module_2074.defaultRules.escape);
 obj3 = {
   requiredFirstCharacters: [" ", ">"],
   match(arg0, prevCapture) {
@@ -497,11 +497,11 @@ obj3 = {
     return { content, type: "blockQuote" };
   }
 };
-const merged1 = Object.assign(module_2073.defaultRules.blockQuote);
+const merged1 = Object.assign(module_2074.defaultRules.blockQuote);
 obj4 = { parse: parseLink };
-const merged2 = Object.assign(module_2073.defaultRules.autolink);
+const merged2 = Object.assign(module_2074.defaultRules.autolink);
 obj5 = {
-  match: module_2073.inlineRegex(/^<([^\s<>@]+@[^\s<>@]+\.[^\s<>@]+)>/),
+  match: module_2074.inlineRegex(/^<([^\s<>@]+@[^\s<>@]+\.[^\s<>@]+)>/),
   requiredFirstCharacters: ["<"],
   parse(arg0) {
     let items;
@@ -515,11 +515,11 @@ obj5 = {
     return obj2;
   }
 };
-const merged3 = Object.assign(module_2073.defaultRules.mailto);
-module_2073 = module_2073_mod;
+const merged3 = Object.assign(module_2074.defaultRules.mailto);
+module_2074 = module_2074_mod;
 obj6 = {
   requiredFirstCharacters: ["<"],
-  match: module_2073.inlineRegex(/^<((?:(?:tel|sms):\+?|\+)(?:(?:[0-9]|\([0-9]+\)))(?:[- .\/]?(?:[0-9]|\([0-9]+\)))+)>/),
+  match: module_2074.inlineRegex(/^<((?:(?:tel|sms):\+?|\+)(?:(?:[0-9]|\([0-9]+\)))(?:[- .\/]?(?:[0-9]|\([0-9]+\)))+)>/),
   parse(arg0) {
     let items;
     const obj = arg0[1];
@@ -535,8 +535,8 @@ obj6 = {
     return obj3;
   }
 };
-const merged4 = Object.assign(module_2073.defaultRules.mailto);
-module_2073 = module_2073_mod;
+const merged4 = Object.assign(module_2074.defaultRules.mailto);
+module_2074 = module_2074_mod;
 obj7 = {
   requiredFirstCharacters: ["h", "s"],
   match(arg0, inline) {
@@ -573,10 +573,10 @@ obj7 = {
   },
   parse: parseLink
 };
-const merged5 = Object.assign(module_2073.defaultRules.url);
+const merged5 = Object.assign(module_2074.defaultRules.url);
 obj8 = {
   parse(arg0, fn, parseInlineCodeChildContent) {
-    const inlineCode = module_2073.defaultRules.inlineCode;
+    const inlineCode = module_2074.defaultRules.inlineCode;
     const parsed = inlineCode.parse(arg0, fn, parseInlineCodeChildContent);
     let tmp2 = parsed;
     if (true === parseInlineCodeChildContent.parseInlineCodeChildContent) {
@@ -587,21 +587,21 @@ obj8 = {
     return tmp2;
   }
 };
-const merged6 = Object.assign(module_2073.defaultRules.inlineCode);
+const merged6 = Object.assign(module_2074.defaultRules.inlineCode);
 ({ order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["\u00AF"], match, parse });
-({ order: module_2073.defaultRules.codeBlock.order, requiredFirstCharacters: ["`"], match: match2, parse: parse2 });
+({ order: module_2074.defaultRules.codeBlock.order, requiredFirstCharacters: ["`"], match: match2, parse: parse2 });
 ({ order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match3, parse: parse3 });
 ({ order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<", "@"], match: match4, parse: parse4 });
 ({ order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["@"], match: match5, parse: parse5 });
-({ order: module_2073.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match6, parse: parse6 });
-({ order: module_2073.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match7, parse: parse7 });
-({ order: module_2073.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match8, parse: parse8 });
+({ order: module_2074.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match6, parse: parse6 });
+({ order: module_2074.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match7, parse: parse7 });
+({ order: module_2074.defaultRules.text.order, requiredFirstCharacters: ["<"], match: match8, parse: parse8 });
 ({ order: MarkupTextRuleDefault.order, requiredFirstCharacters: [":"], match: match9, parse: parse9 });
 ({ order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match10, parse: parse10 });
 ({ order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match11, parse: parse11 });
 ({ order: MarkupTextRuleDefault.order - 1, requiredFirstCharacters: ["<"], match: match12, parse: parse12 });
-obj21 = { order: module_2073.defaultRules.u.order, requiredFirstCharacters: ["~"], match: module_2073.inlineRegex(/^~~([\s\S]+?)~~(?!_)/), parse: module_2073.defaultRules.u.parse };
-module_2073 = module_2073_mod;
+obj21 = { order: module_2074.defaultRules.u.order, requiredFirstCharacters: ["~"], match: module_2074.inlineRegex(/^~~([\s\S]+?)~~(?!_)/), parse: module_2074.defaultRules.u.parse };
+module_2074 = module_2074_mod;
 ({ order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["|"], match: match13, parse: parse13 });
 ({ order: MarkupTextRuleDefault.order, requiredFirstCharacters: ["<"], match: match14, parse: parse14 });
 let items = [obj, ];
@@ -779,7 +779,7 @@ export function hydrateCommandMention(name, commandId, channelId) {
   let items1;
   const items = [..._toArray(name.split(" ")).slice(1)];
   _toArray(name.split(" "));
-  const mapped = items.map(f91530);
+  const mapped = items.map(f92504);
   const obj = { type: "commandMention", channelId: channelId.channelId, commandId, commandName: name, commandKey: "" + commandId + mapped.join(""), content: items1 };
   items1 = [{ type: "text", content: "" + name }];
   ({ type: "text", content: "" + name });

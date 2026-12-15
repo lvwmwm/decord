@@ -1,10 +1,10 @@
-// Module ID: 6632
-// Function ID: 6633
+// Module ID: 6687
+// Function ID: 6688
 // Name: MemberVerificationConstants
-// Dependencies: [5224, 2]
+// Dependencies: [5279, 2]
 
-// Module 6632 (MemberVerificationConstants)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5224 */;
+// Module 6687 (MemberVerificationConstants)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ field_type: MemberVerificationTypes.VerificationFormFieldTypes.VERIFICATION }];

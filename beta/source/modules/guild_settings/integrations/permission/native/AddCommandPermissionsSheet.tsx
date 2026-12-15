@@ -1,19 +1,19 @@
-// Module ID: 20534
-// Function ID: 20535
+// Module ID: 20749
+// Function ID: 20750
 // Name: AddCommandPermissionsSheet
-// Dependencies: [19, 17, 5059, 21, 5188, 575, 20529, 6801, 8248, 504, 7298, 20535, 7598, 7597, 5724, 1113, 5619, 7366, 5710, 7572, 8247, 2]
+// Dependencies: [19, 17, 5115, 21, 5244, 575, 20744, 6856, 8316, 504, 7353, 20750, 7653, 7652, 5776, 1113, 5671, 7421, 5762, 7627, 8315, 2]
 // Exports: default
 
-// Module 20534 (AddCommandPermissionsSheet)
+// Module 20749 (AddCommandPermissionsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8248 */;
-import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20529 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20744 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -23,7 +23,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp3;
-const TableCheckboxRow2 = tmp3(6801);
+const TableCheckboxRow2 = tmp3(6856);
 function ChannelRow(arg0) {
   let guild;
   let id;
@@ -141,8 +141,8 @@ export default function AddCommandPermissionsSheet(guildId) {
   const items = [c4];
   const items1 = [guildId];
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
-  const insets = stateFromStores(7298)({ isKeyboardAwareOnAndroid: false }).insets;
-  const tmp6 = stateFromStores(20535)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
+  const insets = stateFromStores(7353)({ isKeyboardAwareOnAndroid: false }).insets;
+  const tmp6 = stateFromStores(20750)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
   ({ filteredResults, onSelect: c2, isSelected } = tmp6);
   ({ submit: c4, maximumPermissionsSelected } = tmp6);
   const tmp5 = stateFromStores;
@@ -150,9 +150,9 @@ export default function AddCommandPermissionsSheet(guildId) {
     return null;
   } else {
     closure_6 = filteredResults.length - 1;
-    const BottomSheet = tmp2(7598).BottomSheet;
+    const BottomSheet = tmp2(7653).BottomSheet;
     const obj2 = { title, trailing: maximumPermissionsSelected(Button, obj3) };
-    const BottomSheetTitleHeader = tmp2(7597).BottomSheetTitleHeader;
+    const BottomSheetTitleHeader = tmp2(7652).BottomSheetTitleHeader;
     obj3 = {
       size: "sm",
       text: intl2.string(tmp2(1113).t.OYkgVk),
@@ -164,7 +164,7 @@ export default function AddCommandPermissionsSheet(guildId) {
           obj.hideActionSheet();
         }
     };
-    Button = tmp2(5724).Button;
+    Button = tmp2(5776).Button;
     intl2 = tmp2(1113).intl;
     str = "primary";
     if (0 === tmp8) {
@@ -174,11 +174,11 @@ export default function AddCommandPermissionsSheet(guildId) {
     obj5 = { style: tmp.container, children: items3 };
     const obj6 = { style: tmp.search, children: items2 };
     const obj7 = { size: "md", placeholder: searchPlaceholder, accessibilityLabel: searchPlaceholder, onChange: tmp7 };
-    items2 = [maximumPermissionsSelected(tmp2(7366).SearchBar, obj7), ];
+    items2 = [maximumPermissionsSelected(tmp2(7421).SearchBar, obj7), ];
     let tmp12Result = null;
     if (maximumPermissionsSelected) {
       const obj8 = { variant: "body-sm/medium", color: "text-muted", children: intl.string(tmp2(1113).t["XTwtW/"]) };
-      const Text = tmp2(5710).Text;
+      const Text = tmp2(5762).Text;
       intl = tmp2(1113).intl;
       tmp12Result = tmp12(Text, obj8);
     }
@@ -220,7 +220,7 @@ export default function AddCommandPermissionsSheet(guildId) {
     };
     items4 = [tmp.list, ];
     const obj10 = { paddingBottom: tmp5(575).space.PX_16 + insets.bottom };
-    const BottomSheetFlashList = tmp2(7572).BottomSheetFlashList;
+    const BottomSheetFlashList = tmp2(7627).BottomSheetFlashList;
     items4[1] = obj10;
     items3[1] = maximumPermissionsSelected(BottomSheetFlashList, obj9);
     return maximumPermissionsSelected(BottomSheet, obj4);

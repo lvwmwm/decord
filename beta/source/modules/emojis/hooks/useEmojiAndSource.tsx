@@ -1,18 +1,18 @@
-// Module ID: 11074
-// Function ID: 11075
+// Module ID: 11170
+// Function ID: 11171
 // Name: useEmojiAndSource
-// Dependencies: [5, 32, 19, 5059, 6066, 6654, 1071, 5137, 563, 2]
+// Dependencies: [5, 32, 19, 5115, 6118, 6709, 1071, 5193, 563, 2]
 // Exports: useEmojiAndSource
 
-// Module 11074 (useEmojiAndSource)
+// Module 11170 (useEmojiAndSource)
 import Constants from "Constants" /* 1071 */;
-import EmojiTypes from "EmojiTypes" /* 5137 */;
+import EmojiTypes from "EmojiTypes" /* 5193 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import EmojiStore from "EmojiStore" /* 6066 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6654 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6709 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -128,6 +128,7 @@ export function useEmojiAndSource(emojiId) {
       return obj(...arguments);
     }
     let obj = function _fetch() {
+      let constants;
       obj = _asyncToGenerator(async (arg0, value) => {
         let closure_0;
         let v3;
@@ -141,7 +142,7 @@ export function useEmojiAndSource(emojiId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -196,7 +197,7 @@ export function useEmojiAndSource(emojiId) {
               current();
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp33) {
             c3 = 3;
             throw tmp33;

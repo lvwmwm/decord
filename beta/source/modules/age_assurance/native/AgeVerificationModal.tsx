@@ -1,15 +1,15 @@
-// Module ID: 8006
-// Function ID: 8007
+// Module ID: 8069
+// Function ID: 8070
 // Name: AgeVerificationModal
-// Dependencies: [19, 21, 5898, 7993, 1113, 3564, 5188, 575, 5757, 7857, 7314, 2]
+// Dependencies: [19, 21, 5950, 8056, 1113, 3603, 5244, 575, 5809, 7919, 7369, 2]
 // Exports: default
 
-// Module 8006 (AgeVerificationModal)
+// Module 8069 (AgeVerificationModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5898 */;
+import LinkingDefault from "Linking" /* 5950 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 function isOwnDeepLinkUrl(url) {
@@ -101,13 +101,14 @@ function AgeVerifyScreen(onComplete) {
   }, []);
   let tmp4 = onClose(callback[3]);
   const intl = onComplete(callback[4]).intl;
-  return <tmp4 accessibilityLabel={intl.string(onClose(callback[5]).eKo6mw)} allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} domStorageEnabled javaScriptEnabled javaScriptCanOpenWindowsAutomatically source={{ uri: webviewUrl }} onMessage={callback1} onShouldStartLoadWithRequest={callback2} injectedJavaScript="\n  window.addEventListener('message', function(event) {\n    window.ReactNativeWebView.postMessage(event.data);\n  }, true);\n" injectedJavaScriptBeforeContentLoaded="\n  window.open = function(url) {\n    window.ReactNativeWebView.postMessage(JSON.stringify({type: 'AGEKEY_BREAKOUT', url: url}));\n    return null;\n  };\n" />;
+  return <tmp4 accessibilityLabel={intl.string(onClose(callback[5]).eKo6mw)} allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} domStorageEnabled javaScriptEnabled javaScriptCanOpenWindowsAutomatically source={{ uri: webviewUrl }} originWhitelist={originWhitelist} onMessage={callback1} onShouldStartLoadWithRequest={callback2} injectedJavaScript="\n  window.addEventListener('message', function(event) {\n    window.ReactNativeWebView.postMessage(event.data);\n  }, true);\n" injectedJavaScriptBeforeContentLoaded="\n  window.open = function(url) {\n    window.ReactNativeWebView.postMessage(JSON.stringify({type: 'AGEKEY_BREAKOUT', url: url}));\n    return null;\n  };\n" />;
 }
 let jsx = Fragment.jsx;
+const originWhitelist = ["http://*", "https://*", "about:blank", "about:srcdoc"];
 const constants = { VERIFY_AGE: "VERIFY_AGE" };
 let obj = { headerStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 ({ backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER });
-let closure_8 = createStyles.createStyles(obj);
+let closure_9 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/age_assurance/native/AgeVerificationModal.tsx");
 
 export default function AgeVerificationModal(webviewUrl) {
@@ -120,7 +121,7 @@ export default function AgeVerificationModal(webviewUrl) {
   if (flag === undefined) {
     flag = false;
   }
-  const tmp = closure_8();
+  const tmp = closure_9();
   jsx = tmp;
   let intl = webviewUrl(onClose[4]).intl;
   const stringResult = intl.string(webviewUrl(onClose[4]).t.wJVyYR);
@@ -157,10 +158,10 @@ export default function AgeVerificationModal(webviewUrl) {
       },
       render() {
         const obj = { webviewUrl, onComplete, onClose: handleCloseAfterCompletion };
-        return headerStyle(closure_2_7, obj);
+        return headerStyle(closure_2_8, obj);
       }
     };
-    return { [closure_2_6.VERIFY_AGE]: obj };
+    return { [closure_2_7.VERIFY_AGE]: obj };
   }, items);
   const Navigator = webviewUrl(onClose[10]).Navigator;
   const intl2 = webviewUrl(onClose[4]).intl;

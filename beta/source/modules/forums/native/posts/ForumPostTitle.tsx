@@ -1,14 +1,14 @@
-// Module ID: 12359
-// Function ID: 12360
+// Module ID: 12480
+// Function ID: 12481
 // Name: ForumPostTitle
-// Dependencies: [19, 21, 5188, 1361, 5710, 2]
+// Dependencies: [19, 21, 5244, 1361, 5762, 2]
 // Exports: default
 
-// Module 12359 (ForumPostTitle)
+// Module 12480 (ForumPostTitle)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5710 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 

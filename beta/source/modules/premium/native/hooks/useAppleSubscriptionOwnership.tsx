@@ -1,16 +1,16 @@
-// Module ID: 10272
-// Function ID: 10273
+// Module ID: 10345
+// Function ID: 10346
 // Name: useAppleSubscriptionOwnership
-// Dependencies: [32, 19, 10273, 2123, 5988, 1071, 504, 1381, 10274, 2]
+// Dependencies: [32, 19, 10346, 2124, 6040, 1071, 504, 1381, 10347, 2]
 // Exports: useAppleSubscriptionOwnership
 
-// Module 10272 (useAppleSubscriptionOwnership)
+// Module 10345 (useAppleSubscriptionOwnership)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplePurchasesStore from "ApplePurchasesStore" /* 10273 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
-import IAPStore from "IAPStore" /* 5988 */;
+import ApplePurchasesStore from "ApplePurchasesStore" /* 10346 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
+import IAPStore from "IAPStore" /* 6040 */;
 import size from "module_2" /* 2 */;
 
 let c0, closure_4;
@@ -20,6 +20,7 @@ const AppStates = Constants.AppStates;
 const result = size.fileFinishedImporting("modules/premium/native/hooks/useAppleSubscriptionOwnership.tsx");
 
 export function useAppleSubscriptionOwnership(subscription) {
+  let constants;
   let prop;
   let ready;
   let state;

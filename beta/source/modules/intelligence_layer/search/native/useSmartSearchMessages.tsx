@@ -1,15 +1,15 @@
-// Module ID: 19497
-// Function ID: 19498
+// Module ID: 19698
+// Function ID: 19699
 // Name: useSmartSearchMessages
-// Dependencies: [19, 13215, 9037, 13217, 19397, 13239, 504, 13219, 2]
+// Dependencies: [19, 13329, 9111, 13331, 19699, 13354, 504, 13333, 2]
 // Exports: useSmartSearchMessages
 
-// Module 19497 (useSmartSearchMessages)
-import SearchConstants from "SearchConstants" /* 9037 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13217 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13219 */;
+// Module 19698 (useSmartSearchMessages)
+import SearchConstants from "SearchConstants" /* 9111 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13331 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13333 */;
 import react from "react" /* 19 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13215 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13329 */;
 import size from "module_2" /* 2 */;
 
 const SearchListItemTypes = SearchConstants.SearchListItemTypes;
@@ -17,6 +17,7 @@ const result = size.fileFinishedImporting("modules/intelligence_layer/search/nat
 
 export function useSmartSearchMessages(searchContext) {
   let items3;
+  let tmp9;
   searchContext = searchContext.searchContext;
   const searchQueryString = searchContext.searchQueryString;
   const hasKeywordResults = searchContext.hasKeywordResults;
@@ -60,7 +61,7 @@ export function useSmartSearchMessages(searchContext) {
             const tmp5 = smartSearchStatus;
             const tmp6 = require;
             if (smartSearchStatus !== SmartSearchTypes.SmartSearchStatus.NOT_QUALIFIED) {
-              const tmp6Result = tmp6(13217);
+              const tmp6Result = tmp6(13331);
               if (!tmp6Result.isSmartSearchEmptyOrErrored(tmp5)) {
                 const element = { type: SearchListItemTypes.SMART_SEARCH, props: obj };
                 tmp2 = element;
@@ -74,8 +75,15 @@ export function useSmartSearchMessages(searchContext) {
       }
       return tmp2;
     }, items3),
-    status: smartSearchStatus
+    status: tmp9
   };
   items3 = [hasKeywordResults, stateFromStores, memo, isKeywordFirstPageLoading, isNlpSearchEnabled, smartSearchStatus];
+  tmp9 = null;
+  if (isNlpSearchEnabled) {
+    tmp9 = null;
+    if (null != memo) {
+      tmp9 = smartSearchStatus;
+    }
+  }
   return obj3;
 }

@@ -1,7 +1,7 @@
 // Module ID: 15
 // Function ID: 16
 // Name: fast_connect
-// Dependencies: [16, 17, 499, 3, 500, 1266, 10984, 15492, 16035, 9739, 15474, 15462, 10, 9, 2]
+// Dependencies: [16, 17, 499, 3, 500, 1266, 11078, 15616, 16166, 9812, 15598, 15586, 10, 9, 2]
 // Exports: closeFastConnectSocket, createFastConnectSocket, getLastFastConnectIdentifyUserId, identifyWebSocket
 
 // Module 15 (fast_connect)
@@ -12,21 +12,19 @@ import react_native from "react-native" /* 17 */;
 import KvCacheVersionConstants from "KvCacheVersionConstants" /* 499 */;
 import QosToken from "QosToken" /* 500 */;
 import discord_common_AnalyticsUtilsAll from "discord_common/AnalyticsUtils" /* 1266 */;
-import isCacheEnabled from "isCacheEnabled" /* 9739 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10984 */;
-import GatewayCapabilities from "GatewayCapabilities" /* 15492 */;
-import react_nativeDefault from "react-native" /* 16035 */;
+import isCacheEnabled from "isCacheEnabled" /* 9812 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11078 */;
+import GatewayCapabilities from "GatewayCapabilities" /* 15616 */;
+import react_nativeDefault from "react-native" /* 16166 */;
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
-
-let constants;
 
 function createFastConnectSocket() {
   let obj;
   let obj3;
   if (null != window.WebSocket) {
-    obj = obj3(15474);
-    constants = obj.getConstants();
+    obj = obj3(15598);
+    const constants = obj.getConstants();
     let flag;
     if (constants != null) {
       flag = constants.supportsZstd;
@@ -45,7 +43,7 @@ function createFastConnectSocket() {
     obj.log(`[FAST CONNECT] ${tmp7}`);
     const _Date = Date;
     let closure_0 = Date.now();
-    const tmp9 = obj3(15462)(combined);
+    const tmp9 = obj3(15586)(combined);
     const _parseFloat = parseFloat;
     const parsed = parseFloat(tmp9._socketId);
     const _isNaN = isNaN;
@@ -53,7 +51,7 @@ function createFastConnectSocket() {
     if (isNaN(parsed)) {
       obj2.log("[FAST CONNECT] Unable to create socketId from NaN value ", tmp9._socketId);
     } else {
-      const tmp3Result = obj3(15474);
+      const tmp3Result = obj3(15598);
       if (flag) {
         const result = tmp3Result.enableZstdStreamSupport(parsed);
       } else {
@@ -111,7 +109,6 @@ export function getLastFastConnectIdentifyUserId() {
   return c7;
 }
 export function identifyWebSocket() {
-  let logger;
   let obj;
   if (null != window._ws) {
     const beginFastConnect = TTITrackerDefault.beginFastConnect;

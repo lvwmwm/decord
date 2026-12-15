@@ -1,9 +1,9 @@
-// Module ID: 12406
-// Function ID: 12407
+// Module ID: 12527
+// Function ID: 12528
 // Name: GuildSettingsModalMembersActionCreators
 // Dependencies: [1071, 572, 1287, 1113, 2]
 
-// Module 12406 (GuildSettingsModalMembersActionCreators)
+// Module 12527 (GuildSettingsModalMembersActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

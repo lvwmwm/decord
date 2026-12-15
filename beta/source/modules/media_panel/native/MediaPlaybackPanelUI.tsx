@@ -1,22 +1,22 @@
-// Module ID: 20071
-// Function ID: 20072
+// Module ID: 20285
+// Function ID: 20286
 // Name: MediaPlaybackPanelUI
-// Dependencies: [32, 19, 14281, 16392, 11588, 11587, 21, 5188, 575, 1633, 1499, 20070, 1658, 9881, 11591, 19867, 5736, 6641, 5721, 19869, 7606, 6969, 20072, 2]
+// Dependencies: [32, 19, 14394, 16523, 11692, 11691, 21, 5244, 575, 1634, 1500, 20284, 1659, 9954, 11695, 20086, 5788, 6696, 5773, 20088, 7661, 7024, 20286, 2]
 // Exports: default
 
-// Module 20071 (MediaPlaybackPanelUI)
+// Module 20285 (MediaPlaybackPanelUI)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11588 */;
-import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20070 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
+import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20284 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14281 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16392 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14394 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16523 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const react = react2;
@@ -29,18 +29,18 @@ let obj3;
 let rect;
 let tmp3;
 let tmp7;
-const useSafeAreaInsetsDefault = tmp3(1633);
-const _modDef1658 = tmp3(1658);
-const spring_spring = tmp7(5721);
-const timing_timing = tmp7(5736);
-const timingPresets = tmp7(6641);
-const LegacyBaseButton = tmp7(6969);
-const LayerScope2 = tmp7(7606);
-const cheapWorkletShallowEqual = tmp7(9881);
-const updateSharedValueIfChangedDefault = tmp3(11591);
-const MorphablePanelUtils = tmp7(19867);
-const useMorphablePanelGesture = tmp7(19869);
-const useMorphablePanelGestureDefault = tmp3(19869);
+const useSafeAreaInsetsDefault = tmp3(1634);
+const _modDef1659 = tmp3(1659);
+const spring_spring = tmp7(5773);
+const timing_timing = tmp7(5788);
+const timingPresets = tmp7(6696);
+const LegacyBaseButton = tmp7(7024);
+const LayerScope2 = tmp7(7661);
+const cheapWorkletShallowEqual = tmp7(9954);
+const updateSharedValueIfChangedDefault = tmp3(11695);
+const MorphablePanelUtils = tmp7(20086);
+const useMorphablePanelGesture = tmp7(20088);
+const useMorphablePanelGestureDefault = tmp3(20088);
 const useContext = react2.useContext;
 ({ MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS: metroImportDefault, MediaPlaybackPanelModes: metroImportAll } = MediaPlaybackPanelConstants);
 const IS_IOS = MorphablePanelConstants.IS_IOS;
@@ -131,7 +131,7 @@ export default function MediaPlaybackPanelUI() {
   const tmp5 = useWindowDimensionsDefault();
   const tmp6 = useContext(MediaPlaybackPanelStateContextDefault);
   ({ wrapperDimensions, wrapperOffset } = tmp6);
-  let obj = _mod1658;
+  let obj = _mod1659;
   let items = [closure_19, tmp5];
   let c0;
   [tmp8, tmp9] = items;
@@ -155,7 +155,7 @@ export default function MediaPlaybackPanelUI() {
   const obj2 = react;
   const context = react.useContext(MediaPlaybackPanelStateContextDefault);
   ({ mode, pipState, pipAvoidanceSpecs, canShowPIP } = context);
-  const tmp7Result = _mod1658;
+  const tmp7Result = _mod1659;
   const items2 = [closure_13, mode, tmp13, canShowPIP];
   c0 = undefined;
   let c1;
@@ -207,13 +207,13 @@ export default function MediaPlaybackPanelUI() {
   MediaPlaybackPanelUITsx2.__workletHash = 13340145341918;
   MediaPlaybackPanelUITsx2.__initData = tmp21;
   const animatedReaction = useAnimatedReaction(MediaPlaybackPanelUITsx1, MediaPlaybackPanelUITsx2);
-  const tmp7Result9 = _mod1658;
+  const tmp7Result9 = _mod1659;
   const sharedValue = tmp7Result9.useSharedValue(0);
-  const tmp7Result10 = _mod1658;
+  const tmp7Result10 = _mod1659;
   const sharedValue1 = tmp7Result10.useSharedValue(0);
-  const tmp7Result11 = _mod1658;
+  const tmp7Result11 = _mod1659;
   const sharedValue2 = tmp7Result11.useSharedValue(0);
-  const tmp7Result12 = _mod1658;
+  const tmp7Result12 = _mod1659;
   const sharedValue3 = tmp7Result12.useSharedValue(false);
   const items6 = [closure_15, mode, wrapperDimensions, pipAvoidanceSpecs, wrapperOffset, tmp13, tmp12, pipState];
   c0 = undefined;
@@ -225,7 +225,7 @@ export default function MediaPlaybackPanelUI() {
   let c6;
   [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41] = items6;
   const tmp32 = SafeAreaDisabledStore((shouldDisableSafeAreas) => shouldDisableSafeAreas.shouldDisableSafeAreas());
-  const tmp7Result13 = _mod1658;
+  const tmp7Result13 = _mod1659;
   class MediaPlaybackPanelUITsx3 {
     constructor() {
       const obj = { mode: _undefined.get(), wrapperDimensions: _undefined2.get(), pipAvoidanceSpecs: _undefined3.get(), wrapperOffset: _undefined4.get(), windowDimensions, safeArea, pipState: _undefined5.get() };
@@ -336,8 +336,8 @@ export default function MediaPlaybackPanelUI() {
         maskEmptyElevation2 = tmpResult.maskElevation;
       }
       const items10 = [closure_17, , , , , , , , , , ];
-      const useAnimatedStyle = _mod1658.useAnimatedStyle;
-      _mod1658;
+      const useAnimatedStyle = _mod1659.useAnimatedStyle;
+      _mod1659;
       items10[1] = timing_timing.withTiming;
       items10[2] = sharedValue2;
       items10[3] = timingPresets.timingFast;
@@ -399,7 +399,7 @@ export default function MediaPlaybackPanelUI() {
       MediaPlaybackPanelUITsx5.__initData = tmp59;
       animatedStyle1 = useAnimatedStyle(MediaPlaybackPanelUITsx5);
       const xl = nativeDefault.radii.xl;
-      _mod1658;
+      _mod1659;
       const items12 = [closure_18, , , , ];
       class MediaPlaybackPanelUITsx1 {
         constructor() {
@@ -467,7 +467,7 @@ export default function MediaPlaybackPanelUI() {
       const items17 = [closure_20, tmp2];
       c0 = undefined;
       [tmp88, tmp89] = items17;
-      const tmp7Result16 = _mod1658;
+      const tmp7Result16 = _mod1659;
       class MediaPlaybackPanelUITsx8 {
         constructor() {
           return { flexDirection: "column", backgroundColor: _undefined.content.backgroundColor, borderTopStartRadius: 0, borderTopEndRadius: 0, top: 0, overflow: "hidden" };
@@ -490,11 +490,11 @@ export default function MediaPlaybackPanelUI() {
           return obj;
         }
       }
-      const View = _modDef1658.View;
-      const View2 = _modDef1658.View;
+      const View = _modDef1659.View;
+      const View2 = _modDef1659.View;
       const GestureDetector = LegacyBaseButton.GestureDetector;
       const items19 = [tmp2.content, animatedStyle2];
-      const View3 = _modDef1658.View;
+      const View3 = _modDef1659.View;
       return <LayerScope>{null}</LayerScope>;
     }
     maskEmptyElevation2 = tmpResult.maskEmptyElevation;

@@ -1,13 +1,13 @@
-// Module ID: 19156
-// Function ID: 19157
+// Module ID: 19354
+// Function ID: 19355
 // Name: openConjureSetupAskForm
-// Dependencies: [19, 21, 5619, 19157, 18948, 19091, 2]
+// Dependencies: [19, 21, 5671, 19355, 19133, 19286, 2]
 // Exports: default
 
-// Module 19156 (openConjureSetupAskForm)
+// Module 19354 (openConjureSetupAskForm)
 import Fragment from "Fragment" /* 21 */;
-import ConjureSettingsSheetDefault from "ConjureSettingsSheet" /* 18948 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19091 */;
+import ConjureSettingsSheetDefault from "ConjureSettingsSheet" /* 19133 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19286 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,11 +20,11 @@ export default function openConjureSetupAskForm(projectId, kind) {
   let request;
   if ("keys" !== kind.kind) {
     ({ request, askId } = kind);
-    const showActionSheet2 = askId(5619).showActionSheet;
+    const showActionSheet2 = askId(5671).showActionSheet;
     const obj2 = { projectId, initialTab: "app", scopeKeys: null, note: null, notifyAgent: null != askId, onSaved: fn, isPreview: true };
     ({ keys: obj3.scopeKeys, note: obj3.note } = request);
     fn = undefined;
-    askId(5619);
+    askId(5671);
     const tmp10 = jsx;
     const tmp12 = ConjureSettingsSheetDefault;
     const tmp7 = askId;
@@ -34,12 +34,12 @@ export default function openConjureSetupAskForm(projectId, kind) {
         return obj.markSettingsRequestSaved(askId);
       };
     }
-    const obj4 = { content: tmp10(tmp12, obj2), key: tmp7(18948).CONJURE_SETTINGS_SHEET_KEY };
+    const obj4 = { content: tmp10(tmp12, obj2), key: tmp7(19133).CONJURE_SETTINGS_SHEET_KEY };
     showActionSheet2(obj4);
   } else {
-    let obj = { content: null, key: askId(19157).CONJURE_SECRETS_SHEET_KEY };
-    const showActionSheet = askId(5619).showActionSheet;
-    askId(5619);
+    let obj = { content: null, key: askId(19355).CONJURE_SECRETS_SHEET_KEY };
+    const showActionSheet = askId(5671).showActionSheet;
+    askId(5671);
     showActionSheet(obj);
   }
 };

@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/user_settings/phoenix_launch", scales: [1], hash: "c31425e0710bc977b6af3d1b8b4ed0a5", name: "PhoenixSettings.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9xdWVzdHMvbmF0aXZl", scales: [1], hash: "3c0cec1f7fb0c472724049132f506993", name: "ro.messages.3c0cec1f7fb0c472724049132f506993.compiled.messages", type: "jsona" });

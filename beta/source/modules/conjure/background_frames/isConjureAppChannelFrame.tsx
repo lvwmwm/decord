@@ -1,16 +1,16 @@
-// Module ID: 16360
-// Function ID: 16361
+// Module ID: 16491
+// Function ID: 16492
 // Name: isConjureAppChannelFrame
-// Dependencies: [5385, 7770, 12155, 2]
+// Dependencies: [5436, 7830, 12276, 2]
 // Exports: default
 
-// Module 16360 (isConjureAppChannelFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5385 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 12155 */;
+// Module 16491 (isConjureAppChannelFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 12276 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const conjurePreviewSurface = tmp(7770);
+const conjurePreviewSurface = tmp(7830);
 const result = size.fileFinishedImporting("modules/conjure/background_frames/isConjureAppChannelFrame.tsx");
 
 export default function isConjureAppChannelFrame(surface) {

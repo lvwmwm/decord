@@ -1,28 +1,28 @@
-// Module ID: 10662
-// Function ID: 10663
+// Module ID: 10736
+// Function ID: 10737
 // Name: InstantInviteActionSheet
-// Dependencies: [32, 19, 17, 5042, 10655, 5059, 5120, 1071, 21, 5188, 575, 10663, 1633, 7612, 7639, 7618, 504, 5809, 10653, 10654, 5822, 5619, 5761, 10664, 1197, 10666, 7598, 7597, 1113, 1188, 10670, 10674, 10678, 7366, 10669, 10714, 10715, 2]
+// Dependencies: [32, 19, 17, 5098, 10729, 5115, 5176, 1071, 21, 5244, 575, 10737, 1634, 7667, 7694, 7673, 504, 5861, 10727, 10728, 5874, 5671, 5813, 10738, 1197, 10740, 7653, 7652, 1113, 1188, 10744, 10748, 10752, 7421, 10743, 10788, 10789, 2]
 // Exports: default
 
-// Module 10662 (InstantInviteActionSheet)
+// Module 10736 (InstantInviteActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5809 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10654 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10663 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 10664 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10737 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10738 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StageInstanceStore from "StageInstanceStore" /* 5042 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10655 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10729 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_12;

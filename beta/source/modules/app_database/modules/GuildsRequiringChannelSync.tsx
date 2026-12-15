@@ -1,24 +1,24 @@
-// Module ID: 9742
-// Function ID: 9743
+// Module ID: 9815
+// Function ID: 9816
 // Name: GuildsRequiringChannelSync
-// Dependencies: [5041, 502, 5037, 5100, 5094, 5059, 5120, 1071, 5044, 1082, 1083, 3, 5066, 5110, 1271, 1258, 1407, 2]
+// Dependencies: [5097, 502, 5093, 5156, 5150, 5115, 5176, 1071, 5100, 1082, 1083, 3, 5122, 5166, 1271, 1258, 1407, 2]
 
-// Module 9742 (GuildsRequiringChannelSync)
+// Module 9815 (GuildsRequiringChannelSync)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ChannelConstants from "ChannelConstants" /* 5044 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5066 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5110 */;
-import ChannelRecord from "ChannelRecord" /* 5041 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5166 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
-import GuildRoleStore from "GuildRoleStore" /* 5094 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -120,7 +120,7 @@ class GuildsRequiringChannelSync {
       let obj3 = PremiumRoleUtils;
       let isSubscriptionRoleResult1 = obj3.isSubscriptionRole(tmp17);
       if (isSubscriptionRoleResult1) {
-        let tmp6Result = tmp6(5110);
+        let tmp6Result = tmp6(5166);
         isSubscriptionRoleResult1 = tmp6Result.isSubscriptionRoleAvailableForPurchase(tmp17);
       }
       if (!isSubscriptionRoleResult) {

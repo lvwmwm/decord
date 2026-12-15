@@ -1,17 +1,17 @@
-// Module ID: 8724
-// Function ID: 8725
+// Module ID: 8799
+// Function ID: 8800
 // Name: WishlistRecord
-// Dependencies: [1409, 2147, 8725, 8726, 8727, 8728, 1071, 2]
+// Dependencies: [1409, 2148, 8800, 8801, 8802, 8803, 1071, 2]
 // Exports: getWishlistProductLines, getWishlistSkuIds, wishlistHasSkuId
 
-// Module 8724 (WishlistRecord)
+// Module 8799 (WishlistRecord)
 import Constants from "Constants" /* 1071 */;
 import Record from "Record" /* 1409 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8725 */;
-import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8726 */;
-import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8727 */;
-import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8728 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8800 */;
+import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8801 */;
+import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8802 */;
+import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8803 */;
 import size from "module_2" /* 2 */;
 
 let set, sku_product_line;
@@ -27,6 +27,7 @@ class WishlistRecord extends Record {
   }
   static fromServer(arg0) {
     let applications;
+    let constants;
     let mapped;
     let mapped1;
     let user_id;

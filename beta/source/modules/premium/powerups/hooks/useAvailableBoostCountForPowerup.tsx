@@ -1,14 +1,14 @@
-// Module ID: 13455
-// Function ID: 13456
+// Module ID: 13569
+// Function ID: 13570
 // Name: useAvailableBoostCountForPowerup
-// Dependencies: [19, 5059, 8458, 8459, 504, 8454, 1257, 2]
+// Dependencies: [19, 5115, 8525, 8526, 504, 8521, 1257, 2]
 // Exports: default
 
-// Module 13455 (useAvailableBoostCountForPowerup)
+// Module 13569 (useAvailableBoostCountForPowerup)
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8458 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8459 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,6 +22,7 @@ const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useAva
 
 export default function useAvailableBoostCountForPowerup(arg0, arg1) {
   let closure_1;
+  let constants;
   let stateFromStores1;
   _require = arg0;
   importDefault = arg1;

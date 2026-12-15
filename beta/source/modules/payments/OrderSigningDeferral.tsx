@@ -1,13 +1,13 @@
-// Module ID: 9490
-// Function ID: 9491
+// Module ID: 9563
+// Function ID: 9564
 // Name: OrderSigningDeferral
-// Dependencies: [5, 5936, 9491, 9492, 2]
-// Exports: getPaymentRedirectContext, getSigningDeferralDeadline, getSigningDeferralMerchantAccountId, getStripeNextActionContext, isAwaitingStripeNextAction, isSigningDeferralExpired, performSigningDeferralAction
+// Dependencies: [5, 5988, 9564, 9565, 2]
+// Exports: getPaymentRedirectContext, getSigningDeferralDeadline, getSigningDeferralMerchantAccountId, getStripe3DSContext, getStripeNextActionContext, isAwaitingStripeNextAction, isSigningDeferralExpired, performSigningDeferralAction
 
-// Module 9490 (OrderSigningDeferral)
-import PaymentConstants from "PaymentConstants" /* 5936 */;
-import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9491 */;
-import StripeNextAction from "StripeNextAction" /* 9492 */;
+// Module 9563 (OrderSigningDeferral)
+import PaymentConstants from "PaymentConstants" /* 5988 */;
+import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9564 */;
+import StripeNextAction from "StripeNextAction" /* 9565 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ let obj = function _performSigningDeferralAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -108,7 +108,7 @@ let obj = function _performSigningDeferralAction() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp12) {
         c1 = 3;
         throw tmp12;
@@ -179,6 +179,27 @@ export function getStripeNextActionContext(billing_facet) {
     prop1 = null;
   }
   return prop1;
+}
+export function getStripe3DSContext(billing_facet) {
+  billing_facet = null;
+  if (null != billing_facet) {
+    billing_facet = billing_facet.billing_facet;
+  }
+  let prop;
+  if (billing_facet != null) {
+    prop = billing_facet.order_signing_deferral_context;
+  }
+  if (prop == null) {
+    prop = null;
+  }
+  let stripe_3ds_context;
+  if (prop != null) {
+    stripe_3ds_context = prop.stripe_3ds_context;
+  }
+  if (stripe_3ds_context == null) {
+    stripe_3ds_context = null;
+  }
+  return stripe_3ds_context;
 }
 export function isAwaitingStripeNextAction(status) {
   let tmp = null != status && status.status === OrderStatus.SIGNING_IN_PROGRESS;

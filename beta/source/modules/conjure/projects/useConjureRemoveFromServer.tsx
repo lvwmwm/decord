@@ -1,13 +1,13 @@
-// Module ID: 12422
-// Function ID: 12423
+// Module ID: 12543
+// Function ID: 12544
 // Name: useConjureRemoveFromServer
-// Dependencies: [5, 32, 19, 1113, 10781, 4340, 12423, 2]
+// Dependencies: [5, 32, 19, 1113, 10849, 4381, 12544, 2]
 // Exports: conjureRemoveTargetFromProject, conjureRemoveTargetFromServerApp, default
 
-// Module 12422 (useConjureRemoveFromServer)
+// Module 12543 (useConjureRemoveFromServer)
 import intl3 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12423 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12544 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -128,7 +128,7 @@ export default function useConjureRemoveFromServer(arg0) {
     }
     return formatToPlainStringResult;
   }), items1);
-  let obj2 = { optionalItems: memo, body: intl.formatToPlainString(checked(4340)["8OKM1N"], { server: guildName }), notes: memo1, pending: first1, error: tmp8, submit: callback };
+  let obj2 = { optionalItems: memo, body: intl.formatToPlainString(checked(4381)["8OKM1N"], { server: guildName }), notes: memo1, pending: first1, error: tmp8, submit: callback };
   memo1 = obj.useMemo(() => {
     let items1;
     let items4;
@@ -139,7 +139,7 @@ export default function useConjureRemoveFromServer(arg0) {
     if (tmp5) {
       const intl = intl3.intl;
       const obj3 = { server: guildName };
-      const items = [intl.formatToPlainString(_modDef4340["0a7JdI"], obj3)];
+      const items = [intl.formatToPlainString(_modDef4381["0a7JdI"], obj3)];
       items1 = items;
     } else {
       items1 = [];

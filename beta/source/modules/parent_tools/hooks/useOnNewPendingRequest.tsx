@@ -1,12 +1,12 @@
-// Module ID: 16810
-// Function ID: 16811
+// Module ID: 16961
+// Function ID: 16962
 // Name: useOnNewPendingRequest
-// Dependencies: [19, 8279, 8278, 504, 5719, 8281, 2]
+// Dependencies: [19, 8347, 8346, 504, 5771, 8349, 2]
 // Exports: default
 
-// Module 16810 (useOnNewPendingRequest)
+// Module 16961 (useOnNewPendingRequest)
 import react_mod from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8279 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

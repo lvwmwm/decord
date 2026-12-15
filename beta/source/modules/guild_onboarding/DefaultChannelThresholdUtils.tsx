@@ -1,16 +1,16 @@
-// Module ID: 9133
-// Function ID: 9134
+// Module ID: 9207
+// Function ID: 9208
 // Name: DefaultChannelThresholdUtils
-// Dependencies: [5, 5059, 7414, 7415, 1071, 7413, 7420, 1083, 5617, 1113, 2]
+// Dependencies: [5, 5115, 7469, 7470, 1071, 7468, 7475, 1083, 5669, 1113, 2]
 // Exports: checkChattableChannelThresholdMetAfterChannelPermissionDeny, isDefaultChannelThresholdMetAfterDelete
 
-// Module 9133 (DefaultChannelThresholdUtils)
+// Module 9207 (DefaultChannelThresholdUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7413 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7415 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7468 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7470 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7414 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7469 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _isDefaultChannelThresholdMetAfterDelete() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -82,6 +82,7 @@ function isChattableChannelThresholdMetAfterChannelChange() {
   return obj(...arguments);
 }
 obj = function _isChattableChannelThresholdMetAfterChannelChange() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let closure_3;
     let closure_4;
@@ -135,7 +136,7 @@ obj = function _isChattableChannelThresholdMetAfterChannelChange() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -241,6 +242,7 @@ obj = function _isChattableChannelThresholdMetAfterChannelChange() {
 };
 obj = function _checkChattableChannelThresholdMetAfterChannelPermissionDeny() {
   let advancedMode;
+  let constants;
   obj = _asyncToGenerator(async (arg0, arg1, arg2) => {
     let closure_3;
     let closure_4;

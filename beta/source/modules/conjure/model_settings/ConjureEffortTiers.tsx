@@ -1,13 +1,13 @@
-// Module ID: 19004
-// Function ID: 19005
+// Module ID: 19212
+// Function ID: 19213
 // Name: ConjureEffortTiers
-// Dependencies: [109, 19005, 1113, 4340, 19006, 2]
+// Dependencies: [109, 19213, 1113, 4381, 19214, 2]
 // Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierAvailable, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureTierStopLabel, conjureWithTier
 
-// Module 19004 (ConjureEffortTiers)
-import _modDef4340 from "module_4340" /* 4340 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 19005 */;
-import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19006 */;
+// Module 19212 (ConjureEffortTiers)
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 19213 */;
+import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19214 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
@@ -15,7 +15,7 @@ let tmp2;
 const intl3 = tmp2(1113);
 let closure_3 = ["thinking"];
 let closure_4 = ["fast"];
-let obj = { simple: _modDef4340.Mqb8mc, balanced: _modDef4340.zCZfA6, complex: _modDef4340["8l2atm"] };
+let obj = { simple: _modDef4381.Mqb8mc, balanced: _modDef4381.zCZfA6, complex: _modDef4381["8l2atm"] };
 const CONJURE_MODEL_TIERS = ConjureModelSettingsTypes.CONJURE_MODEL_TIERS;
 const flatMapResult = CONJURE_MODEL_TIERS.flatMap((item, index) => {
   let items;
@@ -38,9 +38,9 @@ export function conjureTierLabel(value) {
   }
   return stringResult;
 }
-export function conjureTierDescription(tier) {
+export function conjureTierDescription(value) {
   const intl = intl3.intl;
-  return intl.string(obj[tier]);
+  return intl.string(obj[value]);
 }
 export function conjureTierModel(settings, tiers, tier) {
   const models = settings.models;
@@ -130,7 +130,7 @@ export function conjureTierStopLabel(value) {
   if ("complex" === value) {
     const intl2 = tmp(1113).intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + stringResult + ", " + intl2.string(_modDef4340["17yEQw"]);
+    combined = "" + stringResult + ", " + intl2.string(_modDef4381["17yEQw"]);
   }
   return combined;
 }

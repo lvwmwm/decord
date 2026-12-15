@@ -1,20 +1,20 @@
-// Module ID: 20023
-// Function ID: 20024
+// Module ID: 20242
+// Function ID: 20243
 // Name: VoicePanelAnimatedButtonWrapper
-// Dependencies: [19, 17, 11587, 21, 5188, 575, 1658, 19918, 1381, 5721, 5736, 2]
+// Dependencies: [19, 17, 11691, 21, 5244, 575, 1659, 20137, 1381, 5773, 5788, 2]
 // Exports: default
 
-// Module 20023 (VoicePanelAnimatedButtonWrapper)
+// Module 20242 (VoicePanelAnimatedButtonWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import spring_spring from "spring/spring" /* 5721 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
-import module_1658 from "module_1658" /* 1658 */;
+import createStyles from "createStyles" /* 5244 */;
+import module_1659 from "module_1659" /* 1659 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj1, obj5, obj6;
@@ -26,17 +26,20 @@ let jsx = Fragment.jsx;
 let obj = { pressableWrapper: obj2 };
 obj2 = { justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.modules.button.BORDER_RADIUS_LG };
 let closure_6 = createStyles.createStyles(obj);
-let closure_7 = module_1658.createAnimatedComponent(Pressable);
+let closure_7 = module_1659.createAnimatedComponent(Pressable);
 let closure_8 = { code: "(function VoicePanelAnimatedButtonWrapperTsx1(values){let[offsetFromCenter,withSpring,MODE_CHANGE_PHYSICS,withTiming]=this.__closure;offsetFromCenter.set(values.windowWidth/2-values.targetGlobalOriginX-values.targetWidth/2);return{initialValues:{originX:values.targetOriginX+offsetFromCenter.get(),opacity:0,transform:[{scale:0.5}]},animations:{originX:withSpring(values.targetOriginX,MODE_CHANGE_PHYSICS),opacity:withTiming(1,{duration:100}),transform:[{scale:withSpring(1,MODE_CHANGE_PHYSICS)}]}};})" };
 let closure_9 = { code: "(function VoicePanelAnimatedButtonWrapperTsx2(values){let[withSpring,offsetFromCenter,MODE_CHANGE_PHYSICS,withTiming]=this.__closure;return{initialValues:{originX:values.currentOriginX,opacity:1,transform:[{scale:1}]},animations:{originX:withSpring(values.currentOriginX+offsetFromCenter.get(),MODE_CHANGE_PHYSICS),opacity:withTiming(0,{duration:100}),transform:[{scale:withSpring(0.5,MODE_CHANGE_PHYSICS)}]}};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/VoicePanelAnimatedButtonWrapper.tsx");
 
 export default function AnimatedButtonWrapper(onPressOut) {
+  let accessibilityActions;
   let accessibilityHint;
   let accessibilityLabel;
+  let accessibilityState;
   let children;
   let disabled;
+  let onAccessibilityAction;
   let onLongPress;
   let onPress;
   let onPressIn;
@@ -44,6 +47,11 @@ export default function AnimatedButtonWrapper(onPressOut) {
   let props;
   ({ props, onPressIn } = onPressOut);
   onPressOut = onPressOut.onPressOut;
+  let str = onPressOut.accessibilityRole;
+  ({ onPress, onLongPress, accessibilityLabel, accessibilityHint } = onPressOut);
+  if (str === undefined) {
+    str = "button";
+  }
   const style = onPressOut.style;
   let pressed;
   let closure_4;
@@ -51,7 +59,7 @@ export default function AnimatedButtonWrapper(onPressOut) {
   let width;
   let height;
   let sharedValue;
-  ({ onPress, onLongPress, accessibilityLabel, accessibilityHint, children, disabled } = onPressOut);
+  ({ accessibilityState, accessibilityActions, onAccessibilityAction, children, disabled } = onPressOut);
   let obj = onPressIn(style[6]);
   const tmp = onPressIn;
   if (pressed == null) {
@@ -173,5 +181,5 @@ export default function AnimatedButtonWrapper(onPressOut) {
     return items;
   }, items3);
   const merged = Object.assign(memo);
-  return <height entering={memo1} exiting={memo2} onPress={onPress} onLongPress={onLongPress} disabled={disabled} accessibilityRole="button" accessibilityLabel={accessibilityLabel} accessibilityHint={accessibilityHint} style={memo3}>{children}</height>;
+  return <height entering={memo1} exiting={memo2} onPress={onPress} onLongPress={onLongPress} disabled={disabled} accessibilityRole={str} accessibilityLabel={accessibilityLabel} accessibilityHint={accessibilityHint} accessibilityState={accessibilityState} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} style={memo3}>{children}</height>;
 };

@@ -1,12 +1,12 @@
-// Module ID: 6009
-// Function ID: 6010
+// Module ID: 6061
+// Function ID: 6062
 // Name: UserTrialOfferRecord
-// Dependencies: [1409, 6010, 1391, 2]
+// Dependencies: [1409, 6062, 1391, 2]
 
-// Module 6009 (UserTrialOfferRecord)
+// Module 6061 (UserTrialOfferRecord)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Record from "Record" /* 1409 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6010 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6062 */;
 import size from "module_2" /* 2 */;
 
 let closure_1 = PremiumConstants.PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
@@ -39,6 +39,11 @@ class UserTrialOfferRecord extends Record {
       redeemedAt = null;
     }
     tmp.redeemedAt = redeemedAt;
+    let flag = referrerId.isGeneric;
+    if (flag == null) {
+      flag = false;
+    }
+    tmp.isGeneric = flag;
     return tmp;
   }
   static createFromServer(expires_at) {
@@ -65,20 +70,24 @@ class UserTrialOfferRecord extends Record {
     }
     let fromServer = null;
     if (null != expires_at.subscription_trial) {
-      _Date2 = SubscriptionTrialRecord;
+      self3 = SubscriptionTrialRecord;
       fromServer = SubscriptionTrialRecord.createFromServer(expires_at.subscription_trial);
     }
     let date1 = null;
     if (null != expires_at.redeemed_at) {
-      _Date2 = Date;
       self3 = this;
       const self4 = this;
+      _Date2 = Date;
       date1 = new Date(expires_at.redeemed_at);
+    }
+    let flag = expires_at.is_generic;
+    if (flag == null) {
+      flag = false;
     }
     if (typeof UserTrialOfferRecord === "function") {
       const self5 = this;
       const self6 = this;
-      const tmp11 = new UserTrialOfferRecord(tmp4, _Date2, self3, UserTrialOfferRecord, this, id, user_id, trial_id, date, referrer_id, referrer);
+      const tmp11 = new UserTrialOfferRecord(tmp4, _Date2, self3, UserTrialOfferRecord, this, id, user_id, trial_id, date, referrer_id, referrer, fromServer);
       tmp11.id = id;
       tmp11.userId = user_id;
       tmp11.trialId = trial_id;
@@ -102,6 +111,10 @@ class UserTrialOfferRecord extends Record {
         date1 = null;
       }
       tmp11.redeemedAt = date1;
+      if (flag == null) {
+        flag = false;
+      }
+      tmp11.isGeneric = flag;
       return tmp11;
     } else {
       throw new TypeError("Trying to call a non-function");

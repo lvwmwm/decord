@@ -1,21 +1,22 @@
-// Module ID: 11794
-// Function ID: 11795
+// Module ID: 11905
+// Function ID: 11906
 // Name: ApexActionCreators
-// Dependencies: [109, 5, 1248, 1071, 1287, 572, 5816, 1457, 504, 2]
+// Dependencies: [109, 5, 1248, 1071, 1287, 572, 5868, 1456, 504, 2]
 // Exports: fetchApexExperimentsMetadata, fetchInstallationExperiments, fetchUserExperimentAssignments
 
-// Module 11794 (ApexActionCreators)
+// Module 11905 (ApexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import apex_ApexTypes from "apex/ApexTypes" /* 1457 */;
-import experiment from "experiment" /* 5816 */;
+import apex_ApexTypes from "apex/ApexTypes" /* 1456 */;
+import experiment from "experiment" /* 5868 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _fetchApexExperimentsMetadata() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0;
     let obj5;
@@ -29,7 +30,7 @@ let obj = function _fetchApexExperimentsMetadata() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -84,7 +85,7 @@ let obj = function _fetchApexExperimentsMetadata() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         closure_3 = tmp16;
@@ -100,6 +101,7 @@ let obj = function _fetchApexExperimentsMetadata() {
   return obj(...arguments);
 };
 obj = function _fetchUserExperimentAssignments() {
+  let constants;
   let fetching;
   obj = _asyncToGenerator(async (unitId) => {
     let closure_2;
@@ -117,7 +119,7 @@ obj = function _fetchUserExperimentAssignments() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -180,7 +182,7 @@ obj = function _fetchUserExperimentAssignments() {
             obj3.dispatch(obj13);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp38) {
           closure_3 = tmp38;
           if (0 === c4) {
@@ -196,6 +198,7 @@ obj = function _fetchUserExperimentAssignments() {
   return obj(...arguments);
 };
 obj = function _fetchInstallationExperiments() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0;
     let obj6;
@@ -211,7 +214,7 @@ obj = function _fetchInstallationExperiments() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -302,7 +305,7 @@ obj = function _fetchInstallationExperiments() {
           c4 = 0;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp52) {
         installation = tmp52;
         if (0 === c4) {

@@ -1,31 +1,31 @@
-// Module ID: 15252
-// Function ID: 15253
+// Module ID: 15372
+// Function ID: 15373
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 13314, 15253, 5041, 5037, 5120, 1389, 1071, 8953, 8954, 21, 5188, 575, 1113, 504, 15254, 15255, 8955, 15256, 15257, 1258, 8977, 5750, 1381, 8941, 9917, 14662, 2124, 5632, 15258, 15259, 6837, 9014, 6811, 15260, 1188, 1630, 13771, 7354, 15263, 2]
+// Dependencies: [5, 32, 19, 17, 13428, 15373, 5097, 5093, 5176, 1389, 1071, 9027, 9028, 21, 5244, 575, 1113, 504, 15374, 15375, 9029, 15376, 15377, 1258, 9051, 5802, 1381, 9015, 9990, 14779, 2125, 5684, 15378, 15379, 6892, 9088, 6866, 15380, 1188, 1631, 13882, 7409, 15383, 2]
 // Exports: default
 
-// Module 15252 (ShareScreen)
+// Module 15372 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Pressables from "Pressables" /* 6811 */;
-import ForwardConstants from "ForwardConstants" /* 8953 */;
-import UserRowConstants from "UserRowConstants" /* 8954 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15258 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15259 */;
+import Pressables from "Pressables" /* 6866 */;
+import ForwardConstants from "ForwardConstants" /* 9027 */;
+import UserRowConstants from "UserRowConstants" /* 9028 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15378 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15379 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13314 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15253 */;
-import ChannelRecord from "ChannelRecord" /* 5041 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
+import MultiAccountStore from "MultiAccountStore" /* 13428 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15373 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let attachment_mimetypes, c4, channelId, closure_0, closure_1, closure_4, destination;
@@ -201,7 +201,7 @@ export default function ShareScreen(appEntryKey) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -307,7 +307,7 @@ export default function ShareScreen(appEntryKey) {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "JSON", done: "JSON" };
                                   }
                                 } else {
                                   try {
@@ -328,7 +328,7 @@ export default function ShareScreen(appEntryKey) {
                                         tmp = undefined;
                                         c5 = 1;
                                         c6 = 1;
-                                        return { value: "formatToPlainString", done: true };
+                                        return { value: "formatToPlainString", done: null };
                                       }
                                     } else if (1 === c5) {
                                       if (arg0 === 1) {
@@ -441,7 +441,7 @@ export default function ShareScreen(appEntryKey) {
                 closure_129_9(false);
                 closure_129_10.current = false;
                 stateFromStores = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             ref = stateFromStores.lazy(() => closure_1_0(paths[30])(paths[29], paths.paths));
@@ -483,7 +483,7 @@ export default function ShareScreen(appEntryKey) {
           return obj20;
         }
         stateFromStores = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp102) {
         paths = tmp102;
         if (0 === c3) {

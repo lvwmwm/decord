@@ -1,14 +1,14 @@
-// Module ID: 6523
-// Function ID: 6524
+// Module ID: 6575
+// Function ID: 6576
 // Name: ClipsSpeakerVolume
 // Dependencies: [12, 2]
 // Exports: getExportTrackVolumes, getNonDefaultSpeakerVolumes, normalizeSpeakerVolume, sanitizeSpeakerVolumes
 
-// Module 6523 (ClipsSpeakerVolume)
+// Module 6575 (ClipsSpeakerVolume)
 import _mod12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
-const f91254 = (item) => {
+const f92219 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -16,7 +16,7 @@ const f91254 = (item) => {
   const tmp3 = obj.test(tmp) && typeof tmp2 === "number";
   return tmp3;
 };
-const f91255 = (item) => {
+const f92220 = (item) => {
   let clampResult;
   let tmp;
   let tmp2;
@@ -67,8 +67,8 @@ export function sanitizeSpeakerVolumes(speakerVolumes) {
         const _Object = Object;
         const _Object2 = Object;
         const entries = Object.entries(speakerVolumes);
-        const found = entries.filter(f91254);
-        fromEntries(found.map(f91255));
+        const found = entries.filter(f92219);
+        fromEntries(found.map(f92220));
       }
       return {};
     }
@@ -89,8 +89,8 @@ export function getExportTrackVolumes(speakerVolumes) {
         const _Object = Object;
         const _Object2 = Object;
         const entries = Object.entries(speakerVolumes);
-        const found = entries.filter(f91254);
-        fromEntriesResult = fromEntries(found.map(f91255));
+        const found = entries.filter(f92219);
+        fromEntriesResult = fromEntries(found.map(f92220));
       }
       let obj = { application: clampResult, soundboard: clampResult1 };
       const tmp2 = obj;

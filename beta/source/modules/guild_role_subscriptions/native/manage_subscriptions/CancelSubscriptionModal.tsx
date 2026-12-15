@@ -1,13 +1,13 @@
-// Module ID: 18863
-// Function ID: 18864
+// Module ID: 19043
+// Function ID: 19044
 // Name: CancelSubscriptionModal
-// Dependencies: [19, 17, 21, 1633, 6664, 17268, 6830, 7314, 2]
+// Dependencies: [19, 17, 21, 1634, 6719, 17405, 6885, 7369, 2]
 // Exports: default
 
-// Module 18863 (CancelSubscriptionModal)
+// Module 19043 (CancelSubscriptionModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import NavigatorHeader from "NavigatorHeader" /* 6830 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,6 +20,7 @@ let closure_5 = { CANCEL_SUBSCRIPTION: "CANCEL_SUBSCRIPTION" };
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/manage_subscriptions/CancelSubscriptionModal.tsx");
 
 export default function CancelSubscriptionModal(onClose) {
+  let constants;
   let initialStack;
   let params;
   let screens;

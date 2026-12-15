@@ -1,7 +1,7 @@
 // Module ID: 1416
 // Function ID: 1417
 // Name: AvatarUtils
-// Dependencies: [1071, 1417, 1419, 1381, 1451, 1492, 2029, 2030, 14, 2109, 2111, 2112, 11, 1384, 2]
+// Dependencies: [1071, 1417, 1418, 1381, 1450, 1493, 2030, 2031, 14, 2110, 2112, 2113, 11, 1384, 2]
 // Exports: getAvatarDecorationURL, getEmojiURL, getGuildMemberAvatarSource, getGuildMemberAvatarURL, getGuildMemberBannerURL, getGuildTemplateIconURL, getNewMemberActionIconURL, getResourceChannelIconURL, getUserAvatarURL, getUserBannerURL, getVideoFilterAssetURL, hasAnimatedGuildIcon, isAnimatedIconHash, isAnimatedImageURL, isDataUri, isVideoAssetHash, isVideoURL, makeSource
 
 // Module 1416 (AvatarUtils)
@@ -9,13 +9,13 @@ import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef14 from "module_14" /* 14 */;
 import urlParse from "urlParse" /* 1384 */;
 import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1417 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import _modDef1492 from "module_1492" /* 1492 */;
-import NumberUtils from "NumberUtils" /* 2030 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2109 */;
-import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2111 */;
-import AssetRegistryDefault from "AssetRegistry" /* 2112 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import _modDef1493 from "module_1493" /* 1493 */;
+import NumberUtils from "NumberUtils" /* 2031 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2110 */;
+import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2112 */;
+import AssetRegistryDefault from "AssetRegistry" /* 2113 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ let set;
 let c3;
 let closure_4;
 let tmp2;
-const ForceSdrEmojisStickersExperiment = tmp2(2029);
+const ForceSdrEmojisStickersExperiment = tmp2(2030);
 function getAvatarURL(endpoint) {
   let format;
   let hash;
@@ -122,7 +122,7 @@ function getAvatarURL(endpoint) {
           obj3.animated = true;
         }
         const _HermesInternal2 = HermesInternal;
-        const obj2 = _modDef1492;
+        const obj2 = _modDef1493;
         return combined + "?" + obj2.stringify(obj3);
       }
     }
@@ -266,7 +266,7 @@ function getGuildMemberAvatarURLSimple(size) {
   if (tmp21) {
     obj.animated = true;
   }
-  const obj3 = _modDef1492;
+  const obj3 = _modDef1493;
   return combined + "?" + obj3.stringify(obj);
 }
 function getGuildBannerURL(guild, flag) {
@@ -323,7 +323,7 @@ function getGuildBannerURL(guild, flag) {
       obj.animated = true;
     }
     const _HermesInternal2 = HermesInternal;
-    const obj2 = _modDef1492;
+    const obj2 = _modDef1493;
     return combined + "?" + obj2.stringify(obj);
   }
 }
@@ -607,7 +607,7 @@ function getUserBannerURL(arg0) {
       obj.animated = true;
     }
     const _HermesInternal2 = HermesInternal;
-    const obj3 = _modDef1492;
+    const obj3 = _modDef1493;
     return combined + "?" + obj3.stringify(obj);
   }
 }
@@ -729,7 +729,7 @@ function getGuildMemberBannerURL(arg0) {
         obj.animated = true;
       }
       const _HermesInternal2 = HermesInternal;
-      const obj3 = _modDef1492;
+      const obj3 = _modDef1493;
       return combined + "?" + obj3.stringify(obj);
     }
   }

@@ -1,9 +1,9 @@
-// Module ID: 6616
-// Function ID: 6617
+// Module ID: 6669
+// Function ID: 6670
 // Name: fallbackLocales
 // Dependencies: [2]
 
-// Module 6616 (fallbackLocales)
+// Module 6669 (fallbackLocales)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/spellcheck/fallbackLocales.tsx");

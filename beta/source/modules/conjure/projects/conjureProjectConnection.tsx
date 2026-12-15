@@ -1,12 +1,13 @@
-// Module ID: 15088
-// Function ID: 15089
+// Module ID: 15206
+// Function ID: 15207
 // Name: conjureProjectConnection
-// Dependencies: [5372, 572, 7758, 2]
+// Dependencies: [5423, 572, 5363, 7814, 2]
 
-// Module 15088 (conjureProjectConnection)
+// Module 15206 (conjureProjectConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -23,21 +24,25 @@ let obj = {
       const merged = Object.assign(project);
       dispatch(obj);
     }
+    const ignoreErrors = utils_FunctionUtils.ignoreErrors;
+    utils_FunctionUtils;
     const obj3 = ConjureActionCreators;
-    const result = obj3.refreshPreviewApplication(projectId);
-    result.catch(() => {
-
-    });
+    ignoreErrors(obj3.refreshPreviewApplication(projectId));
   },
   app_profile_updated(arg0, projectId) {
     projectId = projectId.projectId;
+    const ignoreErrors = utils_FunctionUtils.ignoreErrors;
+    utils_FunctionUtils;
     const obj = ConjureActionCreators;
-    const result = obj.refreshPreviewApplication(projectId);
-    result.catch(() => {
-
-    });
+    ignoreErrors(obj.refreshPreviewApplication(projectId));
+    const ignoreErrors2 = utils_FunctionUtils.ignoreErrors;
+    utils_FunctionUtils;
+    const getProject = ConjureActionCreators.getProject;
+    ConjureActionCreators;
+    const obj2 = ConjureActionCreators;
+    ignoreErrors2(getProject(projectId, undefined, obj2.currentSession()));
   }
 };
-let result = size.fileFinishedImporting("modules/conjure/projects/conjureProjectConnection.tsx");
+const result = size.fileFinishedImporting("modules/conjure/projects/conjureProjectConnection.tsx");
 
 export const projectStepHandlers = obj;

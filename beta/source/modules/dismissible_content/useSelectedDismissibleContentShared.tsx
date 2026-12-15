@@ -1,13 +1,13 @@
-// Module ID: 9652
-// Function ID: 9653
+// Module ID: 9726
+// Function ID: 9727
 // Name: useSelectedDismissibleContentShared
-// Dependencies: [19, 5024, 5034, 5025, 5028, 2]
+// Dependencies: [19, 5079, 5090, 5080, 5083, 2]
 // Exports: useSelectedDismissibleContentShared
 
-// Module 9652 (useSelectedDismissibleContentShared)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+// Module 9726 (useSelectedDismissibleContentShared)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import react_mod from "react" /* 19 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5024 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5079 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,6 +18,7 @@ const ContentDismissActionType = DismissibleContentConstants.ContentDismissActio
 let result = size.fileFinishedImporting("modules/dismissible_content/useSelectedDismissibleContentShared.tsx");
 
 export function useSelectedDismissibleContentShared(visibleContent, markAsDismissed, flag, guildId) {
+  let constants;
   _require = visibleContent;
   dependencyMap = markAsDismissed;
   if (flag === undefined) {

@@ -1,19 +1,19 @@
-// Module ID: 13079
-// Function ID: 13080
+// Module ID: 13195
+// Function ID: 13196
 // Name: PrivateChannelUserList
-// Dependencies: [32, 19, 17, 5037, 5130, 1389, 1071, 21, 7612, 504, 12, 1257, 12051, 12063, 12062, 5701, 575, 13080, 1113, 8690, 13081, 5761, 10544, 2]
+// Dependencies: [32, 19, 17, 5093, 5186, 1389, 1071, 21, 7667, 504, 12, 1257, 12168, 12180, 12179, 5753, 575, 13196, 1113, 8765, 13197, 5813, 10618, 2]
 
-// Module 13079 (PrivateChannelUserList)
+// Module 13195 (PrivateChannelUserList)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13081 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13197 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -24,7 +24,7 @@ let c9;
 let closure_12;
 let tmp;
 let unpackModuleId;
-const NitroWheelIcon2 = tmp(8690);
+const NitroWheelIcon2 = tmp(8765);
 const View = react_native.View;
 ({ RelationshipTypes: c9, MAX_GROUP_DM_PARTICIPANTS: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
@@ -110,7 +110,7 @@ const memoResult = react.memo(function PrivateChannelUserList(channelId) {
   }
   ownerId = tmp6;
   if (flag2) {
-    tmp8 = tmp(tmp2[13])({ useNitroCapExperiment: true });
+    tmp8 = tmp(tmp2[13])();
   } else {
     tmp8 = flag2;
   }

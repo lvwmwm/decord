@@ -1,10 +1,10 @@
-// Module ID: 1456
-// Function ID: 1457
+// Module ID: 1455
+// Function ID: 1456
 // Name: discord_common/apex/ApexExperiment
 // Dependencies: [32, 19, 4, 504, 2]
 // Exports: default
 
-// Module 1456 (discord_common/apex/ApexExperiment)
+// Module 1455 (discord_common/apex/ApexExperiment)
 import logger_Logger from "logger/Logger" /* 4 */;
 import react from "react" /* 19 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -46,7 +46,7 @@ export default function createApexExperimentCommon(definition, registerExperimen
   let closure_8 = null;
   let obj = {
     definition,
-    useConfig(location, autoTrackExposure) {
+    useConfig(location, NO_EXPOSURE) {
       let _location;
       let revision;
       registerExperiment = location;
@@ -95,9 +95,9 @@ export default function createApexExperimentCommon(definition, registerExperimen
         tmp12 = useAsEligibility;
       }
       let closure_9 = tmp14;
-      autoTrackExposure = undefined;
-      if (autoTrackExposure != null) {
-        autoTrackExposure = autoTrackExposure.autoTrackExposure;
+      let autoTrackExposure;
+      if (NO_EXPOSURE != null) {
+        autoTrackExposure = NO_EXPOSURE.autoTrackExposure;
       }
       let closure_10 = tmp16;
       const items2 = [tmp16, tmp, first, trackedVariantId, revision, location.location, isOverride, prop, useAsEligibility, tmp14];

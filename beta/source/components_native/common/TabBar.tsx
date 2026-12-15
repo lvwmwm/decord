@@ -1,18 +1,18 @@
-// Module ID: 11469
-// Function ID: 11470
+// Module ID: 11568
+// Function ID: 11569
 // Name: TabBar
-// Dependencies: [32, 19, 17, 21, 5188, 575, 7572, 6969, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 7627, 7024, 1113, 2]
 // Exports: default
 
-// Module 11469 (TabBar)
+// Module 11568 (TabBar)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7572 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7627 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

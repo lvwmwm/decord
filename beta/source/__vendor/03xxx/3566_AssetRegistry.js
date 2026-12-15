@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "f21c82cdb1486b3df148edb95af45d90", name: "cs.messages.f21c82cdb1486b3df148edb95af45d90.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/call_transfer", scales: [1], hash: "f34e53b07205640d42e5a68fdfad89d9", name: "CallTransfer.compiled.messages", type: "jsona" });

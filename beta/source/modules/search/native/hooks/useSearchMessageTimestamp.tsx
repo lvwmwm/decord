@@ -1,12 +1,12 @@
-// Module ID: 19441
-// Function ID: 19442
+// Module ID: 19638
+// Function ID: 19639
 // Name: useSearchMessageTimestamp
-// Dependencies: [19, 11, 9023, 2]
+// Dependencies: [19, 11, 9097, 2]
 // Exports: useSearchMessageTimestamp
 
-// Module 19441 (useSearchMessageTimestamp)
+// Module 19638 (useSearchMessageTimestamp)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9023 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9097 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

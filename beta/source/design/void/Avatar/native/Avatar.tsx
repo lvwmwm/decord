@@ -1,44 +1,44 @@
-// Module ID: 16009
-// Function ID: 16010
+// Module ID: 16140
+// Function ID: 16141
 // Name: Avatar
-// Dependencies: [19, 17, 1071, 1189, 21, 5188, 575, 15434, 15998, 15999, 8768, 8639, 16010, 8767, 16000, 5726, 14219, 14220, 2]
+// Dependencies: [19, 17, 1071, 1189, 21, 5244, 575, 15555, 16129, 16130, 8843, 8714, 16141, 8842, 16131, 5778, 14332, 14333, 2]
 
-// Module 16009 (Avatar)
+// Module 16140 (Avatar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8639 */;
-import ClipView from "ClipView" /* 8768 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15434 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 15998 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15999 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8714 */;
+import ClipView from "ClipView" /* 8843 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15555 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 16129 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 16130 */;
 import react from "react" /* 19 */;
 import StatusConstants from "StatusConstants" /* 1189 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-function getStatusSize(arg0) {
-  if (CutoutableAvatarImage.AvatarSizes.XXSMALL !== arg0) {
-    if (CutoutableAvatarImage.AvatarSizes.XSMALL !== arg0) {
-      if (CutoutableAvatarImage.AvatarSizes.XSMALL_20 !== arg0) {
-        if (CutoutableAvatarImage.AvatarSizes.SMALL !== arg0) {
-          if (CutoutableAvatarImage.AvatarSizes.REFRESH_MEDIUM_32 === arg0) {
+function getStatusSize(NORMAL) {
+  if (CutoutableAvatarImage.AvatarSizes.XXSMALL !== NORMAL) {
+    if (CutoutableAvatarImage.AvatarSizes.XSMALL !== NORMAL) {
+      if (CutoutableAvatarImage.AvatarSizes.XSMALL_20 !== NORMAL) {
+        if (CutoutableAvatarImage.AvatarSizes.SMALL !== NORMAL) {
+          if (CutoutableAvatarImage.AvatarSizes.REFRESH_MEDIUM_32 === NORMAL) {
             return metroImportDefault.REFRESH_MEDIUM_10;
           } else {
-            if (CutoutableAvatarImage.AvatarSizes.NORMAL !== arg0) {
-              if (CutoutableAvatarImage.AvatarSizes.TABS_22 !== arg0) {
-                if (CutoutableAvatarImage.AvatarSizes.LARGE !== arg0) {
-                  if (CutoutableAvatarImage.AvatarSizes.LARGE_48 !== arg0) {
-                    if (CutoutableAvatarImage.AvatarSizes.XLARGE !== arg0) {
-                      if (CutoutableAvatarImage.AvatarSizes.XLARGE_72 !== arg0) {
-                        if (CutoutableAvatarImage.AvatarSizes.XXLARGE !== arg0) {
-                          if (CutoutableAvatarImage.AvatarSizes.PROFILE !== arg0) {
-                            if (CutoutableAvatarImage.AvatarSizes.YOUBAR_60 !== arg0) {
+            if (CutoutableAvatarImage.AvatarSizes.NORMAL !== NORMAL) {
+              if (CutoutableAvatarImage.AvatarSizes.TABS_22 !== NORMAL) {
+                if (CutoutableAvatarImage.AvatarSizes.LARGE !== NORMAL) {
+                  if (CutoutableAvatarImage.AvatarSizes.LARGE_48 !== NORMAL) {
+                    if (CutoutableAvatarImage.AvatarSizes.XLARGE !== NORMAL) {
+                      if (CutoutableAvatarImage.AvatarSizes.XLARGE_72 !== NORMAL) {
+                        if (CutoutableAvatarImage.AvatarSizes.XXLARGE !== NORMAL) {
+                          if (CutoutableAvatarImage.AvatarSizes.PROFILE !== NORMAL) {
+                            if (CutoutableAvatarImage.AvatarSizes.YOUBAR_60 !== NORMAL) {
                               return null;
                             }
                           }

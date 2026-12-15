@@ -1,15 +1,15 @@
-// Module ID: 15711
-// Function ID: 15712
+// Module ID: 15842
+// Function ID: 15843
 // Name: usePersonalizedVoiceChannelUsers
-// Dependencies: [8564, 5860, 1389, 5399, 1071, 504, 2]
+// Dependencies: [8638, 5912, 1389, 5450, 1071, 504, 2]
 // Exports: default
 
-// Module 15711 (usePersonalizedVoiceChannelUsers)
+// Module 15842 (usePersonalizedVoiceChannelUsers)
 import Constants from "Constants" /* 1071 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8564 */;
-import ConsentStore from "ConsentStore" /* 5860 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
+import ConsentStore from "ConsentStore" /* 5912 */;
 import UserStore from "UserStore" /* 1389 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5399 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,6 +20,7 @@ const result = size.fileFinishedImporting("modules/user_profile/hooks/usePersona
 
 export default function usePersonalizedVoiceChannelUsers(arg0) {
   let closure_0;
+  let constants;
   let stateFromStores;
   let stateFromStores1;
   let stateFromStoresArray;

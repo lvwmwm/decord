@@ -1,23 +1,23 @@
-// Module ID: 20527
-// Function ID: 20528
+// Module ID: 20742
+// Function ID: 20743
 // Name: CommandPermissionSections
-// Dependencies: [19, 5059, 21, 5125, 5188, 20528, 6802, 5709, 575, 8041, 5926, 1113, 19629, 20529, 8248, 6893, 6811, 5710, 20458, 504, 20531, 20533, 5619, 20534, 2124, 8038, 6804, 5923, 5724, 20539, 20535, 2]
+// Dependencies: [19, 5115, 21, 5181, 5244, 20743, 6857, 5761, 575, 8106, 5978, 1113, 19833, 20744, 8316, 6948, 6866, 5762, 20673, 504, 20746, 20748, 5671, 20749, 2125, 8103, 6859, 5975, 5776, 20754, 20750, 2]
 // Exports: default
 
-// Module 20527 (CommandPermissionSections)
+// Module 20742 (CommandPermissionSections)
 import nativeDefault from "native" /* 575 */;
 import intl12 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import PermissionUtils from "PermissionUtils" /* 5125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8248 */;
-import useCommandPermissionListDefault from "useCommandPermissionList" /* 20528 */;
-import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20529 */;
-import useAddCommandPermissions from "useAddCommandPermissions" /* 20535 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import PermissionUtils from "PermissionUtils" /* 5181 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import useCommandPermissionListDefault from "useCommandPermissionList" /* 20743 */;
+import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20744 */;
+import useAddCommandPermissions from "useAddCommandPermissions" /* 20750 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -25,8 +25,8 @@ let hasOwnProperty;
 let metroRequire;
 let tmp2;
 let tmp8;
-const ChannelSettingsPermissionsOverrideCheckboxDefault = tmp8(19629);
-const GuildSettingsModalIntegrationEmptyCardDefault = tmp2(20458);
+const ChannelSettingsPermissionsOverrideCheckboxDefault = tmp8(19833);
+const GuildSettingsModalIntegrationEmptyCardDefault = tmp2(20673);
 function PermissionRow(display) {
   let Stack;
   let commandId;
@@ -50,14 +50,14 @@ function PermissionRow(display) {
   const tmp2 = dependencyMap;
   const icon = display.icon;
   ({ guild, commandId, hasAccessToMutatePermissions } = display);
-  const obj = overwrite(20528);
+  const obj = overwrite(20743);
   const obj2 = { overwrite, guildId: guild.id, commandId, hasAccessToMutatePermissions };
   const commandPermissionEntryRestrictions = obj.getCommandPermissionEntryRestrictions(obj2);
   ({ isUpdateRestricted, lockReason } = commandPermissionEntryRestrictions);
   const isRemovable = commandPermissionEntryRestrictions.isRemovable;
   const obj3 = { icon, label, subLabel: tmp5, trailing: tmp7(Stack, obj4) };
   tmp5 = subLabel;
-  const TableRow = overwrite(6802).TableRow;
+  const TableRow = overwrite(6857).TableRow;
   if (isUpdateRestricted) {
     tmp5 = subLabel;
     if (null != lockReason) {
@@ -65,12 +65,12 @@ function PermissionRow(display) {
     }
   }
   obj4 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_8, children: items };
-  Stack = tmp(5709).Stack;
+  Stack = tmp(5761).Stack;
   let tmp4Result = null;
   tmp7 = closure_5;
   if (isRemovable) {
     const obj5 = {
-      icon: closure_4(tmp(5926).TrashIcon, { size: "sm" }),
+      icon: closure_4(tmp(5978).TrashIcon, { size: "sm" }),
       size: "sm",
       accessibilityLabel: intl.string(tmp(1113).t.mT0CQM),
       variant: "icon-only",
@@ -78,7 +78,7 @@ function PermissionRow(display) {
           return dependencyMap(overwrite);
         }
     };
-    const IconButton = tmp(8041).IconButton;
+    const IconButton = tmp(8106).IconButton;
     intl = tmp(1113).intl;
     tmp4Result = tmp4(IconButton, obj5);
   }
@@ -97,7 +97,7 @@ function PermissionRow(display) {
   };
   permission = overwrite.permission;
   const tmp8Result = ChannelSettingsPermissionsOverrideCheckboxDefault;
-  tmpResult = tmp(5125);
+  tmpResult = tmp(5181);
   items[1] = closure_4(tmp8Result, obj6);
   return closure_4(TableRow, obj3);
 }
@@ -178,16 +178,16 @@ function Section(guild) {
   ({ sortedOverwrites, onRemove: c3, onChange: c4 } = useCommandPermissionListDefault(guild.id, overwrites, editPermissions));
   let obj = { spacing: nativeDefault.space.PX_8, children: items1 };
   useCommandPermissionListDefault(guild.id, overwrites, editPermissions);
-  const Stack = guild(5709).Stack;
+  const Stack = guild(5761).Stack;
   const obj2 = { direction: "horizontal", align: "center", justify: "space-between", spacing: nativeDefault.space.PX_8, children: items };
-  const Stack2 = guild(5709).Stack;
+  const Stack2 = guild(5761).Stack;
   items = [, ];
   const obj3 = { title, style: tmp.sectionTitle };
-  items[0] = c4(guild(6893).TableRowGroupTitle, obj3);
+  items[0] = c4(guild(6948).TableRowGroupTitle, obj3);
   const obj4 = { accessibilityRole: "button", accessibilityState: { disabled: null != addDisabledReason }, disabled: null != addDisabledReason, onPress: onAdd, children: c4(Text, { variant: "body-sm/medium", color: str, children: addText }) };
-  const PressableOpacity = guild(6811).PressableOpacity;
+  const PressableOpacity = guild(6866).PressableOpacity;
   str = "text-brand";
-  Text = guild(5710).Text;
+  Text = guild(5762).Text;
   if (null != addDisabledReason) {
     str = "text-muted";
   }
@@ -201,7 +201,7 @@ function Section(guild) {
           return React3(EntryRow, obj, overwrite.id);
         })
     };
-    const TableRowGroup = tmp7(6893).TableRowGroup;
+    const TableRowGroup = tmp7(6948).TableRowGroup;
     tmp8Result = tmp8(TableRowGroup, obj5);
   } else {
     const obj6 = { text: noneSelectedText };
@@ -211,7 +211,7 @@ function Section(guild) {
   let tmp8Result2 = null;
   if (null != addDisabledReason) {
     const obj7 = { variant: "body-sm/normal", color: "text-muted", children: addDisabledReason };
-    tmp8Result2 = tmp8(tmp7(5710).Text, obj7);
+    tmp8Result2 = tmp8(tmp7(5762).Text, obj7);
   }
   items1[2] = tmp8Result2;
   return closure_5(Stack, obj);
@@ -297,7 +297,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
         onPress() {
               const obj = ActionSheetActionCreatorsDefault;
               const obj2 = { defaultMemberPermissions, guildId };
-              return obj.openLazy(asyncRequire(20539, dependencyMap.paths), "DefaultMemberPermissions", obj2);
+              return obj.openLazy(asyncRequire(20754, dependencyMap.paths), "DefaultMemberPermissions", obj2);
             }
       };
       const Button = tmp2(tmp3[28]).Button;
@@ -325,7 +325,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj = { editPermissions, guildId, hasMemberSearch: true, title: stringResult, overwrittenKeys: Object.keys(membersAndRoles), search: useCommandPermissionMemberRoleSearch, searchPlaceholder: stringResult1, selectedPermissionCount };
           ActionSheetActionCreatorsDefault;
-          const tmp4 = asyncRequire(20534, dependencyMap.paths);
+          const tmp4 = asyncRequire(20749, dependencyMap.paths);
           openLazy(tmp4, "AddCommandPermissions", obj);
         }
     };
@@ -358,7 +358,7 @@ export default function CommandPermissionSections(selectedPermissionCount) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj = { editPermissions, guildId, hasMemberSearch: false, title: stringResult, overwrittenKeys: Object.keys(channels), search: useCommandPermissionChannelSearch, searchPlaceholder: stringResult1, selectedPermissionCount };
           ActionSheetActionCreatorsDefault;
-          const tmp4 = asyncRequire(20534, dependencyMap.paths);
+          const tmp4 = asyncRequire(20749, dependencyMap.paths);
           openLazy(tmp4, "AddCommandPermissions", obj);
         }
     };

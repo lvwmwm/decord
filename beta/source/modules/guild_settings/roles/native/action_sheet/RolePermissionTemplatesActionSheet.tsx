@@ -1,23 +1,23 @@
-// Module ID: 20584
-// Function ID: 20585
+// Module ID: 20799
+// Function ID: 20800
 // Name: RolePermissionTemplatesActionSheet
-// Dependencies: [19, 17, 1071, 21, 5188, 575, 1258, 5619, 5900, 7597, 1113, 7653, 20562, 5617, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1258, 5671, 5952, 7652, 1113, 7709, 20777, 5669, 2]
 // Exports: default
 
-// Module 20584 (RolePermissionTemplatesActionSheet)
+// Module 20799 (RolePermissionTemplatesActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import ToastUtils from "ToastUtils" /* 5900 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7597 */;
-import ActionSheet2 from "ActionSheet" /* 7653 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
+import ActionSheet2 from "ActionSheet" /* 7709 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

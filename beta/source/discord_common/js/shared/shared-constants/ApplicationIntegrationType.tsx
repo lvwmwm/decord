@@ -1,9 +1,9 @@
-// Module ID: 7834
-// Function ID: 7835
+// Module ID: 7896
+// Function ID: 7897
 // Name: ApplicationIntegrationType
 // Dependencies: [2]
 
-// Module 7834 (ApplicationIntegrationType)
+// Module 7896 (ApplicationIntegrationType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationIntegrationType.tsx");

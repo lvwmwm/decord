@@ -1,18 +1,18 @@
-// Module ID: 9580
-// Function ID: 9581
+// Module ID: 9653
+// Function ID: 9654
 // Name: gift_plan_selection_card_banner
-// Dependencies: [32, 1198, 9572, 9578, 9568, 2]
+// Dependencies: [32, 1198, 9645, 9651, 9641, 2]
 
-// Module 9580 (gift_plan_selection_card_banner)
+// Module 9653 (gift_plan_selection_card_banner)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9568 */;
-import theme_aware_asset from "theme_aware_asset" /* 9572 */;
-import gradient2 from "gradient" /* 9578 */;
+import localized_string from "localized_string" /* 9641 */;
+import theme_aware_asset from "theme_aware_asset" /* 9645 */;
+import gradient2 from "gradient" /* 9651 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, internalBinaryWrite9;
+let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8;
 
 const GiftPlanSelectionCardBanner_AssetVariant = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", NORMAL: 1, [1]: "NORMAL", LARGE_TILTED: 2, [2]: "LARGE_TILTED" };
 const MessageType = _mod1198.MessageType;
@@ -225,7 +225,7 @@ class GiftPlanSelectionCardBanner$Type extends MessageType {
     }
     if (header.mobileBodyLocalized) {
       const LocalizedString3 = localized_string.LocalizedString;
-      internalBinaryWrite9 = LocalizedString3.internalBinaryWrite;
+      const internalBinaryWrite9 = LocalizedString3.internalBinaryWrite;
       const mobileBodyLocalized = header.mobileBodyLocalized;
       const tagResult14 = tag.tag(15, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite9Result = internalBinaryWrite9(mobileBodyLocalized, tagResult14.fork(), writeUnknownFields);

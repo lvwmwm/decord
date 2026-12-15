@@ -1,14 +1,14 @@
-// Module ID: 17565
-// Function ID: 17566
+// Module ID: 17710
+// Function ID: 17711
 // Name: FriendOnlineNotificationSetting
-// Dependencies: [8419, 11778, 1113, 5013, 17566, 2]
+// Dependencies: [8486, 11884, 1113, 5068, 17711, 2]
 
-// Module 17565 (FriendOnlineNotificationSetting)
+// Module 17710 (FriendOnlineNotificationSetting)
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
-import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17566 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17711 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

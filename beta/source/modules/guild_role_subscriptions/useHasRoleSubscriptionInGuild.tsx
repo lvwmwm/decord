@@ -1,15 +1,15 @@
-// Module ID: 7685
-// Function ID: 7686
+// Module ID: 7741
+// Function ID: 7742
 // Name: useHasRoleSubscriptionInGuild
-// Dependencies: [502, 5100, 5094, 5059, 1071, 504, 2]
+// Dependencies: [502, 5156, 5150, 5115, 1071, 504, 2]
 // Exports: default
 
-// Module 7685 (useHasRoleSubscriptionInGuild)
+// Module 7741 (useHasRoleSubscriptionInGuild)
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
-import GuildRoleStore from "GuildRoleStore" /* 5094 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

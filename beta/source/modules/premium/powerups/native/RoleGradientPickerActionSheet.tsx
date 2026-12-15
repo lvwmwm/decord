@@ -1,19 +1,19 @@
-// Module ID: 20578
-// Function ID: 20579
+// Module ID: 20793
+// Function ID: 20794
 // Name: RoleGradientPickerActionSheet
-// Dependencies: [32, 19, 17, 20561, 21, 5188, 575, 5097, 1257, 5619, 12386, 7598, 7597, 1113, 5724, 5737, 17396, 6811, 1089, 2]
+// Dependencies: [32, 19, 17, 20776, 21, 5244, 575, 5153, 1257, 5671, 12507, 7653, 7652, 1113, 5776, 5789, 17539, 6866, 1089, 2]
 // Exports: default
 
-// Module 20578 (RoleGradientPickerActionSheet)
+// Module 20793 (RoleGradientPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12386 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12507 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20561 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20776 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
-// Module ID: 19969
-// Function ID: 19970
+// Module ID: 20187
+// Function ID: 20188
 // Name: useActivityUsers
-// Dependencies: [1389, 5036, 563, 2]
+// Dependencies: [1389, 5092, 563, 2]
 // Exports: default
 
-// Module 19969 (useActivityUsers)
+// Module 20187 (useActivityUsers)
 import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

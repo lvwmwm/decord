@@ -1,14 +1,14 @@
-// Module ID: 20730
-// Function ID: 20731
+// Module ID: 20948
+// Function ID: 20949
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1265, 1260, 7689, 5103, 5719, 17256, 2]
+// Dependencies: [32, 5, 1265, 1260, 7745, 5159, 5771, 17392, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 20730 (RoleTierEditStore)
+// Module 20948 (RoleTierEditStore)
 import react_native from "react-native" /* 1265 */;
-import _slicedToArray2 from "_slicedToArray" /* 5103 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7689 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17256 */;
+import _slicedToArray2 from "_slicedToArray" /* 5159 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7745 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17392 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1260 from "module_1260" /* 1260 */;
@@ -28,7 +28,7 @@ function usePriceTiers(guildId) {
     return items;
   }, require("_slicedToArray").shallow);
   let closure_2 = tmp3;
-  tiers(5719)(() => {
+  tiers(5771)(() => {
     let tmp2 = null == first;
     const tmp = guildId;
     if (tmp2) {
@@ -77,6 +77,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
     priceTiers: null,
     priceTierState: obj.IDLE,
     loadPriceTiers(arg0) {
+      let constants;
       closure_0 = arg0;
       return (async (arg0, value) => {
         let obj5;
@@ -90,7 +91,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -146,7 +147,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp21) {
             if (0 === c2) {

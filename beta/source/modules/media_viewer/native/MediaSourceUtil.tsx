@@ -1,43 +1,43 @@
-// Module ID: 8846
-// Function ID: 8847
+// Module ID: 8921
+// Function ID: 8922
 // Name: MediaSourceUtil
-// Dependencies: [19, 5037, 1071, 5802, 1407, 8593, 8598, 1498, 8847, 5881, 1495, 8520, 6501, 8381, 6120, 2122, 8608, 8624, 6128, 1257, 8848, 1091, 5900, 8842, 5618, 1113, 1446, 8849, 1382, 2]
+// Dependencies: [19, 5093, 1071, 5854, 1407, 8667, 8672, 1499, 8922, 5933, 1496, 8593, 6553, 8448, 6172, 2123, 8682, 8698, 6180, 1257, 8923, 1091, 5952, 8917, 5670, 1113, 1445, 8924, 1382, 2]
 // Exports: downloadMediaAsset, downloadMediaAssetWithContentType, extractMediaFromMessageComponents, extractMediaSourcesFromComponent, extractMediaSourcesFromEmbed, extractMediaSourcesFromMessage, extractThumbnailMediaFromEmbed, flattenSource, getAttachmentUrl, getEmbedMedia, getEmbedUrl, getSelectedMediaSource, getVideoSourceType, getYoutubeClipVideoIdFromURI, getYoutubeVideoIdFromURI, isAnimatedImageSource, isGIFSource, isThumbnailAttachment, isValidImageEmbed, isValidVideoAttachment, isValidVideoEmbed, setMediaSourcePortal, supportOverlayVideoControls, useSelectedMediaSource
 
-// Module 8846 (MediaSourceUtil)
+// Module 8921 (MediaSourceUtil)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl3 from "intl" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import react_nativeDefault from "react-native" /* 1446 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1495 */;
-import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1498 */;
-import Server from "Server" /* 2122 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5802 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5881 */;
-import ToastUtils from "ToastUtils" /* 5900 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6120 */;
-import MediaTypes from "MediaTypes" /* 6128 */;
-import EmbedUtils from "EmbedUtils" /* 6501 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8381 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8520 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8593 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8598 */;
-import transformMessageComponents from "transformMessageComponents" /* 8608 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8624 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8847 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8848 */;
-import MediaModalPortal from "MediaModalPortal" /* 8849 */;
+import react_nativeDefault from "react-native" /* 1445 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1496 */;
+import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1499 */;
+import Server from "Server" /* 2123 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5933 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
+import MediaTypes from "MediaTypes" /* 6180 */;
+import EmbedUtils from "EmbedUtils" /* 6553 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8593 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8667 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8672 */;
+import transformMessageComponents from "transformMessageComponents" /* 8682 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8698 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8922 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8923 */;
+import MediaModalPortal from "MediaModalPortal" /* 8924 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, closure_2, dependencyMap, importDefault;
 
-const f95360 = () => {
+const f96373 = () => {
   if (ConstantsIOS.MediaType.IMAGE === VIDEO) {
     const tmp2Result = ToastUtils;
     tmp2Result.presentImageSaved();
@@ -48,7 +48,7 @@ const f95360 = () => {
     const tmp2Result4 = ToastUtils;
     tmp2Result4.presentVideoSaved();
   }
-  const MediaViewerAnalytics = tmp2(8842).MediaViewerAnalytics;
+  const MediaViewerAnalytics = tmp2(8917).MediaViewerAnalytics;
   const result = MediaViewerAnalytics.trackMediaViewerDownloadButtonTapped();
 };
 function isValidImageAttachment(filename) {
@@ -157,7 +157,7 @@ function extractMediaFromAttachment(found, message2, mediaIndex, guildIdFromSear
               ({ placeholder: obj2.placeholder, content_scan_version: obj2.contentScanVersion } = found);
               ({ id: obj2.attachmentId, url: obj2.shareURI } = found);
               const tmp30Result8 = MediaAnimationUtils;
-              const animatedMediaUrl = tmp30Result8.getAnimatedMediaUrl(url, tmp3(8847)(found), hasFlag3Result, true);
+              const animatedMediaUrl = tmp30Result8.getAnimatedMediaUrl(url, tmp3(8922)(found), hasFlag3Result, true);
               const obj4 = { uri: animatedMediaUrl };
               const merged = Object.assign(size1);
               let tmp25 = obj4;
@@ -322,7 +322,7 @@ function extractMediaFromEmbed(image, id, contentMessage, mediaIndex, guildIdFro
       const size2 = { uri: tmp26Result.getMobileOptimizedSrc(animatedMediaUrl3, image.thumbnail.width, image.thumbnail.height), guildId: guildIdFromSearchContext, spoiler: hasSpoilerEmbeds, flags: image.flags, obscure: result, contentScanVersion: content_scan_version, contentType: contentType2, messageId: id.id, noCarousel: !isEmbedInlineResult, mediaIndex, accessoryType: "embed", channelId: id.channel_id, sourceURI: image.thumbnail.url, width: image.thumbnail.width, height: image.thumbnail.height, shareURI: image.thumbnail.url };
       const thumbnail2 = image.thumbnail;
       const push = items.push;
-      tmp26Result = tmp26(1498);
+      tmp26Result = tmp26(1499);
       if ("contentType" in thumbnail2) {
         contentType2 = thumbnail2.contentType;
       } else if ("content_type" in thumbnail2) {
@@ -436,7 +436,7 @@ function toMediaSourceFromUnfurledMedia(id, guildId, media, description, spoiler
   if (unfurledMediaItemType === RowGeneratorTypes.MediaGalleryItemType.VISUAL_PLACEHOLDER) {
     return null;
   } else {
-    const VIDEO = tmp(8624).MediaGalleryItemType.VIDEO;
+    const VIDEO = tmp(8698).MediaGalleryItemType.VIDEO;
     const tmpResult = FlagUtils;
     const hasFlagResult = tmpResult.hasFlag(media.flags, MediaTypes.UnfurledMediaItemFlags.IS_ANIMATED);
     ({ proxyUrl, width } = media);
@@ -640,7 +640,7 @@ export function extractMediaFromMessageComponents(getContentMessage, contentMess
           }
           continue;
         }
-      } else if (tmp7(2122).ComponentType.THUMBNAIL === type) {
+      } else if (tmp7(2123).ComponentType.THUMBNAIL === type) {
         let tmp36 = toMediaSourceFromUnfurledMedia(getContentMessage, getContentMessage, tmp5.media, tmp5.description, tmp5.spoiler);
         if (null != tmp36) {
           let obj3 = { sources: tmp37, unfurledMediaItem: tmp5.media };
@@ -711,7 +711,7 @@ export function extractMediaSourcesFromComponent(message2, components, guild_id,
     return null;
   } else {
     const type = value.type;
-    if (tmp(2122).ComponentType.MEDIA_GALLERY === type) {
+    if (tmp(2123).ComponentType.MEDIA_GALLERY === type) {
       let num2 = 0;
       if (null != componentMediaIndex) {
         num2 = 0;
@@ -734,7 +734,7 @@ export function extractMediaSourcesFromComponent(message2, components, guild_id,
       });
       const obj2 = { initialIndex: dependencyMap, sources: mapped.filter(tmp(1257).isNotNullish) };
       return obj2;
-    } else if (tmp(2122).ComponentType.THUMBNAIL === type) {
+    } else if (tmp(2123).ComponentType.THUMBNAIL === type) {
       const tmp7 = toMediaSourceFromUnfurledMedia(message2, guild_id, value.media, value.description, value.spoiler);
       let tmp8 = null;
       if (null != tmp7) {
@@ -871,7 +871,7 @@ export function downloadMediaAsset(mediaUrl, VIDEO) {
   let closure_0 = VIDEO;
   const obj = react_nativeDefault;
   const downloadMediaAssetResult = obj.downloadMediaAsset(mediaUrl, VIDEO);
-  return downloadMediaAssetResult.then(f95360, handleDownloadError);
+  return downloadMediaAssetResult.then(f96373, handleDownloadError);
 }
 export function downloadMediaAssetWithContentType(mediaUrl, VIDEO, contentType) {
   let result;
@@ -883,7 +883,7 @@ export function downloadMediaAssetWithContentType(mediaUrl, VIDEO, contentType) 
     const obj = react_nativeDefault;
     result = obj.downloadMediaAsset(mediaUrl, VIDEO);
   }
-  return result.then(f95360, handleDownloadError);
+  return result.then(f96373, handleDownloadError);
 }
 export function getYoutubeClipVideoIdFromURI(uri) {
   const match = uri.match(/^https:\/\/www\.youtube\.com\/embed\/([A-Za-z0-9_-]*)(\?clip=([A-Za-z0-9_-]+)(&clipt=([A-Za-z0-9_-]+)))?$/);

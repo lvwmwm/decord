@@ -1,26 +1,26 @@
-// Module ID: 18691
-// Function ID: 18692
+// Module ID: 18865
+// Function ID: 18866
 // Name: SoundButton
-// Dependencies: [19, 17, 18685, 21, 1658, 5188, 575, 1381, 6811, 5721, 7578, 12521, 5701, 1089, 5736, 5737, 18692, 18693, 7612, 7639, 18695, 18696, 1113, 5710, 6765, 2]
+// Dependencies: [19, 17, 18857, 21, 1659, 5244, 575, 1381, 6866, 5773, 7633, 12632, 5753, 1089, 5788, 5789, 18866, 18867, 7667, 7694, 18869, 18870, 1113, 5762, 6820, 2]
 
-// Module 18691 (SoundButton)
+// Module 18865 (SoundButton)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5721 */;
-import timing_timing from "timing/timing" /* 5736 */;
-import Pressables from "Pressables" /* 6811 */;
-import EmojiDefault from "Emoji" /* 7578 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12521 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18685 */;
-import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 18696 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import Pressables from "Pressables" /* 6866 */;
+import EmojiDefault from "Emoji" /* 7633 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12632 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18857 */;
+import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 18870 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1658_mod = _mod1658;
+const module_1659_mod = _mod1659;
 let obj1, playing, playing2, pressed2, pressed3, set, tmp4Result, value, value1;
 
 let View;
@@ -43,12 +43,12 @@ function useAnimation(arg0) {
   let tmp5;
   let tmp6;
   let tmp7;
-  const tmp = _mod1658;
+  const tmp = _mod1659;
   let items = [closure_15, arg0, , , , ];
   const useAnimatedStyle = tmp.useAnimatedStyle;
-  items[2] = _mod1658.withDelay;
+  items[2] = _mod1659.withDelay;
   items[3] = spring_spring.withSpring;
-  items[4] = _mod1658.interpolate;
+  items[4] = _mod1659.interpolate;
   items[5] = closure_12;
   let c0;
   let c1;
@@ -204,18 +204,18 @@ function NewSoundSheen(startTime) {
         num2 = num * duration - bound;
       }
       set = sharedValue.set;
-      const withDelay = _mod1658.withDelay;
-      _mod1658;
-      const withRepeat = _mod1658.withRepeat;
-      _mod1658;
-      const withSequence = _mod1658.withSequence;
-      _mod1658;
+      const withDelay = _mod1659.withDelay;
+      _mod1659;
+      const withRepeat = _mod1659.withRepeat;
+      _mod1659;
+      const withSequence = _mod1659.withSequence;
+      _mod1659;
       let obj = timing_timing;
       const withTimingResult = obj.withTiming(0, { duration: 0 });
-      const obj2 = { duration, easing: Easing.inOut(_mod1658.Easing.ease) };
+      const obj2 = { duration, easing: Easing.inOut(_mod1659.Easing.ease) };
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      Easing = _mod1658.Easing;
+      Easing = _mod1659.Easing;
       const result = set(withDelay(num2, withRepeat(withSequence(withTimingResult, withTiming(1, obj2)), diff)));
       return () => {
         const obj = startTime(token[4]);
@@ -232,8 +232,8 @@ function NewSoundSheen(startTime) {
 ({ StyleSheet: closure_4, View } = react_native);
 const SOUND_BUTTON_HEIGHT = SoundboardStyleConstants.SOUND_BUTTON_HEIGHT;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let module_1658 = module_1658_mod;
-let closure_8 = module_1658.createAnimatedComponent(View);
+let module_1659 = module_1659_mod;
+let closure_8 = module_1659.createAnimatedComponent(View);
 const locations = [0.3, 0.5, 0.7];
 const angleCenter = { x: 0.5, y: 0.5 };
 let c11 = 1500;
@@ -255,8 +255,8 @@ if (PlatformUtils.isIOS()) {
 size = { display: "flex", alignItems: "center", justifyContent: "center", height: 40, width: 40, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, backgroundSize: 32, borderRadius: nativeDefault.radii.round, marginBottom: 8 };
 size1 = { position: "absolute", top: nativeDefault.space.PX_12, end: nativeDefault.space.PX_12, width: 12, height: 12, tintColor: nativeDefault.colors.WHITE };
 let closure_13 = createStyles(obj);
-module_1658 = module_1658_mod;
-let closure_14 = module_1658.createAnimatedComponent(Pressables.PressableOpacity);
+module_1659 = module_1659_mod;
+let closure_14 = module_1659.createAnimatedComponent(Pressables.PressableOpacity);
 let closure_15 = { code: "(function SoundButtonTsx1(){let[animationConfig,withDelay,withSpring,interpolate,SPRING_CONFIG]=this.__closure;var _animationConfig$play,_animationConfig$pres,_animationConfig;const isNotPressed=animationConfig.sharedValues.pressed.get()===0;const isPlaying=animationConfig.sharedValues.playing.get()>0;const shouldDoPlayingAnimation=isNotPressed&&isPlaying;const playingAnimationScaleValue=withDelay((_animationConfig$play=animationConfig.playingAnimationDelay)!==null&&_animationConfig$play!==void 0?_animationConfig$play:0,withSpring(interpolate(animationConfig.sharedValues.playing.get(),[0,1],[1,animationConfig.scaleFactors.playing]),SPRING_CONFIG));const pressedAnimationScaleValue=withSpring(interpolate(animationConfig.sharedValues.pressed.get(),[0,1],[1,animationConfig.scaleFactors.pressed]),SPRING_CONFIG);const rotationScaleValue=interpolate(animationConfig.sharedValues.pressed.get(),[0,1],[0,(_animationConfig$pres=(_animationConfig=animationConfig)===null||_animationConfig===void 0?void 0:_animationConfig.pressedRotationDegrees)!==null&&_animationConfig$pres!==void 0?_animationConfig$pres:0]);return{transform:[{scale:shouldDoPlayingAnimation?playingAnimationScaleValue:pressedAnimationScaleValue},{rotate:rotationScaleValue+\"deg\"}]};})" };
 let closure_18 = { code: "(function SoundButtonTsx2(){let[interpolate,progress,buttonWidth]=this.__closure;return{transform:[{translateX:interpolate(progress.get(),[0,1],[-buttonWidth,buttonWidth])}]};})" };
 const memoResult = react.memo(function SoundButtonComponent(sound) {

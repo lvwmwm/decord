@@ -1,24 +1,24 @@
-// Module ID: 19507
-// Function ID: 19508
+// Module ID: 19711
+// Function ID: 19712
 // Name: AutocompleteScreen
-// Dependencies: [32, 19, 5037, 5130, 1389, 19508, 13229, 9037, 1071, 21, 504, 19413, 13214, 13243, 13236, 5244, 5806, 13222, 19509, 13220, 13223, 19471, 19404, 1113, 19417, 2]
+// Dependencies: [32, 19, 5093, 5186, 1389, 19712, 13343, 9111, 1071, 21, 504, 19609, 13328, 13358, 13350, 5299, 5858, 13336, 19713, 13334, 13337, 19671, 19669, 1113, 19613, 2]
 
-// Module 19507 (AutocompleteScreen)
+// Module 19711 (AutocompleteScreen)
 import Fragment from "Fragment" /* 21 */;
-import UserUtilsDefault from "UserUtils" /* 5244 */;
-import useChannelName from "useChannelName" /* 5806 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13214 */;
-import TrackingDefault from "Tracking" /* 13236 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13243 */;
-import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 19509 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13328 */;
+import TrackingDefault from "Tracking" /* 13350 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
+import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 19713 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import RelationshipStore from "RelationshipStore" /* 5130 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchAutocompleteStore from "SearchAutocompleteStore" /* 19508 */;
-import SearchQueryStore from "SearchQueryStore" /* 13229 */;
-import SearchConstants from "SearchConstants" /* 9037 */;
+import SearchAutocompleteStore from "SearchAutocompleteStore" /* 19712 */;
+import SearchQueryStore from "SearchQueryStore" /* 13343 */;
+import SearchConstants from "SearchConstants" /* 9111 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

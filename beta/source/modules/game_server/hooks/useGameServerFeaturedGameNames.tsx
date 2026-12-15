@@ -1,39 +1,42 @@
-// Module ID: 13496
-// Function ID: 13497
+// Module ID: 13610
+// Function ID: 13611
 // Name: useGameServerFeaturedGameNames
-// Dependencies: [8460, 9305, 2]
+// Dependencies: [8527, 9379, 1113, 3439, 2]
 // Exports: default
 
-// Module 13496 (useGameServerFeaturedGameNames)
-import useGame from "useGame" /* 9305 */;
-import GameServerConstants from "GameServerConstants" /* 8460 */;
+// Module 13610 (useGameServerFeaturedGameNames)
+import _modDef3439 from "module_3439" /* 3439 */;
+import useGame from "useGame" /* 9379 */;
+import GameServerConstants from "GameServerConstants" /* 8527 */;
 import size from "module_2" /* 2 */;
 
-let c2;
 let c3;
-({ MINECRAFT_GAME_ID: c2, HYTALE_GAME_ID: c3 } = GameServerConstants);
+let closure_4;
+({ MINECRAFT_GAME_ID: c3, HYTALE_GAME_ID: closure_4 } = GameServerConstants);
 const result = size.fileFinishedImporting("modules/game_server/hooks/useGameServerFeaturedGameNames.tsx");
 
 export default function useGameServerFeaturedGameNames() {
-  let str2;
+  let name1;
   const obj = useGame;
-  const data = obj.useGame(React2).data;
+  const data = obj.useGame(_false).data;
   const obj2 = useGame;
-  const data2 = obj2.useGame(_false).data;
-  let str;
+  const data2 = obj2.useGame(React3).data;
+  let name;
   if (data != null) {
-    str = data.name;
+    name = data.name;
   }
-  if (str == null) {
-    str = "Minecraft";
+  if (name == null) {
+    const intl = tmp(1113).intl;
+    name = intl.string(_modDef3439["1Ar+xX"]);
   }
-  const obj3 = { gameName: str, gameName2: str2 };
-  str2 = undefined;
+  const obj3 = { gameName: name, gameName2: name1 };
+  name1 = undefined;
   if (data2 != null) {
-    str2 = data2.name;
+    name1 = data2.name;
   }
-  if (str2 == null) {
-    str2 = "Hytale";
+  if (name1 == null) {
+    const intl2 = tmp(1113).intl;
+    name1 = intl2.string(_modDef3439.GpNuPI);
   }
   return obj3;
 };

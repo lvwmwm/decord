@@ -1,15 +1,15 @@
-// Module ID: 6894
-// Function ID: 6895
+// Module ID: 6949
+// Function ID: 6950
 // Name: TableRadioRow
-// Dependencies: [19, 21, 6891, 5250, 6802, 6820, 6895, 2]
+// Dependencies: [19, 21, 6946, 5305, 6857, 6875, 6950, 2]
 // Exports: TableRadioRow
 
-// Module 6894 (TableRadioRow)
+// Module 6949 (TableRadioRow)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 5250 */;
-import TableRowBadge from "TableRowBadge" /* 6820 */;
-import TableRadioGroup from "TableRadioGroup" /* 6891 */;
-import FormRadio from "FormRadio" /* 6895 */;
+import react_native from "react-native" /* 5305 */;
+import TableRowBadge from "TableRowBadge" /* 6875 */;
+import TableRadioGroup from "TableRadioGroup" /* 6946 */;
+import FormRadio from "FormRadio" /* 6950 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ export function TableRadioRow(value) {
   const tmp2Result = react_native;
   const radioA11yNative = tmp2Result.useRadioA11yNative({ selected: legacyCompat_selected, disabled });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
-  const TableRow = tmp2(6802).TableRow;
+  const TableRow = tmp2(6857).TableRow;
   const merged1 = Object.assign(merged);
   const tmp2Result2 = TableRowBadge;
   return <TableRow arrow={false} label={label} subLabel={subLabel} badge={badge} disabled={disabled} accessibilityState={accessibilityState} accessible accessibilityRole={accessibilityRole} accessibilityLabel={tmp2Result2.getTableRowAccessibilityLabel(label, subLabel, badge)} accessibilityHint={accessibilityHint} onPress={function handleOnPress(arg0) {

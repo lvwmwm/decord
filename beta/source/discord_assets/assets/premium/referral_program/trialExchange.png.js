@@ -1,8 +1,8 @@
-// Module ID: 8548
-// Function ID: 8549
+// Module ID: 8622
+// Function ID: 8623
 // Dependencies: [2]
 
-// Module 8548
+// Module 8622
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/referral_program/trialExchange.png.js");

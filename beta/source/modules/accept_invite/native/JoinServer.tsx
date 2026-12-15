@@ -1,20 +1,20 @@
-// Module ID: 7296
-// Function ID: 7297
+// Module ID: 7351
+// Function ID: 7352
 // Name: JoinServer
-// Dependencies: [19, 17, 7297, 21, 5188, 575, 5710, 1113, 7298, 1505, 1499, 6915, 5724, 2]
+// Dependencies: [19, 17, 7352, 21, 5244, 575, 5762, 1113, 7353, 1506, 1500, 6970, 5776, 2]
 // Exports: default
 
-// Module 7296 (JoinServer)
+// Module 7351 (JoinServer)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7298 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7297 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7352 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -88,7 +88,7 @@ export default function JoinServer(arg0) {
   ({ error, inviteString, onInviteChange } = arg0);
   const tmp = closure_11();
   const insets = useSafeAreaInsetsKeyboardAwareDefault().insets;
-  let obj = navigation(1505);
+  let obj = navigation(1506);
   navigation = obj.useNavigation();
   items = [navigation];
   const height = useWindowDimensionsDefault().height;
@@ -104,11 +104,11 @@ export default function JoinServer(arg0) {
   if (height > closure_6) {
     const obj4 = { children: items2 };
     const obj5 = { style: tmp.header, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(navigation(1113).t.jlfuFW) };
-    const Text = tmp3(5710).Text;
+    const Text = tmp3(5762).Text;
     intl = tmp3(1113).intl;
     items2 = [closure_8(Text, obj5), ];
     const obj6 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(navigation(1113).t.lVvN3A) };
-    const Text2 = tmp3(5710).Text;
+    const Text2 = tmp3(5762).Text;
     intl2 = tmp3(1113).intl;
     items2[1] = closure_8(Text2, obj6);
     tmp6Result = tmp6(closure_10, obj4);
@@ -116,12 +116,12 @@ export default function JoinServer(arg0) {
   const obj7 = { children: items3 };
   items3 = [tmp6Result, , ];
   const obj8 = { label: intl3.string(navigation(1113).t.qreV25), required: true, errorMessage: error, value: inviteString, onChange: onInviteChange, placeholder, accessibilityLabel: intl4.string(navigation(1113).t.qreV25), autoFocus: true, autoCapitalize: "none", autoCorrect: false, returnKeyType: "join", onSubmitEditing: onDone };
-  const TextInput = tmp3(6915).TextInput;
+  const TextInput = tmp3(6970).TextInput;
   intl3 = tmp3(1113).intl;
   intl4 = tmp3(1113).intl;
   items3[1] = closure_8(TextInput, obj8);
   const obj9 = { style: tmp.exampleText, variant: "body-sm/medium", color: "text-muted", children: intl5.format(navigation(1113).t.vwWaTe, obj10) };
-  const Text3 = tmp3(5710).Text;
+  const Text3 = tmp3(5762).Text;
   intl5 = tmp3(1113).intl;
   obj10 = {
     example1: items[0],
@@ -139,13 +139,13 @@ export default function JoinServer(arg0) {
   const obj12 = { style: tmp.growSpacing };
   items5[0] = closure_8(closure_4, obj12);
   const obj13 = { size: "lg", text: intl6.string(navigation(1113).t["+H/coT"]), accessibilityLabel: intl7.string(navigation(1113).t["+H/coT"]), loading: submitting, disabled: submitting, onPress: onDone };
-  const Button = tmp3(5724).Button;
+  const Button = tmp3(5776).Button;
   intl6 = tmp3(1113).intl;
   intl7 = tmp3(1113).intl;
   items5[1] = closure_8(Button, obj13);
   items5[2] = closure_8(OrSeparator, {});
   const obj14 = { size: "lg", variant: "secondary", text: intl8.string(navigation(1113).t["MOqX/G"]), accessibilityLabel: intl9.string(navigation(1113).t["MOqX/G"]), onPress: callback };
-  const Button2 = tmp3(5724).Button;
+  const Button2 = tmp3(5776).Button;
   intl8 = tmp3(1113).intl;
   intl9 = tmp3(1113).intl;
   items5[3] = closure_8(Button2, obj14);

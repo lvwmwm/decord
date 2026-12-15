@@ -1,26 +1,26 @@
-// Module ID: 13845
-// Function ID: 13846
+// Module ID: 13956
+// Function ID: 13957
 // Name: CollectiblesShopGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 8832, 5974, 1071, 1391, 21, 5188, 575, 7298, 504, 8717, 7612, 13837, 1258, 13846, 572, 5757, 5618, 13847, 2124, 1381, 10440, 10431, 5710, 1113, 5724, 2]
+// Dependencies: [5, 32, 19, 17, 8907, 6026, 1071, 1391, 21, 5244, 575, 7353, 504, 8792, 7667, 13948, 1258, 13957, 572, 5809, 5670, 13958, 2125, 1381, 10514, 10505, 5762, 1113, 5776, 2]
 // Exports: default
 
-// Module 13845 (CollectiblesShopGiftPurchaseSection)
+// Module 13956 (CollectiblesShopGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 5974 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 6026 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8832 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -216,7 +216,7 @@ export default function CollectiblesShopGiftPurchaseSection(product) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -253,7 +253,7 @@ export default function CollectiblesShopGiftPurchaseSection(product) {
               closure_128_9();
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp14) {
           c2 = 3;

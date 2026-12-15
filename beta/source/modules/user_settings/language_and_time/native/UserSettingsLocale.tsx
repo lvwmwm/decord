@@ -1,21 +1,21 @@
-// Module ID: 17469
-// Function ID: 17470
+// Module ID: 17614
+// Function ID: 17615
 // Name: UserSettingsLocale
-// Dependencies: [5, 19, 17, 2196, 2195, 21, 5188, 575, 5578, 504, 7570, 6891, 1113, 6894, 5906, 17470, 2]
+// Dependencies: [5, 19, 17, 2197, 2196, 21, 5244, 575, 5630, 504, 7625, 6946, 1113, 6949, 5958, 17615, 2]
 
-// Module 17469 (UserSettingsLocale)
+// Module 17614 (UserSettingsLocale)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2196 */;
-import FastImageDefault from "FastImage" /* 5906 */;
-import TableRadioRow2 from "TableRadioRow" /* 6894 */;
-import flags from "flags" /* 17470 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import TableRadioRow2 from "TableRadioRow" /* 6949 */;
+import flags from "flags" /* 17615 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import createStyles from "createStyles" /* 5188 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ let obj = function _handleLanguageChange() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ let obj = function _handleLanguageChange() {
           obj = closure_130_1(closure_130_2[8]);
           obj.updateLocale(closure_0);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c4 = 3;

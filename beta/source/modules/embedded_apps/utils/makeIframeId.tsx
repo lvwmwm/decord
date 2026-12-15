@@ -1,10 +1,10 @@
-// Module ID: 14234
-// Function ID: 14235
+// Module ID: 14347
+// Function ID: 14348
 // Name: makeIframeId
 // Dependencies: [1271, 2]
 // Exports: default
 
-// Module 14234 (makeIframeId)
+// Module 14347 (makeIframeId)
 import v1 from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 20498
-// Function ID: 20499
+// Module ID: 20713
+// Function ID: 20714
 // Name: SoundboardWaveformDisplay
-// Dependencies: [32, 19, 17, 12874, 21, 5188, 13581, 575, 206, 13141, 2]
+// Dependencies: [32, 19, 17, 12985, 21, 5244, 13692, 575, 206, 13255, 2]
 // Exports: default
 
-// Module 20498 (SoundboardWaveformDisplay)
+// Module 20713 (SoundboardWaveformDisplay)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12874 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 13141 */;
-import VoiceMessageChat from "VoiceMessageChat" /* 13581 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12985 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 13255 */;
+import VoiceMessageChat from "VoiceMessageChat" /* 13692 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

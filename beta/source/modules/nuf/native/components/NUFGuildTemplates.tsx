@@ -1,23 +1,23 @@
-// Module ID: 13635
-// Function ID: 13636
+// Module ID: 13746
+// Function ID: 13747
 // Name: NUFGuildTemplates
-// Dependencies: [5, 19, 17, 5225, 1071, 13636, 7297, 21, 6582, 13389, 12123, 13637, 13719, 1258, 1266, 6830, 13611, 1099, 13639, 13668, 13208, 1113, 13682, 13683, 13720, 13698, 7314, 2]
+// Dependencies: [5, 19, 17, 5280, 1071, 13747, 7352, 21, 6635, 13503, 12244, 13748, 13830, 1258, 1266, 6885, 13722, 1099, 13750, 13779, 13322, 1113, 13793, 13794, 13831, 13809, 7369, 2]
 // Exports: default
 
-// Module 13635 (NUFGuildTemplates)
+// Module 13746 (NUFGuildTemplates)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6582 */;
-import NavigatorHeader from "NavigatorHeader" /* 6830 */;
-import Navigator2 from "Navigator" /* 7314 */;
-import create_guild_CreateGuildConstants from "create_guild/CreateGuildConstants" /* 13636 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import Navigator2 from "Navigator" /* 7369 */;
+import create_guild_CreateGuildConstants from "create_guild/CreateGuildConstants" /* 13747 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5225 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5280 */;
 import Constants from "Constants" /* 1071 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7297 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7352 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -43,7 +43,7 @@ let obj = function _onCreateGuild() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ let obj = function _onCreateGuild() {
           const obj9 = closure_130_1(closure_130_2[13]);
           obj9.track(closure_130_7.USER_FLOW_TRANSITION, obj10);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp8) {
         c4 = 3;
@@ -111,7 +111,7 @@ obj = function _onCreateServer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -143,7 +143,7 @@ obj = function _onCreateServer() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp7) {
           c3 = 3;
           throw tmp7;

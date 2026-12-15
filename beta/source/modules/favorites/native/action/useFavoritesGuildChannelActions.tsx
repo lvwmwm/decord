@@ -1,13 +1,13 @@
-// Module ID: 11502
-// Function ID: 11503
+// Module ID: 11601
+// Function ID: 11602
 // Name: useFavoritesGuildChannelActions
-// Dependencies: [502, 5100, 5040, 5062, 504, 10729, 2]
+// Dependencies: [502, 5156, 5096, 5118, 504, 10803, 2]
 // Exports: default
 
-// Module 11502 (useFavoritesGuildChannelActions)
+// Module 11601 (useFavoritesGuildChannelActions)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
-import FavoriteStore from "FavoriteStore" /* 5040 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import FavoriteStore from "FavoriteStore" /* 5096 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

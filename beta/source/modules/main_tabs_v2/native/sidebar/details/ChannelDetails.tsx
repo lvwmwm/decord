@@ -1,22 +1,22 @@
-// Module ID: 19383
-// Function ID: 19384
+// Module ID: 19583
+// Function ID: 19584
 // Name: ChannelDetails
-// Dependencies: [19, 17, 13229, 5037, 9035, 10611, 21, 575, 5188, 504, 13174, 19384, 7612, 7639, 1505, 13336, 5693, 7271, 1633, 1381, 5145, 9686, 13243, 13214, 1658, 5736, 6641, 5721, 13253, 5775, 6969, 19385, 19395, 19512, 19514, 19515, 19516, 19517, 5661, 2]
+// Dependencies: [19, 17, 13343, 5093, 9109, 10685, 21, 575, 5244, 504, 13288, 19584, 7667, 7694, 1506, 13450, 5745, 7326, 1634, 1381, 5201, 9759, 13358, 13328, 1659, 5788, 6696, 5773, 13368, 5827, 7024, 19585, 19595, 19716, 19718, 19719, 19720, 19721, 5713, 2]
 
-// Module 19383 (ChannelDetails)
+// Module 19583 (ChannelDetails)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13214 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13243 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 13253 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13328 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 13368 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SearchQueryStore from "SearchQueryStore" /* 13229 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9035 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10611 */;
+import SearchQueryStore from "SearchQueryStore" /* 13343 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9109 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10685 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let CHANNEL_DETAILS_TOP_MARGIN;
@@ -34,7 +34,7 @@ let obj5;
 let obj6;
 let tmp;
 let unpackModuleId;
-const DeviceUtils = tmp(5145);
+const DeviceUtils = tmp(5201);
 ({ View: closure_4, StyleSheet } = react_native);
 ({ deleteChannelDetailsSearchState: metroImportDefault, useChannelDetailsSearchActiveSource: metroImportAll, useIsChannelDetailsSearchActive: c9 } = ChannelDetailsStore);
 ({ SPRING_CHANNEL_HEADER: c10, CHANNEL_DETAILS_TOP_MARGIN } = ChannelDetailsConstants);
@@ -112,8 +112,8 @@ const memoResult = react.memo(function ChannelDetails(channelId) {
   }, items1);
   const tmp2Result = channelId(tmp3[10]);
   channelDetailsSearchContext = tmp2Result.useChannelDetailsSearchContext(channelId, guild_id);
-  const tmp2Result7 = channelId(tmp3[11]);
-  const searchSuggestionsGesture = tmp2Result7.useSearchSuggestionsGesture(channelDetailsSearchContext);
+  const tmp2Result8 = channelId(tmp3[11]);
+  const searchSuggestionsGesture = tmp2Result8.useSearchSuggestionsGesture(channelDetailsSearchContext);
   ({ gesture, detectorRef, suggestionsContext } = searchSuggestionsGesture);
   const tmp9 = isSearchLocked(tmp3[12]);
   const analyticsLocations = tmp9(isSearchLocked(tmp3[13]).CHANNEL_DETAILS).analyticsLocations;
@@ -122,11 +122,11 @@ const memoResult = react.memo(function ChannelDetails(channelId) {
   const tmp11 = ref(channelId);
   closure_7 = tmp11;
   ref = onChannelDeleted.useRef(null);
-  const tmp2Result8 = channelId(tmp3[14]);
-  nativeStackNavigation = tmp2Result8.useNativeStackNavigation();
+  const tmp2Result9 = channelId(tmp3[14]);
+  nativeStackNavigation = tmp2Result9.useNativeStackNavigation();
   context = onChannelDeleted.useContext(tmp2(tmp3[15]).SwipeForMemberListContext);
-  const tmp2Result9 = channelId(tmp3[16]);
-  const isScreenReaderEnabled = tmp2Result9.useIsScreenReaderEnabled();
+  const tmp2Result10 = channelId(tmp3[16]);
+  const isScreenReaderEnabled = tmp2Result10.useIsScreenReaderEnabled();
   let isAndroidResult = isSearchLocked(tmp3[17])();
   top = isSearchLocked(tmp3[18])().top;
   const items2 = [top, context];
@@ -170,8 +170,8 @@ const memoResult = react.memo(function ChannelDetails(channelId) {
       }
     }
   }, items3);
-  const tmp2Result10 = channelId(tmp3[24]);
-  sharedValue = tmp2Result10.useSharedValue(undefined);
+  const tmp2Result11 = channelId(tmp3[24]);
+  sharedValue = tmp2Result11.useSharedValue(undefined);
   const items4 = [sharedValue];
   const callback = onChannelDeleted.useCallback((nativeEvent) => {
     const height = nativeEvent.nativeEvent.layout.height;
@@ -302,8 +302,12 @@ const memoResult = react.memo(function ChannelDetails(channelId) {
         isAndroidResult = isScreenReaderEnabled;
       }
       if (!isAndroidResult) {
-        const tmp2Result12 = channelId(tmp3[19]);
-        isAndroidResult = tmp2Result12.isAndroid();
+        const tmp2Result13 = channelId(tmp3[19]);
+        isAndroidResult = tmp2Result13.isAndroid();
+      }
+      if (!isAndroidResult) {
+        const tmp2Result14 = channelId(tmp3[20]);
+        isAndroidResult = tmp2Result14.isIpadOS();
       }
       if (isAndroidResult) {
         isAndroidResult = null != onBackPress;

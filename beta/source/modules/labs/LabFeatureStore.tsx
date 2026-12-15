@@ -1,12 +1,12 @@
-// Module ID: 8503
-// Function ID: 8504
+// Module ID: 8570
+// Function ID: 8571
 // Name: LabFeatureStore
-// Dependencies: [504, 8504, 572, 2]
+// Dependencies: [504, 8571, 572, 2]
 
-// Module 8503 (LabFeatureStore)
+// Module 8570 (LabFeatureStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LabFeatures from "LabFeatures" /* 8504 */;
+import LabFeatures from "LabFeatures" /* 8571 */;
 import size from "module_2" /* 2 */;
 
 const LabFeaturesDefault = LabFeatures;

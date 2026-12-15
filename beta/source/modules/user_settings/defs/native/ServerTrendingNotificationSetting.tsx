@@ -1,14 +1,14 @@
-// Module ID: 17571
-// Function ID: 17572
+// Module ID: 17716
+// Function ID: 17717
 // Name: ServerTrendingNotificationSetting
-// Dependencies: [8419, 11778, 1113, 5013, 17572, 2]
+// Dependencies: [8486, 11884, 1113, 5068, 17717, 2]
 
-// Module 17571 (ServerTrendingNotificationSetting)
+// Module 17716 (ServerTrendingNotificationSetting)
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
-import ServerTrendingNotificationUtils from "ServerTrendingNotificationUtils" /* 17572 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import ServerTrendingNotificationUtils from "ServerTrendingNotificationUtils" /* 17717 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,13 +1,13 @@
-// Module ID: 6571
-// Function ID: 6572
+// Module ID: 6624
+// Function ID: 6625
 // Name: imageConversion
-// Dependencies: [5, 3, 6128, 6563, 4998, 2]
+// Dependencies: [5, 3, 6180, 6616, 5054, 2]
 // Exports: convertFileToJpeg
 
-// Module 6571 (imageConversion)
+// Module 6624 (imageConversion)
 import LoggerDefault from "Logger" /* 3 */;
-import MediaTypes from "MediaTypes" /* 6128 */;
-import imageFilename from "imageFilename" /* 6563 */;
+import MediaTypes from "MediaTypes" /* 6180 */;
+import imageFilename from "imageFilename" /* 6616 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ let obj = function _convertViaSysimg() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -95,7 +95,7 @@ let obj = function _convertViaSysimg() {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {

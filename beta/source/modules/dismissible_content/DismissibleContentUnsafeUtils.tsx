@@ -1,23 +1,23 @@
-// Module ID: 5220
-// Function ID: 5221
+// Module ID: 5275
+// Function ID: 5276
 // Name: DismissibleContentUnsafeUtils
-// Dependencies: [5, 1233, 5221, 1088, 5242, 5028, 5022, 11, 5020, 504, 5018, 2]
+// Dependencies: [5, 1233, 5276, 1088, 5297, 5083, 5077, 11, 5075, 504, 5073, 2]
 // Exports: UNSAFE_isSnowflakeBoundDismissibleContentDismissed, UNSAFE_markDismissibleContentAsDismissed, UNSAFE_markSingleUseGuildDismissibleContentAsDismissed, UNSAFE_markSnowflakeBoundGuildDismissibleContentAsDismissed, UNSAFE_markTimeRecurringGuildDismissibleContentAsDismissed, useIsDismissibleContentDismissed_UNSAFE
 
-// Module 5220 (DismissibleContentUnsafeUtils)
+// Module 5275 (DismissibleContentUnsafeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5020 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5022 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5028 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5242 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5075 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5077 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5083 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5297 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c4, closure_5;
+let _require, c4, c5, closure_5;
 
 class UNSAFE_isDismissibleContentDismissed {
   constructor(GDM_INVITE_REMINDER, arg1) {
@@ -114,46 +114,81 @@ class UNSAFE_isDismissibleContentDismissed {
 }
 let obj = function _UNSAFE_markDismissibleContentAsDismissed() {
   obj = _asyncToGenerator(async (arg0, value) => {
-    let closure_2;
-    let closure_3;
     let obj4;
-    let obj6;
     let closure_0 = arg0;
     let closure_1 = value;
-    if (1 === c4) {
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
       if (arg0 === 1) {
-        let c5 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c5 = 3;
-        const obj7 = { value, done: true };
-        return obj7;
-      } else if (!closure_131_6(closure_0, { bypassNewUserCheck: true })) {
-        const obj3 = closure_131_0(closure_131_2[6]);
-        const result = obj3.markDismissibleContentAsDismissedPreProcessing(closure_0, obj6);
-        c4 = 2;
-        c5 = 1;
-        const obj8 = { value: obj4.addDismissedContent(closure_0), done: false };
-        obj4 = closure_131_0(closure_131_2[10]);
-        return obj8;
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: "JSON" };
       }
-    } else if (arg0 === 1) {
-      c5 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c5 = 3;
-      const obj9 = { value, done: true };
-      return obj9;
     } else {
-      obj = closure_131_0(closure_131_2[6]);
-      const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, obj6);
+      try {
+        let obj6;
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            let closure_3 = tmp4;
+            let closure_2 = tmp;
+            obj6 = closure_1;
+            if (closure_1 === undefined) {
+              obj6 = {};
+            }
+            c4 = 1;
+            c5 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          if (1 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              const obj7 = { value, done: true };
+              return obj7;
+            } else if (!closure_131_6(closure_0, { bypassNewUserCheck: true })) {
+              const obj3 = closure_131_0(closure_131_2[6]);
+              const result = obj3.markDismissibleContentAsDismissedPreProcessing(closure_0, obj6);
+              c4 = 2;
+              c5 = 1;
+              const obj8 = { value: obj4.addDismissedContent(closure_0), done: false };
+              obj4 = closure_131_0(closure_131_2[10]);
+              return obj8;
+            }
+          } else if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj9 = { value, done: true };
+            return obj9;
+          } else {
+            obj = closure_131_0(closure_131_2[6]);
+            const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, obj6);
+          }
+          c5 = 3;
+          return { value: "JSON", done: "JSON" };
+        }
+      } catch (tmp23) {
+        c5 = 3;
+        throw tmp23;
+      }
     }
-    await "JSON";
-    obj6 = closure_1;
-    if (closure_1 === undefined) {
-      obj6 = {};
-    }
-    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -173,7 +208,7 @@ obj = function _UNSAFE_markSingleUseGuildDismissibleContentAsDismissed() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -196,7 +231,7 @@ obj = function _UNSAFE_markSingleUseGuildDismissibleContentAsDismissed() {
             }
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -226,7 +261,7 @@ obj = function _UNSAFE_markSingleUseGuildDismissibleContentAsDismissed() {
           obj = closure_132_0(closure_132_2[6]);
           const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, obj6);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp25) {
         c6 = 3;
@@ -252,7 +287,7 @@ obj = function _UNSAFE_markTimeRecurringGuildDismissibleContentAsDismissed() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -290,7 +325,7 @@ obj = function _UNSAFE_markTimeRecurringGuildDismissibleContentAsDismissed() {
           obj = closure_132_0(closure_132_2[6]);
           const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, closure_1);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp12) {
         c6 = 3;
@@ -317,7 +352,7 @@ obj = function _UNSAFE_markSnowflakeBoundGuildDismissibleContentAsDismissed() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -356,7 +391,7 @@ obj = function _UNSAFE_markSnowflakeBoundGuildDismissibleContentAsDismissed() {
             obj = closure_133_0(closure_133_2[6]);
             const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, snowflakeId);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp12) {
           c7 = 3;

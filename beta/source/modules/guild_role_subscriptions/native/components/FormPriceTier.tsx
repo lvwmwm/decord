@@ -1,18 +1,18 @@
-// Module ID: 20769
-// Function ID: 20770
+// Module ID: 20987
+// Function ID: 20988
 // Name: FormPriceTier
-// Dependencies: [19, 20730, 1071, 21, 1113, 15250, 5978, 38, 5619, 9104, 2124, 2]
+// Dependencies: [19, 20948, 1071, 21, 1113, 15370, 6030, 38, 5671, 9178, 2125, 2]
 // Exports: default
 
-// Module 20769 (FormPriceTier)
+// Module 20987 (FormPriceTier)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20730 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20948 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -93,7 +93,7 @@ export default function FormPriceTier(guildId) {
             selectedItem: tmp4,
             hasIcons: false
           };
-          const tmp3 = asyncRequire(9104, dependencyMap.paths);
+          const tmp3 = asyncRequire(9178, dependencyMap.paths);
           intl = intl4.intl;
           openLazy(tmp3, "GuildRoleSubscriptionPriceTierSelect", obj);
           tmp4 = price;

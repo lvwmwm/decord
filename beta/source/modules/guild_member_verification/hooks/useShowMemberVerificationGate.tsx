@@ -1,13 +1,13 @@
-// Module ID: 6729
-// Function ID: 6730
+// Module ID: 6784
+// Function ID: 6785
 // Name: useShowMemberVerificationGate
-// Dependencies: [5100, 5059, 1389, 6665, 504, 2]
+// Dependencies: [5156, 5115, 1389, 6720, 504, 2]
 // Exports: useShowMemberVerificationGate
 
-// Module 6729 (useShowMemberVerificationGate)
-import MemberVerificationUtils from "MemberVerificationUtils" /* 6665 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
-import GuildStore from "GuildStore" /* 5059 */;
+// Module 6784 (useShowMemberVerificationGate)
+import MemberVerificationUtils from "MemberVerificationUtils" /* 6720 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

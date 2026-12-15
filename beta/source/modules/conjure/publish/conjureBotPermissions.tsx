@@ -1,13 +1,13 @@
-// Module ID: 7800
-// Function ID: 7801
+// Module ID: 7817
+// Function ID: 7818
 // Name: conjureBotPermissions
-// Dependencies: [1071, 1083, 7801, 2]
-// Exports: approvesConjureProjectPermissions, conjureBotPermissionEntries, conjureBotPermissionNames, conjureBotPermissionsWithin, conjurePendingBotPermissions
+// Dependencies: [1071, 1083, 7818, 2]
+// Exports: approvesConjureProjectPermissions, conjureBotPermissionEntries, conjureBotPermissionNames, conjureBotPermissionsWithin, conjureBotPermissionsWithout, conjurePendingBotPermissions
 
-// Module 7800 (conjureBotPermissions)
+// Module 7817 (conjureBotPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import permissions from "permissions" /* 7801 */;
+import permissions from "permissions" /* 7818 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,17 +37,36 @@ export function conjurePendingBotPermissions(integrationStatus) {
   }
   return tmp2;
 }
-export function conjureBotPermissionsWithin(result, arg1) {
+export function conjureBotPermissionsWithin(result, turnedOffBotPermissions) {
   const filter = BigFlagUtilsAll.filter;
   BigFlagUtilsAll;
   const deserializer = BigFlagUtilsAll;
   const deserializeResult = deserializer.deserialize(result);
   const deserializer2 = BigFlagUtilsAll;
-  const str = filter(deserializeResult, deserializer2.deserialize(arg1));
+  const str = filter(deserializeResult, deserializer2.deserialize(turnedOffBotPermissions));
   let str1 = null;
   const obj = BigFlagUtilsAll;
   if (!obj.equals(str, BigFlagUtilsAll.EMPTY_FLAG)) {
     str1 = str.toString();
+  }
+  return str1;
+}
+export function conjureBotPermissionsWithout(arg0, arg1) {
+  let str = arg1;
+  const remove = BigFlagUtilsAll.remove;
+  BigFlagUtilsAll;
+  const deserializer = BigFlagUtilsAll;
+  const deserializeResult = deserializer.deserialize(arg0);
+  const deserialize = BigFlagUtilsAll.deserialize;
+  BigFlagUtilsAll;
+  if (arg1 == null) {
+    str = "0";
+  }
+  const str2 = remove(deserializeResult, deserialize(str));
+  let str1 = null;
+  const tmpResult = BigFlagUtilsAll;
+  if (!tmpResult.equals(str2, BigFlagUtilsAll.EMPTY_FLAG)) {
+    str1 = str2.toString();
   }
   return str1;
 }
@@ -75,10 +94,10 @@ export function conjureBotPermissionEntries(arg0) {
     return { permission, name };
   });
 }
-export function conjureBotPermissionNames(pendingBotPermissions) {
+export function conjureBotPermissionNames(allowableBotPermissions) {
   let closure_0;
   const deserializer = BigFlagUtilsAll;
-  _require = deserializer.deserialize(pendingBotPermissions);
+  _require = deserializer.deserialize(allowableBotPermissions);
   const values = Object.values(Permissions);
   const found = values.filter((item) => {
     const obj = BigFlagUtilsAll;

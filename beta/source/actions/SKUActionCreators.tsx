@@ -1,20 +1,20 @@
-// Module ID: 10237
-// Function ID: 10238
+// Module ID: 10309
+// Function ID: 10310
 // Name: SKUActionCreators
-// Dependencies: [5, 8665, 6576, 1071, 572, 5940, 1287, 5009, 9486, 8330, 5863, 5865, 5000, 5941, 5960, 1257, 2]
+// Dependencies: [5, 8740, 6629, 1071, 572, 5992, 1287, 5064, 10310, 8398, 5915, 5917, 5056, 5993, 6012, 1257, 2]
 // Exports: clearPurchaseError, fetchPublicSKU, fetchPublishedSKU, fetchSKU, fetchTestSKUsForApplication, grantChannelBranchEntitlement, orderSKU, previewPurchaseSku, purchaseSKU, resendPaymentVerificationEmail, showPurchaseConfirmationStep, updateSKUPaymentIsGift
 
-// Module 10237 (SKUActionCreators)
+// Module 10309 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import BillingUtils from "BillingUtils" /* 5000 */;
-import StoreUtils from "StoreUtils" /* 5940 */;
-import PurchaseTokenUtils from "PurchaseTokenUtils" /* 5960 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8330 */;
-import TestModeUtils from "TestModeUtils" /* 9486 */;
+import BillingUtils from "BillingUtils" /* 5056 */;
+import StoreUtils from "StoreUtils" /* 5992 */;
+import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6012 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8398 */;
+import TestModeUtils from "TestModeUtils" /* 10310 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8665 */;
-import SKUStore from "SKUStore" /* 6576 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8740 */;
+import SKUStore from "SKUStore" /* 6629 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _fetchSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ let obj = function _fetchSKU() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp32) {
           closure_3 = tmp32;
           if (0 === c4) {
@@ -125,7 +125,7 @@ obj = function _fetchPublicSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -181,7 +181,7 @@ obj = function _fetchPublicSKU() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp32) {
           closure_3 = tmp32;
           if (0 === c4) {
@@ -215,7 +215,7 @@ obj = function _fetchPublishedSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -308,7 +308,7 @@ obj = function _fetchPublishedSKU() {
             c7 = 0;
           }
           c9 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp36) {
           closure_6 = tmp36;
           if (0 === c7) {
@@ -324,97 +324,40 @@ obj = function _fetchPublishedSKU() {
   return obj(...arguments);
 };
 obj = function _fetchTestSKUsForApplication() {
-  obj = _asyncToGenerator(async function(arg0, value) {
+  obj = _asyncToGenerator(async function(arg0) {
+    let c4;
+    let c5;
+    let closure_2;
+    let closure_3;
     let obj6;
     let closure_0 = arg0;
-    let closure_1 = value;
-    if (c5 === 2) {
-      c5 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        let flag;
-        let body;
-        c5 = 2;
-        if (0 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_3 = tmp4;
-            let closure_2 = tmp;
-            flag = closure_1;
-            if (closure_1 === undefined) {
-              flag = true;
-            }
-            body = undefined;
-            c4 = 1;
-            c5 = 1;
-            return { value: "formatToPlainString", done: true };
-          }
-        } else if (1 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            const obj11 = closure_131_0(closure_131_2[8]);
-            if (!obj11.isTestModeForApplication(closure_0)) {
-              const tmp12 = flag;
-              if (tmp12) {
-                const _Error = Error;
-                const self = this;
-                const self2 = this;
-                const error = new Error("this should only be used in test mode");
-                throw error;
-              }
-            }
-            const obj5 = { url: closure_131_7.APPLICATION_SKUS(closure_0), rejectWithError: obj6.rejectWithMigratedError() };
-            const httpGetWithCountryCodeQuery = closure_131_0(closure_131_2[5]).httpGetWithCountryCodeQuery;
-            const tmp20 = closure_131_0(closure_131_2[5]);
-            obj6 = closure_131_0(closure_131_2[6]);
-            c4 = 2;
-            c5 = 1;
-            const obj7 = { value: httpGetWithCountryCodeQuery(obj5), done: false };
-            return obj7;
-          }
-        } else if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
-        } else {
-          body = value.body;
-          const obj9 = { type: "SKUS_FETCH_SUCCESS", skus: body };
-          obj = closure_131_1(closure_131_2[4]);
-          obj.dispatch(obj9);
-          c5 = 3;
-          const obj10 = { value: body, done: true };
-          return obj10;
-        }
-      } catch (tmp26) {
-        c5 = 3;
-        throw tmp26;
+    let closure_1 = arg1;
+    let flag = closure_1;
+    if (closure_1 === undefined) {
+      flag = true;
+    }
+    await "formatToPlainString";
+    const obj11 = closure_131_0(closure_131_2[8]);
+    if (!obj11.isTestModeForApplication(closure_0)) {
+      const tmp12 = flag;
+      if (tmp12) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error("this should only be used in test mode");
+        throw error;
       }
     }
+    const obj5 = { url: closure_131_7.APPLICATION_SKUS(closure_0), rejectWithError: obj6.rejectWithMigratedError() };
+    const httpGetWithCountryCodeQuery = closure_131_0(closure_131_2[5]).httpGetWithCountryCodeQuery;
+    const tmp20 = closure_131_0(closure_131_2[5]);
+    obj6 = closure_131_0(closure_131_2[6]);
+    await httpGetWithCountryCodeQuery(obj5);
+    const body = arg1.body;
+    const obj9 = { type: "SKUS_FETCH_SUCCESS", skus: body };
+    obj = closure_131_1(closure_131_2[4]);
+    obj.dispatch(obj9);
+    return body;
   });
   return obj(...arguments);
 };
@@ -441,7 +384,7 @@ obj = function _previewPurchaseSku() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let currency;
@@ -474,7 +417,7 @@ obj = function _previewPurchaseSku() {
             billingError = undefined;
             apply_wallet_balance = 1;
             previous_total = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === apply_wallet_balance) {
           if (arg0 === 1) {
@@ -572,7 +515,7 @@ obj = function _grantChannelBranchEntitlement() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -645,6 +588,7 @@ obj = function _grantChannelBranchEntitlement() {
   return obj(...arguments);
 };
 obj = function _orderSKU() {
+  let constants;
   obj = _asyncToGenerator(async (sku_id, payment_source_id, arg2, arg3) => {
     let closure_2 = arg2;
     let closure_3 = arg3;
@@ -664,7 +608,7 @@ obj = function _orderSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -776,7 +720,7 @@ obj = function _purchaseSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1013,6 +957,7 @@ function dispatchSKUPurchaseSuccess(arg0) {
   dispatch(obj);
 }
 obj = function _resendPaymentVerificationEmail() {
+  let constants;
   obj = _asyncToGenerator(async function(arg0, value) {
     let obj7;
     let obj9;
@@ -1026,7 +971,7 @@ obj = function _resendPaymentVerificationEmail() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

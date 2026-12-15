@@ -1,14 +1,14 @@
-// Module ID: 16236
-// Function ID: 16237
+// Module ID: 16367
+// Function ID: 16368
 // Name: MobileNativeUpdateStore
-// Dependencies: [5935, 3, 504, 572, 15264, 2]
+// Dependencies: [5987, 3, 504, 572, 15384, 2]
 
-// Module 16236 (MobileNativeUpdateStore)
+// Module 16367 (MobileNativeUpdateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MobileNativeUpdateUtils from "MobileNativeUpdateUtils" /* 15264 */;
-import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5935 */;
+import MobileNativeUpdateUtils from "MobileNativeUpdateUtils" /* 15384 */;
+import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5987 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -44,7 +44,6 @@ class MobileNativeUpdateStore extends Store {
   ensureInitialized() {
     let closure_7;
     let interval;
-    let logger;
     const self = this;
     if (this.hasUpdatesConfigured) {
       if (null === interval) {

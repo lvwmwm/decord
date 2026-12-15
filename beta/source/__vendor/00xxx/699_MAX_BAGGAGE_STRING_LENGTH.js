@@ -8,11 +8,11 @@
 import DEBUG_BUILD from "DEBUG_BUILD" /* 687 */;
 import _mod691 from "module_691" /* 691 */;
 
-const f81109 = (acc, item) => {
+const f81986 = (acc, item) => {
   let closure_0 = acc;
   const parts = item.split(",");
-  const mapped = parts.map(f81110);
-  const entries = Object.entries(mapped.reduce(f81111, {}));
+  const mapped = parts.map(f81987);
+  const entries = Object.entries(mapped.reduce(f81988, {}));
   item = entries.forEach((item) => {
     let tmp;
     let tmp2;
@@ -21,7 +21,7 @@ const f81109 = (acc, item) => {
   });
   return acc;
 };
-const f81110 = (arr) => {
+const f81987 = (arr) => {
   let items;
   const index = arr.indexOf("=");
   if (-1 === index) {
@@ -38,7 +38,7 @@ const f81110 = (arr) => {
   }
   return items;
 };
-const f81111 = (acc, item) => {
+const f81988 = (acc, item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -48,7 +48,7 @@ const f81111 = (acc, item) => {
   }
   return acc;
 };
-const f81112 = (acc, item, index) => {
+const f81989 = (acc, item, index) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -90,12 +90,12 @@ export function baggageHeaderToDynamicSamplingContext(baggage) {
       let reduced;
       const _Array2 = Array;
       if (Array.isArray(baggage)) {
-        reduced = baggage.reduce(f81109, {});
+        reduced = baggage.reduce(f81986, {});
       } else {
         const str = ",";
         let parts = baggage.split(",");
-        let mapped = parts.map(f81110);
-        reduced = mapped.reduce(f81111, {});
+        let mapped = parts.map(f81987);
+        reduced = mapped.reduce(f81988, {});
       }
       tmp = reduced;
     } else {
@@ -143,7 +143,7 @@ export function dynamicSamplingContextToSentryBaggageHeader(dynamicSamplingConte
     if (0 !== Object.keys(reduced).length) {
       const _Object3 = Object;
       const entries1 = Object.entries(reduced);
-      reduced1 = entries1.reduce(f81112, "");
+      reduced1 = entries1.reduce(f81989, "");
     }
     return reduced1;
   }
@@ -152,7 +152,7 @@ export function objectToBaggageHeader(arg0) {
   if (0 !== Object.keys(arg0).length) {
     const _Object = Object;
     const entries = Object.entries(arg0);
-    return entries.reduce(f81112, "");
+    return entries.reduce(f81989, "");
   }
 }
 export function parseBaggageHeader(arr) {
@@ -165,11 +165,11 @@ export function parseBaggageHeader(arr) {
     }
     const _Array2 = Array;
     if (Array.isArray(arr)) {
-      reduced = arr.reduce(f81109, {});
+      reduced = arr.reduce(f81986, {});
     } else {
       const parts = arr.split(",");
-      const mapped = parts.map(f81110);
-      reduced = mapped.reduce(f81111, {});
+      const mapped = parts.map(f81987);
+      reduced = mapped.reduce(f81988, {});
     }
     return reduced;
   }

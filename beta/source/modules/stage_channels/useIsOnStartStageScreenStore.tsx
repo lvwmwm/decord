@@ -1,22 +1,22 @@
-// Module ID: 7944
-// Function ID: 7945
+// Module ID: 8006
+// Function ID: 8007
 // Name: useIsOnStartStageScreenStore
-// Dependencies: [19, 5120, 5091, 560, 1265, 504, 5045, 7945, 2]
+// Dependencies: [19, 5176, 5147, 560, 1265, 504, 5101, 8007, 2]
 // Exports: setIsOnStartStageScreen, useUpdateIsOnStartStageScreenEffect
 
-// Module 7944 (useIsOnStartStageScreenStore)
+// Module 8006 (useIsOnStartStageScreenStore)
 import react_native from "react-native" /* 1265 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5045 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5120 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f93691 = () => {
+const f94688 = () => {
   obj = { isOnStartStageScreen };
   return state.setState(obj);
 };
@@ -28,7 +28,7 @@ export function setIsOnStartStageScreen(arg0) {
   let closure_0;
   _require = arg0;
   obj = require("react-native");
-  obj.batchUpdates(f93691);
+  obj.batchUpdates(f94688);
 }
 export function useUpdateIsOnStartStageScreenEffect(id) {
   let closure_2;
@@ -40,7 +40,7 @@ export function useUpdateIsOnStartStageScreenEffect(id) {
   const items1 = [PermissionStore];
   const items2 = [id];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => PermissionStore.can(StageChannelPermissions.MODERATE_STAGE_CHANNEL_PERMISSIONS, id), items2);
-  const tmp3 = stateFromStores1 && !stateFromStores(7945)(id.id);
+  const tmp3 = stateFromStores1 && !stateFromStores(8007)(id.id);
   dependencyMap = tmp3;
   const items3 = [stateFromStores, tmp3];
   const effect = react.useEffect(() => {
@@ -49,12 +49,12 @@ export function useUpdateIsOnStartStageScreenEffect(id) {
       if (!closure_2) {
         let c0 = false;
         const obj2 = react_native;
-        obj2.batchUpdates(f93691);
+        obj2.batchUpdates(f94688);
       }
     } else {
       let closure_0 = tmp;
       obj = react_native;
-      obj.batchUpdates(f93691);
+      obj.batchUpdates(f94688);
     }
   }, items3);
 }

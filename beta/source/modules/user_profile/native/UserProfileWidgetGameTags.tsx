@@ -1,23 +1,23 @@
-// Module ID: 14906
-// Function ID: 14907
+// Module ID: 15024
+// Function ID: 15025
 // Name: UserProfileWidgetGameTags
-// Dependencies: [19, 17, 502, 8716, 21, 6934, 575, 5748, 5188, 5710, 1113, 6886, 14871, 14883, 5197, 8831, 5703, 14907, 2]
+// Dependencies: [19, 17, 502, 8791, 21, 6989, 575, 5800, 5244, 5762, 1113, 6941, 14989, 15001, 5253, 8906, 5755, 15025, 2]
 
-// Module 14906 (UserProfileWidgetGameTags)
+// Module 15024 (UserProfileWidgetGameTags)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5197 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import IconSize from "IconSize" /* 6934 */;
-import Constants from "Constants" /* 8716 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8831 */;
-import WidgetUtils from "WidgetUtils" /* 14883 */;
-import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 14907 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import IconSize from "IconSize" /* 6989 */;
+import Constants from "Constants" /* 8791 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
+import WidgetUtils from "WidgetUtils" /* 15001 */;
+import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 15025 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ function GameTag(removeButtonRef) {
     obj5 = { tag: metadata.getText() };
     GCn1ne = tmp8(1113).t.GCn1ne;
     obj6 = { size: tmp5, color: nativeDefault.colors.ICON_MUTED };
-    XSmallIcon = tmp8(6886).XSmallIcon;
+    XSmallIcon = tmp8(6941).XSmallIcon;
     tmp4Result = tmp4(React3, obj4);
   }
   items[2] = tmp4Result;
@@ -147,6 +147,7 @@ const memoResult = react.memo(function UserProfileWidgetGameTags(singleLineClamp
     items[1] = tmp12;
     items2 = [
       flatMapResult.map((metadata) => {
+          let constants;
           let fn;
           let tag = metadata.tag;
           let obj = {

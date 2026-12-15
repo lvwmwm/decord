@@ -1,14 +1,14 @@
-// Module ID: 10746
-// Function ID: 10747
+// Module ID: 10821
+// Function ID: 10822
 // Name: PaperPlusIcon
-// Dependencies: [19, 21, 575, 5905, 10747, 2]
+// Dependencies: [19, 21, 575, 5957, 10822, 2]
 // Exports: PaperPlusIcon
 
-// Module 10746 (PaperPlusIcon)
+// Module 10821 (PaperPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5905 */;
-import AssetRegistry from "AssetRegistry" /* 10747 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 10822 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

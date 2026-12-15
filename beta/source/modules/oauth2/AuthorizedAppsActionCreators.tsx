@@ -1,13 +1,13 @@
-// Module ID: 7620
-// Function ID: 7621
+// Module ID: 7675
+// Function ID: 7676
 // Name: AuthorizedAppsActionCreators
-// Dependencies: [5, 7554, 1071, 5032, 572, 1287, 2]
+// Dependencies: [5, 7609, 1071, 5087, 572, 1287, 2]
 
-// Module 7620 (AuthorizedAppsActionCreators)
+// Module 7675 (AuthorizedAppsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Timers from "Timers" /* 5032 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7554 */;
+import Timers from "Timers" /* 5087 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7609 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ let obj = function _fetchAuthorizedApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

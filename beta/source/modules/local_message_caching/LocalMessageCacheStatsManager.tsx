@@ -1,13 +1,13 @@
-// Module ID: 20886
-// Function ID: 20887
+// Module ID: 21104
+// Function ID: 21105
 // Name: LocalMessageCacheStatsManager
-// Dependencies: [1071, 9699, 1258, 7565, 2]
+// Dependencies: [1071, 9772, 1258, 7620, 2]
 
-// Module 20886 (LocalMessageCacheStatsManager)
+// Module 21104 (LocalMessageCacheStatsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9699 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9772 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let c2;

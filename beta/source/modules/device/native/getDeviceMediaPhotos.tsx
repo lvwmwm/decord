@@ -1,15 +1,15 @@
-// Module ID: 11404
-// Function ID: 11405
+// Module ID: 11505
+// Function ID: 11506
 // Name: getDeviceMediaPhotos
-// Dependencies: [17, 3, 1244, 1381, 11405, 2]
+// Dependencies: [17, 3, 1244, 1381, 11506, 2]
 // Exports: default
 
-// Module 11404 (getDeviceMediaPhotos)
+// Module 11505 (getDeviceMediaPhotos)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import react_nativeDefault from "react-native" /* 11405 */;
+import react_nativeDefault from "react-native" /* 11506 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = react_native.NativeModules;
@@ -23,7 +23,6 @@ export default function getDeviceMediaPhotos(arg0) {
   let extensions;
   let lastAssetIndex;
   let lastNodeImageUri;
-  let logger;
   let onError;
   let onFetched;
   ({ batchSize, extensions, onFetched, onError } = arg0);

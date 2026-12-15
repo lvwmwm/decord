@@ -1,18 +1,18 @@
-// Module ID: 19703
-// Function ID: 19704
+// Module ID: 19910
+// Function ID: 19911
 // Name: SettingsOverviewScreen
-// Dependencies: [19, 2195, 8419, 21, 1113, 1257, 17535, 2179, 16769, 504, 11778, 16609, 2]
+// Dependencies: [19, 2196, 8486, 21, 1113, 1257, 17680, 2180, 16914, 504, 11884, 16751, 2]
 // Exports: default
 
-// Module 19703 (SettingsOverviewScreen)
+// Module 19910 (SettingsOverviewScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl8 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import SettingsConstants from "SettingsConstants" /* 8419 */;
-import SettingBuilders from "SettingBuilders" /* 11778 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17535 */;
+import SettingsConstants from "SettingsConstants" /* 8486 */;
+import SettingBuilders from "SettingBuilders" /* 11884 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17680 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

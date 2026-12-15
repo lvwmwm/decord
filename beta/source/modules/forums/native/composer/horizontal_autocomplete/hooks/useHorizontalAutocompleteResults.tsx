@@ -1,11 +1,11 @@
-// Module ID: 11167
-// Function ID: 11168
+// Module ID: 11263
+// Function ID: 11264
 // Name: useHorizontalAutocompleteResults
-// Dependencies: [32, 19, 1071, 11168, 8577, 504, 2]
+// Dependencies: [32, 19, 1071, 11264, 8651, 504, 2]
 // Exports: useHorizontalAutocompleteResults
 
-// Module 11167 (useHorizontalAutocompleteResults)
-import AutocompleteOptions from "AutocompleteOptions" /* 11168 */;
+// Module 11263 (useHorizontalAutocompleteResults)
+import AutocompleteOptions from "AutocompleteOptions" /* 11264 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -164,10 +164,13 @@ export function useHorizontalAutocompleteResults(channel) {
     callback(true);
   }, items5);
   let obj2 = {
-    results: first.useMemo(() => first.filter((type) => {
-      type = type.type;
-      return type === constants.USER || type === constants.ROLE || type === constants.CHANNEL || type === constants.EMOJI;
-    }), items6),
+    results: first.useMemo(() => {
+      let constants;
+      return first.filter((type) => {
+        type = type.type;
+        return type === constants.USER || type === constants.ROLE || type === constants.CHANNEL || type === constants.EMOJI;
+      });
+    }, items6),
     autocompleteSelectionStart,
     query
   };

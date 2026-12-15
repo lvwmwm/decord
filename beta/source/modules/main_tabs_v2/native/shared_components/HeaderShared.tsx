@@ -1,24 +1,24 @@
-// Module ID: 9015
-// Function ID: 9016
+// Module ID: 9089
+// Function ID: 9090
 // Name: HeaderShared
-// Dependencies: [19, 17, 9016, 21, 5188, 575, 5701, 6831, 5710, 6811, 1381, 9017, 9029, 1633, 1506, 9031, 558, 9034, 14627, 1188, 2]
+// Dependencies: [19, 17, 9090, 21, 5244, 575, 5753, 6886, 5762, 6866, 1381, 9091, 9103, 1634, 1507, 9105, 558, 9108, 14742, 1188, 2]
 // Exports: HeaderIconButton, getDefaultChannelStackHeaderProps, getDefaultStackHeaderProps, getRenderBackImage, getRenderHeaderTextButton, getRenderModalBackImage, getRenderModalCloseImage, renderHeader
 
-// Module 9015 (HeaderShared)
+// Module 9089 (HeaderShared)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useToken2 from "useToken" /* 5701 */;
-import Pressables from "Pressables" /* 6811 */;
-import react_native from "react-native" /* 9016 */;
-import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9029 */;
-import ChannelActionsDefault from "ChannelActions" /* 9034 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 14627 */;
+import useToken2 from "useToken" /* 5753 */;
+import Pressables from "Pressables" /* 6866 */;
+import react_native from "react-native" /* 9090 */;
+import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9103 */;
+import ChannelActionsDefault from "ChannelActions" /* 9108 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 14742 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,11 +33,12 @@ let obj3;
 let obj4;
 let obj5;
 let tmp2;
-const Text_Text = tmp2(5710);
+const Text_Text = tmp2(5762);
 class GenericHeaderTitle {
   constructor(subtitleColor) {
     let children;
     let color;
+    let items;
     let maxFontSizeMultiplier;
     let require;
     let subtitle;
@@ -53,8 +54,9 @@ class GenericHeaderTitle {
     if (maxFontSizeMultiplier === undefined) {
       maxFontSizeMultiplier = 2;
     }
+    const titleRef = subtitleColor.titleRef;
     let closure_5;
-    const merged = Object.assign(subtitleColor, Object.assign({ title: 0, subtitle: 0, color: 0, subtitleColor: 0, icon: 0, maxFontSizeMultiplier: 0 }));
+    const merged = Object.assign(subtitleColor, Object.assign({ title: 0, subtitle: 0, color: 0, subtitleColor: 0, icon: 0, maxFontSizeMultiplier: 0, titleRef: 0 }));
     const useToken = useToken2.useToken;
     let variant = merged.variant;
     const tmp5 = color;
@@ -78,25 +80,28 @@ class GenericHeaderTitle {
     }
     const tmp6 = closure_8();
     closure_5 = tmp6;
-    const tmp7 = tmp5(6831)("os-drawn");
+    const tmp7 = tmp5(6886)("os-drawn");
     if (null == subtitle) {
-      let renderTitleContainerResult;
       if (null == tmp7) {
-        renderTitleContainerResult = renderTitleContainer("header");
+        let renderTitleContainerResult;
+        if (null == titleRef) {
+          renderTitleContainerResult = renderTitleContainer("header");
+        }
+        return renderTitleContainerResult;
       }
-      return renderTitleContainerResult;
     }
-    let items = [renderTitleContainer("header"), , ];
+    let obj = { ref: titleRef, accessible: true, accessibilityRole: "header", children: items };
+    items = [renderTitleContainer(str2), , ];
     let tmp10 = null;
     const tmp8 = closure_7;
     const tmp9 = variant;
     if (null != subtitle) {
-      let obj = { lineClamp: 1, variant: "body-xs/medium", color: str, style: tmp6.subtitleText, maxFontSizeMultiplier, children: subtitle };
-      tmp10 = closure_6(Text_Text.Text, obj);
+      let obj2 = { lineClamp: 1, variant: "body-xs/medium", color: str, style: tmp6.subtitleText, maxFontSizeMultiplier, children: subtitle };
+      tmp10 = closure_6(Text_Text.Text, obj2);
     }
     items[1] = tmp10;
     items[2] = tmp7;
-    renderTitleContainerResult = tmp8(tmp9, { accessible: true, accessibilityRole: "header", children: items });
+    renderTitleContainerResult = tmp8(tmp9, obj);
   }
 }
 function renderGenericTitle(children) {

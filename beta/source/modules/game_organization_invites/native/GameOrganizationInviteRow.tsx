@@ -1,15 +1,15 @@
-// Module ID: 15332
-// Function ID: 15333
+// Module ID: 15453
+// Function ID: 15454
 // Name: GameOrganizationInviteRow
-// Dependencies: [19, 5821, 21, 6802, 1188, 9226, 5244, 10719, 2]
+// Dependencies: [19, 5873, 21, 6857, 1188, 9300, 5299, 10793, 2]
 
-// Module 15332 (GameOrganizationInviteRow)
+// Module 15453 (GameOrganizationInviteRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5244 */;
-import Constants from "Constants" /* 5821 */;
-import TableRow2 from "TableRow" /* 6802 */;
-import DiscordTagDefault from "DiscordTag" /* 9226 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import Constants from "Constants" /* 5873 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import DiscordTagDefault from "DiscordTag" /* 9300 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,16 +23,27 @@ const memoResult = react.memo(function GameOrganizationInviteRow(user) {
   let start;
   user = user.user;
   ({ sendState, onInvite } = user);
-  const items = [onInvite, user];
+  let closure_2;
+  let tmp = sendState === InviteSendStates.SENDING;
   ({ start, end } = user);
-  const callback = react.useCallback(() => onInvite(user), items);
+  if (!tmp) {
+    tmp = sendState === InviteSendStates.SENT;
+  }
+  closure_2 = tmp;
+  const items = [tmp, onInvite, user];
+  const callback = react.useCallback(() => {
+    const tmp = closure_2;
+    if (!tmp) {
+      onInvite(user);
+    }
+  }, items);
   const TableRow = TableRow2.TableRow;
   ({ source: user.getAvatarSource(undefined), size: native.AvatarSizes.REFRESH_MEDIUM_32 });
   const Avatar = native.Avatar;
   ({ nick: obj4.getGlobalName(user), user });
   DiscordTagDefault;
   obj4 = UserUtilsDefault;
-  return <TableRow start={start} end={end} icon={null} label={null} trailing={null} onPress={callback} disabled={sendState === InviteSendStates.SENDING || sendState === InviteSendStates.SENT} />;
+  return <TableRow start={start} end={end} icon={null} label={null} trailing={null} onPress={callback} disabled={null} accessibilityState={{ disabled: tmp }} />;
 });
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationInviteRow.tsx");
 

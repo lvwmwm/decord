@@ -1,11 +1,11 @@
-// Module ID: 19275
-// Function ID: 19276
+// Module ID: 19472
+// Function ID: 19473
 // Name: openConjureMakePersonalAlert
-// Dependencies: [5, 19, 21, 19276, 5619, 5901, 5636, 1113, 4340, 5709, 19277, 5710, 5632, 2]
+// Dependencies: [5, 19, 21, 19473, 5671, 5953, 5688, 1113, 4381, 5761, 19474, 5762, 5684, 2]
 // Exports: default
 
-// Module 19275 (openConjureMakePersonalAlert)
-import useAlertStore from "useAlertStore" /* 5632 */;
+// Module 19472 (openConjureMakePersonalAlert)
+import useAlertStore from "useAlertStore" /* 5684 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -21,6 +21,7 @@ function ConjureMakePersonalAlert(project) {
   let Stack;
   let appName;
   let closure_0;
+  let destructive;
   let error;
   let intl;
   let intl2;
@@ -30,6 +31,7 @@ function ConjureMakePersonalAlert(project) {
   let keptChannels;
   let obj4;
   let rows;
+  let tmp9;
   let obj = function _submit() {
     obj = _asyncToGenerator(async function(arg0, value) {
       let closure_1;
@@ -43,7 +45,7 @@ function ConjureMakePersonalAlert(project) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -86,7 +88,7 @@ function ConjureMakePersonalAlert(project) {
               const obj2 = tmp4(c2[5]);
               obj2.open("CONJURE_MADE_PERSONAL", obj7);
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp16) {
@@ -98,41 +100,46 @@ function ConjureMakePersonalAlert(project) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(19276)(project.project);
+  const tmp3 = obj(19473)(project.project);
   _require = tmp3;
   ({ keptChannels, error } = tmp3);
   const tmp4 = closure_4;
-  ({ appName, rows } = tmp3);
-  obj = { title: intl.formatToPlainString(obj(4340).cAxBIL, { app: appName }), extraContent: tmp6(Stack, { spacing: 12, children: items }), actions: tmp6(closure_6, obj4) };
+  ({ appName, rows, destructive } = tmp3);
+  obj = { title: intl.formatToPlainString(obj(4381).cAxBIL, { app: appName }), extraContent: tmp6(Stack, { spacing: 12, children: items }), actions: tmp6(tmp9, obj4) };
   const AlertModal = require("AlertModal").AlertModal;
   intl = require("intl").intl;
   Stack = require("Stack/Stack").Stack;
-  items = [closure_4(obj(19277), { rows }), , ];
+  items = [closure_4(obj(19474), { rows }), , ];
   let tmp4Result = null;
   if (null != keptChannels) {
     let obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = tmp4(tmp5(5710).Text, obj2);
+    tmp4Result = tmp4(tmp5(5762).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
   if (null != error) {
     let obj3 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp4Result2 = tmp4(tmp5(5710).Text, obj3);
+    tmp4Result2 = tmp4(tmp5(5762).Text, obj3);
   }
   items[2] = tmp4Result2;
+  let str = "primary";
+  const AlertActionButton = tmp5(5688).AlertActionButton;
+  tmp9 = closure_6;
+  if (destructive) {
+    str = "destructive";
+  }
   obj4 = { children: items1 };
   let obj5 = {
-    variant: "destructive",
-    text: intl2.string(tmp(4340).ErhKil),
+    variant: str,
+    text: intl2.string(tmp(4381).ErhKil),
     onPress: function submit() {
       return obj(...arguments);
     }
   };
-  const AlertActionButton = tmp5(5636).AlertActionButton;
   intl2 = tmp5(1113).intl;
   items1 = [tmp4(AlertActionButton, obj5), ];
   let obj6 = { variant: "secondary", text: intl3.string(tmp5(1113).t["ETE/oC"]) };
-  const AlertActionButton2 = tmp5(5636).AlertActionButton;
+  const AlertActionButton2 = tmp5(5688).AlertActionButton;
   intl3 = tmp5(1113).intl;
   items1[1] = tmp4(AlertActionButton2, obj6);
   return tmp4(AlertModal, obj);

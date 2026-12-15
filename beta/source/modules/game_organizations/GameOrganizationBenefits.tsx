@@ -1,18 +1,18 @@
-// Module ID: 12259
-// Function ID: 12260
+// Module ID: 12380
+// Function ID: 12381
 // Name: GameOrganizationBenefits
-// Dependencies: [2682, 2]
+// Dependencies: [2687, 2]
 
-// Module 12259 (GameOrganizationBenefits)
-import _modDef2682 from "module_2682" /* 2682 */;
+// Module 12380 (GameOrganizationBenefits)
+import _modDef2687 from "module_2687" /* 2687 */;
 import size from "module_2" /* 2 */;
 
-const items = [{ key: "roles", message: _modDef2682.I3pNto }, , ];
-({ key: "roles", message: _modDef2682.I3pNto });
-items[1] = { key: "chat", message: _modDef2682.mhny0J };
-({ key: "chat", message: _modDef2682.mhny0J });
-items[2] = { key: "invites", message: _modDef2682["2aSwl1"] };
-({ key: "invites", message: _modDef2682["2aSwl1"] });
+const items = [{ key: "roles", message: _modDef2687.I3pNto }, , ];
+({ key: "roles", message: _modDef2687.I3pNto });
+items[1] = { key: "chat", message: _modDef2687.mhny0J };
+({ key: "chat", message: _modDef2687.mhny0J });
+items[2] = { key: "invites", message: _modDef2687["2aSwl1"] };
+({ key: "invites", message: _modDef2687["2aSwl1"] });
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationBenefits.tsx");
 
 export const GAME_ORGANIZATION_BENEFITS = items;

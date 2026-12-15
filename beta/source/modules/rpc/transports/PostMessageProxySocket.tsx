@@ -1,13 +1,13 @@
-// Module ID: 14255
-// Function ID: 14256
+// Module ID: 14368
+// Function ID: 14369
 // Name: PostMessageProxySocket
-// Dependencies: [1071, 14256, 7735, 14244, 2]
+// Dependencies: [1071, 14369, 7791, 14357, 2]
 
-// Module 14255 (PostMessageProxySocket)
+// Module 14368 (PostMessageProxySocket)
 import Constants from "Constants" /* 1071 */;
-import RPCErrorDefault from "RPCError" /* 7735 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14244 */;
-import BaseSocket from "BaseSocket" /* 14256 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14357 */;
+import BaseSocket from "BaseSocket" /* 14369 */;
 import size from "module_2" /* 2 */;
 
 const RPCCloseCodes = Constants.RPCCloseCodes;
@@ -15,7 +15,6 @@ class WindowProxySocket extends BaseSocket {
   constructor(source) {
     let context;
     let encoding;
-    let logger;
     let onSendingToRPCClient;
     let postClose;
     let postMessageToRPCClient;

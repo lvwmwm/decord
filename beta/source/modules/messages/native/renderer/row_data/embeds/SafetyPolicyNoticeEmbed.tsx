@@ -1,18 +1,18 @@
-// Module ID: 14861
-// Function ID: 14862
+// Module ID: 14979
+// Function ID: 14980
 // Name: SafetyPolicyNoticeEmbed
-// Dependencies: [17, 1071, 7983, 1113, 8381, 8040, 14862, 14863, 2]
+// Dependencies: [17, 1071, 8046, 1113, 8448, 8105, 14980, 14981, 2]
 // Exports: createSafetyPolicyNoticeEmbed
 
-// Module 14861 (SafetyPolicyNoticeEmbed)
+// Module 14979 (SafetyPolicyNoticeEmbed)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7983 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8040 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8381 */;
-import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 14862 */;
-import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 14863 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8046 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8105 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
+import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 14980 */;
+import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 14981 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -21,6 +21,7 @@ const SafetyHubPolicyNoticeKeys = SafetyHubConstants.SafetyHubPolicyNoticeKeys;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/SafetyPolicyNoticeEmbed.tsx");
 
 export function createSafetyPolicyNoticeEmbed(message) {
+  let constants;
   let daysAgo;
   let formatSafetyWarningAge;
   let intl;

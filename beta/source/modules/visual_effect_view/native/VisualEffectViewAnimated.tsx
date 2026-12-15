@@ -1,14 +1,14 @@
-// Module ID: 5695
-// Function ID: 5696
+// Module ID: 5747
+// Function ID: 5748
 // Name: VisualEffectViewAnimated
-// Dependencies: [1658, 5696, 2]
+// Dependencies: [1659, 5748, 2]
 
-// Module 5695 (VisualEffectViewAnimated)
-import VisualEffectViewDefault from "VisualEffectView" /* 5696 */;
-import module_1658 from "module_1658" /* 1658 */;
+// Module 5747 (VisualEffectViewAnimated)
+import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;
+import module_1659 from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 
-const VisualEffectView = module_1658.createAnimatedComponent(VisualEffectViewDefault);
+const VisualEffectView = module_1659.createAnimatedComponent(VisualEffectViewDefault);
 const result = size.fileFinishedImporting("modules/visual_effect_view/native/VisualEffectViewAnimated.tsx");
 
 export default VisualEffectView;

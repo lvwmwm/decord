@@ -1,17 +1,17 @@
-// Module ID: 20203
-// Function ID: 20204
+// Module ID: 20420
+// Function ID: 20421
 // Name: GuildOnboardingManager
-// Dependencies: [5100, 5059, 5221, 1071, 5106, 7565, 7410, 1407, 2]
+// Dependencies: [5156, 5115, 5276, 1071, 5162, 7620, 7465, 1407, 2]
 
-// Module 20203 (GuildOnboardingManager)
+// Module 20420 (GuildOnboardingManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5106 */;
-import doGuildOnboarding from "doGuildOnboarding" /* 7410 */;
-import GuildMemberStore from "GuildMemberStore" /* 5100 */;
-import GuildStore from "GuildStore" /* 5059 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
+import doGuildOnboarding from "doGuildOnboarding" /* 7465 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 const doGuildOnboardingDefault = doGuildOnboarding;
@@ -23,6 +23,7 @@ let guildId = null;
 let channelId = null;
 class GuildOnboardingManager extends AutomaticLifecycleManager {
   constructor() {
+    let constants;
     let constants2;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;

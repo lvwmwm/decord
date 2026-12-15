@@ -1,17 +1,17 @@
-// Module ID: 14429
-// Function ID: 14430
+// Module ID: 14542
+// Function ID: 14543
 // Name: ScreenshareParticipant
-// Dependencies: [19, 17, 5770, 1071, 21, 5188, 575, 14169, 504, 6969, 5710, 1113, 5724, 12195, 2]
+// Dependencies: [19, 17, 5822, 1071, 21, 5244, 575, 14282, 504, 7024, 5762, 1113, 5776, 12315, 2]
 // Exports: default
 
-// Module 14429 (ScreenshareParticipant)
+// Module 14542 (ScreenshareParticipant)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let currentUserActiveStream;
@@ -28,6 +28,7 @@ let closure_9 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/video_calls/native/components/ScreenshareParticipant.tsx");
 
 export default function ScreenshareParticipant(participant) {
+  let constants;
   let intl3;
   let items3;
   let items4;

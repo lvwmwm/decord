@@ -1,16 +1,16 @@
-// Module ID: 5743
-// Function ID: 5744
+// Module ID: 5795
+// Function ID: 5796
 // Name: CustomMarkup
-// Dependencies: [5744, 5745, 6673, 6669, 2073, 6674, 2]
+// Dependencies: [5796, 5797, 6728, 6724, 2074, 6729, 2]
 // Exports: createWidgetMessageRules, getNotifCenterV2MessagePreviewParser, getParser, getParserWithoutLinks, getWidgetMessageRules
 
-// Module 5743 (CustomMarkup)
-import _modDef2073 from "module_2073" /* 2073 */;
-import MarkupTypes from "MarkupTypes" /* 5744 */;
-import MarkupReactRules from "MarkupReactRules" /* 5745 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6669 */;
-import combineMarkupRulesDefault from "combineMarkupRules" /* 6673 */;
-import MarkupRulesDefault from "MarkupRules" /* 6674 */;
+// Module 5795 (CustomMarkup)
+import _modDef2074 from "module_2074" /* 2074 */;
+import MarkupTypes from "MarkupTypes" /* 5796 */;
+import MarkupReactRules from "MarkupReactRules" /* 5797 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
+import combineMarkupRulesDefault from "combineMarkupRules" /* 6728 */;
+import MarkupRulesDefault from "MarkupRules" /* 6729 */;
 import size from "module_2" /* 2 */;
 
 const MarkupReactRulesDefault = MarkupReactRules;
@@ -28,19 +28,19 @@ function createRules(arg0) {
   const obj2 = {};
   const obj3 = { react: tmp[MarkupTypes.AST_KEY.LINK].react };
   const LINK = MarkupTypes.AST_KEY.LINK;
-  const merged = Object.assign(_modDef2073.defaultRules.link);
+  const merged = Object.assign(_modDef2074.defaultRules.link);
   obj2[LINK] = obj3;
   const obj4 = { react: tmp[MarkupTypes.AST_KEY.URL].react };
   const _URL = MarkupTypes.AST_KEY.URL;
-  const merged1 = Object.assign(_modDef2073.defaultRules.url);
+  const merged1 = Object.assign(_modDef2074.defaultRules.url);
   obj2[_URL] = obj4;
   const obj5 = { react: tmp[MarkupTypes.AST_KEY.AUTOLINK].react };
   const AUTOLINK = MarkupTypes.AST_KEY.AUTOLINK;
-  const merged2 = Object.assign(_modDef2073.defaultRules.autolink);
+  const merged2 = Object.assign(_modDef2074.defaultRules.autolink);
   obj2[AUTOLINK] = obj5;
   const obj6 = { react: tmp[MarkupTypes.AST_KEY.BLOCK_QUOTE].react };
   const BLOCK_QUOTE = MarkupTypes.AST_KEY.BLOCK_QUOTE;
-  const merged3 = Object.assign(_modDef2073.defaultRules.blockQuote);
+  const merged3 = Object.assign(_modDef2074.defaultRules.blockQuote);
   obj2[BLOCK_QUOTE] = obj6;
   items[2] = obj2;
   return tmp2(items);

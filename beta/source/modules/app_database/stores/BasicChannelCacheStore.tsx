@@ -1,14 +1,14 @@
-// Module ID: 5038
-// Function ID: 5039
+// Module ID: 5094
+// Function ID: 5095
 // Name: BasicChannelCacheStore
-// Dependencies: [32, 5039, 3, 504, 572, 2]
+// Dependencies: [32, 5095, 3, 504, 572, 2]
 
-// Module 5038 (BasicChannelCacheStore)
+// Module 5094 (BasicChannelCacheStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5039 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5095 */;
 import size from "module_2" /* 2 */;
 
 let tmp3 = new LoggerDefault("BasicChannelCacheStore");

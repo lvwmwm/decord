@@ -1,16 +1,16 @@
-// Module ID: 7563
-// Function ID: 7564
+// Module ID: 7618
+// Function ID: 7619
 // Name: UserGuildSettingsManager
-// Dependencies: [5, 7564, 5037, 1071, 1088, 1287, 7565, 2]
+// Dependencies: [5, 7619, 5093, 1071, 1088, 1287, 7620, 2]
 
-// Module 7563 (UserGuildSettingsManager)
+// Module 7618 (UserGuildSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7564 */;
-import ChannelStore from "ChannelStore" /* 5037 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7619 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let body, c3, c4, c6, c7, channel, collapsedCategories, guilds;
@@ -45,7 +45,7 @@ let obj = function _saveUserGuildSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -107,7 +107,7 @@ let obj = function _saveUserGuildSettings() {
             return obj;
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -121,6 +121,7 @@ function saveUserGuildSettingsBulk() {
   return obj(...arguments);
 }
 obj = function _saveUserGuildSettingsBulk() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0;
     let closure_3;
@@ -160,7 +161,7 @@ obj = function _saveUserGuildSettingsBulk() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,16 +1,16 @@
-// Module ID: 15724
-// Function ID: 15725
+// Module ID: 15855
+// Function ID: 15856
 // Name: UserProfileStreamVolumeScrollTarget
-// Dependencies: [19, 17, 5189, 15725, 21, 15633, 504, 6941, 1658, 1711, 1113, 11460, 2]
+// Dependencies: [19, 17, 5245, 15856, 21, 15766, 504, 6996, 1659, 1712, 1113, 11559, 2]
 // Exports: default
 
-// Module 15724 (UserProfileStreamVolumeScrollTarget)
+// Module 15855 (UserProfileStreamVolumeScrollTarget)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5189 */;
-import StreamVolumeMovedStore_mod from "StreamVolumeMovedStore" /* 15725 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import StreamVolumeMovedStore_mod from "StreamVolumeMovedStore" /* 15856 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

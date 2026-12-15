@@ -1,55 +1,69 @@
-// Module ID: 16524
-// Function ID: 16525
+// Module ID: 16613
+// Function ID: 16614
 // Name: EditableTileGroup
-// Dependencies: [19, 17, 21, 5188, 575, 5710, 8690, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5762, 8765, 1113, 2]
 // Exports: EditableTileGroup
 
-// Module 16524 (EditableTileGroup)
+// Module 16613 (EditableTileGroup)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5710 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
-let closure_4;
+const require = globalThis.__r;
+let _require;
+
 let hasOwnProperty;
+let metroRequire;
 let obj2;
 let obj3;
+let obj4;
 const View = react_native.View;
-({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
+({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { container: obj2, labelRow: obj3 };
+let obj = { container: obj2, labelRow: obj3, tiles: obj4, tile: { flex: 1 } };
 obj2 = { gap: nativeDefault.space.PX_8 };
 createStyles = createStyles.createStyles;
 obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
-let closure_6 = createStyles(obj);
+obj4 = { flexDirection: "row", gap: nativeDefault.space.PX_8 };
+let closure_7 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_profile/native/EditableTileGroup.tsx");
 
 export function EditableTileGroup(showNitroIcon) {
+  let Children;
   let intl;
   let items;
   let items1;
+  let tile;
   let flag = showNitroIcon.showNitroIcon;
   const heading = showNitroIcon.heading;
   if (flag === undefined) {
     flag = false;
   }
   const children = showNitroIcon.children;
-  const tmp = closure_6();
-  const obj = { style: tmp.container, children: items1 };
+  const tmp = closure_7();
+  _require = tmp;
+  let obj = { style: tmp.container, children: items1 };
   const obj2 = { style: tmp.labelRow, children: items };
-  items = [React3(Text_Text.Text, { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-strong", children: heading }), ];
-  const tmp4 = React3;
+  items = [closure_5(require("Text/Text").Text, { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-strong", children: heading }), ];
   if (flag) {
-    const obj3 = { size: "xs", color: nativeDefault.colors.TEXT_STRONG, accessibilityLabel: intl.string(intl2.t["5AFxuK"]) };
-    const NitroWheelIcon = tmp5(8690).NitroWheelIcon;
+    const obj3 = { size: "xs", color: nativeDefault.colors.TEXT_STRONG, accessibilityLabel: intl.string(require("intl").t["5AFxuK"]) };
+    const NitroWheelIcon = tmp5(8765).NitroWheelIcon;
     intl = tmp5(1113).intl;
     flag = tmp4(NitroWheelIcon, obj3);
   }
   items[1] = flag;
-  items1 = [hasOwnProperty(View, obj2), children];
-  return hasOwnProperty(View, obj);
+  items1 = [closure_6(View, obj2), ];
+  const obj4 = {
+    style: tmp.tiles,
+    children: Children.map(children, (children) => {
+      const obj = { style: tile.tile, children };
+      return hasOwnProperty(View, obj);
+    })
+  };
+  Children = react.Children;
+  items1[1] = closure_5(View, obj4);
+  return closure_6(View, obj);
 }

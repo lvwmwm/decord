@@ -1,17 +1,17 @@
-// Module ID: 8651
-// Function ID: 8652
+// Module ID: 8726
+// Function ID: 8727
 // Name: RecentAvatarUtils
-// Dependencies: [1071, 1416, 1451, 1492, 1113, 7305, 1257, 2]
+// Dependencies: [1071, 1416, 1450, 1493, 1113, 7360, 1257, 2]
 // Exports: generateAvatarDescription, generateRecentAvatarFileDetails, getImageFormat, getPendingAvatarSrc
 
-// Module 8651 (RecentAvatarUtils)
+// Module 8726 (RecentAvatarUtils)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import _modDef1492 from "module_1492" /* 1492 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7305 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import _modDef1493 from "module_1493" /* 1493 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7360 */;
 import size_mod from "module_2" /* 2 */;
 
 function getArchivedAvatarURL(allowWebp) {
@@ -75,7 +75,7 @@ function getArchivedAvatarURL(allowWebp) {
     }
     const _HermesInternal2 = HermesInternal;
     const ARCHIVED_AVATARResult = Endpoints.ARCHIVED_AVATAR(userId, avatarId, storageHash, str2);
-    const obj5 = _modDef1492;
+    const obj5 = _modDef1493;
     return "" + combined + ARCHIVED_AVATARResult + "?" + obj5.stringify(obj2);
   }
   str2 = "jpg";

@@ -1,17 +1,17 @@
-// Module ID: 7678
-// Function ID: 7679
+// Module ID: 7734
+// Function ID: 7735
 // Name: safeTransitionTo
-// Dependencies: [5, 5059, 1071, 5754, 7679, 1099, 7680, 5618, 1113, 10975, 3078, 13684, 5969, 2]
+// Dependencies: [5, 5115, 1071, 5806, 7735, 1099, 7736, 5670, 1113, 11069, 3085, 13795, 6021, 2]
 // Exports: default
 
-// Module 7678 (safeTransitionTo)
+// Module 7734 (safeTransitionTo)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import LinkUtils from "LinkUtils" /* 5754 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7679 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7680 */;
+import LinkUtils from "LinkUtils" /* 5806 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7735 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7736 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5059 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -40,7 +40,7 @@ let obj = function _safeTransitionTo() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -139,7 +139,7 @@ let obj = function _safeTransitionTo() {
             obj2.transitionTo(closure_0, closure_1);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         if (null != c2) {
           if (null != c2.guildId) {
@@ -166,7 +166,7 @@ let obj = function _safeTransitionTo() {
         const maybePerformRoleSubscriptionUpsellRedirect = closure_132_1(closure_132_2[11]).maybePerformRoleSubscriptionUpsellRedirect;
         const tmp68 = closure_132_1(closure_132_2[11]);
         if (c2 == null) {
-          closure_2 = { guildId: "isArray" };
+          closure_2 = { guildId: "fileFinishedImporting" };
         }
         c5 = 2;
         c6 = 1;

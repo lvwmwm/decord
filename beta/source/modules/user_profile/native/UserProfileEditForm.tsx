@@ -1,46 +1,46 @@
-// Module ID: 16541
-// Function ID: 16542
+// Module ID: 16698
+// Function ID: 16699
 // Name: UserProfileEditForm
-// Dependencies: [19, 17, 8832, 10372, 8716, 7663, 1071, 5213, 1081, 16542, 21, 1658, 5188, 575, 7305, 16543, 2179, 7612, 7639, 16439, 8648, 16448, 1113, 8720, 14920, 8811, 16450, 8644, 6939, 7298, 11428, 16461, 10424, 12446, 8735, 8812, 8651, 8816, 504, 8837, 15812, 5218, 15195, 8809, 8803, 15629, 16544, 16468, 16481, 5710, 16482, 8646, 16545, 16556, 16561, 16567, 8649, 16569, 16570, 16574, 16578, 16483, 16583, 16493, 5249, 15632, 16451, 14708, 14721, 16584, 14903, 16585, 16589, 16591, 2]
+// Dependencies: [19, 17, 8907, 10447, 8791, 7719, 1071, 5269, 1081, 16699, 21, 1659, 5244, 575, 7360, 16700, 2180, 7667, 7694, 16571, 8723, 16580, 1113, 8795, 15039, 8886, 16582, 8719, 6994, 7353, 11531, 16596, 10498, 16592, 12567, 8810, 8887, 8726, 8891, 504, 8912, 15942, 5273, 15315, 8884, 8878, 15762, 16701, 16603, 16635, 5762, 16636, 8721, 16702, 16713, 16642, 16718, 8724, 16720, 16721, 16722, 16726, 16637, 16728, 16656, 5304, 15765, 16585, 14823, 14836, 16729, 15021, 16730, 16731, 16733, 2]
 // Exports: default
 
-// Module 16541 (UserProfileEditForm)
+// Module 16698 (UserProfileEditForm)
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl4 from "intl" /* 1113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import Text_Text from "Text/Text" /* 5710 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7305 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7612 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7639 */;
-import Constants2 from "Constants" /* 7663 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8648 */;
-import Constants3 from "Constants" /* 8716 */;
-import useUserProfileColors from "useUserProfileColors" /* 8720 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8837 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14721 */;
-import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 14920 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15812 */;
-import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16439 */;
-import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 16482 */;
-import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 16483 */;
-import UserProfileEditConstants from "UserProfileEditConstants" /* 16542 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16543 */;
-import UserProfileEditThemeDefault from "UserProfileEditTheme" /* 16567 */;
-import UserProfileAvatarDecorationEditButtonDefault from "UserProfileAvatarDecorationEditButton" /* 16569 */;
-import UserProfileEffectEditButtonDefault from "UserProfileEffectEditButton" /* 16570 */;
-import UserProfileFrameEditButtonDefault from "UserProfileFrameEditButton" /* 16574 */;
-import UserProfileNameplateEditButtonDefault from "UserProfileNameplateEditButton" /* 16578 */;
-import UserProfileEditFormTabsDefault from "UserProfileEditFormTabs" /* 16585 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7360 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import Constants2 from "Constants" /* 7719 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8723 */;
+import Constants3 from "Constants" /* 8791 */;
+import useUserProfileColors from "useUserProfileColors" /* 8795 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14836 */;
+import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 15039 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 15942 */;
+import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16571 */;
+import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 16636 */;
+import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 16637 */;
+import UserProfileEditConstants from "UserProfileEditConstants" /* 16699 */;
+import _modDef16700 from "module_16700" /* 16700 */;
+import UserProfileEditThemeDefault from "UserProfileEditTheme" /* 16718 */;
+import UserProfileAvatarDecorationEditButtonDefault from "UserProfileAvatarDecorationEditButton" /* 16720 */;
+import UserProfileEffectEditButtonDefault from "UserProfileEffectEditButton" /* 16721 */;
+import UserProfileFrameEditButtonDefault from "UserProfileFrameEditButton" /* 16722 */;
+import UserProfileNameplateEditButtonDefault from "UserProfileNameplateEditButton" /* 16726 */;
+import UserProfileEditFormTabsDefault from "UserProfileEditFormTabs" /* 16730 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8832 */;
-import ProfileCustomizationNavigationStore_mod from "ProfileCustomizationNavigationStore" /* 10372 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
+import ProfileCustomizationNavigationStore_mod from "ProfileCustomizationNavigationStore" /* 10447 */;
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5213 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1658 from "module_1658" /* 1658 */;
-import createStyles from "createStyles" /* 5188 */;
+import module_1659 from "module_1659" /* 1659 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let ScrollView;
@@ -54,7 +54,7 @@ let closure_4;
 let obj2;
 let tmp2;
 let unpackModuleId;
-const UserProfileEditBannerButtonDefault = tmp2(16448);
+const UserProfileEditBannerButtonDefault = tmp2(16580);
 function EditUserProfileBanner(arg0) {
   let banner;
   let disabled;
@@ -91,7 +91,7 @@ function EditUserProfileBanner(arg0) {
   }
   obj3 = { value: analyticsLocations, children: closure_15(tmp2Result, obj4) };
   const tmp6Result = tmp6(obj2);
-  const AnalyticsLocationProvider = tmp7(7612).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp7(7667).AnalyticsLocationProvider;
   let banner1;
   obj4 = { user, displayProfile, pendingBanner, pendingAvatarSrc, pendingThemeColors, pendingAccentColor, bannerSafeArea: 12, showProfilePreviewButton: canUseCollectiblesResult, onPressEdit: tmp6Result, editButtonAccessibilityLabel: intl.string(intl4.t.VqsHy0), editDisabled: disabled };
   tmp2Result = UserProfileEditBannerButtonDefault;
@@ -300,28 +300,28 @@ function UserProfileEditFormContent(currentUser) {
   ({ tryItOutDisplayNameStyles: c26, pendingGlobalName: c27, pendingPronouns: c28, pendingBio: c29, pendingBadgeDisplayOrder } = tmp19);
   pendingBadgeHiddenBadges = tmp19.pendingBadgeHiddenBadges;
   ({ pendingPrimaryGuildId: c32, pendingDisplayNameStyles: c33, pendingAvatar, pendingBanner, pendingAccentColor, tryItOutBanner, pendingLegacyUsernameDisabled } = tmp19);
-  const tmp20 = tmp(tmp2[32])();
-  const tmp5Result = currentUser(tmp2[33]);
+  const tmp20 = tmp(tmp2[33])(tmp(tmp2[32])().fetchPurchasesError);
+  const tmp5Result = currentUser(tmp2[34]);
   const guildAutomodProfileQuarantineErrors = tmp5Result.useGuildAutomodProfileQuarantineErrors();
   let str = currentUser.id;
-  const tmpResult6 = tmp(tmp2[34]);
+  const tmpResult6 = tmp(tmp2[35]);
   if (str == null) {
     str = "";
   }
   const tmpResult1Result = tmpResult6(str);
   displayProfile = tmpResult1Result;
-  const tmp5Result9 = currentUser(tmp2[35]);
+  const tmp5Result9 = currentUser(tmp2[36]);
   const customStatusActivity = tmp5Result9.useCustomStatusActivity();
   let obj12 = { userId: currentUser.id, image: pendingAvatar };
-  const tmp5Result10 = currentUser(tmp2[36]);
+  const tmp5Result10 = currentUser(tmp2[37]);
   pendingAvatarSrc = tmp5Result10.getPendingAvatarSrc(obj12);
-  const tmp26 = tmp(tmp2[37])(tmpResult1Result, pendingLegacyUsernameDisabled);
+  const tmp26 = tmp(tmp2[38])(tmpResult1Result, pendingLegacyUsernameDisabled);
   closure_36 = tmp26;
   let items2 = [formContainer];
-  const tmp5Result11 = currentUser(tmp2[38]);
+  const tmp5Result11 = currentUser(tmp2[39]);
   stateFromStores = tmp5Result11.useStateFromStores(items2, () => BadgeDirectoryStore.hasCatalogFor(currentUser.id));
   let items3 = [formContainer];
-  const tmp5Result12 = currentUser(tmp2[38]);
+  const tmp5Result12 = currentUser(tmp2[39]);
   stateFromStoresArray = tmp5Result12.useStateFromStoresArray(items3, () => BadgeDirectoryStore.getBadges(currentUser.id));
   const items4 = [currentUser.id];
   const effect = obj4.useEffect(() => {
@@ -356,10 +356,10 @@ function UserProfileEditFormContent(currentUser) {
   const tmpResult7 = tmp(tmp2[16]);
   let result = tmpResult7.canUsePremiumProfileCustomization(currentUser);
   c42 = result;
-  const tmp5Result13 = currentUser(tmp2[41]);
+  const tmp5Result13 = currentUser(tmp2[42]);
   closure_43 = tmp5Result13.useHexagonCampaignPerkAvailability(ref1.DISPLAY_NAME_STYLE, "UserProfileEditForm");
   let tmp31 = !result && !tmp6;
-  const tmp5Result14 = currentUser(tmp2[42]);
+  const tmp5Result14 = currentUser(tmp2[43]);
   const enabled = tmp5Result14.useTryItOutMobileRefreshConfig("UserProfileEditForm").enabled;
   closure_44 = tmp32;
   str2 = currentUser.globalName;
@@ -382,7 +382,7 @@ function UserProfileEditFormContent(currentUser) {
   }
   let obj13 = { user: currentUser, displayProfile: tmpResult1Result, pendingThemeColors: tmp34, isPreview: flag };
   tmp34 = pendingThemeColors;
-  const tmpResult8 = tmp(tmp2[43]);
+  const tmpResult8 = tmp(tmp2[44]);
   if (flag) {
     tmp34 = tryItOutThemeColors;
   }
@@ -392,14 +392,14 @@ function UserProfileEditFormContent(currentUser) {
   let obj14 = { backgroundColor: tmp5Result15.useUserProfileColors(tmpResult3Result).avatarBackground };
   ({ theme, secondaryColor } = tmpResult3Result);
   tmp5Result15 = currentUser(tmp2[23]);
-  const tmp37 = tmp(tmp2[44])();
+  const tmp37 = tmp(tmp2[45])();
   const height = tmp37.height;
   let num = 0;
   ({ ref, onLayout, width } = tmp37);
   if (undefined !== height) {
     num = height;
   }
-  const tmp38 = tmp(tmp2[45])(width);
+  const tmp38 = tmp(tmp2[46])(width);
   const sum = insets.bottom + tmp(tmp2[13]).space.PX_16;
   num2 = 0;
   if (tmp31) {
@@ -408,7 +408,7 @@ function UserProfileEditFormContent(currentUser) {
       num2 = animatedRef;
     }
   }
-  const tmp40 = tmp(tmp2[46])(sharedValue, sum);
+  const tmp40 = tmp(tmp2[47])(sharedValue, sum);
   closure_50 = tmp40;
   const isScrolledAboveTryItOutSection = tmp40.isScrolledAboveTryItOutSection;
   const items7 = [tryItOutThemeColors, sharedValue1, enabled, isScrolledAboveTryItOutSection];
@@ -437,7 +437,7 @@ function UserProfileEditFormContent(currentUser) {
   UserProfileEditFormTsx1.__initData = tmp41;
   const derivedValue = tmp5Result16.useDerivedValue(UserProfileEditFormTsx1);
   closure_51 = tmp46;
-  const tmpResult9 = tmp(tmp2[47]);
+  const tmpResult9 = tmp(tmp2[48]);
   if (enabled && !result && !flag) {
     onScroll = tmp40.onScroll;
   }
@@ -502,15 +502,15 @@ function UserProfileEditFormContent(currentUser) {
   c59 = stringResult;
   const field = ProfileCustomizationNavigationStore.useField("scrollPosition");
   let tmp59;
-  const tmpResult10 = tmp(tmp2[48]);
+  const tmpResult10 = tmp(tmp2[49]);
   if (flag2) {
     tmp59 = tabsBarHeight;
   }
   closure_60 = tmpResult10(animatedRef, field, tmp59);
   let obj15 = { theme, primaryColor, secondaryColor, children: tmp61(tmp62, obj16) };
   obj16 = { ref, style: tmp4.container, onLayout, children: items10 };
-  const ThemeContextProvider = tmp5(tmp2[64]).ThemeContextProvider;
-  items10 = [onFocus(tmp(tmp2[65]), { gradientHeight: num, bannerHeight: tmp38 }), , ];
+  const ThemeContextProvider = tmp5(tmp2[65]).ThemeContextProvider;
+  items10 = [onFocus(tmp(tmp2[66]), { gradientHeight: num, bannerHeight: tmp38 }), , ];
   let obj17 = { ref: animatedRef, onScroll: scrollHandler, onContentSizeChange: tmp64, onLayout: onScrollViewLayout, scrollEventThrottle: 16, stickyHeaderIndices: tmp66, stickyHeaderHiddenOnScroll: tmp47, keyboardShouldPersistTaps: str5, children: items11 };
   const tmp63 = c19;
   if (tmp32 && flag2) {
@@ -542,7 +542,7 @@ function UserProfileEditFormContent(currentUser) {
   items11[1] = tmp60Result;
   items11[2] = onFocus(pendingThemeColors, { user: currentUser, displayProfile: tmpResult1Result, pendingAvatarSrc, pendingBanner, pendingAccentColor, pendingThemeColors, tryItOutBanner, isTryItOut: flag, disabled: isSubmitting });
   let obj20 = { children: items14 };
-  let obj21 = { style: items13, children: tmp60(tmp(tmp2[66]), obj22) };
+  let obj21 = { style: items13, children: tmp60(tmp(tmp2[67]), obj22) };
   items13 = [, , , ];
   ({ avatarBackground: arr14[0], avatarPosition: arr14[1] } = tmp3);
   items13[2] = tmp4.avatarContainer;
@@ -554,7 +554,7 @@ function UserProfileEditFormContent(currentUser) {
   ({ profileContentWrapper: arr16[0], profileContent: arr16[1] } = tmp3);
   items15[2] = { paddingTop: 0, paddingBottom: sum };
   let obj24 = { customStatusActivity, hasCustomProfileTheme: tmp36, style: tmp3.customStatusBubble, emojiOnlyStyle: tmp3.emojiOnlyCustomStatusBubble, editEnabled: true };
-  items16 = [tmp60(tmp(tmp2[67]), obj24), ];
+  items16 = [tmp60(tmp(tmp2[68]), obj24), ];
   let obj25 = {
     profileTheme: tmpResult3Result,
     children(containerBackground) {
@@ -604,7 +604,7 @@ function UserProfileEditFormContent(currentUser) {
         value: tmp16,
         onFocus,
         onChange(globalName) {
-          const obj = currentUser(initialTab[51]);
+          const obj = currentUser(initialTab[52]);
           const obj2 = { globalName };
           return obj.setPendingChanges(obj2);
         },
@@ -629,7 +629,7 @@ function UserProfileEditFormContent(currentUser) {
           tmp12Result = null;
           if (closure_43 !== ref2.HIDDEN) {
             const obj8 = { user: currentUser, availability: tmp21, disabled: isSubmitting };
-            tmp12Result = tmp12(tmp6(16556), obj8);
+            tmp12Result = tmp12(tmp6(16713), obj8);
           }
           tmp24 = tmp20;
           tmp25 = tmp20;
@@ -642,7 +642,7 @@ function UserProfileEditFormContent(currentUser) {
           value: tmp30,
           onFocus,
           onChange(pronouns) {
-              const obj = currentUser(initialTab[51]);
+              const obj = currentUser(initialTab[52]);
               const obj2 = { pronouns };
               return obj.setPendingChanges(obj2);
             },
@@ -662,7 +662,7 @@ function UserProfileEditFormContent(currentUser) {
         let tmp12Result4 = !tmp25;
         if (tmp12Result4) {
           const obj10 = { badges, catalogBadges, ownsAnyBadge, autoOpen: autoFocusElement === ref4.BADGES };
-          tmp12Result4 = tmp12(tmp6(16561), obj10);
+          tmp12Result4 = tmp12(tmp6(16642), obj10);
         }
         items1[4] = tmp12Result4;
         const obj11 = {
@@ -672,7 +672,7 @@ function UserProfileEditFormContent(currentUser) {
           value: tmp41,
           onFocus,
           onChange(bio) {
-              const obj = currentUser(initialTab[51]);
+              const obj = currentUser(initialTab[52]);
               const obj2 = { bio };
               return obj.setPendingChanges(obj2);
             },
@@ -691,10 +691,10 @@ function UserProfileEditFormContent(currentUser) {
         const obj12 = { user: currentUser, onProfileThemeColorsChanged: fn, pendingAvatarSrc, pendingThemeColors: tmp25 ? tryItOutThemeColors : pendingThemeColors, isTryItOut: tmp25 };
         const tmp6Result7 = UserProfileEditThemeDefault;
         if (tmp25) {
-          fn = tmp14(8649).setTryItOutThemeColors;
+          fn = tmp14(8724).setTryItOutThemeColors;
         } else {
           fn = (themeColors) => {
-            const obj = currentUser(initialTab[51]);
+            const obj = currentUser(initialTab[52]);
             const obj2 = { themeColors };
             return obj.setPendingChanges(obj2);
           };
@@ -725,11 +725,11 @@ function UserProfileEditFormContent(currentUser) {
             currentUser,
             onLayout: closure_50.onTryItOutSectionLayout,
             onPreviewPremium() {
-                  const obj = currentUser(initialTab[63]);
+                  const obj = currentUser(initialTab[64]);
                   return obj.openPremiumTryItOutModal();
                 }
           };
-          tmp12Result5 = tmp12(tmp6(16583), obj20);
+          tmp12Result5 = tmp12(tmp6(16728), obj20);
         }
         const obj21 = { children: items2 };
         items2[1] = tmp12Result5;
@@ -743,10 +743,10 @@ function UserProfileEditFormContent(currentUser) {
         let tmp12Result6 = tmpResult;
         if (flag2) {
           const obj23 = { value: tmpResult, children: onFocus(Provider2, obj24) };
-          const Provider = tmp6(16584).Provider;
+          const Provider = tmp6(16729).Provider;
           obj24 = { value, children: onFocus(React3, obj25) };
           obj25 = { ref, style: tabsAnchor.tabsAnchor, onLayout: measureTabsY, children: onFocus(UserProfileEditFormTabsDefault, obj26) };
-          Provider2 = tmp6(14903).Provider;
+          Provider2 = tmp6(15021).Provider;
           obj26 = { userId: currentUser.id, initialTab, containerBackground, hasCustomProfileTheme, scrollPosition: sharedValue, scrollViewRef: animatedRef, isBoardTabOnScreen: sharedValue1, stickyTranslateY, onStickyTabsLayout };
           tmp12Result6 = tmp12(Provider, obj23);
         }
@@ -755,7 +755,7 @@ function UserProfileEditFormContent(currentUser) {
         return authStore4(authStore3, obj27);
       }
       const obj28 = { user: currentUser, isTryItOut: flag };
-      tmp12Result = tmp12(tmp6(16545), obj28);
+      tmp12Result = tmp12(tmp6(16702), obj28);
       tmp24 = flag;
       tmp25 = flag;
     }
@@ -770,14 +770,14 @@ function UserProfileEditFormContent(currentUser) {
       let obj26 = {
         isVisible: derivedValue,
         onPreviewPremium() {
-              const obj = currentUser(initialTab[63]);
+              const obj = currentUser(initialTab[64]);
               return obj.openPremiumTryItOutModal();
             }
       };
-      tmp60Result2 = tmp60(tmp(tmp2[72]), obj26);
+      tmp60Result2 = tmp60(tmp(tmp2[73]), obj26);
     } else {
       let obj27 = { isTryItOut: flag, isVisible: derivedValue };
-      tmp60Result2 = tmp60(tmp5(tmp2[73]).UserProfilePremiumUpsellCard, obj27);
+      tmp60Result2 = tmp60(tmp5(tmp2[74]).UserProfilePremiumUpsellCard, obj27);
     }
     tmp31 = tmp60Result2;
   }
@@ -794,11 +794,11 @@ let closure_13 = UserSettingsConstants.ProfileCustomizationScrollPositions;
 let closure_14 = UserProfileEditConstants.UserProfileEditAutoFocusElement;
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = Fragment);
 let closure_18 = [1];
-let closure_19 = module_1658.createAnimatedComponent(ScrollView);
+let closure_19 = module_1659.createAnimatedComponent(ScrollView);
 let obj = { stickyHeader: { zIndex: 2 }, tabsAnchor: obj2 };
 obj2 = { marginTop: nativeDefault.space.PX_12 };
 let closure_20 = createStyles.createStyles(obj);
-let obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: AssetRegistryDefault, staticImageUri: AssetRegistryDefault, description: "", originalAsset: "backgroundColor" };
+let obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: _modDef16700, staticImageUri: _modDef16700, description: "", originalAsset: "backgroundColor" };
 let closure_25 = { code: "(function UserProfileEditFormTsx1(){let[isBoardTabOnScreen,isTryItOutMobileRefreshEnabled,isScrolledAboveTryItOutSection]=this.__closure;if(isBoardTabOnScreen.get()){return false;}if(isTryItOutMobileRefreshEnabled){return isScrolledAboveTryItOutSection.get();}return true;})" };
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEditForm.tsx");
 

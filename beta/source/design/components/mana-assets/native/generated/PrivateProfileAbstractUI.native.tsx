@@ -1,26 +1,26 @@
-// Module ID: 18601
-// Function ID: 18602
+// Module ID: 18752
+// Function ID: 18753
 // Name: PrivateProfileAbstractUI
-// Dependencies: [19, 21, 18602, 18603, 18604, 6902, 5906, 2]
+// Dependencies: [19, 21, 18753, 18754, 18755, 6957, 5958, 2]
 // Exports: PrivateProfileAbstractUI
 
-// Module 18601 (PrivateProfileAbstractUI)
+// Module 18752 (PrivateProfileAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6902 */;
-import _modDef18602 from "module_18602" /* 18602 */;
-import _modDef18603 from "module_18603" /* 18603 */;
-import _modDef18604 from "module_18604" /* 18604 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef18753 from "module_18753" /* 18753 */;
+import _modDef18754 from "module_18754" /* 18754 */;
+import _modDef18755 from "module_18755" /* 18755 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef18602 };
+let obj2 = { uri: _modDef18753 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef18603 };
+let obj3 = { uri: _modDef18754 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef18604 };
-({ uri: _modDef18604 });
+obj[3] = { uri: _modDef18755 };
+({ uri: _modDef18755 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PrivateProfileAbstractUI.native.tsx");
 

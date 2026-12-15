@@ -1,19 +1,19 @@
-// Module ID: 8193
-// Function ID: 8194
+// Module ID: 8261
+// Function ID: 8262
 // Name: FormInput
-// Dependencies: [19, 1071, 21, 5188, 575, 1381, 5249, 5195, 6892, 7400, 6915, 1188, 2]
+// Dependencies: [19, 1071, 21, 5244, 575, 1381, 5304, 5251, 6947, 7455, 6970, 1188, 2]
 // Exports: default
 
-// Module 8193 (FormInput)
+// Module 8261 (FormInput)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import shared from "shared" /* 5195 */;
-import native from "native" /* 5249 */;
-import RedesignCompat from "RedesignCompat" /* 6892 */;
+import shared from "shared" /* 5251 */;
+import native from "native" /* 5304 */;
+import RedesignCompat from "RedesignCompat" /* 6947 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5188 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -191,11 +191,11 @@ export default function FormInput(helpText) {
     if (flag3) {
       const obj2 = { ref: ref1, returnKeyType: "default", onChange, keyboardAppearance, keyboardType: str2, placeholderTextColor: tmp4.placeholderText.color, placeholder, secureTextEntry: tmp12, disabled: flag2, autoFocus: flag4, autoCapitalize, autoCorrect, maxLength: null, onEndEditing: null, value, errorMessage: error };
       ({ maxLength: obj8.maxLength, onEndEditing: obj8.onEndEditing } = merged);
-      const TextArea = tmp5(7400).TextArea;
+      const TextArea = tmp5(7455).TextArea;
       tmp16Result = tmp16(TextArea, obj2);
     } else {
       const obj4 = { ref: ref1, returnKeyType: "done", onChange, keyboardAppearance, keyboardType: str2, placeholderTextColor: tmp4.placeholderText.color, placeholder, secureTextEntry: tmp12, disabled: flag2, autoFocus: flag4, autoCapitalize, autoCorrect, onEndEditing: merged.onEndEditing, value: tmp21, errorMessage: error };
-      const TextInput = tmp5(6915).TextInput;
+      const TextInput = tmp5(6970).TextInput;
       tmp16Result = tmp16(TextInput, obj4);
       tmp21 = value;
     }

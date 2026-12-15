@@ -1,10 +1,10 @@
-// Module ID: 20212
-// Function ID: 20213
+// Module ID: 20429
+// Function ID: 20430
 // Name: HolidayEventsUtils
-// Dependencies: [20210, 2]
+// Dependencies: [20427, 2]
 
-// Module 20212 (HolidayEventsUtils)
-import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20210 */;
+// Module 20429 (HolidayEventsUtils)
+import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20427 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -69,7 +69,7 @@ let obj = {
     if (tmp5) {
       soundpack = null;
       if (null != HolidayEventsConfigDefault.soundpack) {
-        soundpack = tmp(20210).soundpack;
+        soundpack = tmp(20427).soundpack;
       }
     }
     return soundpack;

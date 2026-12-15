@@ -1,16 +1,16 @@
-// Module ID: 19610
-// Function ID: 19611
+// Module ID: 19814
+// Function ID: 19815
 // Name: VoiceChannelAppIcon
-// Dependencies: [19, 17, 21, 5188, 575, 9142, 11712, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 9216, 10889, 2]
 // Exports: default
 
-// Module 19610 (VoiceChannelAppIcon)
+// Module 19814 (VoiceChannelAppIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9142 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9216 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5188 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
