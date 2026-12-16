@@ -1,9 +1,9 @@
-// Module ID: 18876
-// Function ID: 18877
+// Module ID: 18881
+// Function ID: 18882
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5311, 7872, 1390, 17332, 1071, 21, 5310, 575, 504, 1189, 5370, 1660, 10016, 8918, 5842, 1713, 5822, 8917, 8789, 5742, 8346, 2126, 7094, 2]
+// Dependencies: [5, 32, 19, 17, 5311, 7872, 1390, 17335, 1071, 21, 5310, 575, 504, 1189, 5370, 1660, 10018, 8918, 5842, 1713, 5822, 8917, 8789, 5742, 8346, 2126, 7094, 2]
 
-// Module 18876 (YouBarAvatar)
+// Module 18881 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
@@ -18,12 +18,12 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
 import UserStore from "UserStore" /* 1390 */;
-import YouBarConstants from "YouBarConstants" /* 17332 */;
+import YouBarConstants from "YouBarConstants" /* 17335 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
-let _undefined, _undefined2, _undefined4, dependencyMap, set, set2, set3, size2;
+let _undefined, _undefined2, _undefined4, dependencyMap, set, set2, set3, set4, size2;
 
 let YOU_BAR_AVATAR_LARGE_PX;
 let YOU_BAR_HEIGHT;
@@ -145,7 +145,7 @@ function YouBarAvatarLarge(transitionState) {
       tmp8 = -YOU_BAR_PADDING;
     }
     set3(tmp8);
-    const set4 = sharedValue4.set;
+    set4 = sharedValue4.set;
     if (tmp) {
       diff = -result1;
     } else {
@@ -153,7 +153,7 @@ function YouBarAvatarLarge(transitionState) {
     }
     set4(diff);
   }, items2);
-  const tmp2Result15 = tmp2(10016);
+  const tmp2Result15 = tmp2(10018);
   const avatarDecoration = tmp2Result15.useAvatarDecoration(stateFromStores);
   const items3 = [AccessibilityStore];
   const items4 = [OFFLINE];
@@ -342,7 +342,7 @@ function YouBarAvatar(transitionState) {
   let items1 = [UserStore];
   const obj2 = transitionState(504);
   const stateFromStores = obj2.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const obj3 = transitionState(10016);
+  const obj3 = transitionState(10018);
   const avatarDecoration = obj3.useAvatarDecoration(stateFromStores);
   const tmp5 = transitionState(1660);
   const useSharedValue = tmp5.useSharedValue;

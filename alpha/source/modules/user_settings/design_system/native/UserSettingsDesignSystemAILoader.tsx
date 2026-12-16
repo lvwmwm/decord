@@ -1,14 +1,14 @@
-// Module ID: 18152
-// Function ID: 18153
+// Module ID: 18155
+// Function ID: 18156
 // Name: UserSettingsDesignSystemAILoader
-// Dependencies: [19, 17, 21, 5310, 5831, 5830, 6929, 15578, 2]
+// Dependencies: [19, 17, 21, 5310, 5831, 5830, 6929, 15580, 2]
 // Exports: default
 
-// Module 18152 (UserSettingsDesignSystemAILoader)
+// Module 18155 (UserSettingsDesignSystemAILoader)
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import Card_Card from "Card/Card" /* 6929 */;
-import AILoader from "AILoader" /* 15578 */;
+import AILoader from "AILoader" /* 15580 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

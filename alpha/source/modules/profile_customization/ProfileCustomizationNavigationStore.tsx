@@ -1,9 +1,9 @@
-// Module ID: 10524
-// Function ID: 10525
+// Module ID: 10526
+// Function ID: 10527
 // Name: ProfileCustomizationNavigationStore
 // Dependencies: [5900, 8866, 1081, 2]
 
-// Module 10524 (ProfileCustomizationNavigationStore)
+// Module 10526 (ProfileCustomizationNavigationStore)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import ZustandStore from "ZustandStore" /* 5900 */;
 import Constants from "Constants" /* 8866 */;

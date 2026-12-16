@@ -1,13 +1,13 @@
-// Module ID: 20560
-// Function ID: 20561
+// Module ID: 20565
+// Function ID: 20566
 // Name: InteractionModalManager
-// Dependencies: [5, 8511, 1071, 20561, 2126, 1259, 20562, 16610, 5502, 20565, 7690, 2]
+// Dependencies: [5, 8511, 1071, 20566, 2126, 1259, 20567, 16612, 5502, 20570, 7690, 2]
 
-// Module 20560 (InteractionModalManager)
+// Module 20565 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16610 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20562 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16612 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20567 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import InteractionStore from "InteractionStore" /* 8511 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;

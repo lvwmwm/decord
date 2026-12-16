@@ -1,13 +1,13 @@
-// Module ID: 11607
-// Function ID: 11608
+// Module ID: 11609
+// Function ID: 11610
 // Name: useSafeAreaAvoidingInputs
-// Dependencies: [5, 19, 1501, 575, 11608, 6776, 2]
+// Dependencies: [5, 19, 1501, 575, 11610, 6776, 2]
 // Exports: default
 
-// Module 11607 (useSafeAreaAvoidingInputs)
+// Module 11609 (useSafeAreaAvoidingInputs)
 import nativeDefault from "native" /* 575 */;
 import useKeyboardDuration from "useKeyboardDuration" /* 6776 */;
-import ViewMeasureUtils from "ViewMeasureUtils" /* 11608 */;
+import ViewMeasureUtils from "ViewMeasureUtils" /* 11610 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

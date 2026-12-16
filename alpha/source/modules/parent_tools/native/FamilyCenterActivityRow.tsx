@@ -1,10 +1,10 @@
-// Module ID: 17070
-// Function ID: 17071
+// Module ID: 17073
+// Function ID: 17074
 // Name: FamilyCenterActivityRow
-// Dependencies: [19, 17, 1390, 8419, 8420, 1071, 21, 5310, 575, 1189, 38, 563, 11, 5831, 5365, 8486, 6778, 6782, 1114, 2889, 17071, 17074, 17075, 2]
+// Dependencies: [19, 17, 1390, 8419, 8420, 1071, 21, 5310, 575, 1189, 38, 563, 11, 5831, 5365, 8486, 6778, 6782, 1114, 2889, 17074, 17077, 17078, 2]
 // Exports: default
 
-// Module 17070 (FamilyCenterActivityRow)
+// Module 17073 (FamilyCenterActivityRow)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -17,9 +17,9 @@ import GuildIconDefault from "GuildIcon" /* 6778 */;
 import GuildBadgeDefault from "GuildBadge" /* 6782 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8486 */;
-import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17071 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17074 */;
-import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17075 */;
+import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17074 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17077 */;
+import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17078 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;

@@ -1,9 +1,9 @@
-// Module ID: 20792
-// Function ID: 20793
+// Module ID: 20797
+// Function ID: 20798
 // Name: ApplicationSubscriptionsStore
 // Dependencies: [2173, 6699, 5238, 504, 38, 572, 2]
 
-// Module 20792 (ApplicationSubscriptionsStore)
+// Module 20797 (ApplicationSubscriptionsStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedAll from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

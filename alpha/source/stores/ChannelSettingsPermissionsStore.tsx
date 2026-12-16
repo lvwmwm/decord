@@ -1,16 +1,16 @@
-// Module ID: 19947
-// Function ID: 19948
+// Module ID: 19952
+// Function ID: 19953
 // Name: ChannelSettingsPermissionsStore
-// Dependencies: [2172, 8350, 5162, 1071, 8084, 510, 5247, 12331, 12, 504, 572, 2]
+// Dependencies: [2172, 8350, 5162, 1071, 8084, 510, 5247, 12333, 12, 504, 572, 2]
 
-// Module 19947 (ChannelSettingsPermissionsStore)
+// Module 19952 (ChannelSettingsPermissionsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8084 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12331 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12333 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ChannelSettingsStore from "ChannelSettingsStore" /* 8350 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -100,7 +100,7 @@ function syncChannelUpdates(id) {
           }
           const areChannelsLocked = PermissionUtilsAll.areChannelsLocked;
           PermissionUtilsAll;
-          const obj5 = obj4(12331);
+          const obj5 = obj4(12333);
           let closure_4 = areChannelsLocked(channel, category, obj5.getAppChannelBotUserId(channel));
           return true;
         }

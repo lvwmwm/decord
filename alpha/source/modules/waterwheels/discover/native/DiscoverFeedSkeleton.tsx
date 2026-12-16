@@ -1,10 +1,10 @@
-// Module ID: 18748
-// Function ID: 18749
+// Module ID: 18753
+// Function ID: 18754
 // Name: DiscoverFeedSkeleton
-// Dependencies: [32, 19, 17, 5311, 21, 575, 18710, 5310, 5822, 504, 1660, 5857, 1114, 2697, 6995, 5858, 2]
+// Dependencies: [32, 19, 17, 5311, 21, 575, 18700, 5310, 5822, 504, 1660, 5857, 1114, 2697, 6995, 5858, 2]
 // Exports: default
 
-// Module 18748 (DiscoverFeedSkeleton)
+// Module 18753 (DiscoverFeedSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
@@ -12,7 +12,7 @@ import _modDef2697 from "module_2697" /* 2697 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import _modDef6995 from "module_6995" /* 6995 */;
-import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18710 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18700 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;

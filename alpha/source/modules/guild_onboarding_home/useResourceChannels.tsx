@@ -1,10 +1,10 @@
-// Module ID: 19155
-// Function ID: 19156
+// Module ID: 19160
+// Function ID: 19161
 // Name: useResourceChannels
 // Dependencies: [5162, 7835, 563, 2]
 // Exports: default
 
-// Module 19155 (useResourceChannels)
+// Module 19160 (useResourceChannels)
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
 import size from "module_2" /* 2 */;

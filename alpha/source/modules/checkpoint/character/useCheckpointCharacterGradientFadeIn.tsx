@@ -1,11 +1,11 @@
-// Module ID: 12999
-// Function ID: 13000
+// Module ID: 13001
+// Function ID: 13002
 // Name: useCheckpointCharacterGradientFadeIn
-// Dependencies: [32, 19, 5311, 6243, 504, 6613, 13000, 2]
+// Dependencies: [32, 19, 5311, 6243, 504, 6613, 13002, 2]
 // Exports: useCheckpointCharacterGradientFadeIn
 
-// Module 12999 (useCheckpointCharacterGradientFadeIn)
-import _mod13000 from "module_13000" /* 13000 */;
+// Module 13001 (useCheckpointCharacterGradientFadeIn)
+import _mod13002 from "module_13002" /* 13002 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
@@ -58,7 +58,7 @@ export function useCheckpointCharacterGradientFadeIn(dataBinding) {
       let _requestAnimationFrame = requestAnimationFrame;
       function handleAnimationFrame() {
         const bound = Math.max(Math.min(Date.now() - closure_0, hasOwnProperty), 0);
-        const obj = _mod13000;
+        const obj = _mod13002;
         closure_3(obj.easeOutCubic(bound, 0, 1, hasOwnProperty));
         if (bound < hasOwnProperty) {
           const _requestAnimationFrame = requestAnimationFrame;

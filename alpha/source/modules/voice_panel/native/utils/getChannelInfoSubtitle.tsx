@@ -1,10 +1,10 @@
-// Module ID: 18918
-// Function ID: 18919
+// Module ID: 18923
+// Function ID: 18924
 // Name: getChannelInfoSubtitle
 // Dependencies: [5926, 1114, 2]
 // Exports: default
 
-// Module 18918 (getChannelInfoSubtitle)
+// Module 18923 (getChannelInfoSubtitle)
 import intl3 from "intl" /* 1114 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
 import size from "module_2" /* 2 */;

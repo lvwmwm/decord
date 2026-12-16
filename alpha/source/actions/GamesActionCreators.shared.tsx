@@ -1,17 +1,17 @@
-// Module ID: 12414
-// Function ID: 12415
+// Module ID: 12416
+// Function ID: 12417
 // Name: tryJoinAsFrame
-// Dependencies: [5, 5161, 5499, 5162, 5692, 1071, 5501, 9452, 12399, 12411, 12415, 5232, 12430, 2158, 5502, 12435, 12437, 9990, 10012, 12438, 12439, 8089, 2]
+// Dependencies: [5, 5161, 5499, 5162, 5692, 1071, 5501, 9454, 12401, 12413, 12417, 5232, 12432, 2158, 5502, 12437, 12439, 9992, 10014, 12440, 12441, 8089, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
-// Module 12414 (tryJoinAsFrame)
+// Module 12416 (tryJoinAsFrame)
 import Constants from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 5501 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12399 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12411 */;
-import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12415 */;
-import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12439 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12401 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12413 */;
+import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12417 */;
+import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12441 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
@@ -242,7 +242,7 @@ obj = function _startFrame() {
               frameParticipantId = undefined;
               referrerId = 1;
               source = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === referrerId) {
             if (arg0 === 1) {

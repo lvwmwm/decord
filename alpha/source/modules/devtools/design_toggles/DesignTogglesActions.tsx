@@ -1,10 +1,10 @@
-// Module ID: 18020
-// Function ID: 18021
+// Module ID: 18023
+// Function ID: 18024
 // Name: DesignTogglesActions
 // Dependencies: [6958, 572, 2]
 // Exports: clearAll, toggle
 
-// Module 18020 (DesignTogglesActions)
+// Module 18023 (DesignTogglesActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DesignTogglesStore from "DesignTogglesStore" /* 6958 */;
 import size from "module_2" /* 2 */;

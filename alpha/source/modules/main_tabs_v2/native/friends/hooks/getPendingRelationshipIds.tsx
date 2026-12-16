@@ -1,10 +1,10 @@
-// Module ID: 19887
-// Function ID: 19888
+// Module ID: 19892
+// Function ID: 19893
 // Name: getPendingRelationshipIds
 // Dependencies: [5252, 1071, 2]
 // Exports: getPendingRelationshipIds
 
-// Module 19887 (getPendingRelationshipIds)
+// Module 19892 (getPendingRelationshipIds)
 import Constants from "Constants" /* 1071 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import size from "module_2" /* 2 */;

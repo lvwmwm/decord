@@ -1,10 +1,10 @@
-// Module ID: 16817
-// Function ID: 16818
+// Module ID: 16820
+// Function ID: 16821
 // Name: UserProfileNameplateEditButton
-// Dependencies: [19, 17, 5223, 7789, 1082, 21, 5310, 575, 504, 8798, 16818, 5740, 16704, 2126, 16732, 1114, 8923, 1189, 14982, 2]
+// Dependencies: [19, 17, 5223, 7789, 1082, 21, 5310, 575, 504, 8798, 16821, 5740, 16706, 2126, 16735, 1114, 8923, 1189, 14984, 2]
 // Exports: default
 
-// Module 16817 (UserProfileNameplateEditButton)
+// Module 16820 (UserProfileNameplateEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -79,8 +79,8 @@ export default function UserProfileNameplateEditButton(user) {
   }
   const profilePreviewValue = getProfilePreviewValue(obj2);
   let skuId;
-  const useFetchNameplate = tmp3(16818).useFetchNameplate;
-  user(16818);
+  const useFetchNameplate = tmp3(16821).useFetchNameplate;
+  user(16821);
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
@@ -106,7 +106,7 @@ export default function UserProfileNameplateEditButton(user) {
   }
   const items1 = [user, nameplate, guildId];
   if (isFetching) {
-    const UserProfileEditFormButton2 = tmp3(16732).UserProfileEditFormButton;
+    const UserProfileEditFormButton2 = tmp3(16735).UserProfileEditFormButton;
     const intl4 = tmp3(1114).intl;
     const intl5 = tmp3(1114).intl;
     return <UserProfileEditFormButton2 label={intl4.string(user(1114).t.x5CoXR)} buttonText={intl5.string(user(1114).t.MKDeyL)} onPress={NOOP} leading={null} loading disabled hideArrow />;
@@ -129,7 +129,7 @@ export default function UserProfileNameplateEditButton(user) {
       }
     }
     const obj5 = { label: intl3.string(user(1114).t.x5CoXR), buttonText: formatToPlainStringResult, accessibilityValue: obj6, onPress: tmp14, leading: null };
-    const UserProfileEditFormButton = tmp3(16732).UserProfileEditFormButton;
+    const UserProfileEditFormButton = tmp3(16735).UserProfileEditFormButton;
     intl3 = tmp3(1114).intl;
     obj6 = { text: formatToPlainStringResult };
     if (null != nameplateData) {
@@ -143,7 +143,7 @@ export default function UserProfileNameplateEditButton(user) {
         return <UserProfileEditFormButton {...obj5} />;
       }
     }
-    const obj9 = { source: guildId(14982), style: tmp.noneIcon };
+    const obj9 = { source: guildId(14984), style: tmp.noneIcon };
     const Icon = tmp3(1189).Icon;
     tmp17Result = tmp17(Icon, obj9);
   }

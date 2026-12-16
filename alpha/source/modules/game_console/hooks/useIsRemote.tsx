@@ -1,10 +1,10 @@
-// Module ID: 10041
-// Function ID: 10042
+// Module ID: 10043
+// Function ID: 10044
 // Name: useIsRemote
 // Dependencies: [5509, 504, 2]
 // Exports: default
 
-// Module 10041 (useIsRemote)
+// Module 10043 (useIsRemote)
 import get_initialized from "get initialized" /* 504 */;
 import GameConsoleStore from "GameConsoleStore" /* 5509 */;
 import size from "module_2" /* 2 */;

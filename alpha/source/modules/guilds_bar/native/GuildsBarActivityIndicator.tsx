@@ -1,10 +1,10 @@
-// Module ID: 18812
-// Function ID: 18813
+// Module ID: 18817
+// Function ID: 18818
 // Name: GuildsBarActivityIndicator
-// Dependencies: [19, 21, 5310, 575, 5822, 6781, 1189, 9355, 9353, 6892, 8344, 9667, 18813, 11040, 18814, 6896, 18815, 6901, 6830, 18811, 2]
+// Dependencies: [19, 21, 5310, 575, 5822, 6781, 1189, 9357, 9355, 6892, 8344, 9669, 18818, 11042, 18819, 6896, 18820, 6901, 6830, 18816, 2]
 // Exports: useActivityIndicatorState
 
-// Module 18812 (GuildsBarActivityIndicator)
+// Module 18817 (GuildsBarActivityIndicator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5822 */;
@@ -14,14 +14,14 @@ import StageIcon from "StageIcon" /* 6892 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6896 */;
 import AppsIcon from "AppsIcon" /* 6901 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 8344 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9353 */;
-import CalendarIcon from "CalendarIcon" /* 9355 */;
-import ScreenIcon from "ScreenIcon" /* 9667 */;
-import VideoIcon from "VideoIcon" /* 11040 */;
-import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18811 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 18813 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 18814 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 18815 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9355 */;
+import CalendarIcon from "CalendarIcon" /* 9357 */;
+import ScreenIcon from "ScreenIcon" /* 9669 */;
+import VideoIcon from "VideoIcon" /* 11042 */;
+import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18816 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18818 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 18819 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 18820 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;

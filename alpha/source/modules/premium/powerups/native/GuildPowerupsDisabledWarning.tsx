@@ -1,10 +1,10 @@
-// Module ID: 13657
-// Function ID: 13658
+// Module ID: 13659
+// Function ID: 13660
 // Name: GuildPowerupsDisabledWarning
 // Dependencies: [17, 21, 5310, 575, 8176, 5831, 2]
 // Exports: default
 
-// Module 13657 (GuildPowerupsDisabledWarning)
+// Module 13659 (GuildPowerupsDisabledWarning)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;

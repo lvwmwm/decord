@@ -1,15 +1,15 @@
-// Module ID: 9241
-// Function ID: 9242
+// Module ID: 9243
+// Function ID: 9244
 // Name: EditGuildEventModalNavbar
-// Dependencies: [32, 19, 17, 21, 5310, 9236, 1258, 7695, 5831, 1114, 7991, 7992, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 9238, 1258, 7695, 5831, 1114, 7991, 7992, 2]
 // Exports: default
 
-// Module 9241 (EditGuildEventModalNavbar)
+// Module 9243 (EditGuildEventModalNavbar)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7992 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9236 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9238 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,17 +1,17 @@
-// Module ID: 18137
-// Function ID: 18138
+// Module ID: 18140
+// Function ID: 18141
 // Name: UserSettingsDesignSystemAnimatedAsset
-// Dependencies: [32, 19, 17, 21, 18138, 575, 5310, 5831, 5324, 5830, 5845, 7018, 6927, 5740, 18148, 2126, 7782, 1362, 18142, 18143, 7016, 7019, 2]
+// Dependencies: [32, 19, 17, 21, 18141, 575, 5310, 5831, 5324, 5830, 5845, 7018, 6927, 5740, 18151, 2126, 7782, 1362, 18145, 18146, 7016, 7019, 2]
 // Exports: default
 
-// Module 18137 (UserSettingsDesignSystemAnimatedAsset)
+// Module 18140 (UserSettingsDesignSystemAnimatedAsset)
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import TableRadioGroup2 from "TableRadioGroup" /* 7016 */;
 import TableRadioRow from "TableRadioRow" /* 7019 */;
-import valuesAll from "values" /* 18138 */;
+import valuesAll from "values" /* 18141 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -272,7 +272,7 @@ function AnimationPlayground(arg0) {
           closure_1_0(arg0);
         }
       };
-      const tmp2 = asyncRequire(18148, dependencyMap.paths);
+      const tmp2 = asyncRequire(18151, dependencyMap.paths);
       openLazy(tmp2, UserSettingsDesignSystemAnimatedAssetPicker, obj);
     }
   };
@@ -345,9 +345,9 @@ let c10 = "Asset default";
 const UserSettingsDesignSystemAnimatedAssetPicker = "UserSettingsDesignSystemAnimatedAssetPicker";
 let closure_12 = { "100%": "100%", "75%": "75%", "50%": "50%" };
 let closure_13 = { "Fill the width": {}, "Width 50%": { width: "50%" }, "Width 200": { width: 200 }, "Height 120": { height: 120 }, "300 \u00d7 300": { width: 300, height: 300 }, "340 \u00d7 120": { width: 340, height: 120 } };
-let closure_14 = { "Asset's own": "code", "1/1": true, "16/9": null, "4/3": null, "9/16": null };
+let closure_14 = { "Asset's own": "code", "1/1": null, "16/9": null, "4/3": null, "9/16": null };
 let items = ["Asset default", "center", "top", "bottom", "left", "right", "top-left", "top-right", "bottom-left", "bottom-right"];
-let obj = { "Asset default": "code", Transparent: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002313999442970634, "Opaque #5865f2": "t", "Translucent #5865f280": "errorMaps", "Translucent red #ff000080": "\u{1F486}\u{1F3FC}\u200D\u2642\uFE0F", "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
+let obj = { "Asset default": "code", Transparent: null, "Opaque #5865f2": "#5865f2", "Translucent #5865f280": "JaIyFi", "Translucent red #ff000080": "baseColor", "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW };
 let createStyles = createStyles_mod;
 let obj2 = { container: obj3, stage: obj4, greyStage: obj5, measure: { alignItems: "flex-start" }, boxEdge: rect };
 obj3 = { padding: nativeDefault.space.PX_16 };

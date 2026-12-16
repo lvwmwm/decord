@@ -1,13 +1,13 @@
-// Module ID: 19323
-// Function ID: 19324
+// Module ID: 19266
+// Function ID: 19267
 // Name: conjureArchiveRequests
-// Dependencies: [5, 15288, 10935, 1114, 4451, 2]
+// Dependencies: [5, 15290, 10937, 1114, 4451, 2]
 // Exports: describeImportFailure, exportProjectArchive, importProjectArchive
 
-// Module 19323 (conjureArchiveRequests)
+// Module 19266 (conjureArchiveRequests)
 import intl4 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15288 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15290 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ let obj = function _exportProjectArchive() {
     let c5 = 0;
     return (async function(arg0, value) {
       let obj5;
-      let obj8;
+      let obj6;
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -46,13 +46,13 @@ let obj = function _exportProjectArchive() {
               closure_3 = tmp4;
               closure_2 = tmp;
               closure_0 = undefined;
-              const obj4 = { query: obj5 };
+              const obj4 = { query: obj6 };
               c4 = 1;
               c5 = 1;
-              obj5 = { name };
-              const obj6 = { value: obj8.fetchConjureWorker(closure_0, "/agent/export", obj4), done: false };
-              obj8 = conjureWorkerFetch;
-              return obj6;
+              obj6 = { name };
+              const obj7 = { value: obj5.fetchConjureWorker(closure_0, "/agent/export", obj4), done: false };
+              obj5 = conjureWorkerFetch;
+              return obj7;
             }
           } else if (1 === c4) {
             if (arg0 === 1) {
@@ -83,9 +83,9 @@ let obj = function _exportProjectArchive() {
             c5 = 3;
             return { value, done: true };
           }
-        } catch (tmp12) {
+        } catch (tmp16) {
           c5 = 3;
-          throw tmp12;
+          throw tmp16;
         }
       }
     })();

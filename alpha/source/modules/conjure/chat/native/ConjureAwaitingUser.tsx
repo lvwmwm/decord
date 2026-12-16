@@ -1,15 +1,15 @@
-// Module ID: 19230
-// Function ID: 19231
+// Module ID: 19298
+// Function ID: 19299
 // Name: ConjureAwaitingUser
-// Dependencies: [19, 5311, 21, 575, 5310, 19229, 504, 1660, 5857, 2]
+// Dependencies: [19, 5311, 21, 575, 5310, 19297, 504, 1660, 5857, 2]
 // Exports: ConjureAwaitingPulseRing
 
-// Module 19230 (ConjureAwaitingUser)
+// Module 19298 (ConjureAwaitingUser)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import timing_timing from "timing/timing" /* 5857 */;
-import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 19229 */;
+import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 19297 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import createStyles from "createStyles" /* 5310 */;

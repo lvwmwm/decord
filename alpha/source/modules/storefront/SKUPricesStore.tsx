@@ -10,7 +10,7 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import size from "module_2" /* 2 */;
 
-const f94517 = (skuId) => {
+const f94547 = (skuId) => {
   let combined;
   obj = { type: "sku", skuId };
   if ("application" === obj.type) {
@@ -42,7 +42,7 @@ function setPriceIdState(priceId, arg1) {
     const merged1 = Object.assign(obj4);
     const _Object = Object;
     const skuIds = priceId.skuIds;
-    const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94517)));
+    const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94547)));
   }
 }
 function resetStoreState() {
@@ -158,7 +158,7 @@ let obj = {
       const merged1 = Object.assign(obj4);
       const _Object = Object;
       const skuIds = priceId.skuIds;
-      const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94517)));
+      const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94547)));
     }
   },
   SKUS_PRICING_FETCH_SUCCESS: function handleFetchSuccess(arg0) {
@@ -220,7 +220,7 @@ let obj = {
       const merged1 = Object.assign(obj4);
       const _Object = Object;
       const skuIds = priceId.skuIds;
-      const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94517)));
+      const merged2 = Object.assign(Object.fromEntries(skuIds.map(f94547)));
     }
   },
   STOREFRONT_PROMOTION_ID_OVERRIDE_SET: resetStoreState

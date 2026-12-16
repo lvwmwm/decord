@@ -1,14 +1,14 @@
-// Module ID: 18734
-// Function ID: 18735
+// Module ID: 18739
+// Function ID: 18740
 // Name: InterestReviewGamesSheet
-// Dependencies: [32, 19, 17, 21, 5310, 575, 7779, 1114, 2697, 5831, 9536, 18735, 8178, 7011, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 7779, 1114, 2697, 5831, 9538, 18740, 8178, 7011, 2]
 // Exports: default
 
-// Module 18734 (InterestReviewGamesSheet)
+// Module 18739 (InterestReviewGamesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2697 from "module_2697" /* 2697 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9536 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9538 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

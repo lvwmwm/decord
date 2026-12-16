@@ -1,10 +1,10 @@
-// Module ID: 13170
-// Function ID: 13171
+// Module ID: 13172
+// Function ID: 13173
 // Name: AppLauncherNativeUtils
-// Dependencies: [19, 5162, 1390, 1506, 1071, 6800, 5690, 8388, 13171, 8386, 2124, 8378, 2114, 12400, 1417, 12370, 11235, 13176, 7743, 5742, 2]
+// Dependencies: [19, 5162, 1390, 1506, 1071, 6800, 5690, 8388, 13173, 8386, 2124, 8378, 2114, 12402, 1417, 12372, 11237, 13178, 7743, 5742, 2]
 // Exports: getAppLauncherIconSource, getInitialOptionValues, handleApplicationCommandSelected, handleApplicationSelected, handleViewAllSelected, useHandleActivityItemSelected, useLogAppLauncherEmptyStateView
 
-// Module 13170 (AppLauncherNativeUtils)
+// Module 13172 (AppLauncherNativeUtils)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import AssetRegistryDefault from "AssetRegistry" /* 2114 */;
@@ -14,8 +14,8 @@ import HapticUtils from "HapticUtils" /* 5742 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */;
 import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreators" /* 8378 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12400 */;
-import FrecencySection from "FrecencySection" /* 13171 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12402 */;
+import FrecencySection from "FrecencySection" /* 13173 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import UserStore from "UserStore" /* 1390 */;

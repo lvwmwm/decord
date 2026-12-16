@@ -1,10 +1,10 @@
-// Module ID: 15420
-// Function ID: 15421
+// Module ID: 15422
+// Function ID: 15423
 // Name: OneTimeLoginModal
-// Dependencies: [5, 19, 17, 502, 1390, 1071, 1243, 21, 5310, 575, 1635, 1501, 1362, 1259, 5878, 5481, 1100, 5753, 5757, 7044, 1114, 5757, 5979, 10698, 5475, 6027, 15421, 5831, 7393, 2]
+// Dependencies: [5, 19, 17, 502, 1390, 1071, 1243, 21, 5310, 575, 1635, 1501, 1362, 1259, 5878, 5481, 1100, 5753, 5757, 7044, 1114, 5757, 5979, 10700, 5475, 6027, 15423, 5831, 7393, 2]
 // Exports: default
 
-// Module 15420 (OneTimeLoginModal)
+// Module 15422 (OneTimeLoginModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1243 */;
@@ -16,7 +16,7 @@ import useAlertStore from "useAlertStore" /* 5753 */;
 import AlertModal2 from "AlertModal" /* 5757 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7044 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10698 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10700 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -282,7 +282,7 @@ export default function OneTimeLoginModal(token) {
   items6 = [closure_12(tmp11, obj2), ];
   let obj4 = { style: tmp.container, children: items9 };
   let obj5 = { style: tmp.centerContent, children: items7 };
-  let obj6 = { source: token(15421), style: tmp.logo };
+  let obj6 = { source: token(15423), style: tmp.logo };
   const tmp12 = FastImageDefault;
   items7 = [closure_12(tmp12, obj6), ];
   let obj7 = { style: tmp.loadingContainer, children: items8 };

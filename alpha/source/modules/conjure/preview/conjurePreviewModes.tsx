@@ -1,10 +1,10 @@
-// Module ID: 10944
-// Function ID: 10945
+// Module ID: 10946
+// Function ID: 10947
 // Name: conjurePreviewModes
-// Dependencies: [7901, 5490, 10945, 2]
-// Exports: previewBotInstallBlocksMode, previewBotReleasedForLiveApp, previewCapabilitiesFromSurfaces, previewModeAvailability, profileSurfaceAvailability, profileWidgetState, requiresPermissionReview, resolvePreviewMode, showsFramePreview
+// Dependencies: [7901, 5490, 10947, 2]
+// Exports: previewBotInstallBlocksMode, previewCapabilitiesFromSurfaces, previewModeAvailability, profileSurfaceAvailability, profileWidgetState, requiresPermissionReview, resolvePreviewMode, showsFramePreview
 
-// Module 10944 (conjurePreviewModes)
+// Module 10946 (conjurePreviewModes)
 import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7901 */;
 import size from "module_2" /* 2 */;
 
@@ -170,8 +170,4 @@ export function previewBotInstallBlocksMode(activeMode, arg1) {
     tmp = tmp7;
   }
   return tmp;
-}
-export function previewBotReleasedForLiveApp(activeMode, previewReady) {
-  const usesPreviewApp = "bot" === activeMode && previewReady.previewReady && "user" !== previewReady.installScope && previewReady.usesPreviewApp && "live_current" === previewReady.publishState && !previewReady.hasFrame;
-  return usesPreviewApp;
 }

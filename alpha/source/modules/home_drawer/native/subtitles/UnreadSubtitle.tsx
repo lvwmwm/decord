@@ -1,10 +1,10 @@
-// Module ID: 18808
-// Function ID: 18809
+// Module ID: 18813
+// Function ID: 18814
 // Name: UnreadSubtitle
-// Dependencies: [19, 17, 21, 18806, 6825, 6875, 1114, 5831, 2]
+// Dependencies: [19, 17, 21, 18811, 6825, 6875, 1114, 5831, 2]
 // Exports: default
 
-// Module 18808 (UnreadSubtitle)
+// Module 18813 (UnreadSubtitle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Text_Text from "Text/Text" /* 5831 */;

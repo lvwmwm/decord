@@ -1,10 +1,10 @@
-// Module ID: 10924
-// Function ID: 10925
+// Module ID: 10926
+// Function ID: 10927
 // Name: ConjurePublishBlockedSheet
-// Dependencies: [19, 17, 21, 5310, 575, 10922, 5740, 7779, 7722, 5831, 5845, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 10924, 5740, 7779, 7722, 5831, 5845, 2]
 // Exports: default
 
-// Module 10924 (ConjurePublishBlockedSheet)
+// Module 10926 (ConjurePublishBlockedSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
@@ -29,7 +29,7 @@ function ConjurePublishBlockedSheet(onConfirm) {
   onConfirm = onConfirm.onConfirm;
   ({ reason, override } = onConfirm);
   const tmp = closure_7();
-  let obj = onConfirm(10922);
+  let obj = onConfirm(10924);
   const conjurePublishBlockedCopy = obj.getConjurePublishBlockedCopy(reason, override);
   const obj2 = { header: closure_4(onConfirm(7722).BottomSheetTitleHeader, obj3), children: tmp6(tmp7, obj4) };
   const ActionSheet = onConfirm(7779).ActionSheet;

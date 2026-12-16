@@ -1,9 +1,9 @@
-// Module ID: 15876
-// Function ID: 15877
+// Module ID: 15878
+// Function ID: 15879
 // Name: CollectiblesSKUSourceType
 // Dependencies: [2]
 
-// Module 15876 (CollectiblesSKUSourceType)
+// Module 15878 (CollectiblesSKUSourceType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesSKUSourceType.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 9333
-// Function ID: 9334
+// Module ID: 9335
+// Function ID: 9336
 // Name: getDefaultGuildSettingsSection
 // Dependencies: [1071, 2]
 // Exports: getDefaultGuildSettingsSection
 
-// Module 9333 (getDefaultGuildSettingsSection)
+// Module 9335 (getDefaultGuildSettingsSection)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

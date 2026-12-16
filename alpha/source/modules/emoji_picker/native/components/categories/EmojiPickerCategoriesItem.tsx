@@ -1,9 +1,9 @@
-// Module ID: 11256
-// Function ID: 11257
+// Module ID: 11258
+// Function ID: 11259
 // Name: EmojiPickerCategoriesItem
-// Dependencies: [32, 19, 17, 6191, 1071, 21, 5310, 575, 1660, 5857, 6766, 1713, 6936, 6778, 11257, 6890, 2]
+// Dependencies: [32, 19, 17, 6191, 1071, 21, 5310, 575, 1660, 5857, 6766, 1713, 6936, 6778, 11259, 6890, 2]
 
-// Module 11256 (EmojiPickerCategoriesItem)
+// Module 11258 (EmojiPickerCategoriesItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
@@ -76,7 +76,7 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
   let tmp7;
   let tmp8;
   let tmp9;
-  const f101481 = () => categoryIndexActive.get() === index;
+  const f101513 = () => categoryIndexActive.get() === index;
   category = category.category;
   const categoryIndexActive = category.categoryIndexActive;
   const handlePressCategory = category.handlePressCategory;
@@ -122,8 +122,8 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
   EmojiPickerCategoriesItemTsx1.__initData = tmp5;
   let obj = react;
   const animatedStyle = useAnimatedStyle(EmojiPickerCategoriesItemTsx1);
-  [tmp14, tmp15] = react.useState(f101481);
-  _slicedToArray(react.useState(f101481), 2);
+  [tmp14, tmp15] = react.useState(f101513);
+  _slicedToArray(react.useState(f101513), 2);
   const items2 = [closure_12, categoryIndexActive, index];
   c0 = undefined;
   c1 = undefined;
@@ -177,7 +177,7 @@ const memoResult = react.memo(function EmojiPickerCategoriesItem(category) {
     tmp25Result = tmp25(tmp28Result, obj4);
   } else {
     const obj5 = { id: category.id };
-    tmp25Result = tmp25(tmp28(11257), obj5);
+    tmp25Result = tmp25(tmp28(11259), obj5);
   }
   items8 = [tmp25Result, ];
   if (locked) {

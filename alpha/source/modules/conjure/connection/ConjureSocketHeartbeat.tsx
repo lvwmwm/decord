@@ -1,9 +1,9 @@
-// Module ID: 15299
-// Function ID: 15300
+// Module ID: 15301
+// Function ID: 15302
 // Name: ConjureSocketHeartbeat
 // Dependencies: [2]
 
-// Module 15299 (ConjureSocketHeartbeat)
+// Module 15301 (ConjureSocketHeartbeat)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureSocketHeartbeat.tsx");

@@ -1,9 +1,9 @@
-// Module ID: 16195
-// Function ID: 16196
+// Module ID: 16197
+// Function ID: 16198
 // Name: SentryTelemetry
 // Dependencies: [2132, 2133, 2]
 
-// Module 16195 (SentryTelemetry)
+// Module 16197 (SentryTelemetry)
 import TelemetryRingNative2 from "TelemetryRingNative" /* 2133 */;
 import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2132 */;
 import size from "module_2" /* 2 */;

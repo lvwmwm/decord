@@ -1,9 +1,9 @@
-// Module ID: 10701
-// Function ID: 10702
+// Module ID: 10703
+// Function ID: 10704
 // Name: UserRow
-// Dependencies: [5, 19, 17, 5311, 2172, 9901, 5162, 5692, 5252, 9104, 1071, 21, 1362, 5310, 575, 8089, 38, 10702, 6707, 6021, 10703, 10704, 8092, 9902, 504, 1189, 5831, 5365, 10708, 7737, 10016, 1114, 10729, 10730, 6950, 5845, 2161, 9192, 6866, 5882, 2126, 10732, 10733, 10221, 6804, 8548, 6617, 9448, 10547, 9378, 10735, 9459, 10736, 6926, 10755, 6927, 2]
+// Dependencies: [5, 19, 17, 5311, 2172, 9903, 5162, 5692, 5252, 9106, 1071, 21, 1362, 5310, 575, 8089, 38, 10704, 6707, 6021, 10705, 10706, 8092, 9904, 504, 1189, 5831, 5365, 10710, 7737, 10018, 1114, 10731, 10732, 6950, 5845, 2161, 9194, 6866, 5882, 2126, 10734, 10735, 10223, 6804, 8548, 6617, 9450, 10549, 9380, 10737, 9461, 10738, 6926, 10757, 6927, 2]
 
-// Module 10701 (UserRow)
+// Module 10703 (UserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,21 +18,21 @@ import ChatIcon from "ChatIcon" /* 6866 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6950 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9192 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9902 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10221 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10703 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10704 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10708 */;
-import ActionButtonDefault from "ActionButton" /* 10729 */;
-import XLargeIcon from "XLargeIcon" /* 10730 */;
-import CrownIcon2 from "CrownIcon" /* 10733 */;
+import UserRowConstants from "UserRowConstants" /* 9106 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9194 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9904 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10223 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10705 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10706 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10710 */;
+import ActionButtonDefault from "ActionButton" /* 10731 */;
+import XLargeIcon from "XLargeIcon" /* 10732 */;
+import CrownIcon2 from "CrownIcon" /* 10735 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9901 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9903 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;

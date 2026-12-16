@@ -1,14 +1,14 @@
-// Module ID: 17672
-// Function ID: 17673
+// Module ID: 17675
+// Function ID: 17676
 // Name: EmojiSmilingFaceWithHornsIcon
-// Dependencies: [19, 21, 575, 6026, 17673, 2]
+// Dependencies: [19, 21, 575, 6026, 17676, 2]
 // Exports: EmojiSmilingFaceWithHornsIcon
 
-// Module 17672 (EmojiSmilingFaceWithHornsIcon)
+// Module 17675 (EmojiSmilingFaceWithHornsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 17673 */;
+import AssetRegistry from "AssetRegistry" /* 17676 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

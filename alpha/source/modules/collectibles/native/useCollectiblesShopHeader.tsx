@@ -1,13 +1,12 @@
-// Module ID: 18200
-// Function ID: 18201
+// Module ID: 18203
+// Function ID: 18204
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1390, 1073, 1071, 6176, 8866, 21, 5310, 575, 13269, 5831, 1114, 504, 18201, 9634, 9804, 17167, 8424, 7764, 7706, 1259, 5740, 9809, 6179, 5878, 5882, 18202, 10526, 8178, 7492, 8862, 10129, 18212, 1507, 2]
+// Dependencies: [19, 17, 1390, 1073, 1071, 6176, 8866, 21, 5310, 575, 13271, 5831, 1114, 504, 18204, 9636, 9806, 17170, 8424, 7764, 7706, 1259, 5740, 9811, 6179, 5878, 5882, 18205, 10528, 8178, 7492, 8862, 10131, 18216, 1507, 2]
 // Exports: default
 
-// Module 18200 (useCollectiblesShopHeader)
+// Module 18203 (useCollectiblesShopHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Text_Text from "Text/Text" /* 5831 */;
@@ -16,9 +15,11 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 58
 import QuestConstants from "QuestConstants" /* 6176 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import Constants2 from "Constants" /* 8866 */;
-import ShopIcon from "ShopIcon" /* 13269 */;
+import ShopIcon from "ShopIcon" /* 13271 */;
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18205 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
+import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -26,27 +27,30 @@ import size from "module_2" /* 2 */;
 
 let navigation;
 
-let closure_12;
+let c10;
+let c9;
+let closure_14;
+let map1;
 let metroImportAll;
 let metroImportDefault;
+let metroRequire;
 let obj2;
 let obj3;
 let tmp;
-let unpackModuleId;
 const CheckmarkSmallIcon3 = tmp(7706);
 function CollectiblesShopHeaderTitle(currentScreen) {
   let items;
   let stringResult;
   currentScreen = currentScreen.currentScreen;
-  const tmp = closure_13();
+  const tmp = closure_15();
   const obj = { style: tmp.headerTitleContainer, children: items };
-  items = [unpackModuleId(ShopIcon.ShopIcon, { size: "md", color: "icon-strong" }), ];
+  items = [map1(ShopIcon.ShopIcon, { size: "md", color: "icon-strong" }), ];
   const obj2 = { variant: "heading-md/semibold", color: "mobile-text-heading-primary", maxFontSizeMultiplier: 2, lineClamp: 1, style: tmp.headerTitle, children: stringResult };
   const Heading = Text_Text.Heading;
-  const tmp2 = authStore2;
+  const tmp2 = gesture;
   const tmp3 = View;
-  const tmp4 = unpackModuleId;
-  if (currentScreen === constants.ORBS) {
+  const tmp4 = map1;
+  if (currentScreen === metroRequire.ORBS) {
     const intl2 = tmp5(1114).intl;
     stringResult = intl2.string(tmp5(1114).t.ElYQFS);
   } else {
@@ -63,27 +67,28 @@ function CollectiblesShopHeaderRight(currentScreen) {
   let intl3;
   let isOrbchievementsEnabled;
   currentScreen = currentScreen.currentScreen;
-  let balance;
-  let id;
+  const sessionId = currentScreen.sessionId;
+  let isMobileShopSearchEnabled;
+  let memo;
   let callback1;
   let tmp2 = currentScreen;
-  let tmp3 = balance;
-  let tmp = closure_13();
-  let obj = currentScreen(balance[13]);
-  let items = [id];
-  const stateFromStores = obj.useStateFromStores(items, () => id.getCurrentUser(), []);
-  let obj2 = currentScreen(balance[14]);
-  const isMobileShopSearchEnabled = obj2.useIsMobileShopSearchEnabled("collectibles_shop_header");
-  let obj3 = currentScreen(balance[15]);
-  balance = obj3.useFetchVirtualCurrencyBalance().balance;
-  let obj4 = currentScreen(balance[16]);
+  let tmp3 = isMobileShopSearchEnabled;
+  let tmp = closure_15();
+  let obj = currentScreen(isMobileShopSearchEnabled[13]);
+  let items = [memo];
+  const stateFromStores = obj.useStateFromStores(items, () => memo.getCurrentUser(), []);
+  let obj2 = currentScreen(isMobileShopSearchEnabled[14]);
+  isMobileShopSearchEnabled = obj2.useIsMobileShopSearchEnabled("collectibles_shop_header");
+  let obj3 = currentScreen(isMobileShopSearchEnabled[15]);
+  const balance = obj3.useFetchVirtualCurrencyBalance().balance;
+  let obj4 = currentScreen(isMobileShopSearchEnabled[16]);
   const isEligibleForQuests = obj4.getIsEligibleForQuests();
-  let obj5 = currentScreen(balance[17]);
+  let obj5 = currentScreen(isMobileShopSearchEnabled[17]);
   const orbBalanceEntrypoint = obj5.useOrbBalanceEntrypoint({ location: "MobileCollectiblesShopHeader" });
   const openBalanceWidgetActionSheet = orbBalanceEntrypoint.openBalanceWidgetActionSheet;
   const items1 = [currentScreen];
   ({ isOrbchievementsEnabled, hasUnreadUpdate } = orbBalanceEntrypoint);
-  const memo = openBalanceWidgetActionSheet.useMemo(() => {
+  memo = balance.useMemo(() => {
     let CheckmarkSmallIcon;
     let CheckmarkSmallIcon1;
     let CheckmarkSmallIcon2;
@@ -94,18 +99,18 @@ function CollectiblesShopHeaderRight(currentScreen) {
       label: intl.string(intl4.t["xNiB/O"]),
       action() {
         let items;
-        const obj = { analyticsLocations: items, analyticsSource: isMobileShopSearchEnabled(balance[19]).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM, screen: constants.FEATURED_PAGE };
-        const openCollectiblesShopMobile = currentScreen(balance[18]).openCollectiblesShopMobile;
+        const obj = { analyticsLocations: items, analyticsSource: sessionId(isMobileShopSearchEnabled[19]).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM, screen: constants.FEATURED_PAGE };
+        const openCollectiblesShopMobile = currentScreen(isMobileShopSearchEnabled[18]).openCollectiblesShopMobile;
         items = [];
-        currentScreen(balance[18]);
-        items[0] = isMobileShopSearchEnabled(balance[19]).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM;
+        currentScreen(isMobileShopSearchEnabled[18]);
+        items[0] = sessionId(isMobileShopSearchEnabled[19]).COLLECTIBLES_SHOP_MOBILE_FEATURED_PAGE_MENU_ITEM;
         const result = openCollectiblesShopMobile(obj);
       },
       trailingIndicator: CheckmarkSmallIcon
     };
     intl = intl4.intl;
     CheckmarkSmallIcon = undefined;
-    if (currentScreen === callback1.FEATURED_PAGE) {
+    if (currentScreen === metroRequire.FEATURED_PAGE) {
       CheckmarkSmallIcon = CheckmarkSmallIcon3.CheckmarkSmallIcon;
     }
     let items = [obj, , ];
@@ -113,18 +118,18 @@ function CollectiblesShopHeaderRight(currentScreen) {
       label: intl2.string(intl4.t.RSyoZu),
       action() {
         let items;
-        const obj = { analyticsLocations: items, analyticsSource: isMobileShopSearchEnabled(balance[19]).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM, screen: constants.SHOP_ALL };
-        const openCollectiblesShopMobile = currentScreen(balance[18]).openCollectiblesShopMobile;
+        const obj = { analyticsLocations: items, analyticsSource: sessionId(isMobileShopSearchEnabled[19]).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM, screen: constants.SHOP_ALL };
+        const openCollectiblesShopMobile = currentScreen(isMobileShopSearchEnabled[18]).openCollectiblesShopMobile;
         items = [];
-        currentScreen(balance[18]);
-        items[0] = isMobileShopSearchEnabled(balance[19]).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM;
+        currentScreen(isMobileShopSearchEnabled[18]);
+        items[0] = sessionId(isMobileShopSearchEnabled[19]).COLLECTIBLES_SHOP_MOBILE_SHOP_ALL_MENU_ITEM;
         const result = openCollectiblesShopMobile(obj);
       },
       trailingIndicator: CheckmarkSmallIcon1
     };
     intl2 = intl4.intl;
     CheckmarkSmallIcon1 = undefined;
-    if (currentScreen === callback1.SHOP_ALL) {
+    if (currentScreen === metroRequire.SHOP_ALL) {
       CheckmarkSmallIcon1 = CheckmarkSmallIcon3.CheckmarkSmallIcon;
     }
     items[1] = obj2;
@@ -132,26 +137,26 @@ function CollectiblesShopHeaderRight(currentScreen) {
       label: intl3.string(intl4.t.fG3RIg),
       action() {
         let items;
-        const obj = { analyticsLocations: items, analyticsSource: isMobileShopSearchEnabled(balance[19]).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM, screen: constants.ORBS };
-        const openCollectiblesShopMobile = currentScreen(balance[18]).openCollectiblesShopMobile;
+        const obj = { analyticsLocations: items, analyticsSource: sessionId(isMobileShopSearchEnabled[19]).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM, screen: constants.ORBS };
+        const openCollectiblesShopMobile = currentScreen(isMobileShopSearchEnabled[18]).openCollectiblesShopMobile;
         items = [];
-        currentScreen(balance[18]);
-        items[0] = isMobileShopSearchEnabled(balance[19]).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM;
+        currentScreen(isMobileShopSearchEnabled[18]);
+        items[0] = sessionId(isMobileShopSearchEnabled[19]).COLLECTIBLES_SHOP_MOBILE_ORBS_MENU_ITEM;
         const result = openCollectiblesShopMobile(obj);
       },
       trailingIndicator: CheckmarkSmallIcon2
     };
     intl3 = intl4.intl;
     CheckmarkSmallIcon2 = undefined;
-    if (currentScreen === callback1.ORBS) {
+    if (currentScreen === metroRequire.ORBS) {
       CheckmarkSmallIcon2 = CheckmarkSmallIcon3.CheckmarkSmallIcon;
     }
     items[2] = obj3;
     return items;
   }, items1);
   const items2 = [balance, currentScreen, openBalanceWidgetActionSheet];
-  id = undefined;
-  const callback = openBalanceWidgetActionSheet.useCallback(() => {
+  let id;
+  const callback = balance.useCallback(() => {
     let COLLECTIBLES_SHOP;
     let intl;
     let intl2;
@@ -161,13 +166,13 @@ function CollectiblesShopHeaderRight(currentScreen) {
     obj2 = {
       buttonText: intl.string(intl4.t.SymzJC),
       onButtonPress() {
-        const obj = isMobileShopSearchEnabled(balance[21]);
-        const obj2 = { type: "GO_TO_QUEST_HOME", source: isMobileShopSearchEnabled(balance[19]).COLLECTIBLES_SHOP, balance };
+        const obj = sessionId(isMobileShopSearchEnabled[21]);
+        const obj2 = { type: "GO_TO_QUEST_HOME", source: sessionId(isMobileShopSearchEnabled[19]).COLLECTIBLES_SHOP, balance };
         obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, obj2);
-        const obj3 = isMobileShopSearchEnabled(balance[22]);
+        const obj3 = sessionId(isMobileShopSearchEnabled[22]);
         obj3.hideActionSheet();
-        const obj4 = currentScreen(balance[23]);
-        const obj5 = { mergeExistingRoutes: true, filter: constants2.VIRTUAL_CURRENCY, fromContent: currentScreen(balance[24]).QuestContent.ORBS_BALANCE_MENU };
+        const obj4 = currentScreen(isMobileShopSearchEnabled[23]);
+        const obj5 = { mergeExistingRoutes: true, filter: constants2.VIRTUAL_CURRENCY, fromContent: currentScreen(isMobileShopSearchEnabled[24]).QuestContent.ORBS_BALANCE_MENU };
         obj4.openQuestHome(obj5);
       }
     };
@@ -175,19 +180,19 @@ function CollectiblesShopHeaderRight(currentScreen) {
     obj3 = {
       buttonText: intl2.string(intl4.t["/g10LC"]),
       onButtonPress() {
-        const obj = isMobileShopSearchEnabled(balance[21]);
-        const obj2 = { type: "GO_BACK", source: isMobileShopSearchEnabled(balance[19]).COLLECTIBLES_SHOP, balance };
+        const obj = sessionId(isMobileShopSearchEnabled[21]);
+        const obj2 = { type: "GO_BACK", source: sessionId(isMobileShopSearchEnabled[19]).COLLECTIBLES_SHOP, balance };
         obj.track(constants.ORB_BALANCE_ACTION_SHEET_ACTION, obj2);
-        const obj3 = isMobileShopSearchEnabled(balance[22]);
+        const obj3 = sessionId(isMobileShopSearchEnabled[22]);
         obj3.hideActionSheet();
       }
     };
     intl2 = intl4.intl;
     const tmp = openBalanceWidgetActionSheet;
-    if (currentScreen === callback1.ORBS) {
-      COLLECTIBLES_SHOP = metroImportAll.SHOP_ORBS_TAB;
+    if (currentScreen === metroRequire.ORBS) {
+      COLLECTIBLES_SHOP = constants2.SHOP_ORBS_TAB;
     } else {
-      COLLECTIBLES_SHOP = metroImportAll.COLLECTIBLES_SHOP;
+      COLLECTIBLES_SHOP = constants2.COLLECTIBLES_SHOP;
     }
     tmp(obj);
   }, items2);
@@ -200,7 +205,7 @@ function CollectiblesShopHeaderRight(currentScreen) {
     if (null != id) {
       const obj2 = { cta_name: "wishlist header button", page_type: currentScreen };
       const obj = AnalyticsUtilsDefault;
-      obj.track(metroImportDefault.COLLECTIBLES_SHOP_ELEMENT_CLICKED, obj2);
+      obj.track(constants.COLLECTIBLES_SHOP_ELEMENT_CLICKED, obj2);
       const obj3 = ModalActionCreatorsDefault;
       obj3.popAll();
       const obj4 = { userId: tmp, sourceAnalyticsLocations: items, initialSection: UserProfileSections.WISHLIST };
@@ -210,22 +215,27 @@ function CollectiblesShopHeaderRight(currentScreen) {
       tmp8(obj4);
     }
   }, items3);
-  const items4 = [id, isMobileShopSearchEnabled, memo, callback1];
+  const items4 = [currentScreen, sessionId];
+  const items5 = [id, isMobileShopSearchEnabled, memo, callback1];
   const callback2 = obj6.useCallback(() => {
-    const obj = isMobileShopSearchEnabled(balance[27]);
-    obj.open();
-  }, []);
+    const obj = AnalyticsUtilsDefault;
+    const obj2 = { collectibles_shop_session_id: sessionId, cta_name: metroImportDefault.SEARCH_ICON, page_type: currentScreen, tile_type: metroImportAll.SEARCH };
+    obj.track(constants.COLLECTIBLES_SHOP_ELEMENT_CLICKED, obj2);
+    const obj3 = CollectiblesShopSearchActionCreatorsDefault;
+    const obj4 = { shopSessionId: sessionId };
+    obj3.open(obj4);
+  }, items4);
   const obj7 = { style: tmp.headerRightContainer, children: null };
   if (!isEligibleForQuests) {
     let tmp16;
     let tmp17;
     let tmp16Result;
     if (!isOrbchievementsEnabled) {
-      tmp16 = closure_11;
+      tmp16 = closure_13;
       const obj8 = { balance };
-      tmp17 = closure_11(tmp2(tmp3[28]).BalanceWidgetPill, obj8);
+      tmp17 = closure_13(tmp2(tmp3[28]).BalanceWidgetPill, obj8);
     }
-    const items5 = [tmp17, , ];
+    const items6 = [tmp17, , ];
     if (isMobileShopSearchEnabled) {
       const obj9 = { accessibilityLabel: intl2.string(tmp2(tmp3[12]).t["5h0QOP"]), variant: "tertiary", size: "sm", icon: tmp16(tmp2(tmp3[30]).MagnifyingGlassIcon, { size: "sm", color: "redesign-button-tertiary-text" }), onPress: callback2 };
       const IconButton2 = tmp2(tmp3[29]).IconButton;
@@ -240,7 +250,7 @@ function CollectiblesShopHeaderRight(currentScreen) {
         tmp16Result = tmp16(IconButton, obj10);
       }
     }
-    items5[1] = tmp16Result;
+    items6[1] = tmp16Result;
     const obj11 = {
       items: tmp13,
       align: "below",
@@ -250,34 +260,34 @@ function CollectiblesShopHeaderRight(currentScreen) {
           let intl;
           ref = ref.ref;
           const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-          const obj = { ref, variant: "tertiary", accessibilityLabel: intl.string(currentScreen(balance[12]).t.nSFuC0), size: "sm", icon: closure_1_11(currentScreen(balance[33]).MenuIcon, { size: "sm", color: "redesign-button-tertiary-text" }) };
-          const IconButton = currentScreen(balance[29]).IconButton;
+          const obj = { ref, variant: "tertiary", accessibilityLabel: intl.string(currentScreen(isMobileShopSearchEnabled[12]).t.nSFuC0), size: "sm", icon: closure_1_13(currentScreen(isMobileShopSearchEnabled[33]).MenuIcon, { size: "sm", color: "redesign-button-tertiary-text" }) };
+          const IconButton = currentScreen(isMobileShopSearchEnabled[29]).IconButton;
           const merged1 = Object.assign(merged);
-          intl = currentScreen(balance[12]).intl;
-          return closure_1_11(IconButton, obj);
+          intl = currentScreen(isMobileShopSearchEnabled[12]).intl;
+          return closure_1_13(IconButton, obj);
         }
     };
     const ContextMenu = tmp2(tmp3[32]).ContextMenu;
     intl3 = tmp2(tmp3[12]).intl;
-    items5[2] = tmp16(ContextMenu, obj11, currentScreen);
-    obj7.children = items5;
+    items6[2] = tmp16(ContextMenu, obj11, currentScreen);
+    obj7.children = items6;
     return tmp14(tmp15, obj7);
   }
-  tmp17 = closure_11(tmp2(tmp3[28]).BalanceWidgetPillButton, { balance, onPress: callback, showNotificationBadge: hasUnreadUpdate });
-  tmp16 = closure_11;
+  tmp17 = closure_13(tmp2(tmp3[28]).BalanceWidgetPillButton, { balance, onPress: callback, showNotificationBadge: hasUnreadUpdate });
+  tmp16 = closure_13;
 }
 const View = react_native.View;
-const constants = CollectiblesShopConstants.CollectiblesMobileShopScreen;
-({ AnalyticEvents: metroImportDefault, AnalyticsPages: metroImportAll } = Constants);
+({ CollectiblesMobileShopScreen: metroRequire, CollectiblesSearchBarCTAName: metroImportDefault, CollectiblesSearchBarTileType: metroImportAll } = CollectiblesShopConstants);
+({ AnalyticEvents: c9, AnalyticsPages: c10 } = Constants);
 const RewardFilterTypes = QuestConstants.RewardFilterTypes;
 const UserProfileSections = Constants2.UserProfileSections;
-({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
+({ jsx: map1, jsxs: closure_14 } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { headerTitleContainer: obj2, headerTitle: { flexShrink: 1 }, headerRightContainer: obj3 };
 obj2 = { width: "100%", flexDirection: "row", alignItems: "center", marginTop: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 createStyles = createStyles.createStyles;
 obj3 = { flexDirection: "row", justifyContent: "flex-end", alignItems: "center", gap: nativeDefault.space.PX_8, marginTop: nativeDefault.space.PX_8 };
-let closure_13 = createStyles(obj);
+let closure_15 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/collectibles/native/useCollectiblesShopHeader.tsx");
 
 export default function useCollectiblesShopHeader() {
@@ -286,18 +296,20 @@ export default function useCollectiblesShopHeader() {
     obj = {};
   }
   const currentScreen = obj.currentScreen;
-  const obj2 = currentScreen(1507);
+  const sessionId = obj.sessionId;
+  navigation = undefined;
+  const obj2 = currentScreen(navigation[34]);
   navigation = obj2.useNavigation();
-  const items = [navigation, currentScreen];
+  const items = [navigation, currentScreen, sessionId];
   const layoutEffect = react.useLayoutEffect(() => {
     let obj = {
       headerTitle() {
         const obj = { currentScreen };
-        return closure_2_11(CollectiblesShopHeaderTitle, obj);
+        return closure_2_13(CollectiblesShopHeaderTitle, obj);
       },
       headerRight() {
-        const obj = { currentScreen };
-        return closure_2_11(CollectiblesShopHeaderRight, obj);
+        const obj = { currentScreen, sessionId };
+        return closure_2_13(CollectiblesShopHeaderRight, obj);
       }
     };
     navigation.setOptions(obj);

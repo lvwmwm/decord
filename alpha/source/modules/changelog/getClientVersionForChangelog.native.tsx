@@ -1,11 +1,11 @@
-// Module ID: 20480
-// Function ID: 20481
+// Module ID: 20485
+// Function ID: 20486
 // Name: react-native
-// Dependencies: [20481, 2]
+// Dependencies: [20486, 2]
 // Exports: getClientVersionForChangelog
 
-// Module 20480 (react-native)
-import react_native from "react-native" /* 20481 */;
+// Module 20485 (react-native)
+import react_native from "react-native" /* 20486 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/changelog/getClientVersionForChangelog.native.tsx");

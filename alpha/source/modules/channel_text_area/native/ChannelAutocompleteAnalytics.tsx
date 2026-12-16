@@ -1,10 +1,10 @@
-// Module ID: 13484
-// Function ID: 13485
+// Module ID: 13486
+// Function ID: 13487
 // Name: ChannelAutocompleteAnalytics
 // Dependencies: [1071, 1259, 5690, 2]
 // Exports: iOSTrackAutocompleteOpen, iOSTrackAutocompleteSelect
 
-// Module 13484 (ChannelAutocompleteAnalytics)
+// Module 13486 (ChannelAutocompleteAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;

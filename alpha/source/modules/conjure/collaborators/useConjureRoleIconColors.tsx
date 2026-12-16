@@ -1,12 +1,12 @@
-// Module ID: 19390
-// Function ID: 19391
+// Module ID: 19394
+// Function ID: 19395
 // Name: useConjureRoleIconColors
-// Dependencies: [19, 5311, 504, 19391, 671, 2]
+// Dependencies: [19, 5311, 504, 19395, 671, 2]
 // Exports: default
 
-// Module 19390 (useConjureRoleIconColors)
+// Module 19394 (useConjureRoleIconColors)
 import _modDef671 from "module_671" /* 671 */;
-import conjureRoleDisplayColor2 from "conjureRoleDisplayColor" /* 19391 */;
+import conjureRoleDisplayColor2 from "conjureRoleDisplayColor" /* 19395 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import size from "module_2" /* 2 */;

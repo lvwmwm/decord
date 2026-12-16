@@ -1,14 +1,14 @@
-// Module ID: 17510
-// Function ID: 17511
+// Module ID: 17513
+// Function ID: 17514
 // Name: GuildRoleSubscriptionEmojiGallery
-// Dependencies: [19, 21, 11253, 5830, 17511, 2]
+// Dependencies: [19, 21, 11255, 5830, 17514, 2]
 // Exports: default
 
-// Module 17510 (GuildRoleSubscriptionEmojiGallery)
+// Module 17513 (GuildRoleSubscriptionEmojiGallery)
 import Fragment from "Fragment" /* 21 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
-import chunkDefault from "chunk" /* 11253 */;
-import EmojiIconDefault from "EmojiIcon" /* 17511 */;
+import chunkDefault from "chunk" /* 11255 */;
+import EmojiIconDefault from "EmojiIcon" /* 17514 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

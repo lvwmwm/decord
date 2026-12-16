@@ -1,10 +1,10 @@
-// Module ID: 18033
-// Function ID: 18034
+// Module ID: 18036
+// Function ID: 18037
 // Name: DevToolsAccountLinkingScreen
 // Dependencies: [32, 19, 17, 2172, 7679, 5174, 5342, 21, 5310, 575, 504, 7745, 1635, 7743, 7740, 7018, 6927, 5831, 7040, 5845, 6027, 2]
 // Exports: default
 
-// Module 18033 (DevToolsAccountLinkingScreen)
+// Module 18036 (DevToolsAccountLinkingScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

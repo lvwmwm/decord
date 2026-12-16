@@ -1,23 +1,24 @@
-// Module ID: 18203
-// Function ID: 18204
+// Module ID: 18206
+// Function ID: 18207
 // Name: CollectiblesShopSearchModal
-// Dependencies: [19, 21, 18201, 18202, 18204, 2]
+// Dependencies: [19, 21, 18204, 18205, 18207, 2]
 // Exports: default
 
-// Module 18203 (CollectiblesShopSearchModal)
+// Module 18206 (CollectiblesShopSearchModal)
 import Fragment from "Fragment" /* 21 */;
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18202 */;
-import CollectiblesShopSearchDefault from "CollectiblesShopSearch" /* 18204 */;
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18205 */;
+import CollectiblesShopSearchDefault from "CollectiblesShopSearch" /* 18207 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopSearchModal.tsx");
 
-export default function _default() {
+export default function _default(shopSessionId) {
   let isMobileShopSearchEnabled;
+  shopSessionId = shopSessionId.shopSessionId;
   let tmp = dependencyMap;
-  let obj = isMobileShopSearchEnabled(18201);
+  let obj = isMobileShopSearchEnabled(18204);
   isMobileShopSearchEnabled = obj.useIsMobileShopSearchEnabled("collectibles_shop_search_screen", { autoTrackExposure: false });
   const items = [isMobileShopSearchEnabled];
   const effect = react.useEffect(() => {
@@ -29,7 +30,7 @@ export default function _default() {
   }, items);
   let tmp4 = null;
   if (isMobileShopSearchEnabled) {
-    tmp4 = jsx(CollectiblesShopSearchDefault, {});
+    tmp4 = jsx(CollectiblesShopSearchDefault, { shopSessionId });
   }
   return tmp4;
 };

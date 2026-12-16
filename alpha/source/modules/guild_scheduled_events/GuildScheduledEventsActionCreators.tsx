@@ -1,15 +1,15 @@
-// Module ID: 9235
-// Function ID: 9236
+// Module ID: 9237
+// Function ID: 9238
 // Name: GuildScheduledEventsActionCreators
-// Dependencies: [5, 502, 5941, 5167, 1071, 1288, 6144, 1100, 9236, 6061, 572, 9238, 9239, 9240, 11, 2]
+// Dependencies: [5, 502, 5941, 5167, 1071, 1288, 6144, 1100, 9238, 6061, 572, 9240, 9241, 9242, 11, 2]
 
-// Module 9235 (GuildScheduledEventsActionCreators)
+// Module 9237 (GuildScheduledEventsActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1100 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9236 */;
-import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9239 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9238 */;
+import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9241 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;

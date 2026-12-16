@@ -1,9 +1,9 @@
-// Module ID: 13678
-// Function ID: 13679
+// Module ID: 13680
+// Function ID: 13681
 // Name: GuildBoostingMarketingConstants
 // Dependencies: [1071, 1392, 1114, 2]
 
-// Module 13678 (GuildBoostingMarketingConstants)
+// Module 13680 (GuildBoostingMarketingConstants)
 import intl3 from "intl" /* 1114 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;

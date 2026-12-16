@@ -1,14 +1,14 @@
-// Module ID: 9847
-// Function ID: 9848
+// Module ID: 9849
+// Function ID: 9850
 // Name: withFallbacks
-// Dependencies: [32, 5162, 6167, 1071, 9841, 9845, 9846, 2]
+// Dependencies: [32, 5162, 6167, 1071, 9843, 9847, 9848, 2]
 // Exports: withFallbacks
 
-// Module 9847 (withFallbacks)
+// Module 9849 (withFallbacks)
 import Constants from "Constants" /* 1071 */;
-import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9841 */;
-import isReadableChannel from "isReadableChannel" /* 9845 */;
-import isLimitedChannel from "isLimitedChannel" /* 9846 */;
+import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9843 */;
+import isReadableChannel from "isReadableChannel" /* 9847 */;
+import isLimitedChannel from "isLimitedChannel" /* 9848 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import SortedGuildStore from "SortedGuildStore" /* 6167 */;

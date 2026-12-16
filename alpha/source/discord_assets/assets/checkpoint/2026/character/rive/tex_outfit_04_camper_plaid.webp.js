@@ -1,8 +1,8 @@
-// Module ID: 12908
-// Function ID: 12909
+// Module ID: 12910
+// Function ID: 12911
 // Dependencies: [2]
 
-// Module 12908
+// Module 12910
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_04_camper_plaid.webp.js");

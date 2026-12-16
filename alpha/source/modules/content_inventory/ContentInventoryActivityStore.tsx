@@ -1,9 +1,9 @@
-// Module ID: 15748
-// Function ID: 15749
+// Module ID: 15750
+// Function ID: 15751
 // Name: ContentInventoryActivityStore
-// Dependencies: [5162, 5692, 5511, 9063, 8777, 8781, 9082, 5693, 8890, 8889, 12, 504, 572, 2]
+// Dependencies: [5162, 5692, 5511, 9063, 8777, 8781, 9084, 5693, 8890, 8889, 12, 504, 572, 2]
 
-// Module 15748 (ContentInventoryActivityStore)
+// Module 15750 (ContentInventoryActivityStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,7 +12,7 @@ import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8777 */;
 import utils from "utils" /* 8781 */;
 import matchUtils from "matchUtils" /* 8889 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8890 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9082 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9084 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
 import VoiceStateStore from "VoiceStateStore" /* 5511 */;
@@ -33,7 +33,7 @@ function getMatchingActivity(author_type) {
     let tmpResult = tmp(8781);
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(9082).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(9084).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           let result;

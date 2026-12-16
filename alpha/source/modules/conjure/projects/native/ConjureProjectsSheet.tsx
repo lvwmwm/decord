@@ -1,10 +1,10 @@
-// Module ID: 14730
-// Function ID: 14731
+// Module ID: 14732
+// Function ID: 14733
 // Name: ConjureProjectsSheet
-// Dependencies: [32, 19, 21, 5310, 575, 14731, 1635, 9805, 5840, 7884, 7779, 7722, 1114, 4451, 8178, 10977, 7066, 7491, 7018, 6927, 10963, 10941, 14734, 2]
+// Dependencies: [32, 19, 21, 5310, 575, 14733, 1635, 9807, 5840, 7884, 7779, 7722, 1114, 4451, 8178, 10979, 7066, 7491, 7018, 6927, 10965, 10943, 14736, 2]
 // Exports: default
 
-// Module 14730 (ConjureProjectsSheet)
+// Module 14732 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
@@ -13,12 +13,12 @@ import useMountEffectDefault from "useMountEffect" /* 5840 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7722 */;
 import ActionSheet2 from "ActionSheet" /* 7779 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9805 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10941 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 10963 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10977 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14731 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14734 */;
+import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9807 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10943 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 10965 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10979 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14733 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14736 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

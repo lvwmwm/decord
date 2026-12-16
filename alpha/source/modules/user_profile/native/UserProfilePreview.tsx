@@ -1,7 +1,7 @@
 // Module ID: 8958
 // Function ID: 8959
 // Name: UserProfilePreview
-// Dependencies: [32, 19, 17, 8792, 7789, 21, 5310, 575, 504, 8885, 8959, 8961, 8962, 8870, 8798, 8963, 8801, 8797, 8966, 8928, 5370, 8929, 8934, 8967, 8909, 8976, 14907, 14909, 14922, 14932, 8907, 2]
+// Dependencies: [32, 19, 17, 8792, 7789, 21, 5310, 575, 504, 8885, 8959, 8961, 8962, 8870, 8798, 8963, 8801, 8797, 8966, 8928, 5370, 8929, 8934, 8967, 8909, 8976, 14909, 14911, 14924, 14934, 8907, 2]
 // Exports: default
 
 // Module 8958 (UserProfilePreview)
@@ -98,9 +98,8 @@ export default function UserProfilePreview(compact) {
   let style;
   let theme;
   let tmp39;
-  let tmp40;
-  let tmp47;
-  let tmp49;
+  let tmp46;
+  let tmp48;
   let user;
   ({ user, displayName, guildId } = compact);
   ({ avatarDecorationOverride, profileEffectOverride, profileEffectRestartKey, profileFrameOverride, displayNameStylesOverride, isPremiumTryItOut } = compact);
@@ -158,8 +157,8 @@ export default function UserProfilePreview(compact) {
       return pendingChanges;
     }
   });
-  ({ pendingAccentColor, pendingThemeColors, pendingAvatarDecoration, pendingProfileEffect, pendingProfileFrame, pendingDisplayNameStyles, pendingPronouns } = stateFromStoresObject);
-  ({ pendingAvatar, pendingBanner, pendingGlobalName, pendingLegacyUsernameDisabled, pendingPrimaryGuildId } = stateFromStoresObject);
+  ({ pendingThemeColors, pendingAvatarDecoration, pendingProfileEffect, pendingProfileFrame, pendingDisplayNameStyles, pendingPronouns } = stateFromStoresObject);
+  ({ pendingAvatar, pendingBanner, pendingAccentColor, pendingGlobalName, pendingLegacyUsernameDisabled, pendingPrimaryGuildId } = stateFromStoresObject);
   const tmp5 = isPremiumTryItOut(8885)(user.id, guildId);
   ({ theme, primaryColor, secondaryColor } = isPremiumTryItOut(8959)({ user, displayProfile: tmp5, pendingThemeColors, isPreview: isPremiumTryItOut }));
   isPremiumTryItOut(8959)({ user, displayProfile: tmp5, pendingThemeColors, isPreview: isPremiumTryItOut });
@@ -276,15 +275,11 @@ export default function UserProfilePreview(compact) {
   }
   items4 = [tmp31Result, , ];
   const obj10 = { onLayout: callback, style: tmp8.profileContentContainer, children: items5 };
-  const obj11 = { user, displayProfile: tmp5, bannerHeight: tmp(8909).PFX_MOBILE_ACTION_SHEET_BANNER_HEIGHT, pendingBanner, pendingAvatarSrc, pendingAccentColor: tmp39, pendingThemeColors: tmp40, disableInteraction: true };
+  const obj11 = { user, displayProfile: tmp5, bannerHeight: tmp(8909).PFX_MOBILE_ACTION_SHEET_BANNER_HEIGHT, pendingBanner, pendingAvatarSrc, pendingAccentColor, pendingThemeColors: tmp39, disableInteraction: true };
   tmp39 = undefined;
   const tmp4Result8 = isPremiumTryItOut(8967);
-  if (null != pendingAccentColor) {
-    tmp39 = pendingAccentColor;
-  }
-  tmp40 = undefined;
   if (null != pendingThemeColors) {
-    tmp40 = pendingThemeColors;
+    tmp39 = pendingThemeColors;
   }
   items5 = [closure_9(tmp4Result8, obj11), , ];
   const obj13 = { style: tmp8.profileInnerContent, children: items6 };
@@ -292,25 +287,25 @@ export default function UserProfilePreview(compact) {
   const obj14 = { fallbackBackground: gradientFallbackBackground, primaryColor, secondaryColor, containerStyle: items7, children: items8 };
   items7 = [, , ];
   ({ profileContentWrapper: arr9[0], profileContent: arr9[1] } = tmp9);
-  let tmp42 = !tmp31Result5;
-  const tmp4Result9 = isPremiumTryItOut(14907);
+  let tmp41 = !tmp31Result5;
+  const tmp4Result9 = isPremiumTryItOut(14909);
   if (!tmp31Result5) {
-    tmp42 = { paddingTop };
+    tmp41 = { paddingTop };
     const obj15 = { paddingTop };
   }
-  items7[2] = tmp42;
+  items7[2] = tmp41;
   if (tmp31Result5) {
     const obj16 = { customStatusActivity, themeType: constants.PREVIEW, hasCustomProfileTheme: null != primaryColor, style: null, emojiOnlyStyle: null };
     ({ customStatusBubble: obj18.style, emojiOnlyCustomStatusBubble: obj18.emojiOnlyStyle } = tmp9);
-    tmp31Result5 = tmp31(tmp4(14909), obj16);
+    tmp31Result5 = tmp31(tmp4(14911), obj16);
   }
   items8 = [tmp31Result5, , ];
-  const obj17 = { user, themeType: constants.PREVIEW, displayName, pronouns: tmp47, badges: items1, badgeContainerBackground: containerBackground, showBadgeToastOnPress: false, pendingDisplayNameStyles, primaryGuildOverride: tmp49, guildId, hideBadges: flag3, stableDisplayNameHeight: flag6 };
-  const tmp4Result10 = isPremiumTryItOut(14922);
+  const obj17 = { user, themeType: constants.PREVIEW, displayName, pronouns: tmp46, badges: items1, badgeContainerBackground: containerBackground, showBadgeToastOnPress: false, pendingDisplayNameStyles, primaryGuildOverride: tmp48, guildId, hideBadges: flag3, stableDisplayNameHeight: flag6 };
+  const tmp4Result10 = isPremiumTryItOut(14924);
   if (displayName == null) {
     displayName = pendingGlobalName;
   }
-  tmp47 = null;
+  tmp46 = null;
   if (!flag4) {
     if (pendingPronouns == null) {
       let pronouns;
@@ -319,11 +314,11 @@ export default function UserProfilePreview(compact) {
       }
       pendingPronouns = pronouns;
     }
-    tmp47 = pendingPronouns;
+    tmp46 = pendingPronouns;
   }
-  tmp49 = null;
+  tmp48 = null;
   if (!flag5) {
-    tmp49 = userPrimaryGuild;
+    tmp48 = userPrimaryGuild;
   }
   items8[1] = closure_9(tmp4Result10, obj17);
   let tmp31Result6 = !flag;
@@ -332,7 +327,7 @@ export default function UserProfilePreview(compact) {
     items9 = [tmp9.card, tmp8.aboutMeCard, ];
     const obj20 = { backgroundColor: containerBackground };
     items9[2] = obj20;
-    tmp31Result6 = tmp31(tmp4(14932), obj19);
+    tmp31Result6 = tmp31(tmp4(14934), obj19);
   }
   items8[2] = tmp31Result6;
   items6[1] = closure_10(tmp4Result9, obj14);

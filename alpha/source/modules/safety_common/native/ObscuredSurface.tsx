@@ -1,15 +1,15 @@
-// Module ID: 9517
-// Function ID: 9518
+// Module ID: 9519
+// Function ID: 9520
 // Name: ObscuredSurface
-// Dependencies: [19, 17, 21, 5310, 575, 9518, 6876, 5831, 1114, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 9520, 6876, 5831, 1114, 2]
 // Exports: default
 
-// Module 9517 (ObscuredSurface)
+// Module 9519 (ObscuredSurface)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import ImageWarningIcon2 from "ImageWarningIcon" /* 6876 */;
-import ObscuredSurfaceContext from "ObscuredSurfaceContext" /* 9518 */;
+import ObscuredSurfaceContext from "ObscuredSurfaceContext" /* 9520 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

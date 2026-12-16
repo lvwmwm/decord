@@ -1,26 +1,26 @@
-// Module ID: 10168
-// Function ID: 10169
+// Module ID: 10170
+// Function ID: 10171
 // Name: ProfileEffectsAbstractUI
-// Dependencies: [19, 21, 10169, 10170, 10171, 7027, 6027, 2]
+// Dependencies: [19, 21, 10171, 10172, 10173, 7027, 6027, 2]
 // Exports: ProfileEffectsAbstractUI
 
-// Module 10168 (ProfileEffectsAbstractUI)
+// Module 10170 (ProfileEffectsAbstractUI)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7027 */;
-import _modDef10169 from "module_10169" /* 10169 */;
-import _modDef10170 from "module_10170" /* 10170 */;
 import _modDef10171 from "module_10171" /* 10171 */;
+import _modDef10172 from "module_10172" /* 10172 */;
+import _modDef10173 from "module_10173" /* 10173 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10169 };
+let obj2 = { uri: _modDef10171 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10170 };
+let obj3 = { uri: _modDef10172 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10171 };
-({ uri: _modDef10171 });
+obj[3] = { uri: _modDef10173 };
+({ uri: _modDef10173 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ProfileEffectsAbstractUI.native.tsx");
 

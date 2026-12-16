@@ -1,9 +1,9 @@
-// Module ID: 16722
-// Function ID: 16723
+// Module ID: 16725
+// Function ID: 16726
 // Name: EditProfileEffectSection
-// Dependencies: [19, 17, 8431, 8904, 21, 5310, 14980, 16721, 14981, 7764, 8914, 6027, 8942, 8907, 2]
+// Dependencies: [19, 17, 8431, 8904, 21, 5310, 14982, 16724, 14983, 7764, 8914, 6027, 8942, 8907, 2]
 
-// Module 16722 (EditProfileEffectSection)
+// Module 16725 (EditProfileEffectSection)
 import react_native from "react-native" /* 17 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
@@ -12,9 +12,9 @@ import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8904 
 import ProfileEffectDefault from "ProfileEffect" /* 8907 */;
 import useProfileEffectDefault from "useProfileEffect" /* 8914 */;
 import _modDef8942 from "module_8942" /* 8942 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 14980 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14981 */;
-import useProfileEffectSections from "useProfileEffectSections" /* 16721 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 14982 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14983 */;
+import useProfileEffectSections from "useProfileEffectSections" /* 16724 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -63,7 +63,7 @@ const memoResult = react.memo((size) => {
         return metroRequire(CollectiblesEditUserProfileListItems.EditCollectiblesListItemNone, obj2, "none");
       } else if (item === useProfileEffectSections.SHOP_ITEM) {
         const obj3 = { size, analyticsSource: AnalyticsLocationDefault.EDIT_PROFILE_EFFECT_SHEET };
-        const EditCollectiblesListItemShop = tmp(14981).EditCollectiblesListItemShop;
+        const EditCollectiblesListItemShop = tmp(14983).EditCollectiblesListItemShop;
         return metroRequire(EditCollectiblesListItemShop, obj3, "shop");
       } else if (isProfileEffectRecord(item)) {
         const obj4 = { item, isSelected: require === item.skuId, setSelectedProfileEffect, isTryItOut, size };

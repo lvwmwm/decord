@@ -1,10 +1,10 @@
-// Module ID: 21246
-// Function ID: 21247
+// Module ID: 21251
+// Function ID: 21252
 // Name: VerifyEmailScreen
-// Dependencies: [5, 32, 19, 21, 21241, 21242, 21237, 6022, 1114, 3317, 21245, 5830, 575, 5831, 7040, 21247, 2]
+// Dependencies: [5, 32, 19, 21, 21246, 21247, 21242, 6022, 1114, 3317, 21250, 5830, 575, 5831, 7040, 21252, 2]
 // Exports: default
 
-// Module 21246 (VerifyEmailScreen)
+// Module 21251 (VerifyEmailScreen)
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

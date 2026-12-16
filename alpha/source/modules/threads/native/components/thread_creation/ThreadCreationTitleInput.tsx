@@ -1,13 +1,13 @@
-// Module ID: 19690
-// Function ID: 19691
+// Module ID: 19695
+// Function ID: 19696
 // Name: ThreadCreationTitleInput
-// Dependencies: [19, 5162, 1071, 21, 19691, 8377, 9289, 1505, 1633, 504, 10062, 1114, 7040, 6780, 2]
+// Dependencies: [19, 5162, 1071, 21, 19696, 8377, 9291, 1505, 1633, 504, 10064, 1114, 7040, 6780, 2]
 
-// Module 19690 (ThreadCreationTitleInput)
+// Module 19695 (ThreadCreationTitleInput)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8377 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9291 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;

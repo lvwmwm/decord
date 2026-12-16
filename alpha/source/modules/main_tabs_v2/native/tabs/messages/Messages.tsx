@@ -1,20 +1,20 @@
-// Module ID: 18424
-// Function ID: 18425
+// Module ID: 18428
+// Function ID: 18429
 // Name: messages/Messages
-// Dependencies: [19, 5885, 21, 7737, 7764, 1660, 17335, 18425, 18429, 18447, 1382, 18449, 18450, 18451, 14189, 18452, 9836, 9, 17333, 1114, 18453, 8919, 575, 18430, 18455, 18460, 18504, 18505, 12364, 2]
+// Dependencies: [19, 5885, 21, 7737, 7764, 1660, 17338, 18429, 18433, 18451, 1382, 18453, 18454, 18455, 14191, 18456, 9838, 9, 17336, 1114, 18457, 8919, 575, 18434, 18459, 18464, 18508, 18509, 12366, 2]
 
-// Module 18424 (messages/Messages)
+// Module 18428 (messages/Messages)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9836 */;
-import useMessagesSpecsDefault from "useMessagesSpecs" /* 18429 */;
-import MessagesHeaderDefault from "MessagesHeader" /* 18430 */;
-import useMessagesDataDefault from "useMessagesData" /* 18447 */;
-import useMessagesScrollToTopDefault from "useMessagesScrollToTop" /* 18450 */;
-import useMessagesReconnectToCallsEffectDefault from "useMessagesReconnectToCallsEffect" /* 18451 */;
-import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 18453 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9838 */;
+import useMessagesSpecsDefault from "useMessagesSpecs" /* 18433 */;
+import MessagesHeaderDefault from "MessagesHeader" /* 18434 */;
+import useMessagesDataDefault from "useMessagesData" /* 18451 */;
+import useMessagesScrollToTopDefault from "useMessagesScrollToTop" /* 18454 */;
+import useMessagesReconnectToCallsEffectDefault from "useMessagesReconnectToCallsEffect" /* 18455 */;
+import ChannelListPanelBackdropDefault from "ChannelListPanelBackdrop" /* 18457 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import Fragment from "Fragment" /* 21 */;
@@ -52,11 +52,11 @@ const memoResult = react.memo(function Messages(style) {
   const analyticsLocations = tmp3(AnalyticsLocationDefault.MESSAGES).analyticsLocations;
   let obj = sections(1660);
   const sharedValue = obj.useSharedValue(0);
-  const obj2 = sections(17335);
+  const obj2 = sections(17338);
   const youBarTotalHeight = obj2.useYouBarTotalHeight();
-  const obj3 = sections(17335);
+  const obj3 = sections(17338);
   const youBarTotalHeight1 = obj3.useYouBarTotalHeight(-16);
-  const obj4 = sections(18425);
+  const obj4 = sections(18429);
   const doesLandOnHomeDrawer = obj4.useDoesLandOnHomeDrawer();
   ({ headerSize, listItemHeight, listItemSizes, listItemSuggestedFriendHeight, listLeft, listTop } = useMessagesSpecsDefault());
   useMessagesSpecsDefault();
@@ -76,8 +76,8 @@ const memoResult = react.memo(function Messages(style) {
   ({ list, recycleItems } = config);
   useMessagesScrollToTopDefault({ listRef: ref, listRefHappeningNow: ref1 });
   useMessagesReconnectToCallsEffectDefault();
-  const tmp4Result = sections(14189);
-  const commonTriggerPoint = tmp4Result.useCommonTriggerPoint(tmp4(18452).DmGdmListRenderTriggerPoint);
+  const tmp4Result = sections(14191);
+  const commonTriggerPoint = tmp4Result.useCommonTriggerPoint(tmp4(18456).DmGdmListRenderTriggerPoint);
   const layoutEffect = obj5.useLayoutEffect(() => {
     const obj = TTIAnalyticsUtils;
     obj.trackAppUIViewed();
@@ -86,7 +86,7 @@ const memoResult = react.memo(function Messages(style) {
     const reduced = sections.reduce((acc, item) => acc + item, 0);
     recordRender(reduced, GatewayConnectionStore.isConnected());
   });
-  const tmp4Result3 = sections(17333);
+  const tmp4Result3 = sections(17336);
   const items = [closure_7, sharedValue, tmp4Result3.useExternalScrollEventHandler({ id: "messages" })];
   let c0;
   let c1;
@@ -115,13 +115,13 @@ const memoResult = react.memo(function Messages(style) {
   items2 = [closure_5(MessagesHeaderDefault, { height: headerSize, scrollPosition: sharedValue }), , ];
   tmp26 = closure_6;
   if (showFullscreenEmptyState) {
-    tmp24Result = tmp24(tmp(18455), {});
+    tmp24Result = tmp24(tmp(18459), {});
   } else {
     let tmp27;
     if ("legend" === list) {
-      tmp27 = 18460;
+      tmp27 = 18464;
     } else {
-      tmp27 = "flash" === list ? 18504 : 18505;
+      tmp27 = "flash" === list ? 18508 : 18509;
     }
     const obj11 = { ref };
     const tmpResult2 = importDefault(tmp27);
@@ -131,7 +131,7 @@ const memoResult = react.memo(function Messages(style) {
   items2[1] = tmp24Result;
   let tmp24Result2 = null;
   if (!doesLandOnHomeDrawer) {
-    tmp24Result2 = tmp24(tmp4(12364).TTIFirstContentfulPaint, { label: "messages_tabs" });
+    tmp24Result2 = tmp24(tmp4(12366).TTIFirstContentfulPaint, { label: "messages_tabs" });
   }
   items2[2] = tmp24Result2;
   return closure_5(AnalyticsLocationProvider, obj8);

@@ -1,18 +1,18 @@
-// Module ID: 19161
-// Function ID: 19162
+// Module ID: 19166
+// Function ID: 19167
 // Name: GuildHomeResources
-// Dependencies: [19, 17, 5162, 5241, 6238, 5242, 1071, 21, 19162, 19163, 5310, 575, 504, 9083, 12604, 19164, 6133, 13403, 1417, 6936, 5831, 6794, 6027, 1114, 19155, 1100, 7027, 5845, 2]
+// Dependencies: [19, 17, 5162, 5241, 6238, 5242, 1071, 21, 19167, 19168, 5310, 575, 504, 9085, 12606, 19169, 6133, 13405, 1417, 6936, 5831, 6794, 6027, 1114, 19160, 1100, 7027, 5845, 2]
 // Exports: default
 
-// Module 19161 (GuildHomeResources)
+// Module 19166 (GuildHomeResources)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13403 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19155 */;
-import _modDef19162 from "module_19162" /* 19162 */;
-import _modDef19163 from "module_19163" /* 19163 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13405 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19160 */;
+import _modDef19167 from "module_19167" /* 19167 */;
+import _modDef19168 from "module_19168" /* 19168 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildChannelStore from "GuildChannelStore" /* 5241 */;
@@ -62,10 +62,10 @@ function ResourceChannelRow(channelId) {
   const obj3 = channelId(504);
   const stateFromStores2 = obj3.useStateFromStores(items2, () => MessageStore.getMessages(channelId));
   const firstResult = stateFromStores2.first();
-  const obj5 = channelId(9083);
+  const obj5 = channelId(9085);
   const forumPostMediaProperties = obj5.useForumPostMediaProperties(firstResult, false);
   let length;
-  const obj6 = channelId(9083);
+  const obj6 = channelId(9085);
   const firstMediaIsEmbed = obj6.useFirstMediaIsEmbed(firstResult, false);
   if (forumPostMediaProperties != null) {
     length = forumPostMediaProperties.length;
@@ -74,9 +74,9 @@ function ResourceChannelRow(channelId) {
   if (length > 0) {
     first = forumPostMediaProperties[0];
   }
-  const tmp2Result = channelId(12604);
+  const tmp2Result = channelId(12606);
   let flag = tmp2Result.useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19164)(firstResult);
+  const tmp11 = stateFromStores(19169)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
   dependencyMap = tmp12;
   const items3 = [channelId, tmp12];
@@ -147,9 +147,9 @@ function ResourceChannelRow(channelId) {
             tmp19Result6 = null;
             if (null != first) {
               const obj19 = { channel: stateFromStores, media: first, isEmbed: firstMediaIsEmbed, embedLeftBorderColor: getEmbedColor(firstResult, flag), firstMessageId: id, containerStyle: tmp.thumbnail };
-              const ForumPostMediaThumbnail = tmp2(12604).ForumPostMediaThumbnail;
-              getEmbedColor = tmp2(9083).getEmbedColor;
-              channelId(9083);
+              const ForumPostMediaThumbnail = tmp2(12606).ForumPostMediaThumbnail;
+              getEmbedColor = tmp2(9085).getEmbedColor;
+              channelId(9085);
               if (flag == null) {
                 flag = false;
               }
@@ -172,11 +172,11 @@ const View = react_native.View;
 ({ Permissions: c9, Routes: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19162 };
+let obj2 = { uri: _modDef19167 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19162 };
+let obj3 = { uri: _modDef19167 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef19163 };
+let obj4 = { uri: _modDef19168 };
 obj[3] = obj4;
 let obj5 = { container: { paddingHorizontal: 12, display: "flex", flexDirection: "column", alignItems: "center" }, emptyStateContainer: { padding: 20, display: "flex", flexDirection: "column", alignItems: "center" }, channelContainer: obj6, messageContent: { marginTop: 8 }, textContent: { flex: 1 }, thumbnail: { marginLeft: 8 }, emptyStateImage: { marginTop: 12, marginBottom: 20, width: 223, aspectRatio: 1.5308924485125859 }, icon: { width: 72, height: 72 } };
 obj6 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginBottom: 8, padding: 12, borderRadius: nativeDefault.radii.sm, display: "flex", flexDirection: "row", alignItems: "flex-start" };

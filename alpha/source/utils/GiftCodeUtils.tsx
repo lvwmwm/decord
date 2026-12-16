@@ -5,7 +5,7 @@
 // Exports: cleanCode, findGiftCodes, firstLibraryApplicationForGiftCode, getBodyText, getButtonText, getErrorMessage, getGiftCodeURL, getGiftExperience, getHeaderText, getStep, getSubscriptionGiftStartHeaderText, getSubscriptionGiftSuccessText, isGiftCodeEmbed, makeComboId, parseComboId, processGiftCodeInput, resolveGiftCode, shouldShowCustomGiftExperience, trackGiftCodeCopy, trackStep, useGetGiftCode
 
 // Module 6059 (GiftCodeUtils)
-import intl12 from "intl" /* 1114 */;
+import intl13 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumUtils from "PremiumUtils" /* 2181 */;
@@ -33,7 +33,7 @@ let map1;
 let metroImportAll;
 let metroImportDefault;
 let unpackModuleId;
-const f91879 = () => "[abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789]{" + c0 + "}";
+const f91909 = () => "[abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789]{" + c0 + "}";
 let obj = function _resolveGiftCode() {
   obj = _asyncToGenerator(async (gift_code) => {
     let closure_1 = arg1;
@@ -83,7 +83,7 @@ let obj = function _resolveGiftCode() {
               body = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -146,55 +146,60 @@ let obj = function _resolveGiftCode() {
   return obj(...arguments);
 };
 function getGiftCodeRedeemError(error, currentUser) {
-  const code = error.code;
-  if (constants2.INVALID_GIFT_SELF_REDEMPTION !== code) {
-    if (constants2.INVALID_GIFT_SUBSCRIPTION_SELF_REDEMPTION !== code) {
-      if (constants2.INVALID_GIFT_REDEMPTION_EXHAUSTED === code) {
-        const intl10 = intl12.intl;
-        return intl10.string(intl12.t.Iw2TUW);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_OWNED === code) {
-        const intl9 = intl12.intl;
-        return intl9.string(intl12.t.mdLtb5);
-      } else if (constants2.UNKNOWN_GIFT_CODE === code) {
-        const intl8 = intl12.intl;
-        return intl8.string(intl12.t.roztIr);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_SUBSCRIPTION_INCOMPATIBLE === code) {
-        let stringResult;
-        const intl6 = intl12.intl;
-        const formatToPlainString = intl6.formatToPlainString;
-        const v4YTHKw = intl12.t["4YTHKw"];
-        obj = PremiumUtils;
-        const isPremiumExactlyResult = obj.isPremiumExactly(currentUser, map1.TIER_2);
-        const intl7 = intl12.intl;
-        const string = intl7.string;
-        const t = intl12.t;
-        if (isPremiumExactlyResult) {
-          stringResult = string(t.lG6a5x);
+  if (429 === error.status) {
+    const intl12 = intl13.intl;
+    return intl12.string(intl13.t.GX91jv);
+  } else {
+    const code = error.code;
+    if (constants2.INVALID_GIFT_SELF_REDEMPTION !== code) {
+      if (constants2.INVALID_GIFT_SUBSCRIPTION_SELF_REDEMPTION !== code) {
+        if (constants2.INVALID_GIFT_REDEMPTION_EXHAUSTED === code) {
+          const intl10 = intl13.intl;
+          return intl10.string(intl13.t.Iw2TUW);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_OWNED === code) {
+          const intl9 = intl13.intl;
+          return intl9.string(intl13.t.mdLtb5);
+        } else if (constants2.UNKNOWN_GIFT_CODE === code) {
+          const intl8 = intl13.intl;
+          return intl8.string(intl13.t.roztIr);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_SUBSCRIPTION_INCOMPATIBLE === code) {
+          let stringResult;
+          const intl6 = intl13.intl;
+          const formatToPlainString = intl6.formatToPlainString;
+          const v4YTHKw = intl13.t["4YTHKw"];
+          obj = PremiumUtils;
+          const isPremiumExactlyResult = obj.isPremiumExactly(currentUser, map1.TIER_2);
+          const intl7 = intl13.intl;
+          const string = intl7.string;
+          const t = intl13.t;
+          if (isPremiumExactlyResult) {
+            stringResult = string(t.lG6a5x);
+          } else {
+            stringResult = string(t.FSOz78);
+          }
+          const obj2 = { planName: stringResult };
+          return formatToPlainString(v4YTHKw, obj2);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_SUBSCRIPTION_MANAGED === code) {
+          const intl5 = intl13.intl;
+          return intl5.string(intl13.t["9i1J30"]);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_INVOICE_OPEN === code) {
+          const intl4 = intl13.intl;
+          return intl4.string(intl13.t["U26WX+"]);
+        } else if (constants2.INVALID_GIFT_REDEMPTION_FRAUD_REJECTED === code) {
+          const intl3 = intl13.intl;
+          return intl3.string(intl13.t.ypuSd8);
+        } else if (constants2.BILLING_NON_REFUNDABLE_PAYMENT_SOURCE === code) {
+          const intl2 = intl13.intl;
+          return intl2.string(intl13.t.mXMmWE);
         } else {
-          stringResult = string(t.FSOz78);
+          const intl = intl13.intl;
+          return intl.string(intl13.t["s9+XlB"]);
         }
-        const obj2 = { planName: stringResult };
-        return formatToPlainString(v4YTHKw, obj2);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_SUBSCRIPTION_MANAGED === code) {
-        const intl5 = intl12.intl;
-        return intl5.string(intl12.t["9i1J30"]);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_INVOICE_OPEN === code) {
-        const intl4 = intl12.intl;
-        return intl4.string(intl12.t["U26WX+"]);
-      } else if (constants2.INVALID_GIFT_REDEMPTION_FRAUD_REJECTED === code) {
-        const intl3 = intl12.intl;
-        return intl3.string(intl12.t.ypuSd8);
-      } else if (constants2.BILLING_NON_REFUNDABLE_PAYMENT_SOURCE === code) {
-        const intl2 = intl12.intl;
-        return intl2.string(intl12.t.mXMmWE);
-      } else {
-        const intl = intl12.intl;
-        return intl.string(intl12.t["s9+XlB"]);
       }
     }
+    const intl11 = intl13.intl;
+    return intl11.string(intl13.t.wa9h7F);
   }
-  const intl11 = intl12.intl;
-  return intl11.string(intl12.t.wa9h7F);
 }
 ({ Endpoints: metroImportDefault, AnalyticEvents: metroImportAll, AbortCodes: c9, GiftCodeModalStates: c10, MessageEmbedTypes: unpackModuleId, MessageTypes: closure_12 } = Constants);
 ({ PremiumTypes: map1, SubscriptionIntervalTypes: closure_14 } = PremiumConstants);
@@ -217,16 +222,16 @@ const items3 = [
 const regExp1 = new RegExp("(?: |^|https?://)(?:" + items3.join("|") + ")(/|(/)?\\?code=)([a-z0-9-]+)", "gi");
 const ArrayResult = Array(4);
 const fillResult = ArrayResult.fill(undefined);
-let mapped = fillResult.map(f91879);
+let mapped = fillResult.map(f91909);
 const items4 = [mapped.join("-?"), , , ];
 const ArrayResult1 = Array(6);
 const fillResult1 = ArrayResult1.fill(undefined);
-const mapped1 = fillResult1.map(f91879);
+const mapped1 = fillResult1.map(f91909);
 items4[1] = mapped1.join("-?");
 let c0 = 5;
 const ArrayResult2 = Array(3);
 const fillResult2 = ArrayResult2.fill(undefined);
-const mapped2 = fillResult2.map(f91879);
+const mapped2 = fillResult2.map(f91909);
 items4[2] = mapped2.join("-?");
 items4[3] = "[a-zA-Z]{4}-?[0-9a-zA-Z]{4}-?[a-zA-Z]{4}";
 const regExp2 = new RegExp("^(WUMP-?)?(" + items4.join("|") + ")$");
@@ -417,12 +422,12 @@ export function getStep(arg0, isSubscription, error) {
 }
 export function getHeaderText(arg0, isSubscription, name) {
   if (constants3.ERROR === arg0) {
-    const intl2 = intl12.intl;
-    return intl2.formatToMarkdownString(intl12.t.JUvC0s, {});
+    const intl2 = intl13.intl;
+    return intl2.formatToMarkdownString(intl13.t.JUvC0s, {});
   } else if (constants3.SUCCESS === arg0) {
     let formatToPlainStringResult;
     isSubscription = isSubscription.isSubscription;
-    const intl = intl12.intl;
+    const intl = intl13.intl;
     if (isSubscription) {
       const obj2 = { skuName: name.name };
       formatToPlainStringResult = intl.formatToPlainString(tmp3(1114).t["1C2BG/"], obj2);
@@ -434,7 +439,7 @@ export function getHeaderText(arg0, isSubscription, name) {
     let formatToPlainStringResult1;
     const CONFIRM = tmp.CONFIRM;
     const isSubscription2 = isSubscription.isSubscription;
-    const intl3 = intl12.intl;
+    const intl3 = intl13.intl;
     if (isSubscription2) {
       obj = { skuName: name.name };
       formatToPlainStringResult1 = intl3.formatToPlainString(tmp10(1114).t["2VN4N9"], obj);
@@ -447,30 +452,30 @@ export function getHeaderText(arg0, isSubscription, name) {
 export function getButtonText(arg0, giftStyle, isCustomGift) {
   isCustomGift = isCustomGift.isCustomGift;
   if (constants3.ERROR === arg0) {
-    const intl6 = intl12.intl;
-    return intl6.string(intl12.t.w19zb6);
+    const intl6 = intl13.intl;
+    return intl6.string(intl13.t.w19zb6);
   } else if (constants3.SUCCESS === arg0) {
-    const intl5 = intl12.intl;
-    return intl5.string(intl12.t.zW87EM);
+    const intl5 = intl13.intl;
+    return intl5.string(intl13.t.zW87EM);
   } else if (constants3.OPEN === arg0) {
-    const intl4 = intl12.intl;
-    return intl4.string(intl12.t.F8ktci);
+    const intl4 = intl13.intl;
+    return intl4.string(intl13.t.F8ktci);
   } else {
     let stringResult;
     const CONFIRM = tmp.CONFIRM;
     if (null != isCustomGift) {
       if (isCustomGift) {
-        const intl3 = intl12.intl;
-        stringResult = intl3.string(intl12.t.n6I6k4);
+        const intl3 = intl13.intl;
+        stringResult = intl3.string(intl13.t.n6I6k4);
       }
       return stringResult;
     }
     if (null != giftStyle.giftStyle) {
       let string2Result;
       const isClaimed = giftStyle.isClaimed;
-      const intl2 = intl12.intl;
+      const intl2 = intl13.intl;
       const string2 = intl2.string;
-      const t2 = intl12.t;
+      const t2 = intl13.t;
       if (isClaimed) {
         string2Result = string2(t2.OgpR0c);
       } else {
@@ -479,9 +484,9 @@ export function getButtonText(arg0, giftStyle, isCustomGift) {
       stringResult = string2Result;
     } else {
       const isSubscription = giftStyle.isSubscription;
-      const intl = intl12.intl;
+      const intl = intl13.intl;
       const string = intl.string;
-      const t = intl12.t;
+      const t = intl13.t;
       if (isSubscription) {
         stringResult = string(t.wQ1FHy);
       } else {
@@ -498,25 +503,25 @@ export function getSubscriptionGiftSuccessText(getOrFetchSubscriptionPlan) {
   const obj2 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_2 };
   const obj3 = { interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_1 };
   const withResult = match.with(obj, () => {
-    const intl = intl12.intl;
+    const intl = intl13.intl;
     obj = { intervalCount: subscriptionPlan.intervalCount };
-    return intl.formatToPlainString(intl12.t.O2bEOt, obj);
+    return intl.formatToPlainString(intl13.t.O2bEOt, obj);
   });
   const obj4 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_1 };
   const withResult1 = withResult.with(obj2, () => {
-    const intl = intl12.intl;
+    const intl = intl13.intl;
     obj = { intervalCount: subscriptionPlan.intervalCount };
-    return intl.formatToPlainString(intl12.t["ZEvHF+"], obj);
+    return intl.formatToPlainString(intl13.t["ZEvHF+"], obj);
   });
   const withResult2 = withResult1.with(obj3, () => {
-    const intl = intl12.intl;
+    const intl = intl13.intl;
     obj = { intervalCount: subscriptionPlan.intervalCount };
-    return intl.formatToPlainString(intl12.t.gjKbF4, obj);
+    return intl.formatToPlainString(intl13.t.gjKbF4, obj);
   });
   const withResult3 = withResult2.with(obj4, () => {
-    const intl = intl12.intl;
+    const intl = intl13.intl;
     obj = { intervalCount: subscriptionPlan.intervalCount };
-    return intl.formatToPlainString(intl12.t.GIe7Bw, obj);
+    return intl.formatToPlainString(intl13.t.GIe7Bw, obj);
   });
   return withResult3.otherwise(() => {
     const intl = subscriptionPlan(dependencyMap[12]).intl;
@@ -547,19 +552,19 @@ export function getSubscriptionGiftStartHeaderText(getOrFetchSubscriptionPlan, s
       const obj2 = { interval: constants6.MONTH };
       const obj3 = { interval: constants6.YEAR };
       const withResult = match.with(obj2, () => {
-        const intl = intl12.intl;
+        const intl = intl13.intl;
         obj = { username: sender, skuName, intervalCount };
-        return intl.formatToPlainString(intl12.t["/RDIEA"], obj);
+        return intl.formatToPlainString(intl13.t["/RDIEA"], obj);
       });
       const withResult1 = withResult.with(obj3, () => {
-        const intl = intl12.intl;
+        const intl = intl13.intl;
         obj = { username: sender, skuName, intervalCount };
-        return intl.formatToPlainString(intl12.t["3CX6Ev"], obj);
+        return intl.formatToPlainString(intl13.t["3CX6Ev"], obj);
       });
       otherwiseResult = withResult1.otherwise(() => {
-        const intl = intl12.intl;
+        const intl = intl13.intl;
         obj = { sender };
-        return intl.formatToPlainString(intl12.t.td2m3W, obj);
+        return intl.formatToPlainString(intl13.t.td2m3W, obj);
       });
     } else {
       const str2 = require("merged5");
@@ -567,14 +572,14 @@ export function getSubscriptionGiftStartHeaderText(getOrFetchSubscriptionPlan, s
       const obj4 = { interval: constants6.MONTH };
       const obj5 = { interval: constants6.YEAR };
       const withResult2 = match1.with(obj4, () => {
-        const intl = intl12.intl;
+        const intl = intl13.intl;
         obj = { skuName, intervalCount };
-        return intl.formatToPlainString(intl12.t["2O4lo5"], obj);
+        return intl.formatToPlainString(intl13.t["2O4lo5"], obj);
       });
       const withResult3 = withResult2.with(obj5, () => {
-        const intl = intl12.intl;
+        const intl = intl13.intl;
         obj = { skuName, intervalCount };
-        return intl.formatToPlainString(intl12.t["+XjmsR"], obj);
+        return intl.formatToPlainString(intl13.t["+XjmsR"], obj);
       });
       otherwiseResult = withResult3.otherwise(() => {
         const intl = sender(intervalCount[12]).intl;
@@ -625,25 +630,25 @@ export function getBodyText(arg0) {
       const obj4 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_2 };
       const obj5 = { interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_1 };
       const withResult = match.with(obj3, () => {
-        const intl = intl12.intl;
+        const intl = intl13.intl;
         obj = { intervalCount: subscriptionPlan.intervalCount };
-        return intl.formatToPlainString(intl12.t.O2bEOt, obj);
+        return intl.formatToPlainString(intl13.t.O2bEOt, obj);
       });
       const obj6 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_1 };
       const withResult1 = withResult.with(obj4, () => {
-        const intl = intl12.intl;
+        const intl = intl13.intl;
         obj = { intervalCount: subscriptionPlan.intervalCount };
-        return intl.formatToPlainString(intl12.t["ZEvHF+"], obj);
+        return intl.formatToPlainString(intl13.t["ZEvHF+"], obj);
       });
       const withResult2 = withResult1.with(obj5, () => {
-        const intl = intl12.intl;
+        const intl = intl13.intl;
         obj = { intervalCount: subscriptionPlan.intervalCount };
-        return intl.formatToPlainString(intl12.t.gjKbF4, obj);
+        return intl.formatToPlainString(intl13.t.gjKbF4, obj);
       });
       const withResult3 = withResult2.with(obj6, () => {
-        const intl = intl12.intl;
+        const intl = intl13.intl;
         obj = { intervalCount: subscriptionPlan.intervalCount };
-        return intl.formatToPlainString(intl12.t.GIe7Bw, obj);
+        return intl.formatToPlainString(intl13.t.GIe7Bw, obj);
       });
       otherwiseResult = withResult3.otherwise(() => {
         const intl = subscriptionPlan(dependencyMap[12]).intl;
@@ -684,9 +689,9 @@ export function getErrorMessage(arg0, error, arg2, arg3, onGoToLibrary) {
       tmp = arg0;
     }
   }
-  const intl = intl12.intl;
+  const intl = intl13.intl;
   obj = { onGoToLibrary };
-  let formatResult = intl.format(intl12.t["5zyz9y"], obj);
+  let formatResult = intl.format(intl13.t["5zyz9y"], obj);
   if (null == tmp) {
     let tmp5 = null;
     if (null != error) {
@@ -778,8 +783,8 @@ export function trackStep(giftCode) {
   const GIFT_ACCEPT_STEP = metroImportAll.GIFT_ACCEPT_STEP;
   AnalyticsUtilsDefault;
   if (tmp3) {
-    const intl = intl12.intl;
-    tmp3 = customMessage !== intl.string(intl12.t.ZkOo1U);
+    const intl = intl13.intl;
+    tmp3 = customMessage !== intl.string(intl13.t.ZkOo1U);
   }
   ({ giftStyle: obj.gift_style, code: obj.gift_code } = giftCode);
   obj2 = GiftSubscriptionCodeUtils;

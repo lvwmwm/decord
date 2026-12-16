@@ -1,10 +1,10 @@
-// Module ID: 16777
-// Function ID: 16778
+// Module ID: 16780
+// Function ID: 16781
 // Name: UserProfileDisplayNameStyleTileButton
-// Dependencies: [19, 17, 5311, 8792, 21, 5310, 575, 504, 8798, 5138, 6936, 1114, 16708, 10547, 10548, 6940, 2]
+// Dependencies: [19, 17, 5311, 8792, 21, 5310, 575, 504, 8798, 5138, 6936, 1114, 16710, 10549, 10550, 6940, 2]
 // Exports: default
 
-// Module 16777 (UserProfileDisplayNameStyleTileButton)
+// Module 16780 (UserProfileDisplayNameStyleTileButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8798 */;
@@ -60,7 +60,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   const PressableHighlight = user(6936).PressableHighlight;
   intl = user(1114).intl;
   obj4 = { text: obj5.getDisplayNameStyleAccessibleValue(displayNameStyles) };
-  obj5 = user(16708);
+  obj5 = user(16710);
   intl2 = user(1114).intl;
   const obj6 = { style: tmp.previewContainer, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj7 = { userId: user.id, userName: displayName, pendingDisplayNameStyles: displayNameStyles, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };
@@ -69,7 +69,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   if (!stateFromStores) {
     let STATIC;
     if (setting) {
-      STATIC = tmp2(10548).EffectDisplayType.ANIMATED;
+      STATIC = tmp2(10550).EffectDisplayType.ANIMATED;
     }
     obj7.effectDisplayType = STATIC;
     obj6.children = closure_6(tmp10, obj7);
@@ -77,5 +77,5 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
     obj3.children = items2;
     return tmp7(PressableHighlight, obj3);
   }
-  STATIC = tmp2(10548).EffectDisplayType.STATIC;
+  STATIC = tmp2(10550).EffectDisplayType.STATIC;
 };

@@ -1,7 +1,7 @@
 // Module ID: 8059
 // Function ID: 8060
 // Name: getOnClick
-// Dependencies: [32, 5, 2172, 5941, 7823, 502, 5223, 5174, 5929, 6238, 5214, 5342, 6167, 1071, 1073, 7824, 572, 5930, 8060, 9235, 2126, 6705, 7804, 9360, 5928, 5932, 5951, 6015, 1259, 13095, 12399, 15012, 12409, 13098, 15248, 5952, 10632, 9804, 1383, 9809, 6181, 5696, 15249, 5953, 6058, 8424, 5690, 5875, 8774, 12278, 2]
+// Dependencies: [32, 5, 2172, 5941, 7823, 502, 5223, 5174, 5929, 6238, 5214, 5342, 6167, 1071, 1073, 7824, 572, 5930, 8060, 9237, 2126, 6705, 7804, 9362, 5928, 5932, 5951, 6015, 1259, 13097, 12401, 15014, 12411, 13100, 15250, 5952, 10634, 9806, 1383, 9811, 6181, 5696, 15251, 5953, 6058, 8424, 5690, 5875, 8774, 12280, 2]
 // Exports: default
 
 // Module 8059 (getOnClick)
@@ -18,11 +18,11 @@ import openURLDefault from "openURL" /* 6015 */;
 import safeTransitionToDefault from "safeTransitionTo" /* 7804 */;
 import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7824 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8060 */;
-import QuestUtils from "QuestUtils" /* 9809 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12278 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12409 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13098 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15249 */;
+import QuestUtils from "QuestUtils" /* 9811 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12280 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12411 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13100 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15251 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
@@ -54,7 +54,7 @@ let map1;
 let tmp;
 let tmp11;
 const QuestContent = tmp11(6181);
-const SocialLayerStorefrontNativeActionCreators = tmp(10632);
+const SocialLayerStorefrontNativeActionCreators = tmp(10634);
 function openInviteModal() {
   return obj(...arguments);
 }
@@ -88,7 +88,7 @@ let obj = function _openInviteModal() {
             } else {
               c3 = 1;
               c2 = 1;
-              const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "unicodeVersion", invite_instance_id };
+              const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "assign", invite_instance_id };
               const obj6 = { value: obj2.dispatch(obj5), done: false };
               obj2 = DispatcherDefault;
               return obj6;
@@ -325,7 +325,7 @@ export default function getOnClick(assetURL) {
           const tmp3Result = _slicedToArray2;
           result = tmp3Result.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "AnalyticEvents", skuId: "String" };
+            result = { applicationId: "fileFinishedImporting", skuId: "AnalyticEvents" };
           }
         }
         ({ applicationId, skuId } = result);
@@ -417,7 +417,7 @@ export default function getOnClick(assetURL) {
         }
         [closure_129_0, closure_129_1] = _undefined.code.split("-");
         _slicedToArray(_undefined.code.split("-"), 2);
-        const promise = asyncRequire(15248, dependencyMap.paths);
+        const promise = asyncRequire(15250, dependencyMap.paths);
         promise.then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(closure_1_0, closure_1_1);
         });
@@ -473,7 +473,7 @@ export default function getOnClick(assetURL) {
   }
   if (null != findCodedLinkResult) {
     if (findCodedLinkResult.type === tmp2(5932).CodedLinkType.QUESTS_EMBED) {
-      const tmp2Result = tmp2(9804);
+      const tmp2Result = tmp2(9806);
       if (tmp2Result.getIsEligibleForQuests()) {
         return function(preventDefault) {
           if (preventDefault != null) {

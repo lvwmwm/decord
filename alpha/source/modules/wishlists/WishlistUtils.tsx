@@ -1,10 +1,10 @@
-// Module ID: 15962
-// Function ID: 15963
+// Module ID: 15964
+// Function ID: 15965
 // Name: WishlistUtils
 // Dependencies: [32, 2174, 8876, 8877, 8878, 1071, 1392, 1114, 7826, 2]
 // Exports: buildReorderedWishlistData, createNitroSuggestedSku, isEligibleWishlistItemOnMobile
 
-// Module 15962 (WishlistUtils)
+// Module 15964 (WishlistUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;

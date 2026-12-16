@@ -1,17 +1,17 @@
-// Module ID: 10865
-// Function ID: 10866
+// Module ID: 10867
+// Function ID: 10868
 // Name: InstantInviteAgeText
-// Dependencies: [19, 17, 10806, 21, 5310, 504, 5831, 10807, 6936, 10805, 1114, 2]
+// Dependencies: [19, 17, 10808, 21, 5310, 504, 5831, 10809, 6936, 10807, 1114, 2]
 // Exports: default
 
-// Module 10865 (InstantInviteAgeText)
+// Module 10867 (InstantInviteAgeText)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1114 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10805 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10807 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10809 */;
 import react from "react" /* 19 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10806 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10808 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

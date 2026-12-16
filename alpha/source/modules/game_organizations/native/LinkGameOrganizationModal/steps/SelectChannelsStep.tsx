@@ -1,15 +1,15 @@
-// Module ID: 20954
-// Function ID: 20955
+// Module ID: 20959
+// Function ID: 20960
 // Name: SelectChannelsStep
-// Dependencies: [19, 20947, 21, 1507, 12487, 8120, 8122, 20949, 1114, 2695, 12495, 6162, 5845, 2]
+// Dependencies: [19, 20952, 21, 1507, 12489, 8120, 8122, 20954, 1114, 2695, 12497, 6162, 5845, 2]
 // Exports: SelectChannelsStep
 
-// Module 20954 (SelectChannelsStep)
+// Module 20959 (SelectChannelsStep)
 import _modDef2695 from "module_2695" /* 2695 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12487 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20949 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12489 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20954 */;
 import react from "react" /* 19 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20947 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20952 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

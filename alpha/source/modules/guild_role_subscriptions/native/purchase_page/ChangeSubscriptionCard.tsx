@@ -1,10 +1,10 @@
-// Module ID: 19144
-// Function ID: 19145
+// Module ID: 19149
+// Function ID: 19150
 // Name: ChangeSubscriptionCard
-// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 5831, 1635, 17496, 2176, 7723, 1114, 1189, 19137, 5878, 19145, 2126, 5740, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 5831, 1635, 17499, 2176, 7723, 1114, 1189, 19142, 5878, 19150, 2126, 5740, 2]
 // Exports: default
 
-// Module 19144 (ChangeSubscriptionCard)
+// Module 19149 (ChangeSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import _modDef2176 from "module_2176" /* 2176 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17496 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -88,12 +88,12 @@ export default function ChangeSubscriptionCard(activeSubscription) {
       onPress: function handleCancelSubscription() {
           const obj = ModalActionCreatorsDefault;
           const obj2 = { subscriptionId: activeSubscription.id };
-          obj.pushLazy(asyncRequire(19145, dependencyMap.paths), obj2);
+          obj.pushLazy(asyncRequire(19150, dependencyMap.paths), obj2);
           const obj3 = ActionSheetActionCreatorsDefault;
           obj3.hideActionSheet();
         }
     };
-    const ArrowButton = tmp7(19137).ArrowButton;
+    const ArrowButton = tmp7(19142).ArrowButton;
     intl4 = tmp7(1114).intl;
     items3[1] = closure_7(ArrowButton, obj11);
     tmp8Result = tmp8(closure_9, obj10);

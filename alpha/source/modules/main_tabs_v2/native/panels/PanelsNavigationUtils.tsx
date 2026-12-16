@@ -1,10 +1,10 @@
-// Module ID: 18399
-// Function ID: 18400
+// Module ID: 18403
+// Function ID: 18404
 // Name: PanelsNavigationUtils
 // Dependencies: [5482, 5481, 1512, 1272, 2]
 // Exports: convertLandscapeToPortraitScreens, convertPortraitToLandscapeScreens
 
-// Module 18399 (PanelsNavigationUtils)
+// Module 18403 (PanelsNavigationUtils)
 import v1 from "v1" /* 1272 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;

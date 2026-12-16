@@ -1,15 +1,15 @@
-// Module ID: 19960
-// Function ID: 19961
+// Module ID: 19965
+// Function ID: 19966
 // Name: ChannelPermissionOverwriteEditActionCreators
-// Dependencies: [5, 5162, 19955, 572, 6022, 1114, 19956, 8089, 2]
+// Dependencies: [5, 5162, 19960, 572, 6022, 1114, 19961, 8089, 2]
 // Exports: updateChannelPermissionOverwrite
 
-// Module 19960 (ChannelPermissionOverwriteEditActionCreators)
+// Module 19965 (ChannelPermissionOverwriteEditActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 19955 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19956 */;
+import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 19960 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19961 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;

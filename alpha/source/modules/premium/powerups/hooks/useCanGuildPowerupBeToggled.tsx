@@ -1,12 +1,12 @@
-// Module ID: 13645
-// Function ID: 13646
+// Module ID: 13647
+// Function ID: 13648
 // Name: useCanGuildPowerupBeToggled
-// Dependencies: [19, 8600, 8601, 504, 13626, 1114, 2921, 2]
+// Dependencies: [19, 8600, 8601, 504, 13628, 1114, 2921, 2]
 // Exports: default
 
-// Module 13645 (useCanGuildPowerupBeToggled)
+// Module 13647 (useCanGuildPowerupBeToggled)
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13626 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13628 */;
 import react from "react" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8600 */;
 import size from "module_2" /* 2 */;

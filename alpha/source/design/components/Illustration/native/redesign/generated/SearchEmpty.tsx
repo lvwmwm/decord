@@ -1,14 +1,14 @@
-// Module ID: 11222
-// Function ID: 11223
+// Module ID: 11224
+// Function ID: 11225
 // Name: SearchEmpty
-// Dependencies: [19, 21, 9321, 11223, 11224, 11225, 5317, 6027, 2]
+// Dependencies: [19, 21, 9323, 11225, 11226, 11227, 5317, 6027, 2]
 // Exports: SearchEmpty, getSearchEmptySource, useSearchEmptySource
 
-// Module 11222 (SearchEmpty)
+// Module 11224 (SearchEmpty)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5317 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import _mod9321 from "module_9321" /* 9321 */;
+import _mod9323 from "module_9323" /* 9323 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/SearchEmpty.tsx");
 
 export function getSearchEmptySource(theme) {
-  const obj = _mod9321;
+  const obj = _mod9323;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useSearchEmptySource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9321;
+  const obj2 = _mod9323;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function SearchEmpty(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9321;
+  const obj2 = _mod9323;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

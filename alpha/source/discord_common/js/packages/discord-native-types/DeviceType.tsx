@@ -1,10 +1,10 @@
-// Module ID: 18941
-// Function ID: 18942
+// Module ID: 18946
+// Function ID: 18947
 // Name: DeviceType
 // Dependencies: [2]
 // Exports: parseDeviceType
 
-// Module 18941 (DeviceType)
+// Module 18946 (DeviceType)
 import size from "module_2" /* 2 */;
 
 const obj = { PHONE: "phone", TABLET: "tablet", LAPTOP: "laptop", DESKTOP: "desktop", COMPUTER: "computer", VR_HEADSET: "vr_headset" };

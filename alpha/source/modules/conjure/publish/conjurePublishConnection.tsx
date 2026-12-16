@@ -1,17 +1,17 @@
-// Module ID: 10916
-// Function ID: 10917
+// Module ID: 10918
+// Function ID: 10919
 // Name: conjurePublishConnection
-// Dependencies: [5, 2172, 5489, 7897, 572, 10917, 7893, 10921, 10923, 2126, 10919, 10925, 7898, 10926, 10929, 2]
+// Dependencies: [5, 2172, 5489, 7897, 572, 10919, 7893, 10923, 10925, 2126, 10921, 10927, 7898, 10928, 10931, 2]
 // Exports: draftPatchNotes, failPendingSafetyRecheck, forgetClearedSafetyRecheck, isPublishPending, parseSafetyRecheck, preparePublish, publishProject, recordPatchNotesSent, rejectPendingPublish, requestConjureSafetyRecheck, requestPublishOptions
 
-// Module 10916 (conjurePublishConnection)
+// Module 10918 (conjurePublishConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
 import conjureViewsStatus from "conjureViewsStatus" /* 7898 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10919 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10925 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10926 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10929 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10921 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10927 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10928 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
@@ -22,8 +22,8 @@ const require = globalThis.__r;
 let _require, c3, paths;
 
 let tmp;
-const requestConjureDevicePermissionsDefault = tmp(10917);
-const f100870 = () => {
+const requestConjureDevicePermissionsDefault = tmp(10919);
+const f100902 = () => {
   const safetyRecheck = ConjurePublishStatusStore.getSafetyRecheck(projectId);
   let status;
   if (safetyRecheck != null) {
@@ -38,7 +38,7 @@ const f100870 = () => {
     const obj4 = map;
     if ("pending" === obj2.status) {
       const _setTimeout = setTimeout;
-      const result = obj4.set(tmp, setTimeout(f100870, 180000));
+      const result = obj4.set(tmp, setTimeout(f100902, 180000));
     }
     const obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
     const obj = DispatcherDefault;
@@ -129,7 +129,7 @@ let obj2 = {
         }
         if ("pending" === status1) {
           const _setTimeout = setTimeout;
-          const result = obj6.set(projectId, setTimeout(f100870, 180000));
+          const result = obj6.set(projectId, setTimeout(f100902, 180000));
         }
         const obj10 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
         const obj3 = DispatcherDefault;
@@ -539,7 +539,7 @@ export function failPendingSafetyRecheck(projectId) {
     const obj4 = map;
     if ("pending" === obj2.status) {
       const _setTimeout = setTimeout;
-      const result = obj4.set(projectId, setTimeout(f100870, 180000));
+      const result = obj4.set(projectId, setTimeout(f100902, 180000));
     }
     const obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
     const obj = DispatcherDefault;
@@ -578,7 +578,7 @@ export function requestConjureSafetyRecheck(projectId) {
     map.delete(projectId);
     if ("pending" === tmp3.status) {
       let _setTimeout = setTimeout;
-      let result = obj.set(projectId, setTimeout(f100870, 180000));
+      let result = obj.set(projectId, setTimeout(f100902, 180000));
     }
     let obj2 = DispatcherDefault;
     let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: tmp3 };

@@ -1,10 +1,10 @@
-// Module ID: 19207
-// Function ID: 19208
+// Module ID: 19277
+// Function ID: 19278
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 19, 17, 5217, 1071, 21, 5310, 575, 19208, 19216, 504, 1114, 4451, 5740, 14011, 2126, 14011, 19217, 5831, 19219, 19221, 7018, 6927, 19225, 6926, 5490, 15622, 19226, 19228, 2]
+// Dependencies: [5, 19, 17, 5217, 1071, 21, 5310, 575, 19278, 19286, 504, 1114, 4451, 5740, 14013, 2126, 14013, 19287, 5831, 19289, 19291, 7018, 6927, 19294, 6926, 5490, 15624, 19295, 19296, 2]
 // Exports: default
 
-// Module 19207 (useConjureProjectSettingsForm)
+// Module 19277 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import asyncRequire from "asyncRequire" /* 2126 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 14011 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 14013 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5217 */;
@@ -179,7 +179,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         return handleSharingModeChange(arg0);
       }
     };
-    const tmp2 = asyncRequire(14011, dependencyMap.paths);
+    const tmp2 = asyncRequire(14013, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items3);
   const items4 = [ensureAppInGuild, arg1, handleRoleSelectionChange, selectedRoleIds];

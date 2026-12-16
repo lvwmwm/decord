@@ -1,11 +1,11 @@
-// Module ID: 9309
-// Function ID: 9310
+// Module ID: 9311
+// Function ID: 9312
 // Name: useIsPinotNewChannelPrivate
-// Dependencies: [5162, 5217, 5174, 504, 9306, 2]
+// Dependencies: [5162, 5217, 5174, 504, 9308, 2]
 // Exports: useIsPinotNewChannelPrivate
 
-// Module 9309 (useIsPinotNewChannelPrivate)
-import PinotEligibility from "PinotEligibility" /* 9306 */;
+// Module 9311 (useIsPinotNewChannelPrivate)
+import PinotEligibility from "PinotEligibility" /* 9308 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildRoleStore from "GuildRoleStore" /* 5217 */;
 import GuildStore from "GuildStore" /* 5174 */;

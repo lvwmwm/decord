@@ -1,10 +1,10 @@
-// Module ID: 20939
-// Function ID: 20940
+// Module ID: 20944
+// Function ID: 20945
 // Name: GuildSettingsModalVanityURL
-// Dependencies: [19, 17, 20940, 5174, 9329, 1071, 21, 5310, 575, 6955, 7991, 1114, 20941, 10804, 5831, 20717, 7040, 6027, 20942, 1507, 504, 7480, 2]
+// Dependencies: [19, 17, 20945, 5174, 9331, 1071, 21, 5310, 575, 6955, 7991, 1114, 20946, 10806, 5831, 20722, 7040, 6027, 20947, 1507, 504, 7480, 2]
 // Exports: default
 
-// Module 20939 (GuildSettingsModalVanityURL)
+// Module 20944 (GuildSettingsModalVanityURL)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,14 +13,14 @@ import Text_Text from "Text/Text" /* 5831 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 7040 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7991 */;
-import getInviteURLDefault from "getInviteURL" /* 10804 */;
-import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20717 */;
-import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20941 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20942 */;
+import getInviteURLDefault from "getInviteURL" /* 10806 */;
+import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20722 */;
+import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20946 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20947 */;
 import react from "react" /* 19 */;
-import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20940 */;
+import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20945 */;
 import GuildStore from "GuildStore" /* 5174 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

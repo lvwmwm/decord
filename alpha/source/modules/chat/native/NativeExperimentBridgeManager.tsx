@@ -1,17 +1,17 @@
-// Module ID: 21192
-// Function ID: 21193
+// Module ID: 21197
+// Function ID: 21198
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1249, 2197, 502, 9031, 1382, 11731, 9915, 504, 9914, 1259, 21193, 1288, 7690, 2]
+// Dependencies: [5, 17, 1249, 2197, 502, 9031, 1382, 11733, 9917, 504, 9916, 1259, 21198, 1288, 7690, 2]
 
-// Module 21192 (NativeExperimentBridgeManager)
+// Module 21197 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9914 */;
-import react_nativeDefault from "react-native" /* 9915 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21193 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9916 */;
+import react_nativeDefault from "react-native" /* 9917 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21198 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
@@ -23,7 +23,7 @@ import size from "module_2" /* 2 */;
 let c1, c2, result;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(11731);
+const YYTextReplacementExperiment = tmp(11733);
 function initializeExperiments() {
   return obj(...arguments);
 }
@@ -40,7 +40,7 @@ function syncYYTextReplacementExperiment() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(9915);
+        const tmp5Result = tmp5(9917);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }
@@ -112,7 +112,7 @@ function updateIOSExperiments() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(9915);
+        const tmp5Result = tmp5(9917);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }

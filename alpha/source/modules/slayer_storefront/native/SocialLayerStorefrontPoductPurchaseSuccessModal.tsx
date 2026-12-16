@@ -1,10 +1,10 @@
-// Module ID: 14030
-// Function ID: 14031
+// Module ID: 14032
+// Function ID: 14033
 // Name: SocialLayerStorefrontPoductPurchaseSuccessModal
-// Dependencies: [32, 717, 19, 17, 5311, 6699, 7824, 1071, 21, 5310, 575, 1660, 5842, 5857, 5742, 1501, 504, 10043, 7821, 5831, 5845, 1114, 6027, 5858, 7695, 6962, 7011, 8944, 7743, 7740, 11938, 7764, 1259, 5840, 10632, 4321, 9591, 5365, 2]
+// Dependencies: [32, 717, 19, 17, 5311, 6699, 7824, 1071, 21, 5310, 575, 1660, 5842, 5857, 5742, 1501, 504, 10045, 7821, 5831, 5845, 1114, 6027, 5858, 7695, 6962, 7011, 8944, 7743, 7740, 11940, 7764, 1259, 5840, 10634, 4321, 9593, 5365, 2]
 // Exports: SocialLayerStorefrontProductGiftPurchaseSuccessModal, SocialLayerStorefrontProductSelfPurchaseSuccessModal
 
-// Module 14030 (SocialLayerStorefrontPoductPurchaseSuccessModal)
+// Module 14032 (SocialLayerStorefrontPoductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -15,7 +15,7 @@ import XSmallIcon from "XSmallIcon" /* 7011 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7821 */;
 import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7824 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10632 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10634 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;

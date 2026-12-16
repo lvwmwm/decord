@@ -1,10 +1,10 @@
-// Module ID: 9920
-// Function ID: 9921
+// Module ID: 9922
+// Function ID: 9923
 // Name: VirtualCurrencyUtils
 // Dependencies: [1071, 1073, 5159, 1392, 7824, 5341, 5146, 2]
 // Exports: dismissOrbsOnboardingExperience, get1PShopApplicationIdForSKU
 
-// Module 9920 (VirtualCurrencyUtils)
+// Module 9922 (VirtualCurrencyUtils)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;

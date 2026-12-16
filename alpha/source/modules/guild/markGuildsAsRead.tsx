@@ -1,10 +1,10 @@
-// Module ID: 15531
-// Function ID: 15532
+// Module ID: 15533
+// Function ID: 15534
 // Name: markGuildsAsRead
 // Dependencies: [7539, 6234, 5162, 5241, 5498, 1071, 6171, 11, 1259, 7682, 12, 2]
 // Exports: default, markChannelsAsRead
 
-// Module 15531 (markGuildsAsRead)
+// Module 15533 (markGuildsAsRead)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
@@ -20,7 +20,7 @@ import size from "module_2" /* 2 */;
 
 let activeJoinedThreadsForGuild, channel;
 
-const f110759 = (channelId) => {
+const f110791 = (channelId) => {
   let fromTimestampResult;
   const obj = { channelId, readStateType: constants.CHANNEL, messageId: fromTimestampResult };
   channel = channel.getChannel(channelId);
@@ -62,7 +62,7 @@ export default function markGuildsAsRead(arr, source, onFinished) {
     }
     return items;
   });
-  const mapped = flatMapResult.map(f110759);
+  const mapped = flatMapResult.map(f110791);
   const item = arr.forEach((item) => {
     let obj2;
     let obj4;
@@ -83,7 +83,7 @@ export default function markGuildsAsRead(arr, source, onFinished) {
 };
 export function markChannelsAsRead(arr, source, onFinished) {
   let constants;
-  const mapped = arr.map(f110759);
+  const mapped = arr.map(f110791);
   let obj = AnalyticsUtilsDefault;
   const obj2 = { source, type: "guild" };
   obj.track(AnalyticEvents.MARK_AS_READ, obj2);

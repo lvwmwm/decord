@@ -1,13 +1,13 @@
-// Module ID: 10442
-// Function ID: 10443
+// Module ID: 10444
+// Function ID: 10445
 // Name: useIsUserEligibleForThirdPartyPerks
-// Dependencies: [1390, 2186, 504, 2115, 10443, 2]
+// Dependencies: [1390, 2186, 504, 2115, 10445, 2]
 // Exports: useIsUserEligibleForThirdPartyPerks
 
-// Module 10442 (useIsUserEligibleForThirdPartyPerks)
+// Module 10444 (useIsUserEligibleForThirdPartyPerks)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
-import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10443 */;
+import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10445 */;
 import UserStore from "UserStore" /* 1390 */;
 import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 import size from "module_2" /* 2 */;

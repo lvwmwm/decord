@@ -1,10 +1,10 @@
-// Module ID: 10504
-// Function ID: 10505
+// Module ID: 10506
+// Function ID: 10507
 // Name: SocialLayerStorefrontActionCreators
-// Dependencies: [5, 8815, 7823, 1071, 1088, 572, 7821, 10387, 10505, 1288, 2160, 559, 2]
+// Dependencies: [5, 8815, 7823, 1071, 1088, 572, 7821, 10389, 10507, 1288, 2160, 559, 2]
 // Exports: fetchSocialLayerSKUPurchaseEligibility, fetchSocialLayerStorefront, fetchSocialLayerStorefrontAnnouncement, fetchSocialLayerStorefrontById, fetchSocialLayerStorefrontConfig, fetchSocialLayerStorefrontEntries, fetchSocialLayerStorefrontForApplication, fetchSocialLayerStorefrontLaunchAnnouncement, fetchSocialLayerStorefrontSku, fetchSocialLayerStorefrontSkuForApplication, setSocialLayerStorefrontState
 
-// Module 10504 (SocialLayerStorefrontActionCreators)
+// Module 10506 (SocialLayerStorefrontActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

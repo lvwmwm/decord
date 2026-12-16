@@ -1,10 +1,10 @@
-// Module ID: 13499
-// Function ID: 13500
+// Module ID: 13501
+// Function ID: 13502
 // Name: FloatingChatInputContainer
 // Dependencies: [32, 19, 21, 1660, 5822, 575, 1649, 5898, 1633, 5857, 6766, 2]
 // Exports: default
 
-// Module 13499 (FloatingChatInputContainer)
+// Module 13501 (FloatingChatInputContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;

@@ -1,7 +1,7 @@
 // Module ID: 6159
 // Function ID: 6160
 // Name: StageBoostingActionSheet
-// Dependencies: [19, 5311, 5174, 5242, 6147, 1071, 1392, 21, 504, 5169, 1114, 5740, 1259, 6160, 6154, 5840, 6162, 5845, 6163, 10885, 15373, 6027, 15377, 2]
+// Dependencies: [19, 5311, 5174, 5242, 6147, 1071, 1392, 21, 504, 5169, 1114, 5740, 1259, 6160, 6154, 5840, 6162, 5845, 6163, 10887, 15375, 6027, 15379, 2]
 // Exports: default
 
 // Module 6159 (StageBoostingActionSheet)
@@ -177,11 +177,11 @@ export default function StageBoostingActionSheet(channel) {
       tmp21Result = tmp21(Button, obj7);
     }
     const obj8 = { title: string3Result1, description: stringResult, illustration: tmp21Result2, actions: tmp21Result };
-    const PromoSheet = tmp(10885).PromoSheet;
+    const PromoSheet = tmp(10887).PromoSheet;
     if (tmp9) {
-      tmp21Result2 = tmp21(tmp(15373).HoldingGemSpotIllustration, { accessible: false });
+      tmp21Result2 = tmp21(tmp(15375).HoldingGemSpotIllustration, { accessible: false });
     } else {
-      const obj9 = { source: stateFromStores2(15377) };
+      const obj9 = { source: stateFromStores2(15379) };
       const tmp19Result = stateFromStores2(6027);
       tmp21Result2 = tmp21(tmp19Result, obj9);
     }

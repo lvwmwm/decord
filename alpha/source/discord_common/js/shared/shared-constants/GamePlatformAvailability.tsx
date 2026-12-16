@@ -1,9 +1,9 @@
-// Module ID: 13476
-// Function ID: 13477
+// Module ID: 13478
+// Function ID: 13479
 // Name: GamePlatformAvailability
 // Dependencies: [2]
 
-// Module 13476 (GamePlatformAvailability)
+// Module 13478 (GamePlatformAvailability)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GamePlatformAvailability.tsx");

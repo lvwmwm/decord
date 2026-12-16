@@ -1,16 +1,16 @@
-// Module ID: 10032
-// Function ID: 10033
+// Module ID: 10034
+// Function ID: 10035
 // Name: useActionBarHeight
-// Dependencies: [2138, 1071, 7724, 10033, 10036, 10042, 504, 2]
+// Dependencies: [2138, 1071, 7724, 10035, 10038, 10044, 504, 2]
 // Exports: default
 
-// Module 10032 (useActionBarHeight)
+// Module 10034 (useActionBarHeight)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
-import CallBarAction from "CallBarAction" /* 10033 */;
-import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 10036 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10042 */;
+import CallBarAction from "CallBarAction" /* 10035 */;
+import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 10038 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10044 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;
 import size from "module_2" /* 2 */;
 

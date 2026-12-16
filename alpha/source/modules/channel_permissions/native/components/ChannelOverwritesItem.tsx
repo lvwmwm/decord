@@ -1,10 +1,10 @@
-// Module ID: 9311
-// Function ID: 9312
+// Module ID: 9313
+// Function ID: 9314
 // Name: ChannelOverwritesItem
-// Dependencies: [19, 17, 1390, 8084, 21, 5310, 5757, 1114, 8089, 6021, 6936, 7050, 6927, 9312, 9282, 5831, 1189, 9313, 9314, 5371, 6946, 2]
+// Dependencies: [19, 17, 1390, 8084, 21, 5310, 5757, 1114, 8089, 6021, 6936, 7050, 6927, 9314, 9284, 5831, 1189, 9315, 9316, 5371, 6946, 2]
 // Exports: ChannelOverwritesCheckboxItem
 
-// Module 9311 (ChannelOverwritesItem)
+// Module 9313 (ChannelOverwritesItem)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,10 +14,10 @@ import Text_Text from "Text/Text" /* 5831 */;
 import TableRow2 from "TableRow" /* 6927 */;
 import FormCheckbox from "FormCheckbox" /* 6946 */;
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8084 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9282 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9312 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9313 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9314 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9284 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9314 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9315 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9316 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;

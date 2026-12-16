@@ -1,19 +1,19 @@
-// Module ID: 19475
-// Function ID: 19476
+// Module ID: 19480
+// Function ID: 19481
 // Name: ConjureVoiceChannelPinCard
-// Dependencies: [19, 17, 5174, 5252, 1390, 21, 5310, 575, 19476, 5831, 1114, 4451, 19229, 6825, 7018, 6927, 5927, 6939, 5740, 10930, 5845, 2]
+// Dependencies: [19, 17, 5174, 5252, 1390, 21, 5310, 575, 19481, 5831, 1114, 4451, 19297, 6825, 7018, 6927, 5927, 6939, 5740, 10932, 5845, 2]
 // Exports: default
 
-// Module 19475 (ConjureVoiceChannelPinCard)
+// Module 19480 (ConjureVoiceChannelPinCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10930 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19229 */;
-import useConjureVoiceChannelPin from "useConjureVoiceChannelPin" /* 19476 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10932 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19297 */;
+import useConjureVoiceChannelPin from "useConjureVoiceChannelPin" /* 19481 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -52,7 +52,7 @@ function ConjureVoiceChannelPinForm(projectId) {
   projectId = projectId.projectId;
   let tmp2 = channels;
   const tmp = closure_10();
-  let obj = channels(19476);
+  let obj = channels(19481);
   const conjureVoiceChannelPinForm = obj.useConjureVoiceChannelPinForm(projectId);
   ({ guildId, channels } = conjureVoiceChannelPinForm);
   const selected = conjureVoiceChannelPinForm.selected;

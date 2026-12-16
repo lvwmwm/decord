@@ -1,10 +1,10 @@
-// Module ID: 9774
-// Function ID: 9775
+// Module ID: 9776
+// Function ID: 9777
 // Name: PromotionUtils
-// Dependencies: [5, 1234, 9712, 9711, 1392, 1071, 5317, 1288, 1382, 1259, 1408, 5146, 11, 5147, 9761, 2]
+// Dependencies: [5, 1234, 9714, 9713, 1392, 1071, 5317, 1288, 1382, 1259, 1408, 5146, 11, 5147, 9763, 2]
 // Exports: claimOutboundPromotion, getClaimedEndedOutboundPromotions, getClaimedOutboundPromotionCodeMap, getNextUnseenOutboundPromotionId, getOutboundPromotionRedemptionUrl, getPromotionImageURL, isDedicatedSurfacePromotion, isRecurringPromotion, shouldShowOutboundPromotionNotice, shouldShowOutboundPromotionOnPlatform
 
-// Module 9774 (PromotionUtils)
+// Module 9776 (PromotionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
@@ -12,11 +12,11 @@ import FlagUtils from "FlagUtils" /* 1408 */;
 import dismissible_content from "dismissible_content" /* 5146 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5147 */;
 import shared from "shared" /* 5317 */;
-import promotions_constants from "promotions/constants" /* 9761 */;
+import promotions_constants from "promotions/constants" /* 9763 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import PromotionRecord from "PromotionRecord" /* 9712 */;
-import PromotionsStore from "PromotionsStore" /* 9711 */;
+import PromotionRecord from "PromotionRecord" /* 9714 */;
+import PromotionsStore from "PromotionsStore" /* 9713 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let closure_4, location_stack, name, partner, promotion_id, set;
 let c10;
 let c9;
 let metroImportAll;
-const f98997 = (startDate, startDate2) => {
+const f99029 = (startDate, startDate2) => {
   let num = 1;
   const date = new Date(startDate.startDate);
   const date1 = new Date(startDate2.startDate);
@@ -83,7 +83,7 @@ let obj = function _claimOutboundPromotion() {
               ANDROID = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -221,7 +221,7 @@ export function getNextUnseenOutboundPromotionId() {
   }
   let id = null;
   if (0 !== found1.length) {
-    id = found1.sort(f98997)[0].id;
+    id = found1.sort(f99029)[0].id;
   }
   return id;
 }
@@ -262,7 +262,7 @@ export function shouldShowOutboundPromotionNotice() {
   }
   let id = null;
   if (0 !== found1.length) {
-    id = found1.sort(f98997)[0].id;
+    id = found1.sort(f99029)[0].id;
   }
   let tmp6 = null != id;
   if (tmp6) {

@@ -1,13 +1,13 @@
-// Module ID: 9640
-// Function ID: 9641
+// Module ID: 9642
+// Function ID: 9643
 // Name: OrderSigningDeferral
-// Dependencies: [5, 6057, 9641, 9642, 2]
+// Dependencies: [5, 6057, 9643, 9644, 2]
 // Exports: getPaymentRedirectContext, getSigningDeferralDeadline, getSigningDeferralMerchantAccountId, getStripe3DSContext, getStripeNextActionContext, isAwaitingStripeNextAction, isSigningDeferralExpired, performSigningDeferralAction
 
-// Module 9640 (OrderSigningDeferral)
+// Module 9642 (OrderSigningDeferral)
 import PaymentConstants from "PaymentConstants" /* 6057 */;
-import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9641 */;
-import StripeNextAction from "StripeNextAction" /* 9642 */;
+import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9643 */;
+import StripeNextAction from "StripeNextAction" /* 9644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 14734
-// Function ID: 14735
+// Module ID: 14736
+// Function ID: 14737
 // Name: ConjureProjectGroupList
-// Dependencies: [19, 17, 5174, 7897, 5489, 21, 5310, 575, 2025, 5740, 5491, 12534, 10941, 6772, 5831, 14717, 504, 14735, 1114, 4451, 6927, 6778, 12566, 10963, 7018, 14736, 7790, 13086, 9245, 14727, 14738, 5845, 7884, 2]
+// Dependencies: [19, 17, 5174, 7897, 5489, 21, 5310, 575, 2025, 5740, 5491, 12536, 10943, 6772, 5831, 14719, 504, 14737, 1114, 4451, 6927, 6778, 12568, 10965, 7018, 14738, 7790, 13088, 9247, 14729, 14740, 5845, 7884, 2]
 // Exports: default
 
-// Module 14734 (ConjureProjectGroupList)
+// Module 14736 (ConjureProjectGroupList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2025 */;
@@ -15,11 +15,11 @@ import Text_Text from "Text/Text" /* 5831 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6772 */;
 import GuildIcon from "GuildIcon" /* 6778 */;
 import TableRowGroup2 from "TableRowGroup" /* 7018 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10941 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10963 */;
-import openConjureProject from "openConjureProject" /* 12534 */;
-import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14727 */;
-import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14736 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10943 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10965 */;
+import openConjureProject from "openConjureProject" /* 12536 */;
+import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 14729 */;
+import useConjureProjectGroupState from "useConjureProjectGroupState" /* 14738 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
@@ -114,7 +114,7 @@ function ProjectGroup(arg0) {
   if (collapsed) {
     ChevronSmallDownIcon = tmp2(7790).ChevronSmallRightIcon;
   } else {
-    ChevronSmallDownIcon = tmp2(13086).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(13088).ChevronSmallDownIcon;
   }
   let tmp8 = null;
   const tmp7 = authStore;
@@ -132,7 +132,7 @@ function ProjectGroup(arg0) {
   const obj7 = { style: tmp.groupHeader, children: items1 };
   if (null != onOpen) {
     const obj8 = { scaleAmountInPx: 4, style: tmp.groupTitle, accessibilityRole: "button", accessibilityLabel: title, onPress: onOpen, children: tmp6Result };
-    tmp12Result = tmp12(tmp2(9245).PressableScale, obj8);
+    tmp12Result = tmp12(tmp2(9247).PressableScale, obj8);
   } else {
     const obj9 = { style: tmp.groupTitle, accessibilityRole: "header", children: tmp6Result };
     tmp12Result = tmp12(tmp14, obj9);
@@ -148,7 +148,7 @@ function ProjectGroup(arg0) {
   }
   items1[1] = tmp12Result3;
   const obj11 = { scaleAmountInPx: 4, hitSlop: PX_8, accessibilityRole: "button", accessibilityState: { expanded: !collapsed }, accessibilityLabel: formatToPlainString(bEFqlW, { name: title }), onPress: toggle, children: metroImportAll(ChevronSmallDownIcon, obj12) };
-  const PressableScale = tmp2(9245).PressableScale;
+  const PressableScale = tmp2(9247).PressableScale;
   const intl = tmp2(1114).intl;
   formatToPlainString = intl.formatToPlainString;
   const tmp19 = _modDef4451;
@@ -244,7 +244,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
     hideServer = false;
   }
   const tmp = closure_11();
-  let obj = project(14717);
+  let obj = project(14719);
   const conjureHomeProjectState = obj.useConjureHomeProjectState(project.id);
   let obj2 = project(504);
   const items = [ConjurePublishStatusStore];
@@ -260,9 +260,9 @@ let closure_15 = react.memo(function ProjectRow(project) {
     }
     return publishState;
   }, items1);
-  let obj3 = project(14717);
+  let obj3 = project(14719);
   let result = obj3.conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  let obj4 = project(14735);
+  let obj4 = project(14737);
   const conjureProjectShareTargetDetails = obj4.useConjureProjectShareTargetDetails(project);
   if (!hideServer) {
     tmp10 = conjureProjectShareTargetDetails;
@@ -273,7 +273,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
     }
     tmp10 = null;
   }
-  const tmp2Result = project(14717);
+  const tmp2Result = project(14719);
   let result1 = tmp2Result.conjureProjectActivityTimeLabel(project, "abbreviated");
   let stringResult = null;
   if (result) {
@@ -294,7 +294,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
     }
     if (label == null) {
       let stringResult2 = null;
-      const tmp2Result2 = project(14735);
+      const tmp2Result2 = project(14737);
       if (tmp2Result2.isConjureProjectWithoutServer(project)) {
         const intl2 = tmp2(1114).intl;
         stringResult2 = intl2.string(_modDef4451.poYQxw);
@@ -337,7 +337,7 @@ let closure_15 = react.memo(function ProjectRow(project) {
         } else {
           const obj9 = { style: tmp.userIconWrapper, children: closure_8(UserIcon, obj10) };
           obj10 = { size: "xxs", color: nativeDefault.colors.TEXT_SUBTLE };
-          UserIcon = tmp2(12566).UserIcon;
+          UserIcon = tmp2(12568).UserIcon;
           tmp25Result4 = tmp25(tmp43, obj9);
         }
         items4[1] = tmp25Result4;

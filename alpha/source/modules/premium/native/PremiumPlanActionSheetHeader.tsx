@@ -1,7 +1,7 @@
 // Module ID: 6112
 // Function ID: 6113
 // Name: PremiumPlanActionSheetHeader
-// Dependencies: [19, 17, 1392, 6113, 21, 5310, 6114, 6115, 2181, 5858, 1091, 6027, 6116, 6117, 6118, 6119, 10234, 10233, 10326, 2]
+// Dependencies: [19, 17, 1392, 6113, 21, 5310, 6114, 6115, 2181, 5858, 1091, 6027, 6116, 6117, 6118, 6119, 10236, 10235, 10328, 2]
 // Exports: default
 
 // Module 6112 (PremiumPlanActionSheetHeader)
@@ -122,13 +122,13 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   }
   items1[2] = tmp21Result2;
   items[1] = metroImportAll(tmp20, obj4);
-  const PremiumImage = tmp6(10234).PremiumImage;
+  const PremiumImage = tmp6(10236).PremiumImage;
   if (TIER_0.TIER_0 === premiumType) {
-    tier1Wumpus = tmp6(10233).PremiumImages.tier0Wumpus;
+    tier1Wumpus = tmp6(10235).PremiumImages.tier0Wumpus;
   } else if (TIER_0.TIER_1 === premiumType) {
-    tier1Wumpus = tmp6(10233).PremiumImages.tier1Wumpus;
+    tier1Wumpus = tmp6(10235).PremiumImages.tier1Wumpus;
   } else if (TIER_0.TIER_2 === premiumType) {
-    tier1Wumpus = tmp13(10326);
+    tier1Wumpus = tmp13(10328);
   }
   const obj7 = { image: tier1Wumpus, style: null, resizeMode: "contain" };
   const items2 = [tmp.imgWumpus, ];

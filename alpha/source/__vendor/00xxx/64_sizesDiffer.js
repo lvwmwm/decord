@@ -7,7 +7,7 @@
 // Module 64 (sizesDiffer)
 let size;
 
-let closure_0 = { width: "AnalyticEvents", height: "String" };
+let closure_0 = { width: "fileFinishedImporting", height: "AnalyticEvents" };
 
 export default function sizesDiffer(arg0, arg1) {
   size = arg0 || closure_0;

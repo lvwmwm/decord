@@ -1,15 +1,15 @@
-// Module ID: 20484
-// Function ID: 20485
+// Module ID: 20489
+// Function ID: 20490
 // Name: ChannelResyncManager
-// Dependencies: [5, 502, 5162, 6169, 5174, 5885, 1071, 5168, 3, 1088, 7690, 1259, 572, 9893, 1408, 2]
+// Dependencies: [5, 502, 5162, 6169, 5174, 5885, 1071, 5168, 3, 1088, 7690, 1259, 572, 9895, 1408, 2]
 
-// Module 20484 (ChannelResyncManager)
+// Module 20489 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChannelConstants from "ChannelConstants" /* 5168 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9893 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9895 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

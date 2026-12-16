@@ -1,14 +1,14 @@
-// Module ID: 17584
-// Function ID: 17585
+// Module ID: 17587
+// Function ID: 17588
 // Name: SettingsAppearanceLightModeThemePickerScreen
-// Dependencies: [19, 1197, 21, 17540, 1114, 2]
+// Dependencies: [19, 1197, 21, 17543, 1114, 2]
 // Exports: default
 
-// Module 17584 (SettingsAppearanceLightModeThemePickerScreen)
+// Module 17587 (SettingsAppearanceLightModeThemePickerScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
-import SettingsAppearanceThemePickerScreenDefault from "SettingsAppearanceThemePickerScreen" /* 17540 */;
+import SettingsAppearanceThemePickerScreenDefault from "SettingsAppearanceThemePickerScreen" /* 17543 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

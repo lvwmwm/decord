@@ -1,10 +1,10 @@
-// Module ID: 18488
-// Function ID: 18489
+// Module ID: 18492
+// Function ID: 18493
 // Name: typing_indicators/TypingIndicator
 // Dependencies: [19, 17, 21, 5310, 575, 6120, 5317, 1189, 2]
 // Exports: TypingIndicator
 
-// Module 18488 (typing_indicators/TypingIndicator)
+// Module 18492 (typing_indicators/TypingIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

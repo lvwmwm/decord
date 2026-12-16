@@ -1,13 +1,13 @@
-// Module ID: 11568
-// Function ID: 11569
+// Module ID: 11570
+// Function ID: 11571
 // Name: useSetMediaPostThumbnail
-// Dependencies: [19, 8354, 8361, 563, 6640, 10065, 5740, 2]
+// Dependencies: [19, 8354, 8361, 563, 6640, 10067, 5740, 2]
 // Exports: default
 
-// Module 11568 (useSetMediaPostThumbnail)
+// Module 11570 (useSetMediaPostThumbnail)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import DraftStore from "DraftStore" /* 8354 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10067 */;
 import react from "react" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 9466
-// Function ID: 9467
+// Module ID: 9468
+// Function ID: 9469
 // Name: guild_profile/GuildProfileUtils
 // Dependencies: [32, 5311, 1417, 8778, 8435, 2]
 // Exports: getProfilePrimaryColor, useProfilePrimaryColor
 
-// Module 9466 (guild_profile/GuildProfileUtils)
+// Module 9468 (guild_profile/GuildProfileUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import _modDef8435 from "module_8435" /* 8435 */;
 import useAvatarColor from "useAvatarColor" /* 8778 */;

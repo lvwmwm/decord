@@ -1,14 +1,14 @@
-// Module ID: 14717
-// Function ID: 14718
+// Module ID: 14719
+// Function ID: 14720
 // Name: conjureHomeProjectState
-// Dependencies: [1234, 5498, 7877, 5489, 7897, 6254, 4451, 7890, 7891, 504, 10929, 2]
+// Dependencies: [1234, 5498, 7877, 5489, 7897, 6254, 4451, 7890, 7891, 504, 10931, 2]
 // Exports: conjureHomeProjectShowsDraft, conjureHomeProjectState, conjureProjectActivityTimeLabel, conjureProjectStatus, hasConjureUnpublishedChanges, useConjureHomeProjectState, useConjureProjectItemState
 
-// Module 14717 (conjureHomeProjectState)
+// Module 14719 (conjureHomeProjectState)
 import _modDef4451 from "module_4451" /* 4451 */;
 import getTimestampString from "getTimestampString" /* 6254 */;
 import conjureUnread from "conjureUnread" /* 7890 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10929 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import ConjureChatStore from "ConjureChatStore" /* 7877 */;
@@ -170,7 +170,7 @@ export function useConjureProjectItemState(project) {
   }
   const tmp = num > 0;
   let closure_1 = tmp;
-  const obj = id(10929);
+  const obj = id(10931);
   const result = obj.conjureProjectHasBuild(project, null);
   dependencyMap = result;
   let obj2 = id(504);

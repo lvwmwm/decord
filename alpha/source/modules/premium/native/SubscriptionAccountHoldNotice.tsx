@@ -1,14 +1,14 @@
-// Module ID: 10428
-// Function ID: 10429
+// Module ID: 10430
+// Function ID: 10431
 // Name: SubscriptionAccountHoldNotice
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 1189, 10429, 5831, 1114, 2181, 5845, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 575, 1189, 10431, 5831, 1114, 2181, 5845, 2]
 // Exports: default
 
-// Module 10428 (SubscriptionAccountHoldNotice)
+// Module 10430 (SubscriptionAccountHoldNotice)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumUtils from "PremiumUtils" /* 2181 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10429 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10431 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,10 +1,10 @@
-// Module ID: 9598
-// Function ID: 9599
+// Module ID: 9600
+// Function ID: 9601
 // Name: GameProfileSkeletonCardRow
 // Dependencies: [19, 17, 21, 5310, 575, 2]
 // Exports: default
 
-// Module 9598 (GameProfileSkeletonCardRow)
+// Module 9600 (GameProfileSkeletonCardRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

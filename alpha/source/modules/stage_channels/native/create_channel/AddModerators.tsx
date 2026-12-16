@@ -1,10 +1,10 @@
-// Module ID: 9324
-// Function ID: 9325
+// Module ID: 9326
+// Function ID: 9327
 // Name: AddModerators
-// Dependencies: [32, 19, 17, 5174, 8084, 21, 5310, 575, 1507, 38, 9280, 6148, 2124, 1114, 6955, 7991, 5831, 8175, 9325, 5169, 2]
+// Dependencies: [32, 19, 17, 5174, 8084, 21, 5310, 575, 1507, 38, 9282, 6148, 2124, 1114, 6955, 7991, 5831, 8175, 9327, 5169, 2]
 // Exports: default
 
-// Module 9324 (AddModerators)
+// Module 9326 (AddModerators)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import HeaderActionButton from "HeaderActionButton" /* 7991 */;

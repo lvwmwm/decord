@@ -1,11 +1,11 @@
-// Module ID: 15966
-// Function ID: 15967
+// Module ID: 15968
+// Function ID: 15969
 // Name: useBadgeDirectoryNuxCoachmarkVariant
-// Dependencies: [32, 19, 15967, 2]
+// Dependencies: [32, 19, 15969, 2]
 // Exports: useBadgeDirectoryNuxCoachmarkVariant
 
-// Module 15966 (useBadgeDirectoryNuxCoachmarkVariant)
-import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15967 */;
+// Module 15968 (useBadgeDirectoryNuxCoachmarkVariant)
+import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15969 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
 // Module ID: 7806
 // Function ID: 7807
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 5494, 5162, 5217, 5174, 1071, 5168, 7807, 7809, 7818, 7821, 7831, 7833, 7834, 7839, 7841, 7842, 7843, 10737, 1258, 10895, 8089, 15310, 2]
+// Dependencies: [5, 5494, 5162, 5217, 5174, 1071, 5168, 7807, 7809, 7818, 7821, 7831, 7833, 7834, 7839, 7841, 7842, 7843, 10739, 1258, 10897, 8089, 15312, 2]
 // Exports: default
 
 // Module 7806 (isAccessibleChannelOrThreadPath)
@@ -71,7 +71,7 @@ let obj = function _isAccessibleChannelOrThreadPath() {
               channel2 = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else {
             let tmp14;

@@ -1,10 +1,10 @@
-// Module ID: 18717
-// Function ID: 18718
+// Module ID: 18707
+// Function ID: 18708
 // Name: InterestPickerActionCreators
 // Dependencies: [572, 2]
 // Exports: setInterestPickerOpen, setInterestPickerPicks
 
-// Module 18717 (InterestPickerActionCreators)
+// Module 18707 (InterestPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

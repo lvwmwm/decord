@@ -1,10 +1,10 @@
-// Module ID: 12544
-// Function ID: 12545
+// Module ID: 12546
+// Function ID: 12547
 // Name: ApplicationUtils
-// Dependencies: [1071, 12545, 1259, 8052, 6019, 12546, 1083, 5878, 7970, 2126, 5947, 2]
+// Dependencies: [1071, 12547, 1259, 8052, 6019, 12548, 1083, 5878, 7970, 2126, 5947, 2]
 // Exports: installApplication, installPrivateChannelIntegration, openOAuth2Modal
 
-// Module 12544 (ApplicationUtils)
+// Module 12546 (ApplicationUtils)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,8 +12,8 @@ import asyncRequire from "asyncRequire" /* 2126 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5947 */;
 import LinkingDefault from "Linking" /* 6019 */;
-import Constants2 from "Constants" /* 12545 */;
-import authorizeCallbackDefault from "authorizeCallback" /* 12546 */;
+import Constants2 from "Constants" /* 12547 */;
+import authorizeCallbackDefault from "authorizeCallback" /* 12548 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

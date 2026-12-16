@@ -1,10 +1,10 @@
-// Module ID: 13666
-// Function ID: 13667
+// Module ID: 13668
+// Function ID: 13669
 // Name: getGuildPowerupsBoostInfoText
 // Dependencies: [8601, 1114, 2921, 2]
 // Exports: getGuildPowerupsBoostInfoText
 
-// Module 13666 (getGuildPowerupsBoostInfoText)
+// Module 13668 (getGuildPowerupsBoostInfoText)
 import intl4 from "intl" /* 1114 */;
 import _modDef2921 from "module_2921" /* 2921 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;

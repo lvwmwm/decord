@@ -1,10 +1,10 @@
-// Module ID: 15466
-// Function ID: 15467
+// Module ID: 15468
+// Function ID: 15469
 // Name: ShareUtils
-// Dependencies: [5, 8354, 5315, 6022, 6044, 10065, 8377, 6640, 6638, 8725, 10051, 6133, 2]
+// Dependencies: [5, 8354, 5315, 6022, 6044, 10067, 8377, 6640, 6638, 8725, 10053, 6133, 2]
 // Exports: sendShareMessage, showInformationToast
 
-// Module 15466 (ShareUtils)
+// Module 15468 (ShareUtils)
 import MessageConstants from "MessageConstants" /* 5315 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
@@ -61,7 +61,7 @@ let obj = function _sendShareMessage() {
             future = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

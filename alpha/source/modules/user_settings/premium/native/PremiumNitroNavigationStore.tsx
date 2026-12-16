@@ -1,9 +1,9 @@
-// Module ID: 10438
-// Function ID: 10439
+// Module ID: 10440
+// Function ID: 10441
 // Name: PremiumNitroNavigationStore
 // Dependencies: [5900, 2]
 
-// Module 10438 (PremiumNitroNavigationStore)
+// Module 10440 (PremiumNitroNavigationStore)
 import ZustandStore from "ZustandStore" /* 5900 */;
 import size from "module_2" /* 2 */;
 

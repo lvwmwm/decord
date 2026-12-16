@@ -1,14 +1,14 @@
-// Module ID: 20476
-// Function ID: 20477
+// Module ID: 20481
+// Function ID: 20482
 // Name: CallIdleManager
-// Dependencies: [5161, 5162, 5511, 5516, 20477, 6133, 1114, 6144, 7690, 5157, 2]
+// Dependencies: [5161, 5162, 5511, 5516, 20482, 6133, 1114, 6144, 7690, 5157, 2]
 
-// Module 20476 (CallIdleManager)
+// Module 20481 (CallIdleManager)
 import intl2 from "intl" /* 1114 */;
 import Timers from "Timers" /* 5157 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import CampInDmExperiment from "CampInDmExperiment" /* 20477 */;
+import CampInDmExperiment from "CampInDmExperiment" /* 20482 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import VoiceStateStore from "VoiceStateStore" /* 5511 */;

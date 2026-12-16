@@ -1,10 +1,10 @@
-// Module ID: 10926
-// Function ID: 10927
+// Module ID: 10928
+// Function ID: 10929
 // Name: ConjurePublishActionCreators
-// Dependencies: [5, 7885, 5500, 1390, 5489, 7897, 1071, 7952, 1288, 7884, 572, 7933, 10927, 7916, 10928, 7964, 7917, 2]
+// Dependencies: [5, 7885, 5500, 1390, 5489, 7897, 1071, 7952, 1288, 7884, 572, 7933, 10929, 7916, 10930, 7964, 7917, 2]
 // Exports: refreshPreviewApplication, refreshPublishedProject, trackPublishFailed, unpublishLiveApp
 
-// Module 10926 (ConjurePublishActionCreators)
+// Module 10928 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
@@ -64,7 +64,7 @@ let obj = function _unpublishProject() {
               ({ guildId: c1, alsoRemovePreviewBot: c2, deleteChannels: c3 } = closure_1);
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -270,7 +270,7 @@ obj = function _refreshPublishedProject() {
               application_id = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {

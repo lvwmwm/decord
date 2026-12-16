@@ -1,9 +1,9 @@
-// Module ID: 20246
-// Function ID: 20247
+// Module ID: 20251
+// Function ID: 20252
 // Name: EventBannerStore
 // Dependencies: [5167, 504, 572, 2]
 
-// Module 20246 (EventBannerStore)
+// Module 20251 (EventBannerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;

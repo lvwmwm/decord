@@ -1,14 +1,14 @@
-// Module ID: 10766
-// Function ID: 10767
+// Module ID: 10768
+// Function ID: 10769
 // Name: ChatGDMCustomizeActionSheet
-// Dependencies: [19, 21, 10767, 10770, 1114, 10782, 2]
+// Dependencies: [19, 21, 10769, 10772, 1114, 10784, 2]
 // Exports: default
 
-// Module 10766 (ChatGDMCustomizeActionSheet)
+// Module 10768 (ChatGDMCustomizeActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import useNavigatorConfirmChangesOnBackDefault from "useNavigatorConfirmChangesOnBack" /* 10767 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10770 */;
-import ChatGDMCustomizeDefault from "ChatGDMCustomize" /* 10782 */;
+import useNavigatorConfirmChangesOnBackDefault from "useNavigatorConfirmChangesOnBack" /* 10769 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10772 */;
+import ChatGDMCustomizeDefault from "ChatGDMCustomize" /* 10784 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 20541
-// Function ID: 20542
+// Module ID: 20546
+// Function ID: 20547
 // Name: FrecencyUserSettingsManager
-// Dependencies: [5, 10050, 10049, 6188, 5514, 6228, 6237, 1234, 1081, 1367, 1088, 7690, 5143, 1235, 1236, 12, 2]
+// Dependencies: [5, 10052, 10051, 6188, 5514, 6228, 6237, 1234, 1081, 1367, 1088, 7690, 5143, 1235, 1236, 12, 2]
 
-// Module 20541 (FrecencyUserSettingsManager)
+// Module 20546 (FrecencyUserSettingsManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
@@ -12,8 +12,8 @@ import ApplicationConstants from "ApplicationConstants" /* 1367 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5143 */;
 import FrecencyStore2 from "FrecencyStore" /* 6237 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10050 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10049 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10052 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10051 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
 import SoundboardStore from "SoundboardStore" /* 5514 */;
 import StickersPersistedStore from "StickersPersistedStore" /* 6228 */;

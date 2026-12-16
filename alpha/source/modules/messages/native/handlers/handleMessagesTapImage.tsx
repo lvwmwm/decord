@@ -1,10 +1,10 @@
-// Module ID: 12024
-// Function ID: 12025
+// Module ID: 12026
+// Function ID: 12027
 // Name: handleMessagesTapImage
-// Dependencies: [8514, 5252, 1390, 1071, 8999, 12022, 1094, 8996, 6019, 6251, 5927, 6825, 12025, 12026, 8990, 2]
+// Dependencies: [8514, 5252, 1390, 1071, 8999, 12024, 1094, 8996, 6019, 6251, 5927, 6825, 12027, 12028, 8990, 2]
 // Exports: handleMessagesTapImage
 
-// Module 12024 (handleMessagesTapImage)
+// Module 12026 (handleMessagesTapImage)
 import Constants from "Constants" /* 1071 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8996 */;
@@ -138,9 +138,9 @@ export function handleMessagesTapImage(tapImageData) {
             noCarousel = flattenSourceResult.noCarousel;
           }
           if (true !== noCarousel) {
-            const tmp25Result8 = tmp25(12025);
+            const tmp25Result8 = tmp25(12027);
             if (tmp25Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
-              const tmp25Result9 = tmp25(12026);
+              const tmp25Result9 = tmp25(12028);
               const result1 = tmp25Result9.openChannelMediaModal(obj3, message, messageChannel);
             }
           }
@@ -253,6 +253,6 @@ export function handleMessagesTapImage(tapImageData) {
       tmp12 = message1;
     }
   } else {
-    embedId(12022);
+    embedId(12024);
   }
 }

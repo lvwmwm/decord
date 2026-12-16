@@ -1,9 +1,9 @@
-// Module ID: 20905
-// Function ID: 20906
+// Module ID: 20910
+// Function ID: 20911
 // Name: GuildSettingsRolesStore
-// Dependencies: [5175, 20906, 5218, 5217, 9329, 20900, 1071, 20907, 13512, 6804, 1258, 1083, 5247, 1089, 5220, 12, 504, 572, 2]
+// Dependencies: [5175, 20911, 5218, 5217, 9331, 20905, 1071, 20912, 13514, 6804, 1258, 1083, 5247, 1089, 5220, 12, 504, 572, 2]
 
-// Module 20905 (GuildSettingsRolesStore)
+// Module 20910 (GuildSettingsRolesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -14,13 +14,13 @@ import GuildRoleRecord from "GuildRoleRecord" /* 5218 */;
 import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5220 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
 import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6804 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13512 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20900 */;
-import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20906 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13514 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20905 */;
+import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20911 */;
 import GuildRoleStore from "GuildRoleStore" /* 5217 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 import Constants from "Constants" /* 1071 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20907 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20912 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -868,13 +868,13 @@ let obj2 = {
     let id;
     let role;
     let roles;
-    const f124118 = (item) => map1.get(item);
-    const f124119 = (item, index) => {
+    const f124166 = (item) => map1.get(item);
+    const f124167 = (item, index) => {
       if (!set1.has(index)) {
         found1.push(item);
       }
     };
-    const f124120 = (item, index) => {
+    const f124168 = (item, index) => {
       const obj = { position: length - 1 - index };
       const merged = Object.assign(item);
       return obj;
@@ -885,22 +885,22 @@ let obj2 = {
       return items;
     }));
     let result = map.set(role.id, role);
-    const mapped = roles.map(f124118);
+    const mapped = roles.map(f124166);
     const found = mapped.filter(id(1258).isNotNullish);
     set = new Set(roles);
-    const item = map.forEach(f124119);
-    items = found.map(f124120);
+    const item = map.forEach(f124167);
+    items = found.map(f124168);
     map1 = new Map(items2.map((id) => {
       items = [id.id, id];
       return items;
     }));
     const result1 = map1.set(role.id, role);
-    const mapped1 = roles.map(f124118);
+    const mapped1 = roles.map(f124166);
     const found1 = mapped1.filter(id(1258).isNotNullish);
     const set1 = new Set(roles);
-    const item1 = map1.forEach(f124119);
+    const item1 = map1.forEach(f124167);
     const length = found1.length;
-    items2 = found1.map(f124120);
+    items2 = found1.map(f124168);
     id = undefined;
     if (user != null) {
       id = user.id;

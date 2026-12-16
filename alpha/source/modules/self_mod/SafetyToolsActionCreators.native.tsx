@@ -1,12 +1,12 @@
-// Module ID: 11852
-// Function ID: 11853
+// Module ID: 11854
+// Function ID: 11855
 // Name: SafetyToolsActionCreators
-// Dependencies: [11810, 5740, 11853, 2126, 2]
+// Dependencies: [11812, 5740, 11855, 2126, 2]
 // Exports: openSafetyToolsActionSheet
 
-// Module 11852 (SafetyToolsActionCreators)
+// Module 11854 (SafetyToolsActionCreators)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import Constants from "Constants" /* 11810 */;
+import Constants from "Constants" /* 11812 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,5 +30,5 @@ export function openSafetyToolsActionSheet(channelId, recipientId, warningId, wa
       obj.hideActionSheet(closure_0);
     }
   };
-  obj.openLazy(require("asyncRequire")(11853, dependencyMap.paths), tmp, obj2);
+  obj.openLazy(require("asyncRequire")(11855, dependencyMap.paths), tmp, obj2);
 }

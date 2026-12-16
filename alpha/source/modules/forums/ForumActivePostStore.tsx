@@ -1,10 +1,10 @@
-// Module ID: 9198
-// Function ID: 9199
+// Module ID: 9200
+// Function ID: 9201
 // Name: ForumActivePostStore
 // Dependencies: [6235, 8360, 502, 5162, 5498, 5214, 5170, 5172, 12, 8365, 11, 504, 5177, 572, 2]
 // Exports: computeThreadIdsSnapshot
 
-// Module 9198 (ForumActivePostStore)
+// Module 9200 (ForumActivePostStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

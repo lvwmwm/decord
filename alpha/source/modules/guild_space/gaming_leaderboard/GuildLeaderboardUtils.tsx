@@ -1,15 +1,15 @@
-// Module ID: 10741
-// Function ID: 10742
+// Module ID: 10743
+// Function ID: 10744
 // Name: GuildLeaderboardUtils
-// Dependencies: [32, 10742, 1114, 2761, 5231, 1088, 2]
+// Dependencies: [32, 10744, 1114, 2761, 5231, 1088, 2]
 // Exports: decodeWinnerData, encodeWinnerData, getLeaderboardLeaderBadgeText, getLeaderboardLeaderDetailText, getLeaderboardWinnerBadgeText, getLeaderboardWinnerDetailText
 
-// Module 10741 (GuildLeaderboardUtils)
+// Module 10743 (GuildLeaderboardUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl6 from "intl" /* 1114 */;
 import _modDef2761 from "module_2761" /* 2761 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5231 */;
-import GuildLeaderboardStatCopy from "GuildLeaderboardStatCopy" /* 10742 */;
+import GuildLeaderboardStatCopy from "GuildLeaderboardStatCopy" /* 10744 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

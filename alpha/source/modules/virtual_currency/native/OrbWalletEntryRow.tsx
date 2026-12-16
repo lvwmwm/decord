@@ -1,17 +1,17 @@
-// Module ID: 18002
-// Function ID: 18003
+// Module ID: 18005
+// Function ID: 18006
 // Name: OrbWalletEntryRow
-// Dependencies: [19, 17, 15818, 21, 5310, 575, 6943, 1114, 2429, 6929, 8844, 5831, 7790, 2]
+// Dependencies: [19, 17, 15820, 21, 5310, 575, 6943, 1114, 2429, 6929, 8844, 5831, 7790, 2]
 // Exports: OrbWalletEntryRow
 
-// Module 18002 (OrbWalletEntryRow)
+// Module 18005 (OrbWalletEntryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef2429 from "module_2429" /* 2429 */;
 import Card_Card from "Card/Card" /* 6929 */;
 import Badge_Badge from "Badge/Badge" /* 6943 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 15818 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 15820 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

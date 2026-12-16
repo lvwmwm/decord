@@ -1,9 +1,9 @@
-// Module ID: 14725
-// Function ID: 14726
+// Module ID: 14727
+// Function ID: 14728
 // Name: conjureWandGeometry
 // Dependencies: [2]
 
-// Module 14725 (conjureWandGeometry)
+// Module 14727 (conjureWandGeometry)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/conjureWandGeometry.tsx");

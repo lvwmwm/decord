@@ -1,12 +1,12 @@
-// Module ID: 12159
-// Function ID: 12160
+// Module ID: 12161
+// Function ID: 12162
 // Name: GuildRoomStore
-// Dependencies: [109, 502, 5515, 5214, 12160, 504, 572, 2]
+// Dependencies: [109, 502, 5515, 5214, 12162, 504, 572, 2]
 
-// Module 12159 (GuildRoomStore)
+// Module 12161 (GuildRoomStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRoomTypes from "GuildRoomTypes" /* 12160 */;
+import GuildRoomTypes from "GuildRoomTypes" /* 12162 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;

@@ -1,10 +1,10 @@
-// Module ID: 18716
-// Function ID: 18717
+// Module ID: 18706
+// Function ID: 18707
 // Name: InterestPickerGameAvailability
 // Dependencies: [6907, 2]
 // Exports: isInterestPickerGameAvailable
 
-// Module 18716 (InterestPickerGameAvailability)
+// Module 18706 (InterestPickerGameAvailability)
 import utils from "utils" /* 6907 */;
 import size from "module_2" /* 2 */;
 

@@ -1,22 +1,22 @@
-// Module ID: 10001
-// Function ID: 10002
+// Module ID: 10003
+// Function ID: 10004
 // Name: transitionToActivity
-// Dependencies: [10002, 5161, 5503, 10003, 5232, 5481, 10008, 11913, 12433, 5874, 10012, 5740, 10047, 2]
+// Dependencies: [10004, 5161, 5503, 10005, 5232, 5481, 10010, 11915, 12435, 5874, 10014, 5740, 10049, 2]
 // Exports: default
 
-// Module 10001 (transitionToActivity)
+// Module 10003 (transitionToActivity)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5232 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import ChannelCallStore from "ChannelCallStore" /* 10002 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10003 */;
-import ChannelCallModalDefault from "ChannelCallModal" /* 10008 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10012 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10047 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11913 */;
-import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12433 */;
+import ChannelCallStore from "ChannelCallStore" /* 10004 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10005 */;
+import ChannelCallModalDefault from "ChannelCallModal" /* 10010 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10014 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10049 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11915 */;
+import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12435 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import size from "module_2" /* 2 */;
 

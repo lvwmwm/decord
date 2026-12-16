@@ -1,11 +1,11 @@
-// Module ID: 15757
-// Function ID: 15758
+// Module ID: 15759
+// Function ID: 15760
 // Name: MobileConnectionOpenTriggerPoint
-// Dependencies: [5730, 10385, 2]
+// Dependencies: [5730, 10387, 2]
 
-// Module 15757 (MobileConnectionOpenTriggerPoint)
+// Module 15759 (MobileConnectionOpenTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5730 */;
-import Helpers from "Helpers" /* 10385 */;
+import Helpers from "Helpers" /* 10387 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.CONNECTION_OPEN_MOBILE, { location: "app open mobile" });

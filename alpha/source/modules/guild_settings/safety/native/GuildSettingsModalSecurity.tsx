@@ -1,18 +1,18 @@
-// Module ID: 20897
-// Function ID: 20898
+// Module ID: 20902
+// Function ID: 20903
 // Name: GuildSettingsModalSecurity
-// Dependencies: [19, 17, 5180, 5174, 1390, 9329, 1071, 21, 5310, 575, 504, 9328, 5831, 1114, 5845, 6027, 16922, 7480, 2]
+// Dependencies: [19, 17, 5180, 5174, 1390, 9331, 1071, 21, 5310, 575, 504, 9330, 5831, 1114, 5845, 6027, 16925, 7480, 2]
 // Exports: default
 
-// Module 20897 (GuildSettingsModalSecurity)
+// Module 20902 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
 import GuildRecord from "GuildRecord" /* 5180 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import UserStore from "UserStore" /* 1390 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -127,7 +127,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   items4[2] = tmp18Result;
   items5 = [closure_13(closure_4, obj4), ];
   const obj10 = { style: tmp.center, children: items6 };
-  const obj11 = { source: stateFromStores(16922), style: tmp.image, resizeMode: "contain" };
+  const obj11 = { source: stateFromStores(16925), style: tmp.image, resizeMode: "contain" };
   const tmp23 = stateFromStores(6027);
   items6 = [closure_12(tmp23, obj11), ];
   const obj12 = { style: tmp.infoWrapper, children: closure_12(Text3, obj13) };

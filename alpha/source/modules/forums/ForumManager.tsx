@@ -1,11 +1,11 @@
-// Module ID: 20540
-// Function ID: 20541
+// Module ID: 20545
+// Function ID: 20546
 // Name: ForumManager
-// Dependencies: [5162, 5168, 7690, 11676, 2]
+// Dependencies: [5162, 5168, 7690, 11678, 2]
 
-// Module 20540 (ForumManager)
+// Module 20545 (ForumManager)
 import ChannelConstants from "ChannelConstants" /* 5168 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 11676 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 11678 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;

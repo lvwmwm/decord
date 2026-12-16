@@ -1,9 +1,9 @@
-// Module ID: 20311
-// Function ID: 20312
+// Module ID: 20316
+// Function ID: 20317
 // Name: ActivityItemMissingCard
-// Dependencies: [5, 19, 17, 21, 5310, 575, 11766, 7737, 14425, 13177, 6936, 20312, 20313, 6781, 2]
+// Dependencies: [5, 19, 17, 21, 5310, 575, 11768, 7737, 14427, 13179, 6936, 20317, 20318, 6781, 2]
 
-// Module 20311 (ActivityItemMissingCard)
+// Module 20316 (ActivityItemMissingCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 6781 */;

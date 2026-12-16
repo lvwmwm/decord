@@ -1,10 +1,10 @@
-// Module ID: 9770
-// Function ID: 9771
+// Module ID: 9772
+// Function ID: 9773
 // Name: MarketingStringFormat
 // Dependencies: [3, 1116, 1114, 2]
 // Exports: formatMarketingPlainString, formatMarketingString
 
-// Module 9770 (MarketingStringFormat)
+// Module 9772 (MarketingStringFormat)
 import LoggerDefault from "Logger" /* 3 */;
 import intl2 from "intl" /* 1114 */;
 import intl_util from "intl/util" /* 1116 */;

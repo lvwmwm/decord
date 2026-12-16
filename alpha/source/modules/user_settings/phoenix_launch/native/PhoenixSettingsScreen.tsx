@@ -1,18 +1,18 @@
-// Module ID: 18053
-// Function ID: 18054
+// Module ID: 18056
+// Function ID: 18057
 // Name: PhoenixSettingsScreen
-// Dependencies: [5, 32, 19, 17, 1390, 1071, 1392, 21, 5310, 575, 10329, 7764, 10206, 1114, 4931, 1382, 5845, 14749, 8693, 1635, 18047, 504, 2115, 18049, 18054, 5830, 5831, 2]
+// Dependencies: [5, 32, 19, 17, 1390, 1071, 1392, 21, 5310, 575, 10331, 7764, 10208, 1114, 4931, 1382, 5845, 14751, 8693, 1635, 18050, 504, 2115, 18052, 18057, 5830, 5831, 2]
 // Exports: default
 
-// Module 18053 (PhoenixSettingsScreen)
+// Module 18056 (PhoenixSettingsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10206 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10329 */;
-import switchToPhoenix from "switchToPhoenix" /* 18054 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10331 */;
+import switchToPhoenix from "switchToPhoenix" /* 18057 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -81,7 +81,7 @@ export default function PhoenixSettingsScreen() {
     ({ paddingBottom: bottom + nativeDefault.space.PX_16 });
     return items;
   }, items);
-  let obj2 = bottom(18047);
+  let obj2 = bottom(18050);
   const requiresNitro = obj2.useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
   let obj3 = require("get initialized");
   const items1 = [UserStore];
@@ -194,7 +194,7 @@ export default function PhoenixSettingsScreen() {
     } else {
       obj8 = { variant: "primary", icon: tmp21(FireIcon, obj9), text: intl5.string(tmp2(4931).vVxb4Y), loading: tmp10, onPress: callback1 };
       obj9 = { size: "sm", color: bottom(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-      FireIcon = tmp5(14749).FireIcon;
+      FireIcon = tmp5(14751).FireIcon;
       intl5 = tmp5(1114).intl;
     }
     obj6.action = closure_10(Button2, obj8);

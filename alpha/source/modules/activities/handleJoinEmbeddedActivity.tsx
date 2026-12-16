@@ -1,10 +1,10 @@
-// Module ID: 12415
-// Function ID: 12416
+// Module ID: 12417
+// Function ID: 12418
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2172, 5162, 5214, 1390, 5161, 2151, 12416, 5232, 10001, 12417, 12420, 11913, 12427, 12428, 12429, 10047, 2]
+// Dependencies: [5, 2172, 5162, 5214, 1390, 5161, 2151, 12418, 5232, 10003, 12419, 12422, 11915, 12429, 12430, 12431, 10049, 2]
 // Exports: default
 
-// Module 12415 (handleJoinEmbeddedActivity)
+// Module 12417 (handleJoinEmbeddedActivity)
 import Constants from "Constants" /* 2151 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
@@ -81,7 +81,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
               let closure_17;
               analyticsLocations = 1;
               componentId = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === analyticsLocations) {
             if (arg0 === 1) {

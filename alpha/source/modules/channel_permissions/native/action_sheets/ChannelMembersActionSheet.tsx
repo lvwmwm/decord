@@ -1,10 +1,10 @@
-// Module ID: 12330
-// Function ID: 12331
+// Module ID: 12332
+// Function ID: 12333
 // Name: ChannelMembersActionSheet
-// Dependencies: [19, 17, 5162, 5223, 5217, 5174, 5242, 1071, 21, 5310, 575, 1635, 504, 1507, 5927, 12331, 9282, 1114, 7723, 7722, 6936, 5740, 8349, 12332, 10827, 8327, 12329, 10974, 8175, 7066, 9311, 5831, 2]
+// Dependencies: [19, 17, 5162, 5223, 5217, 5174, 5242, 1071, 21, 5310, 575, 1635, 504, 1507, 5927, 12333, 9284, 1114, 7723, 7722, 6936, 5740, 8349, 12334, 10829, 8327, 12331, 10976, 8175, 7066, 9313, 5831, 2]
 // Exports: default
 
-// Module 12330 (ChannelMembersActionSheet)
+// Module 12332 (ChannelMembersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,13 +15,13 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740
 import Text_Text from "Text/Text" /* 5831 */;
 import useChannelNameDefault from "useChannelName" /* 5927 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8349 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9282 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9311 */;
-import SettingsIcon from "SettingsIcon" /* 10827 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10974 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12329 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12331 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12332 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9284 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9313 */;
+import SettingsIcon from "SettingsIcon" /* 10829 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 10976 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12331 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12333 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12334 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;

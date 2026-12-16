@@ -1,13 +1,13 @@
-// Module ID: 10030
-// Function ID: 10031
+// Module ID: 10032
+// Function ID: 10033
 // Name: useDraggablePip
-// Dependencies: [32, 10002, 10009, 1660, 5857, 1189, 10031, 7094, 1713, 5842, 2]
+// Dependencies: [32, 10004, 10011, 1660, 5857, 1189, 10033, 7094, 1713, 5842, 2]
 // Exports: useDraggablePip
 
-// Module 10030 (useDraggablePip)
-import ChannelCallStore from "ChannelCallStore" /* 10002 */;
+// Module 10032 (useDraggablePip)
+import ChannelCallStore from "ChannelCallStore" /* 10004 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import Constants from "Constants" /* 10009 */;
+import Constants from "Constants" /* 10011 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -240,7 +240,7 @@ export function useDraggablePip(size1) {
   const items16 = [closure_15, , , , ];
   const useAnimatedReaction = tmp2(1660).useAnimatedReaction;
   tmp2(1660);
-  items16[1] = tmp2(10031).cheapWorkletArrayShallowEqual;
+  items16[1] = tmp2(10033).cheapWorkletArrayShallowEqual;
   items16[2] = clamp;
   items16[3] = sharedValue1;
   items16[4] = sharedValue;
@@ -285,7 +285,7 @@ export function useDraggablePip(size1) {
   const items20 = [closure_17, , , , ];
   const useAnimatedReaction2 = tmp2(1660).useAnimatedReaction;
   tmp2(1660);
-  items20[1] = tmp2(10031).cheapWorkletArrayShallowEqual;
+  items20[1] = tmp2(10033).cheapWorkletArrayShallowEqual;
   items20[2] = clamp;
   items20[3] = sharedValue3;
   items20[4] = sharedValue2;

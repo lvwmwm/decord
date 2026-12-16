@@ -1,17 +1,17 @@
-// Module ID: 9537
-// Function ID: 9538
+// Module ID: 9539
+// Function ID: 9540
 // Name: GameProfileStoreLinks
-// Dependencies: [19, 17, 21, 5310, 575, 9488, 6019, 5845, 1114, 5740, 9516, 9490, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 9490, 6019, 5845, 1114, 5740, 9518, 9492, 2]
 // Exports: default
 
-// Module 9537 (GameProfileStoreLinks)
+// Module 9539 (GameProfileStoreLinks)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import LinkingDefault from "Linking" /* 6019 */;
-import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9488 */;
-import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9516 */;
+import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9490 */;
+import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9518 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;

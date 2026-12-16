@@ -1,10 +1,10 @@
-// Module ID: 12064
-// Function ID: 12065
+// Module ID: 12066
+// Function ID: 12067
 // Name: NewMessageUserList
-// Dependencies: [32, 19, 17, 5162, 5252, 1390, 9104, 21, 5310, 575, 6702, 5365, 5927, 12, 10689, 1114, 5831, 10693, 10695, 12065, 12066, 2]
+// Dependencies: [32, 19, 17, 5162, 5252, 1390, 9106, 21, 5310, 575, 6702, 5365, 5927, 12, 10691, 1114, 5831, 10695, 10697, 12067, 12068, 2]
 // Exports: default, useSearchGDMNames
 
-// Module 12064 (NewMessageUserList)
+// Module 12066 (NewMessageUserList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import UserUtilsDefault from "UserUtils" /* 5365 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6702 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
+import UserRowConstants from "UserRowConstants" /* 9106 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

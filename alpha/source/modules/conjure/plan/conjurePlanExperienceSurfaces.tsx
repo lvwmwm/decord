@@ -1,14 +1,14 @@
-// Module ID: 19541
-// Function ID: 19542
+// Module ID: 19546
+// Function ID: 19547
 // Name: conjurePlanExperienceSurfaces
-// Dependencies: [1114, 4451, 5490, 19196, 19542, 2]
+// Dependencies: [1114, 4451, 5490, 19201, 19547, 2]
 // Exports: conjurePlanDesignExperienceId, conjurePlanExperiencePlacement
 
-// Module 19541 (conjurePlanExperienceSurfaces)
+// Module 19546 (conjurePlanExperienceSurfaces)
 import intl2 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
-import conjurePlanDesign from "conjurePlanDesign" /* 19542 */;
+import conjurePlanDesign from "conjurePlanDesign" /* 19547 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanExperienceSurfaces.tsx");
@@ -53,7 +53,7 @@ export function conjurePlanExperiencePlacement(proposal, experience) {
       if (app_channel_names.length > 0) {
         app_channels = app_channel_names.map((name) => ({ name }));
       } else {
-        let obj = { name: tmp6(19196)(experience.name) };
+        let obj = { name: tmp6(19201)(experience.name) };
         app_channels = [obj];
       }
     }

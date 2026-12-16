@@ -1,12 +1,12 @@
-// Module ID: 21268
-// Function ID: 21269
+// Module ID: 21273
+// Function ID: 21274
 // Name: PseudoGuildRegistry
-// Dependencies: [21269, 5182, 2]
+// Dependencies: [21274, 5182, 2]
 // Exports: initPseudoGuildLookup
 
-// Module 21268 (PseudoGuildRegistry)
+// Module 21273 (PseudoGuildRegistry)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import FavoritesPseudoGuild from "FavoritesPseudoGuild" /* 21269 */;
+import FavoritesPseudoGuild from "FavoritesPseudoGuild" /* 21274 */;
 import size from "module_2" /* 2 */;
 
 function getPseudoGuildRegistry() {

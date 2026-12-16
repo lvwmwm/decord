@@ -1,14 +1,14 @@
-// Module ID: 9502
-// Function ID: 9503
+// Module ID: 9504
+// Function ID: 9505
 // Name: RobloxNeutralIcon
-// Dependencies: [19, 21, 575, 6026, 9503, 2]
+// Dependencies: [19, 21, 575, 6026, 9505, 2]
 // Exports: RobloxNeutralIcon
 
-// Module 9502 (RobloxNeutralIcon)
+// Module 9504 (RobloxNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 9503 */;
+import AssetRegistry from "AssetRegistry" /* 9505 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

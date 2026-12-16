@@ -1,10 +1,10 @@
-// Module ID: 13142
-// Function ID: 13143
+// Module ID: 13144
+// Function ID: 13145
 // Name: useChatInputRefs
-// Dependencies: [19, 8380, 6229, 8354, 11924, 10063, 1390, 10021, 1071, 6801, 5315, 6789, 5896, 12, 13143, 13145, 12590, 13146, 13147, 10061, 8377, 5898, 1633, 1505, 1382, 5899, 2025, 5824, 1259, 12227, 6133, 12228, 12589, 8725, 12588, 6625, 13148, 7064, 2]
+// Dependencies: [19, 8380, 6229, 8354, 11926, 10065, 1390, 10023, 1071, 6801, 5315, 6789, 5896, 12, 13145, 13147, 12592, 13148, 13149, 10063, 8377, 5898, 1633, 1505, 1382, 5899, 2025, 5824, 1259, 12229, 6133, 12230, 12591, 8725, 12590, 6625, 13150, 7064, 2]
 // Exports: default
 
-// Module 13142 (useChatInputRefs)
+// Module 13144 (useChatInputRefs)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import MessageConstants from "MessageConstants" /* 5315 */;
@@ -13,16 +13,16 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
 import StickersUtils from "StickersUtils" /* 6625 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6801 */;
 import DraftStore2 from "DraftStore" /* 8354 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10021 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12227 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12228 */;
-import ChatInputSendUtils from "ChatInputSendUtils" /* 12588 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13143 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10023 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12229 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12230 */;
+import ChatInputSendUtils from "ChatInputSendUtils" /* 12590 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13145 */;
 import react_mod from "react" /* 19 */;
 import ApplicationCommandStore from "ApplicationCommandStore" /* 8380 */;
 import StickersStore from "StickersStore" /* 6229 */;
-import EditMessageStore from "EditMessageStore" /* 11924 */;
-import SlowmodeStore from "SlowmodeStore" /* 10063 */;
+import EditMessageStore from "EditMessageStore" /* 11926 */;
+import SlowmodeStore from "SlowmodeStore" /* 10065 */;
 import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
@@ -408,7 +408,7 @@ export default function useChatInputRefs(chatInputProps) {
                 const tmp6 = require;
                 if (null != result1) {
                   const obj3 = { text: result1.content, threadCreationCallback };
-                  const tmp6Result = tmp6(12588);
+                  const tmp6Result = tmp6(12590);
                   const result2 = tmp6Result.chatInputCreateThread(obj3);
                   const current2 = chatInputRef.current;
                   if (current2 != null) {

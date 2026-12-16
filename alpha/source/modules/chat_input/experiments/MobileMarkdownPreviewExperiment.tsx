@@ -1,10 +1,10 @@
-// Module ID: 13378
-// Function ID: 13379
+// Module ID: 13380
+// Function ID: 13381
 // Name: MobileMarkdownPreviewExperiment
 // Dependencies: [1454, 2]
 // Exports: useIsMobileMarkdownPreviewEnabled
 
-// Module 13378 (MobileMarkdownPreviewExperiment)
+// Module 13380 (MobileMarkdownPreviewExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

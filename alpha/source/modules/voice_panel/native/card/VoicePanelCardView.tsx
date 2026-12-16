@@ -1,9 +1,9 @@
-// Module ID: 20292
-// Function ID: 20293
+// Module ID: 20297
+// Function ID: 20298
 // Name: VoicePanelCardView
-// Dependencies: [32, 19, 17, 5499, 5515, 11767, 11765, 20194, 11770, 5513, 21, 20293, 1660, 10031, 1713, 11766, 504, 5822, 575, 11773, 13212, 5842, 11803, 11777, 11776, 6780, 5782, 20254, 12, 5319, 1114, 5370, 2]
+// Dependencies: [32, 19, 17, 5499, 5515, 11769, 11767, 20199, 11772, 5513, 21, 20298, 1660, 10033, 1713, 11768, 504, 5822, 575, 11775, 13214, 5842, 11805, 11779, 11778, 6780, 5782, 20259, 12, 5319, 1114, 5370, 2]
 
-// Module 20292 (VoicePanelCardView)
+// Module 20297 (VoicePanelCardView)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
@@ -11,16 +11,16 @@ import _modDef1660 from "module_1660" /* 1660 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
 import CallConstants from "CallConstants" /* 5513 */;
 import react2 from "react" /* 5782 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11765 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11770 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20194 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 20293 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11767 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11772 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20199 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 20298 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11767 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11769 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

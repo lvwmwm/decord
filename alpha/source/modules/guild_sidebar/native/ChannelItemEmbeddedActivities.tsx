@@ -1,10 +1,10 @@
-// Module ID: 18635
-// Function ID: 18636
+// Module ID: 18639
+// Function ID: 18640
 // Name: ChannelItemEmbeddedActivities
 // Dependencies: [19, 17, 21, 5310, 575, 7747, 5831, 2]
 // Exports: default
 
-// Module 18635 (ChannelItemEmbeddedActivities)
+// Module 18639 (ChannelItemEmbeddedActivities)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GameIcon from "GameIcon" /* 7747 */;

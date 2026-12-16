@@ -1,15 +1,15 @@
-// Module ID: 18795
-// Function ID: 18796
+// Module ID: 18800
+// Function ID: 18801
 // Name: useFavoritesGuildUnreads
-// Dependencies: [6234, 5244, 5162, 9169, 5242, 5498, 6170, 504, 11, 2]
+// Dependencies: [6234, 5244, 5162, 9171, 5242, 5498, 6170, 504, 11, 2]
 // Exports: default
 
-// Module 18795 (useFavoritesGuildUnreads)
+// Module 18800 (useFavoritesGuildUnreads)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6234 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9171 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;

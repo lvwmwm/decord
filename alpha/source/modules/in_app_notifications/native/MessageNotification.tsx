@@ -1,9 +1,9 @@
-// Module ID: 11036
-// Function ID: 11037
+// Module ID: 11038
+// Function ID: 11039
 // Name: MessageNotification
-// Dependencies: [19, 5311, 11020, 21, 5310, 11037, 504, 1189, 1114, 6616, 11065, 8725, 5319, 5878, 5871, 11066, 2126, 11075, 11079, 2]
+// Dependencies: [19, 5311, 11022, 21, 5310, 11039, 504, 1189, 1114, 6616, 11067, 8725, 5319, 5878, 5871, 11068, 2126, 11077, 11081, 2]
 
-// Module 11036 (MessageNotification)
+// Module 11038 (MessageNotification)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2126 */;
@@ -11,10 +11,10 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
 import transitionToChannel from "transitionToChannel" /* 5871 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import MessageParserDefault from "MessageParser" /* 8725 */;
-import MessagePreviewTextDefault from "MessagePreviewText" /* 11037 */;
+import MessagePreviewTextDefault from "MessagePreviewText" /* 11039 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11020 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11022 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
@@ -113,7 +113,7 @@ const memoResult = react.memo(function MessageNotification(notification) {
   const callback1 = guild.useCallback(() => {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { channelId: channel.id };
-    return obj.pushLazy(asyncRequire(11066, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
+    return obj.pushLazy(asyncRequire(11068, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
   }, items3);
   const memo = guild.useMemo(() => ({ type: "message", channel, parentChannel, guild, author: nullableMessageAuthor, onDismiss: handleDismissNotification }), items4);
   const NotificationPressable = tmp11(tmp12[17]).NotificationPressable;

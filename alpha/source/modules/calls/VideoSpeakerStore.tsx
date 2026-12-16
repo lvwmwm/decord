@@ -1,9 +1,9 @@
-// Module ID: 10027
-// Function ID: 10028
+// Module ID: 10029
+// Function ID: 10030
 // Name: VideoSpeakerStore
 // Dependencies: [5891, 502, 2138, 6151, 5499, 5513, 5892, 12, 504, 572, 2]
 
-// Module 10027 (VideoSpeakerStore)
+// Module 10029 (VideoSpeakerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CallConstants from "CallConstants" /* 5513 */;

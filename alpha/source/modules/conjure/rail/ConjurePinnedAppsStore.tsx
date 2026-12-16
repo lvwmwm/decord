@@ -1,9 +1,9 @@
-// Module ID: 15744
-// Function ID: 15745
+// Module ID: 15746
+// Function ID: 15747
 // Name: ConjurePinnedAppsStore
 // Dependencies: [32, 502, 504, 572, 2]
 
-// Module 15744 (ConjurePinnedAppsStore)
+// Module 15746 (ConjurePinnedAppsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

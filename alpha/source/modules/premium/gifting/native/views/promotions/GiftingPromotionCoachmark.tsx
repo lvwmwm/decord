@@ -1,10 +1,10 @@
-// Module ID: 20076
-// Function ID: 20077
+// Module ID: 20081
+// Function ID: 20082
 // Name: GiftingPromotionCoachmark
-// Dependencies: [19, 17, 5311, 9711, 1071, 5159, 21, 5310, 575, 504, 10587, 10577, 10588, 5971, 5740, 7737, 7764, 10555, 14127, 6019, 7723, 6027, 10590, 5831, 5845, 12747, 1114, 2]
+// Dependencies: [19, 17, 5311, 9713, 1071, 5159, 21, 5310, 575, 504, 10589, 10579, 10590, 5971, 5740, 7737, 7764, 10557, 14129, 6019, 7723, 6027, 10592, 5831, 5845, 12749, 1114, 2]
 // Exports: default
 
-// Module 20076 (GiftingPromotionCoachmark)
+// Module 20081 (GiftingPromotionCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
@@ -13,10 +13,10 @@ import usePreviousDefault from "usePrevious" /* 5971 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10555 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10557 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import PromotionsStore from "PromotionsStore" /* 9711 */;
+import PromotionsStore from "PromotionsStore" /* 9713 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -78,20 +78,20 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   const items = [analyticsLocations];
   const stateFromStores = obj.useStateFromStores(items, () => analyticsLocations.useReducedMotion);
   let asset;
-  const useThemeAndReducedMotionAwareAssetUrl = markAsDismissed(10587).useThemeAndReducedMotionAwareAssetUrl;
-  markAsDismissed(10587);
+  const useThemeAndReducedMotionAwareAssetUrl = markAsDismissed(10589).useThemeAndReducedMotionAwareAssetUrl;
+  markAsDismissed(10589);
   if (coachmarkComponent != null) {
     asset = coachmarkComponent.asset;
   }
   const themeAndReducedMotionAwareAssetUrl = useThemeAndReducedMotionAwareAssetUrl(asset);
-  const GiftPromotionReminderExperiment = tmp2(10577).GiftPromotionReminderExperiment;
+  const GiftPromotionReminderExperiment = tmp2(10579).GiftPromotionReminderExperiment;
   let enabled = GiftPromotionReminderExperiment.useConfig({ location: "GiftingPromotionCoachmarkActionSheet" }).enabled;
   const items1 = [url];
   const tmp2Result = tmp2(504);
   const stateFromStores1 = tmp2Result.useStateFromStores(items1, () => url.getGiftPromotion());
   let endDate;
-  const useTickingFormattedLimitedOfferTimeLeft = tmp2(10588).useTickingFormattedLimitedOfferTimeLeft;
-  tmp2(10588);
+  const useTickingFormattedLimitedOfferTimeLeft = tmp2(10590).useTickingFormattedLimitedOfferTimeLeft;
+  tmp2(10590);
   if (stateFromStores1 != null) {
     endDate = stateFromStores1.endDate;
   }
@@ -133,8 +133,8 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     obj2.openGiftModal(obj3);
   }, items3);
   let helpArticle;
-  const getHelpArticleLinkProps = tmp2(14127).getHelpArticleLinkProps;
-  tmp2(14127);
+  const getHelpArticleLinkProps = tmp2(14129).getHelpArticleLinkProps;
+  tmp2(14129);
   if (null != coachmarkComponent) {
     if ("helpArticle" in coachmarkComponent) {
       helpArticle = coachmarkComponent.helpArticle;
@@ -169,7 +169,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     }
     if (enabled) {
       const obj6 = { text: tickingFormattedLimitedOfferTimeLeft, style: tmp.countdownBadge };
-      enabled = tmp26(tmp13(10590), obj6);
+      enabled = tmp26(tmp13(10592), obj6);
     }
     items4[1] = enabled;
     const obj7 = { style: tmp.textContainer, children: items5 };
@@ -191,7 +191,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     const obj12 = { grow: true, icon: closure_11(GiftIcon, obj13), text: intl.string(tmp2(1114).t.Ve9Ge6), onPress: callback };
     const Button = tmp2(5845).Button;
     obj13 = { size: "sm", color: nativeDefault.colors.WHITE };
-    GiftIcon = tmp2(12747).GiftIcon;
+    GiftIcon = tmp2(12749).GiftIcon;
     intl = tmp2(1114).intl;
     items4[3] = closure_11(Button, obj12);
     tmp26Result2 = tmp26(BottomSheet, obj2);

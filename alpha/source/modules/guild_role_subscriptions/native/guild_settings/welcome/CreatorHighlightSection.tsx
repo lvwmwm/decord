@@ -1,10 +1,10 @@
-// Module ID: 21081
-// Function ID: 21082
+// Module ID: 21086
+// Function ID: 21087
 // Name: CreatorHighlightSection
-// Dependencies: [19, 17, 21, 5310, 575, 5831, 1189, 11205, 1114, 21082, 6019, 21031, 6027, 17511, 5845, 7697, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5831, 1189, 11207, 1114, 21087, 6019, 21036, 6027, 17514, 5845, 7697, 2]
 // Exports: default
 
-// Module 21081 (CreatorHighlightSection)
+// Module 21086 (CreatorHighlightSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -12,8 +12,8 @@ import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7697 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11205 */;
-import EmojiIconDefault from "EmojiIcon" /* 17511 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11207 */;
+import EmojiIconDefault from "EmojiIcon" /* 17514 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -82,12 +82,12 @@ function CreatorGuildCard(highlightedCreatorGuild) {
   const guild_id = highlightedCreatorGuild.guild_id;
   let quote_attribution_title = highlightedCreatorGuild.quote_attribution_title;
   ({ quote, quote_attribution } = highlightedCreatorGuild);
-  const tmp4 = guild_id(21082)(guild_id, 3, 60);
+  const tmp4 = guild_id(21087)(guild_id, 3, 60);
   dependencyMap = tmp4;
   const hasAllImperativeDetails = tmp4.hasAllImperativeDetails;
   let items = [hasAllImperativeDetails, tmp4];
   if (tmp4.isLoading) {
-    const obj2 = { style: tmp.cardContainer, children: closure_5(guild_id(21031), {}) };
+    const obj2 = { style: tmp.cardContainer, children: closure_5(guild_id(21036), {}) };
     return closure_5(View, obj2);
   } else if (hasAllImperativeDetails) {
     const details = tmp4.details;

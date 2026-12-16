@@ -1,19 +1,19 @@
-// Module ID: 9837
-// Function ID: 9838
+// Module ID: 9839
+// Function ID: 9840
 // Name: CacheStore
-// Dependencies: [32, 5, 5885, 502, 5214, 5342, 1071, 3, 510, 5211, 9838, 9849, 9850, 9, 10, 5210, 9851, 9852, 9853, 9854, 9855, 9885, 9904, 504, 572, 5209, 9891, 9897, 9895, 9889, 9905, 1382, 9907, 5206, 2]
+// Dependencies: [32, 5, 5885, 502, 5214, 5342, 1071, 3, 510, 5211, 9840, 9851, 9852, 9, 10, 5210, 9853, 9854, 9855, 9856, 9857, 9887, 9906, 504, 572, 5209, 9893, 9899, 9897, 9891, 9907, 1382, 9909, 5206, 2]
 
-// Module 9837 (CacheStore)
+// Module 9839 (CacheStore)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TryLoad from "TryLoad" /* 5209 */;
-import modules_MessagesDefault from "modules/Messages" /* 9838 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9850 */;
-import timeRequireDefault from "timeRequire" /* 9854 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9897 */;
+import modules_MessagesDefault from "modules/Messages" /* 9840 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9852 */;
+import timeRequireDefault from "timeRequire" /* 9856 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9899 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
@@ -914,7 +914,7 @@ function resumeFluxAndSocket(arg0) {
     let dispatcher;
     let obj3;
     try {
-      f146754();
+      f146828();
       dispatcher = dispatcher.dispatcher;
       if (dispatcher.hasStuffToDispatchNow()) {
         let c2 = true;
@@ -1007,7 +1007,7 @@ class CacheStoreClass extends Store {
       }
       function dontLoadLateLazyCache() {
         let _true;
-        const f146754 = () => {
+        const f146828 = () => {
           obj = closure_1(c2[24]);
           return obj.dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
         };
@@ -1018,7 +1018,7 @@ class CacheStoreClass extends Store {
           let dispatcher;
           let obj3;
           try {
-            f146754();
+            f146828();
             dispatcher = dispatcher.dispatcher;
             if (dispatcher.hasStuffToDispatchNow()) {
               let c2 = true;

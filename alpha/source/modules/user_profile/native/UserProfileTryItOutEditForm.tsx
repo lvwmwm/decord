@@ -1,10 +1,10 @@
-// Module ID: 16771
-// Function ID: 16772
+// Module ID: 16774
+// Function ID: 16775
 // Name: UserProfileTryItOutEditForm
-// Dependencies: [19, 17, 8792, 7789, 21, 7737, 7764, 16660, 16669, 1114, 8961, 16671, 15404, 16749, 1635, 16772, 504, 8885, 8962, 8801, 8966, 8959, 8870, 575, 5370, 14907, 16674, 14909, 14922, 5845, 8841, 16774, 14673, 16781, 2]
+// Dependencies: [19, 17, 8792, 7789, 21, 7737, 7764, 16662, 16671, 1114, 8961, 16673, 15406, 16752, 1635, 16775, 504, 8885, 8962, 8801, 8966, 8959, 8870, 575, 5370, 14909, 16676, 14911, 14924, 5845, 8841, 16777, 14675, 16784, 2]
 // Exports: default
 
-// Module 16771 (UserProfileTryItOutEditForm)
+// Module 16774 (UserProfileTryItOutEditForm)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -19,18 +19,18 @@ import useProfileThemeDefault from "useProfileTheme" /* 8959 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8961 */;
 import userSettingToActivity from "userSettingToActivity" /* 8962 */;
 import useBadgesDefault from "useBadges" /* 8966 */;
-import UserProfileGradientContainerDefault from "UserProfileGradientContainer" /* 14907 */;
-import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 14909 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14922 */;
-import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15404 */;
-import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16660 */;
-import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16669 */;
-import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 16671 */;
-import EditUserProfileAvatarDefault from "EditUserProfileAvatar" /* 16674 */;
-import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16749 */;
-import UserProfileFloatingUpsell from "UserProfileFloatingUpsell" /* 16772 */;
-import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16774 */;
-import UserProfileTryItOutGetPremiumUpsellDefault from "UserProfileTryItOutGetPremiumUpsell" /* 16781 */;
+import UserProfileGradientContainerDefault from "UserProfileGradientContainer" /* 14909 */;
+import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 14911 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14924 */;
+import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15406 */;
+import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16662 */;
+import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16671 */;
+import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 16673 */;
+import EditUserProfileAvatarDefault from "EditUserProfileAvatar" /* 16676 */;
+import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16752 */;
+import UserProfileFloatingUpsell from "UserProfileFloatingUpsell" /* 16775 */;
+import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16777 */;
+import UserProfileTryItOutGetPremiumUpsellDefault from "UserProfileTryItOutGetPremiumUpsell" /* 16784 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
@@ -38,7 +38,6 @@ import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
-let tryItOutChanges;
 
 let c3;
 let closure_4;
@@ -84,6 +83,7 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   let obj15;
   let obj7;
   let onLayout;
+  let pendingAccentColor;
   let primaryColor;
   let secondaryColor;
   let theme;
@@ -95,7 +95,7 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   const initialTarget = currentUser.initialTarget;
   const tmp3 = UserProfileSharedStylesDefault();
   const tmp4 = UserProfileEditFormSharedStylesDefault();
-  const obj = UserProfilePremiumTryItOutMobileRefreshExperiment;
+  let obj = UserProfilePremiumTryItOutMobileRefreshExperiment;
   const shuffleButtonLocation = obj.useTryItOutMobileRefreshConfig("UserProfileTryItOutEditForm").shuffleButtonLocation;
   const tmp6 = usePremiumTryItOutPresetShuffleDefault();
   const tmp7 = useSafeAreaInsetsDefault();
@@ -105,10 +105,11 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   const items = [UserProfileSettingsStore];
   const obj3 = get_initialized;
   const stateFromStoresObject = obj3.useStateFromStoresObject(items, () => {
-    tryItOutChanges = tryItOutChanges.getTryItOutChanges();
-    return { tryItOutAvatar: tryItOutChanges.tryItOutAvatar, tryItOutBanner: tryItOutChanges.tryItOutBanner, tryItOutThemeColors: tryItOutChanges.tryItOutThemeColors, tryItOutDisplayNameStyles: tryItOutChanges.tryItOutDisplayNameStyles };
+    const tryItOutChanges = UserProfileSettingsStore.getTryItOutChanges();
+    const obj = { tryItOutAvatar: tryItOutChanges.tryItOutAvatar, tryItOutBanner: tryItOutChanges.tryItOutBanner, tryItOutThemeColors: tryItOutChanges.tryItOutThemeColors, tryItOutDisplayNameStyles: tryItOutChanges.tryItOutDisplayNameStyles, pendingAccentColor: UserProfileSettingsStore.getPendingChanges().pendingAccentColor };
+    return obj;
   });
-  ({ tryItOutThemeColors, tryItOutAvatar, tryItOutBanner, tryItOutDisplayNameStyles } = stateFromStoresObject);
+  ({ tryItOutThemeColors, tryItOutAvatar, tryItOutBanner, tryItOutDisplayNameStyles, pendingAccentColor } = stateFromStoresObject);
   let str = currentUser.id;
   const tmp10 = useDisplayProfileDefault;
   if (str == null) {
@@ -154,7 +155,7 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   const obj9 = { fallbackBackground: gradientFallbackBackground, primaryColor, secondaryColor, containerStyle: { backgroundColor: gradientSecondaryBackground }, children: items3 };
   items3 = [, ];
   const tmpResult = UserProfileGradientContainerDefault;
-  items3[0] = metroImportDefault(EditableBanner, { user: currentUser, displayProfile: tmp10Result, pendingAvatarSrc, pendingBanner: tryItOutBanner, pendingThemeColors: tryItOutThemeColors });
+  items3[0] = metroImportDefault(EditableBanner, { user: currentUser, displayProfile: tmp10Result, pendingAvatarSrc, pendingAccentColor, pendingBanner: tryItOutBanner, pendingThemeColors: tryItOutThemeColors });
   const obj10 = { style: items4, children: metroImportDefault(EditUserProfileAvatarDefault, { user: currentUser, disableStatus: true, statusStyle: obj5, isTryItOut: true, isUserProfileEditingRefresh: true }) };
   items4 = [, , , ];
   ({ avatarBackground: arr5[0], avatarPosition: arr5[1] } = tmp3);
@@ -191,7 +192,7 @@ export default function UserProfileTryItOutEditForm(currentUser) {
   items2[1] = metroImportAll(tmpResult, obj9);
   items10 = [metroImportAll(tmp22, obj16), ];
   const obj18 = { children: metroImportDefault(UserProfileTryItOutGetPremiumUpsellDefault, { onLayout }) };
-  const DisableCustomTheme = tmp5(14673).DisableCustomTheme;
+  const DisableCustomTheme = tmp5(14675).DisableCustomTheme;
   items10[1] = metroImportDefault(DisableCustomTheme, obj18);
   return metroImportDefault(ThemeContextProvider, obj6);
 };

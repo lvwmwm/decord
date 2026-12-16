@@ -1,10 +1,10 @@
-// Module ID: 18516
-// Function ID: 18517
+// Module ID: 18520
+// Function ID: 18521
 // Name: ThreadChannel
-// Dependencies: [19, 17, 5244, 5162, 5242, 5498, 5214, 1390, 5511, 5516, 5868, 1071, 6171, 1113, 21, 5310, 575, 8181, 5852, 504, 13412, 5871, 11136, 18517, 18519, 9339, 18522, 1189, 18524, 18530, 5918, 2]
+// Dependencies: [19, 17, 5244, 5162, 5242, 5498, 5214, 1390, 5511, 5516, 5868, 1071, 6171, 1113, 21, 5310, 575, 8181, 5852, 504, 13414, 5871, 11138, 18521, 18523, 9341, 18526, 1189, 18528, 18534, 5918, 2]
 // Exports: default
 
-// Module 18516 (ThreadChannel)
+// Module 18520 (ThreadChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,8 +12,8 @@ import ThreadConstants from "ThreadConstants" /* 1113 */;
 import transitionToChannel from "transitionToChannel" /* 5871 */;
 import ReadStateConstants from "ReadStateConstants" /* 6171 */;
 import inlineStyles from "inlineStyles" /* 8181 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11136 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18517 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11138 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18521 */;
 import react_mod from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

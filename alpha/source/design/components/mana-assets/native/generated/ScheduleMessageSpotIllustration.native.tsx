@@ -1,26 +1,26 @@
-// Module ID: 10147
-// Function ID: 10148
+// Module ID: 10149
+// Function ID: 10150
 // Name: ScheduleMessageSpotIllustration
-// Dependencies: [19, 21, 10148, 10149, 10150, 7027, 6027, 2]
+// Dependencies: [19, 21, 10150, 10151, 10152, 7027, 6027, 2]
 // Exports: ScheduleMessageSpotIllustration
 
-// Module 10147 (ScheduleMessageSpotIllustration)
+// Module 10149 (ScheduleMessageSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7027 */;
-import _modDef10148 from "module_10148" /* 10148 */;
-import _modDef10149 from "module_10149" /* 10149 */;
 import _modDef10150 from "module_10150" /* 10150 */;
+import _modDef10151 from "module_10151" /* 10151 */;
+import _modDef10152 from "module_10152" /* 10152 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10148 };
+let obj2 = { uri: _modDef10150 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10149 };
+let obj3 = { uri: _modDef10151 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10150 };
-({ uri: _modDef10150 });
+obj[3] = { uri: _modDef10152 };
+({ uri: _modDef10152 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ScheduleMessageSpotIllustration.native.tsx");
 

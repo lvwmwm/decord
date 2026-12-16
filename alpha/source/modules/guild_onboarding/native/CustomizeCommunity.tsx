@@ -1,10 +1,10 @@
-// Module ID: 12084
-// Function ID: 12085
+// Module ID: 12086
+// Function ID: 12087
 // Name: CustomizeCommunity
-// Dependencies: [19, 17, 6188, 5174, 5498, 5342, 7539, 7540, 1071, 1393, 6171, 21, 5310, 575, 5915, 5332, 6120, 504, 6027, 12085, 12086, 1189, 1114, 5831, 7545, 7698, 7735, 7764, 1635, 12087, 7538, 7682, 7544, 7703, 1417, 1258, 5822, 1660, 5857, 12088, 5740, 7708, 2126, 6936, 7733, 7699, 2]
+// Dependencies: [19, 17, 6188, 5174, 5498, 5342, 7539, 7540, 1071, 1393, 6171, 21, 5310, 575, 5915, 5332, 6120, 504, 6027, 12087, 12088, 1189, 1114, 5831, 7545, 7698, 7735, 7764, 1635, 12089, 7538, 7682, 7544, 7703, 1417, 1258, 5822, 1660, 5857, 12090, 5740, 7708, 2126, 6936, 7733, 7699, 2]
 // Exports: default
 
-// Module 12084 (CustomizeCommunity)
+// Module 12086 (CustomizeCommunity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1393 */;
@@ -74,7 +74,7 @@ function EmptyCustomizeCommunity(setTab) {
   const tmp4 = importDefault;
   importDefault = obj2.useStateFromStores(items, () => guildId.getGuildId());
   const obj3 = { style: tmp.emptyContainer, children: items1 };
-  const obj4 = { style: tmp.emptyContainerImage, source: tmp4(isThemeDarkResult ? 12085 : 12086) };
+  const obj4 = { style: tmp.emptyContainerImage, source: tmp4(isThemeDarkResult ? 12087 : 12088) };
   const tmp9 = FastImageDefault;
   items1 = [closure_15(tmp9, obj4), , ];
   const obj5 = { style: tmp.emptyContainerHeader, children: intl.string(setTab(1114).t.leKHQz) };
@@ -607,7 +607,7 @@ export default function CustomizeCommunity(guildId) {
     }
     return prop;
   });
-  const tmp7 = stateFromStores(12087)(guildId);
+  const tmp7 = stateFromStores(12089)(guildId);
   ({ newOnboardingPrompts, onboardingPromptsWithNewAnswers, onboardingPrompts } = tmp7);
   const items2 = [guildId, stateFromStores, stateFromStores1];
   ({ onboardingPromptsRaw, newAnswersCount } = tmp7);

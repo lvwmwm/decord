@@ -1,24 +1,24 @@
-// Module ID: 13241
-// Function ID: 13242
+// Module ID: 13243
+// Function ID: 13244
 // Name: NoPermsState
-// Dependencies: [19, 17, 21, 7027, 13242, 13243, 13244, 13245, 5310, 575, 5317, 6120, 13170, 12371, 6027, 5831, 1114, 2]
+// Dependencies: [19, 17, 21, 7027, 13244, 13245, 13246, 13247, 5310, 575, 5317, 6120, 13172, 12373, 6027, 5831, 1114, 2]
 // Exports: default
 
-// Module 13241 (NoPermsState)
+// Module 13243 (NoPermsState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import shared from "shared" /* 5317 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import useThemeDefault from "useTheme" /* 6120 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13170 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13172 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import "module_13242";
-import metadata_mod from "module_13243" /* 13243 */;
-import react_native2_mod from "react-native" /* 7027 */;
 import "module_13244";
-import metadata_mod2 from "module_13245" /* 13245 */;
+import metadata_mod from "module_13245" /* 13245 */;
+import react_native2_mod from "react-native" /* 7027 */;
+import "module_13246";
+import metadata_mod2 from "module_13247" /* 13247 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ export default function EmptyState() {
   const obj = shared;
   const tmp5 = obj.isThemeLight(useThemeDefault()) ? closure_7 : closure_6;
   const tmp2Result = AppLauncherNativeUtils;
-  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(12371).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
+  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(12373).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
   const obj2 = { style: tmp.container, children: items };
   items = [, ];
   const obj3 = { style: tmp.image, resizeMode: "contain", source: tmp5 };

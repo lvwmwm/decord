@@ -1,14 +1,14 @@
-// Module ID: 9900
-// Function ID: 9901
+// Module ID: 9902
+// Function ID: 9903
 // Name: UserSearchUtils
-// Dependencies: [9901, 5223, 5252, 1071, 2160, 5365, 2]
+// Dependencies: [9903, 5223, 5252, 1071, 2160, 5365, 2]
 // Exports: cleanString, getNames, getRelationshipType
 
-// Module 9900 (UserSearchUtils)
+// Module 9902 (UserSearchUtils)
 import Constants from "Constants" /* 1071 */;
 import StringUtils from "StringUtils" /* 2160 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9901 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9903 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 13061
-// Function ID: 13062
+// Module ID: 13063
+// Function ID: 13064
 // Name: useCanDM
-// Dependencies: [9899, 5243, 502, 5223, 5252, 5138, 504, 2]
+// Dependencies: [9901, 5243, 502, 5223, 5252, 5138, 504, 2]
 // Exports: canDm, default
 
-// Module 13061 (useCanDM)
+// Module 13063 (useCanDM)
 import UserSettings from "UserSettings" /* 5138 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9901 */;
 import LurkingStore from "LurkingStore" /* 5243 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;

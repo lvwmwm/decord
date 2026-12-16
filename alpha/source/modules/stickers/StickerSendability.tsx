@@ -1,10 +1,10 @@
-// Module ID: 11303
-// Function ID: 11304
+// Module ID: 11305
+// Function ID: 11306
 // Name: StickerSendability
 // Dependencies: [5223, 6232, 1071, 2181, 6625, 5247, 2]
 // Exports: isSendableSticker
 
-// Module 11303 (StickerSendability)
+// Module 11305 (StickerSendability)
 import Constants from "Constants" /* 1071 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;

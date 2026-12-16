@@ -1,10 +1,10 @@
-// Module ID: 13100
-// Function ID: 13101
+// Module ID: 13102
+// Function ID: 13103
 // Name: SharedCustomThemeActionSheet
-// Dependencies: [32, 19, 17, 2186, 1071, 1392, 21, 5310, 575, 1259, 13101, 5369, 7723, 7722, 1114, 3253, 5831, 5699, 5845, 504, 2181, 6093, 7764, 1189, 1242, 2]
+// Dependencies: [32, 19, 17, 2186, 1071, 1392, 21, 5310, 575, 1259, 13103, 5369, 7723, 7722, 1114, 3253, 5831, 5699, 5845, 504, 2181, 6093, 7764, 1189, 1242, 2]
 // Exports: default
 
-// Module 13100 (SharedCustomThemeActionSheet)
+// Module 13102 (SharedCustomThemeActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,7 +17,7 @@ import ThemeActionCreators from "ThemeActionCreators" /* 5369 */;
 import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5699 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6093 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13101 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13103 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import "react";
 import react from "react" /* 19 */;
@@ -99,7 +99,7 @@ export default function _default(message) {
   let items4;
   let items5;
   let obj8;
-  const f105543 = (item) => "#" + item;
+  const f105575 = (item) => "#" + item;
   const sharedClientTheme = message.message.sharedClientTheme;
   let tmp = closure_14();
   let tmp2 = closure_7(null);
@@ -108,7 +108,7 @@ export default function _default(message) {
   let tmp4;
   const useState = first1.useState;
   if (undefined !== sharedClientTheme) {
-    let obj4 = { colors: colors.map(f105543), gradientColorStops: [], gradientAngle: null, baseMix: null };
+    let obj4 = { colors: colors.map(f105575), gradientColorStops: [], gradientAngle: null, baseMix: null };
     colors = sharedClientTheme.colors;
     ({ gradient_angle: obj2.gradientAngle, base_mix: obj2.baseMix } = sharedClientTheme);
     tmp4 = obj4;
@@ -133,7 +133,7 @@ export default function _default(message) {
     let tmp4;
     const tmp = closure_3;
     if (undefined !== sharedClientTheme) {
-      const obj = { colors: colors.map(f105543), gradientColorStops: [], gradientAngle: null, baseMix: null };
+      const obj = { colors: colors.map(f105575), gradientColorStops: [], gradientAngle: null, baseMix: null };
       colors = tmp2.colors;
       ({ gradient_angle: obj.gradientAngle, base_mix: obj.baseMix } = sharedClientTheme);
       tmp4 = obj;

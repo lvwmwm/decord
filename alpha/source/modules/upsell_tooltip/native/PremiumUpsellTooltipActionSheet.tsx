@@ -1,10 +1,10 @@
-// Module ID: 11628
-// Function ID: 11629
+// Module ID: 11630
+// Function ID: 11631
 // Name: PremiumUpsellTooltipActionSheet
 // Dependencies: [19, 17, 5159, 21, 5310, 575, 5341, 7723, 6027, 1189, 5831, 5845, 5740, 2]
 // Exports: default
 
-// Module 11628 (PremiumUpsellTooltipActionSheet)
+// Module 11630 (PremiumUpsellTooltipActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;

@@ -1,13 +1,13 @@
-// Module ID: 18521
-// Function ID: 18522
+// Module ID: 18525
+// Function ID: 18526
 // Name: GuildRoleSubscriptionGatedChannelIcon
-// Dependencies: [19, 21, 1189, 11205, 2]
+// Dependencies: [19, 21, 1189, 11207, 2]
 // Exports: default
 
-// Module 18521 (GuildRoleSubscriptionGatedChannelIcon)
+// Module 18525 (GuildRoleSubscriptionGatedChannelIcon)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11205 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11207 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

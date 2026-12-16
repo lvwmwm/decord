@@ -1,10 +1,10 @@
-// Module ID: 19136
-// Function ID: 19137
+// Module ID: 19141
+// Function ID: 19142
 // Name: GuildRoleSubscriptionSettingsUtils
 // Dependencies: [5236, 6061, 2]
 // Exports: getCoverImageURI
 
-// Module 19136 (GuildRoleSubscriptionSettingsUtils)
+// Module 19141 (GuildRoleSubscriptionSettingsUtils)
 import StoreUtils from "StoreUtils" /* 6061 */;
 import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5236 */;
 import size from "module_2" /* 2 */;

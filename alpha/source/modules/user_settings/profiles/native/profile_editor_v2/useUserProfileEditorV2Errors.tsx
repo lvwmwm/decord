@@ -1,10 +1,10 @@
-// Module ID: 16739
-// Function ID: 16740
+// Module ID: 16742
+// Function ID: 16743
 // Name: useUserProfileEditorV2Errors
-// Dependencies: [19, 8792, 504, 12698, 2]
+// Dependencies: [19, 8792, 504, 12700, 2]
 // Exports: default
 
-// Module 16739 (useUserProfileEditorV2Errors)
+// Module 16742 (useUserProfileEditorV2Errors)
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
 import size from "module_2" /* 2 */;

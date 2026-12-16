@@ -1,10 +1,10 @@
-// Module ID: 13315
-// Function ID: 13316
+// Module ID: 13317
+// Function ID: 13318
 // Name: AppLauncherBooleanOption
 // Dependencies: [32, 19, 21, 5310, 575, 5371, 8325, 6946, 2]
 // Exports: default
 
-// Module 13315 (AppLauncherBooleanOption)
+// Module 13317 (AppLauncherBooleanOption)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5371 */;

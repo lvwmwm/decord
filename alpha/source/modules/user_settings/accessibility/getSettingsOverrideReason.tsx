@@ -1,10 +1,10 @@
-// Module ID: 17608
-// Function ID: 17609
+// Module ID: 17611
+// Function ID: 17612
 // Name: getSettingsOverrideReason
 // Dependencies: [5139, 1081, 1114, 4613, 504, 2]
 // Exports: default, useIsSettingLockedByOverride, useSettingsOverrideReason
 
-// Module 17608 (getSettingsOverrideReason)
+// Module 17611 (getSettingsOverrideReason)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef4613 from "module_4613" /* 4613 */;

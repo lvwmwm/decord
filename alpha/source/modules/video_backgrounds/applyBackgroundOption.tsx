@@ -222,11 +222,11 @@ obj = function _applyBackgroundOptionLive() {
       }
       await "IconComponent";
       flag = track.track;
-      const tmp14 = track;
+      const tmp22 = track;
       if (flag === undefined) {
         flag = true;
       }
-      location = tmp14.location;
+      location = tmp22.location;
       return "format";
     })();
     iter.next();

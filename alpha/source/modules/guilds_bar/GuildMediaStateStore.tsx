@@ -1,9 +1,9 @@
-// Module ID: 15772
-// Function ID: 15773
+// Module ID: 15774
+// Function ID: 15775
 // Name: GuildMediaStateStore
-// Dependencies: [5161, 5941, 5166, 5165, 5891, 502, 5162, 5174, 5242, 5252, 5214, 6170, 5511, 1071, 1092, 5232, 15773, 9220, 11, 5917, 12428, 504, 558, 572, 2]
+// Dependencies: [5161, 5941, 5166, 5165, 5891, 502, 5162, 5174, 5242, 5252, 5214, 6170, 5511, 1071, 1092, 5232, 15775, 9222, 11, 5917, 12430, 504, 558, 572, 2]
 
-// Module 15772 (GuildMediaStateStore)
+// Module 15774 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
@@ -11,7 +11,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5232 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 15773 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 15775 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
 import StageInstanceStore from "StageInstanceStore" /* 5166 */;
@@ -257,7 +257,7 @@ function computeGuildMediaState(id) {
           _location = first.location;
         }
         let embeddedActivityLocationChannelId = getEmbeddedActivityLocationChannelId(_location);
-        let tmp29Result = tmp29(12428);
+        let tmp29Result = tmp29(12430);
         if (tmp29Result.isActivitiesInTextEnabled(ChannelStore.getChannel(embeddedActivityLocationChannelId))) {
           someResult2 = found.length > 0;
         } else {
@@ -270,7 +270,7 @@ function computeGuildMediaState(id) {
           });
         }
         let obj4 = { audio: flag2, video: flag, screenshare: someResult, liveStage: someResult1, activeEvent: null != tmp29Result2.getGuildActiveEvent(id), activity: someResult2, isCurrentUserConnected: false };
-        let tmp29Result2 = tmp29(9220);
+        let tmp29Result2 = tmp29(9222);
         return obj4;
       }
       continue;

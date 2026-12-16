@@ -1,7 +1,7 @@
 // Module ID: 9073
 // Function ID: 9074
 // Name: ICYMIUtils
-// Dependencies: [5, 5941, 5165, 5162, 5174, 9068, 1071, 9067, 9074, 9081, 6240, 9082, 8777, 9083, 1114, 2]
+// Dependencies: [5, 5941, 5165, 5162, 5174, 9068, 1071, 9067, 9074, 9083, 6240, 9084, 8777, 9085, 1114, 2]
 // Exports: compareGravityUnreadIds, contentTypeToText, createGravityMessageFromServer, customScoreToNumber, customStatusToContentInventoryEntry, determineContentType, hydrateItems, isChannelCustomScoreEligible, isGuildItem, isItemNSFW, itemToType, numberToCustomScore
 
 // Module 9073 (ICYMIUtils)
@@ -11,9 +11,9 @@ import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
 import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8777 */;
 import ICYMITypes from "ICYMITypes" /* 9067 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9074 */;
-import generateHydrationId from "generateHydrationId" /* 9081 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9082 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9083 */;
+import generateHydrationId from "generateHydrationId" /* 9083 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9084 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9085 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

@@ -1,55 +1,41 @@
 // Module ID: 16405
 // Function ID: 16406
-// Dependencies: [16364, 16406, 16410]
+// Dependencies: [16368, 16366, 16384, 16406, 16407]
 
 // Module 16405
-import _mod16364 from "module_16364" /* 16364 */;
+import _mod16366 from "module_16366" /* 16366 */;
+import _mod16368 from "module_16368" /* 16368 */;
+import _mod16384 from "module_16384" /* 16384 */;
 import _mod16406 from "module_16406" /* 16406 */;
 
-let tmp;
-const _mod16410 = tmp(16410);
-const f112479 = (arg0, arg1, arg2) => {
-  const tmp3 = _mod16364(arg0);
-  const tmp4 = _mod16406(tmp3);
-  if (0 === tmp4) {
-    return !c0 && -1;
-  } else {
-    let sum = _mod16410(arg2, tmp4);
-    const tmp16 = c0;
-    if (tmp16) {
-      if (arg1 != arg1) {
-        if (tmp4 > sum) {
-          while (tmp3[+sum] == tmp3[+sum]) {
-            sum = tmp7 + 1;
-          }
-          return true;
-        }
-      }
-      return !c0 && -1;
+let closure_2 = _mod16368([].push);
+
+export default (arg0, arg1) => {
+  let num;
+  const tmp = _mod16366(arg0);
+  const items = [];
+  for (const key10010 in tmp) {
+    let tmp12 = require;
+    let tmp14 = _mod16384;
+    let tmp14Result = tmp14(_mod16406, key10010);
+    let tmp2 = !tmp14Result && tmp12(16384)(tmp, key10010);
+    if (!tmp2) {
+      continue;
+    } else {
+      let tmp4 = closure_2(items, key10010);
+      continue;
     }
-    let sum1 = sum;
-    if (tmp4 > sum) {
-      let num;
-      while (true) {
-        num = c0;
-        if (c0) {
-          if (tmp3[sum1] === arg1) {
-            break;
-          }
-        }
-        sum1 = sum1 + 1;
+    continue;
+  }
+  for (let num = 0; arg1.length > num; num = num + 1) {
+    let tmp5 = require;
+    let tmp7 = arg1[num];
+    if (_mod16384(tmp, tmp7)) {
+      let tmp5Result = tmp5(16407);
+      if (!(~tmp5Result.indexOf(items, tmp7))) {
+        let tmp10 = closure_2(items, tmp7);
       }
-      if (!num) {
-        num = sum1;
-      }
-      if (!num) {
-        num = 0;
-      }
-      return num;
     }
   }
+  return items;
 };
-let c0 = false;
-const obj = { includes: f112479, indexOf: f112479 };
-
-export default obj;

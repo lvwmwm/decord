@@ -1,10 +1,10 @@
-// Module ID: 10440
-// Function ID: 10441
+// Module ID: 10442
+// Function ID: 10443
 // Name: PremiumPerkCard
-// Dependencies: [19, 17, 1392, 1071, 21, 5852, 10441, 2181, 10442, 10443, 8346, 7764, 1114, 10445, 10494, 5831, 2196, 5310, 575, 10234, 6027, 10495, 5845, 2]
+// Dependencies: [19, 17, 1392, 1071, 21, 5852, 10443, 2181, 10444, 10445, 8346, 7764, 1114, 10447, 10496, 5831, 2196, 5310, 575, 10236, 6027, 10497, 5845, 2]
 // Exports: default, usePerkCardHeight, usePremiumPerkCard
 
-// Module 10440 (PremiumPerkCard)
+// Module 10442 (PremiumPerkCard)
 import nativeDefault from "native" /* 575 */;
 import intl38 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
@@ -14,8 +14,8 @@ import useFontScale from "useFontScale" /* 5852 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import _modDef10494 from "module_10494" /* 10494 */;
-import PillTextDefault from "PillText" /* 10495 */;
+import _modDef10496 from "module_10496" /* 10496 */;
+import PillTextDefault from "PillText" /* 10497 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -106,7 +106,7 @@ export default function PremiumPerkCard(variant) {
       if ("placeholder" in imageSrc) {
         const obj2 = { image: imageSrc, style: items };
         items = [tmp4.image, imageStyle];
-        tmp15 = React4(tmp6(10234).PremiumImage, obj2);
+        tmp15 = React4(tmp6(10236).PremiumImage, obj2);
         tmp16 = React4;
       }
       let tmp18 = tmp15;
@@ -240,17 +240,17 @@ export function usePremiumPerkCard() {
   let subscriptionPlansLoaded;
   let tmp12Result;
   const tmp = subscriptionPlansLoaded;
-  let obj = subscriptionPlansLoaded(10441);
+  let obj = subscriptionPlansLoaded(10443);
   subscriptionPlansLoaded = obj.useSubscriptionPlansLoaded();
   let obj2 = subscriptionPlansLoaded(2181);
   const maxFileSizeForPremiumType = obj2.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2);
-  let obj3 = subscriptionPlansLoaded(10442);
+  let obj3 = subscriptionPlansLoaded(10444);
   const isUserEligibleForThirdPartyPerks = obj3.useIsUserEligibleForThirdPartyPerks();
   let state;
   if (isUserEligibleForThirdPartyPerks != null) {
     state = isUserEligibleForThirdPartyPerks.state;
   }
-  const UPSELL = tmp(10443).ThirdPartyPerkClaimState.UPSELL;
+  const UPSELL = tmp(10445).ThirdPartyPerkClaimState.UPSELL;
   const callback = react.useCallback(() => {
     const obj2 = { screen: constants.COLLECTIBLES_SHOP, params: { analyticsSource: AnalyticsLocationDefault.PREMIUM_MARKETING_PERK_CARD } };
     const obj = subscriptionPlansLoaded(dependencyMap[10]);
@@ -276,7 +276,7 @@ export function usePremiumPerkCard() {
     obj.openUserSettings(obj2);
   }, items);
   const obj4 = { customProfile: obj5, clientThemes: obj6, serverBoosts: obj7, greyServerBoosts: obj8, customAppIcons: obj9, emoji: obj10, customSounds: obj11, sticker: obj12, earlyAccess: obj13, memberPricing: obj14, largeUploads: obj15, hdVideo: obj16, superReactions: obj17, entranceSounds: obj18, badge: obj19, greyBadge: obj20, xboxGamePass: obj21 };
-  obj5 = { title: intl.string(tmp(1114).t.KcyDwF), description: intl2.string(tmp(1114).t.Mt3U1W), imageSrc: tmp(10445).PremiumPerkImages.customProfile, buttonOnPress: callback1 };
+  obj5 = { title: intl.string(tmp(1114).t.KcyDwF), description: intl2.string(tmp(1114).t.Mt3U1W), imageSrc: tmp(10447).PremiumPerkImages.customProfile, buttonOnPress: callback1 };
   const callback4 = react.useCallback(() => {
     const obj = subscriptionPlansLoaded(dependencyMap[10]);
     const obj2 = { screen: constants.APP_ICONS };
@@ -284,57 +284,57 @@ export function usePremiumPerkCard() {
   }, []);
   intl = tmp(1114).intl;
   intl2 = tmp(1114).intl;
-  obj6 = { title: intl3.string(tmp(1114).t.kWM48G), description: intl4.string(tmp(1114).t.CjRASJ), imageSrc: tmp(10445).PremiumPerkImages.clientTheme, buttonOnPress: callback2 };
+  obj6 = { title: intl3.string(tmp(1114).t.kWM48G), description: intl4.string(tmp(1114).t.CjRASJ), imageSrc: tmp(10447).PremiumPerkImages.clientTheme, buttonOnPress: callback2 };
   intl3 = tmp(1114).intl;
   intl4 = tmp(1114).intl;
-  obj7 = { title: intl5.string(tmp(1114).t["NyDu/6"]), description: intl6.string(tmp(1114).t["4pEwXL"]), imageSrc: tmp(10445).PremiumPerkImages.serverBoosts, buttonOnPress: callback3 };
+  obj7 = { title: intl5.string(tmp(1114).t["NyDu/6"]), description: intl6.string(tmp(1114).t["4pEwXL"]), imageSrc: tmp(10447).PremiumPerkImages.serverBoosts, buttonOnPress: callback3 };
   intl5 = tmp(1114).intl;
   intl6 = tmp(1114).intl;
-  obj8 = { title: intl7.string(tmp(1114).t["NyDu/6"]), description: intl8.string(tmp(1114).t["4pEwXL"]), imageSrc: tmp(10445).PremiumPerkImages.greyServerBoosts, imageOverlayText: intl9.string(tmp(1114).t["/VzCKE"]) };
+  obj8 = { title: intl7.string(tmp(1114).t["NyDu/6"]), description: intl8.string(tmp(1114).t["4pEwXL"]), imageSrc: tmp(10447).PremiumPerkImages.greyServerBoosts, imageOverlayText: intl9.string(tmp(1114).t["/VzCKE"]) };
   intl7 = tmp(1114).intl;
   intl8 = tmp(1114).intl;
   intl9 = tmp(1114).intl;
-  obj9 = { title: intl10.string(tmp(1114).t.OuItFi), description: intl11.string(tmp(1114).t.mPyrE6), imageSrc: tmp(10445).PremiumPerkImages.customIcons, buttonOnPress: callback4 };
+  obj9 = { title: intl10.string(tmp(1114).t.OuItFi), description: intl11.string(tmp(1114).t.mPyrE6), imageSrc: tmp(10447).PremiumPerkImages.customIcons, buttonOnPress: callback4 };
   intl10 = tmp(1114).intl;
   intl11 = tmp(1114).intl;
-  obj10 = { title: intl12.string(tmp(1114).t["R2IV/Q"]), description: intl13.string(tmp(1114).t.R5Xag2), imageSrc: tmp(10445).PremiumPerkImages.emoji };
+  obj10 = { title: intl12.string(tmp(1114).t["R2IV/Q"]), description: intl13.string(tmp(1114).t.R5Xag2), imageSrc: tmp(10447).PremiumPerkImages.emoji };
   intl12 = tmp(1114).intl;
   intl13 = tmp(1114).intl;
-  obj11 = { title: intl14.string(tmp(1114).t.LWsArT), description: intl15.string(tmp(1114).t["4lSyCY"]), imageSrc: tmp(10445).PremiumPerkImages.customSounds };
+  obj11 = { title: intl14.string(tmp(1114).t.LWsArT), description: intl15.string(tmp(1114).t["4lSyCY"]), imageSrc: tmp(10447).PremiumPerkImages.customSounds };
   intl14 = tmp(1114).intl;
   intl15 = tmp(1114).intl;
-  obj12 = { title: intl16.string(tmp(1114).t.tzdIwI), description: intl17.string(tmp(1114).t.hJG8ZN), imageSrc: tmp(10445).PremiumPerkImages.sticker };
+  obj12 = { title: intl16.string(tmp(1114).t.tzdIwI), description: intl17.string(tmp(1114).t.hJG8ZN), imageSrc: tmp(10447).PremiumPerkImages.sticker };
   intl16 = tmp(1114).intl;
   intl17 = tmp(1114).intl;
-  obj13 = { title: intl18.string(tmp(1114).t.EYxi0o), description: intl19.string(tmp(1114).t.M9AIt1), imageSrc: tmp(10445).PremiumPerkImages.earlyAccess };
+  obj13 = { title: intl18.string(tmp(1114).t.EYxi0o), description: intl19.string(tmp(1114).t.M9AIt1), imageSrc: tmp(10447).PremiumPerkImages.earlyAccess };
   intl18 = tmp(1114).intl;
   intl19 = tmp(1114).intl;
-  obj14 = { title: intl20.string(tmp(1114).t["H4/NBN"]), description: intl21.string(tmp(1114).t.wo3D3T), imageSrc: tmp(10445).PremiumPerkImages.memberPricing, buttonOnPress: callback };
+  obj14 = { title: intl20.string(tmp(1114).t["H4/NBN"]), description: intl21.string(tmp(1114).t.wo3D3T), imageSrc: tmp(10447).PremiumPerkImages.memberPricing, buttonOnPress: callback };
   intl20 = tmp(1114).intl;
   intl21 = tmp(1114).intl;
-  obj15 = { title: intl22.formatToPlainString(tmp(1114).t.jqhAdL, { premiumMaxSize: maxFileSizeForPremiumType }), description: intl23.formatToPlainString(tmp(1114).t["HI+cfm"], { premiumMaxSize: maxFileSizeForPremiumType }), imageSrc: tmp(10445).PremiumPerkImages.largeUploads };
+  obj15 = { title: intl22.formatToPlainString(tmp(1114).t.jqhAdL, { premiumMaxSize: maxFileSizeForPremiumType }), description: intl23.formatToPlainString(tmp(1114).t["HI+cfm"], { premiumMaxSize: maxFileSizeForPremiumType }), imageSrc: tmp(10447).PremiumPerkImages.largeUploads };
   intl22 = tmp(1114).intl;
   intl23 = tmp(1114).intl;
-  obj16 = { title: intl24.string(tmp(1114).t.RSXQYO), description: intl25.string(tmp(1114).t.ymCPxp), imageSrc: tmp(10445).PremiumPerkImages.hdVideo };
+  obj16 = { title: intl24.string(tmp(1114).t.RSXQYO), description: intl25.string(tmp(1114).t.ymCPxp), imageSrc: tmp(10447).PremiumPerkImages.hdVideo };
   intl24 = tmp(1114).intl;
   intl25 = tmp(1114).intl;
-  obj17 = { title: intl26.string(tmp(1114).t["6S7kO7"]), description: intl27.string(tmp(1114).t.A0U9fk), imageSrc: tmp(10445).PremiumPerkImages.superReaction };
+  obj17 = { title: intl26.string(tmp(1114).t["6S7kO7"]), description: intl27.string(tmp(1114).t.A0U9fk), imageSrc: tmp(10447).PremiumPerkImages.superReaction };
   intl26 = tmp(1114).intl;
   intl27 = tmp(1114).intl;
-  obj18 = { title: intl28.string(tmp(1114).t["f4M+H9"]), description: intl29.string(tmp(1114).t["7ZCYvC"]), imageSrc: tmp(10445).PremiumPerkImages.entranceSounds };
+  obj18 = { title: intl28.string(tmp(1114).t["f4M+H9"]), description: intl29.string(tmp(1114).t["7ZCYvC"]), imageSrc: tmp(10447).PremiumPerkImages.entranceSounds };
   intl28 = tmp(1114).intl;
   intl29 = tmp(1114).intl;
-  obj19 = { title: intl30.string(tmp(1114).t.dcFfSJ), description: intl31.string(tmp(1114).t["37MFFq"]), imageSrc: tmp(10445).PremiumPerkImages.badge };
+  obj19 = { title: intl30.string(tmp(1114).t.dcFfSJ), description: intl31.string(tmp(1114).t["37MFFq"]), imageSrc: tmp(10447).PremiumPerkImages.badge };
   intl30 = tmp(1114).intl;
   intl31 = tmp(1114).intl;
-  obj20 = { title: intl32.string(tmp(1114).t.dcFfSJ), description: intl33.string(tmp(1114).t["37MFFq"]), imageSrc: tmp(10445).PremiumPerkImages.greyBadge, imageOverlayText: intl34.string(tmp(1114).t["/VzCKE"]) };
+  obj20 = { title: intl32.string(tmp(1114).t.dcFfSJ), description: intl33.string(tmp(1114).t["37MFFq"]), imageSrc: tmp(10447).PremiumPerkImages.greyBadge, imageOverlayText: intl34.string(tmp(1114).t["/VzCKE"]) };
   intl32 = tmp(1114).intl;
   intl33 = tmp(1114).intl;
   intl34 = tmp(1114).intl;
-  obj21 = { title: intl35.string(tmp(1114).t.aJE9i1), imageSrc: { uri: _modDef10494 }, imageStyle: { aspectRatio: 1.9789473684210526 }, imageOverlayText: stringResult, bodyComponent: closure_9(Text, obj23) };
+  obj21 = { title: intl35.string(tmp(1114).t.aJE9i1), imageSrc: { uri: _modDef10496 }, imageStyle: { aspectRatio: 1.9789473684210526 }, imageOverlayText: stringResult, bodyComponent: closure_9(Text, obj23) };
   intl35 = tmp(1114).intl;
   stringResult = null;
-  ({ uri: _modDef10494 });
+  ({ uri: _modDef10496 });
   if (state === UPSELL) {
     const intl36 = tmp(1114).intl;
     stringResult = intl36.string(tmp(1114).t["/VzCKE"]);

@@ -1,10 +1,10 @@
-// Module ID: 16240
-// Function ID: 16241
+// Module ID: 16242
+// Function ID: 16243
 // Name: void/Badge/Badge
 // Dependencies: [19, 17, 2197, 1191, 21, 5310, 575, 504, 5831, 2032, 2]
 // Exports: MaskedBadge
 
-// Module 16240 (void/Badge/Badge)
+// Module 16242 (void/Badge/Badge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

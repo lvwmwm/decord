@@ -1,10 +1,10 @@
-// Module ID: 14455
-// Function ID: 14456
+// Module ID: 14457
+// Function ID: 14458
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5506, 1071, 21, 5310, 3, 14456, 14457, 8128, 14458, 13982, 1381, 14443, 14459, 14460, 1383, 14461, 14462, 1259, 563, 5738, 1114, 14468, 14434, 5971, 2]
+// Dependencies: [32, 5, 19, 5506, 1071, 21, 5310, 3, 14458, 14459, 8128, 14460, 13984, 1381, 14445, 14461, 14462, 1383, 14463, 14464, 1259, 563, 5738, 1114, 14470, 14436, 5971, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14455 (BaseEmbeddedAppWebView)
+// Module 14457 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
 import WebView2 from "WebView" /* 8128 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14456 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14458 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -63,6 +63,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
   let tmp6;
   let tmp7;
   let url;
+  let waitForPreviewContent;
   ({ framePolicy, iframeId } = deepLinkQueryParams);
   deepLinkQueryParams = deepLinkQueryParams.deepLinkQueryParams;
   const shellBridgeSecret = deepLinkQueryParams.shellBridgeSecret;
@@ -74,7 +75,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
   ({ queryParams, onActivityCrash } = deepLinkQueryParams);
   const onInvalidUrl = deepLinkQueryParams.onInvalidUrl;
   const isPipOrGridMode = deepLinkQueryParams.isPipOrGridMode;
-  ({ ignoreSilentHardwareSwitch, onLoadEnd, allowPopups, referrerPolicy } = deepLinkQueryParams);
+  ({ ignoreSilentHardwareSwitch, onLoadEnd, waitForPreviewContent, allowPopups, referrerPolicy } = deepLinkQueryParams);
   if (ignoreSilentHardwareSwitch === undefined) {
     ignoreSilentHardwareSwitch = true;
   }
@@ -312,7 +313,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
     }
     tmp37 = num12;
   }
-  let obj5 = { applicationId, shellUrl: url, iframeUrl: memo1, framePolicy, frameInsets: rect1 };
+  let obj5 = { applicationId, shellUrl: url, iframeUrl: memo1, framePolicy, frameInsets: rect1, waitForPreviewContent };
   url = undefined;
   const tmp8Result = activityUrl(tmp3[24]);
   if (tmp19 != null) {

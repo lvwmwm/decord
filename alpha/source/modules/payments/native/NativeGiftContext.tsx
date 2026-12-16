@@ -1,10 +1,10 @@
-// Module ID: 10558
-// Function ID: 10559
+// Module ID: 10560
+// Function ID: 10561
 // Name: NativeGiftContext
-// Dependencies: [5, 32, 19, 8982, 9711, 10559, 1390, 1071, 6111, 1392, 1082, 21, 3, 6105, 10560, 6106, 5126, 10561, 1114, 10562, 2181, 8696, 10563, 10573, 504, 10574, 8987, 8867, 5739, 1259, 7764, 10578, 572, 1382, 10369, 10572, 2]
+// Dependencies: [5, 32, 19, 8982, 9713, 10561, 1390, 1071, 6111, 1392, 1082, 21, 3, 6105, 10562, 6106, 5126, 10563, 1114, 10564, 2181, 8696, 10565, 10575, 504, 10576, 8987, 8867, 5739, 1259, 7764, 10580, 572, 1382, 10371, 10574, 2]
 // Exports: NativeGiftContextProvider
 
-// Module 10558 (NativeGiftContext)
+// Module 10560 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,14 +16,14 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import ContextUtilsDefault from "ContextUtils" /* 6105 */;
 import Constants3 from "Constants" /* 6111 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10369 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10578 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10371 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10580 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
-import PromotionsStore from "PromotionsStore" /* 9711 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10559 */;
+import PromotionsStore from "PromotionsStore" /* 9713 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10561 */;
 import UserStore from "UserStore" /* 1390 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -311,7 +311,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     let closure_10 = tmp5;
     setCustomGiftMessage = tmp9;
     let closure_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "format", planSelection: obj7, giftInfo: "app" };
+    let obj6 = { orderId: "Array", planId: "format", planSelection: obj7, giftInfo: "nl-BQ" };
     obj7 = { premiumType, planInterval: first1 };
     constants = obj.useRef(obj6);
     let closure_14 = obj.useRef(false);

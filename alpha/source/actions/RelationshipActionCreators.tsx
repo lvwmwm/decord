@@ -5,7 +5,7 @@
 
 // Module 8092 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl10 from "intl" /* 1114 */;
+import intl14 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import shared from "shared" /* 5317 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
@@ -18,8 +18,8 @@ import SafetyToastsUtils from "SafetyToastsUtils" /* 8088 */;
 import RelationshipConstants from "RelationshipConstants" /* 8093 */;
 import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8094 */;
 import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8095 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8096 */;
-import FriendsUtils from "FriendsUtils" /* 8097 */;
+import FriendsUtils from "FriendsUtils" /* 8096 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8097 */;
 import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8098 */;
 import SurveyActionTypes from "SurveyActionTypes" /* 8105 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -35,84 +35,118 @@ let _require, c5, dependencyMap, importAll, note, obj;
 let c10;
 let c9;
 let metroImportAll;
-function handleRelationshipAddError(error, SHOW_ALWAYS, userTag) {
+function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
   let body;
-  let intl2;
-  let intl3;
-  let intl4;
   let intl5;
   let intl6;
   let intl7;
   let intl8;
-  let intl9;
   let status;
   ({ status, body } = error);
-  let num = body && body.code;
   if (429 === status) {
     if (SHOW_ALWAYS === obj.SHOW_ALWAYS) {
-      obj2 = { title: intl7.string(intl10.t["3D5eox"]), body: intl8.string(intl10.t.TuJriJ), confirmText: intl9.string(intl10.t.DppXIx) };
-      intl7 = intl10.intl;
-      intl8 = intl10.intl;
-      intl9 = intl10.intl;
-      const obj10 = ContextMenuActionCreators;
-      obj10.closeContextMenu();
-      const obj11 = AlertActionCreatorsDefault;
-      obj11.show(obj2);
+      let tmp25;
+      let tmp26;
+      obj2 = { title: null, body: null, confirmText: null };
+      const intl13 = intl14.intl;
+      const string2 = intl13.string;
+      const t2 = intl14.t;
+      if (type === constants2.BLOCKED) {
+        obj2.title = string2(t2.Whhv4w);
+        const intl11 = tmp35(1114).intl;
+        obj2.body = intl11.string(intl14.t.GX91jv);
+        const intl12 = tmp35(1114).intl;
+        obj2.confirmText = intl12.string(intl14.t.BddRzS);
+        tmp25 = tmp35;
+        tmp26 = obj2;
+      } else {
+        obj2.title = string2(t2["3D5eox"]);
+        const intl9 = tmp35(1114).intl;
+        obj2.body = intl9.string(intl14.t.TuJriJ);
+        const intl10 = tmp35(1114).intl;
+        obj2.confirmText = intl10.string(intl14.t.DppXIx);
+        tmp25 = tmp35;
+        tmp26 = obj2;
+      }
+      const tmp25Result = tmp25(6736);
+      tmp25Result.closeContextMenu();
+      const obj9 = AlertActionCreatorsDefault;
+      obj9.show(tmp26);
     }
   } else {
     if (403 === status) {
-      if (num === constants.EMAIL_VERIFICATION_REQUIRED) {
+      if ((body && body.code) === constants.EMAIL_VERIFICATION_REQUIRED) {
         const obj3 = {
-          title: intl4.string(intl10.t.Gqf33E),
-          body: intl5.string(intl10.t.GHOBdx),
-          confirmText: intl6.string(intl10.t.HbTSE6),
+          title: intl6.string(intl14.t.Gqf33E),
+          body: intl7.string(intl14.t.GHOBdx),
+          confirmText: intl8.string(intl14.t.HbTSE6),
           onConfirm() {
                   obj = ClaimAccountModalActionCreatorsAll;
                   const result = obj.openClaimAccountModal();
                 }
         };
-        intl4 = intl10.intl;
-        intl5 = intl10.intl;
-        intl6 = intl10.intl;
+        intl6 = intl14.intl;
+        intl7 = intl14.intl;
+        intl8 = intl14.intl;
         const obj6 = ContextMenuActionCreators;
         obj6.closeContextMenu();
         const obj7 = AlertActionCreatorsDefault;
         obj7.show(obj3);
       }
     }
-    if (num === constants.USER_QUARANTINED) {
+    if ((body && body.code) === constants.USER_QUARANTINED) {
       const obj4 = ContextMenuActionCreators;
       obj4.closeContextMenu();
       openQuarantineModeInfoModalDefault();
     } else {
-      const obj8 = UserLimitedAccessUtils;
-      if (!obj8.isLimitedAccessErrorCode(status, num)) {
-        if (num !== tmp2.RELATIONSHIP_INVALID_NO_CONFIRMATION) {
+      const obj10 = UserLimitedAccessUtils;
+      if (!obj10.isLimitedAccessErrorCode(status, body && body.code)) {
+        if ((body && body.code) !== constants.RELATIONSHIP_INVALID_NO_CONFIRMATION) {
           if (SHOW_ALWAYS === obj.SHOW_ALWAYS) {
-            let tmp6 = getRequestFailureMessageDefault(error);
-            const tmp23 = importDefault;
-            if (tmp6 == null) {
-              let humanizeAbortCodeResult;
-              if (null != userTag) {
-                const humanizeAbortCode = FriendsUtils.humanizeAbortCode;
-                FriendsUtils;
-                if (!num) {
-                  num = 0;
-                }
-                humanizeAbortCodeResult = humanizeAbortCode(num, userTag);
-              } else {
-                const intl = tmp20(1114).intl;
-                humanizeAbortCodeResult = intl.string(tmp20(1114).t.paDJBM);
+            let humanizeAbortCodeResult;
+            let stringResult;
+            let stringResult1;
+            if (null != userTag) {
+              let num = tmp;
+              const humanizeAbortCode = FriendsUtils.humanizeAbortCode;
+              FriendsUtils;
+              if (!(body && body.code)) {
+                num = 0;
               }
-              tmp6 = humanizeAbortCodeResult;
+              humanizeAbortCodeResult = humanizeAbortCode(num, userTag);
+            } else {
+              const intl = tmp30(1114).intl;
+              humanizeAbortCodeResult = intl.string(tmp30(1114).t.paDJBM);
             }
-            obj = { title: intl2.string(intl10.t["6moJ8s"]), body: tmp6, confirmText: intl3.string(intl10.t.BddRzS) };
-            intl2 = tmp20(1114).intl;
-            intl3 = tmp20(1114).intl;
-            const tmp20Result2 = ContextMenuActionCreators;
-            tmp20Result2.closeContextMenu();
-            const tmp23Result = tmp23(5738);
-            tmp23Result.show(obj);
+            if ((body && body.code) === constants.TOO_MANY_BLOCKED_USERS) {
+              const intl3 = tmp30(1114).intl;
+              stringResult = intl3.string(tmp30(1114).t.sIGo1i);
+            } else {
+              const intl2 = tmp30(1114).intl;
+              stringResult = intl2.string(tmp30(1114).t.fEptJP);
+            }
+            let tmp9 = getRequestFailureMessageDefault(error);
+            const tmp8 = importDefault;
+            if (tmp9 == null) {
+              if (type === constants2.BLOCKED) {
+                humanizeAbortCodeResult = stringResult;
+              }
+              tmp9 = humanizeAbortCodeResult;
+            }
+            const intl4 = tmp30(1114).intl;
+            const string = intl4.string;
+            const t = tmp30(1114).t;
+            if (type === constants2.BLOCKED) {
+              stringResult1 = string(t.R0RpRX);
+            } else {
+              stringResult1 = string(t["6moJ8s"]);
+            }
+            obj = { title: stringResult1, body: tmp9, confirmText: intl5.string(intl14.t.BddRzS) };
+            intl5 = tmp30(1114).intl;
+            const tmp30Result2 = ContextMenuActionCreators;
+            tmp30Result2.closeContextMenu();
+            const tmp8Result = tmp8(5738);
+            tmp8Result.show(obj);
           }
         }
       }
@@ -289,7 +323,7 @@ let obj2 = {
     });
     return nextPromise.catch((error) => {
       obj = UserUtilsDefault;
-      handleRelationshipAddError(error, SHOW_ALWAYS, obj.getUserTag(closure_3));
+      handleRelationshipAddError(error, SHOW_ALWAYS, obj.getUserTag(closure_3), type);
     });
   },
   acceptFriendRequest(captchaPayload) {
@@ -367,8 +401,8 @@ let obj2 = {
     return nextPromise.catch(() => {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
-      const intl = intl10.intl;
-      announce(intl.string(intl10.t.n6Jo3E));
+      const intl = intl14.intl;
+      announce(intl.string(intl14.t.n6Jo3E));
       if (closure_1 != null) {
         closure_1();
       }

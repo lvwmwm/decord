@@ -1,16 +1,16 @@
-// Module ID: 10894
-// Function ID: 10895
+// Module ID: 10896
+// Function ID: 10897
 // Name: FavoritesCleanup
-// Dependencies: [5, 5165, 5162, 5174, 5242, 5498, 5517, 5518, 1082, 1198, 10895, 1088, 6236, 2]
+// Dependencies: [5, 5165, 5162, 5174, 5242, 5498, 5517, 5518, 1082, 1198, 10897, 1088, 6236, 2]
 // Exports: getAutoAddedThreadsCategoryIds, getFavoritesCleanupCandidates, loadFavoriteThreadsForCleanup
 
-// Module 10894 (FavoritesCleanup)
+// Module 10896 (FavoritesCleanup)
 import Constants from "Constants" /* 1082 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6236 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10895 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10897 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;

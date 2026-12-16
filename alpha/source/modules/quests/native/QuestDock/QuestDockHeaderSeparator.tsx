@@ -1,9 +1,9 @@
-// Module ID: 17447
-// Function ID: 17448
+// Module ID: 17450
+// Function ID: 17451
 // Name: QuestDockHeaderSeparator
 // Dependencies: [19, 17, 21, 5310, 575, 2]
 
-// Module 17447 (QuestDockHeaderSeparator)
+// Module 17450 (QuestDockHeaderSeparator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

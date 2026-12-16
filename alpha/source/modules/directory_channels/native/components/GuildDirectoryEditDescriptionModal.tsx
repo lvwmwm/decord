@@ -1,12 +1,12 @@
-// Module ID: 13432
-// Function ID: 13433
+// Module ID: 13434
+// Function ID: 13435
 // Name: GuildDirectoryEditDescriptionModal
-// Dependencies: [5, 19, 17, 21, 5310, 7013, 13433, 13431, 7695, 5831, 1114, 13434, 6955, 7439, 2]
+// Dependencies: [5, 19, 17, 21, 5310, 7013, 13435, 13433, 7695, 5831, 1114, 13436, 6955, 7439, 2]
 // Exports: default
 
-// Module 13432 (GuildDirectoryEditDescriptionModal)
+// Module 13434 (GuildDirectoryEditDescriptionModal)
 import NavigatorConstants from "NavigatorConstants" /* 7013 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13431 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13433 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -105,7 +105,7 @@ function GuildDirectoryEditDescription(entry) {
     entry,
     directoryChannelId: entry.channelId
   };
-  const tmp2 = obj(13434);
+  const tmp2 = obj(13436);
   intl2 = entry(1114).intl;
   items[1] = closure_7(tmp2, obj6);
   return closure_7(SafeAreaPaddingView, obj);

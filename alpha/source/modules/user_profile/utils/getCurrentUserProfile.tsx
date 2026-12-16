@@ -1,10 +1,10 @@
-// Module ID: 10520
-// Function ID: 10521
+// Module ID: 10522
+// Function ID: 10523
 // Name: getCurrentUserProfile
 // Dependencies: [1390, 7923, 2]
 // Exports: default
 
-// Module 10520 (getCurrentUserProfile)
+// Module 10522 (getCurrentUserProfile)
 import UserStore from "UserStore" /* 1390 */;
 import UserProfileStore from "UserProfileStore" /* 7923 */;
 import size from "module_2" /* 2 */;

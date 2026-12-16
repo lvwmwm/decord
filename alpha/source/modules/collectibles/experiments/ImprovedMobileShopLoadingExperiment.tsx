@@ -1,10 +1,10 @@
-// Module ID: 9645
-// Function ID: 9646
+// Module ID: 9647
+// Function ID: 9648
 // Name: ImprovedMobileShopLoadingExperiment
 // Dependencies: [19, 1454, 2]
 // Exports: useIsImprovedMobileShopLoadingEnabled, useIsInImprovedMobileShopLoading
 
-// Module 9645 (ImprovedMobileShopLoadingExperiment)
+// Module 9647 (ImprovedMobileShopLoadingExperiment)
 import react from "react" /* 19 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;

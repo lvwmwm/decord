@@ -1,26 +1,42 @@
 // Module ID: 16395
 // Function ID: 16396
-// Dependencies: [16384, 16359]
+// Dependencies: [16387, 16386, 16394]
 
 // Module 16395
-import _mod16359 from "module_16359" /* 16359 */;
-import module_16384 from "module_16384" /* 16384 */;
+import _mod16386 from "module_16386" /* 16386 */;
+import _mod16387 from "module_16387" /* 16387 */;
+import _mod16394 from "module_16394" /* 16394 */;
 
-let _moduleResult = module_16384(_mod16359.document);
-if (_moduleResult) {
-  const _module1 = module_16384;
-  _moduleResult = _module1(_mod16359.document.createElement);
-}
-let c2 = _moduleResult;
 
-export default (arg0) => {
-  let element;
-  const tmp = c2;
-  if (tmp) {
-    const _document = _mod16359.document;
-    element = _document.createElement(arg0);
-  } else {
-    element = {};
+export default (arg0, arg1) => {
+  if ("string" === arg1) {
+    const toString = arg0.toString;
+    if (_mod16387(toString)) {
+      const tmpResult = _mod16386;
+      const tmp4 = _mod16394(toString, arg0);
+      if (!tmpResult(tmp4)) {
+        return tmp4;
+      }
+    }
   }
-  return element;
+  const valueOf = arg0.valueOf;
+  if (_mod16387(valueOf)) {
+    const tmp5Result = _mod16386;
+    const tmp8 = _mod16394(valueOf, arg0);
+    if (!tmp5Result(tmp8)) {
+      return tmp8;
+    }
+  }
+  if ("string" !== arg1) {
+    const toString2 = arg0.toString;
+    if (_mod16387(toString2)) {
+      const tmp5Result2 = _mod16386;
+      const tmp10 = _mod16394(toString2, arg0);
+      if (!tmp5Result2(tmp10)) {
+        return tmp10;
+      }
+    }
+  }
+  const tmp11 = new TypeError("Can't convert object to primitive value");
+  throw tmp11;
 };

@@ -1,27 +1,27 @@
-// Module ID: 20943
-// Function ID: 20944
+// Module ID: 20948
+// Function ID: 20949
 // Name: GuildSettingsLinkedGameOrganization
-// Dependencies: [5, 32, 19, 17, 2147, 9329, 1390, 20944, 21, 5310, 575, 9456, 7743, 7740, 12479, 12487, 15535, 20945, 6929, 5830, 7747, 5831, 5845, 1114, 2695, 20956, 5740, 7764, 20957, 12508, 504, 15533, 6772, 20958, 2]
+// Dependencies: [5, 32, 19, 17, 2147, 9331, 1390, 20949, 21, 5310, 575, 9458, 7743, 7740, 12481, 12489, 15537, 20950, 6929, 5830, 7747, 5831, 5845, 1114, 2695, 20961, 5740, 7764, 20962, 12510, 504, 15535, 6772, 20963, 2]
 // Exports: default
 
-// Module 20943 (GuildSettingsLinkedGameOrganization)
+// Module 20948 (GuildSettingsLinkedGameOrganization)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2695 from "module_2695" /* 2695 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12487 */;
-import GameOrganizationBenefitsCarouselDefault from "GameOrganizationBenefitsCarousel" /* 12508 */;
-import openGameOrganizationLinkAccountActionSheetDefault from "openGameOrganizationLinkAccountActionSheet" /* 20956 */;
-import openGameOrganizationLinkUnavailableActionSheetDefault from "openGameOrganizationLinkUnavailableActionSheet" /* 20957 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12489 */;
+import GameOrganizationBenefitsCarouselDefault from "GameOrganizationBenefitsCarousel" /* 12510 */;
+import openGameOrganizationLinkAccountActionSheetDefault from "openGameOrganizationLinkAccountActionSheet" /* 20961 */;
+import openGameOrganizationLinkUnavailableActionSheetDefault from "openGameOrganizationLinkUnavailableActionSheet" /* 20962 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GameStore from "GameStore" /* 2147 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 import UserStore from "UserStore" /* 1390 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20944 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20949 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -40,7 +40,7 @@ let obj2;
 let obj3;
 let tmp19;
 let unpackModuleId;
-const LinkedGameOrganizationManagementDefault = tmp19(20958);
+const LinkedGameOrganizationManagementDefault = tmp19(20963);
 function LinkableGameCard(gameId) {
   let _undefined;
   let c5;

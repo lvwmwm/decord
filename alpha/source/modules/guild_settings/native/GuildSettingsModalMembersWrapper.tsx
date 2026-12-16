@@ -1,9 +1,9 @@
-// Module ID: 20972
-// Function ID: 20973
+// Module ID: 20977
+// Function ID: 20978
 // Name: GuildSettingsModalMembersWrapper
-// Dependencies: [19, 21, 7833, 19166, 19168, 2]
+// Dependencies: [19, 21, 7833, 19171, 19173, 2]
 
-// Module 20972 (GuildSettingsModalMembersWrapper)
+// Module 20977 (GuildSettingsModalMembersWrapper)
 import Fragment from "Fragment" /* 21 */;
 import canReviewGuildMemberApplications from "canReviewGuildMemberApplications" /* 7833 */;
 import react from "react" /* 19 */;
@@ -13,7 +13,7 @@ const jsx = Fragment.jsx;
 const memoResult = react.memo(function GuildSettingsModalMembersWrapper(guildId) {
   guildId = guildId.guildId;
   const obj = canReviewGuildMemberApplications;
-  return jsx(importDefault(obj.useCanReviewGuildMemberApplications(guildId) ? 19166 : 19168), { guildId });
+  return jsx(importDefault(obj.useCanReviewGuildMemberApplications(guildId) ? 19171 : 19173), { guildId });
 });
 const result = size.fileFinishedImporting("modules/guild_settings/native/GuildSettingsModalMembersWrapper.tsx");
 

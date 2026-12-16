@@ -1,9 +1,9 @@
-// Module ID: 11896
-// Function ID: 11897
+// Module ID: 11898
+// Function ID: 11899
 // Name: GuildActionSheetMemberCount
 // Dependencies: [19, 17, 21, 5310, 575, 1362, 1114, 5831, 2]
 
-// Module 11896 (GuildActionSheetMemberCount)
+// Module 11898 (GuildActionSheetMemberCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;

@@ -1,14 +1,14 @@
-// Module ID: 15079
-// Function ID: 15080
+// Module ID: 15081
+// Function ID: 15082
 // Name: RibbonIcon
-// Dependencies: [19, 21, 575, 6026, 15080, 2]
+// Dependencies: [19, 21, 575, 6026, 15082, 2]
 // Exports: RibbonIcon
 
-// Module 15079 (RibbonIcon)
+// Module 15081 (RibbonIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 15080 */;
+import AssetRegistry from "AssetRegistry" /* 15082 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

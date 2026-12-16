@@ -1,15 +1,15 @@
-// Module ID: 15835
-// Function ID: 15836
+// Module ID: 15837
+// Function ID: 15838
 // Name: PrivateChannelRecipientsInviteStore
-// Dependencies: [5729, 8713, 5165, 5162, 5981, 6237, 5223, 5174, 5252, 1390, 1071, 2160, 5365, 9110, 504, 572, 2]
+// Dependencies: [5729, 8713, 5165, 5162, 5981, 6237, 5223, 5174, 5252, 1390, 1071, 2160, 5365, 9112, 504, 572, 2]
 
-// Module 15835 (PrivateChannelRecipientsInviteStore)
+// Module 15837 (PrivateChannelRecipientsInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StringUtils from "StringUtils" /* 2160 */;
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9110 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9112 */;
 import ExperimentStore from "ExperimentStore" /* 5729 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

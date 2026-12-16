@@ -1,16 +1,16 @@
-// Module ID: 18494
-// Function ID: 18495
+// Module ID: 18498
+// Function ID: 18499
 // Name: HappeningNowCardUser
-// Dependencies: [19, 17, 5692, 1390, 17573, 1071, 21, 1189, 5310, 7737, 504, 1259, 5882, 2126, 5365, 9339, 17574, 8979, 2]
+// Dependencies: [19, 17, 5692, 1390, 17576, 1071, 21, 1189, 5310, 7737, 504, 1259, 5882, 2126, 5365, 9341, 17577, 8979, 2]
 
-// Module 18494 (HappeningNowCardUser)
+// Module 18498 (HappeningNowCardUser)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2126 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17573 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17576 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
 import UserStore from "UserStore" /* 1390 */;

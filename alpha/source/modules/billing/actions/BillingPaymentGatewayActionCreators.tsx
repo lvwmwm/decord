@@ -459,7 +459,7 @@ obj = function _submitElementsForPaymentElement() {
             value = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -552,7 +552,7 @@ obj = function _createStripePaymentMethodWithElements() {
               error = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -665,7 +665,7 @@ obj = function _createExpressCheckoutPaymentMethod() {
             billingAddressToken = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -828,7 +828,7 @@ obj = function _confirmPaymentElementSource() {
                 billing_details = undefined;
                 c10 = 3;
                 c11 = 1;
-                return { value: "format", done: true };
+                return { value: "format", done: 1 };
               }
               break;
             }
@@ -1136,7 +1136,7 @@ obj = function _confirmCardPaymentSource() {
             closure_10 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -1489,7 +1489,7 @@ obj = function _createAdyenVaultablePaymentSource() {
               adyen_redirect_url = undefined;
               c12 = 1;
               c13 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c12) {
             if (arg0 === 1) {

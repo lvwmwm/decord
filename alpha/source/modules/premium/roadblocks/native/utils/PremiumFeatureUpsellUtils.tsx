@@ -1,15 +1,15 @@
-// Module ID: 10172
-// Function ID: 10173
+// Module ID: 10174
+// Function ID: 10175
 // Name: PremiumFeatureUpsellUtils
-// Dependencies: [1071, 6817, 10111, 1245, 1091, 2]
+// Dependencies: [1071, 6817, 10113, 1245, 1091, 2]
 // Exports: getAnalyticsPage, getUpsellType, isExpressionPickerUpsellFeature, isSoundboardSectionNitroLocked
 
-// Module 10172 (PremiumFeatureUpsellUtils)
+// Module 10174 (PremiumFeatureUpsellUtils)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import SoundboardTypes from "SoundboardTypes" /* 6817 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10111 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10113 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsPages = Constants.AnalyticsPages;

@@ -1,17 +1,17 @@
-// Module ID: 18834
-// Function ID: 18835
+// Module ID: 18839
+// Function ID: 18840
 // Name: GuildsBarCreateJoinButton
-// Dependencies: [5, 19, 17, 5342, 1071, 1392, 21, 5310, 11286, 2126, 13827, 7793, 10072, 7764, 18778, 504, 18727, 1114, 18835, 12069, 575, 2]
+// Dependencies: [5, 19, 17, 5342, 1071, 1392, 21, 5310, 11288, 2126, 13829, 7793, 10074, 7764, 18783, 504, 18732, 1114, 18840, 12071, 575, 2]
 
-// Module 18834 (GuildsBarCreateJoinButton)
+// Module 18839 (GuildsBarCreateJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
-import CirclePlusIcon2 from "CirclePlusIcon" /* 12069 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18778 */;
+import CirclePlusIcon2 from "CirclePlusIcon" /* 12071 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18783 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;

@@ -1,15 +1,15 @@
-// Module ID: 10807
-// Function ID: 10808
+// Module ID: 10809
+// Function ID: 10810
 // Name: InstantInviteUtils
-// Dependencies: [5161, 5162, 5223, 5498, 5252, 1390, 5495, 1071, 6174, 5943, 10808, 1114, 2]
+// Dependencies: [5161, 5162, 5223, 5498, 5252, 1390, 5495, 1071, 6174, 5943, 10810, 1114, 2]
 // Exports: generateRowsForQuery, getMostRecentDMedUser, getUsersAlreadyJoined, groupInviteSuggestions, maxAgeString, urgentShareMessageString
 
-// Module 10807 (InstantInviteUtils)
+// Module 10809 (InstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1114 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 5943 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6174 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10808 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10810 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
@@ -373,7 +373,7 @@ export function generateRowsForQuery(arg0) {
       ({ rows: c0, counts: c1, query: query5, inviteTargetType: inviteTargetType2 } = obj10);
       if (inviteTargetType2 === tmp39(5943).InviteTargetTypes.EMBEDDED_APPLICATION) {
         let obj2 = AutocompleteUtilsDefault;
-        const obj12 = { query: query5, limit: 3, guildId: "code" };
+        const obj12 = { query: query5, limit: 3, guildId: "assign" };
         const queryChannelsResult = obj2.queryChannels(obj12);
         let item = queryChannelsResult.forEach((record) => {
           obj = { type: obj.CHANNEL, item: record.record, isSuggested: false, score: record.score };
@@ -554,10 +554,10 @@ export function maxAgeString(maxAge, maxUses) {
     let stringResult;
     const intl4 = intl6.intl;
     if (0 === maxUses) {
-      stringResult = intl4.string(tmp11(1114).t["/WbTXD"]);
+      stringResult = intl4.string(tmp12(1114).t["/WbTXD"]);
     } else {
       const obj2 = { numUses: maxUses };
-      stringResult = intl4.formatToPlainString(tmp11(1114).t.eDRWJK, obj2);
+      stringResult = intl4.formatToPlainString(tmp12(1114).t.eDRWJK, obj2);
     }
     return stringResult;
   } else if (hours === type) {
@@ -590,10 +590,10 @@ export function maxAgeString(maxAge, maxUses) {
     let stringResult1;
     const intl = intl6.intl;
     if (0 === maxUses) {
-      stringResult1 = intl.string(tmp2(1114).t.QrHBnC);
+      stringResult1 = intl.string(tmp3(1114).t.QrHBnC);
     } else {
       obj = { numUses: maxUses };
-      stringResult1 = intl.formatToPlainString(tmp2(1114).t.yJnTxI, obj);
+      stringResult1 = intl.formatToPlainString(tmp3(1114).t.yJnTxI, obj);
     }
     return stringResult1;
   } else {

@@ -1,10 +1,10 @@
-// Module ID: 19209
-// Function ID: 19210
+// Module ID: 19279
+// Function ID: 19280
 // Name: useConjureLiveReloadSetting
-// Dependencies: [32, 19, 7942, 504, 7960, 19210, 2]
+// Dependencies: [32, 19, 7942, 504, 7960, 19280, 2]
 // Exports: useConjureLiveReloadSetting
 
-// Module 19209 (useConjureLiveReloadSetting)
+// Module 19279 (useConjureLiveReloadSetting)
 import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7960 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

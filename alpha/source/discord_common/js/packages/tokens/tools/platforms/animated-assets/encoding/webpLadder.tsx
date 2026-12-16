@@ -1,10 +1,10 @@
-// Module ID: 18145
-// Function ID: 18146
+// Module ID: 18148
+// Function ID: 18149
 // Name: webpLadder
 // Dependencies: [2]
 // Exports: webpLadder
 
-// Module 18145 (webpLadder)
+// Module 18148 (webpLadder)
 import size from "module_2" /* 2 */;
 
 let items = [480, 720, 1080, 1440];

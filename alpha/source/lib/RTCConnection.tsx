@@ -1,7 +1,7 @@
 // Module ID: 5522
 // Function ID: 5523
 // Name: RTCConnection
-// Dependencies: [5, 5523, 5533, 5534, 5535, 5536, 502, 5162, 5174, 2138, 5515, 5539, 5614, 1390, 5511, 1071, 5615, 5616, 5520, 5617, 559, 5524, 5544, 5618, 5619, 1245, 3, 5620, 5621, 5622, 1272, 5624, 5633, 5627, 5634, 1483, 1382, 5124, 1383, 572, 2137, 1408, 5636, 14, 5637, 5638, 5639, 5640, 5641, 5642, 5643, 5644, 5645, 1259, 5316, 5646, 5588, 5647, 5649, 5662, 5658, 5663, 5664, 2181, 5665, 5667, 5668, 5669, 5541, 5670, 5713, 5714, 5717, 5718, 5719, 5721, 5724, 5726, 5737, 5738, 1114, 551, 5678, 16088, 1254, 2]
+// Dependencies: [5, 5523, 5533, 5534, 5535, 5536, 502, 5162, 5174, 2138, 5515, 5539, 5614, 1390, 5511, 1071, 5615, 5616, 5520, 5617, 559, 5524, 5544, 5618, 5619, 1245, 3, 5620, 5621, 5622, 1272, 5624, 5633, 5627, 5634, 1483, 1382, 5124, 1383, 572, 2137, 1408, 5636, 14, 5637, 5638, 5639, 5640, 5641, 5642, 5643, 5644, 5645, 1259, 5316, 5646, 5588, 5647, 5649, 5662, 5658, 5663, 5664, 2181, 5665, 5667, 5668, 5669, 5541, 5670, 5713, 5714, 5717, 5718, 5719, 5721, 5724, 5726, 5737, 5738, 1114, 551, 5678, 16090, 1254, 2]
 
 // Module 5522 (RTCConnection)
 import LoggerDefault from "Logger" /* 3 */;
@@ -46,7 +46,7 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5724 */;
 import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5726 */;
 import DaveMessageValidator from "DaveMessageValidator" /* 5737 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
-import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16088 */;
+import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16090 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5523 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5533 */;
@@ -2657,16 +2657,16 @@ class RTCConnection extends TypedEventEmitter {
       }
       if (type === constants2.GUILD_STAGE_VOICE) {
         if (!self._videoEncoderFallbackSuppressed) {
-          logger = tmp.logger;
-          logger.info("Suppressing video encoder fallback: stage channel");
+          const logger2 = tmp.logger;
+          logger2.info("Suppressing video encoder fallback: stage channel");
           self._videoEncoderFallbackSuppressed = true;
         }
       } else {
         const found = codecs.filter((type) => "video" === type.type);
         const mapped = found.map((name) => name.name);
-        const logger2 = tmp.logger;
+        logger = tmp.logger;
         const _HermesInternal = HermesInternal;
-        logger2.info("The originally selected video encoder is not working, fallback to the other available encoders: " + mapped.join(","));
+        logger.info("The originally selected video encoder is not working, fallback to the other available encoders: " + mapped.join(","));
         obj = { codecs };
         socket.updateSession(obj);
       }
@@ -2679,16 +2679,16 @@ class RTCConnection extends TypedEventEmitter {
       }
       if (type === constants2.GUILD_STAGE_VOICE) {
         if (!self._videoDecoderFallbackSuppressed) {
-          logger = tmp.logger;
-          logger.info("Suppressing video decoder fallback: stage channel");
+          const logger2 = tmp.logger;
+          logger2.info("Suppressing video decoder fallback: stage channel");
           self._videoDecoderFallbackSuppressed = true;
         }
       } else {
         const found = codecs.filter((type) => "video" === type.type);
         const mapped = found.map((name) => name.name);
-        const logger2 = tmp.logger;
+        logger = tmp.logger;
         const _HermesInternal = HermesInternal;
-        logger2.info("The originally selected video decoder is not working, fallback to the other available decoders: " + mapped.join(","));
+        logger.info("The originally selected video decoder is not working, fallback to the other available decoders: " + mapped.join(","));
         obj = { codecs };
         socket.updateSession(obj);
       }

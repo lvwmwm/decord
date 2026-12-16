@@ -1,14 +1,14 @@
-// Module ID: 19067
-// Function ID: 19068
+// Module ID: 19072
+// Function ID: 19073
 // Name: PaintbrushThinIcon
-// Dependencies: [19, 21, 575, 6026, 19068, 2]
+// Dependencies: [19, 21, 575, 6026, 19073, 2]
 // Exports: PaintbrushThinIcon
 
-// Module 19067 (PaintbrushThinIcon)
+// Module 19072 (PaintbrushThinIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 19068 */;
+import AssetRegistry from "AssetRegistry" /* 19073 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

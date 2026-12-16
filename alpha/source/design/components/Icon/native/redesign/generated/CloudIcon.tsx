@@ -1,14 +1,14 @@
-// Module ID: 14712
-// Function ID: 14713
+// Module ID: 14714
+// Function ID: 14715
 // Name: CloudIcon
-// Dependencies: [19, 21, 575, 6026, 14713, 2]
+// Dependencies: [19, 21, 575, 6026, 14715, 2]
 // Exports: CloudIcon
 
-// Module 14712 (CloudIcon)
+// Module 14714 (CloudIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 14713 */;
+import AssetRegistry from "AssetRegistry" /* 14715 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

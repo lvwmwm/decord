@@ -1,9 +1,9 @@
-// Module ID: 11082
-// Function ID: 11083
+// Module ID: 11084
+// Function ID: 11085
 // Name: MessageFailedToSendNotification
-// Dependencies: [19, 17, 21, 5310, 575, 1114, 5871, 6629, 11075, 11083, 11037, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 1114, 5871, 6629, 11077, 11085, 11039, 2]
 
-// Module 11082 (MessageFailedToSendNotification)
+// Module 11084 (MessageFailedToSendNotification)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -35,11 +35,11 @@ const memoResult = react.memo(function MessageFailedToSendNotification(notificat
     const obj2 = { jumpType: flow_Client.JumpType.INSTANT };
     obj.transitionToMessage(channelId, messageId, obj2);
   }, items);
-  const NotificationPressable = channelId(11075).NotificationPressable;
+  const NotificationPressable = channelId(11077).NotificationPressable;
   ({ size: "md", color: messageId(575).colors.ICON_SUBTLE });
-  const RetryIcon = channelId(11083).RetryIcon;
+  const RetryIcon = channelId(11085).RetryIcon;
   ({ text: intl2.string(channelId(1114).t.xxRPOT) });
-  const SystemMessageText = channelId(11037).SystemMessageText;
+  const SystemMessageText = channelId(11039).SystemMessageText;
   intl2 = channelId(1114).intl;
   return <NotificationPressable icon={null} header={obj} onPress={callback} notification={notification}>{null}</NotificationPressable>;
 });

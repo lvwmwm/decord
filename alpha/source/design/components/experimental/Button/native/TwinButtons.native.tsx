@@ -1,10 +1,10 @@
-// Module ID: 9247
-// Function ID: 9248
+// Module ID: 9249
+// Function ID: 9250
 // Name: TwinButtons
 // Dependencies: [19, 17, 21, 5310, 575, 5852, 5845, 2]
 // Exports: TwinButtons
 
-// Module 9247 (TwinButtons)
+// Module 9249 (TwinButtons)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

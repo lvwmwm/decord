@@ -1,18 +1,18 @@
-// Module ID: 19206
-// Function ID: 19207
+// Module ID: 19276
+// Function ID: 19277
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7934, 7944, 5489, 21, 4451, 5310, 575, 5740, 8953, 504, 13990, 19207, 19231, 19263, 19265, 19266, 12534, 10941, 19268, 2126, 19268, 5845, 1114, 7779, 7722, 19235, 7780, 5831, 7695, 5830, 19287, 19290, 19292, 19294, 19295, 6772, 9363, 13731, 9364, 2]
+// Dependencies: [5, 32, 19, 17, 7934, 7944, 5489, 21, 4451, 5310, 575, 5740, 8953, 504, 13992, 19277, 19299, 19316, 19318, 19319, 12536, 10943, 19220, 2126, 19220, 5845, 1114, 7779, 7722, 19303, 7780, 5831, 7695, 5830, 19321, 19324, 19326, 19328, 19329, 6772, 9365, 13733, 9366, 2]
 // Exports: openConjureProjectSettings
 
-// Module 19206 (ConjureSettingsSheet)
+// Module 19276 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2126 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
-import openConjureProject from "openConjureProject" /* 12534 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19266 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19268 */;
+import openConjureProject from "openConjureProject" /* 12536 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 19220 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19319 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -32,7 +32,7 @@ let c9;
 let closure_12;
 let map1;
 let tmp;
-const openConjureHomeScreenDefault = tmp(10941);
+const openConjureHomeScreenDefault = tmp(10943);
 function openLinkedAppSettings(projectId) {
   let obj3;
   obj = ActionSheetActionCreatorsDefault;
@@ -229,7 +229,7 @@ class ConjureSettingsSheet {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, initialTab: "database" };
-      const tmp3 = asyncRequire(19268, dependencyMap.paths);
+      const tmp3 = asyncRequire(19220, dependencyMap.paths);
       openLazy(tmp3, ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, obj2);
     }, items8);
     const tmp30 = stateFromStores1(obj.useState(null), 2);
@@ -646,11 +646,11 @@ const result = size.fileFinishedImporting("modules/conjure/settings/native/Conju
 
 export default ConjureSettingsSheet;
 export const CONJURE_SETTINGS_SHEET_KEY = "ConjureSettingsSheet";
-export function openConjureProjectSettings(id, guildId, callback5) {
+export function openConjureProjectSettings(id, guildId, openChat) {
   let obj2;
   obj = { key: ConjureSettingsSheet_str, content: authStore2(ConjureSettingsSheet, obj2) };
   const showActionSheet = ActionSheetActionCreators.showActionSheet;
-  obj2 = { projectId: id, guildId, isPreview: true, onOpenChat: callback5 };
+  obj2 = { projectId: id, guildId, isPreview: true, onOpenChat: openChat };
   ActionSheetActionCreators;
   showActionSheet(obj);
 }

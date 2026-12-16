@@ -1,19 +1,19 @@
-// Module ID: 20395
-// Function ID: 20396
+// Module ID: 20400
+// Function ID: 20401
 // Name: VoicePanelControlsDrawer
-// Dependencies: [32, 19, 17, 11767, 21, 5310, 575, 6780, 5782, 13397, 11766, 1660, 13398, 5842, 10031, 1713, 20396, 20408, 18405, 20392, 2]
+// Dependencies: [32, 19, 17, 11769, 21, 5310, 575, 6780, 5782, 13399, 11768, 1660, 13400, 5842, 10033, 1713, 20401, 20413, 18409, 20397, 2]
 
-// Module 20395 (VoicePanelControlsDrawer)
+// Module 20400 (VoicePanelControlsDrawer)
 import nativeDefault from "native" /* 575 */;
 import react2 from "react" /* 5782 */;
 import useRefValueDefault from "useRefValue" /* 6780 */;
-import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13397 */;
-import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20396 */;
-import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20408 */;
+import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13399 */;
+import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20401 */;
+import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20413 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11767 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11769 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -113,7 +113,7 @@ const memoResult1 = react.memo(function VoicePanelControlsDrawer(openTab) {
   let obj = react;
   let tmp = openTab;
   let tmp2 = dependencyMap;
-  const context = react.useContext(openTab(11766));
+  const context = react.useContext(openTab(11768));
   const mode = context.mode;
   ({ channelId, windowDimensions, safeArea } = context);
   const tmp4 = closure_11();
@@ -126,7 +126,7 @@ const memoResult1 = react.memo(function VoicePanelControlsDrawer(openTab) {
   let tmp11 = gestureSpecs(1660);
   let items = [closure_14, , , , , , , ];
   const useAnimatedStyle = tmp11.useAnimatedStyle;
-  items[1] = gestureSpecs(13398).getControlsDrawerOpenWidth;
+  items[1] = gestureSpecs(13400).getControlsDrawerOpenWidth;
   items[2] = windowDimensions;
   items[3] = safeArea;
   items[4] = gestureSpecs(5842).withSpring;
@@ -179,7 +179,7 @@ const memoResult1 = react.memo(function VoicePanelControlsDrawer(openTab) {
   VoicePanelControlsDrawerTsx2.__initData = tmp22;
   const items4 = [closure_16, , , , ];
   const useAnimatedReaction = tmp10Result.useAnimatedReaction;
-  items4[1] = gestureSpecs(10031).cheapWorkletArrayShallowEqual;
+  items4[1] = gestureSpecs(10033).cheapWorkletArrayShallowEqual;
   items4[2] = PANEL;
   items4[3] = gestureSpecs(1713).scheduleOnRN;
   items4[4] = tmp7;
@@ -229,11 +229,11 @@ const memoResult1 = react.memo(function VoicePanelControlsDrawer(openTab) {
   items8 = [tmp4.drawer, animatedStyle];
   const View = tmp(1660).View;
   let tmp34 = null;
-  const tmp10Result2 = gestureSpecs(18405);
+  const tmp10Result2 = gestureSpecs(18409);
   const tmp33 = closure_10;
   if (tmp10Result2.isJankScreenReportingEnabled()) {
     const obj3 = { channelId, tab, wrapperSpecs, mode };
-    tmp34 = closure_9(tmp(20392), obj3);
+    tmp34 = closure_9(tmp(20397), obj3);
   }
   items9 = [tmp34, , , ];
   const obj4 = { shown: !tmp6 && "chat" === tab, renderContent: renderChat };

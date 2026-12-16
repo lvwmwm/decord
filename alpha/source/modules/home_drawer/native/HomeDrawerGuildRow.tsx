@@ -1,25 +1,25 @@
-// Module ID: 18798
-// Function ID: 18799
+// Module ID: 18803
+// Function ID: 18804
 // Name: HomeDrawerGuildRow
-// Dependencies: [19, 17, 5244, 5165, 5162, 5241, 9169, 5174, 5498, 5252, 6170, 1390, 1071, 6171, 21, 5310, 504, 16097, 5484, 11707, 10989, 5831, 18799, 18800, 5927, 11, 18801, 18802, 12617, 18803, 18804, 18805, 18807, 18808, 18790, 2]
+// Dependencies: [19, 17, 5244, 5165, 5162, 5241, 9171, 5174, 5498, 5252, 6170, 1390, 1071, 6171, 21, 5310, 504, 16099, 5484, 11709, 10991, 5831, 18804, 18805, 5927, 11, 18806, 18807, 12619, 18808, 18809, 18810, 18812, 18813, 18795, 2]
 // Exports: default
 
-// Module 18798 (HomeDrawerGuildRow)
+// Module 18803 (HomeDrawerGuildRow)
 import react_native from "react-native" /* 17 */;
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import ReadStateConstants from "ReadStateConstants" /* 6171 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 18803 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 18804 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 18805 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 18807 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 18808 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 18808 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 18809 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 18810 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 18812 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 18813 */;
 import react_mod from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildChannelStore from "GuildChannelStore" /* 5241 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9171 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -90,9 +90,9 @@ function GuildRowWrapper(guild) {
     if (memo.isMuted) {
       let BellSlashIcon;
       if (memo.isTemporary) {
-        BellSlashIcon = tmp3(11707).BellZIcon;
+        BellSlashIcon = tmp3(11709).BellZIcon;
       } else {
-        BellSlashIcon = tmp3(10989).BellSlashIcon;
+        BellSlashIcon = tmp3(10991).BellSlashIcon;
       }
       tmp2 = BellSlashIcon;
     } else {
@@ -348,7 +348,7 @@ export default function HomeDrawerGuildRow(guildId) {
   const items = [GuildStore];
   const obj = guildId(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(16097).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16099).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "guild-row" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

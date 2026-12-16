@@ -1,10 +1,10 @@
-// Module ID: 14132
-// Function ID: 14133
+// Module ID: 14134
+// Function ID: 14135
 // Name: useTimeUntilNextBadge
-// Dependencies: [19, 2176, 14133, 14130, 2]
+// Dependencies: [19, 2176, 14135, 14132, 2]
 // Exports: computeDaysUntilNextBadgeDate, useTimeUntilNextBadge
 
-// Module 14132 (useTimeUntilNextBadge)
+// Module 14134 (useTimeUntilNextBadge)
 import react from "react" /* 19 */;
 import _modDef2176 from "module_2176" /* 2176 */;
 import size from "module_2" /* 2 */;
@@ -20,9 +20,9 @@ export function computeDaysUntilNextBadgeDate(arg0, arg1) {
 }
 export function useTimeUntilNextBadge() {
   let nextTenureBadge;
-  let obj = nextTenureBadge(14133);
+  let obj = nextTenureBadge(14135);
   nextTenureBadge = obj.useNextTenureBadge();
-  let obj2 = nextTenureBadge(14130);
+  let obj2 = nextTenureBadge(14132);
   const premiumSince = obj2.usePremiumSince();
   const items = [nextTenureBadge, premiumSince];
   return useMemo(() => {

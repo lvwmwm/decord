@@ -1,10 +1,10 @@
-// Module ID: 18548
-// Function ID: 18549
+// Module ID: 18552
+// Function ID: 18553
 // Name: ChannelReorderActionSheet
 // Dependencies: [19, 5741, 21, 5310, 575, 5840, 5814, 5824, 7779, 1114, 5061, 5831, 7018, 6927, 5740, 2]
 // Exports: default
 
-// Module 18548 (ChannelReorderActionSheet)
+// Module 18552 (ChannelReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef5061 from "module_5061" /* 5061 */;

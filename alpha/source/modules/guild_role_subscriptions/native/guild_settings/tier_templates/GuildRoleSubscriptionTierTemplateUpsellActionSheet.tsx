@@ -1,10 +1,10 @@
-// Module ID: 18655
-// Function ID: 18656
+// Module ID: 18659
+// Function ID: 18660
 // Name: GuildRoleSubscriptionTierTemplateUpsellActionSheet
-// Dependencies: [32, 19, 17, 5311, 1071, 5159, 21, 5310, 575, 10043, 563, 7723, 1114, 9029, 5831, 5830, 5845, 9328, 5740, 2]
+// Dependencies: [32, 19, 17, 5311, 1071, 5159, 21, 5310, 575, 10045, 563, 7723, 1114, 9029, 5831, 5830, 5845, 9330, 5740, 2]
 // Exports: default
 
-// Module 18655 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 18659 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,8 +14,8 @@ import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10043 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10045 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;

@@ -1,11 +1,11 @@
-// Module ID: 11216
-// Function ID: 11217
+// Module ID: 11218
+// Function ID: 11219
 // Name: EmojiPickerListRowView
-// Dependencies: [17, 1382, 11217, 2]
+// Dependencies: [17, 1382, 11219, 2]
 
-// Module 11216 (EmojiPickerListRowView)
+// Module 11218 (EmojiPickerListRowView)
 import react_native from "react-native" /* 17 */;
-import EmojiPickerRowViewNativeComponentDefault from "EmojiPickerRowViewNativeComponent" /* 11217 */;
+import EmojiPickerRowViewNativeComponentDefault from "EmojiPickerRowViewNativeComponent" /* 11219 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

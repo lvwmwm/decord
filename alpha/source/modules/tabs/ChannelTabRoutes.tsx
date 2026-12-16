@@ -1,10 +1,10 @@
-// Module ID: 13965
-// Function ID: 13966
+// Module ID: 13967
+// Function ID: 13968
 // Name: ChannelTabRoutes
 // Dependencies: [1071, 5168, 1072, 5360, 1114, 2889, 4451, 2921, 3509, 1101, 5347, 2]
 // Exports: getChannelTabPage, getChannelTabPageName, getFriendsTabLocation, getTabLocationForPath, isSameTabLocation
 
-// Module 13965 (ChannelTabRoutes)
+// Module 13967 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import _mod1101 from "module_1101" /* 1101 */;
 import intl2 from "intl" /* 1114 */;

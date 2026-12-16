@@ -1,24 +1,24 @@
-// Module ID: 19714
-// Function ID: 19715
+// Module ID: 19719
+// Function ID: 19720
 // Name: SearchFilterUtils
-// Dependencies: [9188, 9187, 1071, 1114, 12566, 10141, 16085, 6885, 9355, 19715, 10144, 12272, 12037, 12059, 12028, 5740, 9262, 2126, 12050, 2]
+// Dependencies: [9190, 9189, 1071, 1114, 12568, 10143, 16087, 6885, 9357, 19720, 10146, 12274, 12039, 12061, 12030, 5740, 9264, 2126, 12052, 2]
 // Exports: getSearchFilterSuggestions, getSearchTokenIcon, getSearchTokenLabel, getSearchTokenPressHandler, getSearchTokenSubLabel
 
-// Module 19714 (SearchFilterUtils)
+// Module 19719 (SearchFilterUtils)
 import intl10 from "intl" /* 1114 */;
 import AtIcon from "AtIcon" /* 6885 */;
-import TrackingConstants from "TrackingConstants" /* 9187 */;
-import CalendarIcon from "CalendarIcon" /* 9355 */;
-import AttachmentIcon from "AttachmentIcon" /* 10141 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10144 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12028 */;
-import SearchTokens from "SearchTokens" /* 12037 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12059 */;
-import RobotIcon from "RobotIcon" /* 12272 */;
-import UserIcon from "UserIcon" /* 12566 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16085 */;
-import CalendarMinusIcon from "CalendarMinusIcon" /* 19715 */;
-import SearchConstants from "SearchConstants" /* 9188 */;
+import TrackingConstants from "TrackingConstants" /* 9189 */;
+import CalendarIcon from "CalendarIcon" /* 9357 */;
+import AttachmentIcon from "AttachmentIcon" /* 10143 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10146 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12030 */;
+import SearchTokens from "SearchTokens" /* 12039 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12061 */;
+import RobotIcon from "RobotIcon" /* 12274 */;
+import UserIcon from "UserIcon" /* 12568 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16087 */;
+import CalendarMinusIcon from "CalendarMinusIcon" /* 19720 */;
+import SearchConstants from "SearchConstants" /* 9190 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -247,7 +247,7 @@ export function getSearchTokenPressHandler(arg0, token, CONTEXT_MENU) {
 export function getSearchFilterSuggestions(textInputValue) {
   let closure_0 = textInputValue;
   const items = [];
-  const keys = Object.keys(items(12037));
+  const keys = Object.keys(items(12039));
   const item = keys.forEach(function(token) {
     const obj = SearchTokens;
     if (obj.isSearchFilterTokenType(token)) {

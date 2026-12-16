@@ -1,16 +1,16 @@
-// Module ID: 14371
-// Function ID: 14372
+// Module ID: 14373
+// Function ID: 14374
 // Name: VideoEmptyState
-// Dependencies: [19, 17, 5162, 1071, 21, 5310, 575, 14372, 1189, 1114, 5717, 504, 5840, 12154, 5892, 5831, 5845, 2]
+// Dependencies: [19, 17, 5162, 1071, 21, 5310, 575, 14374, 1189, 1114, 5717, 504, 5840, 12156, 5892, 5831, 5845, 2]
 // Exports: default
 
-// Module 14371 (VideoEmptyState)
+// Module 14373 (VideoEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useMountEffectDefault from "useMountEffect" /* 5840 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
-import StreamActionCreators from "StreamActionCreators" /* 12154 */;
+import StreamActionCreators from "StreamActionCreators" /* 12156 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import Fragment from "Fragment" /* 21 */;
@@ -68,7 +68,7 @@ export default function VideoEmptyState(style) {
     const tmp8 = closure_7;
     const tmp9 = closure_6;
     if (!removeSplashImage) {
-      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(14372).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
+      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(14374).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
       tmp10 = closure_5(View, obj2);
     }
     const obj3 = { children: items };

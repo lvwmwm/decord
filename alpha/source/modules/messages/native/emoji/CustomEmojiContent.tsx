@@ -1,10 +1,10 @@
-// Module ID: 11247
-// Function ID: 11248
+// Module ID: 11249
+// Function ID: 11250
 // Name: CustomEmojiContent
-// Dependencies: [19, 17, 6779, 5265, 5342, 1390, 1071, 21, 5310, 575, 2181, 1259, 10329, 5740, 11240, 504, 7737, 5264, 5259, 5235, 11192, 5138, 11248, 8346, 11241, 11245, 6022, 1114, 9966, 9968, 11249, 2126, 7985, 1189, 5845, 6027, 5831, 11250, 8325, 11251, 11252, 2]
+// Dependencies: [19, 17, 6779, 5265, 5342, 1390, 1071, 21, 5310, 575, 2181, 1259, 10331, 5740, 11242, 504, 7737, 5264, 5259, 5235, 11194, 5138, 11250, 8346, 11243, 11247, 6022, 1114, 9968, 9970, 11251, 2126, 7985, 1189, 5845, 6027, 5831, 11252, 8325, 11253, 11254, 2]
 // Exports: default
 
-// Module 11247 (CustomEmojiContent)
+// Module 11249 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -15,11 +15,11 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6779 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9966 */;
-import StarIcon from "StarIcon" /* 9968 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10329 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11245 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11250 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9968 */;
+import StarIcon from "StarIcon" /* 9970 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10331 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11247 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11252 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5265 */;
@@ -254,7 +254,7 @@ export default function CustomEmojiContent(emojiNode) {
       handleOpenEmojiOptionsMenu = function handleOpenEmojiOptionsMenu() {
         const obj = ActionSheetActionCreatorsDefault;
         const obj2 = { emojiSrc: emojiNode.src };
-        obj.openLazy(asyncRequire(11249, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
+        obj.openLazy(asyncRequire(11251, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
       };
       intl4 = tmp2(tmp3[27]).intl;
       obj18 = { color: expressionSourceGuild(tmp3[9]).colors.INTERACTIVE_TEXT_DEFAULT };

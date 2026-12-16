@@ -1,10 +1,10 @@
-// Module ID: 16244
-// Function ID: 16245
+// Module ID: 16246
+// Function ID: 16247
 // Name: RefreshEmptyState
 // Dependencies: [19, 17, 1071, 21, 5310, 5915, 575, 6027, 8342, 5845, 5317, 2]
 // Exports: ThemedEmptyState
 
-// Module 16244 (RefreshEmptyState)
+// Module 16246 (RefreshEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,10 +1,10 @@
-// Module ID: 10004
-// Function ID: 10005
+// Module ID: 10006
+// Function ID: 10007
 // Name: useIsPrivateAudioOnlyCall
 // Dependencies: [32, 5161, 5499, 5891, 2138, 5511, 5513, 504, 2]
 // Exports: default
 
-// Module 10004 (useIsPrivateAudioOnlyCall)
+// Module 10006 (useIsPrivateAudioOnlyCall)
 import CallConstants from "CallConstants" /* 5513 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;

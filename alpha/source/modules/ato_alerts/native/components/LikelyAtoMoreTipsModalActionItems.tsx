@@ -1,10 +1,10 @@
-// Module ID: 11838
-// Function ID: 11839
+// Module ID: 11840
+// Function ID: 11841
 // Name: LikelyAtoMoreTipsModalActionItems
-// Dependencies: [19, 1390, 21, 504, 5365, 7018, 6927, 1114, 10989, 2]
+// Dependencies: [19, 1390, 21, 504, 5365, 7018, 6927, 1114, 10991, 2]
 // Exports: default
 
-// Module 11838 (LikelyAtoMoreTipsModalActionItems)
+// Module 11840 (LikelyAtoMoreTipsModalActionItems)
 import Fragment from "Fragment" /* 21 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import react from "react" /* 19 */;

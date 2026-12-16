@@ -1,10 +1,10 @@
-// Module ID: 14239
-// Function ID: 14240
+// Module ID: 14241
+// Function ID: 14242
 // Name: PremiumGroupFeaturesTableCard
-// Dependencies: [17, 6113, 21, 5310, 575, 5831, 1114, 14240, 1189, 5858, 5307, 10229, 2]
+// Dependencies: [17, 6113, 21, 5310, 575, 5831, 1114, 14242, 1189, 5858, 5307, 10231, 2]
 // Exports: default
 
-// Module 14239 (PremiumGroupFeaturesTableCard)
+// Module 14241 (PremiumGroupFeaturesTableCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import ColorUtils from "ColorUtils" /* 5307 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import ColorConstants from "ColorConstants" /* 6113 */;
-import PremiumGroupWordmarkDefault from "PremiumGroupWordmark" /* 10229 */;
-import usePremiumGroupFeaturesTableCardTextDefault from "usePremiumGroupFeaturesTableCardText" /* 14240 */;
+import PremiumGroupWordmarkDefault from "PremiumGroupWordmark" /* 10231 */;
+import usePremiumGroupFeaturesTableCardTextDefault from "usePremiumGroupFeaturesTableCardText" /* 14242 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

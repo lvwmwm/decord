@@ -1,9 +1,9 @@
-// Module ID: 16185
-// Function ID: 16186
+// Module ID: 16187
+// Function ID: 16188
 // Name: AudioEffectsExperiment
 // Dependencies: [1454, 2]
 
-// Module 16185 (AudioEffectsExperiment)
+// Module 16187 (AudioEffectsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

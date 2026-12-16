@@ -1,10 +1,10 @@
-// Module ID: 9802
-// Function ID: 9803
+// Module ID: 9804
+// Function ID: 9805
 // Name: markScopedDismissibleContentAsDismissed
 // Dependencies: [5341, 5147, 2]
 // Exports: markScopedDismissibleContentAsDismissed
 
-// Module 9802 (markScopedDismissibleContentAsDismissed)
+// Module 9804 (markScopedDismissibleContentAsDismissed)
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5147 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5341 */;
 import size from "module_2" /* 2 */;

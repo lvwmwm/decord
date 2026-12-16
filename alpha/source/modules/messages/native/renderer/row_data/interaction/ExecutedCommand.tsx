@@ -1,10 +1,10 @@
-// Module ID: 14999
-// Function ID: 15000
+// Module ID: 15001
+// Function ID: 15002
 // Name: ExecutedCommand
-// Dependencies: [17, 1409, 5162, 1390, 1071, 1419, 1417, 6616, 12186, 575, 8386, 6247, 8548, 8550, 12428, 1114, 12400, 2]
+// Dependencies: [17, 1409, 5162, 1390, 1071, 1419, 1417, 6616, 12188, 575, 8386, 6247, 8548, 8550, 12430, 1114, 12402, 2]
 // Exports: createExecutedCommand
 
-// Module 14999 (ExecutedCommand)
+// Module 15001 (ExecutedCommand)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,9 +14,9 @@ import useMessageAuthor from "useMessageAuthor" /* 6616 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8548 */;
 import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8550 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12186 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12400 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12428 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12188 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12402 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12430 */;
 import UserRecord from "UserRecord" /* 1409 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import UserStore from "UserStore" /* 1390 */;

@@ -1,13 +1,13 @@
-// Module ID: 20770
-// Function ID: 20771
+// Module ID: 20775
+// Function ID: 20776
 // Name: ExemptRolesActionSheet
-// Dependencies: [19, 5218, 5217, 21, 12657, 504, 20771, 1114, 2]
+// Dependencies: [19, 5218, 5217, 21, 12659, 504, 20776, 1114, 2]
 // Exports: default
 
-// Module 20770 (ExemptRolesActionSheet)
+// Module 20775 (ExemptRolesActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5218 */;
-import RoleNameDefault from "RoleName" /* 12657 */;
+import RoleNameDefault from "RoleName" /* 12659 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5217 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ export default function ExemptRolesActionSheet(guildId) {
   const stateFromStores = obj.useStateFromStores(items, () => GuildRoleStore.getSortedRoles(guildId), items1);
   const items2 = [stateFromStores];
   const memo = react.useMemo(() => stateFromStores.filter((item) => !closure_1_4(item)), items2);
-  stateFromStores(20771);
+  stateFromStores(20776);
   const intl = guildId(1114).intl;
   const intl2 = guildId(1114).intl;
   return <tmp3 title={intl.string(guildId(1114).t["LPJmL/"])} searchPlaceholder={intl2.string(guildId(1114).t.aFO1I6)} listId="automod-exempt-roles" items={memo} initialSelected={exemptRoles} getId={getRoleId} getSearchText={getRoleName} renderLabel={renderRoleName} onSave={onSave} />;

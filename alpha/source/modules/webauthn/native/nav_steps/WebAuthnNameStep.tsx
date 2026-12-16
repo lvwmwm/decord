@@ -1,10 +1,10 @@
-// Module ID: 16950
-// Function ID: 16951
+// Module ID: 16953
+// Function ID: 16954
 // Name: WebAuthnNameStep
 // Dependencies: [5, 32, 19, 17, 1071, 21, 5310, 7434, 1507, 5994, 6022, 1114, 8325, 1189, 5845, 2]
 // Exports: default
 
-// Module 16950 (WebAuthnNameStep)
+// Module 16953 (WebAuthnNameStep)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import useNavigation from "useNavigation" /* 1507 */;

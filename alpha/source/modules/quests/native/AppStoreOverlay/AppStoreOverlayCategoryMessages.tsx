@@ -1,10 +1,10 @@
-// Module ID: 9958
-// Function ID: 9959
+// Module ID: 9960
+// Function ID: 9961
 // Name: AppStoreOverlayCategoryMessages
 // Dependencies: [1114, 2]
 // Exports: getAppStoreOverlayCategoryLabel
 
-// Module 9958 (AppStoreOverlayCategoryMessages)
+// Module 9960 (AppStoreOverlayCategoryMessages)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 9815
-// Function ID: 9816
+// Module ID: 9817
+// Function ID: 9818
 // Name: QuestActionCreators
-// Dependencies: [5, 9813, 9816, 6168, 5657, 6167, 9779, 9781, 6176, 1071, 3, 6179, 1288, 572, 5985, 1114, 9788, 1245, 5983, 1267, 9817, 9919, 6183, 9920, 9823, 8098, 8105, 9921, 9922, 6142, 9821, 5360, 6178, 9924, 9925, 9796, 9943, 1259, 9835, 9945, 9928, 1088, 9946, 9944, 9947, 2, 9949]
+// Dependencies: [5, 9815, 9818, 6168, 5657, 6167, 9781, 9783, 6176, 1071, 3, 6179, 1288, 572, 5985, 1114, 9790, 1245, 5983, 1267, 9819, 9921, 6183, 9922, 9825, 8098, 8105, 9923, 9924, 6142, 9823, 5360, 6178, 9926, 9927, 9798, 9945, 1259, 9837, 9947, 9930, 1088, 9948, 9946, 9949, 2, 9951]
 // Exports: checkInPlatformQuest, claimRewardModalReward, completeQuestPreview, dismissProgressTrackingFailureNotice, dismissQuestActivityModal, dismissQuestContent, enrollInQuest, fetchClaimedQuests, fetchEarnedQuestToDeliver, fetchQuest, fetchQuestHomeHero, fetchQuestHomeHeroPreview, fetchQuestPreview, fetchQuestRewardCode, fetchQuestToDeliver, fetchVideoTranscript, manualStopConsoleQuest, manuallyStartConsoleQuest, markAdContentSeen, markAdContentUnseen, markQuestDiscovered, overrideQuestForPlacement, questsVisibleMobileMessagesChanged, resetOptimisticProgress, resetQuestDismissibilityStatus, resetQuestPreviewStatus, resetQuestSeriesRewardPreviewStatus, resetRecentQuestCompletions, selectTaskPlatform, sendHeartbeat, setAutoEnroll, updateOptimisticProgress, updatePrevRestingQuestDockMode, updateQuestDockExpandedOnScreen, updateQuestDockVisibilityEligibility, updateVideoProgress
 
-// Module 9815 (QuestActionCreators)
+// Module 9817 (QuestActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -14,23 +14,23 @@ import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6142 */;
 import QuestTypes from "QuestTypes" /* 6179 */;
 import AdCreativeType from "AdCreativeType" /* 6183 */;
-import VideoQuestUIStore2 from "VideoQuestUIStore" /* 9781 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9796 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9816 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9817 */;
-import QuestDataUtils from "QuestDataUtils" /* 9823 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9920 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9944 */;
-import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9945 */;
-import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9946 */;
-import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9949 */;
+import VideoQuestUIStore2 from "VideoQuestUIStore" /* 9783 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9798 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9818 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9819 */;
+import QuestDataUtils from "QuestDataUtils" /* 9825 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9922 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9946 */;
+import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9947 */;
+import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9948 */;
+import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9951 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9813 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9815 */;
 import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6168 */;
 import NetworkStore from "NetworkStore" /* 5657 */;
 import SortedGuildStore from "SortedGuildStore" /* 6167 */;
-import QuestStore from "QuestStore" /* 9779 */;
+import QuestStore from "QuestStore" /* 9781 */;
 import QuestConstants from "QuestConstants" /* 6176 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -91,7 +91,7 @@ let obj = function _manuallyStartConsoleQuest() {
             message = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {
@@ -1576,7 +1576,7 @@ obj = function _fetchQuestToDeliver() {
               ad_content_id = undefined;
               c9 = 1;
               c10 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c9) {
             if (arg0 === 1) {

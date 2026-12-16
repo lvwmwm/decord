@@ -1,10 +1,10 @@
-// Module ID: 9674
-// Function ID: 9675
+// Module ID: 9676
+// Function ID: 9677
 // Name: useGameProfilePlatforms
 // Dependencies: [19, 8891, 1114, 2]
 // Exports: default, getGameProfilePlatformText
 
-// Module 9674 (useGameProfilePlatforms)
+// Module 9676 (useGameProfilePlatforms)
 import intl7 from "intl" /* 1114 */;
 import PlatformType from "PlatformType" /* 8891 */;
 import react from "react" /* 19 */;

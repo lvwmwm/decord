@@ -1,10 +1,10 @@
-// Module ID: 11306
-// Function ID: 11307
+// Module ID: 11308
+// Function ID: 11309
 // Name: StickerCategoryUtils
-// Dependencies: [11303, 6231, 2]
+// Dependencies: [11305, 6231, 2]
 // Exports: getStickerCategoriesWithNitroLockState, isStickerCategoryNitroLocked
 
-// Module 11306 (StickerCategoryUtils)
+// Module 11308 (StickerCategoryUtils)
 import StickersTypes from "StickersTypes" /* 6231 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ export function getStickerCategoriesWithNitroLockState(arr, arg1, arg2) {
   let closure_0 = arg1;
   let closure_1 = arg2;
   return arr.flatMap((type) => {
-    const f101593 = (item) => {
+    const f101625 = (item) => {
       const obj = closure_2_0(closure_2_1[0]);
       const stickerSendability = obj.getStickerSendability(item, closure_0, closure_1);
       return stickerSendability !== closure_2_0(closure_2_1[0]).StickerSendability.SENDABLE_WITH_BOOSTED_GUILD;
@@ -47,7 +47,7 @@ export function getStickerCategoriesWithNitroLockState(arr, arg1, arg2) {
           closure_0 = tmp;
           closure_1 = tmp2;
           const stickers1 = type.stickers;
-          const found = stickers1.filter(f101593);
+          const found = stickers1.filter(f101625);
           if (found.length > 0) {
             let obj4;
             const obj2 = { stickers: found };
@@ -88,7 +88,7 @@ export function getStickerCategoriesWithNitroLockState(arr, arg1, arg2) {
     closure_0 = tmp;
     closure_1 = tmp2;
     const stickers2 = type.stickers;
-    const found1 = stickers2.filter(f101593);
+    const found1 = stickers2.filter(f101625);
     let tmp18 = null;
     if (0 !== found1.length) {
       const obj5 = { stickers: found1, isNitroLocked: false };

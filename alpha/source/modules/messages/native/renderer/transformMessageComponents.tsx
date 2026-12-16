@@ -89,7 +89,7 @@ function transformToRowGeneratedComponent(message, accessory) {
   function expensive() {
     if (null != found1) {
       if (0 !== found1.length) {
-        const mapped = arr.map(f96441);
+        const mapped = arr.map(f96473);
         const intl = closure_0(message[8]).intl;
         const formatToPlainString = intl.formatToPlainString;
         const obj = { selections: mapped.join(",") };
@@ -153,7 +153,7 @@ function transformToRowGeneratedComponent(message, accessory) {
     const merged2 = Object.assign(accessory);
     tmpResult34 = tmp(tmp2[9]);
     _require = accessory;
-    const f96441 = (arg0) => found1.options[arg0].label;
+    const f96473 = (arg0) => found1.options[arg0].label;
     tmpResult35 = tmp(tmp2[7]);
     obj6 = { expensive, cheap: tmpResult37.getSelectPlaceholder(accessory) };
     getAccessibilityLabelOrCheapFallbackUnsafe2 = tmp(tmp2[20]).getAccessibilityLabelOrCheapFallbackUnsafe;
@@ -542,7 +542,7 @@ function transformToRowGeneratedComponent(message, accessory) {
     tmpResult58 = tmp(tmp2[9]);
     tmpResult59 = tmp(tmp2[12]);
     _require = accessory;
-    const f96442 = (label) => label.label;
+    const f96474 = (label) => label.label;
     tmpResult60 = tmp(tmp2[7]);
     obj27 = { expensive, cheap: tmpResult62.getSelectPlaceholder(accessory) };
     getAccessibilityLabelOrCheapFallbackUnsafe = tmp(tmp2[20]).getAccessibilityLabelOrCheapFallbackUnsafe;

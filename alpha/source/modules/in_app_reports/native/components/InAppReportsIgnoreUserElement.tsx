@@ -1,10 +1,10 @@
-// Module ID: 15222
-// Function ID: 15223
+// Module ID: 15224
+// Function ID: 15225
 // Name: InAppReportsIgnoreUserElement
-// Dependencies: [19, 5162, 5252, 1071, 21, 504, 5926, 5690, 8092, 15221, 1114, 7054, 2]
+// Dependencies: [19, 5162, 5252, 1071, 21, 504, 5926, 5690, 8092, 15223, 1114, 7054, 2]
 // Exports: default
 
-// Module 15222 (InAppReportsIgnoreUserElement)
+// Module 15224 (InAppReportsIgnoreUserElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;

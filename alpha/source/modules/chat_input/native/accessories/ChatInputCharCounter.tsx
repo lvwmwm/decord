@@ -1,14 +1,14 @@
-// Module ID: 13532
-// Function ID: 13533
+// Module ID: 13534
+// Function ID: 13535
 // Name: ChatInputCharCounter
-// Dependencies: [32, 19, 1390, 1071, 1392, 21, 5310, 575, 504, 2181, 10061, 10072, 6022, 1114, 6936, 5831, 8840, 2]
+// Dependencies: [32, 19, 1390, 1071, 1392, 21, 5310, 575, 504, 2181, 10063, 10074, 6022, 1114, 6936, 5831, 8840, 2]
 
-// Module 13532 (ChatInputCharCounter)
+// Module 13534 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10072 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -58,7 +58,7 @@ class ChatCounter {
       const obj = stateFromStores(maxLength[9]);
       return obj.canUseIncreasedMessageLength(currentUser.getCurrentUser());
     });
-    const tmp5 = stateFromStores(10061)();
+    const tmp5 = stateFromStores(10063)();
     dependencyMap = tmp5;
     [tmp7, c3] = _slicedToArray(react.useState(0), 2);
     const diff = tmp7 - tmp5;

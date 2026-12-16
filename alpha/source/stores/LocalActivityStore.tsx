@@ -1,7 +1,7 @@
 // Module ID: 7873
 // Function ID: 7874
 // Name: LocalActivityStore
-// Dependencies: [32, 5161, 2172, 2146, 7874, 7875, 7848, 1234, 5891, 5162, 2166, 15303, 5214, 5510, 1071, 5138, 8962, 5693, 12, 15304, 15305, 6010, 1347, 8008, 12397, 1408, 504, 572, 2]
+// Dependencies: [32, 5161, 2172, 2146, 7874, 7875, 7848, 1234, 5891, 5162, 2166, 15305, 5214, 5510, 1071, 5138, 8962, 5693, 12, 15306, 15307, 6010, 1347, 8008, 12399, 1408, 504, 572, 2]
 
 // Module 7873 (LocalActivityStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -23,13 +23,13 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import DetectableGameStore from "DetectableGameStore" /* 2166 */;
-import ExternalStreamingStore from "ExternalStreamingStore" /* 15303 */;
+import ExternalStreamingStore from "ExternalStreamingStore" /* 15305 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
 import SessionsStore from "SessionsStore" /* 5510 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ActivityFlagUtils = tmp(12397);
+const ActivityFlagUtils = tmp(12399);
 function updateActivities() {
   let id;
   let obj3;
@@ -312,7 +312,7 @@ let obj = {
         let tmp = activity.platform === ActivityGamePlatforms.ActivityGamePlatforms.EMBEDDED;
         const tmp11 = require;
         if (tmp) {
-          const tmp11Result = tmp11(12397);
+          const tmp11Result = tmp11(12399);
           tmp = !tmp11Result.isContextlessEmbeddedActivity(activity);
         }
         if (tmp) {

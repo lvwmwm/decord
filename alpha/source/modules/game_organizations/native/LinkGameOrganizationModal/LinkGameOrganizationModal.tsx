@@ -1,15 +1,15 @@
-// Module ID: 20946
-// Function ID: 20947
+// Module ID: 20951
+// Function ID: 20952
 // Name: LinkGameOrganizationModal
-// Dependencies: [19, 20947, 21, 7439, 6955, 20948, 12292, 20950, 20954, 20955, 12523, 1114, 2]
+// Dependencies: [19, 20952, 21, 7439, 6955, 20953, 12294, 20955, 20959, 20960, 12525, 1114, 2]
 // Exports: default
 
-// Module 20946 (LinkGameOrganizationModal)
+// Module 20951 (LinkGameOrganizationModal)
 import Fragment from "Fragment" /* 21 */;
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;
-import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 20948 */;
+import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 20953 */;
 import react from "react" /* 19 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20947 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20952 */;
 import size from "module_2" /* 2 */;
 
 function NoLinkableGameOrganizationsModal(game) {
@@ -33,7 +33,7 @@ function NoLinkableGameOrganizationsModal(game) {
     obj3 = NavigatorHeader;
     return obj;
   }, items);
-  return jsx(game(12292).Modal, { screens: navigatorScreens, initialRouteName: LinkGameOrganizationScenes.NO_ORGANIZATIONS });
+  return jsx(game(12294).Modal, { screens: navigatorScreens, initialRouteName: LinkGameOrganizationScenes.NO_ORGANIZATIONS });
 }
 function LinkGameOrganizationStepModal(game) {
   game = game.game;

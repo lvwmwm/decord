@@ -1,9 +1,9 @@
-// Module ID: 9458
-// Function ID: 9459
+// Module ID: 9460
+// Function ID: 9461
 // Name: GameActivityIcon
 // Dependencies: [19, 17, 21, 5310, 575, 5370, 8295, 5317, 6027, 1417, 2]
 
-// Module 9458 (GameActivityIcon)
+// Module 9460 (GameActivityIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

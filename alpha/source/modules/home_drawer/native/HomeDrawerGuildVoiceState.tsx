@@ -1,10 +1,10 @@
-// Module ID: 18801
-// Function ID: 18802
+// Module ID: 18806
+// Function ID: 18807
 // Name: HomeDrawerGuildVoiceState
-// Dependencies: [19, 17, 5241, 5252, 6170, 5516, 1071, 21, 5310, 575, 15643, 1189, 5831, 1114, 14661, 6027, 5858, 18800, 504, 12, 15773, 2]
+// Dependencies: [19, 17, 5241, 5252, 6170, 5516, 1071, 21, 5310, 575, 15645, 1189, 5831, 1114, 14663, 6027, 5858, 18805, 504, 12, 15775, 2]
 // Exports: GuildVoiceState, useVoiceUsers
 
-// Module 18801 (HomeDrawerGuildVoiceState)
+// Module 18806 (HomeDrawerGuildVoiceState)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import GuildChannelStore2 from "GuildChannelStore" /* 5241 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14661 */;
-import AvatarPile2 from "AvatarPile" /* 15643 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14663 */;
+import AvatarPile2 from "AvatarPile" /* 15645 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;

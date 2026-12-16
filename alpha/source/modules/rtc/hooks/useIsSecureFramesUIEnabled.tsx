@@ -1,11 +1,11 @@
-// Module ID: 9444
-// Function ID: 9445
+// Module ID: 9446
+// Function ID: 9447
 // Name: useIsSecureFramesUIEnabled
-// Dependencies: [5162, 5515, 9427, 504, 2]
+// Dependencies: [5162, 5515, 9429, 504, 2]
 // Exports: useIsSecureFramesUIEnabled
 
-// Module 9444 (useIsSecureFramesUIEnabled)
-import SecureFramesConstants from "SecureFramesConstants" /* 9427 */;
+// Module 9446 (useIsSecureFramesUIEnabled)
+import SecureFramesConstants from "SecureFramesConstants" /* 9429 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 import size from "module_2" /* 2 */;

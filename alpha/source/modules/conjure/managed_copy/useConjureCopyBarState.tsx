@@ -1,10 +1,10 @@
-// Module ID: 19420
-// Function ID: 19421
+// Module ID: 19425
+// Function ID: 19426
 // Name: useConjureCopyBarState
-// Dependencies: [19, 7943, 1114, 504, 4451, 2]
+// Dependencies: [19, 7943, 1114, 504, 19286, 4451, 2]
 // Exports: default
 
-// Module 19420 (useConjureCopyBarState)
+// Module 19425 (useConjureCopyBarState)
 import intl20 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureManagedCopyStore2 from "ConjureManagedCopyStore" /* 7943 */;
@@ -18,29 +18,28 @@ let _require;
 let closure_5 = ConjureManagedCopyStore2.dismissConjureUpstreamUpdate;
 const result = size.fileFinishedImporting("modules/conjure/managed_copy/useConjureCopyBarState.tsx");
 
-export default function useConjureCopyBarState(arg0) {
-  let closure_0;
-  let onDismiss;
+export default function useConjureCopyBarState(projectId) {
+  let lastSync;
   let stateFromStores1;
-  _require = arg0;
+  _require = projectId;
   let obj = require("get initialized");
-  const items = [onDismiss];
-  const items1 = [arg0];
-  const stateFromStores = obj.useStateFromStores(items, () => ConjureManagedCopyStore.getCopy(closure_0), items1);
-  let obj2 = require("get initialized");
-  const items2 = [onDismiss];
-  const items3 = [arg0];
-  stateFromStores1 = obj2.useStateFromStores(items2, () => ConjureManagedCopyStore.getLastSync(closure_0), items3);
+  const items = [stateFromStores1];
+  const items1 = [projectId];
+  const stateFromStores = obj.useStateFromStores(items, () => ConjureManagedCopyStore.getCopy(projectId), items1);
+  let obj2 = require("useConjureManagedCopy");
+  const conjureCopyLastSync = obj2.useConjureCopyLastSync(projectId);
+  lastSync = conjureCopyLastSync.lastSync;
+  const manualPublish = conjureCopyLastSync.manualPublish;
   let obj3 = require("get initialized");
-  const items4 = [onDismiss];
-  const items5 = [arg0];
-  const stateFromStores2 = obj3.useStateFromStores(items4, () => ConjureManagedCopyStore.getUpstreamUpdate(closure_0), items5);
-  const items6 = [arg0];
-  onDismiss = stateFromStores2.useCallback(() => {
-    closure_5(closure_0);
-  }, items6);
-  const items7 = [stateFromStores, onDismiss, stateFromStores1, stateFromStores2];
-  return stateFromStores2.useMemo(function() {
+  const items2 = [stateFromStores1];
+  const items3 = [projectId];
+  stateFromStores1 = obj3.useStateFromStores(items2, () => ConjureManagedCopyStore.getUpstreamUpdate(projectId), items3);
+  const items4 = [projectId];
+  const onDismiss = manualPublish.useCallback(() => {
+    onDismiss(projectId);
+  }, items4);
+  const items5 = [stateFromStores, onDismiss, lastSync, manualPublish, stateFromStores1];
+  return manualPublish.useMemo(function() {
     let formatToPlainStringResult;
     let formatToPlainStringResult1;
     let intl;
@@ -80,7 +79,7 @@ export default function useConjureCopyBarState(arg0) {
         return obj2;
       } else {
         let status;
-        if (stateFromStores1 != null) {
+        if (lastSync != null) {
           status = tmp21.status;
         }
         if ("held" === status) {
@@ -91,82 +90,87 @@ export default function useConjureCopyBarState(arg0) {
           intl15 = intl20.intl;
           return obj4;
         } else {
-          let status1;
-          if (stateFromStores1 != null) {
-            status1 = tmp21.status;
-          }
-          if ("failed" === status1) {
-            const obj6 = { tone: "critical", title: intl10.string(_modDef4451.H6hbWW), subtitle: null, action: obj7, onDismiss: null };
-            intl10 = intl20.intl;
-            obj7 = { label: intl11.string(_modDef4451.sQQL6V), prompt: intl12.string(_modDef4451.WpSU8x), emphasis: "secondary" };
-            intl11 = intl20.intl;
-            intl12 = intl20.intl;
-            return obj6;
+          const tmp97 = manualPublish;
+          if (tmp97) {
+            return null;
           } else {
-            let lastUpdatedAtMs;
-            if (stateFromStores1 != null) {
-              lastUpdatedAtMs = tmp21.lastUpdatedAtMs;
+            let status1;
+            if (lastSync != null) {
+              status1 = tmp21.status;
             }
-            if (lastUpdatedAtMs == null) {
-              let status2;
-              if (stateFromStores1 != null) {
-                status2 = tmp21.status;
-              }
-              let atMs = null;
-              if ("updated" === status2) {
-                atMs = tmp21.atMs;
-              }
-              lastUpdatedAtMs = atMs;
-            }
-            if (null != lastUpdatedAtMs) {
-              const _Date2 = Date;
-              const self3 = this;
-              const self4 = this;
-              let status3;
-              const date = new Date(lastUpdatedAtMs);
-              const toLocaleStringResult = date.toLocaleString(intl20.intl.currentLocale, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
-              if (stateFromStores1 != null) {
-                status3 = tmp21.status;
-              }
-              let str4 = "neutral";
-              if ("updated" === status3) {
-                str4 = "positive";
-              }
-              const obj8 = { tone: str4, title: intl6.string(_modDef4451["5/M5Gm"]), subtitle: intl7.formatToPlainString(_modDef4451.c2b5Fe, obj9), action: obj10, onDismiss: null };
-              intl6 = intl20.intl;
-              intl7 = intl20.intl;
-              obj9 = { time: toLocaleStringResult };
-              obj10 = { label: intl8.string(_modDef4451.j3UtB9), prompt: intl9.string(_modDef4451.gXV1cv), emphasis: "secondary" };
-              intl8 = intl20.intl;
-              intl9 = intl20.intl;
-              return obj8;
+            if ("failed" === status1) {
+              const obj6 = { tone: "critical", title: intl10.string(_modDef4451.H6hbWW), subtitle: null, action: obj7, onDismiss: null };
+              intl10 = intl20.intl;
+              obj7 = { label: intl11.string(_modDef4451.sQQL6V), prompt: intl12.string(_modDef4451.WpSU8x), emphasis: "secondary" };
+              intl11 = intl20.intl;
+              intl12 = intl20.intl;
+              return obj6;
             } else {
-              const obj11 = { tone: "neutral", title: intl19.string(_modDef4451["5/M5Gm"]), subtitle: formatToPlainStringResult1, action: null, onDismiss: null };
-              intl19 = intl20.intl;
-              if (null != sourceName) {
-                const intl5 = intl20.intl;
-                const obj12 = { name: sourceName };
-                formatToPlainStringResult1 = intl5.formatToPlainString(_modDef4451["F/Sm+O"], obj12);
-              } else {
-                const intl4 = intl20.intl;
-                formatToPlainStringResult1 = intl4.string(_modDef4451.uXeVun);
+              let lastUpdatedAtMs;
+              if (lastSync != null) {
+                lastUpdatedAtMs = tmp21.lastUpdatedAtMs;
               }
-              return obj11;
+              if (lastUpdatedAtMs == null) {
+                let status2;
+                if (lastSync != null) {
+                  status2 = tmp21.status;
+                }
+                let atMs = null;
+                if ("updated" === status2) {
+                  atMs = tmp21.atMs;
+                }
+                lastUpdatedAtMs = atMs;
+              }
+              if (null != lastUpdatedAtMs) {
+                const _Date2 = Date;
+                const self3 = this;
+                const self4 = this;
+                let status3;
+                const date = new Date(lastUpdatedAtMs);
+                const toLocaleStringResult = date.toLocaleString(intl20.intl.currentLocale, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+                if (lastSync != null) {
+                  status3 = tmp21.status;
+                }
+                let str4 = "neutral";
+                if ("updated" === status3) {
+                  str4 = "positive";
+                }
+                const obj8 = { tone: str4, title: intl6.string(_modDef4451["5/M5Gm"]), subtitle: intl7.formatToPlainString(_modDef4451.c2b5Fe, obj9), action: obj10, onDismiss: null };
+                intl6 = intl20.intl;
+                intl7 = intl20.intl;
+                obj9 = { time: toLocaleStringResult };
+                obj10 = { label: intl8.string(_modDef4451.j3UtB9), prompt: intl9.string(_modDef4451.gXV1cv), emphasis: "secondary" };
+                intl8 = intl20.intl;
+                intl9 = intl20.intl;
+                return obj8;
+              } else {
+                const obj11 = { tone: "neutral", title: intl19.string(_modDef4451["5/M5Gm"]), subtitle: formatToPlainStringResult1, action: null, onDismiss: null };
+                intl19 = intl20.intl;
+                if (null != sourceName) {
+                  const intl5 = intl20.intl;
+                  const obj12 = { name: sourceName };
+                  formatToPlainStringResult1 = intl5.formatToPlainString(_modDef4451["F/Sm+O"], obj12);
+                } else {
+                  const intl4 = intl20.intl;
+                  formatToPlainStringResult1 = intl4.string(_modDef4451.uXeVun);
+                }
+                return obj11;
+              }
             }
           }
         }
       }
     } else {
       let tmp20 = null;
-      if (null != stateFromStores2) {
+      if (null != stateFromStores1) {
         const obj = { tone: "info", title: intl.string(_modDef4451.UEv41P), subtitle: toLocaleStringResult1, action: obj13, onDismiss };
         intl = intl20.intl;
         toLocaleStringResult1 = null;
-        if (null != stateFromStores2.updatedAtMs) {
+        if (null != stateFromStores1.updatedAtMs) {
           const _Date = Date;
           const self = this;
           const self2 = this;
-          const date1 = new Date(stateFromStores2.updatedAtMs);
+          const date1 = new Date(stateFromStores1.updatedAtMs);
           toLocaleStringResult1 = date1.toLocaleString(intl20.intl.currentLocale, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
         }
         obj13 = { label: intl2.string(_modDef4451.aE9VFn), prompt: intl3.string(_modDef4451.D1ITKf), emphasis: "primary" };
@@ -176,5 +180,5 @@ export default function useConjureCopyBarState(arg0) {
       }
       return tmp20;
     }
-  }, items7);
+  }, items5);
 };

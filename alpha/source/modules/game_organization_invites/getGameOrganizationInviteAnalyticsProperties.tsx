@@ -1,10 +1,10 @@
-// Module ID: 12478
-// Function ID: 12479
+// Module ID: 12480
+// Function ID: 12481
 // Name: getGameOrganizationInviteAnalyticsProperties
 // Dependencies: [2]
 // Exports: default
 
-// Module 12478 (getGameOrganizationInviteAnalyticsProperties)
+// Module 12480 (getGameOrganizationInviteAnalyticsProperties)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteAnalyticsProperties.tsx");

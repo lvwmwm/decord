@@ -1,18 +1,18 @@
-// Module ID: 19279
-// Function ID: 19280
+// Module ID: 19226
+// Function ID: 19227
 // Name: ConjurePublishHistoryPanel
-// Dependencies: [32, 19, 17, 21, 19280, 5830, 5831, 1114, 4451, 5845, 19282, 2]
+// Dependencies: [32, 19, 17, 21, 19227, 5830, 5831, 1114, 4451, 5845, 19229, 2]
 // Exports: default
 
-// Module 19279 (ConjurePublishHistoryPanel)
+// Module 19226 (ConjurePublishHistoryPanel)
 import react_native from "react-native" /* 17 */;
 import intl9 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
-import useConjurePublishHistory from "useConjurePublishHistory" /* 19280 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19282 */;
+import useConjurePublishHistory from "useConjurePublishHistory" /* 19227 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19229 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -143,7 +143,7 @@ export default function ConjurePublishHistoryPanel(projectId) {
   let obj12;
   let tmp5;
   projectId = projectId.projectId;
-  let obj = projectId(19280);
+  let obj = projectId(19227);
   const iter = obj.useConjurePublishHistory(projectId);
   const state = iter.state;
   if ("loading" === state.status) {

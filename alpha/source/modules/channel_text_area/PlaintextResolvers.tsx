@@ -1,10 +1,10 @@
-// Module ID: 11347
-// Function ID: 11348
+// Module ID: 11349
+// Function ID: 11350
 // Name: PlaintextResolvers
-// Dependencies: [32, 6188, 6234, 5162, 5241, 5223, 5217, 5174, 5242, 5252, 1390, 1071, 1393, 11348, 5927, 11, 6174, 5256, 8728, 5260, 2]
+// Dependencies: [32, 6188, 6234, 5162, 5241, 5223, 5217, 5174, 5242, 5252, 1390, 1071, 1393, 11350, 5927, 11, 6174, 5256, 8728, 5260, 2]
 // Exports: resolveApplicationCommandOption
 
-// Module 11347 (PlaintextResolvers)
+// Module 11349 (PlaintextResolvers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1393 */;
@@ -12,7 +12,7 @@ import GuildChannelStore2 from "GuildChannelStore" /* 5241 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import AutocompleteUtils from "AutocompleteUtils" /* 6174 */;
-import SlateUtils from "SlateUtils" /* 11348 */;
+import SlateUtils from "SlateUtils" /* 11350 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6234 */;

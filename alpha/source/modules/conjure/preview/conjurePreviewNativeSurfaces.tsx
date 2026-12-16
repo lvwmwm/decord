@@ -1,10 +1,10 @@
-// Module ID: 15280
-// Function ID: 15281
+// Module ID: 15282
+// Function ID: 15283
 // Name: conjurePreviewNativeSurfaces
-// Dependencies: [5500, 1071, 15281, 10919, 10917, 7866, 2]
+// Dependencies: [5500, 1071, 15283, 10921, 10919, 7866, 2]
 // Exports: beginNativeSurfaceSessionForFrame, holdPreviewGameCaptureAnswers
 
-// Module 15280 (conjurePreviewNativeSurfaces)
+// Module 15282 (conjurePreviewNativeSurfaces)
 import Constants from "Constants" /* 1071 */;
 import RpcCommandInterception from "RpcCommandInterception" /* 7866 */;
 import FramesStore from "FramesStore" /* 5500 */;
@@ -96,7 +96,7 @@ function answerFor(cmd) {
                       return conjureDevicePermissionStatus;
                     })
           };
-          prop = tmp9(10919).CONJURE_DEVICE_PERMISSION_NAMES;
+          prop = tmp9(10921).CONJURE_DEVICE_PERMISSION_NAMES;
         }
         tmp8 = obj3;
       }
@@ -215,15 +215,15 @@ let obj = {
   },
   [RPCCommands.REQUEST_DEVICE_PERMISSIONS]: (args) => {
     let found;
-    const f110454 = (permission) => ({ permission, state: "denied" });
+    const f110486 = (permission) => ({ permission, state: "denied" });
     if (Array.isArray(args.args.permissions)) {
       const permissions = args.args.permissions;
       found = permissions.filter((item) => typeof item === "string");
     } else {
       found = [];
     }
-    obj = { result: { permissions: found.map(f110454) }, answered: "denied; an agent may not grant device access", options: found };
-    ({ permissions: found.map(f110454) });
+    obj = { result: { permissions: found.map(f110486) }, answered: "denied; an agent may not grant device access", options: found };
+    ({ permissions: found.map(f110486) });
     return obj;
   },
   [RPCCommands.CAPTURE_SCREEN]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not capture the screen" }),
@@ -249,8 +249,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "unicodeVersion", answered: true }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "unicodeVersion", answered: true })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "unicodeVersion", answered: 16125719303144154000000000000000000000000000000000000000000000000000000000000000000 }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "unicodeVersion", answered: 16125719303144154000000000000000000000000000000000000000000000000000000000000000000 })
 };
 let closure_7 = {
   drain() {

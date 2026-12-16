@@ -1,10 +1,10 @@
-// Module ID: 11134
-// Function ID: 11135
+// Module ID: 11136
+// Function ID: 11137
 // Name: useNativeForumPostHandlers
-// Dependencies: [19, 5741, 5162, 5252, 1390, 8356, 11135, 1071, 1113, 8533, 38, 5927, 6825, 1383, 9158, 1497, 8990, 1382, 5742, 5743, 8353, 5871, 5896, 11136, 11617, 11616, 2]
+// Dependencies: [19, 5741, 5162, 5252, 1390, 8356, 11137, 1071, 1113, 8533, 38, 5927, 6825, 1383, 9160, 1497, 8990, 1382, 5742, 5743, 8353, 5871, 5896, 11138, 11619, 11618, 2]
 // Exports: default
 
-// Module 11134 (useNativeForumPostHandlers)
+// Module 11136 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
@@ -17,15 +17,15 @@ import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
 import Tracking from "Tracking" /* 8353 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
 import openMediaModal from "openMediaModal" /* 8990 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11616 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11617 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11618 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11619 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5741 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import UserStore from "UserStore" /* 1390 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8356 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11135 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11137 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let closure_14;
 let map1;
 let tmp2;
 let unpackModuleId;
-const showLongPressForumPostActionSheetDefault = tmp2(11136);
+const showLongPressForumPostActionSheetDefault = tmp2(11138);
 ({ AnalyticsObjectTypes: unpackModuleId, AnalyticsPages: closure_12, AnalyticsSections: map1, EMPTY_STRING_SNOWFLAKE_ID: closure_14 } = Constants);
 let closure_15 = ThreadConstants.OpenThreadAnalyticsLocations;
 let size = size_mod;

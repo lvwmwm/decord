@@ -1,14 +1,14 @@
-// Module ID: 9378
-// Function ID: 9379
+// Module ID: 9380
+// Function ID: 9381
 // Name: BotTag
-// Dependencies: [19, 17, 1367, 21, 5310, 575, 1114, 9379, 5831, 2]
+// Dependencies: [19, 17, 1367, 21, 5310, 575, 1114, 9381, 5831, 2]
 
-// Module 9378 (BotTag)
+// Module 9380 (BotTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import ApplicationConstants from "ApplicationConstants" /* 1367 */;
-import CheckmarkSmallBoldIcon2 from "CheckmarkSmallBoldIcon" /* 9379 */;
+import CheckmarkSmallBoldIcon2 from "CheckmarkSmallBoldIcon" /* 9381 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

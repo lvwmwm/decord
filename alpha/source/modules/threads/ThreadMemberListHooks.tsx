@@ -1,14 +1,14 @@
-// Module ID: 19799
-// Function ID: 19800
+// Module ID: 19804
+// Function ID: 19805
 // Name: ThreadMemberListHooks
-// Dependencies: [19, 5217, 7846, 1082, 5840, 12295, 12296, 504, 1114, 2]
+// Dependencies: [19, 5217, 7846, 1082, 5840, 12297, 12298, 504, 1114, 2]
 // Exports: useThreadMemberListSections
 
-// Module 19799 (ThreadMemberListHooks)
+// Module 19804 (ThreadMemberListHooks)
 import Constants from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1114 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12295 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12296 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12297 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12298 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5217 */;
 import ThreadMemberListStore from "ThreadMemberListStore" /* 7846 */;

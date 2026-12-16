@@ -1,12 +1,12 @@
-// Module ID: 10708
-// Function ID: 10709
+// Module ID: 10710
+// Function ID: 10711
 // Name: ActivityStatus
-// Dependencies: [19, 17, 5692, 5252, 1390, 10709, 21, 5310, 504, 10710, 10711, 5693, 10712, 10713, 10718, 10719, 10726, 10728, 10717, 2]
+// Dependencies: [19, 17, 5692, 5252, 1390, 10711, 21, 5310, 504, 10712, 10713, 5693, 10714, 10715, 10720, 10721, 10728, 10730, 10719, 2]
 // Exports: default
 
-// Module 10708 (ActivityStatus)
+// Module 10710 (ActivityStatus)
 import react_native from "react-native" /* 17 */;
-import ActivityStatusConstants from "ActivityStatusConstants" /* 10709 */;
+import ActivityStatusConstants from "ActivityStatusConstants" /* 10711 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -58,8 +58,8 @@ export default function ActivityStatus(userId) {
   const items1 = [PresenceStore];
   const obj2 = userId(504);
   const stateFromStores1 = obj2.useStateFromStores(items1, () => PresenceStore.getActivities(userId));
-  const tmp6 = stateFromStores1(10710)(userId);
-  const voiceChannel = stateFromStores1(10711)({ userId, guildId }).voiceChannel;
+  const tmp6 = stateFromStores1(10712)(userId);
+  const voiceChannel = stateFromStores1(10713)({ userId, guildId }).voiceChannel;
   const items2 = [stateFromStores1];
   const memo = react.useMemo(() => {
     let found;
@@ -91,8 +91,8 @@ export default function ActivityStatus(userId) {
     }
   }, items2);
   let state;
-  const useGameMentionsAsPlainText = userId(10712).useGameMentionsAsPlainText;
-  userId(10712);
+  const useGameMentionsAsPlainText = userId(10714).useGameMentionsAsPlainText;
+  userId(10714);
   const tmp2 = userId;
   if (memo != null) {
     state = memo.state;
@@ -115,9 +115,9 @@ export default function ActivityStatus(userId) {
     if (null != tmp6) {
       let found;
       const tmp19 = closure_9;
-      const tmp5Result = stateFromStores1(10713);
+      const tmp5Result = stateFromStores1(10715);
       if (stateFromStores1 != null) {
-        found = stateFromStores1.find(tmp5(10718));
+        found = stateFromStores1.find(tmp5(10720));
       }
       const obj3 = { game: found, iconStyle: items4, textStyle, maxFontSizeMultiplier, hideIcon: true === bot, hideText: null != state1 };
       items4 = [tmp.icon, iconStyle];
@@ -134,13 +134,13 @@ export default function ActivityStatus(userId) {
       if (null != found1) {
         const obj4 = { activity: found1, iconStyle: items5, textStyle, maxFontSizeMultiplier, hideIcon: true === bot, hideText: null != state1 };
         items5 = [tmp.icon, iconStyle];
-        tmp19Result = closure_9(tmp5(10719), obj4);
+        tmp19Result = closure_9(tmp5(10721), obj4);
       } else {
         tmp19Result = null;
         if (null != voiceChannel) {
           const obj5 = { channel: voiceChannel, iconStyle: items6, textStyle, maxFontSizeMultiplier, hideIcon: true === bot, hideText: null != state1 };
           items6 = [tmp.icon, iconStyle];
-          tmp19Result = closure_9(tmp5(10726), obj5);
+          tmp19Result = closure_9(tmp5(10728), obj5);
         }
       }
     }
@@ -156,13 +156,13 @@ export default function ActivityStatus(userId) {
         }
         if (tmp26) {
           const obj6 = { emoji: memo.emoji, size: emojiSize, animate, style: tmp.emoji };
-          tmp26 = closure_9(tmp5(10728), obj6);
+          tmp26 = closure_9(tmp5(10730), obj6);
         }
         const items7 = [tmp26, ];
         let tmp28 = null != memo.state;
         if (tmp28) {
           const obj7 = { variant: "body-xs/normal", style: textStyle, maxFontSizeMultiplier, children: gameMentionsAsPlainText };
-          tmp28 = closure_9(tmp5(10717), obj7);
+          tmp28 = closure_9(tmp5(10719), obj7);
         }
         const obj8 = { children: items7 };
         items7[1] = tmp28;
@@ -180,7 +180,7 @@ export default function ActivityStatus(userId) {
     }
     if (tmp32) {
       const obj10 = { variant: "body-xs/normal", style: textStyle, maxFontSizeMultiplier, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: DOT_UNICODE };
-      tmp32 = closure_9(tmp5(10717), obj10);
+      tmp32 = closure_9(tmp5(10719), obj10);
     }
     items8[1] = tmp32;
     items8[2] = tmp22;

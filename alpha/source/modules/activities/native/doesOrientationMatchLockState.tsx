@@ -1,10 +1,10 @@
-// Module ID: 14427
-// Function ID: 14428
+// Module ID: 14429
+// Function ID: 14430
 // Name: doesOrientationMatchLockState
 // Dependencies: [2152, 2]
 // Exports: default
 
-// Module 14427 (doesOrientationMatchLockState)
+// Module 14429 (doesOrientationMatchLockState)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2152 */;
 import size from "module_2" /* 2 */;
 

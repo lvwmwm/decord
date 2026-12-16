@@ -1,19 +1,19 @@
-// Module ID: 20948
-// Function ID: 20949
+// Module ID: 20953
+// Function ID: 20954
 // Name: NoLinkableGameOrganizationsScreen
-// Dependencies: [19, 20947, 21, 12487, 8120, 8122, 20949, 1114, 2695, 12495, 5845, 2]
+// Dependencies: [19, 20952, 21, 12489, 8120, 8122, 20954, 1114, 2695, 12497, 5845, 2]
 // Exports: default
 
-// Module 20948 (NoLinkableGameOrganizationsScreen)
+// Module 20953 (NoLinkableGameOrganizationsScreen)
 import intl4 from "intl" /* 1114 */;
 import _modDef2695 from "module_2695" /* 2695 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import ModalScreen2 from "ModalScreen" /* 8120 */;
 import ModalContent2 from "ModalContent" /* 8122 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12487 */;
-import ModalFooter2 from "ModalFooter" /* 12495 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20947 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20949 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12489 */;
+import ModalFooter2 from "ModalFooter" /* 12497 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20952 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20954 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

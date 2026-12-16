@@ -1,9 +1,9 @@
-// Module ID: 20324
-// Function ID: 20325
+// Module ID: 20329
+// Function ID: 20330
 // Name: VoicePanelPreJoinContent
-// Dependencies: [5, 32, 19, 17, 5161, 5509, 15809, 5891, 502, 5162, 2138, 5242, 5510, 1390, 5511, 5516, 11767, 11770, 1071, 15813, 5520, 21, 5310, 11773, 575, 11766, 504, 5973, 8075, 6144, 12154, 5892, 6781, 5831, 1114, 15939, 7743, 5232, 20314, 1501, 1660, 1713, 14422, 14425, 13177, 6936, 20312, 5845, 5838, 1267, 7044, 9393, 5926, 6927, 13212, 11911, 7737, 7764, 1259, 20264, 18921, 20325, 5370, 5842, 5848, 18985, 20327, 2]
+// Dependencies: [5, 32, 19, 17, 5161, 5509, 15811, 5891, 502, 5162, 2138, 5242, 5510, 1390, 5511, 5516, 11769, 11772, 1071, 15815, 5520, 21, 5310, 11775, 575, 11768, 504, 5973, 8075, 6144, 12156, 5892, 6781, 5831, 1114, 15941, 7743, 5232, 20319, 1501, 1660, 1713, 14424, 14427, 13179, 6936, 20317, 5845, 5838, 1267, 7044, 9395, 5926, 6927, 13214, 11913, 7737, 7764, 1259, 20269, 18926, 20330, 5370, 5842, 5848, 18990, 20332, 2]
 
-// Module 20324 (VoicePanelPreJoinContent)
+// Module 20329 (VoicePanelPreJoinContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -17,20 +17,20 @@ import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7044 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8075 */;
-import FormComponents from "FormComponents" /* 9393 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11767 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11770 */;
-import calculateVoicePanelHeaderSpecs from "calculateVoicePanelHeaderSpecs" /* 11773 */;
-import StreamActionCreators from "StreamActionCreators" /* 12154 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13212 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15813 */;
+import FormComponents from "FormComponents" /* 9395 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11769 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11772 */;
+import calculateVoicePanelHeaderSpecs from "calculateVoicePanelHeaderSpecs" /* 11775 */;
+import StreamActionCreators from "StreamActionCreators" /* 12156 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13214 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15815 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import GameConsoleStore from "GameConsoleStore" /* 5509 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15809 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15811 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -152,7 +152,7 @@ function ActivityInfo(activity) {
   let tmp14;
   let tmp15;
   let tmp8;
-  const f122459 = () => {
+  const f122507 = () => {
     const obj = activity(first[39]);
     return obj.getWindowDimensions().width - 2 * (EDGE_GUTTER + 16);
   };
@@ -172,8 +172,8 @@ function ActivityInfo(activity) {
   const context = react.useContext(analyticsLocations(application[25]));
   const channelId = context.channelId;
   const windowDimensions = context.windowDimensions;
-  [r10039, tmp8] = embeddedActivityJoinability(react.useState(f122459), 2);
-  embeddedActivityJoinability(react.useState(f122459), 2);
+  [r10039, tmp8] = embeddedActivityJoinability(react.useState(f122507), 2);
+  embeddedActivityJoinability(react.useState(f122507), 2);
   const items1 = [closure_31, windowDimensions];
   let c0;
   [tmp10, tmp11] = items1;
@@ -826,10 +826,10 @@ let closure_40 = { code: "(function VoicePanelPreJoinContentTsx4(){let[windowDim
 const memoResult = react.memo(function VoicePanelPreJoinWrapper() {
   let closure_2;
   let guildId;
-  const context = react.useContext(guildId(11766));
+  const context = react.useContext(guildId(11768));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(18985)(channelId);
+  const tmp2 = guildId(18990)(channelId);
   dependencyMap = tmp2;
   let obj = channelId(504);
   let items = [SortedVoiceStateStore, VoiceChannelBlockedUserStore, EmbeddedActivitiesStore, MediaEngineStore, ApplicationStreamingStore];
@@ -874,7 +874,7 @@ const memoResult = react.memo(function VoicePanelPreJoinWrapper() {
       };
       return obj;
     }
-  }, items1, channelId(20327).areVoicePanelPreJoinContentPropsEqual);
+  }, items1, channelId(20332).areVoicePanelPreJoinContentPropsEqual);
   const obj2 = { item: stateFromStores, renderItem };
   return closure_25(channelId(5370).TransitionItem, obj2);
 });

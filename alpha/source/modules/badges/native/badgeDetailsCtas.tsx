@@ -1,10 +1,10 @@
-// Module ID: 14115
-// Function ID: 14116
+// Module ID: 14117
+// Function ID: 14118
 // Name: badgeDetailsCtas
-// Dependencies: [1071, 1073, 5482, 1508, 8867, 1114, 6015, 8346, 8424, 7764, 9809, 6181, 9804, 10555, 2]
+// Dependencies: [1071, 1073, 5482, 1508, 8867, 1114, 6015, 8346, 8424, 7764, 9811, 6181, 9806, 10557, 2]
 // Exports: getBadgeDetailsCta
 
-// Module 14115 (badgeDetailsCtas)
+// Module 14117 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1114 */;
@@ -14,9 +14,9 @@ import QuestContent from "QuestContent" /* 6181 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import BadgeId from "BadgeId" /* 8867 */;
-import QuestsEligibility from "QuestsEligibility" /* 9804 */;
-import QuestUtils from "QuestUtils" /* 9809 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10555 */;
+import QuestsEligibility from "QuestsEligibility" /* 9806 */;
+import QuestUtils from "QuestUtils" /* 9811 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10557 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

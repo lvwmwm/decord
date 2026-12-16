@@ -1,16 +1,16 @@
-// Module ID: 18176
-// Function ID: 18177
+// Module ID: 18179
+// Function ID: 18180
 // Name: HeroBlockHeader
-// Dependencies: [19, 17, 1071, 21, 9612, 5310, 575, 9809, 6181, 1507, 8826, 6120, 5822, 5307, 9804, 5317, 18177, 18178, 5858, 6027, 5831, 5845, 1114, 6936, 1259, 7790, 2]
+// Dependencies: [19, 17, 1071, 21, 9614, 5310, 575, 9811, 6181, 1507, 8826, 6120, 5822, 5307, 9806, 5317, 18180, 18181, 5858, 6027, 5831, 5845, 1114, 6936, 1259, 7790, 2]
 // Exports: default
 
-// Module 18176 (HeroBlockHeader)
+// Module 18179 (HeroBlockHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import QuestContent from "QuestContent" /* 6181 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9612 */;
-import QuestUtils from "QuestUtils" /* 9809 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9614 */;
+import QuestUtils from "QuestUtils" /* 9811 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -85,7 +85,7 @@ export default function HeroBlockHeader(heroBlock) {
   const hexToRgbaStringResult = hexToRgbaString(obj4.hexWithOpacity(token, 0));
   const obj5 = heroBlock(5822);
   const token1 = obj5.useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
-  const obj6 = heroBlock(9804);
+  const obj6 = heroBlock(9806);
   let isEligibleForQuests = obj6.getIsEligibleForQuests();
   let heroBannerUrl = heroBlock.mobileHeroUrl;
   if (heroBannerUrl == null) {
@@ -98,9 +98,9 @@ export default function HeroBlockHeader(heroBlock) {
     let tmp3Result;
     const tmpResult = tmp(5317);
     if (tmpResult.isThemeDark(tmp4)) {
-      tmp3Result = tmp3(18177);
+      tmp3Result = tmp3(18180);
     } else {
-      tmp3Result = tmp3(18178);
+      tmp3Result = tmp3(18181);
     }
     heroBannerUrl = tmp3Result;
   }

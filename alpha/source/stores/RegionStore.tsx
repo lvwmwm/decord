@@ -1,9 +1,9 @@
-// Module ID: 19925
-// Function ID: 19926
+// Module ID: 19930
+// Function ID: 19931
 // Name: RegionStore
 // Dependencies: [5174, 12, 504, 572, 2]
 
-// Module 19925 (RegionStore)
+// Module 19930 (RegionStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

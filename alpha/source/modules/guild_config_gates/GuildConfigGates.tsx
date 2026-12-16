@@ -1,14 +1,14 @@
-// Module ID: 20936
-// Function ID: 20937
+// Module ID: 20941
+// Function ID: 20942
 // Name: GuildConfigGates
-// Dependencies: [5, 20937, 1071, 504, 1288, 572, 2]
+// Dependencies: [5, 20942, 1071, 504, 1288, 572, 2]
 // Exports: useApplicationIdentityLinkedRolesEnabled, useGuildVerificationRoleEnabled
 
-// Module 20936 (GuildConfigGates)
+// Module 20941 (GuildConfigGates)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildConfigGatesStore from "GuildConfigGatesStore" /* 20937 */;
+import GuildConfigGatesStore from "GuildConfigGatesStore" /* 20942 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

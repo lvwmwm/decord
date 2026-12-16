@@ -1,10 +1,10 @@
-// Module ID: 10425
-// Function ID: 10426
+// Module ID: 10427
+// Function ID: 10428
 // Name: PremiumSubscriptionInvoice
 // Dependencies: [109, 32, 5, 19, 2190, 1071, 2181, 1288, 572, 5984, 38, 6061, 2]
 // Exports: getItemUnitPriceWithDiscount, useFetchGenericInvoicePreview, useFetchSubscriptionGiftInvoicePreview, useFetchSubscriptionInvoicePreview, useGetSubscriptionInvoice
 
-// Module 10425 (PremiumSubscriptionInvoice)
+// Module 10427 (PremiumSubscriptionInvoice)
 import Constants from "Constants" /* 1071 */;
 import _objectWithoutProperties_mod from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -91,7 +91,7 @@ let obj = function _createSubscriptionInvoicePreview() {
             value = undefined;
             currency = 1;
             renewal = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === currency) {
           if (arg0 === 1) {
@@ -245,7 +245,7 @@ obj = function _updateSubscriptionInvoicePreview() {
             value = undefined;
             c5 = 1;
             location_stack = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -382,7 +382,7 @@ obj = function _createOneTimePurchaseInvoicePreview() {
               body = undefined;
               quantity = 1;
               apply_wallet_balance = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === quantity) {
             if (arg0 === 1) {
@@ -491,7 +491,7 @@ obj = function _getSubscriptionInvoice() {
             body = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {

@@ -1,11 +1,11 @@
-// Module ID: 19478
-// Function ID: 19479
+// Module ID: 19483
+// Function ID: 19484
 // Name: conjureSetupAskCard
-// Dependencies: [19, 7948, 1114, 4451, 19413, 504, 19411, 19410, 19409, 19257, 2]
+// Dependencies: [19, 7948, 1114, 4451, 19418, 504, 19416, 19415, 19414, 19310, 2]
 // Exports: useConjureSetupAskCard
 
-// Module 19478 (conjureSetupAskCard)
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19411 */;
+// Module 19483 (conjureSetupAskCard)
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19416 */;
 import react from "react" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7948 */;
 import size from "module_2" /* 2 */;
@@ -90,7 +90,7 @@ export function useConjureSetupAskCard(projectId, merged) {
   const tmp2Result3 = require("conjureSetupAsk");
   const conjureSetupAskStateResult = tmp2Result3.conjureSetupAskState(obj5.ask, stateFromStores);
   let str = obj5.transitionId;
-  const useSecretRequestStatusChanged = tmp2(19409).useSecretRequestStatusChanged;
+  const useSecretRequestStatusChanged = tmp2(19414).useSecretRequestStatusChanged;
   require("ConjureSecretRequestState");
   if (str == null) {
     str = "";
@@ -127,7 +127,7 @@ export function useConjureSetupAskCard(projectId, merged) {
     flag = 1 === length;
   }
   if (flag) {
-    flag = keys[0] === tmp2(19257).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+    flag = keys[0] === tmp2(19310).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   }
   const obj7 = { state: conjureSetupAskStateResult, copy: obj9, awaiting: obj5.awaiting, note, tags: null, summary: null, editForm: obj10, entering: secretRequestStatusChanged, transitionId: obj5.transitionId, markSaved: callback };
   obj9 = { title: intl2.string(tmp10(4451)["jZjP+I"]), open: intl3.string(tmp10(4451).d49riY), saved: intl4.string(tmp10(4451).AxBLLy), superseded: intl5.string(tmp10(4451)["+uXDk+"]) };

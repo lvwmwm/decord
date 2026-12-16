@@ -1,26 +1,26 @@
-// Module ID: 10112
-// Function ID: 10113
+// Module ID: 10114
+// Function ID: 10115
 // Name: ReactionsSpotIllustration
-// Dependencies: [19, 21, 10113, 10114, 10115, 7027, 6027, 2]
+// Dependencies: [19, 21, 10115, 10116, 10117, 7027, 6027, 2]
 // Exports: ReactionsSpotIllustration
 
-// Module 10112 (ReactionsSpotIllustration)
+// Module 10114 (ReactionsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7027 */;
-import _modDef10113 from "module_10113" /* 10113 */;
-import _modDef10114 from "module_10114" /* 10114 */;
 import _modDef10115 from "module_10115" /* 10115 */;
+import _modDef10116 from "module_10116" /* 10116 */;
+import _modDef10117 from "module_10117" /* 10117 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10113 };
+let obj2 = { uri: _modDef10115 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10114 };
+let obj3 = { uri: _modDef10116 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10115 };
-({ uri: _modDef10115 });
+obj[3] = { uri: _modDef10117 };
+({ uri: _modDef10117 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ReactionsSpotIllustration.native.tsx");
 

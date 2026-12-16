@@ -1,9 +1,9 @@
-// Module ID: 9888
-// Function ID: 9889
+// Module ID: 9890
+// Function ID: 9891
 // Name: Channels
 // Dependencies: [5165, 502, 5162, 5189, 2]
 
-// Module 9888 (Channels)
+// Module 9890 (Channels)
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

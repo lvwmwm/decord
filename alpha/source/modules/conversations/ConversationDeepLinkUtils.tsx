@@ -1,10 +1,10 @@
-// Module ID: 12120
-// Function ID: 12121
+// Module ID: 12122
+// Function ID: 12123
 // Name: ConversationDeepLinkUtils
-// Dependencies: [5, 5883, 8515, 5876, 5918, 12121, 5875, 11, 12125, 2]
+// Dependencies: [5, 5883, 8515, 5876, 5918, 12123, 5875, 11, 12127, 2]
 // Exports: consumeConversationFocusParam, getConversationPermalink
 
-// Module 12120 (ConversationDeepLinkUtils)
+// Module 12122 (ConversationDeepLinkUtils)
 import ConversationConstants from "ConversationConstants" /* 5876 */;
 import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5883 */;
 import ChannelUtils from "ChannelUtils" /* 5918 */;
@@ -58,7 +58,7 @@ let obj = function _resolveConversationFocusLink() {
             conversation = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {

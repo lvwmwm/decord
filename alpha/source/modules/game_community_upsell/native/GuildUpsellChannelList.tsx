@@ -1,20 +1,20 @@
-// Module ID: 18673
-// Function ID: 18674
+// Module ID: 18677
+// Function ID: 18678
 // Name: GuildUpsellChannelList
-// Dependencies: [19, 17, 15786, 5981, 18674, 1071, 21, 5310, 575, 1114, 15889, 18675, 18679, 5484, 504, 18683, 1259, 13827, 6929, 5831, 5845, 17335, 18684, 2]
+// Dependencies: [19, 17, 15788, 5981, 18678, 1071, 21, 5310, 575, 1114, 15891, 18679, 18683, 5484, 504, 18687, 1259, 13829, 6929, 5831, 5845, 17338, 18688, 2]
 // Exports: default
 
-// Module 18673 (GuildUpsellChannelList)
+// Module 18677 (GuildUpsellChannelList)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 15889 */;
-import MobileGameCommunitiesConstants from "MobileGameCommunitiesConstants" /* 18674 */;
-import ChatControllersSpotIllustration from "ChatControllersSpotIllustration" /* 18675 */;
-import MiniaturesSpotIllustration from "MiniaturesSpotIllustration" /* 18679 */;
+import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 15891 */;
+import MobileGameCommunitiesConstants from "MobileGameCommunitiesConstants" /* 18678 */;
+import ChatControllersSpotIllustration from "ChatControllersSpotIllustration" /* 18679 */;
+import MiniaturesSpotIllustration from "MiniaturesSpotIllustration" /* 18683 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15786 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15788 */;
 import ConsentStore from "ConsentStore" /* 5981 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

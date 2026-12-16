@@ -1,12 +1,12 @@
-// Module ID: 15623
-// Function ID: 15624
+// Module ID: 15625
+// Function ID: 15626
 // Name: TagGroupTypes
-// Dependencies: [15624, 575, 2]
+// Dependencies: [15626, 575, 2]
 // Exports: getTagBorderRadius, getTagGap, getTagGraphicDimension, getTagHorizontalPadding, getTagIconSize, getTagMinHeight, getTagTextVariant, getTagVerticalPadding
 
-// Module 15623 (TagGroupTypes)
+// Module 15625 (TagGroupTypes)
 import nativeDefault from "native" /* 575 */;
-import TagGroupShared from "TagGroupShared" /* 15624 */;
+import TagGroupShared from "TagGroupShared" /* 15626 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/TagGroup/native/TagGroupTypes.native.tsx");

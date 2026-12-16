@@ -1,10 +1,10 @@
-// Module ID: 13601
-// Function ID: 13602
+// Module ID: 13603
+// Function ID: 13604
 // Name: GuildPowerupsActionCreators
-// Dependencies: [8601, 1071, 572, 13602, 6061, 1288, 13603, 1258, 2]
+// Dependencies: [8601, 1071, 572, 13604, 6061, 1288, 13605, 1258, 2]
 // Exports: disablePowerupForGuild, enablePowerupForGuild, fetchGuildBoostEntitlements, fetchPowerupCatalogForGuild, guildPowerupsAckNotification, guildPowerupsResetNotifications
 
-// Module 13601 (GuildPowerupsActionCreators)
+// Module 13603 (GuildPowerupsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;

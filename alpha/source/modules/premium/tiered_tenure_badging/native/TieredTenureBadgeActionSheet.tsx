@@ -1,10 +1,10 @@
-// Module ID: 14159
-// Function ID: 14160
+// Module ID: 14161
+// Function ID: 14162
 // Name: TieredTenureBadgeActionSheet
-// Dependencies: [19, 17, 1390, 1392, 1071, 21, 5310, 575, 14134, 7929, 14160, 6027, 5831, 1114, 14130, 504, 14161, 2115, 5838, 1267, 1635, 8346, 5740, 5882, 10153, 10156, 7723, 7066, 2]
+// Dependencies: [19, 17, 1390, 1392, 1071, 21, 5310, 575, 14136, 7929, 14162, 6027, 5831, 1114, 14132, 504, 14163, 2115, 5838, 1267, 1635, 8346, 5740, 5882, 10155, 10158, 7723, 7066, 2]
 // Exports: default
 
-// Module 14159 (TieredTenureBadgeActionSheet)
+// Module 14161 (TieredTenureBadgeActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
@@ -13,8 +13,8 @@ import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5882 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7929 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14134 */;
-import useTenureBadgeRequirementString from "useTenureBadgeRequirementString" /* 14160 */;
+import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 14136 */;
+import useTenureBadgeRequirementString from "useTenureBadgeRequirementString" /* 14162 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;

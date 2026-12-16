@@ -1,14 +1,14 @@
-// Module ID: 11268
-// Function ID: 11269
+// Module ID: 11270
+// Function ID: 11271
 // Name: FlagIcon
-// Dependencies: [19, 21, 575, 6026, 11269, 2]
+// Dependencies: [19, 21, 575, 6026, 11271, 2]
 // Exports: FlagIcon
 
-// Module 11268 (FlagIcon)
+// Module 11270 (FlagIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 11269 */;
+import AssetRegistry from "AssetRegistry" /* 11271 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

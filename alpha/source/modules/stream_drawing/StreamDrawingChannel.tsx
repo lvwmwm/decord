@@ -1,13 +1,13 @@
-// Module ID: 15710
-// Function ID: 15711
+// Module ID: 15712
+// Function ID: 15713
 // Name: StreamDrawingChannel
-// Dependencies: [5162, 5174, 5515, 1071, 15711, 5892, 504, 2]
+// Dependencies: [5162, 5174, 5515, 1071, 15713, 5892, 504, 2]
 // Exports: isStreamDrawingChannelSupported, useIsStreamDrawingChannelSupported
 
-// Module 15710 (StreamDrawingChannel)
+// Module 15712 (StreamDrawingChannel)
 import Constants from "Constants" /* 1071 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
-import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 15711 */;
+import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 15713 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;

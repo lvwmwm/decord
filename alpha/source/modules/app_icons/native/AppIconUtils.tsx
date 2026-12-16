@@ -1,10 +1,10 @@
-// Module ID: 14187
-// Function ID: 14188
+// Module ID: 14189
+// Function ID: 14190
 // Name: AppIconUtils
-// Dependencies: [32, 5, 19, 10177, 1071, 1392, 3, 14188, 5336, 5840, 572, 1259, 6022, 1114, 8346, 1632, 2]
+// Dependencies: [32, 5, 19, 10179, 1071, 1392, 3, 14190, 5336, 5840, 572, 1259, 6022, 1114, 8346, 1632, 2]
 // Exports: isAppIconsSupported, navigateToAppIconSettings, setAppIcon, useAppIcons, useCurrentAppIcon
 
-// Module 14187 (AppIconUtils)
+// Module 14189 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
@@ -12,11 +12,11 @@ import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
 import AppIconTypes from "AppIconTypes" /* 5336 */;
 import useMountEffectDefault from "useMountEffect" /* 5840 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import react_nativeDefault from "react-native" /* 14188 */;
+import react_nativeDefault from "react-native" /* 14190 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AppIconConstants from "AppIconConstants" /* 10177 */;
+import AppIconConstants from "AppIconConstants" /* 10179 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -146,7 +146,7 @@ obj = function _setAppIcon() {
               flag = obj5.showErrorToast ?? true;
               c7 = 1;
               c8 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

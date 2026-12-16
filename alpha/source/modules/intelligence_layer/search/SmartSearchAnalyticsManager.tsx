@@ -1,14 +1,14 @@
-// Module ID: 12058
-// Function ID: 12059
+// Module ID: 12060
+// Function ID: 12061
 // Name: SmartSearchAnalyticsManager
-// Dependencies: [12029, 1071, 558, 12036, 5690, 2]
+// Dependencies: [12031, 1071, 558, 12038, 5690, 2]
 
-// Module 12058 (SmartSearchAnalyticsManager)
+// Module 12060 (SmartSearchAnalyticsManager)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
-import SearchUtils from "SearchUtils" /* 12036 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 12029 */;
+import SearchUtils from "SearchUtils" /* 12038 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 12031 */;
 import size from "module_2" /* 2 */;
 
 let set;

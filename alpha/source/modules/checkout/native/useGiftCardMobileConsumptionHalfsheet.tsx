@@ -1,10 +1,10 @@
-// Module ID: 14191
-// Function ID: 14192
+// Module ID: 14193
+// Function ID: 14194
 // Name: useGiftCardMobileConsumptionHalfsheet
-// Dependencies: [32, 19, 14192, 2183, 5159, 1082, 14193, 504, 5146, 9797, 6062, 572, 14194, 2126, 5740, 2]
+// Dependencies: [32, 19, 14194, 2183, 5159, 1082, 14195, 504, 5146, 9799, 6062, 572, 14196, 2126, 5740, 2]
 // Exports: useGiftCardMobileConsumptionHalfsheet
 
-// Module 14191 (useGiftCardMobileConsumptionHalfsheet)
+// Module 14193 (useGiftCardMobileConsumptionHalfsheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
 import dismissible_content from "dismissible_content" /* 5146 */;
@@ -13,7 +13,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6062 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import WalletBalanceStore from "WalletBalanceStore" /* 14192 */;
+import WalletBalanceStore from "WalletBalanceStore" /* 14194 */;
 import PaymentSourceStore from "PaymentSourceStore" /* 2183 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
   let ref;
   let tmp = enabled;
   let tmp2 = dependencyMap;
-  obj = enabled(14193);
+  obj = enabled(14195);
   enabled = obj.useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
   let obj2 = enabled(504);
   let items = [markAsDismissed];
@@ -105,7 +105,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
     }
     return items1;
   }, items6);
-  const tmpResult = tmp(9797);
+  const tmpResult = tmp(9799);
   let tmp10 = first(tmpResult.useSelectedDismissibleContent(memo, { bypassAutoDismiss: true }), 2);
   first = tmp10[0];
   react = tmp12;
@@ -148,7 +148,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
         let c0 = false;
         obj = DispatcherDefault;
         const subscription = obj.subscribe("SHOW_ACTION_SHEET", handleShow);
-        const promise = asyncRequire(14194, tmp2.paths);
+        const promise = asyncRequire(14196, tmp2.paths);
         promise.catch(() => {
           const tmp = c0 || Idle !== closure_2_10.Opening;
           if (!tmp) {

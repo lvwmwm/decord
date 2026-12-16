@@ -1,11 +1,11 @@
-// Module ID: 20950
-// Function ID: 20951
+// Module ID: 20955
+// Function ID: 20956
 // Name: SelectOrganizationStep
-// Dependencies: [32, 19, 20947, 21, 1507, 12487, 8120, 8122, 5830, 575, 20949, 1114, 2695, 8175, 5984, 20951, 12495, 5845, 2]
+// Dependencies: [32, 19, 20952, 21, 1507, 12489, 8120, 8122, 5830, 575, 20954, 1114, 2695, 8175, 5984, 20956, 12497, 5845, 2]
 // Exports: SelectOrganizationStep
 
-// Module 20950 (SelectOrganizationStep)
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20947 */;
+// Module 20955 (SelectOrganizationStep)
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20952 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -42,7 +42,7 @@ export function SelectOrganizationStep(gameOrganizations) {
   gameOrganizations = gameOrganizations.gameOrganizations;
   let obj = require("useNavigation");
   _require = obj.useNavigation();
-  const tmp4 = first(12487);
+  const tmp4 = first(12489);
   const displayNoun = tmp4(game.getOfficialApplicationId()).displayNoun;
   [first, tmp7] = react.useState(null);
   const ModalScreen = require("ModalScreen").ModalScreen;
@@ -50,7 +50,7 @@ export function SelectOrganizationStep(gameOrganizations) {
   const obj2 = { spacing: first(575).space.PX_32, children: items };
   const Stack = require("Stack/Stack").Stack;
   const obj3 = { title: intl.formatToPlainString(first(2695).GdDUCS, { displayNoun }), subtitle: formatToPlainStringResult };
-  const tmp10 = first(20949);
+  const tmp10 = first(20954);
   intl = require("intl").intl;
   formatToPlainStringResult = undefined;
   if (null == error) {
@@ -73,7 +73,7 @@ export function SelectOrganizationStep(gameOrganizations) {
   } else {
     const obj6 = { gameOrganizations, selectedGameOrganizationId: id, onSelect: tmp7, displayNoun };
     id = undefined;
-    const tmp3Result = first(20951);
+    const tmp3Result = first(20956);
     if (first != null) {
       id = first.id;
     }
@@ -88,7 +88,7 @@ export function SelectOrganizationStep(gameOrganizations) {
   const obj8 = { children: closure_7(Stack, obj2) };
   items1[0] = closure_6(ModalContent, obj8);
   const obj9 = { children: closure_6(Button, obj10) };
-  const ModalFooter = tmp(12495).ModalFooter;
+  const ModalFooter = tmp(12497).ModalFooter;
   obj10 = {
     text: intl4.string(tmp(1114).t["3PatSz"]),
     size: "lg",

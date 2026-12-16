@@ -1,7 +1,7 @@
 // Module ID: 9061
 // Function ID: 9062
 // Name: MediaShareActions
-// Dependencies: [19, 9062, 5162, 6238, 9089, 1071, 6633, 21, 563, 8748, 8772, 5740, 8996, 5923, 9090, 8992, 7771, 6021, 8052, 6019, 9099, 5871, 5484, 12236, 2126, 12221, 9094, 6042, 1114, 9162, 13024, 6036, 14846, 11705, 6876, 7779, 7781, 2]
+// Dependencies: [19, 9062, 5162, 6238, 9091, 1071, 6633, 21, 563, 8748, 8772, 5740, 8996, 5923, 9092, 8992, 7771, 6021, 8052, 6019, 9101, 5871, 5484, 12238, 2126, 12223, 9096, 6042, 1114, 9164, 13026, 6036, 14848, 11707, 6876, 7779, 7781, 2]
 // Exports: default
 
 // Module 9061 (MediaShareActions)
@@ -23,17 +23,17 @@ import ActionSheetRow2 from "ActionSheetRow" /* 7781 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
 import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8992 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 8996 */;
-import showShareActionSheet from "showShareActionSheet" /* 9090 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9099 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9162 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11705 */;
-import ShareIcon from "ShareIcon" /* 13024 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 14846 */;
+import showShareActionSheet from "showShareActionSheet" /* 9092 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9101 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9164 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11707 */;
+import ShareIcon from "ShareIcon" /* 13026 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 14848 */;
 import react from "react" /* 19 */;
 import ICYMIStore from "ICYMIStore" /* 9062 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import MessageStore from "MessageStore" /* 6238 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9089 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9091 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -199,7 +199,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       const tmpResult = ActionSheetActionCreatorsDefault;
-      tmpResult.openLazy(asyncRequire(12236, tmp2.paths), closure_11, obj2);
+      tmpResult.openLazy(asyncRequire(12238, tmp2.paths), closure_11, obj2);
     }
   }, items8);
   let tmpResult = tmp(tmp2[25]);

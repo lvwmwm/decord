@@ -1,9 +1,9 @@
-// Module ID: 12676
-// Function ID: 12677
+// Module ID: 12678
+// Function ID: 12679
 // Name: BanConfirm
-// Dependencies: [32, 19, 17, 5174, 1390, 21, 1114, 1088, 5310, 575, 7423, 11607, 504, 6705, 6027, 12677, 5831, 5365, 7016, 7019, 7525, 5845, 2]
+// Dependencies: [32, 19, 17, 5174, 1390, 21, 1114, 1088, 5310, 575, 7423, 11609, 504, 6705, 6027, 12679, 5831, 5365, 7016, 7019, 7525, 5845, 2]
 
-// Module 12676 (BanConfirm)
+// Module 12678 (BanConfirm)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl7 from "intl" /* 1114 */;
@@ -127,7 +127,7 @@ const memoResult = react.memo(function BanConfirm(arg0) {
   let tmp4Result5;
   let tmp4Result6;
   let v8jV9fx;
-  const f105111 = () => ({ banning: false, banError: false });
+  const f105143 = () => ({ banning: false, banError: false });
   ({ guildId: require, userId: importDefault, onBan } = arg0);
   let stateFromStores1;
   c7 = undefined;
@@ -146,10 +146,10 @@ const memoResult = react.memo(function BanConfirm(arg0) {
   stateFromStores1 = obj3.useStateFromStores(items2, () => UserStore.getUser(importDefault));
   ref = stateFromStores1.useRef(0);
   const ref2 = stateFromStores1.useRef("");
-  [tmp11, c7] = stateFromStores(stateFromStores1.useState(f105111), 2);
+  [tmp11, c7] = stateFromStores(stateFromStores1.useState(f105143), 2);
   const items3 = [stateFromStores, stateFromStores1, onBan];
   let tmp14Result2 = null;
-  const tmp10 = stateFromStores(stateFromStores1.useState(f105111), 2);
+  const tmp10 = stateFromStores(stateFromStores1.useState(f105143), 2);
   if (null != stateFromStores1) {
     tmp14Result2 = null;
     if (null != stateFromStores) {

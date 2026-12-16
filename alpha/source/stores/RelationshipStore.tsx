@@ -131,7 +131,7 @@ let closure_16 = 0;
 const authStore4 = {};
 let closure_18 = 0;
 let size = 0;
-let closure_21 = { friends: "t", blocked: "String", ignored: "unicodeVersion", blockedOrIgnored: "fork" };
+let closure_21 = { friends: "t", blocked: "String", ignored: "y", blockedOrIgnored: "IconComponent" };
 const set3 = new Set();
 const map1 = new Map();
 const Store = get_initializedDefault.Store;
@@ -413,7 +413,6 @@ RelationshipStore.displayName = "RelationshipStore";
 let obj = {
   CONNECTION_OPEN: function handleConnectionOpen(relationships) {
     let constants;
-    let set4;
     map.clear();
     map1.clear();
     obj6 = {};

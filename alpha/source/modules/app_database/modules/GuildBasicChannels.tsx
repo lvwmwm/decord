@@ -1,9 +1,9 @@
-// Module ID: 9889
-// Function ID: 9890
+// Module ID: 9891
+// Function ID: 9892
 // Name: GuildBasicChannels
-// Dependencies: [32, 5, 5885, 5165, 502, 5162, 5223, 5217, 5174, 5242, 5163, 3, 5189, 9890, 11, 5230, 5247, 1083, 5251, 2]
+// Dependencies: [32, 5, 5885, 5165, 502, 5162, 5223, 5217, 5174, 5242, 5163, 3, 5189, 9892, 11, 5230, 5247, 1083, 5251, 2]
 
-// Module 9889 (GuildBasicChannels)
+// Module 9891 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;

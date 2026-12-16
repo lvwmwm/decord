@@ -1,10 +1,10 @@
-// Module ID: 19202
-// Function ID: 19203
+// Module ID: 19207
+// Function ID: 19208
 // Name: ConjurePublishDestinationSheet
-// Dependencies: [32, 19, 17, 21, 5310, 575, 1114, 4451, 5740, 7779, 7722, 7016, 7019, 7040, 19203, 5831, 5845, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 1114, 4451, 5740, 7779, 7722, 7016, 7019, 7040, 19208, 5831, 5845, 2]
 // Exports: default
 
-// Module 19202 (ConjurePublishDestinationSheet)
+// Module 19207 (ConjurePublishDestinationSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;

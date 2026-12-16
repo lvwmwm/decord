@@ -1,10 +1,10 @@
-// Module ID: 20103
-// Function ID: 20104
+// Module ID: 20108
+// Function ID: 20109
 // Name: EclairAnnouncementPromoSheet
-// Dependencies: [19, 17, 5159, 21, 5310, 575, 5840, 20104, 20105, 10885, 20098, 6943, 5845, 1114, 2]
+// Dependencies: [19, 17, 5159, 21, 5310, 575, 5840, 20109, 20110, 10887, 20103, 6943, 5845, 1114, 2]
 // Exports: default
 
-// Module 20103 (EclairAnnouncementPromoSheet)
+// Module 20108 (EclairAnnouncementPromoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
@@ -54,13 +54,13 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
   const callback1 = callback.useCallback(() => {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items1);
-  const obj2 = markAsDismissed(20104);
-  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(20105).EclairAnnouncementVariant.SUBSCRIBER);
+  const obj2 = markAsDismissed(20109);
+  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(20110).EclairAnnouncementVariant.SUBSCRIBER);
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: closure_6(View, obj4), title, description: body, onDismiss: callback1, actions: closure_5(Button, obj5) };
   obj4 = { style: tmp.illustration, children: items2 };
-  const PromoSheet = markAsDismissed(10885).PromoSheet;
-  items2 = [closure_5(markAsDismissed(20098).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(6943).Badge, { type: "beta", variant: "primary" })];
+  const PromoSheet = markAsDismissed(10887).PromoSheet;
+  items2 = [closure_5(markAsDismissed(20103).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(6943).Badge, { type: "beta", variant: "primary" })];
   obj5 = { grow: true, size: "lg", variant: "primary", text: intl.string(markAsDismissed(1114).t["NX+WJN"]), onPress: callback1 };
   Button = markAsDismissed(5845).Button;
   intl = markAsDismissed(1114).intl;

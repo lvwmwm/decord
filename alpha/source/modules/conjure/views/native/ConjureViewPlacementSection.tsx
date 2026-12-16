@@ -1,10 +1,10 @@
-// Module ID: 19353
-// Function ID: 19354
+// Module ID: 19358
+// Function ID: 19359
 // Name: ConjureViewPlacementSection
-// Dependencies: [19, 17, 21, 5310, 575, 7899, 5831, 1114, 4451, 5845, 9648, 6950, 10129, 15337, 7040, 19352, 8178, 6047, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 7899, 5831, 1114, 4451, 5845, 9650, 6950, 10131, 15339, 7040, 19357, 8178, 6047, 2]
 // Exports: default
 
-// Module 19353 (ConjureViewPlacementSection)
+// Module 19358 (ConjureViewPlacementSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
@@ -35,7 +35,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(15337);
+const ChevronLargeDownIcon = tmp2(15339);
 function StatusRow(row) {
   let items1;
   let string;
@@ -133,7 +133,7 @@ function ViewPicker(label) {
       return hasOwnProperty(Button, obj);
     }
   };
-  items1[1] = label(tmp6(10129).ContextMenu, obj3);
+  items1[1] = label(tmp6(10131).ContextMenu, obj3);
   return tmp3(tmp4, obj);
 }
 function AppChannel(row) {
@@ -199,7 +199,7 @@ function AppChannel(row) {
         disabled
       };
       ({ label: obj6.channelLabel, isPrivate: obj6.checked } = found);
-      tmp12Result = tmp12(tmp15(19352), obj7);
+      tmp12Result = tmp12(tmp15(19357), obj7);
     }
   }
   items2[1] = tmp12Result;

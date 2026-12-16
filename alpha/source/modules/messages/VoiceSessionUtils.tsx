@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f130148 = (acc, item) => {
+const f130203 = (acc, item) => {
   user = user.getUser(item);
   let tmp3 = acc;
   if (null != user) {
@@ -38,7 +38,7 @@ export function getSortedVoiceSessionParticipants(message) {
   let reduced;
   if (call != null) {
     const participants = call.participants;
-    reduced = participants.reduce(f130148, []);
+    reduced = participants.reduce(f130203, []);
   }
   if (reduced == null) {
     reduced = [];
@@ -97,7 +97,7 @@ export function getVoiceSessionMessageContent(channel_id) {
   let reduced;
   if (call != null) {
     const participants = call.participants;
-    reduced = participants.reduce(f130148, []);
+    reduced = participants.reduce(f130203, []);
   }
   if (reduced == null) {
     reduced = [];

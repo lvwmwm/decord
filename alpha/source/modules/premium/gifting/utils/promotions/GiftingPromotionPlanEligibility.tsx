@@ -1,10 +1,10 @@
-// Module ID: 10576
-// Function ID: 10577
+// Module ID: 10578
+// Function ID: 10579
 // Name: GiftingPromotionPlanEligibility
 // Dependencies: [1392, 2]
 // Exports: isPlanEligibleForGiftingPromotion
 
-// Module 10576 (GiftingPromotionPlanEligibility)
+// Module 10578 (GiftingPromotionPlanEligibility)
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 

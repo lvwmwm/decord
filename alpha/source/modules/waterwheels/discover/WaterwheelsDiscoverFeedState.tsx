@@ -1,23 +1,30 @@
-// Module ID: 18697
-// Function ID: 18698
+// Module ID: 18719
+// Function ID: 18720
 // Name: WaterwheelsDiscoverFeedState
 // Dependencies: [2]
 // Exports: getWaterwheelsDiscoverFeedStatus, selectWaterwheelsDiscoverEntries, shouldRequestWaterwheelsDiscover, toDiscoverAnalyticsItem
 
-// Module 18697 (WaterwheelsDiscoverFeedState)
+// Module 18719 (WaterwheelsDiscoverFeedState)
 import size from "module_2" /* 2 */;
 
 let set;
 
 const result = size.fileFinishedImporting("modules/waterwheels/discover/WaterwheelsDiscoverFeedState.tsx");
 
-export function toDiscoverAnalyticsItem(itemId) {
-  return { itemId: itemId.itemId, index: itemId.displayIndex, brokerPosition: itemId.brokerPosition, loadId: itemId.loadId, score: itemId.score, cardType: itemId.card.type };
+export function toDiscoverAnalyticsItem(announcement) {
+  if ("announcement" in announcement) {
+    announcement = announcement.announcement;
+    return { itemId: announcement.itemId, index: 0, brokerPosition: -1, loadId: announcement.loadId, score: null, cardType: "announcement", messageId: announcement.messageId };
+  } else {
+    const obj = { itemId: null, index: null, brokerPosition: null, loadId: null, score: null, cardType: announcement.card.type };
+    ({ itemId: obj.itemId, displayIndex: obj.index, brokerPosition: obj.brokerPosition, loadId: obj.loadId, score: obj.score } = announcement);
+    return obj;
+  }
 }
-export function selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, fn) {
+export function selectWaterwheelsDiscoverEntries(storeSnapshot, fn) {
   let score;
-  const loadId = EMPTY_DISCOVER_SNAPSHOT.loadId;
-  if (EMPTY_DISCOVER_SNAPSHOT.hasSnapshot) {
+  const loadId = storeSnapshot.loadId;
+  if (storeSnapshot.hasSnapshot) {
     if (null != loadId) {
       const items1 = [];
       const _Set = Set;
@@ -29,7 +36,7 @@ export function selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, fn) {
       const self4 = this;
       const set1 = new Set();
       let flag = false;
-      const items = EMPTY_DISCOVER_SNAPSHOT.items;
+      const items = storeSnapshot.items;
       const iter = items[Symbol.iterator]();
       const nextResult = iter.next();
       while (iter !== undefined) {

@@ -1,10 +1,10 @@
-// Module ID: 16875
-// Function ID: 16876
+// Module ID: 16878
+// Function ID: 16879
 // Name: useDismissOnce
 // Dependencies: [19, 5159, 2]
 // Exports: useDismissOnce
 
-// Module 16875 (useDismissOnce)
+// Module 16878 (useDismissOnce)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

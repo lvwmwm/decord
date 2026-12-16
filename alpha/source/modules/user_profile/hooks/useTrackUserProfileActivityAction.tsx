@@ -1,10 +1,10 @@
-// Module ID: 15922
-// Function ID: 15923
+// Module ID: 15924
+// Function ID: 15925
 // Name: useTrackUserProfileActivityAction
 // Dependencies: [19, 8888, 8980, 7737, 504, 8981, 2]
 // Exports: default
 
-// Module 15922 (useTrackUserProfileActivityAction)
+// Module 15924 (useTrackUserProfileActivityAction)
 import react from "react" /* 19 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8981 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8888 */;

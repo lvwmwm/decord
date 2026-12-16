@@ -18,10 +18,10 @@ import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import size from "module_2" /* 2 */;
 
-let set3;
+let set3, set4;
 
-const f94724 = (disposition) => "queued" === disposition.disposition;
-const f94725 = (disposition) => {
+const f94754 = (disposition) => "queued" === disposition.disposition;
+const f94755 = (disposition) => {
   if ("queued" !== disposition.disposition) {
     return disposition;
   } else {
@@ -29,7 +29,7 @@ const f94725 = (disposition) => {
     return _objectWithoutProperties(disposition, closure_1_4);
   }
 };
-const f94726 = (kind) => "preview_ready" === kind.kind;
+const f94756 = (kind) => "preview_ready" === kind.kind;
 function withoutDisposition(disposition) {
   if (null == disposition.disposition) {
     return disposition;
@@ -75,7 +75,7 @@ function releaseQueued(projectId, arg1) {
         let everyResult = null != tmp21 && "assistant" === tmp21.role && null == tmp21.turn_id;
         if (everyResult) {
           const steps = tmp21.steps;
-          everyResult = steps.every(f94726);
+          everyResult = steps.every(f94756);
         }
         if (everyResult) {
           const obj3 = conjureChatTurns;
@@ -392,7 +392,7 @@ function nextTurnPlaceholder(value5, findIndexResult) {
           }
           if (everyResult) {
             let steps = tmp3.steps;
-            everyResult = steps.every(f94726);
+            everyResult = steps.every(f94756);
           }
           if (everyResult) {
             let tmp6Result = tmp6(7878);
@@ -762,8 +762,8 @@ let obj = {
           let tmp8 = items1;
           if (!result1) {
             let mapped = items1;
-            if (items1.some(f94724)) {
-              mapped = items1.map(f94725);
+            if (items1.some(f94754)) {
+              mapped = items1.map(f94755);
             }
             const push = mapped.push;
             const tmp30Result4 = conjureChatHistory;
@@ -792,7 +792,7 @@ let obj = {
         let everyResult = null != tmp23 && "assistant" === tmp23.role && null == tmp23.turn_id;
         if (everyResult) {
           const steps = tmp23.steps;
-          everyResult = steps.every(f94726);
+          everyResult = steps.every(f94756);
         }
         if (everyResult) {
           const tmp20Result = conjureChatTurns;
@@ -884,7 +884,7 @@ let obj = {
             }
             if (tmp16) {
               const items1 = [];
-              const set4 = map.set;
+              set4 = map.set;
               const arraySpreadResult = HermesBuiltin.arraySpread(items1, value5.slice(0, findIndexResult), 0);
               HermesBuiltin.arraySpread(items1, value5.slice(findIndexResult + 1), arraySpreadResult);
               set4(projectId, items1);
@@ -969,7 +969,7 @@ let obj = {
             let everyResult = null != tmp90 && "assistant" === tmp90.role && null == tmp90.turn_id;
             if (everyResult) {
               const steps = tmp90.steps;
-              everyResult = steps.every(f94726);
+              everyResult = steps.every(f94756);
             }
             if (everyResult) {
               const obj9 = conjureChatTurns;
@@ -1133,7 +1133,7 @@ let obj = {
             let everyResult = null != tmp9 && "assistant" === tmp9.role && null == tmp9.turn_id;
             if (everyResult) {
               const steps = tmp9.steps;
-              everyResult = steps.every(f94726);
+              everyResult = steps.every(f94756);
             }
             if (everyResult) {
               const tmp23Result = id(7878);
@@ -1503,8 +1503,8 @@ let obj = {
           flag = tmp10;
         }
         let mapped = value2;
-        if (value2.some(f94724)) {
-          mapped = value2.map(f94725);
+        if (value2.some(f94754)) {
+          mapped = value2.map(f94755);
         }
         if (flag) {
           const push = mapped.push;

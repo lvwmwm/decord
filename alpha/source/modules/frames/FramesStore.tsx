@@ -569,6 +569,7 @@ let obj = {
   },
   FRAME_PAGE_LOADED: function handleFramePageLoaded(frameId) {
     let obj2;
+    let tmp13;
     frameId = frameId.frameId;
     let flag = false;
     if (null != frameId) {
@@ -582,8 +583,17 @@ let obj = {
           const obj = { data: obj2 };
           set = tmp2.set;
           const merged = Object.assign(value);
-          obj2 = { pageLoaded: true };
-          const merged1 = Object.assign(value.data);
+          const data2 = value.data;
+          obj2 = { pageLoaded: true, launch: tmp13 };
+          const merged1 = Object.assign(data2);
+          const launch = data2.launch;
+          if (data2.launch.waitForPreviewContent) {
+            const obj3 = { waitForPreviewContent: false };
+            const merged2 = Object.assign(launch);
+            tmp13 = obj3;
+          } else {
+            tmp13 = launch;
+          }
           const result = set(frameId, obj);
           flag2 = true;
         }

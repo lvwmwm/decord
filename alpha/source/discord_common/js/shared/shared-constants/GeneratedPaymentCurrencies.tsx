@@ -1,9 +1,9 @@
-// Module ID: 10361
-// Function ID: 10362
+// Module ID: 10363
+// Function ID: 10364
 // Name: GeneratedPaymentCurrencies
 // Dependencies: [2]
 
-// Module 10361 (GeneratedPaymentCurrencies)
+// Module 10363 (GeneratedPaymentCurrencies)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GeneratedPaymentCurrencies.tsx");

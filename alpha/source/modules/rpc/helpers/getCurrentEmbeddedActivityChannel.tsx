@@ -1,10 +1,10 @@
-// Module ID: 16509
-// Function ID: 16510
+// Module ID: 16511
+// Function ID: 16512
 // Name: getCurrentEmbeddedActivityChannel
 // Dependencies: [5161, 5162, 2]
 // Exports: default
 
-// Module 16509 (getCurrentEmbeddedActivityChannel)
+// Module 16511 (getCurrentEmbeddedActivityChannel)
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;

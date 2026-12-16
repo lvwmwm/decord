@@ -1,10 +1,10 @@
-// Module ID: 16673
-// Function ID: 16674
+// Module ID: 16675
+// Function ID: 16676
 // Name: usePendingBadgeSettings
 // Dependencies: [8792, 504, 2]
 // Exports: default
 
-// Module 16673 (usePendingBadgeSettings)
+// Module 16675 (usePendingBadgeSettings)
 import get_initialized from "get initialized" /* 504 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
 import size from "module_2" /* 2 */;

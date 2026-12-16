@@ -1,9 +1,9 @@
-// Module ID: 19953
-// Function ID: 19954
+// Module ID: 19958
+// Function ID: 19959
 // Name: ChannelSettingsPermissionsList
-// Dependencies: [32, 19, 17, 5162, 5223, 5217, 1390, 1071, 21, 5310, 575, 504, 6702, 1507, 1635, 7490, 8089, 5247, 6927, 11176, 2124, 10800, 7491, 1114, 7496, 1189, 11645, 2]
+// Dependencies: [32, 19, 17, 5162, 5223, 5217, 1390, 1071, 21, 5310, 575, 504, 6702, 1507, 1635, 7490, 8089, 5247, 6927, 11178, 2124, 10802, 7491, 1114, 7496, 1189, 11647, 2]
 
-// Module 19953 (ChannelSettingsPermissionsList)
+// Module 19958 (ChannelSettingsPermissionsList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Server from "Server" /* 2124 */;

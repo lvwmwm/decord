@@ -1,15 +1,15 @@
-// Module ID: 20297
-// Function ID: 20298
+// Module ID: 20302
+// Function ID: 20303
 // Name: VoicePanelUserSheet
-// Dependencies: [5, 19, 17, 5162, 5252, 1390, 1071, 21, 5310, 575, 7737, 7764, 15871, 8980, 504, 13061, 5138, 15869, 5882, 1114, 15885, 8089, 6021, 1660, 10129, 7985, 5926, 15941, 20296, 8945, 7723, 1189, 6027, 5831, 15896, 15944, 2]
+// Dependencies: [5, 19, 17, 5162, 5252, 1390, 1071, 21, 5310, 575, 7737, 7764, 15873, 8980, 504, 13063, 5138, 15871, 5882, 1114, 15887, 8089, 6021, 1660, 10131, 7985, 5926, 15943, 20301, 8945, 7723, 1189, 6027, 5831, 15898, 15946, 2]
 // Exports: default
 
-// Module 20297 (VoicePanelUserSheet)
+// Module 20302 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
-import UserProfileActivity from "UserProfileActivity" /* 15896 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20296 */;
+import UserProfileActivity from "UserProfileActivity" /* 15898 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20301 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -135,7 +135,7 @@ function OverflowMenu(userId) {
       let closure_0;
       let closure_1;
       let closure_2;
-      let obj7;
+      let obj4;
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -158,18 +158,18 @@ function OverflowMenu(userId) {
               throw value;
             } else if (arg0 === 2) {
               c5 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
+              const obj5 = { value, done: true };
+              return obj5;
             } else {
               userId = tmp4;
-              const obj5 = { action: "SEND_MESSAGE", analyticsLocations };
-              trackUserProfileAction(obj5);
+              const obj6 = { action: "SEND_MESSAGE", analyticsLocations };
+              trackUserProfileAction(obj6);
               c3 = 1;
-              const obj6 = { recipientIds: stateFromStores.id };
+              const obj7 = { recipientIds: stateFromStores.id };
               c4 = 2;
               c5 = 1;
-              const obj8 = { value: obj7.openPrivateChannel(obj6), done: false };
-              obj7 = tmp(analyticsLocations[21]);
+              const obj8 = { value: obj4.openPrivateChannel(obj7), done: false };
+              obj4 = tmp(analyticsLocations[21]);
               return obj8;
             }
           } else {
@@ -192,11 +192,11 @@ function OverflowMenu(userId) {
             c5 = 3;
             return { value: "IconComponent", done: "IconComponent" };
           }
-        } catch (tmp13) {
-          analyticsLocations = tmp13;
+        } catch (tmp19) {
+          analyticsLocations = tmp19;
           if (0 === c3) {
             c5 = 3;
-            throw tmp13;
+            throw tmp19;
           } else {
             c4 = 1;
           }
@@ -269,7 +269,7 @@ export default function VoicePanelUserSheet(userId) {
   const stateFromStores2 = obj4.useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj5 = channelId(5926);
   const name = obj5.useName(guildId, channelId, stateFromStores);
-  const live = userId(15941)(userId).live;
+  const live = userId(15943)(userId).live;
   let closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -325,7 +325,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_11(userId(15944), obj12);
+        items6[2] = closure_11(userId(15946), obj12);
         return closure_11(BottomSheet, obj9);
       }
     }

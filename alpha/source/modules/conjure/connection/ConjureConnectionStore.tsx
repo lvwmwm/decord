@@ -1,7 +1,7 @@
 // Module ID: 7934
 // Function ID: 7935
 // Name: ConjureConnectionStore
-// Dependencies: [32, 5, 1390, 7877, 7935, 5489, 7938, 7939, 7940, 7942, 7943, 7944, 7945, 7946, 7897, 7947, 7948, 7949, 7950, 572, 7951, 7953, 7954, 7955, 7958, 7960, 7961, 7962, 7963, 10916, 10955, 15290, 10903, 15292, 15294, 15295, 15296, 15297, 7952, 15298, 15287, 7894, 10938, 559, 15299, 7893, 15300, 7966, 15301, 10904, 15284, 504, 2]
+// Dependencies: [32, 5, 1390, 7877, 7935, 5489, 7938, 7939, 7940, 7942, 7943, 7944, 7945, 7946, 7897, 7947, 7948, 7949, 7950, 572, 7951, 7953, 7954, 7955, 7958, 7960, 7961, 7962, 7963, 10918, 10957, 15292, 10905, 15294, 15296, 15297, 15298, 15299, 7952, 15300, 15289, 7894, 10940, 559, 15301, 7893, 15302, 7966, 15303, 10906, 15286, 504, 2]
 // Exports: closeConnection, interruptTurn, loadOlderHistory, openConjureBuilder, optimisticMessageId, resetHistoryPaging, sendUserMessage, showUserMessage, stageModelSettings, subscribeDebugBacklog, withdrawUserMessage
 
 // Module 7934 (ConjureConnectionStore)
@@ -19,19 +19,19 @@ import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7961 
 import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7962 */;
 import conjurePreviewConnection from "conjurePreviewConnection" /* 7963 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7966 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 10903 */;
-import createNonce from "createNonce" /* 10904 */;
-import conjurePublishConnection from "conjurePublishConnection" /* 10916 */;
-import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10955 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 15284 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15287 */;
-import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 15290 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 15292 */;
-import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15294 */;
-import conjureProjectConnection from "conjureProjectConnection" /* 15295 */;
-import conjureUsageConnection from "conjureUsageConnection" /* 15296 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15297 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15301 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 10905 */;
+import createNonce from "createNonce" /* 10906 */;
+import conjurePublishConnection from "conjurePublishConnection" /* 10918 */;
+import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10957 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 15286 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15289 */;
+import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 15292 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 15294 */;
+import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15296 */;
+import conjureProjectConnection from "conjureProjectConnection" /* 15297 */;
+import conjureUsageConnection from "conjureUsageConnection" /* 15298 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15299 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15303 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -647,7 +647,7 @@ function connect(projectId) {
     const self3 = this;
     const self4 = this;
     tmp7 = new conjureWebSocket(559)(1000, 30000);
-    conjureSocketHeartbeat = new tmp22(15299).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    conjureSocketHeartbeat = new tmp22(15301).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       const value = map.get(projectId);
       const tmp = projectId;
       if (null != value) {

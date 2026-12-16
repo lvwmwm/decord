@@ -1,10 +1,10 @@
-// Module ID: 11639
-// Function ID: 11640
+// Module ID: 11641
+// Function ID: 11642
 // Name: MessageReactionsContent
-// Dependencies: [32, 19, 17, 5311, 5162, 5223, 8531, 5242, 1071, 21, 5310, 575, 504, 5254, 1347, 8533, 8532, 6789, 12, 7737, 5926, 5365, 5882, 7710, 1189, 1417, 9377, 1382, 7011, 8331, 11640, 1114, 11641, 5307, 5138, 7703, 5831, 11642, 5740, 11643, 2126, 7790, 11644, 5742, 5743, 1635, 11645, 7723, 7066, 510, 7845, 5268, 11649, 11651, 7513, 2]
+// Dependencies: [32, 19, 17, 5311, 5162, 5223, 8531, 5242, 1071, 21, 5310, 575, 504, 5254, 1347, 8533, 8532, 6789, 12, 7737, 5926, 5365, 5882, 7710, 1189, 1417, 9379, 1382, 7011, 8331, 11642, 1114, 11643, 5307, 5138, 7703, 5831, 11644, 5740, 11645, 2126, 7790, 11646, 5742, 5743, 1635, 11647, 7723, 7066, 510, 7845, 5268, 11651, 11653, 7513, 2]
 // Exports: MessageReactionsContent, MessageReactionsEmpty
 
-// Module 11639 (MessageReactionsContent)
+// Module 11641 (MessageReactionsContent)
 import _modDef12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
@@ -24,9 +24,9 @@ import FastListDefault from "FastList" /* 7513 */;
 import EmojiDefault from "Emoji" /* 7703 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
 import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8532 */;
-import useEmojiColorPalette2 from "useEmojiColorPalette" /* 11641 */;
-import NoResults from "NoResults" /* 11645 */;
-import SwipeableFastListDefault from "SwipeableFastList" /* 11651 */;
+import useEmojiColorPalette2 from "useEmojiColorPalette" /* 11643 */;
+import NoResults from "NoResults" /* 11647 */;
+import SwipeableFastListDefault from "SwipeableFastList" /* 11653 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -254,7 +254,7 @@ function EmojiOptionsButton(channelId) {
   const items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  const tmp3 = messageId(11642)(stateFromStores);
+  const tmp3 = messageId(11644)(stateFromStores);
   const canRemoveReactions = tmp3;
   dependencyMap = tmp4;
   const items2 = [channelId, messageId, reactions[reactionSelectedIndex], tmp3];
@@ -262,7 +262,7 @@ function EmojiOptionsButton(channelId) {
     onPress: react.useCallback(() => {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channelId, messageId, reaction, canRemoveReactions };
-      obj.openLazy(asyncRequire(11643, dependencyMap.paths), "ReactionEmojiOptionsActionSheet", obj2, "replaceTopSheet");
+      obj.openLazy(asyncRequire(11645, dependencyMap.paths), "ReactionEmojiOptionsActionSheet", obj2, "replaceTopSheet");
     }, items2),
     style: tmp.emojiOptionsButton,
     children: items3
@@ -311,7 +311,7 @@ function ReactionTabs(setReactionSelectedIndex) {
       setReactionSelectedIndex(arg0);
     }
   };
-  let tmp2 = setReactionSelectedIndex(11644);
+  let tmp2 = setReactionSelectedIndex(11646);
   ({ tab: obj2.tabStyle, tabActive: obj2.tabStyleActive, tabSelected: obj2.tabStyleSelected } = tmp);
   items = [closure_17(tmp2, obj3), closure_17(setReactionSelectedIndex(8331), { outer: true }), ];
   const obj4 = { style: tmp.removeButtonContainer, children: items1 };
@@ -644,7 +644,7 @@ export function MessageReactionsContent(channelId) {
   const BottomSheet = tmp11(7723).BottomSheet;
   tmp28Result = null;
   if (NORMAL === tmp9(8533).ReactionTypes.BURST) {
-    let obj4 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: closure_17(tmp20(11649), obj5) };
+    let obj4 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: closure_17(tmp20(11651), obj5) };
     obj5 = { emoji: tmp6.emoji, reactionType: NORMAL, messageId, channelId };
     tmp28Result = tmp28(closure_9, obj4);
   }

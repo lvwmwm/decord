@@ -1,7 +1,7 @@
 // Module ID: 6174
 // Function ID: 6175
 // Name: AutocompleteUtils
-// Dependencies: [32, 6175, 6188, 5514, 6228, 6229, 6234, 5244, 5165, 5218, 1409, 5162, 6237, 5241, 5223, 5217, 5174, 6238, 5242, 5692, 5252, 5214, 5342, 1390, 6699, 1071, 6700, 5168, 3, 6701, 5183, 5877, 6702, 2160, 5365, 6703, 6231, 12, 2168, 1258, 6704, 5247, 5927, 15312, 1114, 11, 9763, 5138, 7834, 12083, 15313, 5143, 11303, 11939, 6814, 15314, 2]
+// Dependencies: [32, 6175, 6188, 5514, 6228, 6229, 6234, 5244, 5165, 5218, 1409, 5162, 6237, 5241, 5223, 5217, 5174, 6238, 5242, 5692, 5252, 5214, 5342, 1390, 6699, 1071, 6700, 5168, 3, 6701, 5183, 5877, 6702, 2160, 5365, 6703, 6231, 12, 2168, 1258, 6704, 5247, 5927, 15314, 1114, 11, 9765, 5138, 7834, 12085, 15315, 5143, 11305, 11941, 6814, 15316, 2]
 // Exports: getBoosterMap, getGameProfileMatchTier
 
 // Module 6174 (AutocompleteUtils)
@@ -26,8 +26,8 @@ import sortByMatchScoreDefault from "sortByMatchScore" /* 6703 */;
 import GuildUtilsDefault from "GuildUtils" /* 6704 */;
 import isSoundValidDefault from "isSoundValid" /* 6814 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7834 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12083 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15313 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12085 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15315 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import InAppNavigationRecord from "InAppNavigationRecord" /* 6175 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
@@ -73,8 +73,8 @@ let closure_42;
 let hasOwnProperty;
 let map1;
 let metroRequire;
-const f92381 = (author) => author.author.id;
-const f92382 = (author) => user.getUser(author.author.id);
+const f92411 = (author) => author.author.id;
+const f92412 = (author) => user.getUser(author.author.id);
 function NOOP() {
   return true;
 }
@@ -740,8 +740,8 @@ let obj = {
                   const messages = MessageStore.getMessages(id);
                   const tmp16Result = tmp16(messages.toArray());
                   const reversed = tmp16Result.reverse();
-                  const uniqByResult = reversed.uniqBy(f92381);
-                  const mapped1 = uniqByResult.map(f92382);
+                  const uniqByResult = reversed.uniqBy(f92411);
+                  const mapped1 = uniqByResult.map(f92412);
                   const found = mapped1.filter((isNonUserBot) => {
                     if (null == isNonUserBot) {
                       return false;
@@ -852,8 +852,8 @@ let obj = {
               const messages = MessageStore.getMessages(channelId);
               const tmp14Result = tmp14(messages.toArray());
               const reversed = tmp14Result.reverse();
-              const uniqByResult = reversed.uniqBy(f92381);
-              const mapped = uniqByResult.map(f92382);
+              const uniqByResult = reversed.uniqBy(f92411);
+              const mapped = uniqByResult.map(f92412);
               const found = mapped.filter((isNonUserBot) => {
                 if (null == isNonUserBot) {
                   return false;
@@ -1624,8 +1624,8 @@ let obj = {
         const messages = MessageStore.getMessages(channelId1);
         const tmp6Result = tmp6(messages.toArray());
         const reversed = tmp6Result.reverse();
-        const uniqByResult = reversed.uniqBy(f92381);
-        const mapped = uniqByResult.map(f92382);
+        const uniqByResult = reversed.uniqBy(f92411);
+        const mapped = uniqByResult.map(f92412);
         const found = mapped.filter((isNonUserBot) => {
           if (null == isNonUserBot) {
             return false;

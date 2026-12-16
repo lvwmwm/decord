@@ -1,7 +1,7 @@
 // Module ID: 5487
 // Function ID: 5488
 // Name: getGuildTransitionRoute
-// Dependencies: [5488, 5494, 5162, 5241, 5174, 5214, 5495, 1071, 5168, 7834, 10737, 7821, 5182, 7807, 2]
+// Dependencies: [5488, 5494, 5162, 5241, 5174, 5214, 5495, 1071, 5168, 7834, 10739, 7821, 5182, 7807, 2]
 // Exports: getGuildTransitionRoute
 
 // Module 5487 (getGuildTransitionRoute)
@@ -10,7 +10,7 @@ import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
 import ConjureUtils from "ConjureUtils" /* 7807 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7821 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7834 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 10737 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 10739 */;
 import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5488 */;
 import GuildOnboardingStore from "GuildOnboardingStore" /* 5494 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

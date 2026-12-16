@@ -1,9 +1,9 @@
-// Module ID: 11288
-// Function ID: 11289
+// Module ID: 11290
+// Function ID: 11291
 // Name: GIFPickerHeader
-// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 11283, 7061, 1660, 5857, 6766, 8178, 7493, 1114, 7491, 11279, 6936, 11289, 5831, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 11285, 7061, 1660, 5857, 6766, 8178, 7493, 1114, 7491, 11281, 6936, 11291, 5831, 2]
 
-// Module 11288 (GIFPickerHeader)
+// Module 11290 (GIFPickerHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,8 +11,8 @@ import intl6 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import InputTypes from "InputTypes" /* 7061 */;
-import GifProvider from "GifProvider" /* 11279 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11283 */;
+import GifProvider from "GifProvider" /* 11281 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11285 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -218,7 +218,7 @@ const memoResult = react.memo(function GIFPickerHeader(arg0) {
     intl5 = tmp2(1114).intl;
     const _HermesInternal = HermesInternal;
     const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
-    const ChevronLargeLeftIcon = tmp2(11289).ChevronLargeLeftIcon;
+    const ChevronLargeLeftIcon = tmp2(11291).ChevronLargeLeftIcon;
     items = [metroImportDefault(ChevronLargeLeftIcon, obj7), ];
     const obj8 = { variant: "body-sm/semibold", color: "text-default", maxFontSizeMultiplier: 2, children: stringResult };
     items[1] = metroImportDefault(Text_Text.Text, obj8);

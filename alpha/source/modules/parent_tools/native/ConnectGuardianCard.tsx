@@ -1,16 +1,16 @@
-// Module ID: 17053
-// Function ID: 17054
+// Module ID: 17056
+// Function ID: 17057
 // Name: ConnectGuardianCard
-// Dependencies: [19, 17, 1390, 8420, 21, 5310, 575, 563, 6121, 17049, 17050, 7771, 6021, 1114, 2889, 5830, 10837, 5831, 6683, 5845, 13024, 6162, 2]
+// Dependencies: [19, 17, 1390, 8420, 21, 5310, 575, 563, 6121, 17052, 17053, 7771, 6021, 1114, 2889, 5830, 10839, 5831, 6683, 5845, 13026, 6162, 2]
 // Exports: ConnectGuardianCard
 
-// Module 17053 (ConnectGuardianCard)
+// Module 17056 (ConnectGuardianCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 17050 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 17053 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,9 +1,9 @@
-// Module ID: 20492
-// Function ID: 20493
+// Module ID: 20497
+// Function ID: 20498
 // Name: ConjureBackgroundFramesManager
-// Dependencies: [5, 7690, 5502, 16576, 2126, 2]
+// Dependencies: [5, 7690, 5502, 16578, 2126, 2]
 
-// Module 20492 (ConjureBackgroundFramesManager)
+// Module 20497 (ConjureBackgroundFramesManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;

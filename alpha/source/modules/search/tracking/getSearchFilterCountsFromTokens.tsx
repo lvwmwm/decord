@@ -1,10 +1,10 @@
-// Module ID: 12057
-// Function ID: 12058
+// Module ID: 12059
+// Function ID: 12060
 // Name: getSearchFilterCountsFromTokens
 // Dependencies: [1071, 2]
 // Exports: getSearchFilterCountsFromTokens
 
-// Module 12057 (getSearchFilterCountsFromTokens)
+// Module 12059 (getSearchFilterCountsFromTokens)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

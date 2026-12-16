@@ -1,14 +1,14 @@
-// Module ID: 17392
-// Function ID: 17393
+// Module ID: 17395
+// Function ID: 17396
 // Name: VideoQuestModalHeader
-// Dependencies: [19, 17, 9781, 21, 5310, 575, 17367, 9812, 9826, 5226, 9983, 5831, 1114, 17388, 2]
+// Dependencies: [19, 17, 9783, 21, 5310, 575, 17370, 9814, 9828, 5226, 9985, 5831, 1114, 17391, 2]
 // Exports: default
 
-// Module 17392 (VideoQuestModalHeader)
+// Module 17395 (VideoQuestModalHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9781 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9783 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9828 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -50,9 +50,9 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const withTextShadow = showCurrentVideoTime.withTextShadow;
   let textShadow = undefined !== withTextShadow && withTextShadow;
   const tmp2 = closure_7();
-  let obj = quest(17367);
+  let obj = quest(17370);
   quest = obj.useVideoQuestModalContext().quest;
-  let obj2 = quest(9812);
+  let obj2 = quest(9814);
   const questTaskDetails = obj2.useQuestTaskDetails(quest);
   const tmp6 = useVideoQuestUIStore((arg0) => {
     let tmp = arg0.videoProgress[quest.id];
@@ -72,7 +72,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     completedAt = userStatus.completedAt;
   }
   if (null == completedAt) {
-    const tmp3Result = quest(9983);
+    const tmp3Result = quest(9985);
     videoQuestProgressRemainingAccessibilityLabel = tmp3Result.getVideoQuestProgressRemainingAccessibilityLabel(questTaskDetails, tmp8);
   }
   let obj3 = { style: items, children: items2 };
@@ -100,6 +100,6 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     }
   }
   items1[1] = closure_5(Text2, obj7);
-  items2 = [closure_6(View, obj4), closure_5(questTaskDetails(17388), { iconColor: closeButtonIconColor, onClose })];
+  items2 = [closure_6(View, obj4), closure_5(questTaskDetails(17391), { iconColor: closeButtonIconColor, onClose })];
   return closure_6(View, obj3);
 };

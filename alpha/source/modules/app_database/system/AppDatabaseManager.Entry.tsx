@@ -1,9 +1,9 @@
-// Module ID: 9887
-// Function ID: 9888
+// Module ID: 9889
+// Function ID: 9890
 // Name: actions
 // Dependencies: [2]
 
-// Module 9887 (actions)
+// Module 9889 (actions)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_database/system/AppDatabaseManager.Entry.tsx");

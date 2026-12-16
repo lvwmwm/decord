@@ -1,10 +1,10 @@
-// Module ID: 10426
-// Function ID: 10427
+// Module ID: 10428
+// Function ID: 10429
 // Name: SubscriptionRenewalMutationsNotice
-// Dependencies: [19, 17, 2178, 21, 5310, 575, 6173, 1189, 1114, 2181, 10427, 2]
+// Dependencies: [19, 17, 2178, 21, 5310, 575, 6173, 1189, 1114, 2181, 10429, 2]
 // Exports: default
 
-// Module 10426 (SubscriptionRenewalMutationsNotice)
+// Module 10428 (SubscriptionRenewalMutationsNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import native from "native" /* 1189 */;
 import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2178 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
 import LegacyTokens from "LegacyTokens" /* 6173 */;
-import UndoPendingPlanChangeButtonDefault from "UndoPendingPlanChangeButton" /* 10427 */;
+import UndoPendingPlanChangeButtonDefault from "UndoPendingPlanChangeButton" /* 10429 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

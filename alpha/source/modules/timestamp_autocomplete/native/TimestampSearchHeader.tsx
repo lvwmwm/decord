@@ -1,10 +1,10 @@
-// Module ID: 13480
-// Function ID: 13481
+// Module ID: 13482
+// Function ID: 13483
 // Name: TimestampSearchHeader
 // Dependencies: [19, 17, 21, 5869, 5310, 575, 6049, 5831, 1114, 8325, 2]
 // Exports: useTimestampSearchHeaderHeight
 
-// Module 13480 (TimestampSearchHeader)
+// Module 13482 (TimestampSearchHeader)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5869 */;

@@ -1,10 +1,10 @@
-// Module ID: 19056
-// Function ID: 19057
+// Module ID: 19061
+// Function ID: 19062
 // Name: ICYMIInfoScreen
-// Dependencies: [32, 5, 19, 17, 1082, 21, 5310, 575, 7013, 1635, 6120, 1507, 16462, 19057, 5878, 9166, 9181, 1114, 6027, 19059, 19060, 19061, 19062, 5831, 10876, 15911, 7753, 5740, 19063, 2126, 5845, 2]
+// Dependencies: [32, 5, 19, 17, 1082, 21, 5310, 575, 7013, 1635, 6120, 1507, 16464, 19062, 5878, 9168, 9183, 1114, 6027, 19064, 19065, 19066, 19067, 5831, 10878, 15913, 7753, 5740, 19068, 2126, 5845, 2]
 // Exports: default
 
-// Module 19056 (ICYMIInfoScreen)
+// Module 19061 (ICYMIInfoScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import NavigatorConstants from "NavigatorConstants" /* 7013 */;
@@ -167,7 +167,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   let obj2 = { style: items2, children: closure_9(HeaderIconButton, obj3) };
   items2 = [{ marginTop: top }, tmp.closeIcon];
   obj3 = {
-    source: navigation(9181),
+    source: navigation(9183),
     onPress() {
       const arr = navigation(closure_2[14]);
       return arr.pop();
@@ -175,13 +175,13 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
     accessibilityLabel: intl.string(extendedOnboarding(1114).t.cpT0Cq),
     color: tmp.closeIconColor.backgroundColor
   };
-  HeaderIconButton = extendedOnboarding(9166).HeaderIconButton;
+  HeaderIconButton = extendedOnboarding(9168).HeaderIconButton;
   intl = extendedOnboarding(1114).intl;
   const items3 = [closure_9(closure_6, obj2), , ];
   let obj4 = { style: items4, children: items5 };
   items4 = [tmp.container, { marginBottom: bottom }];
   let obj5 = { source: obj6, style: tmp.bgImage };
-  obj6 = { uri: navigation(19059) };
+  obj6 = { uri: navigation(19064) };
   const tmp17 = navigation(6027);
   items5 = [closure_9(tmp17, obj5), ];
   const obj7 = { style: items6, children: items8 };
@@ -192,14 +192,14 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   const tmp16 = closure_7;
   const tmp18 = navigation(6027);
   if (tmp5 === ThemeTypes.LIGHT) {
-    tmp2Result = tmp2(19060);
+    tmp2Result = tmp2(19065);
   } else {
-    tmp2Result = tmp2(19061);
+    tmp2Result = tmp2(19066);
   }
   items7 = [, , , ];
   const obj10 = { source: { uri: tmp2Result }, style: tmp.headerImg };
   items7[0] = closure_9(tmp18, obj10);
-  const obj11 = { source: navigation(19062), style: tmp.flashIcon };
+  const obj11 = { source: navigation(19067), style: tmp.flashIcon };
   const tmp2Result2 = navigation(6027);
   items7[1] = closure_9(tmp2Result2, obj11);
   const obj12 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl2.string(extendedOnboarding(1114).t["jnXV/V"]) };
@@ -215,7 +215,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items9 = [, ];
   const obj14 = { children: items13 };
   const obj15 = { style: tmp.body, children: items10 };
-  const obj17 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(10876).ServerIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj17 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(10878).ServerIcon, { size: "sm", color: "interactive-text-active" }) };
   items9[0] = closure_9(closure_6, obj17);
   const obj18 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl4.string(extendedOnboarding(1114).t.knxfqR) };
   const Text3 = tmp6(5831).Text;
@@ -226,7 +226,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items10[1] = closure_9(closure_6, obj19);
   const obj20 = { style: tmp.infoRow, children: items11 };
   items11 = [, ];
-  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(15911).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(15913).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
   items11[0] = closure_9(closure_6, obj21);
   const obj22 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl5.string(extendedOnboarding(1114).t.BnUXZi) };
   const Text4 = tmp6(5831).Text;

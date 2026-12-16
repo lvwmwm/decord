@@ -1,10 +1,10 @@
-// Module ID: 19029
-// Function ID: 19030
+// Module ID: 19034
+// Function ID: 19035
 // Name: ForYouShowAllRow
-// Dependencies: [19, 17, 1071, 13818, 21, 5310, 11044, 575, 1382, 1507, 1259, 1189, 5852, 19024, 6936, 19025, 15647, 5831, 1114, 7715, 2]
+// Dependencies: [19, 17, 1071, 13820, 21, 5310, 11046, 575, 1382, 1507, 1259, 1189, 5852, 19029, 6936, 19030, 15649, 5831, 1114, 7715, 2]
 // Exports: ForYouSuggestedFriendShowAllRow
 
-// Module 19029 (ForYouShowAllRow)
+// Module 19034 (ForYouShowAllRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,11 +15,11 @@ import PlatformUtils from "PlatformUtils" /* 1382 */;
 import useFontScale from "useFontScale" /* 5852 */;
 import Pressables from "Pressables" /* 6936 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7715 */;
-import ChannelListLayout from "ChannelListLayout" /* 11044 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13818 */;
-import AvatarDuoPile2 from "AvatarDuoPile" /* 15647 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19024 */;
-import ChannelWrapper from "ChannelWrapper" /* 19025 */;
+import ChannelListLayout from "ChannelListLayout" /* 11046 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13820 */;
+import AvatarDuoPile2 from "AvatarDuoPile" /* 15649 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19029 */;
+import ChannelWrapper from "ChannelWrapper" /* 19030 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;

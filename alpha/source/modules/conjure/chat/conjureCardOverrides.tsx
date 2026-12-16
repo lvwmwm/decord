@@ -1,10 +1,10 @@
-// Module ID: 19414
-// Function ID: 19415
+// Module ID: 19419
+// Function ID: 19420
 // Name: conjureCardOverrides
 // Dependencies: [2]
 // Exports: conjureCardExpanded, toggleConjureCard
 
-// Module 19414 (conjureCardOverrides)
+// Module 19419 (conjureCardOverrides)
 import size from "module_2" /* 2 */;
 
 let map, set;

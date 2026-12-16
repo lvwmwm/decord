@@ -1,10 +1,10 @@
-// Module ID: 11037
-// Function ID: 11038
+// Module ID: 11039
+// Function ID: 11040
 // Name: MessagePreviewText
-// Dependencies: [19, 17, 5162, 11020, 1082, 21, 5310, 1362, 575, 11038, 11039, 11019, 5831, 6027, 1089, 11058, 6616, 11063, 11064, 1093, 6698, 1114, 9189, 2]
+// Dependencies: [19, 17, 5162, 11022, 1082, 21, 5310, 1362, 575, 11040, 11041, 11021, 5831, 6027, 1089, 11060, 6616, 11065, 11066, 1093, 6698, 1114, 9191, 2]
 // Exports: default
 
-// Module 11037 (MessagePreviewText)
+// Module 11039 (MessagePreviewText)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -14,16 +14,16 @@ import Text_Text from "Text/Text" /* 5831 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import useMessageAuthor from "useMessageAuthor" /* 6616 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6698 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9189 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11019 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11038 */;
-import ChannelRowPreview2 from "ChannelRowPreview" /* 11039 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11058 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 11063 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11064 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9191 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11021 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11040 */;
+import ChannelRowPreview2 from "ChannelRowPreview" /* 11041 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11060 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 11065 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 11066 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11020 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11022 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1362 */;
@@ -177,7 +177,7 @@ obj4 = { borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.space.P
 const createStyles2 = createStyles.createStyles;
 obj5 = { width: 4, marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_8, alignSelf: "stretch" };
 obj6 = { flex: 1, gap: nativeDefault.space.PX_4, paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_8 };
-size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "exports" };
+size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "IconComponent" };
 let closure_11 = createStyles2(obj3);
 size = size_mod;
 let result = size.fileFinishedImporting("modules/in_app_notifications/native/MessagePreviewText.tsx");
@@ -231,7 +231,7 @@ export default function MessagePreviewText(message) {
   } else if (isForwardMessageDefault(message)) {
     let tmp30 = previewableMedia.length > 0;
     if (tmp30) {
-      tmp30 = previewableMedia[0].type === tmp(11058).PreviewableMediaTypes.GIF;
+      tmp30 = previewableMedia[0].type === tmp(11060).PreviewableMediaTypes.GIF;
     }
     if (previewableMedia.length > 0) {
       let formatResult;
@@ -254,7 +254,7 @@ export default function MessagePreviewText(message) {
       InAppNotificationUtils;
       if (null != channel) {
         const obj9 = { channel, message, color: "text-default", layout: ChannelListLayoutTypes.ChannelListLayoutTypes.COZY, variant: tmp25, muted: false, lineClamp: metroImportDefault };
-        const ChannelRowPreview = tmp(11039).ChannelRowPreview;
+        const ChannelRowPreview = tmp(11041).ChannelRowPreview;
         return metroImportAll(ChannelRowPreview, obj9);
       }
     }

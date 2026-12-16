@@ -1,11 +1,11 @@
-// Module ID: 13984
-// Function ID: 13985
+// Module ID: 13986
+// Function ID: 13987
 // Name: useConjureAppCreator
-// Dependencies: [19, 13985, 13987, 13988, 2]
+// Dependencies: [19, 13987, 13989, 13990, 2]
 // Exports: default
 
-// Module 13984 (useConjureAppCreator)
-import react_native from "react-native" /* 13988 */;
+// Module 13986 (useConjureAppCreator)
+import react_native from "react-native" /* 13990 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

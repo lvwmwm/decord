@@ -1,9 +1,9 @@
-// Module ID: 16859
-// Function ID: 16860
+// Module ID: 16862
+// Function ID: 16863
 // Name: UniqueUsernamesTypes
 // Dependencies: [2]
 
-// Module 16859 (UniqueUsernamesTypes)
+// Module 16862 (UniqueUsernamesTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/unique_usernames/UniqueUsernamesTypes.tsx");

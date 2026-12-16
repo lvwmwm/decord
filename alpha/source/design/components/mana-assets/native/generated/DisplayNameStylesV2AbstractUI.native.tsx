@@ -1,26 +1,26 @@
-// Module ID: 20083
-// Function ID: 20084
+// Module ID: 20088
+// Function ID: 20089
 // Name: DisplayNameStylesV2AbstractUI
-// Dependencies: [19, 21, 20084, 20085, 20086, 7027, 6027, 2]
+// Dependencies: [19, 21, 20089, 20090, 20091, 7027, 6027, 2]
 // Exports: DisplayNameStylesV2AbstractUI
 
-// Module 20083 (DisplayNameStylesV2AbstractUI)
+// Module 20088 (DisplayNameStylesV2AbstractUI)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7027 */;
-import _modDef20084 from "module_20084" /* 20084 */;
-import _modDef20085 from "module_20085" /* 20085 */;
-import _modDef20086 from "module_20086" /* 20086 */;
+import _modDef20089 from "module_20089" /* 20089 */;
+import _modDef20090 from "module_20090" /* 20090 */;
+import _modDef20091 from "module_20091" /* 20091 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20084 };
+let obj2 = { uri: _modDef20089 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20085 };
+let obj3 = { uri: _modDef20090 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20086 };
-({ uri: _modDef20086 });
+obj[3] = { uri: _modDef20091 };
+({ uri: _modDef20091 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisplayNameStylesV2AbstractUI.native.tsx");
 

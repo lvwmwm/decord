@@ -1,13 +1,13 @@
-// Module ID: 16620
-// Function ID: 16621
+// Module ID: 16622
+// Function ID: 16623
 // Name: ICYMIManager
-// Dependencies: [9072, 9074, 1088, 2128, 572, 9080, 2]
+// Dependencies: [9072, 9074, 1088, 2128, 572, 9082, 2]
 
-// Module 16620 (ICYMIManager)
+// Module 16622 (ICYMIManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9074 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 9080 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 9082 */;
 import LifecycleManager from "LifecycleManager" /* 2128 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ class ICYMIManager extends LifecycleManager {
   }
   handlePostConnectionOpen() {
     let timeout;
-    const f112940 = () => {
+    const f112972 = () => {
       let timeout;
       const obj = WaterwheelsDiscoverExperiment;
       if (!obj.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
@@ -39,7 +39,7 @@ class ICYMIManager extends LifecycleManager {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
       }
-      timeout = setTimeout(f112940, 15 * require("Durations").Millis.MINUTE);
+      timeout = setTimeout(f112972, 15 * require("Durations").Millis.MINUTE);
     };
     const tmp = require;
     let obj = ICYMIExperiment;
@@ -55,7 +55,7 @@ class ICYMIManager extends LifecycleManager {
         clearTimeout(timeout);
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f112940, 15 * DurationsDefault.Millis.MINUTE);
+      timeout = setTimeout(f112972, 15 * DurationsDefault.Millis.MINUTE);
       const tmpResult2 = WaterwheelsDiscoverExperiment;
       if (!tmpResult2.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
         const tmp11Result = ICYMIActionCreatorsDefault;

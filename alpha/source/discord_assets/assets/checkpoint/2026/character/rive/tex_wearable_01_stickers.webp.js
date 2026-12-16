@@ -1,8 +1,8 @@
-// Module ID: 12974
-// Function ID: 12975
+// Module ID: 12976
+// Function ID: 12977
 // Dependencies: [2]
 
-// Module 12974
+// Module 12976
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_01_stickers.webp.js");

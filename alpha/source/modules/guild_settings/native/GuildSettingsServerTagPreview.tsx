@@ -1,10 +1,10 @@
-// Module ID: 15483
-// Function ID: 15484
+// Module ID: 15485
+// Function ID: 15486
 // Name: GuildSettingsServerTagPreview
-// Dependencies: [5, 32, 19, 17, 1390, 8519, 21, 5310, 575, 504, 5926, 1417, 15484, 5831, 1114, 5830, 6027, 15485, 9459, 15486, 15530, 5845, 6929, 2]
+// Dependencies: [5, 32, 19, 17, 1390, 8519, 21, 5310, 575, 504, 5926, 1417, 15486, 5831, 1114, 5830, 6027, 15487, 9461, 15488, 15532, 5845, 6929, 2]
 // Exports: default
 
-// Module 15483 (GuildSettingsServerTagPreview)
+// Module 15485 (GuildSettingsServerTagPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildTagConstants from "GuildTagConstants" /* 8519 */;
@@ -188,7 +188,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   let obj5 = { style: items3, children: items4 };
   items3 = [, ];
   ({ message: arr4[0], unfocused: arr4[1] } = tmp);
-  const obj6 = { source: tmp4(15485), style: tmp.avatar, importantForAccessibility: "no" };
+  const obj6 = { source: tmp4(15487), style: tmp.avatar, importantForAccessibility: "no" };
   const tmp4Result = tmp4(6027);
   items4 = [tmp17(tmp4Result, obj6), ];
   const obj7 = { style: tmp.messageBody, children: items5 };
@@ -213,10 +213,10 @@ export default function GuildSettingsServerTagPreview(guildId) {
   if (tmp17Result3) {
     const obj13 = { guildTag: tag, guildBadge: tmp17Result };
     tmp17Result = undefined;
-    const BaseGuildTagChiplet = tmp2(9459).BaseGuildTagChiplet;
+    const BaseGuildTagChiplet = tmp2(9461).BaseGuildTagChiplet;
     if (null != badge) {
       size = { badge, primaryTintColor: primaryColor, secondaryTintColor: secondaryColor, width: null, height: null };
-      const GuildBadge = tmp2(15486).GuildBadge;
+      const GuildBadge = tmp2(15488).GuildBadge;
       ({ SIZE_12: obj15.width, SIZE_12: obj15.height } = GuildTagBadgeSize);
       tmp17Result = tmp17(GuildBadge, size);
     }
@@ -233,7 +233,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   const obj16 = { style: items10, children: items11 };
   items10 = [, ];
   ({ message: arr11[0], unfocused: arr11[1] } = tmp);
-  const obj17 = { source: tmp4(15530), style: tmp.avatar, importantForAccessibility: "no" };
+  const obj17 = { source: tmp4(15532), style: tmp.avatar, importantForAccessibility: "no" };
   const tmp4Result2 = tmp4(6027);
   items11 = [tmp17(tmp4Result2, obj17), ];
   const obj18 = { style: tmp.messageBody, children: items12 };

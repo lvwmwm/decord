@@ -1,21 +1,21 @@
-// Module ID: 20891
-// Function ID: 20892
+// Module ID: 20896
+// Function ID: 20897
 // Name: GuildSettingsModalIntegrationWebhooks
-// Dependencies: [19, 5162, 5242, 5252, 1390, 19965, 1071, 21, 20796, 504, 19966, 20892, 5830, 575, 7018, 1114, 5927, 19964, 20801, 20872, 19838, 2]
+// Dependencies: [19, 5162, 5242, 5252, 1390, 19970, 1071, 21, 20801, 504, 19971, 20897, 5830, 575, 7018, 1114, 5927, 19969, 20806, 20877, 19843, 2]
 // Exports: default
 
-// Module 20891 (GuildSettingsModalIntegrationWebhooks)
+// Module 20896 (GuildSettingsModalIntegrationWebhooks)
 import Constants from "Constants" /* 1071 */;
 import useChannelName from "useChannelName" /* 5927 */;
-import IntegrationsSettingsWebhooksOverview from "IntegrationsSettingsWebhooksOverview" /* 19964 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19966 */;
-import groupWebhooksByChannelDefault from "groupWebhooksByChannel" /* 20892 */;
+import IntegrationsSettingsWebhooksOverview from "IntegrationsSettingsWebhooksOverview" /* 19969 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19971 */;
+import groupWebhooksByChannelDefault from "groupWebhooksByChannel" /* 20897 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import UserStore from "UserStore" /* 1390 */;
-import WebhooksStore from "WebhooksStore" /* 19965 */;
+import WebhooksStore from "WebhooksStore" /* 19970 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
   let stateFromStoresObject;
   const id = guild.id;
   const tmp = id;
-  const tmp3 = id(20796)(id, guild.applicationId);
+  const tmp3 = id(20801)(id, guild.applicationId);
   dependencyMap = tmp3;
   let obj = guild(504);
   let items = [WebhooksStore];
@@ -112,7 +112,7 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
     tmp10Result = null;
     if (!stateFromStores) {
       let stringResult;
-      const tmpResult = tmp(20801);
+      const tmpResult = tmp(20806);
       let intl = tmp4(1114).intl;
       const string = intl.string;
       const t = tmp4(1114).t;
@@ -128,8 +128,8 @@ export default function GuildSettingsModalIntegrationWebhooks(guild) {
   }
   const obj6 = { spacing: tmp(575).space.PX_8, children: items8 };
   const Stack2 = tmp4(5830).Stack;
-  const obj7 = { icon: guild(19838).WebhookIcon, title: intl2.string(guild(1114).t["t9ZX/I"]) };
-  const tmpResult2 = tmp(20872);
+  const obj7 = { icon: guild(19843).WebhookIcon, title: intl2.string(guild(1114).t["t9ZX/I"]) };
+  const tmpResult2 = tmp(20877);
   intl2 = tmp4(1114).intl;
   items8 = [closure_10(tmpResult2, obj7), tmp10Result];
   return closure_11(Stack2, obj6);

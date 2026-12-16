@@ -1,9 +1,9 @@
-// Module ID: 19642
-// Function ID: 19643
+// Module ID: 19647
+// Function ID: 19648
 // Name: ConjureHomeFeatureList
-// Dependencies: [19, 17, 21, 5310, 575, 7753, 5858, 9528, 5831, 8862, 12272, 1114, 4451, 5822, 6049, 10972, 671, 19643, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 7753, 5858, 9530, 5831, 8862, 12274, 1114, 4451, 5822, 6049, 10974, 671, 19648, 2]
 
-// Module 19642 (ConjureHomeFeatureList)
+// Module 19647 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl3 from "intl" /* 1114 */;
@@ -11,8 +11,8 @@ import _modDef4451 from "module_4451" /* 4451 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import CircleCheckIcon2 from "CircleCheckIcon" /* 7753 */;
-import ShieldIcon2 from "ShieldIcon" /* 10972 */;
-import RobotIcon2 from "RobotIcon" /* 12272 */;
+import ShieldIcon2 from "ShieldIcon" /* 10974 */;
+import RobotIcon2 from "RobotIcon" /* 12274 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -196,7 +196,7 @@ let closure_14 = {
     items3 = [styles.pill, { left: nativeDefault.space.PX_6 }];
     const obj7 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
     ({ left: nativeDefault.space.PX_6 });
-    const TrophyIcon = styles(9528).TrophyIcon;
+    const TrophyIcon = styles(9530).TrophyIcon;
     items4 = [closure_5(TrophyIcon, obj7), closure_5(styles(5831).Text, { variant: "footnote/semibold", color: "text-overlay-light", children: 128 })];
     items1[4] = closure_6(closure_4, obj5);
     const obj8 = { style: items5, children: items6 };

@@ -1,14 +1,14 @@
-// Module ID: 19601
-// Function ID: 19602
+// Module ID: 19606
+// Function ID: 19607
 // Name: ConjureThinkingOverlay
-// Dependencies: [19, 17, 7877, 21, 5310, 575, 19602, 19282, 504, 19284, 6929, 11258, 5831, 1114, 4451, 2]
+// Dependencies: [19, 17, 7877, 21, 5310, 575, 19607, 19229, 504, 19247, 6929, 11260, 5831, 1114, 4451, 2]
 // Exports: default
 
-// Module 19601 (ConjureThinkingOverlay)
+// Module 19606 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef4451 from "module_4451" /* 4451 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19282 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 19602 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19229 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 19607 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConjureChatStore from "ConjureChatStore" /* 7877 */;
@@ -104,8 +104,8 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj = projectId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ConjureChatStore.getThinkingActivity(projectId), items1);
   let str;
-  const useConjureRevealedText = projectId(19284).useConjureRevealedText;
-  projectId(19284);
+  const useConjureRevealedText = projectId(19247).useConjureRevealedText;
+  projectId(19247);
   if (stateFromStores != null) {
     str = stateFromStores.text;
   }
@@ -120,7 +120,7 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj5 = { style: tmp.header, children: items2 };
   Card = tmp2(6929).Card;
   const obj6 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
-  const LightbulbIcon = tmp2(11258).LightbulbIcon;
+  const LightbulbIcon = tmp2(11260).LightbulbIcon;
   items2 = [closure_7(LightbulbIcon, obj6), ];
   const obj7 = { variant: "body-sm/semibold", color: "text-strong", children: intl.string(_modDef4451.XXYIeI) };
   const Text = tmp2(5831).Text;

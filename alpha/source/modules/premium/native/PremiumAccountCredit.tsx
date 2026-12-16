@@ -1,10 +1,10 @@
-// Module ID: 10436
-// Function ID: 10437
+// Module ID: 10438
+// Function ID: 10439
 // Name: PremiumAccountCredit
-// Dependencies: [19, 17, 8473, 1071, 21, 5310, 575, 7747, 2181, 1114, 3865, 10221, 5831, 504, 12, 2]
+// Dependencies: [19, 17, 8473, 1071, 21, 5310, 575, 7747, 2181, 1114, 3865, 10223, 5831, 504, 12, 2]
 // Exports: default
 
-// Module 10436 (PremiumAccountCredit)
+// Module 10438 (PremiumAccountCredit)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -107,7 +107,7 @@ function AccountCreditTier(arg0) {
   if (result1) {
     const obj7 = { style: tmp.boostIcon, children: metroRequire(BoostGemIcon, obj8) };
     obj8 = { size: "md", color: nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK };
-    BoostGemIcon = tmp2(10221).BoostGemIcon;
+    BoostGemIcon = tmp2(10223).BoostGemIcon;
     tmp22Result = tmp22(tmp20, obj7);
     tmp25 = tmp22;
   } else {

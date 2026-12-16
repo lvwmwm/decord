@@ -1,10 +1,10 @@
-// Module ID: 13803
-// Function ID: 13804
+// Module ID: 13805
+// Function ID: 13806
 // Name: RedesignContactSyncModal
-// Dependencies: [5, 32, 19, 17, 1390, 2125, 13795, 13796, 1071, 6652, 21, 5310, 575, 7013, 13794, 5831, 1114, 13798, 13804, 1635, 1507, 504, 13802, 1382, 1091, 1259, 5740, 13805, 2126, 6659, 10698, 13806, 13807, 13811, 13814, 13815, 13816, 13817, 13819, 1267, 6955, 13821, 13822, 7439, 2]
+// Dependencies: [5, 32, 19, 17, 1390, 2125, 13797, 13798, 1071, 6652, 21, 5310, 575, 7013, 13796, 5831, 1114, 13800, 13806, 1635, 1507, 504, 13804, 1382, 1091, 1259, 5740, 13807, 2126, 6659, 10700, 13808, 13809, 13813, 13816, 13817, 13818, 13819, 13821, 1267, 6955, 13823, 13824, 7439, 2]
 // Exports: ContactSyncOnboardingModal
 
-// Module 13803 (RedesignContactSyncModal)
+// Module 13805 (RedesignContactSyncModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,16 +18,16 @@ import Text_Text from "Text/Text" /* 5831 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6652 */;
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;
 import NavigatorConstants from "NavigatorConstants" /* 7013 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13794 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13798 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13804 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13796 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13800 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13806 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import AppStateStore from "AppStateStore" /* 2125 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13795 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13796 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13797 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13798 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -221,7 +221,7 @@ function ContactSyncLandingScreen(openSettingsSheet) {
       const obj = AnalyticsUtilsDefault;
       obj.track(AnalyticEvents.OPEN_POPOUT, obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(13805, dependencyMap.paths), "Contact Sync Info Settings");
+      obj3.openLazy(asyncRequire(13807, dependencyMap.paths), "Contact Sync Info Settings");
     }
   }, items4);
   const items5 = [onNext, onComplete];
@@ -346,7 +346,7 @@ function ContactSyncNameInputScreen(navigateToLandingPage) {
   const tmp5 = closure_10();
   const name = tmp5.name;
   ({ isNameFromContactBook, error } = tmp5);
-  loading(13814)(navigation, navigateToLandingPage);
+  loading(13816)(navigation, navigateToLandingPage);
   const useCallback = react.useCallback;
   let closure_0 = onNext(function*(arg0, value) {
     let obj2;
@@ -429,7 +429,7 @@ function ContactSyncNameInputScreen(navigateToLandingPage) {
   obj3 = { onNext, error, loading, initialName: str, prefilledFromContactBook: tmp12 };
   str = name;
   const tmp10 = View;
-  tmp11 = loading(13816);
+  tmp11 = loading(13818);
   if (name == null) {
     str = "";
   }

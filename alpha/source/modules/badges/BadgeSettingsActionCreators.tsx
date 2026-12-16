@@ -1,10 +1,10 @@
-// Module ID: 16689
-// Function ID: 16690
+// Module ID: 16691
+// Function ID: 16692
 // Name: BadgeSettingsActionCreators
 // Dependencies: [5, 1071, 1288, 1245, 2]
 // Exports: updateBadgeSettings
 
-// Module 16689 (BadgeSettingsActionCreators)
+// Module 16691 (BadgeSettingsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -50,7 +50,7 @@ let obj = function _updateBadgeSettings() {
               obj8 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

@@ -1,9 +1,9 @@
-// Module ID: 10787
-// Function ID: 10788
+// Module ID: 10789
+// Function ID: 10790
 // Name: GroupDMInviteManagementScreen
-// Dependencies: [5, 32, 19, 17, 8062, 8350, 1071, 21, 5310, 575, 5840, 1288, 12, 10788, 7479, 1189, 10874, 10875, 1114, 7697, 6955, 1267, 7439, 2]
+// Dependencies: [5, 32, 19, 17, 8062, 8350, 1071, 21, 5310, 575, 5840, 1288, 12, 10790, 7479, 1189, 10876, 10877, 1114, 7697, 6955, 1267, 7439, 2]
 
-// Module 10787 (GroupDMInviteManagementScreen)
+// Module 10789 (GroupDMInviteManagementScreen)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -141,7 +141,7 @@ function GroupDMInviteManagement(channelId) {
     const EmptyState = channelId(1189).EmptyState;
     const intl = channelId(1114).intl;
     const intl2 = channelId(1114).intl;
-    tmp13 = <EmptyState lightSource={tmp5(10874)} darkSource={tmp5(10875)} title={intl.string(channelId(1114).t["+nLJkZ"])} body={intl2.string(channelId(1114).t.F53CAc)} />;
+    tmp13 = <EmptyState lightSource={tmp5(10876)} darkSource={tmp5(10877)} title={intl.string(channelId(1114).t["+nLJkZ"])} body={intl2.string(channelId(1114).t.F53CAc)} />;
   } else {
     const tmp12 = channelId;
     tmp13 = jsx(channelId(7697).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp10 });

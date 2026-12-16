@@ -1,9 +1,9 @@
-// Module ID: 15049
-// Function ID: 15050
+// Module ID: 15051
+// Function ID: 15052
 // Name: GamePartyStore
 // Dependencies: [502, 5252, 7872, 1071, 12, 504, 572, 2]
 
-// Module 15049 (GamePartyStore)
+// Module 15051 (GamePartyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

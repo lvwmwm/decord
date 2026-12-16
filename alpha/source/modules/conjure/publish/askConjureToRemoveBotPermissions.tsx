@@ -1,10 +1,10 @@
-// Module ID: 19447
-// Function ID: 19448
+// Module ID: 19452
+// Function ID: 19453
 // Name: askConjureToRemoveBotPermissions
 // Dependencies: [7934, 1114, 4451, 7887, 2]
 // Exports: default
 
-// Module 19447 (askConjureToRemoveBotPermissions)
+// Module 19452 (askConjureToRemoveBotPermissions)
 import intl2 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7887 */;

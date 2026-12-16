@@ -1,10 +1,10 @@
-// Module ID: 11616
-// Function ID: 11617
+// Module ID: 11618
+// Function ID: 11619
 // Name: messages/MessagesUtils
-// Dependencies: [32, 5, 10021, 8514, 5162, 5223, 6146, 6238, 5657, 5242, 5498, 1390, 8492, 1071, 5923, 6242, 2124, 8747, 8532, 6854, 5230, 6022, 1114, 6044, 11617, 2115, 8533, 5254, 5742, 5743, 6755, 8351, 8353, 5690, 7771, 5918, 11, 6021, 11658, 9, 12, 1382, 1633, 11662, 1259, 11659, 6133, 6179, 6629, 9815, 11663, 8386, 6247, 5231, 8537, 2]
+// Dependencies: [32, 5, 10023, 8514, 5162, 5223, 6146, 6238, 5657, 5242, 5498, 1390, 8492, 1071, 5923, 6242, 2124, 8747, 8532, 6854, 5230, 6022, 1114, 6044, 11619, 2115, 8533, 5254, 5742, 5743, 6755, 8351, 8353, 5690, 7771, 5918, 11, 6021, 11660, 9, 12, 1382, 1633, 11664, 1259, 11661, 6133, 6179, 6629, 9817, 11665, 8386, 6247, 5231, 8537, 2]
 // Exports: canAddNewReactions, clearRows, findMessageIndex, findMessageIndexInRows, getChatRef, getLongPressSelectedMedia, getMessageAuthorMemberUserIds, getVoiceChannelIdChangedAuthorIds, getVoiceStateChannelSummaryFromVoiceStates, handleAddOrRemoveReaction, handleCopyLinkForumPost, handleFirstLayout, handleLongPressSticker, handleMediaPlayFinishedAnalytics, handleMessageVisibilityChanged, handleTapNavBar, handleTapTableView, handleToggleFollowForumPost, handleVisibleMessagesChange, isLoadingAtTop, jumpToPresent, loadMoreAfter, loadMoreBefore, maybeRescrollToMessageId, recordTimings, scrollToBottom, scrollToMessageIdWithRescroll, scrollToNewMessages, scrollToRelativeOffset, scrollToTop, scrollToTopMessage, shouldJumpToOriginalPost, startOrCancelChannelLatestMessagesLoad, syncMessageDisplay, toObscuredMedia
 
-// Module 11616 (messages/MessagesUtils)
+// Module 11618 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import _modDef12 from "module_12" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -36,13 +36,13 @@ import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 8532 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8537 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8747 */;
-import QuestActionCreators from "QuestActionCreators" /* 9815 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10021 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11617 */;
-import computeScrollData from "computeScrollData" /* 11658 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11659 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11662 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11663 */;
+import QuestActionCreators from "QuestActionCreators" /* 9817 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10023 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11619 */;
+import computeScrollData from "computeScrollData" /* 11660 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11661 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11664 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11665 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8514 */;
@@ -72,7 +72,7 @@ let tmp;
 let tmp9;
 const SnowflakeUtilsDefault = tmp9(11);
 const KeyboardTypes = tmp(1633);
-const f102698 = (id) => id.id;
+const f102730 = (id) => id.id;
 function getVisibleMessages(arg0) {
   let chatManager;
   let firstVisibleMessagePercentVisible;
@@ -581,7 +581,7 @@ export function startOrCancelChannelLatestMessagesLoad(hasJumpedToOriginalPost) 
 export function recordTimings(channelId, hasFetched) {
   const recordMessageRender = TTITrackerDefault.recordMessageRender;
   TTITrackerDefault;
-  const mapped = hasFetched.map(f102698);
+  const mapped = hasFetched.map(f102730);
   hasFetched = hasFetched.hasFetched;
   if (!hasFetched) {
     hasFetched = hasFetched.ready && !hasFetched.cached;
@@ -830,7 +830,7 @@ export function syncMessageDisplay(messages) {
   }
   const recordMessageRender = oldestUnreadMessageId(scrollToMessageId[39]).recordMessageRender;
   oldestUnreadMessageId(scrollToMessageId[39]);
-  const mapped = messages.map(f102698);
+  const mapped = messages.map(f102730);
   let hasFetched = messages.hasFetched;
   if (!hasFetched) {
     hasFetched = messages.ready && !messages.cached;

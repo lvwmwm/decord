@@ -1,17 +1,17 @@
-// Module ID: 11926
-// Function ID: 11927
+// Module ID: 11928
+// Function ID: 11929
 // Name: GiftCodeActionCreators
-// Dependencies: [5, 2172, 8425, 8433, 1071, 1392, 572, 6059, 7738, 8424, 5984, 5134, 1245, 1288, 11927, 11928, 2]
+// Dependencies: [5, 2172, 8425, 8433, 1071, 1392, 572, 6059, 7738, 8424, 5984, 5134, 1245, 1288, 11929, 11930, 2]
 // Exports: deliverGiftCodes, reportUnexpectedGiftCodeError, resolveGiftCode
 
-// Module 11926 (GiftCodeActionCreators)
+// Module 11928 (GiftCodeActionCreators)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5134 */;
 import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8433 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11927 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11928 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11929 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11930 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
@@ -71,7 +71,7 @@ let obj = function _resolveGiftCode() {
               product = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {

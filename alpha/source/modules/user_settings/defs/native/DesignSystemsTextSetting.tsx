@@ -1,12 +1,12 @@
-// Module ID: 18075
-// Function ID: 18076
+// Module ID: 18078
+// Function ID: 18079
 // Name: DesignSystemsTextSetting
-// Dependencies: [8561, 1071, 11960, 18076, 2]
+// Dependencies: [8561, 1071, 11962, 18079, 2]
 
-// Module 18075 (DesignSystemsTextSetting)
+// Module 18078 (DesignSystemsTextSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

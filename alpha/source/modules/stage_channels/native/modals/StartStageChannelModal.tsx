@@ -1,10 +1,10 @@
-// Module ID: 14776
-// Function ID: 14777
+// Module ID: 14778
+// Function ID: 14779
 // Name: StartStageChannelModal
-// Dependencies: [5, 32, 19, 17, 5166, 6147, 1071, 5167, 21, 5310, 575, 5878, 6936, 1114, 1189, 7529, 9373, 6778, 504, 7794, 8325, 5831, 12706, 14777, 14778, 5840, 1259, 2025, 8081, 7797, 5984, 13352, 14779, 8111, 5845, 7695, 6773, 2]
+// Dependencies: [5, 32, 19, 17, 5166, 6147, 1071, 5167, 21, 5310, 575, 5878, 6936, 1114, 1189, 7529, 9375, 6778, 504, 7794, 8325, 5831, 12708, 14779, 14780, 5840, 1259, 2025, 8081, 7797, 5984, 13354, 14781, 8111, 5845, 7695, 6773, 2]
 // Exports: default
 
-// Module 14776 (StartStageChannelModal)
+// Module 14778 (StartStageChannelModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -19,7 +19,7 @@ import Pressables from "Pressables" /* 6936 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7529 */;
 import HotspotStore2 from "HotspotStore" /* 7794 */;
 import _mod8325 from "module_8325" /* 8325 */;
-import StageSparkleDefault from "StageSparkle" /* 9373 */;
+import StageSparkleDefault from "StageSparkle" /* 9375 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

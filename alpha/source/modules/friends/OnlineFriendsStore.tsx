@@ -1,9 +1,9 @@
-// Module ID: 15766
-// Function ID: 15767
+// Module ID: 15768
+// Function ID: 15769
 // Name: OnlineFriendsStore
 // Dependencies: [5692, 5252, 1071, 8384, 5177, 504, 1454, 572, 2]
 
-// Module 15766 (OnlineFriendsStore)
+// Module 15768 (OnlineFriendsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

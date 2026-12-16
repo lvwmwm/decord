@@ -1,26 +1,26 @@
-// Module ID: 19033
-// Function ID: 19034
+// Module ID: 19038
+// Function ID: 19039
 // Name: MailboxSpotIllustration
-// Dependencies: [19, 21, 19034, 19035, 19036, 7027, 6027, 2]
+// Dependencies: [19, 21, 19039, 19040, 19041, 7027, 6027, 2]
 // Exports: MailboxSpotIllustration
 
-// Module 19033 (MailboxSpotIllustration)
+// Module 19038 (MailboxSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7027 */;
-import _modDef19034 from "module_19034" /* 19034 */;
-import _modDef19035 from "module_19035" /* 19035 */;
-import _modDef19036 from "module_19036" /* 19036 */;
+import _modDef19039 from "module_19039" /* 19039 */;
+import _modDef19040 from "module_19040" /* 19040 */;
+import _modDef19041 from "module_19041" /* 19041 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19034 };
+let obj2 = { uri: _modDef19039 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19035 };
+let obj3 = { uri: _modDef19040 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef19036 };
-({ uri: _modDef19036 });
+obj[3] = { uri: _modDef19041 };
+({ uri: _modDef19041 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MailboxSpotIllustration.native.tsx");
 

@@ -1,7 +1,7 @@
 // Module ID: 6140
 // Function ID: 6141
 // Name: NetStats
-// Dependencies: [5, 17, 5885, 6141, 5174, 1071, 3, 1485, 1484, 5718, 1088, 510, 572, 9909, 6142, 9836, 9, 2]
+// Dependencies: [5, 17, 5885, 6141, 5174, 1071, 3, 1485, 1484, 5718, 1088, 510, 572, 9911, 6142, 9838, 9, 2]
 // Exports: getSignalStrength, isSlowNetwork
 
 // Module 6140 (NetStats)
@@ -10,7 +10,7 @@ import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import configure from "configure" /* 1485 */;
 import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5718 */;
-import react_nativeDefault from "react-native" /* 9909 */;
+import react_nativeDefault from "react-native" /* 9911 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
@@ -24,7 +24,7 @@ let c14, c2, c3, c6, c7, closure_1_11, fileOnly, nativeStats, sendMessageOptions
 
 let AppState;
 let closure_4;
-const f92267 = (arg0) => {
+const f92297 = (arg0) => {
   let obj2;
   nativeStats = arg0;
   if (null == closure_1_11) {
@@ -42,7 +42,7 @@ function receiveNetworkInfoformation(result) {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f92267);
+    const networkUsage = getNetworkUsage(f92297);
   }
 }
 function updateNetworkUsage() {
@@ -50,7 +50,7 @@ function updateNetworkUsage() {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f92267);
+    const networkUsage = getNetworkUsage(f92297);
   }
 }
 ({ NativeModules: closure_4, AppState } = react_native);

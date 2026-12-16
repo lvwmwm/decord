@@ -1,10 +1,10 @@
-// Module ID: 18565
-// Function ID: 18566
+// Module ID: 18569
+// Function ID: 18570
 // Name: useIsCurrentUserEligibleForPowerupUpsells
 // Dependencies: [5223, 6167, 1390, 8591, 1392, 2115, 504, 2]
 // Exports: default, getIsCurrentUserEligibleForPowerupUpsells
 
-// Module 18565 (useIsCurrentUserEligibleForPowerupUpsells)
+// Module 18569 (useIsCurrentUserEligibleForPowerupUpsells)
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import SortedGuildStore from "SortedGuildStore" /* 6167 */;
@@ -12,7 +12,7 @@ import UserStore from "UserStore" /* 1390 */;
 import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8591 */;
 import size from "module_2" /* 2 */;
 
-const f117212 = (premiumGuildSubscription) => null != premiumGuildSubscription.premiumGuildSubscription;
+const f117251 = (premiumGuildSubscription) => null != premiumGuildSubscription.premiumGuildSubscription;
 const PremiumTypes = PremiumConstants.PremiumTypes;
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useIsCurrentUserEligibleForPowerupUpsells.tsx");
 
@@ -48,7 +48,7 @@ export default function useIsCurrentUserEligibleForPowerupUpsells() {
       const tmpResult = tmp(2115);
       let isPremiumResult = tmpResult.isPremium(stateFromStores, PremiumTypes.TIER_2);
       if (!isPremiumResult) {
-        isPremiumResult = stateFromStoresArray.some(f117212) || stateFromStores1.some((item) => {
+        isPremiumResult = stateFromStoresArray.some(f117251) || stateFromStores1.some((item) => {
           const member = GuildMemberStore.getMember(item, currentUser.id);
           let premiumSince;
           if (member != null) {
@@ -56,7 +56,7 @@ export default function useIsCurrentUserEligibleForPowerupUpsells() {
           }
           return null != premiumSince;
         });
-        stateFromStoresArray.some(f117212) || stateFromStores1.some((item) => {
+        stateFromStoresArray.some(f117251) || stateFromStores1.some((item) => {
           const member = GuildMemberStore.getMember(item, currentUser.id);
           let premiumSince;
           if (member != null) {
@@ -89,7 +89,7 @@ export function getIsCurrentUserEligibleForPowerupUpsells() {
       const obj3 = currentUser(2115);
       let isPremiumResult = obj3.isPremium(currentUser, PremiumTypes.TIER_2);
       if (!isPremiumResult) {
-        isPremiumResult = items.some(f117212) || flattenedGuildIds.some((item) => {
+        isPremiumResult = items.some(f117251) || flattenedGuildIds.some((item) => {
           const member = GuildMemberStore.getMember(item, currentUser.id);
           let premiumSince;
           if (member != null) {
@@ -97,7 +97,7 @@ export function getIsCurrentUserEligibleForPowerupUpsells() {
           }
           return null != premiumSince;
         });
-        items.some(f117212) || flattenedGuildIds.some((item) => {
+        items.some(f117251) || flattenedGuildIds.some((item) => {
           const member = GuildMemberStore.getMember(item, currentUser.id);
           let premiumSince;
           if (member != null) {

@@ -1,10 +1,10 @@
-// Module ID: 10589
-// Function ID: 10590
+// Module ID: 10591
+// Function ID: 10592
 // Name: PremiumGiftPromotionDetails
 // Dependencies: [19, 17, 5311, 21, 575, 5310, 5831, 504, 6027, 2119, 8868, 6890, 2]
 // Exports: PremiumGiftPromotionCollectibleRewardDetails, default
 
-// Module 10589 (PremiumGiftPromotionDetails)
+// Module 10591 (PremiumGiftPromotionDetails)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;

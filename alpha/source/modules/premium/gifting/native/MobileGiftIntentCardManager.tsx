@@ -1,19 +1,19 @@
-// Module ID: 20654
-// Function ID: 20655
+// Module ID: 20659
+// Function ID: 20660
 // Name: MobileGiftIntentCardManager
-// Dependencies: [8713, 5162, 6238, 5214, 8721, 1392, 20655, 1092, 5138, 10578, 5838, 1267, 5157, 10690, 2]
+// Dependencies: [8713, 5162, 6238, 5214, 8721, 1392, 20660, 1092, 5138, 10580, 5838, 1267, 5157, 10692, 2]
 
-// Module 20654 (MobileGiftIntentCardManager)
+// Module 20659 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import Timers from "Timers" /* 5157 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10690 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10692 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import MessageStore from "MessageStore" /* 6238 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
 import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8721 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20655 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20660 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ class MobileGiftIntentCardManager extends GiftIntentReconcilingManager {
           if (MessageStore.isReady(id)) {
             const tmp6 = constants2;
             if (self.trySendGiftingPromptSystemMessage(id, constants2.FRIEND_ANNIVERSARY, found, constants.SEND_MESSAGE)) {
-              const tmpResult = tmp(10578);
+              const tmpResult = tmp(10580);
               const result = tmpResult.logMessageGiftIntentShown(found);
               const userAffinity = self.getUserAffinity(found);
               const obj = { name: tmp(1267).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1267).ImpressionTypes.VIEW, properties: obj2 };

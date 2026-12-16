@@ -1,10 +1,10 @@
-// Module ID: 12534
-// Function ID: 12535
+// Module ID: 12536
+// Function ID: 12537
 // Name: openConjureProject
 // Dependencies: [1071, 5168, 1100, 2]
 // Exports: openConjureProject
 
-// Module 12534 (openConjureProject)
+// Module 12536 (openConjureProject)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import ChannelConstants from "ChannelConstants" /* 5168 */;

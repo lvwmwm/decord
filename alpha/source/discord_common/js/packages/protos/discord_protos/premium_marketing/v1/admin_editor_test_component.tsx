@@ -1,21 +1,21 @@
-// Module ID: 9741
-// Function ID: 9742
+// Module ID: 9743
+// Function ID: 9744
 // Name: admin_editor_test_component
-// Dependencies: [32, 1199, 9718, 9722, 9719, 9720, 9728, 9723, 2]
+// Dependencies: [32, 1199, 9720, 9724, 9721, 9722, 9730, 9725, 2]
 
-// Module 9741 (admin_editor_test_component)
+// Module 9743 (admin_editor_test_component)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9718 */;
-import help_article from "help_article" /* 9719 */;
-import cta_button from "cta_button" /* 9720 */;
-import theme_aware_asset from "theme_aware_asset" /* 9722 */;
-import tab_gradient_colors from "tab_gradient_colors" /* 9723 */;
-import gradient from "gradient" /* 9728 */;
+import localized_string from "localized_string" /* 9720 */;
+import help_article from "help_article" /* 9721 */;
+import cta_button from "cta_button" /* 9722 */;
+import theme_aware_asset from "theme_aware_asset" /* 9724 */;
+import tab_gradient_colors from "tab_gradient_colors" /* 9725 */;
+import gradient from "gradient" /* 9730 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8;
+let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7;
 
 let tmp;
 let tmp2;
@@ -254,7 +254,7 @@ class AdminEditorTestComponent$Type extends MessageType {
     }
     if (deprecatedField.tabGradientColorsField) {
       const TabGradientColors = tab_gradient_colors.TabGradientColors;
-      internalBinaryWrite8 = TabGradientColors.internalBinaryWrite;
+      const internalBinaryWrite8 = TabGradientColors.internalBinaryWrite;
       const tabGradientColorsField = deprecatedField.tabGradientColorsField;
       const tagResult13 = tag.tag(14, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite8Result = internalBinaryWrite8(tabGradientColorsField, tagResult13.fork(), writeUnknownFields);

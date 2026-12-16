@@ -1,12 +1,12 @@
-// Module ID: 19208
-// Function ID: 19209
+// Module ID: 19278
+// Function ID: 19279
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 5489, 504, 19209, 19211, 7958, 14002, 5490, 7807, 14003, 14001, 19213, 7887, 7922, 10946, 1114, 4451, 19214, 7884, 10927, 19215, 2]
+// Dependencies: [5, 32, 19, 5489, 504, 19279, 19281, 7958, 14004, 5490, 7807, 14005, 14003, 19283, 7887, 7922, 10948, 1114, 4451, 19284, 7884, 10929, 19285, 2]
 // Exports: default
 
-// Module 19208 (useConjureProjectSettingsDraft)
+// Module 19278 (useConjureProjectSettingsDraft)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
-import useConjureSharingMode from "useConjureSharingMode" /* 14001 */;
+import useConjureSharingMode from "useConjureSharingMode" /* 14003 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 17908
-// Function ID: 17909
+// Module ID: 17911
+// Function ID: 17912
 // Name: DevToolsDismissableContentsScreen
-// Dependencies: [32, 19, 17, 5149, 21, 5310, 575, 5146, 17909, 7782, 7018, 10896, 6927, 5143, 6047, 6940, 17910, 7491, 5831, 11222, 6702, 1635, 14534, 504, 7697, 2]
+// Dependencies: [32, 19, 17, 5149, 21, 5310, 575, 5146, 17912, 7782, 7018, 10898, 6927, 5143, 6047, 6940, 17913, 7491, 5831, 11224, 6702, 1635, 14536, 504, 7697, 2]
 // Exports: default
 
-// Module 17908 (DevToolsDismissableContentsScreen)
+// Module 17911 (DevToolsDismissableContentsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
@@ -18,10 +18,10 @@ import TableRowArrow from "TableRowArrow" /* 6940 */;
 import TableRowGroup3 from "TableRowGroup" /* 7018 */;
 import SearchBar from "SearchBar" /* 7491 */;
 import TableSwitchRow3 from "TableSwitchRow" /* 7782 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10896 */;
-import SearchEmpty from "SearchEmpty" /* 11222 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17909 */;
-import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17910 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10898 */;
+import SearchEmpty from "SearchEmpty" /* 11224 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17912 */;
+import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17913 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5149 */;
@@ -130,12 +130,12 @@ export default function DevToolsDismissableContentsScreen() {
   let items4;
   let obj4;
   let tmp5;
-  const f115544 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
+  const f115576 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
   let tmp = callback1();
   let tmp2 = useSafeAreaInsetsDefault();
   const ref = initialSearchQuery.useRef(null);
   importDefault = initialSearchQuery.useRef(0);
-  let obj = ref(14534);
+  let obj = ref(14536);
   let tmp4 = _slicedToArray(obj.useLocalStorageState("devtools-dc-search", ""), 2);
   [dependencyMap, tmp5] = tmp4;
   _slicedToArray = tmp5;
@@ -173,7 +173,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f115544);
+    const sorted = items.sort(f115576);
     return items;
   });
   let items = [closure_6];
@@ -219,7 +219,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f115544);
+    const sorted = items.sort(f115576);
     tmp2(items);
     callback();
   }, items1);

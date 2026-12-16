@@ -1,10 +1,10 @@
-// Module ID: 16714
-// Function ID: 16715
+// Module ID: 16716
+// Function ID: 16717
 // Name: UserProfileEditableTileDisplayNameStyleButton
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 1507, 16715, 8798, 1259, 16707, 1114, 16708, 10547, 10548, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 575, 1507, 16717, 8798, 1259, 16709, 1114, 16710, 10549, 10550, 2]
 // Exports: default
 
-// Module 16714 (UserProfileEditableTileDisplayNameStyleButton)
+// Module 16716 (UserProfileEditableTileDisplayNameStyleButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -37,7 +37,7 @@ export default function _default(disabled) {
   const tmp = closure_8();
   let obj = guildId(1507);
   const nativeStackNavigation = obj.useNativeStackNavigation();
-  let obj2 = guildId(16715);
+  let obj2 = guildId(16717);
   const displayNameAfterSave = obj2.useDisplayNameAfterSave(user, guildId);
   const obj3 = guildId(8798);
   const guildMemberOrUserPendingDisplayNameStyles = obj3.useGuildMemberOrUserPendingDisplayNameStyles(user, guildId);
@@ -51,11 +51,11 @@ export default function _default(disabled) {
     const obj2 = { guildId };
     nativeStackNavigation.navigate(metroRequire.DISPLAY_NAME_STYLES, obj2);
   }, items);
-  nativeStackNavigation(16707);
+  nativeStackNavigation(16709);
   const intl = guildId(1114).intl;
-  const obj6 = guildId(16708);
-  ({ userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: profilePreviewValue, ignoreDisabledStylesSetting: true, effectDisplayType: tmp2(10548).EffectDisplayType.STATIC, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 });
-  nativeStackNavigation(10547);
+  const obj6 = guildId(16710);
+  ({ userId: user.id, userName: displayNameAfterSave, pendingDisplayNameStyles: profilePreviewValue, ignoreDisabledStylesSetting: true, effectDisplayType: tmp2(10550).EffectDisplayType.STATIC, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 });
+  nativeStackNavigation(10549);
   tmp2 = guildId;
   if (profilePreviewValue == null) {
     profilePreviewValue = null;

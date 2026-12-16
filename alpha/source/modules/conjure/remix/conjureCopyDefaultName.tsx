@@ -1,10 +1,10 @@
-// Module ID: 10905
-// Function ID: 10906
+// Module ID: 10907
+// Function ID: 10908
 // Name: conjureCopyDefaultName
 // Dependencies: [1114, 4451, 5490, 2]
 // Exports: default
 
-// Module 10905 (conjureCopyDefaultName)
+// Module 10907 (conjureCopyDefaultName)
 import intl4 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;

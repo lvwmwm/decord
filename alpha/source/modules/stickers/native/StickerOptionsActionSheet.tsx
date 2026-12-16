@@ -1,10 +1,10 @@
-// Module ID: 11321
-// Function ID: 11322
+// Module ID: 11323
+// Function ID: 11324
 // Name: StickerOptionsActionSheet
 // Dependencies: [19, 21, 7771, 6021, 5740, 7779, 7018, 6927, 6036, 1114, 2]
 // Exports: default
 
-// Module 11321 (StickerOptionsActionSheet)
+// Module 11323 (StickerOptionsActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import ToastUtils from "ToastUtils" /* 6021 */;

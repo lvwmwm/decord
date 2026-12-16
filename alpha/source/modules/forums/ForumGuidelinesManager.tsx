@@ -1,9 +1,9 @@
-// Module ID: 11175
-// Function ID: 11176
+// Module ID: 11177
+// Function ID: 11178
 // Name: ForumGuidelinesManager
 // Dependencies: [7690, 510, 2]
 
-// Module 11175 (ForumGuidelinesManager)
+// Module 11177 (ForumGuidelinesManager)
 import Storage2 from "Storage" /* 510 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;

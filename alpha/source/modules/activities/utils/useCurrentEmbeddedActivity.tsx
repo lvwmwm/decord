@@ -1,10 +1,10 @@
-// Module ID: 13180
-// Function ID: 13181
+// Module ID: 13182
+// Function ID: 13183
 // Name: useCurrentEmbeddedActivity
 // Dependencies: [5161, 504, 2]
 // Exports: default
 
-// Module 13180 (useCurrentEmbeddedActivity)
+// Module 13182 (useCurrentEmbeddedActivity)
 import get_initialized from "get initialized" /* 504 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import size from "module_2" /* 2 */;

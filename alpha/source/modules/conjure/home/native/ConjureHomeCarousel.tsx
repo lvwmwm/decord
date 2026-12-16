@@ -1,19 +1,19 @@
-// Module ID: 19620
-// Function ID: 19621
+// Module ID: 19625
+// Function ID: 19626
 // Name: ConjureHomeCarousel
-// Dependencies: [19, 17, 5311, 2125, 1071, 21, 575, 5310, 19621, 1660, 19624, 6027, 1417, 5831, 17177, 19625, 19633, 504, 1508, 8953, 1114, 4451, 2]
+// Dependencies: [19, 17, 5311, 2125, 1071, 21, 575, 5310, 19626, 1660, 19629, 6027, 1417, 5831, 17180, 19630, 19638, 504, 1508, 8953, 1114, 4451, 2]
 
-// Module 19620 (ConjureHomeCarousel)
+// Module 19625 (ConjureHomeCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1417 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19621 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19624 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19625 */;
-import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19633 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19626 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19629 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19630 */;
+import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19638 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import AppStateStore from "AppStateStore" /* 2125 */;
@@ -37,8 +37,8 @@ let size1;
 let tmp2;
 const _modDef1660 = tmp2(1660);
 const FastImageDefault = tmp2(6027);
-const LocalSvgDefault = tmp2(17177);
-const conjureHomeInspirationArtDefault = tmp2(19625);
+const LocalSvgDefault = tmp2(17180);
+const conjureHomeInspirationArtDefault = tmp2(19630);
 let View = react_native.View;
 const AppStates = Constants.AppStates;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);

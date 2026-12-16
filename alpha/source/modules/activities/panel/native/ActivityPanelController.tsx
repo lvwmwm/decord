@@ -1,10 +1,10 @@
-// Module ID: 20206
-// Function ID: 20207
+// Module ID: 20211
+// Function ID: 20212
 // Name: ActivityPanelController
-// Dependencies: [32, 19, 2172, 9020, 14478, 5162, 5161, 2151, 5503, 21, 2168, 2152, 20205, 1660, 1713, 9059, 20207, 1635, 1501, 20196, 20208, 10007, 14424, 11726, 20209, 6961, 14427, 5896, 504, 5232, 11913, 6144, 5871, 20210, 10047, 2]
+// Dependencies: [32, 19, 2172, 9020, 14480, 5162, 5161, 2151, 5503, 21, 2168, 2152, 20210, 1660, 1713, 9059, 20212, 1635, 1501, 20201, 20213, 10009, 14426, 11728, 20214, 6961, 14429, 5896, 504, 5232, 11915, 6144, 5871, 20215, 10049, 2]
 // Exports: default
 
-// Module 20206 (ActivityPanelController)
+// Module 20211 (ActivityPanelController)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 2151 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2152 */;
@@ -12,13 +12,13 @@ import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
 import transitionToChannel from "transitionToChannel" /* 5871 */;
 import ChatInputUtils from "ChatInputUtils" /* 5896 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10047 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14427 */;
+import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10049 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14429 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import AppFreezeStore from "AppFreezeStore" /* 9020 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14478 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14480 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import FunctionUtils from "FunctionUtils" /* 2168 */;
@@ -333,6 +333,6 @@ export default function ActivityPanelController(children) {
       }
     }
   }, items1);
-  return <BaseActivityPanelController context={connectedActivityInTextChannelId(20210)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children}</BaseActivityPanelController>;
+  return <BaseActivityPanelController context={connectedActivityInTextChannelId(20215)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children}</BaseActivityPanelController>;
 };
 export { BaseActivityPanelController };

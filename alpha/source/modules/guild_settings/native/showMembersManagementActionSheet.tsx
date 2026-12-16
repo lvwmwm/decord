@@ -1,10 +1,10 @@
-// Module ID: 19170
-// Function ID: 19171
+// Module ID: 19175
+// Function ID: 19176
 // Name: showMembersManagementActionSheet
-// Dependencies: [1390, 1114, 5740, 19171, 2126, 7839, 19172, 7776, 2]
+// Dependencies: [1390, 1114, 5740, 19176, 2126, 7839, 19177, 7776, 2]
 // Exports: default, getMembersManagementActions
 
-// Module 19170 (showMembersManagementActionSheet)
+// Module 19175 (showMembersManagementActionSheet)
 import asyncRequire from "asyncRequire" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -25,7 +25,7 @@ export default function showMembersManagementActionSheet(guild) {
     onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guild, selectedRoleId: importDefault, onFilterRoleId: dependencyMap };
-      obj.openLazy(asyncRequire(19171, dependencyMap.paths), "MembersFilter", obj2);
+      obj.openLazy(asyncRequire(19176, dependencyMap.paths), "MembersFilter", obj2);
     }
   };
   intl = guild(1114).intl;
@@ -40,7 +40,7 @@ export default function showMembersManagementActionSheet(guild) {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guild };
-          obj.openLazy(asyncRequire(19172, dependencyMap.paths), "MembersPrune", obj2);
+          obj.openLazy(asyncRequire(19177, dependencyMap.paths), "MembersPrune", obj2);
         },
       isDestructive: true
     };
@@ -64,7 +64,7 @@ export function getMembersManagementActions(guild) {
     action() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guild, selectedRoleId: importDefault, onFilterRoleId: dependencyMap };
-      obj.openLazy(asyncRequire(19171, dependencyMap.paths), "MembersFilter", obj2);
+      obj.openLazy(asyncRequire(19176, dependencyMap.paths), "MembersFilter", obj2);
     }
   };
   intl = guild(1114).intl;
@@ -79,7 +79,7 @@ export function getMembersManagementActions(guild) {
       action() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guild };
-          obj.openLazy(asyncRequire(19172, dependencyMap.paths), "MembersPrune", obj2);
+          obj.openLazy(asyncRequire(19177, dependencyMap.paths), "MembersPrune", obj2);
         },
       variant: "destructive"
     };

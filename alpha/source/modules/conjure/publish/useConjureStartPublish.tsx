@@ -1,16 +1,16 @@
-// Module ID: 19336
-// Function ID: 19337
+// Module ID: 19341
+// Function ID: 19342
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 5174, 5489, 19337, 7897, 10946, 7922, 19339, 19340, 19338, 19341, 2]
+// Dependencies: [5, 19, 5174, 5489, 19342, 7897, 10948, 7922, 19344, 19345, 19343, 19346, 2]
 // Exports: default
 
-// Module 19336 (useConjureStartPublish)
-import useConjurePublishAction from "useConjurePublishAction" /* 10946 */;
+// Module 19341 (useConjureStartPublish)
+import useConjurePublishAction from "useConjurePublishAction" /* 10948 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19337 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19342 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 

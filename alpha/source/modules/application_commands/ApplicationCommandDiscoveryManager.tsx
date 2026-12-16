@@ -1,10 +1,10 @@
-// Module ID: 13489
-// Function ID: 13490
+// Module ID: 13491
+// Function ID: 13492
 // Name: ApplicationCommandDiscoveryManager
 // Dependencies: [560, 1266, 2]
 // Exports: updateInitialSectionId
 
-// Module 13489 (ApplicationCommandDiscoveryManager)
+// Module 13491 (ApplicationCommandDiscoveryManager)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

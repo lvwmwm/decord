@@ -1,10 +1,10 @@
-// Module ID: 20532
-// Function ID: 20533
+// Module ID: 20537
+// Function ID: 20538
 // Name: getActivityReportOptions
 // Dependencies: [2151, 1114, 2]
 // Exports: default
 
-// Module 20532 (getActivityReportOptions)
+// Module 20537 (getActivityReportOptions)
 import intl7 from "intl" /* 1114 */;
 import Constants from "Constants" /* 2151 */;
 import size from "module_2" /* 2 */;

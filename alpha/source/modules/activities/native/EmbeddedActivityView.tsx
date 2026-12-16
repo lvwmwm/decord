@@ -1,17 +1,17 @@
-// Module ID: 14426
-// Function ID: 14427
+// Module ID: 14428
+// Function ID: 14429
 // Name: EmbeddedActivityView
-// Dependencies: [109, 32, 19, 17, 5161, 2151, 1367, 12410, 21, 5310, 14424, 1501, 572, 14427, 14428, 14430, 14455, 13181, 504, 14470, 9994, 13769, 5874, 14471, 2]
+// Dependencies: [109, 32, 19, 17, 5161, 2151, 1367, 12412, 21, 5310, 14426, 1501, 572, 14429, 14430, 14432, 14457, 13183, 504, 14472, 9996, 13771, 5874, 14473, 2]
 
-// Module 14426 (EmbeddedActivityView)
+// Module 14428 (EmbeddedActivityView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationConstants from "ApplicationConstants" /* 1367 */;
 import Constants from "Constants" /* 2151 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9994 */;
-import Constants2 from "Constants" /* 12410 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14427 */;
-import activityWebViewController from "activityWebViewController" /* 14430 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9996 */;
+import Constants2 from "Constants" /* 12412 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14429 */;
+import activityWebViewController from "activityWebViewController" /* 14432 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -124,7 +124,7 @@ function EmbeddedActivityWebView(applicationId) {
     return obj.getOrCreateActivityWebViewController(applicationId);
   }), 1)[0]);
   let obj = { iframeId, shellBridgeSecret, deepLinkQueryParams, applicationId };
-  const BaseEmbeddedAppWebView = applicationId(14455).BaseEmbeddedAppWebView;
+  const BaseEmbeddedAppWebView = applicationId(14457).BaseEmbeddedAppWebView;
   const merged1 = Object.assign(merged);
   return closure_13(BaseEmbeddedAppWebView, obj);
 }

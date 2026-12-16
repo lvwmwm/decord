@@ -1,10 +1,10 @@
-// Module ID: 16703
-// Function ID: 16704
+// Module ID: 16705
+// Function ID: 16706
 // Name: UserProfileEditableTileNameplateButton
-// Dependencies: [19, 8792, 5223, 21, 504, 8798, 2116, 11937, 5740, 16704, 2126, 16707, 1114, 16708, 9644, 8922, 1189, 2]
+// Dependencies: [19, 8792, 5223, 21, 504, 8798, 2116, 11939, 5740, 16706, 2126, 16709, 1114, 16710, 9646, 8922, 1189, 2]
 // Exports: default
 
-// Module 16703 (UserProfileEditableTileNameplateButton)
+// Module 16705 (UserProfileEditableTileNameplateButton)
 import Fragment from "Fragment" /* 21 */;
 import utils from "utils" /* 2116 */;
 import asyncRequire from "asyncRequire" /* 2126 */;
@@ -83,7 +83,7 @@ export default function UserProfileEditableTileNameplateButton(user) {
   const callback = obj3.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentNameplate: guildNameplate, guildId };
-    obj.openLazy(asyncRequire(16704, dependencyMap.paths), "Edit Nameplate", obj2);
+    obj.openLazy(asyncRequire(16706, dependencyMap.paths), "Edit Nameplate", obj2);
   }, items3);
   guildId(tmp2[11]);
   const intl = tmp(tmp2[12]).intl;

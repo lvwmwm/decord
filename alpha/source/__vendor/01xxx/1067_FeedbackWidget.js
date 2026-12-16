@@ -268,7 +268,7 @@ class FeedbackWidget {
                 let fileName1;
                 uri1 = undefined;
                 if (self._hasScreenshot()) {
-                  obj10.setState({ filename: "right", attachment: "unicodeVersion", attachmentUri: "guild_id" });
+                  obj10.setState({ filename: "t", attachment: "unicodeVersion", attachmentUri: "LengthDelimited" });
                 } else {
                   imagePicker = obj10.props.imagePicker;
                   if (imagePicker) {

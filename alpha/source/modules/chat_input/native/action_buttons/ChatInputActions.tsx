@@ -1,9 +1,9 @@
-// Module ID: 13358
-// Function ID: 13359
+// Module ID: 13360
+// Function ID: 13361
 // Name: ChatInputActions
-// Dependencies: [32, 19, 13117, 1071, 21, 5310, 575, 5850, 9182, 5822, 7064, 5898, 1633, 13359, 10121, 5824, 6654, 1114, 11589, 6882, 11574, 13360, 6901, 10141, 10144, 10120, 10122, 1259, 1660, 10129, 13362, 5472, 13363, 13364, 13368, 2]
+// Dependencies: [32, 19, 13119, 1071, 21, 5310, 575, 5850, 9184, 5822, 7064, 5898, 1633, 13361, 10123, 5824, 6654, 1114, 11591, 6882, 11576, 13362, 6901, 10143, 10146, 10122, 10124, 1259, 1660, 10131, 13364, 5472, 13365, 13366, 13370, 2]
 
-// Module 13358 (ChatInputActions)
+// Module 13360 (ChatInputActions)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1114 */;
@@ -13,16 +13,16 @@ import ButtonConstants from "ButtonConstants" /* 5850 */;
 import ImagePickerUtils from "ImagePickerUtils" /* 6654 */;
 import ImageIcon from "ImageIcon" /* 6882 */;
 import AppsIcon from "AppsIcon" /* 6901 */;
-import AttachmentIcon from "AttachmentIcon" /* 10141 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10144 */;
-import PollsIcon from "PollsIcon" /* 11574 */;
-import CameraIcon from "CameraIcon" /* 11589 */;
-import ThreadPlusIcon from "ThreadPlusIcon" /* 13360 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13362 */;
-import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13363 */;
+import AttachmentIcon from "AttachmentIcon" /* 10143 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10146 */;
+import PollsIcon from "PollsIcon" /* 11576 */;
+import CameraIcon from "CameraIcon" /* 11591 */;
+import ThreadPlusIcon from "ThreadPlusIcon" /* 13362 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13364 */;
+import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13365 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChatInputConstants from "ChatInputConstants" /* 13117 */;
+import ChatInputConstants from "ChatInputConstants" /* 13119 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

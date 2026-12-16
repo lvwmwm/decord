@@ -1,9 +1,9 @@
-// Module ID: 19845
-// Function ID: 19846
+// Module ID: 19850
+// Function ID: 19851
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1390, 10762, 1071, 21, 5310, 1382, 19846, 1660, 5842, 6794, 6923, 6936, 5831, 1114, 5858, 504, 5365, 5918, 2]
+// Dependencies: [32, 19, 17, 1390, 10764, 1071, 21, 5310, 1382, 19851, 1660, 5842, 6794, 6923, 6936, 5831, 1114, 5858, 504, 5365, 5918, 2]
 
-// Module 19845 (ChannelDetailsTopic)
+// Module 19850 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import ChannelUtils from "ChannelUtils" /* 5918 */;
@@ -13,7 +13,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1390 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10762 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10764 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;

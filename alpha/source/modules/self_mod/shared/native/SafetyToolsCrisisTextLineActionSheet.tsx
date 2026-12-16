@@ -1,17 +1,17 @@
-// Module ID: 11859
-// Function ID: 11860
+// Module ID: 11861
+// Function ID: 11862
 // Name: SafetyToolsCrisisTextLineActionSheet
-// Dependencies: [19, 17, 11810, 21, 5310, 575, 11860, 1114, 5831, 5845, 6019, 11823, 2]
+// Dependencies: [19, 17, 11812, 21, 5310, 575, 11862, 1114, 5831, 5845, 6019, 11825, 2]
 // Exports: default
 
-// Module 11859 (SafetyToolsCrisisTextLineActionSheet)
+// Module 11861 (SafetyToolsCrisisTextLineActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 6019 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11823 */;
-import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 11860 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11825 */;
+import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 11862 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 11810 */;
+import Constants from "Constants" /* 11812 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

@@ -1,20 +1,20 @@
-// Module ID: 10062
-// Function ID: 10063
+// Module ID: 10064
+// Function ID: 10065
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9198, 502, 5162, 8354, 6238, 10063, 1113, 1071, 5315, 7845, 8725, 9289, 1114, 10064, 11, 1288, 8377, 10065, 8727, 1408, 6641, 10067, 8353, 5690, 6133, 5738, 572, 5317, 1088, 10904, 14356, 2]
+// Dependencies: [32, 5, 19, 9200, 502, 5162, 8354, 6238, 10065, 1113, 1071, 5315, 7845, 8725, 9291, 1114, 10066, 11, 1288, 8377, 10067, 8727, 1408, 6641, 10069, 8353, 5690, 6133, 5738, 572, 5317, 1088, 10906, 14358, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
-// Module 10062 (ThreadCreationHooks)
+// Module 10064 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import MessageConstants from "MessageConstants" /* 5315 */;
 import ThreadHooks from "ThreadHooks" /* 7845 */;
 import DraftStore from "DraftStore" /* 8354 */;
 import MessageParserDefault from "MessageParser" /* 8725 */;
-import SlowmodeStore from "SlowmodeStore" /* 10063 */;
+import SlowmodeStore from "SlowmodeStore" /* 10065 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9198 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9200 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import MessageStore from "MessageStore" /* 6238 */;
@@ -103,7 +103,7 @@ function getDefaultThreadName(stateFromStores, parentMessageId) {
       str3 = "";
     }
     const str4 = unparse(str3, stateFromStores.id, true);
-    const tmp17Result = tmp17(9289);
+    const tmp17Result = tmp17(9291);
     const str6 = tmp17Result(str4.split("\n")[0], true);
     let str7 = str6.replace(/^[ #-]+/, "");
     const items = [];

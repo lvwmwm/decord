@@ -1,13 +1,9 @@
 // Module ID: 16173
 // Function ID: 16174
-// Dependencies: [16162]
+// Dependencies: [16172]
 
 // Module 16173
-import _mod16162 from "module_16162" /* 16162 */;
+import _mod16172 from "module_16172" /* 16172 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod16162(arg0, arg2);
-  const tmp = new _mod16162(arg1, arg2);
-  return obj.intersects(tmp, arg2);
-};
+export default (arg0, arg1, arg2) => _mod16172(arg0, arg1, ">", arg2);

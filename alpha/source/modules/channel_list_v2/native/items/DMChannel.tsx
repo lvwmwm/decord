@@ -1,18 +1,18 @@
-// Module ID: 18642
-// Function ID: 18643
+// Module ID: 18646
+// Function ID: 18647
 // Name: DMChannel
-// Dependencies: [19, 5498, 6170, 5868, 6171, 21, 5310, 575, 10759, 5871, 504, 18435, 18519, 9339, 2]
+// Dependencies: [19, 5498, 6170, 5868, 6171, 21, 5310, 575, 10761, 5871, 504, 18439, 18523, 9341, 2]
 
-// Module 18642 (DMChannel)
+// Module 18646 (DMChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5868 */;
 import transitionToChannel from "transitionToChannel" /* 5871 */;
 import ReadStateConstants from "ReadStateConstants" /* 6171 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9339 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10759 */;
-import useCallA11yStateDefault from "useCallA11yState" /* 18435 */;
-import ChannelItemDefault from "ChannelItem" /* 18519 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9341 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10761 */;
+import useCallA11yStateDefault from "useCallA11yState" /* 18439 */;
+import ChannelItemDefault from "ChannelItem" /* 18523 */;
 import react from "react" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;

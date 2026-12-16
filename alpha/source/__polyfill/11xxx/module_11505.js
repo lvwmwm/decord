@@ -1,113 +1,115 @@
 // Module ID: 11505
 // Function ID: 11506
-// Dependencies: [11361]
-// Exports: parseDuration, parseNumberPattern, parseYear
+// Dependencies: [11359, 11366, 11368, 11392, 11506, 11508, 11509, 11510, 11511, 11512, 11513, 11514, 11399]
+// Exports: createCasualConfiguration, parse, parseDate
 
 // Module 11505
-import repeatedTimeunitPattern from "repeatedTimeunitPattern" /* 11361 */;
+import _mod11392 from "module_11392" /* 11392 */;
+import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11399 */;
+import _mod11506 from "module_11506" /* 11506 */;
+import _mod11508 from "module_11508" /* 11508 */;
+import _mod11509 from "module_11509" /* 11509 */;
+import _mod11510 from "module_11510" /* 11510 */;
+import _mod11511 from "module_11511" /* 11511 */;
+import _mod11512 from "module_11512" /* 11512 */;
+import _mod11513 from "module_11513" /* 11513 */;
+import _mod11514 from "module_11514" /* 11514 */;
+import { Chrono } from "module_11359" /* 11359 */;
 
-const combined = "(" + exports.NUMBER_PATTERN + ")\\s{0,5}(" + repeatedTimeunitPattern.matchAnyPattern(exports.TIME_UNIT_DICTIONARY) + ")\\s{0,5}";
-const regExp = new RegExp(combined, "i");
+const require = globalThis.__r;
 
-export function parseNumberPattern(str) {
-  let num4;
-  str = str.toLowerCase();
-  if (undefined !== exports.INTEGER_WORD_DICTIONARY[str]) {
-    num4 = exports.INTEGER_WORD_DICTIONARY[str];
+function createConfiguration(flag, arg1) {
+  let items;
+  let items1;
+  if (flag === undefined) {
+    flag = true;
+  }
+  let flag2 = arg1;
+  if (arg1 === undefined) {
+    flag2 = true;
+  }
+  const obj = { parsers: items, refiners: items1 };
+  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
+  items = [new module_11392.default(flag2), , , , ];
+  new module_11392.default(flag2);
+  items[1] = new module_11506.default();
+  new module_11506.default();
+  items[2] = new module_11508.default();
+  new module_11508.default();
+  items[3] = new module_11511.default();
+  new module_11511.default();
+  items[4] = new module_11514.default();
+  new module_11514.default();
+  items1 = [new module_11509.default(), ];
+  new module_11509.default();
+  items1[1] = new module_11510.default();
+  new module_11510.default();
+  return includeCommonConfiguration(obj, flag);
+}
+const fn = this && this.__importDefault || ((__esModule) => {
+  let tmp2;
+  const tmp = __esModule;
+  if (!tmp) {
+    tmp2 = { default: __esModule };
+    const obj = { default: __esModule };
   } else {
-    num4 = 1;
-    if ("un" !== str) {
-      num4 = 1;
-      if ("una" !== str) {
-        num4 = 1;
-        if ("uno" !== str) {
-          let num2 = 3;
-          if (!str.match(/algunos?/)) {
-            num2 = 3;
-            if (!str.match(/unos?/)) {
-              let num3 = 0.5;
-              if (!str.match(/media?/)) {
-                const _parseFloat = parseFloat;
-                num3 = parseFloat(str);
-              }
-              num2 = num3;
-            }
-          }
-          num4 = num2;
-        }
-      }
-    }
+    tmp2 = __esModule;
   }
-  return num4;
-}
-export function parseYear(match) {
-  if (match.match(/^[0-9]{1,4}$/)) {
-    const _parseInt3 = parseInt;
-    const parsed = parseInt(match);
-    let sum = parsed;
-    if (parsed < 100) {
-      let num3 = 2000;
-      if (parsed > 50) {
-        num3 = 1900;
-      }
-      sum = parsed + num3;
-    }
-    return sum;
-  } else if (match.match(/a\.?\s*c\.?/i)) {
-    const _parseInt2 = parseInt;
-    return -parseInt(match.replace(/a\.?\s*c\.?/i, ""));
-  } else {
-    const _parseInt = parseInt;
-    return parseInt(match);
+  return tmp2;
+});
+function createCasualConfiguration() {
+  let flag = arg0;
+  if (arg0 === undefined) {
+    flag = true;
   }
+  const tmp = createConfiguration(false, flag);
+  const parsers = tmp.parsers;
+  const push = parsers.push;
+  const _default = new module_11512.default();
+  push(_default);
+  const parsers1 = tmp.parsers;
+  const push2 = parsers1.push;
+  const _default1 = new module_11513.default();
+  push2(_default1);
+  return tmp;
 }
-export function parseDuration(arg0) {
-  let str = arg0;
-  const obj = {};
-  let match = regExp.exec(arg0);
-  while (match) {
-    let num;
-    let str2 = match[1];
-    let str3 = str2.toLowerCase();
-    let tmp2 = exports;
-    if (undefined !== exports.INTEGER_WORD_DICTIONARY[str3]) {
-      num = tmp2.INTEGER_WORD_DICTIONARY[str3];
-    } else {
-      num = 1;
-      if ("un" !== str3) {
-        num = 1;
-        if ("una" !== str3) {
-          num = 1;
-          if ("uno" !== str3) {
-            let num2 = 3;
-            if (!str3.match(/algunos?/)) {
-              num2 = 3;
-              if (!str3.match(/unos?/)) {
-                let num3 = 0.5;
-                if (!str3.match(/media?/)) {
-                  let _parseFloat = parseFloat;
-                  num3 = parseFloat(str3);
-                }
-                num2 = num3;
-              }
-            }
-            num = num2;
-          }
-        }
-      }
-    }
-    let str4 = match[2];
-    obj[tmp2.TIME_UNIT_DICTIONARY[str4.toLowerCase(str4)]] = num;
-    let substr = str.substring(match[0].length);
-    match = regExp.exec(substr);
-    str = substr;
-  }
-  return obj;
+const module_11392 = fn(_mod11392);
+const module_11506 = fn(_mod11506);
+const module_11508 = fn(_mod11508);
+const module_11509 = fn(_mod11509);
+const module_11510 = fn(_mod11510);
+const module_11511 = fn(_mod11511);
+const module_11512 = fn(_mod11512);
+const module_11513 = fn(_mod11513);
+const module_11514 = fn(_mod11514);
+const configuration = createConfiguration(false, true);
+let parsers = configuration.parsers;
+let push = parsers.push;
+let _default = new module_11512.default();
+push(_default);
+let parsers1 = configuration.parsers;
+let push2 = parsers1.push;
+let _default1 = new module_11513.default();
+push2(_default1);
+const chrono = new Chrono(configuration);
+const chrono1 = new require("module_11359").Chrono(createConfiguration(true));
+const Chrono_export = require("module_11359").Chrono;
+
+export function parse(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parse(arg0, arg1, arg2);
 }
-export const WEEKDAY_DICTIONARY = { domingo: 0, dom: 0, lunes: 1, lun: 1, martes: 2, mar: 2, "mi\u00e9rcoles": 3, miercoles: 3, "mi\u00e9": 3, mie: 3, jueves: 4, jue: 4, viernes: 5, vie: 5, "s\u00e1bado": 6, sabado: 6, "s\u00e1b": 6, sab: 6 };
-export const MONTH_DICTIONARY = { enero: 1, ene: 1, "ene.": 1, febrero: 2, feb: 2, "feb.": 2, marzo: 3, mar: 3, "mar.": 3, abril: 4, abr: 4, "abr.": 4, mayo: 5, may: 5, "may.": 5, junio: 6, jun: 6, "jun.": 6, julio: 7, jul: 7, "jul.": 7, agosto: 8, ago: 8, "ago.": 8, septiembre: 9, setiembre: 9, sep: 9, "sep.": 9, octubre: 10, oct: 10, "oct.": 10, noviembre: 11, nov: 11, "nov.": 11, diciembre: 12, dic: 12, "dic.": 12 };
-export const INTEGER_WORD_DICTIONARY = { uno: 1, dos: 2, tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10, once: 11, doce: 12, trece: 13 };
-export const TIME_UNIT_DICTIONARY = { sec: "second", segundo: "second", segundos: "second", min: "minute", mins: "minute", minuto: "minute", minutos: "minute", h: "hour", hr: "hour", hrs: "hour", hora: "hour", horas: "hour", "d\u00eda": "day", "d\u00edas": "day", semana: "week", semanas: "week", mes: "month", meses: "month", cuarto: "quarter", cuartos: "quarter", "a\u00f1o": "year", "a\u00f1os": "year" };
-export const NUMBER_PATTERN = "(?:" + repeatedTimeunitPattern.matchAnyPattern(exports.INTEGER_WORD_DICTIONARY) + "|[0-9]+|[0-9]+\\.[0-9]+|un?|uno?|una?|algunos?|unos?|demi-?)";
-export const YEAR_PATTERN = "[0-9]{1,4}(?![^\\s]\\d)(?:\\s*[a|d]\\.?\\s*c\\.?|\\s*a\\.?\\s*d\\.?)?";
-export const TIME_UNITS_PATTERN = repeatedTimeunitPattern.repeatedTimeunitPattern("", combined);
+export function parseDate(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parseDate(arg0, arg1, arg2);
+}
+export { createCasualConfiguration };
+export { createConfiguration };
+export { Chrono_export as Chrono };
+export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
+export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
+export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
+export const Meridiem = require("Meridiem").Meridiem;
+export const Weekday = require("Meridiem").Weekday;
+export const casual = chrono;
+export const strict = chrono1;

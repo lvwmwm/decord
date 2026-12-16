@@ -1,14 +1,14 @@
-// Module ID: 13919
-// Function ID: 13920
+// Module ID: 13921
+// Function ID: 13922
 // Name: GuildDirectoryEmpty
-// Dependencies: [19, 17, 5241, 1071, 21, 5310, 575, 1635, 504, 13424, 6027, 13920, 1189, 1114, 5831, 8325, 13425, 13921, 10805, 13922, 2]
+// Dependencies: [19, 17, 5241, 1071, 21, 5310, 575, 1635, 504, 13426, 6027, 13922, 1189, 1114, 5831, 8325, 13427, 13923, 10807, 13924, 2]
 // Exports: default
 
-// Module 13919 (GuildDirectoryEmpty)
+// Module 13921 (GuildDirectoryEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10805 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13425 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10807 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13427 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5241 */;
 import Constants from "Constants" /* 1071 */;
@@ -51,13 +51,13 @@ export default function GuildDirectoryEmpty(guild) {
   let obj = guild(504);
   const items = [GuildChannelStore];
   dependencyMap = obj.useStateFromStores(items, () => GuildChannelStore.getChannels(guild.id));
-  let obj2 = guild(13424);
+  let obj2 = guild(13426);
   const obj3 = { contentContainerStyle: items1, children: items2 };
   items1 = [tmp.container, ];
   const obj4 = { paddingBottom: bottom + 16 };
   items1[1] = obj4;
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
-  const obj5 = { source: channel(13920), style: tmp.header };
+  const obj5 = { source: channel(13922), style: tmp.header };
   const tmp9 = channel(6027);
   items2 = [closure_6(tmp9, obj5), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", children: intl.format(guild(1114).t.vyvrpC, obj7) };
@@ -80,7 +80,7 @@ export default function GuildDirectoryEmpty(guild) {
           const obj2 = { directoryGuildName: guild.name, directoryGuildId: guild.id, directoryChannelId: channel.id };
           return obj.open(obj2);
         },
-      iconSource: channel(13921),
+      iconSource: channel(13923),
       title: intl3.string(guild(1114).t.hyK15i)
     };
     const FormCTA = tmp4(8325).FormCTA;
@@ -94,7 +94,7 @@ export default function GuildDirectoryEmpty(guild) {
       const obj = instant_invite_InstantInviteUtils;
       return obj.handleOpenInviteActionsheet(guild, channel.id, closure_2, hasOwnProperty.HUB_EMPTY_STATE);
     },
-    iconSource: channel(13922),
+    iconSource: channel(13924),
     title: intl4.string(guild(1114).t.L4bwJ9)
   };
   const FormCTA2 = tmp4(8325).FormCTA;

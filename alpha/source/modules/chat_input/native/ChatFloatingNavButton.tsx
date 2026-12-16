@@ -1,10 +1,10 @@
-// Module ID: 13395
-// Function ID: 13396
+// Module ID: 13397
+// Function ID: 13398
 // Name: ChatFloatingNavButton
 // Dependencies: [19, 17, 21, 5310, 575, 1660, 5822, 5842, 5848, 6027, 2]
 // Exports: default
 
-// Module 13395 (ChatFloatingNavButton)
+// Module 13397 (ChatFloatingNavButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

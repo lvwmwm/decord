@@ -1,10 +1,10 @@
-// Module ID: 11176
-// Function ID: 11177
+// Module ID: 11178
+// Function ID: 11179
 // Name: RoleLabel
 // Dependencies: [19, 17, 5311, 21, 5310, 504, 8548, 1189, 5831, 2]
 // Exports: RoleLabel
 
-// Module 11176 (RoleLabel)
+// Module 11178 (RoleLabel)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8548 */;

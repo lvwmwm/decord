@@ -1,9 +1,9 @@
-// Module ID: 19664
-// Function ID: 19665
+// Module ID: 19669
+// Function ID: 19670
 // Name: ConjurePerfTraceLaunchCategories
 // Dependencies: [7957, 2]
 
-// Module 19664 (ConjurePerfTraceLaunchCategories)
+// Module 19669 (ConjurePerfTraceLaunchCategories)
 import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7957 */;
 import size from "module_2" /* 2 */;
 
@@ -19,6 +19,18 @@ const obj2 = {
       UNATTRIBUTED = obj.UNATTRIBUTED;
     }
     return UNATTRIBUTED;
+  },
+  sharedTime: {
+    within(name) {
+      return "request.wait" === name.name;
+    },
+    rank(category) {
+      let num = 0;
+      if (category.category === obj.APP) {
+        num = 1;
+      }
+      return num;
+    }
   },
   summary: null
 };

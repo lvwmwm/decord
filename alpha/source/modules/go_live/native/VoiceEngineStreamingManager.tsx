@@ -1,9 +1,9 @@
-// Module ID: 15651
-// Function ID: 15652
+// Module ID: 15653
+// Function ID: 15654
 // Name: VoiceEngineStreamingManager
-// Dependencies: [5, 5891, 5162, 5214, 1071, 3, 5157, 5138, 572, 1288, 15652, 2128, 2140, 38, 1114, 12154, 5874, 5892, 1501, 1382, 12444, 13502, 2]
+// Dependencies: [5, 5891, 5162, 5214, 1071, 3, 5157, 5138, 572, 1288, 15654, 2128, 2140, 38, 1114, 12156, 5874, 5892, 1501, 1382, 12446, 13504, 2]
 
-// Module 15651 (VoiceEngineStreamingManager)
+// Module 15653 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,9 +14,9 @@ import inject from "inject" /* 2140 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import Timers from "Timers" /* 5157 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
-import StreamActionCreators from "StreamActionCreators" /* 12154 */;
-import PushNotificationDefault from "PushNotification" /* 13502 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15652 */;
+import StreamActionCreators from "StreamActionCreators" /* 12156 */;
+import PushNotificationDefault from "PushNotification" /* 13504 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15654 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -33,7 +33,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let tmp2;
-const useScreenshareUtils = tmp2(12444);
+const useScreenshareUtils = tmp2(12446);
 function handleThumbnailUpload() {
   return obj(...arguments);
 }

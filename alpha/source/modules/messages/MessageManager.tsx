@@ -1,9 +1,9 @@
-// Module ID: 9127
-// Function ID: 9128
+// Module ID: 9129
+// Function ID: 9130
 // Name: MessageManager
-// Dependencies: [32, 5499, 5885, 5165, 8381, 5162, 5174, 5498, 5214, 5342, 1071, 5168, 1088, 3, 9128, 6627, 9158, 6629, 9159, 8056, 6133, 9160, 510, 5347, 1100, 8383, 5738, 1114, 572, 7690, 2]
+// Dependencies: [32, 5499, 5885, 5165, 8381, 5162, 5174, 5498, 5214, 5342, 1071, 5168, 1088, 3, 9130, 6627, 9160, 6629, 9161, 8056, 6133, 9162, 510, 5347, 1100, 8383, 5738, 1114, 572, 7690, 2]
 
-// Module 9127 (MessageManager)
+// Module 9129 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -18,10 +18,10 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6627 */;
 import flow_Client from "flow/Client" /* 6629 */;
 import SidebarActionTypes from "SidebarActionTypes" /* 8383 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9128 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9158 */;
-import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9159 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9160 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9130 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9160 */;
+import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9161 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9162 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;

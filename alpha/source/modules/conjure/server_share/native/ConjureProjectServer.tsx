@@ -1,13 +1,13 @@
-// Module ID: 19226
-// Function ID: 19227
+// Module ID: 19295
+// Function ID: 19296
 // Name: ConjureProjectServer
-// Dependencies: [19, 5174, 5489, 21, 504, 5491, 7018, 1114, 4451, 6927, 19227, 2]
+// Dependencies: [19, 5174, 5489, 21, 504, 5491, 7018, 1114, 4451, 6927, 19268, 2]
 // Exports: default
 
-// Module 19226 (ConjureProjectServer)
+// Module 19295 (ConjureProjectServer)
 import Fragment from "Fragment" /* 21 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5489 */;
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 19227 */;
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 19268 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import size from "module_2" /* 2 */;

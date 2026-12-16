@@ -1,7 +1,7 @@
 // Module ID: 6705
 // Function ID: 6706
 // Name: GuildActionCreators
-// Dependencies: [109, 5, 6706, 502, 6168, 5241, 5174, 5214, 5342, 1390, 1071, 1096, 5738, 1114, 572, 6707, 6709, 1288, 6710, 7535, 2126, 5978, 7793, 7798, 5487, 7804, 15234, 5983, 1267, 5247, 1083, 8108, 5134, 1259, 15311, 1100, 5973, 6002, 2]
+// Dependencies: [109, 5, 6706, 502, 6168, 5241, 5174, 5214, 5342, 1390, 1071, 1096, 5738, 1114, 572, 6707, 6709, 1288, 6710, 7535, 2126, 5978, 7793, 7798, 5487, 7804, 15236, 5983, 1267, 5247, 1083, 8108, 5134, 1259, 15313, 1100, 5973, 6002, 2]
 
 // Module 6705 (GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,8 +16,8 @@ import AgeGateUtils from "AgeGateUtils" /* 5973 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6002 */;
 import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8108 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 15234 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15311 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 15236 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15313 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import BulkBanStore from "BulkBanStore" /* 6706 */;
@@ -133,7 +133,7 @@ let obj = function _joinGuild() {
               closure_11 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

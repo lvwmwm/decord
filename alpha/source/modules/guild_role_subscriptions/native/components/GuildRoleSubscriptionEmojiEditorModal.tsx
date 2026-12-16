@@ -1,10 +1,10 @@
-// Module ID: 21132
-// Function ID: 21133
+// Module ID: 21137
+// Function ID: 21138
 // Name: GuildRoleSubscriptionEmojiEditorModal
-// Dependencies: [5, 32, 19, 17, 5265, 21, 5310, 575, 21124, 504, 6027, 1417, 21130, 1114, 5738, 5863, 6926, 21120, 5831, 2]
+// Dependencies: [5, 32, 19, 17, 5265, 21, 5310, 575, 21129, 504, 6027, 1417, 21135, 1114, 5738, 5863, 6926, 21125, 5831, 2]
 // Exports: default
 
-// Module 21132 (GuildRoleSubscriptionEmojiEditorModal)
+// Module 21137 (GuildRoleSubscriptionEmojiEditorModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;

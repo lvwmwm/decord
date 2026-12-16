@@ -1,13 +1,13 @@
-// Module ID: 19611
-// Function ID: 19612
+// Module ID: 19616
+// Function ID: 19617
 // Name: ConjureAppBuildProgressNotice
-// Dependencies: [19, 17, 21, 5310, 575, 19424, 8175, 5831, 8178, 7011, 1114, 4451, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 19429, 8175, 5831, 8178, 7011, 1114, 4451, 2]
 // Exports: default
 
-// Module 19611 (ConjureAppBuildProgressNotice)
+// Module 19616 (ConjureAppBuildProgressNotice)
 import nativeDefault from "native" /* 575 */;
 import _modDef4451 from "module_4451" /* 4451 */;
-import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19424 */;
+import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19429 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -31,13 +31,13 @@ export default function ConjureAppBuildProgressNotice(projectId) {
   let items;
   projectId = projectId.projectId;
   const tmp = closure_7();
-  let obj = projectId(19424);
+  let obj = projectId(19429);
   const conjureAppBuildProgress = obj.useConjureAppBuildProgress(projectId);
   if (null == conjureAppBuildProgress) {
     return null;
   } else {
     let tmp6;
-    const tmp2Result = projectId(19424);
+    const tmp2Result = projectId(19429);
     const result = tmp2Result.formatConjureAppBuildProgress(conjureAppBuildProgress);
     if ("publish_failed" === conjureAppBuildProgress.phase) {
       const obj2 = { type: "warning", role: "alert", message: result };

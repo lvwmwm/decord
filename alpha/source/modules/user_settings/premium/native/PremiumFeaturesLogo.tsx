@@ -1,15 +1,15 @@
-// Module ID: 10230
-// Function ID: 10231
+// Module ID: 10232
+// Function ID: 10233
 // Name: PremiumFeaturesLogo
-// Dependencies: [19, 1392, 21, 10231, 6118, 6027, 2181, 2]
+// Dependencies: [19, 1392, 21, 10233, 6118, 6027, 2181, 2]
 // Exports: default
 
-// Module 10230 (PremiumFeaturesLogo)
+// Module 10232 (PremiumFeaturesLogo)
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import PremiumUtils from "PremiumUtils" /* 2181 */;
 import AssetRegistryDefault from "AssetRegistry" /* 6118 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10231 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10233 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

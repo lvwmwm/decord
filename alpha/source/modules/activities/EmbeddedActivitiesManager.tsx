@@ -1,9 +1,9 @@
-// Module ID: 16607
-// Function ID: 16608
+// Module ID: 16609
+// Function ID: 16610
 // Name: EmbeddedActivitiesManager
-// Dependencies: [5, 2172, 5499, 5165, 502, 5162, 5515, 5214, 1390, 16511, 5161, 1071, 16510, 1288, 5232, 12418, 5724, 1259, 9990, 13273, 12435, 14359, 5874, 1272, 2160, 10053, 2128, 1109, 572, 11913, 5504, 9995, 10000, 7738, 10038, 1114, 14423, 10040, 14425, 12409, 6247, 7764, 2]
+// Dependencies: [5, 2172, 5499, 5165, 502, 5162, 5515, 5214, 1390, 16513, 5161, 1071, 16512, 1288, 5232, 12420, 5724, 1259, 9992, 13275, 12437, 14361, 5874, 1272, 2160, 10055, 2128, 1109, 572, 11915, 5504, 9997, 10002, 7738, 10040, 1114, 14425, 10042, 14427, 12411, 6247, 7764, 2]
 
-// Module 16607 (EmbeddedActivitiesManager)
+// Module 16609 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -16,13 +16,13 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5724 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
 import InteractionTypes from "InteractionTypes" /* 6247 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10053 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12418 */;
-import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12435 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 13273 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14359 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16510 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9992 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10055 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12420 */;
+import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12437 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 13275 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14361 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16512 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
@@ -31,7 +31,7 @@ import ChannelStore from "ChannelStore" /* 5162 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
 import UserStore from "UserStore" /* 1390 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16511 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16513 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import Constants from "Constants" /* 1071 */;
 import LifecycleManager from "LifecycleManager" /* 2128 */;
@@ -498,7 +498,7 @@ class EmbeddedActivitiesManager extends LifecycleManager {
               raw_thermal_state = undefined;
               application_id = 1;
               is_activity_start = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === application_id) {
             if (arg0 === 1) {

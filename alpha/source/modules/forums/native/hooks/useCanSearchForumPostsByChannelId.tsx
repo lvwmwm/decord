@@ -1,10 +1,10 @@
-// Module ID: 11901
-// Function ID: 11902
+// Module ID: 11903
+// Function ID: 11904
 // Name: useCanSearchForumPostsByChannelId
 // Dependencies: [5162, 5242, 1071, 504, 2]
 // Exports: useCanSearchForumPostsByChannelId
 
-// Module 11901 (useCanSearchForumPostsByChannelId)
+// Module 11903 (useCanSearchForumPostsByChannelId)
 import Constants from "Constants" /* 1071 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;

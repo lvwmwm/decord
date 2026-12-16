@@ -1,13 +1,13 @@
-// Module ID: 19373
-// Function ID: 19374
+// Module ID: 19378
+// Function ID: 19379
 // Name: useMediaKeyboardConfig
-// Dependencies: [19, 1631, 1071, 8530, 13359, 7845, 12428, 11571, 2124, 2]
+// Dependencies: [19, 1631, 1071, 8530, 13361, 7845, 12430, 11573, 2124, 2]
 // Exports: default
 
-// Module 19373 (useMediaKeyboardConfig)
+// Module 19378 (useMediaKeyboardConfig)
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1631 */;
 import Server from "Server" /* 2124 */;
-import useUploadDisabledDefault from "useUploadDisabled" /* 13359 */;
+import useUploadDisabledDefault from "useUploadDisabled" /* 13361 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -47,10 +47,10 @@ export default function useMediaKeyboardConfig(arg0) {
   if (canStartThread) {
     canStartThread = !tmp;
   }
-  const tmp2Result3 = context(12428);
+  const tmp2Result3 = context(12430);
   const tmp8 = tmp2Result3.useIsAppLauncherEnabled(channel.id) && !tmp;
   MediaKeyboardTarget = tmp8;
-  const tmp2Result4 = context(11571);
+  const tmp2Result4 = context(11573);
   mediaKeyboardDraftType = tmp2Result4.getMediaKeyboardDraftType(context.target);
   let items = [context, tmp4, tmp5, mediaKeyboardDraftType, canStartThread, tmp8];
   return canStartThread.useMemo(function() {

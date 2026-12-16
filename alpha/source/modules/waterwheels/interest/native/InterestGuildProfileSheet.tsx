@@ -1,10 +1,10 @@
-// Module ID: 18702
-// Function ID: 18703
+// Module ID: 18691
+// Function ID: 18692
 // Name: InterestGuildProfileSheet
-// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 6120, 5822, 8802, 1501, 1635, 18703, 671, 9461, 18704, 18705, 7723, 5858, 7066, 7728, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 6120, 5822, 8802, 1501, 1635, 18692, 671, 9463, 18693, 18694, 7723, 5858, 7066, 7728, 2]
 // Exports: default
 
-// Module 18702 (InterestGuildProfileSheet)
+// Module 18691 (InterestGuildProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -16,8 +16,8 @@ import useThemeDefault from "useTheme" /* 6120 */;
 import BottomSheetModal from "BottomSheetModal" /* 7066 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7728 */;
-import InterestGuildProfileBannerDefault from "InterestGuildProfileBanner" /* 18704 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18705 */;
+import InterestGuildProfileBannerDefault from "InterestGuildProfileBanner" /* 18693 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18694 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -27,7 +27,7 @@ import size from "module_2" /* 2 */;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const GuildProfileSheetBodyDefault = tmp(9461);
+const GuildProfileSheetBodyDefault = tmp(9463);
 const View = react_native.View;
 const VerticalGradient = Constants.VerticalGradient;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -84,8 +84,8 @@ export default function InterestGuildProfileSheet(guildId) {
   [tmp9, c10] = _slicedToArray(react.useState(0), 2);
   let obj5 = { windowHeight: height, contentHeight: tmp7, footerHeight: sum, safeAreaBottom: bottom };
   const tmp8 = _slicedToArray(react.useState(0), 2);
-  const getInterestGuildProfileSheetLayout = guildId(18703).getInterestGuildProfileSheetLayout;
-  guildId(18703);
+  const getInterestGuildProfileSheetLayout = guildId(18692).getInterestGuildProfileSheetLayout;
+  guildId(18692);
   if (sum <= 0) {
     sum = nativeDefault.space.PX_48 + nativeDefault.space.PX_32;
   }

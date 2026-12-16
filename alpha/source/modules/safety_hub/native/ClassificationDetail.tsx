@@ -1,10 +1,10 @@
-// Module ID: 12705
-// Function ID: 12706
+// Module ID: 12707
+// Function ID: 12708
 // Name: ClassificationDetail
-// Dependencies: [19, 17, 2197, 8144, 8118, 1071, 21, 5310, 575, 5831, 8119, 1114, 504, 3769, 12706, 6019, 10972, 6927, 5845, 12707, 12709, 1259, 12710, 6067, 6072, 12711, 7695, 12716, 8117, 2]
+// Dependencies: [19, 17, 2197, 8144, 8118, 1071, 21, 5310, 575, 5831, 8119, 1114, 504, 3769, 12708, 6019, 10974, 6927, 5845, 12709, 12711, 1259, 12712, 6067, 6072, 12713, 7695, 12718, 8117, 2]
 // Exports: default
 
-// Module 12705 (ClassificationDetail)
+// Module 12707 (ClassificationDetail)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -17,9 +17,9 @@ import MonitoringAgentDefault from "MonitoringAgent" /* 6067 */;
 import MetricEvents from "MetricEvents" /* 6072 */;
 import TableRow2 from "TableRow" /* 6927 */;
 import SafetyHubModels from "SafetyHubModels" /* 8119 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12706 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12710 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12711 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12708 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12712 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12713 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
@@ -287,7 +287,7 @@ function ClassificationPolicyCard(policyExplainerLink) {
   const obj3 = { style: tmp.classificationPolicyCardIcon, children: closure_13(ShieldIcon, obj4) };
   obj4 = { size: "sm", color: nativeDefault.colors.TEXT_LINK };
   tmp2 = TouchableHitBoxDefault;
-  ShieldIcon = policyExplainerLink(10972).ShieldIcon;
+  ShieldIcon = policyExplainerLink(10974).ShieldIcon;
   items = [closure_13(closure_4, obj3), ];
   const obj5 = { style: tmp.classificationPolicyCardContent, children: closure_13(Text, obj6) };
   obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.format(policyExplainerLink(1114).t.zxUdpj, { classificationDescription: classificationTypeText }) };

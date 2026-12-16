@@ -1,10 +1,10 @@
-// Module ID: 13279
-// Function ID: 13280
+// Module ID: 13281
+// Function ID: 13282
 // Name: BioMarkupUtils
 // Dependencies: [6798, 6799, 5866, 1458, 6921, 6794, 2075, 12, 2]
 // Exports: getOrParseBioAST, parseBioReact, parseBioReactWithCachedAST
 
-// Module 13279 (BioMarkupUtils)
+// Module 13281 (BioMarkupUtils)
 import LRUCacheDefault from "LRUCache" /* 1458 */;
 import _modDef2075 from "module_2075" /* 2075 */;
 import MarkupReactRulesDefault from "MarkupReactRules" /* 5866 */;

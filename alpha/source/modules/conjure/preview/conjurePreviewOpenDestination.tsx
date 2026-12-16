@@ -1,11 +1,11 @@
-// Module ID: 19332
-// Function ID: 19333
+// Module ID: 19337
+// Function ID: 19338
 // Name: conjurePreviewOpenDestination
-// Dependencies: [19, 5162, 5242, 5252, 1390, 7897, 1071, 5927, 19333, 13990, 5491, 5502, 504, 2]
+// Dependencies: [19, 5162, 5242, 5252, 1390, 7897, 1071, 5927, 19338, 13992, 5491, 5502, 504, 2]
 // Exports: useConjurePreviewOpenDestination
 
-// Module 19332 (conjurePreviewOpenDestination)
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19333 */;
+// Module 19337 (conjurePreviewOpenDestination)
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19338 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -23,7 +23,7 @@ let c9;
 ({ ChannelTypes: c9, Permissions: c10 } = Constants);
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewOpenDestination.tsx");
 
-export function useConjurePreviewOpenDestination(stateFromStores, memo3) {
+export function useConjurePreviewOpenDestination(stateFromStores, memo2) {
   let application_id;
   let tmp = application_id;
   let tmp2 = require("useIsConjureProjectLive")(stateFromStores);
@@ -47,14 +47,14 @@ export function useConjurePreviewOpenDestination(stateFromStores, memo3) {
     id = null;
   }
   let mode;
-  if (memo3 != null) {
-    mode = memo3.mode;
+  if (memo2 != null) {
+    mode = memo2.mode;
   }
   let tmp8 = null;
   if ("frame" === mode) {
     tmp8 = null;
-    if (memo3.surface === tmp3(tmp[11]).EmbeddedSurfaceType.APP_CHANNEL) {
-      tmp8 = memo3;
+    if (memo2.surface === tmp3(tmp[11]).EmbeddedSurfaceType.APP_CHANNEL) {
+      tmp8 = memo2;
     }
   }
   let closure_4 = tmp9;
@@ -165,8 +165,8 @@ export function useConjurePreviewOpenDestination(stateFromStores, memo3) {
     return null;
   }, items1);
   let mode1;
-  if (memo3 != null) {
-    mode1 = memo3.mode;
+  if (memo2 != null) {
+    mode1 = memo2.mode;
   }
   closure_8 = tmp14;
   const items2 = [tmp2, "widget" === mode1, result, stateFromStores];

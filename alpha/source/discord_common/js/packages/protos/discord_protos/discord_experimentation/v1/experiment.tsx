@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8;
+let internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7;
 
 let tmp;
 let tmp2;
@@ -546,7 +546,7 @@ class Experiment$Type extends MessageType {
     }
     if (id.experimentSizeLimitOverride) {
       const Int32Value2 = wrappers.Int32Value;
-      internalBinaryWrite8 = Int32Value2.internalBinaryWrite;
+      const internalBinaryWrite8 = Int32Value2.internalBinaryWrite;
       const experimentSizeLimitOverride = id.experimentSizeLimitOverride;
       const tagResult24 = tag.tag(53, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite8Result = internalBinaryWrite8(experimentSizeLimitOverride, tagResult24.fork(), writeUnknownFields);

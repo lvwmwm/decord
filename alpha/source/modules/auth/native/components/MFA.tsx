@@ -1,10 +1,10 @@
-// Module ID: 18363
-// Function ID: 18364
+// Module ID: 18367
+// Function ID: 18368
 // Name: components/MFA
-// Dependencies: [19, 502, 21, 12, 1507, 7395, 504, 5979, 17963, 1362, 575, 2]
+// Dependencies: [19, 502, 21, 12, 1507, 7395, 504, 5979, 17966, 1362, 575, 2]
 // Exports: default
 
-// Module 18363 (components/MFA)
+// Module 18367 (components/MFA)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5979 */;
@@ -61,7 +61,7 @@ export default function ConnectedMFA() {
   }, items2);
   const obj3 = { mfaChallenge: stateFromStores, finish: callback, handleOnClose: callback1, ignoreKeyboard: inContainer, containerStyle: tmp9, headerStatusBarHeight: num, headerLeftContainerStyle: tmp10, headerRightContainerStyle: tmp12 };
   tmp9 = undefined;
-  const MFAModal = tmp(17963).MFAModal;
+  const MFAModal = tmp(17966).MFAModal;
   const tmp8 = jsx;
   if (inContainer) {
     tmp9 = closure_7;

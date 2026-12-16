@@ -1,18 +1,18 @@
-// Module ID: 18401
-// Function ID: 18402
+// Module ID: 18405
+// Function ID: 18406
 // Name: useMainTabsPanelsGesture
-// Dependencies: [19, 11956, 1382, 18402, 11957, 1635, 1501, 1660, 1713, 5857, 6766, 5842, 18403, 7094, 2]
+// Dependencies: [19, 11958, 1382, 18406, 11959, 1635, 1501, 1660, 1713, 5857, 6766, 5842, 18407, 7094, 2]
 // Exports: default
 
-// Module 18401 (useMainTabsPanelsGesture)
+// Module 18405 (useMainTabsPanelsGesture)
 import _mod1713 from "module_1713" /* 1713 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import timingPresets from "timingPresets" /* 6766 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11956 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11958 */;
 import react from "react" /* 19 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
-import PanelsConfig from "PanelsConfig" /* 18402 */;
+import PanelsConfig from "PanelsConfig" /* 18406 */;
 import size from "module_2" /* 2 */;
 
 let set;

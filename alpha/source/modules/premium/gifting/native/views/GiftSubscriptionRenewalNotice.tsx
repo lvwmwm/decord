@@ -1,10 +1,10 @@
-// Module ID: 11941
-// Function ID: 11942
+// Module ID: 11943
+// Function ID: 11944
 // Name: GiftSubscriptionRenewalNotice
 // Dependencies: [19, 1392, 21, 1114, 2953, 5831, 2]
 // Exports: GiftSubscriptionRenewalNotice
 
-// Module 11941 (GiftSubscriptionRenewalNotice)
+// Module 11943 (GiftSubscriptionRenewalNotice)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;

@@ -1,9 +1,9 @@
-// Module ID: 20912
-// Function ID: 20913
+// Module ID: 20917
+// Function ID: 20918
 // Name: GuildSettingsModalRolesActionCreators
 // Dependencies: [5, 1071, 1288, 8108, 572, 2]
 
-// Module 20912 (GuildSettingsModalRolesActionCreators)
+// Module 20917 (GuildSettingsModalRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -64,7 +64,7 @@ let obj = function _updateGuildRole() {
             value = undefined;
             c4 = 1;
             hoist = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

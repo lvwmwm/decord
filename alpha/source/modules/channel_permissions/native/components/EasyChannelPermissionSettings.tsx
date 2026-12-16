@@ -1,23 +1,23 @@
-// Module ID: 19946
-// Function ID: 19947
+// Module ID: 19951
+// Function ID: 19952
 // Name: EasyChannelPermissionSettings
-// Dependencies: [32, 5, 19, 17, 19947, 5162, 5223, 5217, 5174, 5242, 5252, 1390, 8084, 1071, 21, 5310, 575, 1507, 12331, 504, 9282, 9283, 9284, 1114, 5927, 5738, 9311, 5247, 5830, 7018, 7782, 8175, 6927, 12069, 12329, 6961, 5690, 9363, 9364, 19948, 19950, 2]
+// Dependencies: [32, 5, 19, 17, 19952, 5162, 5223, 5217, 5174, 5242, 5252, 1390, 8084, 1071, 21, 5310, 575, 1507, 12333, 504, 9284, 9285, 9286, 1114, 5927, 5738, 9313, 5247, 5830, 7018, 7782, 8175, 6927, 12071, 12331, 6961, 5690, 9365, 9366, 19953, 19955, 2]
 // Exports: default
 
-// Module 19946 (EasyChannelPermissionSettings)
+// Module 19951 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8084 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9282 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9283 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9311 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12329 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9284 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9285 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9313 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12331 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19947 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19952 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import GuildRoleStore from "GuildRoleStore" /* 5217 */;

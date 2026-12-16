@@ -1,14 +1,14 @@
-// Module ID: 19912
-// Function ID: 19913
+// Module ID: 19917
+// Function ID: 19918
 // Name: useProfileCoachmarkPosition
-// Dependencies: [32, 19, 575, 1501, 1635, 9709, 2]
+// Dependencies: [32, 19, 575, 1501, 1635, 9711, 2]
 // Exports: default
 
-// Module 19912 (useProfileCoachmarkPosition)
+// Module 19917 (useProfileCoachmarkPosition)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9709 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9711 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

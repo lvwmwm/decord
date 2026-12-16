@@ -1,10 +1,10 @@
-// Module ID: 19092
-// Function ID: 19093
+// Module ID: 19097
+// Function ID: 19098
 // Name: useReplyActions
-// Dependencies: [5, 19, 5162, 8354, 1390, 1393, 5315, 504, 8777, 10065, 8089, 19093, 5365, 8725, 6133, 19091, 5740, 6022, 1114, 17057, 9074, 11629, 8533, 19093, 2126, 2]
+// Dependencies: [5, 19, 5162, 8354, 1390, 1393, 5315, 504, 8777, 10067, 8089, 19098, 5365, 8725, 6133, 19096, 5740, 6022, 1114, 17060, 9074, 11631, 8533, 19098, 2126, 2]
 // Exports: useReplyActions
 
-// Module 19092 (useReplyActions)
+// Module 19097 (useReplyActions)
 import EmojiConstants from "EmojiConstants" /* 1393 */;
 import asyncRequire from "asyncRequire" /* 2126 */;
 import MessageConstants from "MessageConstants" /* 5315 */;
@@ -12,7 +12,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740
 import DraftStore from "DraftStore" /* 8354 */;
 import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8777 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9074 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11629 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11631 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -255,7 +255,7 @@ export function useReplyActions(content) {
             obj2.feedItemActioned(obj3);
             const obj5 = { content, author: tmp, sendMessage, onPressEmoji: callback1 };
             const obj4 = ActionSheetActionCreatorsDefault;
-            obj4.openLazy(asyncRequire(19093, tmp10.paths), "ReactActionSheet", obj5);
+            obj4.openLazy(asyncRequire(19098, tmp10.paths), "ReactActionSheet", obj5);
           }
         }, items6),
       openEmojiPicker: callback2

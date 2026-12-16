@@ -1,10 +1,10 @@
-// Module ID: 19328
-// Function ID: 19329
+// Module ID: 19272
+// Function ID: 19273
 // Name: useConjureProjects
 // Dependencies: [32, 19, 2172, 7923, 5241, 5174, 5242, 5342, 7877, 5489, 5696, 5492, 504, 1454, 7807, 2]
 // Exports: useConjureEligibleGuilds, useConjureForMeGuildId, useConjureProjects
 
-// Module 19328 (useConjureProjects)
+// Module 19272 (useConjureProjects)
 import ConjureUtils from "ConjureUtils" /* 7807 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

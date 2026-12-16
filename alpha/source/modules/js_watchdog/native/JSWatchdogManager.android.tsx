@@ -1,13 +1,13 @@
-// Module ID: 20578
-// Function ID: 20579
+// Module ID: 20583
+// Function ID: 20584
 // Name: JSWatchdogManager
-// Dependencies: [5, 1071, 3, 1088, 7690, 20579, 1245, 1259, 9836, 9822, 6142, 2]
+// Dependencies: [5, 1071, 3, 1088, 7690, 20584, 1245, 1259, 9838, 9824, 6142, 2]
 
-// Module 20578 (JSWatchdogManager)
+// Module 20583 (JSWatchdogManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9836 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9838 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;

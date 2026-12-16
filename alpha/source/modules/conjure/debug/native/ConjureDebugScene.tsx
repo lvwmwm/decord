@@ -1,10 +1,10 @@
-// Module ID: 19654
-// Function ID: 19655
+// Module ID: 19659
+// Function ID: 19660
 // Name: ConjureDebugScene
-// Dependencies: [32, 19, 17, 7934, 7935, 21, 5310, 575, 1114, 4451, 1507, 1635, 19307, 9363, 504, 7955, 19191, 19655, 7771, 19669, 6022, 6040, 19668, 9364, 19670, 19676, 19679, 2]
+// Dependencies: [32, 19, 17, 7934, 7935, 21, 5310, 575, 1114, 4451, 1507, 1635, 19250, 9365, 504, 7955, 19196, 19660, 7771, 19674, 6022, 6040, 19673, 9366, 19675, 19681, 19684, 2]
 // Exports: default
 
-// Module 19654 (ConjureDebugScene)
+// Module 19659 (ConjureDebugScene)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
@@ -12,8 +12,8 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import CopyIcon from "CopyIcon" /* 6040 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import conjureDebugConnection from "conjureDebugConnection" /* 7955 */;
-import conjureTraceRequests2 from "conjureTraceRequests" /* 19191 */;
-import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19669 */;
+import conjureTraceRequests2 from "conjureTraceRequests" /* 19196 */;
+import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19674 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -132,7 +132,7 @@ export default function ConjureDebugScene(projectId) {
       const tmp4 = projectId;
       if (null != result) {
         setActiveIndex(memo.indexOf("trace"), false);
-        const tmp2Result = tmp2(19655);
+        const tmp2Result = tmp2(19660);
         tmp2Result.openPerfTrace(tmp4, result);
       }
     }

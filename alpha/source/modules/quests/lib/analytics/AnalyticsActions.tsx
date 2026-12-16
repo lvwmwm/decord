@@ -1,23 +1,23 @@
-// Module ID: 9818
-// Function ID: 9819
+// Module ID: 9820
+// Function ID: 9821
 // Name: AnalyticsActions
-// Dependencies: [5, 9819, 1364, 9779, 1071, 6142, 9821, 9823, 9824, 9826, 9829, 6183, 5690, 1259, 9830, 9835, 1382, 1272, 9917, 6179, 2]
+// Dependencies: [5, 9821, 1364, 9781, 1071, 6142, 9823, 9825, 9826, 9828, 9831, 6183, 5690, 1259, 9832, 9837, 1382, 1272, 9919, 6179, 2]
 // Exports: createAppStoreOverlayCarouselScrollTracker, getAdSessionProperties, getAppStoreOverlayStoreAppIds, trackAdContentAppStoreOverlayEvent, trackAdContentClicked, trackAdContentQuestBarOrDockModeChange, trackAdContentRenderingFailure, trackAppStoreOverlayCarouselScroll, trackAppStoreOverlayEvent, trackBountyCarouselEmptyStateViewed, trackBountyVerticalScroll, trackQuestContentClicked, trackQuestContentQuestBarOrDockModeChange, trackQuestContentRenderingFailure, trackQuestEmbedFallbackViewed, trackQuestHomeCarouselScroll, trackQuestHomeOrbShopCarouselScroll, trackQuestHomeOrbShopCarouselViewed, trackQuestHomeSearchClosed, trackQuestHomeSearchEntered, trackQuestHomeSearchQuerySubmitted
 
-// Module 9818 (AnalyticsActions)
+// Module 9820 (AnalyticsActions)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import QuestTypes from "QuestTypes" /* 6179 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9821 */;
-import QuestDataUtils from "QuestDataUtils" /* 9823 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9824 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9823 */;
+import QuestDataUtils from "QuestDataUtils" /* 9825 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9826 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9828 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9819 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9821 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
-import QuestStore from "QuestStore" /* 9779 */;
+import QuestStore from "QuestStore" /* 9781 */;
 import size from "module_2" /* 2 */;
 
 let _null, _null2, _null3;
@@ -246,7 +246,7 @@ let obj = function _getCommonClickEventProperties() {
             closure_7 = undefined;
             impression_id = 1;
             c5 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === impression_id) {
           if (arg0 === 1) {

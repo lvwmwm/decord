@@ -1,10 +1,10 @@
-// Module ID: 10056
-// Function ID: 10057
+// Module ID: 10058
+// Function ID: 10059
 // Name: ApplicationCommandBuiltIns
-// Dependencies: [5, 5162, 5242, 1390, 6800, 1071, 10057, 5225, 5315, 8388, 1114, 10058, 2124, 5138, 10060, 10061, 7845, 10062, 1092, 10064, 6133, 8725, 6705, 5365, 1088, 12654, 2176, 8089, 38, 7805, 14358, 2]
+// Dependencies: [5, 5162, 5242, 1390, 6800, 1071, 10059, 5225, 5315, 8388, 1114, 10060, 2124, 5138, 10062, 10063, 7845, 10064, 1092, 10066, 6133, 8725, 6705, 5365, 1088, 12656, 2176, 8089, 38, 7805, 14360, 2]
 // Exports: getBuiltInCommands
 
-// Module 10056 (ApplicationCommandBuiltIns)
+// Module 10058 (ApplicationCommandBuiltIns)
 import Server from "Server" /* 2124 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5225 */;
@@ -14,14 +14,14 @@ import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */
 import DiceRollActionCreators from "DiceRollActionCreators" /* 7805 */;
 import ThreadHooks from "ThreadHooks" /* 7845 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10058 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10060 */;
+import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10060 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10062 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
-import DiceRollConstants from "DiceRollConstants" /* 10057 */;
+import DiceRollConstants from "DiceRollConstants" /* 10059 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -615,7 +615,7 @@ let closure_14 = _asyncToGenerator(async (arg0, arg1) => {
             id = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {

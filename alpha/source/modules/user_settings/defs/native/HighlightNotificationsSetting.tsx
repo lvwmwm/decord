@@ -1,18 +1,18 @@
-// Module ID: 17790
-// Function ID: 17791
+// Module ID: 17793
+// Function ID: 17794
 // Name: HighlightNotificationsSetting
-// Dependencies: [5174, 8561, 1071, 504, 11960, 1114, 17791, 3349, 17770, 2]
+// Dependencies: [5174, 8561, 1071, 504, 11962, 1114, 17794, 3349, 17773, 2]
 // Exports: useHighlightNotifications
 
-// Module 17790 (HighlightNotificationsSetting)
+// Module 17793 (HighlightNotificationsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3349 from "module_3349" /* 3349 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17770 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17773 */;
 import GuildStore from "GuildStore" /* 5174 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11960 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

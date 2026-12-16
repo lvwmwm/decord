@@ -1,9 +1,9 @@
-// Module ID: 15579
-// Function ID: 15580
+// Module ID: 15581
+// Function ID: 15582
 // Name: AILoaderConstants
 // Dependencies: [2]
 
-// Module 15579 (AILoaderConstants)
+// Module 15581 (AILoaderConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/visual-identities/ai/AILoader/AILoaderConstants.tsx");

@@ -1,9 +1,9 @@
-// Module ID: 17181
-// Function ID: 17182
+// Module ID: 17184
+// Function ID: 17185
 // Name: OrbsArcadeExperiment
 // Dependencies: [1454, 2]
 
-// Module 17181 (OrbsArcadeExperiment)
+// Module 17184 (OrbsArcadeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

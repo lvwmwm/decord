@@ -1,10 +1,10 @@
-// Module ID: 19285
-// Function ID: 19286
+// Module ID: 19248
+// Function ID: 19249
 // Name: ConjureStreamReveal
 // Dependencies: [2]
 // Exports: nextRevealLength, reconcileRevealedLength, safeRevealBoundary, wholeCharacterBoundary
 
-// Module 19285 (ConjureStreamReveal)
+// Module 19248 (ConjureStreamReveal)
 import size from "module_2" /* 2 */;
 
 function splitsCharacter(target, sum) {

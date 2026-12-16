@@ -1,13 +1,13 @@
-// Module ID: 18048
-// Function ID: 18049
+// Module ID: 18051
+// Function ID: 18052
 // Name: PhoenixEntrypoint
-// Dependencies: [17005, 18049, 18047, 2]
+// Dependencies: [17008, 18052, 18050, 2]
 // Exports: useIsPhoenixEntrypointVisible
 
-// Module 18048 (PhoenixEntrypoint)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 17005 */;
-import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 18047 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 18049 */;
+// Module 18051 (PhoenixEntrypoint)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 17008 */;
+import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 18050 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 18052 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixEntrypoint.tsx");

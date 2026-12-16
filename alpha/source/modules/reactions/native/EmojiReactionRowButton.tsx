@@ -1,10 +1,10 @@
-// Module ID: 12260
-// Function ID: 12261
+// Module ID: 12262
+// Function ID: 12263
 // Name: EmojiReactionRowButton
-// Dependencies: [19, 17, 1393, 21, 5310, 575, 5317, 6936, 1114, 9605, 7703, 1417, 5259, 2]
+// Dependencies: [19, 17, 1393, 21, 5310, 575, 5317, 6936, 1114, 9607, 7703, 1417, 5259, 2]
 // Exports: EmojiPickerRowButton, EmojiReactionRowButton, getEmojiKey
 
-// Module 12260 (EmojiReactionRowButton)
+// Module 12262 (EmojiReactionRowButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -51,7 +51,7 @@ export function EmojiPickerRowButton(iconSize) {
   const PressableOpacity = tmp2(6936).PressableOpacity;
   const intl = tmp2(1114).intl;
   const items = [tmp.emojiContainer, styles];
-  const ReactionIcon = tmp2(9605).ReactionIcon;
+  const ReactionIcon = tmp2(9607).ReactionIcon;
   if (str == null) {
     str = "md";
   }

@@ -1,10 +1,10 @@
-// Module ID: 18238
-// Function ID: 18239
+// Module ID: 18242
+// Function ID: 18243
 // Name: PinotMemberSetting
-// Dependencies: [17, 1071, 8561, 21, 5310, 575, 11960, 1114, 3737, 9308, 11884, 2196, 5831, 8175, 2]
+// Dependencies: [17, 1071, 8561, 21, 5310, 575, 11962, 1114, 3737, 9310, 11886, 2196, 5831, 8175, 2]
 // Exports: usePinotDataPrivacySections
 
-// Module 18238 (PinotMemberSetting)
+// Module 18242 (PinotMemberSetting)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,11 +13,11 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
 import _modDef3737 from "module_3737" /* 3737 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import PinotExperiment from "PinotExperiment" /* 9308 */;
-import PinotMemberSettingState from "PinotMemberSettingState" /* 11884 */;
+import PinotExperiment from "PinotExperiment" /* 9310 */;
+import PinotMemberSettingState from "PinotMemberSettingState" /* 11886 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

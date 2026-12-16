@@ -1,10 +1,10 @@
-// Module ID: 16892
-// Function ID: 16893
+// Module ID: 16895
+// Function ID: 16896
 // Name: useSafetyHubFetchError
 // Dependencies: [8144, 504, 2]
 // Exports: useSafetyHubFetchError
 
-// Module 16892 (useSafetyHubFetchError)
+// Module 16895 (useSafetyHubFetchError)
 import get_initialized from "get initialized" /* 504 */;
 import SafetyHubStore from "SafetyHubStore" /* 8144 */;
 import size from "module_2" /* 2 */;

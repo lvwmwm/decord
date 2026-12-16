@@ -1,9 +1,9 @@
-// Module ID: 19850
-// Function ID: 19851
+// Module ID: 19855
+// Function ID: 19856
 // Name: AccountSwitcherRail
-// Dependencies: [19, 17, 1409, 5366, 1390, 13509, 15462, 13510, 1071, 21, 575, 5310, 5371, 5365, 1114, 6027, 1417, 7706, 6044, 1635, 5822, 15463, 504, 18863, 1259, 7764, 13513, 6030, 10827, 10129, 2]
+// Dependencies: [19, 17, 1409, 5366, 1390, 13511, 15464, 13512, 1071, 21, 575, 5310, 5371, 5365, 1114, 6027, 1417, 7706, 6044, 1635, 5822, 15465, 504, 18868, 1259, 7764, 13515, 6030, 10829, 10131, 2]
 
-// Module 19850 (AccountSwitcherRail)
+// Module 19855 (AccountSwitcherRail)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -11,17 +11,17 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import SettingsIcon2 from "SettingsIcon" /* 10827 */;
-import MultiAccountStore2 from "MultiAccountStore" /* 13509 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13513 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18863 */;
+import SettingsIcon2 from "SettingsIcon" /* 10829 */;
+import MultiAccountStore2 from "MultiAccountStore" /* 13511 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13515 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18868 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1409 */;
 import StreamerModeStore from "StreamerModeStore" /* 5366 */;
 import UserStore from "UserStore" /* 1390 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15462 */;
-import Constants_mod from "Constants" /* 13510 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15464 */;
+import Constants_mod from "Constants" /* 13512 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

@@ -17,7 +17,7 @@ import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, body, closure_8, closure_9, payment_gateway, shouldTriggerOffer;
+let _require, c7, closure_11, closure_5, closure_9, payment_gateway, shouldTriggerOffer;
 
 let c10;
 let c9;
@@ -42,15 +42,15 @@ let obj = function _fetchUserOffer() {
     let closure_2 = arg2;
     let retries = arg3;
     let closure_4 = arg4;
-    let c12 = 0;
     let c13 = 0;
-    let c11 = 0;
+    let c14 = 0;
+    let c12 = 0;
     const iter = (async function(arg0, value) {
       let fromServer1;
       let obj16;
-      let tmp61;
-      if (c13 === 2) {
-        c13 = 3;
+      let tmp64;
+      if (c14 === 2) {
+        c14 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -68,17 +68,17 @@ let obj = function _fetchUserOffer() {
           let obj11;
           let available_nudge;
           let error;
-          c13 = 2;
-          if (0 === c12) {
+          c14 = 2;
+          if (0 === c13) {
             if (arg0 === 1) {
-              c13 = 3;
+              c14 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c13 = 3;
+              c14 = 3;
               return { value, done: true };
             } else {
-              closure_9 = tmp;
-              closure_8 = tmp4;
+              user_discount_offer = tmp;
+              closure_9 = tmp4;
               obj5 = undefined;
               retries = undefined;
               closure_4 = undefined;
@@ -93,86 +93,91 @@ let obj = function _fetchUserOffer() {
               offerId = undefined;
               payment_gateway = undefined;
               obj11 = undefined;
-              closure_8 = undefined;
+              shouldTriggerOffer = undefined;
               closure_9 = undefined;
               user_discount_offer = undefined;
               available_nudge = undefined;
               error = undefined;
-              c12 = 1;
               c13 = 1;
-              return { value: "format", done: true };
+              c14 = 1;
+              return { value: "format", done: 1 };
             }
-          } else if (1 === c12) {
+          } else if (1 === c13) {
             if (arg0 === 1) {
-              c13 = 3;
+              c14 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c13 = 3;
+              c14 = 3;
               return { value, done: true };
             } else {
-              const tmp130 = flag;
-              if (tmp130) {
-                const obj8 = closure_137_1(closure_137_2[7]);
+              const tmp131 = flag;
+              if (tmp131) {
+                const obj8 = closure_138_1(closure_138_2[7]);
                 obj8.dispatch({ type: "BILLING_USER_OFFER_FETCH_START" });
-                c11 = 1;
+                c12 = 1;
                 if (null != call_location) {
                   const obj10 = { call_location };
-                  const obj9 = closure_137_1(closure_137_2[8]);
-                  obj9.track(closure_137_8.FETCH_USER_OFFER_STARTED, obj10);
+                  const obj9 = closure_138_1(closure_138_2[8]);
+                  obj9.track(closure_138_8.FETCH_USER_OFFER_STARTED, obj10);
                 }
                 offerId = obj5.offerId;
-                payment_gateway = closure_137_11();
+                payment_gateway = closure_138_11();
                 if (null == payment_gateway) {
                   if (null == offerId) {
                     obj11 = { allow_triggers: false };
                   }
-                  const HTTP = closure_137_0(closure_137_2[9]).HTTP;
-                  const request = { url: closure_137_9.USER_OFFER, body: obj11, rejectWithError: true, retries };
+                  const HTTP = closure_138_0(closure_138_2[9]).HTTP;
+                  const request = { url: closure_138_9.USER_OFFER, body: obj11, rejectWithError: true, retries };
                   retries = undefined;
                   const post = HTTP.post;
                   if (null != retries) {
                     retries = retries.retries;
                   }
-                  c12 = 3;
-                  c13 = 1;
+                  c13 = 3;
+                  c14 = 1;
                   const obj12 = { value: post(request), done: false };
                   return obj12;
                 }
                 obj11 = { payment_gateway, offer_id: offerId, allow_triggers: false };
                 const obj13 = { payment_gateway, offer_id: offerId, allow_triggers: false };
               } else {
-                c13 = 3;
+                c14 = 3;
                 return { value: false, done: true };
               }
             }
-          } else if (2 === c12) {
-            c11 = 0;
-            const obj7 = closure_137_1(closure_137_2[7]);
+          } else if (2 === c13) {
+            c12 = 0;
+            const obj7 = closure_138_1(closure_138_2[7]);
             obj7.dispatch({ type: "BILLING_USER_OFFER_FETCH_FAIL" });
-            c13 = 3;
+            c14 = 3;
             return { value: false, done: true };
           } else if (arg0 === 1) {
-            c13 = 3;
+            c14 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c11 = 0;
-            c13 = 3;
+            c12 = 0;
+            c14 = 3;
             return { value, done: true };
           } else {
-            closure_8 = value;
-            const user_trial_offer = closure_8.body.user_trial_offer;
-            c5 = user_trial_offer;
-            if (user_trial_offer == null) {
-              c5 = null;
+            const body = value.body;
+            closure_5 = body;
+            if (body == null) {
+              closure_5 = {};
             }
-            closure_9 = c5;
-            user_discount_offer = closure_8.body.user_discount_offer;
-            let c6 = user_discount_offer;
-            if (user_discount_offer == null) {
+            shouldTriggerOffer = closure_5;
+            const user_trial_offer = shouldTriggerOffer.user_trial_offer;
+            let c6 = user_trial_offer;
+            if (user_trial_offer == null) {
               c6 = null;
             }
-            user_discount_offer = c6;
-            available_nudge = closure_8.body.available_nudge;
+            closure_9 = c6;
+            user_discount_offer = shouldTriggerOffer.user_discount_offer;
+            c7 = user_discount_offer;
+            if (user_discount_offer == null) {
+              c7 = null;
+            }
+            user_discount_offer = c7;
+            available_nudge = shouldTriggerOffer.available_nudge;
             if (null != offerId) {
               if (null != user_discount_offer) {
                 if (user_discount_offer.discount_id !== offerId) {
@@ -182,8 +187,8 @@ let obj = function _fetchUserOffer() {
                   error = new Error("Returned user discount offer does not match offer ID request parameter");
                   const obj15 = { extra: obj16 };
                   obj16 = { offer_id: offerId, user_discount_offer };
-                  const captureException = closure_137_1(closure_137_2[10]).captureException;
-                  closure_137_1(closure_137_2[10]);
+                  const captureException = closure_138_1(closure_138_2[10]).captureException;
+                  closure_138_1(closure_138_2[10]);
                   const merged = Object.assign(closure_4);
                   captureException(error, obj15);
                   throw error;
@@ -192,46 +197,46 @@ let obj = function _fetchUserOffer() {
             }
             let result = null == closure_9;
             if (result) {
-              obj = closure_137_0(closure_137_2[11]);
-              result = obj.UNSAFE_isDismissibleContentDismissed(closure_137_0(closure_137_2[12]).DismissibleContent.NAGBAR_NOTICE_PREMIUM_TIER_TWO_TRIAL_ENDING);
+              obj = closure_138_0(closure_138_2[11]);
+              result = obj.UNSAFE_isDismissibleContentDismissed(closure_138_0(closure_138_2[12]).DismissibleContent.NAGBAR_NOTICE_PREMIUM_TIER_TWO_TRIAL_ENDING);
             }
             if (result) {
-              const obj2 = closure_137_0(closure_137_2[13]);
-              const result1 = obj2.removeDismissedContent(closure_137_0(closure_137_2[12]).DismissibleContent.NAGBAR_NOTICE_PREMIUM_TIER_TWO_TRIAL_ENDING);
+              const obj2 = closure_138_0(closure_138_2[13]);
+              const result1 = obj2.removeDismissedContent(closure_138_0(closure_138_2[12]).DismissibleContent.NAGBAR_NOTICE_PREMIUM_TIER_TWO_TRIAL_ENDING);
             }
             let fromServer = null;
-            const dispatch = closure_137_1(closure_137_2[7]).dispatch;
-            closure_137_1(closure_137_2[7]);
+            const dispatch = closure_138_1(closure_138_2[7]).dispatch;
+            closure_138_1(closure_138_2[7]);
             if (null != closure_9) {
-              fromServer = closure_137_5.createFromServer(closure_9);
+              fromServer = closure_138_5.createFromServer(closure_9);
             }
-            const obj17 = { type: "BILLING_USER_OFFER_FETCH_SUCCESS", userTrialOffer: fromServer, userDiscountOffer: fromServer1, shouldTriggerOffer, offerCreated: true === closure_8.body.offer_created, availableNudge: tmp61 };
+            const obj17 = { type: "BILLING_USER_OFFER_FETCH_SUCCESS", userTrialOffer: fromServer, userDiscountOffer: fromServer1, shouldTriggerOffer, offerCreated: true === shouldTriggerOffer.offer_created, availableNudge: tmp64 };
             fromServer1 = null;
             if (null != user_discount_offer) {
-              fromServer1 = closure_137_4.createFromServer(user_discount_offer);
+              fromServer1 = closure_138_4.createFromServer(user_discount_offer);
             }
-            const should_trigger_offer = closure_8.body.should_trigger_offer;
+            const should_trigger_offer = shouldTriggerOffer.should_trigger_offer;
             shouldTriggerOffer = should_trigger_offer;
             if (should_trigger_offer == null) {
               shouldTriggerOffer = null;
             }
-            if (available_nudge === closure_137_7.LARGE_FILE_UPLOADS) {
-              tmp61 = available_nudge;
+            if (available_nudge === closure_138_7.LARGE_FILE_UPLOADS) {
+              tmp64 = available_nudge;
             } else {
-              tmp61 = null;
+              tmp64 = null;
             }
             dispatch(obj17);
-            c11 = 0;
-            c13 = 3;
+            c12 = 0;
+            c14 = 3;
             return { value: true, done: true };
           }
-        } catch (tmp119) {
-          user_discount_offer = tmp119;
-          if (0 === c11) {
-            c13 = 3;
-            throw tmp119;
+        } catch (tmp122) {
+          closure_11 = tmp122;
+          if (0 === c12) {
+            c14 = 3;
+            throw tmp122;
           } else {
-            c12 = 2;
+            c13 = 2;
           }
         }
       }

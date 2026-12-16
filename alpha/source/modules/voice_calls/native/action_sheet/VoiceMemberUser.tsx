@@ -1,17 +1,17 @@
-// Module ID: 14788
-// Function ID: 14789
+// Module ID: 14790
+// Function ID: 14791
 // Name: VoiceMemberUser
-// Dependencies: [19, 17, 5514, 1194, 502, 8107, 5162, 5223, 2138, 5692, 1071, 21, 5310, 575, 9395, 7868, 504, 5317, 14789, 14790, 1189, 14791, 14792, 14793, 14794, 12648, 5831, 1114, 8325, 9450, 14657, 5481, 9206, 5740, 6936, 8091, 5926, 8106, 5365, 2]
+// Dependencies: [19, 17, 5514, 1194, 502, 8107, 5162, 5223, 2138, 5692, 1071, 21, 5310, 575, 9397, 7868, 504, 5317, 14791, 14792, 1189, 14793, 14794, 14795, 14796, 12650, 5831, 1114, 8325, 9452, 14659, 5481, 9208, 5740, 6936, 8091, 5926, 8106, 5365, 2]
 
-// Module 14788 (VoiceMemberUser)
+// Module 14790 (VoiceMemberUser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8091 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9450 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9208 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9452 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SoundboardStore from "SoundboardStore" /* 5514 */;
@@ -90,7 +90,7 @@ function StreamingUserRow(user) {
     let guildId;
     const obj5 = { style: tmp.streamPreview, children: tmp10(tmp17, obj6) };
     const tmp15 = closure_3;
-    tmp17 = channel(14657);
+    tmp17 = channel(14659);
     if (channel != null) {
       guildId = channel.getGuildId();
     }
@@ -235,9 +235,9 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
   ({ isActionSheet, onPress: dependencyMap } = user);
   const isSpectating = user.isSpectating;
   const merged = Object.assign(user, Object.assign({ user: 0, name: 0, channel: 0, voiceState: 0, withStream: 0, isSpectating: 0, isActionSheet: 0, onPress: 0 }));
-  const withLocalSelfMuteDeaf = user(9395).withLocalSelfMuteDeaf;
-  const tmp4 = user(9395);
-  let obj = user(9395);
+  const withLocalSelfMuteDeaf = user(9397).withLocalSelfMuteDeaf;
+  const tmp4 = user(9397);
+  let obj = user(9397);
   const result = withLocalSelfMuteDeaf(voiceState, obj.useLocalSelfMuteDeaf());
   const tmp5 = closure_15();
   const tmp6 = closure_16();
@@ -330,7 +330,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       const tmp26 = closure_13;
       const tmp27 = id;
       if (isSpectating) {
-        const obj11 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14794), style: tmp22 };
+        const obj11 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14796), style: tmp22 };
         const Icon = tmp2(1189).Icon;
         tmp23Result = tmp23(Icon, obj11);
       }
@@ -340,9 +340,9 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
         let tmp8Result;
         const tmp2Result = user(5317);
         if (tmp2Result.isThemeDark(stateFromStores1)) {
-          tmp8Result = tmp8(14789);
+          tmp8Result = tmp8(14791);
         } else {
-          tmp8Result = tmp8(14790);
+          tmp8Result = tmp8(14792);
         }
         const obj12 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: tmp8Result, style: tmp5.voiceStatusIconMargin, color: tmp22.tintColor, disableColor: localMute };
         const Icon2 = tmp2(1189).Icon;
@@ -351,7 +351,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       items4[1] = tmp23Result5;
       let tmp23Result6 = null;
       if (tmp16) {
-        const obj13 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14791), style: tmp22 };
+        const obj13 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14793), style: tmp22 };
         const Icon3 = tmp2(1189).Icon;
         tmp23Result6 = tmp23(Icon3, obj13);
       }
@@ -361,10 +361,10 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
         let obj15;
         const Icon4 = tmp2(1189).Icon;
         if (localVideoDisabled) {
-          obj15 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14792), style: tmp5.voiceStatusIconMargin, disableColor: true };
-          const obj14 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14792), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          obj15 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14794), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          const obj14 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14794), style: tmp5.voiceStatusIconMargin, disableColor: true };
         } else {
-          obj15 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14793), style: tmp22 };
+          obj15 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(14795), style: tmp22 };
         }
         tmp23Result7 = tmp23(Icon4, obj15);
       }
@@ -401,7 +401,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
   }
   if (localVideoAutoDisabled) {
     const obj21 = { style: tmp5.autoDisabledVideo, children: items7 };
-    const obj22 = { source: channel(12648), size: user(1189).Icon.Sizes.EXTRA_SMALL, disableColor: true };
+    const obj22 = { source: channel(12650), size: user(1189).Icon.Sizes.EXTRA_SMALL, disableColor: true };
     const Icon5 = tmp2(1189).Icon;
     items7 = [closure_12(Icon5, obj22), ];
     const obj23 = { variant: "body-xs/medium", color: "text-default", style: tmp5.autoDisabledVideoLabel, children: intl3.string(user(1114).t.m2Hyj0) };

@@ -1,10 +1,10 @@
-// Module ID: 19343
-// Function ID: 19344
+// Module ID: 19348
+// Function ID: 19349
 // Name: ConjurePublishSheet
-// Dependencies: [5, 32, 19, 17, 5489, 21, 5310, 575, 5740, 19342, 10946, 504, 8953, 19344, 5825, 7726, 10948, 6022, 19348, 1114, 4451, 7779, 5831, 7695, 5845, 19349, 6778, 1189, 2]
+// Dependencies: [5, 32, 19, 17, 5489, 21, 5310, 575, 5740, 19347, 10948, 504, 8953, 19349, 5825, 7726, 10950, 6022, 19353, 1114, 4451, 7779, 5831, 7695, 5845, 19354, 6778, 1189, 2]
 // Exports: default
 
-// Module 19343 (ConjurePublishSheet)
+// Module 19348 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,8 +12,8 @@ import native from "native" /* 1189 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import GuildIcon from "GuildIcon" /* 6778 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10946 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19342 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10948 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19347 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

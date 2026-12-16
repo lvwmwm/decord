@@ -1,9 +1,9 @@
-// Module ID: 18331
-// Function ID: 18332
+// Module ID: 18335
+// Function ID: 18336
 // Name: Auth
-// Dependencies: [32, 19, 17, 13509, 1071, 21, 18332, 18333, 6955, 18341, 7442, 7402, 5310, 575, 18384, 7395, 18338, 1649, 6767, 18385, 6764, 7418, 7439, 1362, 1114, 18386, 9836, 18395, 2]
+// Dependencies: [32, 19, 17, 13511, 1071, 21, 18336, 18337, 6955, 18345, 7442, 7402, 5310, 575, 18388, 7395, 18342, 1649, 6767, 18389, 6764, 7418, 7439, 1362, 1114, 18390, 9838, 18399, 2]
 
-// Module 18331 (Auth)
+// Module 18335 (Auth)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1649 */;
@@ -11,19 +11,19 @@ import BackgroundImageDefault from "BackgroundImage" /* 6767 */;
 import useWideAuthViewDefault from "useWideAuthView" /* 7395 */;
 import MFAUtils from "MFAUtils" /* 7402 */;
 import _mod7442 from "module_7442" /* 7442 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 18332 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18338 */;
-import RegistrationUtils from "RegistrationUtils" /* 18341 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18384 */;
-import AssetRegistry from "AssetRegistry" /* 18385 */;
-import AuthManagerDefault from "AuthManager" /* 18386 */;
-import useOrientationLockDefault from "useOrientationLock" /* 18395 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 18336 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18342 */;
+import RegistrationUtils from "RegistrationUtils" /* 18345 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18388 */;
+import AssetRegistry from "AssetRegistry" /* 18389 */;
+import AuthManagerDefault from "AuthManager" /* 18390 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18399 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import MultiAccountStore from "MultiAccountStore" /* 13509 */;
+import MultiAccountStore from "MultiAccountStore" /* 13511 */;
 import Fragment from "Fragment" /* 21 */;
-import RegistrationStepsUtils_mod from "RegistrationStepsUtils" /* 18333 */;
+import RegistrationStepsUtils_mod from "RegistrationStepsUtils" /* 18337 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 

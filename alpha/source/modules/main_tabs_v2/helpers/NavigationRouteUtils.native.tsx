@@ -1,7 +1,7 @@
 // Module ID: 5481
 // Function ID: 5482
 // Name: NavigationRouteUtils
-// Dependencies: [32, 19, 5482, 1508, 1272, 5483, 9909, 5880, 5896, 2]
+// Dependencies: [32, 19, 5482, 1508, 1272, 5483, 9911, 5880, 5896, 2]
 // Exports: coerceChannelSecondaryViewChatRoute, coerceICYMIRoute, coerceModalRoute, coerceSidebarRoute, getCurrentNavigationRouteName, getCurrentRouteParents, getICYMIRouteIfActive, getOpenModalKey, getSelectedChannelFromRoute, getSelectedGuildFromRoute, getTabsRouteIfActive, isGuildsOnTopOfTabs, navigateToChannel, navigateToContextMenuCommands, navigateToCreateThread, navigateToNewGroupDM, navigateToRootTab, popAllModals, popModalsAboveKey, popScreens, pushModal, resetToAuthRoute, routesBelowFirstRemoved, setHomeDrawerState, useCurrentNavigationRouteName, useIsModalOpen, useOpenModalKey
 
 // Module 5481 (NavigationRouteUtils)
@@ -9,7 +9,7 @@ import v1 from "v1" /* 1272 */;
 import Link from "Link" /* 1508 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import ChatInputUtils from "ChatInputUtils" /* 5896 */;
-import react_nativeDefault from "react-native" /* 9909 */;
+import react_nativeDefault from "react-native" /* 9911 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -51,10 +51,10 @@ function coerceChannelRoute(currentRoute) {
     }
   }
 }
-function coerceTabsRoute(item10080) {
-  if (null != item10080) {
-    if ("tabs" === item10080.name) {
-      return item10080;
+function coerceTabsRoute(item10086) {
+  if (null != item10086) {
+    if ("tabs" === item10086.name) {
+      return item10086;
     }
   }
 }
@@ -211,6 +211,7 @@ function popModal(c3, onExited) {
 }
 
 export function navigateToChannel(channelId) {
+  let conjureListFromChannels;
   let guildId;
   let messageId;
   let obj3;
@@ -218,7 +219,7 @@ export function navigateToChannel(channelId) {
   let replaceChannelAndFixRoot;
   let subRouteId;
   let tmp2Result2;
-  ({ channelId, guildId, messageId, subRouteId, replaceChannelAndFixRoot } = channelId);
+  ({ channelId, guildId, messageId, subRouteId, conjureListFromChannels, replaceChannelAndFixRoot } = channelId);
   if (replaceChannelAndFixRoot === undefined) {
     replaceChannelAndFixRoot = false;
   }
@@ -237,14 +238,14 @@ export function navigateToChannel(channelId) {
       }
       const rootState = rootNavigationRef.getRootState();
       if (replaceChannelAndFixRoot) {
-        const tmp13 = coerceMainRoute(rootState.routes[0]);
-        if (null != tmp13) {
-          if (null != tmp13.state) {
+        const tmp17 = coerceMainRoute(rootState.routes[0]);
+        if (null != tmp17) {
+          if (null != tmp17.state) {
             let obj4;
-            const tmp49 = coerceChannelRoute(tmp13.state.routes[tmp13.state.index]);
-            if (null != tmp49) {
+            const tmp53 = coerceChannelRoute(tmp17.state.routes[tmp17.state.index]);
+            if (null != tmp53) {
               const obj2 = { params: obj3 };
-              const merged = Object.assign(tmp49);
+              const merged = Object.assign(tmp53);
               obj4 = obj2;
               obj3 = { channelId, guildId, messageId, subRouteId };
             } else {
@@ -257,69 +258,69 @@ export function navigateToChannel(channelId) {
               obj4 = { name: "channel", key: combined, params: obj5 };
               obj5 = { channelId, guildId, messageId, subRouteId };
             }
-            let tmp19 = null;
-            const routes = tmp13.state.routes;
-            for (const item10080 of routes) {
+            let tmp23 = null;
+            const routes = tmp17.state.routes;
+            for (const item10086 of routes) {
               let state;
-              let tmp23 = coerceTabsRoute(item10080);
-              tmp19 = tmp23;
-              if (null != tmp23) {
-                obj12.return();
+              let tmp27 = coerceTabsRoute(item10086);
+              tmp23 = tmp27;
+              if (null != tmp27) {
+                obj13.return();
                 break;
               }
-              if (tmp19 != null) {
-                state = tmp19.state;
+              if (tmp23 != null) {
+                state = tmp23.state;
               }
-              if (null != tmp19) {
+              if (null != tmp23) {
                 if (null != state) {
                   let obj6 = { routes: items };
                   let merged1 = Object.assign(state);
                   let items = [];
                   let arraySpreadResult = HermesBuiltin.arraySpread(items, state.routes, 0);
                   let obj7 = { state: obj6 };
-                  let merged2 = Object.assign(tmp19);
-                  let tmp58 = obj7;
+                  let merged2 = Object.assign(tmp23);
+                  let tmp62 = obj7;
                   if (0 !== obj6.index) {
                     obj6.index = 0;
                   }
-                  let tmp28 = coerceGuildsRoute(obj6.routes[0]);
-                  let tmp29 = null == tmp28;
-                  if (!tmp29) {
-                    let params = tmp28.params;
+                  let tmp32 = coerceGuildsRoute(obj6.routes[0]);
+                  let tmp33 = null == tmp32;
+                  if (!tmp33) {
+                    let params = tmp32.params;
                     let guildId1;
                     if (params != null) {
                       guildId1 = params.guildId;
                     }
-                    let tmp31 = guildId1 === guildId;
-                    if (tmp31) {
-                      let params2 = tmp28.params;
+                    let tmp35 = guildId1 === guildId;
+                    if (tmp35) {
+                      let params2 = tmp32.params;
                       let channelId1;
                       if (params2 != null) {
                         channelId1 = params2.channelId;
                       }
-                      tmp31 = channelId1 === channelId;
+                      tmp35 = channelId1 === channelId;
                     }
-                    tmp29 = tmp31;
+                    tmp33 = tmp35;
                   }
-                  if (!tmp29) {
+                  if (!tmp33) {
                     let obj8 = { params: obj9 };
                     let routes2 = obj6.routes;
-                    let merged3 = Object.assign(tmp28);
+                    let merged3 = Object.assign(tmp32);
                     let obj9 = { guildId, channelId, drawerOpen: false };
                     routes2[0] = obj8;
                   }
                   let obj10 = { state: obj11 };
-                  let merged4 = Object.assign(tmp13);
+                  let merged4 = Object.assign(tmp17);
                   let obj11 = { routes: items1, index: 1 };
-                  let merged5 = Object.assign(tmp13.state);
-                  let items1 = [tmp58, obj4];
+                  let merged5 = Object.assign(tmp17.state);
+                  let items1 = [tmp62, obj4];
                   let dispatch2 = rootNavigationRef.dispatch;
                   let CommonActions2 = Link.CommonActions;
-                  let obj13 = { routes: items2, index: 0 };
+                  let obj12 = { routes: items2, index: 0 };
                   let reset = CommonActions2.reset;
                   let merged6 = Object.assign(rootState);
                   let items2 = [obj10];
-                  let dispatch2Result = dispatch2(reset(obj13));
+                  let dispatch2Result = dispatch2(reset(obj12));
                   let flag5 = true;
                   return true;
                 }
@@ -344,9 +345,15 @@ export function navigateToChannel(channelId) {
             return true;
           }
         }
+        let tmp7 = conjureListFromChannels;
         const navigate = rootNavigationRef.navigate;
-        const _HermesInternal = HermesInternal;
         const obj16 = { channelId, guildId, messageId, subRouteId, screenKey: "channel-" + tmp2Result2.v4() };
+        if (conjureListFromChannels) {
+          tmp7 = { conjureListFromChannels };
+          const obj17 = { conjureListFromChannels };
+        }
+        const merged8 = Object.assign(tmp7);
+        const _HermesInternal = HermesInternal;
         tmp2Result2 = v1;
         navigate("channel", obj16);
       }

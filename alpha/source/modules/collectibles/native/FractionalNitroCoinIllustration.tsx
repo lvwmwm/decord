@@ -1,14 +1,14 @@
-// Module ID: 9619
-// Function ID: 9620
+// Module ID: 9621
+// Function ID: 9622
 // Name: FractionalNitroCoinIllustration
-// Dependencies: [19, 1073, 21, 9620, 9624, 2]
+// Dependencies: [19, 1073, 21, 9622, 9626, 2]
 // Exports: FractionalNitroCoinIllustration
 
-// Module 9619 (FractionalNitroCoinIllustration)
+// Module 9621 (FractionalNitroCoinIllustration)
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9620 */;
-import NitroCoinStackSpotIllustration2 from "NitroCoinStackSpotIllustration" /* 9624 */;
+import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9622 */;
+import NitroCoinStackSpotIllustration2 from "NitroCoinStackSpotIllustration" /* 9626 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 15998
-// Function ID: 15999
+// Module ID: 16000
+// Function ID: 16001
 // Name: ConjureCreatorByline
-// Dependencies: [19, 21, 5310, 5830, 575, 1189, 5831, 15999, 2]
+// Dependencies: [19, 21, 5310, 5830, 575, 1189, 5831, 16001, 2]
 // Exports: default
 
-// Module 15998 (ConjureCreatorByline)
+// Module 16000 (ConjureCreatorByline)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
-import conjureCreatorByline from "conjureCreatorByline" /* 15999 */;
+import conjureCreatorByline from "conjureCreatorByline" /* 16001 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;

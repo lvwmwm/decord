@@ -1,20 +1,20 @@
-// Module ID: 17536
-// Function ID: 17537
+// Module ID: 17539
+// Function ID: 17540
 // Name: SettingsAppearanceScreen
-// Dependencies: [19, 5334, 1195, 1194, 17537, 8561, 1071, 21, 1507, 1382, 9166, 1114, 5870, 1266, 4031, 2196, 5840, 17538, 563, 11960, 16841, 2]
+// Dependencies: [19, 5334, 1195, 1194, 17540, 8561, 1071, 21, 1507, 1382, 9168, 1114, 5870, 1266, 4031, 2196, 5840, 17541, 563, 11962, 16844, 2]
 
-// Module 17536 (SettingsAppearanceScreen)
+// Module 17539 (SettingsAppearanceScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
+import HeaderShared from "HeaderShared" /* 9168 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import FontScaleStore from "FontScaleStore" /* 17537 */;
+import FontScaleStore from "FontScaleStore" /* 17540 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -147,7 +147,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
     items1[7] = obj11;
     return createList(obj);
   }, []);
-  nativeStackNavigation(16841);
+  nativeStackNavigation(16844);
   return <tmp8 key={"" + theme + "-" + gradientPresetId} node={node} />;
 });
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceScreen.tsx");

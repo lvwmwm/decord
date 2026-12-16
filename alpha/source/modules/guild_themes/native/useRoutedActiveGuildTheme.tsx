@@ -1,14 +1,14 @@
 // Module ID: 5480
 // Function ID: 5481
 // Name: useRoutedActiveGuildTheme
-// Dependencies: [32, 19, 1071, 5481, 5482, 13946, 15479, 2]
+// Dependencies: [32, 19, 1071, 5481, 5482, 13948, 15481, 2]
 // Exports: default
 
 // Module 5480 (useRoutedActiveGuildTheme)
 import Constants from "Constants" /* 1071 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import reactDefault from "react" /* 13946 */;
-import GuildThemeResolver from "GuildThemeResolver" /* 15479 */;
+import reactDefault from "react" /* 13948 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 15481 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 18989
-// Function ID: 18990
+// Module ID: 18994
+// Function ID: 18995
 // Name: Notifications
-// Dependencies: [19, 17, 10517, 5159, 21, 5310, 575, 5482, 7396, 18990, 7695, 6936, 1114, 16696, 5831, 18991, 11685, 18992, 12128, 7737, 7764, 9836, 6961, 7731, 18996, 18997, 13923, 12364, 5477, 1635, 18416, 10698, 5370, 2]
+// Dependencies: [19, 17, 10519, 5159, 21, 5310, 575, 5482, 7396, 18995, 7695, 6936, 1114, 16698, 5831, 18996, 11687, 18997, 12130, 7737, 7764, 9838, 6961, 7731, 19001, 19002, 13925, 12366, 5477, 1635, 18420, 10700, 5370, 2]
 // Exports: ThemedNotificationsModal
 
-// Module 18989 (Notifications)
+// Module 18994 (Notifications)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
@@ -17,17 +17,17 @@ import useIsWindowLargeDefault from "useIsWindowLarge" /* 7396 */;
 import LayerScope2 from "LayerScope" /* 7731 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7737 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
-import MainTabsConstants from "MainTabsConstants" /* 10517 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10698 */;
-import useAppFrameDefault from "useAppFrame" /* 12128 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12364 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13923 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18416 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18990 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18991 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18992 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18996 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 18997 */;
+import MainTabsConstants from "MainTabsConstants" /* 10519 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10700 */;
+import useAppFrameDefault from "useAppFrame" /* 12130 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12366 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13925 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18420 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18995 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18996 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18997 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 19001 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 19002 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

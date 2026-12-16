@@ -1,7 +1,7 @@
 // Module ID: 8790
 // Function ID: 8791
 // Name: EditAvatarDecorationActionSheet
-// Dependencies: [32, 19, 17, 8441, 8430, 5223, 1071, 21, 5310, 8791, 8801, 8802, 7737, 7764, 1259, 8803, 5370, 7723, 7722, 1114, 8804, 10575, 504, 14974, 14978, 8798, 14979, 14984, 14985, 8805, 8977, 1189, 14986, 2]
+// Dependencies: [32, 19, 17, 8441, 8430, 5223, 1071, 21, 5310, 8791, 8801, 8802, 7737, 7764, 1259, 8803, 5370, 7723, 7722, 1114, 8804, 10577, 504, 14976, 14980, 8798, 14981, 14986, 14987, 8805, 8977, 1189, 14988, 2]
 // Exports: default
 
 // Module 8790 (EditAvatarDecorationActionSheet)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8430 */;
 import useShopProductItems from "useShopProductItems" /* 8803 */;
-import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 14979 */;
+import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 14981 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8441 */;
@@ -169,7 +169,7 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   }
   const obj3 = { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo, size: tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION };
   const tmp2Result = purchase(8977);
-  items1 = [closure_10(tmp2Result, obj3), closure_10(purchase(14986), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
+  items1 = [closure_10(tmp2Result, obj3), closure_10(purchase(14988), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
   return tmp6(tmp7, obj);
 }
 const View = react_native.View;

@@ -1,18 +1,18 @@
-// Module ID: 10883
-// Function ID: 10884
+// Module ID: 10885
+// Function ID: 10886
 // Name: FavoritesGuildUpsellSheet
-// Dependencies: [19, 5518, 1071, 21, 10881, 10884, 5740, 10882, 10885, 1114, 4031, 10888, 6162, 5845, 10329, 10206, 10892, 1100, 2]
+// Dependencies: [19, 5518, 1071, 21, 10883, 10886, 5740, 10884, 10887, 1114, 4031, 10890, 6162, 5845, 10331, 10208, 10894, 1100, 2]
 // Exports: default
 
-// Module 10883 (FavoritesGuildUpsellSheet)
+// Module 10885 (FavoritesGuildUpsellSheet)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import _modDef4031 from "module_4031" /* 4031 */;
 import FavoritesConstants from "FavoritesConstants" /* 5518 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10206 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10329 */;
-import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10884 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10892 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10331 */;
+import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10886 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10894 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -40,15 +40,15 @@ export default function FavoritesGuildUpsellSheet(limit) {
   let FREE_FAVORITE_LIMIT = limit.limit;
   if (FREE_FAVORITE_LIMIT === undefined) {
     let tmp2 = dependencyMap;
-    FREE_FAVORITE_LIMIT = analyticsLocations(10881).FREE_FAVORITE_LIMIT;
+    FREE_FAVORITE_LIMIT = analyticsLocations(10883).FREE_FAVORITE_LIMIT;
   }
   analyticsLocations = useTrackFavoritesGuildUpsellModalOpenedDefault().analyticsLocations;
   importDefault = react.useCallback(() => {
     const obj = closure_1(dependencyMap[6]);
     obj.hideActionSheet(analyticsLocations(dependencyMap[7]).FAVORITES_UPSELL_SHEET_KEY);
   }, []);
-  let obj = { title: intl.string(_modDef4031.hINqUs), description: intl2.formatToPlainString(_modDef4031.D7S0Zo, obj2), illustration: closure_6(analyticsLocations(10888).FavoritesSpotIllustration, {}), actions: closure_7(ButtonGroup, obj3) };
-  const PromoSheet = analyticsLocations(10885).PromoSheet;
+  let obj = { title: intl.string(_modDef4031.hINqUs), description: intl2.formatToPlainString(_modDef4031.D7S0Zo, obj2), illustration: closure_6(analyticsLocations(10890).FavoritesSpotIllustration, {}), actions: closure_7(ButtonGroup, obj3) };
+  const PromoSheet = analyticsLocations(10887).PromoSheet;
   intl = analyticsLocations(1114).intl;
   intl2 = analyticsLocations(1114).intl;
   obj2 = { count: FREE_FAVORITE_LIMIT, maxCount: MAX_FAVORITE_CHANNELS };

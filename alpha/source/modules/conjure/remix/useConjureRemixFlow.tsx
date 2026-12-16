@@ -1,10 +1,10 @@
-// Module ID: 10932
-// Function ID: 10933
+// Module ID: 10934
+// Function ID: 10935
 // Name: useConjureRemixFlow
-// Dependencies: [32, 5, 19, 5311, 502, 5174, 5489, 7947, 1114, 4451, 10902, 7884, 10933, 5429, 7916, 10934, 10942, 10943, 2]
+// Dependencies: [32, 5, 19, 5311, 502, 5174, 5489, 7947, 1114, 4451, 10904, 7884, 10935, 5429, 7916, 10936, 10944, 10945, 2]
 // Exports: default
 
-// Module 10932 (useConjureRemixFlow)
+// Module 10934 (useConjureRemixFlow)
 import intl6 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
@@ -540,7 +540,7 @@ export default function useConjureRemixFlow(remix) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else {
           let updatePhase;

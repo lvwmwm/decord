@@ -1,18 +1,18 @@
-// Module ID: 20638
-// Function ID: 20639
+// Module ID: 20643
+// Function ID: 20644
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 13506, 1071, 21, 5310, 575, 1259, 13507, 5740, 10885, 6027, 20639, 1114, 6162, 5845, 2]
+// Dependencies: [19, 13508, 1071, 21, 5310, 575, 1259, 13509, 5740, 10887, 6027, 20644, 1114, 6162, 5845, 2]
 // Exports: default
 
-// Module 20638 (NotificationReactivationActionSheet)
+// Module 20643 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13506 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13507 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20639 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13508 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13509 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20644 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -59,7 +59,7 @@ export default function NotificationReactivationActionSheet(location) {
     obj3.hideActionSheet();
   }, items1);
   let obj = { illustration: closure_6(tmp4, obj2), title: intl.string(_location(1114).t.a4bgO0), description: intl2.string(_location(1114).t["rW5gw/"]), actions: closure_7(ButtonGroup, obj3) };
-  const PromoSheet = _location(10885).PromoSheet;
+  const PromoSheet = _location(10887).PromoSheet;
   obj2 = { style: tmp.image, source: AssetRegistryDefault, resizeMode: "contain", accessible: false, importantForAccessibility: "no-hide-descendants" };
   tmp4 = FastImageDefault;
   intl = _location(1114).intl;

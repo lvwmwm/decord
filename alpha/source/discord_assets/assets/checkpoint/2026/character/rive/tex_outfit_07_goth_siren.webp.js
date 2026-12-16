@@ -1,8 +1,8 @@
-// Module ID: 12923
-// Function ID: 12924
+// Module ID: 12925
+// Function ID: 12926
 // Dependencies: [2]
 
-// Module 12923
+// Module 12925
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_07_goth_siren.webp.js");

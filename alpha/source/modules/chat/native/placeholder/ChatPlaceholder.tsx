@@ -1,15 +1,15 @@
-// Module ID: 13760
-// Function ID: 13761
+// Module ID: 13762
+// Function ID: 13763
 // Name: ChatPlaceholder
-// Dependencies: [19, 17, 10021, 21, 5310, 575, 1635, 7423, 1501, 6775, 1660, 13761, 13762, 13763, 2]
+// Dependencies: [19, 17, 10023, 21, 5310, 575, 1635, 7423, 1501, 6775, 1660, 13763, 13764, 13765, 2]
 
-// Module 13760 (ChatPlaceholder)
+// Module 13762 (ChatPlaceholder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10021 */;
-import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 13762 */;
-import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 13763 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10023 */;
+import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 13764 */;
+import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 13765 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -78,7 +78,7 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
     return tmp2;
   }, []);
   const items2 = [height, sum, tmp2, callback];
-  const tmp13 = tmp3(13761)({ visible: true, animated: true });
+  const tmp13 = tmp3(13763)({ visible: true, animated: true });
   const memo = callback.useMemo(() => {
     let diff;
     const items = [];

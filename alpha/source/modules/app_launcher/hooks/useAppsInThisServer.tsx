@@ -1,13 +1,13 @@
-// Module ID: 13252
-// Function ID: 13253
+// Module ID: 13254
+// Function ID: 13255
 // Name: useAppsInThisServer
-// Dependencies: [19, 10048, 1390, 6800, 504, 11349, 2124, 10056, 13250, 12, 11351, 2]
+// Dependencies: [19, 10050, 1390, 6800, 504, 11351, 2124, 10058, 13252, 12, 11353, 2]
 // Exports: default
 
-// Module 13252 (useAppsInThisServer)
+// Module 13254 (useAppsInThisServer)
 import _modDef12 from "module_12" /* 12 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10050 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;

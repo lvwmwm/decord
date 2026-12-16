@@ -1,12 +1,12 @@
-// Module ID: 10046
-// Function ID: 10047
+// Module ID: 10048
+// Function ID: 10049
 // Name: IgnoreThermalStateAlert
-// Dependencies: [19, 21, 5310, 5863, 1114, 10047, 5831, 2]
+// Dependencies: [19, 21, 5310, 5863, 1114, 10049, 5831, 2]
 // Exports: IgnoreThermalStateAlert
 
-// Module 10046 (IgnoreThermalStateAlert)
+// Module 10048 (IgnoreThermalStateAlert)
 import AlertDefault from "Alert" /* 5863 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10047 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10049 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;

@@ -1,41 +1,18 @@
 // Module ID: 16166
 // Function ID: 16167
-// Dependencies: [16162, 16133]
+// Dependencies: [16164]
 
 // Module 16166
-import _mod16133 from "module_16133" /* 16133 */;
-
-const require = globalThis.__r;
-let _require, c1, dependencyMap;
+import _mod16164 from "module_16164" /* 16164 */;
 
 
-export default function(arr, arg1, arg2) {
-  let closure_0;
-  _require = arg2;
-  dependencyMap = null;
-  let closure_2 = null;
-  let regex = null;
+export default function(arg0, arg1, arg2) {
   try {
-    let tmp = arg1;
-    let self = this;
-    let self2 = this;
-    const tmp6 = new require("module_16162")(arg1, arg2);
-    let tmp7 = tmp6;
-    regex = tmp6;
-    const item = arr.forEach(function(item) {
-      if (regex.test(item)) {
-        const tmp = c1 && -1 !== closure_2.compare(item);
-        if (!tmp) {
-          c1 = item;
-          const self = this;
-          const self2 = this;
-          closure_2 = new _mod16133(c1, closure_0);
-          const tmp7 = new _mod16133(c1, closure_0);
-        }
-      }
-    });
-    return dependencyMap;
+    const self = this;
+    const self2 = this;
+    const tmp5 = new _mod16164(arg1, arg2);
+    return tmp5.test(arg0);
   } catch (err) {
-    return null;
+    return false;
   }
 };

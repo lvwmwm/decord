@@ -1,21 +1,21 @@
-// Module ID: 16646
-// Function ID: 16647
+// Module ID: 16648
+// Function ID: 16649
 // Name: components_native/ErrorBoundary
-// Dependencies: [5, 32, 19, 17, 11916, 21, 5310, 504, 12473, 5845, 1114, 5370, 1245, 572, 1189, 10821, 5831, 2]
+// Dependencies: [5, 32, 19, 17, 11918, 21, 5310, 504, 12475, 5845, 1114, 5370, 1245, 572, 1189, 10823, 5831, 2]
 
-// Module 16646 (components_native/ErrorBoundary)
+// Module 16648 (components_native/ErrorBoundary)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import native2 from "native" /* 5370 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import AppCrash from "AppCrash" /* 10821 */;
+import AppCrash from "AppCrash" /* 10823 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11916 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11918 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

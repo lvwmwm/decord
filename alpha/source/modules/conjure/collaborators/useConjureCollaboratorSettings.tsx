@@ -1,10 +1,10 @@
-// Module ID: 19389
-// Function ID: 19390
+// Module ID: 19393
+// Function ID: 19394
 // Name: useConjureCollaboratorSettings
-// Dependencies: [32, 5, 19, 5217, 5489, 5490, 19213, 7884, 19208, 19218, 10927, 1114, 4451, 2]
+// Dependencies: [32, 5, 19, 5217, 5489, 5490, 19283, 7884, 19278, 19288, 10929, 1114, 4451, 2]
 // Exports: default
 
-// Module 19389 (useConjureCollaboratorSettings)
+// Module 19393 (useConjureCollaboratorSettings)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c1, c5, closure_3, closure_5, closure_6, closure_7, importDefault, map;
 
-const f119756 = (id) => id.id;
+const f119804 = (id) => id.id;
 function existingRoleIds(arr, arr2) {
   if (0 === arr2.length) {
     return arr;
@@ -24,7 +24,7 @@ function existingRoleIds(arr, arr2) {
     const _Set = Set;
     const self = this;
     const self2 = this;
-    new Set(arr2.map(f119756));
+    new Set(arr2.map(f119804));
     let found = arr.filter((item) => set.has(item));
     if (found.length === arr.length) {
       found = arr;
@@ -76,7 +76,7 @@ let obj = function _saveRoleChange() {
               items = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else {
             let flag;
@@ -197,7 +197,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
       const _Set = Set;
       const self = this;
       const self2 = this;
-      set = new Set(arr2.map(f119756));
+      set = new Set(arr2.map(f119804));
       let found = arr.filter((item) => set.has(item));
       if (found.length === selectedRoleIds.length) {
         found = arr;

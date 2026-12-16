@@ -1,16 +1,16 @@
-// Module ID: 18431
-// Function ID: 18432
+// Module ID: 18435
+// Function ID: 18436
 // Name: MessageRequestsButton
-// Dependencies: [19, 17, 5496, 5497, 21, 5310, 504, 18432, 5845, 1114, 8178, 14810, 10857, 2]
+// Dependencies: [19, 17, 5496, 5497, 21, 5310, 504, 18436, 5845, 1114, 8178, 14812, 10859, 2]
 // Exports: default
 
-// Module 18431 (MessageRequestsButton)
+// Module 18435 (MessageRequestsButton)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10857 */;
-import IconActionButton from "IconActionButton" /* 14810 */;
-import _mod18432 from "module_18432" /* 18432 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10859 */;
+import IconActionButton from "IconActionButton" /* 14812 */;
+import _mod18436 from "module_18436" /* 18436 */;
 import react from "react" /* 19 */;
 import MessageRequestStore from "MessageRequestStore" /* 5496 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5497 */;
@@ -22,17 +22,17 @@ const IconActionButtonDefault = IconActionButton;
 
 let metroImportAll;
 let metroImportDefault;
-const f116815 = () => messageRequestsCount.getMessageRequestsCount();
-const f116816 = () => spamChannelsCount.getSpamChannelsCount();
+const f116854 = () => messageRequestsCount.getMessageRequestsCount();
+const f116855 = () => spamChannelsCount.getSpamChannelsCount();
 function MessageRequestAnimation(color) {
   color = color.color;
   const ref = react.useRef(null);
   const items = [MessageRequestStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f116815);
+  const stateFromStores = obj.useStateFromStores(items, f116854);
   const items1 = [SpamMessageRequestStore];
   const obj2 = get_initialized;
-  const stateFromStores1 = obj2.useStateFromStores(items1, f116816);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f116855);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (stateFromStores > 0) {
@@ -44,7 +44,7 @@ function MessageRequestAnimation(color) {
       }
     }
   }, items2);
-  return metroImportDefault(_mod18432.MessageRequestLottie, { ref, color, size: "sm", autoPlay: true });
+  return metroImportDefault(_mod18436.MessageRequestLottie, { ref, color, size: "sm", autoPlay: true });
 }
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -67,11 +67,11 @@ export default function MessageRequestsButton(alternateVariant) {
   const items = [MessageRequestStore];
   const tmp2 = closure_9();
   const obj = get_initialized;
-  const str = obj.useStateFromStores(items, f116815);
+  const str = obj.useStateFromStores(items, f116854);
   const items1 = [SpamMessageRequestStore];
   const obj2 = get_initialized;
   if (0 === str) {
-    if (0 === obj2.useStateFromStores(items1, f116816)) {
+    if (0 === obj2.useStateFromStores(items1, f116855)) {
       return null;
     }
   }

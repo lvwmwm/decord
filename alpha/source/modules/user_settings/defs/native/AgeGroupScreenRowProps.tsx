@@ -1,16 +1,16 @@
-// Module ID: 16884
-// Function ID: 16885
+// Module ID: 16887
+// Function ID: 16888
 // Name: AgeGroupScreenRowProps
-// Dependencies: [8112, 5967, 1114, 3673, 5957, 16837, 2]
+// Dependencies: [8112, 5967, 1114, 3673, 5957, 16840, 2]
 // Exports: useShowAccountStatusAgeGroupRow, useShowAssignedAdultAgeGroupRow
 
-// Module 16884 (AgeGroupScreenRowProps)
+// Module 16887 (AgeGroupScreenRowProps)
 import intl2 from "intl" /* 1114 */;
 import _modDef3673 from "module_3673" /* 3673 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16837 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16840 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

@@ -1,9 +1,9 @@
-// Module ID: 10388
-// Function ID: 10389
+// Module ID: 10390
+// Function ID: 10391
 // Name: hooks/usePremiumDiscountOffer
 // Dependencies: [2, 8703]
 
-// Module 10388 (hooks/usePremiumDiscountOffer)
+// Module 10390 (hooks/usePremiumDiscountOffer)
 import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8703 */;
 import size from "module_2" /* 2 */;
 

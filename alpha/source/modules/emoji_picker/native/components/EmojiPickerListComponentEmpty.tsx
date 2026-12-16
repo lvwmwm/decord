@@ -1,15 +1,15 @@
-// Module ID: 11221
-// Function ID: 11222
+// Module ID: 11223
+// Function ID: 11224
 // Name: EmojiPickerListComponentEmpty
-// Dependencies: [19, 17, 21, 5310, 575, 11222, 11226, 7066, 1189, 1114, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 11224, 11228, 7066, 1189, 1114, 2]
 
-// Module 11221 (EmojiPickerListComponentEmpty)
+// Module 11223 (EmojiPickerListComponentEmpty)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import SearchEmpty from "SearchEmpty" /* 11222 */;
-import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 11226 */;
+import SearchEmpty from "SearchEmpty" /* 11224 */;
+import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 11228 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

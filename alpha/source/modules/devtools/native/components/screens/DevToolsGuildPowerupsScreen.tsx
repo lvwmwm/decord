@@ -1,10 +1,10 @@
-// Module ID: 18007
-// Function ID: 18008
+// Module ID: 18010
+// Function ID: 18011
 // Name: DevToolsGuildPowerupsScreen
-// Dependencies: [5, 19, 17, 1234, 13674, 5174, 5342, 18008, 1071, 21, 5310, 575, 1288, 2176, 8593, 13601, 17909, 7782, 13607, 5143, 5146, 1635, 504, 5831, 7018, 6927, 2]
+// Dependencies: [5, 19, 17, 1234, 13676, 5174, 5342, 18011, 1071, 21, 5310, 575, 1288, 2176, 8593, 13603, 17912, 7782, 13609, 5143, 5146, 1635, 504, 5831, 7018, 6927, 2]
 // Exports: default
 
-// Module 18007 (DevToolsGuildPowerupsScreen)
+// Module 18010 (DevToolsGuildPowerupsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
@@ -13,16 +13,16 @@ import _modDef2176 from "module_2176" /* 2176 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5143 */;
 import dismissible_content from "dismissible_content" /* 5146 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7782 */;
-import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13607 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17909 */;
+import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13609 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17912 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13674 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13676 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
-import DevToolsGuildPowerupsConstants from "DevToolsGuildPowerupsConstants" /* 18008 */;
+import DevToolsGuildPowerupsConstants from "DevToolsGuildPowerupsConstants" /* 18011 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

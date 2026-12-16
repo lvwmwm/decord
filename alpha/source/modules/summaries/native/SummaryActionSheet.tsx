@@ -1,10 +1,10 @@
-// Module ID: 12379
-// Function ID: 12380
+// Module ID: 12381
+// Function ID: 12382
 // Name: SummaryActionSheet
-// Dependencies: [19, 17, 5162, 6238, 11782, 1071, 21, 5740, 12379, 2126, 5310, 575, 7845, 12192, 6021, 1114, 5918, 9090, 8351, 8377, 5481, 11, 1100, 7723, 7695, 12380, 5831, 12382, 10831, 12383, 8526, 2]
+// Dependencies: [19, 17, 5162, 6238, 11784, 1071, 21, 5740, 12381, 2126, 5310, 575, 7845, 12194, 6021, 1114, 5918, 9092, 8351, 8377, 5481, 11, 1100, 7723, 7695, 12382, 5831, 12384, 10833, 12385, 8526, 2]
 // Exports: default, openSummaryDividerActionSheet
 
-// Module 12379 (SummaryActionSheet)
+// Module 12381 (SummaryActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,11 +17,11 @@ import ChannelUtils from "ChannelUtils" /* 5918 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8351 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8377 */;
-import showShareActionSheet from "showShareActionSheet" /* 9090 */;
+import showShareActionSheet from "showShareActionSheet" /* 9092 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import MessageStore from "MessageStore" /* 6238 */;
-import SummaryStore from "SummaryStore" /* 11782 */;
+import SummaryStore from "SummaryStore" /* 11784 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -97,7 +97,7 @@ export default function SummaryActionSheet(summary) {
       const openLazy = tmp(5740).openLazy;
       let guild_id1;
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(12192, tmp2.paths);
+      const tmp8 = asyncRequire(12194, tmp2.paths);
       if (channel != null) {
         guild_id1 = tmp4.guild_id;
       }
@@ -222,7 +222,7 @@ export function openSummaryDividerActionSheet(channelId, summaryId) {
     const _HermesInternal = HermesInternal;
     ActionSheetActionCreatorsDefault;
     const obj = { summary: findSummaryResult };
-    const tmp6 = asyncRequire(12379, dependencyMap.paths);
+    const tmp6 = asyncRequire(12381, dependencyMap.paths);
     openLazy(tmp6, "SummaryDivider" + summaryId, obj);
   }
 }

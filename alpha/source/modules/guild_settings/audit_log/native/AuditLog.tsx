@@ -1,9 +1,9 @@
-// Module ID: 20786
-// Function ID: 20787
+// Module ID: 20791
+// Function ID: 20792
 // Name: AuditLog
-// Dependencies: [19, 17, 1194, 1409, 5252, 1390, 1071, 21, 5310, 575, 1419, 1417, 7548, 5317, 7743, 5831, 1382, 5370, 20776, 5365, 1189, 1114, 5183, 5927, 5918, 2176, 1258, 1089, 11559, 7703, 6929, 20780, 6936, 5740, 5882, 16667, 504, 2]
+// Dependencies: [19, 17, 1194, 1409, 5252, 1390, 1071, 21, 5310, 575, 1419, 1417, 7548, 5317, 7743, 5831, 1382, 5370, 20781, 5365, 1189, 1114, 5183, 5927, 5918, 2176, 1258, 1089, 11561, 7703, 6929, 20785, 6936, 5740, 5882, 16669, 504, 2]
 
-// Module 20786 (AuditLog)
+// Module 20791 (AuditLog)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -18,8 +18,8 @@ import Text_Text from "Text/Text" /* 5831 */;
 import PlatformsDefault from "Platforms" /* 7548 */;
 import EmojiDefault from "Emoji" /* 7703 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7743 */;
-import AppliedForumTag from "AppliedForumTag" /* 11559 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 20776 */;
+import AppliedForumTag from "AppliedForumTag" /* 11561 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20781 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserRecord from "UserRecord" /* 1409 */;
@@ -681,7 +681,7 @@ class AuditLog extends PureComponent {
     const obj5 = { style: tmp.rowContainer, children: null };
     const items2 = [, , , ];
     const obj6 = { action: log.action };
-    items2[0] = closure_14(user(20780), obj6);
+    items2[0] = closure_14(user(20785), obj6);
     const obj7 = {
       accessibilityRole: "button",
       accessibilityLabel: intl.string(tmp10(1114).t.iXAna6),
@@ -740,7 +740,7 @@ class AuditLog extends PureComponent {
           items2[2] = closure_15(PressableOpacity2, obj9);
           let tmp17Result = null;
           if (checkChangesToRenderResult) {
-            const obj11 = { style: items4, size: tmp10(1189).Icon.Sizes.CUSTOM, source: user(16667) };
+            const obj11 = { style: items4, size: tmp10(1189).Icon.Sizes.CUSTOM, source: user(16669) };
             items4 = [tmp.arrow, rotate90];
             const Icon = tmp10(1189).Icon;
             tmp17Result = tmp17(Icon, obj11);

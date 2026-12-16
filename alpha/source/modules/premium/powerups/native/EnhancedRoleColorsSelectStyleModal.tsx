@@ -1,10 +1,10 @@
-// Module ID: 20925
-// Function ID: 20926
+// Module ID: 20930
+// Function ID: 20931
 // Name: EnhancedRoleColorsSelectStyleModal
-// Dependencies: [17, 20905, 20907, 20904, 1082, 21, 5310, 575, 6120, 6804, 20926, 1114, 8491, 7723, 7722, 5740, 10137, 5220, 8548, 11719, 5831, 2921, 2]
+// Dependencies: [17, 20910, 20912, 20909, 1082, 21, 5310, 575, 6120, 6804, 20931, 1114, 8491, 7723, 7722, 5740, 10139, 5220, 8548, 11721, 5831, 2921, 2]
 // Exports: default
 
-// Module 20925 (EnhancedRoleColorsSelectStyleModal)
+// Module 20930 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1114 */;
@@ -16,11 +16,11 @@ import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7722 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
 import RowGeneratorDefault from "RowGenerator" /* 8491 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8548 */;
-import _modDef11719 from "module_11719" /* 11719 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20904 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20905 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20907 */;
-import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 20926 */;
+import _modDef11721 from "module_11721" /* 11721 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20909 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20910 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20912 */;
+import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 20931 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -147,7 +147,7 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
           const obj2 = enhanced_role_colors_EnhancedRoleColorUtils;
           message.roleColors = obj2.processColorStrings(result);
           message.message.shouldShowRoleOnName = true;
-          message.message.avatarURL = _modDef11719;
+          message.message.avatarURL = _modDef11721;
         }
       };
       items1 = [closure_1_9(require("ChatItem"), obj2), ];

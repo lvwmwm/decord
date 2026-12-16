@@ -1,12 +1,12 @@
-// Module ID: 19355
-// Function ID: 19356
+// Module ID: 19360
+// Function ID: 19361
 // Name: ConjureNativePreview
-// Dependencies: [5, 32, 19, 17, 5500, 502, 5162, 5498, 2125, 19315, 5489, 7897, 1071, 5501, 21, 5310, 575, 1635, 5822, 1382, 6929, 5831, 19356, 15279, 504, 7900, 14807, 7966, 7738, 2158, 7884, 7921, 9990, 7423, 19357, 19358, 19359, 19361, 16585, 19363, 1114, 4451, 5845, 19366, 8961, 6120, 8870, 7927, 15195, 15140, 19367, 7964, 8089, 7682, 11755, 19369, 5490, 2]
+// Dependencies: [5, 32, 19, 17, 5500, 502, 5162, 5498, 2125, 19258, 5489, 7897, 1071, 5501, 21, 5310, 575, 1635, 5822, 1382, 6929, 5831, 19361, 15281, 504, 7900, 14809, 7966, 7738, 2158, 7884, 7921, 9992, 7423, 19362, 19363, 1114, 4451, 5845, 14816, 19364, 19366, 16587, 19368, 19371, 8961, 6120, 8870, 7927, 15197, 15142, 19372, 7964, 8089, 7682, 11757, 19374, 5490, 2]
 // Exports: default
 
-// Module 19355 (ConjureNativePreview)
+// Module 19360 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
-import intl12 from "intl" /* 1114 */;
+import intl9 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import FramesConstants from "FramesConstants" /* 5501 */;
@@ -21,12 +21,13 @@ import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes
 import ConjurePlatformUtils from "ConjurePlatformUtils" /* 7966 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8961 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15140 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19356 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19357 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19366 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19367 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9992 */;
+import restartFrames from "restartFrames" /* 14816 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15142 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19361 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19362 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19371 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19372 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -36,7 +37,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import AppStateStore from "AppStateStore" /* 2125 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19315 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19258 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import Constants from "Constants" /* 1071 */;
@@ -46,6 +47,7 @@ import size from "module_2" /* 2 */;
 
 let c1, c3, dependencyMap;
 
+let StyleSheet;
 let closure_14;
 let closure_15;
 let closure_18;
@@ -63,6 +65,7 @@ let obj3;
 let obj4;
 let obj5;
 let obj6;
+let obj7;
 function StatusCard(body) {
   let Card;
   let children;
@@ -98,19 +101,21 @@ function HoldSwipeExit() {
 class PreviewFrame {
   constructor(applicationId) {
     let Button;
+    let closure_23;
     let intl;
     let intl2;
     let intl3;
-    let items7;
-    let items8;
-    let obj10;
-    let tmp40Result;
+    let items10;
+    let items9;
+    let obj5;
+    let tmp52Result;
     let tmpResult4;
     applicationId = applicationId.applicationId;
     const projectId = applicationId.projectId;
     let frameSurface = applicationId.frameSurface;
     const launch = applicationId.launch;
     const visible = applicationId.visible;
+    const onLoadEnd = applicationId.onLoadEnd;
     let flag = applicationId.headerVisible;
     if (flag === undefined) {
       flag = true;
@@ -120,13 +125,20 @@ class PreviewFrame {
       flag2 = false;
     }
     let memo;
-    let closure_10;
-    let iframeId;
-    let combined;
+    let closure_12;
     let closure_13;
-    let closure_14;
-    let closure_15;
+    let combined;
     let closure_16;
+    let closure_17;
+    let closure_18;
+    let closure_19;
+    let closure_20;
+    let iframeId;
+    let closure_22;
+    isLaunched = undefined;
+    let closure_24;
+    let closure_25;
+    closure_26 = undefined;
     let top;
     let left;
     let right;
@@ -134,10 +146,10 @@ class PreviewFrame {
     let tmp2 = frameSurface;
     let obj = applicationId(frameSurface[23]);
     const conjureControlActive = obj.useConjureControlActive(projectId);
-    let obj2 = flag;
+    let obj2 = onLoadEnd;
     const items = [projectId, visible];
-    const active = closure_15(projectId).active;
-    const effect = flag.useEffect(() => () => closure_14(projectId), items);
+    const active = combined(projectId).active;
+    const effect = onLoadEnd.useEffect(() => () => iframeId(projectId), items);
     const tmp5 = closure_26();
     let obj3 = applicationId(frameSurface[24]);
     const items1 = [closure_16];
@@ -155,14 +167,12 @@ class PreviewFrame {
       return obj.getConjurePreviewSurface(stateFromStores, frameSurface, customId);
     }, items2);
     const tmp10 = projectId(tmp2[26])(applicationId, memo);
-    closure_10 = tmp10;
+    closure_12 = tmp10;
     let tmp11 = null;
-    if (null != tmp10) {
-      tmp11 = null;
-      if (isLaunched(tmp10)) {
-        tmp11 = tmp10;
-      }
+    if (isLaunched(tmp10)) {
+      tmp11 = tmp10;
     }
+    closure_13 = tmp11;
     iframeId = undefined;
     if (tmp11 != null) {
       iframeId = tmp11.data.iframeId;
@@ -185,38 +195,92 @@ class PreviewFrame {
       str = "";
     }
     combined = "" + frameSurface + ":" + str;
-    const tmp17 = visible(obj2.useState(null), 2);
-    closure_13 = tmp19;
-    const first = tmp17[0];
-    const tmp20 = visible(obj2.useState(combined), 2);
-    const tmp16 = visible;
-    if (tmp20[0] !== combined) {
-      tmp20[1](combined);
-      tmp17[1](null);
+    let tmp15 = visible;
+    const tmp16 = visible(obj2.useState(null), 2);
+    closure_16 = tmp18;
+    const first = tmp16[0];
+    const tmp19 = visible(obj2.useState(combined), 2);
+    if (tmp19[0] !== combined) {
+      tmp19[1](combined);
+      tmp16[1](null);
     }
-    closure_14 = tmp23;
+    closure_17 = tmp22;
     const tmpResult = tmp(tmp2[28]);
     const application = tmpResult.useApplication(applicationId);
     const data = application.data;
-    let tmp25 = flag2;
+    let tmp24 = flag2;
     const isLoading = application.isLoading;
     if (flag2) {
-      tmp25 = null != data;
+      tmp24 = null != data;
     }
-    if (tmp25) {
+    if (tmp24) {
       const tmpResult3 = tmp(tmp2[29]);
-      tmp25 = !tmpResult3.isEmbeddedApplication(data);
+      tmp24 = !tmpResult3.isEmbeddedApplication(data);
     }
-    let tmp26 = tmp25;
-    if (!tmp26) {
-      tmp26 = flag2 && null == data && isLoading;
+    closure_18 = tmp24;
+    let pageLoaded;
+    if (tmp11 != null) {
+      pageLoaded = tmp11.data.pageLoaded;
     }
-    closure_15 = tmp26;
-    const tmp16Result = tmp16(obj2.useState(false), 2);
-    closure_16 = tmp16Result[1];
-    const first1 = tmp16Result[0];
-    const items4 = [applicationId];
-    let fn = obj2.useCallback(launch(function*(arg0, value) {
+    closure_19 = tmp26;
+    closure_20 = tmp27;
+    let prop;
+    if (tmp11 != null) {
+      prop = tmp11.data.launch.waitForPreviewContent;
+    }
+    let tmp29 = null;
+    if (prop) {
+      tmp29 = iframeId;
+    }
+    iframeId = tmp29;
+    const tmp15Result = tmp15(obj2.useState(null), 2);
+    closure_22 = tmp15Result[1];
+    let tmp32 = tmp22;
+    const first1 = tmp15Result[0];
+    if (first !== combined) {
+      tmp32 = tmp24;
+    }
+    if (!tmp32) {
+      tmp32 = null != tmp29 && first1 === tmp29;
+    }
+    isLaunched = tmp32;
+    const items4 = [conjureControlActive, tmp29];
+    const effect2 = obj2.useEffect(() => {
+      let closure_0;
+      if (null != iframeId) {
+        const tmp = conjureControlActive;
+        if (!tmp) {
+          const _setTimeout = setTimeout;
+          const timeout = setTimeout(() => closure_1_22(iframeId), 30000);
+          return () => clearTimeout(closure_0);
+        }
+      }
+    }, items4);
+    const items5 = [onLoadEnd, true === pageLoaded, tmp32];
+    const effect3 = obj2.useEffect(() => {
+      const tmp = closure_19;
+      if (tmp) {
+        if (onLoadEnd != null) {
+          tmp6("loaded");
+        }
+      } else {
+        const tmp2 = closure_23;
+        if (tmp2) {
+          if (onLoadEnd != null) {
+            tmp3("failed");
+          }
+        }
+      }
+    }, items5);
+    if (!tmp24) {
+      tmp24 = flag2 && null == data && isLoading;
+    }
+    closure_24 = tmp24;
+    const tmp15Result2 = tmp15(obj2.useState(false), 2);
+    closure_25 = tmp15Result2[1];
+    const first2 = tmp15Result2[0];
+    const items6 = [applicationId];
+    closure_26 = obj2.useCallback(launch(function*(arg0, value) {
       let c2;
       let closure_0;
       let obj2;
@@ -244,7 +308,7 @@ class PreviewFrame {
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              closure_16(true);
+              closure_25(true);
               frameSurface = 1;
               c1 = 2;
               c3 = 1;
@@ -266,7 +330,7 @@ class PreviewFrame {
             } else {
               frameSurface = 0;
             }
-            closure_128_16(false);
+            closure_128_25(false);
             c3 = 3;
             return { value: "IconComponent", done: "IconComponent" };
           }
@@ -279,37 +343,46 @@ class PreviewFrame {
           }
         }
       }
-    }), items4);
-    const items5 = [applicationId, first === combined, tmp10, tmp26, launch, combined, flag2, memo];
-    const effect2 = obj2.useEffect(() => {
-      const tmp = closure_15;
+    }), items6);
+    const items7 = [applicationId, first === combined, tmp10, tmp24, launch, combined, flag2, memo, null != onLoadEnd];
+    const effect4 = obj2.useEffect(() => {
+      let tmp15;
+      const tmp = closure_24;
       if (!tmp) {
-        const tmp2 = closure_14;
+        const tmp2 = closure_17;
         if (!tmp2) {
-          if (null == closure_10) {
+          if (null == closure_12) {
             const mainFrame = FramesStore.getMainFrame();
             if (null != mainFrame) {
               const obj = leaveFrame;
               obj.leaveFrame(mainFrame.id);
             }
-            const obj3 = { applicationId, surface: memo, launch, showErrorModal: !flag2 };
-            const obj2 = FramesActionCreatorsDefault;
-            const launchFrameResult = obj2.launchFrame(obj3);
-            launchFrameResult.catch(() => closure_1_13(combined));
+            const obj2 = { applicationId, surface: memo, launch: tmp15, showErrorModal: !flag2 };
+            const launchFrame = FramesActionCreatorsDefault.launchFrame;
+            FramesActionCreatorsDefault;
+            if (closure_20) {
+              const obj3 = { waitForPreviewContent: tmp13 };
+              const merged = Object.assign(tmp14);
+              tmp15 = obj3;
+            } else {
+              tmp15 = tmp14;
+            }
+            const launchFrameResult = launchFrame(obj2);
+            launchFrameResult.catch(() => closure_1_16(combined));
           }
         }
       }
-    }, items5);
+    }, items7);
     const insets = tmp9(tmp2[33])().insets;
     top = insets.top;
     left = insets.left;
     right = insets.right;
-    const items6 = [top, left, right, flag];
+    const items8 = [top, left, right, flag];
     const memo1 = obj2.useMemo(() => {
       const rect = { top, bottom: 0, left, right };
       return getInlineFramePresentationDefault(rect, flag);
-    }, items6);
-    context = obj2.useContext(context);
+    }, items8);
+    context = obj2.useContext(left);
     let applicationId1;
     const tmp9Result = projectId(tmp2[35]);
     if (tmp11 != null) {
@@ -319,57 +392,76 @@ class PreviewFrame {
       applicationId1 = null;
     }
     tmp9Result(applicationId1);
+    let tmp45 = null;
+    if (tmp32) {
+      let obj4 = { title: intl.string(tmp9(tmp2[37]).lTPbnG), body: intl2.string(tmp9(tmp2[37]).e6GiAZ), children: closure_24(Button, obj5) };
+      intl = tmp(tmp2[36]).intl;
+      intl2 = tmp(tmp2[36]).intl;
+      obj5 = {
+        variant: "primary",
+        size: "sm",
+        text: intl3.string(tmp9(tmp2[37])["WFJ/vb"]),
+        onPress() {
+            const tmp = closure_18;
+            if (tmp) {
+              closure_26();
+            } else if (null != closure_13) {
+              const obj = restartFrames;
+              obj.restartFrame(tmp2, { refresh: true });
+            } else {
+              closure_16(null);
+            }
+          },
+        loading: first2
+      };
+      Button = tmp(tmp2[38]).Button;
+      intl3 = tmp(tmp2[36]).intl;
+      tmp45 = closure_24(top, obj4);
+    }
     if (null != tmp11) {
-      let obj4 = { style: tmp5.frame, children: items8 };
-      let obj5 = { projectId, active: conjureControlActive, visible, children: items7 };
-      const obj6 = { frameId: tmp11.id, level: tmp(tmp2[38]).FrameStackLevel.WithinAppContent, presentation: memo1, spinnerWhileLoading: tmpResult4.isConjurePreviewSurface(tmp11.surface) };
-      const tmp9Result3 = projectId(tmp2[36]);
-      const tmp9Result4 = projectId(tmp2[37]);
+      const obj6 = { style: tmp5.frame, children: items10 };
+      const obj7 = { projectId, active: conjureControlActive, visible, children: items9 };
+      const obj8 = { frameId: tmp11.id, level: tmp(tmp2[42]).FrameStackLevel.WithinAppContent, presentation: memo1, spinnerWhileLoading: tmpResult4.isConjurePreviewSurface(tmp11.surface) };
+      const tmp9Result3 = projectId(tmp2[40]);
+      const tmp9Result4 = projectId(tmp2[41]);
       tmpResult4 = tmp(tmp2[25]);
-      items7 = [closure_24(tmp9Result4, obj6), ];
-      let tmp45Result = null;
-      const tmp43 = customId;
+      items9 = [closure_24(tmp9Result4, obj8), , ];
+      let tmp55Result = null;
       if (visible) {
-        tmp45Result = null;
+        tmp55Result = null;
         if (active) {
-          tmp45Result = null;
+          tmp55Result = null;
           if (!conjureControlActive) {
-            const obj7 = { projectId };
-            tmp45Result = tmp45(tmp9(tmp2[39]), obj7);
+            const obj9 = { projectId };
+            tmp55Result = tmp55(tmp9(tmp2[43]), obj9);
           }
         }
       }
-      items7[1] = tmp45Result;
-      items8 = [closure_25(tmp9Result3, obj5), ];
-      let tmp45Result2 = null;
+      items9[1] = tmp55Result;
+      let tmp55Result3 = null;
+      if (null != tmp45) {
+        const obj10 = { style: tmp5.recovery, children: tmp45 };
+        tmp55Result3 = tmp55(tmp53, obj10);
+      }
+      items9[2] = tmp55Result3;
+      items10 = [closure_25(tmp9Result3, obj7), ];
+      let tmp55Result4 = null;
       if (visible) {
-        tmp45Result2 = null;
+        tmp55Result4 = null;
         if (context) {
-          tmp45Result2 = tmp45(HoldSwipeExit, {});
+          tmp55Result4 = tmp55(right, {});
         }
       }
-      items8[1] = tmp45Result2;
-      tmp40Result = tmp42(tmp43, obj4);
+      items10[1] = tmp55Result4;
+      tmp52Result = tmp52(tmp53, obj6);
     } else {
-      if (first !== combined) {
-        if (!tmp25) {
-          const obj8 = { style: tmp5.centered, children: closure_24(flag2, {}) };
-          tmp40Result = closure_24(customId, obj8);
-        }
+      tmp52Result = tmp45;
+      if (null == tmp45) {
+        const obj11 = { style: tmp5.centered, children: closure_24(flag, {}) };
+        tmp52Result = closure_24(conjureControlActive, obj11);
       }
-      const obj9 = { title: intl.string(projectId(tmp2[41]).lTPbnG), body: intl2.string(projectId(tmp2[41]).e6GiAZ), children: closure_24(Button, obj10) };
-      intl = tmp(tmp2[40]).intl;
-      intl2 = tmp(tmp2[40]).intl;
-      obj10 = { variant: "primary", size: "sm", text: intl3.string(projectId(tmp2[41])["WFJ/vb"]), onPress: fn, loading: first1 };
-      Button = tmp(tmp2[42]).Button;
-      intl3 = tmp(tmp2[40]).intl;
-      const tmp41 = StatusCard;
-      if (!tmp25) {
-        fn = () => closure_13(null);
-      }
-      tmp40Result = tmp40(tmp41, obj9);
     }
-    return tmp40Result;
+    return tmp52Result;
   }
 }
 function PreviewWidgetAuthorize(arg0) {
@@ -388,11 +480,11 @@ function PreviewWidgetAuthorize(arg0) {
   const obj = { title: intl.string(_modDef4451.HSmn1d), body: intl2.string(_modDef4451["5ptUPz"]), children: items };
   ({ pending, failed, authorize } = useConjureAuthorizePreviewWidgetDefault(projectId, applicationId));
   useConjureAuthorizePreviewWidgetDefault(projectId, applicationId);
-  intl = intl12.intl;
-  intl2 = intl12.intl;
+  intl = intl9.intl;
+  intl2 = intl9.intl;
   const obj2 = { variant: "primary", size: "sm", text: intl3.string(_modDef4451.vYIlne), loading: pending, onPress: authorize };
   const Button = components_Button_Button.Button;
-  intl3 = intl12.intl;
+  intl3 = intl9.intl;
   items = [closure_24(Button, obj2), ];
   let tmp8Result = null;
   const tmp5 = closure_25;
@@ -516,7 +608,7 @@ function PreviewBot(projectId) {
       let tmp = closure_6;
       if (!tmp) {
         let c0 = false;
-        let obj = projectId(c2[51]);
+        let obj = projectId(c2[52]);
         const conjurePreviewDm = obj.loadConjurePreviewDm(c0);
         conjurePreviewDm.then((channelId) => {
           const tmp = c0;
@@ -594,14 +686,14 @@ function PreviewBot(projectId) {
     const obj8 = { marginBottom: -num };
     items8[1] = obj8;
     const obj9 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp22, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true };
-    items9 = [closure_24(tmp2(11755), obj9, stateFromStores.id), ];
+    items9 = [closure_24(tmp2(11757), obj9, stateFromStores.id), ];
     let tmp32Result = null;
     const tmp30 = closure_25;
     const tmp31 = stateFromStores1;
     const tmp32 = closure_24;
     const tmp4Result6 = tmp4(1382);
     if (tmp4Result6.isAndroid()) {
-      tmp32Result = tmp32(tmp4(19369).PortalKeyboardRenderer, { portal: true });
+      tmp32Result = tmp32(tmp4(19374).PortalKeyboardRenderer, { portal: true });
     }
     items9[1] = tmp32Result;
     tmp30Result = tmp30(tmp31, obj7);
@@ -609,57 +701,50 @@ function PreviewBot(projectId) {
   return tmp30Result;
 }
 let react = react_mod;
-({ ActivityIndicator: metroRequire, ScrollView: metroImportDefault, View: metroImportAll } = react_native);
+({ ActivityIndicator: metroRequire, ScrollView: metroImportDefault, View: metroImportAll, StyleSheet } = react_native);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 ({ AnalyticsObjects: closure_18, AnalyticsObjectTypes: closure_19, AnalyticsSections: closure_20, AppStates: closure_21, ME: closure_22 } = Constants);
-const isLaunched = FramesConstants.isLaunched;
+let isLaunched = FramesConstants.isLaunched;
 ({ jsx: closure_24, jsxs: closure_25 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { frame: { flex: 1 }, centered: obj2, settling: obj3, card: { alignSelf: "stretch" }, cardBody: obj4, cardCopy: obj5, cardText: { textAlign: "center" }, widget: obj6, dm: { flex: 1 } };
-obj2 = { flex: 1, alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_24 };
+let obj = { frame: { flex: 1 }, recovery: obj2, centered: obj3, settling: obj4, card: { alignSelf: "stretch" }, cardBody: obj5, cardCopy: obj6, cardText: { textAlign: "center" }, widget: obj7, dm: { flex: 1 } };
+obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 createStyles = createStyles.createStyles;
-obj3 = { flex: 1, alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_16 };
-obj4 = { padding: nativeDefault.space.PX_16, alignItems: "center", gap: nativeDefault.space.PX_12 };
-obj5 = { alignItems: "center", gap: nativeDefault.space.PX_4 };
-obj6 = { padding: nativeDefault.space.PX_16 };
+let merged = Object.assign(StyleSheet.absoluteFillObject);
+obj3 = { flex: 1, alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_24 };
+obj4 = { flex: 1, alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_16 };
+obj5 = { padding: nativeDefault.space.PX_16, alignItems: "center", gap: nativeDefault.space.PX_12 };
+obj6 = { alignItems: "center", gap: nativeDefault.space.PX_4 };
+obj7 = { padding: nativeDefault.space.PX_16 };
 let closure_26 = createStyles(obj);
 let context = react.createContext(false);
 let result = size.fileFinishedImporting("modules/conjure/preview/native/ConjureNativePreview.tsx");
 
 export default function ConjureNativePreview(projectId) {
   let Button;
-  let Button2;
   let availability;
   let botInstall;
-  let botLive;
   let frameHostAvailable;
   let frameLaunchParams;
   let frameSurface;
   let intl;
-  let intl10;
-  let intl11;
   let intl2;
   let intl3;
-  let intl4;
-  let intl5;
   let intl6;
-  let intl9;
+  let intl7;
+  let intl8;
   let items2;
   let mode;
-  let obj4;
-  let obj7;
+  let moveSettling;
+  let obj5;
   let previewApplicationId;
   let string2;
-  let tmp18Result;
+  let tmp15Result;
+  let waitingForPreviewBot;
   let widgetApplicationId;
   projectId = projectId.projectId;
-  ({ previewApplicationId, mode, availability, widgetApplicationId, botInstall, botLive } = projectId);
-  ({ frameSurface, frameLaunchParams, frameHostAvailable } = projectId);
-  if (botLive === undefined) {
-    botLive = null;
-  }
-  const moveSettling = projectId.moveSettling;
-  const waitingForPreviewBot = projectId.waitingForPreviewBot;
+  ({ previewApplicationId, mode, availability, widgetApplicationId, botInstall, moveSettling } = projectId);
+  ({ frameSurface, frameLaunchParams, frameHostAvailable, waitingForPreviewBot } = projectId);
   let tmp = closure_26();
   const items = [ConjureProjectStore, ConjurePublishStatusStore];
   const items1 = [projectId];
@@ -691,89 +776,78 @@ export default function ConjureNativePreview(projectId) {
     const obj2 = { style: tmp.settling, accessibilityRole: "progressbar", accessible: true, children: closure_24(closure_6, {}) };
     return closure_24(closure_8, obj2);
   } else {
-    if (null != botLive) {
+    if (null != botInstall) {
       if ("settling" !== moveSettling) {
-        const obj3 = { title: intl.string(_modDef4451.d2sT9m), body: intl2.string(_modDef4451.w80StK), children: closure_24(Button, obj4) };
+        const obj4 = { title: intl.string(_modDef4451.xlEjZ8), body: intl2.string(_modDef4451["4ByPbd"]), children: closure_24(Button, obj5) };
         intl = tmp2(1114).intl;
         let tmp9 = importDefault;
         intl2 = tmp2(1114).intl;
-        obj4 = { variant: "primary", size: "sm", text: intl3.string(_modDef4451.EhlAIs), onPress: botLive.onOpenBotDm };
+        obj5 = { variant: "primary", size: "sm", text: intl3.string(_modDef4451.RGeB11), onPress: null, loading: null };
         Button = tmp2(5845).Button;
         intl3 = tmp2(1114).intl;
-        return closure_24(StatusCard, obj3);
-      }
-    }
-    if (null != botInstall) {
-      if ("settling" !== moveSettling) {
-        const obj6 = { title: intl4.string(_modDef4451.xlEjZ8), body: intl5.string(_modDef4451["4ByPbd"]), children: closure_24(Button2, obj7) };
-        intl4 = tmp2(1114).intl;
-        intl5 = tmp2(1114).intl;
-        obj7 = { variant: "primary", size: "sm", text: intl6.string(_modDef4451.RGeB11), onPress: null, loading: null };
-        Button2 = tmp2(5845).Button;
-        intl6 = tmp2(1114).intl;
-        ({ onAddBot: obj5.onPress, loading: obj5.loading } = botInstall);
-        return closure_24(StatusCard, obj6);
+        ({ onAddBot: obj3.onPress, loading: obj3.loading } = botInstall);
+        return closure_24(StatusCard, obj4);
       }
     }
     if ("settling" === moveSettling) {
-      const obj8 = { style: tmp.settling, accessibilityRole: "progressbar", accessible: true, children: items2 };
+      const obj6 = { style: tmp.settling, accessibilityRole: "progressbar", accessible: true, children: items2 };
       items2 = [closure_24(closure_6, {}), ];
-      const obj9 = { variant: "body-md/normal", color: "text-muted", style: tmp.cardText, children: intl11.string(_modDef4451["+1Em5x"]) };
+      const obj7 = { variant: "body-md/normal", color: "text-muted", style: tmp.cardText, children: intl8.string(_modDef4451["+1Em5x"]) };
       const Text = tmp2(5831).Text;
-      intl11 = tmp2(1114).intl;
-      items2[1] = closure_24(Text, obj9);
-      return closure_25(closure_8, obj8);
+      intl8 = tmp2(1114).intl;
+      items2[1] = closure_24(Text, obj7);
+      return closure_25(closure_8, obj6);
     } else if ("frame" === mode) {
-      let tmp28Result;
+      let tmp25Result;
       if (frameHostAvailable) {
-        const obj10 = { applicationId: previewApplicationId, projectId, frameSurface, launch: frameLaunchParams, visible: true, moved: "settled" === moveSettling };
-        tmp28Result = tmp28(PreviewFrame, obj10);
+        const obj8 = { applicationId: previewApplicationId, projectId, frameSurface, launch: frameLaunchParams, visible: true, moved: "settled" === moveSettling };
+        tmp25Result = tmp25(PreviewFrame, obj8);
       } else {
-        const obj11 = { title: intl9.string(_modDef4451["7k4GyN"]), body: intl10.string(_modDef4451.zdIy3R) };
-        intl9 = tmp2(1114).intl;
-        intl10 = tmp2(1114).intl;
-        tmp28Result = tmp28(StatusCard, obj11);
+        const obj9 = { title: intl6.string(_modDef4451["7k4GyN"]), body: intl7.string(_modDef4451.zdIy3R) };
+        intl6 = tmp2(1114).intl;
+        intl7 = tmp2(1114).intl;
+        tmp25Result = tmp25(StatusCard, obj9);
       }
-      return tmp28Result;
+      return tmp25Result;
     } else if ("widget" === mode) {
-      let tmp22 = null;
+      let tmp19 = null;
       if (null != widgetApplicationId) {
-        let tmp25;
+        let tmp22;
         if ("unavailable-not-authorized" === availability.profileState) {
-          const obj12 = { projectId, applicationId: widgetApplicationId };
-          tmp25 = closure_24(PreviewWidgetAuthorize, obj12);
+          const obj10 = { projectId, applicationId: widgetApplicationId };
+          tmp22 = closure_24(PreviewWidgetAuthorize, obj10);
         } else {
-          const obj13 = { projectId, applicationId: widgetApplicationId, revoked: "unavailable-authorization-revoked" === availability.profileState };
-          tmp25 = closure_24(PreviewWidget, obj13);
+          const obj11 = { projectId, applicationId: widgetApplicationId, revoked: "unavailable-authorization-revoked" === availability.profileState };
+          tmp22 = closure_24(PreviewWidget, obj11);
         }
-        tmp22 = tmp25;
+        tmp19 = tmp22;
       }
-      return tmp22;
+      return tmp19;
     } else if ("bot" === mode) {
-      const obj14 = { projectId, previewApplicationId };
-      return closure_24(PreviewBot, obj14);
+      const obj12 = { projectId, previewApplicationId };
+      return closure_24(PreviewBot, obj12);
     } else if ("overlay" === mode) {
       return null;
     } else if (null === mode) {
       let JZvIcM;
-      let tmp18;
-      const intl7 = tmp2(1114).intl;
-      const string = intl7.string;
-      const tmp16 = _modDef4451;
-      const tmp13 = closure_24;
-      const tmp14 = StatusCard;
+      let tmp15;
+      const intl4 = tmp2(1114).intl;
+      const string = intl4.string;
+      const tmp13 = _modDef4451;
+      const tmp10 = closure_24;
+      const tmp11 = StatusCard;
       if (stateFromStores) {
-        JZvIcM = tmp16.JZvIcM;
-        tmp18 = tmp15;
+        JZvIcM = tmp13.JZvIcM;
+        tmp15 = tmp12;
       } else {
-        JZvIcM = tmp16["7k4GyN"];
-        tmp18 = tmp15;
+        JZvIcM = tmp13["7k4GyN"];
+        tmp15 = tmp12;
       }
-      const obj27 = { title: string(JZvIcM), body: string2(stateFromStores ? tmp18Result.VXcQmF : tmp18Result.zdIy3R) };
-      const intl8 = tmp2(1114).intl;
-      string2 = intl8.string;
-      tmp18Result = tmp18(4451);
-      return tmp13(tmp14, obj27);
+      const obj23 = { title: string(JZvIcM), body: string2(stateFromStores ? tmp15Result.VXcQmF : tmp15Result.zdIy3R) };
+      const intl5 = tmp2(1114).intl;
+      string2 = intl5.string;
+      tmp15Result = tmp15(4451);
+      return tmp10(tmp11, obj23);
     }
   }
 };

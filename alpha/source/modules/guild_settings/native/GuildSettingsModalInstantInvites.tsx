@@ -1,10 +1,10 @@
-// Module ID: 20966
-// Function ID: 20967
+// Module ID: 20971
+// Function ID: 20972
 // Name: GuildSettingsModalInstantInvites
-// Dependencies: [32, 19, 17, 11001, 8062, 5162, 5174, 9329, 1071, 21, 5310, 575, 1114, 2196, 6926, 5831, 6939, 15353, 13457, 504, 12, 8616, 8614, 5740, 12646, 2126, 6022, 10788, 7479, 1189, 20967, 7697, 7480, 2]
+// Dependencies: [32, 19, 17, 11003, 8062, 5162, 5174, 9331, 1071, 21, 5310, 575, 1114, 2196, 6926, 5831, 6939, 15355, 13459, 504, 12, 8616, 8614, 5740, 12648, 2126, 6022, 10790, 7479, 1189, 20972, 7697, 7480, 2]
 // Exports: default
 
-// Module 20966 (GuildSettingsModalInstantInvites)
+// Module 20971 (GuildSettingsModalInstantInvites)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -14,16 +14,16 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740
 import Text_Text from "Text/Text" /* 5831 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8614 */;
 import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8616 */;
-import InstantInvite from "InstantInvite" /* 10788 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15353 */;
+import InstantInvite from "InstantInvite" /* 10790 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15355 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11001 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11003 */;
 import InviteRecord from "InviteRecord" /* 8062 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -186,7 +186,7 @@ function GuildSettingsModalInstantInvites(invites) {
         obj2 = GuildAntiRaidUtils;
         const obj4 = { guild, analyticsData: obj };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(12646, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        obj3.openLazy(asyncRequire(12648, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp16) {
         closure_7(false);

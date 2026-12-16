@@ -1,11 +1,11 @@
-// Module ID: 17285
-// Function ID: 17286
+// Module ID: 17288
+// Function ID: 17289
 // Name: useFetchOrbsArcadeGames
-// Dependencies: [19, 17181, 17286, 2]
+// Dependencies: [19, 17184, 17289, 2]
 // Exports: default
 
-// Module 17285 (useFetchOrbsArcadeGames)
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17286 */;
+// Module 17288 (useFetchOrbsArcadeGames)
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17289 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/orbs_arcade/hooks/useFetchOrb
 
 export default function useFetchOrbsArcadeGames(location) {
   let enabled;
-  const OrbsArcadeExperiment = enabled(17181).OrbsArcadeExperiment;
+  const OrbsArcadeExperiment = enabled(17184).OrbsArcadeExperiment;
   let obj = { location };
   enabled = OrbsArcadeExperiment.useConfig(obj).enabled;
   const items = [enabled];

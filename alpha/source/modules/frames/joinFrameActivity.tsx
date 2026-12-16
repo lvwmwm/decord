@@ -1,14 +1,14 @@
-// Module ID: 12430
-// Function ID: 12431
+// Module ID: 12432
+// Function ID: 12433
 // Name: joinFrameActivity
-// Dependencies: [5, 2172, 5162, 5511, 5501, 1071, 12410, 572, 12399, 5502, 12431, 10000, 1114, 12427, 12432, 11964, 9995, 5985, 12434, 10912, 7852, 8089, 12387, 2]
+// Dependencies: [5, 2172, 5162, 5511, 5501, 1071, 12412, 572, 12401, 5502, 12433, 10002, 1114, 12429, 12434, 11966, 9997, 5985, 12436, 10914, 7852, 8089, 12389, 2]
 // Exports: default
 
-// Module 12430 (joinFrameActivity)
+// Module 12432 (joinFrameActivity)
 import FramesConstants from "FramesConstants" /* 5501 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12387 */;
-import Constants2 from "Constants" /* 12410 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12389 */;
+import Constants2 from "Constants" /* 12412 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -106,7 +106,7 @@ let obj = function _joinFrameActivity() {
                 };
                 preferredChannelId = 1;
                 c10 = 1;
-                return { value: "format", done: true };
+                return { value: "format", done: 1 };
               }
               break;
             }

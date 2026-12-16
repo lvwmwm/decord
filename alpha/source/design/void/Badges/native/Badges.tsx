@@ -1,10 +1,10 @@
-// Module ID: 16243
-// Function ID: 16244
+// Module ID: 16245
+// Function ID: 16246
 // Name: Badges/Badges
 // Dependencies: [19, 17, 21, 5310, 575, 5831, 2]
 // Exports: TextBadge
 
-// Module 16243 (Badges/Badges)
+// Module 16245 (Badges/Badges)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

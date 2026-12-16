@@ -1,10 +1,10 @@
-// Module ID: 13650
-// Function ID: 13651
+// Module ID: 13652
+// Function ID: 13653
 // Name: GuildBoostPurchasingUtils
-// Dependencies: [5, 2186, 1071, 1392, 5739, 1114, 1259, 6062, 10432, 10225, 8696, 10421, 2181, 2]
+// Dependencies: [5, 2186, 1071, 1392, 5739, 1114, 1259, 6062, 10434, 10227, 8696, 10423, 2181, 2]
 // Exports: launchGuildBoostFlowOrAlert
 
-// Module 13650 (GuildBoostPurchasingUtils)
+// Module 13652 (GuildBoostPurchasingUtils)
 import intl3 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
@@ -89,7 +89,7 @@ let obj = function _launchGuildBoostFlowOrAlert() {
               allowYearlyBundles = undefined;
               onPaymentDismiss = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else {
             if (1 === onPaymentDismiss) {

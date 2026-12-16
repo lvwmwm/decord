@@ -1,19 +1,19 @@
-// Module ID: 16676
-// Function ID: 16677
+// Module ID: 16678
+// Function ID: 16679
 // Name: ChangeAvatarActionSheet
-// Dependencies: [19, 17, 1390, 1071, 21, 5310, 575, 504, 2181, 16662, 1114, 7779, 7722, 8840, 7018, 6927, 8325, 16664, 7737, 16666, 16665, 2]
+// Dependencies: [19, 17, 1390, 1071, 21, 5310, 575, 504, 2181, 16664, 1114, 7779, 7722, 8840, 7018, 6927, 8325, 16666, 7737, 16668, 16667, 2]
 // Exports: default
 
-// Module 16676 (ChangeAvatarActionSheet)
+// Module 16678 (ChangeAvatarActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16662 */;
-import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 16664 */;
-import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 16665 */;
-import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 16666 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16664 */;
+import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 16666 */;
+import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 16667 */;
+import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 16668 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;

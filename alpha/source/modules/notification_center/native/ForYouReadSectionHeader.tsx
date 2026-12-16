@@ -1,10 +1,10 @@
-// Module ID: 19019
-// Function ID: 19020
+// Module ID: 19024
+// Function ID: 19025
 // Name: ForYouReadSectionHeader
 // Dependencies: [19, 17, 21, 5310, 575, 5831, 1114, 2]
 // Exports: ForYouReadSectionHeader
 
-// Module 19019 (ForYouReadSectionHeader)
+// Module 19024 (ForYouReadSectionHeader)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

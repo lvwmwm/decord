@@ -1,9 +1,9 @@
-// Module ID: 9768
-// Function ID: 9769
+// Module ID: 9770
+// Function ID: 9771
 // Name: PremiumSource
 // Dependencies: [2]
 
-// Module 9768 (PremiumSource)
+// Module 9770 (PremiumSource)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PremiumSource.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 20248
-// Function ID: 20249
+// Module ID: 20253
+// Function ID: 20254
 // Name: useChannelFloatingCTAContent
-// Dependencies: [19, 2138, 5515, 563, 14596, 18978, 5146, 2]
+// Dependencies: [19, 2138, 5515, 563, 14598, 18983, 5146, 2]
 // Exports: default
 
-// Module 20248 (useChannelFloatingCTAContent)
+// Module 20253 (useChannelFloatingCTAContent)
 import dismissible_content from "dismissible_content" /* 5146 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;

@@ -1,26 +1,26 @@
-// Module ID: 20434
-// Function ID: 20435
+// Module ID: 20439
+// Function ID: 20440
 // Name: DisguiseSpotIllustration
-// Dependencies: [19, 21, 20435, 20436, 20437, 7027, 6027, 2]
+// Dependencies: [19, 21, 20440, 20441, 20442, 7027, 6027, 2]
 // Exports: DisguiseSpotIllustration
 
-// Module 20434 (DisguiseSpotIllustration)
+// Module 20439 (DisguiseSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7027 */;
-import _modDef20435 from "module_20435" /* 20435 */;
-import _modDef20436 from "module_20436" /* 20436 */;
-import _modDef20437 from "module_20437" /* 20437 */;
+import _modDef20440 from "module_20440" /* 20440 */;
+import _modDef20441 from "module_20441" /* 20441 */;
+import _modDef20442 from "module_20442" /* 20442 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20435 };
+let obj2 = { uri: _modDef20440 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20436 };
+let obj3 = { uri: _modDef20441 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20437 };
-({ uri: _modDef20437 });
+obj[3] = { uri: _modDef20442 };
+({ uri: _modDef20442 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisguiseSpotIllustration.native.tsx");
 

@@ -1,14 +1,14 @@
-// Module ID: 10384
-// Function ID: 10385
+// Module ID: 10386
+// Function ID: 10387
 // Name: PaymentFlowStartedTriggerPoint
-// Dependencies: [5730, 1071, 10385, 1259, 2]
+// Dependencies: [5730, 1071, 10387, 1259, 2]
 // Exports: trackPaymentFlowStartedAnalyticsAndCTP
 
-// Module 10384 (PaymentFlowStartedTriggerPoint)
+// Module 10386 (PaymentFlowStartedTriggerPoint)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ExperimentConstants from "ExperimentConstants" /* 5730 */;
-import Helpers from "Helpers" /* 10385 */;
+import Helpers from "Helpers" /* 10387 */;
 import size from "module_2" /* 2 */;
 
 const CommonTriggerPoints = ExperimentConstants.CommonTriggerPoints;

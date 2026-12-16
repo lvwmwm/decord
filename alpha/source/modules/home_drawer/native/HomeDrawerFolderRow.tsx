@@ -1,17 +1,17 @@
-// Module ID: 18789
-// Function ID: 18790
+// Module ID: 18794
+// Function ID: 18795
 // Name: HomeDrawerFolderRow
-// Dependencies: [19, 17, 9169, 5174, 6167, 6170, 5511, 1071, 21, 5310, 504, 10989, 5831, 1114, 18790, 16097, 5484, 2]
+// Dependencies: [19, 17, 9171, 5174, 6167, 6170, 5511, 1071, 21, 5310, 504, 10991, 5831, 1114, 18795, 16099, 5484, 2]
 // Exports: default
 
-// Module 18789 (HomeDrawerFolderRow)
+// Module 18794 (HomeDrawerFolderRow)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10989 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10991 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9171 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import SortedGuildStore from "SortedGuildStore" /* 6167 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
@@ -258,7 +258,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(16097).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(16099).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "folder-expanded-children" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

@@ -1,13 +1,13 @@
-// Module ID: 20013
-// Function ID: 20014
+// Module ID: 20018
+// Function ID: 20019
 // Name: MessageRequestEmpty
-// Dependencies: [19, 21, 1189, 20014, 2]
+// Dependencies: [19, 21, 1189, 20019, 2]
 // Exports: default
 
-// Module 20013 (MessageRequestEmpty)
+// Module 20018 (MessageRequestEmpty)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;
-import PendingIllustration from "PendingIllustration" /* 20014 */;
+import PendingIllustration from "PendingIllustration" /* 20019 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

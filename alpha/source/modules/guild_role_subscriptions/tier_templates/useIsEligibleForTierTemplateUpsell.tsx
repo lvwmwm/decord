@@ -1,10 +1,10 @@
-// Module ID: 18658
-// Function ID: 18659
+// Module ID: 18662
+// Function ID: 18663
 // Name: useIsEligibleForTierTemplateUpsell
-// Dependencies: [5174, 1071, 504, 15456, 7819, 2]
+// Dependencies: [5174, 1071, 504, 15458, 7819, 2]
 // Exports: default
 
-// Module 18658 (useIsEligibleForTierTemplateUpsell)
+// Module 18662 (useIsEligibleForTierTemplateUpsell)
 import Constants from "Constants" /* 1071 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import size from "module_2" /* 2 */;

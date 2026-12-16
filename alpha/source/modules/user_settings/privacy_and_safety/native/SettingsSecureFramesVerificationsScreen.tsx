@@ -1,15 +1,15 @@
-// Module ID: 18232
-// Function ID: 18233
+// Module ID: 18236
+// Function ID: 18237
 // Name: SettingsSecureFramesVerificationsScreen
-// Dependencies: [19, 17, 1390, 21, 5310, 9426, 6927, 1114, 6936, 7011, 5831, 7434, 1507, 504, 5365, 9166, 18228, 7697, 2]
+// Dependencies: [19, 17, 1390, 21, 5310, 9428, 6927, 1114, 6936, 7011, 5831, 7434, 1507, 504, 5365, 9168, 18232, 7697, 2]
 // Exports: default
 
-// Module 18232 (SettingsSecureFramesVerificationsScreen)
+// Module 18236 (SettingsSecureFramesVerificationsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9426 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9428 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -117,7 +117,7 @@ export default function SettingsSecureFramesVerificationsScreen() {
     intl = intl3.intl;
     setOptions(obj);
   });
-  const obj5 = userId(18228);
+  const obj5 = userId(18232);
   secureFramesUserVerifiedKeys = obj5.useSecureFramesUserVerifiedKeys(userId);
   const items1 = [userId, secureFramesUserVerifiedKeys];
   const items2 = [navigation, secureFramesUserVerifiedKeys];

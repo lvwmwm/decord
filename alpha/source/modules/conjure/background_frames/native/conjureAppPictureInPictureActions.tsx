@@ -1,17 +1,17 @@
-// Module ID: 20201
-// Function ID: 20202
+// Module ID: 20206
+// Function ID: 20207
 // Name: conjureAppPictureInPictureActions
-// Dependencies: [5500, 5489, 5501, 7900, 16576, 10940, 1114, 4451, 14846, 13949, 13950, 13952, 7777, 13982, 2]
+// Dependencies: [5500, 5489, 5501, 7900, 16578, 10942, 1114, 4451, 14848, 13951, 13952, 13954, 7777, 13984, 2]
 // Exports: openConjureAppPictureInPictureFrame, showConjureAppPictureInPictureActions
 
-// Module 20201 (conjureAppPictureInPictureActions)
+// Module 20206 (conjureAppPictureInPictureActions)
 import _modDef4451 from "module_4451" /* 4451 */;
 import FramesConstants from "FramesConstants" /* 5501 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7777 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10940 */;
-import closeFrameDefault from "closeFrame" /* 13952 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13982 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10942 */;
+import closeFrameDefault from "closeFrame" /* 13954 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13984 */;
 import FramesStore from "FramesStore" /* 5500 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import size from "module_2" /* 2 */;
@@ -21,8 +21,8 @@ let _require;
 
 let tmp;
 let tmp3;
-const getConjureAppSoundButtonDefault = tmp3(13949);
-const conjureBackgroundFrames = tmp(16576);
+const getConjureAppSoundButtonDefault = tmp3(13951);
+const conjureBackgroundFrames = tmp(16578);
 function getConjureAppPictureInPictureActions(id, appName, arg2) {
   let intl;
   let intl2;
@@ -56,7 +56,7 @@ function getConjureAppPictureInPictureActions(id, appName, arg2) {
   const push = items.push;
   const obj3 = {
     label: intl2.string(tmp(1114).t.VkMnR2),
-    IconComponent: tmp(13950).DoorExitIcon,
+    IconComponent: tmp(13952).DoorExitIcon,
     isDestructive: true,
     onPress() {
       return closeFrameDefault(id.id);

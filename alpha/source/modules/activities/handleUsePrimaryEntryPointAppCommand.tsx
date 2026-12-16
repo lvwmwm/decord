@@ -1,11 +1,11 @@
-// Module ID: 12439
-// Function ID: 12440
+// Module ID: 12441
+// Function ID: 12442
 // Name: handleUsePrimaryEntryPointAppCommand
-// Dependencies: [5, 5162, 1390, 12417, 12416, 12440, 10047, 2]
+// Dependencies: [5, 5162, 1390, 12419, 12418, 12442, 10049, 2]
 // Exports: default
 
-// Module 12439 (handleUsePrimaryEntryPointAppCommand)
-import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 12417 */;
+// Module 12441 (handleUsePrimaryEntryPointAppCommand)
+import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 12419 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -161,7 +161,7 @@ obj = function _handleUsePrimaryEntryPointAppCommandInternal() {
               currentUser = undefined;
               analyticsLocations = 1;
               componentId = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else {
             let tmp5;

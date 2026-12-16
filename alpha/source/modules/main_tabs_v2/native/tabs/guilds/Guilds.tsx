@@ -1,17 +1,17 @@
-// Module ID: 18415
-// Function ID: 18416
+// Module ID: 18419
+// Function ID: 18420
 // Name: guilds/Guilds
-// Dependencies: [32, 19, 5885, 10517, 1071, 21, 5484, 9, 16097, 5481, 5482, 572, 1109, 18416, 5477, 9804, 18417, 5370, 17333, 18418, 18846, 18890, 18898, 17429, 18400, 2]
+// Dependencies: [32, 19, 5885, 10519, 1071, 21, 5484, 9, 16099, 5481, 5482, 572, 1109, 18420, 5477, 9806, 18421, 5370, 17336, 18422, 18851, 18895, 18903, 17432, 18404, 2]
 
-// Module 18415 (guilds/Guilds)
+// Module 18419 (guilds/Guilds)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
-import MainTabsConstants from "MainTabsConstants" /* 10517 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16097 */;
+import MainTabsConstants from "MainTabsConstants" /* 10519 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16099 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
@@ -38,13 +38,13 @@ const memoResult = react.memo(function GuildsOnly() {
   let tmp12;
   let tmp = enabled;
   let tmp2 = dependencyMap;
-  let obj = enabled(18416);
+  let obj = enabled(18420);
   const trackTabPerformance = obj.useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
   const tmp4 = first;
   const tmp5 = first(5477)();
-  let obj2 = enabled(9804);
+  let obj2 = enabled(9806);
   const isEligibleForQuests = obj2.getIsEligibleForQuests();
-  const GuildsRenderExperiment = enabled(18417).GuildsRenderExperiment;
+  const GuildsRenderExperiment = enabled(18421).GuildsRenderExperiment;
   enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
   first = undefined;
   dependencyMap = undefined;
@@ -136,12 +136,12 @@ const memoResult = react.memo(function GuildsOnly() {
   if (!enabled) {
     const obj3 = { gradient: tmp5, children: tmp12(QuestDockExternalCoordinationContextProvider, obj4) };
     const ThemeContextProvider = tmp(5370).ThemeContextProvider;
-    QuestDockExternalCoordinationContextProvider = tmp(17333).QuestDockExternalCoordinationContextProvider;
-    const items1 = [closure_8(tmp4(18418), {}), closure_8(tmp4(18846), {}), closure_8(tmp4(18890), {}), closure_8(tmp4(18898), { placement: "channel-list" }), , ];
+    QuestDockExternalCoordinationContextProvider = tmp(17336).QuestDockExternalCoordinationContextProvider;
+    const items1 = [closure_8(tmp4(18422), {}), closure_8(tmp4(18851), {}), closure_8(tmp4(18895), {}), closure_8(tmp4(18903), { placement: "channel-list" }), , ];
     obj4 = { children: items1 };
-    items1[4] = isEligibleForQuests && closure_8(tmp4(17429), {});
-    isEligibleForQuests && closure_8(tmp4(17429), {});
-    items1[5] = closure_8(tmp(18400).BackgroundChatHost, {});
+    items1[4] = isEligibleForQuests && closure_8(tmp4(17432), {});
+    isEligibleForQuests && closure_8(tmp4(17432), {});
+    items1[5] = closure_8(tmp(18404).BackgroundChatHost, {});
     tmp11Result = tmp11(ThemeContextProvider, obj3);
     tmp12 = closure_9;
   } else {

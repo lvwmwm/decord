@@ -1,10 +1,10 @@
-// Module ID: 19863
-// Function ID: 19864
+// Module ID: 19868
+// Function ID: 19869
 // Name: getFriendStatusCounts
 // Dependencies: [5692, 5252, 1071, 2]
 // Exports: default
 
-// Module 19863 (getFriendStatusCounts)
+// Module 19868 (getFriendStatusCounts)
 import Constants from "Constants" /* 1071 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;

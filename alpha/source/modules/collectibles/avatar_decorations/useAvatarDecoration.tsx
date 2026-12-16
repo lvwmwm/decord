@@ -1,10 +1,10 @@
-// Module ID: 10016
-// Function ID: 10017
+// Module ID: 10018
+// Function ID: 10019
 // Name: useAvatarDecoration
 // Dependencies: [32, 5223, 563, 2]
 // Exports: getAvatarDecoration, useAvatarDecoration
 
-// Module 10016 (useAvatarDecoration)
+// Module 10018 (useAvatarDecoration)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import size from "module_2" /* 2 */;

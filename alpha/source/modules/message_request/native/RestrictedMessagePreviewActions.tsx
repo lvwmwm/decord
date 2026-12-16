@@ -1,10 +1,10 @@
-// Module ID: 20027
-// Function ID: 20028
+// Module ID: 20032
+// Function ID: 20033
 // Name: RestrictedMessagePreviewActions
-// Dependencies: [19, 17, 5252, 1071, 11840, 21, 5310, 575, 13707, 504, 8092, 10703, 13740, 5365, 5740, 11841, 2126, 8395, 8089, 5845, 1114, 5831, 2]
+// Dependencies: [19, 17, 5252, 1071, 11842, 21, 5310, 575, 13709, 504, 8092, 10705, 13742, 5365, 5740, 11843, 2126, 8395, 8089, 5845, 1114, 5831, 2]
 // Exports: default
 
-// Module 20027 (RestrictedMessagePreviewActions)
+// Module 20032 (RestrictedMessagePreviewActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2126 */;
@@ -12,9 +12,9 @@ import UserUtilsDefault from "UserUtils" /* 5365 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
 import ReportModals from "ReportModals" /* 8395 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10703 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11840 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13740 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10705 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11842 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13742 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import Constants from "Constants" /* 1071 */;
@@ -111,7 +111,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   const callback4 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { userId: user.id, channelId: channel.id };
-    obj.openLazy(asyncRequire(11841, dependencyMap.paths), closure_8, obj2);
+    obj.openLazy(asyncRequire(11843, dependencyMap.paths), closure_8, obj2);
   }, items6);
   const items8 = [message, channel.id];
   const callback5 = react.useCallback(() => {

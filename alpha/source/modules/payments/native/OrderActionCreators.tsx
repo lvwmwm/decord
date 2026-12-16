@@ -203,7 +203,7 @@ obj = function _createOrder() {
               body = undefined;
               external_gateway_facet = 1;
               request_gateway_country_code = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === external_gateway_facet) {
             if (arg0 === 1) {
@@ -438,7 +438,7 @@ obj = function _getOrCreateOrder() {
             id = undefined;
             purchase_type = 1;
             isGift = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -590,7 +590,7 @@ obj = function _patchOrderLineItem() {
               body = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -732,7 +732,7 @@ obj = function _patchOrder() {
               body = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -881,7 +881,7 @@ obj = function _updateOrder() {
               body = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

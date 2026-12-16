@@ -1,17 +1,17 @@
-// Module ID: 17788
-// Function ID: 17789
+// Module ID: 17791
+// Function ID: 17792
 // Name: CommunityActivityAlertsSetting
-// Dependencies: [11001, 8561, 1071, 504, 1114, 11960, 17789, 3349, 17770, 2]
+// Dependencies: [11003, 8561, 1071, 504, 1114, 11962, 17792, 3349, 17773, 2]
 
-// Module 17788 (CommunityActivityAlertsSetting)
+// Module 17791 (CommunityActivityAlertsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3349 from "module_3349" /* 3349 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17770 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11001 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11960 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17773 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11003 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

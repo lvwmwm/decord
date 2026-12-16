@@ -1,13 +1,13 @@
-// Module ID: 9602
-// Function ID: 9603
+// Module ID: 9604
+// Function ID: 9605
 // Name: ImageWithPlaceholder
-// Dependencies: [17, 21, 1382, 9603, 6027, 2]
+// Dependencies: [17, 21, 1382, 9605, 6027, 2]
 // Exports: ImageWithPlaceholder
 
-// Module 9602 (ImageWithPlaceholder)
+// Module 9604 (ImageWithPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import ImageWithThumbhashPlaceholderNativeComponentDefault from "ImageWithThumbhashPlaceholderNativeComponent" /* 9603 */;
+import ImageWithThumbhashPlaceholderNativeComponentDefault from "ImageWithThumbhashPlaceholderNativeComponent" /* 9605 */;
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;

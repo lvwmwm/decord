@@ -1,20 +1,20 @@
-// Module ID: 11146
-// Function ID: 11147
+// Module ID: 11148
+// Function ID: 11149
 // Name: ReportToModUtils
-// Dependencies: [8356, 5162, 5174, 6238, 1390, 11147, 11148, 7841, 9881, 7839, 1083, 5247, 8749, 8742, 8745, 11149, 2]
+// Dependencies: [8356, 5162, 5174, 6238, 1390, 11149, 11150, 7841, 9883, 7839, 1083, 5247, 8749, 8742, 8745, 11151, 2]
 // Exports: canAccessReportsChannel, canReportMessageToMods, getReportToModChannelId, isModeratorReportChannel, isModeratorReportChannelId, isModeratorReportMessage, isModeratorReportOrPostChannel, isModeratorReportOrPostChannelId, isModeratorReportPostChannel, isModeratorReportPostChannelId, isModeratorReportThreadStarterMessage, isSafeToTransitionToReportForCurrentUser, isUserAuthorOfReportedMessage, sortedModeratorReportTags
 
-// Module 11146 (ReportToModUtils)
+// Module 11148 (ReportToModUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7839 */;
 import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7841 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8742 */;
 import SelfModUtils from "SelfModUtils" /* 8749 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9881 */;
-import ReportToModConstants from "ReportToModConstants" /* 11147 */;
-import ReportUtils from "ReportUtils" /* 11148 */;
-import ForumChannelTypes from "ForumChannelTypes" /* 11149 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9883 */;
+import ReportToModConstants from "ReportToModConstants" /* 11149 */;
+import ReportUtils from "ReportUtils" /* 11150 */;
+import ForumChannelTypes from "ForumChannelTypes" /* 11151 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8356 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;

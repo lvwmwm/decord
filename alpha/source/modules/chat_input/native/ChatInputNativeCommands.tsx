@@ -1,11 +1,11 @@
-// Module ID: 13143
-// Function ID: 13144
+// Module ID: 13145
+// Function ID: 13146
 // Name: ChatInputNativeCommands
-// Dependencies: [13144, 10904, 2]
+// Dependencies: [13146, 10906, 2]
 
-// Module 13143 (ChatInputNativeCommands)
-import createNonce from "createNonce" /* 10904 */;
-import ChatInputNativeComponent from "ChatInputNativeComponent" /* 13144 */;
+// Module 13145 (ChatInputNativeCommands)
+import createNonce from "createNonce" /* 10906 */;
+import ChatInputNativeComponent from "ChatInputNativeComponent" /* 13146 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

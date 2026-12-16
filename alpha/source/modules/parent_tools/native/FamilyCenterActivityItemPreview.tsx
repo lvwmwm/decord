@@ -1,10 +1,10 @@
-// Module ID: 17073
-// Function ID: 17074
+// Module ID: 17076
+// Function ID: 17077
 // Name: FamilyCenterActivityItemPreview
-// Dependencies: [19, 17, 8939, 21, 5310, 17072, 575, 6027, 8924, 8963, 8927, 13269, 10221, 8840, 2119, 2116, 2]
+// Dependencies: [19, 17, 8939, 21, 5310, 17075, 575, 6027, 8924, 8963, 8927, 13271, 10223, 8840, 2119, 2116, 2]
 // Exports: default
 
-// Module 17073 (FamilyCenterActivityItemPreview)
+// Module 17076 (FamilyCenterActivityItemPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,7 +15,7 @@ import NameplateUtils from "NameplateUtils" /* 8924 */;
 import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8927 */;
 import ProfileFrameConstants from "ProfileFrameConstants" /* 8939 */;
 import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8963 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17072 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17075 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
@@ -85,7 +85,7 @@ function SubscriptionPreview(arg0) {
   } else {
     const obj4 = FamilyCenterActivityPurchaseRowUtils;
     if (obj4.isGuildBoostSubscription(subscriptionPlanId)) {
-      let NitroWheelIcon = tmp5(10221).BoostGemIcon;
+      let NitroWheelIcon = tmp5(10223).BoostGemIcon;
     } else {
       NitroWheelIcon = tmp5(8840).NitroWheelIcon;
     }

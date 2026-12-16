@@ -41,7 +41,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
   let menu;
   let name;
   let screens;
-  const f130046 = (fn) => fn();
+  const f130101 = (fn) => fn();
   ({ reportType: require, menu } = isEligibleForFeedback);
   ({ afterSubmit: dependencyMap, voiceCallSession: _asyncToGenerator, initialReportId } = isEligibleForFeedback);
   isEligibleForFeedback = isEligibleForFeedback.isEligibleForFeedback;
@@ -70,7 +70,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
     }
     const obj2 = showReportModal;
     obj2.hideReportModal();
-    const item = _undefined.forEach(f130046);
+    const item = _undefined.forEach(f130101);
     const tmp9 = isEligibleForFeedback;
     if (tmp9) {
       const obj3 = in_app_reports_ReportUtils;
@@ -183,7 +183,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
       }
       const obj2 = showReportModal;
       obj2.hideReportModal();
-      const item = _undefined.forEach(f130046);
+      const item = _undefined.forEach(f130101);
       const tmp15 = isEligibleForFeedback;
       if (tmp15) {
         let obj3 = in_app_reports_ReportUtils;

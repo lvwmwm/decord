@@ -1,10 +1,10 @@
-// Module ID: 14628
-// Function ID: 14629
+// Module ID: 14630
+// Function ID: 14631
 // Name: ScreenshareParticipant
-// Dependencies: [19, 17, 5891, 1071, 21, 5310, 575, 14366, 504, 7094, 5831, 1114, 5845, 12444, 2]
+// Dependencies: [19, 17, 5891, 1071, 21, 5310, 575, 14368, 504, 7094, 5831, 1114, 5845, 12446, 2]
 // Exports: default
 
-// Module 14628 (ScreenshareParticipant)
+// Module 14630 (ScreenshareParticipant)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

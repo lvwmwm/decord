@@ -25,14 +25,14 @@ let metroImportDefault;
 let metroRequire;
 function apiRequest(fn, arg1, arg2, arg3) {
   let num;
-  const f94608 = (status) => {
+  const f94638 = (status) => {
     let rejectResult = status;
     if (202 === status.status) {
       rejectResult = Promise.reject(status);
     }
     return rejectResult;
   };
-  const f94609 = (error) => {
+  const f94639 = (error) => {
     let tmp = true !== obj.onlyRetryOnAuthorizationErrors;
     if (tmp) {
       let num = 202;
@@ -57,7 +57,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
           timeoutPromiseResult = Promise.resolve();
         }
         let nextPromise = timeoutPromiseResult.then(() => closure_2_11(closure_1_1));
-        let nextPromise1 = nextPromise.then(f129506);
+        let nextPromise1 = nextPromise.then(f129555);
         nextPromise2 = nextPromise1.then((result) => {
           closure_0 = result;
           const promise = new Promise((arg0) => {
@@ -77,8 +77,8 @@ function apiRequest(fn, arg1, arg2, arg3) {
   const merged = Object.assign(arg3);
   ({ authorization: "Bearer " + arg2 });
   const promise = fn(obj);
-  const nextPromise = promise.then(f94608);
-  return nextPromise.catch(f94609);
+  const nextPromise = promise.then(f94638);
+  return nextPromise.catch(f94639);
 }
 function getAccessToken() {
   return obj(...arguments);

@@ -1,10 +1,10 @@
-// Module ID: 11067
-// Function ID: 11068
+// Module ID: 11069
+// Function ID: 11070
 // Name: ChannelSettingsNotifications
-// Dependencies: [19, 5165, 5162, 5691, 5252, 6170, 1390, 1071, 6171, 1081, 21, 1114, 11068, 5310, 575, 5370, 5690, 7691, 5740, 11069, 2126, 7686, 5927, 7018, 6927, 11073, 7782, 7016, 7019, 5831, 8325, 5830, 504, 11074, 2]
+// Dependencies: [19, 5165, 5162, 5691, 5252, 6170, 1390, 1071, 6171, 1081, 21, 1114, 11070, 5310, 575, 5370, 5690, 7691, 5740, 11071, 2126, 7686, 5927, 7018, 6927, 11075, 7782, 7016, 7019, 5831, 8325, 5830, 504, 11076, 2]
 // Exports: default
 
-// Module 11067 (ChannelSettingsNotifications)
+// Module 11069 (ChannelSettingsNotifications)
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl16 from "intl" /* 1114 */;
@@ -20,7 +20,7 @@ import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7691 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7782 */;
 import _mod8325 from "module_8325" /* 8325 */;
-import MutedUntilTextDefault from "MutedUntilText" /* 11073 */;
+import MutedUntilTextDefault from "MutedUntilText" /* 11075 */;
 import react from "react" /* 19 */;
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -222,9 +222,9 @@ class ChannelSettingsNotifications extends PureComponent {
       const obj6 = { muteConfig, type: CHANNEL };
       const tmp10 = MutedUntilTextDefault;
       if (channel.type === map1.GUILD_CATEGORY) {
-        CHANNEL = tmp(11073).MuteSettingType.CATEGORY;
+        CHANNEL = tmp(11075).MuteSettingType.CATEGORY;
       } else {
-        CHANNEL = tmp(11073).MuteSettingType.CHANNEL;
+        CHANNEL = tmp(11075).MuteSettingType.CHANNEL;
       }
       tmp6Result = tmp6(tmp10, obj6);
     }

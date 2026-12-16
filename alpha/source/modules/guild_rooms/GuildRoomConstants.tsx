@@ -1,19 +1,17 @@
-// Module ID: 12163
-// Function ID: 12164
+// Module ID: 12165
+// Function ID: 12166
 // Name: GuildRoomConstants
-// Dependencies: [1114, 2729, 12164, 12165, 12166, 12161, 12167, 12168, 12169, 12170, 12171, 12172, 12173, 12174, 12175, 12176, 12177, 12178, 12179, 2]
+// Dependencies: [1114, 2729, 12166, 12167, 12168, 12163, 12169, 12170, 12171, 12172, 12173, 12174, 12175, 12176, 12177, 12178, 12179, 12180, 12181, 2]
 // Exports: getBlurredBackgroundScale
 
-// Module 12163 (GuildRoomConstants)
+// Module 12165 (GuildRoomConstants)
 import intl4 from "intl" /* 1114 */;
 import _modDef2729 from "module_2729" /* 2729 */;
-import GuildRoomSeats from "GuildRoomSeats" /* 12161 */;
-import GuildRoomBackgrounds from "GuildRoomBackgrounds" /* 12164 */;
-import _modDef12165 from "module_12165" /* 12165 */;
-import _modDef12166 from "module_12166" /* 12166 */;
-import GuildRoomBackgroundPositions from "GuildRoomBackgroundPositions" /* 12167 */;
+import GuildRoomSeats from "GuildRoomSeats" /* 12163 */;
+import GuildRoomBackgrounds from "GuildRoomBackgrounds" /* 12166 */;
+import _modDef12167 from "module_12167" /* 12167 */;
 import _modDef12168 from "module_12168" /* 12168 */;
-import _modDef12169 from "module_12169" /* 12169 */;
+import GuildRoomBackgroundPositions from "GuildRoomBackgroundPositions" /* 12169 */;
 import _modDef12170 from "module_12170" /* 12170 */;
 import _modDef12171 from "module_12171" /* 12171 */;
 import _modDef12172 from "module_12172" /* 12172 */;
@@ -24,6 +22,8 @@ import _modDef12176 from "module_12176" /* 12176 */;
 import _modDef12177 from "module_12177" /* 12177 */;
 import _modDef12178 from "module_12178" /* 12178 */;
 import _modDef12179 from "module_12179" /* 12179 */;
+import _modDef12180 from "module_12180" /* 12180 */;
+import _modDef12181 from "module_12181" /* 12181 */;
 import size from "module_2" /* 2 */;
 
 let C_LGlh, yG_xS0;
@@ -54,8 +54,8 @@ const getLabel2 = () => {
 };
 let obj = {};
 const obj2 = {
-  background: _modDef12165,
-  backgroundBlurred: _modDef12166,
+  background: _modDef12167,
+  backgroundBlurred: _modDef12168,
   aspectRatio: 1.366583541147132,
   getName() {
     const intl = intl4.intl;
@@ -63,8 +63,8 @@ const obj2 = {
   },
   seats: obj3,
   plants: items,
-  duck: { asset: _modDef12172, position: { x: 67.3, y: 45 }, width: 4.8 },
-  notePad: { asset: _modDef12173, position: { x: 81.5, y: 84.5 }, width: 4 },
+  duck: { asset: _modDef12174, position: { x: 67.3, y: 45 }, width: 4.8 },
+  notePad: { asset: _modDef12175, position: { x: 81.5, y: 84.5 }, width: 4 },
   screen: { topLeft: { x: 56.8, y: 16.15 }, topRight: { x: 75.85, y: 23 }, bottomRight: { x: 75.3, y: 41.3 }, bottomLeft: { x: 56.95, y: 33.75 } }
 };
 const DEFAULT = GuildRoomBackgrounds.GuildRoomBackgrounds.DEFAULT;
@@ -135,13 +135,13 @@ obj3[SEAT_21] = obj24;
 const obj25 = { name: "PC_SEAT_4", getLabel, position: GuildRoomBackgroundPositions.GUILD_ROOM_BACKGROUND_POSITIONS[GuildRoomBackgrounds.GuildRoomBackgrounds.DEFAULT][21] };
 const SEAT_22 = GuildRoomSeats.GuildRoomSeats.SEAT_22;
 obj3[SEAT_22] = obj25;
-const point = { plantDeadAsset: _modDef12168, plantDyingAsset: _modDef12169, plantLiveAsset: _modDef12170, plantVaseAsset: _modDef12171, x: 45.57, y: 50.62 };
+const point = { plantDeadAsset: _modDef12170, plantDyingAsset: _modDef12171, plantLiveAsset: _modDef12172, plantVaseAsset: _modDef12173, x: 45.57, y: 50.62 };
 items = [point];
-({ asset: _modDef12172, position: { x: 67.3, y: 45 }, width: 4.8 });
+({ asset: _modDef12174, position: { x: 67.3, y: 45 }, width: 4.8 });
 obj[DEFAULT] = obj2;
 const obj28 = {
-  background: _modDef12174,
-  backgroundBlurred: _modDef12166,
+  background: _modDef12176,
+  backgroundBlurred: _modDef12168,
   aspectRatio: 1.2894117647058823,
   getName() {
     const intl = intl4.intl;
@@ -149,11 +149,11 @@ const obj28 = {
   },
   seats: obj29,
   plants: items1,
-  duck: { asset: _modDef12179, position: { x: 64.6, y: 58.5 }, width: 4.8 },
-  notePad: { asset: _modDef12173, position: { x: 69, y: 78.5 }, width: 4 },
+  duck: { asset: _modDef12181, position: { x: 64.6, y: 58.5 }, width: 4.8 },
+  notePad: { asset: _modDef12175, position: { x: 69, y: 78.5 }, width: 4 },
   screen: { topLeft: { x: 51.85, y: 33.5 }, topRight: { x: 69.15, y: 40.5 }, bottomRight: { x: 69.3, y: 57.3 }, bottomLeft: { x: 51.95, y: 49.1 } }
 };
-({ asset: _modDef12173, position: { x: 81.5, y: 84.5 }, width: 4 });
+({ asset: _modDef12175, position: { x: 81.5, y: 84.5 }, width: 4 });
 const LIVING_ROOM_2 = GuildRoomBackgrounds.GuildRoomBackgrounds.LIVING_ROOM_2;
 obj29 = {};
 const obj30 = { name: "PC_SEAT_1", getLabel, position: GuildRoomBackgroundPositions.GUILD_ROOM_BACKGROUND_POSITIONS[GuildRoomBackgrounds.GuildRoomBackgrounds.LIVING_ROOM_2][0] };
@@ -236,11 +236,11 @@ const SEAT_222 = GuildRoomSeats.GuildRoomSeats.SEAT_22;
 const ytIYuY = _modDef2729.ytIYuY;
 let c1 = 4;
 obj29[SEAT_222] = obj51;
-const point1 = { plantDeadAsset: _modDef12175, plantDyingAsset: _modDef12176, plantLiveAsset: _modDef12177, plantVaseAsset: _modDef12178, x: 41, y: 46 };
+const point1 = { plantDeadAsset: _modDef12177, plantDyingAsset: _modDef12178, plantLiveAsset: _modDef12179, plantVaseAsset: _modDef12180, x: 41, y: 46 };
 items1 = [point1];
-({ asset: _modDef12179, position: { x: 64.6, y: 58.5 }, width: 4.8 });
+({ asset: _modDef12181, position: { x: 64.6, y: 58.5 }, width: 4.8 });
 obj[LIVING_ROOM_2] = obj28;
-({ asset: _modDef12173, position: { x: 69, y: 78.5 }, width: 4 });
+({ asset: _modDef12175, position: { x: 69, y: 78.5 }, width: 4 });
 const result = size.fileFinishedImporting("modules/guild_rooms/GuildRoomConstants.tsx");
 
 export const DEFAULT_BACKGROUND_POSITION = { imageOffsetX: 0, imageOffsetY: 0, imageWidth: 0, imageHeight: 0 };

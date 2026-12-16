@@ -1,9 +1,9 @@
-// Module ID: 9878
-// Function ID: 9879
+// Module ID: 9880
+// Function ID: 9881
 // Name: NewChannelsStore
 // Dependencies: [1234, 502, 5162, 5241, 5223, 5174, 5498, 6170, 1071, 1088, 8383, 7682, 11, 504, 6001, 572, 2]
 
-// Module 9878 (NewChannelsStore)
+// Module 9880 (NewChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -142,11 +142,11 @@ function pruneNewChannels() {
   const obj = SnowflakeUtilsDefault;
   const keys = obj.keys(closure_16);
   const item = keys.forEach((item) => {
-    const f131169 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
+    const f131224 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
     let closure_0 = item;
     const items = [...closure_16[item]];
-    closure_16[item] = new Set(items.filter(f131169));
-    new Set(items.filter(f131169));
+    closure_16[item] = new Set(items.filter(f131224));
+    new Set(items.filter(f131224));
   });
 }
 let closure_7 = GuildChannelStore2.GUILD_SELECTABLE_CHANNELS_KEY;

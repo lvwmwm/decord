@@ -1,14 +1,14 @@
-// Module ID: 10837
-// Function ID: 10838
+// Module ID: 10839
+// Function ID: 10840
 // Name: components_native/QRCode
-// Dependencies: [109, 19, 17, 21, 5310, 575, 5370, 10838, 5817, 6027, 10852, 10853, 2]
+// Dependencies: [109, 19, 17, 21, 5310, 575, 5370, 10840, 5817, 6027, 10854, 10855, 2]
 
-// Module 10837 (components_native/QRCode)
+// Module 10839 (components_native/QRCode)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5370 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import QRCodeDefault from "QRCode" /* 10838 */;
-import AssetRegistry from "AssetRegistry" /* 10852 */;
+import QRCodeDefault from "QRCode" /* 10840 */;
+import AssetRegistry from "AssetRegistry" /* 10854 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -24,7 +24,7 @@ let obj2;
 let tmp10;
 let tmp7;
 const VisualEffectViewDefault = tmp7(5817);
-const VisualEffectViewThemedDefault = tmp10(10853);
+const VisualEffectViewThemedDefault = tmp10(10855);
 let closure_3 = ["style", "text", "blur", "accessibilityLabel"];
 ({ View: hasOwnProperty, StyleSheet: metroRequire } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);

@@ -1,10 +1,10 @@
-// Module ID: 18965
-// Function ID: 18966
+// Module ID: 18970
+// Function ID: 18971
 // Name: SoundboardSoundPickerList
-// Dependencies: [32, 19, 17, 1390, 18958, 21, 5310, 575, 6817, 1114, 11253, 504, 2181, 10172, 11211, 18966, 5852, 5324, 12, 7066, 1660, 1713, 6778, 1189, 18974, 11307, 6049, 9528, 11210, 7513, 5831, 6943, 2]
+// Dependencies: [32, 19, 17, 1390, 18963, 21, 5310, 575, 6817, 1114, 11255, 504, 2181, 10174, 11213, 18971, 5852, 5324, 12, 7066, 1660, 1713, 6778, 1189, 18979, 11309, 6049, 9530, 11212, 7513, 5831, 6943, 2]
 // Exports: scrollToSoundboardCategory
 
-// Module 18965 (SoundboardSoundPickerList)
+// Module 18970 (SoundboardSoundPickerList)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,17 +15,17 @@ import ClockIcon from "ClockIcon" /* 6049 */;
 import GuildIcon from "GuildIcon" /* 6778 */;
 import SoundboardTypes from "SoundboardTypes" /* 6817 */;
 import Badge_Badge from "Badge/Badge" /* 6943 */;
-import TrophyIcon from "TrophyIcon" /* 9528 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10172 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11210 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11211 */;
-import chunkDefault from "chunk" /* 11253 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11307 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18974 */;
+import TrophyIcon from "TrophyIcon" /* 9530 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10174 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11212 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11213 */;
+import chunkDefault from "chunk" /* 11255 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11309 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18979 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18958 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18963 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -92,7 +92,7 @@ function SoundPickerButtonRow(section) {
   } else {
     let result = !stateFromStores;
     if (result) {
-      const tmp2Result = section(10172);
+      const tmp2Result = section(10174);
       result = tmp2Result.isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
     }
     c5 = result;
@@ -100,7 +100,7 @@ function SoundPickerButtonRow(section) {
     const obj2 = { style: tmp.row, children: items1 };
     const tmp6 = closure_9;
     if (result) {
-      result = closure_8(tmp2(11211).PremiumUpsellGradientBackground, {});
+      result = closure_8(tmp2(11213).PremiumUpsellGradientBackground, {});
     }
     items1 = [result, ];
     const arr3 = section.soundsByRow[row];
@@ -111,7 +111,7 @@ function SoundPickerButtonRow(section) {
         const sound = type.sound;
         const obj = { sound, channel, style: soundButtonNotFirst, isSectionLocked, isNew: true === tmp13, newSheenStartTime: _slicedToArray };
         soundButtonNotFirst = null;
-        const SoundButton = tmp(18966).SoundButton;
+        const SoundButton = tmp(18971).SoundButton;
         const tmp7 = metroImportAll;
         if (index > 0) {
           soundButtonNotFirst = soundButtonNotFirst.soundButtonNotFirst;

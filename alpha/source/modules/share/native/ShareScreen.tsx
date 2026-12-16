@@ -1,24 +1,24 @@
-// Module ID: 15461
-// Function ID: 15462
+// Module ID: 15463
+// Function ID: 15464
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 13509, 15462, 5165, 5162, 5242, 1390, 1071, 9103, 9104, 21, 5310, 575, 1114, 504, 15463, 15464, 9105, 15465, 15466, 1259, 9127, 5871, 1382, 9091, 10067, 14865, 2126, 5753, 15467, 15468, 6962, 9165, 6936, 15469, 1189, 1632, 13961, 7479, 15472, 2]
+// Dependencies: [5, 32, 19, 17, 13511, 15464, 5165, 5162, 5242, 1390, 1071, 9105, 9106, 21, 5310, 575, 1114, 504, 15465, 15466, 9107, 15467, 15468, 1259, 9129, 5871, 1382, 9093, 10069, 14867, 2126, 5753, 15469, 15470, 6962, 9167, 6936, 15471, 1189, 1632, 13963, 7479, 15474, 2]
 // Exports: default
 
-// Module 15461 (ShareScreen)
+// Module 15463 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 6936 */;
-import ForwardConstants from "ForwardConstants" /* 9103 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15467 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15468 */;
+import ForwardConstants from "ForwardConstants" /* 9105 */;
+import UserRowConstants from "UserRowConstants" /* 9106 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15469 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15470 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13509 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15462 */;
+import MultiAccountStore from "MultiAccountStore" /* 13511 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15464 */;
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -328,7 +328,7 @@ export default function ShareScreen(appEntryKey) {
                                         tmp = undefined;
                                         c5 = 1;
                                         c6 = 1;
-                                        return { value: "format", done: true };
+                                        return { value: "format", done: 1 };
                                       }
                                     } else if (1 === c5) {
                                       if (arg0 === 1) {

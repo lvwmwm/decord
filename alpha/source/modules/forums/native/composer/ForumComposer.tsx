@@ -1,10 +1,10 @@
-// Module ID: 11144
-// Function ID: 11145
+// Module ID: 11146
+// Function ID: 11147
 // Name: ForumComposer
-// Dependencies: [5, 32, 19, 17, 5311, 1194, 8354, 5223, 5242, 5214, 10063, 8361, 1390, 1071, 5168, 5159, 1230, 1113, 1082, 21, 5310, 575, 7737, 504, 5317, 5898, 10061, 5927, 9197, 8725, 11145, 5365, 7423, 1660, 8377, 5871, 6133, 12, 9200, 8349, 11150, 11162, 5739, 1114, 11163, 11165, 1382, 11166, 11167, 11170, 5146, 11171, 2126, 11172, 11173, 8325, 1189, 9289, 1633, 1505, 7392, 5882, 11176, 5831, 11177, 11338, 11557, 11558, 8950, 11559, 11563, 7991, 11610, 6882, 11571, 8353, 5740, 11612, 9605, 5845, 6866, 2]
+// Dependencies: [5, 32, 19, 17, 5311, 1194, 8354, 5223, 5242, 5214, 10065, 8361, 1390, 1071, 5168, 5159, 1230, 1113, 1082, 21, 5310, 575, 7737, 504, 5317, 5898, 10063, 5927, 9199, 8725, 11147, 5365, 7423, 1660, 8377, 5871, 6133, 12, 9202, 8349, 11152, 11164, 5739, 1114, 11165, 11167, 1382, 11168, 11169, 11172, 5146, 11173, 2126, 11174, 11175, 8325, 1189, 9291, 1633, 1505, 7392, 5882, 11178, 5831, 11179, 11340, 11559, 11560, 8950, 11561, 11565, 7991, 11612, 6882, 11573, 8353, 5740, 11614, 9607, 5845, 6866, 2]
 // Exports: default
 
-// Module 11144 (ForumComposer)
+// Module 11146 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import intl6 from "intl" /* 1114 */;
@@ -26,12 +26,12 @@ import DraftStore2 from "DraftStore" /* 8354 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8377 */;
 import MessageParser from "MessageParser" /* 8725 */;
 import TagIcon from "TagIcon" /* 8950 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 10063 */;
-import useFocusHandlers from "useFocusHandlers" /* 11165 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11173 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11177 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11571 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9291 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 10065 */;
+import useFocusHandlers from "useFocusHandlers" /* 11167 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11175 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11179 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11573 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -76,8 +76,8 @@ let size;
 let size1;
 let tmp;
 let tmp5;
-const DismissibleActionSheet = tmp(11558);
-const ImageCarouselDefault = tmp5(11563);
+const DismissibleActionSheet = tmp(11560);
+const ImageCarouselDefault = tmp5(11565);
 function Tags(tags) {
   let items;
   tags = tags.tags;
@@ -200,7 +200,7 @@ function ActionBar(channel) {
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     const tmp16 = closure_29;
     if (tmp8) {
-      ImageIcon = tmp2(11610).KeyboardIcon;
+      ImageIcon = tmp2(11612).KeyboardIcon;
     } else {
       ImageIcon = tmp2(6882).ImageIcon;
     }
@@ -234,7 +234,7 @@ function ActionBar(channel) {
               }
             }
           };
-          const tmp3 = asyncRequire(11612, dependencyMap.paths);
+          const tmp3 = asyncRequire(11614, dependencyMap.paths);
           intl = intl6.intl;
           openLazy(tmp3, "ForumPostTagsActionSheet", obj);
         },
@@ -247,9 +247,9 @@ function ActionBar(channel) {
     tmp10 = closure_29(HeaderActionButton2, obj7);
   }
   items5[1] = tmp10;
-  let tmp18 = lastInput === tmp2(11165).PostComposerInputs.CONTENT;
+  let tmp18 = lastInput === tmp2(11167).PostComposerInputs.CONTENT;
   if (tmp18) {
-    const obj8 = { accessibilityLabel: intl3.string(tmp2(1114).t.iZ7Mz9), style: tmp.actionButton, IconComponent: tmp2(9605).ReactionIcon, onPress: onShowExpressionPicker, foregroundRipple: true };
+    const obj8 = { accessibilityLabel: intl3.string(tmp2(1114).t.iZ7Mz9), style: tmp.actionButton, IconComponent: tmp2(9607).ReactionIcon, onPress: onShowExpressionPicker, foregroundRipple: true };
     const HeaderActionButton3 = tmp2(7991).HeaderActionButton;
     intl3 = tmp2(1114).intl;
     tmp18 = closure_29(HeaderActionButton3, obj8);

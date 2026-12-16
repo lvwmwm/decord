@@ -1,10 +1,10 @@
-// Module ID: 12528
-// Function ID: 12529
+// Module ID: 12530
+// Function ID: 12531
 // Name: GameOrganizationLinkAccountActionSheet
-// Dependencies: [17, 1390, 21, 5310, 575, 504, 10885, 7722, 5830, 7747, 2159, 1189, 1114, 2693, 5845, 9591, 2]
+// Dependencies: [17, 1390, 21, 5310, 575, 504, 10887, 7722, 5830, 7747, 2159, 1189, 1114, 2693, 5845, 9593, 2]
 // Exports: default
 
-// Module 12528 (GameOrganizationLinkAccountActionSheet)
+// Module 12530 (GameOrganizationLinkAccountActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import _modDef2693 from "module_2693" /* 2693 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
 import GameIcon from "GameIcon" /* 7747 */;
-import PromoSheet2 from "PromoSheet" /* 10885 */;
+import PromoSheet2 from "PromoSheet" /* 10887 */;
 import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -102,6 +102,6 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   Button = tmp2(5845).Button;
   intl3 = tmp2(1114).intl;
   obj11 = { size: "sm", color: nativeDefault.colors.WHITE };
-  ExperimentalGameControllerLinkIcon = tmp2(9591).ExperimentalGameControllerLinkIcon;
+  ExperimentalGameControllerLinkIcon = tmp2(9593).ExperimentalGameControllerLinkIcon;
   return hasOwnProperty(PromoSheet, obj2);
 };

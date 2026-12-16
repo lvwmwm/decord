@@ -1,11 +1,11 @@
-// Module ID: 15943
-// Function ID: 15944
+// Module ID: 15945
+// Function ID: 15946
 // Name: useUserProfileVoiceActivity
-// Dependencies: [5692, 5511, 9451, 10711, 504, 2]
+// Dependencies: [5692, 5511, 9453, 10713, 504, 2]
 // Exports: default, isUserProfileVoiceActivityForChannel
 
-// Module 15943 (useUserProfileVoiceActivity)
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9451 */;
+// Module 15945 (useUserProfileVoiceActivity)
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9453 */;
 import PresenceStore from "PresenceStore" /* 5692 */;
 import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ export default function useUserProfileVoiceActivity(guildId) {
   const userId = guildId.userId;
   let id;
   let tmp = dependencyMap;
-  const tmp2 = id(10711)({ userId, guildId: guildId.guildId });
+  const tmp2 = id(10713)({ userId, guildId: guildId.guildId });
   const voiceChannel = tmp2.voiceChannel;
   id = undefined;
   const voiceState = tmp2.voiceState;

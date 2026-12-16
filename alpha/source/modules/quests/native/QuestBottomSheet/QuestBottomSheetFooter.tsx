@@ -1,10 +1,10 @@
-// Module ID: 17363
-// Function ID: 17364
+// Module ID: 17366
+// Function ID: 17367
 // Name: QuestBottomSheetFooter
-// Dependencies: [32, 19, 17, 5311, 1390, 9779, 7724, 21, 575, 5310, 6179, 9812, 9933, 9938, 11937, 504, 5822, 8435, 9809, 17364, 5845, 9984, 9955, 17323, 14697, 17357, 17359, 8178, 1114, 6959, 9953, 14013, 9817, 9919, 6183, 9829, 1635, 1660, 5857, 5850, 2]
+// Dependencies: [32, 19, 17, 5311, 1390, 9781, 7724, 21, 575, 5310, 6179, 9814, 9935, 9940, 11939, 504, 5822, 8435, 9811, 17367, 5845, 9986, 9957, 17326, 14699, 17360, 17362, 8178, 1114, 6959, 9955, 14015, 9819, 9921, 6183, 9831, 1635, 1660, 5857, 5850, 2]
 // Exports: default
 
-// Module 17363 (QuestBottomSheetFooter)
+// Module 17366 (QuestBottomSheetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,21 +13,21 @@ import timing_timing from "timing/timing" /* 5857 */;
 import QuestTypes from "QuestTypes" /* 6179 */;
 import AdCreativeType from "AdCreativeType" /* 6183 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
-import QuestUtils from "QuestUtils" /* 9809 */;
-import captureAdUserAction from "captureAdUserAction" /* 9817 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9938 */;
-import ContentImpressionTrackerHooks from "ContentImpressionTrackerHooks" /* 9953 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9955 */;
-import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 9984 */;
-import RefreshIcon from "RefreshIcon" /* 14013 */;
-import QuestBottomSheetHooks from "QuestBottomSheetHooks" /* 17364 */;
+import QuestUtils from "QuestUtils" /* 9811 */;
+import captureAdUserAction from "captureAdUserAction" /* 9819 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9940 */;
+import ContentImpressionTrackerHooks from "ContentImpressionTrackerHooks" /* 9955 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9957 */;
+import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 9986 */;
+import RefreshIcon from "RefreshIcon" /* 14015 */;
+import QuestBottomSheetHooks from "QuestBottomSheetHooks" /* 17367 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import UserStore from "UserStore" /* 1390 */;
-import QuestStore from "QuestStore" /* 9779 */;
+import QuestStore from "QuestStore" /* 9781 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -385,13 +385,13 @@ export default function QuestBottomSheetFooter(quest) {
   ({ onBack, sourceQuestContent } = quest);
   ({ onConnectConsoleNext, onDefib, style, withSafeArea } = quest);
   const tmp = useQuestRewardClaimHandler({ quest, sourceQuestContent });
-  let obj = quest(9812);
+  let obj = quest(9814);
   const questTaskDetails = obj.useQuestTaskDetails(quest);
-  const obj2 = quest(9812);
+  const obj2 = quest(9814);
   const isQuestProgressing = obj2.useIsQuestProgressing(quest);
-  const obj3 = quest(9812);
+  const obj3 = quest(9814);
   const first = _slicedToArray(obj3.useTaskPlatformScreen(quest, questTaskDetails), 1)[0];
-  const obj4 = quest(9812);
+  const obj4 = quest(9814);
   const xboxAndPlaystationAccounts = obj4.useConnectedAccounts().xboxAndPlaystationAccounts;
   const items = [quest, xboxAndPlaystationAccounts];
   const memo = react.useMemo(() => {
@@ -402,16 +402,16 @@ export default function QuestBottomSheetFooter(quest) {
       return null != xboxAndPlaystationAccounts.find((type) => type.type === closure_0);
     });
   }, items);
-  const obj5 = quest(17323);
+  const obj5 = quest(17326);
   const hasWatchVideoOnMobileTasks = obj5.useHasWatchVideoOnMobileTasks(quest.config);
-  const obj6 = quest(17323);
+  const obj6 = quest(17326);
   const mobileActivityQuest = obj6.useMobileActivityQuest(quest);
   ({ isMobileActivityQuest, launchMobileActivity, questApplication } = mobileActivityQuest);
-  const obj7 = quest(14697);
+  const obj7 = quest(14699);
   const primaryCtaCopy = obj7.usePrimaryCtaCopy({ quest, application: questApplication });
   const userStatus = quest.userStatus;
   let completedAt;
-  const obj8 = quest(17364);
+  const obj8 = quest(17367);
   const obj9 = { questId: quest.id, sourceQuestContent, launchMobileActivity };
   const mobileActivityPressHandler = obj8.useMobileActivityPressHandler(obj9);
   if (userStatus != null) {
@@ -423,19 +423,19 @@ export default function QuestBottomSheetFooter(quest) {
   if (userStatus2 != null) {
     claimedAt = userStatus2.claimedAt;
   }
-  const tmp2Result = quest(9812);
+  const tmp2Result = quest(9814);
   const isQuestAccessSuspended = tmp2Result.useIsQuestAccessSuspended();
-  const obj10 = { disabled: true, onPressDisabled: xboxAndPlaystationAccounts(17357) };
+  const obj10 = { disabled: true, onPressDisabled: xboxAndPlaystationAccounts(17360) };
   let tmp41Result6 = null;
-  if (step !== quest(17359).QuestBottomSheetStep.TASK_SELECT) {
+  if (step !== quest(17362).QuestBottomSheetStep.TASK_SELECT) {
     const obj11 = { onLayout, ctaButton: tmp41Result, backButton: tmp41Result5, style, withSafeArea };
     const tmp42 = AnimatedFooter;
-    if (quest(17359).QuestBottomSheetStep.CONSOLE_CONNECT === step) {
+    if (quest(17362).QuestBottomSheetStep.CONSOLE_CONNECT === step) {
       const obj12 = { onPress: onConnectConsoleNext, disabled: 0 === memo.length };
       tmp41Result = tmp41(NextButton, obj12);
     } else {
       tmp41Result = null;
-      if (quest(17359).QuestBottomSheetStep.TASK_STATUS === step) {
+      if (quest(17362).QuestBottomSheetStep.TASK_STATUS === step) {
         let tmp41Result4;
         if (tmp12) {
           const obj13 = { questId: quest.id, onPress: tmp.claim, disabled: null != claimedAt, loading: isClaiming, sourceQuestContent };
@@ -466,7 +466,7 @@ export default function QuestBottomSheetFooter(quest) {
           const obj15 = { grow: true, size: "lg", onPress: mobileActivityPressHandler, text: primaryCtaCopy, icon: tmp2Result2.getPrimaryCtaIcon(quest) };
           const Button = tmp2(5845).Button;
           let tmp24 = null;
-          tmp2Result2 = quest(9809);
+          tmp2Result2 = quest(9811);
           if (isQuestAccessSuspended) {
             tmp24 = obj10;
           }

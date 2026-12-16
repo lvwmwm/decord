@@ -1,17 +1,17 @@
-// Module ID: 10913
-// Function ID: 10914
+// Module ID: 10915
+// Function ID: 10916
 // Name: ConjurePublishNotesSheet
-// Dependencies: [5, 32, 19, 17, 5174, 5252, 1390, 21, 5310, 575, 10914, 5740, 10930, 1114, 4451, 7779, 7722, 7525, 5831, 5927, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 5174, 5252, 1390, 21, 5310, 575, 10916, 5740, 10932, 1114, 4451, 7779, 7722, 7525, 5831, 5927, 5845, 2]
 // Exports: default
 
-// Module 10913 (ConjurePublishNotesSheet)
+// Module 10915 (ConjurePublishNotesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
-import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 10914 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10930 */;
+import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 10916 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10932 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

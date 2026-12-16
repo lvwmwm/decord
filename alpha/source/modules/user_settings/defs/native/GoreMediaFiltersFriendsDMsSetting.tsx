@@ -1,17 +1,17 @@
-// Module ID: 16994
-// Function ID: 16995
+// Module ID: 16997
+// Function ID: 16998
 // Name: GoreMediaFiltersFriendsDMsSetting
-// Dependencies: [8561, 16988, 8748, 8416, 16989, 1114, 11960, 16991, 2]
+// Dependencies: [8561, 16991, 8748, 8416, 16992, 1114, 11962, 16994, 2]
 
-// Module 16994 (GoreMediaFiltersFriendsDMsSetting)
+// Module 16997 (GoreMediaFiltersFriendsDMsSetting)
 import intl4 from "intl" /* 1114 */;
 import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8416 */;
 import SettingsConstants from "SettingsConstants" /* 8561 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8748 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16988 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16989 */;
-import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 16991 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16991 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16992 */;
+import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 16994 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

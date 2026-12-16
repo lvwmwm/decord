@@ -1,10 +1,10 @@
-// Module ID: 17092
-// Function ID: 17093
+// Module ID: 17095
+// Function ID: 17096
 // Name: FamilyCenterEmpty
 // Dependencies: [19, 17, 21, 5310, 5831, 2]
 // Exports: default
 
-// Module 17092 (FamilyCenterEmpty)
+// Module 17095 (FamilyCenterEmpty)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Text_Text from "Text/Text" /* 5831 */;

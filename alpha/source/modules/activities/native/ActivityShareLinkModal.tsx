@@ -1,10 +1,10 @@
-// Module ID: 16534
-// Function ID: 16535
+// Module ID: 16536
+// Function ID: 16537
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 5162, 1390, 5161, 9104, 5315, 21, 5310, 575, 504, 9105, 13262, 16533, 7743, 1258, 16535, 6133, 8725, 6022, 1114, 7771, 6021, 1501, 1382, 9165, 7991, 6036, 10698, 13961, 13971, 2]
+// Dependencies: [5, 32, 19, 17, 5162, 1390, 5161, 9106, 5315, 21, 5310, 575, 504, 9107, 13264, 16535, 7743, 1258, 16537, 6133, 8725, 6022, 1114, 7771, 6021, 1501, 1382, 9167, 7991, 6036, 10700, 13963, 13973, 2]
 // Exports: default
 
-// Module 16534 (ActivityShareLinkModal)
+// Module 16536 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -14,10 +14,10 @@ import ToastUtils from "ToastUtils" /* 6021 */;
 import LinkIcon from "LinkIcon" /* 6036 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7991 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
-import formatResults from "formatResults" /* 9105 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13262 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16533 */;
+import UserRowConstants from "UserRowConstants" /* 9106 */;
+import formatResults from "formatResults" /* 9107 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13264 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16535 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

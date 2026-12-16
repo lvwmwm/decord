@@ -36,7 +36,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f90151 = (item) => isChangelogUserDefault(item);
+const f90180 = (item) => isChangelogUserDefault(item);
 function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
   let arr;
   let tmp41;
@@ -198,7 +198,7 @@ function setChannel(isPrivate) {
     } else {
       delete closure_32[id3];
       const recipients = isPrivate.recipients;
-      if (null == recipients.find(f90151)) {
+      if (null == recipients.find(f90180)) {
         closure_21[isPrivate.id] = isPrivate;
         if (isPrivate.type === ChannelTypes.DM) {
           closure_25[isPrivate.getRecipientId()] = isPrivate.id;
@@ -255,7 +255,7 @@ function setChannel(isPrivate) {
 }
 function setPrivateChannel(recipients) {
   recipients = recipients.recipients;
-  if (null != recipients.find(f90151)) {
+  if (null != recipients.find(f90180)) {
     return false;
   } else {
     closure_21[recipients.id] = recipients;

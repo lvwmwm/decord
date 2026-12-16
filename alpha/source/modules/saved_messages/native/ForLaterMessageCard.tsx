@@ -1,12 +1,12 @@
-// Module ID: 11694
-// Function ID: 11695
+// Module ID: 11696
+// Function ID: 11697
 // Name: ForLaterMessageCard
-// Dependencies: [5, 19, 17, 5242, 1071, 21, 5310, 575, 6929, 7044, 5831, 1114, 8178, 6048, 11695, 11699, 5878, 1259, 11685, 2176, 11700, 11701, 504, 11709, 10134, 10136, 2]
+// Dependencies: [5, 19, 17, 5242, 1071, 21, 5310, 575, 6929, 7044, 5831, 1114, 8178, 6048, 11697, 11701, 5878, 1259, 11687, 2176, 11702, 11703, 504, 11711, 10136, 10138, 2]
 
-// Module 11694 (ForLaterMessageCard)
+// Module 11696 (ForLaterMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11695 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11697 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5242 */;

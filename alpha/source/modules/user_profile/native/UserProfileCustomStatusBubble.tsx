@@ -1,10 +1,10 @@
-// Module ID: 14909
-// Function ID: 14910
+// Module ID: 14911
+// Function ID: 14912
 // Name: UserProfileCustomStatusBubble
-// Dependencies: [32, 19, 17, 7789, 1393, 1082, 21, 1382, 5310, 575, 8181, 5138, 6027, 1417, 5831, 7703, 5822, 8980, 10712, 5869, 5740, 14910, 7764, 1114, 6936, 12069, 2]
+// Dependencies: [32, 19, 17, 7789, 1393, 1082, 21, 1382, 5310, 575, 8181, 5138, 6027, 1417, 5831, 7703, 5822, 8980, 10714, 5869, 5740, 14912, 7764, 1114, 6936, 12071, 2]
 // Exports: default
 
-// Module 14909 (UserProfileCustomStatusBubble)
+// Module 14911 (UserProfileCustomStatusBubble)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import EmojiConstants from "EmojiConstants" /* 1393 */;
@@ -17,7 +17,7 @@ import EmojiDefault from "Emoji" /* 7703 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
 import Constants2 from "Constants" /* 7789 */;
 import inlineStyles from "inlineStyles" /* 8181 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 14910 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 14912 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

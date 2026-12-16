@@ -1,7 +1,9 @@
 // Module ID: 10850
 // Function ID: 10851
-// Dependencies: []
+// Dependencies: [10851]
 
 // Module 10850
+import _mod10851 from "module_10851" /* 10851 */;
 
-export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";
+
+export default _mod10851();

@@ -1,10 +1,10 @@
-// Module ID: 20444
-// Function ID: 20445
+// Module ID: 20449
+// Function ID: 20450
 // Name: RestrictedHoursModal
-// Dependencies: [32, 19, 17, 1390, 21, 5310, 575, 6772, 1635, 20445, 504, 1660, 5857, 1114, 2889, 8120, 6027, 20446, 5464, 5831, 7439, 20447, 5979, 20443, 5825, 12292, 2]
+// Dependencies: [32, 19, 17, 1390, 21, 5310, 575, 6772, 1635, 20450, 504, 1660, 5857, 1114, 2889, 8120, 6027, 20451, 5464, 5831, 7439, 20452, 5979, 20448, 5825, 12294, 2]
 // Exports: default
 
-// Module 20444 (RestrictedHoursModal)
+// Module 20449 (RestrictedHoursModal)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5825 */;
@@ -12,8 +12,8 @@ import Text_Text from "Text/Text" /* 5831 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5979 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6772 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20443 */;
-import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20447 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20448 */;
+import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20452 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -23,7 +23,7 @@ import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, currentUser, dependencyMap, importDefault, set, set2, set3;
+let _require, currentUser, dependencyMap, importDefault, set, set2, set3, set4;
 
 let StyleSheet;
 let hasOwnProperty;
@@ -126,7 +126,7 @@ function RestrictedHoursScreen(onLogin) {
     timing_timing;
     Easing3 = _mod1660.Easing;
     set3(withDelay2(2000, withTiming3(1, obj3)));
-    const set4 = sharedValue3.set;
+    set4 = sharedValue3.set;
     const withDelay3 = _mod1660.withDelay;
     _mod1660;
     const obj4 = { duration: 1000, easing: Easing4.bezier(0.1, 0.24, 0.32, 1) };

@@ -1,10 +1,10 @@
-// Module ID: 20149
-// Function ID: 20150
+// Module ID: 20154
+// Function ID: 20155
 // Name: useLaunchPadPullTabMinimized
-// Dependencies: [19, 17, 1660, 11726, 2]
+// Dependencies: [19, 17, 1660, 11728, 2]
 // Exports: default
 
-// Module 20149 (useLaunchPadPullTabMinimized)
+// Module 20154 (useLaunchPadPullTabMinimized)
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ export default function useLaunchPadPullTabMinimized(arg0) {
   let tmp7;
   let tmp8;
   ({ launchPadSharedState, launchPadPullTabState } = arg0);
-  let obj = sharedValue(11726);
+  let obj = sharedValue(11728);
   sharedValue = undefined;
   const isVoicePanelFullscreen = obj.useIsVoicePanelFullscreen();
   const obj2 = sharedValue(1660);

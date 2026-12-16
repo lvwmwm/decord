@@ -1,16 +1,16 @@
-// Module ID: 10800
-// Function ID: 10801
+// Module ID: 10802
+// Function ID: 10803
 // Name: DetailedGuildIdentityUserRow
-// Dependencies: [19, 17, 1390, 21, 5310, 575, 5926, 5365, 9377, 1189, 504, 8325, 6927, 2]
+// Dependencies: [19, 17, 1390, 21, 5310, 575, 5926, 5365, 9379, 1189, 504, 8325, 6927, 2]
 
-// Module 10800 (DetailedGuildIdentityUserRow)
+// Module 10802 (DetailedGuildIdentityUserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
-import DiscordTagDefault from "DiscordTag" /* 9377 */;
+import DiscordTagDefault from "DiscordTag" /* 9379 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;

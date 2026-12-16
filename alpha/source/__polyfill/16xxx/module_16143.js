@@ -1,12 +1,28 @@
 // Module ID: 16143
 // Function ID: 16144
-// Dependencies: [16133]
+// Dependencies: [16135]
 
 // Module 16143
-import _mod16133 from "module_16133" /* 16133 */;
+import _mod16135 from "module_16135" /* 16135 */;
 
 
-export default (arg0, arg1) => {
-  const tmp = new _mod16133(arg0, arg1);
-  return tmp.major;
+export default function(version, pre, major2, arg3, arg4) {
+  let tmp = arg4;
+  let tmp2 = arg3;
+  if (typeof major2 === "string") {
+    tmp = arg3;
+    tmp2 = major2;
+  }
+  try {
+    const tmp7 = _mod16135;
+    if (version instanceof _mod16135) {
+      version = version.version;
+    }
+    const self = this;
+    const self2 = this;
+    const tmp72 = new tmp7(version, major2);
+    return tmp72.inc(pre, tmp2, tmp).version;
+  } catch (err) {
+    return null;
+  }
 };

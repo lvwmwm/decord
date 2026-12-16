@@ -1,15 +1,15 @@
-// Module ID: 20680
-// Function ID: 20681
+// Module ID: 20685
+// Function ID: 20686
 // Name: StageBoostUpsellManager
-// Dependencies: [5741, 5162, 5242, 5214, 6147, 7690, 5740, 6149, 9385, 5169, 6159, 2126, 2]
+// Dependencies: [5741, 5162, 5242, 5214, 6147, 7690, 5740, 6149, 9387, 5169, 6159, 2126, 2]
 
-// Module 20680 (StageBoostUpsellManager)
+// Module 20685 (StageBoostUpsellManager)
 import asyncRequire from "asyncRequire" /* 2126 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5169 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6147 */;
 import StageMediaHooks from "StageMediaHooks" /* 6149 */;
-import useChannelVideoLimit from "useChannelVideoLimit" /* 9385 */;
+import useChannelVideoLimit from "useChannelVideoLimit" /* 9387 */;
 import ActionSheetStore from "ActionSheetStore" /* 5741 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;

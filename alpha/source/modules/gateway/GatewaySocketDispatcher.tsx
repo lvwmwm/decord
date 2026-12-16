@@ -1,16 +1,16 @@
-// Module ID: 15677
-// Function ID: 15678
+// Module ID: 15679
+// Function ID: 15680
 // Name: GatewaySocketDispatcher
-// Dependencies: [32, 15678, 3, 15679, 15682, 5524, 15681, 15683, 504, 15684, 2]
+// Dependencies: [32, 15680, 3, 15681, 15684, 5524, 15683, 15685, 504, 15686, 2]
 
-// Module 15677 (GatewaySocketDispatcher)
+// Module 15679 (GatewaySocketDispatcher)
 import LoggerDefault from "Logger" /* 3 */;
 import TimeUtils from "TimeUtils" /* 5524 */;
-import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15678 */;
-import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15681 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15682 */;
-import ConnectionStateDefault from "ConnectionState" /* 15683 */;
-import ActionBatcherDefault from "ActionBatcher" /* 15684 */;
+import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15680 */;
+import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15683 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15684 */;
+import ConnectionStateDefault from "ConnectionState" /* 15685 */;
+import ActionBatcherDefault from "ActionBatcher" /* 15686 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -30,11 +30,11 @@ let result = size.fileFinishedImporting("modules/gateway/GatewaySocketDispatcher
 class GatewaySocketDispatcher {
   constructor(socket) {
     const obj3 = Object.create(new.target.prototype);
-    let obj = obj3(15679);
+    let obj = obj3(15681);
     obj3.scheduler = obj.createDispatcherWorkScheduler();
     obj3.queue = [];
     obj3.paused = true;
-    const obj2 = obj3(15682);
+    const obj2 = obj3(15684);
     obj3.resumeAnalytics = obj2.createResumeAnalytics();
     obj3.getDispatchHandler = null;
     obj3.flush = function flush(arg0) {
@@ -313,7 +313,7 @@ class GatewaySocketDispatcher {
         if (closure_5.length > 0) {
           let telemetry = self.scheduler.telemetry;
           let tmp8 = closure_5;
-          telemetry.measure(tmp21(15681).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
+          telemetry.measure(tmp21(15683).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
           const queue = self.queue;
           const unshift = queue.unshift;
           let tmp10 = closure_5;
@@ -372,7 +372,7 @@ class GatewaySocketDispatcher {
       if (dispatchHandler != null) {
         dispatchHandler.dispatch(data, type, preloadedData, receivedAt, previousInstallation);
       }
-      const tmp17Result = tmp17(15682);
+      const tmp17Result = tmp17(15684);
       const result = tmp17Result.logReadyPayloadReceived(self.socket, data, nowResult, compressionAnalytics, readyPayloadByteSizeAnalytics);
     } else if ("RESUMED" === type) {
       const dispatchHandler1 = self.getDispatchHandler(type);

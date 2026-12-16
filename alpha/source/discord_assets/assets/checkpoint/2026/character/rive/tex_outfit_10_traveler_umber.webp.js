@@ -1,8 +1,8 @@
-// Module ID: 12939
-// Function ID: 12940
+// Module ID: 12941
+// Function ID: 12942
 // Dependencies: [2]
 
-// Module 12939
+// Module 12941
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_10_traveler_umber.webp.js");

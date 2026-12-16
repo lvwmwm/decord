@@ -1,10 +1,10 @@
-// Module ID: 10387
-// Function ID: 10388
+// Module ID: 10389
+// Function ID: 10390
 // Name: TestModeUtils
 // Dependencies: [5506, 5505, 504, 2]
 // Exports: isAnyApplicationInTestMode, isTestModeForApplication, useIsTestModeForApplication
 
-// Module 10387 (TestModeUtils)
+// Module 10389 (TestModeUtils)
 import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5506 */;
 import TestModeStore from "TestModeStore" /* 5505 */;
 import size from "module_2" /* 2 */;

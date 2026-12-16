@@ -1,14 +1,14 @@
-// Module ID: 12704
-// Function ID: 12705
+// Module ID: 12706
+// Function ID: 12707
 // Name: ClassificationDetailModal
-// Dependencies: [19, 21, 5310, 575, 5878, 6955, 12705, 12729, 12730, 12708, 1508, 7439, 1114, 2]
+// Dependencies: [19, 21, 5310, 575, 5878, 6955, 12707, 12731, 12732, 12710, 1508, 7439, 1114, 2]
 // Exports: default
 
-// Module 12704 (ClassificationDetailModal)
+// Module 12706 (ClassificationDetailModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12708 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12710 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ export default function ClassificationDetailModal(classificationId) {
   }
   let tmp = closure_7();
   dependencyMap = tmp;
-  let obj = classificationId(12730);
+  let obj = classificationId(12732);
   const safetyHubInitialized = obj.useSafetyHubInitialized();
   const items = [safetyHubInitialized];
   const effect = safetyHubInitialized.useEffect(() => {

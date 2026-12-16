@@ -1,12 +1,13 @@
-// Module ID: 19339
-// Function ID: 19340
+// Module ID: 19344
+// Function ID: 19345
 // Name: conjurePublishReview
-// Dependencies: [5490, 4451, 1114, 10929, 2]
-// Exports: conjureAddedSurfaces, conjureIncludesBesideViews, conjurePublishIncludes, conjurePublishReviewReason, conjureReviewComponents
+// Dependencies: [5490, 4451, 1114, 10931, 2]
+// Exports: conjureAddedSurfaces, conjureIncludesBesideViews, conjurePlacesViewsAsFirstPublish, conjurePublishIncludes, conjurePublishReviewReason, conjureReviewComponents
 
-// Module 19339 (conjurePublishReview)
+// Module 19344 (conjurePublishReview)
 import _modDef4451 from "module_4451" /* 4451 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -92,7 +93,7 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
     tmp = null;
     if (true !== publishStatus.safetyHold) {
       let str2 = "first_publish";
-      const obj = _Set1(10929);
+      const obj = _Set1(10931);
       if (obj.isConjureLive(publishStatus.publishState)) {
         let supported_surfaces = project.supported_surfaces;
         const _Set = Set;
@@ -126,6 +127,23 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
     }
   }
   return tmp;
+}
+export function conjurePlacesViewsAsFirstPublish(arg0, publishState, arg2) {
+  let isConjureLiveResult = "guild" === arg0 && null != publishState;
+  if (isConjureLiveResult) {
+    const obj = ConjurePublishTypes;
+    isConjureLiveResult = obj.isConjureLive(publishState.publishState);
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = false === arg2;
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = null != publishState.views;
+  }
+  if (isConjureLiveResult) {
+    isConjureLiveResult = !publishState.views.placed;
+  }
+  return isConjureLiveResult;
 }
 export function conjurePublishIncludes(preview_supported_surfaces, stateFromStores, result2) {
   let APP_CHANNEL;

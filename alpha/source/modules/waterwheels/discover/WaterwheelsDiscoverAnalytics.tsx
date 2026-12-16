@@ -1,13 +1,13 @@
-// Module ID: 18701
-// Function ID: 18702
+// Module ID: 18723
+// Function ID: 18724
 // Name: WaterwheelsDiscoverAnalytics
-// Dependencies: [1071, 9077, 1259, 2]
+// Dependencies: [1071, 9078, 1259, 2]
 // Exports: getDiscoverActionParameters
 
-// Module 18701 (WaterwheelsDiscoverAnalytics)
+// Module 18723 (WaterwheelsDiscoverAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9077 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9078 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -58,14 +58,25 @@ let obj = {
   interacted(arg0) {
     let impressionId;
     let item;
+    let obj3;
     let parameters;
     let sessionId;
     let sessionInteractionIndex;
     ({ item, parameters } = arg0);
     ({ sessionId, impressionId, sessionInteractionIndex } = arg0);
-    const obj = AnalyticsUtilsDefault;
-    const obj2 = { load_id: item.loadId, feed_item_type: item.cardType, feed_item_id: item.itemId, home_session_id: gravity, action_type: parameters.actionType, feed_item_index: item.brokerPosition, icymi_session_id: sessionId, impression_id: impressionId, ux_variation: waterwheels_discover, session_interaction_index: sessionInteractionIndex, guild_id: parameters.guildId, game_id: parameters.gameId, connection_provider: parameters.connectionProvider };
-    return obj.track(AnalyticEvents.FEED_ITEM_INTERACTED, obj2);
+    const obj = { load_id: item.loadId, feed_item_type: item.cardType, feed_item_id: item.itemId, home_session_id: gravity, action_type: parameters.actionType, feed_item_index: item.brokerPosition, icymi_session_id: sessionId, impression_id: impressionId, ux_variation: waterwheels_discover, session_interaction_index: sessionInteractionIndex, guild_id: parameters.guildId };
+    const track = AnalyticsUtilsDefault.track;
+    const FEED_ITEM_INTERACTED = AnalyticEvents.FEED_ITEM_INTERACTED;
+    AnalyticsUtilsDefault;
+    if (null != item.messageId) {
+      obj3 = { message_id: item.messageId };
+      const obj2 = { message_id: item.messageId };
+    } else {
+      obj3 = {};
+    }
+    const merged = Object.assign(obj3);
+    ({ gameId: obj.game_id, connectionProvider: obj.connection_provider } = parameters);
+    return track(FEED_ITEM_INTERACTED, obj);
   },
   actioned(arg0) {
     let impressionId;
@@ -109,7 +120,9 @@ export function getDiscoverActionParameters(type, arg1) {
     str = "item_header";
   }
   type = type.type;
-  if ("add_game" === type) {
+  if ("expand_announcement" === type) {
+    return { actionType: "expand_announcement", gestureType: "press", targetElement: str, intentType: "open", destinationType: "none", guildId: type.guildId };
+  } else if ("add_game" === type) {
     return { actionType: "add_game", gestureType: "press", targetElement: str, intentType: "configure", destinationType: "none", guildId: null, gameId: type.gameId };
   } else if ("guild_profile" === type) {
     return { actionType: "press_guild_profile", gestureType: "press", targetElement: str, intentType: "navigate", destinationType: "guild_profile", guildId: type.guildId };

@@ -1,10 +1,10 @@
-// Module ID: 20969
-// Function ID: 20970
+// Module ID: 20974
+// Function ID: 20975
 // Name: GuildSettingsModalTemplate
-// Dependencies: [5, 32, 19, 17, 21, 5310, 575, 20970, 8325, 5831, 1114, 7479, 1507, 5757, 12459, 5984, 6955, 7991, 5830, 7040, 7525, 5845, 7480, 6929, 7753, 7050, 20971, 7771, 6021, 7041, 9245, 6040, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5310, 575, 20975, 8325, 5831, 1114, 7479, 1507, 5757, 12461, 5984, 6955, 7991, 5830, 7040, 7525, 5845, 7480, 6929, 7753, 7050, 20976, 7771, 6021, 7041, 9247, 6040, 2]
 // Exports: default
 
-// Module 20969 (GuildSettingsModalTemplate)
+// Module 20974 (GuildSettingsModalTemplate)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
@@ -17,9 +17,9 @@ import Card_Card from "Card/Card" /* 6929 */;
 import Input2 from "Input" /* 7041 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7991 */;
-import native from "native" /* 9245 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12459 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20970 */;
+import native from "native" /* 9247 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12461 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20975 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -725,7 +725,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
   };
   [first, _slicedToArray] = react.useState(false);
   const tmp3 = dependencyMap;
-  const tmp4 = guildTemplate(20971)(guildTemplate.code);
+  const tmp4 = guildTemplate(20976)(guildTemplate.code);
   react = tmp4;
   obj = { spacing: guildTemplate(575).space.PX_12, children: items };
   const Stack = Stack_Stack.Stack;

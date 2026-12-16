@@ -1,10 +1,10 @@
-// Module ID: 9693
-// Function ID: 9694
+// Module ID: 9695
+// Function ID: 9696
 // Name: LoginHandoffSource
 // Dependencies: [5168, 1081, 5875, 6186, 2]
 // Exports: getLoginHandoffSourceFromRedirectTo
 
-// Module 9693 (LoginHandoffSource)
+// Module 9695 (LoginHandoffSource)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import ChannelConstants from "ChannelConstants" /* 5168 */;
 import LinkUtils from "LinkUtils" /* 5875 */;

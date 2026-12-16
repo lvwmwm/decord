@@ -1,15 +1,15 @@
-// Module ID: 10377
-// Function ID: 10378
+// Module ID: 10379
+// Function ID: 10380
 // Name: showSpendingLimitReachedAlert
-// Dependencies: [5984, 5986, 8418, 5739, 1114, 10378, 8469, 6021, 2889, 2]
+// Dependencies: [5984, 5986, 8418, 5739, 1114, 10380, 8469, 6021, 2889, 2]
 // Exports: isSpendingLimitError, showSpendingLimitReachedAlert
 
-// Module 10377 (showSpendingLimitReachedAlert)
+// Module 10379 (showSpendingLimitReachedAlert)
 import _modDef2889 from "module_2889" /* 2889 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5984 */;
 import LayerActionCreators from "LayerActionCreators" /* 8469 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10378 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10380 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/native/showSpendingLimitReachedAlert.tsx");

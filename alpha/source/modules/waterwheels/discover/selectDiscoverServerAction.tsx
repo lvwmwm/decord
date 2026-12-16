@@ -1,11 +1,11 @@
-// Module ID: 18709
-// Function ID: 18710
+// Module ID: 18698
+// Function ID: 18699
 // Name: selectDiscoverServerAction
-// Dependencies: [9077, 2]
+// Dependencies: [9078, 2]
 // Exports: selectDiscoverServerAction
 
-// Module 18709 (selectDiscoverServerAction)
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9077 */;
+// Module 18698 (selectDiscoverServerAction)
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9078 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/discover/selectDiscoverServerAction.tsx");

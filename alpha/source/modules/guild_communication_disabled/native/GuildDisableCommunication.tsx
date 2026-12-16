@@ -1,9 +1,9 @@
-// Module ID: 12661
-// Function ID: 12662
+// Module ID: 12663
+// Function ID: 12664
 // Name: GuildDisableCommunication
-// Dependencies: [5, 32, 19, 17, 5225, 1071, 21, 1114, 5310, 575, 7423, 11607, 5840, 1259, 12662, 6022, 5926, 5831, 7016, 7019, 7525, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 5225, 1071, 21, 1114, 5310, 575, 7423, 11609, 5840, 1259, 12664, 6022, 5926, 5831, 7016, 7019, 7525, 5845, 2]
 
-// Module 12661 (GuildDisableCommunication)
+// Module 12663 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1114 */;
@@ -15,7 +15,7 @@ import TableRadioGroup2 from "TableRadioGroup" /* 7016 */;
 import TableRadioRow2 from "TableRadioRow" /* 7019 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;
 import TextArea2 from "TextArea" /* 7525 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11607 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11609 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

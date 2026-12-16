@@ -1,10 +1,10 @@
-// Module ID: 13971
-// Function ID: 13972
+// Module ID: 13973
+// Function ID: 13974
 // Name: ModalFloatingAction
-// Dependencies: [19, 17, 21, 5310, 1660, 5324, 1635, 5842, 5848, 5858, 671, 13972, 2]
+// Dependencies: [19, 17, 21, 5310, 1660, 5324, 1635, 5842, 5848, 5858, 671, 13974, 2]
 // Exports: ModalFloatingAction, ModalFloatingActionSpacer
 
-// Module 13971 (ModalFloatingAction)
+// Module 13973 (ModalFloatingAction)
 import spring_spring from "spring/spring" /* 5842 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -112,7 +112,7 @@ export function ModalFloatingAction(isVisible) {
   items4[1] = floatingBackgroundColor;
   items5 = [closure_6(tmp7Result, obj2), ];
   const obj4 = { variant: "primary" };
-  const ModalActionButton = tmp3(13972).ModalActionButton;
+  const ModalActionButton = tmp3(13974).ModalActionButton;
   const merged1 = Object.assign(merged);
   items5[1] = closure_6(ModalActionButton, obj4);
   return tmp17(View, obj);

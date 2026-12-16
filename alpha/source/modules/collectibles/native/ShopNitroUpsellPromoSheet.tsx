@@ -1,22 +1,22 @@
-// Module ID: 14947
-// Function ID: 14948
+// Module ID: 14949
+// Function ID: 14950
 // Name: ShopNitroUpsellPromoSheet
-// Dependencies: [19, 1071, 21, 7737, 10072, 10172, 10111, 10153, 10885, 14948, 6162, 10156, 1114, 5845, 2]
+// Dependencies: [19, 1071, 21, 7737, 10074, 10174, 10113, 10155, 10887, 14950, 6162, 10158, 1114, 5845, 2]
 // Exports: default
 
-// Module 14947 (ShopNitroUpsellPromoSheet)
+// Module 14949 (ShopNitroUpsellPromoSheet)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import ButtonGroup2 from "ButtonGroup" /* 6162 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
-import PremiumUpsellUtils from "PremiumUpsellUtils" /* 10072 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10111 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10153 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10156 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10172 */;
-import PromoSheet2 from "PromoSheet" /* 10885 */;
-import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14948 */;
+import PremiumUpsellUtils from "PremiumUpsellUtils" /* 10074 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10113 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10155 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10158 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10174 */;
+import PromoSheet2 from "PromoSheet" /* 10887 */;
+import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14950 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

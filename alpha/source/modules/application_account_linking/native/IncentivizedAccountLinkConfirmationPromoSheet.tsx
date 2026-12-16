@@ -1,15 +1,15 @@
-// Module ID: 20112
-// Function ID: 20113
+// Module ID: 20117
+// Function ID: 20118
 // Name: IncentivizedAccountLinkConfirmationPromoSheet
-// Dependencies: [19, 5311, 21, 5310, 504, 6027, 18195, 18196, 10885, 5740, 2]
+// Dependencies: [19, 5311, 21, 5310, 504, 6027, 18198, 18199, 10887, 5740, 2]
 // Exports: default
 
-// Module 20112 (IncentivizedAccountLinkConfirmationPromoSheet)
+// Module 20117 (IncentivizedAccountLinkConfirmationPromoSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import PromoSheet from "PromoSheet" /* 10885 */;
+import PromoSheet from "PromoSheet" /* 10887 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -29,7 +29,7 @@ export default function IncentivizedAccountLinkConfirmationPromoSheet(arg0) {
   let obj = get_initialized;
   const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const obj3 = { uri: importDefault(stateFromStores ? 18195 : 18196) };
+  const obj3 = { uri: importDefault(stateFromStores ? 18198 : 18199) };
   FastImageDefault;
   return jsx(PromoSheet.PromoSheet, {
     title,

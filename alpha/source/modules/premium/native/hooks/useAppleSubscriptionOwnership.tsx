@@ -1,14 +1,14 @@
-// Module ID: 10422
-// Function ID: 10423
+// Module ID: 10424
+// Function ID: 10425
 // Name: useAppleSubscriptionOwnership
-// Dependencies: [32, 19, 10423, 2125, 6110, 1071, 504, 1382, 10424, 2]
+// Dependencies: [32, 19, 10425, 2125, 6110, 1071, 504, 1382, 10426, 2]
 // Exports: useAppleSubscriptionOwnership
 
-// Module 10422 (useAppleSubscriptionOwnership)
+// Module 10424 (useAppleSubscriptionOwnership)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplePurchasesStore from "ApplePurchasesStore" /* 10423 */;
+import ApplePurchasesStore from "ApplePurchasesStore" /* 10425 */;
 import AppStateStore from "AppStateStore" /* 2125 */;
 import IAPStore from "IAPStore" /* 6110 */;
 import size from "module_2" /* 2 */;

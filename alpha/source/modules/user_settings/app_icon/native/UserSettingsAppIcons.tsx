@@ -1,16 +1,16 @@
-// Module ID: 17816
-// Function ID: 17817
+// Module ID: 17819
+// Function ID: 17820
 // Name: UserSettingsAppIcons
-// Dependencies: [5, 32, 19, 17, 1390, 1071, 10177, 5335, 21, 5310, 504, 14187, 2115, 7737, 16686, 6022, 1114, 16687, 6179, 5336, 5338, 5339, 10329, 10206, 10072, 8325, 17817, 10156, 2]
+// Dependencies: [5, 32, 19, 17, 1390, 1071, 10179, 5335, 21, 5310, 504, 14189, 2115, 7737, 16688, 6022, 1114, 16689, 6179, 5336, 5338, 5339, 10331, 10208, 10074, 8325, 17820, 10158, 2]
 
-// Module 17816 (UserSettingsAppIcons)
+// Module 17819 (UserSettingsAppIcons)
 import react_native from "react-native" /* 17 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5335 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
-import AppIconConstants from "AppIconConstants" /* 10177 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10206 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10329 */;
-import AppIconRowsDefault from "AppIconRows" /* 17817 */;
+import AppIconConstants from "AppIconConstants" /* 10179 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10331 */;
+import AppIconRowsDefault from "AppIconRows" /* 17820 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -28,7 +28,7 @@ let closure_14;
 let map1;
 let metroImportAll;
 let tmp6;
-const NitroUpsellButtonDefault = tmp6(10156);
+const NitroUpsellButtonDefault = tmp6(10158);
 const View = react_native.View;
 ({ UpsellTypes: metroImportAll, AnalyticsPages: c9 } = Constants);
 const getIconById = AppIconConstants.getIconById;
@@ -320,7 +320,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
   obj = stateFromStores(504);
   let items = [setPending];
   stateFromStores = obj.useStateFromStores(items, () => setPending.getCurrentUser());
-  let obj2 = stateFromStores(14187);
+  let obj2 = stateFromStores(14189);
   importDefault = obj2.useCurrentAppIcon();
   let obj3 = stateFromStores(2115);
   const isPremiumResult = obj3.isPremium(stateFromStores);

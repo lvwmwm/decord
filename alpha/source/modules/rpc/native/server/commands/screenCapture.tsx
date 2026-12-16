@@ -1,13 +1,13 @@
-// Module ID: 16570
-// Function ID: 16571
+// Module ID: 16572
+// Function ID: 16573
 // Name: screenCapture
-// Dependencies: [5989, 1071, 16500, 16493, 2]
+// Dependencies: [5989, 1071, 16502, 16495, 2]
 
-// Module 16570 (screenCapture)
+// Module 16572 (screenCapture)
 import Constants2 from "Constants" /* 1071 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16493 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16495 */;
 import Constants from "Constants" /* 5989 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16500 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16502 */;
 import size from "module_2" /* 2 */;
 
 let RPC_AUTHENTICATED_SCOPE;

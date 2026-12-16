@@ -1,10 +1,10 @@
-// Module ID: 17018
-// Function ID: 17019
+// Module ID: 17021
+// Function ID: 17022
 // Name: ConsentActionCreators
 // Dependencies: [1071, 572, 1114, 1288, 2]
 // Exports: fetchConsents, setConsents
 
-// Module 17018 (ConsentActionCreators)
+// Module 17021 (ConsentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;

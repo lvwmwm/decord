@@ -1,10 +1,10 @@
-// Module ID: 20959
-// Function ID: 20960
+// Module ID: 20964
+// Function ID: 20965
 // Name: useLinkedGameOrganizationManagement
-// Dependencies: [19, 5241, 5217, 5242, 5252, 1390, 1071, 7743, 12337, 20960, 504, 20721, 5927, 2]
+// Dependencies: [19, 5241, 5217, 5242, 5252, 1390, 1071, 7743, 12339, 20965, 504, 20726, 5927, 2]
 // Exports: default
 
-// Module 20959 (useLinkedGameOrganizationManagement)
+// Module 20964 (useLinkedGameOrganizationManagement)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import GuildChannelStore from "GuildChannelStore" /* 5241 */;

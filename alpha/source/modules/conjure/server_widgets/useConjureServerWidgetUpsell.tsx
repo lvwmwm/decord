@@ -1,17 +1,17 @@
-// Module ID: 15988
-// Function ID: 15989
+// Module ID: 15990
+// Function ID: 15991
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 5, 19, 7885, 1234, 5174, 1390, 7947, 10911, 5143, 1198, 510, 15989, 15994, 504, 5429, 7916, 15084, 7927, 15195, 7743, 10933, 15995, 15996, 1114, 4451, 5696, 12004, 2]
+// Dependencies: [32, 5, 19, 7885, 1234, 5174, 1390, 7947, 10913, 5143, 1198, 510, 15991, 15996, 504, 5429, 7916, 15086, 7927, 15197, 7743, 10935, 15997, 15998, 1114, 4451, 5696, 12006, 2]
 // Exports: dismissServerWidgetUpsell, useConjureCopyWidgetUpsellCard, useConjureCopyWidgetUpsellOffers, useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffers
 
-// Module 15988 (useConjureServerWidgetUpsell)
+// Module 15990 (useConjureServerWidgetUpsell)
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7885 */;
-import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 10933 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15084 */;
-import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15989 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15994 */;
+import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 10935 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15086 */;
+import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 15991 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15996 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -19,7 +19,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import UserStore from "UserStore" /* 1390 */;
 import ConjureRemixStore from "ConjureRemixStore" /* 7947 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10911 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10913 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -543,9 +543,9 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   if (obj4.useIsConjureGuildEnabled(obj5)) {
     tmp6 = stateFromStores1;
   }
-  const tmpResult = tmp(12004);
+  const tmpResult = tmp(12006);
   const messageAuthorUser = tmpResult.useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15195)(userId, applicationId);
+  const tmp8 = applicationId(15197)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

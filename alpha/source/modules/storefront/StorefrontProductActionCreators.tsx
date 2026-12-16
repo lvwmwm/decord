@@ -1,16 +1,16 @@
-// Module ID: 9660
-// Function ID: 9661
+// Module ID: 9662
+// Function ID: 9663
 // Name: StorefrontProductActionCreators
-// Dependencies: [5, 2197, 9656, 8445, 1071, 9661, 572, 6061, 5985, 9658, 2]
+// Dependencies: [5, 2197, 9658, 8445, 1071, 9663, 572, 6061, 5985, 9660, 2]
 // Exports: maybeFetchProductsBySkuIds, maybeFetchProductsWithSkus, shouldFetchProductBySku
 
-// Module 9660 (StorefrontProductActionCreators)
+// Module 9662 (StorefrontProductActionCreators)
 import Constants from "Constants" /* 1071 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9658 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9661 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9660 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9663 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9656 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9658 */;
 import StorefrontProductRecord from "StorefrontProductRecord" /* 8445 */;
 import size from "module_2" /* 2 */;
 

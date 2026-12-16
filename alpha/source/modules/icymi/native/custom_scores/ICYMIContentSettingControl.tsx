@@ -1,21 +1,21 @@
-// Module ID: 19047
-// Function ID: 19048
+// Module ID: 19052
+// Function ID: 19053
 // Name: ICYMIContentSettingControl
-// Dependencies: [32, 19, 17, 6170, 9062, 21, 5310, 575, 9073, 1114, 1189, 19048, 19049, 19050, 9363, 9364, 504, 19051, 5831, 7782, 5927, 2]
+// Dependencies: [32, 19, 17, 6170, 9062, 21, 5310, 575, 9073, 1114, 1189, 19053, 19054, 19055, 9365, 9366, 504, 19056, 5831, 7782, 5927, 2]
 // Exports: ChannelScoreSettings, GuildScoreSettings
 
-// Module 19047 (ICYMIContentSettingControl)
+// Module 19052 (ICYMIContentSettingControl)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import ICYMIUtils from "ICYMIUtils" /* 9073 */;
-import SegmentedControlState from "SegmentedControlState" /* 9363 */;
-import SegmentedControl from "SegmentedControl" /* 9364 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19048 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19049 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 19050 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19051 */;
+import SegmentedControlState from "SegmentedControlState" /* 9365 */;
+import SegmentedControl from "SegmentedControl" /* 9366 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19053 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19054 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 19055 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19056 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
@@ -107,7 +107,7 @@ function ContentSettingsControl(initialValue) {
     items: items1,
     defaultIndex: num
   };
-  const useSegmentedControlState = tmp4(9363).useSegmentedControlState;
+  const useSegmentedControlState = tmp4(9365).useSegmentedControlState;
   num = 0;
   SegmentedControlState;
   if (ICYMIUtils.ICYMICustomScore.LESS !== tmp3) {

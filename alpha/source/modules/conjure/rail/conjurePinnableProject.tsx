@@ -1,10 +1,10 @@
-// Module ID: 19244
-// Function ID: 19245
+// Module ID: 19237
+// Function ID: 19238
 // Name: conjurePinnableProject
 // Dependencies: [5490, 2]
 // Exports: canPinConjureProjectToRail
 
-// Module 19244 (conjurePinnableProject)
+// Module 19237 (conjurePinnableProject)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import size from "module_2" /* 2 */;
 
@@ -13,7 +13,7 @@ const set = new Set(items);
 const result = size.fileFinishedImporting("modules/conjure/rail/conjurePinnableProject.tsx");
 
 export function canPinConjureProjectToRail(project, arg1) {
-  const f119241 = (item) => set.has(item);
+  const f119215 = (item) => set.has(item);
   let tmp = null != project && "user" === project.install_scope;
   if (tmp) {
     const obj = ConjureProjectTypes;
@@ -23,11 +23,11 @@ export function canPinConjureProjectToRail(project, arg1) {
     let tmp4 = arg1;
     if (null == arg1) {
       const supported_surfaces = project.supported_surfaces;
-      let tmp5 = null != supported_surfaces && supported_surfaces.some(f119241);
+      let tmp5 = null != supported_surfaces && supported_surfaces.some(f119215);
       if (!tmp5) {
         const preview_supported_surfaces = project.preview_supported_surfaces;
-        tmp5 = null != preview_supported_surfaces && preview_supported_surfaces.some(f119241);
-        null != preview_supported_surfaces && preview_supported_surfaces.some(f119241);
+        tmp5 = null != preview_supported_surfaces && preview_supported_surfaces.some(f119215);
+        null != preview_supported_surfaces && preview_supported_surfaces.some(f119215);
       }
       tmp4 = tmp5;
     }

@@ -1,15 +1,15 @@
-// Module ID: 17518
-// Function ID: 17519
+// Module ID: 17521
+// Function ID: 17522
 // Name: VoiceSetting
-// Dependencies: [2138, 1071, 504, 1114, 11960, 12795, 17519, 2]
+// Dependencies: [2138, 1071, 504, 1114, 11962, 12797, 17522, 2]
 
-// Module 17518 (VoiceSetting)
+// Module 17521 (VoiceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1114 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12795 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12797 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;
 import Constants from "Constants" /* 1071 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

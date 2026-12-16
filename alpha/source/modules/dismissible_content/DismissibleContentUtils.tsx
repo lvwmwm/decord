@@ -1,7 +1,7 @@
 // Module ID: 5147
 // Function ID: 5148
 // Name: DismissibleContentUtils
-// Dependencies: [32, 5, 1234, 5148, 5149, 5154, 5159, 1071, 5153, 5160, 11, 5143, 5363, 504, 5146, 572, 10896, 1259, 5150, 16106, 2]
+// Dependencies: [32, 5, 1234, 5148, 5149, 5154, 5159, 1071, 5153, 5160, 11, 5143, 5363, 504, 5146, 572, 10898, 1259, 5150, 16108, 2]
 // Exports: UNSAFE_addGuildDismissedContent, UNSAFE_addSnowflakeBoundGuildDismissedContent, UNSAFE_addTimeRecurringGuildDismissedContent, UNSAFE_isSingleUseGuildDismissibleContentDismissed, UNSAFE_isSnowflakeBoundGuildDismissibleContentDismissed, UNSAFE_isTimeRecurringGuildDismissibleContentDismissed, UNSAFE_removeGuildDismissedContent, UNSAFE_removeSnowflakeBoundGuildDismissedContent, UNSAFE_removeTimeRecurringGuildDismissedContent, getDismissedRecurringDismissibleContentState, getGuildNextNumTimesDismissed, isDismissibleContentBlockedByOverlay, isTimeRecurringDismissibleContentDismissed, isTimeRecurringSnowflakeBoundDismissibleContentDismissed, isVersionedDismissibleContentDismissed, markLatestVersionDismissibleContentAsDismissed, markSnowflakeBoundDismissibleContentAsDismissed, markTimeRecurringDismissibleContentAsDismissed, requestMarkDismissibleContentAsShown, useIsSingleUseGuildDismissibleContentDismissed
 
 // Module 5147 (DismissibleContentUtils)
@@ -16,8 +16,8 @@ import DismissibleContentTypes from "DismissibleContentTypes" /* 5153 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
 import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5160 */;
 import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5363 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10896 */;
-import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 16106 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10898 */;
+import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 16108 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -606,7 +606,7 @@ export function isTimeRecurringDismissibleContentDismissed(id, cooldownConfig) {
       }
     }
     if (undefined === tmp5) {
-      return { isDismissed: false, lastDismissedAtMs: "isArray" };
+      return { isDismissed: false, lastDismissedAtMs: "t" };
     } else {
       let flag = true;
       if (null != cooldownConfig) {

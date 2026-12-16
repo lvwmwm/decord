@@ -1,10 +1,10 @@
-// Module ID: 10946
-// Function ID: 10947
+// Module ID: 10948
+// Function ID: 10949
 // Name: useConjurePublishAction
-// Dependencies: [5, 19, 2172, 7923, 5162, 5241, 5217, 5174, 5242, 7889, 5489, 7946, 7897, 1071, 5490, 7807, 7922, 10947, 7738, 7966, 7884, 10916, 1114, 4451, 10948, 10949, 10926, 572, 7933, 10923, 2126, 10956, 7952, 10922, 504, 10929, 10957, 2]
+// Dependencies: [5, 19, 2172, 7923, 5162, 5241, 5217, 5174, 5242, 7889, 5489, 7946, 7897, 1071, 5490, 7807, 7922, 10949, 7738, 7966, 7884, 10918, 1114, 4451, 10950, 10951, 10928, 572, 7933, 10925, 2126, 10958, 7952, 10924, 504, 10931, 10959, 2]
 // Exports: default, isConjureLiveNameOutdated, isConjureProjectPublishing, publishGuildId
 
-// Module 10946 (useConjurePublishAction)
+// Module 10948 (useConjurePublishAction)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
@@ -12,8 +12,8 @@ import ApplicationActionCreators from "ApplicationActionCreators" /* 7738 */;
 import ConjureUtils from "ConjureUtils" /* 7807 */;
 import conjureAppInServer from "conjureAppInServer" /* 7922 */;
 import UserActionCreators from "UserActionCreators" /* 7933 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10929 */;
-import conjurePublishAction2 from "conjurePublishAction" /* 10956 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
+import conjurePublishAction2 from "conjurePublishAction" /* 10958 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
@@ -34,7 +34,7 @@ let _require;
 
 let closure_14;
 let map1;
-const f100934 = () => {
+const f100966 = () => {
 
 };
 function approvalPending(projectId) {
@@ -575,7 +575,7 @@ obj = function _startPublish() {
                       closure_1_0(closure_1_2[28]);
                       const tmp2Result5 = closure_1_0(closure_1_2[16]);
                       const profile = fetchProfile(tmp2Result5.conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
-                      profile.catch(f100934);
+                      profile.catch(f100966);
                     }
                     const tmp2Result6 = closure_1_0(closure_1_2[26]);
                     result = tmp2Result6.refreshPublishedProject(tmp6, { isPreview: false });
@@ -792,7 +792,7 @@ obj = function _runConjurePublishAction() {
               closure_9 = undefined;
               c10 = 1;
               c11 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else {
             if (1 === c10) {
@@ -1025,15 +1025,15 @@ obj = function _continuePublish() {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === tmp53.intent) {
                 const requestConsent = platform.requestConsent;
-                let f143298 = requestConsent;
+                let f143367 = requestConsent;
                 if (requestConsent == null) {
-                  f143298 = (arg0) => closure_2_22(arg0, closure_1_4);
+                  f143367 = (arg0) => closure_2_22(arg0, closure_1_4);
                 }
                 set.add(closure_0);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f143298(closure_0), done: false };
+                const obj4 = { value: f143367(closure_0), done: false };
                 return obj4;
               } else {
                 closure_7 = closure_134_21(closure_0, c4);
@@ -1446,7 +1446,7 @@ export default function useConjurePublishAction(arg0, arg1) {
       UserActionCreators;
       const obj2 = conjureAppInServer;
       const profile = fetchProfile(obj2.conjureProductionBotUserId(tmp), { withMutualGuilds: true });
-      profile.catch(f100934);
+      profile.catch(f100966);
     }
   }, items3);
   application_id = undefined;

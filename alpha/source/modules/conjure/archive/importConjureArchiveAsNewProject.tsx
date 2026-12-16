@@ -1,13 +1,13 @@
-// Module ID: 19651
-// Function ID: 19652
+// Module ID: 19656
+// Function ID: 19657
 // Name: importConjureArchiveAsNewProject
-// Dependencies: [5, 19639, 19323, 7884, 7892, 2]
+// Dependencies: [5, 19644, 19266, 7884, 7892, 2]
 // Exports: default, describeImportAsNewProjectFailure
 
-// Module 19651 (importConjureArchiveAsNewProject)
+// Module 19656 (importConjureArchiveAsNewProject)
 import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
-import conjureArchiveRequests from "conjureArchiveRequests" /* 19323 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19639 */;
+import conjureArchiveRequests from "conjureArchiveRequests" /* 19266 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 19022
-// Function ID: 19023
+// Module ID: 19027
+// Function ID: 19028
 // Name: ForYouSuggestedFriendsSectionHeader
 // Dependencies: [19, 17, 21, 5310, 575, 5831, 1114, 2]
 // Exports: default
 
-// Module 19022 (ForYouSuggestedFriendsSectionHeader)
+// Module 19027 (ForYouSuggestedFriendsSectionHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

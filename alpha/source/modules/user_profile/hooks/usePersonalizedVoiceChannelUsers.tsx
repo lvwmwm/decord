@@ -1,10 +1,10 @@
-// Module ID: 15932
-// Function ID: 15933
+// Module ID: 15934
+// Function ID: 15935
 // Name: usePersonalizedVoiceChannelUsers
 // Dependencies: [8713, 5981, 1390, 5516, 1071, 504, 2]
 // Exports: default
 
-// Module 15932 (usePersonalizedVoiceChannelUsers)
+// Module 15934 (usePersonalizedVoiceChannelUsers)
 import Constants from "Constants" /* 1071 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
 import ConsentStore from "ConsentStore" /* 5981 */;

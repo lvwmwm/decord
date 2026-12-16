@@ -10,7 +10,7 @@ import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 7936 */;
 import ConjureUsageTypes from "ConjureUsageTypes" /* 7937 */;
 import size from "module_2" /* 2 */;
 
-let set, set2, set3;
+let set, set2, set3, set4;
 
 let closure_2 = { pending: false, info: null, error: null, observedAt: null };
 let closure_3 = { phase: "idle" };
@@ -219,7 +219,7 @@ let obj = {
         const self5 = this;
         const self6 = this;
         const obj4 = { phase: "failed", reason: "Connection lost before the worker answered", observedAt: date2.toISOString() };
-        const set4 = tmp22.set;
+        set4 = tmp22.set;
         date2 = new Date();
         set4(projectId, obj4);
       }

@@ -1,10 +1,10 @@
-// Module ID: 14303
-// Function ID: 14304
+// Module ID: 14305
+// Function ID: 14306
 // Name: PremiumPlanSelect
-// Dependencies: [5, 32, 19, 17, 6095, 5174, 2185, 2186, 6110, 14304, 1392, 1071, 6113, 6057, 21, 5310, 5915, 6173, 575, 5830, 14305, 5831, 1114, 2181, 14309, 14310, 14311, 14312, 14313, 14314, 8840, 5822, 504, 14315, 14316, 6120, 1189, 1259, 10403, 10404, 6927, 14317, 6027, 6772, 7094, 5317, 1362, 10225, 10369, 5739, 14318, 2126, 7018, 5858, 8696, 5126, 5878, 10330, 10370, 7737, 7816, 6789, 5840, 10384, 10563, 1507, 10335, 10425, 7764, 10564, 6062, 10366, 10390, 10432, 2193, 10640, 2]
+// Dependencies: [5, 32, 19, 17, 6095, 5174, 2185, 2186, 6110, 14306, 1392, 1071, 6113, 6057, 21, 5310, 5915, 6173, 575, 5830, 14307, 5831, 1114, 2181, 14311, 14312, 14313, 14314, 14315, 14316, 8840, 5822, 504, 14317, 14318, 6120, 1189, 1259, 10405, 10406, 6927, 14319, 6027, 6772, 7094, 5317, 1362, 10227, 10371, 5739, 14320, 2126, 7018, 5858, 8696, 5126, 5878, 10332, 10372, 7737, 7816, 6789, 5840, 10386, 10565, 1507, 10337, 10427, 7764, 10566, 6062, 10368, 10392, 10434, 2193, 10642, 2]
 // Exports: default
 
-// Module 14303 (PremiumPlanSelect)
+// Module 14305 (PremiumPlanSelect)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -23,18 +23,18 @@ import LegacyTokens from "LegacyTokens" /* 6173 */;
 import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7816 */;
 import ProductIds from "ProductIds" /* 8696 */;
 import NitroWheelIcon2 from "NitroWheelIcon" /* 8840 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10225 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10369 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10384 */;
-import openPremiumPlanWhatYouLoseActionSheetDefault from "openPremiumPlanWhatYouLoseActionSheet" /* 10403 */;
-import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10404 */;
-import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 14305 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14309 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14310 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14311 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14312 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14313 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14314 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10227 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10371 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10386 */;
+import openPremiumPlanWhatYouLoseActionSheetDefault from "openPremiumPlanWhatYouLoseActionSheet" /* 10405 */;
+import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10406 */;
+import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 14307 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14311 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14312 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14313 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14314 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14315 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 14316 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -43,7 +43,7 @@ import GuildStore from "GuildStore" /* 5174 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2185 */;
 import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 import IAPStore from "IAPStore" /* 6110 */;
-import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14304 */;
+import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14306 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import ColorConstants from "ColorConstants" /* 6113 */;
@@ -869,7 +869,7 @@ function PlanSections(isBoostPurchaseFlow) {
             const tmp8 = require;
             if (result) {
               const interval = productId.interval;
-              const tmp8Result = tmp8(10225);
+              const tmp8Result = tmp8(10227);
               result = interval === tmp8Result.getPremiumBundledItemsFromProductId(tmp).interval;
             }
             tmp7 = result;

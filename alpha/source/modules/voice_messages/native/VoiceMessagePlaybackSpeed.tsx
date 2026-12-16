@@ -1,12 +1,12 @@
-// Module ID: 12011
-// Function ID: 12012
+// Module ID: 12013
+// Function ID: 12014
 // Name: VoiceMessagePlaybackSpeed
-// Dependencies: [12012, 12013, 2]
+// Dependencies: [12014, 12015, 2]
 // Exports: getIsVoiceMessagePlaybackSpeedEnabled, useIsVoiceMessagePlaybackSpeedEnabled
 
-// Module 12011 (VoiceMessagePlaybackSpeed)
-import react_nativeDefault from "react-native" /* 12012 */;
-import MobileVoiceMessagePlaybackSpeedExperiment2 from "MobileVoiceMessagePlaybackSpeedExperiment" /* 12013 */;
+// Module 12013 (VoiceMessagePlaybackSpeed)
+import react_nativeDefault from "react-native" /* 12014 */;
+import MobileVoiceMessagePlaybackSpeedExperiment2 from "MobileVoiceMessagePlaybackSpeedExperiment" /* 12015 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_messages/native/VoiceMessagePlaybackSpeed.tsx");

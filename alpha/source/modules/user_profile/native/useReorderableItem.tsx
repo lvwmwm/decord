@@ -1,17 +1,17 @@
-// Module ID: 15120
-// Function ID: 15121
+// Module ID: 15122
+// Function ID: 15123
 // Name: useReorderableItem
-// Dependencies: [19, 1660, 15117, 1713, 5742, 5857, 6766, 15121, 7094, 1114, 5319, 2]
+// Dependencies: [19, 1660, 15119, 1713, 5742, 5857, 6766, 15123, 7094, 1114, 5319, 2]
 // Exports: default
 
-// Module 15120 (useReorderableItem)
+// Module 15122 (useReorderableItem)
 import _mod1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import timingPresets from "timingPresets" /* 6766 */;
-import ReorderUtils from "ReorderUtils" /* 15117 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15121 */;
+import ReorderUtils from "ReorderUtils" /* 15119 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15123 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -348,7 +348,7 @@ export default function useReorderableItem(id) {
     handleChange.__closure = items3;
     handleChange.__workletHash = 13368674456596;
     handleChange.__initData = tmp36;
-    const items4 = [closure_11, tmp3, autoScrollSpeed, tmp11, sharedValue4, tmp5, id, tmp9(15117).moveItem, getOffsetForSlot, sharedValue1, tmp34, tmp7, tmp9(5857).withTiming, tmp9(6766).timingStandard, tmp8, liftScale, sharedValue8, tmp2, tmp, tmp9(1713).scheduleOnRN, tmp9(5742).triggerHapticFeedback, tmp9(5742).HapticFeedbackTypes, onCommitOrder, onMove];
+    const items4 = [closure_11, tmp3, autoScrollSpeed, tmp11, sharedValue4, tmp5, id, tmp9(15119).moveItem, getOffsetForSlot, sharedValue1, tmp34, tmp7, tmp9(5857).withTiming, tmp9(6766).timingStandard, tmp8, liftScale, sharedValue8, tmp2, tmp, tmp9(1713).scheduleOnRN, tmp9(5742).triggerHapticFeedback, tmp9(5742).HapticFeedbackTypes, onCommitOrder, onMove];
     let c1;
     let c2;
     let c3;

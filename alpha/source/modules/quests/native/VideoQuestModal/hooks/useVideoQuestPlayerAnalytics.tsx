@@ -1,10 +1,10 @@
-// Module ID: 17374
-// Function ID: 17375
+// Module ID: 17377
+// Function ID: 17378
 // Name: useVideoQuestPlayerAnalytics
-// Dependencies: [5, 19, 17, 5657, 1071, 9953, 9830, 9829, 6181, 17216, 9818, 9835, 1382, 9823, 9787, 9983, 17375, 17205, 9782, 6179, 17217, 6067, 6072, 6183, 2]
+// Dependencies: [5, 19, 17, 5657, 1071, 9955, 9832, 9831, 6181, 17219, 9820, 9837, 1382, 9825, 9789, 9985, 17378, 17208, 9784, 6179, 17220, 6067, 6072, 6183, 2]
 // Exports: default
 
-// Module 17374 (useVideoQuestPlayerAnalytics)
+// Module 17377 (useVideoQuestPlayerAnalytics)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6067 */;
@@ -12,13 +12,13 @@ import MetricEvents from "MetricEvents" /* 6072 */;
 import QuestTypes from "QuestTypes" /* 6179 */;
 import QuestContent from "QuestContent" /* 6181 */;
 import AdCreativeType from "AdCreativeType" /* 6183 */;
-import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9782 */;
-import AnalyticsActions from "AnalyticsActions" /* 9818 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import AdDataUtils from "AdDataUtils" /* 9830 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9983 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17205 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17217 */;
+import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9784 */;
+import AnalyticsActions from "AnalyticsActions" /* 9820 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9831 */;
+import AdDataUtils from "AdDataUtils" /* 9832 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9985 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17208 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17220 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import NetworkStore from "NetworkStore" /* 5657 */;

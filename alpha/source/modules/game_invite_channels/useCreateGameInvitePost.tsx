@@ -1,15 +1,15 @@
-// Module ID: 13937
-// Function ID: 13938
+// Module ID: 13939
+// Function ID: 13940
 // Name: useCreateGameInvitePost
-// Dependencies: [5, 32, 19, 7873, 7872, 10063, 1071, 5168, 12621, 9987, 504, 12398, 10062, 9124, 2]
+// Dependencies: [5, 32, 19, 7873, 7872, 10065, 1071, 5168, 12623, 9989, 504, 12400, 10064, 9126, 2]
 // Exports: useCreateGameInvitePost
 
-// Module 13937 (useCreateGameInvitePost)
+// Module 13939 (useCreateGameInvitePost)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5168 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 10063 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12398 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12621 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 10065 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12400 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12623 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

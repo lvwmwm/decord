@@ -1,10 +1,10 @@
-// Module ID: 9083
-// Function ID: 9084
+// Module ID: 9085
+// Function ID: 9086
 // Name: ForumPostMediaUtils
 // Dependencies: [19, 8360, 5162, 6238, 1390, 1071, 1089, 5923, 5138, 1408, 1383, 1258, 6242, 2124, 6250, 11, 1497, 2]
 // Exports: getEmbedColor, isValidImageAttachment, isValidVideoAttachment, messageContainsGifOrVideo, shouldShowAddMediaToOriginalPostModal, useFindFirstMediaProperties, useFirstMediaIsEmbed, useForumPostComponentsMedia, useForumPostMediaThumbnail
 
-// Module 9083 (ForumPostMediaUtils)
+// Module 9085 (ForumPostMediaUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;

@@ -1,15 +1,15 @@
-// Module ID: 13617
-// Function ID: 13618
+// Module ID: 13619
+// Function ID: 13620
 // Name: useGuildPowerupsNewBadge
-// Dependencies: [32, 19, 8600, 8601, 5159, 5146, 504, 13614, 9797, 5147, 2]
+// Dependencies: [32, 19, 8600, 8601, 5159, 5146, 504, 13616, 9799, 5147, 2]
 // Exports: default, useAutoDismissGuildPowerupsNewBadge
 
-// Module 13617 (useGuildPowerupsNewBadge)
+// Module 13619 (useGuildPowerupsNewBadge)
 import dismissible_content from "dismissible_content" /* 5146 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5147 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;
-import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13614 */;
+import useGuildPowerupNewPerkMarketingVersionDefault from "useGuildPowerupNewPerkMarketingVersion" /* 13616 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8600 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, importDefault;
 
-const f106953 = () => stateForGuild.getStateForGuild(closure_0);
+const f106985 = () => stateForGuild.getStateForGuild(closure_0);
 const constants = GuildPowerupsConstants.GuildPowerupNewPerkMarketingVersion;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 let closure_8 = dismissible_content.DismissibleContent.GUILD_POWERUP_NEW_PERK_AVAILABLE_BADGE;
@@ -36,7 +36,7 @@ export default function useGuildPowerupsNewBadge(arg0) {
   let tmp2 = dependencyMap;
   const items = [GuildPowerupsStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f106953);
+  const stateFromStores = obj.useStateFromStores(items, f106985);
   const tmp4 = useGuildPowerupNewPerkMarketingVersionDefault;
   const tmp4Result = tmp4(arg0, stateFromStores);
   let num = 0;
@@ -44,7 +44,7 @@ export default function useGuildPowerupsNewBadge(arg0) {
     num = tmp4Result;
   }
   let tmp7 = null;
-  const useSelectedVersionedDismissibleContent = tmp(9797).useSelectedVersionedDismissibleContent;
+  const useSelectedVersionedDismissibleContent = tmp(9799).useSelectedVersionedDismissibleContent;
   require("useSelectedDismissibleContent");
   if (num > 0) {
     tmp7 = null;
@@ -77,8 +77,8 @@ export function useAutoDismissGuildPowerupsNewBadge(guildId) {
   _require = guildId;
   let obj = require("get initialized");
   const items = [GuildPowerupsStore];
-  const stateFromStores = obj.useStateFromStores(items, f106953);
-  const tmp2 = num(13614);
+  const stateFromStores = obj.useStateFromStores(items, f106985);
+  const tmp2 = num(13616);
   const tmp2Result = tmp2(guildId, stateFromStores);
   num = 0;
   if (tmp2Result >= constants.GUILD_THEME) {

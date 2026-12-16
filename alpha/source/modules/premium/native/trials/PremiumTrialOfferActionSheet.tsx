@@ -1,21 +1,21 @@
-// Module ID: 17988
-// Function ID: 17989
+// Module ID: 17991
+// Function ID: 17992
 // Name: PremiumTrialOfferActionSheet
-// Dependencies: [19, 1392, 1071, 5159, 21, 7737, 7764, 1259, 10389, 10329, 2181, 7723, 17989, 2]
+// Dependencies: [19, 1392, 1071, 5159, 21, 7737, 7764, 1259, 10391, 10331, 2181, 7723, 17992, 2]
 // Exports: default
 
-// Module 17988 (PremiumTrialOfferActionSheet)
+// Module 17991 (PremiumTrialOfferActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
-import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10389 */;
+import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10391 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const openPremiumModalDefault = tmp(10329);
+const openPremiumModalDefault = tmp(10331);
 const PremiumTypes = PremiumConstants.PremiumTypes;
 const AnalyticEvents = Constants.AnalyticEvents;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;

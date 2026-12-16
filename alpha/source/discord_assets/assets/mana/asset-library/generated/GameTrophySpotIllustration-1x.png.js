@@ -1,8 +1,8 @@
-// Module ID: 17312
-// Function ID: 17313
+// Module ID: 17315
+// Function ID: 17316
 // Dependencies: [2]
 
-// Module 17312
+// Module 17315
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameTrophySpotIllustration-1x.png.js");

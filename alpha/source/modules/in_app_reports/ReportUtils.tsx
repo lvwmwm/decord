@@ -342,7 +342,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "code", message_id: "name", stage_instance_id: "color", guild_id: "names", guild_scheduled_event_id: "color", user_id: "String", email_token: "fileFinishedImporting", application_id: "assign", entrypoint: "join", widget_id: "replace" };
+  let obj2 = { channel_id: "assign", message_id: "status", stage_instance_id: "TypeError", guild_id: "isArray", guild_scheduled_event_id: "AnalyticEvents", user_id: "isArray", email_token: "fileBytes", application_id: "Date", entrypoint: "AnalyticEvents", widget_id: "AnalyticEvents" };
   const tmp = require;
   let tmp2 = dependencyMap;
   if (name.name !== MenuTypes.ReportNames.MESSAGE) {
@@ -511,7 +511,7 @@ export function submitReport(language, name, arr) {
       }
       let tmp14 = null;
       if (name.name === tmp4(8396).ModeratorReportNames.MESSAGE) {
-        let obj2 = { channel_id: "right", message_id: "unicodeVersion", guild_id: "guild_id" };
+        let obj2 = { channel_id: "t", message_id: "unicodeVersion", guild_id: "LengthDelimited" };
         obj4 = { name: name.name, channel_id, message_id: id };
         ({ channel_id, id } = name.record);
         let merged = Object.assign(obj);

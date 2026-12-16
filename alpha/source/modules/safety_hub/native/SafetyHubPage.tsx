@@ -1,10 +1,10 @@
-// Module ID: 16895
-// Function ID: 16896
+// Module ID: 16898
+// Function ID: 16899
 // Name: SafetyHubPage
-// Dependencies: [19, 17, 502, 8144, 8118, 1071, 21, 5979, 12710, 8320, 8175, 1114, 3769, 5831, 16896, 1403, 504, 16897, 5310, 575, 16898, 12730, 12709, 16892, 5840, 12708, 1259, 6067, 6072, 5740, 16899, 2126, 16900, 16902, 2]
+// Dependencies: [19, 17, 502, 8144, 8118, 1071, 21, 5979, 12712, 8320, 8175, 1114, 3769, 5831, 16899, 1403, 504, 16900, 5310, 575, 16901, 12732, 12711, 16895, 5840, 12710, 1259, 6067, 6072, 5740, 16902, 2126, 16903, 16905, 2]
 // Exports: default
 
-// Module 16895 (SafetyHubPage)
+// Module 16898 (SafetyHubPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -19,10 +19,10 @@ import MetricEvents from "MetricEvents" /* 6072 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 8118 */;
 import InlineNotice6 from "InlineNotice" /* 8175 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8320 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12708 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12710 */;
-import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16896 */;
-import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16897 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12710 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12712 */;
+import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16899 */;
+import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16900 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -260,7 +260,7 @@ export default function SafetyHubPage(visible) {
     if (tmp) {
       if (null != safetyHubFetchError) {
         const obj2 = ActionSheetActionCreatorsDefault;
-        obj2.openLazy(asyncRequire(16899, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
+        obj2.openLazy(asyncRequire(16902, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
       }
     }
     const obj = ActionSheetActionCreatorsDefault;

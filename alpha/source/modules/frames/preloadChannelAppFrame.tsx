@@ -1,15 +1,15 @@
-// Module ID: 18625
-// Function ID: 18626
+// Module ID: 18629
+// Function ID: 18630
 // Name: preloadChannelAppFrame
-// Dependencies: [5500, 18626, 7914, 7912, 7902, 7903, 2]
+// Dependencies: [5500, 18630, 7914, 7912, 7902, 7903, 2]
 // Exports: preloadChannelAppFrame, preloadChannelAppFramePolicy
 
-// Module 18625 (preloadChannelAppFrame)
+// Module 18629 (preloadChannelAppFrame)
 import frameLaunchSteps from "frameLaunchSteps" /* 7902 */;
 import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 7903 */;
 import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7912 */;
 import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7914 */;
-import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 18626 */;
+import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 18630 */;
 import FramesStore from "FramesStore" /* 5500 */;
 import size from "module_2" /* 2 */;
 

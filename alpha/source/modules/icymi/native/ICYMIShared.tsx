@@ -1,10 +1,10 @@
-// Module ID: 19079
-// Function ID: 19080
+// Module ID: 19084
+// Function ID: 19085
 // Name: ICYMIShared
-// Dependencies: [19, 17, 8360, 5162, 5223, 5242, 1390, 1071, 21, 9067, 14749, 6882, 9532, 11258, 7682, 7804, 7478, 6133, 6629, 19040, 1382, 575, 1189, 8918, 6778, 5852, 6936, 5831, 9174, 19080, 7985, 504, 5926, 9074, 5882, 6889, 9073, 12622, 9355, 1114, 19041, 6120, 5822, 5307, 1660, 5857, 8089, 6866, 7790, 6794, 2]
+// Dependencies: [19, 17, 8360, 5162, 5223, 5242, 1390, 1071, 21, 9067, 14751, 6882, 9534, 11260, 7682, 7804, 7478, 6133, 6629, 19045, 1382, 575, 1189, 8918, 6778, 5852, 6936, 5831, 9176, 19085, 7985, 504, 5926, 9074, 5882, 6889, 9073, 12624, 9357, 1114, 19046, 6120, 5822, 5307, 1660, 5857, 8089, 6866, 7790, 6794, 2]
 // Exports: AnnouncementContentPost, GuildEventPost, MessageContentPost, SimplePost, ThreadAsComments, navigateToPost, truncateUsername
 
-// Module 19079 (ICYMIShared)
+// Module 19084 (ICYMIShared)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -22,7 +22,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
 import ClipView from "ClipView" /* 8918 */;
 import ICYMIUtils from "ICYMIUtils" /* 9073 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9074 */;
-import openDetailsActionSheet2 from "openDetailsActionSheet" /* 19080 */;
+import openDetailsActionSheet2 from "openDetailsActionSheet" /* 19085 */;
 import react from "react" /* 19 */;
 import ThreadMessageStore from "ThreadMessageStore" /* 8360 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -31,7 +31,7 @@ import PermissionStore from "PermissionStore" /* 5242 */;
 import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19040 */;
+import createICYMIStyles from "createICYMIStyles" /* 19045 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -131,7 +131,7 @@ class GuildContentPost {
     if (!hideTimestamp) {
       const obj8 = { lineClamp: 1, variant: "body-xs/normal", color: "text-muted", children: tmp2Result.getRelativeTimestamp(timestamp) };
       const Text = tmp2(5831).Text;
-      tmp2Result = guild(9174);
+      tmp2Result = guild(9176);
       tmp7Result = tmp7(Text, obj8);
     }
     items1[1] = tmp7Result;

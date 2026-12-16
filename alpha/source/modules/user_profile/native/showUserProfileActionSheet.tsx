@@ -1,7 +1,7 @@
 // Module ID: 5882
 // Function ID: 5883
 // Name: showUserProfileActionSheet
-// Dependencies: [5, 5883, 5252, 3, 1390, 2126, 7933, 5138, 15847, 5740, 15849, 2]
+// Dependencies: [5, 5883, 5252, 3, 1390, 2126, 7933, 5138, 15849, 5740, 15851, 2]
 // Exports: getUserProfileActionSheetKey, getUserProfileBlockedSpeedBumpActionSheetKey, getUserProfileIgnoredSpeedBumpActionSheetKey, showUserProfileActionSheetPostConnection
 
 // Module 5882 (showUserProfileActionSheet)
@@ -25,7 +25,7 @@ function showUserProfileActionSheet(ignoreBlockedSpeedBump, arg1) {
     const isBlockedResult = RelationshipStore.isBlocked(ignoreBlockedSpeedBump.userId);
     const isIgnoredResult = RelationshipStore.isIgnored(ignoreBlockedSpeedBump.userId);
     if (isIgnoredResult) {
-      const tmp8 = asyncRequire(15847, dependencyMap.paths);
+      const tmp8 = asyncRequire(15849, dependencyMap.paths);
       const _HermesInternal = HermesInternal;
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       const combined = "" + UserProfile + "IgnoredSpeedBump" + ignoreBlockedSpeedBump.userId;
@@ -38,7 +38,7 @@ function showUserProfileActionSheet(ignoreBlockedSpeedBump, arg1) {
       return openLazy(tmp8, combined, obj, str);
     }
   }
-  const tmp21 = asyncRequire(15849, dependencyMap.paths);
+  const tmp21 = asyncRequire(15851, dependencyMap.paths);
   const openLazy2 = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const combined1 = "" + UserProfile + ignoreBlockedSpeedBump.userId;

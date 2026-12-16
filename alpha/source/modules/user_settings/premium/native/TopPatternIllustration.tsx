@@ -1,22 +1,22 @@
-// Module ID: 14277
-// Function ID: 14278
+// Module ID: 14279
+// Function ID: 14280
 // Name: TopPatternIllustration
-// Dependencies: [19, 21, 7027, 14278, 14279, 14280, 14281, 14282, 14283, 5370, 6027, 9321, 2]
+// Dependencies: [19, 21, 7027, 14280, 14281, 14282, 14283, 14284, 14285, 5370, 6027, 9323, 2]
 // Exports: TopPatternIllustration
 
-// Module 14277 (TopPatternIllustration)
+// Module 14279 (TopPatternIllustration)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 5370 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import react_native from "react-native" /* 7027 */;
-import _mod9321 from "module_9321" /* 9321 */;
+import _mod9323 from "module_9323" /* 9323 */;
 import react from "react" /* 19 */;
-import "module_14278";
-import "module_14279";
 import "module_14280";
 import "module_14281";
 import "module_14282";
-import metadata from "module_14283" /* 14283 */;
+import "module_14283";
+import "module_14284";
+import metadata from "module_14285" /* 14285 */;
 import size from "module_2" /* 2 */;
 
 const dark = () => {
@@ -37,6 +37,6 @@ export function TopPatternIllustration(arg0) {
   const theme = obj.useThemeContext().theme;
   FastImageDefault;
   const merged = Object.assign(arg0);
-  const obj3 = _mod9321;
+  const obj3 = _mod9323;
   return <tmp source={obj3.getIllustrationSource(theme, obj)} width={375} height={301} />;
 }

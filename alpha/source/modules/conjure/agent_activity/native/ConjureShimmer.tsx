@@ -1,10 +1,10 @@
-// Module ID: 19451
-// Function ID: 19452
+// Module ID: 19456
+// Function ID: 19457
 // Name: ConjureShimmer
 // Dependencies: [32, 19, 17, 5311, 21, 5310, 504, 1660, 5857, 671, 6995, 5858, 2]
 // Exports: default
 
-// Module 19451 (ConjureShimmer)
+// Module 19456 (ConjureShimmer)
 import _modDef671 from "module_671" /* 671 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import timing_timing from "timing/timing" /* 5857 */;

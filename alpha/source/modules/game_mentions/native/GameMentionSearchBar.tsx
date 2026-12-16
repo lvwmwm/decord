@@ -1,15 +1,15 @@
-// Module ID: 13494
-// Function ID: 13495
+// Module ID: 13496
+// Function ID: 13497
 // Name: GameMentionSearchBar
-// Dependencies: [19, 17, 21, 5310, 575, 13479, 7996, 5831, 1114, 8325, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 13481, 7996, 5831, 1114, 8325, 2]
 
-// Module 13494 (GameMentionSearchBar)
+// Module 13496 (GameMentionSearchBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import GameControllerIcon from "GameControllerIcon" /* 7996 */;
 import _mod8325 from "module_8325" /* 8325 */;
-import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13479 */;
+import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13481 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

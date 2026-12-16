@@ -1,10 +1,10 @@
-// Module ID: 15269
-// Function ID: 15270
+// Module ID: 15271
+// Function ID: 15272
 // Name: GuildSelector
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 5740, 9255, 2126, 1114, 1083, 5831, 1189, 8325, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 575, 5740, 9257, 2126, 1114, 1083, 5831, 1189, 8325, 2]
 // Exports: default
 
-// Module 15269 (GuildSelector)
+// Module 15271 (GuildSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -63,7 +63,7 @@ export default function GuildSelector(onGuildChange) {
       selectedItem: tmp4,
       hasIcons: false
     };
-    const tmp2 = asyncRequire(9255, dependencyMap.paths);
+    const tmp2 = asyncRequire(9257, dependencyMap.paths);
     intl = intl4.intl;
     found = guilds.filter((permissions) => {
       const obj = guilds(closure_1_3[10]);

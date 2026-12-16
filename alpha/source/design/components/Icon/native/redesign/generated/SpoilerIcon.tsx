@@ -1,14 +1,14 @@
-// Module ID: 11600
-// Function ID: 11601
+// Module ID: 11602
+// Function ID: 11603
 // Name: generated/SpoilerIcon
-// Dependencies: [19, 21, 575, 6026, 11601, 2]
+// Dependencies: [19, 21, 575, 6026, 11603, 2]
 // Exports: SpoilerIcon
 
-// Module 11600 (generated/SpoilerIcon)
+// Module 11602 (generated/SpoilerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 11601 */;
+import AssetRegistry from "AssetRegistry" /* 11603 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 17027
-// Function ID: 17028
+// Module ID: 17030
+// Function ID: 17031
 // Name: FamilyCenterSetting
-// Dependencies: [19, 1071, 21, 17028, 17029, 8176, 575, 1114, 2889, 11960, 6884, 17032, 2]
+// Dependencies: [19, 1071, 21, 17031, 17032, 8176, 575, 1114, 2889, 11962, 6884, 17035, 2]
 
-// Module 17027 (FamilyCenterSetting)
+// Module 17030 (FamilyCenterSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2889 from "module_2889" /* 2889 */;
 import GroupIcon from "GroupIcon" /* 6884 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17028 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 17029 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 17031 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 17032 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

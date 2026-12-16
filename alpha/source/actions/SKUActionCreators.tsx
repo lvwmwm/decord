@@ -1,17 +1,17 @@
-// Module ID: 10386
-// Function ID: 10387
+// Module ID: 10388
+// Function ID: 10389
 // Name: SKUActionCreators
-// Dependencies: [5, 8815, 6699, 1071, 572, 6061, 1288, 5134, 10387, 8471, 5984, 5986, 5126, 6062, 6081, 1258, 2]
+// Dependencies: [5, 8815, 6699, 1071, 572, 6061, 1288, 5134, 10389, 8471, 5984, 5986, 5126, 6062, 6081, 1258, 2]
 // Exports: clearPurchaseError, fetchPublicSKU, fetchPublishedSKU, fetchSKU, fetchTestSKUsForApplication, grantChannelBranchEntitlement, orderSKU, previewPurchaseSku, purchaseSKU, resendPaymentVerificationEmail, showPurchaseConfirmationStep, updateSKUPaymentIsGift
 
-// Module 10386 (SKUActionCreators)
+// Module 10388 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;
 import BillingUtils from "BillingUtils" /* 5126 */;
 import StoreUtils from "StoreUtils" /* 6061 */;
 import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6081 */;
 import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8471 */;
-import TestModeUtils from "TestModeUtils" /* 10387 */;
+import TestModeUtils from "TestModeUtils" /* 10389 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8815 */;
 import SKUStore from "SKUStore" /* 6699 */;
@@ -363,7 +363,7 @@ obj = function _fetchTestSKUsForApplication() {
             body = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -474,7 +474,7 @@ obj = function _previewPurchaseSku() {
             billingError = undefined;
             apply_wallet_balance = 1;
             previous_total = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === apply_wallet_balance) {
           if (arg0 === 1) {

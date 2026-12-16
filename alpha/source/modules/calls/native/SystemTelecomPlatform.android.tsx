@@ -1,10 +1,10 @@
-// Module ID: 16472
-// Function ID: 16473
+// Module ID: 16474
+// Function ID: 16475
 // Name: SystemTelecomPlatform
 // Dependencies: [2]
 // Exports: flushCallPushToken, subscribeToCallPushToken
 
-// Module 16472 (SystemTelecomPlatform)
+// Module 16474 (SystemTelecomPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/calls/native/SystemTelecomPlatform.android.tsx");

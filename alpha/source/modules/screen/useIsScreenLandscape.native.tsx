@@ -1,10 +1,10 @@
-// Module ID: 10043
-// Function ID: 10044
+// Module ID: 10045
+// Function ID: 10046
 // Name: useIsScreenLandscape
 // Dependencies: [19, 1502, 1504, 2]
 // Exports: getIsScreenLandscape, useIsScreenLandscape
 
-// Module 10043 (useIsScreenLandscape)
+// Module 10045 (useIsScreenLandscape)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
 import react from "react" /* 19 */;
 import DimensionsStore from "DimensionsStore" /* 1502 */;

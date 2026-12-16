@@ -1,15 +1,15 @@
-// Module ID: 20655
-// Function ID: 20656
+// Module ID: 20660
+// Function ID: 20661
 // Name: GiftIntentReconcilingManager
-// Dependencies: [6239, 1234, 5162, 8721, 1071, 1088, 7690, 559, 10578, 572, 6133, 2]
+// Dependencies: [6239, 1234, 5162, 8721, 1071, 1088, 7690, 559, 10580, 572, 6133, 2]
 
-// Module 20655 (GiftIntentReconcilingManager)
+// Module 20660 (GiftIntentReconcilingManager)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10578 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10580 */;
 import EphemeralMessageStore from "EphemeralMessageStore" /* 6239 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

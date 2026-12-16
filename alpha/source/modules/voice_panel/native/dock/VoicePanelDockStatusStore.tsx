@@ -1,10 +1,10 @@
-// Module ID: 18926
-// Function ID: 18927
+// Module ID: 18931
+// Function ID: 18932
 // Name: VoicePanelDockStatusStore
 // Dependencies: [1390, 1261, 5226, 12, 2]
 // Exports: initDockStatus, queueSelfJoinMoment, releaseDockStatus, setDockActiveSpeakers, setDockHasStreamers, showSelfJoinMoment, showVoiceMoment, useDockHasStreamers, useDockSubject, useDockUserPlayingSoundboardId
 
-// Module 18926 (VoicePanelDockStatusStore)
+// Module 18931 (VoicePanelDockStatusStore)
 import _slicedToArray from "_slicedToArray" /* 5226 */;
 import UserStore from "UserStore" /* 1390 */;
 import module_1261 from "module_1261" /* 1261 */;

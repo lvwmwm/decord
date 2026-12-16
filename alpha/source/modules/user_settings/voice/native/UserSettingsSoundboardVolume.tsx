@@ -1,16 +1,16 @@
-// Module ID: 14566
-// Function ID: 14567
+// Module ID: 14568
+// Function ID: 14569
 // Name: UserSettingsSoundboardVolume
-// Dependencies: [19, 17, 1071, 21, 5310, 14567, 7737, 14553, 1114, 6927, 14562, 11939, 5831, 2196, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 14569, 7737, 14555, 1114, 6927, 14564, 11941, 5831, 2196, 2]
 // Exports: default
 
-// Module 14566 (UserSettingsSoundboardVolume)
+// Module 14568 (UserSettingsSoundboardVolume)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11939 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14562 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11941 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14564 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -41,11 +41,11 @@ export default function SoundboardVolume() {
   let obj9;
   let tmp3;
   const tmp = closure_8();
-  let obj = analyticsLocations(14567);
+  let obj = analyticsLocations(14569);
   const amplitudinalSoundboardVolume = obj.getAmplitudinalSoundboardVolume();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const obj2 = { title: intl.string(analyticsLocations(1114).t.xbMc8r), hasIcons: false, children: closure_5(TableRow, obj3) };
-  const UserSettingsTableRowGroup = analyticsLocations(14553).UserSettingsTableRowGroup;
+  const UserSettingsTableRowGroup = analyticsLocations(14555).UserSettingsTableRowGroup;
   intl = analyticsLocations(1114).intl;
   obj3 = { label: intl2.string(analyticsLocations(1114).t.wQKOBb), subLabel: closure_7(closure_6, obj4) };
   TableRow = analyticsLocations(6927).TableRow;

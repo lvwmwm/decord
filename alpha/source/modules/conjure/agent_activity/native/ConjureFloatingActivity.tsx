@@ -1,17 +1,17 @@
-// Module ID: 19603
-// Function ID: 19604
+// Module ID: 19608
+// Function ID: 19609
 // Name: ConjureFloatingActivity
-// Dependencies: [32, 19, 17, 21, 5310, 575, 1660, 5857, 19537, 6936, 1114, 4451, 10969, 5831, 15620, 6723, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 1660, 5857, 19542, 6936, 1114, 4451, 10971, 5831, 15622, 6723, 2]
 // Exports: default
 
-// Module 19603 (ConjureFloatingActivity)
+// Module 19608 (ConjureFloatingActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1660 from "module_1660" /* 1660 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import AssetRegistryDefault from "AssetRegistry" /* 6723 */;
-import ConjureTodoListDefault from "ConjureTodoList" /* 19537 */;
+import ConjureTodoListDefault from "ConjureTodoList" /* 19542 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -127,7 +127,7 @@ export default function ConjureFloatingActivity(agents) {
     spokenLine = line;
   }
   const obj9 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
-  const MagicWandIcon = tmp2(10969).MagicWandIcon;
+  const MagicWandIcon = tmp2(10971).MagicWandIcon;
   items5 = [closure_6(MagicWandIcon, obj9), ];
   const obj10 = { style: tmp.label, children: closure_6(sharedValue(5831).Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: line }) };
   items5[1] = closure_6(View, obj10);
@@ -136,7 +136,7 @@ export default function ConjureFloatingActivity(agents) {
   if (null != todos) {
     const obj11 = { style: tmp.checklistButton, children: closure_6(ToggleIconButton, obj12) };
     obj12 = { variant: "default", size: "sm", icon: AssetRegistryDefault, pressed: tmp10, accessibilityLabel: intl2.string(_modDef4451.Qp2isI), onPress: callback };
-    ToggleIconButton = tmp2(15620).ToggleIconButton;
+    ToggleIconButton = tmp2(15622).ToggleIconButton;
     intl2 = tmp2(1114).intl;
     tmp18Result = tmp18(tmp17, obj11);
   }

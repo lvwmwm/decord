@@ -1,15 +1,15 @@
-// Module ID: 18400
-// Function ID: 18401
+// Module ID: 18404
+// Function ID: 18405
 // Name: MainTabsBackgroundChat
-// Dependencies: [19, 21, 5484, 18398, 5903, 1508, 2]
+// Dependencies: [19, 21, 5484, 18402, 5903, 1508, 2]
 // Exports: BackgroundChatHost, BackgroundChatPortal, useIsBackgroundChatInGuilds
 
-// Module 18400 (MainTabsBackgroundChat)
+// Module 18404 (MainTabsBackgroundChat)
 import Fragment from "Fragment" /* 21 */;
 import Link from "Link" /* 1508 */;
 import useChatLayoutDefault from "useChatLayout" /* 5484 */;
 import Portal2 from "Portal" /* 5903 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18398 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18402 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ export function BackgroundChatPortal(arg0) {
     if (screen != null) {
       type = screen.type;
     }
-    isChatLockedOpen = type !== tmp(18398).ChannelScreenType.DEFAULT;
+    isChatLockedOpen = type !== tmp(18402).ChannelScreenType.DEFAULT;
   }
   let tmp7 = children;
   if (isChatLockedOpen) {

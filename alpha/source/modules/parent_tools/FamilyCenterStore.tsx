@@ -15,14 +15,14 @@ import UserStore from "UserStore" /* 1390 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
 import size from "module_2" /* 2 */;
 
-let closure_16, closure_32, closure_35, map, map1, set, set2, set3;
+let closure_16, closure_32, closure_35, map, map1, set, set2, set3, set4;
 
 let FAMILY_CENTER_SUB_ROUTES;
 let REQUESTS;
 let metroRequire;
 let tmp;
 let tmp2;
-const f95973 = (acc, id) => {
+const f96005 = (acc, id) => {
   let num;
   const obj = {};
   const merged = Object.assign(acc);
@@ -37,7 +37,7 @@ const f95973 = (acc, id) => {
   obj[id] = obj2;
   return obj;
 };
-const f95974 = (acc, invoice_items) => {
+const f96006 = (acc, invoice_items) => {
   let sku_id;
   let subscription_plan_id;
   const obj = FamilyCenterInvoiceUtils;
@@ -53,7 +53,7 @@ const f95974 = (acc, invoice_items) => {
   }
   return acc;
 };
-const f95975 = (acc, entitlement_id) => {
+const f96007 = (acc, entitlement_id) => {
   acc[entitlement_id.entitlement_id] = entitlement_id;
   return acc;
 };
@@ -72,7 +72,7 @@ function freshTeenActivityWithMap() {
   const map3 = new Map();
   set3(USER_INTERACTION, map3);
   const GUILD_INTERACTION = TeenActionDisplayType.GUILD_INTERACTION;
-  const set4 = map.set;
+  set4 = map.set;
   const map4 = new Map();
   set4(GUILD_INTERACTION, map4);
   const USER_CALLED = TeenActionDisplayType.USER_CALLED;
@@ -186,13 +186,13 @@ function handleInitialLoad(linkedUsers) {
   if (undefined !== totals) {
     closure_16 = totals;
   }
-  closure_35 = guilds.reduce(f95973, closure_35);
+  closure_35 = guilds.reduce(f96005, closure_35);
   processLinkedUsers(linkedUsers);
   if (null != invoices) {
-    closure_32 = invoices.reduce(f95974, {});
+    closure_32 = invoices.reduce(f96006, {});
   }
   if (null != gifts) {
-    closure_33 = gifts.reduce(f95975, {});
+    closure_33 = gifts.reduce(f96007, {});
   }
   if (spendingLimit == null) {
     spendingLimit = null;
@@ -243,13 +243,13 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
     if (undefined !== totals) {
       closure_16 = totals;
     }
-    closure_35 = guilds.reduce(f95973, closure_35);
+    closure_35 = guilds.reduce(f96005, closure_35);
     let tmp2 = null;
     if (null != invoices) {
-      closure_32 = invoices.reduce(f95974, {});
+      closure_32 = invoices.reduce(f96006, {});
     }
     if (null != gifts) {
-      closure_33 = gifts.reduce(f95975, {});
+      closure_33 = gifts.reduce(f96007, {});
     }
     c21 = false;
     let obj = SnowflakeUtilsDefault;
@@ -278,7 +278,7 @@ function handleTeenActivityMoreFetch(familyCenterTeenActivity) {
       const result = value.set(display_type.event_id, display_type);
     }
   });
-  closure_35 = guilds.reduce(f95973, closure_35);
+  closure_35 = guilds.reduce(f96005, closure_35);
 }
 function handleUserLinkStatusUpdate(linkedUsers) {
   processLinkedUsers(linkedUsers.linkedUsers);
@@ -479,7 +479,7 @@ class FamilyCenterStore extends MobileCacheSnapshotStore {
       let tmp3 = processLinkedUsers(snapshot.linkedUsers);
       const guilds = snapshot.guilds;
       let tmp4 = closure_35;
-      closure_35 = guilds.reduce(f95973, closure_35);
+      closure_35 = guilds.reduce(f96005, closure_35);
       const teenActivity = snapshot.teenActivity;
       const tmp6 = freshTeenActivityWithMap();
       let closure_0 = tmp6;

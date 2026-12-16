@@ -1,16 +1,16 @@
-// Module ID: 19692
-// Function ID: 19693
+// Module ID: 19697
+// Function ID: 19698
 // Name: ThreadParentMessage
-// Dependencies: [19, 8514, 6238, 21, 8491, 504, 6936, 1100, 10137, 2]
+// Dependencies: [19, 8514, 6238, 21, 8491, 504, 6936, 1100, 10139, 2]
 // Exports: ThreadChannelStarterMessage, ThreadCreationStarterMessage
 
-// Module 19692 (ThreadParentMessage)
+// Module 19697 (ThreadParentMessage)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import router_utils from "router_utils" /* 1100 */;
 import RowGeneratorDefault from "RowGenerator" /* 8491 */;
 import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8514 */;
-import ChatItemDefault from "ChatItem" /* 10137 */;
+import ChatItemDefault from "ChatItem" /* 10139 */;
 import react from "react" /* 19 */;
 import MessageStore from "MessageStore" /* 6238 */;
 import size from "module_2" /* 2 */;

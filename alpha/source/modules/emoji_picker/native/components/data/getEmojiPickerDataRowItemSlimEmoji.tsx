@@ -1,10 +1,10 @@
-// Module ID: 11212
-// Function ID: 11213
+// Module ID: 11214
+// Function ID: 11215
 // Name: getEmojiPickerDataRowItemSlimEmoji
-// Dependencies: [11207, 5259, 2]
+// Dependencies: [11209, 5259, 2]
 // Exports: default
 
-// Module 11212 (getEmojiPickerDataRowItemSlimEmoji)
+// Module 11214 (getEmojiPickerDataRowItemSlimEmoji)
 import EmojiTypes from "EmojiTypes" /* 5259 */;
 import size from "module_2" /* 2 */;
 

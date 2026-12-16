@@ -1,14 +1,14 @@
-// Module ID: 19883
-// Function ID: 19884
+// Module ID: 19888
+// Function ID: 19889
 // Name: FriendRequestsSettingsScreen
-// Dependencies: [19, 17, 21, 5310, 575, 10698, 19884, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 10700, 19889, 2]
 // Exports: default
 
-// Module 19883 (FriendRequestsSettingsScreen)
+// Module 19888 (FriendRequestsSettingsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10698 */;
-import UserSettingsFriendRequestsDefault from "UserSettingsFriendRequests" /* 19884 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10700 */;
+import UserSettingsFriendRequestsDefault from "UserSettingsFriendRequests" /* 19889 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;

@@ -1,10 +1,10 @@
-// Module ID: 17612
-// Function ID: 17613
+// Module ID: 17615
+// Function ID: 17616
 // Name: DisplayNameStylesEditScreen
-// Dependencies: [32, 19, 17, 5311, 1390, 1399, 1071, 1631, 21, 575, 1401, 5310, 1508, 5838, 1267, 17613, 504, 16805, 8798, 6617, 6120, 1400, 1398, 10550, 10551, 558, 6022, 1114, 17614, 17615, 16794, 1259, 5742, 8799, 8796, 5740, 17616, 2126, 17620, 17621, 17631, 17633, 16709, 5370, 6619, 17634, 3445, 5831, 1189, 7790, 1089, 16797, 5845, 8841, 11846, 1635, 1660, 5842, 2]
+// Dependencies: [32, 19, 17, 5311, 1390, 1399, 1071, 1631, 21, 575, 1401, 5310, 1508, 5838, 1267, 17616, 504, 16808, 8798, 6617, 6120, 1400, 1398, 10552, 10553, 558, 6022, 1114, 17617, 17618, 16797, 1259, 5742, 8799, 8796, 5740, 17619, 2126, 17623, 17624, 17634, 17636, 16711, 5370, 6619, 17637, 3445, 5831, 1189, 7790, 1089, 16800, 5845, 8841, 11848, 1635, 1660, 5842, 2]
 // Exports: default
 
-// Module 17612 (DisplayNameStylesEditScreen)
+// Module 17615 (DisplayNameStylesEditScreen)
 import shallowEqual from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -467,7 +467,7 @@ export default function DisplayNameStylesEditScreen() {
     }
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { selectedFontId, onSelectFont, displayName: displayNameStylesPendingName, isTryItOut };
-    obj.openLazy(asyncRequire(17616, dependencyMap.paths), "DisplayNameStylesFontPickerSheet", obj2);
+    obj.openLazy(asyncRequire(17619, dependencyMap.paths), "DisplayNameStylesFontPickerSheet", obj2);
   }, items6);
   const useCallback = displayNameStylesPendingName.useCallback;
   if (stateFromStores != null) {
@@ -485,7 +485,7 @@ export default function DisplayNameStylesEditScreen() {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     let id;
     ActionSheetActionCreatorsDefault;
-    const tmp5 = asyncRequire(17620, dependencyMap.paths);
+    const tmp5 = asyncRequire(17623, dependencyMap.paths);
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }
@@ -501,7 +501,7 @@ export default function DisplayNameStylesEditScreen() {
           }
       };
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(17621, dependencyMap.paths), "DisplayNameStylesGummyColorPickerSheet", obj2);
+      obj3.openLazy(asyncRequire(17624, dependencyMap.paths), "DisplayNameStylesGummyColorPickerSheet", obj2);
     } else {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
@@ -514,10 +514,10 @@ export default function DisplayNameStylesEditScreen() {
                 return callback(first1, arg0);
               }
         };
-        openLazy(tmp2Result(17631, dependencyMap.paths), "DisplayNameStylesGradientPickerSheet", obj4);
+        openLazy(tmp2Result(17634, dependencyMap.paths), "DisplayNameStylesGradientPickerSheet", obj4);
       } else {
         const obj = { selectedColor: first3, selectedEffectId: first1, onSelectColor };
-        openLazy(tmp2Result(17633, dependencyMap.paths), "DisplayNameStylesColorPickerSheet", obj);
+        openLazy(tmp2Result(17636, dependencyMap.paths), "DisplayNameStylesColorPickerSheet", obj);
       }
     }
   }, items8);

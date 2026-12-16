@@ -1,16 +1,16 @@
-// Module ID: 20656
-// Function ID: 20657
+// Module ID: 20661
+// Function ID: 20662
 // Name: PhoenixRolloutManager
-// Dependencies: [5, 13509, 502, 3, 18051, 18049, 20657, 18052, 20658, 7690, 2]
+// Dependencies: [5, 13511, 502, 3, 18054, 18052, 20662, 18055, 20663, 7690, 2]
 
-// Module 20656 (PhoenixRolloutManager)
+// Module 20661 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 18049 */;
-import LaunchClient from "LaunchClient" /* 18051 */;
-import PhoenixInstallRollout from "PhoenixInstallRollout" /* 18052 */;
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20657 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 18052 */;
+import LaunchClient from "LaunchClient" /* 18054 */;
+import PhoenixInstallRollout from "PhoenixInstallRollout" /* 18055 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20662 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13509 */;
+import MultiAccountStore from "MultiAccountStore" /* 13511 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;

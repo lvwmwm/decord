@@ -1,13 +1,13 @@
-// Module ID: 17327
-// Function ID: 17328
+// Module ID: 17330
+// Function ID: 17331
 // Name: QuestDockStore
-// Dependencies: [32, 6176, 17328, 504, 572, 2]
+// Dependencies: [32, 6176, 17331, 504, 572, 2]
 
-// Module 17327 (QuestDockStore)
+// Module 17330 (QuestDockStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import QuestConstants from "QuestConstants" /* 6176 */;
-import QuestDockUtils from "QuestDockUtils" /* 17328 */;
+import QuestDockUtils from "QuestDockUtils" /* 17331 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

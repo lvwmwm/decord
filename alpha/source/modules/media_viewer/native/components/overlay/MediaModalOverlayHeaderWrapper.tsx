@@ -1,10 +1,10 @@
-// Module ID: 9097
-// Function ID: 9098
+// Module ID: 9099
+// Function ID: 9100
 // Name: MediaModalOverlayHeaderWrapper
 // Dependencies: [19, 17, 21, 5310, 7013, 1635, 2]
 // Exports: MediaModalOverlayHeaderWrapper
 
-// Module 9097 (MediaModalOverlayHeaderWrapper)
+// Module 9099 (MediaModalOverlayHeaderWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;

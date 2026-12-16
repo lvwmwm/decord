@@ -1,10 +1,10 @@
-// Module ID: 16518
-// Function ID: 16519
+// Module ID: 16520
+// Function ID: 16521
 // Name: socketFrameVisibility
 // Dependencies: [5500, 1071, 7855, 7861, 2]
 // Exports: isEmbeddedAppFrameVisible, isSocketFrameVisible, validateSocketFrameVisible
 
-// Module 16518 (socketFrameVisibility)
+// Module 16520 (socketFrameVisibility)
 import Constants from "Constants" /* 1071 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7855 */;
 import FramesStore from "FramesStore" /* 5500 */;

@@ -1,18 +1,18 @@
-// Module ID: 18310
-// Function ID: 18311
+// Module ID: 18314
+// Function ID: 18315
 // Name: EffectiveNotifSettingsLayout
-// Dependencies: [19, 1234, 502, 15716, 21, 5310, 575, 18311, 5830, 8175, 1114, 3349, 15730, 504, 572, 16841, 7479, 2]
+// Dependencies: [19, 1234, 502, 15718, 21, 5310, 575, 18315, 5830, 8175, 1114, 3349, 15732, 504, 572, 16844, 7479, 2]
 // Exports: default
 
-// Module 18310 (EffectiveNotifSettingsLayout)
+// Module 18314 (EffectiveNotifSettingsLayout)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3349 from "module_3349" /* 3349 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18311 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18315 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15716 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15718 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

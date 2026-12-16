@@ -1,10 +1,10 @@
-// Module ID: 18528
-// Function ID: 18529
+// Module ID: 18532
+// Function ID: 18533
 // Name: VoiceGuildTag
-// Dependencies: [19, 17, 1390, 8519, 21, 1382, 5310, 575, 504, 8797, 9459, 5831, 2]
+// Dependencies: [19, 17, 1390, 8519, 21, 1382, 5310, 575, 504, 8797, 9461, 5831, 2]
 // Exports: default
 
-// Module 18528 (VoiceGuildTag)
+// Module 18532 (VoiceGuildTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildTagConstants from "GuildTagConstants" /* 8519 */;
@@ -67,7 +67,7 @@ export default function VoiceGuildTagChiplet(userId) {
       const guildTagBadgeUrl = tmp2Result.getGuildTagBadgeUrl(guildId, tmp8, GuildTagBadgeSize.SIZE_12);
       const obj4 = { source: obj5, size: GuildTagBadgeSize.SIZE_12 };
       obj5 = { uri: guildTagBadgeUrl };
-      items2 = [closure_5(userId(9459).GuildTagBadge, obj4), ];
+      items2 = [closure_5(userId(9461).GuildTagBadge, obj4), ];
       const obj6 = { variant: "body-xs/semibold", color: "text-default", style: tmp.tag, children: tag };
       items2[1] = closure_5(userId(5831).Text, obj6);
       return closure_5(View, obj2);

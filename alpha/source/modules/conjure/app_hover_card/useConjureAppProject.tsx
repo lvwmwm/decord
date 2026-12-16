@@ -1,12 +1,12 @@
-// Module ID: 13985
-// Function ID: 13986
+// Module ID: 13987
+// Function ID: 13988
 // Name: useConjureAppProject
-// Dependencies: [19, 5489, 5696, 7884, 504, 13986, 2]
+// Dependencies: [19, 5489, 5696, 7884, 504, 13988, 2]
 // Exports: default
 
-// Module 13985 (useConjureAppProject)
+// Module 13987 (useConjureAppProject)
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 13986 */;
+import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 13988 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5489 */;
 import size from "module_2" /* 2 */;

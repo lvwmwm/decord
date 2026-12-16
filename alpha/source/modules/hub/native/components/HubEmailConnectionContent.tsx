@@ -1,10 +1,10 @@
-// Module ID: 13892
-// Function ID: 13893
+// Module ID: 13894
+// Function ID: 13895
 // Name: HubEmailConnectionContent
-// Dependencies: [5, 32, 19, 17, 5162, 13878, 1071, 21, 5310, 575, 5324, 1507, 7423, 5740, 13893, 2126, 5824, 13894, 5984, 1114, 5831, 13888, 13895, 7040, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 5162, 13880, 1071, 21, 5310, 575, 5324, 1507, 7423, 5740, 13895, 2126, 5824, 13896, 5984, 1114, 5831, 13890, 13897, 7040, 5845, 2]
 // Exports: default
 
-// Module 13892 (HubEmailConnectionContent)
+// Module 13894 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1114 */;
@@ -17,7 +17,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import HubConstants from "HubConstants" /* 13878 */;
+import HubConstants from "HubConstants" /* 13880 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -35,8 +35,8 @@ let tmp;
 const Text_Text = tmp(5831);
 const components_Button_Button = tmp(5845);
 const TextInput_TextInput = tmp(7040);
-const HubEmailConnectionModal = tmp(13888);
-const InkQuillSpotIllustration = tmp(13895);
+const HubEmailConnectionModal = tmp(13890);
+const InkQuillSpotIllustration = tmp(13897);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ HubEmailConnectionSteps: c9, INVITE_ROUTING_HUB_GUILD_ID: c10 } = HubConstants);
@@ -89,7 +89,7 @@ export default function HubEmailConnectionContent(arg0) {
         return obj.setAccessibilityFocus(obj2);
       }
     };
-    obj.openLazy(asyncRequire(13893, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", obj2);
+    obj.openLazy(asyncRequire(13895, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", obj2);
   }
   let obj = function _signup() {
     obj = _asyncToGenerator(async function(arg0, value) {

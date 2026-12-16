@@ -1,11 +1,11 @@
-// Module ID: 15660
-// Function ID: 15661
+// Module ID: 15662
+// Function ID: 15663
 // Name: DatagramConnection
-// Dependencies: [5544, 15661, 15662, 5636, 2]
+// Dependencies: [5544, 15663, 15664, 5636, 2]
 
-// Module 15660 (DatagramConnection)
+// Module 15662 (DatagramConnection)
 import RTCConnectionEvent from "RTCConnectionEvent" /* 5636 */;
-import DatagramEvent from "DatagramEvent" /* 15661 */;
+import DatagramEvent from "DatagramEvent" /* 15663 */;
 import TypedEventEmitter from "TypedEventEmitter" /* 5544 */;
 import size from "module_2" /* 2 */;
 
@@ -23,13 +23,13 @@ class DatagramConnection extends TypedEventEmitter {
     obj.rtc = rtc;
     const onWebTransportAck = obj.onWebTransportAck;
     obj.webTransportAck = onWebTransportAck.bind(obj);
-    obj.on(obj(15661).DatagramEvent.Connect, () => {
+    obj.on(obj(15663).DatagramEvent.Connect, () => {
       obj.state = Connected.Connected;
       obj.clearConnectTimeout();
     });
     ({ on, onDisconnect } = obj);
-    on(obj(15661).DatagramEvent.Disconnect, onDisconnect.bind(obj));
-    const obj2 = obj(15662);
+    on(obj(15663).DatagramEvent.Disconnect, onDisconnect.bind(obj));
+    const obj2 = obj(15664);
     obj.worker = obj2.createDatagramWorker();
     if (null != obj.worker) {
       obj.worker.onmessage = (data) => {
@@ -124,7 +124,7 @@ class DatagramConnection extends TypedEventEmitter {
       if (isConnected) {
         if (worker != null) {
           const postMessage = worker.postMessage;
-          const items = [tmp3(15661).DatagramCommand.Close];
+          const items = [tmp3(15663).DatagramCommand.Close];
           postMessage(items);
         }
       } else if (worker != null) {

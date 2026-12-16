@@ -1,10 +1,10 @@
-// Module ID: 15119
-// Function ID: 15120
+// Module ID: 15121
+// Function ID: 15122
 // Name: UserProfileWidgetReorderList
-// Dependencies: [19, 17, 21, 5310, 15120, 1660, 5857, 6766, 7094, 7415, 15121, 2]
+// Dependencies: [19, 17, 21, 5310, 15122, 1660, 5857, 6766, 7094, 7415, 15123, 2]
 // Exports: default
 
-// Module 15119 (UserProfileWidgetReorderList)
+// Module 15121 (UserProfileWidgetReorderList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
@@ -175,7 +175,7 @@ let closure_15 = react.memo(function ReorderableListItem(id) {
   const items5 = [id, gap, heights];
   const callback = react.useCallback(UserProfileWidgetReorderListTsx3, items2);
   const callback1 = obj.useCallback(UserProfileWidgetReorderListTsx4, items5);
-  const tmp15 = heights(15120)({ id, index, count, axes: "y", liftScale: 1.03, orderShared, isAnyDragActive, scrollRef, scrollOffset, autoScrollSpeed, getOffsetForSlot: callback, getSlotForPosition: callback1, getMovedAnnouncement, onMove });
+  const tmp15 = heights(15122)({ id, index, count, axes: "y", liftScale: 1.03, orderShared, isAnyDragActive, scrollRef, scrollOffset, autoScrollSpeed, getOffsetForSlot: callback, getSlotForPosition: callback1, getMovedAnnouncement, onMove });
   ({ isDragging, isDropping, positionY } = tmp15);
   ({ holdGesture, handleGesture, scale, accessibilityActions, onAccessibilityAction } = tmp15);
   const items6 = [closure_11, orderShared, id, tmp2, heights, gap];

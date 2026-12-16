@@ -1,10 +1,10 @@
-// Module ID: 20242
-// Function ID: 20243
+// Module ID: 20247
+// Function ID: 20248
 // Name: useTransitionToConnectedActivityInVoice
-// Dependencies: [5, 19, 5162, 5214, 1071, 5232, 11913, 12427, 10001, 1109, 2]
+// Dependencies: [5, 19, 5162, 5214, 1071, 5232, 11915, 12429, 10003, 1109, 2]
 // Exports: default
 
-// Module 20242 (useTransitionToConnectedActivityInVoice)
+// Module 20247 (useTransitionToConnectedActivityInVoice)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -62,7 +62,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                   guild_id = undefined;
                   c3 = 1;
                   c4 = 1;
-                  return { value: "format", done: true };
+                  return { value: "format", done: 1 };
                 }
               } else {
                 if (1 === c3) {

@@ -1,10 +1,10 @@
-// Module ID: 12129
-// Function ID: 12130
+// Module ID: 12131
+// Function ID: 12132
 // Name: ConversationNavigatorUtils
 // Dependencies: [5482, 5871, 2]
 // Exports: closeConversationsAndJumpToMessage
 
-// Module 12129 (ConversationNavigatorUtils)
+// Module 12131 (ConversationNavigatorUtils)
 import RootNavigationRef from "RootNavigationRef" /* 5482 */;
 import size from "module_2" /* 2 */;
 

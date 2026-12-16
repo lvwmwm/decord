@@ -1,16 +1,16 @@
-// Module ID: 17574
-// Function ID: 17575
+// Module ID: 17577
+// Function ID: 17578
 // Name: HappeningNowCard
-// Dependencies: [19, 17, 17573, 21, 5310, 7396, 5477, 6929, 5831, 2]
+// Dependencies: [19, 17, 17576, 21, 5310, 7396, 5477, 6929, 5831, 2]
 // Exports: HappeningNowCardHeader, HappeningNowCardSubtitle, default
 
-// Module 17574 (HappeningNowCard)
+// Module 17577 (HappeningNowCard)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import Card_Card from "Card/Card" /* 6929 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7396 */;
 import react from "react" /* 19 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17573 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17576 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;

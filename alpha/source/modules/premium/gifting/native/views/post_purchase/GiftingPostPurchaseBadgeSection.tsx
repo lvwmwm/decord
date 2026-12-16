@@ -1,18 +1,18 @@
-// Module ID: 14082
-// Function ID: 14083
+// Module ID: 14084
+// Function ID: 14085
 // Name: GiftingPostPurchaseBadgeSection
-// Dependencies: [32, 19, 17, 8982, 21, 5310, 575, 14083, 1114, 2985, 10583, 5831, 2991, 14076, 5845, 8730, 2]
+// Dependencies: [32, 19, 17, 8982, 21, 5310, 575, 14085, 1114, 2985, 10585, 5831, 2991, 14078, 5845, 8730, 2]
 // Exports: default
 
-// Module 14082 (GiftingPostPurchaseBadgeSection)
+// Module 14084 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2985 from "module_2985" /* 2985 */;
 import _modDef2991 from "module_2991" /* 2991 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8730 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 14076 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14083 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 14078 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14085 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -36,7 +36,7 @@ let obj7;
 let obj9;
 let size;
 let tmp4;
-const GiftingBadgeIconDefault = tmp4(10583);
+const GiftingBadgeIconDefault = tmp4(10585);
 function TierConnector(arg0) {
   let fill;
   let isHidden;

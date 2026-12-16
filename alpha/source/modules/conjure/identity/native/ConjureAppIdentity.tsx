@@ -1,10 +1,10 @@
-// Module ID: 19221
-// Function ID: 19222
+// Module ID: 19291
+// Function ID: 19292
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 575, 5310, 6641, 6653, 19222, 1114, 4451, 1498, 19212, 10217, 10969, 10129, 16678, 6929, 19223, 6027, 5830, 7040, 5490, 5831, 7525, 2]
+// Dependencies: [32, 5, 19, 17, 21, 575, 5310, 6641, 6653, 19244, 1114, 4451, 1498, 19282, 10219, 10971, 10131, 16680, 6929, 19292, 6027, 5830, 7040, 5490, 5831, 7525, 2]
 // Exports: ConjureAppIdentitySection
 
-// Module 19221 (ConjureAppIdentity)
+// Module 19291 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,8 +12,8 @@ import _modDef4451 from "module_4451" /* 4451 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import ImagePickerDefault from "ImagePicker" /* 6653 */;
 import Card_Card from "Card/Card" /* 6929 */;
-import UploadIcon from "UploadIcon" /* 10217 */;
-import MagicWandIcon from "MagicWandIcon" /* 10969 */;
+import UploadIcon from "UploadIcon" /* 10219 */;
+import MagicWandIcon from "MagicWandIcon" /* 10971 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -338,7 +338,7 @@ function IconTileCard(arg0) {
   t = tmp4(1114).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(19223).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(19292).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };

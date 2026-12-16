@@ -1,10 +1,10 @@
-// Module ID: 14460
-// Function ID: 14461
+// Module ID: 14462
+// Function ID: 14463
 // Name: getIFrameSandboxAttributes
 // Dependencies: [2]
 // Exports: default
 
-// Module 14460 (getIFrameSandboxAttributes)
+// Module 14462 (getIFrameSandboxAttributes)
 import size from "module_2" /* 2 */;
 
 let closure_0 = ["allow-pointer-lock", "allow-scripts", "allow-same-origin", "allow-forms"];

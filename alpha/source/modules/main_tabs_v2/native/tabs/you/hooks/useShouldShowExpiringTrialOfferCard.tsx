@@ -1,17 +1,17 @@
-// Module ID: 19918
-// Function ID: 19919
+// Module ID: 19923
+// Function ID: 19924
 // Name: useShouldShowExpiringTrialOfferCard
-// Dependencies: [15799, 1071, 1392, 1088, 563, 6124, 6121, 2]
+// Dependencies: [15801, 1071, 1392, 1088, 563, 6124, 6121, 2]
 // Exports: useShouldShowExpiringTrialOfferCard
 
-// Module 19918 (useShouldShowExpiringTrialOfferCard)
+// Module 19923 (useShouldShowExpiringTrialOfferCard)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import useCountdownDefault from "useCountdown" /* 6121 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6124 */;
-import NoticeStore from "NoticeStore" /* 15799 */;
+import NoticeStore from "NoticeStore" /* 15801 */;
 import size from "module_2" /* 2 */;
 
 const NoticeTypes = Constants.NoticeTypes;

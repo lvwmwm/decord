@@ -1,16 +1,16 @@
-// Module ID: 17175
-// Function ID: 17176
+// Module ID: 17178
+// Function ID: 17179
 // Name: OrbChallengeListItem
-// Dependencies: [5, 32, 19, 17, 21, 5310, 575, 15819, 1114, 2429, 14694, 9940, 5845, 7790, 5831, 8844, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5310, 575, 15821, 1114, 2429, 14696, 9942, 5845, 7790, 5831, 8844, 2]
 // Exports: OrbChallengeListItem
 
-// Module 17175 (OrbChallengeListItem)
+// Module 17178 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
 import _modDef2429 from "module_2429" /* 2429 */;
 import OrbsIcon2 from "OrbsIcon" /* 8844 */;
-import _modDef9940 from "module_9940" /* 9940 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14694 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 15819 */;
+import _modDef9942 from "module_9942" /* 9942 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14696 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 15821 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -42,7 +42,7 @@ function OrbChallengeAsset(achievementStatus) {
   if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.COMPLETED) {
     let tmp8;
     if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.CLAIMED) {
-      size = { assetUrl: _modDef9940, isAnimatedAsset, height: 40, width: 40 };
+      size = { assetUrl: _modDef9942, isAnimatedAsset, height: 40, width: 40 };
       const tmp6 = QuestDockRewardTileDefault;
       tmp8 = metroImportAll(tmp6, size);
     }
@@ -50,7 +50,7 @@ function OrbChallengeAsset(achievementStatus) {
   }
   const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: intl.string(_modDef2429.k6h2J3), children: metroImportAll(tmp9, size1) };
   intl = tmp2(1114).intl;
-  size1 = { assetUrl: _modDef9940, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
+  size1 = { assetUrl: _modDef9942, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
   tmp9 = QuestDockRewardTileDefault;
   tmp8 = metroImportAll(metroImportDefault, obj);
 }

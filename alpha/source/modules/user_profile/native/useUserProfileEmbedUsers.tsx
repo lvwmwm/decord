@@ -1,12 +1,12 @@
-// Module ID: 11969
-// Function ID: 11970
+// Module ID: 11971
+// Function ID: 11972
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 5311, 8713, 1234, 5162, 5223, 5252, 6167, 5366, 1390, 7923, 11970, 504, 1454, 11977, 2]
+// Dependencies: [19, 5311, 8713, 1234, 5162, 5223, 5252, 6167, 5366, 1390, 7923, 11972, 504, 1454, 11979, 2]
 // Exports: default
 
-// Module 11969 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11970 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11977 */;
+// Module 11971 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11972 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11979 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;

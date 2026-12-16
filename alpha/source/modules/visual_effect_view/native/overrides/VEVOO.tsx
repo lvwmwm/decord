@@ -1,9 +1,9 @@
-// Module ID: 18322
-// Function ID: 18323
+// Module ID: 18326
+// Function ID: 18327
 // Name: VEVOO
-// Dependencies: [19, 17, 5834, 573, 21, 5310, 575, 1660, 5842, 5848, 8325, 18323, 18325, 18326, 10729, 7011, 504, 17995, 2]
+// Dependencies: [19, 17, 5834, 573, 21, 5310, 575, 1660, 5842, 5848, 8325, 18327, 18329, 18330, 10731, 7011, 504, 17998, 2]
 
-// Module 18322 (VEVOO)
+// Module 18326 (VEVOO)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 573 */;
@@ -12,10 +12,10 @@ import _mod1660 from "module_1660" /* 1660 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import springPresets from "springPresets" /* 5848 */;
 import XSmallIcon from "XSmallIcon" /* 7011 */;
-import ActionButtonDefault from "ActionButton" /* 10729 */;
-import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18323 */;
-import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18325 */;
-import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18326 */;
+import ActionButtonDefault from "ActionButton" /* 10731 */;
+import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18327 */;
+import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18329 */;
+import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18330 */;
 import react from "react" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5834 */;
 import Fragment from "Fragment" /* 21 */;

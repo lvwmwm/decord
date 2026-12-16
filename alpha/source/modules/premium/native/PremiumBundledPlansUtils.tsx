@@ -1,10 +1,10 @@
-// Module ID: 10225
-// Function ID: 10226
+// Module ID: 10227
+// Function ID: 10228
 // Name: PremiumBundledPlansUtils
 // Dependencies: [32, 1392, 8696, 2181, 2]
 // Exports: excludeNitroOnlyPlansForActiveTrial, getModifySubscriptionItemsForProduct, getPremiumBundleWithPredicate, getPremiumBundlesWithPredicate, getProductIdFromSubscription, getProductIdsForBothIntervals, getToggledIntervalProduct, makeExternalPaymentGatewayPlanIdOrThrow, productsHaveSamePerks, shouldAlwaysExcludeFromPlanSelect
 
-// Module 10225 (PremiumBundledPlansUtils)
+// Module 10227 (PremiumBundledPlansUtils)
 import ProductIds from "ProductIds" /* 8696 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
@@ -16,7 +16,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f99929 = (numPremiumGuild) => numPremiumGuild.numPremiumGuild === numPremiumGuild.numPremiumGuild && numPremiumGuild.premiumTier === numPremiumGuild.premiumTier && numPremiumGuild.interval !== numPremiumGuild.interval && !numPremiumGuild.isDeprecated;
+const f99961 = (numPremiumGuild) => numPremiumGuild.numPremiumGuild === numPremiumGuild.numPremiumGuild && numPremiumGuild.premiumTier === numPremiumGuild.premiumTier && numPremiumGuild.interval !== numPremiumGuild.interval && !numPremiumGuild.isDeprecated;
 function getPremiumBundledItemsFromProductId(toggledIntervalProduct) {
   if (toggledIntervalProduct in ProductIds.AppStorePremiumProductIdsToPremiumBundledItems) {
     return ProductIds.AppStorePremiumProductIdsToPremiumBundledItems[toggledIntervalProduct];
@@ -124,7 +124,7 @@ export function getToggledIntervalProduct(productId) {
     if (tmp6.premiumTier !== React3.TIER_1) {
       const _Object = Object;
       const values = Object.values(tmp(8696).AppStorePremiumProductIdsToPremiumBundledItems);
-      const found = values.find(f99929);
+      const found = values.find(f99961);
       productId = undefined;
       if (found != null) {
         productId = found.productId;
@@ -153,7 +153,7 @@ export function getProductIdsForBothIntervals(monthly) {
       if (tmp10.premiumTier !== React3.TIER_1) {
         const _Object = Object;
         const values = Object.values(tmp(8696).AppStorePremiumProductIdsToPremiumBundledItems);
-        const found = values.find(f99929);
+        const found = values.find(f99961);
         let productId;
         if (found != null) {
           productId = found.productId;

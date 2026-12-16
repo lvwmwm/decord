@@ -1,15 +1,15 @@
-// Module ID: 18472
-// Function ID: 18473
+// Module ID: 18476
+// Function ID: 18477
 // Name: happeningNowRankingUtils
-// Dependencies: [5252, 5511, 17573, 1258, 12, 2]
+// Dependencies: [5252, 5511, 17576, 1258, 12, 2]
 // Exports: cardSize, filterHappeningNowCards, sortHappeningNowCards
 
-// Module 18472 (happeningNowRankingUtils)
+// Module 18476 (happeningNowRankingUtils)
 import _mod12 from "module_12" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import VoiceStateStore from "VoiceStateStore" /* 5511 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17573 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17576 */;
 import size from "module_2" /* 2 */;
 
 const _modDef12 = _mod12;
@@ -87,7 +87,7 @@ export const HAPPENING_NOW_OFFLINE_PENALTY = -1000;
 export function filterHappeningNowCards(arr) {
   return arr.filter((voiceState) => {
     let blockedOrIgnored;
-    const f144786 = (discoverable) => false === discoverable.discoverable;
+    const f144855 = (discoverable) => false === discoverable.discoverable;
     let flag = false;
     if ("voiceState" in voiceState) {
       flag = false;
@@ -97,8 +97,8 @@ export function filterHappeningNowCards(arr) {
         if (null != channelId) {
           const _Object = Object;
           const values = Object.values(VoiceStateStore.getVoiceStatesForChannel(channelId));
-          flag = values.length > 0 && values.every(f144786);
-          const everyResult = values.length > 0 && values.every(f144786);
+          flag = values.length > 0 && values.every(f144855);
+          const everyResult = values.length > 0 && values.every(f144855);
         }
       }
     }

@@ -1,9 +1,9 @@
-// Module ID: 9657
-// Function ID: 9658
+// Module ID: 9659
+// Function ID: 9660
 // Name: GenericIAPStore
 // Dependencies: [504, 12, 8696, 572, 2]
 
-// Module 9657 (GenericIAPStore)
+// Module 9659 (GenericIAPStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

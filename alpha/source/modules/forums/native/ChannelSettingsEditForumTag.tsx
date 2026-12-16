@@ -1,16 +1,16 @@
-// Module ID: 19981
-// Function ID: 19982
+// Module ID: 19986
+// Function ID: 19987
 // Name: ChannelSettingsEditForumTag
-// Dependencies: [32, 19, 17, 6188, 5162, 1393, 21, 5310, 575, 1507, 504, 5831, 1114, 9200, 7991, 5830, 7018, 6927, 6936, 11629, 7703, 1417, 9605, 1189, 7050, 7782, 5739, 2]
+// Dependencies: [32, 19, 17, 6188, 5162, 1393, 21, 5310, 575, 1507, 504, 5831, 1114, 9202, 7991, 5830, 7018, 6927, 6936, 11631, 7703, 1417, 9607, 1189, 7050, 7782, 5739, 2]
 // Exports: default
 
-// Module 19981 (ChannelSettingsEditForumTag)
+// Module 19986 (ChannelSettingsEditForumTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9200 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11629 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9202 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11631 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
@@ -417,5 +417,5 @@ export default function ChannelSettingsEditForumTag(channelId) {
     }
     tmp27Result4 = tmp27(tmp32, obj21);
   }
-  tmp27Result4 = tmp27(tmp3(9605).ReactionIcon, {});
+  tmp27Result4 = tmp27(tmp3(9607).ReactionIcon, {});
 };

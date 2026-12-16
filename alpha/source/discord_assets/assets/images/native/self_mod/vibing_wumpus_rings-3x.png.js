@@ -1,8 +1,8 @@
-// Module ID: 11866
-// Function ID: 11867
+// Module ID: 11868
+// Function ID: 11869
 // Dependencies: [2]
 
-// Module 11866
+// Module 11868
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/self_mod/vibing_wumpus_rings-3x.png.js");

@@ -1,14 +1,14 @@
-// Module ID: 11629
-// Function ID: 11630
+// Module ID: 11631
+// Function ID: 11632
 // Name: openEmojiPickerActionSheet
-// Dependencies: [1393, 11242, 5740, 11630, 2126, 2]
+// Dependencies: [1393, 11244, 5740, 11632, 2126, 2]
 // Exports: openEmojiPickerActionSheet
 
-// Module 11629 (openEmojiPickerActionSheet)
+// Module 11631 (openEmojiPickerActionSheet)
 import EmojiConstants from "EmojiConstants" /* 1393 */;
 import asyncRequire from "asyncRequire" /* 2126 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import emojis_EmojiActionCreators from "emojis/EmojiActionCreators" /* 11242 */;
+import emojis_EmojiActionCreators from "emojis/EmojiActionCreators" /* 11244 */;
 import size from "module_2" /* 2 */;
 
 const EmojiInteractionPoint = EmojiConstants.EmojiInteractionPoint;
@@ -20,5 +20,5 @@ export function openEmojiPickerActionSheet(arg0, stack) {
   const obj = emojis_EmojiActionCreators;
   const result = obj.initiateEmojiInteraction(EmojiInteractionPoint.EmojiPickerActionSheetOpened);
   const obj2 = ActionSheetActionCreatorsDefault;
-  obj2.openLazy(asyncRequire(11630, dependencyMap.paths), EmojiPickerActionSheet, arg0, stack);
+  obj2.openLazy(asyncRequire(11632, dependencyMap.paths), EmojiPickerActionSheet, arg0, stack);
 }

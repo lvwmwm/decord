@@ -1,10 +1,10 @@
-// Module ID: 12462
-// Function ID: 12463
+// Module ID: 12464
+// Function ID: 12465
 // Name: AcceptGuildTemplate
-// Dependencies: [19, 17, 5165, 5218, 1071, 6137, 21, 5310, 575, 5915, 6772, 1189, 12463, 1114, 38, 1635, 5219, 5831, 12465, 7040, 5845, 8331, 12, 9258, 12470, 12471, 10872, 1089, 2]
+// Dependencies: [19, 17, 5165, 5218, 1071, 6137, 21, 5310, 575, 5915, 6772, 1189, 12465, 1114, 38, 1635, 5219, 5831, 12467, 7040, 5845, 8331, 12, 9260, 12472, 12473, 10874, 1089, 2]
 // Exports: default
 
-// Module 12462 (AcceptGuildTemplate)
+// Module 12464 (AcceptGuildTemplate)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,9 +16,9 @@ import GuildRoleRecord from "GuildRoleRecord" /* 5218 */;
 import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5219 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6137 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6772 */;
-import RolePillDefault from "RolePill" /* 10872 */;
-import InvalidLink from "InvalidLink" /* 12463 */;
-import GuildIconUploaderDefault from "GuildIconUploader" /* 12465 */;
+import RolePillDefault from "RolePill" /* 10874 */;
+import InvalidLink from "InvalidLink" /* 12465 */;
+import GuildIconUploaderDefault from "GuildIconUploader" /* 12467 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -190,11 +190,11 @@ function Channels(channels) {
     const type = children.type;
     const obj2 = { style: items, color: nativeDefault.unsafe_rawColors.PRIMARY_400, size: native.Icon.Sizes.CUSTOM, source: tmp10Result };
     if (isGuildVocalChannelType(type)) {
-      tmp10Result = tmp10(9258);
+      tmp10Result = tmp10(9260);
     } else if (type === tmp.GUILD_CATEGORY) {
-      tmp10Result = tmp10(12470);
+      tmp10Result = tmp10(12472);
     } else {
-      tmp10Result = tmp10(12471);
+      tmp10Result = tmp10(12473);
     }
     items1 = [unpackModuleId(Icon, obj2), ];
     const items2 = [closure_0.channelName, ];

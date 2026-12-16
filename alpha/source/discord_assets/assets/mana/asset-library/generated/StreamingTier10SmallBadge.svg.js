@@ -1,8 +1,8 @@
-// Module ID: 15972
-// Function ID: 15973
+// Module ID: 15974
+// Function ID: 15975
 // Dependencies: [2]
 
-// Module 15972
+// Module 15974
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StreamingTier10SmallBadge.svg.js");

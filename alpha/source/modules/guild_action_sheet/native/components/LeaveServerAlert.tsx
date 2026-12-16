@@ -1,12 +1,12 @@
-// Module ID: 15543
-// Function ID: 15544
+// Module ID: 15545
+// Function ID: 15546
 // Name: LeaveServerAlert
-// Dependencies: [1071, 21, 5757, 1114, 5757, 9328, 2]
+// Dependencies: [1071, 21, 5757, 1114, 5757, 9330, 2]
 // Exports: default
 
-// Module 15543 (LeaveServerAlert)
+// Module 15545 (LeaveServerAlert)
 import Constants from "Constants" /* 1071 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

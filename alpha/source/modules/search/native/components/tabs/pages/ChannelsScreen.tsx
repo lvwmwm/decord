@@ -1,19 +1,19 @@
-// Module ID: 19802
-// Function ID: 19803
+// Module ID: 19807
+// Function ID: 19808
 // Name: ChannelsScreen
-// Dependencies: [19, 5516, 12061, 12043, 9188, 9187, 21, 12036, 504, 18641, 19727, 1114, 5319, 19733, 12050, 19795, 19793, 19737, 2]
+// Dependencies: [19, 5516, 12063, 12045, 9190, 9189, 21, 12038, 504, 18645, 19732, 1114, 5319, 19738, 12052, 19800, 19798, 19742, 2]
 
-// Module 19802 (ChannelsScreen)
+// Module 19807 (ChannelsScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
-import TrackingConstants from "TrackingConstants" /* 9187 */;
-import TrackingDefault from "Tracking" /* 12050 */;
+import TrackingConstants from "TrackingConstants" /* 9189 */;
+import TrackingDefault from "Tracking" /* 12052 */;
 import react from "react" /* 19 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12061 */;
-import SearchQueryStore from "SearchQueryStore" /* 12043 */;
-import SearchConstants from "SearchConstants" /* 9188 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12063 */;
+import SearchQueryStore from "SearchQueryStore" /* 12045 */;
+import SearchConstants from "SearchConstants" /* 9190 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

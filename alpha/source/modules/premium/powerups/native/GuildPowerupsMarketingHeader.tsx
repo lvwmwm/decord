@@ -1,19 +1,19 @@
-// Module ID: 15320
-// Function ID: 15321
+// Module ID: 15322
+// Function ID: 15323
 // Name: GuildPowerupsMarketingHeader
-// Dependencies: [19, 17, 8600, 21, 5310, 575, 671, 5831, 15321, 13601, 13620, 1114, 2921, 15322, 2]
+// Dependencies: [19, 17, 8600, 21, 5310, 575, 671, 5831, 15323, 13603, 13622, 1114, 2921, 15324, 2]
 // Exports: default
 
-// Module 15320 (GuildPowerupsMarketingHeader)
+// Module 15322 (GuildPowerupsMarketingHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13601 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13620 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15321 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15322 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13603 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13622 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15323 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15324 */;
 import react from "react" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8600 */;
 import createStyles_mod from "createStyles" /* 5310 */;

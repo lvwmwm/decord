@@ -1,15 +1,15 @@
-// Module ID: 19480
-// Function ID: 19481
+// Module ID: 19485
+// Function ID: 19486
 // Name: ConjureSecretsSheet
-// Dependencies: [5, 32, 19, 17, 7934, 7948, 21, 5310, 575, 8953, 504, 7771, 19235, 19409, 19481, 1114, 4451, 6023, 19260, 7779, 7722, 7780, 5831, 7695, 5845, 19237, 19261, 2]
+// Dependencies: [5, 32, 19, 17, 7934, 7948, 21, 5310, 575, 8953, 504, 7771, 19303, 19414, 19486, 1114, 4451, 6023, 19313, 7779, 7722, 7780, 5831, 7695, 5845, 19305, 19314, 2]
 // Exports: default
 
-// Module 19480 (ConjureSecretsSheet)
+// Module 19485 (ConjureSecretsSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
-import conjureSetupForm from "conjureSetupForm" /* 19235 */;
+import conjureSetupForm from "conjureSetupForm" /* 19303 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -441,7 +441,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp20Result3 = null;
     if ("" !== request.note) {
       let obj11 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp20Result3 = tmp20(tmp(19237), obj11);
+      tmp20Result3 = tmp20(tmp(19305), obj11);
     }
   }
   items2 = [tmp20Result3, , , ];
@@ -497,7 +497,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp21Result = tmp21(tmp22, obj12);
   }
   items2[1] = tmp21Result;
-  const tmpResult = tmp(19261);
+  const tmpResult = tmp(19314);
   const intl6 = intl8.intl;
   let string = intl6.string;
   if (copy_values.length > 0) {

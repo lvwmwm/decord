@@ -1,8 +1,8 @@
-// Module ID: 17047
-// Function ID: 17048
+// Module ID: 17050
+// Function ID: 17051
 // Dependencies: [2]
 
-// Module 17047
+// Module 17050
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/parent_tools/family_center_activity_banner_image_teen-3x.png.js");

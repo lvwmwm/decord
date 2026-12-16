@@ -1,18 +1,18 @@
-// Module ID: 21118
-// Function ID: 21119
+// Module ID: 21123
+// Function ID: 21124
 // Name: GuildRoleSubscriptionGroupGatingModal
-// Dependencies: [32, 19, 21105, 17475, 21, 21108, 1114, 21100, 2]
+// Dependencies: [32, 19, 21110, 17478, 21, 21113, 1114, 21105, 2]
 // Exports: default
 
-// Module 21118 (GuildRoleSubscriptionGroupGatingModal)
+// Module 21123 (GuildRoleSubscriptionGroupGatingModal)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17475 */;
-import FormGuildGatingModeSelectorDefault from "FormGuildGatingModeSelector" /* 21100 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21108 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17478 */;
+import FormGuildGatingModeSelectorDefault from "FormGuildGatingModeSelector" /* 21105 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21113 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21105 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21110 */;
 import size from "module_2" /* 2 */;
 
 const constants = GuildRoleSubscriptionsConstants.GuildRoleSubscriptionsTierScenes;

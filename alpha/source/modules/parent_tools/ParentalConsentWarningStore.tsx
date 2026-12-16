@@ -1,9 +1,9 @@
-// Module ID: 17030
-// Function ID: 17031
+// Module ID: 17033
+// Function ID: 17034
 // Name: ParentalConsentWarningStore
 // Dependencies: [504, 572, 2]
 
-// Module 17030 (ParentalConsentWarningStore)
+// Module 17033 (ParentalConsentWarningStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

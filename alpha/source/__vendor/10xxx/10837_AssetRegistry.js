@@ -1,0 +1,10 @@
+// Module ID: 10837
+// Function ID: 10838
+// Name: AssetRegistry
+// Dependencies: [1120]
+
+// Module 10837 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1120 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "a9bda86a153eecbc9eb21d6f5b6433f7", name: "QrCodeIcon", type: "png" });

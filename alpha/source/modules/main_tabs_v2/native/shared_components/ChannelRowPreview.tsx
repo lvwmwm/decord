@@ -1,9 +1,9 @@
-// Module ID: 11039
-// Function ID: 11040
+// Module ID: 11041
+// Function ID: 11042
 // Name: ChannelRowPreview
-// Dependencies: [19, 17, 5252, 21, 6882, 11040, 10720, 10141, 6036, 11042, 9192, 9194, 5852, 11018, 11044, 5869, 11049, 11057, 6120, 5310, 575, 5822, 5138, 8491, 10137, 8773, 8495, 504, 2]
+// Dependencies: [19, 17, 5252, 21, 6882, 11042, 10722, 10143, 6036, 11044, 9194, 9196, 5852, 11020, 11046, 5869, 11051, 11059, 6120, 5310, 575, 5822, 5138, 8491, 10139, 8773, 8495, 504, 2]
 
-// Module 11039 (ChannelRowPreview)
+// Module 11041 (ChannelRowPreview)
 import react_native from "react-native" /* 17 */;
 import UserSettings from "UserSettings" /* 5138 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -12,13 +12,13 @@ import LinkIcon2 from "LinkIcon" /* 6036 */;
 import ImageIcon2 from "ImageIcon" /* 6882 */;
 import RowGeneratorDefault from "RowGenerator" /* 8491 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8773 */;
-import PhoneCallIcon2 from "PhoneCallIcon" /* 9192 */;
-import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9194 */;
-import AttachmentIcon2 from "AttachmentIcon" /* 10141 */;
-import MusicIcon2 from "MusicIcon" /* 10720 */;
-import VideoIcon2 from "VideoIcon" /* 11040 */;
-import StickerIcon2 from "StickerIcon" /* 11042 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11049 */;
+import PhoneCallIcon2 from "PhoneCallIcon" /* 9194 */;
+import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9196 */;
+import AttachmentIcon2 from "AttachmentIcon" /* 10143 */;
+import MusicIcon2 from "MusicIcon" /* 10722 */;
+import VideoIcon2 from "VideoIcon" /* 11042 */;
+import StickerIcon2 from "StickerIcon" /* 11044 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11051 */;
 import react_mod from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import Fragment from "Fragment" /* 21 */;
@@ -245,7 +245,7 @@ class NativeChannelRowPreview {
       gradientStyles,
       gradientColors
     };
-    return setting2(gifAutoPlay(10137), obj4);
+    return setting2(gifAutoPlay(10139), obj4);
   }
 }
 let react = react_mod;

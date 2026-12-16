@@ -1,10 +1,10 @@
-// Module ID: 10902
-// Function ID: 10903
+// Module ID: 10904
+// Function ID: 10905
 // Name: ConjureRemix
-// Dependencies: [5, 5174, 7934, 5490, 7807, 572, 1114, 4451, 10903, 7894, 10904, 7884, 7892, 2]
+// Dependencies: [5, 5174, 7934, 5490, 7807, 572, 1114, 4451, 10905, 7894, 10906, 7884, 7892, 2]
 // Exports: conjureCopyChangesType, createConjureRemix, isConjureRemixCreating, isValidCopyName
 
-// Module 10902 (ConjureRemix)
+// Module 10904 (ConjureRemix)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
@@ -157,7 +157,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     tmp4 = tmp7;
   }
   closure_12 = tmp4;
-  const tmpResult3 = tmp(10904);
+  const tmpResult3 = tmp(10906);
   nonce = tmpResult3.createNonce();
   let result = map.set(nonce, (projectId, ws_ticket) => {
     map.delete(nonce);
@@ -331,7 +331,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
               value = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

@@ -1,17 +1,17 @@
-// Module ID: 19867
-// Function ID: 19868
+// Module ID: 19872
+// Function ID: 19873
 // Name: GroupDMRecipientLimitTitle
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 1382, 12308, 5822, 1114, 5831, 8840, 13326, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 575, 1382, 12310, 5822, 1114, 5831, 8840, 13328, 2]
 // Exports: default
 
-// Module 19867 (GroupDMRecipientLimitTitle)
+// Module 19872 (GroupDMRecipientLimitTitle)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import useToken from "useToken" /* 5822 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12308 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13326 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12310 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13328 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

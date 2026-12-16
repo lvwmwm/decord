@@ -1,10 +1,10 @@
-// Module ID: 18559
-// Function ID: 18560
+// Module ID: 18563
+// Function ID: 18564
 // Name: GuildThemeNuxActionSheet
-// Dependencies: [5, 32, 19, 17, 5342, 9883, 5159, 21, 3, 5310, 575, 18560, 6629, 504, 5740, 1114, 7723, 18561, 5831, 7016, 7019, 8175, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 5342, 9885, 5159, 21, 3, 5310, 575, 18564, 6629, 504, 5740, 1114, 7723, 18565, 5831, 7016, 7019, 8175, 5845, 2]
 // Exports: default
 
-// Module 18559 (GuildThemeNuxActionSheet)
+// Module 18563 (GuildThemeNuxActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
-import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 9883 */;
+import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 9885 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   const tmp = closure_14();
   let tmp2 = guildId;
   const tmp3 = dependencyMap;
-  const tmp4 = _slicedToArray(react.useState(guildId(18560).getInitialGuildThemeNuxSelection), 2);
+  const tmp4 = _slicedToArray(react.useState(guildId(18564).getInitialGuildThemeNuxSelection), 2);
   [tmp5, c2] = tmp4;
   [tmp7, c3] = _slicedToArray(react.useState(null), 2);
   const tmp6 = _slicedToArray(react.useState(null), 2);
@@ -231,7 +231,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   let obj3 = { startExpanded: true, dismissAccessibilityLabel: intl2.string(tmp2(1114).t.cpT0Cq), onDismiss: callback3, contentStyles: tmp.container, children: items7 };
   const BottomSheet = tmp2(7723).BottomSheet;
   intl2 = tmp2(1114).intl;
-  items7 = [closure_10(markAsDismissed(18561), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
+  items7 = [closure_10(markAsDismissed(18565), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
   let obj4 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl3.string(tmp2(1114).t.Q9zFy9) };
   const Text = tmp2(5831).Text;
   intl3 = tmp2(1114).intl;

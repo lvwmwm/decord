@@ -1,10 +1,10 @@
-// Module ID: 15563
-// Function ID: 15564
+// Module ID: 15565
+// Function ID: 15566
 // Name: RowGroup
 // Dependencies: [19, 17, 21, 5310, 575, 5830, 7018, 2]
 // Exports: RowGroup
 
-// Module 15563 (RowGroup)
+// Module 15565 (RowGroup)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;

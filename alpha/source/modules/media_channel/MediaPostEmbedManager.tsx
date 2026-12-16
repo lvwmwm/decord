@@ -1,15 +1,15 @@
-// Module ID: 21173
-// Function ID: 21174
+// Module ID: 21178
+// Function ID: 21179
 // Name: MediaPostEmbedManager
-// Dependencies: [5215, 502, 5223, 11919, 1071, 1093, 5921, 1408, 12701, 7690, 20587, 2]
+// Dependencies: [5215, 502, 5223, 11921, 1071, 1093, 5921, 1408, 12703, 7690, 20592, 2]
 
-// Module 21173 (MediaPostEmbedManager)
+// Module 21178 (MediaPostEmbedManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1408 */;
 import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5921 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11919 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12701 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20587 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11921 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 12703 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20592 */;
 import GatedChannelStore from "GatedChannelStore" /* 5215 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;

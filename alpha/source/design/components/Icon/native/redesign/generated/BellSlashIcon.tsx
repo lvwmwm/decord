@@ -1,14 +1,14 @@
-// Module ID: 10989
-// Function ID: 10990
+// Module ID: 10991
+// Function ID: 10992
 // Name: BellSlashIcon
-// Dependencies: [19, 21, 575, 6026, 10990, 2]
+// Dependencies: [19, 21, 575, 6026, 10992, 2]
 // Exports: BellSlashIcon
 
-// Module 10989 (BellSlashIcon)
+// Module 10991 (BellSlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 10990 */;
+import AssetRegistry from "AssetRegistry" /* 10992 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

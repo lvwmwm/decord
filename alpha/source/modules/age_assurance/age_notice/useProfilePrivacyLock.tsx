@@ -1,10 +1,10 @@
-// Module ID: 16978
-// Function ID: 16979
+// Module ID: 16981
+// Function ID: 16982
 // Name: useProfilePrivacyLock
 // Dependencies: [5970, 8413, 5957, 2]
 // Exports: useIsProfilePrivacyLocked, useProfilePrivacyNoticeVariant
 
-// Module 16978 (useProfilePrivacyLock)
+// Module 16981 (useProfilePrivacyLock)
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5970 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8413 */;

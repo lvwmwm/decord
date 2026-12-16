@@ -1,10 +1,10 @@
-// Module ID: 20949
-// Function ID: 20950
+// Module ID: 20954
+// Function ID: 20955
 // Name: LinkGameOrganizationStepHeader
 // Dependencies: [19, 21, 5310, 5830, 575, 5831, 2]
 // Exports: default
 
-// Module 20949 (LinkGameOrganizationStepHeader)
+// Module 20954 (LinkGameOrganizationStepHeader)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;

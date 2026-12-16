@@ -1,16 +1,16 @@
-// Module ID: 18857
-// Function ID: 18858
+// Module ID: 18862
+// Function ID: 18863
 // Name: useYouBarAccessibilityLabel
-// Dependencies: [5891, 5162, 5242, 5692, 5252, 7872, 5511, 1071, 5365, 5138, 10712, 8797, 504, 10710, 10711, 10718, 1114, 5693, 10721, 2]
+// Dependencies: [5891, 5162, 5242, 5692, 5252, 7872, 5511, 1071, 5365, 5138, 10714, 8797, 504, 10712, 10713, 10720, 1114, 5693, 10723, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 18857 (useYouBarAccessibilityLabel)
+// Module 18862 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
 import UserUtils from "UserUtils" /* 5365 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10710 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10711 */;
-import isGameActivityDefault from "isGameActivity" /* 10718 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10721 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10712 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10713 */;
+import isGameActivityDefault from "isGameActivity" /* 10720 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10723 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
@@ -45,8 +45,8 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
     text = setting.text;
   }
   let tmp7 = null;
-  const useGameMentionsAsPlainText = tmp3(10712).useGameMentionsAsPlainText;
-  tmp3(10712);
+  const useGameMentionsAsPlainText = tmp3(10714).useGameMentionsAsPlainText;
+  tmp3(10714);
   if ("" !== text) {
     tmp7 = text;
   }

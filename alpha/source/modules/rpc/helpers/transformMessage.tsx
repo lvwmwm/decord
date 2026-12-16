@@ -1,16 +1,16 @@
-// Module ID: 14448
-// Function ID: 14449
+// Module ID: 14450
+// Function ID: 14451
 // Name: transformMessage
-// Dependencies: [1409, 5162, 5252, 1390, 1071, 14449, 2124, 1258, 6794, 6616, 7859, 2]
+// Dependencies: [1409, 5162, 5252, 1390, 1071, 14451, 2124, 1258, 6794, 6616, 7859, 2]
 // Exports: transformMessageRecord, transformServerMessage
 
-// Module 14448 (transformMessage)
+// Module 14450 (transformMessage)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2124 */;
 import useMessageAuthor from "useMessageAuthor" /* 6616 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6794 */;
 import transformUserDefault from "transformUser" /* 7859 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14449 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14451 */;
 import UserRecord from "UserRecord" /* 1409 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -21,7 +21,7 @@ let images, results;
 
 let tmp;
 const GlobalUtils = tmp(1258);
-const f108565 = (emoji) => {
+const f108597 = (emoji) => {
   let id;
   let obj2;
   const obj = { emoji: obj2 };
@@ -447,7 +447,7 @@ export function transformMessageRecord(id) {
       return items;
     }),
     components: found1,
-    reactions: mapped2.map(f108565),
+    reactions: mapped2.map(f108597),
     nonce: null,
     pinned: null,
     webhook_id: null,
@@ -690,7 +690,7 @@ export function transformServerMessage(message) {
   mapped1 = undefined;
   if (null != message.reactions) {
     const reactions = message.reactions;
-    mapped1 = reactions.map(f108565);
+    mapped1 = reactions.map(f108597);
   }
   ({ nonce: obj.nonce, pinned: obj.pinned, webhook_id: obj.webhook_id, type: obj.type, activity: obj.activity, application: obj.application, application_id: obj.application_id, message_reference: obj.message_reference, flags: obj.flags, sticker_items: obj.sticker_items, poll: obj.poll } = message);
   tmp12 = undefined;

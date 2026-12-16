@@ -1,9 +1,9 @@
-// Module ID: 9884
-// Function ID: 9885
+// Module ID: 9886
+// Function ID: 9887
 // Name: NUFStore
 // Dependencies: [5174, 5252, 504, 572, 2]
 
-// Module 9884 (NUFStore)
+// Module 9886 (NUFStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildStore from "GuildStore" /* 5174 */;

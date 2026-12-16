@@ -1,10 +1,10 @@
-// Module ID: 11316
-// Function ID: 11317
+// Module ID: 11318
+// Function ID: 11319
 // Name: StickerPackInformationPopout
 // Dependencies: [19, 17, 21, 5310, 575, 6625, 1114, 5831, 6936, 2]
 // Exports: default, doesStickerPackHavePopoutInformation
 
-// Module 11316 (StickerPackInformationPopout)
+// Module 11318 (StickerPackInformationPopout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;

@@ -1,10 +1,10 @@
-// Module ID: 15210
-// Function ID: 15211
+// Module ID: 15212
+// Function ID: 15213
 // Name: InAppReportsGuildPreviewElement
 // Dependencies: [19, 17, 21, 5310, 575, 5307, 5831, 1114, 6778, 2]
 // Exports: default
 
-// Module 15210 (InAppReportsGuildPreviewElement)
+// Module 15212 (InAppReportsGuildPreviewElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

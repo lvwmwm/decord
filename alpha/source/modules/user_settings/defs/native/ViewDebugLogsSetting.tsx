@@ -1,9 +1,9 @@
-// Module ID: 17852
-// Function ID: 17853
+// Module ID: 17855
+// Function ID: 17856
 // Name: ViewDebugLogsSetting
-// Dependencies: [19, 17, 21, 5740, 7781, 5878, 10770, 7779, 7722, 1114, 17853, 17855, 6049, 17858, 1382, 10991, 17859, 11960, 16085, 5138, 2]
+// Dependencies: [19, 17, 21, 5740, 7781, 5878, 10772, 7779, 7722, 1114, 17856, 17858, 6049, 17861, 1382, 10993, 17862, 11962, 16087, 5138, 2]
 
-// Module 17852 (ViewDebugLogsSetting)
+// Module 17855 (ViewDebugLogsSetting)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1114 */;
@@ -15,15 +15,15 @@ import ClockIcon from "ClockIcon" /* 6049 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7722 */;
 import ActionSheet2 from "ActionSheet" /* 7779 */;
 import ActionSheetRow from "ActionSheetRow" /* 7781 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10770 */;
-import ChannelNotificationIcon from "ChannelNotificationIcon" /* 10991 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16085 */;
-import WrenchIcon from "WrenchIcon" /* 17853 */;
-import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 17855 */;
-import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 17858 */;
-import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 17859 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10772 */;
+import ChannelNotificationIcon from "ChannelNotificationIcon" /* 10993 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16087 */;
+import WrenchIcon from "WrenchIcon" /* 17856 */;
+import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 17858 */;
+import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 17861 */;
+import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 17862 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

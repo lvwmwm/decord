@@ -1,10 +1,10 @@
-// Module ID: 13070
-// Function ID: 13071
+// Module ID: 13072
+// Function ID: 13073
 // Name: CheckpointCustomizationStat
-// Dependencies: [19, 17, 12770, 6243, 21, 5310, 575, 6611, 12795, 1114, 3669, 6866, 3637, 10876, 12787, 7996, 9355, 504, 13035, 6614, 13044, 13004, 13005, 2]
+// Dependencies: [19, 17, 12772, 6243, 21, 5310, 575, 6611, 12797, 1114, 3669, 6866, 3637, 10878, 12789, 7996, 9357, 504, 13037, 6614, 13046, 13006, 13007, 2]
 // Exports: default
 
-// Module 13070 (CheckpointCustomizationStat)
+// Module 13072 (CheckpointCustomizationStat)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,16 +15,16 @@ import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6611 
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6614 */;
 import ChatIcon from "ChatIcon" /* 6866 */;
 import GameControllerIcon from "GameControllerIcon" /* 7996 */;
-import CalendarIcon from "CalendarIcon" /* 9355 */;
-import ServerIcon from "ServerIcon" /* 10876 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12787 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12795 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13004 */;
-import CheckpointTextDefault from "CheckpointText" /* 13005 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13035 */;
-import CheckpointTagDefault from "CheckpointTag" /* 13044 */;
+import CalendarIcon from "CalendarIcon" /* 9357 */;
+import ServerIcon from "ServerIcon" /* 10878 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12789 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12797 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13006 */;
+import CheckpointTextDefault from "CheckpointText" /* 13007 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13037 */;
+import CheckpointTagDefault from "CheckpointTag" /* 13046 */;
 import react from "react" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12770 */;
+import CheckpointStore from "CheckpointStore" /* 12772 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

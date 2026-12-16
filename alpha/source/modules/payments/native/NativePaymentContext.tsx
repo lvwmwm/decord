@@ -1,10 +1,10 @@
-// Module ID: 10650
-// Function ID: 10651
+// Module ID: 10652
+// Function ID: 10653
 // Name: NativePaymentContext
-// Dependencies: [32, 19, 2185, 1082, 21, 6105, 10209, 7816, 10651, 504, 2]
+// Dependencies: [32, 19, 2185, 1082, 21, 6105, 10211, 7816, 10653, 504, 2]
 // Exports: NativePaymentContextProvider
 
-// Module 10650 (NativePaymentContext)
+// Module 10652 (NativePaymentContext)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
 import ContextUtilsDefault from "ContextUtils" /* 6105 */;

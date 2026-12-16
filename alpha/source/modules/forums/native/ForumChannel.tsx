@@ -1,10 +1,10 @@
-// Module ID: 13926
-// Function ID: 13927
+// Module ID: 13928
+// Function ID: 13929
 // Name: ForumChannel
-// Dependencies: [19, 17, 5243, 6235, 5162, 8354, 6146, 12596, 1071, 11791, 1082, 21, 5310, 575, 5915, 9182, 5831, 1114, 9197, 11676, 504, 13927, 12621, 9, 9482, 9490, 6936, 9485, 7747, 5740, 13929, 2126, 5845, 13285, 13930, 8950, 9202, 13931, 5927, 12627, 12595, 13932, 7697, 8353, 10698, 6022, 6044, 7845, 7737, 7764, 6854, 11911, 11876, 11900, 9200, 13935, 8377, 11140, 11175, 5742, 5743, 11173, 6755, 7423, 11790, 11909, 5850, 13923, 9252, 13938, 13405, 2]
+// Dependencies: [19, 17, 5243, 6235, 5162, 8354, 6146, 12598, 1071, 11793, 1082, 21, 5310, 575, 5915, 9184, 5831, 1114, 9199, 11678, 504, 13929, 12623, 9, 9484, 9492, 6936, 9487, 7747, 5740, 13931, 2126, 5845, 13287, 13932, 8950, 9204, 13933, 5927, 12629, 12597, 13934, 7697, 8353, 10700, 6022, 6044, 7845, 7737, 7764, 6854, 11913, 11878, 11902, 9202, 13937, 8377, 11142, 11177, 5742, 5743, 11175, 6755, 7423, 11792, 11911, 5850, 13925, 9254, 13940, 13407, 2]
 // Exports: default
 
-// Module 13926 (ForumChannel)
+// Module 13928 (ForumChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -16,15 +16,15 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
 import Tracking from "Tracking" /* 8353 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8377 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9182 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9485 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11140 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11791 */;
-import ForumPostDefault from "ForumPost" /* 12595 */;
-import ForumChannelStore from "ForumChannelStore" /* 12596 */;
-import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12627 */;
-import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 13935 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9184 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9487 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9492 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11142 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11793 */;
+import ForumPostDefault from "ForumPost" /* 12597 */;
+import ForumChannelStore from "ForumChannelStore" /* 12598 */;
+import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12629 */;
+import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 13937 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5243 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6235 */;
@@ -187,7 +187,7 @@ function SortAndViewOptions(channel) {
         obj.hideActionSheet(combined);
       }
     };
-    obj.openLazy(asyncRequire(13929, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequire(13931, dependencyMap.paths), combined, obj2);
   }, items);
   const isMediaChannelResult = channel.isMediaChannel();
   const Button = id(5845).Button;
@@ -200,7 +200,7 @@ function SortAndViewOptions(channel) {
   } else {
     stringResult = string(t.xyYt8A);
   }
-  let obj = { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: tmp3(tmp4(13285).ArrowsUpDownIcon, { size: "xxs" }) };
+  let obj = { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: tmp3(tmp4(13287).ArrowsUpDownIcon, { size: "xxs" }) };
   return closure_15(Button, obj);
 }
 function TagFilter(channel) {
@@ -212,7 +212,7 @@ function TagFilter(channel) {
     onPress: function handlePress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channel };
-      obj.openLazy(asyncRequire(13930, dependencyMap.paths), "ForumTagFilterActionSheet", obj2);
+      obj.openLazy(asyncRequire(13932, dependencyMap.paths), "ForumTagFilterActionSheet", obj2);
     },
     size: "sm",
     icon: closure_15(channel(8950).TagIcon, { size: "xxs" })

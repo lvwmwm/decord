@@ -1,10 +1,10 @@
-// Module ID: 10040
-// Function ID: 10041
+// Module ID: 10042
+// Function ID: 10043
 // Name: fetchShelf
 // Dependencies: [5, 2172, 2149, 5161, 1071, 1258, 572, 5983, 1267, 2]
 // Exports: fetchShelf
 
-// Module 10040 (fetchShelf)
+// Module 10042 (fetchShelf)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
@@ -87,7 +87,7 @@ let obj = function _fetchShelf() {
             assets = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else {
           if (1 === c8) {

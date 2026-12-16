@@ -1,20 +1,20 @@
-// Module ID: 15327
-// Function ID: 15328
+// Module ID: 15329
+// Function ID: 15330
 // Name: GuildBoostingMarketingProgressBarMarker
-// Dependencies: [19, 17, 1071, 21, 15328, 15329, 15330, 5310, 575, 6120, 1660, 5307, 5317, 5842, 13696, 6027, 12098, 5831, 8590, 2]
+// Dependencies: [19, 17, 1071, 21, 15330, 15331, 15332, 5310, 575, 6120, 1660, 5307, 5317, 5842, 13698, 6027, 12100, 5831, 8590, 2]
 // Exports: default
 
-// Module 15327 (GuildBoostingMarketingProgressBarMarker)
+// Module 15329 (GuildBoostingMarketingProgressBarMarker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import useThemeDefault from "useTheme" /* 6120 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12098 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15328 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 15329 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 15330 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12100 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15330 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 15331 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 15332 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -116,7 +116,7 @@ function ProgressBarMarkerInnerContent(arg0) {
   if (tier !== BoostedGuildTiers.NONE) {
     let tmp23Result;
     if (isDisabled) {
-      tmp23Result = tmp23(tmp5(13696).BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
+      tmp23Result = tmp23(tmp5(13698).BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
     } else {
       obj2 = { source: obj2[tier], style: items3 };
       items3 = [isTierUnlocked ? tmp.progressBarMarkerInnerCircleIconUnlocked : tmp.progressBarMarkerInnerCircleIcon, ];

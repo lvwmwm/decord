@@ -1,10 +1,10 @@
-// Module ID: 14461
-// Function ID: 14462
+// Module ID: 14463
+// Function ID: 14464
 // Name: embeddedAppCSP
 // Dependencies: [2]
 // Exports: deriveIframeCSPAttributeFromPolicy
 
-// Module 14461 (embeddedAppCSP)
+// Module 14463 (embeddedAppCSP)
 import size from "module_2" /* 2 */;
 
 let c0 = "object-src 'none'";

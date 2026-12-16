@@ -1,13 +1,13 @@
-// Module ID: 19473
-// Function ID: 19474
+// Module ID: 19478
+// Function ID: 19479
 // Name: useConjureProjectEventLine
-// Dependencies: [19, 5174, 1390, 1114, 4451, 12004, 504, 5365, 19474, 2]
+// Dependencies: [19, 5174, 1390, 1114, 4451, 12006, 504, 5365, 19479, 2]
 // Exports: default, getRemixedEventBullets
 
-// Module 19473 (useConjureProjectEventLine)
+// Module 19478 (useConjureProjectEventLine)
 import intl15 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12004 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12006 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import UserStore from "UserStore" /* 1390 */;

@@ -1,10 +1,10 @@
-// Module ID: 10945
-// Function ID: 10946
+// Module ID: 10947
+// Function ID: 10948
 // Name: ConjurePreviewMode
 // Dependencies: [5502, 4451, 1114, 2]
 // Exports: getPreviewFrameSurfaceLabel
 
-// Module 10945 (ConjurePreviewMode)
+// Module 10947 (ConjurePreviewMode)
 import intl2 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;

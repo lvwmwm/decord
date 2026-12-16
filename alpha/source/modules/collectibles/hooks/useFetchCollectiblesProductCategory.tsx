@@ -1,11 +1,11 @@
-// Module ID: 10512
-// Function ID: 10513
+// Module ID: 10514
+// Function ID: 10515
 // Name: useFetchCollectiblesProductCategory
-// Dependencies: [32, 8425, 10513, 563, 2]
+// Dependencies: [32, 8425, 10515, 563, 2]
 // Exports: useFetchCollectiblesProductCategory
 
-// Module 10512 (useFetchCollectiblesProductCategory)
-import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10513 */;
+// Module 10514 (useFetchCollectiblesProductCategory)
+import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10515 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
 import size from "module_2" /* 2 */;

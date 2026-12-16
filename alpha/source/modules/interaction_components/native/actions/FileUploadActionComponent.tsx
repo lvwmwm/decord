@@ -1,10 +1,10 @@
-// Module ID: 12583
-// Function ID: 12584
+// Module ID: 12585
+// Function ID: 12586
 // Name: FileUploadActionComponent
-// Dependencies: [5, 19, 17, 5162, 8354, 1071, 21, 5310, 5990, 6927, 12584, 1114, 6242, 7753, 11113, 8178, 7011, 8759, 38, 504, 12586, 6676, 6647, 12587, 2124, 5738, 6651, 12588, 10065, 11572, 2025, 11571, 6649, 5830, 575, 7018, 2]
+// Dependencies: [5, 19, 17, 5162, 8354, 1071, 21, 5310, 5990, 6927, 12586, 1114, 6242, 7753, 11115, 8178, 7011, 8759, 38, 504, 12588, 6676, 6647, 12589, 2124, 5738, 6651, 12590, 10067, 11574, 2025, 11573, 6649, 5830, 575, 7018, 2]
 // Exports: default
 
-// Module 12583 (FileUploadActionComponent)
+// Module 12585 (FileUploadActionComponent)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
@@ -14,10 +14,10 @@ import TableRow2 from "TableRow" /* 6927 */;
 import XSmallIcon from "XSmallIcon" /* 7011 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7753 */;
 import DraftStore from "DraftStore" /* 8354 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
-import AttachmentPreview from "AttachmentPreview" /* 11113 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11571 */;
-import FileUpIcon from "FileUpIcon" /* 12584 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10067 */;
+import AttachmentPreview from "AttachmentPreview" /* 11115 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11573 */;
+import FileUpIcon from "FileUpIcon" /* 12586 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

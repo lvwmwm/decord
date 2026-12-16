@@ -1,15 +1,15 @@
-// Module ID: 18767
-// Function ID: 18768
+// Module ID: 18772
+// Function ID: 18773
 // Name: GuildsBar
-// Dependencies: [19, 21, 5310, 1382, 5628, 18768, 18776, 18578, 12006, 7094, 6781, 7513, 18843, 2]
+// Dependencies: [19, 21, 5310, 1382, 5628, 18773, 18781, 18582, 12008, 7094, 6781, 7513, 18848, 2]
 
-// Module 18767 (GuildsBar)
+// Module 18772 (GuildsBar)
 import NativeViewDefault from "NativeView" /* 6781 */;
 import FastListDefault from "FastList" /* 7513 */;
-import StartupProfilerDefault from "StartupProfiler" /* 12006 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18578 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18768 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18776 */;
+import StartupProfilerDefault from "StartupProfiler" /* 12008 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18582 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18773 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18781 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const GuildsBarDragPreviewDefault = tmp2(18843);
+const GuildsBarDragPreviewDefault = tmp2(18848);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const memoResult = react.memo(function GuildsBar(enableHome) {
@@ -100,7 +100,7 @@ const memoResult = react.memo(function GuildsBar(enableHome) {
       }
     }
   }, items1);
-  let obj = { profile: fastListRef(12006).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
+  let obj = { profile: fastListRef(12008).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
   const tmp10 = StartupProfilerDefault;
   obj2 = { gesture, children: tmp11(tmp12, obj3) };
   GestureDetector = fastListRef(7094).GestureDetector;

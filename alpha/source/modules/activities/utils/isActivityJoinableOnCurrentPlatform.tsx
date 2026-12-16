@@ -1,15 +1,15 @@
-// Module ID: 15053
-// Function ID: 15054
+// Module ID: 15055
+// Function ID: 15056
 // Name: isActivityJoinableOnCurrentPlatform
-// Dependencies: [1071, 1362, 8008, 1632, 9452, 5693, 2]
+// Dependencies: [1071, 1362, 8008, 1632, 9454, 5693, 2]
 // Exports: default, getCurrentActivityGamePlatform, isActivityJoinable
 
-// Module 15053 (isActivityJoinableOnCurrentPlatform)
+// Module 15055 (isActivityJoinableOnCurrentPlatform)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
 import ActivityTypes from "ActivityTypes" /* 5693 */;
-import hasFlagDefault from "hasFlag" /* 9452 */;
+import hasFlagDefault from "hasFlag" /* 9454 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;

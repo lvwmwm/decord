@@ -1,9 +1,9 @@
-// Module ID: 18846
-// Function ID: 18847
+// Module ID: 18851
+// Function ID: 18852
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5334, 18847, 5342, 1390, 17332, 1071, 5159, 21, 5310, 575, 17323, 11794, 11790, 11803, 11989, 17331, 17336, 1660, 5842, 9072, 9080, 9805, 18848, 16870, 504, 10732, 18857, 5482, 5742, 1258, 12, 18858, 2126, 5481, 12374, 9088, 5146, 1114, 8346, 11797, 7094, 1713, 1189, 18872, 18873, 18874, 18879, 18881, 18883, 13533, 5370, 18884, 18885, 2]
+// Dependencies: [5, 19, 17, 5334, 18852, 5342, 1390, 17335, 1071, 5159, 21, 5310, 575, 17326, 11796, 11792, 11805, 11991, 17334, 17339, 1660, 5842, 9072, 9082, 9807, 18853, 16873, 504, 10734, 18862, 5482, 5742, 1258, 12, 18863, 2126, 5481, 12376, 9090, 5146, 1114, 8346, 11799, 7094, 1713, 1189, 18877, 18878, 18879, 18884, 18886, 18888, 13535, 5370, 18889, 18890, 2]
 
-// Module 18846 (YouBar)
+// Module 18851 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,18 +16,18 @@ import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
 import openUserSettings from "openUserSettings" /* 8346 */;
-import transitionToGuild from "transitionToGuild" /* 9088 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12374 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 18847 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18884 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18885 */;
+import transitionToGuild from "transitionToGuild" /* 9090 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12376 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 18852 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18889 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18890 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 import UserStore from "UserStore" /* 1390 */;
-import YouBarConstants from "YouBarConstants" /* 17332 */;
+import YouBarConstants from "YouBarConstants" /* 17335 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,14 +1,14 @@
-// Module ID: 9320
-// Function ID: 9321
+// Module ID: 9322
+// Function ID: 9323
 // Name: NoResultsAlt
-// Dependencies: [19, 21, 9321, 9322, 9323, 7495, 5317, 6027, 2]
+// Dependencies: [19, 21, 9323, 9324, 9325, 7495, 5317, 6027, 2]
 // Exports: NoResultsAlt, getNoResultsAltSource, useNoResultsAltSource
 
-// Module 9320 (NoResultsAlt)
+// Module 9322 (NoResultsAlt)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5317 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import _mod9321 from "module_9321" /* 9321 */;
+import _mod9323 from "module_9323" /* 9323 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/NoResultsAlt.tsx");
 
 export function getNoResultsAltSource(theme) {
-  const obj = _mod9321;
+  const obj = _mod9323;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useNoResultsAltSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9321;
+  const obj2 = _mod9323;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function NoResultsAlt(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9321;
+  const obj2 = _mod9323;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

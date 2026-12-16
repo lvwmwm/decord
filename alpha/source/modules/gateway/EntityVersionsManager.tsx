@@ -1,14 +1,14 @@
-// Module ID: 20517
-// Function ID: 20518
+// Module ID: 20522
+// Function ID: 20523
 // Name: EntityVersionsManager
-// Dependencies: [6188, 6229, 5162, 5217, 5174, 5885, 3, 7690, 572, 504, 9892, 1254, 11, 2]
+// Dependencies: [6188, 6229, 5162, 5217, 5174, 5885, 3, 7690, 572, 504, 9894, 1254, 11, 2]
 
-// Module 20517 (EntityVersionsManager)
+// Module 20522 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9892 */;
+import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9894 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
 import StickersStore from "StickersStore" /* 6229 */;
 import ChannelStore from "ChannelStore" /* 5162 */;

@@ -1,10 +1,10 @@
-// Module ID: 20433
-// Function ID: 20434
+// Module ID: 20438
+// Function ID: 20439
 // Name: useCaptchaModalEffects
 // Dependencies: [19, 1071, 5840, 6065, 1259, 2]
 // Exports: default
 
-// Module 20433 (useCaptchaModalEffects)
+// Module 20438 (useCaptchaModalEffects)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react from "react" /* 19 */;

@@ -14,11 +14,11 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f96336 = (content) => {
+const f96368 = (content) => {
   let someResult;
   let closure_0 = fn;
   if (content instanceof Array) {
-    someResult = content.some(f96336);
+    someResult = content.some(f96368);
   } else {
     someResult = tmp(content);
     if (null == someResult) {
@@ -30,7 +30,7 @@ const f96336 = (content) => {
         closure_0 = tmp;
         const _Array2 = Array;
         if (content instanceof Array) {
-          someResult1 = content.some(f96336);
+          someResult1 = content.some(f96368);
         } else {
           someResult1 = tmp(content);
           if (null == someResult1) {
@@ -43,7 +43,7 @@ const f96336 = (content) => {
               someResult2 = content.items instanceof Array;
               if (someResult2) {
                 const items2 = content.items;
-                someResult2 = items2.some(f96337);
+                someResult2 = items2.some(f96369);
               }
             }
             someResult1 = someResult2;
@@ -55,7 +55,7 @@ const f96336 = (content) => {
         someResult3 = content.items instanceof Array;
         if (someResult3) {
           const items = content.items;
-          someResult3 = items.some(f96337);
+          someResult3 = items.some(f96369);
         }
       }
       someResult = someResult3;
@@ -63,11 +63,11 @@ const f96336 = (content) => {
   }
   return someResult;
 };
-const f96337 = (content) => {
+const f96369 = (content) => {
   let someResult;
   let closure_0 = fn;
   if (content instanceof Array) {
-    someResult = content.some(f96336);
+    someResult = content.some(f96368);
   } else {
     someResult = tmp(content);
     if (null == someResult) {
@@ -79,7 +79,7 @@ const f96337 = (content) => {
         closure_0 = tmp;
         const _Array2 = Array;
         if (content instanceof Array) {
-          someResult1 = content.some(f96336);
+          someResult1 = content.some(f96368);
         } else {
           someResult1 = tmp(content);
           if (null == someResult1) {
@@ -92,7 +92,7 @@ const f96337 = (content) => {
               someResult2 = content.items instanceof Array;
               if (someResult2) {
                 const items2 = content.items;
-                someResult2 = items2.some(f96337);
+                someResult2 = items2.some(f96369);
               }
             }
             someResult1 = someResult2;
@@ -104,7 +104,7 @@ const f96337 = (content) => {
         someResult3 = content.items instanceof Array;
         if (someResult3) {
           const items = content.items;
-          someResult3 = items.some(f96337);
+          someResult3 = items.some(f96369);
         }
       }
       someResult = someResult3;
@@ -112,13 +112,13 @@ const f96337 = (content) => {
   }
   return someResult;
 };
-const f96342 = (type) => {
+const f96374 = (type) => {
   const hasItem = set.has(type.type) && null != type.content;
   if (hasItem) {
     const _Array = Array;
     const content = type.content;
     if (Array.isArray(type.content)) {
-      const item = content.forEach(f96342);
+      const item = content.forEach(f96374);
     } else if (typeof content === "string") {
       const str = type.content;
       type.content = str.replace(/\n/g, " ");
@@ -133,14 +133,14 @@ const f96342 = (type) => {
 };
 function checkSpoilerEmbeds(ast1, inline) {
   let tmp2;
-  const f96338 = (content) => {
+  const f96370 = (content) => {
     let tmp = null;
     if ("spoiler" === content.type) {
       let someResult;
       fn = (content) => "link" === content.type || "attachmentLink" === content.type || null;
       let _Array5 = Array;
       if (content instanceof Array) {
-        someResult = content.some(f96336);
+        someResult = content.some(f96368);
       } else {
         someResult = "link" === content.type || "attachmentLink" === content.type || null;
         if (null == someResult) {
@@ -151,7 +151,7 @@ function checkSpoilerEmbeds(ast1, inline) {
             content = content.content;
             let _Array2 = Array;
             if (content instanceof Array) {
-              someResult1 = content.some(f96336);
+              someResult1 = content.some(f96368);
             } else {
               someResult1 = fn(content);
               if (null == someResult1) {
@@ -164,7 +164,7 @@ function checkSpoilerEmbeds(ast1, inline) {
                   someResult2 = content.items instanceof Array;
                   if (someResult2) {
                     let items2 = content.items;
-                    someResult2 = items2.some(f96337);
+                    someResult2 = items2.some(f96369);
                   }
                 }
                 someResult1 = someResult2;
@@ -176,7 +176,7 @@ function checkSpoilerEmbeds(ast1, inline) {
             someResult3 = content.items instanceof Array;
             if (someResult3) {
               let items = content.items;
-              someResult3 = items.some(f96337);
+              someResult3 = items.some(f96369);
             }
           }
           someResult = someResult3;
@@ -189,10 +189,10 @@ function checkSpoilerEmbeds(ast1, inline) {
   let tmp = inline;
   if (tmp) {
     let someResult;
-    const fn2 = f96338;
+    const fn2 = f96370;
     const _Array7 = Array;
     if (ast1 instanceof Array) {
-      someResult = ast1.some(f96336);
+      someResult = ast1.some(f96368);
     } else {
       someResult = fn2(ast1);
       if (null == someResult) {
@@ -203,7 +203,7 @@ function checkSpoilerEmbeds(ast1, inline) {
           const content3 = ast1.content;
           const _Array9 = Array;
           if (content3 instanceof Array) {
-            someResult1 = content3.some(f96336);
+            someResult1 = content3.some(f96368);
           } else {
             someResult1 = fn2(content3);
             if (null == someResult1) {
@@ -216,7 +216,7 @@ function checkSpoilerEmbeds(ast1, inline) {
                 someResult2 = content3.items instanceof Array;
                 if (someResult2) {
                   const items4 = content3.items;
-                  someResult2 = items4.some(f96337);
+                  someResult2 = items4.some(f96369);
                 }
               }
               someResult1 = someResult2;
@@ -228,7 +228,7 @@ function checkSpoilerEmbeds(ast1, inline) {
           someResult3 = ast1.items instanceof Array;
           if (someResult3) {
             const items3 = ast1.items;
-            someResult3 = items3.some(f96337);
+            someResult3 = items3.some(f96369);
           }
         }
         someResult = someResult3;
@@ -245,10 +245,10 @@ function checkSpoilerEmbeds(ast1, inline) {
     if (tmp2) {
       let someResult4;
       let content = ast1[0].content;
-      let fn = f96338;
+      let fn = f96370;
       let _Array2 = Array;
       if (content instanceof Array) {
-        someResult4 = content.some(f96336);
+        someResult4 = content.some(f96368);
       } else {
         someResult4 = fn(content);
         if (null == someResult4) {
@@ -259,7 +259,7 @@ function checkSpoilerEmbeds(ast1, inline) {
             const content2 = content.content;
             let _Array4 = Array;
             if (content2 instanceof Array) {
-              someResult5 = content2.some(f96336);
+              someResult5 = content2.some(f96368);
             } else {
               someResult5 = fn(content2);
               if (null == someResult5) {
@@ -272,7 +272,7 @@ function checkSpoilerEmbeds(ast1, inline) {
                   someResult6 = content2.items instanceof Array;
                   if (someResult6) {
                     let items2 = content2.items;
-                    someResult6 = items2.some(f96337);
+                    someResult6 = items2.some(f96369);
                   }
                 }
                 someResult5 = someResult6;
@@ -284,7 +284,7 @@ function checkSpoilerEmbeds(ast1, inline) {
             someResult7 = content.items instanceof Array;
             if (someResult7) {
               let items = content.items;
-              someResult7 = items.some(f96337);
+              someResult7 = items.some(f96369);
             }
           }
           someResult4 = someResult7;
@@ -298,7 +298,7 @@ function checkSpoilerEmbeds(ast1, inline) {
 function containsMatchingNode(content, fn) {
   let closure_0 = fn;
   if (content instanceof Array) {
-    return content.some(f96336);
+    return content.some(f96368);
   } else {
     let tmp = fn(content);
     if (null == tmp) {
@@ -311,7 +311,7 @@ function containsMatchingNode(content, fn) {
         someResult = content.items instanceof Array;
         if (someResult) {
           const items = content.items;
-          someResult = items.some(f96337);
+          someResult = items.some(f96369);
         }
       }
       tmp = someResult;
@@ -384,7 +384,7 @@ export function removeRedundantLinks(arr) {
   });
 }
 export function convertNewlinesInContent(arr) {
-  const item = arr.forEach(f96342);
+  const item = arr.forEach(f96374);
   return arr;
 }
 export function runMessageMarkupPostProcessors(arg0) {
@@ -399,7 +399,7 @@ export function runMessageMarkupPostProcessors(arg0) {
   let obj2;
   let obj6;
   let toAST;
-  const f96333 = (type) => {
+  const f96365 = (type) => {
     let tmp = "emoji" !== type.type && "customEmoji" !== type.type;
     if (tmp) {
       let tmp2 = typeof type.content !== "string";
@@ -411,7 +411,7 @@ export function runMessageMarkupPostProcessors(arg0) {
     }
     return tmp;
   };
-  const f96334 = (type) => {
+  const f96366 = (type) => {
     const tmp = "emoji" !== type.type && "customEmoji" !== type.type;
     if (!tmp) {
       closure_0 = closure_0 + 1;
@@ -420,7 +420,7 @@ export function runMessageMarkupPostProcessors(arg0) {
       return false;
     }
   };
-  const f96335 = (item) => {
+  const f96367 = (item) => {
     item.jumboable = true;
   };
   ({ ast, inline, message, contentMessage, messageContent, formatInline } = arg0);
@@ -461,11 +461,11 @@ export function runMessageMarkupPostProcessors(arg0) {
   const tmp8 = formatInline || message.type === MessageTypes.MEDIA_MENTION_MESSAGE;
   if (!tmp8) {
     if (inline) {
-      if (!arr3.some(f96333)) {
+      if (!arr3.some(f96365)) {
         const v0 = 0;
-        let item = arr3.forEach(f96334);
+        let item = arr3.forEach(f96366);
         if (v0 <= MAX_EMOJI_TO_BE_JUMBO) {
-          const item1 = arr3.forEach(f96335);
+          const item1 = arr3.forEach(f96367);
         }
       }
     } else {
@@ -479,11 +479,11 @@ export function runMessageMarkupPostProcessors(arg0) {
         let content = arr3[0].content;
         _require = undefined;
         const first = arr3[0];
-        if (!content.some(f96333)) {
+        if (!content.some(f96365)) {
           _require = 0;
-          const item2 = content.forEach(f96334);
+          const item2 = content.forEach(f96366);
           if (_require <= MAX_EMOJI_TO_BE_JUMBO) {
-            const item3 = content.forEach(f96335);
+            const item3 = content.forEach(f96367);
           }
         }
         first.content = content;
@@ -535,7 +535,7 @@ export function runMessageMarkupPostProcessors(arg0) {
     hasSpoilerEmbeds = checkSpoilerEmbeds(ast1, inline);
   }
   if (formatInline) {
-    const item4 = ast1.forEach(f96342);
+    const item4 = ast1.forEach(f96374);
   }
   return { ast: ast1, hasSpoilerEmbeds };
 }

@@ -1,9 +1,9 @@
-// Module ID: 9483
-// Function ID: 9484
+// Module ID: 9485
+// Function ID: 9486
 // Name: GameFlags
 // Dependencies: [2]
 
-// Module 9483 (GameFlags)
+// Module 9485 (GameFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GameFlags.tsx");

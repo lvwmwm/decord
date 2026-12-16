@@ -1,10 +1,10 @@
-// Module ID: 16611
-// Function ID: 16612
+// Module ID: 16613
+// Function ID: 16614
 // Name: MediaPlayerManager
-// Dependencies: [17, 5161, 8077, 5162, 6238, 5242, 2125, 1071, 5503, 16612, 1082, 3, 560, 1266, 2128, 5482, 572, 1382, 558, 6133, 11010, 2]
+// Dependencies: [17, 5161, 8077, 5162, 6238, 5242, 2125, 1071, 5503, 16614, 1082, 3, 560, 1266, 2128, 5482, 572, 1382, 558, 6133, 11012, 2]
 // Exports: isPlaybackComplete
 
-// Module 16611 (MediaPlayerManager)
+// Module 16613 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -21,7 +21,7 @@ import ChannelStore from "ChannelStore" /* 5162 */;
 import MessageStore from "MessageStore" /* 6238 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import AppStateStore from "AppStateStore" /* 2125 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16612 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16614 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2128 */;
 import size from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "format",
-    showPip: "_processQueue",
+    showPip: "findValue",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
@@ -321,7 +321,7 @@ class MediaPlayerManager extends LifecycleManager {
       const tmp8 = source;
       if (!tmp7(activeMediaPlayerSource, tmp8)) {
         const setState = tmp.setState;
-        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "exports", rate: false, isPlaying: false, wasPipClosedByUser: "binaryType" };
+        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "exports", rate: false, isPlaying: false, wasPipClosedByUser: "getEntriesByName" };
         orFetchMediaSourceMessage = undefined;
         if (null != source) {
           orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(tmp4);

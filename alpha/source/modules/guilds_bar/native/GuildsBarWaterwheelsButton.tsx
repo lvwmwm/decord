@@ -1,9 +1,9 @@
-// Module ID: 18833
-// Function ID: 18834
+// Module ID: 18838
+// Function ID: 18839
 // Name: GuildsBarWaterwheelsButton
-// Dependencies: [19, 17, 5342, 1071, 21, 5310, 18790, 5831, 1114, 2697, 18726, 5822, 575, 18778, 504, 18826, 17886, 2]
+// Dependencies: [19, 17, 5342, 1071, 21, 5310, 18795, 5831, 1114, 2697, 18731, 5822, 575, 18783, 504, 18831, 17889, 2]
 
-// Module 18833 (GuildsBarWaterwheelsButton)
+// Module 18838 (GuildsBarWaterwheelsButton)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,11 +12,11 @@ import intl2 from "intl" /* 1114 */;
 import _modDef2697 from "module_2697" /* 2697 */;
 import useToken from "useToken" /* 5822 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import CompassIcon2 from "CompassIcon" /* 17886 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18726 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18778 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18790 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18826 */;
+import CompassIcon2 from "CompassIcon" /* 17889 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18731 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18783 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18795 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18831 */;
 import react from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 import Fragment from "Fragment" /* 21 */;

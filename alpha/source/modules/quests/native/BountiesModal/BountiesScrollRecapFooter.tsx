@@ -1,10 +1,10 @@
-// Module ID: 17244
-// Function ID: 17245
+// Module ID: 17247
+// Function ID: 17248
 // Name: BountiesScrollRecapFooter
 // Dependencies: [19, 17, 21, 5310, 575, 1382, 1114, 5831, 8844, 2]
 // Exports: BountiesScrollRecapFooter
 
-// Module 17244 (BountiesScrollRecapFooter)
+// Module 17247 (BountiesScrollRecapFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

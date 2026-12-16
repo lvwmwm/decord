@@ -1,19 +1,19 @@
-// Module ID: 20328
-// Function ID: 20329
+// Module ID: 20333
+// Function ID: 20334
 // Name: VoicePanelVoiceChannelApp
-// Dependencies: [19, 17, 5162, 8077, 11765, 21, 5310, 575, 11766, 5822, 2028, 20264, 1660, 20329, 1713, 20330, 18985, 20288, 504, 2]
+// Dependencies: [19, 17, 5162, 8077, 11767, 21, 5310, 575, 11768, 5822, 2028, 20269, 1660, 20334, 1713, 20335, 18990, 20293, 504, 2]
 // Exports: default
 
-// Module 20328 (VoicePanelVoiceChannelApp)
+// Module 20333 (VoicePanelVoiceChannelApp)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2028 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11765 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18985 */;
-import useControlsLockDefault from "useControlsLock" /* 20264 */;
-import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 20288 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11767 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18990 */;
+import useControlsLockDefault from "useControlsLock" /* 20269 */;
+import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 20293 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import VoicePanelStore from "VoicePanelStore" /* 8077 */;

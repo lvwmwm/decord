@@ -1,17 +1,17 @@
-// Module ID: 20927
-// Function ID: 20928
+// Module ID: 20932
+// Function ID: 20933
 // Name: InRolePromptNotice
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 1408, 20928, 1189, 12648, 5831, 1114, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 575, 1408, 20933, 1189, 12650, 5831, 1114, 2]
 // Exports: default
 
-// Module 20927 (InRolePromptNotice)
+// Module 20932 (InRolePromptNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1408 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12648 */;
-import GuildSettingsUtils from "GuildSettingsUtils" /* 20928 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12650 */;
+import GuildSettingsUtils from "GuildSettingsUtils" /* 20933 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

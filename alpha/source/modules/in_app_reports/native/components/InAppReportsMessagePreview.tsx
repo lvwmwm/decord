@@ -1,7 +1,7 @@
 // Module ID: 8490
 // Function ID: 8491
 // Name: InAppReportsMessagePreview
-// Dependencies: [19, 17, 21, 5310, 575, 8491, 5307, 5831, 1114, 10137, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 8491, 5307, 5831, 1114, 10139, 2]
 // Exports: default
 
 // Module 8490 (InAppReportsMessagePreview)
@@ -11,7 +11,7 @@ import intl2 from "intl" /* 1114 */;
 import ColorUtils from "ColorUtils" /* 5307 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import RowGeneratorDefault from "RowGenerator" /* 8491 */;
-import ChatItemDefault from "ChatItem" /* 10137 */;
+import ChatItemDefault from "ChatItem" /* 10139 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

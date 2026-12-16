@@ -1,14 +1,16 @@
 // Module ID: 11105
 // Function ID: 11106
 // Name: react-native
-// Dependencies: [11104]
-// Exports: keepLocalCopy
+// Dependencies: [11106]
+// Exports: isKnownType
 
 // Module 11105 (react-native)
-import react_native from "react-native" /* 11104 */;
+import react_native from "react-native" /* 11106 */;
 
 
-export function keepLocalCopy(arg0) {
+export function isKnownType(kind) {
+  let value;
+  ({ kind, value } = kind);
   const NativeDocumentPicker = react_native.NativeDocumentPicker;
-  return NativeDocumentPicker.keepLocalCopy(arg0);
+  return NativeDocumentPicker.isKnownType(kind, value);
 }

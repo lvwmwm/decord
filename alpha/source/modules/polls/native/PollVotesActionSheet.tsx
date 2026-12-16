@@ -1,10 +1,10 @@
-// Module ID: 12245
-// Function ID: 12246
+// Module ID: 12247
+// Function ID: 12248
 // Name: PollVotesActionSheet
-// Dependencies: [32, 5, 19, 17, 5311, 6188, 5162, 6238, 1390, 21, 5310, 575, 504, 1417, 7703, 8642, 6794, 1114, 6936, 5831, 8530, 7094, 12246, 7737, 12252, 11639, 8533, 5926, 5365, 6927, 1189, 9377, 5882, 1660, 5857, 7697, 6120, 6027, 5317, 12253, 12254, 7764, 5740, 7723, 2]
+// Dependencies: [32, 5, 19, 17, 5311, 6188, 5162, 6238, 1390, 21, 5310, 575, 504, 1417, 7703, 8642, 6794, 1114, 6936, 5831, 8530, 7094, 12248, 7737, 12254, 11641, 8533, 5926, 5365, 6927, 1189, 9379, 5882, 1660, 5857, 7697, 6120, 6027, 5317, 12255, 12256, 7764, 5740, 7723, 2]
 // Exports: default
 
-// Module 12245 (PollVotesActionSheet)
+// Module 12247 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
@@ -18,7 +18,7 @@ import MarkupUtilsDefault from "MarkupUtils" /* 6794 */;
 import EmojiDefault from "Emoji" /* 7703 */;
 import PollsUtils from "PollsUtils" /* 8530 */;
 import PollTextUtils from "PollTextUtils" /* 8642 */;
-import formatPollMessageChatData from "formatPollMessageChatData" /* 12246 */;
+import formatPollMessageChatData from "formatPollMessageChatData" /* 12248 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -497,9 +497,9 @@ function NoResults() {
   const tmp5 = gesture;
   const tmp6 = metroRequire;
   if (obj3.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(12253);
+    tmp2Result = tmp2(12255);
   } else {
-    tmp2Result = tmp2(12254);
+    tmp2Result = tmp2(12256);
   }
   items = [map1(tmp8, obj2), , ];
   const obj4 = { style: tmp.noResultsTitle, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(intl3.t.vhQK3o) };

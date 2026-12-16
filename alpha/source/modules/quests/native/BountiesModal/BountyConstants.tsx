@@ -1,9 +1,9 @@
-// Module ID: 17242
-// Function ID: 17243
+// Module ID: 17245
+// Function ID: 17246
 // Name: BountyConstants
 // Dependencies: [2]
 
-// Module 17242 (BountyConstants)
+// Module 17245 (BountyConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/BountiesModal/BountyConstants.tsx");

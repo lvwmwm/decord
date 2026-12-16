@@ -1,9 +1,9 @@
-// Module ID: 19904
-// Function ID: 19905
+// Module ID: 19909
+// Function ID: 19910
 // Name: VisualEffectViewTargetAndroidNativeComponent
 // Dependencies: [17, 65, 2]
 
-// Module 19904 (VisualEffectViewTargetAndroidNativeComponent)
+// Module 19909 (VisualEffectViewTargetAndroidNativeComponent)
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

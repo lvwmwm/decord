@@ -1,15 +1,15 @@
-// Module ID: 9662
-// Function ID: 9663
+// Module ID: 9664
+// Function ID: 9665
 // Name: StorefrontCollectionActionCreators
-// Dependencies: [5, 2197, 8855, 8443, 1071, 9658, 6061, 9661, 572, 5985, 2]
+// Dependencies: [5, 2197, 8855, 8443, 1071, 9660, 6061, 9663, 572, 5985, 2]
 // Exports: maybeFetchCollectionsAfter, maybeFetchCollectionsForApplication, maybeFetchCollectionsForApplicationPage, maybeFetchCollectionsWithProducts
 
-// Module 9662 (StorefrontCollectionActionCreators)
+// Module 9664 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import StoreUtils from "StoreUtils" /* 6061 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9658 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9661 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9660 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9663 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8855 */;
@@ -78,7 +78,7 @@ let obj = function _fetchCollectionsWithProducts() {
               }
               c4 = 1;
               c5 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {

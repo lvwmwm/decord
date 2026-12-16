@@ -1,9 +1,9 @@
-// Module ID: 9924
-// Function ID: 9925
+// Module ID: 9926
+// Function ID: 9927
 // Name: BountiesDesktopQuestBarExperiment
 // Dependencies: [1454, 2]
 
-// Module 9924 (BountiesDesktopQuestBarExperiment)
+// Module 9926 (BountiesDesktopQuestBarExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

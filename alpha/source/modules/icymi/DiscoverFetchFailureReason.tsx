@@ -1,16 +1,16 @@
-// Module ID: 9079
-// Function ID: 9080
+// Module ID: 9080
+// Function ID: 9081
 // Name: DiscoverFetchFailureReason
-// Dependencies: [9078, 2]
+// Dependencies: [9079, 2]
 // Exports: classifyDiscoverHttpFailure
 
-// Module 9079 (DiscoverFetchFailureReason)
-import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9078 */;
+// Module 9080 (DiscoverFetchFailureReason)
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9079 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/DiscoverFetchFailureReason.tsx");
 
-export function classifyDiscoverHttpFailure(code, c10) {
+export function classifyDiscoverHttpFailure(code, c11) {
   if (code instanceof DiscoverRequestDeadline.DiscoverRequestDeadlineError) {
     return "deadline";
   } else {
@@ -44,7 +44,7 @@ export function classifyDiscoverHttpFailure(code, c10) {
           if (typeof code.status === "number") {
             const _Number = Number;
             if (Number.isInteger(code.status)) {
-              const tmp2 = c10;
+              const tmp2 = c11;
               if (!tmp2) {
                 if (429 === code.status) {
                   if (!("headers" in code)) {

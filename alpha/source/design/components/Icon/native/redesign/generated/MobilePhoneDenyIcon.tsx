@@ -1,14 +1,14 @@
-// Module ID: 20384
-// Function ID: 20385
+// Module ID: 20389
+// Function ID: 20390
 // Name: MobilePhoneDenyIcon
-// Dependencies: [19, 21, 575, 6026, 20385, 2]
+// Dependencies: [19, 21, 575, 6026, 20390, 2]
 // Exports: MobilePhoneDenyIcon
 
-// Module 20384 (MobilePhoneDenyIcon)
+// Module 20389 (MobilePhoneDenyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 20385 */;
+import AssetRegistry from "AssetRegistry" /* 20390 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 14924
-// Function ID: 14925
+// Module ID: 14926
+// Function ID: 14927
 // Name: useIsPremiumSubscriber
 // Dependencies: [1390, 1392, 504, 2115, 2]
 // Exports: useIsPremiumSubscriber
 
-// Module 14924 (useIsPremiumSubscriber)
+// Module 14926 (useIsPremiumSubscriber)
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
 import UserStore from "UserStore" /* 1390 */;

@@ -1,21 +1,21 @@
-// Module ID: 18427
-// Function ID: 18428
+// Module ID: 18431
+// Function ID: 18432
 // Name: useHomeDrawerPeekHint
-// Dependencies: [32, 19, 5311, 18419, 1071, 5159, 1660, 5146, 1508, 18428, 504, 18421, 5341, 9797, 5857, 5842, 18425, 1713, 2]
+// Dependencies: [32, 19, 5311, 18423, 1071, 5159, 1660, 5146, 1508, 18432, 504, 18425, 5341, 9799, 5857, 5842, 18429, 1713, 2]
 // Exports: useHomeDrawerPeekHint
 
-// Module 18427 (useHomeDrawerPeekHint)
+// Module 18431 (useHomeDrawerPeekHint)
 import Constants from "Constants" /* 1071 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import dismissible_content from "dismissible_content" /* 5146 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import timing_timing from "timing/timing" /* 5857 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18425 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18429 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import HomeDrawerStore_mod from "HomeDrawerStore" /* 18419 */;
+import HomeDrawerStore_mod from "HomeDrawerStore" /* 18423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

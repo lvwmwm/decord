@@ -1,34 +1,85 @@
 // Module ID: 16361
 // Function ID: 16362
-// Dependencies: [16362, 16364, 16371, 16394, 16382, 16396, 16392, 16397]
+// Dependencies: []
 
 // Module 16361
-import _mod16362 from "module_16362" /* 16362 */;
-import _mod16364 from "module_16364" /* 16364 */;
-import _mod16371 from "module_16371" /* 16371 */;
-import _mod16382 from "module_16382" /* 16382 */;
-import _mod16392 from "module_16392" /* 16392 */;
-import _mod16394 from "module_16394" /* 16394 */;
-import _mod16396 from "module_16396" /* 16396 */;
-import propertyIsEnumerable from "propertyIsEnumerable" /* 16397 */;
-
-if (!_mod16362) {
-  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
-    const tmp3 = _mod16364(arg0);
-    const tmp4 = _mod16371(arg1);
-    if (!_mod16394) {
-      if (_mod16382(tmp3, tmp4)) {
-        const tmpResult = _mod16396;
-        const tmpResult2 = _mod16392;
-        return tmpResult(!tmpResult2(propertyIsEnumerable.f, tmp3, tmp4), tmp3[tmp4]);
-      }
-    } else {
-      try {
-        return getOwnPropertyDescriptor(tmp3, tmp4);
-      } catch (err) {
-      }
-    }
-  };
+let _globalThis = typeof globalThis === "object";
+if (typeof globalThis === "object") {
+  _globalThis = globalThis;
+}
+let tmp = _globalThis;
+if (tmp) {
+  const _Math = Math;
+  tmp = _globalThis.Math === Math;
+}
+if (tmp) {
+  tmp = _globalThis;
+}
+if (!tmp) {
+  const _window = window;
+  let _window2 = typeof window === "object";
+  if (typeof window === "object") {
+    _window2 = window;
+  }
+  let tmp2 = _window2;
+  if (tmp2) {
+    const _Math2 = Math;
+    tmp2 = _window2.Math === Math;
+  }
+  if (tmp2) {
+    tmp2 = _window2;
+  }
+  tmp = tmp2;
+}
+if (!tmp) {
+  const _self = self;
+  let _self2 = typeof self === "object";
+  if (typeof self === "object") {
+    _self2 = self;
+  }
+  let tmp3 = _self2;
+  if (tmp3) {
+    const _Math3 = Math;
+    tmp3 = _self2.Math === Math;
+  }
+  if (tmp3) {
+    tmp3 = _self2;
+  }
+  tmp = tmp3;
+}
+if (!tmp) {
+  let tmp5 = typeof global === "object";
+  if (typeof global === "object") {
+    tmp5 = global;
+  }
+  let tmp6 = tmp5;
+  if (tmp6) {
+    const _Math4 = Math;
+    tmp6 = tmp5.Math === Math;
+  }
+  if (tmp6) {
+    tmp6 = tmp5;
+  }
+  tmp = tmp6;
+}
+if (!tmp) {
+  let self = typeof this === "object";
+  if (typeof this === "object") {
+    self = this;
+  }
+  let tmp7 = self;
+  if (tmp7) {
+    const _Math5 = Math;
+    tmp7 = self.Math === Math;
+  }
+  if (tmp7) {
+    tmp7 = self;
+  }
+  tmp = tmp7;
+}
+if (!tmp) {
+  const _Function = Function;
+  tmp = Function("return this")();
 }
 
-export const f = getOwnPropertyDescriptor;
+export default tmp;

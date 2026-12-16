@@ -1,10 +1,10 @@
-// Module ID: 17960
-// Function ID: 17961
+// Module ID: 17963
+// Function ID: 17964
 // Name: DevToolsQuickActionsScreen
-// Dependencies: [32, 5, 19, 17, 5311, 12770, 5885, 1391, 2197, 1194, 1196, 1390, 9819, 1071, 13824, 1392, 11810, 1197, 21, 5310, 575, 13911, 13823, 5699, 16467, 5878, 17961, 2126, 17977, 11863, 5143, 5146, 16910, 16912, 15761, 6022, 17853, 6615, 504, 7409, 1635, 5138, 17981, 7018, 7782, 17869, 1189, 17541, 5317, 17605, 17982, 10128, 1114, 6927, 9705, 6940, 12775, 12778, 6021, 16048, 17983, 7054, 1245, 1382, 1368, 572, 2]
+// Dependencies: [32, 5, 19, 17, 5311, 12772, 5885, 1391, 2197, 1194, 1196, 1390, 9821, 1071, 13826, 1392, 11812, 1197, 21, 5310, 575, 13913, 13825, 5699, 16469, 5878, 17964, 2126, 17980, 11865, 5143, 5146, 16913, 16915, 15763, 6022, 17856, 6615, 504, 7409, 1635, 5138, 17984, 7018, 7782, 17872, 1189, 17544, 5317, 17608, 17985, 10130, 1114, 6927, 9707, 6940, 12777, 12780, 6021, 16050, 17986, 7054, 1245, 1382, 1368, 572, 2]
 // Exports: default
 
-// Module 17960 (DevToolsQuickActionsScreen)
+// Module 17963 (DevToolsQuickActionsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
@@ -14,27 +14,27 @@ import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /*
 import dismissible_content from "dismissible_content" /* 5146 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5699 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
-import Constants2 from "Constants" /* 11810 */;
-import NUFActionCreators from "NUFActionCreators" /* 13823 */;
-import NUFConstants from "NUFConstants" /* 13824 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13911 */;
-import requestReviewModalDefault from "requestReviewModal" /* 15761 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16467 */;
-import DevToolsActionCreators from "DevToolsActionCreators" /* 17869 */;
-import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17982 */;
+import Constants2 from "Constants" /* 11812 */;
+import NUFActionCreators from "NUFActionCreators" /* 13825 */;
+import NUFConstants from "NUFConstants" /* 13826 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13913 */;
+import requestReviewModalDefault from "requestReviewModal" /* 15763 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16469 */;
+import DevToolsActionCreators from "DevToolsActionCreators" /* 17872 */;
+import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17985 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
-import CheckpointStore from "CheckpointStore" /* 12770 */;
+import CheckpointStore from "CheckpointStore" /* 12772 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1391 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserStore from "UserStore" /* 1390 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9819 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9821 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -73,7 +73,7 @@ function handleReducedMotionChange(arg0) {
 function launchPasskeyPromoSheet() {
   const arr = ModalActionCreatorsDefault;
   arr.pop();
-  const promise = asyncRequire(17977, dependencyMap.paths);
+  const promise = asyncRequire(17980, dependencyMap.paths);
   promise.then((result) => {
     const _default = result.default;
     result = _default.openPasskeyUpsellPromoSheet();
@@ -86,7 +86,7 @@ function showVibingWumpus() {
 
     }
   };
-  obj.pushLazy(asyncRequire(11863, dependencyMap.paths), obj2, VIBING_WUMPUS_MODAL_KEY);
+  obj.pushLazy(asyncRequire(11865, dependencyMap.paths), obj2, VIBING_WUMPUS_MODAL_KEY);
 }
 function handleResetDoubleTapState() {
   obj = UserSettingsProtoActionCreators;
@@ -101,7 +101,7 @@ function handleResetDoubleTapState() {
 function launchTotpSetupSuccess() {
   const arr = ModalActionCreatorsDefault;
   arr.pop();
-  const items = [asyncRequire(16910, dependencyMap.paths), asyncRequire(16912, dependencyMap.paths)];
+  const items = [asyncRequire(16913, dependencyMap.paths), asyncRequire(16915, dependencyMap.paths)];
   const allResult = all(items);
   allResult.then((result) => {
     const iter = result[Symbol.iterator]();
@@ -210,7 +210,7 @@ let closure_26 = createStyles(obj);
 function launchMFA() {
   const arr = ModalActionCreatorsDefault;
   arr.pop();
-  const promise = asyncRequire(17961, dependencyMap.paths);
+  const promise = asyncRequire(17964, dependencyMap.paths);
   promise.then((openMFAModal) => {
     let items;
     obj = { ticket: "ticket", methods: items };
@@ -287,7 +287,7 @@ export default function DevToolsQuickActionsScreen() {
   const tmp2Result9 = tmp2(504);
   const stateFromStores = tmp2Result9.useStateFromStores(items4, () => useReducedMotion.useReducedMotion);
   if (tmp11) {
-    return tmp5(tmp2(17981).default, {});
+    return tmp5(tmp2(17984).default, {});
   } else {
     let obj3 = { style: tmp.container, contentContainerStyle: items5, children: items6 };
     items5 = [tmp.content, ];
@@ -316,10 +316,10 @@ export default function DevToolsQuickActionsScreen() {
       str = "(using system theme)";
     }
     const obj8 = { title: "Appearance", hasIcons: true, children: items7 };
-    const obj9 = { label: str, disabled: usingSystemTheme, icon: tmp5(tmp2(17541).ThemeLightIcon, {}), value: tmp2Result10.isThemeLight(theme), onValueChange: handleThemeChange };
+    const obj9 = { label: str, disabled: usingSystemTheme, icon: tmp5(tmp2(17544).ThemeLightIcon, {}), value: tmp2Result10.isThemeLight(theme), onValueChange: handleThemeChange };
     tmp2Result10 = tmp2(5317);
     items7 = [tmp5(TableSwitchRow, obj9), ];
-    const obj10 = { label: "Reduced Motion", icon: tmp5(tmp2(17605).AccessibilityIcon, {}), value: stateFromStores, onValueChange: handleReducedMotionChange };
+    const obj10 = { label: "Reduced Motion", icon: tmp5(tmp2(17608).AccessibilityIcon, {}), value: stateFromStores, onValueChange: handleReducedMotionChange };
     const TableSwitchRow2 = tmp2(7782).TableSwitchRow;
     items7[1] = tmp5(TableSwitchRow2, obj10);
     items6[2] = closure_24(TableRowGroup2, obj8);
@@ -360,12 +360,12 @@ export default function DevToolsQuickActionsScreen() {
     if ("en-US" === locale) {
       str2 = "Change to pt-BR";
     }
-    const obj15 = { label: str2, subLabel: "Toggle to a non-english locale for change log testing, etc.", onPress: tmp14, icon: tmp5(tmp2(9705).LanguageIcon, {}), trailing: tmp5(tmp2(6940).TableRowArrow, {}) };
+    const obj15 = { label: str2, subLabel: "Toggle to a non-english locale for change log testing, etc.", onPress: tmp14, icon: tmp5(tmp2(9707).LanguageIcon, {}), trailing: tmp5(tmp2(6940).TableRowArrow, {}) };
     items8 = [tmp5(TableRow, obj15), , , , , , , , , , , , , , , ];
     const obj16 = { label: "Reset Double Tap Emoji State", subLabel: "Clears double tap emoji and resets dismissible content.", onPress: handleResetDoubleTapState, icon: tmp5(tmp2(7409).KeyIcon, {}), trailing: tmp5(tmp2(6940).TableRowArrow, {}) };
     const TableRow2 = tmp2(6927).TableRow;
     items8[1] = tmp5(TableRow2, obj16);
-    const obj17 = { label: intl2.string(tmp2(1114).t.yoWDXU), subLabel: "Dismisses dev tools when launching.", onPress: handleNewUserOnboarding, icon: tmp5(tmp2(17853).WrenchIcon, {}), trailing: tmp5(tmp2(6940).TableRowArrow, {}) };
+    const obj17 = { label: intl2.string(tmp2(1114).t.yoWDXU), subLabel: "Dismisses dev tools when launching.", onPress: handleNewUserOnboarding, icon: tmp5(tmp2(17856).WrenchIcon, {}), trailing: tmp5(tmp2(6940).TableRowArrow, {}) };
     const TableRow3 = tmp2(6927).TableRow;
     intl2 = tmp2(1114).intl;
     items8[2] = tmp5(TableRow3, obj17);
@@ -529,7 +529,7 @@ export default function DevToolsQuickActionsScreen() {
       isCheckpointEnabled = tmp5(TableRow13, obj27);
     }
     items8[12] = isCheckpointEnabled;
-    const obj28 = { label: "Test captcha", onPress: tmp2(17983).showCaptchaTestModal, icon: tmp5(tmp2(7409).KeyIcon, {}), trailing: tmp5(tmp2(6940).TableRowArrow, {}) };
+    const obj28 = { label: "Test captcha", onPress: tmp2(17986).showCaptchaTestModal, icon: tmp5(tmp2(7409).KeyIcon, {}), trailing: tmp5(tmp2(6940).TableRowArrow, {}) };
     const TableRow14 = tmp2(6927).TableRow;
     items8[13] = tmp5(TableRow14, obj28);
     const obj29 = {
@@ -544,7 +544,7 @@ export default function DevToolsQuickActionsScreen() {
     };
     const TableSwitchRow3 = tmp2(7782).TableSwitchRow;
     items8[14] = tmp5(TableSwitchRow3, obj29);
-    const obj30 = { label: "Show App Rating Modal", subLabel: "Attempts to show the app rating modal and toasts the request outcome. The prompt may not visually appear on debug builds, or if the OS declines to render it (recent prompt, quota) -- a success toast only means the request was sent without error.", onPress: handleShowAppRatingModal, icon: tmp5(tmp2(17853).WrenchIcon, {}) };
+    const obj30 = { label: "Show App Rating Modal", subLabel: "Attempts to show the app rating modal and toasts the request outcome. The prompt may not visually appear on debug builds, or if the OS declines to render it (recent prompt, quota) -- a success toast only means the request was sent without error.", onPress: handleShowAppRatingModal, icon: tmp5(tmp2(17856).WrenchIcon, {}) };
     const TableRow15 = tmp2(6927).TableRow;
     items8[15] = tmp5(TableRow15, obj30);
     items6[6] = closure_24(TableRowGroup4, obj14);
@@ -553,7 +553,7 @@ export default function DevToolsQuickActionsScreen() {
     items6[7] = tmp5(Spacer4, obj31);
     const TableRowGroup5 = tmp2(7018).TableRowGroup;
     const obj32 = {
-      icon: tmp5(tmp2(17853).WrenchIcon, {}),
+      icon: tmp5(tmp2(17856).WrenchIcon, {}),
       label: "Force Native Crash",
       onPress() {
           obj = showDevWidget(closure_2[62]);
@@ -566,7 +566,7 @@ export default function DevToolsQuickActionsScreen() {
     let isIOSResult = tmp2Result11.isIOS();
     if (isIOSResult) {
       const obj33 = {
-        icon: tmp5(tmp2(17853).WrenchIcon, {}),
+        icon: tmp5(tmp2(17856).WrenchIcon, {}),
         label: "Simulate App Hang",
         subLabel: "Blocks the main thread forever. Background the app for 5+ seconds to let the system watchdog kill it.",
         onPress() {
@@ -580,7 +580,7 @@ export default function DevToolsQuickActionsScreen() {
     const obj34 = { title: "Crash Actions", hasIcons: true, children: items9 };
     items9[1] = isIOSResult;
     const obj35 = {
-      icon: tmp5(tmp2(17853).WrenchIcon, {}),
+      icon: tmp5(tmp2(17856).WrenchIcon, {}),
       label: "Force JS Crash",
       onPress() {
           const error = new Error("Force JS Crash");
@@ -590,7 +590,7 @@ export default function DevToolsQuickActionsScreen() {
     const TableRow18 = tmp2(6927).TableRow;
     items9[2] = tmp5(TableRow18, obj35);
     const obj36 = {
-      icon: tmp5(tmp2(17853).WrenchIcon, {}),
+      icon: tmp5(tmp2(17856).WrenchIcon, {}),
       label: "Force JS Boundary Crash",
       onPress() {
           _asyncToGenerator(true);
@@ -599,7 +599,7 @@ export default function DevToolsQuickActionsScreen() {
     const TableRow19 = tmp2(6927).TableRow;
     items9[3] = tmp5(TableRow19, obj36);
     const obj37 = {
-      icon: tmp5(tmp2(17853).WrenchIcon, {}),
+      icon: tmp5(tmp2(17856).WrenchIcon, {}),
       label: "Force libdiscore Crash",
       onPress() {
           obj = locale(closure_2[64]);
@@ -609,7 +609,7 @@ export default function DevToolsQuickActionsScreen() {
     const TableRow20 = tmp2(6927).TableRow;
     items9[4] = tmp5(TableRow20, obj37);
     const obj38 = {
-      icon: tmp5(tmp2(17853).WrenchIcon, {}),
+      icon: tmp5(tmp2(17856).WrenchIcon, {}),
       label: "Force libdiscore Store Crash",
       subLabel: "Dispatches LIBDISCORE_SIMULATE_CRASH to NoteStore",
       onPress() {
@@ -620,7 +620,7 @@ export default function DevToolsQuickActionsScreen() {
     const TableRow21 = tmp2(6927).TableRow;
     items9[5] = tmp5(TableRow21, obj38);
     const obj39 = {
-      icon: tmp5(tmp2(17853).WrenchIcon, {}),
+      icon: tmp5(tmp2(17856).WrenchIcon, {}),
       label: "Force libdiscore Store Error",
       subLabel: "Dispatches LIBDISCORE_SIMULATE_STORE_ERROR with socket reset",
       onPress() {
@@ -646,7 +646,7 @@ export default function DevToolsQuickActionsScreen() {
       const obj42 = { title: "Memory Actions", hasIcons: true, children: tmp5(TableRow23, obj43) };
       const TableRowGroup6 = tmp2(7018).TableRowGroup;
       obj43 = {
-        icon: tmp5(tmp2(17853).WrenchIcon, {}),
+        icon: tmp5(tmp2(17856).WrenchIcon, {}),
         label: "Trigger Memory Warning",
         subLabel: "Simulates a memory warning to test cache-eviction behavior (e.g. SDWebImage).",
         onPress() {

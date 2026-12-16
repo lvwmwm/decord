@@ -1,17 +1,17 @@
-// Module ID: 19392
-// Function ID: 19393
+// Module ID: 19396
+// Function ID: 19397
 // Name: ConjureEditorFooter
-// Dependencies: [109, 19, 17, 7934, 21, 1660, 5310, 575, 19198, 5850, 19393, 7890, 1114, 4451, 5851, 7985, 5858, 10969, 15582, 5831, 8901, 19397, 2]
+// Dependencies: [109, 19, 17, 7934, 21, 1660, 5310, 575, 19397, 5850, 19398, 7890, 1114, 4451, 5851, 7985, 5858, 10971, 15584, 5831, 8901, 19402, 2]
 // Exports: default
 
-// Module 19392 (ConjureEditorFooter)
+// Module 19396 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import ButtonConstants from "ButtonConstants" /* 5850 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
-import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19198 */;
-import useConjureActivityLineDefault from "useConjureActivityLine" /* 19393 */;
+import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19397 */;
+import useConjureActivityLineDefault from "useConjureActivityLine" /* 19398 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -110,10 +110,10 @@ export default function ConjureEditorFooter(projectId) {
     tmp22 = combined;
   }
   const obj7 = { size: "refresh_sm", color: nativeDefault.colors.ICON_MUTED };
-  const MagicWandIcon = tmp6(10969).MagicWandIcon;
+  const MagicWandIcon = tmp6(10971).MagicWandIcon;
   items5 = [closure_8(MagicWandIcon, obj7), , ];
   if (null != tmp4) {
-    const obj8 = { style: tmp.statusLine, children: closure_8(projectId(15582).AIShimmer, obj9) };
+    const obj8 = { style: tmp.statusLine, children: closure_8(projectId(15584).AIShimmer, obj9) };
     obj9 = { text: tmp4, variant: "body-md/normal", color: "text-muted" };
     tmp16Result4 = tmp16(tmp15, obj8);
   } else {
@@ -130,7 +130,7 @@ export default function ConjureEditorFooter(projectId) {
   items4[1] = closure_9(tmp20, obj6);
   let tmp16Result6 = null;
   if (null != tmp4) {
-    const obj12 = { IconComponent: projectId(19397).StopIcon, size: "sm", muted: true, onPress: callback, accessibilityLabel: intl4.string(_modDef4451.wiguT0) };
+    const obj12 = { IconComponent: projectId(19402).StopIcon, size: "sm", muted: true, onPress: callback, accessibilityLabel: intl4.string(_modDef4451.wiguT0) };
     const tmp2Result4 = ConjureEditorIconButtonDefault;
     intl4 = tmp6(1114).intl;
     tmp16Result6 = tmp16(tmp2Result4, obj12);

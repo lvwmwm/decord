@@ -1,13 +1,13 @@
-// Module ID: 20884
-// Function ID: 20885
+// Module ID: 20889
+// Function ID: 20890
 // Name: useIntegrationPermissionMemberSearch
-// Dependencies: [32, 19, 5218, 5223, 5217, 5174, 5242, 1390, 1071, 504, 38, 5247, 20883, 2]
+// Dependencies: [32, 19, 5218, 5223, 5217, 5174, 5242, 1390, 1071, 504, 38, 5247, 20888, 2]
 // Exports: useIntegrationPermissionMemberSearch
 
-// Module 20884 (useIntegrationPermissionMemberSearch)
+// Module 20889 (useIntegrationPermissionMemberSearch)
 import Constants from "Constants" /* 1071 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
-import fuzzysearch from "fuzzysearch" /* 20883 */;
+import fuzzysearch from "fuzzysearch" /* 20888 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5218 */;

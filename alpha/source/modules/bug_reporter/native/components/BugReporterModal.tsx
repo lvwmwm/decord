@@ -1,10 +1,10 @@
-// Module ID: 11088
-// Function ID: 11089
+// Module ID: 11090
+// Function ID: 11091
 // Name: BugReporterModal
-// Dependencies: [5, 32, 19, 17, 1390, 11087, 21, 5310, 575, 671, 1088, 5878, 1507, 504, 1114, 6955, 6640, 6639, 6022, 11089, 559, 11090, 7991, 11100, 7019, 6027, 1417, 1382, 6653, 11101, 1649, 7526, 5830, 8175, 5831, 6929, 11113, 6936, 1189, 7992, 5845, 7040, 7018, 6927, 5740, 11128, 2126, 7016, 7525, 1365, 11129, 11081, 7439, 2]
+// Dependencies: [5, 32, 19, 17, 1390, 11089, 21, 5310, 575, 671, 1088, 5878, 1507, 504, 1114, 6955, 6640, 6639, 6022, 11091, 559, 11092, 7991, 11102, 7019, 6027, 1417, 1382, 6653, 11103, 1649, 7526, 5830, 8175, 5831, 6929, 11115, 6936, 1189, 7992, 5845, 7040, 7018, 6927, 5740, 11130, 2126, 7016, 7525, 1365, 11131, 11083, 7439, 2]
 // Exports: default
 
-// Module 11088 (BugReporterModal)
+// Module 11090 (BugReporterModal)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1114 */;
@@ -23,7 +23,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1390 */;
-import BugReportStore from "BugReportStore" /* 11087 */;
+import BugReportStore from "BugReportStore" /* 11089 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import module_671 from "module_671" /* 671 */;
@@ -905,7 +905,7 @@ class BugCreateScreen {
         onPress() {
             obj = ActionSheetActionCreatorsDefault;
             const obj2 = { features: null != first7 ? first7.features : [], feature: first8, setFeature };
-            return obj.openLazy(asyncRequire(11128, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
+            return obj.openLazy(asyncRequire(11130, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
           },
         label: name,
         arrow: true
@@ -949,7 +949,7 @@ class BugCreateScreen {
     if (num == null) {
       num = -1;
     }
-    const tmp25Result = tmp25(11090);
+    const tmp25Result = tmp25(11092);
     priorities = tmp25Result.getPriorities();
     items6[4] = tmp40(TableRadioGroup, obj14);
     const obj15 = { label: intl10.string(tmp25(1114).t["1SplH2"]), placeholder: intl11.string(tmp25(1114).t.CQmAZd), onChange: tmp7, autoCorrect: true, autoCapitalize: "sentences" };

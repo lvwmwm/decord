@@ -1,10 +1,10 @@
-// Module ID: 9341
-// Function ID: 9342
+// Module ID: 9343
+// Function ID: 9344
 // Name: GuildEventCardComponents
-// Dependencies: [5, 32, 19, 17, 502, 5162, 5223, 5174, 5242, 1390, 5941, 5167, 1071, 1082, 21, 5310, 575, 9342, 9344, 8178, 1114, 9230, 7771, 6021, 9345, 6037, 504, 9228, 7986, 6950, 9346, 9347, 9223, 6705, 9088, 6709, 9348, 5739, 9235, 5863, 9206, 1258, 1501, 1417, 9349, 6027, 9350, 1189, 6884, 6120, 9227, 9226, 9352, 6936, 5831, 9355, 9340, 5927, 9237, 9338, 9339, 6778, 2]
+// Dependencies: [5, 32, 19, 17, 502, 5162, 5223, 5174, 5242, 1390, 5941, 5167, 1071, 1082, 21, 5310, 575, 9344, 9346, 8178, 1114, 9232, 7771, 6021, 9347, 6037, 504, 9230, 7986, 6950, 9348, 9349, 9225, 6705, 9090, 6709, 9350, 5739, 9237, 5863, 9208, 1258, 1501, 1417, 9351, 6027, 9352, 1189, 6884, 6120, 9229, 9228, 9354, 6936, 5831, 9357, 9342, 5927, 9239, 9340, 9341, 6778, 2]
 // Exports: GuildEventCardGuildInfo, GuildEventCardHeader, GuildEventCardImageHeader, GuildEventCardMetaInfo, GuildEventCardSimpleGuildInfo, GuildEventIndicateInterestAction, GuildEventModeratorAction, GuildEventShareAction, GuildEventSimpleLocation, useEventRsvpState
 
-// Module 9341 (GuildEventCardComponents)
+// Module 9343 (GuildEventCardComponents)
 import nativeDefault from "native" /* 575 */;
 import intl12 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -19,13 +19,13 @@ import FastImageDefault from "FastImage" /* 6027 */;
 import GuildIconDefault from "GuildIcon" /* 6778 */;
 import GroupIcon from "GroupIcon" /* 6884 */;
 import ClipboardUtils from "ClipboardUtils" /* 7771 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
-import ScheduleUtils from "ScheduleUtils" /* 9223 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9230 */;
-import guildEventDetailsParser from "guildEventDetailsParser" /* 9340 */;
-import useCanInviteForGuildEventDefault from "useCanInviteForGuildEvent" /* 9342 */;
-import ThrottledButtonDefault from "ThrottledButton" /* 9347 */;
-import useGuildScheduledEventUserCountDefault from "useGuildScheduledEventUserCount" /* 9350 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9208 */;
+import ScheduleUtils from "ScheduleUtils" /* 9225 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9232 */;
+import guildEventDetailsParser from "guildEventDetailsParser" /* 9342 */;
+import useCanInviteForGuildEventDefault from "useCanInviteForGuildEvent" /* 9344 */;
+import ThrottledButtonDefault from "ThrottledButton" /* 9349 */;
+import useGuildScheduledEventUserCountDefault from "useGuildScheduledEventUserCount" /* 9352 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -154,10 +154,10 @@ class GuildEventCardRSVPAction {
     if (first) {
       BellIcon = tmp(6950).CheckmarkLargeIcon;
     } else {
-      BellIcon = tmp(9346).BellIcon;
+      BellIcon = tmp(9348).BellIcon;
     }
     const obj2 = { accessibilityRole: "togglebutton", accessibilityState: { checked: first }, accessibilityLabel: "" + intl.string(event(1114).t.DlcqlU) + ", " + event.name, variant: str, icon: closure_21(BellIcon, { size: "sm" }), text: intl2.string(event(1114).t.DlcqlU), onPress: tmp5, grow: true };
-    const tmp6 = recurrenceId(9347);
+    const tmp6 = recurrenceId(9349);
     intl = tmp(1114).intl;
     intl2 = tmp(1114).intl;
     return closure_21(tmp6, obj2);
@@ -569,7 +569,7 @@ export function GuildEventShareAction(event) {
   const tmp = importDefault;
   importDefault = tmp3;
   let obj2 = { guildId: event.guild_id, guildEventId: event.id };
-  const obj = event(9344);
+  const obj = event(9346);
   dependencyMap = obj.SHARE_EVENT_DETAILS_LINK(obj2);
   const obj3 = {
     accessibilityLabel: "" + intl.string(event(1114).t.RDE0Sc) + ", " + event.name,
@@ -584,7 +584,7 @@ export function GuildEventShareAction(event) {
         obj2.presentLinkCopied();
       }
     },
-    icon: tmp(tmp3 ? 9345 : 6037),
+    icon: tmp(tmp3 ? 9347 : 6037),
     variant: "secondary"
   };
   const IconButton = event(8178).IconButton;
@@ -664,7 +664,7 @@ export function GuildEventIndicateInterestAction(event) {
   if (first) {
     BellIcon = tmp(6950).CheckmarkLargeIcon;
   } else {
-    BellIcon = tmp(9346).BellIcon;
+    BellIcon = tmp(9348).BellIcon;
   }
   const obj2 = { accessibilityRole: "togglebutton", accessibilityState: { checked: first }, accessibilityLabel: "" + intl.string(event(1114).t.DlcqlU) + ", " + event.name, variant: str, icon: closure_21(BellIcon, { size: "sm" }), text: intl2.string(event(1114).t.DlcqlU), onPress: tmp5, grow: true };
   const tmp6 = ThrottledButtonDefault;
@@ -695,7 +695,7 @@ export function GuildEventCardImageHeader(event) {
     }
     const obj2 = { style: tmp.imageHeaderContainer, onLayout: tmp6, children: closure_21(FastImageDefault, obj3) };
     const obj = AvatarUtils;
-    const source = obj.makeSource(tmp2(9349)(event, width));
+    const source = obj.makeSource(tmp2(9351)(event, width));
     obj3 = { style: tmp.imageHeaderBanner, source, resizeMode: "cover" };
     return closure_21(metroRequire, obj2);
   }
@@ -917,7 +917,7 @@ export function GuildEventSimpleLocation(event) {
     return isMember(guild_id, id);
   }, items3);
   let tmp7 = stateFromStores(5927)(stateFromStores);
-  const obj3 = channel_id(9237);
+  const obj3 = channel_id(9239);
   const locationFromEvent = obj3.getLocationFromEvent(event);
   const tmp6 = stateFromStores;
   if (null == stateFromStores) {
@@ -925,7 +925,7 @@ export function GuildEventSimpleLocation(event) {
       return null;
     }
   }
-  const tmp2Result = channel_id(9338);
+  const tmp2Result = channel_id(9340);
   const eventLocationIconComponent = tmp2Result.getEventLocationIconComponent(event, stateFromStores, stateFromStores1);
   let tmp12 = null != eventLocationIconComponent;
   const obj4 = { style: tmp.channelContainer, children: items4 };
@@ -941,7 +941,7 @@ export function GuildEventSimpleLocation(event) {
   const tmp14 = closure_21;
   if (null != stateFromStores) {
     const obj7 = { channel: stateFromStores };
-    combined = tmp6(9339)(obj7);
+    combined = tmp6(9341)(obj7);
   } else if (null != locationFromEvent) {
     const intl = tmp2(1114).intl;
     const _HermesInternal = HermesInternal;
@@ -951,7 +951,7 @@ export function GuildEventSimpleLocation(event) {
     let result = null;
     if (null != locationFromEvent) {
       const obj8 = { guildId: guild_id };
-      const tmp2Result2 = channel_id(9340);
+      const tmp2Result2 = channel_id(9342);
       result = tmp2Result2.guildEventLocationParser(locationFromEvent, true, obj8);
     }
     tmp7 = result;

@@ -1,12 +1,12 @@
-// Module ID: 10563
-// Function ID: 10564
+// Module ID: 10565
+// Function ID: 10566
 // Name: handlePremiumPurchase
-// Dependencies: [109, 5, 19, 10211, 502, 2186, 6110, 1071, 1082, 1288, 10564, 5984, 10377, 1114, 5986, 5738, 8696, 504, 6124, 10388, 10565, 10369, 10571, 6100, 5126, 10210, 1259, 2]
+// Dependencies: [109, 5, 19, 10213, 502, 2186, 6110, 1071, 1082, 1288, 10566, 5984, 10379, 1114, 5986, 5738, 8696, 504, 6124, 10390, 10567, 10371, 10573, 6100, 5126, 10212, 1259, 2]
 // Exports: useHandlePremiumPurchase
 
-// Module 10563 (handlePremiumPurchase)
+// Module 10565 (handlePremiumPurchase)
 import Constants2 from "Constants" /* 1082 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10211 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10213 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -67,7 +67,7 @@ let obj = function _validatePurchase() {
               ({ productId: c0, premiumSubscription: c1, offerId: c2, currency: c3, price: c4, isGift: c5 } = closure_0);
               is_gift = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else {
             let self;

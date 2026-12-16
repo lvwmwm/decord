@@ -1,14 +1,14 @@
-// Module ID: 10920
-// Function ID: 10921
+// Module ID: 10922
+// Function ID: 10923
 // Name: openConjureDevicePermissionPrompt
-// Dependencies: [5757, 10919, 1114, 4451, 2]
+// Dependencies: [5757, 10921, 1114, 4451, 2]
 // Exports: default
 
-// Module 10920 (openConjureDevicePermissionPrompt)
+// Module 10922 (openConjureDevicePermissionPrompt)
 import intl3 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import AlertModal from "AlertModal" /* 5757 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10919 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10921 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/device_permissions/openConjureDevicePermissionPrompt.native.tsx");

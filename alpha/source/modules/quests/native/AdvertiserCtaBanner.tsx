@@ -1,10 +1,10 @@
-// Module ID: 17238
-// Function ID: 17239
+// Module ID: 17241
+// Function ID: 17242
 // Name: AdvertiserCtaBanner
-// Dependencies: [109, 19, 17, 21, 1660, 575, 5310, 9928, 5851, 8328, 6027, 5831, 5845, 2]
+// Dependencies: [109, 19, 17, 21, 1660, 575, 5310, 9930, 5851, 8328, 6027, 5831, 5845, 2]
 // Exports: default
 
-// Module 17238 (AdvertiserCtaBanner)
+// Module 17241 (AdvertiserCtaBanner)
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import Text_Text from "Text/Text" /* 5831 */;
@@ -12,7 +12,7 @@ import components_Button_Button from "components/Button/Button" /* 5845 */;
 import ButtonHooks from "ButtonHooks" /* 5851 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import BackgroundBlurView2 from "BackgroundBlurView" /* 8328 */;
-import AssetUtils from "AssetUtils" /* 9928 */;
+import AssetUtils from "AssetUtils" /* 9930 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

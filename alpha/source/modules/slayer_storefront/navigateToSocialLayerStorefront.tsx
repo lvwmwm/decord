@@ -1,13 +1,13 @@
-// Module ID: 10503
-// Function ID: 10504
+// Module ID: 10505
+// Function ID: 10506
 // Name: navigateToSocialLayerStorefront
-// Dependencies: [5, 5174, 7823, 1071, 10504, 7821, 1100, 9087, 8060, 2]
+// Dependencies: [5, 5174, 7823, 1071, 10506, 7821, 1100, 9089, 8060, 2]
 // Exports: default, eagerNavigateToSocialLayerStorefront, eagerNavigateToSocialLayerStorefrontForApplication
 
-// Module 10503 (navigateToSocialLayerStorefront)
+// Module 10505 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1100 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7821 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10504 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10506 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7823 */;
@@ -65,7 +65,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
             joinedAt = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else {
           if (1 === c3) {

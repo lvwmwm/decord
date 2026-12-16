@@ -1,19 +1,19 @@
-// Module ID: 16484
-// Function ID: 16485
+// Module ID: 16486
+// Function ID: 16487
 // Name: VoiceNotificationManager
-// Dependencies: [32, 17, 5161, 2172, 5180, 5891, 5162, 5174, 2138, 5515, 5252, 1390, 1071, 575, 11157, 11154, 14640, 10723, 5927, 1114, 16485, 15022, 2128, 2]
+// Dependencies: [32, 17, 5161, 2172, 5180, 5891, 5162, 5174, 2138, 5515, 5252, 1390, 1071, 575, 11159, 11156, 14642, 10725, 5927, 1114, 16487, 15024, 2128, 2]
 
-// Module 16484 (VoiceNotificationManager)
+// Module 16486 (VoiceNotificationManager)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import useChannelName from "useChannelName" /* 5927 */;
-import getChannelCopyForEmbeddedActivityDefault from "getChannelCopyForEmbeddedActivity" /* 10723 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11154 */;
-import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11157 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14640 */;
-import getChannelIcon from "getChannelIcon" /* 15022 */;
-import AndroidCallWifiLockExperiment from "AndroidCallWifiLockExperiment" /* 16485 */;
+import getChannelCopyForEmbeddedActivityDefault from "getChannelCopyForEmbeddedActivity" /* 10725 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11156 */;
+import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11159 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14642 */;
+import getChannelIcon from "getChannelIcon" /* 15024 */;
+import AndroidCallWifiLockExperiment from "AndroidCallWifiLockExperiment" /* 16487 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_native from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
@@ -77,7 +77,7 @@ class VoiceNotificationManager {
     let createAction;
     obj = Object.create(new.target.prototype);
     obj.voiceServiceHandlerId = 9000;
-    obj.state = { channelId: "String", connectionState: "data", selfMute: false, deafened: true, isPushToTalk: "/assets/.cache/intl/ZGVzaWdu", embeddedActivity: null, isStreaming: "dc41dd93aedb531e7d1f6a2c199b6819" };
+    obj.state = { channelId: "String", connectionState: "data", selfMute: false, deafened: 1, isPushToTalk: 0, embeddedActivity: 0, isStreaming: "dizzy_face" };
     obj.handleVoiceStateChange = handleVoiceStateChange;
     obj.handleMediaEngineStateChange = function handleMediaEngineStateChange() {
       const tmp = MediaEngineStore.isSelfMute() || MediaEngineStore.isSelfMutedTemporarily();
@@ -215,7 +215,7 @@ class VoiceNotificationManager {
             string2Result = string2(t2.wjcRFX);
           }
           items[1] = createAction2(channel, "ToggleDeafen", string2Result);
-          ServiceNotificationType = tmp24(11157).ServiceNotificationType;
+          ServiceNotificationType = tmp24(11159).ServiceNotificationType;
           createAction3 = obj.createAction;
           tmp24Result = AndroidCallWifiLockExperiment;
           intl3 = tmp24(1114).intl;
@@ -274,7 +274,7 @@ class VoiceNotificationManager {
 const prototype = VoiceNotificationManager.prototype;
 let obj = Object.create(VoiceNotificationManager.prototype);
 obj.voiceServiceHandlerId = 9000;
-obj.state = { channelId: "String", connectionState: "data", selfMute: false, deafened: true, isPushToTalk: "/assets/.cache/intl/ZGVzaWdu", embeddedActivity: null, isStreaming: "dc41dd93aedb531e7d1f6a2c199b6819" };
+obj.state = { channelId: "String", connectionState: "data", selfMute: false, deafened: 1, isPushToTalk: 0, embeddedActivity: 0, isStreaming: "dizzy_face" };
 obj.handleVoiceStateChange = handleVoiceStateChange;
 obj.handleMediaEngineStateChange = function handleMediaEngineStateChange() {
   const tmp = MediaEngineStore.isSelfMute() || MediaEngineStore.isSelfMutedTemporarily();
@@ -412,7 +412,7 @@ obj.handleUpdate = function handleUpdate(connectionState) {
         string2Result = string2(t2.wjcRFX);
       }
       items[1] = createAction2(channel, "ToggleDeafen", string2Result);
-      ServiceNotificationType = tmp24(11157).ServiceNotificationType;
+      ServiceNotificationType = tmp24(11159).ServiceNotificationType;
       createAction3 = obj.createAction;
       tmp24Result = AndroidCallWifiLockExperiment;
       intl3 = tmp24(1114).intl;

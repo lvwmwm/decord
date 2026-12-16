@@ -1,16 +1,16 @@
-// Module ID: 17080
-// Function ID: 17081
+// Module ID: 17083
+// Function ID: 17084
 // Name: SpendingLimitDisplay
-// Dependencies: [8419, 1392, 504, 16982, 6099, 6100, 1114, 2889, 2]
+// Dependencies: [8419, 1392, 504, 16985, 6099, 6100, 1114, 2889, 2]
 // Exports: useSpendingLimitDisplayState, useTeenSpendingLimit
 
-// Module 17080 (SpendingLimitDisplay)
+// Module 17083 (SpendingLimitDisplay)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import _modDef2889 from "module_2889" /* 2889 */;
 import PriceUtils from "PriceUtils" /* 6099 */;
 import utils_PriceUtils from "utils/PriceUtils" /* 6100 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16982 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16985 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
 import size from "module_2" /* 2 */;
 

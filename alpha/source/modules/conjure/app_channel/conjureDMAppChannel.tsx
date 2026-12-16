@@ -1,10 +1,10 @@
-// Module ID: 11014
-// Function ID: 11015
+// Module ID: 11016
+// Function ID: 11017
 // Name: conjureDMAppChannel
 // Dependencies: [2172, 5174, 1390, 1071, 504, 5696, 7738, 7978, 2]
 // Exports: isDMAppChannel, useDMAppChannelApplicationId
 
-// Module 11014 (conjureDMAppChannel)
+// Module 11016 (conjureDMAppChannel)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5696 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import GuildStore from "GuildStore" /* 5174 */;

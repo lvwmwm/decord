@@ -1,10 +1,10 @@
-// Module ID: 11168
-// Function ID: 11169
+// Module ID: 11170
+// Function ID: 11171
 // Name: autocompleter/AutocompleteUtils
-// Dependencies: [19, 17, 5165, 5241, 5252, 1390, 1071, 11169, 6801, 21, 5310, 575, 5927, 6820, 6174, 5365, 8331, 2]
+// Dependencies: [19, 17, 5165, 5241, 5252, 1390, 1071, 11171, 6801, 21, 5310, 575, 5927, 6820, 6174, 5365, 8331, 2]
 // Exports: findAutoInsertOnSpaceToken, findWordStart, getAutocompleteResultText, getItemLayout, getItemSeparator, getMentionTextWithUser, getPrefix, getQuery, isSingleLineRun, isSpaceJustTypedAtCaret, isUnbrokenRun, isWhitespaceSeparatingBoundary
 
-// Module 11168 (autocompleter/AutocompleteUtils)
+// Module 11170 (autocompleter/AutocompleteUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,7 +18,7 @@ import GuildChannelStore from "GuildChannelStore" /* 5241 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
 import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11169 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11171 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6801 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

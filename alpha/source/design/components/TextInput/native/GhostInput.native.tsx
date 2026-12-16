@@ -1,10 +1,10 @@
-// Module ID: 15637
-// Function ID: 15638
+// Module ID: 15639
+// Function ID: 15640
 // Name: GhostInput
 // Dependencies: [109, 19, 21, 5310, 5831, 575, 7060, 5372, 7048, 7041, 7063, 7388, 7042, 2]
 // Exports: GhostInput
 
-// Module 15637 (GhostInput)
+// Module 15639 (GhostInput)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5372 */;

@@ -1,9 +1,9 @@
-// Module ID: 10063
-// Function ID: 10064
+// Module ID: 10065
+// Function ID: 10066
 // Name: SlowmodeStore
-// Dependencies: [5162, 5242, 9124, 5157, 572, 1088, 504, 2]
+// Dependencies: [5162, 5242, 9126, 5157, 572, 1088, 504, 2]
 
-// Module 10063 (SlowmodeStore)
+// Module 10065 (SlowmodeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

@@ -1,9 +1,9 @@
-// Module ID: 17860
-// Function ID: 17861
+// Module ID: 17863
+// Function ID: 17864
 // Name: CacheActionsSetting
-// Dependencies: [5, 32, 19, 5885, 21, 5740, 6022, 6044, 1114, 504, 5138, 17861, 7779, 7722, 7018, 6927, 12584, 17865, 17862, 11061, 6772, 17866, 6051, 11960, 2]
+// Dependencies: [5, 32, 19, 5885, 21, 5740, 6022, 6044, 1114, 504, 5138, 17864, 7779, 7722, 7018, 6927, 12586, 17868, 17865, 11063, 6772, 17869, 6051, 11962, 2]
 
-// Module 17860 (CacheActionsSetting)
+// Module 17863 (CacheActionsSetting)
 import react from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
 import UserSettings from "UserSettings" /* 5138 */;
@@ -11,15 +11,15 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
 import BrowserManager from "BrowserManager" /* 6051 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17861 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 17862 */;
-import CacheActionCreators from "CacheActionCreators" /* 17865 */;
-import FileWarningIcon from "FileWarningIcon" /* 17866 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17864 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 17865 */;
+import CacheActionCreators from "CacheActionCreators" /* 17868 */;
+import FileWarningIcon from "FileWarningIcon" /* 17869 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -34,9 +34,9 @@ const TableRow4 = tmp(6927);
 const TableRowGroup2 = tmp(7018);
 const BottomSheetTitleHeader2 = tmp(7722);
 const ActionSheet2 = tmp(7779);
-const FileIcon = tmp(11061);
-const FileUpIcon = tmp(12584);
-const CacheActionsDiskUsageSectionDefault = tmp10(17861);
+const FileIcon = tmp(11063);
+const FileUpIcon = tmp(12586);
+const CacheActionsDiskUsageSectionDefault = tmp10(17864);
 function handleCacheActionPress(text) {
   const obj = ToastActionCreatorsDefault;
   const obj2 = { text, icon: CircleInformationIcon.CircleInformationIcon };

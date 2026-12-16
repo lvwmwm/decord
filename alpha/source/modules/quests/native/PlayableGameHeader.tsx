@@ -1,19 +1,19 @@
-// Module ID: 20041
-// Function ID: 20042
+// Module ID: 20046
+// Function ID: 20047
 // Name: PlayableGameHeader
-// Dependencies: [19, 17, 21, 5310, 575, 20042, 9633, 17239, 10527, 8178, 7011, 1114, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 20047, 9635, 17242, 10529, 8178, 7011, 1114, 2]
 // Exports: default
 
-// Module 20041 (PlayableGameHeader)
+// Module 20046 (PlayableGameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import XSmallIcon2 from "XSmallIcon" /* 7011 */;
 import IconButton2 from "IconButton" /* 8178 */;
-import _mod9633 from "module_9633" /* 9633 */;
-import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10527 */;
-import BountiesModalTimerDefault from "BountiesModalTimer" /* 17239 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20042 */;
+import _mod9635 from "module_9635" /* 9635 */;
+import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10529 */;
+import BountiesModalTimerDefault from "BountiesModalTimer" /* 17242 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20047 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -53,7 +53,7 @@ export default function PlayableGameHeader(playable) {
   const obj2 = { style: tmp.header, children: items1 };
   const obj3 = { style: tmp.info, children: items };
   const obj4 = { ref: timerRef, onLayout: onTimerLayout, collapsable: false, children: React3(BountiesModalTimerDefault, obj5) };
-  const obj = _mod9633;
+  const obj = _mod9635;
   const balance = obj.useFetchVirtualCurrencyBalance().balance;
   obj5 = { isCompleted: isClaimed, totalSeconds: playable.rewardTimerSeconds, remainingSeconds };
   items = [React3(View, obj4), React3(virtual_currency_BalanceWidgetPill.BalanceWidgetPill, { balance })];

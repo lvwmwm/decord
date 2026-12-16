@@ -1,12 +1,12 @@
-// Module ID: 15051
-// Function ID: 15052
+// Module ID: 15053
+// Function ID: 15054
 // Name: getApplicationFromMessage
-// Dependencies: [2149, 15048, 7849, 2]
+// Dependencies: [2149, 15050, 7849, 2]
 // Exports: getApplicationFromMessage
 
-// Module 15051 (getApplicationFromMessage)
+// Module 15053 (getApplicationFromMessage)
 import SpotifyConstants from "SpotifyConstants" /* 7849 */;
-import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 15048 */;
+import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 15050 */;
 import ApplicationRecord from "ApplicationRecord" /* 2149 */;
 import size from "module_2" /* 2 */;
 

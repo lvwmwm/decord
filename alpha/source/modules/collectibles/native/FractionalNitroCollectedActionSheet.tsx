@@ -1,18 +1,18 @@
-// Module ID: 14963
-// Function ID: 14964
+// Module ID: 14965
+// Function ID: 14966
 // Name: FractionalNitroCollectedActionSheet
-// Dependencies: [19, 17, 1071, 1392, 21, 5310, 575, 9619, 6027, 14964, 6120, 8470, 5317, 10373, 10374, 5831, 1114, 2196, 6019, 7723, 6112, 6936, 10542, 5845, 5740, 7728, 2]
+// Dependencies: [19, 17, 1071, 1392, 21, 5310, 575, 9621, 6027, 14966, 6120, 8470, 5317, 10375, 10376, 5831, 1114, 2196, 6019, 7723, 6112, 6936, 10544, 5845, 5740, 7728, 2]
 // Exports: default
 
-// Module 14963 (FractionalNitroCollectedActionSheet)
+// Module 14965 (FractionalNitroCollectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import shared from "shared" /* 5317 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9619 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14964 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9621 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14966 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
@@ -110,9 +110,9 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
       const tmp11 = FastImageDefault;
       const obj2 = shared;
       if (obj2.isThemeDark(closure_3)) {
-        tmp9Result = tmp9(10373);
+        tmp9Result = tmp9(10375);
       } else {
-        tmp9Result = tmp9(10374);
+        tmp9Result = tmp9(10376);
       }
       const obj3 = { source: tmp9Result };
       tmpResult = tmp(tmp11, obj3);
@@ -179,7 +179,7 @@ export default function FractionalNitroCollectedActionSheet(skuId) {
   const obj5 = { style: tmp.questionIconContainer, onPress: callback, children: tmp15(CircleQuestionIcon, obj6) };
   const PressableOpacity = tmp5(6936).PressableOpacity;
   obj6 = { style: tmp.questionIcon, color: tmp2(575).colors.WHITE };
-  CircleQuestionIcon = tmp5(10542).CircleQuestionIcon;
+  CircleQuestionIcon = tmp5(10544).CircleQuestionIcon;
   items2[1] = tmp15(PressableOpacity, obj5);
   const items3 = [tmp10(tmp11, obj4), , ];
   const obj7 = { style: tmp.body, children: tmp10Result };

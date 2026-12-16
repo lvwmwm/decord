@@ -1,9 +1,9 @@
-// Module ID: 10571
-// Function ID: 10572
+// Module ID: 10573
+// Function ID: 10574
 // Name: GPlayManager
-// Dependencies: [109, 5, 19, 17, 10338, 6092, 502, 2186, 6110, 10211, 6111, 1071, 6057, 1392, 21, 3, 8696, 572, 10210, 11, 1254, 10572, 2176, 6106, 5126, 6062, 1259, 5739, 1114, 10370, 2126, 5878, 10330, 2]
+// Dependencies: [109, 5, 19, 17, 10340, 6092, 502, 2186, 6110, 10213, 6111, 1071, 6057, 1392, 21, 3, 8696, 572, 10212, 11, 1254, 10574, 2176, 6106, 5126, 6062, 1259, 5739, 1114, 10372, 2126, 5878, 10332, 2]
 
-// Module 10571 (GPlayManager)
+// Module 10573 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,13 +11,13 @@ import PremiumConstants from "PremiumConstants" /* 1392 */;
 import PaymentConstants from "PaymentConstants" /* 6057 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6062 */;
 import ProductIds from "ProductIds" /* 8696 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10210 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10211 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10212 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10213 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 10338 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10340 */;
 import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6092 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SubscriptionStore from "SubscriptionStore" /* 2186 */;
@@ -127,7 +127,7 @@ let obj = function _handlePurchaseUpdated() {
                 closure_11 = undefined;
                 c6 = 1;
                 c7 = 1;
-                return { value: "format", done: true };
+                return { value: "format", done: 1 };
               }
               break;
             }

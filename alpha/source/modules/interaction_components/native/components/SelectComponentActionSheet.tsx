@@ -1,10 +1,10 @@
-// Module ID: 12560
-// Function ID: 12561
+// Module ID: 12562
+// Function ID: 12563
 // Name: SelectComponentActionSheet
-// Dependencies: [19, 17, 5162, 5214, 7724, 21, 5310, 575, 7722, 1114, 5845, 9315, 5371, 6927, 6946, 9379, 7423, 5319, 1635, 1501, 7013, 504, 5740, 7723, 7697, 2]
+// Dependencies: [19, 17, 5162, 5214, 7724, 21, 5310, 575, 7722, 1114, 5845, 9317, 5371, 6927, 6946, 9381, 7423, 5319, 1635, 1501, 7013, 504, 5740, 7723, 7697, 2]
 // Exports: default
 
-// Module 12560 (SelectComponentActionSheet)
+// Module 12562 (SelectComponentActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -129,7 +129,7 @@ function SelectionHeader(renderIcon) {
             }
       };
       tmp5Result3 = undefined;
-      const tmp13 = selectedOptions(9315);
+      const tmp13 = selectedOptions(9317);
       if (tmp2) {
         if (0 !== memo.length) {
           tmp5Result3 = tmp5(onQueryChange, {});
@@ -243,7 +243,7 @@ function SelectionOptionItem(item) {
   } else {
     tmp8Result2 = null;
     if (true === selected) {
-      tmp8Result2 = tmp8(tmp2(9379).CheckmarkSmallBoldIcon, { color: "text-brand" });
+      tmp8Result2 = tmp8(tmp2(9381).CheckmarkSmallBoldIcon, { color: "text-brand" });
     }
   }
   items1[1] = tmp8Result2;

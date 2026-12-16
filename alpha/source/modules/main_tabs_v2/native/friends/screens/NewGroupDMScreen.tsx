@@ -1,25 +1,25 @@
-// Module ID: 19868
-// Function ID: 19869
+// Module ID: 19873
+// Function ID: 19874
 // Name: NewGroupDMScreen
-// Dependencies: [32, 5, 19, 17, 5162, 15835, 5515, 1390, 9104, 1071, 21, 5310, 575, 8089, 9206, 8091, 12433, 5740, 504, 12309, 12313, 12308, 1259, 6022, 1114, 19867, 9166, 12314, 6021, 9183, 10829, 8060, 10804, 1189, 10688, 19800, 2]
+// Dependencies: [32, 5, 19, 17, 5162, 15837, 5515, 1390, 9106, 1071, 21, 5310, 575, 8089, 9208, 8091, 12435, 5740, 504, 12311, 12315, 12310, 1259, 6022, 1114, 19872, 9168, 12316, 6021, 9185, 10831, 8060, 10806, 1189, 10690, 19805, 2]
 // Exports: default
 
-// Module 19868 (NewGroupDMScreen)
+// Module 19873 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ToastUtils from "ToastUtils" /* 6021 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12314 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19867 */;
+import UserRowConstants from "UserRowConstants" /* 9106 */;
+import HeaderShared from "HeaderShared" /* 9168 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12316 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19872 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15835 */;
+import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15837 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
@@ -166,7 +166,7 @@ obj = function _handleInviteUsers() {
               value = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else {
             if (1 === c5) {

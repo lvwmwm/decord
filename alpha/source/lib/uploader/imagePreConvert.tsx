@@ -1,10 +1,10 @@
-// Module ID: 10066
-// Function ID: 10067
+// Module ID: 10068
+// Function ID: 10069
 // Name: imagePreConvert
 // Dependencies: [32, 5, 6640, 6686, 6694, 2126, 6671, 2]
 // Exports: itemNeedsImagePreConversion, maybePreConvertImageItem
 
-// Module 10066 (imagePreConvert)
+// Module 10068 (imagePreConvert)
 import asyncRequire from "asyncRequire" /* 2126 */;
 import UploadPlatform from "UploadPlatform" /* 6640 */;
 import imageFilename from "imageFilename" /* 6686 */;

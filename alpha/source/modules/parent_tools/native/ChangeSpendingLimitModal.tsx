@@ -1,10 +1,10 @@
-// Module ID: 17077
-// Function ID: 17078
+// Module ID: 17080
+// Function ID: 17081
 // Name: ChangeSpendingLimitModal
-// Dependencies: [5, 19, 17, 8420, 21, 5310, 575, 8176, 5831, 1114, 2889, 5878, 17078, 6022, 6021, 8120, 8122, 6772, 12495, 5845, 6099, 5830, 7040, 6162, 6955, 12292, 2]
+// Dependencies: [5, 19, 17, 8420, 21, 5310, 575, 8176, 5831, 1114, 2889, 5878, 17081, 6022, 6021, 8120, 8122, 6772, 12497, 5845, 6099, 5830, 7040, 6162, 6955, 12294, 2]
 // Exports: default
 
-// Module 17077 (ChangeSpendingLimitModal)
+// Module 17080 (ChangeSpendingLimitModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import NavigatorHeader from "NavigatorHeader" /* 6955 */;
@@ -218,7 +218,7 @@ function ChangeSpendingLimitScreen(teenId) {
     const obj15 = { children: closure_8(Stack, obj2) };
     items[1] = closure_8(Stack2, obj4);
     const items4 = [tmp18(ModalContent2, obj15), ];
-    const ModalFooter2 = tmp2(12495).ModalFooter;
+    const ModalFooter2 = tmp2(12497).ModalFooter;
     const ButtonGroup = tmp2(6162).ButtonGroup;
     const Button2 = tmp2(5845).Button;
     if (tmp8) {
@@ -251,7 +251,7 @@ function ChangeSpendingLimitScreen(teenId) {
     const ModalContent = tmp2(8122).ModalContent;
     items6 = [closure_7(ModalContent, obj23), ];
     const obj25 = { children: closure_7(Button, obj26) };
-    const ModalFooter = tmp2(12495).ModalFooter;
+    const ModalFooter = tmp2(12497).ModalFooter;
     obj26 = { variant: "tertiary", text: intl.string(require("intl").t["ETE/oC"]), onPress: obj(5878).pop };
     Button = tmp2(5845).Button;
     intl = tmp2(1114).intl;
@@ -300,7 +300,7 @@ export default function ChangeSpendingLimitModal(teenId) {
     return obj;
   }, items);
   let obj = { initialRouteName: "CHANGE_SPENDING_LIMIT", screens: memo, headerBackTitle: intl.string(teenId(1114).t["13/7kX"]) };
-  const Modal = teenId(12292).Modal;
+  const Modal = teenId(12294).Modal;
   intl = teenId(1114).intl;
   return closure_7(Modal, obj);
 };

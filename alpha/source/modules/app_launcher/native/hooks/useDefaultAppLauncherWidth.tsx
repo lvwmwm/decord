@@ -1,13 +1,13 @@
-// Module ID: 12372
-// Function ID: 12373
+// Module ID: 12374
+// Function ID: 12375
 // Name: useDefaultAppLauncherWidth
-// Dependencies: [7724, 1501, 12371, 2]
+// Dependencies: [7724, 1501, 12373, 2]
 // Exports: useDefaultAppLauncherWidth
 
-// Module 12372 (useDefaultAppLauncherWidth)
+// Module 12374 (useDefaultAppLauncherWidth)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12371 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12373 */;
 import size from "module_2" /* 2 */;
 
 const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;

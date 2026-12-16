@@ -1,10 +1,10 @@
-// Module ID: 15125
-// Function ID: 15126
+// Module ID: 15127
+// Function ID: 15128
 // Name: SortableAnnouncements
 // Dependencies: [551, 5317, 1114, 2266, 2]
 // Exports: announceDrop, announceMove, announceMoved, announcePickUp
 
-// Module 15125 (SortableAnnouncements)
+// Module 15127 (SortableAnnouncements)
 import debounceDefault from "debounce" /* 551 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef2266 from "module_2266" /* 2266 */;

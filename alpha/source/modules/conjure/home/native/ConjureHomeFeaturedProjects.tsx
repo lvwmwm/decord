@@ -1,89 +1,94 @@
-// Module ID: 19653
-// Function ID: 19654
+// Module ID: 19658
+// Function ID: 19659
 // Name: ConjureHomeFeaturedProjects
-// Dependencies: [19, 17, 21, 5310, 575, 19621, 17177, 19625, 5831, 6929, 1114, 4451, 12, 2]
+// Dependencies: [19, 17, 21, 575, 8181, 5310, 19626, 6995, 17180, 19630, 5831, 6929, 1114, 4451, 12, 2]
 
-// Module 19653 (ConjureHomeFeaturedProjects)
+// Module 19658 (ConjureHomeFeaturedProjects)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import Card_Card from "Card/Card" /* 6929 */;
-import LocalSvgDefault from "LocalSvg" /* 17177 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19621 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19625 */;
+import _modDef6995 from "module_6995" /* 6995 */;
+import inlineStyles2 from "inlineStyles" /* 8181 */;
+import LocalSvgDefault from "LocalSvg" /* 17180 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19626 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19630 */;
 import react from "react" /* 19 */;
-import Fragment from "Fragment" /* 21 */;
+import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
+const inlineStyles = inlineStyles2;
 let importDefault;
 
-let closure_4;
-let hasOwnProperty;
-let metroRequire;
-let obj2;
+let items;
+let items1;
 let obj3;
 let obj4;
 let obj5;
 let obj6;
-let size;
+let rect;
+let size3;
 let tmp2;
-let tmp7;
-const intl2 = tmp7(1114);
+let tmp8;
+const intl2 = tmp8(1114);
 const _modDef4451 = tmp2(4451);
 const View = react_native.View;
-({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
+let Fragment = Fragment_mod;
+const jsx = Fragment.jsx;
+const jsxs = Fragment.jsxs;
+Fragment = Fragment.Fragment;
+const PX_12 = nativeDefault.space.PX_12;
+const PX_40 = nativeDefault.space.PX_40;
+const PX_4 = nativeDefault.space.PX_4;
+const sum = PX_40 + 2 * PX_4;
+let size = { width: "100%", height: "100%", children: items1 };
+const Defs = inlineStyles2.Defs;
+const size1 = { id: "cover", x: "0", y: "0", width: "100%", height: "100%", children: items };
+const Mask = inlineStyles2.Mask;
+items = [jsx(inlineStyles2.Rect, { width: "100%", height: "100%", fill: "white" }), ];
+const Rect = inlineStyles2.Rect;
+items[1] = <Rect x={PX_12 - PX_4} y="100%" translateY={-sum / 2} width={sum} height={sum} rx={nativeDefault.radii.sm + PX_4} fill="black" />;
+items1 = [<Defs>{null}</Defs>, jsx(inlineStyles2.Rect, { width: "100%", height: "100%", mask: "url(#cover)" })];
+const maskElement = <inlineStyles width="100%" height="100%">{items1}</inlineStyles>;
 let createStyles = createStyles_mod;
-let obj = { grid: obj2, row: obj3, cell: { flex: 1 }, card: { flex: 1 }, thumbnail: obj4, backdrop: { position: "absolute", top: 0, left: 0 }, content: obj5, icon: size, body: obj6 };
-obj2 = { gap: nativeDefault.space.PX_12 };
+let obj2 = { grid: obj3, row: obj4, cell: { flex: 1 }, card: { flex: 1 }, thumbnail: { aspectRatio: 1.8962962962962964, overflow: "hidden", borderTopStartRadius: 15, borderTopEndRadius: 15 }, backdrop: rect, content: obj5, icon: size3, body: obj6 };
 createStyles = createStyles.createStyles;
-obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
-obj4 = { aspectRatio: 1.8962962962962964, overflow: "hidden", borderTopStartRadius: 15, borderTopEndRadius: 15, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
-obj5 = { gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12 };
-size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, borderRadius: nativeDefault.radii.sm, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
+obj3 = { gap: nativeDefault.space.PX_12 };
+obj4 = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
+rect = { position: "absolute", top: 0, left: 0, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
+obj5 = { gap: nativeDefault.space.PX_8, marginTop: -PX_40 / 2, paddingHorizontal: PX_12, paddingBottom: PX_12 };
+size3 = { width: PX_40, height: PX_40, borderRadius: nativeDefault.radii.sm, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj6 = { gap: nativeDefault.space.PX_4 };
-let closure_7 = createStyles(obj);
-let closure_8 = react.memo(function FeaturedProject(inspiration) {
+let closure_8 = createStyles(obj2);
+let closure_9 = react.memo(function FeaturedProject(inspiration) {
   let intl;
-  let items;
-  let items1;
-  let items2;
-  let items3;
   let obj10;
-  let obj5;
   inspiration = inspiration.inspiration;
   const onCopyPrompt = inspiration.onCopyPrompt;
-  const tmp = closure_7();
-  const obj = { children: items1 };
-  const obj2 = { style: tmp.thumbnail, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items };
-  size = { asset: conjureHomeInspirationArt.CONJURE_HOME_INSPIRATION_BACKDROP, width: "100%", height: "100%", preserveAspectRatio: "xMidYMid slice", style: tmp.backdrop };
-  const tmp4 = conjureHomeCategoryIconsDefault[inspiration.category];
-  const tmp6 = LocalSvgDefault;
-  items = [React3(tmp6, size), ];
-  const size1 = { asset: conjureHomeInspirationArtDefault[inspiration.id], width: "100%", height: "100%", preserveAspectRatio: "xMidYMid slice" };
-  const tmp8 = LocalSvgDefault;
-  items[1] = React3(tmp8, size1);
-  items1 = [hasOwnProperty(View, obj2), ];
-  const obj3 = { style: tmp.content, children: items2 };
-  const obj4 = { style: tmp.icon, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: React3(tmp4, obj5) };
-  obj5 = { size: "sm", color: nativeDefault.colors.ICON_STRONG };
-  items2 = [React3(View, obj4), ];
-  const obj6 = { style: tmp.body, children: items3 };
-  items3 = [, ];
-  const obj7 = { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: inspiration.name };
-  items3[0] = React3(Text_Text.Text, obj7);
-  const obj8 = { variant: "body-xs/normal", color: "text-subtle", lineClamp: 2, children: inspiration.shortPrompt };
-  items3[1] = React3(Text_Text.Text, obj8);
-  items2[1] = hasOwnProperty(View, obj6);
-  items1[1] = hasOwnProperty(View, obj3);
-  const tmp9 = hasOwnProperty(metroRequire, obj);
+  const tmp = closure_8();
+  conjureHomeCategoryIconsDefault[inspiration.category];
+  _modDef6995;
+  LocalSvgDefault;
+  const items = [<tmp7 asset={conjureHomeInspirationArt.CONJURE_HOME_INSPIRATION_BACKDROP} width="100%" height="100%" preserveAspectRatio="xMidYMid slice" style={tmp.backdrop} />, ];
+  LocalSvgDefault;
+  items[1] = <tmp9 asset={conjureHomeInspirationArtDefault[inspiration.id]} width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />;
+  const items1 = [<tmp5 style={tmp.thumbnail} maskElement={maskElement} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">{items}</tmp5>, ];
+  ({ size: "md", color: nativeDefault.colors.ICON_STRONG });
+  const items2 = [<View style={tmp.icon} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">{null}</View>, ];
+  const items3 = [, ];
+  items3[0] = jsx(Text_Text.Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: inspiration.name });
+  items3[1] = jsx(Text_Text.Text, { variant: "body-xs/normal", color: "text-subtle", lineClamp: 2, children: inspiration.shortPrompt });
+  items2[1] = <View style={tmp.body}>{items3}</View>;
+  items1[1] = <View style={tmp.content}>{items2}</View>;
+  const tmp10 = <>{items1}</>;
   const Card = Card_Card.Card;
-  const tmp5 = React3;
+  const tmp6 = jsx;
   if (null == onCopyPrompt) {
-    obj10 = { padding: "none", radius: 16, style: tmp.card, children: tmp9 };
-    const obj9 = { padding: "none", radius: 16, style: tmp.card, children: tmp9 };
+    obj10 = { padding: "none", radius: 16, style: tmp.card, children: tmp10 };
+    const obj9 = { padding: "none", radius: 16, style: tmp.card, children: tmp10 };
   } else {
     obj10 = {
       padding: "none",
@@ -94,49 +99,35 @@ let closure_8 = react.memo(function FeaturedProject(inspiration) {
         },
       accessibilityLabel: "" + inspiration.name + ", " + inspiration.shortPrompt,
       accessibilityHint: intl.string(_modDef4451["6CQjTy"]),
-      children: tmp9
+      children: tmp10
     };
     const _HermesInternal = HermesInternal;
     intl = intl2.intl;
   }
-  return tmp5(Card, obj10);
+  return tmp6(Card, obj10);
 });
 const memoResult = react.memo(function ConjureHomeFeaturedProjects(onCopyPrompt) {
-  let chunkResult;
   let row;
   onCopyPrompt = onCopyPrompt.onCopyPrompt;
   const inspirations = onCopyPrompt.inspirations;
-  let tmp = closure_7();
+  let tmp = closure_8();
   importDefault = tmp;
-  let obj = {
-    style: tmp.grid,
-    children: chunkResult.map((arr) => {
-      let cell;
-      let items;
-      let obj = { style: row.row, children: items };
-      items = [
-        arr.map((inspiration) => {
-          let obj2;
-          const obj = { style: cell.cell, children: closure_2_4(closure_2_8, obj2) };
-          obj2 = { inspiration, onCopyPrompt };
-          return closure_2_4(View, obj, inspiration.id);
-        }),
-
-      ];
-      let tmp4 = null;
-      const tmp = hasOwnProperty;
-      const tmp3 = row;
-      if (arr.length < 2) {
-        let obj2 = { style: tmp3.cell };
-        tmp4 = React3(tmp2, obj2);
-      }
-      items[1] = tmp4;
-      return tmp(View, obj, arr[0].id);
-    })
-  };
-  let obj2 = _modDef12;
-  chunkResult = obj2.chunk(inspirations, 2);
-  return closure_4(View, obj);
+  const obj2 = _modDef12;
+  const chunkResult = obj2.chunk(inspirations, 2);
+  return <View style={tmp.grid}>{chunkResult.map((arr) => {
+    let cell;
+    let items;
+    const obj = { style: row.row, children: items };
+    items = [arr.map((inspiration) => <View key={arg0.id} style={cell.cell}>{null}</View>), ];
+    let tmp4 = null;
+    const tmp = jsxs;
+    const tmp3 = row;
+    if (arr.length < 2) {
+      tmp4 = <tmp2 style={tmp3.cell} />;
+    }
+    items[1] = tmp4;
+    return tmp(View, obj, arr[0].id);
+  })}</View>;
 });
 size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/home/native/ConjureHomeFeaturedProjects.tsx");

@@ -1,17 +1,17 @@
-// Module ID: 17300
-// Function ID: 17301
+// Module ID: 17303
+// Function ID: 17304
 // Name: OrbsArcadeClaimRewardButton
-// Dependencies: [5, 19, 17280, 21, 6022, 1114, 504, 17281, 17286, 17301, 5845, 2]
+// Dependencies: [5, 19, 17283, 21, 6022, 1114, 504, 17284, 17289, 17304, 5845, 2]
 // Exports: default
 
-// Module 17300 (OrbsArcadeClaimRewardButton)
+// Module 17303 (OrbsArcadeClaimRewardButton)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17281 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17284 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17280 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17283 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, c4;

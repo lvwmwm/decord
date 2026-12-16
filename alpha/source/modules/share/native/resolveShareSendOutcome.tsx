@@ -1,11 +1,11 @@
-// Module ID: 15465
-// Function ID: 15466
+// Module ID: 15467
+// Function ID: 15468
 // Name: resolveShareSendOutcome
-// Dependencies: [9105, 2]
+// Dependencies: [9107, 2]
 // Exports: getShareUploadError, pairDestinationsWithChannels, resolveShareSendOutcome, withoutSentDestinations
 
-// Module 15465 (resolveShareSendOutcome)
-import formatResults from "formatResults" /* 9105 */;
+// Module 15467 (resolveShareSendOutcome)
+import formatResults from "formatResults" /* 9107 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -41,7 +41,7 @@ export function withoutSentDestinations(arr, arr2) {
     const _Set = Set;
     const self = this;
     const self2 = this;
-    set = new Set(arr2.map(set(9105).destinationKey));
+    set = new Set(arr2.map(set(9107).destinationKey));
     return arr.filter((item) => {
       const has = set.has;
       const obj = formatResults;

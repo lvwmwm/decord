@@ -1,10 +1,10 @@
-// Module ID: 9604
-// Function ID: 9605
+// Module ID: 9606
+// Function ID: 9607
 // Name: AnnouncementMarkup
 // Dependencies: [19, 21, 1382, 12, 5864, 6794, 2075, 8644, 8672, 1245, 5867, 2]
 // Exports: default
 
-// Module 9604 (AnnouncementMarkup)
+// Module 9606 (AnnouncementMarkup)
 import Fragment from "Fragment" /* 21 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import _modDef2075 from "module_2075" /* 2075 */;

@@ -1,20 +1,20 @@
-// Module ID: 13370
-// Function ID: 13371
+// Module ID: 13372
+// Function ID: 13373
 // Name: useChatInputFloatingBounce
-// Dependencies: [32, 19, 13117, 1660, 5857, 1713, 5842, 2]
+// Dependencies: [32, 19, 13119, 1660, 5857, 1713, 5842, 2]
 // Exports: default
 
-// Module 13370 (useChatInputFloatingBounce)
+// Module 13372 (useChatInputFloatingBounce)
 import _mod1660 from "module_1660" /* 1660 */;
 import _mod1713 from "module_1713" /* 1713 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChatInputConstants from "ChatInputConstants" /* 13117 */;
+import ChatInputConstants from "ChatInputConstants" /* 13119 */;
 import size from "module_2" /* 2 */;
 
-let set, set2, set3;
+let set, set2, set3, set4;
 
 let closure_4;
 let hasOwnProperty;
@@ -123,7 +123,7 @@ export default function useChatInputFloatingBounce(visible) {
       const obj3 = spring_spring;
       const withSpringResult = obj3.withSpring(1, React3, "respect-motion-settings");
       let withDelayResult1 = withSpringResult;
-      const set4 = sharedValue2.set;
+      set4 = sharedValue2.set;
       if (num > 0) {
         const obj4 = _mod1660;
         withDelayResult1 = obj4.withDelay(tmp40, withSpringResult);

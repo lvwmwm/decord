@@ -1,10 +1,10 @@
-// Module ID: 13876
-// Function ID: 13877
+// Module ID: 13878
+// Function ID: 13879
 // Name: useEaseInEaseOutLayoutAnimations
 // Dependencies: [32, 19, 5311, 1660, 504, 1382, 2]
 // Exports: default, useTriggeredLayoutTransition
 
-// Module 13876 (useEaseInEaseOutLayoutAnimations)
+// Module 13878 (useEaseInEaseOutLayoutAnimations)
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -12,7 +12,7 @@ import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import size from "module_2" /* 2 */;
 
-const f107418 = () => useReducedMotion.useReducedMotion;
+const f107450 = () => useReducedMotion.useReducedMotion;
 const Easing = _mod1660.Easing;
 let closure_5 = Easing.inOut(_mod1660.Easing.ease);
 const result = size.fileFinishedImporting("modules/animations/native/useEaseInEaseOutLayoutAnimations.tsx");
@@ -21,7 +21,7 @@ export default function useEaseInEaseOutLayoutAnimations() {
   let stateFromStores;
   const items = [AccessibilityStore];
   const obj = stateFromStores(504);
-  stateFromStores = obj.useStateFromStores(items, f107418);
+  stateFromStores = obj.useStateFromStores(items, f107450);
   const items1 = [stateFromStores];
   return react.useMemo(() => {
     let easingResult;
@@ -29,7 +29,7 @@ export default function useEaseInEaseOutLayoutAnimations() {
     let easingResult2;
     const obj = PlatformUtils;
     if (obj.isAndroid()) {
-      return { entering: "right", exiting: "unicodeVersion", layout: "guild_id" };
+      return { entering: "t", exiting: "unicodeVersion", layout: "LengthDelimited" };
     } else {
       const ReduceMotion = tmp(1660).ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
@@ -54,7 +54,7 @@ export function useTriggeredLayoutTransition() {
   let useReducedMotion;
   let obj = stateFromStores(504);
   const items = [AccessibilityStore];
-  stateFromStores = obj.useStateFromStores(items, f107418);
+  stateFromStores = obj.useStateFromStores(items, f107450);
   let obj2 = react;
   const items1 = [stateFromStores];
   const layout = react.useMemo(() => {
@@ -63,7 +63,7 @@ export function useTriggeredLayoutTransition() {
     let easingResult2;
     const obj = PlatformUtils;
     if (obj.isAndroid()) {
-      return { entering: "right", exiting: "unicodeVersion", layout: "guild_id" };
+      return { entering: "t", exiting: "unicodeVersion", layout: "LengthDelimited" };
     } else {
       const ReduceMotion = tmp(1660).ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;

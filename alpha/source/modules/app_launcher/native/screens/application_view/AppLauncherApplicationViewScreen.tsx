@@ -1,17 +1,17 @@
-// Module ID: 13257
-// Function ID: 13258
+// Module ID: 13259
+// Function ID: 13260
 // Name: AppLauncherApplicationViewScreen
-// Dependencies: [19, 17, 10048, 1506, 6800, 21, 5310, 12370, 13258, 12400, 1633, 13259, 7743, 1660, 13260, 2]
+// Dependencies: [19, 17, 10050, 1506, 6800, 21, 5310, 12372, 13260, 12402, 1633, 13261, 7743, 1660, 13262, 2]
 // Exports: default
 
-// Module 13257 (AppLauncherApplicationViewScreen)
+// Module 13259 (AppLauncherApplicationViewScreen)
 import Fragment from "Fragment" /* 21 */;
 import KeyboardTypes from "KeyboardTypes" /* 1633 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */;
-import AppLauncherContext from "AppLauncherContext" /* 12370 */;
+import AppLauncherContext from "AppLauncherContext" /* 12372 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10050 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

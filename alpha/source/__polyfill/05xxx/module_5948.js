@@ -9,7 +9,7 @@ import _mod1565 from "module_1565" /* 1565 */;
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f91772 = (arg0, arg1) => {
+const f91802 = (arg0, arg1) => {
   const NumberResult = Number(arg0);
   return NumberResult - Number(arg1);
 };
@@ -23,7 +23,7 @@ function keysSorter(arr) {
     if (typeof arr === "object") {
       const _Object = Object;
       const obj = keysSorter(Object.keys(arr));
-      const sorted1 = obj.sort(f91772);
+      const sorted1 = obj.sort(f91802);
       sorted = sorted1.map((item) => obj[item]);
     }
   }
@@ -131,11 +131,11 @@ export const parse = (str, arg1) => {
                     if (typeof keys === "object") {
                       const _Object2 = Object;
                       const obj4 = keysSorter(Object.keys(keys));
-                      const sorted2 = obj4.sort(f91772);
+                      const sorted2 = obj4.sort(f91802);
                       sorted1 = sorted2.map((item) => obj[item]);
                     }
                   }
-                  const sorted3 = sorted1.sort(f91772);
+                  const sorted3 = sorted1.sort(f91802);
                   sorted = sorted3.map((item) => obj[item]);
                 }
               }

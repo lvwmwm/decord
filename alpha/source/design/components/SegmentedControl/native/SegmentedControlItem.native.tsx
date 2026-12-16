@@ -1,10 +1,10 @@
-// Module ID: 9365
-// Function ID: 9366
+// Module ID: 9367
+// Function ID: 9368
 // Name: SegmentedControlItem
 // Dependencies: [19, 17, 21, 5310, 575, 8998, 1660, 5842, 1382, 1114, 5831, 2]
 // Exports: SegmentedControlItem
 
-// Module 9365 (SegmentedControlItem)
+// Module 9367 (SegmentedControlItem)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import _mod1660 from "module_1660" /* 1660 */;

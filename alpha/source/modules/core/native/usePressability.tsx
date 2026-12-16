@@ -1,9 +1,9 @@
-// Module ID: 18779
-// Function ID: 18780
+// Module ID: 18784
+// Function ID: 18785
 // Name: usePressability
 // Dependencies: [2, 301]
 
-// Module 18779 (usePressability)
+// Module 18784 (usePressability)
 import usePressabilityDefault from "usePressability" /* 301 */;
 import size from "module_2" /* 2 */;
 

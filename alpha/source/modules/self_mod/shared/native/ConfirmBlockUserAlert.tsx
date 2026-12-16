@@ -1,17 +1,17 @@
-// Module ID: 11850
-// Function ID: 11851
+// Module ID: 11852
+// Function ID: 11853
 // Name: ConfirmBlockUserAlert
-// Dependencies: [19, 17, 1390, 11810, 21, 5310, 575, 504, 11851, 5365, 8092, 8087, 8395, 5863, 5845, 1114, 5831, 2]
+// Dependencies: [19, 17, 1390, 11812, 21, 5310, 575, 504, 11853, 5365, 8092, 8087, 8395, 5863, 5845, 1114, 5831, 2]
 // Exports: default
 
-// Module 11850 (ConfirmBlockUserAlert)
+// Module 11852 (ConfirmBlockUserAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
 import ReportModals from "ReportModals" /* 8395 */;
-import Constants from "Constants" /* 11810 */;
+import Constants from "Constants" /* 11812 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;

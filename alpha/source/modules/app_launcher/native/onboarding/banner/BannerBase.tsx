@@ -1,13 +1,13 @@
-// Module ID: 13183
-// Function ID: 13184
+// Module ID: 13185
+// Function ID: 13186
 // Name: BannerBase
-// Dependencies: [32, 19, 17, 5311, 21, 575, 5310, 13169, 1660, 1501, 5307, 504, 5842, 5858, 6713, 13184, 5831, 2]
+// Dependencies: [32, 19, 17, 5311, 21, 575, 5310, 13171, 1660, 1501, 5307, 504, 5842, 5858, 6713, 13186, 5831, 2]
 // Exports: default
 
-// Module 13183 (BannerBase)
+// Module 13185 (BannerBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ApplicationsImage from "ApplicationsImage" /* 13169 */;
+import ApplicationsImage from "ApplicationsImage" /* 13171 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5311 */;

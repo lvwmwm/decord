@@ -1,14 +1,14 @@
-// Module ID: 9992
-// Function ID: 9993
+// Module ID: 9994
+// Function ID: 9995
 // Name: launchFrame
-// Dependencies: [32, 5, 5500, 5501, 5503, 7914, 7912, 9993, 572, 5508, 7915, 7902, 9995, 10000, 7921, 2]
+// Dependencies: [32, 5, 5500, 5501, 5503, 7914, 7912, 9995, 572, 5508, 7915, 7902, 9997, 10002, 7921, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 9992 (launchFrame)
+// Module 9994 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
 import leaveFrame from "leaveFrame" /* 7921 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9993 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9995 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5500 */;
@@ -95,7 +95,7 @@ let obj = function _launchFrame() {
               message = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -363,7 +363,7 @@ obj = function _refreshProxyTicket() {
               message = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {

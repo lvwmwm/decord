@@ -12,13 +12,13 @@ import _modDef3673 from "module_3673" /* 3673 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const f95359 = (fn) => fn();
-const f95360 = (item) => {
+const f95391 = (fn) => fn();
+const f95392 = (item) => {
   const obj = closure_1_1(closure_1_2[4]);
   return obj.unsubscribe(item, closure_1_9);
 };
 function notify() {
-  const item = set.forEach(f95359);
+  const item = set.forEach(f95391);
 }
 function handleForeground() {
   let tmp2 = 0 === c4;
@@ -34,11 +34,11 @@ function handleForeground() {
       clearTimeout(c5);
       c5 = null;
     }
-    const item = closure_7.forEach(f95360);
+    const item = closure_7.forEach(f95392);
     flag = true;
   }
   if (flag) {
-    const item1 = set.forEach(f95359);
+    const item1 = set.forEach(f95391);
   }
 }
 function isAgeVerificationRateLimited() {
@@ -55,7 +55,7 @@ function isAgeVerificationRateLimited() {
       clearTimeout(c5);
       c5 = null;
     }
-    const item = closure_7.forEach(f95360);
+    const item = closure_7.forEach(f95392);
     flag = true;
   }
   if (flag) {
@@ -102,7 +102,7 @@ export function setAgeVerificationRateLimited(c2) {
   let closure_5;
   let timeout;
   let tmp2;
-  const f95361 = () => {
+  const f95393 = () => {
     let timeout = null;
     let tmp2 = 0 === c4;
     if (!tmp2) {
@@ -117,11 +117,11 @@ export function setAgeVerificationRateLimited(c2) {
         clearTimeout(timeout);
         timeout = null;
       }
-      const item = closure_1_7.forEach(f95360);
+      const item = closure_1_7.forEach(f95392);
       flag = true;
     }
     if (flag) {
-      const item1 = set.forEach(f95359);
+      const item1 = set.forEach(f95391);
     } else if (0 !== c4) {
       if (null != timeout) {
         const _clearTimeout2 = clearTimeout;
@@ -130,7 +130,7 @@ export function setAgeVerificationRateLimited(c2) {
       const _setTimeout = setTimeout;
       const _Math = Math;
       const _Date2 = Date;
-      timeout = setTimeout(f95361, Math.max(0, c4 - Date.now()));
+      timeout = setTimeout(f95393, Math.max(0, c4 - Date.now()));
     }
   };
   const sum = Date.now() + 1000 * c2;
@@ -143,14 +143,14 @@ export function setAgeVerificationRateLimited(c2) {
     let _setTimeout = setTimeout;
     let _Math = Math;
     let _Date = Date;
-    timeout = setTimeout(f95361, Math.max(0, c4 - Date.now()));
+    timeout = setTimeout(f95393, Math.max(0, c4 - Date.now()));
     if (0 === tmp2) {
       let item = closure_7.forEach((item) => {
         const obj = DispatcherDefault;
         return obj.subscribe(item, handleForeground);
       });
     }
-    let item1 = set.forEach(f95359);
+    let item1 = set.forEach(f95391);
   }
 }
 export function clearAgeVerificationRateLimit() {
@@ -167,7 +167,7 @@ export function clearAgeVerificationRateLimit() {
       clearTimeout(c5);
       c5 = null;
     }
-    const item = closure_7.forEach(f95360);
+    const item = closure_7.forEach(f95392);
     flag = true;
   }
   if (flag) {
@@ -181,9 +181,9 @@ export function clearAgeVerificationRateLimit() {
     clearTimeout(c5);
     c5 = null;
   }
-  const item1 = closure_7.forEach(f95360);
+  const item1 = closure_7.forEach(f95392);
   if (tmp14) {
-    const item2 = set.forEach(f95359);
+    const item2 = set.forEach(f95391);
   }
 }
 export function useIsAgeVerificationRateLimited() {

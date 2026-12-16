@@ -1,14 +1,14 @@
-// Module ID: 13269
-// Function ID: 13270
+// Module ID: 13271
+// Function ID: 13272
 // Name: ShopIcon
-// Dependencies: [19, 21, 575, 6026, 13270, 2]
+// Dependencies: [19, 21, 575, 6026, 13272, 2]
 // Exports: ShopIcon
 
-// Module 13269 (ShopIcon)
+// Module 13271 (ShopIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 13270 */;
+import AssetRegistry from "AssetRegistry" /* 13272 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

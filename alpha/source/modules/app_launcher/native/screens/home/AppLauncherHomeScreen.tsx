@@ -1,10 +1,10 @@
-// Module ID: 13211
-// Function ID: 13212
+// Module ID: 13213
+// Function ID: 13214
 // Name: AppLauncherHomeScreen
-// Dependencies: [32, 19, 17, 5161, 10048, 5834, 13194, 5242, 13163, 1506, 1071, 5159, 21, 2160, 11049, 9189, 11057, 575, 13205, 5310, 5831, 1114, 13175, 12400, 6927, 13170, 1417, 13212, 13213, 13177, 504, 8388, 13214, 6027, 9245, 13215, 13182, 7396, 1635, 13216, 8998, 7490, 12370, 1501, 12371, 10047, 13218, 13217, 13219, 13220, 13222, 13223, 13171, 8386, 13224, 12, 5690, 7478, 13226, 13227, 5838, 1267, 5341, 5146, 13228, 13229, 13231, 7491, 13233, 1258, 13239, 13240, 13241, 13246, 13206, 13247, 13158, 13248, 13252, 12428, 10040, 13192, 12403, 13253, 13237, 13254, 1408, 13255, 13256, 2]
+// Dependencies: [32, 19, 17, 5161, 10050, 5834, 13196, 5242, 13165, 1506, 1071, 5159, 21, 2160, 11051, 9191, 11059, 575, 13207, 5310, 5831, 1114, 13177, 12402, 6927, 13172, 1417, 13214, 13215, 13179, 504, 8388, 13216, 6027, 9247, 13217, 13184, 7396, 1635, 13218, 8998, 7490, 12372, 1501, 12373, 10049, 13220, 13219, 13221, 13222, 13224, 13225, 13173, 8386, 13226, 12, 5690, 7478, 13228, 13229, 5838, 1267, 5341, 5146, 13230, 13231, 13233, 7491, 13235, 1258, 13241, 13242, 13243, 13248, 13208, 13249, 13160, 13250, 13254, 12430, 10042, 13194, 12405, 13255, 13239, 13256, 1408, 13257, 13258, 2]
 // Exports: default
 
-// Module 13211 (AppLauncherHomeScreen)
+// Module 13213 (AppLauncherHomeScreen)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -18,31 +18,31 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7396 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9189 */;
-import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10047 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11049 */;
-import AppLauncherContext from "AppLauncherContext" /* 12370 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12371 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12400 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13170 */;
-import FrecencySection from "FrecencySection" /* 13171 */;
-import EntityBorderAppIconDefault from "EntityBorderAppIcon" /* 13175 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13177 */;
-import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 13205 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13212 */;
-import HeroMedia from "HeroMedia" /* 13213 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13215 */;
-import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13217 */;
-import AppLauncherOnboardingActionCreators from "AppLauncherOnboardingActionCreators" /* 13228 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9191 */;
+import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10049 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11051 */;
+import AppLauncherContext from "AppLauncherContext" /* 12372 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12373 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12402 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13172 */;
+import FrecencySection from "FrecencySection" /* 13173 */;
+import EntityBorderAppIconDefault from "EntityBorderAppIcon" /* 13177 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13179 */;
+import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 13207 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13214 */;
+import HeroMedia from "HeroMedia" /* 13215 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13217 */;
+import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13219 */;
+import AppLauncherOnboardingActionCreators from "AppLauncherOnboardingActionCreators" /* 13230 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10050 */;
 import DevSettingsStore from "DevSettingsStore" /* 5834 */;
-import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 13194 */;
+import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 13196 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13163 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13165 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -119,18 +119,18 @@ class BaseAppRow {
     }
     let tmp5 = application;
     let FAKE_BUILT_IN_APP = application;
-    const getSectionName = application(12400).getSectionName;
-    application(12400);
+    const getSectionName = application(12402).getSectionName;
+    application(12402);
     if (application == null) {
-      FAKE_BUILT_IN_APP = tmp5(12400).FAKE_BUILT_IN_APP;
+      FAKE_BUILT_IN_APP = tmp5(12402).FAKE_BUILT_IN_APP;
     }
     const sectionName = getSectionName(FAKE_BUILT_IN_APP);
     if (!flag2) {
       let FAKE_BUILT_IN_APP2 = application;
-      const isPromotedApplication = tmp5(12400).isPromotedApplication;
-      tmp5(12400);
+      const isPromotedApplication = tmp5(12402).isPromotedApplication;
+      tmp5(12402);
       if (application == null) {
-        FAKE_BUILT_IN_APP2 = tmp5(12400).FAKE_BUILT_IN_APP;
+        FAKE_BUILT_IN_APP2 = tmp5(12402).FAKE_BUILT_IN_APP;
       }
       flag2 = isPromotedApplication(FAKE_BUILT_IN_APP2);
     }
@@ -140,7 +140,7 @@ class BaseAppRow {
       const getSectionDescription = AppLauncherUtils.getSectionDescription;
       AppLauncherUtils;
       if (application == null) {
-        FAKE_BUILT_IN_APP = tmp(12400).FAKE_BUILT_IN_APP;
+        FAKE_BUILT_IN_APP = tmp(12402).FAKE_BUILT_IN_APP;
       }
       const sectionDescription = getSectionDescription(FAKE_BUILT_IN_APP);
       let tmp5 = null;
@@ -152,7 +152,7 @@ class BaseAppRow {
         const result = renderMeasuredMessagePreviewMarkup(obj);
         const obj2 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, includeFontPadding: true, mentions: null, children: null };
         ({ mentions: obj3.mentions, content: obj3.children } = result);
-        tmp5 = closure_19(tmp(11057).MessagePreviewParagraph, obj2);
+        tmp5 = closure_19(tmp(11059).MessagePreviewParagraph, obj2);
       }
       return tmp5;
     }, items);
@@ -202,7 +202,7 @@ function ActivityRow(section) {
   let tmp6 = null != applicationIconSource;
   if (tmp6) {
     let obj2 = { iconSource: applicationIconSource };
-    tmp6 = closure_19(tmp(13175), obj2);
+    tmp6 = closure_19(tmp(13177), obj2);
   }
   const items = [section];
   const items1 = [section, onPress];
@@ -217,7 +217,7 @@ function ActivityRow(section) {
       const result = renderMeasuredMessagePreviewMarkup(obj2);
       const obj5 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, includeFontPadding: true, mentions: null, children: null };
       ({ mentions: obj3.mentions, content: obj3.children } = result);
-      tmp3 = closure_19(tmp(11057).MessagePreviewParagraph, obj5);
+      tmp3 = closure_19(tmp(11059).MessagePreviewParagraph, obj5);
     }
     return tmp3;
   }, items);
@@ -247,7 +247,7 @@ function ActivityItemTuple(arg0) {
   const items = [containerWidth];
   size = react.useMemo(() => {
     if (null == containerWidth) {
-      return { width: "AnalyticEvents", height: "String" };
+      return { width: "fileFinishedImporting", height: "AnalyticEvents" };
     } else {
       const tmp5 = roundToNearestPixelDefault(tmp / 2 - DEFAULT_CONTENT_PADDING - 6);
       size = { width: tmp5, height: roundToNearestPixelDefault(tmp5 / c22) };
@@ -284,7 +284,7 @@ function ActivityItem(context) {
   let onActivityItemSelected;
   let tmp19;
   let width;
-  const f105846 = () => {
+  const f105878 = () => {
     const items = [EmbeddedActivitiesStore.isLaunchingActivity(), ];
     let id1;
     const getLaunchState = EmbeddedActivitiesStore.getLaunchState;
@@ -325,8 +325,8 @@ function ActivityItem(context) {
   let items = [EmbeddedActivitiesStore];
   const tmp2Result = context(flag[30]);
   let isLaunching = null != tmp14;
-  const first1 = tmp5(tmp2Result.useStateFromStoresArray(items, f105846), 2)[0];
-  const tmp5Result = tmp5(tmp2Result.useStateFromStoresArray(items, f105846), 2);
+  const first1 = tmp5(tmp2Result.useStateFromStoresArray(items, f105878), 2)[0];
+  const tmp5Result = tmp5(tmp2Result.useStateFromStoresArray(items, f105878), 2);
   if (isLaunching) {
     isLaunching = tmp14.isLaunching;
   }
@@ -411,7 +411,7 @@ function RecommendationItemTuple(isLastTuple) {
   const items1 = [containerWidth, num];
   styles = react.useMemo(() => {
     if (null == containerWidth) {
-      return { width: "AnalyticEvents", height: "String" };
+      return { width: "fileFinishedImporting", height: "AnalyticEvents" };
     } else {
       const tmp6 = roundToNearestPixelDefault((tmp - 2 * DEFAULT_CONTENT_PADDING - 12 * (2 - 1)) / 2);
       size = { width: tmp6, height: roundToNearestPixelDefault(tmp6 / c22) };
@@ -486,7 +486,7 @@ function RecommendationItem(onPress) {
   }
   const tmp13 = "loading" === tmp9Result.state || null == tmp9Result.url;
   if (tmp12) {
-    tmp14 = closure_19(tmp8(13214), {});
+    tmp14 = closure_19(tmp8(13216), {});
   } else {
     tmp14 = null;
     if (!tmp13) {
@@ -505,7 +505,7 @@ function RecommendationItem(onPress) {
   const items1 = [tmp.activityImageContainer, ];
   let tmp19 = null != imageWidth;
   const obj8 = { style: tmp.activityItemContainer, onPress: callback, children: items3 };
-  const PressableScale = tmp2(9245).PressableScale;
+  const PressableScale = tmp2(9247).PressableScale;
   if (tmp19) {
     tmp19 = null != imageHeight;
   }
@@ -587,7 +587,7 @@ function getRecommendationItemsWithViewAll(arr, sectionName, section, arg3) {
     const tmp11 = _require;
     if (bound < arr.length) {
       let obj = {
-        type: tmp11(13217).AppLauncherHomeListItemType.VIEW_ALL,
+        type: tmp11(13219).AppLauncherHomeListItemType.VIEW_ALL,
         applications: arr.map((application) => application.application),
         promotedApplicationIds: reduce((add, showsPromoted) => {
               if (showsPromoted.showsPromoted) {
@@ -933,7 +933,7 @@ export default function AppLauncherHomeScreen(route) {
   }
   items13[1] = sections1;
   let memo5 = useMemo(() => {
-    const f146976 = (commands) => Object.keys(commands.commands).length > 0;
+    const f147050 = (commands) => Object.keys(commands.commands).length > 0;
     result = result.result;
     let sections;
     if (result != null) {
@@ -951,11 +951,11 @@ export default function AppLauncherHomeScreen(route) {
       sections1 = {};
     }
     const values = Object.values(sections);
-    let someResult = values.some(f146976);
+    let someResult = values.some(f147050);
     if (!someResult) {
       const _Object = Object;
       const values2 = Object.values(sections1);
-      someResult = values2.some(f146976);
+      someResult = values2.some(f147050);
     }
     return someResult;
   }, items13);

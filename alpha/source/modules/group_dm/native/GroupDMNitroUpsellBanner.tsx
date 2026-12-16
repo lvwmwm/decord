@@ -1,21 +1,21 @@
-// Module ID: 19800
-// Function ID: 19801
+// Module ID: 19805
+// Function ID: 19806
 // Name: GroupDMNitroUpsellBanner
-// Dependencies: [32, 19, 17, 5311, 12310, 21, 575, 5310, 1635, 19186, 5822, 1660, 671, 5842, 5858, 504, 12313, 12308, 12317, 19801, 5845, 1114, 8693, 5831, 2]
+// Dependencies: [32, 19, 17, 5311, 12312, 21, 575, 5310, 1635, 19191, 5822, 1660, 671, 5842, 5858, 504, 12315, 12310, 12319, 19806, 5845, 1114, 8693, 5831, 2]
 // Exports: default
 
-// Module 19800 (GroupDMNitroUpsellBanner)
+// Module 19805 (GroupDMNitroUpsellBanner)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl4 from "intl" /* 1114 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8693 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12308 */;
-import GroupDMConstants from "GroupDMConstants" /* 12310 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12313 */;
-import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12317 */;
-import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19801 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12310 */;
+import GroupDMConstants from "GroupDMConstants" /* 12312 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12315 */;
+import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12319 */;
+import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19806 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

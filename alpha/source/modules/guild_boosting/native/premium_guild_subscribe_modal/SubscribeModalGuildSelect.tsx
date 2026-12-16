@@ -1,7 +1,7 @@
 // Module ID: 6166
 // Function ID: 6167
 // Name: SubscribeModalGuildSelect
-// Dependencies: [32, 19, 17, 5174, 6167, 6165, 1071, 21, 5310, 575, 6173, 1507, 504, 6174, 7695, 13455, 1114, 6163, 6936, 6778, 1189, 2]
+// Dependencies: [32, 19, 17, 5174, 6167, 6165, 1071, 21, 5310, 575, 6173, 1507, 504, 6174, 7695, 13457, 1114, 6163, 6936, 6778, 1189, 2]
 // Exports: default
 
 // Module 6166 (SubscribeModalGuildSelect)
@@ -12,7 +12,7 @@ import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6163 */;
 import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6165 */;
 import LegacyTokens from "LegacyTokens" /* 6173 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6174 */;
-import SearchBarNavDefault from "SearchBarNav" /* 13455 */;
+import SearchBarNavDefault from "SearchBarNav" /* 13457 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;

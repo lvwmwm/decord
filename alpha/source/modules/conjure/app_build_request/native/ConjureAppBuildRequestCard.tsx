@@ -1,17 +1,17 @@
-// Module ID: 19586
-// Function ID: 19587
+// Module ID: 19591
+// Function ID: 19592
 // Name: ConjureAppBuildRequestCard
-// Dependencies: [32, 19, 17, 21, 5310, 575, 19422, 1114, 4451, 19229, 5831, 8178, 7011, 7018, 6927, 5740, 19587, 7525, 5830, 10963, 6901, 12633, 5845, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 19427, 1114, 4451, 19297, 5831, 8178, 7011, 7018, 6927, 5740, 19592, 7525, 5830, 10965, 6901, 12635, 5845, 2]
 // Exports: default
 
-// Module 19586 (ConjureAppBuildRequestCard)
+// Module 19591 (ConjureAppBuildRequestCard)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import AppsIcon2 from "AppsIcon" /* 6901 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10963 */;
-import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19422 */;
-import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19587 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10965 */;
+import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19427 */;
+import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19592 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

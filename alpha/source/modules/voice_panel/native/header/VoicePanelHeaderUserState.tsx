@@ -1,16 +1,16 @@
-// Module ID: 20275
-// Function ID: 20276
+// Module ID: 20280
+// Function ID: 20281
 // Name: VoicePanelHeaderUserState
-// Dependencies: [19, 5499, 21, 1660, 9245, 5310, 575, 20276, 20274, 9396, 6781, 11766, 504, 5857, 2]
+// Dependencies: [19, 5499, 21, 1660, 9247, 5310, 575, 20281, 20279, 9398, 6781, 11768, 504, 5857, 2]
 
-// Module 20275 (VoicePanelHeaderUserState)
+// Module 20280 (VoicePanelHeaderUserState)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 6781 */;
-import native from "native" /* 9245 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
-import useStableParticipant from "useStableParticipant" /* 20274 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20276 */;
+import native from "native" /* 9247 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11768 */;
+import useStableParticipant from "useStableParticipant" /* 20279 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20281 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
 import module_1660 from "module_1660" /* 1660 */;
@@ -45,21 +45,21 @@ function useVoicePanelHeaderUserStateIcons(participant, guildId, userIcons) {
     let tmp11 = require;
     if (nextResult.type === useVoicePanelCardUserStateIcons.VoicePanelCardUserStateIconType.USER_VIDEO_ICON) {
       let push = items.push;
-      let BackgroundBlurView = tmp11(9245).BackgroundBlurView;
+      let BackgroundBlurView = tmp11(9247).BackgroundBlurView;
       let obj3 = { style: tmp.floatingIcon, state: tmp9.videoIconState };
       let arr = push(<BackgroundBlurView key="video" blurTheme="dark" style={tmp.floatingIconWrapper}>{null}</BackgroundBlurView>);
     }
-    if (tmp9.type === tmp11(20276).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
+    if (tmp9.type === tmp11(20281).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
       let tmp35 = jsx;
       let push2 = items.push;
       let tmp36 = jsx;
       let items1 = [tmp.floatingIconWrapper, ];
       let leftMargin;
-      let BackgroundBlurView2 = tmp11(9245).BackgroundBlurView;
+      let BackgroundBlurView2 = tmp11(9247).BackgroundBlurView;
       if (tmp9.withLeftMargin) {
         leftMargin = tmp.leftMargin;
       }
-      let obj4 = { blurTheme: "dark", style: items1, children: tmp36(tmp11(9396).MuteDeafenIcon, obj5) };
+      let obj4 = { blurTheme: "dark", style: items1, children: tmp36(tmp11(9398).MuteDeafenIcon, obj5) };
       items1[1] = leftMargin;
       obj5 = { style: tmp.floatingIcon, state: tmp9.muteDeafenIconState };
       let push2Result = push2(tmp35(BackgroundBlurView2, obj4, "mute-deafen"));

@@ -1,10 +1,10 @@
-// Module ID: 9277
-// Function ID: 9278
+// Module ID: 9279
+// Function ID: 9280
 // Name: CreateChannelModal
-// Dependencies: [32, 19, 17, 5165, 5180, 5162, 5174, 5242, 5252, 1390, 1071, 8084, 21, 5310, 575, 6875, 6883, 6896, 6892, 6889, 6882, 6901, 6873, 6881, 6893, 6891, 6888, 6880, 6900, 1114, 5831, 2196, 5371, 6927, 7020, 8325, 1189, 7423, 504, 38, 5927, 6148, 9278, 9279, 1507, 9280, 9282, 5690, 6955, 9285, 7991, 9286, 12, 9288, 5830, 7040, 7018, 9290, 9297, 7782, 6890, 8175, 9301, 5918, 9310, 1267, 9324, 6789, 7439, 2]
+// Dependencies: [32, 19, 17, 5165, 5180, 5162, 5174, 5242, 5252, 1390, 1071, 8084, 21, 5310, 575, 6875, 6883, 6896, 6892, 6889, 6882, 6901, 6873, 6881, 6893, 6891, 6888, 6880, 6900, 1114, 5831, 2196, 5371, 6927, 7020, 8325, 1189, 7423, 504, 38, 5927, 6148, 9280, 9281, 1507, 9282, 9284, 5690, 6955, 9287, 7991, 9288, 12, 9290, 5830, 7040, 7018, 9292, 9299, 7782, 6890, 8175, 9303, 5918, 9312, 1267, 9326, 6789, 7439, 2]
 // Exports: default
 
-// Module 9277 (CreateChannelModal)
+// Module 9279 (CreateChannelModal)
 import nativeDefault from "native" /* 575 */;
 import intl16 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -33,8 +33,8 @@ import NavigatorHeader from "NavigatorHeader" /* 6955 */;
 import FormRadio from "FormRadio" /* 7020 */;
 import HeaderActionButton from "HeaderActionButton" /* 7991 */;
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8084 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9285 */;
-import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9288 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9287 */;
+import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9290 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;

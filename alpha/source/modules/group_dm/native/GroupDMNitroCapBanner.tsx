@@ -1,14 +1,14 @@
-// Module ID: 19801
-// Function ID: 19802
+// Module ID: 19806
+// Function ID: 19807
 // Name: GroupDMNitroCapBanner
-// Dependencies: [19, 17, 21, 5310, 575, 5822, 10496, 5858, 8840, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5822, 10498, 5858, 8840, 2]
 // Exports: default
 
-// Module 19801 (GroupDMNitroCapBanner)
+// Module 19806 (GroupDMNitroCapBanner)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5822 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 10496 */;
+import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 10498 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

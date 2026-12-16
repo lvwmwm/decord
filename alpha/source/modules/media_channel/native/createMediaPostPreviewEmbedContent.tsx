@@ -1,10 +1,10 @@
-// Module ID: 15064
-// Function ID: 15065
+// Module ID: 15066
+// Function ID: 15067
 // Name: createMediaPostPreviewEmbedContent
-// Dependencies: [17, 5834, 5162, 5174, 5342, 1390, 11919, 5921, 5875, 1114, 8547, 8549, 575, 5923, 5925, 15065, 8748, 5957, 5922, 2]
+// Dependencies: [17, 5834, 5162, 5174, 5342, 1390, 11921, 5921, 5875, 1114, 8547, 8549, 575, 5923, 5925, 15067, 8748, 5957, 5922, 2]
 // Exports: default
 
-// Module 15064 (createMediaPostPreviewEmbedContent)
+// Module 15066 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import LinkUtils from "LinkUtils" /* 5875 */;
@@ -16,7 +16,7 @@ import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8748 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11919 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11921 */;
 import react_native from "react-native" /* 17 */;
 import DevSettingsStore from "DevSettingsStore" /* 5834 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
@@ -110,7 +110,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
                 mediaPostEmbedCommonData.coverImage = tmpResult12.withMediaFormat(mediaPostEmbedCommonData.coverImage, "webp");
               }
               if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
-                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(15065)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
+                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(15067)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
                 const merged = Object.assign(mediaPostEmbedCommonData);
                 return obj5;
               } else {

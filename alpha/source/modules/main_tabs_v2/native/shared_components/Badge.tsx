@@ -1,9 +1,9 @@
-// Module ID: 9179
-// Function ID: 9180
+// Module ID: 9181
+// Function ID: 9182
 // Name: shared_components/Badge
 // Dependencies: [19, 17, 21, 5310, 575, 2]
 
-// Module 9179 (shared_components/Badge)
+// Module 9181 (shared_components/Badge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

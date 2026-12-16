@@ -1,10 +1,10 @@
-// Module ID: 12709
-// Function ID: 12710
+// Module ID: 12711
+// Function ID: 12712
 // Name: useSafetyHubAccountStanding
 // Dependencies: [8144, 504, 2]
 // Exports: useSafetyHubAccountStanding
 
-// Module 12709 (useSafetyHubAccountStanding)
+// Module 12711 (useSafetyHubAccountStanding)
 import get_initialized from "get initialized" /* 504 */;
 import SafetyHubStore from "SafetyHubStore" /* 8144 */;
 import size from "module_2" /* 2 */;

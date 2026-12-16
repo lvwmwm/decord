@@ -1,10 +1,10 @@
-// Module ID: 11342
-// Function ID: 11343
+// Module ID: 11344
+// Function ID: 11345
 // Name: executeCommand
-// Dependencies: [5, 6188, 11343, 2197, 5174, 5498, 8361, 1390, 8380, 1071, 5315, 8388, 572, 8351, 8386, 2124, 11344, 11346, 38, 11347, 5690, 7682, 8378, 10065, 5256, 1258, 10904, 8763, 6247, 6635, 8762, 11349, 7933, 11352, 6133, 6676, 6647, 6641, 1114, 11161, 2]
+// Dependencies: [5, 6188, 11345, 2197, 5174, 5498, 8361, 1390, 8380, 1071, 5315, 8388, 572, 8351, 8386, 2124, 11346, 11348, 38, 11349, 5690, 7682, 8378, 10067, 5256, 1258, 10906, 8763, 6247, 6635, 8762, 11351, 7933, 11354, 6133, 6676, 6647, 6641, 1114, 11163, 2]
 // Exports: default, retryCommandMessage
 
-// Module 11342 (executeCommand)
+// Module 11344 (executeCommand)
 import MessageConstants from "MessageConstants" /* 5315 */;
 import MessageQueue from "MessageQueue" /* 6635 */;
 import UploadUtils from "UploadUtils" /* 6641 */;
@@ -12,10 +12,10 @@ import FileUtils from "FileUtils" /* 6647 */;
 import UploadLimits from "UploadLimits" /* 6676 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
 import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8763 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11349 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11351 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmojiStore from "EmojiStore" /* 6188 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11343 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11345 */;
 import LocaleStore from "LocaleStore" /* 2197 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import ReadStateStore from "ReadStateStore" /* 5498 */;
@@ -142,7 +142,7 @@ let obj = function _executeCommand() {
               let closure_36;
               c15 = 1;
               c16 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else {
             if (1 === tmp4) {
@@ -808,7 +808,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce, attachments, maxSizeCallback, analytics_location: tmp2, sectionName: tmp3, source: tmp4 };
     nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      const obj2 = onMessageSuccess(10904);
+      const obj2 = onMessageSuccess(10906);
       nonce = obj2.createNonce();
     }
     const obj4 = { messageId: null, onCreate: null, onSuccess: null, onFailure: null, data: obj5 };

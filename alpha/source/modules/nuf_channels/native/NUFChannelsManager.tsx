@@ -1,9 +1,9 @@
-// Module ID: 9209
-// Function ID: 9210
+// Module ID: 9211
+// Function ID: 9212
 // Name: NUFChannelsManager
-// Dependencies: [5223, 5174, 5342, 1390, 1071, 5229, 1072, 510, 5365, 7690, 5482, 5481, 1408, 5740, 9210, 2126, 2]
+// Dependencies: [5223, 5174, 5342, 1390, 1071, 5229, 1072, 510, 5365, 7690, 5482, 5481, 1408, 5740, 9212, 2126, 2]
 
-// Module 9209 (NUFChannelsManager)
+// Module 9211 (NUFChannelsManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
@@ -99,7 +99,7 @@ class NUFChannelsManager extends AutomaticLifecycleManager {
             }
             if (isNewUserResult) {
               const obj3 = ActionSheetActionCreatorsDefault;
-              obj3.openLazy(asyncRequire(9210, tmp2.paths), "NUFChannelsActionSheet");
+              obj3.openLazy(asyncRequire(9212, tmp2.paths), "NUFChannelsActionSheet");
               const Storage2 = tmp(510).Storage;
               const result = Storage2.set(tmp14, true);
             }

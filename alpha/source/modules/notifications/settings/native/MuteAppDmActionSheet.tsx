@@ -1,10 +1,10 @@
-// Module ID: 13717
-// Function ID: 13718
+// Module ID: 13719
+// Function ID: 13720
 // Name: MuteAppDmActionSheet
-// Dependencies: [19, 17, 21, 5310, 575, 7723, 9346, 5831, 1114, 5845, 7691, 7686, 5740, 6022, 10989, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 7723, 9348, 5831, 1114, 5845, 7691, 7686, 5740, 6022, 10991, 2]
 // Exports: default
 
-// Module 13717 (MuteAppDmActionSheet)
+// Module 13719 (MuteAppDmActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7691 */;
-import BellSlashIcon from "BellSlashIcon" /* 10989 */;
+import BellSlashIcon from "BellSlashIcon" /* 10991 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -44,7 +44,7 @@ export default function MuteAppDMActionSheet(channel) {
   let obj = { startExpanded: true, children: closure_5(View, obj2) };
   obj2 = { style: tmp.content, children: items };
   let obj3 = { style: tmp.iconContainer, children: closure_4(View, obj4) };
-  obj4 = { style: tmp.iconBackground, "aria-hidden": true, children: closure_4(channel(9346).BellIcon, { size: "md", color: "interactive-text-default" }) };
+  obj4 = { style: tmp.iconBackground, "aria-hidden": true, children: closure_4(channel(9348).BellIcon, { size: "md", color: "interactive-text-default" }) };
   const BottomSheet = channel(7723).BottomSheet;
   items = [closure_4(View, obj3), , , , ];
   const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.headerText, children: intl.string(channel(1114).t.uAmAiL) };

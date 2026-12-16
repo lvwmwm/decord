@@ -1,21 +1,21 @@
-// Module ID: 9979
-// Function ID: 9980
+// Module ID: 9981
+// Function ID: 9982
 // Name: IosAttributionImpressionRegistry
-// Dependencies: [5, 9980, 3, 9977, 9981, 9982, 2]
+// Dependencies: [5, 9982, 3, 9979, 9983, 9984, 2]
 // Exports: endImpression, getStoreKitCredential, registerViewThroughImpression
 
-// Module 9979 (IosAttributionImpressionRegistry)
+// Module 9981 (IosAttributionImpressionRegistry)
 import LoggerDefault from "Logger" /* 3 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9977 */;
-import IosAttributionFramework from "IosAttributionFramework" /* 9980 */;
-import IosAttributionMetrics from "IosAttributionMetrics" /* 9981 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9979 */;
+import IosAttributionFramework from "IosAttributionFramework" /* 9982 */;
+import IosAttributionMetrics from "IosAttributionMetrics" /* 9983 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let impressionToken;
 
 let obj3;
-const f99565 = () => {
+const f99597 = () => {
 
 };
 function isCurrentImpression(arg0, arg1) {
@@ -31,7 +31,7 @@ function endImpressionToken(arg0) {
   if (null != arg0) {
     obj = IosAttributionNativeModule;
     const endImpressionResult = obj.endImpression(arg0);
-    endImpressionResult.catch(f99565);
+    endImpressionResult.catch(f99597);
   }
 }
 let obj = function _startNativeImpression() {
@@ -94,7 +94,7 @@ let obj = function _startNativeImpression() {
               token = undefined;
               signAbort = 1;
               c4 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === signAbort) {
             if (arg0 === 1) {
@@ -314,7 +314,7 @@ obj = function _getStoreKitCredential() {
               impressionToken = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -412,7 +412,7 @@ export function endImpression(arg0) {
     if (null != token) {
       const obj2 = IosAttributionNativeModule;
       const endImpressionResult = obj2.endImpression(token);
-      endImpressionResult.catch(f99565);
+      endImpressionResult.catch(f99597);
     }
   }
 }

@@ -1,17 +1,17 @@
-// Module ID: 15130
-// Function ID: 15131
+// Module ID: 15132
+// Function ID: 15133
 // Name: UserProfileWidgetGameReorderGrid
-// Dependencies: [19, 17, 21, 5310, 1114, 15102, 1660, 15120, 5857, 6766, 7094, 7415, 15121, 2]
+// Dependencies: [19, 17, 21, 5310, 1114, 15104, 1660, 15122, 5857, 6766, 7094, 7415, 15123, 2]
 // Exports: default
 
-// Module 15130 (UserProfileWidgetGameReorderGrid)
+// Module 15132 (UserProfileWidgetGameReorderGrid)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import timingPresets from "timingPresets" /* 6766 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15102 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15104 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -406,8 +406,8 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
       const result = sharedValue.set(gameIds);
     }
   }, items);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15121)(scrollRef));
-  columns(15121)(scrollRef);
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15123)(scrollRef));
+  columns(15123)(scrollRef);
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

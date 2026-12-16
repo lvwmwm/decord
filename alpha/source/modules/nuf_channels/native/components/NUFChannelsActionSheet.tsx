@@ -1,14 +1,14 @@
-// Module ID: 9210
-// Function ID: 9211
+// Module ID: 9212
+// Function ID: 9213
 // Name: NUFChannelsActionSheet
-// Dependencies: [19, 5159, 21, 5740, 7723, 9211, 9212, 1114, 2]
+// Dependencies: [19, 5159, 21, 5740, 7723, 9213, 9214, 1114, 2]
 // Exports: default
 
-// Module 9210 (NUFChannelsActionSheet)
+// Module 9212 (NUFChannelsActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import NUFTemplateV2Default from "NUFTemplateV2" /* 9211 */;
+import NUFTemplateV2Default from "NUFTemplateV2" /* 9213 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

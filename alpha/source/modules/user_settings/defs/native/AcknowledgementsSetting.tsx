@@ -1,14 +1,14 @@
-// Module ID: 17831
-// Function ID: 17832
+// Module ID: 17834
+// Function ID: 17835
 // Name: AcknowledgementsSetting
-// Dependencies: [1071, 6019, 11960, 1114, 6044, 2]
+// Dependencies: [1071, 6019, 11962, 1114, 6044, 2]
 
-// Module 17831 (AcknowledgementsSetting)
+// Module 17834 (AcknowledgementsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
-import SettingBuilders from "SettingBuilders" /* 11960 */;
+import SettingBuilders from "SettingBuilders" /* 11962 */;
 import size from "module_2" /* 2 */;
 
 const MarketingURLs = Constants.MarketingURLs;

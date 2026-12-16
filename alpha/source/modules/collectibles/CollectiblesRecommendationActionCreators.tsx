@@ -1,10 +1,10 @@
-// Module ID: 16680
-// Function ID: 16681
+// Module ID: 16682
+// Function ID: 16683
 // Name: CollectiblesRecommendationActionCreators
 // Dependencies: [5, 1071, 572, 1288, 5984, 8478, 2]
 // Exports: maybeFetchCollectiblesRecommendations
 
-// Module 16680 (CollectiblesRecommendationActionCreators)
+// Module 16682 (CollectiblesRecommendationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1288 */;

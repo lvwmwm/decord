@@ -1,9 +1,9 @@
-// Module ID: 10376
-// Function ID: 10377
+// Module ID: 10378
+// Function ID: 10379
 // Name: ShineAnimation
-// Dependencies: [19, 17, 21, 5310, 575, 1660, 5857, 671, 10234, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 1660, 5857, 671, 10236, 2]
 
-// Module 10376 (ShineAnimation)
+// Module 10378 (ShineAnimation)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1660 from "module_1660" /* 1660 */;
@@ -139,7 +139,7 @@ const memoResult = react.memo(function ShineAnimation(arg0) {
   const obj4 = { style: tmp.shine, children: closure_5(closure_4, obj5) };
   obj5 = { style: tmp.shineInner };
   items6[1] = closure_5(closure_4, obj4);
-  items7 = [closure_6(closure_4, obj3), closure_5(tmp2(10234).PremiumImage, { image })];
+  items7 = [closure_6(closure_4, obj3), closure_5(tmp2(10236).PremiumImage, { image })];
   return closure_6(View, obj2);
 });
 size = size_mod;

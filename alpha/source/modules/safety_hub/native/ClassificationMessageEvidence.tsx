@@ -1,10 +1,10 @@
-// Module ID: 12717
-// Function ID: 12718
+// Module ID: 12719
+// Function ID: 12720
 // Name: ClassificationMessageEvidence
-// Dependencies: [32, 19, 17, 1194, 1390, 8144, 8118, 1071, 21, 8491, 5310, 504, 5317, 12718, 12719, 8117, 5923, 8990, 9030, 12356, 10137, 6240, 11, 2]
+// Dependencies: [32, 19, 17, 1194, 1390, 8144, 8118, 1071, 21, 8491, 5310, 504, 5317, 12720, 12721, 8117, 5923, 8990, 9030, 12358, 10139, 6240, 11, 2]
 // Exports: default
 
-// Module 12717 (ClassificationMessageEvidence)
+// Module 12719 (ClassificationMessageEvidence)
 import Constants from "Constants" /* 1071 */;
 import RowGeneratorDefault from "RowGenerator" /* 8491 */;
 import openMediaModal from "openMediaModal" /* 8990 */;
@@ -85,10 +85,10 @@ export default function ClassificationEvidence(flaggedContent) {
     const obj = ref(closure_2[12]);
     return obj.isThemeLight(id.theme);
   })) {
-    assetSource = resolveAssetSource(tmp12(12718));
+    assetSource = resolveAssetSource(tmp12(12720));
     tmp14 = tmp12;
   } else {
-    assetSource = resolveAssetSource(tmp12(12719));
+    assetSource = resolveAssetSource(tmp12(12721));
     tmp14 = tmp12;
   }
   const first2 = flaggedContent[0];
@@ -273,9 +273,9 @@ export default function ClassificationEvidence(flaggedContent) {
       obj10 = obj4;
     } else {
       const obj6 = { ref, onTapImage: callback, inverted: false };
-      const items9 = [closure_18(tmp14(12356), obj6), ];
+      const items9 = [closure_18(tmp14(12358), obj6), ];
       const obj7 = { rowGenerator, message: createMessageRecord(obj8), modifyRow: callback1, pointerEvents: "none" };
-      const tmp14Result = tmp14(10137);
+      const tmp14Result = tmp14(10139);
       const _Date = Date;
       obj8 = { id: first2.id, timestamp: date.toUTCString(), channel_id: "1", type: MessageTypes.DEFAULT, author: tmp27, content: first2.content, attachments: memo };
       createMessageRecord = tmp2(6240).createMessageRecord;

@@ -1,10 +1,10 @@
-// Module ID: 20890
-// Function ID: 20891
+// Module ID: 20895
+// Function ID: 20896
 // Name: useIntegrationBot
 // Dependencies: [19, 1409, 5223, 5217, 504, 6705, 1083, 7888, 2]
 // Exports: default
 
-// Module 20890 (useIntegrationBot)
+// Module 20895 (useIntegrationBot)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import permissions2 from "permissions" /* 7888 */;

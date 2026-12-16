@@ -1,15 +1,15 @@
-// Module ID: 9542
-// Function ID: 9543
+// Module ID: 9544
+// Function ID: 9545
 // Name: GameProfileReviewUtils
-// Dependencies: [1114, 9490, 9543, 2169, 9495, 2]
+// Dependencies: [1114, 9492, 9545, 2169, 9497, 2]
 // Exports: canShowOpenCriticReview, getMobileStoreReviews, getSteamReviewScoreDescriptionColor, getSteamReviewScoreDescriptionIntl
 
-// Module 9542 (GameProfileReviewUtils)
+// Module 9544 (GameProfileReviewUtils)
 import intl11 from "intl" /* 1114 */;
 import GameDetectionTypes from "GameDetectionTypes" /* 2169 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9495 */;
-import GameProfileMobileStoreLinkUtils from "GameProfileMobileStoreLinkUtils" /* 9543 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9492 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9497 */;
+import GameProfileMobileStoreLinkUtils from "GameProfileMobileStoreLinkUtils" /* 9545 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

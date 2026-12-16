@@ -1,9 +1,9 @@
-// Module ID: 9321
-// Function ID: 9322
+// Module ID: 9323
+// Function ID: 9324
 // Dependencies: [1071, 5370, 2]
 // Exports: getIllustrationSource, useIllustrationSource
 
-// Module 9321
+// Module 9323
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5370 */;
 import size from "module_2" /* 2 */;

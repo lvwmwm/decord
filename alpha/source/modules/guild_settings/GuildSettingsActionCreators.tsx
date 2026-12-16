@@ -1,9 +1,9 @@
-// Module ID: 9328
-// Function ID: 9329
+// Module ID: 9330
+// Function ID: 9331
 // Name: GuildSettingsActionCreators
-// Dependencies: [5, 5216, 5243, 502, 5223, 5174, 9329, 1071, 3, 572, 1288, 8108, 9335, 6684, 7427, 5983, 1267, 5318, 1114, 1100, 6735, 2]
+// Dependencies: [5, 5216, 5243, 502, 5223, 5174, 9331, 1071, 3, 572, 1288, 8108, 9337, 6684, 7427, 5983, 1267, 5318, 1114, 1100, 6735, 2]
 
-// Module 9328 (GuildSettingsActionCreators)
+// Module 9330 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
@@ -16,7 +16,7 @@ import LurkingStore from "LurkingStore" /* 5243 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import GuildStore from "GuildStore" /* 5174 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

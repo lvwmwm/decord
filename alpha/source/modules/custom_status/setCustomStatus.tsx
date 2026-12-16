@@ -1,16 +1,16 @@
-// Module ID: 14915
-// Function ID: 14916
+// Module ID: 14917
+// Function ID: 14918
 // Name: setCustomStatus
-// Dependencies: [14912, 1071, 5138, 2176, 14916, 1259, 2]
+// Dependencies: [14914, 1071, 5138, 2176, 14918, 1259, 2]
 // Exports: default
 
-// Module 14915 (setCustomStatus)
+// Module 14917 (setCustomStatus)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef2176 from "module_2176" /* 2176 */;
 import UserSettings from "UserSettings" /* 5138 */;
-import Constants2 from "Constants" /* 14912 */;
-import getClearAfterDurationDefault from "getClearAfterDuration" /* 14916 */;
+import Constants2 from "Constants" /* 14914 */;
+import getClearAfterDurationDefault from "getClearAfterDuration" /* 14918 */;
 import size from "module_2" /* 2 */;
 
 const ClearAfterValues = Constants2.ClearAfterValues;

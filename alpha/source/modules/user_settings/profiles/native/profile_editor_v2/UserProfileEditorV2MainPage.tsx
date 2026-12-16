@@ -1,22 +1,22 @@
-// Module ID: 16725
-// Function ID: 16726
+// Module ID: 16728
+// Function ID: 16729
 // Name: UserProfileEditorV2MainPage
-// Dependencies: [19, 17, 10524, 8792, 7923, 5223, 5174, 1390, 1081, 1071, 21, 5310, 575, 7423, 11607, 8794, 16726, 16672, 16727, 1114, 8796, 16728, 16733, 504, 15532, 2181, 5365, 16739, 8885, 2]
+// Dependencies: [19, 17, 10526, 8792, 7923, 5223, 5174, 1390, 1081, 1071, 21, 5310, 575, 7423, 11609, 8794, 16729, 16674, 16730, 1114, 8796, 16731, 16736, 504, 15534, 2181, 5365, 16742, 8885, 2]
 // Exports: default
 
-// Module 16725 (UserProfileEditorV2MainPage)
+// Module 16728 (UserProfileEditorV2MainPage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8796 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11607 */;
-import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 16672 */;
-import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 16726 */;
-import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 16727 */;
-import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 16728 */;
-import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 16733 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11609 */;
+import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 16674 */;
+import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 16729 */;
+import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 16730 */;
+import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 16731 */;
+import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 16736 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10524 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10526 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
 import UserProfileStore from "UserProfileStore" /* 7923 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
@@ -280,7 +280,7 @@ function GuildProfileFields(user) {
   const items1 = [UserProfileStore];
   const obj3 = user(504);
   const stateFromStores1 = obj3.useStateFromStores(items1, () => UserProfileStore.getGuildMemberProfile(user.id, id));
-  const obj4 = user(15532);
+  const obj4 = user(15534);
   const canEditNickname = obj4.useGuildActionSheetPermissions(guild).canEditNickname;
   const obj6 = { style: tmp.fields, children: items2 };
   const obj5 = id(2181);
@@ -300,7 +300,7 @@ function GuildProfileFields(user) {
     maxLength,
     disabled: tmp15
   };
-  const tmp13 = id(16727);
+  const tmp13 = id(16730);
   intl = user(1114).intl;
   const nick = errors.nick;
   first = undefined;
@@ -337,7 +337,7 @@ function GuildProfileFields(user) {
     autoCorrect: false,
     disabled
   };
-  const tmp8Result3 = id(16727);
+  const tmp8Result3 = id(16730);
   intl2 = tmp2(1114).intl;
   const pronouns = errors.pronouns;
   first1 = undefined;
@@ -383,7 +383,7 @@ function GuildProfileFields(user) {
       numberOfLines: 5,
       disabled
     };
-    const tmp8Result4 = id(16727);
+    const tmp8Result4 = id(16730);
     intl4 = tmp2(1114).intl;
     const bio = errors.bio;
     first2 = undefined;
@@ -459,7 +459,7 @@ export default function UserProfileEditorV2MainPage(arg0) {
   const items6 = [stateFromStores1];
   const obj4 = require("get initialized");
   const stateFromStores3 = obj4.useStateFromStores(items5, () => UserProfileSettingsStore.getPendingChanges(stateFromStores1), items6);
-  const tmp6 = stateFromStores1(16739)(stateFromStores1);
+  const tmp6 = stateFromStores1(16742)(stateFromStores1);
   stateFromStores1(8885);
   if (stateFromStores != null) {
     const id = stateFromStores.id;

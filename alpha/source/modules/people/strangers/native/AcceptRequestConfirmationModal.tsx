@@ -1,10 +1,10 @@
-// Module ID: 10707
-// Function ID: 10708
+// Module ID: 10709
+// Function ID: 10710
 // Name: AcceptRequestConfirmationModal
 // Dependencies: [19, 17, 21, 5310, 575, 5863, 1114, 5738, 5831, 2]
 // Exports: default
 
-// Module 10707 (AcceptRequestConfirmationModal)
+// Module 10709 (AcceptRequestConfirmationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;

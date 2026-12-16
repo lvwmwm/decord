@@ -1,9 +1,9 @@
-// Module ID: 13110
-// Function ID: 13111
+// Module ID: 13112
+// Function ID: 13113
 // Name: NavigationTTIDefinition
 // Dependencies: [1267, 1351, 2]
 
-// Module 13110 (NavigationTTIDefinition)
+// Module 13112 (NavigationTTIDefinition)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import AnalyticsSchema from "AnalyticsSchema" /* 1351 */;
 import size from "module_2" /* 2 */;

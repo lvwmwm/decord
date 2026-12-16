@@ -543,7 +543,7 @@ let items = [
                   }
                   c4 = 1;
                   c5 = 1;
-                  return { value: "format", done: true };
+                  return { value: "format", done: 1 };
                 }
               } else if (arg0 === 1) {
                 c5 = 3;

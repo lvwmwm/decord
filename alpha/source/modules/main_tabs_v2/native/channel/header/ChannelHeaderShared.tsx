@@ -1,10 +1,10 @@
-// Module ID: 11894
-// Function ID: 11895
+// Module ID: 11896
+// Function ID: 11897
 // Name: ChannelHeaderShared
-// Dependencies: [32, 19, 17, 5252, 1390, 21, 5310, 575, 6936, 1382, 10547, 5831, 1189, 11895, 10135, 5822, 6825, 11896, 1114, 5927, 6027, 1417, 10966, 9378, 2]
+// Dependencies: [32, 19, 17, 5252, 1390, 21, 5310, 575, 6936, 1382, 10549, 5831, 1189, 11897, 10137, 5822, 6825, 11898, 1114, 5927, 6027, 1417, 10968, 9380, 2]
 // Exports: renderAppSubTitle, renderChannelIcon, renderChannelIconRaw, renderChannelTitle, renderEmptyIcon, renderGroupDMIcon, renderMemberCountText, renderParentChannelSubTitle, renderTitleWrapper, renderUserAvatar
 
-// Module 11894 (ChannelHeaderShared)
+// Module 11896 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -16,12 +16,12 @@ import useChannelName from "useChannelName" /* 5927 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
 import Pressables from "Pressables" /* 6936 */;
-import BotTagDefault from "BotTag" /* 9378 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10135 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10547 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10966 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11895 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11896 */;
+import BotTagDefault from "BotTag" /* 9380 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10549 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10968 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11897 */;
+import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11898 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

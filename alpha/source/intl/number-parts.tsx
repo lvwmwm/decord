@@ -1,9 +1,9 @@
-// Module ID: 11345
-// Function ID: 11346
+// Module ID: 11347
+// Function ID: 11348
 // Name: numberParts
 // Dependencies: [2]
 
-// Module 11345 (numberParts)
+// Module 11347 (numberParts)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("intl/number-parts.tsx");

@@ -1,20 +1,20 @@
-// Module ID: 19707
-// Function ID: 19708
+// Module ID: 19712
+// Function ID: 19713
 // Name: ChannelDetails
-// Dependencies: [19, 17, 12043, 5162, 9186, 10762, 21, 575, 5310, 504, 12027, 19708, 7737, 7764, 1507, 13531, 5814, 7396, 1635, 1382, 5267, 9836, 12059, 12028, 1660, 5857, 6766, 5842, 12072, 5896, 7094, 19709, 19719, 19840, 19842, 19843, 19844, 19845, 5782, 2]
+// Dependencies: [19, 17, 12045, 5162, 9188, 10764, 21, 575, 5310, 504, 12029, 19713, 7737, 7764, 1507, 13533, 5814, 7396, 1635, 1382, 5267, 9838, 12061, 12030, 1660, 5857, 6766, 5842, 12074, 5896, 7094, 19714, 19724, 19845, 19847, 19848, 19849, 19850, 5782, 2]
 
-// Module 19707 (ChannelDetails)
+// Module 19712 (ChannelDetails)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12028 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12059 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12072 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12030 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12061 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12074 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SearchQueryStore from "SearchQueryStore" /* 12043 */;
+import SearchQueryStore from "SearchQueryStore" /* 12045 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9186 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10762 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9188 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10764 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

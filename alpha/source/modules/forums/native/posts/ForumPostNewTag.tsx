@@ -1,10 +1,10 @@
-// Module ID: 12610
-// Function ID: 12611
+// Module ID: 12612
+// Function ID: 12613
 // Name: ForumPostNewTag
 // Dependencies: [19, 21, 5310, 575, 1189, 2]
 // Exports: default
 
-// Module 12610 (ForumPostNewTag)
+// Module 12612 (ForumPostNewTag)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

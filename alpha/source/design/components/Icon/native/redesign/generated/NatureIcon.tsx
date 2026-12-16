@@ -1,14 +1,14 @@
-// Module ID: 11260
-// Function ID: 11261
+// Module ID: 11262
+// Function ID: 11263
 // Name: NatureIcon
-// Dependencies: [19, 21, 575, 6026, 11261, 2]
+// Dependencies: [19, 21, 575, 6026, 11263, 2]
 // Exports: NatureIcon
 
-// Module 11260 (NatureIcon)
+// Module 11262 (NatureIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6026 */;
-import AssetRegistry from "AssetRegistry" /* 11261 */;
+import AssetRegistry from "AssetRegistry" /* 11263 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

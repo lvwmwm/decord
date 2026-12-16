@@ -1,12 +1,12 @@
-// Module ID: 13497
-// Function ID: 13498
+// Module ID: 13499
+// Function ID: 13500
 // Name: ChatInputAppCommandManager
-// Dependencies: [32, 19, 8379, 8380, 2147, 6903, 1390, 6801, 5310, 575, 12591, 12, 9456, 504, 6906, 12592, 12590, 11349, 2124, 13498, 2]
+// Dependencies: [32, 19, 8379, 8380, 2147, 6903, 1390, 6801, 5310, 575, 12593, 12, 9458, 504, 6906, 12594, 12592, 11351, 2124, 13500, 2]
 
-// Module 13497 (ChatInputAppCommandManager)
+// Module 13499 (ChatInputAppCommandManager)
 import nativeDefault from "native" /* 575 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12590 */;
-import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13498 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12592 */;
+import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13500 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8379 */;

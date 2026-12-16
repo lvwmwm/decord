@@ -1,10 +1,10 @@
-// Module ID: 14199
-// Function ID: 14200
+// Module ID: 14201
+// Function ID: 14202
 // Name: useYouBarSettingsSafeArea
 // Dependencies: [1635, 7396, 1362, 2]
 // Exports: useYouBarSettingsCustomHeaderPaddingTop, useYouBarSettingsOutsideSafeAreaTop
 
-// Module 14199 (useYouBarSettingsSafeArea)
+// Module 14201 (useYouBarSettingsSafeArea)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7396 */;

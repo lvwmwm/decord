@@ -1,18 +1,18 @@
-// Module ID: 9538
-// Function ID: 9539
+// Module ID: 9540
+// Function ID: 9541
 // Name: GameProfileReviews
-// Dependencies: [19, 17, 21, 5310, 575, 8161, 9539, 5324, 9488, 6019, 9541, 9542, 9490, 1114, 9498, 5831, 2169, 9544, 6027, 9550, 9494, 9551, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 8161, 9541, 5324, 9490, 6019, 9543, 9544, 9492, 1114, 9500, 5831, 2169, 9546, 6027, 9552, 9496, 9553, 2]
 // Exports: default
 
-// Module 9538 (GameProfileReviews)
+// Module 9540 (GameProfileReviews)
 import nativeDefault from "native" /* 575 */;
 import react2 from "react" /* 5324 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinkingDefault from "Linking" /* 6019 */;
 import AppleNeutralIcon from "AppleNeutralIcon" /* 8161 */;
-import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9488 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
-import GooglePlayNeutralIcon from "GooglePlayNeutralIcon" /* 9539 */;
+import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9490 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9492 */;
+import GooglePlayNeutralIcon from "GooglePlayNeutralIcon" /* 9541 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -53,13 +53,13 @@ function SteamReviewRow(url) {
   ({ title, rating, isRecentRating } = url);
   const tmp = closure_8();
   const alwaysShowLinkDecorations = react.useContext(url(5324).AccessibilityPreferencesContext).alwaysShowLinkDecorations;
-  const tmp4 = trackAction(9488);
+  const tmp4 = trackAction(9490);
   const tmp4Result = tmp4(trackAction(6019).openURL);
   dependencyMap = tmp4Result;
-  const obj = url(9541);
+  const obj = url(9543);
   const result = obj.calculateSteamReviewScoreDescription(rating, ratingCount, isRecentRating);
   const items = [tmp4Result, url, trackAction];
-  const obj2 = url(9542);
+  const obj2 = url(9544);
   const steamReviewScoreDescriptionColor = obj2.getSteamReviewScoreDescriptionColor(result);
   const obj3 = {
     onPress: react.useCallback(() => {
@@ -74,7 +74,7 @@ function SteamReviewRow(url) {
   intl = url(1114).intl;
   const obj4 = { style: tmp.reviewNameContainer, children: items1 };
   const obj5 = { size: "sm", color: trackAction(575).colors.ICON_STRONG };
-  const SteamNeutralIcon = url(9498).SteamNeutralIcon;
+  const SteamNeutralIcon = url(9500).SteamNeutralIcon;
   items1 = [closure_6(SteamNeutralIcon, obj5), closure_6(url(5831).Text, { variant: "heading-xs/medium", color: "mobile-text-heading-primary", children: title })];
   items2 = [closure_7(closure_4, obj4), ];
   const obj6 = { style: tmp.ratingContainer, children: items4 };
@@ -88,7 +88,7 @@ function SteamReviewRow(url) {
     linkText = tmp.linkText;
   }
   items3[1] = linkText;
-  tmp2Result = url(9542);
+  tmp2Result = url(9544);
   items4 = [closure_6(Text, obj7), ];
   let tmp11Result = null != ratingCount && result !== tmp2(2169).SteamReviewScoreDescription.NO_USER_REVIEWS;
   if (tmp11Result) {
@@ -139,7 +139,7 @@ function OpenCriticReview(url) {
     opencritic = reviews.opencritic;
   }
   if (opencritic == null) {
-    opencritic = { topCriticRating: "right", topCriticRatingCount: "unicodeVersion", tier: "guild_id" };
+    opencritic = { topCriticRating: "t", topCriticRatingCount: "unicodeVersion", tier: "LengthDelimited" };
   }
   ({ tier, topCriticRating } = opencritic);
   if (topCriticRating == null) {
@@ -149,7 +149,7 @@ function OpenCriticReview(url) {
   if (num == null) {
     num = -1;
   }
-  const tmp4 = trackAction(9488);
+  const tmp4 = trackAction(9490);
   const tmp4Result = tmp4(trackAction(6019).openURL);
   dependencyMap = tmp4Result;
   const items = [tmp4Result, url, trackAction];
@@ -159,11 +159,11 @@ function OpenCriticReview(url) {
     closure_2(url);
   }, items);
   if (null != tier) {
-    const obj2 = url(9544);
+    const obj2 = url(9546);
     str = obj2.getOpenCriticTierText(tier);
   }
   if (null != tier) {
-    const obj4 = url(9544);
+    const obj4 = url(9546);
     openCriticCircleRatingColor = obj4.getOpenCriticCircleRatingColor(tier);
   } else {
     openCriticCircleRatingColor = { foregroundColor: "", backgroundColor: "" };
@@ -183,7 +183,7 @@ function OpenCriticReview(url) {
     obj7 = { source: obj8, style: tmp.opencriticTopCriticImage, accessible: true, accessibilityLabel: str };
     obj8 = { uri: tmp11Result.getOpenCriticTierImage(tier) };
     tmp2Result = trackAction(6027);
-    tmp11Result = url(9544);
+    tmp11Result = url(9546);
     tmp12Result = tmp12(tmp13, obj6);
   }
   items2 = [tmp12Result, , ];
@@ -199,7 +199,7 @@ function OpenCriticReview(url) {
         items3[1] = obj10;
         intl3 = tmp11(1114).intl;
         const obj11 = { rating: topCriticRating, strokeColor: foregroundColor, size: 32 };
-        items4 = [closure_6(tmp2(9550), obj11), ];
+        items4 = [closure_6(tmp2(9552), obj11), ];
         const obj12 = { style: tmp.opencriticTopCriticRatingContainer, children: closure_6(Text2, obj13) };
         const _Math = Math;
         obj13 = { variant: "body-xs/semibold", color: "text-overlay-light", children: Math.floor(topCriticRating) };
@@ -215,7 +215,7 @@ function OpenCriticReview(url) {
     if (null == tier) {
       const obj14 = { variant: "body-xs/medium", color: tmp11Result2.getSteamReviewScoreDescriptionColor(url(2169).SteamReviewScoreDescription.NO_USER_REVIEWS), children: intl4.string(url(1114).t["0xYzpO"]) };
       const Text3 = tmp11(5831).Text;
-      tmp11Result2 = url(9542);
+      tmp11Result2 = url(9544);
       intl4 = tmp11(1114).intl;
       tmp12Result2 = tmp12(Text3, obj14);
     }

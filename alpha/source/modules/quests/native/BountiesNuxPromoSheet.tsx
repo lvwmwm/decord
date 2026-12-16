@@ -1,19 +1,19 @@
-// Module ID: 17259
-// Function ID: 17260
+// Module ID: 17262
+// Function ID: 17263
 // Name: BountiesNuxPromoSheet
-// Dependencies: [19, 17, 21, 5310, 575, 5740, 17258, 10885, 1114, 17260, 5845, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5740, 17261, 10887, 1114, 17263, 5845, 2]
 // Exports: default
 
-// Module 17259 (BountiesNuxPromoSheet)
+// Module 17262 (BountiesNuxPromoSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import components_Button_Button from "components/Button/Button" /* 5845 */;
-import PromoSheet2 from "PromoSheet" /* 10885 */;
-import openBountiesNuxPromoSheet from "openBountiesNuxPromoSheet" /* 17258 */;
-import BountiesPosterSpotIllustration from "BountiesPosterSpotIllustration" /* 17260 */;
+import PromoSheet2 from "PromoSheet" /* 10887 */;
+import openBountiesNuxPromoSheet from "openBountiesNuxPromoSheet" /* 17261 */;
+import BountiesPosterSpotIllustration from "BountiesPosterSpotIllustration" /* 17263 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

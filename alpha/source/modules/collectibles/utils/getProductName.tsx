@@ -1,10 +1,10 @@
-// Module ID: 9644
-// Function ID: 9645
+// Module ID: 9646
+// Function ID: 9647
 // Name: getProductName
 // Dependencies: [2119, 1114, 8436, 2]
 // Exports: getCardProductName, getProductName, getProductNameAndTypeLabel, getPurchasedProductName
 
-// Module 9644 (getProductName)
+// Module 9646 (getProductName)
 import intl6 from "intl" /* 1114 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;

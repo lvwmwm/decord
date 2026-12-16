@@ -1,9 +1,9 @@
-// Module ID: 16633
-// Function ID: 16634
+// Module ID: 16635
+// Function ID: 16636
 // Name: MainNavigationLogger
 // Dependencies: [3, 2]
 
-// Module 16633 (MainNavigationLogger)
+// Module 16635 (MainNavigationLogger)
 import LoggerDefault from "Logger" /* 3 */;
 import size from "module_2" /* 2 */;
 

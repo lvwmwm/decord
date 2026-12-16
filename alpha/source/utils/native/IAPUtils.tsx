@@ -1,10 +1,10 @@
-// Module ID: 10339
-// Function ID: 10340
+// Module ID: 10341
+// Function ID: 10342
 // Name: IAPUtils
-// Dependencies: [5, 17, 5834, 5959, 1390, 6110, 1071, 1392, 1382, 10340, 10341, 3, 38, 10360, 8696, 12, 1272, 5126, 504, 10361, 1381, 5267, 10362, 2]
+// Dependencies: [5, 17, 5834, 5959, 1390, 6110, 1071, 1392, 1382, 10342, 10343, 3, 38, 10362, 8696, 12, 1272, 5126, 504, 10363, 1381, 5267, 10364, 2]
 // Exports: makeIAPRequest, manageSubscription, shouldMockIAPForceEnable, useCanPurchaseIAP
 
-// Module 10339 (IAPUtils)
+// Module 10341 (IAPUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -14,11 +14,11 @@ import react_nativeAll from "react-native" /* 1381 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
 import DeviceUtils from "DeviceUtils" /* 5267 */;
 import CountryCodeUtils from "CountryCodeUtils" /* 5959 */;
-import react_native2 from "react-native" /* 10340 */;
-import _mod10341 from "module_10341" /* 10341 */;
-import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10360 */;
-import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10361 */;
-import iapProducts from "iapProducts" /* 10362 */;
+import react_native2 from "react-native" /* 10342 */;
+import _mod10343 from "module_10343" /* 10343 */;
+import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10362 */;
+import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10363 */;
+import iapProducts from "iapProducts" /* 10364 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DevSettingsStore from "DevSettingsStore" /* 5834 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -98,8 +98,8 @@ let obj = function _makeIAPRequest() {
               } else {
                 c6 = 1;
                 const obj5 = { requestJSONString: tmp45, sku: tmp46, appAccountToken: convertToUUID(currentUser.id), andDangerouslyFinishTransactionAutomaticallyIOS: false, useACOM: tmp47 };
-                const requestPurchase = require("module_10341").requestPurchase;
-                require("module_10341");
+                const requestPurchase = require("module_10343").requestPurchase;
+                require("module_10343");
                 c7 = 2;
                 c8 = 1;
                 const obj6 = { value: requestPurchase(obj5), done: false };
@@ -199,7 +199,7 @@ obj = function _purchaseProduct() {
                 c5 = 1;
                 c6 = 1;
                 const obj5 = { value: obj7.clearTransactionIOS(), done: false };
-                obj7 = require("module_10341");
+                obj7 = require("module_10343");
                 return obj5;
               }
             }
@@ -290,7 +290,7 @@ obj = function _restorePurchases() {
               closure_3 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {
@@ -488,7 +488,7 @@ obj = function _fetchStoreFront() {
               c4 = 2;
               c5 = 1;
               const obj6 = { value: obj4.getStorefront(), done: false };
-              obj4 = require("module_10341");
+              obj4 = require("module_10343");
               return obj6;
             } else {
               c5 = 3;
@@ -547,7 +547,7 @@ let _default = null;
 if (PlatformUtils.isIOS()) {
   _default = react_native2.default;
 }
-let items = [_mod10341.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED, _mod10341.ErrorCode.E_UNKNOWN];
+let items = [_mod10343.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED, _mod10343.ErrorCode.E_UNKNOWN];
 let set = new Set(items);
 new LoggerDefault("IAPUtils.tsx");
 obj = {

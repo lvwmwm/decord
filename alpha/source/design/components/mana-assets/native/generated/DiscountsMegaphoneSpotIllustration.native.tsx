@@ -1,26 +1,26 @@
-// Module ID: 14948
-// Function ID: 14949
+// Module ID: 14950
+// Function ID: 14951
 // Name: DiscountsMegaphoneSpotIllustration
-// Dependencies: [19, 21, 14949, 14950, 14951, 7027, 6027, 2]
+// Dependencies: [19, 21, 14951, 14952, 14953, 7027, 6027, 2]
 // Exports: DiscountsMegaphoneSpotIllustration
 
-// Module 14948 (DiscountsMegaphoneSpotIllustration)
+// Module 14950 (DiscountsMegaphoneSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7027 */;
-import _modDef14949 from "module_14949" /* 14949 */;
-import _modDef14950 from "module_14950" /* 14950 */;
 import _modDef14951 from "module_14951" /* 14951 */;
+import _modDef14952 from "module_14952" /* 14952 */;
+import _modDef14953 from "module_14953" /* 14953 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14949 };
+let obj2 = { uri: _modDef14951 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14950 };
+let obj3 = { uri: _modDef14952 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef14951 };
-({ uri: _modDef14951 });
+obj[3] = { uri: _modDef14953 };
+({ uri: _modDef14953 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DiscountsMegaphoneSpotIllustration.native.tsx");
 

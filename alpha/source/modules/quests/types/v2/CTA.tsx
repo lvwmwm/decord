@@ -1,10 +1,10 @@
-// Module ID: 9795
-// Function ID: 9796
+// Module ID: 9797
+// Function ID: 9798
 // Name: CTA
 // Dependencies: [2]
 // Exports: questCtaConfigFromServer
 
-// Module 9795 (CTA)
+// Module 9797 (CTA)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/types/v2/CTA.tsx");

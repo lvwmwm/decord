@@ -1,19 +1,19 @@
-// Module ID: 10935
-// Function ID: 10936
+// Module ID: 10937
+// Function ID: 10938
 // Name: startConjureScopeMigration
-// Dependencies: [5, 7897, 4, 4451, 1114, 10936, 10904, 1493, 10937, 7894, 10929, 10939, 10940, 2]
+// Dependencies: [5, 7897, 4, 4451, 1114, 10938, 10906, 1493, 10939, 7894, 10931, 10941, 10942, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default
 
-// Module 10935 (startConjureScopeMigration)
+// Module 10937 (startConjureScopeMigration)
 import logger_Logger from "logger/Logger" /* 4 */;
 import intl2 from "intl" /* 1114 */;
 import retryAsyncDefault from "retryAsync" /* 1493 */;
 import _modDef4451 from "module_4451" /* 4451 */;
-import createNonce from "createNonce" /* 10904 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10929 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10936 */;
-import conjureMoveSettling from "conjureMoveSettling" /* 10939 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10940 */;
+import createNonce from "createNonce" /* 10906 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10931 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10938 */;
+import conjureMoveSettling from "conjureMoveSettling" /* 10941 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10942 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;

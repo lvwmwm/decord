@@ -1,10 +1,10 @@
-// Module ID: 14193
-// Function ID: 14194
+// Module ID: 14195
+// Function ID: 14196
 // Name: GiftCardsExperiment
 // Dependencies: [1454, 2]
 // Exports: useGiftCardsExperimentConfig
 
-// Module 14193 (GiftCardsExperiment)
+// Module 14195 (GiftCardsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

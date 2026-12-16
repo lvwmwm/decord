@@ -1,9 +1,9 @@
-// Module ID: 19115
-// Function ID: 19116
+// Module ID: 19120
+// Function ID: 19121
 // Name: ThemedHeaderBackgroundGradient
 // Dependencies: [19, 17, 21, 5310, 575, 1635, 5822, 1089, 5858, 2]
 
-// Module 19115 (ThemedHeaderBackgroundGradient)
+// Module 19120 (ThemedHeaderBackgroundGradient)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;

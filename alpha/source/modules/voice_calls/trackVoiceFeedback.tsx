@@ -1,10 +1,10 @@
-// Module ID: 20535
-// Function ID: 20536
+// Module ID: 20540
+// Function ID: 20541
 // Name: trackVoiceFeedback
 // Dependencies: [109, 5, 2138, 5647, 1259, 5678, 2]
 // Exports: default
 
-// Module 20535 (trackVoiceFeedback)
+// Module 20540 (trackVoiceFeedback)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;
@@ -95,7 +95,7 @@ let obj = function _trackVoiceFeedback() {
             closure_21 = undefined;
             feedback = 1;
             c7 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === feedback) {
           if (arg0 === 1) {

@@ -1,13 +1,13 @@
-// Module ID: 14169
-// Function ID: 14170
+// Module ID: 14171
+// Function ID: 14172
 // Name: useReferralIncentiveEligibility
-// Dependencies: [2186, 8699, 14166, 504, 2]
+// Dependencies: [2186, 8699, 14168, 504, 2]
 // Exports: useReferralIncentiveEligibility
 
-// Module 14169 (useReferralIncentiveEligibility)
+// Module 14171 (useReferralIncentiveEligibility)
 import get_initialized from "get initialized" /* 504 */;
 import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8699 */;
-import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 14166 */;
+import PremiumReferralIncentivesExperiment from "PremiumReferralIncentivesExperiment" /* 14168 */;
 import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 import size from "module_2" /* 2 */;
 
@@ -33,9 +33,9 @@ export function useReferralIncentiveEligibility(preventFetch) {
   let tmp8 = true === isEligibleSenderForReferralProgram;
   const tmp6 = null != stateFromStores && !stateFromStores.isPurchasedExternally;
   const tmp7 = null != stateFromStores && stateFromStores.hasPremiumNitroMonthly;
-  let isEligibleForIncentive = tmp8 && referralRewardType === tmp(14166).ReferralRewardType.ORBS;
+  let isEligibleForIncentive = tmp8 && referralRewardType === tmp(14168).ReferralRewardType.ORBS;
   if (tmp8) {
-    tmp8 = referralRewardType === tmp(14166).ReferralRewardType.DISCOUNT;
+    tmp8 = referralRewardType === tmp(14168).ReferralRewardType.DISCOUNT;
   }
   if (tmp8) {
     tmp8 = tmp6;

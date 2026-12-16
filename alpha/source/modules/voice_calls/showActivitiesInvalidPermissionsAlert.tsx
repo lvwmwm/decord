@@ -1,10 +1,10 @@
-// Module ID: 14361
-// Function ID: 14362
+// Module ID: 14363
+// Function ID: 14364
 // Name: showActivitiesInvalidPermissionsAlert
 // Dependencies: [5738, 1114, 2]
 // Exports: showActivitiesInvalidPermissionsAlert
 
-// Module 14361 (showActivitiesInvalidPermissionsAlert)
+// Module 14363 (showActivitiesInvalidPermissionsAlert)
 import intl3 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 13468
-// Function ID: 13469
+// Module ID: 13470
+// Function ID: 13471
 // Name: DoubleTapToReactActionSheet
-// Dependencies: [5, 32, 19, 17, 5311, 6188, 1071, 1393, 21, 5310, 1382, 575, 1660, 5857, 5840, 504, 5842, 5138, 5256, 8555, 1417, 7703, 1259, 7764, 11632, 1713, 5740, 7779, 5831, 1114, 13409, 13469, 5845, 2]
+// Dependencies: [5, 32, 19, 17, 5311, 6188, 1071, 1393, 21, 5310, 1382, 575, 1660, 5857, 5840, 504, 5842, 5138, 5256, 8555, 1417, 7703, 1259, 7764, 11634, 1713, 5740, 7779, 5831, 1114, 13411, 13471, 5845, 2]
 // Exports: default
 
-// Module 13468 (DoubleTapToReactActionSheet)
+// Module 13470 (DoubleTapToReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -26,7 +26,7 @@ import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_0, set, set2, set3;
+let _require, closure_0, set, set2, set3, set4;
 
 let closure_12;
 let num2;
@@ -109,7 +109,7 @@ function EmojiConfetti(arg0) {
     const withTimingResult3 = obj6.withTiming(0.3 * Math.random() + 0.5, { duration: 240 });
     const obj7 = timing_timing;
     set3(withSequence3(withTimingResult2, withTimingResult3, obj7.withTiming(0.5, { duration: 360 })));
-    const set4 = tmp4.set;
+    set4 = tmp4.set;
     const withSequence4 = _mod1660.withSequence;
     _mod1660;
     const obj8 = timing_timing;

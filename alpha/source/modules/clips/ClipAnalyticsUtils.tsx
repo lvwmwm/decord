@@ -1,10 +1,10 @@
-// Module ID: 15393
-// Function ID: 15394
+// Module ID: 15395
+// Function ID: 15396
 // Name: ClipAnalyticsUtils
 // Dependencies: [5710, 5891, 5515, 5887, 2145, 6644, 1071, 5892, 5720, 1413, 1259, 2]
 // Exports: getClipBaseProperties, getClipContextProperties, getClipSaveFailureAnalytics, getClipSavedAnalytics, getClipType, getPreSaveClipAnalytics, trackClipEdited
 
-// Module 15393 (ClipAnalyticsUtils)
+// Module 15395 (ClipAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import isEqualDefault from "isEqual" /* 1413 */;

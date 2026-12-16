@@ -1,17 +1,17 @@
-// Module ID: 14672
-// Function ID: 14673
+// Module ID: 14674
+// Function ID: 14675
 // Name: ActiveSpeakerTooltip
-// Dependencies: [32, 19, 17, 5499, 14645, 1071, 21, 5310, 575, 504, 6161, 6936, 12108, 5831, 1114, 2]
+// Dependencies: [32, 19, 17, 5499, 14647, 1071, 21, 5310, 575, 504, 6161, 6936, 12110, 5831, 1114, 2]
 
-// Module 14672 (ActiveSpeakerTooltip)
+// Module 14674 (ActiveSpeakerTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 12108 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 12110 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
-import StageChannelListStore from "StageChannelListStore" /* 14645 */;
+import StageChannelListStore from "StageChannelListStore" /* 14647 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

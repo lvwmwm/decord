@@ -1,10 +1,10 @@
-// Module ID: 20291
-// Function ID: 20292
+// Module ID: 20296
+// Function ID: 20297
 // Name: useChatBadge
 // Dependencies: [5498, 504, 2]
 // Exports: default
 
-// Module 20291 (useChatBadge)
+// Module 20296 (useChatBadge)
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import size from "module_2" /* 2 */;
 

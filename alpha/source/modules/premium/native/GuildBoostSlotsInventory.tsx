@@ -1,10 +1,10 @@
-// Module ID: 14259
-// Function ID: 14260
+// Module ID: 14261
+// Function ID: 14262
 // Name: GuildBoostSlotsInventory
-// Dependencies: [19, 17, 1194, 5174, 8591, 2186, 1071, 21, 5310, 575, 5915, 6121, 5831, 1114, 11, 6936, 6163, 6778, 6027, 14260, 504, 1417, 14261, 14265, 6062, 8593, 12, 2]
+// Dependencies: [19, 17, 1194, 5174, 8591, 2186, 1071, 21, 5310, 575, 5915, 6121, 5831, 1114, 11, 6936, 6163, 6778, 6027, 14262, 504, 1417, 14263, 14267, 6062, 8593, 12, 2]
 // Exports: default
 
-// Module 14259 (GuildBoostSlotsInventory)
+// Module 14261 (GuildBoostSlotsInventory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -19,7 +19,7 @@ import useCountdownDefault from "useCountdown" /* 6121 */;
 import BoostingActionCreators from "BoostingActionCreators" /* 6163 */;
 import GuildIcon from "GuildIcon" /* 6778 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8593 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14260 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14262 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import GuildStore from "GuildStore" /* 5174 */;
@@ -44,7 +44,7 @@ let size;
 let size1;
 let tmp2;
 let unpackModuleId;
-const SubscriptionPlaceholderPattern = tmp2(14261);
+const SubscriptionPlaceholderPattern = tmp2(14263);
 function GuildBoostSlotCooldown(cooldownEndsAt) {
   let days;
   let hours;
@@ -323,7 +323,7 @@ function BoostedGuild(arg0) {
     tmp11Result = tmp11(tmp10, obj8);
   }
   items3[1] = tmp11Result;
-  items3[2] = closure_10(tmp12(14265), { guild: stateFromStores, theme: stateFromStores1 });
+  items3[2] = closure_10(tmp12(14267), { guild: stateFromStores, theme: stateFromStores1 });
   items4 = [closure_11(View, obj6), ];
   const obj9 = { guild: stateFromStores, numGuildBoostSlots: guildBoostSlots.length };
   items4[1] = closure_10(BoostedGuildInfo, obj9);

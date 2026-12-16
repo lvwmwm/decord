@@ -1,20 +1,20 @@
-// Module ID: 13677
-// Function ID: 13678
+// Module ID: 13679
+// Function ID: 13680
 // Name: GuildPowerupsLevelCard
-// Dependencies: [19, 17, 8601, 1071, 13678, 21, 5310, 575, 5858, 10221, 13660, 13636, 5831, 1114, 2921, 13626, 13628, 13679, 13680, 13633, 2]
+// Dependencies: [19, 17, 8601, 1071, 13680, 21, 5310, 575, 5858, 10223, 13662, 13638, 5831, 1114, 2921, 13628, 13630, 13681, 13682, 13635, 2]
 // Exports: default
 
-// Module 13677 (GuildPowerupsLevelCard)
+// Module 13679 (GuildPowerupsLevelCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import LinearGradientDefault from "LinearGradient" /* 5858 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10221 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13626 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13628 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13633 */;
-import GuildBoostingMarketingConstants from "GuildBoostingMarketingConstants" /* 13678 */;
-import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13679 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10223 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13628 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13630 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13635 */;
+import GuildBoostingMarketingConstants from "GuildBoostingMarketingConstants" /* 13680 */;
+import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13681 */;
 import react from "react" /* 19 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;
 import Constants from "Constants" /* 1071 */;
@@ -41,7 +41,7 @@ let size;
 let size1;
 let tmp2;
 let unpackModuleId;
-const GuildPowerupsCardDefault = tmp2(13680);
+const GuildPowerupsCardDefault = tmp2(13682);
 function GuildLevelPowerupHeader(arg0) {
   let BoostGemIcon;
   let active;

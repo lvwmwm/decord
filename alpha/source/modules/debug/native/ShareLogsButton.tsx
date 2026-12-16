@@ -1,14 +1,14 @@
-// Module ID: 17857
-// Function ID: 17858
+// Module ID: 17860
+// Function ID: 17861
 // Name: ShareLogsButton
-// Dependencies: [19, 21, 6936, 1114, 9090, 7, 13024, 2]
+// Dependencies: [19, 21, 6936, 1114, 9092, 7, 13026, 2]
 
-// Module 17857 (ShareLogsButton)
+// Module 17860 (ShareLogsButton)
 import LogAggregator from "LogAggregator" /* 7 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import Pressables from "Pressables" /* 6936 */;
-import showShareActionSheet2 from "showShareActionSheet" /* 9090 */;
+import showShareActionSheet2 from "showShareActionSheet" /* 9092 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

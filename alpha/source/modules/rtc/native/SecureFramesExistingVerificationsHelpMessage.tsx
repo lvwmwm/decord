@@ -1,14 +1,14 @@
-// Module ID: 9437
-// Function ID: 9438
+// Module ID: 9439
+// Function ID: 9440
 // Name: SecureFramesExistingVerificationsHelpMessage
-// Dependencies: [17, 21, 5310, 9438, 8175, 1114, 2]
+// Dependencies: [17, 21, 5310, 9440, 8175, 1114, 2]
 // Exports: default
 
-// Module 9437 (SecureFramesExistingVerificationsHelpMessage)
+// Module 9439 (SecureFramesExistingVerificationsHelpMessage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import useSecureFramesUserVerifiedKeysCount from "useSecureFramesUserVerifiedKeysCount" /* 9438 */;
+import useSecureFramesUserVerifiedKeysCount from "useSecureFramesUserVerifiedKeysCount" /* 9440 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 

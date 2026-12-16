@@ -1,14 +1,14 @@
-// Module ID: 17298
-// Function ID: 17299
+// Module ID: 17301
+// Function ID: 17302
 // Name: OrbsArcadeRewardStatusLabel
-// Dependencies: [19, 17, 21, 5310, 17282, 1114, 5831, 6890, 575, 2]
+// Dependencies: [19, 17, 21, 5310, 17285, 1114, 5831, 6890, 575, 2]
 // Exports: default
 
-// Module 17298 (OrbsArcadeRewardStatusLabel)
+// Module 17301 (OrbsArcadeRewardStatusLabel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17282 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17285 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;

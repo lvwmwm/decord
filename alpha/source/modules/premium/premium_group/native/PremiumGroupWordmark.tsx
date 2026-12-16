@@ -1,10 +1,10 @@
-// Module ID: 10229
-// Function ID: 10230
+// Module ID: 10231
+// Function ID: 10232
 // Name: PremiumGroupWordmark
 // Dependencies: [19, 21, 5822, 575, 8181, 2]
 // Exports: default
 
-// Module 10229 (PremiumGroupWordmark)
+// Module 10231 (PremiumGroupWordmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken2 from "useToken" /* 5822 */;

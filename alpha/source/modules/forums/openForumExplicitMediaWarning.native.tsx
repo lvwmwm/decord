@@ -1,10 +1,10 @@
-// Module ID: 14356
-// Function ID: 14357
+// Module ID: 14358
+// Function ID: 14359
 // Name: openForumExplicitMediaWarning
-// Dependencies: [21, 5739, 14357, 2126, 2]
+// Dependencies: [21, 5739, 14359, 2126, 2]
 // Exports: default
 
-// Module 14356 (openForumExplicitMediaWarning)
+// Module 14358 (openForumExplicitMediaWarning)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2126 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
@@ -24,7 +24,7 @@ export default function openForumExplicitMediaWarning(arg0, arg1) {
     importer() {
       let channelId;
       let messageId;
-      const promise = asyncRequire(14357, dependencyMap.paths);
+      const promise = asyncRequire(14359, dependencyMap.paths);
       return promise.then((result) => {
         closure_0 = result.default;
         return (arg0) => {

@@ -1,10 +1,10 @@
-// Module ID: 12251
-// Function ID: 12252
+// Module ID: 12253
+// Function ID: 12254
 // Name: buildPollResources
-// Dependencies: [12247, 12, 2]
+// Dependencies: [12249, 12, 2]
 
-// Module 12251 (buildPollResources)
-import buildPlatformPollResources from "buildPlatformPollResources" /* 12247 */;
+// Module 12253 (buildPollResources)
+import buildPlatformPollResources from "buildPlatformPollResources" /* 12249 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

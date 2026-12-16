@@ -1,10 +1,10 @@
-// Module ID: 12093
-// Function ID: 12094
+// Module ID: 12095
+// Function ID: 12096
 // Name: OptInChannelsUtils
-// Dependencies: [19, 5162, 7683, 5498, 5252, 1390, 1071, 5168, 9880, 6171, 7834, 6702, 5927, 7684, 9874, 12094, 7682, 1100, 5341, 5146, 504, 1114, 2176, 11, 2]
+// Dependencies: [19, 5162, 7683, 5498, 5252, 1390, 1071, 5168, 9882, 6171, 7834, 6702, 5927, 7684, 9876, 12096, 7682, 1100, 5341, 5146, 504, 1114, 2176, 11, 2]
 // Exports: clearRecentChannels, getActiveAgoTimestamp, getFirstRouteFor, useChannelBrowserChannelCount, useChannelBrowserSections, useFilterCategoriesByQuery
 
-// Module 12093 (OptInChannelsUtils)
+// Module 12095 (OptInChannelsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2176 from "module_2176" /* 2176 */;
@@ -12,9 +12,9 @@ import useChannelName from "useChannelName" /* 5927 */;
 import ReadStateConstants from "ReadStateConstants" /* 6171 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6702 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7682 */;
-import ChannelListState from "ChannelListState" /* 9874 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9880 */;
-import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12094 */;
+import ChannelListState from "ChannelListState" /* 9876 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9882 */;
+import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12096 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7683 */;

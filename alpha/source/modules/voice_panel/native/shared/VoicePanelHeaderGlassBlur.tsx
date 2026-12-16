@@ -1,9 +1,9 @@
-// Module ID: 13400
-// Function ID: 13401
+// Module ID: 13402
+// Function ID: 13403
 // Name: VoicePanelHeaderGlassBlur
 // Dependencies: [19, 17, 21, 5310, 1382, 1660, 5842, 5848, 6120, 5816, 5317, 6781, 2]
 
-// Module 13400 (VoicePanelHeaderGlassBlur)
+// Module 13402 (VoicePanelHeaderGlassBlur)
 import react_native from "react-native" /* 17 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import shared from "shared" /* 5317 */;

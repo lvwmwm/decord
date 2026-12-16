@@ -1,10 +1,10 @@
-// Module ID: 18128
-// Function ID: 18129
+// Module ID: 18131
+// Function ID: 18132
 // Name: UserSettingsDesignSystemBadge
-// Dependencies: [32, 19, 17, 21, 5310, 575, 6890, 8950, 14107, 14109, 14111, 14113, 9968, 5830, 5831, 6943, 7016, 7019, 7040, 7782, 6929, 1189, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 6890, 8950, 14109, 14111, 14113, 14115, 9970, 5830, 5831, 6943, 7016, 7019, 7040, 7782, 6929, 1189, 2]
 // Exports: default
 
-// Module 18128 (UserSettingsDesignSystemBadge)
+// Module 18131 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
@@ -12,8 +12,8 @@ import Text_Text from "Text/Text" /* 5831 */;
 import Card_Card from "Card/Card" /* 6929 */;
 import Badge_Badge from "Badge/Badge" /* 6943 */;
 import TableSwitchRow from "TableSwitchRow" /* 7782 */;
-import StarIcon3 from "StarIcon" /* 9968 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14111 */;
+import StarIcon3 from "StarIcon" /* 9970 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14113 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -75,15 +75,15 @@ function Playground() {
     } else if ("inverted" === first) {
       StarIcon = tmp14(8950).TagIcon;
     } else if ("rarity-common" === first) {
-      StarIcon = tmp14(14107).ExperimentalCommonIcon;
+      StarIcon = tmp14(14109).ExperimentalCommonIcon;
     } else if ("rarity-rare" === first) {
-      StarIcon = tmp14(14109).ExperimentalRareIcon;
+      StarIcon = tmp14(14111).ExperimentalRareIcon;
     } else if ("rarity-epic" === first) {
-      StarIcon = tmp14(14111).ExperimentalEpicIcon;
+      StarIcon = tmp14(14113).ExperimentalEpicIcon;
     } else if ("rarity-mythic" === first) {
-      StarIcon = tmp14(14113).ExperimentalMythicIcon;
+      StarIcon = tmp14(14115).ExperimentalMythicIcon;
     } else {
-      StarIcon = tmp14(9968).StarIcon;
+      StarIcon = tmp14(9970).StarIcon;
     }
     tmp20 = StarIcon;
   }
@@ -158,15 +158,15 @@ function VariantMatrix() {
       } else if ("inverted" === variant) {
         StarIcon = tmp2(8950).TagIcon;
       } else if ("rarity-common" === variant) {
-        StarIcon = tmp2(14107).ExperimentalCommonIcon;
+        StarIcon = tmp2(14109).ExperimentalCommonIcon;
       } else if ("rarity-rare" === variant) {
-        StarIcon = tmp2(14109).ExperimentalRareIcon;
+        StarIcon = tmp2(14111).ExperimentalRareIcon;
       } else if ("rarity-epic" === variant) {
-        StarIcon = tmp2(14111).ExperimentalEpicIcon;
+        StarIcon = tmp2(14113).ExperimentalEpicIcon;
       } else if ("rarity-mythic" === variant) {
-        StarIcon = tmp2(14113).ExperimentalMythicIcon;
+        StarIcon = tmp2(14115).ExperimentalMythicIcon;
       } else {
-        StarIcon = tmp2(9968).StarIcon;
+        StarIcon = tmp2(9970).StarIcon;
       }
       items1[3] = metroImportDefault(Badge, obj7);
       const obj8 = { type: { text: "Custom" }, variant, icon: StarIcon2 };
@@ -176,15 +176,15 @@ function VariantMatrix() {
       } else if ("inverted" === variant) {
         StarIcon2 = tmp2(8950).TagIcon;
       } else if ("rarity-common" === variant) {
-        StarIcon2 = tmp2(14107).ExperimentalCommonIcon;
+        StarIcon2 = tmp2(14109).ExperimentalCommonIcon;
       } else if ("rarity-rare" === variant) {
-        StarIcon2 = tmp2(14109).ExperimentalRareIcon;
+        StarIcon2 = tmp2(14111).ExperimentalRareIcon;
       } else if ("rarity-epic" === variant) {
-        StarIcon2 = tmp2(14111).ExperimentalEpicIcon;
+        StarIcon2 = tmp2(14113).ExperimentalEpicIcon;
       } else if ("rarity-mythic" === variant) {
-        StarIcon2 = tmp2(14113).ExperimentalMythicIcon;
+        StarIcon2 = tmp2(14115).ExperimentalMythicIcon;
       } else {
-        StarIcon2 = tmp2(9968).StarIcon;
+        StarIcon2 = tmp2(9970).StarIcon;
       }
       items1[4] = metroImportDefault(Badge2, obj8);
       items[1] = metroImportAll(tmp5, obj3);

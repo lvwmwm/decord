@@ -1,9 +1,9 @@
-// Module ID: 10793
-// Function ID: 10794
+// Module ID: 10795
+// Function ID: 10796
 // Name: InstantInviteIcons
-// Dependencies: [17, 10794, 10795, 10796, 10797, 2]
+// Dependencies: [17, 10796, 10797, 10798, 10799, 2]
 
-// Module 10793 (InstantInviteIcons)
+// Module 10795 (InstantInviteIcons)
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 

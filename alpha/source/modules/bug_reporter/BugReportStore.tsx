@@ -1,9 +1,9 @@
-// Module ID: 11087
-// Function ID: 11088
+// Module ID: 11089
+// Function ID: 11090
 // Name: BugReportStore
 // Dependencies: [5900, 2]
 
-// Module 11087 (BugReportStore)
+// Module 11089 (BugReportStore)
 import ZustandStore from "ZustandStore" /* 5900 */;
 import size from "module_2" /* 2 */;
 

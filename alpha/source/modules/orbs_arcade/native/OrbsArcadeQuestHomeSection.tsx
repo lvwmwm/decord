@@ -1,20 +1,20 @@
-// Module ID: 17279
-// Function ID: 17280
+// Module ID: 17282
+// Function ID: 17283
 // Name: OrbsArcadeQuestHomeSection
-// Dependencies: [19, 17280, 17284, 21, 5310, 575, 17285, 504, 5830, 7996, 5831, 1114, 17287, 17289, 9653, 2]
+// Dependencies: [19, 17283, 17287, 21, 5310, 575, 17288, 504, 5830, 7996, 5831, 1114, 17290, 17292, 9655, 2]
 // Exports: default
 
-// Module 17279 (OrbsArcadeQuestHomeSection)
+// Module 17282 (OrbsArcadeQuestHomeSection)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import GameControllerIcon from "GameControllerIcon" /* 7996 */;
-import useFetchOrbsArcadeGamesDefault from "useFetchOrbsArcadeGames" /* 17285 */;
-import OrbsArcadeGameTileDefault from "OrbsArcadeGameTile" /* 17287 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17289 */;
+import useFetchOrbsArcadeGamesDefault from "useFetchOrbsArcadeGames" /* 17288 */;
+import OrbsArcadeGameTileDefault from "OrbsArcadeGameTile" /* 17290 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17292 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17280 */;
-import OrbsArcadeNativeConstants from "OrbsArcadeNativeConstants" /* 17284 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17283 */;
+import OrbsArcadeNativeConstants from "OrbsArcadeNativeConstants" /* 17287 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
@@ -86,7 +86,7 @@ export default function OrbsArcadeQuestHomeSection(arg0) {
       });
     } else {
       const obj9 = { style: tmp.skeletonTile };
-      mapped = tmp9(tmp2(9653), obj9);
+      mapped = tmp9(tmp2(9655), obj9);
     }
     items4[1] = mapped;
     tmp8Result = tmp8(Stack, obj3);

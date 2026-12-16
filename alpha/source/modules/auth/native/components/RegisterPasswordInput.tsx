@@ -1,19 +1,19 @@
-// Module ID: 18360
-// Function ID: 18361
+// Module ID: 18364
+// Function ID: 18365
 // Name: RegisterPasswordInput
-// Dependencies: [109, 32, 19, 7394, 18334, 21, 5310, 575, 1660, 18357, 1114, 5831, 15641, 7408, 504, 5961, 7040, 5472, 2]
+// Dependencies: [109, 32, 19, 7394, 18338, 21, 5310, 575, 1660, 18361, 1114, 5831, 15643, 7408, 504, 5961, 7040, 5472, 2]
 // Exports: RegisterPasswordInput
 
-// Module 18360 (RegisterPasswordInput)
+// Module 18364 (RegisterPasswordInput)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import _mod1660 from "module_1660" /* 1660 */;
-import usePasswordScore from "usePasswordScore" /* 18357 */;
+import usePasswordScore from "usePasswordScore" /* 18361 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PhoneStore from "PhoneStore" /* 7394 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18334 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18338 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -123,7 +123,7 @@ export function RegisterPasswordInput(ref) {
   const ref1 = react.useRef(null);
   const obj2 = { inputRef: ref1, enabled: autoFocus };
   const tmp4 = isPasswordFocused;
-  const tmp6 = isPasswordFocused(15641);
+  const tmp6 = isPasswordFocused(15643);
   if (autoFocus == null) {
     autoFocus = false;
   }

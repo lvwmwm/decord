@@ -1,10 +1,10 @@
-// Module ID: 10135
-// Function ID: 10136
+// Module ID: 10137
+// Function ID: 10138
 // Name: GroupDMAvatar
 // Dependencies: [19, 17, 1390, 21, 1189, 5310, 8918, 504, 1258, 2]
 // Exports: default
 
-// Module 10135 (GroupDMAvatar)
+// Module 10137 (GroupDMAvatar)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1189 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;

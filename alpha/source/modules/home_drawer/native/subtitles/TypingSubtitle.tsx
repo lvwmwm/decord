@@ -1,13 +1,13 @@
-// Module ID: 18807
-// Function ID: 18808
+// Module ID: 18812
+// Function ID: 18813
 // Name: TypingSubtitle
-// Dependencies: [19, 17, 21, 18806, 6825, 6875, 5831, 2]
+// Dependencies: [19, 17, 21, 18811, 6825, 6875, 5831, 2]
 // Exports: default
 
-// Module 18807 (TypingSubtitle)
+// Module 18812 (TypingSubtitle)
 import react_native from "react-native" /* 17 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18806 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 18811 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

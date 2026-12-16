@@ -1,14 +1,14 @@
-// Module ID: 16664
-// Function ID: 16665
+// Module ID: 16666
+// Function ID: 16667
 // Name: UserProfileUpsellButton
-// Dependencies: [19, 1071, 1392, 21, 5310, 7737, 6123, 1259, 5845, 10072, 1114, 8840, 2]
+// Dependencies: [19, 1071, 1392, 21, 5310, 7737, 6123, 1259, 5845, 10074, 1114, 8840, 2]
 // Exports: default
 
-// Module 16664 (UserProfileUpsellButton)
+// Module 16666 (UserProfileUpsellButton)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumConstants from "PremiumConstants" /* 1392 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10072 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5310 */;

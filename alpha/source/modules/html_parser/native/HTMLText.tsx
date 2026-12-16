@@ -1,14 +1,14 @@
-// Module ID: 9584
-// Function ID: 9585
+// Module ID: 9586
+// Function ID: 9587
 // Name: html_parser/HTMLText
-// Dependencies: [19, 21, 5310, 5831, 8052, 9585, 9586, 2]
+// Dependencies: [19, 21, 5310, 5831, 8052, 9587, 9588, 2]
 // Exports: HTMLText
 
-// Module 9584 (html_parser/HTMLText)
+// Module 9586 (html_parser/HTMLText)
 import Fragment from "Fragment" /* 21 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
-import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9586 */;
+import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9588 */;
 import react_mod from "react" /* 19 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -129,23 +129,23 @@ export function HTMLText(runs) {
   runs = runs.runs;
   let DEFAULT_TEXT_VARIANT = runs.textVariant;
   if (DEFAULT_TEXT_VARIANT === undefined) {
-    DEFAULT_TEXT_VARIANT = runs(9585).DEFAULT_TEXT_VARIANT;
+    DEFAULT_TEXT_VARIANT = runs(9587).DEFAULT_TEXT_VARIANT;
   }
   let DEFAULT_BOLD_TEXT_VARIANT = runs.boldTextVariant;
   if (DEFAULT_BOLD_TEXT_VARIANT === undefined) {
-    DEFAULT_BOLD_TEXT_VARIANT = runs(9585).DEFAULT_BOLD_TEXT_VARIANT;
+    DEFAULT_BOLD_TEXT_VARIANT = runs(9587).DEFAULT_BOLD_TEXT_VARIANT;
   }
   let DEFAULT_HEADING_VARIANTS = runs.headingVariants;
   if (DEFAULT_HEADING_VARIANTS === undefined) {
-    DEFAULT_HEADING_VARIANTS = runs(9585).DEFAULT_HEADING_VARIANTS;
+    DEFAULT_HEADING_VARIANTS = runs(9587).DEFAULT_HEADING_VARIANTS;
   }
   let native = runs.headingColor;
   if (native === undefined) {
-    native = runs(9585).DEFAULT_HEADING_COLORS.native;
+    native = runs(9587).DEFAULT_HEADING_COLORS.native;
   }
   let DEFAULT_LINK_COLOR = runs.linkColor;
   if (DEFAULT_LINK_COLOR === undefined) {
-    DEFAULT_LINK_COLOR = runs(9585).DEFAULT_LINK_COLOR;
+    DEFAULT_LINK_COLOR = runs(9587).DEFAULT_LINK_COLOR;
   }
   let flag = runs.linksAccessible;
   if (flag === undefined) {

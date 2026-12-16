@@ -1,7 +1,7 @@
 // Module ID: 6139
 // Function ID: 6140
 // Name: MessageRoundtripTrackerStore
-// Dependencies: [5162, 5691, 5657, 1071, 3, 6140, 1259, 9835, 504, 572, 2]
+// Dependencies: [5162, 5691, 5657, 1071, 3, 6140, 1259, 9837, 504, 572, 2]
 
 // Module 6139 (MessageRoundtripTrackerStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -10,7 +10,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import NetStats from "NetStats" /* 6140 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9835 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9837 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
 import NetworkStore from "NetworkStore" /* 5657 */;

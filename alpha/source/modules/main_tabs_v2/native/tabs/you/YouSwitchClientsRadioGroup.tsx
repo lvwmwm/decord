@@ -1,14 +1,14 @@
-// Module ID: 18869
-// Function ID: 18870
+// Module ID: 18874
+// Function ID: 18875
 // Name: YouSwitchClientsRadioGroup
-// Dependencies: [32, 19, 21, 18870, 18871, 5740, 7016, 7019, 10646, 2]
+// Dependencies: [32, 19, 21, 18875, 18876, 5740, 7016, 7019, 10648, 2]
 // Exports: default
 
-// Module 18869 (YouSwitchClientsRadioGroup)
+// Module 18874 (YouSwitchClientsRadioGroup)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
-import DiscordVariants from "DiscordVariants" /* 18870 */;
-import DiscordVariantTypes from "DiscordVariantTypes" /* 18871 */;
+import DiscordVariants from "DiscordVariants" /* 18875 */;
+import DiscordVariantTypes from "DiscordVariantTypes" /* 18876 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

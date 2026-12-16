@@ -1,10 +1,10 @@
-// Module ID: 14625
-// Function ID: 14626
+// Module ID: 14627
+// Function ID: 14628
 // Name: GestureContainer
-// Dependencies: [19, 17, 10002, 10009, 21, 5310, 575, 1501, 1660, 5878, 7094, 1713, 5857, 1189, 2]
+// Dependencies: [19, 17, 10004, 10011, 21, 5310, 575, 1501, 1660, 5878, 7094, 1713, 5857, 1189, 2]
 // Exports: default
 
-// Module 14625 (GestureContainer)
+// Module 14627 (GestureContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,9 +15,9 @@ import _mod1713 from "module_1713" /* 1713 */;
 import timing_timing from "timing/timing" /* 5857 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
-import ChannelCallStore from "ChannelCallStore" /* 10002 */;
+import ChannelCallStore from "ChannelCallStore" /* 10004 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 10009 */;
+import Constants from "Constants" /* 10011 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 12338
-// Function ID: 12339
+// Module ID: 12340
+// Function ID: 12341
 // Name: getGameOrganizationGameDisplay
 // Dependencies: [2159, 2]
 // Exports: getGameOrganizationGameIconURL, getGameOrganizationGameName
 
-// Module 12338 (getGameOrganizationGameDisplay)
+// Module 12340 (getGameOrganizationGameDisplay)
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2159 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 13051
-// Function ID: 13052
+// Module ID: 13053
+// Function ID: 13054
 // Name: EmojiCube
-// Dependencies: [32, 17, 5311, 6243, 21, 5310, 1362, 575, 504, 13003, 1417, 7703, 2]
+// Dependencies: [32, 17, 5311, 6243, 21, 5310, 1362, 575, 504, 13005, 1417, 7703, 2]
 // Exports: default
 
-// Module 13051 (EmojiCube)
+// Module 13053 (EmojiCube)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -105,7 +105,7 @@ export default function EmojiCube(emoji) {
   let items = [AccessibilityStore];
   const obj = emoji(504);
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const obj2 = emoji(13003);
+  const obj2 = emoji(13005);
   if (scale == null) {
     scale = obj2.useCheckpointScreenFrame().width / 392;
   }

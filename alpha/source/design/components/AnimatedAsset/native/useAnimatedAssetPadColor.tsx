@@ -1,10 +1,10 @@
-// Module ID: 18147
-// Function ID: 18148
+// Module ID: 18150
+// Function ID: 18151
 // Name: useAnimatedAssetPadColor
 // Dependencies: [5822, 2]
 // Exports: useAnimatedAssetPadColor
 
-// Module 18147 (useAnimatedAssetPadColor)
+// Module 18150 (useAnimatedAssetPadColor)
 import useToken2 from "useToken" /* 5822 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 13339
-// Function ID: 13340
+// Module ID: 13341
+// Function ID: 13342
 // Name: useRequest
 // Dependencies: [5, 32, 19, 1114, 5985, 2]
 // Exports: default
 
-// Module 13339 (useRequest)
+// Module 13341 (useRequest)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -55,7 +55,7 @@ export default function useRequest(arg0) {
                 closure_2 = tmp;
                 c5 = 1;
                 c6 = 1;
-                return { value: "format", done: true };
+                return { value: "format", done: 1 };
               }
             } else if (1 === c5) {
               if (arg0 === 1) {

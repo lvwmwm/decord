@@ -1,10 +1,10 @@
-// Module ID: 18509
-// Function ID: 18510
+// Module ID: 18513
+// Function ID: 18514
 // Name: RedesignCategory
-// Dependencies: [19, 17, 9877, 7689, 6170, 5868, 21, 5310, 575, 1382, 5831, 13918, 6936, 13086, 12092, 10759, 504, 5927, 13956, 18510, 18511, 7685, 1114, 7777, 12093, 7050, 2]
+// Dependencies: [19, 17, 9879, 7689, 6170, 5868, 21, 5310, 575, 1382, 5831, 13920, 6936, 13088, 12094, 10761, 504, 5927, 13958, 18514, 18515, 7685, 1114, 7777, 12095, 7050, 2]
 // Exports: CategoryChannel, RecentlyActiveCategory, SuggestedCategory, useCategoryPressEvents
 
-// Module 18509 (RedesignCategory)
+// Module 18513 (RedesignCategory)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,11 +13,11 @@ import useChannelNameDefault from "useChannelName" /* 5927 */;
 import CircleXIcon from "CircleXIcon" /* 7050 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7685 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7777 */;
-import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 13956 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18510 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18511 */;
+import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 13958 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18514 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18515 */;
 import react from "react" /* 19 */;
-import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9877 */;
+import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9879 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7689 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5868 */;
@@ -89,7 +89,7 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(13918).PlusMediumIcon;
+    Icon = trailingAction(13920).PlusMediumIcon;
   }
   let tmp11Result = null;
   if (null != trailingAction) {
@@ -285,7 +285,7 @@ export function CategoryChannel(channel) {
   const merged = Object.assign(obj2, Object.assign({ collapsed: 0 }));
   const muted2 = merged.muted;
   const colors = nativeDefault.colors;
-  const obj7 = { icon: closure_12(channel(13086).ChevronSmallDownIcon, { size: "xxs", color: tmp16, style: tmp17 }), accessibilityState: { expanded: !collapsed2 } };
+  const obj7 = { icon: closure_12(channel(13088).ChevronSmallDownIcon, { size: "xxs", color: tmp16, style: tmp17 }), accessibilityState: { expanded: !collapsed2 } };
   tmp16 = muted2 ? colors.ICON_MUTED : colors.TEXT_SUBTLE;
   tmp17 = collapsed2 ? obj2 : obj3;
   const merged1 = Object.assign(merged);
@@ -313,7 +313,7 @@ export function RecentlyActiveCategory(guildId) {
   const merged = Object.assign(obj2, Object.assign({ collapsed: 0 }));
   const muted = merged.muted;
   const colors = stateFromStores(575).colors;
-  obj3 = { icon: closure_12(guildId(13086).ChevronSmallDownIcon, { size: "xxs", color: tmp7, style: tmp8 }), accessibilityState: { expanded: !collapsed } };
+  obj3 = { icon: closure_12(guildId(13088).ChevronSmallDownIcon, { size: "xxs", color: tmp7, style: tmp8 }), accessibilityState: { expanded: !collapsed } };
   tmp7 = muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE;
   tmp8 = collapsed ? obj2 : obj3;
   const merged1 = Object.assign(merged);

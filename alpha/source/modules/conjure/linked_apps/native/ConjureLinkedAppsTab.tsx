@@ -1,10 +1,10 @@
-// Module ID: 19290
-// Function ID: 19291
+// Module ID: 19324
+// Function ID: 19325
 // Name: ConjureLinkedAppsTab
-// Dependencies: [19, 17, 5489, 21, 5310, 575, 19291, 5830, 10963, 6901, 5831, 7018, 7782, 6927, 1114, 4451, 5757, 5845, 2]
+// Dependencies: [19, 17, 5489, 21, 5310, 575, 19325, 5830, 10965, 6901, 5831, 7018, 7782, 6927, 1114, 4451, 5757, 5845, 2]
 // Exports: default
 
-// Module 19290 (ConjureLinkedAppsTab)
+// Module 19324 (ConjureLinkedAppsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl11 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import AlertModal from "AlertModal" /* 5757 */;
 import Stack_Stack from "Stack/Stack" /* 5830 */;
 import Text_Text from "Text/Text" /* 5831 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 19291 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 19325 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;
@@ -73,7 +73,7 @@ function ConnectionSection(purpose) {
   const obj5 = { style: tmp.app, children: items };
   if (null != otherProject) {
     const obj6 = { project: otherProject, size: "header" };
-    tmp15 = closure_5(tmp12(10963), obj6);
+    tmp15 = closure_5(tmp12(10965), obj6);
     tmp14 = closure_5;
   } else {
     tmp14 = closure_5;

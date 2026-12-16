@@ -1,10 +1,10 @@
-// Module ID: 9327
-// Function ID: 9328
+// Module ID: 9329
+// Function ID: 9330
 // Name: StageChannelAgeVerificationNoticeForEvent
 // Dependencies: [19, 17, 1071, 21, 5310, 575, 5957, 1114, 5831, 6015, 2196, 8112, 5967, 6044, 8176, 8175, 6153, 2]
 // Exports: default
 
-// Module 9327 (StageChannelAgeVerificationNoticeForEvent)
+// Module 9329 (StageChannelAgeVerificationNoticeForEvent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

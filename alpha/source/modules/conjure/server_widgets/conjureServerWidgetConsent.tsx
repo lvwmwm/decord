@@ -1,19 +1,19 @@
-// Module ID: 15996
-// Function ID: 15997
+// Module ID: 15998
+// Function ID: 15999
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 7923, 15083, 1390, 10911, 15997, 7927, 15088, 15091, 1114, 15090, 4451, 1245, 15200, 5947, 7968, 1383, 2]
+// Dependencies: [5, 7923, 15085, 1390, 10913, 15999, 7927, 15090, 15093, 1114, 15092, 4451, 1245, 15202, 5947, 7968, 1383, 2]
 // Exports: addOwnConjureWidgetToProfile, getConjureServerWidgetConsentRequest, isLoadedProfile, isTurningOnConjureServerWidget
 
-// Module 15996 (conjureServerWidgetConsent)
+// Module 15998 (conjureServerWidgetConsent)
 import intl2 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1383 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 15090 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15091 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 15092 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15093 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserProfileStore from "UserProfileStore" /* 7923 */;
-import WidgetStore from "WidgetStore" /* 15083 */;
+import WidgetStore from "WidgetStore" /* 15085 */;
 import UserStore from "UserStore" /* 1390 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10911 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10913 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -338,7 +338,7 @@ obj = function _exchangeAndAdd() {
             closure_5 = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c8) {
           if (arg0 === 1) {

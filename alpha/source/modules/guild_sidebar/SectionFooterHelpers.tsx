@@ -1,14 +1,14 @@
-// Module ID: 18644
-// Function ID: 18645
+// Module ID: 18648
+// Function ID: 18649
 // Name: SectionFooterHelpers
-// Dependencies: [7689, 5242, 9880, 1071, 9874, 5182, 2]
+// Dependencies: [7689, 5242, 9882, 1071, 9876, 5182, 2]
 // Exports: getSectionFooterActiveVoiceChannels, getSectionFooterConfig, isSectionFooterWithActiveVoiceChannels
 
-// Module 18644 (SectionFooterHelpers)
+// Module 18648 (SectionFooterHelpers)
 import Constants from "Constants" /* 1071 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
-import ChannelListState from "ChannelListState" /* 9874 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9880 */;
+import ChannelListState from "ChannelListState" /* 9876 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9882 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7689 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import size from "module_2" /* 2 */;
@@ -33,18 +33,18 @@ export function getSectionFooterConfig(guildChannels, optInChannelsEnabled, sect
   }
   let tmp6 = !tmp3;
   if (tmp6) {
-    let tmp7 = section === tmp(9874).SECTION_INDEX_GUILD_ACTIONS;
+    let tmp7 = section === tmp(9876).SECTION_INDEX_GUILD_ACTIONS;
     if (!tmp7) {
       let tmp8;
       const tmpResult = PseudoGuildLookup;
       if (tmpResult.isPseudoGuildViewId(guildChannels.id)) {
         tmp8 = section !== guildChannels.getSections(false).length - 1;
       } else {
-        tmp8 = section === tmp(9874).SECTION_INDEX_FAVORITES;
+        tmp8 = section === tmp(9876).SECTION_INDEX_FAVORITES;
         if (!tmp8) {
           let tmp10 = optInChannelsEnabled;
           if (tmp10) {
-            let tmp11 = section !== tmp(9874).SECTION_INDEX_UNCATEGORIZED_CHANNELS;
+            let tmp11 = section !== tmp(9876).SECTION_INDEX_UNCATEGORIZED_CHANNELS;
             if (tmp11) {
               let flag2 = section === guildChannels.recentsSectionNumber;
               if (!flag2) {

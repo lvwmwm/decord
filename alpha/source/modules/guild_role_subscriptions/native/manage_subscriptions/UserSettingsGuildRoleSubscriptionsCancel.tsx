@@ -1,10 +1,10 @@
-// Module ID: 17495
-// Function ID: 17496
+// Module ID: 17498
+// Function ID: 17499
 // Name: UserSettingsGuildRoleSubscriptionsCancel
-// Dependencies: [5, 32, 19, 17, 2186, 21, 5310, 575, 17496, 2176, 1114, 6778, 1189, 5831, 17487, 6027, 17504, 7737, 7764, 10209, 5739, 6062, 6021, 5986, 5845, 17492, 17482, 17505, 17506, 504, 2]
+// Dependencies: [5, 32, 19, 17, 2186, 21, 5310, 575, 17499, 2176, 1114, 6778, 1189, 5831, 17490, 6027, 17507, 7737, 7764, 10211, 5739, 6062, 6021, 5986, 5845, 17495, 17485, 17508, 17509, 504, 2]
 // Exports: default
 
-// Module 17495 (UserSettingsGuildRoleSubscriptionsCancel)
+// Module 17498 (UserSettingsGuildRoleSubscriptionsCancel)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -12,12 +12,12 @@ import _modDef2176 from "module_2176" /* 2176 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import GuildIconDefault from "GuildIcon" /* 6778 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17482 */;
-import FormSeparatorDefault from "FormSeparator" /* 17487 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17492 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17496 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17504 */;
-import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17506 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17485 */;
+import FormSeparatorDefault from "FormSeparator" /* 17490 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17495 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17499 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17507 */;
+import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17509 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -36,7 +36,7 @@ let obj2;
 let obj4;
 let tmp2;
 let unpackModuleId;
-const FastAssetImageDefault = tmp2(17505);
+const FastAssetImageDefault = tmp2(17508);
 function WhatYouLose(subscription) {
   let guild;
   let intl3;
@@ -106,7 +106,7 @@ function CancelSubscriptionButtonFooter(guild) {
   const tmp2 = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
   const tmp5 = subscription(7737);
   const analyticsLocations = tmp5(subscription(7764).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
-  let obj = subscription(10209);
+  let obj = subscription(10211);
   const cancelSubscription1 = obj.useCancelSubscription(subscription.id, subscription.isACOM);
   cancelSubscription = cancelSubscription1.cancelSubscription;
   isPurchasedViaAppleGeneric = subscription.isPurchasedViaAppleGeneric;

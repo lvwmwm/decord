@@ -1,10 +1,10 @@
-// Module ID: 12041
-// Function ID: 12042
+// Module ID: 12043
+// Function ID: 12044
 // Name: SearchTokensUtils
 // Dependencies: [5877, 2]
 // Exports: makeRegexForOptionsWithNegation, validateForMapWithNegation
 
-// Module 12041 (SearchTokensUtils)
+// Module 12043 (SearchTokensUtils)
 import RegexUtilsDefault from "RegexUtils" /* 5877 */;
 import size from "module_2" /* 2 */;
 

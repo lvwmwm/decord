@@ -1,10 +1,10 @@
-// Module ID: 12422
-// Function ID: 12423
+// Module ID: 12424
+// Function ID: 12425
 // Name: confirmActivityChangeAlert
 // Dependencies: [5252, 1390, 5927, 5738, 1114, 2160, 2]
 // Exports: default
 
-// Module 12422 (confirmActivityChangeAlert)
+// Module 12424 (confirmActivityChangeAlert)
 import intl7 from "intl" /* 1114 */;
 import StringUtils from "StringUtils" /* 2160 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;

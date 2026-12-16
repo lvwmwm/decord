@@ -1,12 +1,12 @@
-// Module ID: 15712
-// Function ID: 15713
+// Module ID: 15714
+// Function ID: 15715
 // Name: StreamDrawingExperiment
-// Dependencies: [5162, 5174, 5515, 1071, 1454, 504, 15710, 2]
+// Dependencies: [5162, 5174, 5515, 1071, 1454, 504, 15712, 2]
 // Exports: getIsStreamDrawingEnabled, useIsStreamDrawingEnabled
 
-// Module 15712 (StreamDrawingExperiment)
+// Module 15714 (StreamDrawingExperiment)
 import Constants from "Constants" /* 1071 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15710 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15712 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;

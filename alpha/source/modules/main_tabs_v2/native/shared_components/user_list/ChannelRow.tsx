@@ -1,9 +1,9 @@
-// Module ID: 10758
-// Function ID: 10759
+// Module ID: 10760
+// Function ID: 10761
 // Name: ChannelRow
-// Dependencies: [19, 17, 5162, 5174, 5498, 5252, 1390, 9104, 6171, 21, 5310, 575, 504, 5927, 10759, 14022, 6883, 6875, 5831, 5135, 2176, 9339, 5471, 6926, 6927, 2]
+// Dependencies: [19, 17, 5162, 5174, 5498, 5252, 1390, 9106, 6171, 21, 5310, 575, 504, 5927, 10761, 14024, 6883, 6875, 5831, 5135, 2176, 9341, 5471, 6926, 6927, 2]
 
-// Module 10758 (ChannelRow)
+// Module 10760 (ChannelRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5135 */;
@@ -11,10 +11,10 @@ import getNodeText from "getNodeText" /* 5471 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import useChannelName from "useChannelName" /* 5927 */;
 import ReadStateConstants from "ReadStateConstants" /* 6171 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9339 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10759 */;
-import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 14022 */;
+import UserRowConstants from "UserRowConstants" /* 9106 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9341 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10761 */;
+import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 14024 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildStore from "GuildStore" /* 5174 */;

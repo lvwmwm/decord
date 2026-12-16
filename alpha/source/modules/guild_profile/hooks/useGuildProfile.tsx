@@ -1,13 +1,13 @@
-// Module ID: 9299
-// Function ID: 9300
+// Module ID: 9301
+// Function ID: 9302
 // Name: useGuildProfile
-// Dependencies: [5, 19, 9298, 504, 9300, 2]
+// Dependencies: [5, 19, 9300, 504, 9302, 2]
 // Exports: useGuildProfile
 
-// Module 9299 (useGuildProfile)
+// Module 9301 (useGuildProfile)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildProfileStore from "GuildProfileStore" /* 9298 */;
+import GuildProfileStore from "GuildProfileStore" /* 9300 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -64,7 +64,7 @@ export function useGuildProfile(guildId) {
               }
               c3 = 1;
               c4 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {

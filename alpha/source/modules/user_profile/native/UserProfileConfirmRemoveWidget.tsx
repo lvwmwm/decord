@@ -1,10 +1,10 @@
-// Module ID: 13747
-// Function ID: 13748
+// Module ID: 13749
+// Function ID: 13750
 // Name: UserProfileConfirmRemoveWidget
 // Dependencies: [19, 21, 5757, 1114, 5757, 2]
 // Exports: default
 
-// Module 13747 (UserProfileConfirmRemoveWidget)
+// Module 13749 (UserProfileConfirmRemoveWidget)
 import intl5 from "intl" /* 1114 */;
 import AlertModal2 from "AlertModal" /* 5757 */;
 import react from "react" /* 19 */;

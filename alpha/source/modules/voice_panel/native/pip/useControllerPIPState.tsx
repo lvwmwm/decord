@@ -1,19 +1,19 @@
-// Module ID: 20256
-// Function ID: 20257
+// Module ID: 20261
+// Function ID: 20262
 // Name: useControllerPIPState
-// Dependencies: [32, 19, 5161, 5500, 5162, 15821, 11767, 5503, 5501, 18985, 504, 5232, 12428, 10031, 1660, 20257, 20258, 20193, 20259, 20260, 2]
+// Dependencies: [32, 19, 5161, 5500, 5162, 15823, 11769, 5503, 5501, 18990, 504, 5232, 12430, 10033, 1660, 20262, 20263, 20198, 20264, 20265, 2]
 // Exports: useControllerPIPState
 
-// Module 20256 (useControllerPIPState)
+// Module 20261 (useControllerPIPState)
 import FramesConstants from "FramesConstants" /* 5501 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11767 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11769 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import FramesStore from "FramesStore" /* 5500 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15821 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15823 */;
 import size from "module_2" /* 2 */;
 
 let channel, connectedActivityLocation, targetDimensions;
@@ -55,7 +55,7 @@ export function useControllerPIPState(channelId) {
   let tmp31;
   let width;
   let windowDimensions;
-  const f122287 = () => layoutManager.getTargetDimensions(focusedId);
+  const f122335 = () => layoutManager.getTargetDimensions(focusedId);
   channelId = channelId.channelId;
   ({ connected, focusedId } = channelId);
   const layoutManager = channelId.layoutManager;
@@ -125,8 +125,8 @@ export function useControllerPIPState(channelId) {
     }
   }, items2);
   let tmp10 = focusedId(layoutManager[16])(channelId);
-  [tmp12, c3] = _slicedToArray(react.useState(f122287), 2);
-  const tmp11 = _slicedToArray(react.useState(f122287), 2);
+  [tmp12, c3] = _slicedToArray(react.useState(f122335), 2);
+  const tmp11 = _slicedToArray(react.useState(f122335), 2);
   let obj5 = channelId(layoutManager[17]);
   const pIPMode = obj5.getPIPMode({ channelId, connected, manuallyFocusedId: focusedId, mode, selfHasVideo: tmp10 });
   const obj6 = { connected, mode, focusedId, participantTargetDimensions: tmp12, selfHasVideo: tmp10, showSecondaryPIP: stateFromStores1 };
@@ -191,7 +191,7 @@ export function useControllerPIPState(channelId) {
   const animatedReaction = useAnimatedReaction(useControllerPIPStateTsx1, useControllerPIPStateTsx2);
   const items7 = [focusedId, layoutManager, tmp12];
   const effect1 = obj2.useEffect(() => {
-    const f145362 = (safeAreaState) => {
+    const f145432 = (safeAreaState) => {
       targetDimensions = targetDimensions.getTargetDimensions(closure_1_1);
       const obj = channelId(layoutManager[13]);
       if (obj.cheapWorkletShallowEqual(safeAreaState, targetDimensions)) {
@@ -199,9 +199,9 @@ export function useControllerPIPState(channelId) {
       }
       return targetDimensions;
     };
-    _undefined(f145362);
+    _undefined(f145432);
     return layoutManager.subscribeFromItem(function updateParticipantDimensions() {
-      _undefined(f145362);
+      _undefined(f145432);
     });
   }, items7);
   tmp7(layoutManager[19])(channelId, layoutManager, pIPMode);

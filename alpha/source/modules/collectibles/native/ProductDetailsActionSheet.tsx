@@ -1,7 +1,7 @@
 // Module ID: 8809
 // Function ID: 8810
 // Name: ProductDetailsActionSheet
-// Dependencies: [32, 19, 17, 8425, 1073, 1071, 1082, 21, 3, 5310, 575, 5850, 5370, 5317, 1114, 7056, 2119, 8810, 5882, 8808, 8436, 8811, 8812, 8813, 7737, 7764, 8825, 8830, 8826, 5838, 1267, 1259, 504, 8831, 8839, 8841, 8437, 8843, 8844, 8846, 8858, 7066, 8859, 8950, 8952, 14943, 14952, 1189, 14953, 14970, 7723, 9655, 10575, 9629, 10209, 11645, 5845, 14973, 8806, 2]
+// Dependencies: [32, 19, 17, 8425, 1073, 1071, 1082, 21, 3, 5310, 575, 5850, 5370, 5317, 1114, 7056, 2119, 8810, 5882, 8808, 8436, 8811, 8812, 8813, 7737, 7764, 8825, 8830, 8826, 5838, 1267, 1259, 504, 8831, 8839, 8841, 8437, 8843, 8844, 8846, 8858, 7066, 8859, 8950, 8952, 14945, 14954, 1189, 14955, 14972, 7723, 9657, 10577, 9631, 10211, 11647, 5845, 14975, 8806, 2]
 // Exports: default
 
 // Module 8809 (ProductDetailsActionSheet)
@@ -15,7 +15,7 @@ import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
 import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8806 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8826 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9629 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9631 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import "react";
 import react_mod from "react" /* 19 */;
@@ -117,7 +117,7 @@ function ProductDetailsActionSheetContent(product) {
   let tmp55;
   let tmp57;
   let type;
-  const f96534 = () => {
+  const f96566 = () => {
     let tmp;
     if (closure_6) {
       const first = require.items[0];
@@ -258,8 +258,8 @@ function ProductDetailsActionSheetContent(product) {
   }, items3);
   const tmp39 = product.type === require("CollectiblesItemType").CollectiblesItemType.BUNDLE;
   closure_6 = tmp39;
-  [type, c7] = selectedProduct(obj2.useState(f96534), 2);
-  selectedProduct(obj2.useState(f96534), 2);
+  [type, c7] = selectedProduct(obj2.useState(f96566), 2);
+  selectedProduct(obj2.useState(f96566), 2);
   const tmp41 = c5((type) => {
     _undefined(type);
     _undefined2(type.type);
@@ -463,12 +463,12 @@ function ManagedProductDetailsActionSheetInner(skuId) {
   let ref1;
   const tmp = skuId;
   ({ analyticsLocations, stageCollectibleChangeForEditProfile } = skuId);
-  let obj = skuId(9655);
+  let obj = skuId(9657);
   const collectiblesShopProduct = obj.useCollectiblesShopProduct(skuId, { needsCategory: false, seedCategoryStore: true });
   const product = collectiblesShopProduct.product;
   dependencyMap = product;
   ({ state, retry } = collectiblesShopProduct);
-  const obj2 = skuId(10575);
+  const obj2 = skuId(10577);
   const getOrFetchPurchases = obj2.useGetOrFetchPurchases();
   let items = [product];
   ({ hasPreviouslyFetched, fetchPurchasesError } = getOrFetchPurchases);
@@ -483,7 +483,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
     return googleSkuIds;
   }, items);
-  const obj4 = initialVariantIndex(10209);
+  const obj4 = initialVariantIndex(10211);
   set = obj4.useLoadedGoogleSkuIds(obj3);
   const everyResult = obj3.every((item) => set.has(item));
   const ref = ref1.useRef(null);
@@ -525,7 +525,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
   }
   if ("error" === state) {
-    const obj7 = { Illustration: tmp(11645).NoResults, body: intl.string(tmp(1114).t.eAn6z2), children: closure_14(Button, obj8) };
+    const obj7 = { Illustration: tmp(11647).NoResults, body: intl.string(tmp(1114).t.eAn6z2), children: closure_14(Button, obj8) };
     const EmptyState = tmp(1189).EmptyState;
     intl = tmp(1114).intl;
     obj8 = { text: intl2.string(tmp(1114).t["+hivLW"]), onPress: retry };
@@ -535,7 +535,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(14973), {});
+    tmp11 = closure_14(tmp5(14975), {});
   }
 }
 function ProductDetailsActionSheetWithOrderCTX(skuId) {

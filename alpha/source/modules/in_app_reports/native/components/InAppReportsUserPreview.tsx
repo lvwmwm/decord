@@ -1,10 +1,10 @@
-// Module ID: 15073
-// Function ID: 15074
+// Module ID: 15075
+// Function ID: 15076
 // Name: InAppReportsUserPreview
 // Dependencies: [19, 17, 21, 5310, 575, 5307, 5831, 1114, 1189, 2]
 // Exports: default
 
-// Module 15073 (InAppReportsUserPreview)
+// Module 15075 (InAppReportsUserPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

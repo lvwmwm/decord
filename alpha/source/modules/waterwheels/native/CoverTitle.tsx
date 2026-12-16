@@ -1,10 +1,10 @@
-// Module ID: 18736
-// Function ID: 18737
+// Module ID: 18741
+// Function ID: 18742
 // Name: CoverTitle
 // Dependencies: [32, 19, 17, 21, 5310, 5831, 2]
 // Exports: default
 
-// Module 18736 (CoverTitle)
+// Module 18741 (CoverTitle)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5831 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

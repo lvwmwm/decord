@@ -1,10 +1,10 @@
-// Module ID: 10506
-// Function ID: 10507
+// Module ID: 10508
+// Function ID: 10509
 // Name: showMarketingMomentRewardScreen
-// Dependencies: [5, 8425, 8424, 10507, 2]
+// Dependencies: [5, 8425, 8424, 10509, 2]
 // Exports: showMarketingMomentRewardScreen
 
-// Module 10506 (showMarketingMomentRewardScreen)
+// Module 10508 (showMarketingMomentRewardScreen)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;

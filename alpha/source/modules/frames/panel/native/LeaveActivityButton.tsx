@@ -1,13 +1,13 @@
-// Module ID: 20238
-// Function ID: 20239
+// Module ID: 20243
+// Function ID: 20244
 // Name: panel/LeaveActivityButton
-// Dependencies: [19, 5503, 21, 20053, 7921, 2]
+// Dependencies: [19, 5503, 21, 20058, 7921, 2]
 
-// Module 20238 (panel/LeaveActivityButton)
+// Module 20243 (panel/LeaveActivityButton)
 import Fragment from "Fragment" /* 21 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
 import leaveFrame from "leaveFrame" /* 7921 */;
-import LeaveActivityButton2 from "LeaveActivityButton" /* 20053 */;
+import LeaveActivityButton2 from "LeaveActivityButton" /* 20058 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

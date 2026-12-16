@@ -1,10 +1,10 @@
-// Module ID: 18592
-// Function ID: 18593
+// Module ID: 18596
+// Function ID: 18597
 // Name: AccountLinkBanner
-// Dependencies: [19, 17, 1390, 5159, 21, 575, 7747, 5869, 5850, 5310, 563, 7737, 7764, 6929, 6936, 7011, 1189, 5831, 1114, 5845, 9591, 2]
+// Dependencies: [19, 17, 1390, 5159, 21, 575, 7747, 5869, 5850, 5310, 563, 7737, 7764, 6929, 6936, 7011, 1189, 5831, 1114, 5845, 9593, 2]
 // Exports: getScaledAccountLinkBannerHeight
 
-// Module 18592 (AccountLinkBanner)
+// Module 18596 (AccountLinkBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;

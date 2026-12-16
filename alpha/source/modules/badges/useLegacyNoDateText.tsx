@@ -1,10 +1,10 @@
-// Module ID: 14102
-// Function ID: 14103
+// Module ID: 14104
+// Function ID: 14105
 // Name: useLegacyNoDateText
 // Dependencies: [32, 19, 1114, 2]
 // Exports: default
 
-// Module 14102 (useLegacyNoDateText)
+// Module 14104 (useLegacyNoDateText)
 import intl2 from "intl" /* 1114 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

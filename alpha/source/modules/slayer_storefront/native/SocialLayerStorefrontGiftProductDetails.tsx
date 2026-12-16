@@ -1,10 +1,10 @@
-// Module ID: 14027
-// Function ID: 14028
+// Module ID: 14029
+// Function ID: 14030
 // Name: SocialLayerStorefrontGiftProductDetails
-// Dependencies: [19, 17, 1071, 21, 5310, 575, 7743, 10636, 1417, 8944, 6027, 5831, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 575, 7743, 10638, 1417, 8944, 6027, 5831, 2]
 // Exports: default
 
-// Module 14027 (SocialLayerStorefrontGiftProductDetails)
+// Module 14029 (SocialLayerStorefrontGiftProductDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -46,7 +46,7 @@ export default function SocialLayerStorefrontGiftProductDetails(sku) {
   let tmp = closure_8();
   let obj = getOrFetchApplication(7743);
   getOrFetchApplication = obj.useGetOrFetchApplication(sku.applicationId);
-  const obj2 = getOrFetchApplication(10636);
+  const obj2 = getOrFetchApplication(10638);
   let obj3 = { sku, priceSetAssignmentPurchaseType: constants.GIFT };
   const userPrice = obj2.useFormattedSKUPrice(obj3).userPrice;
   const items = [getOrFetchApplication];

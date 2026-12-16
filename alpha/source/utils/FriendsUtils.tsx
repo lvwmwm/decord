@@ -1,10 +1,10 @@
-// Module ID: 8097
-// Function ID: 8098
+// Module ID: 8096
+// Function ID: 8097
 // Name: FriendsUtils
 // Dependencies: [32, 1071, 1114, 38, 1259, 8058, 2]
 // Exports: humanizeAbortCodeForA11y, isValidDiscordTag
 
-// Module 8097 (FriendsUtils)
+// Module 8096 (FriendsUtils)
 import _modDef38 from "module_38" /* 38 */;
 import intl8 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

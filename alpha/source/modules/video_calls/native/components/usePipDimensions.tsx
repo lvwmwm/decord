@@ -1,10 +1,10 @@
-// Module ID: 10028
-// Function ID: 10029
+// Module ID: 10030
+// Function ID: 10031
 // Name: usePipDimensions
-// Dependencies: [19, 10029, 1501, 9059, 2]
+// Dependencies: [19, 10031, 1501, 9059, 2]
 // Exports: default
 
-// Module 10028 (usePipDimensions)
+// Module 10030 (usePipDimensions)
 import DeviceOrientation from "DeviceOrientation" /* 9059 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 12243
-// Function ID: 12244
+// Module ID: 12245
+// Function ID: 12246
 // Name: PollsActionCreators
-// Dependencies: [5, 5243, 8514, 502, 5162, 8354, 6146, 6238, 8361, 11921, 1071, 38, 5738, 1114, 6705, 6709, 12244, 12246, 5690, 12, 504, 572, 8533, 12255, 5317, 12249, 6133, 10067, 5984, 2]
+// Dependencies: [5, 5243, 8514, 502, 5162, 8354, 6146, 6238, 8361, 11923, 1071, 38, 5738, 1114, 6705, 6709, 12246, 12248, 5690, 12, 504, 572, 8533, 12257, 5317, 12251, 6133, 10069, 5984, 2]
 
-// Module 12243 (PollsActionCreators)
+// Module 12245 (PollsActionCreators)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6709 */;
 import DraftStore from "DraftStore" /* 8354 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 12244 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 12246 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LurkingStore from "LurkingStore" /* 5243 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8514 */;
@@ -18,7 +18,7 @@ import ChannelStore from "ChannelStore" /* 5162 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6146 */;
 import MessageStore from "MessageStore" /* 6238 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11921 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11923 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -446,7 +446,7 @@ obj = function _handleClearPollVote() {
               channel = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -681,7 +681,7 @@ obj = function _createPoll() {
                 obj5 = undefined;
                 layout_type = 1;
                 c6 = 1;
-                return { value: "format", done: true };
+                return { value: "format", done: 1 };
               }
             } else if (1 === layout_type) {
               if (arg0 === 1) {

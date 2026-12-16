@@ -1,16 +1,16 @@
-// Module ID: 13819
-// Function ID: 13820
+// Module ID: 13821
+// Function ID: 13822
 // Name: ContactSyncInviteFriends
-// Dependencies: [19, 17, 1390, 1071, 21, 5310, 575, 504, 6027, 13820, 5831, 1114, 5845, 1259, 5365, 9090, 2]
+// Dependencies: [19, 17, 1390, 1071, 21, 5310, 575, 504, 6027, 13822, 5831, 1114, 5845, 1259, 5365, 9092, 2]
 // Exports: default
 
-// Module 13819 (ContactSyncInviteFriends)
+// Module 13821 (ContactSyncInviteFriends)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13820 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13822 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
@@ -30,7 +30,7 @@ let obj2;
 let tmp;
 let tmp5;
 const UserUtilsDefault = tmp(5365);
-const showShareActionSheet = tmp5(9090);
+const showShareActionSheet = tmp5(9092);
 const View = react_native.View;
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: metroRequire } = Constants);
 ({ jsx: metroImportDefault, jsxs: metroImportAll, Fragment: c9 } = Fragment);

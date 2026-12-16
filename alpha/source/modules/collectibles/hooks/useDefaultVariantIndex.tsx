@@ -1,10 +1,10 @@
-// Module ID: 9613
-// Function ID: 9614
+// Module ID: 9615
+// Function ID: 9616
 // Name: useDefaultVariantIndex
 // Dependencies: [8441, 504, 8436, 2]
 // Exports: useDefaultVariantIndex
 
-// Module 9613 (useDefaultVariantIndex)
+// Module 9615 (useDefaultVariantIndex)
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8441 */;
 import size from "module_2" /* 2 */;
 

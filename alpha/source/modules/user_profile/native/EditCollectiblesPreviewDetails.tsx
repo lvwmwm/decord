@@ -1,10 +1,10 @@
-// Module ID: 14984
-// Function ID: 14985
+// Module ID: 14986
+// Function ID: 14987
 // Name: EditCollectiblesPreviewDetails
 // Dependencies: [19, 17, 2197, 21, 5310, 504, 2181, 8437, 5135, 5831, 1114, 8805, 2]
 // Exports: default
 
-// Module 14984 (EditCollectiblesPreviewDetails)
+// Module 14986 (EditCollectiblesPreviewDetails)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl6 from "intl" /* 1114 */;

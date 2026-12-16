@@ -1,19 +1,19 @@
-// Module ID: 17620
-// Function ID: 17621
+// Module ID: 17623
+// Function ID: 17624
 // Name: DisplayNameStylesEffectPickerSheet
-// Dependencies: [32, 19, 17, 1399, 21, 5310, 575, 8802, 17615, 5742, 5740, 7723, 17618, 1114, 3445, 5845, 5830, 10550, 10547, 10548, 2]
+// Dependencies: [32, 19, 17, 1399, 21, 5310, 575, 8802, 17618, 5742, 5740, 7723, 17621, 1114, 3445, 5845, 5830, 10552, 10549, 10550, 2]
 // Exports: default
 
-// Module 17620 (DisplayNameStylesEffectPickerSheet)
+// Module 17623 (DisplayNameStylesEffectPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1399 */;
 import _modDef3445 from "module_3445" /* 3445 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import HapticUtils from "HapticUtils" /* 5742 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10547 */;
-import types from "types" /* 10548 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10550 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10549 */;
+import types from "types" /* 10550 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10552 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -115,7 +115,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   let tmp3 = dependencyMap;
   let obj = userId(8802);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
-  let obj2 = userId(17615);
+  let obj2 = userId(17618);
   const displayNameStylesNewEffects = obj2.useDisplayNameStylesNewEffects(closure_7);
   ({ dotEffectIds: c2, dismissEffectDot: c3 } = displayNameStylesNewEffects);
   [first, closure_5] = first.useState(selectedEffectId);
@@ -130,7 +130,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
     const obj3 = { ref: bottomSheetRef, header: closure_8(tmp12, obj4), children: closure_8(closure_5, obj6) };
     const BottomSheet = tmp2(7723).BottomSheet;
     obj4 = { title: intl.string(onSelectEffect(3445).RVtMxT), trailing: closure_8(Button, obj5) };
-    tmp12 = onSelectEffect(17618);
+    tmp12 = onSelectEffect(17621);
     intl = tmp2(1114).intl;
     obj5 = { text: intl2.string(userId(1114).t.XqMe3N), onPress: tmp8, variant: "primary", size: "sm" };
     Button = tmp2(5845).Button;

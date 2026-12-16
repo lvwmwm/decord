@@ -1,9 +1,9 @@
-// Module ID: 12594
-// Function ID: 12595
+// Module ID: 12596
+// Function ID: 12597
 // Name: UploaderError
 // Dependencies: [5985, 2]
 
-// Module 12594 (UploaderError)
+// Module 12596 (UploaderError)
 import APIError from "APIError" /* 5985 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 11637
-// Function ID: 11638
+// Module ID: 11639
+// Function ID: 11640
 // Name: Coachmark
-// Dependencies: [109, 32, 19, 17, 1071, 21, 1660, 5310, 575, 10886, 8835, 5851, 5370, 10887, 6027, 5824, 5831, 5845, 1114, 7011, 9245, 8121, 1382, 2]
+// Dependencies: [109, 32, 19, 17, 1071, 21, 1660, 5310, 575, 10888, 8835, 5851, 5370, 10889, 6027, 5824, 5831, 5845, 1114, 7011, 9247, 8121, 1382, 2]
 // Exports: CoachmarkContainer
 
-// Module 11637 (Coachmark)
+// Module 11639 (Coachmark)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5370 */;
 import react_native from "react-native" /* 5824 */;
 import FastImageDefault from "FastImage" /* 6027 */;
-import Graphic2 from "Graphic" /* 10886 */;
-import _mod10887 from "module_10887" /* 10887 */;
+import Graphic2 from "Graphic" /* 10888 */;
+import _mod10889 from "module_10889" /* 10889 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -127,7 +127,7 @@ class Coachmark {
           if (null == tmp.aspectRatio) {
             const obj3 = native;
             if (obj3.isAnimatedAsset(tmp)) {
-              const obj4 = _mod10887;
+              const obj4 = _mod10889;
               const animatedAssetAspectRatio = obj4.getAnimatedAssetAspectRatio(tmp.animation);
               const _Object = Object;
               const keys = Object.keys(closure_15);

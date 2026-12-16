@@ -1,10 +1,10 @@
-// Module ID: 14944
-// Function ID: 14945
+// Module ID: 14946
+// Function ID: 14947
 // Name: useProductDescription
 // Dependencies: [19, 1114, 2119, 2]
 // Exports: useProductDescription
 
-// Module 14944 (useProductDescription)
+// Module 14946 (useProductDescription)
 import react from "react" /* 19 */;
 import intl7 from "intl" /* 1114 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;

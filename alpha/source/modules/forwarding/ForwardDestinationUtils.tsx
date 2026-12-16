@@ -1,15 +1,15 @@
-// Module ID: 9122
-// Function ID: 9123
+// Module ID: 9124
+// Function ID: 9125
 // Name: ForwardDestinationUtils
-// Dependencies: [19, 6229, 5165, 5162, 5242, 5252, 1390, 1071, 9105, 1258, 504, 1092, 6625, 2124, 5973, 5957, 5970, 5969, 9123, 1114, 6623, 9124, 5365, 5927, 2]
+// Dependencies: [19, 6229, 5165, 5162, 5242, 5252, 1390, 1071, 9107, 1258, 504, 1092, 6625, 2124, 5973, 5957, 5970, 5969, 9125, 1114, 6623, 9126, 5365, 5927, 2]
 // Exports: getDestinationIsUnavailable, isRatelimitedInChannel, useDestinationNamesWithSlowmode, useSelectedDestinationChannel, useSelectedDestinationNames
 
-// Module 9122 (ForwardDestinationUtils)
+// Module 9124 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import StickersUtils from "StickersUtils" /* 6625 */;
-import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9123 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 9124 */;
+import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9125 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 9126 */;
 import react from "react" /* 19 */;
 import StickersStore from "StickersStore" /* 6229 */;
 import ChannelRecord from "ChannelRecord" /* 5165 */;
@@ -34,7 +34,7 @@ const result = size.fileFinishedImporting("modules/forwarding/ForwardDestination
 
 export function useSelectedDestinationChannel(selectedDestinations) {
   let found;
-  const mapped = selectedDestinations.map(found(9105).getChannelIdFromDestinationId);
+  const mapped = selectedDestinations.map(found(9107).getChannelIdFromDestinationId);
   found = mapped.find(found(1258).isNotNullish);
   let obj = found(504);
   const items = [ChannelStore];

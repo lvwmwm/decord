@@ -1,12 +1,12 @@
-// Module ID: 9162
-// Function ID: 9163
+// Module ID: 9164
+// Function ID: 9165
 // Name: ForwardingIcon
-// Dependencies: [21, 9163, 2]
+// Dependencies: [21, 9165, 2]
 // Exports: default
 
-// Module 9162 (ForwardingIcon)
+// Module 9164 (ForwardingIcon)
 import Fragment from "Fragment" /* 21 */;
-import ArrowAngleRightUpIcon2 from "ArrowAngleRightUpIcon" /* 9163 */;
+import ArrowAngleRightUpIcon2 from "ArrowAngleRightUpIcon" /* 9165 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

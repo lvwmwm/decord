@@ -1,7 +1,7 @@
 // Module ID: 2138
 // Function ID: 2139
 // Name: MediaEngineStore
-// Dependencies: [32, 5, 2139, 2145, 5729, 1249, 2146, 5535, 1234, 502, 16119, 5675, 5162, 5515, 1390, 16120, 1071, 5888, 6652, 1081, 16121, 5520, 3, 1088, 1382, 5541, 14824, 5157, 6659, 16122, 16123, 11754, 12, 16124, 5670, 15668, 16125, 16126, 16127, 16128, 5717, 1259, 572, 14581, 16129, 16130, 16176, 5638, 16131, 16177, 16178, 16179, 16180, 15649, 5316, 5124, 510, 5678, 16181, 6743, 14556, 5716, 16185, 16186, 1114, 5626, 16187, 16188, 16189, 16190, 38, 16090, 5647, 1245, 5628, 504, 16191, 16192, 16193, 2]
+// Dependencies: [32, 5, 2139, 2145, 5729, 1249, 2146, 5535, 1234, 502, 16121, 5675, 5162, 5515, 1390, 16122, 1071, 5888, 6652, 1081, 16123, 5520, 3, 1088, 1382, 5541, 14826, 5157, 6659, 16124, 16125, 11756, 12, 16126, 5670, 15670, 16127, 16128, 16129, 16130, 5717, 1259, 572, 14583, 16131, 16132, 16178, 5638, 16133, 16179, 16180, 16181, 16182, 15651, 5316, 5124, 510, 5678, 16183, 6743, 14558, 5716, 16187, 16188, 1114, 5626, 16189, 16190, 16191, 16192, 38, 16092, 5647, 1245, 5628, 504, 16193, 16194, 16195, 2]
 // Exports: supportsWindowsGraphicsCapture
 
 // Module 2138 (MediaEngineStore)
@@ -23,23 +23,23 @@ import ExternalPipDefault from "ExternalPip" /* 5628 */;
 import KrispUtilsDefault from "KrispUtils" /* 5647 */;
 import NativeMuteManagerDefault from "NativeMuteManager" /* 5670 */;
 import AVError from "AVError" /* 5717 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11754 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14556 */;
-import getEffectiveNoiseCancellationDefault from "getEffectiveNoiseCancellation" /* 14581 */;
-import VideoGuardExperiment2 from "VideoGuardExperiment" /* 14824 */;
-import HookAll from "Hook" /* 15668 */;
-import UserSettingsVoiceAndVideoConstants from "UserSettingsVoiceAndVideoConstants" /* 16121 */;
-import GoLiveHdrExperiment from "GoLiveHdrExperiment" /* 16122 */;
-import AGC2MobileExperimentDefault from "AGC2MobileExperiment" /* 16123 */;
-import MuteAwareNoiseCancellationExperiment from "MuteAwareNoiseCancellationExperiment" /* 16124 */;
-import GlobalFramePoolLockExperiment from "GlobalFramePoolLockExperiment" /* 16128 */;
-import AudioFidelityExperiment from "AudioFidelityExperiment" /* 16129 */;
-import _modDef16131 from "module_16131" /* 16131 */;
-import AudioEffectsExperimentDefault from "AudioEffectsExperiment" /* 16185 */;
-import IOSAudioInterruptExperiment from "IOSAudioInterruptExperiment" /* 16188 */;
-import KrispNCModels from "KrispNCModels" /* 16189 */;
-import WindowsPlayoutBufferExperiment from "WindowsPlayoutBufferExperiment" /* 16190 */;
-import NvencReconstructedFrameExperiment from "NvencReconstructedFrameExperiment" /* 16192 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11756 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14558 */;
+import getEffectiveNoiseCancellationDefault from "getEffectiveNoiseCancellation" /* 14583 */;
+import VideoGuardExperiment2 from "VideoGuardExperiment" /* 14826 */;
+import HookAll from "Hook" /* 15670 */;
+import UserSettingsVoiceAndVideoConstants from "UserSettingsVoiceAndVideoConstants" /* 16123 */;
+import GoLiveHdrExperiment from "GoLiveHdrExperiment" /* 16124 */;
+import AGC2MobileExperimentDefault from "AGC2MobileExperiment" /* 16125 */;
+import MuteAwareNoiseCancellationExperiment from "MuteAwareNoiseCancellationExperiment" /* 16126 */;
+import GlobalFramePoolLockExperiment from "GlobalFramePoolLockExperiment" /* 16130 */;
+import AudioFidelityExperiment from "AudioFidelityExperiment" /* 16131 */;
+import _modDef16133 from "module_16133" /* 16133 */;
+import AudioEffectsExperimentDefault from "AudioEffectsExperiment" /* 16187 */;
+import IOSAudioInterruptExperiment from "IOSAudioInterruptExperiment" /* 16190 */;
+import KrispNCModels from "KrispNCModels" /* 16191 */;
+import WindowsPlayoutBufferExperiment from "WindowsPlayoutBufferExperiment" /* 16192 */;
+import NvencReconstructedFrameExperiment from "NvencReconstructedFrameExperiment" /* 16194 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import injectMediaEngine from "injectMediaEngine" /* 2139 */;
@@ -49,12 +49,12 @@ import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import RunningGameStore from "RunningGameStore" /* 2146 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import BitRateStore from "BitRateStore" /* 16119 */;
+import BitRateStore from "BitRateStore" /* 16121 */;
 import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5675 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 import UserStore from "UserStore" /* 1390 */;
-import VideoQualityModeStore from "VideoQualityModeStore" /* 16120 */;
+import VideoQualityModeStore from "VideoQualityModeStore" /* 16122 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 5888 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6652 */;
@@ -105,8 +105,8 @@ let tmp10;
 let tmp7;
 const sanitizeAudioDeviceHardwareIdDefault = tmp10(5678);
 const DesktopNativeUtilsDefault = tmp7(6743);
-const trackVideoToggleDefault = tmp(16090);
-const f86087 = (name) => {
+const trackVideoToggleDefault = tmp(16092);
+const f86116 = (name) => {
   const str = name.name;
   const formatted = str.toLowerCase();
   return formatted.includes("dualsense");
@@ -456,8 +456,8 @@ function updateVideo(enabled, arg1) {
       const obj18 = PlatformUtils;
       let isWindowsResult = obj18.isWindows();
       if (isWindowsResult) {
-        const satisfies = _modDef16131.satisfies;
-        _modDef16131;
+        const satisfies = _modDef16133.satisfies;
+        _modDef16133;
         const tmp43 = DiscordNativeDefault;
         let release;
         if (tmp43 != null) {
@@ -470,8 +470,8 @@ function updateVideo(enabled, arg1) {
         const tmp71Result = PlatformUtils;
         let isWindowsResult1 = tmp71Result.isWindows();
         if (isWindowsResult1) {
-          const satisfies2 = _modDef16131.satisfies;
-          _modDef16131;
+          const satisfies2 = _modDef16133.satisfies;
+          _modDef16133;
           const tmp50 = DiscordNativeDefault;
           let release1;
           if (tmp50 != null) {
@@ -487,17 +487,17 @@ function updateVideo(enabled, arg1) {
       if (isWindowsResult2) {
         enabled = true === c129;
         if (!enabled) {
-          const WGCDirtyRegionsAllExperiment = tmp71(16125).WGCDirtyRegionsAllExperiment;
+          const WGCDirtyRegionsAllExperiment = tmp71(16127).WGCDirtyRegionsAllExperiment;
           enabled = WGCDirtyRegionsAllExperiment.getConfig({ location: "updateVideo" }).enabled;
         }
         flag = enabled;
       }
       let enabled2 = videoHook2;
       if (enabled2) {
-        const VideoHookDX12Experiment = tmp71(16126).VideoHookDX12Experiment;
+        const VideoHookDX12Experiment = tmp71(16128).VideoHookDX12Experiment;
         enabled2 = VideoHookDX12Experiment.getConfig({ location: "updateVideo" }).enabled;
       }
-      const UpscaleSmallCapturedFramesExperiment = tmp71(16127).UpscaleSmallCapturedFramesExperiment;
+      const UpscaleSmallCapturedFramesExperiment = tmp71(16129).UpscaleSmallCapturedFramesExperiment;
       const config = UpscaleSmallCapturedFramesExperiment.getConfig({ location: "updateVideo" });
       const obj6 = { id: tmp2.desktopSource.id, soundshareId: tmp2.desktopSource.soundshareId, useVideoHook: videoHook2, useGraphicsCapture: isWindowsResult, useGraphicsCaptureApiLevel: num3, useCaptureDeviceForEncode: tmp71Result6.isWindows(), useLoopback: mediaEngineStore.getExperimentalSoundshare(), useQuartzCapturer: true, allowScreenCaptureKit: isMacResult, videoHookStaleFrameTimeoutMs: 500, graphicsCaptureStaleFrameTimeoutMs, hdrCaptureMode, enableGlobalFramePoolLock: tmp71Result8.getGlobalFramePoolLockExperimentConfig({ location: "updateVideo" }).enabled, useGraphicsCaptureDirtyRegions: flag, videoHookAllowDx12: enabled2, minCaptureWidth, minCaptureHeight };
       ({ minCaptureWidth, minCaptureHeight } = config);
@@ -510,8 +510,8 @@ function updateVideo(enabled, arg1) {
         isMacResult = obj8.supports(Features.SCREEN_CAPTURE_KIT);
       }
       if (isMacResult) {
-        const satisfies3 = _modDef16131.satisfies;
-        _modDef16131;
+        const satisfies3 = _modDef16133.satisfies;
+        _modDef16133;
         const tmp62 = DiscordNativeDefault;
         let release2;
         if (tmp62 != null) {
@@ -641,13 +641,13 @@ function updateConnectionVoiceProcessing(setEchoCancellation) {
   const merged = Object.assign(tmp12);
   result = setAutomaticGainControl(obj2);
   const noiseCancellation = tmp2.noiseCancellation;
-  const tmp11Result = tmp11(14581);
+  const tmp11Result = tmp11(14583);
   const tmp11ResultResult = tmp11Result(noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   if (tmp11ResultResult !== noiseCancellation) {
     CertifiedDeviceStore.info("Falling back to system noise suppression.");
   }
   setEchoCancellation.setNoiseCancellation(tmp11ResultResult);
-  const tmp11Result3 = tmp11(16123);
+  const tmp11Result3 = tmp11(16125);
   if (tmp11ResultResult) {
     defaultConfig2 = tmp11Result3.getConfig({ location: "setNoiseCancellation" });
   } else {
@@ -658,14 +658,14 @@ function updateConnectionVoiceProcessing(setEchoCancellation) {
   const inputDeviceId2 = tmpResult.inputDeviceId;
   const tmp22 = CertifiedDeviceStore.hasEchoCancellation(inputDeviceId2) || tmpResult.echoCancellation;
   const tmp23 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId2) || tmpResult.noiseSuppression;
-  const tmp11Result4 = tmp11(14581);
+  const tmp11Result4 = tmp11(14583);
   const tmp11Result2Result = tmp11Result4(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   const obj6 = AudioFidelityExperiment;
   const voiceFidelityCaps = obj6.getVoiceFidelityCaps({ location: "updateVoiceFidelityCaps" }, { krispEnabled: tmp11Result2Result, noiseSuppressionEnabled: tmp23, echoCancellationEnabled: tmp22 });
   const maxChannelCount = voiceFidelityCaps.maxChannelCount;
   const result2 = result.setVoiceSampleRateCap(voiceFidelityCaps.maxSampleRateHz);
   const result3 = result.setVoiceChannelCountCap(maxChannelCount);
-  if (tmp11(16130)()) {
+  if (tmp11(16132)()) {
     if (setEchoCancellation.context === MediaEngineContextTypes.DEFAULT) {
       const tmp32 = inputDevices[mediaEngineStore.getInputDeviceId(mediaEngineStore)];
       let windowsDeviceService;
@@ -868,7 +868,7 @@ function setInputDevice(inputDeviceId) {
 }
 function hasHapticsOverAudioOutputDevices(arg0) {
   const values = Object.values(arg0);
-  return values.some(f86087);
+  return values.some(f86116);
 }
 function applyRemoteSettings(arg0) {
   let flag = arg0;
@@ -1110,7 +1110,7 @@ function setLoopback() {
   const inputDeviceId2 = tmpResult.inputDeviceId;
   const tmp16 = CertifiedDeviceStore.hasEchoCancellation(inputDeviceId2) || tmpResult.echoCancellation;
   const tmp17 = CertifiedDeviceStore.hasNoiseSuppression(inputDeviceId2) || tmpResult.noiseSuppression;
-  const tmp10Result = tmp10(14581);
+  const tmp10Result = tmp10(14583);
   const tmp10ResultResult = tmp10Result(tmpResult.noiseCancellation, mediaEngineStore.getSystemMicrophoneMode());
   const obj6 = AudioFidelityExperiment;
   const voiceFidelityCaps = obj6.getVoiceFidelityCaps({ location: "updateVoiceFidelityCaps" }, { krispEnabled: tmp10ResultResult, noiseSuppressionEnabled: tmp17, echoCancellationEnabled: tmp16 });
@@ -1639,7 +1639,7 @@ const initializeMediaEngine = BaseConnectionEvent.initializeMediaEngine;
 BaseConnectionEvent = BaseConnectionEvent_mod;
 let result = initializeMediaEngine(BaseConnectionEvent.determineMediaEngine());
 obj.enableNativeLogger(true);
-const internalBinaryWrite6 = {};
+const internalBinaryWrite5 = {};
 let items = [MediaEngineContextTypes.DEFAULT];
 let set = new Set(items);
 let c78 = result.supports(Features.AUTO_ENABLE);
@@ -1649,7 +1649,7 @@ let c81 = 0;
 let c82 = false;
 let closure_83 = performance.now();
 let c84 = null;
-let obj4 = { id: DEFAULT_DEVICE_ID, deviceType: DeviceTypes.AUDIO_INPUT, index: 0, name: "No Input Devices", disabled: true, guid: "unicodeVersion", hardwareId: "PX_12", containerId: "borderRadius" };
+let obj4 = { id: DEFAULT_DEVICE_ID, deviceType: DeviceTypes.AUDIO_INPUT, index: 0, name: "No Input Devices", disabled: true, guid: "unicodeVersion", hardwareId: "borderRadius", containerId: "borderRadius" };
 const inputDevices = { [DEFAULT_DEVICE_ID]: obj4 };
 let obj5 = { id: DEFAULT_DEVICE_ID, deviceType: DeviceTypes.AUDIO_OUTPUT, index: 0, name: "No Output Devices", disabled: true, guid: "unicodeVersion", hardwareId: "width", containerId: "AnalyticEvents" };
 const outputDevices = { [DEFAULT_DEVICE_ID]: obj5 };
@@ -1736,7 +1736,7 @@ class MediaEngineStore extends Store {
       let self2 = this;
       const self3 = this;
       let tmp4 = self;
-      let tmp5 = new obj(16191)(closure_71, self);
+      let tmp5 = new obj(16193)(closure_71, self);
       let tmp6 = tmp5;
       navigation = tmp5;
     }
@@ -3204,8 +3204,8 @@ class MediaEngineStore extends Store {
   supportsExperimentalSoundshare() {
     let supportsResult = result.supports(Features.EXPERIMENTAL_SOUNDSHARE);
     if (supportsResult) {
-      const satisfies = _modDef16131.satisfies;
-      _modDef16131;
+      const satisfies = _modDef16133.satisfies;
+      _modDef16133;
       const tmp5 = DiscordNativeDefault;
       let release;
       if (tmp5 != null) {
@@ -3219,8 +3219,8 @@ class MediaEngineStore extends Store {
     obj = PlatformUtils;
     let isWindowsResult = obj.isWindows() && result.supports(Features.SOUNDSHARE);
     if (isWindowsResult) {
-      const satisfies = _modDef16131.satisfies;
-      _modDef16131;
+      const satisfies = _modDef16133.satisfies;
+      _modDef16133;
       const tmp7 = DiscordNativeDefault;
       let release;
       if (tmp7 != null) {
@@ -3271,7 +3271,7 @@ class MediaEngineStore extends Store {
     }
     if (isWindowsResult) {
       arr.push("useCaptureDeviceForEncode");
-      const VideoCaptureDeviceNoReuseExperiment = tmp6(16193).VideoCaptureDeviceNoReuseExperiment;
+      const VideoCaptureDeviceNoReuseExperiment = tmp6(16195).VideoCaptureDeviceNoReuseExperiment;
       if (VideoCaptureDeviceNoReuseExperiment.getConfig({ location: "handleReady" }).overrideDeviceReuse) {
         arr.push("videoCaptureDeviceOverrideReuse");
       }
@@ -3312,8 +3312,8 @@ class MediaEngineStore extends Store {
       const obj4 = result;
       const tmp9 = Features;
       if (supportsResult) {
-        const satisfies = _modDef16131.satisfies;
-        _modDef16131;
+        const satisfies = _modDef16133.satisfies;
+        _modDef16133;
         const tmp13 = DiscordNativeDefault;
         let release;
         if (tmp13 != null) {
@@ -3325,8 +3325,8 @@ class MediaEngineStore extends Store {
         const tmpResult = PlatformUtils;
         let satisfies2Result = tmpResult.isMac() && obj4.supports(tmp9.SCREEN_CAPTURE_KIT);
         if (satisfies2Result) {
-          const satisfies2 = _modDef16131.satisfies;
-          _modDef16131;
+          const satisfies2 = _modDef16133.satisfies;
+          _modDef16133;
           const tmp20 = DiscordNativeDefault;
           let release1;
           if (tmp20 != null) {
@@ -4517,8 +4517,8 @@ let obj7 = {
     let valueResult;
     let valueResult3;
     let valueResult4;
-    const f86085 = (id) => {
-      const f86084 = (containerId) => {
+    const f86114 = (id) => {
+      const f86113 = (containerId) => {
         let tmp = null != containerId.containerId && containerId.containerId === closure_0.containerId;
         if (!tmp) {
           tmp = null != containerId.hardwareId && containerId.hardwareId === closure_0.hardwareId;
@@ -4535,7 +4535,7 @@ let obj7 = {
       if ("videoinput" === id.type !== true) {
         let WEBCAM;
         closure_0 = id;
-        if (null != videoDevices.find(f86084) !== true) {
+        if (null != videoDevices.find(f86113) !== true) {
           const items = ["builtin", "displayport", "hdmi"];
           let str = id.macosTransportType;
           const includes = items.includes;
@@ -4569,7 +4569,7 @@ let obj7 = {
                     let tmp3 = "audioinput" === id.type;
                     if (tmp3) {
                       closure_0 = id;
-                      tmp3 = null != outputDevices.find(f86084);
+                      tmp3 = null != outputDevices.find(f86113);
                     }
                     if (tmp3 === true) {
                       let tmp5 = constants2;
@@ -4578,7 +4578,7 @@ let obj7 = {
                       let tmp4 = "audiooutput" === id.type;
                       if (tmp4) {
                         closure_0 = id;
-                        tmp4 = null != inputDevices.find(f86084);
+                        tmp4 = null != inputDevices.find(f86113);
                       }
                     }
                   }
@@ -4603,13 +4603,13 @@ let obj7 = {
     _require = videoDevices;
     const arr = videoDevices[{ audioinput: "inputDevices", audiooutput: "outputDevices", videoinput: "videoDevices" }[AUDIO_INPUT]];
     if (0 === arr.length) {
-      obj = { id: DEFAULT_DEVICE_ID, deviceType: AUDIO_INPUT, index: 0, name: tmp5, disabled: true, guid: "fileFinishedImporting", hardwareId: "y", containerId: "AnalyticEvents" };
+      obj = { id: DEFAULT_DEVICE_ID, deviceType: AUDIO_INPUT, index: 0, name: tmp5, disabled: true, guid: "assign", hardwareId: "content", containerId: "style" };
       obj2 = {};
       obj2[obj.id] = obj;
       valueResult = obj2;
     } else {
       const arr2 = AUDIO_INPUT(12)(arr);
-      const mapped = arr2.map(f86085);
+      const mapped = arr2.map(f86114);
       let str = "id";
       const iter = mapped.keyBy("id");
       valueResult = iter.value();
@@ -4638,13 +4638,13 @@ let obj7 = {
     _require = videoDevices;
     const arr3 = videoDevices[{ audioinput: "inputDevices", audiooutput: "outputDevices", videoinput: "videoDevices" }[AUDIO_OUTPUT]];
     if (0 === arr3.length) {
-      const obj3 = { id: DEFAULT_DEVICE_ID, deviceType: AUDIO_OUTPUT, index: 0, name: tmp21, disabled: true, guid: "fileFinishedImporting", hardwareId: "y", containerId: "AnalyticEvents" };
+      const obj3 = { id: DEFAULT_DEVICE_ID, deviceType: AUDIO_OUTPUT, index: 0, name: tmp21, disabled: true, guid: "assign", hardwareId: "content", containerId: "style" };
       const obj6 = {};
       obj6[obj3.id] = obj3;
       valueResult3 = obj6;
     } else {
       const arr4 = AUDIO_INPUT(12)(arr3);
-      const mapped1 = arr4.map(f86085);
+      const mapped1 = arr4.map(f86114);
       let str2 = "id";
       const iter2 = mapped1.keyBy("id");
       valueResult3 = iter2.value();
@@ -4669,9 +4669,9 @@ let obj7 = {
       const _Object = Object;
       const values5 = Object.values(tmp20);
       const _Object2 = Object;
-      const someResult = values5.some(f86087);
+      const someResult = values5.some(f86116);
       const values6 = Object.values(valueResult3);
-      const someResult1 = values6.some(f86087);
+      const someResult1 = values6.some(f86116);
       const obj13 = closure_71;
       if (someResult !== someResult1) {
         obj13.eachConnection((context) => {
@@ -4687,13 +4687,13 @@ let obj7 = {
     _require = videoDevices;
     const arr5 = videoDevices[{ audioinput: "inputDevices", audiooutput: "outputDevices", videoinput: "videoDevices" }[VIDEO_INPUT]];
     if (0 === arr5.length) {
-      const obj7 = { id: DEFAULT_DEVICE_ID, deviceType: VIDEO_INPUT, index: 0, name: tmp38, disabled: true, guid: "fileFinishedImporting", hardwareId: "y", containerId: "AnalyticEvents" };
+      const obj7 = { id: DEFAULT_DEVICE_ID, deviceType: VIDEO_INPUT, index: 0, name: tmp38, disabled: true, guid: "assign", hardwareId: "content", containerId: "style" };
       const obj8 = {};
       obj8[obj7.id] = obj7;
       valueResult4 = obj8;
     } else {
       const arr6 = AUDIO_INPUT(12)(arr5);
-      const mapped2 = arr6.map(f86085);
+      const mapped2 = arr6.map(f86114);
       let str3 = "id";
       const iter3 = mapped2.keyBy("id");
       valueResult4 = iter3.value();
@@ -5301,10 +5301,10 @@ let obj7 = {
       const videoHook2 = getSettings().videoHook;
       enabled = videoHook2;
       if (enabled) {
-        const VideoHookDX12Experiment = tmp18(16126).VideoHookDX12Experiment;
+        const VideoHookDX12Experiment = tmp18(16128).VideoHookDX12Experiment;
         enabled = VideoHookDX12Experiment.getConfig({ location: "handleClipsInit" }).enabled;
       }
-      const UpscaleSmallCapturedFramesExperiment = tmp18(16127).UpscaleSmallCapturedFramesExperiment;
+      const UpscaleSmallCapturedFramesExperiment = tmp18(16129).UpscaleSmallCapturedFramesExperiment;
       const config = UpscaleSmallCapturedFramesExperiment.getConfig({ location: "handleClipsInit" });
       const obj8 = { id: _null.desktopSource.id, soundshareId: _null.desktopSource.soundshareId, useVideoHook: videoHook2, useGraphicsCapture: isWindowsResult, useCaptureDeviceForEncode: false, useLoopback: mediaEngineStore.getExperimentalSoundshare(), useQuartzCapturer: true, allowScreenCaptureKit: isMacResult, videoHookStaleFrameTimeoutMs: 500, graphicsCaptureStaleFrameTimeoutMs, hdrCaptureMode, videoHookAllowDx12: enabled, minCaptureWidth, minCaptureHeight };
       ({ minCaptureWidth, minCaptureHeight } = config);
@@ -5313,8 +5313,8 @@ let obj7 = {
       isWindowsResult = tmp18Result.isWindows();
       const obj7 = result;
       if (isWindowsResult) {
-        const satisfies = _modDef16131.satisfies;
-        _modDef16131;
+        const satisfies = _modDef16133.satisfies;
+        _modDef16133;
         const tmpResult6 = DiscordNativeDefault;
         let release;
         if (tmpResult6 != null) {
@@ -5329,8 +5329,8 @@ let obj7 = {
         isMacResult = obj7.supports(Features.SCREEN_CAPTURE_KIT);
       }
       if (isMacResult) {
-        const satisfies2 = _modDef16131.satisfies;
-        _modDef16131;
+        const satisfies2 = _modDef16133.satisfies;
+        _modDef16133;
         const tmpResult8 = DiscordNativeDefault;
         let release1;
         if (tmpResult8 != null) {
@@ -5383,8 +5383,8 @@ export function supportsWindowsGraphicsCapture() {
   obj = PlatformUtils;
   let isWindowsResult = obj.isWindows();
   if (isWindowsResult) {
-    const satisfies = _modDef16131.satisfies;
-    _modDef16131;
+    const satisfies = _modDef16133.satisfies;
+    _modDef16133;
     const tmp5 = DiscordNativeDefault;
     let release;
     if (tmp5 != null) {

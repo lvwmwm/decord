@@ -1,10 +1,10 @@
-// Module ID: 15899
-// Function ID: 15900
+// Module ID: 15901
+// Function ID: 15902
 // Name: ContentInventoryActivityImageUtils
-// Dependencies: [19, 2172, 1071, 2151, 8890, 7869, 1114, 15900, 9456, 15901, 10725, 1417, 15832, 7548, 15905, 5694, 7743, 504, 1259, 8893, 2]
+// Dependencies: [19, 2172, 1071, 2151, 8890, 7869, 1114, 15902, 9458, 15903, 10727, 1417, 15834, 7548, 15907, 5694, 7743, 504, 1259, 8893, 2]
 // Exports: getApplicationImage, useImageForActivity, useImageForContentEntry
 
-// Module 15899 (ContentInventoryActivityImageUtils)
+// Module 15901 (ContentInventoryActivityImageUtils)
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -16,11 +16,11 @@ import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7743 */;
 import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7869 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 8890 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8893 */;
-import useGame2 from "useGame" /* 9456 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10725 */;
-import isOnXboxDefault from "isOnXbox" /* 15832 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15900 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 15905 */;
+import useGame2 from "useGame" /* 9458 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10727 */;
+import isOnXboxDefault from "isOnXbox" /* 15834 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15902 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15907 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -239,7 +239,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "AnalyticEvents", smallImage: "String" };
+    return { largeImage: "fileFinishedImporting", smallImage: "AnalyticEvents" };
   } else {
     let large_image;
     if (activity != null) {

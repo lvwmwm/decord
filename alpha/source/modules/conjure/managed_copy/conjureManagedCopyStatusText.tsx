@@ -1,10 +1,10 @@
-// Module ID: 19220
-// Function ID: 19221
+// Module ID: 19290
+// Function ID: 19291
 // Name: conjureManagedCopyStatusText
 // Dependencies: [1114, 4451, 5135, 2]
 // Exports: conjureCopySourceLine, conjureCopySyncLine
 
-// Module 19220 (conjureManagedCopyStatusText)
+// Module 19290 (conjureManagedCopyStatusText)
 import intl7 from "intl" /* 1114 */;
 import _modDef4451 from "module_4451" /* 4451 */;
 import DateUtils from "DateUtils" /* 5135 */;
@@ -12,39 +12,39 @@ import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/managed_copy/conjureManagedCopyStatusText.tsx");
 
-export function conjureCopySourceLine(sourceName, updatesPaused) {
+export function conjureCopySourceLine(sourceName, manualPublish) {
   let stringResult;
   sourceName = sourceName.sourceName;
   if (null == sourceName) {
     const intl2 = intl7.intl;
     const string = intl2.string;
     const tmp9 = _modDef4451;
-    stringResult = string(updatesPaused ? tmp9["5wuDGB"] : tmp9.rxvuqx);
+    stringResult = string(manualPublish ? tmp9["5wuDGB"] : tmp9.rxvuqx);
   } else {
     const intl = intl7.intl;
     const formatToPlainString = intl.formatToPlainString;
     const tmp4 = _modDef4451;
     const obj = { name: sourceName };
-    stringResult = formatToPlainString(updatesPaused ? tmp4.HHthpS : tmp4.qpGg7d, obj);
+    stringResult = formatToPlainString(manualPublish ? tmp4.HHthpS : tmp4.qpGg7d, obj);
   }
   return stringResult;
 }
-export function conjureCopySyncLine(conjureCopyLastSync, updatesPaused) {
+export function conjureCopySyncLine(lastSync, updatesPaused) {
   const tmp = updatesPaused;
   if (tmp) {
     const intl6 = intl7.intl;
     return intl6.string(_modDef4451["uV/luq"]);
   } else {
-    if (null != conjureCopyLastSync) {
-      if (null != conjureCopyLastSync.atMs) {
+    if (null != lastSync) {
+      if (null != lastSync.atMs) {
         const _Date = Date;
         const self = this;
         const self2 = this;
         const dateFormat = DateUtils.dateFormat;
         DateUtils;
-        const date = new Date(conjureCopyLastSync.atMs);
+        const date = new Date(lastSync.atMs);
         const dateFormatResult = dateFormat(date, "LLL");
-        const status = conjureCopyLastSync.status;
+        const status = lastSync.status;
         if ("updated" === status) {
           const intl4 = tmp14(1114).intl;
           const obj2 = { time: dateFormatResult };

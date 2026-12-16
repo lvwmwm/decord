@@ -1,9 +1,9 @@
-// Module ID: 9894
-// Function ID: 9895
+// Module ID: 9896
+// Function ID: 9897
 // Name: GuildVersions
 // Dependencies: [32, 5, 5174, 3, 5189, 1258, 2]
 
-// Module 9894 (GuildVersions)
+// Module 9896 (GuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;

@@ -10,7 +10,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, obj;
+let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, obj;
 
 let tmp;
 let tmp2;
@@ -732,7 +732,7 @@ class Filter$Type extends MessageType3 {
       const joined6 = internalBinaryWrite7Result.join();
     }
     if ("clientIp" === negate.filter.oneofKind) {
-      internalBinaryWrite8 = clientLocation_LocationType2.internalBinaryWrite;
+      const internalBinaryWrite8 = clientLocation_LocationType2.internalBinaryWrite;
       const clientIp = negate.filter.clientIp;
       const tagResult7 = tag.tag(9, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite8Result = internalBinaryWrite8(clientIp, tagResult7.fork(), writeUnknownFields);

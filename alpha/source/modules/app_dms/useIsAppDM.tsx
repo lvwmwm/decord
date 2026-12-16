@@ -1,10 +1,10 @@
-// Module ID: 13277
-// Function ID: 13278
+// Module ID: 13279
+// Function ID: 13280
 // Name: useIsAppDM
 // Dependencies: [1390, 563, 2]
 // Exports: default
 
-// Module 13277 (useIsAppDM)
+// Module 13279 (useIsAppDM)
 import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 

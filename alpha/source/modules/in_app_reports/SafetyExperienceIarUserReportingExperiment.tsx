@@ -1,10 +1,10 @@
-// Module ID: 15869
-// Function ID: 15870
+// Module ID: 15871
+// Function ID: 15872
 // Name: SafetyExperienceIarUserReportingExperiment
 // Dependencies: [5727, 2]
 // Exports: isIarUserReportingEnabled, useIsIarUserReportingEnabled
 
-// Module 15869 (SafetyExperienceIarUserReportingExperiment)
+// Module 15871 (SafetyExperienceIarUserReportingExperiment)
 import createExperiment from "module_5727" /* 5727 */;
 import size from "module_2" /* 2 */;
 

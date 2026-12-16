@@ -1,15 +1,15 @@
-// Module ID: 10327
-// Function ID: 10328
+// Module ID: 10329
+// Function ID: 10330
 // Name: PremiumFeatureList
-// Dependencies: [19, 17, 1071, 21, 5310, 5915, 575, 10328, 8325, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 5915, 575, 10330, 8325, 2]
 // Exports: default
 
-// Module 10327 (PremiumFeatureList)
+// Module 10329 (PremiumFeatureList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _mod8325 from "module_8325" /* 8325 */;
-import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10328 */;
+import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10330 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5310 */;

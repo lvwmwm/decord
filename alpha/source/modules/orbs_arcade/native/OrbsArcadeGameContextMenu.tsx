@@ -1,15 +1,15 @@
-// Module ID: 17321
-// Function ID: 17322
+// Module ID: 17324
+// Function ID: 17325
 // Name: OrbsArcadeGameContextMenu
-// Dependencies: [5, 19, 1390, 21, 17286, 6022, 1114, 504, 10542, 17289, 17290, 14013, 10129, 8178, 7986, 2]
+// Dependencies: [5, 19, 1390, 21, 17289, 6022, 1114, 504, 10544, 17292, 17293, 14015, 10131, 8178, 7986, 2]
 // Exports: default
 
-// Module 17321 (OrbsArcadeGameContextMenu)
+// Module 17324 (OrbsArcadeGameContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 10542 */;
-import RefreshIcon from "RefreshIcon" /* 14013 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17286 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 10544 */;
+import RefreshIcon from "RefreshIcon" /* 14015 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1390 */;
@@ -147,7 +147,7 @@ export default function OrbsArcadeGameContextMenu(game) {
     const items = [obj];
     return items;
   }, items2);
-  const ContextMenu = game(10129).ContextMenu;
+  const ContextMenu = game(10131).ContextMenu;
   const tmp4 = jsx;
   if (stateFromStores) {
     const items3 = [memo, memo1];

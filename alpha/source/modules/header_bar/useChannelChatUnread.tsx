@@ -1,10 +1,10 @@
-// Module ID: 9190
-// Function ID: 9191
+// Module ID: 9192
+// Function ID: 9193
 // Name: useChannelChatUnread
 // Dependencies: [5498, 504, 2]
 // Exports: useChannelChatUnread
 
-// Module 9190 (useChannelChatUnread)
+// Module 9192 (useChannelChatUnread)
 import ReadStateStore from "ReadStateStore" /* 5498 */;
 import size from "module_2" /* 2 */;
 

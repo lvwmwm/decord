@@ -1,13 +1,13 @@
-// Module ID: 21211
-// Function ID: 21212
+// Module ID: 21216
+// Function ID: 21217
 // Name: AVErrorStreamViewHighPacketLoss
-// Dependencies: [5891, 502, 5887, 21210, 5892, 5717, 21207, 2]
+// Dependencies: [5891, 502, 5887, 21215, 5892, 5717, 21212, 2]
 
-// Module 21211 (AVErrorStreamViewHighPacketLoss)
+// Module 21216 (AVErrorStreamViewHighPacketLoss)
 import AVError from "AVError" /* 5717 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5892 */;
-import AVErrorContext from "AVErrorContext" /* 21207 */;
-import AVErrorUtils from "AVErrorUtils" /* 21210 */;
+import AVErrorContext from "AVErrorContext" /* 21212 */;
+import AVErrorUtils from "AVErrorUtils" /* 21215 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5887 */;

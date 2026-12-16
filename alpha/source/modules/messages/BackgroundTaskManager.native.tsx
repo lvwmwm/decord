@@ -1,13 +1,13 @@
-// Module ID: 11153
-// Function ID: 11154
+// Module ID: 11155
+// Function ID: 11156
 // Name: BackgroundTaskManager
-// Dependencies: [5, 17, 1382, 11154, 11157, 2]
+// Dependencies: [5, 17, 1382, 11156, 11159, 2]
 // Exports: backgroundify, endBackgroundTask
 
-// Module 11153 (BackgroundTaskManager)
+// Module 11155 (BackgroundTaskManager)
 import react_native from "react-native" /* 17 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11154 */;
-import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11157 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11156 */;
+import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11159 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;

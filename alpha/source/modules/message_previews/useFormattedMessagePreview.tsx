@@ -1,10 +1,10 @@
-// Module ID: 11018
-// Function ID: 11019
+// Module ID: 11020
+// Function ID: 11021
 // Name: useFormattedMessagePreview
 // Dependencies: [502, 5252, 1390, 1071, 1087, 504, 8569, 6616, 1114, 5923, 6698, 12, 8574, 8712, 2]
 // Exports: isMessageContentPreviewable, useFormattedMessagePreview
 
-// Module 11018 (useFormattedMessagePreview)
+// Module 11020 (useFormattedMessagePreview)
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import intl31 from "intl" /* 1114 */;

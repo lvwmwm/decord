@@ -1,15 +1,15 @@
-// Module ID: 18429
-// Function ID: 18430
+// Module ID: 18433
+// Function ID: 18434
 // Name: useMessagesSpecs
-// Dependencies: [109, 19, 1071, 5852, 1635, 18430, 18433, 18444, 575, 2]
+// Dependencies: [109, 19, 1071, 5852, 1635, 18434, 18437, 18448, 575, 2]
 // Exports: default
 
-// Module 18429 (useMessagesSpecs)
+// Module 18433 (useMessagesSpecs)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import MessagesHeader from "MessagesHeader" /* 18430 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 18433 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18444 */;
+import MessagesHeader from "MessagesHeader" /* 18434 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 18437 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18448 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

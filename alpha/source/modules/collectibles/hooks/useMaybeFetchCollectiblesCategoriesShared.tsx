@@ -1,10 +1,10 @@
-// Module ID: 10515
-// Function ID: 10516
+// Module ID: 10517
+// Function ID: 10518
 // Name: useMaybeFetchCollectiblesCategoriesShared
 // Dependencies: [32, 19, 5729, 8425, 1073, 504, 8471, 8424, 2]
 // Exports: useMaybeFetchCollectiblesCategoriesShared
 
-// Module 10515 (useMaybeFetchCollectiblesCategoriesShared)
+// Module 10517 (useMaybeFetchCollectiblesCategoriesShared)
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8471 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

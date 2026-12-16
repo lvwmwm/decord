@@ -1,0 +1,20 @@
+// Module ID: 9149
+// Function ID: 9150
+// Name: hybridObject
+// Dependencies: [5381]
+
+// Module 9149 (hybridObject)
+import _mod5381 from "module_5381" /* 5381 */;
+
+const NitroModules = _mod5381.NitroModules;
+const hybridObject = NitroModules.createHybridObject("NitroFetch");
+const NitroModules2 = _mod5381.NitroModules;
+const hybridObject1 = NitroModules2.createHybridObject("NativeStorage");
+const NitroModules3 = _mod5381.NitroModules;
+const boxResult = NitroModules3.box(hybridObject);
+const NitroModules4 = _mod5381.NitroModules;
+
+export const NitroFetch = hybridObject;
+export const NativeStorage = hybridObject1;
+export const boxedNitroFetch = boxResult;
+export const NitroCronetSingleton = NitroModules4.createHybridObject("NitroCronet");

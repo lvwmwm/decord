@@ -1,10 +1,10 @@
-// Module ID: 10137
-// Function ID: 10138
+// Module ID: 10139
+// Function ID: 10140
 // Name: ChatItem
-// Dependencies: [32, 19, 17, 5311, 1071, 8492, 21, 575, 10138, 1087, 10139, 6697, 10140, 5310, 1382, 8773, 5822, 671, 5858, 2]
+// Dependencies: [32, 19, 17, 5311, 1071, 8492, 21, 575, 10140, 1087, 10141, 6697, 10142, 5310, 1382, 8773, 5822, 671, 5858, 2]
 // Exports: default
 
-// Module 10137 (ChatItem)
+// Module 10139 (ChatItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -12,9 +12,9 @@ import Constants from "Constants" /* 1071 */;
 import MessageTypes2 from "MessageTypes" /* 1087 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6697 */;
-import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10138 */;
-import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10139 */;
-import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10140 */;
+import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10140 */;
+import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10141 */;
+import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10142 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore_mod from "AccessibilityStore" /* 5311 */;

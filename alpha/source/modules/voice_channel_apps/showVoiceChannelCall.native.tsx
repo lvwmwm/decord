@@ -1,11 +1,11 @@
-// Module ID: 12432
-// Function ID: 12433
+// Module ID: 12434
+// Function ID: 12435
 // Name: showVoiceChannelCall
-// Dependencies: [12433, 2]
+// Dependencies: [12435, 2]
 // Exports: default
 
-// Module 12432 (showVoiceChannelCall)
-import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12433 */;
+// Module 12434 (showVoiceChannelCall)
+import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12435 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_channel_apps/showVoiceChannelCall.native.tsx");

@@ -1,13 +1,13 @@
-// Module ID: 18164
-// Function ID: 18165
+// Module ID: 18167
+// Function ID: 18168
 // Name: useShopAllCatalogPages
-// Dependencies: [32, 19, 8855, 8426, 1071, 9658, 9662, 504, 559, 8424, 2]
+// Dependencies: [32, 19, 8855, 8426, 1071, 9660, 9664, 504, 559, 8424, 2]
 // Exports: default
 
-// Module 18164 (useShopAllCatalogPages)
+// Module 18167 (useShopAllCatalogPages)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9662 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9664 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8855 */;

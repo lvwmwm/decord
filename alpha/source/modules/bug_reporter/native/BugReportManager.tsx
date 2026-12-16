@@ -1,9 +1,9 @@
-// Module ID: 11129
-// Function ID: 11130
+// Module ID: 11131
+// Function ID: 11132
 // Name: BugReportManager
-// Dependencies: [5, 17, 1364, 1071, 6652, 1382, 11019, 11021, 1272, 7690, 6666, 11130, 2]
+// Dependencies: [5, 17, 1364, 1071, 6652, 1382, 11021, 11023, 1272, 7690, 6666, 11132, 2]
 
-// Module 11129 (BugReportManager)
+// Module 11131 (BugReportManager)
 import Constants from "Constants" /* 1071 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6652 */;
 import react_nativeDefault from "react-native" /* 6666 */;

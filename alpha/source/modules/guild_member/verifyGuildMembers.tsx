@@ -1,17 +1,17 @@
-// Module ID: 11555
-// Function ID: 11556
+// Module ID: 11557
+// Function ID: 11558
 // Name: verifyGuildMembers
-// Dependencies: [32, 5885, 502, 5223, 1390, 5229, 1408, 572, 11352, 559, 6705, 5157, 2]
+// Dependencies: [32, 5885, 502, 5223, 1390, 5229, 1408, 572, 11354, 559, 6705, 5157, 2]
 // Exports: verifyGuildMembers
 
-// Module 11555 (verifyGuildMembers)
+// Module 11557 (verifyGuildMembers)
 import BackoffDefault from "Backoff" /* 559 */;
 import FlagUtils from "FlagUtils" /* 1408 */;
 import Timers from "Timers" /* 5157 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5229 */;
 import GatewayConnectionStore2 from "GatewayConnectionStore" /* 5885 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
-import createMessage from "createMessage" /* 11352 */;
+import createMessage from "createMessage" /* 11354 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5223 */;
@@ -505,7 +505,6 @@ const subscription = Dispatcher.subscribe("GUILD_MEMBERS_CHUNK_BATCH", (arg0) =>
 });
 Dispatcher = Dispatcher_mod;
 const subscription1 = Dispatcher.subscribe("GUILD_DELETE", (guild) => {
-  let set4;
   let set5;
   let set6;
   function clearGuild(id) {

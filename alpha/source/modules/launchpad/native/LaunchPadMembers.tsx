@@ -1,9 +1,9 @@
-// Module ID: 20171
-// Function ID: 20172
+// Module ID: 20176
+// Function ID: 20177
 // Name: LaunchPadMembers
-// Dependencies: [19, 17, 5162, 5214, 21, 5310, 563, 13324, 19798, 12294, 5831, 1114, 2]
+// Dependencies: [19, 17, 5162, 5214, 21, 5310, 563, 13326, 19803, 12296, 5831, 1114, 2]
 
-// Module 20171 (LaunchPadMembers)
+// Module 20176 (LaunchPadMembers)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "unicodeVersion", type: 11489539 };
+    return { channelId: "unicodeVersion", type: null };
   });
   if ("private" === stateFromStoresObject.type) {
     tmp8 = <View style={tmp.wrapper}>{null}</View>;

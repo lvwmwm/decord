@@ -1,10 +1,10 @@
-// Module ID: 17807
-// Function ID: 17808
+// Module ID: 17810
+// Function ID: 17811
 // Name: ServerTrendingNotificationUtils
 // Dependencies: [5255, 1071, 5138, 1259, 2]
 // Exports: onServerTrendingNotificationSettingsChanged
 
-// Module 17807 (ServerTrendingNotificationUtils)
+// Module 17810 (ServerTrendingNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5138 */;

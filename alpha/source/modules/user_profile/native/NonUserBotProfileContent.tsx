@@ -1,9 +1,9 @@
-// Module ID: 15857
-// Function ID: 15858
+// Module ID: 15859
+// Function ID: 15860
 // Name: NonUserBotProfileContent
-// Dependencies: [19, 17, 7789, 7724, 21, 8961, 8980, 5926, 5365, 8966, 15852, 15858, 1635, 8959, 8870, 7771, 6021, 15859, 1660, 8976, 14922, 1114, 14932, 2]
+// Dependencies: [19, 17, 7789, 7724, 21, 8961, 8980, 5926, 5365, 8966, 15854, 15860, 1635, 8959, 8870, 7771, 6021, 15861, 1660, 8976, 14924, 1114, 14934, 2]
 
-// Module 15857 (NonUserBotProfileContent)
+// Module 15859 (NonUserBotProfileContent)
 import react_native from "react-native" /* 17 */;
 import UserUtilsDefault from "UserUtils" /* 5365 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
@@ -13,10 +13,10 @@ import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import useProfileThemeDefault from "useProfileTheme" /* 8959 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8961 */;
 import useBadgesDefault from "useBadges" /* 8966 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14922 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14932 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15852 */;
-import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 15858 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14924 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14934 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15854 */;
+import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 15860 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 7789 */;
 import Fragment from "Fragment" /* 21 */;
@@ -90,7 +90,7 @@ const memoResult = react.memo(function NonUserBotProfileContent(scrollPosition) 
     return null;
   } else {
     let obj2 = { user, displayProfile, bannerHeight: tmp10, bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur };
-    const items = [closure_7(tmp(15859), obj2), ];
+    const items = [closure_7(tmp(15861), obj2), ];
     const obj3 = { style: contentAnimatedStyle, children: items1 };
     View = tmp(1660).View;
     const obj4 = { user, guildId, backgroundColor: tmp14, disableStatus: true };

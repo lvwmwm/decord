@@ -1,9 +1,9 @@
-// Module ID: 12465
-// Function ID: 12466
+// Module ID: 12467
+// Function ID: 12468
 // Name: GuildIconUploader
-// Dependencies: [19, 17, 1194, 21, 5310, 575, 5370, 6027, 5317, 12466, 12467, 5831, 1114, 12468, 12469, 6936, 2]
+// Dependencies: [19, 17, 1194, 21, 5310, 575, 5370, 6027, 5317, 12468, 12469, 5831, 1114, 12470, 12471, 6936, 2]
 
-// Module 12465 (GuildIconUploader)
+// Module 12467 (GuildIconUploader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -11,8 +11,8 @@ import shared from "shared" /* 5317 */;
 import native from "native" /* 5370 */;
 import FastImageDefault from "FastImage" /* 6027 */;
 import Pressables from "Pressables" /* 6936 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12468 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12469 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12470 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12471 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
@@ -61,9 +61,9 @@ class GuildIconUploader extends PureComponent {
       const tmp7 = metroRequire;
       const tmp8 = View;
       if (obj6.isThemeDark(ThemeStore.theme)) {
-        tmp10Result = tmp10(12466);
+        tmp10Result = tmp10(12468);
       } else {
-        tmp10Result = tmp10(12467);
+        tmp10Result = tmp10(12469);
       }
       const obj = { source: tmp10Result };
       items2 = [hasOwnProperty(tmp12, obj), ];

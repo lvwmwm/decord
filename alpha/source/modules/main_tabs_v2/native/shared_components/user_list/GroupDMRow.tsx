@@ -1,16 +1,16 @@
-// Module ID: 10756
-// Function ID: 10757
+// Module ID: 10758
+// Function ID: 10759
 // Name: GroupDMRow
-// Dependencies: [19, 9104, 21, 5927, 10135, 1189, 10757, 5831, 6926, 6927, 2]
+// Dependencies: [19, 9106, 21, 5927, 10137, 1189, 10759, 5831, 6926, 6927, 2]
 // Exports: default
 
-// Module 10756 (GroupDMRow)
+// Module 10758 (GroupDMRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;
 import useChannelNameDefault from "useChannelName" /* 5927 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10135 */;
-import useRecipientsLabel from "useRecipientsLabel" /* 10757 */;
+import UserRowConstants from "UserRowConstants" /* 9106 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
+import useRecipientsLabel from "useRecipientsLabel" /* 10759 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

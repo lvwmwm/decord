@@ -1,17 +1,17 @@
-// Module ID: 12607
-// Function ID: 12608
+// Module ID: 12609
+// Function ID: 12610
 // Name: MessageAttachmentUtils
-// Dependencies: [5242, 1071, 8742, 8747, 8746, 9083, 563, 5138, 9002, 1114, 2]
+// Dependencies: [5242, 1071, 8742, 8747, 8746, 9085, 563, 5138, 9002, 1114, 2]
 // Exports: getObscureReasonForAttachment, getObscureReasonForEmbed, getObscureReasonForUnfurledMediaItem, getObscuredAlt, useShouldObscure
 
-// Module 12607 (MessageAttachmentUtils)
+// Module 12609 (MessageAttachmentUtils)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8742 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8746 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8747 */;
 import computeGlobalSpoilerDisplayDefault from "computeGlobalSpoilerDisplay" /* 9002 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9083 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9085 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
 import size from "module_2" /* 2 */;
 

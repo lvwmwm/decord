@@ -1,10 +1,10 @@
-// Module ID: 17402
-// Function ID: 17403
+// Module ID: 17405
+// Function ID: 17406
 // Name: QuestBottomSheetHeader
-// Dependencies: [32, 19, 17, 1390, 21, 5310, 575, 9812, 9826, 17323, 504, 9933, 9824, 17403, 1114, 17359, 6179, 17362, 17326, 5814, 5824, 5831, 6936, 7985, 2]
+// Dependencies: [32, 19, 17, 1390, 21, 5310, 575, 9814, 9828, 17326, 504, 9935, 9826, 17406, 1114, 17362, 6179, 17365, 17329, 5814, 5824, 5831, 6936, 7985, 2]
 // Exports: default
 
-// Module 17402 (QuestBottomSheetHeader)
+// Module 17405 (QuestBottomSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react_native2 from "react-native" /* 5824 */;
@@ -47,9 +47,9 @@ export default function QuestBottomSheetHeader(arg0) {
   let ref;
   let tmp = closure_9();
   let tmp2 = isScreenReaderEnabled;
-  let obj = isScreenReaderEnabled(17362);
+  let obj = isScreenReaderEnabled(17365);
   const questCreative = obj.useQuestCreative(quest);
-  let obj2 = isScreenReaderEnabled(17326);
+  let obj2 = isScreenReaderEnabled(17329);
   let closure_2;
   let gameTitle;
   let c4;
@@ -70,15 +70,15 @@ export default function QuestBottomSheetHeader(arg0) {
   let tmp7 = null != completedAt;
   closure_2 = tmp7;
   gameTitle = quest.config.messages.gameTitle;
-  const tmp2Result = tmp2(9812);
+  const tmp2Result = tmp2(9814);
   const questTaskDetails = tmp2Result.useQuestTaskDetails(quest);
-  const tmp2Result10 = tmp2(9826);
+  const tmp2Result10 = tmp2(9828);
   const hasWatchVideoTasksResult = tmp2Result10.hasWatchVideoTasks(quest);
   c4 = hasWatchVideoTasksResult;
-  const tmp2Result11 = tmp2(9826);
+  const tmp2Result11 = tmp2(9828);
   const isInGameQuestResult = tmp2Result11.isInGameQuest(quest);
   c5 = isInGameQuestResult;
-  const tmp2Result12 = tmp2(9812);
+  const tmp2Result12 = tmp2(9814);
   first = _slicedToArray(tmp2Result12.useTaskPlatformScreen(quest, questTaskDetails), 1)[0];
   targetMinutes = questTaskDetails.targetMinutes;
   const items = [quest];
@@ -87,17 +87,17 @@ export default function QuestBottomSheetHeader(arg0) {
     const obj2 = { quest };
     return obj.hasStreamOnDesktopTask(obj2);
   }, items);
-  const tmp2Result13 = tmp2(17323);
+  const tmp2Result13 = tmp2(17326);
   hasWatchVideoOnMobileTasks = tmp2Result13.useHasWatchVideoOnMobileTasks(quest.config);
   const items1 = [UserStore];
   const tmp2Result14 = tmp2(504);
   const stateFromStores = tmp2Result14.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const tmp2Result15 = tmp2(9933);
+  const tmp2Result15 = tmp2(9935);
   defaultRewardNameWithArticle = tmp2Result15.getDefaultRewardNameWithArticle(quest.config, stateFromStores);
-  const tmp2Result16 = tmp2(9824);
+  const tmp2Result16 = tmp2(9826);
   const isSponsoredPlayQuestResult = tmp2Result16.isSponsoredPlayQuest(quest);
   c11 = isSponsoredPlayQuestResult;
-  const tmp2Result17 = tmp2(17403);
+  const tmp2Result17 = tmp2(17406);
   const questJoinServerBarCopy = tmp2Result17.useQuestJoinServerBarCopy(quest);
   title = undefined;
   if (questJoinServerBarCopy != null) {

@@ -1,9 +1,9 @@
-// Module ID: 18583
-// Function ID: 18584
+// Module ID: 18587
+// Function ID: 18588
 // Name: LiveChannelNoticesStore
 // Dependencies: [5167, 504, 572, 2]
 
-// Module 18583 (LiveChannelNoticesStore)
+// Module 18587 (LiveChannelNoticesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;

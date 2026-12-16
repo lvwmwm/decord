@@ -1,10 +1,10 @@
-// Module ID: 18738
-// Function ID: 18739
+// Module ID: 18743
+// Function ID: 18744
 // Name: InterestGhost
 // Dependencies: [19, 17, 21, 5310, 575, 2]
 // Exports: default
 
-// Module 18738 (InterestGhost)
+// Module 18743 (InterestGhost)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

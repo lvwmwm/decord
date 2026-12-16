@@ -1,9 +1,9 @@
-// Module ID: 10049
-// Function ID: 10050
+// Module ID: 10051
+// Function ID: 10052
 // Name: ApplicationFrecencyStore
 // Dependencies: [5161, 1234, 1367, 1081, 2124, 5532, 12, 504, 572, 2]
 
-// Module 10049 (ApplicationFrecencyStore)
+// Module 10051 (ApplicationFrecencyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

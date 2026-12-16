@@ -1,10 +1,10 @@
-// Module ID: 12148
-// Function ID: 12149
+// Module ID: 12150
+// Function ID: 12151
 // Name: handleAcceptEventInstantInvite
-// Dependencies: [5941, 5940, 8060, 9230, 12149, 2]
+// Dependencies: [5941, 5940, 8060, 9232, 12151, 2]
 // Exports: default
 
-// Module 12148 (handleAcceptEventInstantInvite)
+// Module 12150 (handleAcceptEventInstantInvite)
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8060 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
 import size from "module_2" /* 2 */;
@@ -35,7 +35,7 @@ export default function handleAcceptEventInstantInvite(code) {
           return obj.acceptInvite(obj2);
         }
         let obj2 = { onConfirm: acceptInvite };
-        const tmpResult = tmp(12149);
+        const tmpResult = tmp(12151);
         if (!tmpResult.handleNSFWGuildInvite(code, obj2)) {
           const obj3 = { inviteKey: code, context: { location: "Guild Scheduled Event Invite Button Embed" }, callback };
           const obj4 = guildScheduledEvent(8060);

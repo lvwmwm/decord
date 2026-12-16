@@ -1,13 +1,13 @@
-// Module ID: 19410
-// Function ID: 19411
+// Module ID: 19415
+// Function ID: 19416
 // Name: conjureSetupAsk
-// Dependencies: [32, 19, 7948, 19411, 19233, 7878, 19409, 504, 2]
+// Dependencies: [32, 19, 7948, 19416, 19301, 7878, 19414, 504, 2]
 // Exports: useConjureSetupAskBar
 
-// Module 19410 (conjureSetupAsk)
+// Module 19415 (conjureSetupAsk)
 import conjureChatTurns from "conjureChatTurns" /* 7878 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 19233 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19411 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 19301 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19416 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 7948 */;
@@ -18,7 +18,7 @@ let _require, closure_4, dependencyMap;
 
 function conjureSetupAskState(ask, settings) {
   let askId;
-  let num2;
+  let num;
   let request;
   let request2;
   let saved;
@@ -41,18 +41,15 @@ function conjureSetupAskState(ask, settings) {
     const self2 = this;
     const _Set1 = new _Set(found.map((name) => name.name));
     const fields = request.fields;
-    let length = fields.filter((name) => !_Set1.has(name.name)).length;
     let str3 = "saved";
+    const length = fields.filter((name) => !_Set1.has(name.name)).length;
     if ("received" !== status) {
       str3 = status;
     }
-    const obj2 = { status: str3, presentation: "button", needed: num2, form: obj3 };
-    num2 = 0;
+    const obj2 = { status: str3, presentation: "button", needed: num, form: obj3 };
+    num = 0;
     if ("open" === status) {
-      if (length <= 0) {
-        length = request.fields.length;
-      }
-      num2 = length;
+      num = length;
     }
     return obj2;
   } else {
@@ -98,7 +95,7 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
           if (null != secretRequest) {
             if (secretRequest.fields.length > 0) {
               let obj = { kind: "keys", request: secretRequest, status: str };
-              let tmp14Result = tmp14(19409);
+              let tmp14Result = tmp14(19414);
               let secrets;
               let secretRequestStatuses = tmp14Result.secretRequestStatuses;
               if (stateFromStores != null) {
@@ -115,13 +112,13 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
               }
             }
           }
-          let tmp14Result4 = tmp14(19411);
+          let tmp14Result4 = tmp14(19416);
           let result1 = tmp14Result4.messageSettingsRequest(tmp3);
           tmp7 = null;
           if (null != result1) {
             let obj2 = { kind: "settings", request: result1, askId: tmp3.id, saved: tmp14Result5.conjureSettingsRequestSaved(tmp3.id, message, tmp), superseded: result2.has(tmp3.id) };
-            tmp14Result5 = tmp14(19411);
-            let tmp14Result6 = tmp14(19411);
+            tmp14Result5 = tmp14(19416);
+            let tmp14Result6 = tmp14(19416);
             result2 = tmp14Result6.supersededSettingsRequests(message);
             tmp7 = obj2;
           }

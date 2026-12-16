@@ -1,9 +1,9 @@
-// Module ID: 19748
-// Function ID: 19749
+// Module ID: 19753
+// Function ID: 19754
 // Name: guild_channels/ChannelTitle
-// Dependencies: [19, 6171, 21, 5310, 575, 11044, 5831, 2]
+// Dependencies: [19, 6171, 21, 5310, 575, 11046, 5831, 2]
 
-// Module 19748 (guild_channels/ChannelTitle)
+// Module 19753 (guild_channels/ChannelTitle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ReadStateConstants from "ReadStateConstants" /* 6171 */;

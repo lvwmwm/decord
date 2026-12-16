@@ -1,11 +1,11 @@
-// Module ID: 14812
-// Function ID: 14813
+// Module ID: 14814
+// Function ID: 14815
 // Name: useConjureDevicePermissionsAppName
-// Dependencies: [2172, 5489, 504, 12405, 2]
+// Dependencies: [2172, 5489, 504, 12407, 2]
 // Exports: default
 
-// Module 14812 (useConjureDevicePermissionsAppName)
-import isConjureApplicationDefault from "isConjureApplication" /* 12405 */;
+// Module 14814 (useConjureDevicePermissionsAppName)
+import isConjureApplicationDefault from "isConjureApplication" /* 12407 */;
 import ApplicationStore from "ApplicationStore" /* 2172 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 20734
-// Function ID: 20735
+// Module ID: 20739
+// Function ID: 20740
 // Name: GuildSettingsModalModeration
-// Dependencies: [19, 5180, 5174, 5242, 9329, 1071, 21, 5310, 575, 504, 11761, 9328, 5830, 7018, 1114, 2196, 7782, 8175, 5370, 6955, 7991, 7016, 17000, 7019, 5831, 8325, 7480, 1507, 2]
+// Dependencies: [19, 5180, 5174, 5242, 9331, 1071, 21, 5310, 575, 504, 11763, 9330, 5830, 7018, 1114, 2196, 7782, 8175, 5370, 6955, 7991, 7016, 17003, 7019, 5831, 8325, 7480, 1507, 2]
 // Exports: default
 
-// Module 20734 (GuildSettingsModalModeration)
+// Module 20739 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
@@ -14,11 +14,11 @@ import Stack_Stack from "Stack/Stack" /* 5830 */;
 import TableRadioRow2 from "TableRadioRow" /* 7019 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 7991 */;
 import _mod8325 from "module_8325" /* 8325 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9330 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import PermissionStore from "PermissionStore" /* 5242 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9331 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -57,9 +57,9 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
   const items = [GuildStore];
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guild.id));
   const tmp5 = closure_4(stateFromStores);
-  let obj2 = guild(11761);
+  let obj2 = guild(11763);
   const isAgeRestrictedServerSettingVisible = obj2.useIsAgeRestrictedServerSettingVisible(stateFromStores);
-  const obj3 = guild(11761);
+  const obj3 = guild(11763);
   const restrictedServerSettingNotice = obj3.useRestrictedServerSettingNotice(stateFromStores);
   let tmp10Result = null;
   if (isAgeRestrictedServerSettingVisible) {
@@ -185,7 +185,7 @@ class GuildSettingsModalModeration extends PureComponent {
     const TableRadioGroup = self(7016).TableRadioGroup;
     intl = self(1114).intl;
     intl2 = self(1114).intl;
-    let obj2 = self(17000);
+    let obj2 = self(17003);
     const features = guild.features;
     verificationLevelOptions = obj2.generateVerificationLevelOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "level-section");
@@ -233,7 +233,7 @@ class GuildSettingsModalModeration extends PureComponent {
     BI4ukC = self(1114).t.BI4ukC;
     const features = guild.features;
     obj3 = HelpdeskUtilsDefault;
-    const obj4 = self(17000);
+    const obj4 = self(17003);
     contentFilterOptions = obj4.generateContentFilterOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "filter-section");
   }

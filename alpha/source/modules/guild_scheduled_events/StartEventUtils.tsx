@@ -1,10 +1,10 @@
-// Module ID: 14774
-// Function ID: 14775
+// Module ID: 14776
+// Function ID: 14777
 // Name: StartEventUtils
-// Dependencies: [5, 5165, 5162, 5174, 5167, 1071, 9281, 38, 8110, 9235, 2]
+// Dependencies: [5, 5165, 5162, 5174, 5167, 1071, 9283, 38, 8110, 9237, 2]
 // Exports: preStartEventActions, setEventAsActive
 
-// Module 14774 (StartEventUtils)
+// Module 14776 (StartEventUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5165 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -61,7 +61,7 @@ let obj = function _createStageChannelForEvent() {
               closure_4 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

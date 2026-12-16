@@ -1,15 +1,15 @@
-// Module ID: 20166
-// Function ID: 20167
+// Module ID: 20171
+// Function ID: 20172
 // Name: useTextChannelPressEvents
-// Dependencies: [19, 5162, 8089, 5871, 11136, 18517, 10759, 2]
+// Dependencies: [19, 5162, 8089, 5871, 11138, 18521, 10761, 2]
 // Exports: useTextChannelPressEvents
 
-// Module 20166 (useTextChannelPressEvents)
+// Module 20171 (useTextChannelPressEvents)
 import transitionToChannel from "transitionToChannel" /* 5871 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10759 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11136 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18517 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10761 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11138 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18521 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;

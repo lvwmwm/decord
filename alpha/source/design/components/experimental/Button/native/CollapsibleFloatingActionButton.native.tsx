@@ -1,16 +1,16 @@
-// Module ID: 9251
-// Function ID: 9252
+// Module ID: 9253
+// Function ID: 9254
 // Name: CollapsibleFloatingActionButton
-// Dependencies: [19, 21, 5850, 5310, 1660, 5842, 5848, 5846, 9252, 575, 2]
+// Dependencies: [19, 21, 5850, 5310, 1660, 5842, 5848, 5846, 9254, 575, 2]
 // Exports: CollapsibleFloatingActionButton
 
-// Module 9251 (CollapsibleFloatingActionButton)
+// Module 9253 (CollapsibleFloatingActionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1660 from "module_1660" /* 1660 */;
 import spring_spring from "spring/spring" /* 5842 */;
 import springPresets from "springPresets" /* 5848 */;
-import FloatingActionButton from "FloatingActionButton" /* 9252 */;
+import FloatingActionButton from "FloatingActionButton" /* 9254 */;
 import react from "react" /* 19 */;
 import ButtonConstants from "ButtonConstants" /* 5850 */;
 import createStyles from "createStyles" /* 5310 */;
@@ -99,11 +99,11 @@ export function CollapsibleFloatingActionButton(arg0) {
   }
   const items = [styles.button, ];
   if (positionRight == null) {
-    positionRight = tmp3(9252).DEFAULT_POSITION_OFFSET;
+    positionRight = tmp3(9254).DEFAULT_POSITION_OFFSET;
   }
   const rect = { position: "absolute", right: positionRight, bottom: positionBottom };
   if (positionBottom == null) {
-    positionBottom = tmp3(9252).DEFAULT_POSITION_OFFSET;
+    positionBottom = tmp3(9254).DEFAULT_POSITION_OFFSET;
   }
   items[1] = rect;
   if (null != state) {

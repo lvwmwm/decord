@@ -1,10 +1,10 @@
-// Module ID: 20643
-// Function ID: 20644
+// Module ID: 20648
+// Function ID: 20649
 // Name: AppStoreConsentReinstatement
 // Dependencies: [5, 5958, 1390, 3, 8304, 8299, 1382, 8311, 8312, 2]
 // Exports: beginAppStoreConsentReinstatement, cancelAppStoreConsentReinstatement, isAppStoreConsentReinstatementEnabledForSession, settleAppStoreConsentReinstatement
 
-// Module 20643 (AppStoreConsentReinstatement)
+// Module 20648 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1382 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8299 */;

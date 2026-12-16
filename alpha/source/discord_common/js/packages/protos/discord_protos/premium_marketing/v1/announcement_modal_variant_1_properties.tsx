@@ -1,18 +1,18 @@
-// Module ID: 9717
-// Function ID: 9718
+// Module ID: 9719
+// Function ID: 9720
 // Name: announcement_modal_variant_1_properties
-// Dependencies: [32, 1199, 9718, 9719, 9720, 2]
+// Dependencies: [32, 1199, 9720, 9721, 9722, 2]
 
-// Module 9717 (announcement_modal_variant_1_properties)
+// Module 9719 (announcement_modal_variant_1_properties)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9718 */;
-import help_article from "help_article" /* 9719 */;
-import cta_button from "cta_button" /* 9720 */;
+import localized_string from "localized_string" /* 9720 */;
+import help_article from "help_article" /* 9721 */;
+import cta_button from "cta_button" /* 9722 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8;
+let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7;
 
 let tmp;
 let tmp2;
@@ -864,7 +864,7 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
     }
     if (header.modalTopPillLocalized) {
       const LocalizedString3 = localized_string.LocalizedString;
-      internalBinaryWrite8 = LocalizedString3.internalBinaryWrite;
+      const internalBinaryWrite8 = LocalizedString3.internalBinaryWrite;
       const modalTopPillLocalized = header.modalTopPillLocalized;
       const tagResult15 = tag.tag(21, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite8Result = internalBinaryWrite8(modalTopPillLocalized, tagResult15.fork(), writeUnknownFields);

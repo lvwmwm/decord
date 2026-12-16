@@ -53,7 +53,7 @@ RiveFileFactory = function _fromURL() {
               }
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (arg0 === 1) {
             c6 = 3;
@@ -126,7 +126,7 @@ RiveFileFactory = function _fromFileURL() {
               }
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (arg0 === 1) {
             c6 = 3;
@@ -196,7 +196,7 @@ RiveFileFactory = function _fromResource() {
               }
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (arg0 === 1) {
             c6 = 3;
@@ -266,7 +266,7 @@ RiveFileFactory = function _fromBytes() {
               }
               c5 = 1;
               c6 = 1;
-              return { value: "format", done: true };
+              return { value: "format", done: 1 };
             }
           } else if (arg0 === 1) {
             c6 = 3;
@@ -345,7 +345,7 @@ RiveFileFactory = function _fromSource() {
             message = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "format", done: true };
+            return { value: "format", done: 1 };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {

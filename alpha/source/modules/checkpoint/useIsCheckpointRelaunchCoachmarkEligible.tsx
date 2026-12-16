@@ -1,14 +1,14 @@
-// Module ID: 18850
-// Function ID: 18851
+// Module ID: 18855
+// Function ID: 18856
 // Name: useIsCheckpointRelaunchCoachmarkEligible
-// Dependencies: [32, 19, 6615, 5341, 5146, 18851, 2]
+// Dependencies: [32, 19, 6615, 5341, 5146, 18856, 2]
 // Exports: useIsCheckpointRelaunchCoachmarkEligible
 
-// Module 18850 (useIsCheckpointRelaunchCoachmarkEligible)
+// Module 18855 (useIsCheckpointRelaunchCoachmarkEligible)
 import dismissible_content from "dismissible_content" /* 5146 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5341 */;
 import CheckpointExperiments from "CheckpointExperiments" /* 6615 */;
-import useIsCheckpointOpen from "useIsCheckpointOpen" /* 18851 */;
+import useIsCheckpointOpen from "useIsCheckpointOpen" /* 18856 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

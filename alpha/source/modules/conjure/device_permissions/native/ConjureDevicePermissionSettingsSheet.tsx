@@ -1,15 +1,15 @@
-// Module ID: 14816
-// Function ID: 14817
+// Module ID: 14818
+// Function ID: 14819
 // Name: ConjureDevicePermissionSettingsSheet
-// Dependencies: [19, 17, 21, 5310, 575, 14817, 7779, 7722, 1114, 4451, 7018, 7782, 10919, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 14819, 7779, 7722, 1114, 4451, 7018, 7782, 10921, 2]
 // Exports: default
 
-// Module 14816 (ConjureDevicePermissionSettingsSheet)
+// Module 14818 (ConjureDevicePermissionSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4451 from "module_4451" /* 4451 */;
-import useConjureDevicePermissionSettingsDefault from "useConjureDevicePermissionSettings" /* 14817 */;
+import useConjureDevicePermissionSettingsDefault from "useConjureDevicePermissionSettings" /* 14819 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;

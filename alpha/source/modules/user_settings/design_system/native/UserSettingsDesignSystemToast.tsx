@@ -1,10 +1,10 @@
-// Module ID: 18105
-// Function ID: 18106
+// Module ID: 18108
+// Function ID: 18109
 // Name: UserSettingsDesignSystemToast
-// Dependencies: [19, 17, 21, 5310, 575, 6929, 5830, 5831, 5845, 6023, 6022, 6044, 6040, 5260, 15631, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 6929, 5830, 5831, 5845, 6023, 6022, 6044, 6040, 5260, 15633, 2]
 // Exports: default
 
-// Module 18105 (UserSettingsDesignSystemToast)
+// Module 18108 (UserSettingsDesignSystemToast)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import EmojiUtils from "EmojiUtils" /* 5260 */;
@@ -16,7 +16,7 @@ import toastUtils from "toastUtils" /* 6023 */;
 import CopyIcon from "CopyIcon" /* 6040 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
 import Card_Card from "Card/Card" /* 6929 */;
-import Toast4 from "Toast" /* 15631 */;
+import Toast4 from "Toast" /* 15633 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;

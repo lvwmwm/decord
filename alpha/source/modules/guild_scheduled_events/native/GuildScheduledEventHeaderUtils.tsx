@@ -1,15 +1,15 @@
-// Module ID: 9352
-// Function ID: 9353
+// Module ID: 9354
+// Function ID: 9355
 // Name: GuildScheduledEventHeaderUtils
-// Dependencies: [5941, 5167, 9223, 575, 9353, 1114, 8344, 9354, 2]
+// Dependencies: [5941, 5167, 9225, 575, 9355, 1114, 8344, 9356, 2]
 // Exports: getGuildScheduledEventHeaderProps
 
-// Module 9352 (GuildScheduledEventHeaderUtils)
+// Module 9354 (GuildScheduledEventHeaderUtils)
 import nativeDefault from "native" /* 575 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;
-import ScheduleUtils from "ScheduleUtils" /* 9223 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9353 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9354 */;
+import ScheduleUtils from "ScheduleUtils" /* 9225 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9355 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9356 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
 import size from "module_2" /* 2 */;
 
@@ -66,11 +66,11 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     stringResult1 = stringResult;
     tmp8Result3 = tmp8Result;
   } else if (tmp7) {
-    tmp8Result3 = tmp8(9354);
+    tmp8Result3 = tmp8(9356);
     stringResult1 = startDateTimeString;
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
   } else if (currentOrPastEvent) {
-    tmp8Result3 = tmp8(9354);
+    tmp8Result3 = tmp8(9356);
     const intl3 = tmp(1114).intl;
     stringResult1 = intl3.string(tmp(1114).t.WINqKV);
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;

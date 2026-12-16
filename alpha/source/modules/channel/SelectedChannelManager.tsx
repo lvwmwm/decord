@@ -1,14 +1,14 @@
-// Module ID: 20673
-// Function ID: 20674
+// Module ID: 20678
+// Function ID: 20679
 // Name: SelectedChannelManager
-// Dependencies: [2138, 5214, 5342, 1071, 7690, 9088, 6144, 1100, 572, 2]
+// Dependencies: [2138, 5214, 5342, 1071, 7690, 9090, 6144, 1100, 572, 2]
 
-// Module 20673 (SelectedChannelManager)
+// Module 20678 (SelectedChannelManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import SelectedChannelStore2 from "SelectedChannelStore" /* 5214 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
-import transitionToGuild from "transitionToGuild" /* 9088 */;
+import transitionToGuild from "transitionToGuild" /* 9090 */;
 import MediaEngineStore from "MediaEngineStore" /* 2138 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 import Constants from "Constants" /* 1071 */;

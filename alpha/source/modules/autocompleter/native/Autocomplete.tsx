@@ -1,9 +1,9 @@
-// Module ID: 13473
-// Function ID: 13474
+// Module ID: 13475
+// Function ID: 13476
 // Name: Autocomplete
-// Dependencies: [19, 17, 5174, 5252, 1390, 1071, 11169, 21, 5310, 575, 8325, 504, 5365, 1189, 9377, 6927, 6942, 1114, 8771, 6825, 5927, 5831, 6027, 13474, 11301, 6936, 11081, 12, 6820, 2159, 2160, 8295, 13475, 2]
+// Dependencies: [19, 17, 5174, 5252, 1390, 1071, 11171, 21, 5310, 575, 8325, 504, 5365, 1189, 9379, 6927, 6942, 1114, 8771, 6825, 5927, 5831, 6027, 13476, 11303, 6936, 11083, 12, 6820, 2159, 2160, 8295, 13477, 2]
 
-// Module 13473 (Autocomplete)
+// Module 13475 (Autocomplete)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,11 +19,11 @@ import TableRow2 from "TableRow" /* 6927 */;
 import Pressables from "Pressables" /* 6936 */;
 import _mod8325 from "module_8325" /* 8325 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8771 */;
-import StickerDefault from "Sticker" /* 11081 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11169 */;
-import StickersHooks from "StickersHooks" /* 11301 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13474 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13475 */;
+import StickerDefault from "Sticker" /* 11083 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11171 */;
+import StickersHooks from "StickersHooks" /* 11303 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13476 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13477 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5174 */;
 import RelationshipStore from "RelationshipStore" /* 5252 */;
@@ -93,7 +93,7 @@ const obj10 = {
       }
       return nickname;
     });
-    const obj2 = { DEPRECATED_style: tmp.row, onPress, accessibilityRole: "menuitem", label: closure_9(tmp6, { text: nick }), leading: closure_9(Avatar, obj4), trailing: closure_9(guildId(9377), obj5) };
+    const obj2 = { DEPRECATED_style: tmp.row, onPress, accessibilityRole: "menuitem", label: closure_9(tmp6, { text: nick }), leading: closure_9(Avatar, obj4), trailing: closure_9(guildId(9379), obj5) };
     const FormRow = user(8325).FormRow;
     tmp6 = AutocompleteLabel;
     if (nick == null) {

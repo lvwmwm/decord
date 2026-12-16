@@ -1,15 +1,15 @@
-// Module ID: 19776
-// Function ID: 19777
+// Module ID: 19781
+// Function ID: 19782
 // Name: SmartSearchSkeleton
-// Dependencies: [19, 17, 15579, 21, 4675, 5310, 575, 5324, 1114, 15578, 15582, 19764, 2]
+// Dependencies: [19, 17, 15581, 21, 4675, 5310, 575, 5324, 1114, 15580, 15584, 19769, 2]
 
-// Module 19776 (SmartSearchSkeleton)
+// Module 19781 (SmartSearchSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4675 from "module_4675" /* 4675 */;
-import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19764 */;
+import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19769 */;
 import react from "react" /* 19 */;
-import AILoaderConstants from "AILoaderConstants" /* 15579 */;
+import AILoaderConstants from "AILoaderConstants" /* 15581 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
@@ -70,9 +70,9 @@ const memoResult = react.memo(function SmartSearchSkeleton(isCollapsed) {
   }, items);
   let obj = { style: tmp.block, children: items2 };
   let obj2 = { style: tmp.header, children: items1 };
-  items1 = [closure_7(reducedMotion(15578).AILoader, { size: 12, color: "interactive-text-default" }), ];
+  items1 = [closure_7(reducedMotion(15580).AILoader, { size: 12, color: "interactive-text-default" }), ];
   const obj3 = { text: memo, variant: "body-sm/semibold", color: "interactive-text-default", delay: memo1.shimmerDelayMs, initialDelay: memo1.shimmerInitialDelayMs, duration: memo1.shimmerDurationMs, style: tmp.label };
-  items1[1] = closure_7(reducedMotion(15582).AIShimmer, obj3);
+  items1[1] = closure_7(reducedMotion(15584).AIShimmer, obj3);
   items2 = [closure_8(View, obj2), ];
   let num = 6;
   const _Array = Array;
