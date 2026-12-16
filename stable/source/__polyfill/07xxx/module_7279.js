@@ -1,412 +1,134 @@
 // Module ID: 7279
 // Function ID: 7280
-// Dependencies: [109, 32, 19, 17, 21, 1633, 7280, 1503, 7284, 7285, 7277, 7292, 7293, 7265, 7291, 7286, 7259, 7294]
-// Exports: Header
+// Dependencies: []
+// Exports: decode, encode
 
 // Module 7279
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import react from "react" /* 19 */;
-import react_native from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
+let length = [255, 255, 26, 27, 28, 29, 30, 31, 255, 255, 255, 255, 255, 255, 255, 255, 255, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 255, 255, 255, 255, 255, 255, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 255, 255, 255, 255, 255];
 
-const require = globalThis.__r;
-let navigation, size;
-
-let Platform;
-let StyleSheet;
-let c10;
-let closure_12;
-let metroImportDefault;
-let unpackModuleId;
-let closure_3 = ["height", "maxHeight", "minHeight", "backfaceVisibility", "backgroundColor", "borderBlockColor", "borderBlockEndColor", "borderBlockStartColor", "borderBottomColor", "borderBottomEndRadius", "borderBottomLeftRadius", "borderBottomRightRadius", "borderBottomStartRadius", "borderBottomWidth", "borderColor", "borderCurve", "borderEndColor", "borderEndEndRadius", "borderEndStartRadius", "borderEndWidth", "borderLeftColor", "borderLeftWidth", "borderRadius", "borderRightColor", "borderRightWidth", "borderStartColor", "borderStartEndRadius", "borderStartStartRadius", "borderStartWidth", "borderStyle", "borderTopColor", "borderTopEndRadius", "borderTopLeftRadius", "borderTopRightRadius", "borderTopStartRadius", "borderTopWidth", "borderWidth", "boxShadow", "elevation", "filter", "mixBlendMode", "opacity", "shadowColor", "shadowOffset", "shadowOpacity", "shadowRadius", "transform", "transformOrigin"];
-({ Animated: metroImportDefault, Platform, StyleSheet } = react_native);
-const View = react_native.View;
-({ jsx: c10, jsxs: unpackModuleId, Fragment: closure_12 } = Fragment);
-const styles = StyleSheet.create({ content: { flex: 1, flexDirection: "row", alignItems: "stretch" }, large: { marginHorizontal: 5 }, title: { justifyContent: "center" }, start: { flexDirection: "row", alignItems: "center", justifyContent: "flex-start" }, end: { flexDirection: "row", alignItems: "center", justifyContent: "flex-end" }, expand: { flexGrow: 1, flexBasis: 0 } });
-
-export function Header(layout) {
-  let HeaderIcon;
-  let View2;
-  let back;
-  let backfaceVisibility;
-  let backgroundColor;
-  let borderBlockColor;
-  let borderBlockEndColor;
-  let borderBlockStartColor;
-  let borderBottomColor;
-  let borderBottomEndRadius;
-  let borderBottomLeftRadius;
-  let borderBottomRightRadius;
-  let borderBottomStartRadius;
-  let borderBottomWidth;
-  let borderColor;
-  let borderCurve;
-  let borderEndColor;
-  let borderEndEndRadius;
-  let borderEndStartRadius;
-  let borderEndWidth;
-  let borderLeftColor;
-  let borderLeftWidth;
-  let borderRadius;
-  let borderRightColor;
-  let borderRightWidth;
-  let borderStartColor;
-  let borderStartEndRadius;
-  let borderStartStartRadius;
-  let borderStartWidth;
-  let borderStyle;
-  let borderTopColor;
-  let borderTopEndRadius;
-  let borderTopLeftRadius;
-  let borderTopRightRadius;
-  let borderTopStartRadius;
-  let borderTopWidth;
-  let borderWidth;
-  let boxShadow;
-  let closure_1;
-  let elevation;
-  let filter;
-  let first;
-  let goBack;
-  let headerBackButtonDisplayMode;
-  let headerBackTitleStyle;
-  let headerBackground;
-  let headerBackgroundContainerStyle;
-  let headerBackgroundResult;
-  let headerLeftContainerStyle;
-  let headerPressColor;
-  let headerPressOpacity;
-  let headerRight;
-  let headerRightContainerStyle;
-  let headerSearchBarOptions;
-  let headerShadowVisible;
-  let headerStatusBarHeight;
-  let headerStyle;
-  let headerTintColor;
-  let headerTitle;
-  let headerTitleAlign;
-  let headerTitleAllowFontScaling;
-  let headerTitleContainerStyle;
-  let headerTitleStyle;
-  let headerTransparent;
-  let href;
-  let items;
-  let items1;
-  let items10;
-  let items2;
-  let items3;
-  let items5;
-  let items8;
-  let items9;
-  let maxHeight;
-  let minHeight;
-  let mixBlendMode;
-  let obj19;
-  let obj23;
-  let opacity;
-  let shadowColor;
-  let shadowOffset;
-  let shadowOpacity;
-  let shadowRadius;
-  let title1;
-  let tmp7;
-  let transform;
-  let transformOrigin;
-  const tmp = require;
-  let tmp2 = headerSearchBarOptions;
-  let obj = require("module_1633");
-  const rect = obj.useSafeAreaInsets();
-  const obj2 = require("FrameSizeProvider");
-  const frameSize = obj2.useFrameSize((arg0) => arg0, true);
-  const obj3 = require("Link");
-  const colors = obj3.useTheme().colors;
-  const obj4 = require("Link");
-  navigation = obj4.useNavigation();
-  const context = react.useContext(require("react").HeaderShownContext);
-  [tmp7, require] = react.useState(false);
-  _slicedToArray(react.useState(false), 2);
-  [first, importDefault] = react.useState(undefined);
-  layout = layout.layout;
-  if (undefined === layout) {
-    layout = frameSize;
+export const encode = function(arg0) {
+  let sum3;
+  let buffer = arg0;
+  if (!Buffer.isBuffer(arg0)) {
+    const _Buffer = Buffer;
+    const self = this;
+    const self2 = this;
+    buffer = new Buffer(arg0);
   }
-  const modal = layout.modal;
-  const tmp10 = undefined !== modal && modal;
-  ({ back, headerTitle, headerTitleAlign } = layout);
-  let str = "left";
-  const title = layout.title;
-  if (undefined !== headerTitleAlign) {
-    str = headerTitleAlign;
+  const _Buffer2 = Buffer;
+  const rounded = Math.floor(buffer.length / 5);
+  let sum = rounded;
+  if (buffer.length % 5 !== 0) {
+    sum = rounded + 1;
   }
-  let headerLeft = layout.headerLeft;
-  if (undefined === headerLeft) {
-    let fn;
-    if (back) {
-      fn = (arg0) => {
-        const obj = {};
-        const HeaderBackButton = require("HeaderBackButton").HeaderBackButton;
-        const merged = Object.assign(arg0);
-        return closure_1_10(HeaderBackButton, obj);
-      };
-    }
-    headerLeft = fn;
-  }
-  headerSearchBarOptions = layout.headerSearchBarOptions;
-  ({ headerTransparent, headerTintColor, headerBackground, headerRight, headerBackButtonDisplayMode } = layout);
-  let str2 = "minimal";
-  ({ headerTitleAllowFontScaling, headerTitleStyle, headerLeftContainerStyle, headerRightContainerStyle, headerTitleContainerStyle } = layout);
-  if (undefined !== headerBackButtonDisplayMode) {
-    str2 = headerBackButtonDisplayMode;
-  }
-  ({ headerStyle, headerPressColor, headerPressOpacity, headerStatusBarHeight, headerBackTitleStyle, headerBackgroundContainerStyle, headerShadowVisible } = layout);
-  if (undefined === headerStatusBarHeight) {
-    let num = 0;
-    if (!context) {
-      num = rect.top;
-    }
-    headerStatusBarHeight = num;
-  }
-  const tmpResult = tmp(tmp2[10]);
-  const defaultHeaderHeight = tmpResult.getDefaultHeaderHeight(layout, tmp10, headerStatusBarHeight);
-  const flatten = StyleSheet.flatten;
-  if (!headerStyle) {
-    headerStyle = {};
-  }
-  const flattenResult = flatten(headerStyle);
-  let height = flattenResult.height;
-  if (undefined === height) {
-    height = defaultHeaderHeight;
-  }
-  ({ opacity, transform } = flattenResult);
-  ({ maxHeight, minHeight, backfaceVisibility, backgroundColor, borderBlockColor, borderBlockEndColor, borderBlockStartColor, borderBottomColor, borderBottomEndRadius, borderBottomLeftRadius, borderBottomRightRadius, borderBottomStartRadius, borderBottomWidth, borderColor, borderCurve, borderEndColor, borderEndEndRadius, borderEndStartRadius, borderEndWidth, borderLeftColor, borderLeftWidth, borderRadius, borderRightColor, borderRightWidth, borderStartColor, borderStartEndRadius, borderStartStartRadius, borderStartWidth, borderStyle, borderTopColor, borderTopEndRadius, borderTopLeftRadius, borderTopRightRadius, borderTopStartRadius, borderTopWidth, borderWidth, boxShadow, elevation, filter, mixBlendMode, shadowColor, shadowOffset, shadowOpacity, shadowRadius, transformOrigin } = flattenResult);
-  _objectWithoutProperties(flattenResult, closure_3);
-  const obj5 = { backfaceVisibility, backgroundColor, borderBlockColor, borderBlockEndColor, borderBlockStartColor, borderBottomColor, borderBottomEndRadius, borderBottomLeftRadius, borderBottomRightRadius, borderBottomStartRadius, borderBottomWidth, borderColor, borderCurve, borderEndColor, borderEndEndRadius, borderEndStartRadius, borderEndWidth, borderLeftColor, borderLeftWidth, borderRadius, borderRightColor, borderRightWidth, borderStartColor, borderStartEndRadius, borderStartStartRadius, borderStartWidth, borderStyle, borderTopColor, borderTopEndRadius, borderTopLeftRadius, borderTopRightRadius, borderTopStartRadius, borderTopWidth, borderWidth, boxShadow, elevation, filter, mixBlendMode, opacity, shadowColor, shadowOffset, shadowOpacity, shadowRadius, transform, transformOrigin };
-  const entries = Object.entries(obj5);
-  for (const item10141 of entries) {
-    let tmp17 = _slicedToArray(item10141, 2);
-    let first1 = tmp17[0];
-    if (undefined === tmp17[1]) {
-      let _Reflect = Reflect;
-      let deletePropertyResult = Reflect.deleteProperty(obj5, first1);
-    }
-    continue;
-  }
-  const obj6 = {};
-  const tmp21 = headerTransparent && { backgroundColor: "transparent" };
-  let merged = Object.assign(tmp21);
-  const tmp23 = (headerTransparent || false === headerShadowVisible) && { borderBottomWidth: 0, elevation: 0 };
-  const merged1 = Object.assign(tmp23);
-  const merged2 = Object.assign(obj5);
-  let text = headerTintColor;
-  if (headerTintColor == null) {
-    text = colors.text;
-  }
-  let headerLeftResult = null;
-  if (headerLeft) {
-    const _Boolean = Boolean;
-    const obj7 = { tintColor: text, pressColor: headerPressColor, pressOpacity: headerPressOpacity, displayMode: str2, titleLayout: first, screenLayout: layout, canGoBack: Boolean(back), onPress: goBack, label: title1, labelStyle: headerBackTitleStyle, href };
-    goBack = undefined;
-    if (back) {
-      goBack = navigation.goBack;
-    }
-    title1 = undefined;
-    if (back != null) {
-      title1 = back.title;
-    }
-    href = undefined;
-    if (back != null) {
-      href = back.href;
-    }
-    headerLeftResult = headerLeft(obj7);
-  }
-  let headerRightResult = null;
-  if (headerRight) {
-    const _Boolean2 = Boolean;
-    const obj8 = { tintColor: text, pressColor: headerPressColor, pressOpacity: headerPressOpacity, canGoBack: Boolean(back) };
-    headerRightResult = headerRight(obj8);
-  }
-  if (typeof headerTitle !== "function") {
-    headerTitle = (arg0) => {
-      const obj = {};
-      const HeaderTitle = require("HeaderTitle").HeaderTitle;
-      const merged = Object.assign(arg0);
-      return closure_1_10(HeaderTitle, obj);
-    };
-  }
-  const obj9 = { pointerEvents: "box-none", style: items, children: items2 };
-  items = [{ height, minHeight, maxHeight, opacity, transform }];
-  const obj10 = { pointerEvents: "box-none", style: items1, children: headerBackgroundResult };
-  items1 = [StyleSheet.absoluteFill, headerBackgroundContainerStyle];
-  ({ View, View: View2 } = closure_7);
-  if (headerBackground) {
-    const obj11 = { style: obj6 };
-    headerBackgroundResult = headerBackground(obj11);
-  } else {
-    let str5;
-    const HeaderBackground = require("HeaderBackground").HeaderBackground;
-    const tmp35 = headerSearchBarOptions;
-    if (!headerTransparent) {
-      str5 = "auto";
-    } else {
-      str5 = "none";
-      if ("transparent" !== obj6.backgroundColor) {
-        str5 = "none";
-        require("Color")(obj6.backgroundColor);
-      }
-    }
-    const obj13 = { pointerEvents: str5, style: obj6 };
-    headerBackgroundResult = tmp33(HeaderBackground, obj13);
-  }
-  items2 = [closure_10(View2, obj10), , ];
-  const obj14 = { pointerEvents: "none", style: { height: headerStatusBarHeight } };
-  items2[1] = closure_10(View, obj14);
-  const obj15 = { pointerEvents: "box-none", style: items3, children: items5 };
-  items3 = [closure_13.content, null];
-  const items4 = [closure_13.start, , , ];
-  let expand = !tmp7;
-  const View3 = tmp32.View;
-  const tmp38 = View;
-  if (!tmp7) {
-    expand = "center" === str;
-  }
-  if (expand) {
-    expand = tmp39.expand;
-  }
-  items4[1] = expand;
-  items4[2] = { marginStart: rect.left };
-  items4[3] = headerLeftContainerStyle;
-  items5 = [closure_10(View3, { pointerEvents: "box-none", style: items4, children: headerLeftResult }), , ];
-  let tmp31Result = null;
-  if (!tmp7) {
-    let diff;
-    const items6 = [closure_13.title, , , ];
-    const View4 = tmp32.View;
-    const tmp41 = closure_12;
-    if ("center" === str) {
-      let num8;
-      let num6 = 16;
-      const width2 = layout.width;
-      if (headerLeftResult) {
-        let num7 = 32;
-        if ("minimal" !== str2) {
-          num7 = 80;
+  const _Buffer21 = new _Buffer2(8 * sum);
+  let num2 = 0;
+  let num3 = 0;
+  let num4 = 0;
+  let num5 = 0;
+  if (0 < buffer.length) {
+    do {
+      let tmp11;
+      let tmp12;
+      let tmp4 = buffer[num4];
+      if (3 < num2) {
+        let sum1 = num4 + 1;
+        let num6 = 0;
+        let tmp14 = tmp4 & 255 >> num2;
+        if (sum1 < buffer.length) {
+          num6 = buffer[sum1];
         }
-        num6 = num7;
-      }
-      if (headerRightResult) {
-        num8 = 16;
+        let result = (num2 + 5) % 8;
+        tmp11 = tmp14 << result | num6 >> 8 - result;
+        tmp12 = result;
+        sum3 = sum1;
       } else {
-        num8 = 0;
+        let sum2 = num2 + 5;
+        let tmp9 = tmp4 >> 8 - sum2 & 31;
+        let result1 = sum2 % 8;
+        tmp11 = tmp9;
+        tmp12 = result1;
+        sum3 = num4;
+        if (0 === result1) {
+          sum3 = num4 + 1;
+          tmp11 = tmp9;
+          tmp12 = result1;
+        }
       }
-      const _Math = Math;
-      diff = width2 - 2 * (num6 + num8 + Math.max(rect.left, rect.right));
-    } else {
-      let num3 = 16;
-      let num4 = 16;
-      const width = layout.width;
-      if (headerLeftResult) {
-        num4 = 52;
-      }
-      if (headerRightResult) {
-        num3 = 52;
-      }
-      diff = width - (num4 + num3 + rect.left - rect.right);
-    }
-    const obj16 = { maxWidth: diff };
-    items6[1] = obj16;
-    if ("left" === str) {
-      let obj17;
-      if (headerLeftResult) {
-        obj17 = { marginStart: 4 };
-      }
-      items6[2] = obj17;
-      items6[3] = headerTitleContainerStyle;
-      const obj18 = { pointerEvents: "box-none", style: items6, children: headerTitle(obj19) };
-      obj19 = {
-        children: title,
-        allowFontScaling: headerTitleAllowFontScaling,
-        tintColor: headerTintColor,
-        onLayout(nativeEvent) {
-              let closure_129_0;
-              let closure_129_1;
-              ({ height: closure_129_0, width: closure_129_1 } = nativeEvent.nativeEvent.layout);
-              closure_1((arg0) => {
-                size = arg0;
-                if (size) {
-                  return size;
-                }
-                const size1 = { height, width };
-                size = size1;
-              });
-            },
-        style: headerTitleStyle
-      };
-      const items7 = [closure_10(View4, obj18), ];
-      const obj20 = { pointerEvents: "box-none", style: items8, children: items9 };
-      items8 = [, , , ];
-      ({ end: arr9[0], expand: arr9[1] } = closure_13);
-      const obj21 = { marginEnd: rect.right };
-      items8[2] = obj21;
-      items8[3] = headerRightContainerStyle;
-      items9 = [headerRightResult, ];
-      let tmp33Result = null;
-      const View5 = tmp32.View;
-      if (headerSearchBarOptions) {
-        const obj22 = {
-          tintColor: text,
-          pressColor: headerPressColor,
-          pressOpacity: headerPressOpacity,
-          onPress() {
-                  require(true);
-                  const tmp2 = headerSearchBarOptions;
-                  if (headerSearchBarOptions != null) {
-                    const onOpen = tmp2.onOpen;
-                    if (onOpen != null) {
-                      onOpen();
-                    }
-                  }
-                },
-          children: closure_10(HeaderIcon, obj23)
-        };
-        const HeaderButton = require("HeaderButton").HeaderButton;
-        obj23 = { source: require("AssetRegistry"), tintColor: text };
-        HeaderIcon = require("HeaderIcon").HeaderIcon;
-        tmp33Result = tmp33(HeaderButton, obj22);
-      }
-      const obj24 = { children: items7 };
-      items9[1] = tmp33Result;
-      items7[1] = closure_11(View5, obj20);
-      tmp31Result = tmp31(tmp41, obj24);
-    }
-    obj17 = { marginHorizontal: 16 };
+      let charCodeAt = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567".charCodeAt;
+      _Buffer21[num3] = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567".charCodeAt(tmp11);
+      num3 = num3 + 1;
+      num2 = tmp12;
+      num4 = sum3;
+      num5 = num3;
+    } while (sum3 < buffer.length);
   }
-  items5[1] = tmp31Result;
-  let tmp33Result2 = null;
-  if (tmp7) {
-    const obj25 = {
-      visible: tmp7,
-      onClose() {
-          require(false);
-          const tmp2 = headerSearchBarOptions;
-          if (headerSearchBarOptions != null) {
-            const onClose = tmp2.onClose;
-            if (onClose != null) {
-              onClose();
-            }
+  if (num5 < _Buffer21.length) {
+    do {
+      _Buffer21[num5] = 61;
+      num5 = num5 + 1;
+      length = _Buffer21.length;
+    } while (num5 < length);
+  }
+  return _Buffer21;
+};
+export const decode = function(arg0) {
+  let tmp2;
+  let buffer = arg0;
+  if (!Buffer.isBuffer(arg0)) {
+    const _Buffer = Buffer;
+    const self = this;
+    const self2 = this;
+    buffer = new Buffer(arg0);
+  }
+  const buffer1 = new Buffer(Math.ceil(5 * buffer.length / 8));
+  let num = 0;
+  if (0 < buffer.length) {
+    let num7 = 0;
+    let num8 = 0;
+    let num9 = 0;
+    num = 0;
+    if (61 !== buffer[0]) {
+      const diff = buffer[num7] - 48;
+      while (diff < length.length) {
+        let sum;
+        let result1;
+        let num10;
+        let tmp10 = length[diff];
+        if (num9 <= 3) {
+          let result = (num9 + 5) % 8;
+          if (0 === result) {
+            buffer1[num8] = tmp2 | tmp10;
+            sum = num8 + 1;
+            result1 = result;
+            num10 = 0;
+          } else {
+            num10 = tmp2 | 255 & tmp10 << 8 - result;
+            sum = num8;
+            result1 = result;
           }
-        },
-      tintColor: headerTintColor,
-      style: items10
-    };
-    const HeaderSearchBar = require("HeaderSearchBar").HeaderSearchBar;
-    const merged3 = Object.assign(headerSearchBarOptions);
-    items10 = [];
-    const tmp53 = !headerLeftResult && { marginStart: 8 };
-    items10[0] = tmp53;
-    tmp33Result2 = tmp33(HeaderSearchBar, obj25);
+        } else {
+          result1 = (num9 + 5) % 8;
+          buffer1[num8] = tmp2 | 255 & tmp10 >>> result1;
+          sum = num8 + 1;
+          num10 = 255 & tmp10 << 8 - result1;
+        }
+        let sum1 = num7 + 1;
+        num = sum;
+        if (sum1 < buffer.length) {
+          num7 = sum1;
+          num8 = sum;
+          num9 = result1;
+          tmp2 = num10;
+          num = sum;
+        }
+      }
+      const _Error = Error;
+      const self3 = this;
+      const self4 = this;
+      const error = new Error("Invalid input - it is not base32 encoded string");
+      throw error;
+    }
   }
-  items5[2] = tmp33Result2;
-  items2[2] = closure_11(tmp38, obj15);
-  return closure_11(View, obj9);
-}
+  return buffer1.slice(0, num);
+};

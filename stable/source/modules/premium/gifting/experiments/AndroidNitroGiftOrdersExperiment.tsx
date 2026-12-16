@@ -1,10 +1,10 @@
-// Module ID: 9290
-// Function ID: 9291
+// Module ID: 10421
+// Function ID: 10422
 // Name: AndroidNitroGiftOrdersExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 
-// Module 9290 (AndroidNitroGiftOrdersExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 10421 (AndroidNitroGiftOrdersExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,11 +1,11 @@
-// Module ID: 19969
-// Function ID: 19970
+// Module ID: 20352
+// Function ID: 20353
 // Name: UserSettingsManager
-// Dependencies: [7533, 4926, 2]
+// Dependencies: [7565, 5013, 2]
 
-// Module 19969 (UserSettingsManager)
-import UserSettings from "UserSettings" /* 4926 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+// Module 20352 (UserSettingsManager)
+import UserSettings from "UserSettings" /* 5013 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 let c2 = false;
@@ -33,7 +33,7 @@ class UserSettingsManager extends AutomaticLifecycleManager {
       const self2 = this;
       const date = new Date();
       const timezoneOffset = date.getTimezoneOffset();
-      let TimezoneOffset = timezoneOffset(4926).TimezoneOffset;
+      let TimezoneOffset = timezoneOffset(5013).TimezoneOffset;
       if (TimezoneOffset.getSetting() !== timezoneOffset) {
         const _setImmediate = setImmediate;
         setImmediate(() => {

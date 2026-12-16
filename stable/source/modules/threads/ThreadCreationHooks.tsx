@@ -1,24 +1,24 @@
-// Module ID: 10120
-// Function ID: 10121
+// Module ID: 9912
+// Function ID: 9913
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9086, 502, 4950, 8175, 6449, 8409, 1111, 1071, 5106, 7686, 8403, 8592, 1112, 10121, 11, 1286, 8238, 10122, 8405, 1406, 8186, 10124, 8174, 6071, 8303, 6104, 572, 5108, 1088, 10130, 10131, 2]
+// Dependencies: [32, 5, 19, 9047, 502, 5037, 8214, 6116, 9913, 1112, 1071, 5193, 7719, 8576, 9138, 1113, 9914, 11, 1287, 8237, 9915, 8578, 1407, 6519, 9917, 8213, 5569, 6011, 5617, 572, 5195, 1088, 10752, 14159, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
-// Module 10120 (ThreadCreationHooks)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import MessageConstants from "MessageConstants" /* 5106 */;
-import ThreadHooks from "ThreadHooks" /* 7686 */;
-import DraftStore from "DraftStore" /* 8175 */;
-import MessageParserDefault from "MessageParser" /* 8403 */;
-import SlowmodeStore from "SlowmodeStore" /* 8409 */;
+// Module 9912 (ThreadCreationHooks)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import MessageConstants from "MessageConstants" /* 5193 */;
+import ThreadHooks from "ThreadHooks" /* 7719 */;
+import DraftStore from "DraftStore" /* 8214 */;
+import MessageParserDefault from "MessageParser" /* 8576 */;
+import SlowmodeStore from "SlowmodeStore" /* 9913 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9086 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9047 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import MessageStore from "MessageStore" /* 6449 */;
-import ThreadConstants from "ThreadConstants" /* 1111 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import MessageStore from "MessageStore" /* 6116 */;
+import ThreadConstants from "ThreadConstants" /* 1112 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -103,7 +103,7 @@ function getDefaultThreadName(stateFromStores, parentMessageId) {
       str3 = "";
     }
     const str4 = unparse(str3, stateFromStores.id, true);
-    const tmp17Result = tmp17(8592);
+    const tmp17Result = tmp17(9138);
     const str6 = tmp17Result(str4.split("\n")[0], true);
     let str7 = str6.replace(/^[ #-]+/, "");
     const items = [];

@@ -1,15 +1,15 @@
-// Module ID: 14335
-// Function ID: 14336
+// Module ID: 14514
+// Function ID: 14515
 // Name: useConjureWandStatus
-// Dependencies: [6992, 14336, 5662, 7725, 1112, 4284, 2]
+// Dependencies: [5372, 14515, 5719, 7758, 1113, 4340, 2]
 // Exports: default
 
-// Module 14335 (useConjureWandStatus)
-import intl5 from "intl" /* 1112 */;
-import useMountEffectDefault from "useMountEffect" /* 5662 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
-import useConjureTitleBarStatusDefault from "useConjureTitleBarStatus" /* 14336 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
+// Module 14514 (useConjureWandStatus)
+import intl5 from "intl" /* 1113 */;
+import useMountEffectDefault from "useMountEffect" /* 5719 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
+import useConjureTitleBarStatusDefault from "useConjureTitleBarStatus" /* 14515 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/title_bar/native/useConjureWandStatus.tsx");
@@ -27,16 +27,16 @@ export default function useConjureWandStatus() {
   useMountEffectDefault(() => {
     if ("unattempted" === ownedProjectsFetchState.getOwnedProjectsFetchState()) {
       const obj = ConjureActionCreators;
-      obj.listProjects();
+      obj.listMyProjects();
     }
   });
   let obj = { working: tmp5, hasBadge: !tmp5 && hasUnread, accessibilityLabel: found.join(", ") };
   const intl = intl5.intl;
-  const items = [intl.string(tmp(4284).uk6jhJ), , , ];
+  const items = [intl.string(tmp(4340).uk6jhJ), , , ];
   let stringResult = null;
   if ("working" === kind) {
-    const intl2 = tmp7(1112).intl;
-    stringResult = intl2.string(tmp(4284)["Y8pS+n"]);
+    const intl2 = tmp7(1113).intl;
+    stringResult = intl2.string(tmp(4340)["Y8pS+n"]);
   }
   items[1] = stringResult;
   let kind1;
@@ -45,8 +45,8 @@ export default function useConjureWandStatus() {
   }
   let stringResult1 = null;
   if ("needs_input" === kind1) {
-    const intl3 = tmp7(1112).intl;
-    stringResult1 = intl3.string(tmp(4284).hfIuc7);
+    const intl3 = tmp7(1113).intl;
+    stringResult1 = intl3.string(tmp(4340).hfIuc7);
   }
   items[2] = stringResult1;
   let kind2;
@@ -55,8 +55,8 @@ export default function useConjureWandStatus() {
   }
   let stringResult2 = null;
   if ("unread" === kind2) {
-    const intl4 = tmp7(1112).intl;
-    stringResult2 = intl4.string(tmp(4284)["6XGnHJ"]);
+    const intl4 = tmp7(1113).intl;
+    stringResult2 = intl4.string(tmp(4340)["6XGnHJ"]);
   }
   items[3] = stringResult2;
   found = items.filter((item) => null != item);

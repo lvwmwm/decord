@@ -1,31 +1,30 @@
-// Module ID: 18297
-// Function ID: 18298
+// Module ID: 18674
+// Function ID: 18675
 // Name: VoicePanelDockControls
-// Dependencies: [19, 17, 4950, 2133, 7023, 11873, 1071, 21, 5101, 575, 504, 10562, 10465, 5665, 5317, 8002, 1112, 8714, 8716, 10564, 6855, 9083, 13584, 11849, 18294, 18298, 18318, 18321, 2]
+// Dependencies: [19, 17, 5037, 2136, 7943, 11611, 1071, 21, 5188, 575, 504, 13342, 13343, 5701, 5621, 8041, 1113, 9250, 9252, 12553, 6022, 9044, 18675, 18677, 13445, 11586, 18671, 18680, 18701, 18704, 2]
 
-// Module 18297 (VoicePanelDockControls)
+// Module 18674 (VoicePanelDockControls)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import HapticUtils from "HapticUtils" /* 5317 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
-import IconButton2 from "IconButton" /* 8002 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9083 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 10562 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13584 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18294 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18298 */;
-import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18321 */;
+import HapticUtils from "HapticUtils" /* 5621 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6022 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9044 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11611 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13342 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13445 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18671 */;
+import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18675 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18680 */;
+import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18704 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import VoicePanelStore from "VoicePanelStore" /* 7023 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import VoicePanelStore from "VoicePanelStore" /* 7943 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const nativeDefault = native;
@@ -60,7 +59,7 @@ function DockMuteButton(channelId) {
     if (!tmp4) {
       const triggerHapticFeedback = HapticUtils.triggerHapticFeedback;
       HapticUtils;
-      const HapticFeedbackTypes = tmp2(5317).HapticFeedbackTypes;
+      const HapticFeedbackTypes = tmp2(5621).HapticFeedbackTypes;
       const result = triggerHapticFeedback(mute ? HapticFeedbackTypes.TOGGLE_ON : HapticFeedbackTypes.TOGGLE_OFF);
     }
     onPress();
@@ -94,27 +93,50 @@ function DockHangUpButton(channelId) {
     const state = VoicePanelStore.getState();
     state.closeChannel(channelId);
   }, items);
-  let obj = { accessibilityLabel: intl.string(channelId(1112).t["6vrfgt"]), variant: "critical-primary", size: "sm", icon: AssetRegistryDefault, onPress: callback };
-  const IconButton = channelId(8002).IconButton;
-  intl = channelId(1112).intl;
+  let obj = { accessibilityLabel: intl.string(channelId(1113).t["6vrfgt"]), variant: "critical-primary", size: "sm", icon: AssetRegistryDefault, onPress: callback };
+  const IconButton = channelId(8041).IconButton;
+  intl = channelId(1113).intl;
   return closure_9(IconButton, obj);
 }
-function DockSoundboardButton(arg0) {
-  let disabled;
+function DockSoundboardButton(disabled) {
+  let IconButton;
+  let channelId;
   let disabledAccessibilityHint;
-  let intl;
+  let obj3;
   let onPress;
-  ({ onPress, disabled, disabledAccessibilityHint } = arg0);
-  const obj = { accessibilityLabel: intl.string(intl2.t.ABjMWI), variant: "secondary", size: "sm", icon: AssetRegistryDefault2, onPress, disabled, accessibilityHint: disabledAccessibilityHint };
-  const IconButton = IconButton2.IconButton;
-  intl = intl2.intl;
-  return React4(IconButton, obj);
+  let stringResult;
+  let tmp5Result;
+  disabled = disabled.disabled;
+  ({ channelId, onPress, disabledAccessibilityHint } = disabled);
+  const tmp = closure_11();
+  const obj = SoundboardNewSoundsBadgeMobileExperiment;
+  const tmp4 = obj.useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelDockSoundboardButton") && !disabled;
+  const obj2 = { style: tmp.soundboardButton, children: React4(IconButton, obj3) };
+  IconButton = tmp2(8041).IconButton;
+  const intl = tmp2(1113).intl;
+  const string = intl.string;
+  const t = tmp2(1113).t;
+  const tmp6 = View;
+  if (tmp4) {
+    stringResult = string(t.D923q4);
+  } else {
+    stringResult = string(t.ABjMWI);
+  }
+  obj3 = { accessibilityLabel: stringResult, variant: "secondary", size: "sm", icon: tmp5Result, onPress, disabled, accessibilityHint: disabledAccessibilityHint };
+  if (tmp4) {
+    const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
+    const SoundboardNewIcon = tmp2(18677).SoundboardNewIcon;
+    tmp5Result = tmp5(SoundboardNewIcon, obj4);
+  } else {
+    tmp5Result = AssetRegistryDefault2;
+  }
+  return React4(tmp6, obj2);
 }
 const View = react_native.View;
 const DOCK_GAP = VoicePanelDockConstants.DOCK_GAP;
 const InputModes = Constants.InputModes;
 ({ jsx: c9, jsxs: c10 } = Fragment);
-let obj = { actions: { flexDirection: "row", alignItems: "center", gap: DOCK_GAP }, buttonShadow: obj2 };
+let obj = { actions: { flexDirection: "row", alignItems: "center", gap: DOCK_GAP }, buttonShadow: obj2, soundboardButton: { justifyContent: "center", alignItems: "center" } };
 obj2 = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };
 let closure_11 = createStyles.createStyles(obj);
 const memoResult = react.memo(function VoicePanelDockControls(measureGlowOffset) {
@@ -140,7 +162,7 @@ const memoResult = react.memo(function VoicePanelDockControls(measureGlowOffset)
   const tmp8 = authStore;
   if (obj.useStateFromStores(items, () => mode.getMode() === constants.PUSH_TO_TALK)) {
     const obj3 = { measureGlowOffset };
-    tmp10Result = tmp10(tmp2(18318), obj3);
+    tmp10Result = tmp10(tmp2(18701), obj3);
     tmp14 = tmp10;
   } else {
     const obj4 = { measureGlowOffset, hideWhilePressed: true, style: items1, children: React4(DockMuteButton, obj6) };
@@ -159,7 +181,7 @@ const memoResult = react.memo(function VoicePanelDockControls(measureGlowOffset)
     items3 = [tmp.buttonShadow, ];
     const obj8 = { boxShadow: tmp4Result };
     items3[1] = obj8;
-    obj10 = { onPress: null, disabled: null, disabledAccessibilityHint: null };
+    obj10 = { channelId, onPress: null, disabled: null, disabledAccessibilityHint: null };
     ({ handlePress: obj9.onPress, disabled: obj9.disabled, disabledAccessibilityHint: obj9.disabledAccessibilityHint } = tmp6Result);
     const tmp2Result2 = VoicePanelDockButtonRimDefault;
     tmp14Result = tmp14(tmp2Result2, obj7);

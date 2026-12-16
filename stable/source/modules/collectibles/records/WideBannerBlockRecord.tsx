@@ -1,10 +1,10 @@
-// Module ID: 6411
-// Function ID: 6412
+// Module ID: 8325
+// Function ID: 8326
 // Name: WideBannerBlockRecord
-// Dependencies: [5759, 2]
+// Dependencies: [8314, 2]
 
-// Module 6411 (WideBannerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 5759 */;
+// Module 8325 (WideBannerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8314 */;
 import size from "module_2" /* 2 */;
 
 class WideBannerBlockRecord {

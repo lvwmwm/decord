@@ -1,15 +1,15 @@
-// Module ID: 14201
-// Function ID: 14202
+// Module ID: 14674
+// Function ID: 14675
 // Name: MediaModalOverlayAltText
-// Dependencies: [19, 21, 5101, 575, 1630, 4926, 6210, 12073, 5692, 1112, 2]
+// Dependencies: [19, 21, 5188, 575, 1633, 5013, 6811, 11820, 5710, 1113, 2]
 
-// Module 14201 (MediaModalOverlayAltText)
+// Module 14674 (MediaModalOverlayAltText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12073 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11820 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -26,15 +26,15 @@ const memoResult = react.memo(function MediaModalOverlayAltTextButton(descriptio
   if (str == null) {
     str = "";
   }
-  const ViewImageDescriptions = str(4926).ViewImageDescriptions;
+  const ViewImageDescriptions = str(5013).ViewImageDescriptions;
   let tmp4 = null;
   if (ViewImageDescriptions.useSetting()) {
     tmp4 = null;
     if (0 !== str.length) {
-      const PressableOpacity = tmp3(6210).PressableOpacity;
-      ({ variant: "body-xs/semibold", color: "text-overlay-light", children: intl.string(str(1112).t.Q5VqrN) });
-      const Text = tmp3(5692).Text;
-      intl = tmp3(1112).intl;
+      const PressableOpacity = tmp3(6811).PressableOpacity;
+      ({ variant: "body-xs/semibold", color: "text-overlay-light", children: intl.string(str(1113).t.Q5VqrN) });
+      const Text = tmp3(5710).Text;
+      intl = tmp3(1113).intl;
       tmp4 = <PressableOpacity style={tmp2.container} onPress={function onPress() {
         const tmp = openMediaModalOverlayAltTextSheetDefault;
         tmp({ description: str });

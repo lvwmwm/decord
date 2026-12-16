@@ -1,31 +1,31 @@
-// Module ID: 6870
-// Function ID: 6871
+// Module ID: 6028
+// Function ID: 6029
 // Name: StageChannelParticipantStore
-// Dependencies: [6871, 502, 4950, 4972, 5033, 5043, 6910, 1388, 5749, 5912, 6911, 4955, 5028, 12, 6913, 6874, 1345, 504, 572, 2]
+// Dependencies: [5770, 502, 5037, 5059, 5120, 5130, 6029, 1389, 5394, 5399, 6030, 5042, 5115, 12, 6032, 5771, 1346, 504, 572, 2]
 
-// Module 6870 (StageChannelParticipantStore)
+// Module 6028 (StageChannelParticipantStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5028 */;
-import StageChannelParticipantsDefault from "StageChannelParticipants" /* 6913 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5115 */;
+import StageChannelParticipantsDefault from "StageChannelParticipants" /* 6032 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import SpeakingStore from "SpeakingStore" /* 6910 */;
-import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5749 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5912 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6911 */;
-import StageInstanceStore from "StageInstanceStore" /* 4955 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import SpeakingStore from "SpeakingStore" /* 6029 */;
+import UserStore from "UserStore" /* 1389 */;
+import VoiceStateStore from "VoiceStateStore" /* 5394 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5399 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6030 */;
+import StageInstanceStore from "StageInstanceStore" /* 5042 */;
 import size from "module_2" /* 2 */;
 
-const f90634 = (id) => id.id;
-const f90635 = (isGuildStageVoice) => {
+const f90876 = (id) => id.id;
+const f90877 = (isGuildStageVoice) => {
   const tmp = null != isGuildStageVoice && isGuildStageVoice.isGuildStageVoice() && SortedVoiceStateStore.countVoiceStatesForChannel(isGuildStageVoice.id) > 0;
   if (tmp) {
     const result = secondaryIndexMap.set(isGuildStageVoice.id, isGuildStageVoice);
@@ -34,7 +34,7 @@ const f90635 = (isGuildStageVoice) => {
 function getActiveStageChannelIds(guildId) {
   const values = secondaryIndexMap.values;
   const values2 = values(guildId, true);
-  return values2.map(f90634);
+  return values2.map(f90876);
 }
 function maybeGetParticipants(id) {
   if (null != closure_18[id]) {
@@ -53,7 +53,7 @@ function maybeGetParticipants(id) {
           const tmp6 = _modDef12;
           const tmp6Result = tmp6(obj4.getMutableGuildChannelsForGuild(guild_id));
           const values = tmp6Result.values();
-          const item = values.forEach(f90635);
+          const item = values.forEach(f90877);
         }
         let tmp10 = null;
         const tmp8 = null != channel && channel.isGuildStageVoice() && SortedVoiceStateStore.countVoiceStatesForChannel(channel.id) > 0;
@@ -92,12 +92,12 @@ function updateParticipant(arg0) {
   let mapped;
   {
     const values = secondaryIndexMap.values(undefined, true);
-    mapped = values.map(f90634);
+    mapped = values.map(f90876);
   }
-  const f90637 = (dependencyMap) => dependencyMap.updateParticipant(f90637);
+  const f90879 = (dependencyMap) => dependencyMap.updateParticipant(f90879);
   if (mapped === undefined) {
     const values2 = secondaryIndexMap.values(undefined, true);
-    mapped = values2.map(f90634);
+    mapped = values2.map(f90876);
   }
   return mapped.reduce(function(acc, item) {
     let obj = closure_2_18[item];
@@ -111,7 +111,7 @@ function updateParticipant(arg0) {
       obj = obj2;
     }
     let flag = acc;
-    if (f90637(obj)) {
+    if (f90879(obj)) {
       channel = channel.getChannel(item);
       if (null != channel) {
         if (channel.isGuildStageVoice()) {
@@ -151,13 +151,13 @@ function handleRebuildActiveStageChannels() {
 function handleUserUpdate(user) {
   const id = user.user.id;
   const values = secondaryIndexMap.values(undefined, true);
-  const mapped = values.map(f90634);
-  const f90637 = (dependencyMap) => dependencyMap.updateParticipant(f90637);
+  const mapped = values.map(f90876);
+  const f90879 = (dependencyMap) => dependencyMap.updateParticipant(f90879);
   let mapped1 = mapped;
   const obj = secondaryIndexMap;
   if (mapped === undefined) {
     const values2 = obj.values(undefined, true);
-    mapped1 = values2.map(f90634);
+    mapped1 = values2.map(f90876);
   }
   return mapped1.reduce(function(acc, item) {
     let obj = closure_2_18[item];
@@ -171,7 +171,7 @@ function handleUserUpdate(user) {
       obj = obj2;
     }
     let flag = acc;
-    if (f90637(obj)) {
+    if (f90879(obj)) {
       channel = channel.getChannel(item);
       if (null != channel) {
         if (channel.isGuildStageVoice()) {
@@ -206,13 +206,13 @@ function handleUserUpdate(user) {
 function handleRelationshipUpdate(relationship) {
   const id = relationship.relationship.id;
   const values = secondaryIndexMap.values(undefined, true);
-  const mapped = values.map(f90634);
-  const f90637 = (dependencyMap) => dependencyMap.updateParticipant(f90637);
+  const mapped = values.map(f90876);
+  const f90879 = (dependencyMap) => dependencyMap.updateParticipant(f90879);
   let mapped1 = mapped;
   const obj = secondaryIndexMap;
   if (mapped === undefined) {
     const values2 = obj.values(undefined, true);
-    mapped1 = values2.map(f90634);
+    mapped1 = values2.map(f90876);
   }
   return mapped1.reduce(function(acc, item) {
     let obj = closure_2_18[item];
@@ -226,7 +226,7 @@ function handleRelationshipUpdate(relationship) {
       obj = obj2;
     }
     let flag = acc;
-    if (f90637(obj)) {
+    if (f90879(obj)) {
       channel = channel.getChannel(item);
       if (null != channel) {
         if (channel.isGuildStageVoice()) {
@@ -272,10 +272,10 @@ function handleGuildCreateOrDelete(guild) {
 }
 function handleStreamClose(streamKey) {
   let channelId;
-  let f90637;
+  let f90879;
   let ownerId;
   streamKey = streamKey.streamKey;
-  const obj = f90637(6874);
+  const obj = f90879(5771);
   const decodeStreamKeyResult = obj.decodeStreamKey(streamKey);
   const guildId = decodeStreamKeyResult.guildId;
   let tmp2 = null == guildId;
@@ -286,7 +286,7 @@ function handleStreamClose(streamKey) {
   let reduced = !tmp2;
   if (reduced) {
     const items = [channelId];
-    f90637 = (dependencyMap) => dependencyMap.updateParticipant(f90637);
+    f90879 = (dependencyMap) => dependencyMap.updateParticipant(f90879);
     reduced = items.reduce(function(acc, item) {
       let obj = closure_2_18[item];
       const tmp = item;
@@ -299,7 +299,7 @@ function handleStreamClose(streamKey) {
         obj = obj2;
       }
       let flag = acc;
-      if (f90637(obj)) {
+      if (f90879(obj)) {
         channel = channel.getChannel(item);
         if (null != channel) {
           if (channel.isGuildStageVoice()) {
@@ -426,7 +426,7 @@ class StageChannelParticipantStore extends Store {
       const tmp6 = _modDef12;
       const tmp6Result = tmp6(ChannelStore.getMutableGuildChannelsForGuild(tmp2));
       const values2 = tmp6Result.values();
-      const item = values2.forEach(f90635);
+      const item = values2.forEach(f90877);
     }
     const values = secondaryIndexMap.values;
     if (tmp == null) {
@@ -470,7 +470,7 @@ let obj = {
           let reduced = null != id;
           if (reduced) {
             const items = [currentVoiceChannelId];
-            const f90637 = (dependencyMap) => dependencyMap.updateParticipant(f90637);
+            const f90879 = (dependencyMap) => dependencyMap.updateParticipant(f90879);
             reduced = items.reduce(function(acc, item) {
               let obj = closure_2_18[item];
               const tmp = item;
@@ -483,7 +483,7 @@ let obj = {
                 obj = obj2;
               }
               let flag = acc;
-              if (f90637(obj)) {
+              if (f90879(obj)) {
                 channel = channel.getChannel(item);
                 if (null != channel) {
                   if (channel.isGuildStageVoice()) {
@@ -574,12 +574,12 @@ let obj = {
             if (arr === undefined) {
               let flag = true;
               const values = secondaryIndexMap.values(undefined, true);
-              mapped = values.map(f90634);
+              mapped = values.map(f90876);
             }
-            const f90637 = (dependencyMap) => dependencyMap.updateParticipant(f90637);
+            const f90879 = (dependencyMap) => dependencyMap.updateParticipant(f90879);
             if (mapped === undefined) {
               const values2 = secondaryIndexMap.values(undefined, true);
-              mapped = values2.map(f90634);
+              mapped = values2.map(f90876);
             }
             tmp13 = mapped.reduce(function(acc, item) {
               let obj = closure_2_18[item];
@@ -593,7 +593,7 @@ let obj = {
                 obj = obj2;
               }
               let flag = acc;
-              if (f90637(obj)) {
+              if (f90879(obj)) {
                 channel = channel.getChannel(item);
                 if (null != channel) {
                   if (channel.isGuildStageVoice()) {
@@ -636,7 +636,7 @@ let obj = {
                 obj = obj2;
               }
               let flag = acc;
-              if (f90637(obj)) {
+              if (f90879(obj)) {
                 channel = channel.getChannel(item);
                 if (null != channel) {
                   if (channel.isGuildStageVoice()) {
@@ -710,7 +710,7 @@ let obj = {
           let tmp4 = null == value;
           const obj = secondaryIndexMap;
           if (!tmp4) {
-            tmp4 = _modDef1345(isGuildStageVoice.permissionOverwrites, value.permissionOverwrites);
+            tmp4 = _modDef1346(isGuildStageVoice.permissionOverwrites, value.permissionOverwrites);
           }
           if (!tmp4) {
             arr.push(isGuildStageVoice.id);
@@ -721,11 +721,11 @@ let obj = {
       }
       return arr;
     }, []);
-    const f90641 = (rebuild) => rebuild.rebuild();
+    const f90883 = (rebuild) => rebuild.rebuild();
     let mapped = reduced;
     if (reduced === undefined) {
       const values = secondaryIndexMap.values(undefined, true);
-      mapped = values.map(f90634);
+      mapped = values.map(f90876);
     }
     const reduced1 = mapped.reduce(function(acc, item) {
       let obj = closure_2_18[item];
@@ -739,7 +739,7 @@ let obj = {
         obj = obj2;
       }
       let flag = acc;
-      if (f90637(obj)) {
+      if (f90879(obj)) {
         channel = channel.getChannel(item);
         if (null != channel) {
           if (channel.isGuildStageVoice()) {
@@ -778,12 +778,12 @@ let obj = {
       const values = secondaryIndexMap.values;
       const fn = (rebuild) => rebuild.rebuild();
       const values3 = values(guildId, true);
-      const mapped = values3.map(f90634);
+      const mapped = values3.map(f90876);
       let mapped1 = mapped;
       const obj = secondaryIndexMap;
       if (mapped === undefined) {
         const values4 = obj.values(undefined, true);
-        mapped1 = values4.map(f90634);
+        mapped1 = values4.map(f90876);
       }
       return mapped1.reduce(function(acc, item) {
         let obj = closure_2_18[item];
@@ -797,7 +797,7 @@ let obj = {
           obj = obj2;
         }
         let flag = acc;
-        if (f90637(obj)) {
+        if (f90879(obj)) {
           channel = channel.getChannel(item);
           if (null != channel) {
             if (channel.isGuildStageVoice()) {
@@ -842,7 +842,7 @@ let obj = {
     let reduced = !tmp;
     if (reduced) {
       const items = [channelId];
-      const f90637 = (dependencyMap) => dependencyMap.updateParticipant(f90637);
+      const f90879 = (dependencyMap) => dependencyMap.updateParticipant(f90879);
       reduced = items.reduce(function(acc, item) {
         let obj = closure_2_18[item];
         const tmp = item;
@@ -855,7 +855,7 @@ let obj = {
           obj = obj2;
         }
         let flag = acc;
-        if (f90637(obj)) {
+        if (f90879(obj)) {
           channel = channel.getChannel(item);
           if (null != channel) {
             if (channel.isGuildStageVoice()) {

@@ -1,16 +1,16 @@
-// Module ID: 5126
-// Function ID: 5127
+// Module ID: 5213
+// Function ID: 5214
 // Name: HexagonCampaignConstants
-// Dependencies: [1390, 1398, 1399, 5127, 1401, 1196, 5128, 2]
+// Dependencies: [1391, 1399, 1400, 5214, 1402, 1197, 5215, 2]
 
-// Module 5126 (HexagonCampaignConstants)
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import DisplayNameFont from "DisplayNameFont" /* 1398 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1399 */;
-import user from "user" /* 1401 */;
-import AppIconTypes from "AppIconTypes" /* 5127 */;
-import HexagonCampaignDates from "HexagonCampaignDates" /* 5128 */;
+// Module 5213 (HexagonCampaignConstants)
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import DisplayNameFont from "DisplayNameFont" /* 1399 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
+import user from "user" /* 1402 */;
+import AppIconTypes from "AppIconTypes" /* 5214 */;
+import HexagonCampaignDates from "HexagonCampaignDates" /* 5215 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

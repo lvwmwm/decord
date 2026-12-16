@@ -1,20 +1,20 @@
-// Module ID: 6867
-// Function ID: 6868
+// Module ID: 6026
+// Function ID: 6027
 // Name: StageChannelPermissionUtils
-// Dependencies: [5034, 4968, 502, 4950, 4972, 5033, 4955, 1071, 1083, 5038, 4958, 504, 2]
+// Dependencies: [5121, 5055, 502, 5037, 5059, 5120, 5042, 1071, 1083, 5125, 5045, 504, 2]
 // Exports: canLurkerListen, createModeratorOverwrite, createOrUpdateModeratorOverwrite, isEmptyOverwrite, removeModeratorOverwrite, useCanCreateStageChannelByGuild, useCanModerateRequestToSpeak, useCanToggleRequestToSpeak, useCanUpdateStageChannelModerators
 
-// Module 6867 (StageChannelPermissionUtils)
+// Module 6026 (StageChannelPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 4958 */;
-import GuildRecord from "GuildRecord" /* 4968 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
-import LurkingStore from "LurkingStore" /* 5034 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5045 */;
+import GuildRecord from "GuildRecord" /* 5055 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5125 */;
+import LurkingStore from "LurkingStore" /* 5121 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import StageInstanceStore from "StageInstanceStore" /* 4955 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import StageInstanceStore from "StageInstanceStore" /* 5042 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ export function createModeratorOverwrite(id, MEMBER, arg2) {
     deny = tmp.deny;
   }
   if (deny == null) {
-    deny = tmp2(5038).NONE;
+    deny = tmp2(5125).NONE;
   }
   combine = BigFlagUtilsAll.combine;
   allow = undefined;
@@ -55,7 +55,7 @@ export function createModeratorOverwrite(id, MEMBER, arg2) {
     allow = tmp.allow;
   }
   if (allow == null) {
-    allow = tmp2(5038).NONE;
+    allow = tmp2(5125).NONE;
   }
   return obj;
 }
@@ -72,7 +72,7 @@ export function createOrUpdateModeratorOverwrite(id, type, deny) {
     deny = deny.deny;
   }
   if (deny == null) {
-    deny = tmp(5038).NONE;
+    deny = tmp(5125).NONE;
   }
   combine = BigFlagUtilsAll.combine;
   allow = undefined;
@@ -82,7 +82,7 @@ export function createOrUpdateModeratorOverwrite(id, type, deny) {
     allow = deny.allow;
   }
   if (allow == null) {
-    allow = tmp(5038).NONE;
+    allow = tmp(5125).NONE;
   }
   return obj;
 }
@@ -121,7 +121,7 @@ export function isEmptyOverwrite(arg0) {
   let equalsResult = obj.equals(allow, PermissionUtilsAll.NONE);
   if (equalsResult) {
     const tmpResult = BigFlagUtilsAll;
-    equalsResult = tmpResult.equals(deny, tmp(5038).NONE);
+    equalsResult = tmpResult.equals(deny, tmp(5125).NONE);
   }
   return equalsResult;
 }

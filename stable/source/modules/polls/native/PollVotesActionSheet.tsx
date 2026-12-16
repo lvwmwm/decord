@@ -1,35 +1,35 @@
-// Module ID: 12296
-// Function ID: 12297
+// Module ID: 12001
+// Function ID: 12002
 // Name: PollVotesActionSheet
-// Dependencies: [32, 5, 19, 17, 5102, 6941, 4950, 6449, 1388, 21, 5101, 575, 504, 1414, 7546, 12297, 7125, 1112, 6210, 5692, 12298, 5361, 12301, 6437, 12308, 12309, 5683, 6865, 5157, 6202, 1187, 8690, 6191, 1655, 5311, 7540, 5310, 5788, 5108, 12318, 12319, 6438, 5315, 5329, 2]
+// Dependencies: [32, 5, 19, 17, 5189, 6066, 5037, 6116, 1389, 21, 5188, 575, 504, 1416, 7578, 8500, 6669, 1113, 6811, 5710, 8388, 6969, 12002, 7612, 12008, 11464, 8391, 5805, 5244, 6802, 1188, 9226, 5761, 1658, 5736, 7572, 5998, 5906, 5195, 12009, 12010, 7639, 5619, 7598, 2]
 // Exports: default
 
-// Module 12296 (PollVotesActionSheet)
+// Module 12001 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import shared from "shared" /* 5108 */;
-import useThemeDefault from "useTheme" /* 5310 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
-import EmojiDefault from "Emoji" /* 7546 */;
-import PollTextUtils from "PollTextUtils" /* 12297 */;
-import PollsUtils from "PollsUtils" /* 12298 */;
-import formatPollMessageChatData from "formatPollMessageChatData" /* 12301 */;
+import intl3 from "intl" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import shared from "shared" /* 5195 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import useThemeDefault from "useTheme" /* 5998 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6669 */;
+import EmojiDefault from "Emoji" /* 7578 */;
+import PollsUtils from "PollsUtils" /* 8388 */;
+import PollTextUtils from "PollTextUtils" /* 8500 */;
+import formatPollMessageChatData from "formatPollMessageChatData" /* 12002 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import EmojiStore from "EmojiStore" /* 6941 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import MessageStore from "MessageStore" /* 6449 */;
-import UserStore from "UserStore" /* 1388 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import EmojiStore from "EmojiStore" /* 6066 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import MessageStore from "MessageStore" /* 6116 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c2, item, set, user;
@@ -497,18 +497,18 @@ function NoResults() {
   const tmp5 = gesture;
   const tmp6 = metroRequire;
   if (obj3.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(12318);
+    tmp2Result = tmp2(12009);
   } else {
-    tmp2Result = tmp2(12319);
+    tmp2Result = tmp2(12010);
   }
   items = [map1(tmp8, obj2), , ];
   const obj4 = { style: tmp.noResultsTitle, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(intl3.t.vhQK3o) };
-  const Text = tmp9(5692).Text;
-  intl = tmp9(1112).intl;
+  const Text = tmp9(5710).Text;
+  intl = tmp9(1113).intl;
   items[1] = map1(Text, obj4);
   const obj5 = { style: tmp.noResultsSubtitle, variant: "body-sm/semibold", color: "text-default", children: intl2.string(intl3.t.bwytdh) };
-  const Text2 = tmp9(5692).Text;
-  intl2 = tmp9(1112).intl;
+  const Text2 = tmp9(5710).Text;
+  intl2 = tmp9(1113).intl;
   items[2] = map1(Text2, obj5);
   return tmp5(tmp6, obj);
 }

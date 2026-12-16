@@ -1,18 +1,18 @@
-// Module ID: 16149
-// Function ID: 16150
+// Module ID: 16546
+// Function ID: 16547
 // Name: useHexagonCampaignNewFontBadge
-// Dependencies: [19, 16150, 15896, 5126, 5131, 504, 16151, 16125, 16126, 6932, 2]
+// Dependencies: [19, 16547, 16237, 5213, 5218, 504, 16548, 16462, 16463, 6057, 2]
 // Exports: useHexagonCampaignDisplayNameStylePromo, useHexagonCampaignHasVisitedDisplayNameStyles, useHexagonCampaignNewFontBadge, useMarkHexagonCampaignDisplayNameStylesVisited
 
-// Module 16149 (useHexagonCampaignNewFontBadge)
+// Module 16546 (useHexagonCampaignNewFontBadge)
 import get_initialized from "get initialized" /* 504 */;
-import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5131 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16125 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16126 */;
+import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5218 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16462 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16463 */;
 import react from "react" /* 19 */;
-import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 16150 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 15896 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5126 */;
+import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 16547 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16237 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5213 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let _require, seenFonts;
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
-const f110097 = () => HexagonCampaignPersistedStore.hasVisitedDisplayNameStyles;
+const f111642 = () => HexagonCampaignPersistedStore.hasVisitedDisplayNameStyles;
 ({ HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: hasOwnProperty, HexagonCampaignPerk: metroRequire, HexagonCampaignPerkAvailability: metroImportDefault } = HexagonCampaignConstants);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/useHexagonCampaignNewFontBadge.tsx");
 
@@ -48,7 +48,7 @@ export function useHexagonCampaignNewFontBadge(DisplayNameStylesEditScreen) {
 export function useHexagonCampaignHasVisitedDisplayNameStyles() {
   const items = [HexagonCampaignPersistedStore];
   const obj = get_initialized;
-  return obj.useStateFromStores(items, f110097);
+  return obj.useStateFromStores(items, f111642);
 }
 export function useMarkHexagonCampaignDisplayNameStylesVisited(DisplayNameStylesEditScreen) {
   let closure_0;
@@ -58,7 +58,7 @@ export function useMarkHexagonCampaignDisplayNameStylesVisited(DisplayNameStyles
   _require = tmp;
   const items = [HexagonCampaignPersistedStore];
   const obj2 = require("get initialized");
-  stateFromStores = obj2.useStateFromStores(items, f110097);
+  stateFromStores = obj2.useStateFromStores(items, f111642);
   const items1 = [tmp, stateFromStores];
   const effect = react.useEffect(() => {
     const tmp = closure_0 && !stateFromStores;
@@ -89,12 +89,12 @@ export function useHexagonCampaignDisplayNameStylePromo(arg0) {
   }
   const useTrackHexagonCampaignContentViewed = HexagonCampaignAnalytics.useTrackHexagonCampaignContentViewed;
   HexagonCampaignAnalytics;
-  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(tmp(6932).QuestContent.DISPLAY_NAME_STYLES_SETTINGS, tmp(16126).HexagonCampaignContentSurface.PROFILE_ROW_PROMO, tmp3);
+  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(tmp(6057).QuestContent.DISPLAY_NAME_STYLES_SETTINGS, tmp(16463).HexagonCampaignContentSurface.PROFILE_ROW_PROMO, tmp3);
   const items = [HexagonCampaignPersistedStore];
   const obj2 = { showCampaignPromo: tmp3, showCampaignNewBadge: tmp3 };
   const tmpResult2 = get_initialized;
   if (tmp3) {
-    tmp3 = !tmpResult2.useStateFromStores(items, f110097);
+    tmp3 = !tmpResult2.useStateFromStores(items, f111642);
   }
   return obj2;
 }

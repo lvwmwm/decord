@@ -1,24 +1,24 @@
-// Module ID: 10260
-// Function ID: 10261
+// Module ID: 14229
+// Function ID: 14230
 // Name: EmbeddedActivityView
-// Dependencies: [109, 32, 19, 17, 4949, 2146, 1365, 10251, 21, 5101, 10258, 1496, 572, 10261, 10262, 10264, 10289, 10252, 504, 10306, 10060, 10307, 6187, 10309, 2]
+// Dependencies: [109, 32, 19, 17, 5036, 2149, 1366, 12160, 21, 5188, 14227, 1499, 572, 14230, 14231, 14233, 14258, 12939, 504, 14273, 9844, 13579, 5753, 14274, 2]
 
-// Module 10260 (EmbeddedActivityView)
+// Module 14229 (EmbeddedActivityView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationConstants from "ApplicationConstants" /* 1365 */;
-import Constants from "Constants" /* 2146 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10060 */;
-import Constants2 from "Constants" /* 10251 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 10261 */;
-import activityWebViewController from "activityWebViewController" /* 10264 */;
+import ApplicationConstants from "ApplicationConstants" /* 1366 */;
+import Constants from "Constants" /* 2149 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5753 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9844 */;
+import Constants2 from "Constants" /* 12160 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14230 */;
+import activityWebViewController from "activityWebViewController" /* 14233 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_14;
@@ -124,7 +124,7 @@ function EmbeddedActivityWebView(applicationId) {
     return obj.getOrCreateActivityWebViewController(applicationId);
   }), 1)[0]);
   let obj = { iframeId, shellBridgeSecret, deepLinkQueryParams, applicationId };
-  const BaseEmbeddedAppWebView = applicationId(10289).BaseEmbeddedAppWebView;
+  const BaseEmbeddedAppWebView = applicationId(14258).BaseEmbeddedAppWebView;
   const merged1 = Object.assign(merged);
   return closure_13(BaseEmbeddedAppWebView, obj);
 }

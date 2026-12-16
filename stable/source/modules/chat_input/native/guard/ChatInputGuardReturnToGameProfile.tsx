@@ -1,18 +1,18 @@
-// Module ID: 13506
-// Function ID: 13507
+// Module ID: 13368
+// Function ID: 13369
 // Name: ChatInputGuardReturnToGameProfile
-// Dependencies: [19, 21, 5101, 575, 13499, 5788, 1414, 1112, 12935, 2]
+// Dependencies: [19, 21, 5188, 575, 13362, 5906, 1416, 1113, 12778, 2]
 
-// Module 13506 (ChatInputGuardReturnToGameProfile)
+// Module 13368 (ChatInputGuardReturnToGameProfile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import ArrowSmallLeftIcon2 from "ArrowSmallLeftIcon" /* 12935 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13499 */;
+import intl3 from "intl" /* 1113 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import ArrowSmallLeftIcon2 from "ArrowSmallLeftIcon" /* 12778 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13362 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

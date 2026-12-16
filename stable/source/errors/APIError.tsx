@@ -1,12 +1,12 @@
-// Module ID: 5851
-// Function ID: 5852
+// Module ID: 5864
+// Function ID: 5865
 // Name: APIError
-// Dependencies: [1071, 1286, 1112, 2]
+// Dependencies: [1071, 1287, 1113, 2]
 
-// Module 5851 (APIError)
+// Module 5864 (APIError)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import intl3 from "intl" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import size from "module_2" /* 2 */;
 
 const Links = Constants.Links;

@@ -1,23 +1,23 @@
-// Module ID: 13629
-// Function ID: 13630
+// Module ID: 13490
+// Function ID: 13491
 // Name: GuildPowerupsPerkCard
-// Dependencies: [19, 17, 21, 5101, 575, 5310, 5108, 13626, 13578, 5656, 5692, 13579, 1187, 1112, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 5998, 5195, 13487, 13439, 5737, 5710, 13440, 1188, 1113, 2]
 // Exports: default
 
-// Module 13629 (GuildPowerupsPerkCard)
+// Module 13490 (GuildPowerupsPerkCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import shared from "shared" /* 5108 */;
-import useThemeDefault from "useTheme" /* 5310 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13578 */;
-import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13626 */;
+import intl3 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import shared from "shared" /* 5195 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import LinearGradientDefault from "LinearGradient" /* 5737 */;
+import useThemeDefault from "useTheme" /* 5998 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13439 */;
+import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13487 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -89,23 +89,23 @@ export default function GuildPowerupsPerkCard(arg0) {
   items3 = [React3(Text_Text.Text, { color: "text-strong", variant: "heading-md/semibold", children: title }), React3(Text_Text.Text, { variant: "body-sm/normal", children: description })];
   items4 = [hasOwnProperty(View, obj7), ];
   const obj8 = { status };
-  const GuildPowerupsCardFooter = tmp6(13579).GuildPowerupsCardFooter;
+  const GuildPowerupsCardFooter = tmp6(13440).GuildPowerupsCardFooter;
   const merged1 = Object.assign(merged);
   items4[1] = React3(GuildPowerupsCardFooter, obj8);
   items2[1] = hasOwnProperty(View, obj6);
   let tmp13Result = "new" === badge;
   if (tmp13Result) {
     const obj9 = { text: intl.string(intl3.t.y2b7CA), style: tmp2.badge };
-    const TextBadge = tmp6(1187).TextBadge;
-    intl = tmp6(1112).intl;
+    const TextBadge = tmp6(1188).TextBadge;
+    intl = tmp6(1113).intl;
     tmp13Result = tmp13(TextBadge, obj9);
   }
   items2[2] = tmp13Result;
   let tmp13Result2 = "beta" === badge;
   if (tmp13Result2) {
     const obj10 = { text: intl2.string(intl3.t.oW0eUd), color: native.BadgeColors.BRAND, style: tmp2.badge };
-    const TextBadge2 = tmp6(1187).TextBadge;
-    intl2 = tmp6(1112).intl;
+    const TextBadge2 = tmp6(1188).TextBadge;
+    intl2 = tmp6(1113).intl;
     tmp13Result2 = tmp13(TextBadge2, obj10);
   }
   items2[3] = tmp13Result2;

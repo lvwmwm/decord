@@ -1,15 +1,15 @@
-// Module ID: 17161
-// Function ID: 17162
+// Module ID: 17521
+// Function ID: 17522
 // Name: SwipeRightToLeftSetting
-// Dependencies: [9614, 1071, 4926, 1196, 1112, 12030, 17162, 2]
+// Dependencies: [8419, 1071, 5013, 1197, 1113, 11778, 17522, 2]
 
-// Module 17161 (SwipeRightToLeftSetting)
+// Module 17521 (SwipeRightToLeftSetting)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl3 from "intl" /* 1113 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,13 +27,13 @@ const obj = {
     const SwipeRightToLeftModeSetting = UserSettings.SwipeRightToLeftModeSetting;
     const setting = SwipeRightToLeftModeSetting.useSetting();
     if (setting === preloaded_user_settings.SwipeRightToLeftMode.SWIPE_RIGHT_TO_LEFT_REPLY) {
-      const intl2 = tmp(1112).intl;
-      stringResult = intl2.string(tmp(1112).t["3tYNDS"]);
+      const intl2 = tmp(1113).intl;
+      stringResult = intl2.string(tmp(1113).t["3tYNDS"]);
     } else {
       stringResult = null;
       if (setting === preloaded_user_settings.SwipeRightToLeftMode.SWIPE_RIGHT_TO_LEFT_CHANNEL_DETAILS) {
-        const intl = tmp(1112).intl;
-        stringResult = intl.string(tmp(1112).t["6eXLcJ"]);
+        const intl = tmp(1113).intl;
+        stringResult = intl.string(tmp(1113).t["6eXLcJ"]);
       }
     }
     return stringResult;

@@ -1,23 +1,23 @@
-// Module ID: 12152
-// Function ID: 12153
+// Module ID: 12048
+// Function ID: 12049
 // Name: GuildChannelUserList
-// Dependencies: [32, 19, 17, 7711, 4950, 5013, 4972, 5004, 1388, 1071, 21, 9005, 504, 11131, 7048, 550, 12153, 6437, 7463, 5038, 12155, 8585, 6865, 5157, 1112, 6191, 575, 7464, 11414, 2]
+// Dependencies: [32, 19, 17, 7745, 5037, 5100, 5059, 5091, 1389, 1071, 21, 8957, 504, 11380, 6581, 550, 12049, 7612, 7365, 5125, 12051, 9131, 5805, 5244, 1113, 5761, 575, 7366, 10544, 2]
 
-// Module 12152 (GuildChannelUserList)
+// Module 12048 (GuildChannelUserList)
 import react_native from "react-native" /* 17 */;
-import intl2 from "intl" /* 1112 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
+import intl2 from "intl" /* 1113 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5125 */;
+import UserUtilsDefault from "UserUtils" /* 5244 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5805 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberStore_mod from "ChannelMemberStore" /* 7711 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelMemberStore_mod from "ChannelMemberStore" /* 7745 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

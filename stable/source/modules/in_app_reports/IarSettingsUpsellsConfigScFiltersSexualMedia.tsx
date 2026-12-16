@@ -1,13 +1,13 @@
-// Module ID: 8264
-// Function ID: 8265
+// Module ID: 8271
+// Function ID: 8272
 // Name: IarSettingsUpsellsConfigScFiltersSexualMedia
-// Dependencies: [8265, 1196, 1112, 8251, 2]
+// Dependencies: [8272, 1197, 1113, 8256, 2]
 
-// Module 8264 (IarSettingsUpsellsConfigScFiltersSexualMedia)
-import intl2 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import MenuTypes from "MenuTypes" /* 8251 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8265 */;
+// Module 8271 (IarSettingsUpsellsConfigScFiltersSexualMedia)
+import intl2 from "intl" /* 1113 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import MenuTypes from "MenuTypes" /* 8256 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8272 */;
 import size from "module_2" /* 2 */;
 
 let items;

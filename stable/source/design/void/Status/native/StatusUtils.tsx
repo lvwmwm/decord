@@ -1,12 +1,12 @@
-// Module ID: 15657
-// Function ID: 15658
+// Module ID: 15998
+// Function ID: 15999
 // Name: Status/StatusUtils
-// Dependencies: [1188, 15658, 2]
+// Dependencies: [1189, 15999, 2]
 // Exports: getAnimatedTypingTranslateX, getMobileStatusContainerRect, getStatusTypingDimensions, getVRStatusContainerRect
 
-// Module 15657 (Status/StatusUtils)
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15658 */;
-import StatusConstants from "StatusConstants" /* 1188 */;
+// Module 15998 (Status/StatusUtils)
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15999 */;
+import StatusConstants from "StatusConstants" /* 1189 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2;

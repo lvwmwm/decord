@@ -1,14 +1,14 @@
-// Module ID: 7517
-// Function ID: 7518
+// Module ID: 7418
+// Function ID: 7419
 // Name: doGuildOnboardingHelpers
-// Dependencies: [5013, 5019, 1406, 7518, 2]
+// Dependencies: [5100, 5106, 1407, 7419, 2]
 // Exports: waitForOnboardingCompletion
 
-// Module 7517 (doGuildOnboardingHelpers)
-import FlagUtils from "FlagUtils" /* 1406 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7518 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+// Module 7418 (doGuildOnboardingHelpers)
+import FlagUtils from "FlagUtils" /* 1407 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5106 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7419 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
 import size from "module_2" /* 2 */;
 
 const GuildMemberFlags = GuildMemberConstants.GuildMemberFlags;

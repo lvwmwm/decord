@@ -1,20 +1,21 @@
-// Module ID: 18742
-// Function ID: 18743
+// Module ID: 19112
+// Function ID: 19113
 // Name: useConjureTips
-// Dependencies: [19, 18743, 18745, 18749, 18750, 18744, 2]
+// Dependencies: [19, 19113, 19116, 19118, 19115, 19121, 19117, 2]
 // Exports: default
 
-// Module 18742 (useConjureTips)
-import conjureLiveBehindTip from "conjureLiveBehindTip" /* 18743 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 18744 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 18749 */;
+// Module 19112 (useConjureTips)
+import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 19113 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19115 */;
+import conjureLiveBehindTip from "conjureLiveBehindTip" /* 19116 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19117 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, importDefault;
 
-let items = [conjureLiveBehindTip.CONJURE_TIP_LIVE_BEHIND_IDLE_MS];
+let items = [conjureIdeasIntroTip.CONJURE_TIP_IDEAS_INTRO_IDLE_MS, conjureIdeasIntroTip.CONJURE_TIP_IDEAS_INTRO_UNPUBLISHED_IDLE_MS, conjureLiveBehindTip.CONJURE_TIP_LIVE_BEHIND_IDLE_MS];
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTips.tsx");
 
 export default function useConjureTips(arg0, arg1, arg2, arg3, arg4) {
@@ -26,8 +27,10 @@ export default function useConjureTips(arg0, arg1, arg2, arg3, arg4) {
   importDefault = tmp;
   let obj = require("conjureTipDismissals");
   const conjureTipDismissalsVersion = obj.useConjureTipDismissalsVersion();
-  let obj2 = require("conjureTipSelection");
-  const conjureTips = obj2.selectConjureTips(arg0, tmp, tmp.isDismissed);
+  let obj2 = require("conjureIdeasIntroTip");
+  const retireIdeasIntroTip = obj2.useRetireIdeasIntroTip(arg1, arg2);
+  const obj3 = require("conjureTipSelection");
+  const conjureTips = obj3.selectConjureTips(arg0, tmp, tmp.isDismissed);
   items = [, ];
   ({ callout: arr[0], hint: arr[1] } = conjureTips);
   found = items.filter((item) => null != item);
@@ -46,7 +49,6 @@ export default function useConjureTips(arg0, arg1, arg2, arg3, arg4) {
   });
   return found.map((tip) => {
     let fn;
-    let ideasIntroAnchorId;
     let obj2;
     let obj = { options: obj2 };
     const merged = Object.assign(tip);
@@ -55,7 +57,7 @@ export default function useConjureTips(arg0, arg1, arg2, arg3, arg4) {
     if (null != tip.tip.dismissal) {
       fn = () => {
         const obj = conjureTipDismissals;
-        return obj.dismissConjureTip(tip.tip, tip, ideasIntroAnchorId.ideasIntroAnchorId);
+        return obj.dismissConjureTip(tip.tip, tip);
       };
     }
     return obj;

@@ -1,13 +1,13 @@
-// Module ID: 14276
-// Function ID: 14277
+// Module ID: 8529
+// Function ID: 8530
 // Name: transformNativeMarkupEmoji
-// Dependencies: [5047, 6178, 1414, 2]
+// Dependencies: [5134, 5744, 1416, 2]
 // Exports: transformNativeEmoji
 
-// Module 14276 (transformNativeMarkupEmoji)
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
-import MarkupTypes from "MarkupTypes" /* 6178 */;
+// Module 8529 (transformNativeMarkupEmoji)
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5134 */;
+import MarkupTypes from "MarkupTypes" /* 5744 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupEmoji.tsx");

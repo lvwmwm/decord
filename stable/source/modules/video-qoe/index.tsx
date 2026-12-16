@@ -1,15 +1,15 @@
-// Module ID: 16801
-// Function ID: 16802
+// Module ID: 17160
+// Function ID: 17161
 // Name: SimpleMuxWrapper
-// Dependencies: [2, 16802, 16806, 16804, 16807, 16803, 16808]
+// Dependencies: [2, 17161, 17165, 17163, 17166, 17162, 17167]
 
-// Module 16801 (SimpleMuxWrapper)
-import modules_SimpleMuxWrapper from "modules/SimpleMuxWrapper" /* 16802 */;
-import SessionManager from "SessionManager" /* 16803 */;
-import MuxIntegration from "MuxIntegration" /* 16804 */;
-import MobileMuxWrapper from "MobileMuxWrapper" /* 16806 */;
-import MobileCustomMuxIntegration from "MobileCustomMuxIntegration" /* 16807 */;
-import VideoQoEMetricsExperiment from "VideoQoEMetricsExperiment" /* 16808 */;
+// Module 17160 (SimpleMuxWrapper)
+import modules_SimpleMuxWrapper from "modules/SimpleMuxWrapper" /* 17161 */;
+import SessionManager from "SessionManager" /* 17162 */;
+import MuxIntegration from "MuxIntegration" /* 17163 */;
+import MobileMuxWrapper from "MobileMuxWrapper" /* 17165 */;
+import MobileCustomMuxIntegration from "MobileCustomMuxIntegration" /* 17166 */;
+import VideoQoEMetricsExperiment from "VideoQoEMetricsExperiment" /* 17167 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video-qoe/index.tsx");

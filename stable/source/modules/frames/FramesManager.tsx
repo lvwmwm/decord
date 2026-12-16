@@ -1,17 +1,17 @@
-// Module ID: 16047
-// Function ID: 16048
+// Module ID: 16389
+// Function ID: 16390
 // Name: FramesManager
-// Dependencies: [4954, 6994, 1071, 7533, 15948, 7749, 5745, 16048, 1257, 2]
+// Dependencies: [5041, 5383, 1071, 7565, 16290, 7787, 5385, 16390, 1258, 2]
 
-// Module 16047 (FramesManager)
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5745 */;
-import leaveFrame from "leaveFrame" /* 7749 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 15948 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16048 */;
-import FramesStore from "FramesStore" /* 6994 */;
+// Module 16389 (FramesManager)
+import ChannelRecord from "ChannelRecord" /* 5041 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5385 */;
+import leaveFrame from "leaveFrame" /* 7787 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16290 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16390 */;
+import FramesStore from "FramesStore" /* 5383 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -132,7 +132,7 @@ class FramesManager extends AutomaticLifecycleManager {
             if (reason.code !== metroRequire.CLOSE_NORMAL) {
               const obj = { rpc_close_code: null, rpc_message: null, application_id: frameByEmbeddedContext.applicationId };
               ({ code: obj2.rpc_close_code, message: obj2.rpc_message } = reason);
-              const tmp7Result = tmp7(1257);
+              const tmp7Result = tmp7(1258);
               tmp7Result.track(hasOwnProperty.ACTIVITY_CLOSED_RPC_ERROR, obj);
               const result = require.showRPCDisconnectErrorUI(reason);
             }

@@ -1,18 +1,18 @@
-// Module ID: 19728
-// Function ID: 19729
+// Module ID: 20112
+// Function ID: 20113
 // Name: AgeGateManager
-// Dependencies: [5, 4950, 5004, 5134, 1096, 1071, 7533, 6891, 6188, 19729, 2121, 19733, 1091, 2]
+// Dependencies: [5, 5037, 5091, 5221, 1096, 1071, 7565, 5852, 5757, 20113, 2124, 20117, 1091, 2]
 
-// Module 19728 (AgeGateManager)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import AgeGateUtils from "AgeGateUtils" /* 6891 */;
+// Module 20112 (AgeGateManager)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import AgeGateUtils from "AgeGateUtils" /* 5852 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_1, importDefault;
@@ -57,7 +57,7 @@ class AgeGateManager extends AutomaticLifecycleManager {
   handleAgeGateModalOpen(source) {
     source = source.source;
     const channelId = source.channelId;
-    let obj = source(6891);
+    let obj = source(5852);
     importDefault = obj.getAgeGateType(source);
     let obj2 = ModalActionCreatorsDefault;
     obj2.pushLazy(_asyncToGenerator(async (arg0, value) => {

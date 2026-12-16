@@ -1,13 +1,13 @@
-// Module ID: 16062
-// Function ID: 16063
+// Module ID: 16404
+// Function ID: 16405
 // Name: TouchEventAnalyticsManager
-// Dependencies: [1388, 2125, 16063, 2123, 2]
+// Dependencies: [1389, 2128, 16405, 2126, 2]
 
-// Module 16062 (TouchEventAnalyticsManager)
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2125 */;
-import react_nativeDefault from "react-native" /* 16063 */;
-import UserStore from "UserStore" /* 1388 */;
-import LifecycleManager from "LifecycleManager" /* 2123 */;
+// Module 16404 (TouchEventAnalyticsManager)
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2128 */;
+import react_nativeDefault from "react-native" /* 16405 */;
+import UserStore from "UserStore" /* 1389 */;
+import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 function updateEnabledState() {

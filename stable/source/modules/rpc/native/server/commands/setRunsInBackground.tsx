@@ -1,17 +1,17 @@
-// Module ID: 16008
-// Function ID: 16009
+// Module ID: 16351
+// Function ID: 16352
 // Name: setRunsInBackground
-// Dependencies: [6994, 5855, 1071, 5727, 6995, 15939, 15931, 10056, 2]
+// Dependencies: [5383, 5868, 1071, 5386, 5384, 16280, 16272, 9840, 2]
 
-// Module 16008 (setRunsInBackground)
+// Module 16351 (setRunsInBackground)
 import Constants2 from "Constants" /* 1071 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
-import FramesConstants from "FramesConstants" /* 6995 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 15931 */;
-import FramesStore from "FramesStore" /* 6994 */;
-import Constants from "Constants" /* 5855 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
+import FramesConstants from "FramesConstants" /* 5384 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5386 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9840 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16272 */;
+import FramesStore from "FramesStore" /* 5383 */;
+import Constants from "Constants" /* 5868 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16280 */;
 import size from "module_2" /* 2 */;
 
 let RPC_AUTHENTICATED_SCOPE;

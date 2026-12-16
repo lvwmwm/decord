@@ -1,23 +1,23 @@
-// Module ID: 19203
-// Function ID: 19204
+// Module ID: 19574
+// Function ID: 19575
 // Name: CustomTypingIndicatorProfileCoachmark
-// Dependencies: [19, 17, 1071, 4947, 21, 5101, 575, 1112, 4286, 6437, 6438, 8167, 9627, 13037, 1401, 13040, 13041, 2]
+// Dependencies: [19, 17, 1071, 5034, 21, 5188, 575, 1113, 4342, 7612, 7639, 8206, 11460, 12883, 1402, 12886, 12887, 2]
 // Exports: default
 
-// Module 19203 (CustomTypingIndicatorProfileCoachmark)
+// Module 19574 (CustomTypingIndicatorProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import user from "user" /* 1401 */;
-import _modDef4286 from "module_4286" /* 4286 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13037 */;
-import _modDef13040 from "module_13040" /* 13040 */;
-import _modDef13041 from "module_13041" /* 13041 */;
+import intl3 from "intl" /* 1113 */;
+import user from "user" /* 1402 */;
+import _modDef4342 from "module_4342" /* 4342 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 12883 */;
+import _modDef12886 from "module_12886" /* 12886 */;
+import _modDef12887 from "module_12887" /* 12887 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -26,7 +26,7 @@ function CoachmarkPreview() {
   const tmp = closure_8();
   ({ name: "Locke", suggestion: user.TypingSuggestion.YAPPING, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: tmp.typingText, emojiSource: items });
   CustomTypingIndicatorDynamicAssetDefault;
-  items = [_modDef13040, _modDef13041, _modDef13040];
+  items = [_modDef12886, _modDef12887, _modDef12886];
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 let react = react_mod;
@@ -73,7 +73,7 @@ export default function CustomTypingIndicatorProfileCoachmark(visible) {
       renderImgComponent() {
         return closure_1_7(closure_1_9, {});
       },
-      buttonLabel: intl.string(_modDef4286["6NP6ic"]),
+      buttonLabel: intl.string(_modDef4342["6NP6ic"]),
       buttonVariant: "primary",
       onButtonPress() {
         let obj3;

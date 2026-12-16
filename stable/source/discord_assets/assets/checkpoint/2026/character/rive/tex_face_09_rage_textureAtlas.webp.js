@@ -1,8 +1,8 @@
-// Module ID: 12784
-// Function ID: 12785
+// Module ID: 12627
+// Function ID: 12628
 // Dependencies: [2]
 
-// Module 12784
+// Module 12627
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_09_rage_textureAtlas.webp.js");

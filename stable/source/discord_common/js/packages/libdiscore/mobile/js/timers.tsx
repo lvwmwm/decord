@@ -1,11 +1,11 @@
-// Module ID: 1371
-// Function ID: 1372
+// Module ID: 1372
+// Function ID: 1373
 // Name: timers
-// Dependencies: [1368, 2]
+// Dependencies: [1369, 2]
 // Exports: keepAliveWorkaround, registerTimerPolyfills, setTimersMonitorCallback
 
-// Module 1371 (timers)
-import global_types from "global_types" /* 1368 */;
+// Module 1372 (timers)
+import global_types from "global_types" /* 1369 */;
 import size from "module_2" /* 2 */;
 
 function setTimeout(arg0, arg1) {

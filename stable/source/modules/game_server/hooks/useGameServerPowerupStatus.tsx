@@ -1,14 +1,14 @@
-// Module ID: 13633
-// Function ID: 13634
+// Module ID: 13494
+// Function ID: 13495
 // Name: useGameServerPowerupStatus
-// Dependencies: [19, 10430, 504, 13617, 1112, 2899, 2]
+// Dependencies: [19, 8455, 504, 13478, 1113, 2908, 2]
 // Exports: default
 
-// Module 13633 (useGameServerPowerupStatus)
-import intl2 from "intl" /* 1112 */;
-import _modDef2899 from "module_2899" /* 2899 */;
+// Module 13494 (useGameServerPowerupStatus)
+import intl2 from "intl" /* 1113 */;
+import _modDef2908 from "module_2908" /* 2908 */;
 import react from "react" /* 19 */;
-import GameServerStore from "GameServerStore" /* 10430 */;
+import GameServerStore from "GameServerStore" /* 8455 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ export default function useGameServerPowerupStatus(arg0) {
     }
     return entitlements;
   }, items1);
-  const tmp2 = stateFromStores(13617)(arg0);
+  const tmp2 = stateFromStores(13478)(arg0);
   dependencyMap = tmp2;
   const items2 = [tmp2, stateFromStores];
   return react.useMemo(() => {
@@ -47,7 +47,7 @@ export default function useGameServerPowerupStatus(arg0) {
         obj3 = { type: "expiring", expiringAt: tmp[0].ends_at };
         const obj2 = { type: "expiring", expiringAt: tmp[0].ends_at };
       } else {
-        obj3 = { type: "active", statusText: intl.string(_modDef2899.FFLkmx) };
+        obj3 = { type: "active", statusText: intl.string(_modDef2908.FFLkmx) };
         intl = intl2.intl;
       }
       return obj3;

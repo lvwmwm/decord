@@ -1,15 +1,15 @@
-// Module ID: 12386
-// Function ID: 12387
+// Module ID: 10929
+// Function ID: 10930
 // Name: BundleUpdater
-// Dependencies: [5, 17, 1071, 3, 1380, 81, 2121, 5894, 1257, 5869, 2]
+// Dependencies: [5, 17, 1071, 3, 1381, 81, 2124, 5963, 1258, 5946, 2]
 
-// Module 12386 (BundleUpdater)
+// Module 10929 (BundleUpdater)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
-import merged5 from "merged5" /* 5894 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5946 */;
+import merged5 from "merged5" /* 5963 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;

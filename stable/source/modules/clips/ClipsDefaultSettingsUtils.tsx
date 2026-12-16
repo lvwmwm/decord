@@ -1,11 +1,11 @@
-// Module ID: 15550
-// Function ID: 15551
+// Module ID: 15892
+// Function ID: 15893
 // Name: ClipsDefaultSettingsUtils
-// Dependencies: [8189, 2]
+// Dependencies: [6522, 2]
 // Exports: applyClipsDefaultSettingsDecision
 
-// Module 15550 (ClipsDefaultSettingsUtils)
-import ClipsConstants from "ClipsConstants" /* 8189 */;
+// Module 15892 (ClipsDefaultSettingsUtils)
+import ClipsConstants from "ClipsConstants" /* 6522 */;
 import size from "module_2" /* 2 */;
 
 let ClipsEnabledSettingsSource;

@@ -1,36 +1,36 @@
-// Module ID: 18324
-// Function ID: 18325
+// Module ID: 18707
+// Function ID: 18708
 // Name: Notifications
-// Dependencies: [19, 17, 9488, 4947, 21, 5101, 575, 5278, 7367, 18325, 7538, 6210, 1112, 16135, 5692, 18326, 11782, 18327, 17793, 6437, 6438, 8308, 7255, 5679, 18331, 18332, 13864, 12638, 5273, 1630, 17813, 10651, 5162, 2]
+// Dependencies: [19, 17, 10367, 5034, 21, 5188, 575, 5365, 7271, 18708, 7570, 6811, 1113, 16472, 5710, 18709, 11510, 18710, 11883, 7612, 7639, 9686, 6836, 7606, 18714, 18715, 13733, 12114, 5360, 1633, 18167, 10547, 5249, 2]
 // Exports: ThemedNotificationsModal
 
-// Module 18324 (Notifications)
+// Module 18707 (Notifications)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import native from "native" /* 5162 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5273 */;
-import RootNavigationRef from "RootNavigationRef" /* 5278 */;
-import LayerScope2 from "LayerScope" /* 5679 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6437 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 7255 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7367 */;
-import MainTabsConstants from "MainTabsConstants" /* 9488 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10651 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12638 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13864 */;
-import useAppFrameDefault from "useAppFrame" /* 17793 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 17813 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18325 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18326 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18327 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18331 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 18332 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+import native from "native" /* 5249 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5360 */;
+import RootNavigationRef from "RootNavigationRef" /* 5365 */;
+import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6836 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7271 */;
+import LayerScope2 from "LayerScope" /* 7606 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7612 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7639 */;
+import MainTabsConstants from "MainTabsConstants" /* 10367 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10547 */;
+import useAppFrameDefault from "useAppFrame" /* 11883 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12114 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13733 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18167 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18708 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18709 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18710 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18714 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 18715 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -203,12 +203,12 @@ let closure_11 = react.memo(function HeaderInner(nestedInLaunchPad) {
   if (!nestedInLaunchPad) {
     const obj2 = { style: tmp.headerTitle, children: items1 };
     const obj3 = { style: tmp.headerClose, accessibilityLabel: intl.string(require("intl").t["13/7kX"]), onPress: goBack, children: closure_7(require("BackIconWithBadge").LeftBackIconWithBadge, {}) };
-    const PressableOpacity = tmp11(6210).PressableOpacity;
-    intl = tmp11(1112).intl;
+    const PressableOpacity = tmp11(6811).PressableOpacity;
+    intl = tmp11(1113).intl;
     items1 = [closure_7(PressableOpacity, obj3), , ];
     const obj4 = { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", style: tmp.headerText, maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: intl2.string(require("intl").t.HcoRu0) };
-    const Text = tmp11(5692).Text;
-    intl2 = tmp11(1112).intl;
+    const Text = tmp11(5710).Text;
+    intl2 = tmp11(1113).intl;
     items1[1] = closure_7(Text, obj4);
     const obj5 = { style: tmp.actionButtons, children: items2 };
     const obj6 = { ref, type: require("SavedMessagesTypes").SavedMessageSortTypes.BOOKMARK, onOpen: callback };

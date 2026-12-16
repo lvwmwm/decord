@@ -1,14 +1,14 @@
-// Module ID: 15375
-// Function ID: 15376
+// Module ID: 15257
+// Function ID: 15258
 // Name: ShareUtils
-// Dependencies: [5, 8175, 5106, 5783, 5805, 10122, 8238, 8185, 8183, 8403, 10110, 8303, 2]
+// Dependencies: [5, 8214, 5193, 5901, 5923, 9915, 8237, 6518, 6516, 8576, 9901, 6011, 2]
 // Exports: sendShareMessage, showInformationToast
 
-// Module 15375 (ShareUtils)
-import MessageConstants from "MessageConstants" /* 5106 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5805 */;
-import DraftStore from "DraftStore" /* 8175 */;
+// Module 15257 (ShareUtils)
+import MessageConstants from "MessageConstants" /* 5193 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5923 */;
+import DraftStore from "DraftStore" /* 8214 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -140,11 +140,11 @@ const MessageSendLocation = MessageConstants.MessageSendLocation;
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/share/native/ShareUtils.tsx");
 
-export function showInformationToast(intl3) {
+export function showInformationToast(intl) {
   const open = ToastActionCreatorsDefault.open;
-  obj = { text: intl3, icon: CircleInformationIcon.CircleInformationIcon };
+  obj = { text: intl, icon: CircleInformationIcon.CircleInformationIcon };
   ToastActionCreatorsDefault;
-  const combined = "INFORMATION_TOAST-" + intl3;
+  const combined = "INFORMATION_TOAST-" + intl;
   open(combined, obj);
 }
 export function sendShareMessage() {

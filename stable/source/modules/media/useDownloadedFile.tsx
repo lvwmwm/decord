@@ -1,12 +1,12 @@
-// Module ID: 12141
-// Function ID: 12142
+// Module ID: 12036
+// Function ID: 12037
 // Name: useDownloadedFile
-// Dependencies: [5, 32, 19, 1112, 5856, 5846, 2]
+// Dependencies: [5, 32, 19, 1113, 5869, 5833, 2]
 // Exports: getBytesLeftNotice, useDownloadedFile
 
-// Module 12141 (useDownloadedFile)
-import intl2 from "intl" /* 1112 */;
-import FileSizeUtils from "FileSizeUtils" /* 5856 */;
+// Module 12036 (useDownloadedFile)
+import intl2 from "intl" /* 1113 */;
+import FileSizeUtils from "FileSizeUtils" /* 5869 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

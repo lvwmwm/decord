@@ -1,15 +1,15 @@
-// Module ID: 12408
-// Function ID: 12409
+// Module ID: 12249
+// Function ID: 12250
 // Name: useGameOrganizationJoinOutcome
-// Dependencies: [32, 19, 4972, 11985, 1112, 2671, 12398, 504, 8659, 2]
+// Dependencies: [32, 19, 5059, 11490, 1113, 2680, 12237, 504, 8938, 2]
 // Exports: default
 
-// Module 12408 (useGameOrganizationJoinOutcome)
-import transitionToGuild from "transitionToGuild" /* 8659 */;
+// Module 12249 (useGameOrganizationJoinOutcome)
+import transitionToGuild from "transitionToGuild" /* 8938 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11985 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11490 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

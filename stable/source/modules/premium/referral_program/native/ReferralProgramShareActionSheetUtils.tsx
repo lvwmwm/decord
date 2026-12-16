@@ -1,12 +1,12 @@
-// Module ID: 13954
-// Function ID: 13955
+// Module ID: 13983
+// Function ID: 13984
 // Name: ReferralProgramShareActionSheetUtils
-// Dependencies: [5043, 9002, 2]
+// Dependencies: [5130, 8954, 2]
 // Exports: buildReferralUserRow
 
-// Module 13954 (ReferralProgramShareActionSheetUtils)
-import UserRowConstants from "UserRowConstants" /* 9002 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
+// Module 13983 (ReferralProgramShareActionSheetUtils)
+import UserRowConstants from "UserRowConstants" /* 8954 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
 import size from "module_2" /* 2 */;
 
 const UserRowModes = UserRowConstants.UserRowModes;

@@ -1,30 +1,30 @@
-// Module ID: 13205
-// Function ID: 13206
+// Module ID: 13064
+// Function ID: 13065
 // Name: AppLauncherAutocompleteActionSheet
-// Dependencies: [32, 19, 17, 8240, 4972, 1071, 7131, 21, 12, 10150, 5101, 575, 563, 5315, 13200, 13201, 1112, 38, 6202, 5894, 5692, 1187, 13202, 2]
+// Dependencies: [32, 19, 17, 8239, 5059, 1071, 6675, 21, 12, 11170, 5188, 575, 563, 5619, 13059, 13060, 1113, 38, 6802, 5963, 5710, 1188, 13061, 2]
 // Exports: default
 
-// Module 13205 (AppLauncherAutocompleteActionSheet)
+// Module 13064 (AppLauncherAutocompleteActionSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import merged5 from "merged5" /* 5894 */;
-import TableRow from "TableRow" /* 6202 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
-import executeCommandDefault from "executeCommand" /* 10150 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13202 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import merged5 from "merged5" /* 5963 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6675 */;
+import TableRow from "TableRow" /* 6802 */;
+import executeCommandDefault from "executeCommand" /* 11170 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13061 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8240 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8239 */;
+import GuildStore from "GuildStore" /* 5059 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12 from "module_12" /* 12 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c10;

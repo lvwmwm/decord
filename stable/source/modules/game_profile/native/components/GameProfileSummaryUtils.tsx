@@ -1,10 +1,10 @@
-// Module ID: 14252
-// Function ID: 14253
+// Module ID: 9431
+// Function ID: 9432
 // Name: GameProfileSummaryUtils
 // Dependencies: [2]
 // Exports: getSummaryLineEnd, previousSummaryWordEnd, truncateSummaryRuns
 
-// Module 14252 (GameProfileSummaryUtils)
+// Module 9431 (GameProfileSummaryUtils)
 import size from "module_2" /* 2 */;
 
 const re0 = /[\n\r]+$/;

@@ -1,18 +1,18 @@
-// Module ID: 17682
-// Function ID: 17683
+// Module ID: 18039
+// Function ID: 18040
 // Name: ActivityPrivacyDefaultSharingSetting
-// Dependencies: [19, 9614, 1196, 1112, 4926, 16424, 5315, 17683, 2121, 12030, 2]
+// Dependencies: [19, 8419, 1197, 1113, 5013, 16778, 5619, 18040, 2124, 11778, 2]
 
-// Module 17682 (ActivityPrivacyDefaultSharingSetting)
-import intl6 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16424 */;
+// Module 18039 (ActivityPrivacyDefaultSharingSetting)
+import intl6 from "intl" /* 1113 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16778 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -62,7 +62,7 @@ let obj = {
       const obj2 = { direction: null, affectedGuildIds: null, settingName: activityRestrictionSettingName };
       ({ direction: obj4.direction, affectedGuildIds: obj4.affectedGuildIds } = affectedGuilds);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(17683, tmp3.paths), "ActivityPrivacyUpsellActionSheet", obj2);
+      obj3.openLazy(asyncRequire(18040, tmp3.paths), "ActivityPrivacyUpsellActionSheet", obj2);
     }
   }
 };

@@ -1,12 +1,12 @@
-// Module ID: 18961
-// Function ID: 18962
+// Module ID: 19329
+// Function ID: 19330
 // Name: conjureAppSlotsLeftLabel
-// Dependencies: [1112, 4284, 2]
+// Dependencies: [1113, 4340, 2]
 // Exports: conjureAppSlotsLeftLabel
 
-// Module 18961 (conjureAppSlotsLeftLabel)
-import intl3 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
+// Module 19329 (conjureAppSlotsLeftLabel)
+import intl3 from "intl" /* 1113 */;
+import _modDef4340 from "module_4340" /* 4340 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/create/conjureAppSlotsLeftLabel.tsx");
@@ -15,11 +15,11 @@ export function conjureAppSlotsLeftLabel(count) {
   let stringResult;
   if (0 === count) {
     const intl2 = intl3.intl;
-    stringResult = intl2.string(_modDef4284.s28pGG);
+    stringResult = intl2.string(_modDef4340.s28pGG);
   } else {
     const intl = intl3.intl;
     const obj = { count };
-    stringResult = intl.formatToPlainString(_modDef4284.Wy5aK4, obj);
+    stringResult = intl.formatToPlainString(_modDef4340.Wy5aK4, obj);
   }
   return stringResult;
 }

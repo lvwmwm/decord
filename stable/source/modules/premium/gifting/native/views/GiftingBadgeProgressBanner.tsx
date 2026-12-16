@@ -1,19 +1,19 @@
-// Module ID: 11235
-// Function ID: 11236
+// Module ID: 10440
+// Function ID: 10441
 // Name: GiftingBadgeProgressBanner
-// Dependencies: [19, 17, 21, 575, 5101, 6437, 6174, 1265, 11218, 5692, 1112, 2963, 2]
+// Dependencies: [19, 17, 21, 575, 5188, 7612, 5717, 1266, 10432, 5710, 1113, 2972, 2]
 // Exports: default
 
-// Module 11235 (GiftingBadgeProgressBanner)
+// Module 10440 (GiftingBadgeProgressBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import _modDef2963 from "module_2963" /* 2963 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 6174 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import _modDef2972 from "module_2972" /* 2972 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5717 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7612 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -61,12 +61,12 @@ export default function GiftingBadgeProgressBanner(arg0) {
   const tmp8 = hasOwnProperty;
   if (tmp10Result) {
     const obj4 = { icon: nextTierIcon, size: PX_40 };
-    tmp10Result = tmp10(tmp2(11218), obj4);
+    tmp10Result = tmp10(tmp2(10432), obj4);
   }
   items2 = [React3(View, obj3), ];
-  const obj5 = { variant: "body-md/semibold", children: intl.formatToPlainString(_modDef2963["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName }) };
-  const Text = tmp6(5692).Text;
-  intl = tmp6(1112).intl;
+  const obj5 = { variant: "body-md/semibold", children: intl.formatToPlainString(_modDef2972["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName }) };
+  const Text = tmp6(5710).Text;
+  intl = tmp6(1113).intl;
   items2[1] = React3(Text, obj5);
   return tmp8(View, obj2);
 };

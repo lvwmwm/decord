@@ -1,14 +1,14 @@
-// Module ID: 11379
-// Function ID: 11380
+// Module ID: 8575
+// Function ID: 8576
 // Name: PremiumGiftingUtils
-// Dependencies: [5, 4950, 5106, 7905, 38, 5848, 8303, 8403, 2]
+// Dependencies: [5, 5037, 5193, 7955, 38, 5938, 6011, 8576, 2]
 // Exports: sendGiftMessage, unhandledGiftIntent
 
-// Module 11379 (PremiumGiftingUtils)
-import MessageConstants from "MessageConstants" /* 5106 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
+// Module 8575 (PremiumGiftingUtils)
+import MessageConstants from "MessageConstants" /* 5193 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 let channel, closure_3;

@@ -1,14 +1,14 @@
-// Module ID: 6877
-// Function ID: 6878
+// Module ID: 5774
+// Function ID: 5775
 // Name: openGuildLimitedAccessInfoModal
-// Dependencies: [19, 17, 21, 5286, 6105, 6878, 2121, 2]
+// Dependencies: [19, 17, 21, 5775, 5618, 5792, 2124, 2]
 // Exports: default
 
-// Module 6877 (openGuildLimitedAccessInfoModal)
+// Module 5774 (openGuildLimitedAccessInfoModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ export default function openGuildLimitedAccessInfoModal(arg0) {
   const obj2 = {
     importer() {
       let guildId;
-      const promise = asyncRequire(6878, dependencyMap.paths);
+      const promise = asyncRequire(5792, dependencyMap.paths);
       return promise.then((result) => {
         closure_0 = result.default;
         return (arg0) => {

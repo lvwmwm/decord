@@ -1,13 +1,13 @@
-// Module ID: 5240
-// Function ID: 5241
+// Module ID: 5327
+// Function ID: 5328
 // Name: CheckpointIntroRive
-// Dependencies: [109, 19, 21, 5170, 5241, 5223, 2]
+// Dependencies: [109, 19, 21, 5257, 5328, 5310, 2]
 // Exports: CheckpointIntroRive
 
-// Module 5240 (CheckpointIntroRive)
+// Module 5327 (CheckpointIntroRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5170 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5223 */;
+import BaseRive2 from "BaseRive" /* 5257 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5310 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

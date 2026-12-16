@@ -1,16 +1,16 @@
-// Module ID: 8216
-// Function ID: 8217
+// Module ID: 6565
+// Function ID: 6566
 // Name: UploadTargets
-// Dependencies: [4950, 1071, 8206, 8191, 8186, 8217, 8219, 2]
+// Dependencies: [5037, 1071, 6553, 6524, 6519, 6566, 6568, 2]
 // Exports: getUploadTarget
 
-// Module 8216 (UploadTargets)
-import UploadUtils from "UploadUtils" /* 8186 */;
-import FileUtilsAll from "FileUtils" /* 8191 */;
-import UploadLimits from "UploadLimits" /* 8206 */;
-import GuildProductAttachmentUploadTargetDefault from "GuildProductAttachmentUploadTarget" /* 8217 */;
-import ICYMIAttachmentUploadTargetDefault from "ICYMIAttachmentUploadTarget" /* 8219 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+// Module 6565 (UploadTargets)
+import UploadUtils from "UploadUtils" /* 6519 */;
+import FileUtilsAll from "FileUtils" /* 6524 */;
+import UploadLimits from "UploadLimits" /* 6553 */;
+import GuildProductAttachmentUploadTargetDefault from "GuildProductAttachmentUploadTarget" /* 6566 */;
+import ICYMIAttachmentUploadTargetDefault from "ICYMIAttachmentUploadTarget" /* 6568 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

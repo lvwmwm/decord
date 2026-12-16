@@ -1,16 +1,16 @@
-// Module ID: 7617
-// Function ID: 7618
+// Module ID: 7665
+// Function ID: 7666
 // Name: UserProfileCardTitle
-// Dependencies: [19, 17, 21, 5101, 575, 5692, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 5710, 2]
 // Exports: default
 
-// Module 7617 (UserProfileCardTitle)
+// Module 7665 (UserProfileCardTitle)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5692 */;
+import Text_Text from "Text/Text" /* 5710 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c2;

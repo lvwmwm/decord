@@ -1,12 +1,12 @@
-// Module ID: 14642
-// Function ID: 14643
+// Module ID: 14889
+// Function ID: 14890
 // Name: useGameCoverLayout
-// Dependencies: [8545, 14625, 2]
+// Dependencies: [8803, 14871, 2]
 // Exports: default
 
-// Module 14642 (useGameCoverLayout)
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8545 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14625 */;
+// Module 14889 (useGameCoverLayout)
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8803 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14871 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/native/useGameCoverLayout.tsx");

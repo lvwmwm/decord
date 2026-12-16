@@ -1,16 +1,16 @@
-// Module ID: 10576
-// Function ID: 10577
+// Module ID: 14405
+// Function ID: 14406
 // Name: game_console/GameConsoleAlertUtils
-// Dependencies: [19, 2133, 7825, 1071, 21, 5133, 4934, 1112, 6105, 10577, 7805, 2]
+// Dependencies: [19, 2136, 7873, 1071, 21, 5220, 5021, 1113, 5618, 14406, 7853, 2]
 
-// Module 10576 (game_console/GameConsoleAlertUtils)
+// Module 14405 (game_console/GameConsoleAlertUtils)
 import Fragment from "Fragment" /* 21 */;
-import intl4 from "intl" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7805 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7825 */;
+import intl4 from "intl" /* 1113 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7853 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7873 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -30,13 +30,13 @@ let obj = {
         let resolved;
         let obj = {};
         XBOX = constants2.XBOX;
-        let intl = tmp8(1112).intl;
+        let intl = tmp8(1113).intl;
         obj[XBOX] = intl.string(require("intl").t.bVZ7vy);
         const PLAYSTATION = constants2.PLAYSTATION;
-        const intl2 = tmp8(1112).intl;
+        const intl2 = tmp8(1113).intl;
         obj[PLAYSTATION] = intl2.string(require("intl").t["6iqUsf"]);
         const PLAYSTATION_STAGING = constants2.PLAYSTATION_STAGING;
-        const intl3 = tmp8(1112).intl;
+        const intl3 = tmp8(1113).intl;
         obj[PLAYSTATION_STAGING] = intl3.string(require("intl").t["6iqUsf"]);
         _require = tmp3;
         if (null == obj[XBOX]) {
@@ -89,7 +89,7 @@ let obj = {
     };
     const show = tmp.show;
     ({ body, errorCodeMessage, dismissCallback: actions_AlertActionCreatorsDefault.close });
-    const SelfDismissibleAlertBody = reconnectPlatformType(10577).SelfDismissibleAlertBody;
+    const SelfDismissibleAlertBody = reconnectPlatformType(14406).SelfDismissibleAlertBody;
     show(obj);
   }
 };

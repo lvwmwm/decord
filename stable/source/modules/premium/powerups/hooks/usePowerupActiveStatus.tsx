@@ -1,15 +1,15 @@
-// Module ID: 13557
-// Function ID: 13558
+// Module ID: 13433
+// Function ID: 13434
 // Name: usePowerupActiveStatus
-// Dependencies: [4972, 8355, 8356, 1071, 8357, 504, 2]
+// Dependencies: [5059, 8458, 8459, 1071, 8460, 504, 2]
 // Exports: default, isPowerupActiveStatusActive, usePowerupsActiveStatuses
 
-// Module 13557 (usePowerupActiveStatus)
+// Module 13433 (usePowerupActiveStatus)
 import Constants from "Constants" /* 1071 */;
-import GameServerConstants from "GameServerConstants" /* 8357 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8355 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8356 */;
+import GameServerConstants from "GameServerConstants" /* 8460 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8458 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8459 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,8 +19,8 @@ let closure_4;
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
-const f105040 = () => GuildStore.getGuild(closure_0);
-const f105041 = () => GuildPowerupsStore.getStateForGuild(closure_0);
+const f105438 = () => GuildStore.getGuild(closure_0);
+const f105439 = () => GuildPowerupsStore.getStateForGuild(closure_0);
 ({ GUILD_POWERUP_TIER_3_OVERRIDDEN_SKUS: closure_4, PowerupActiveStatusType: hasOwnProperty, POWERUPS_INCLUDED_IN_LEVEL: metroRequire, BOOSTING_TIER_TO_LEVEL_SKU_ID: metroImportDefault } = GuildPowerupsConstants);
 const GuildFeatures = Constants.GuildFeatures;
 let closure_9 = GameServerConstants.GAME_SERVER_POWERUP_SKU_ID;
@@ -41,10 +41,10 @@ export default function usePowerupActiveStatus(arg0, arg1) {
   _require = arg0;
   let obj = require("get initialized");
   const items1 = [unlockedPowerups];
-  stateFromStores = obj.useStateFromStores(items1, f105040);
+  stateFromStores = obj.useStateFromStores(items1, f105438);
   let obj2 = require("get initialized");
   const items2 = [flag];
-  unlockedPowerups = obj2.useStateFromStores(items2, f105041);
+  unlockedPowerups = obj2.useStateFromStores(items2, f105439);
   flag = undefined;
   if (stateFromStores != null) {
     let features = stateFromStores.features;
@@ -73,8 +73,8 @@ export default function usePowerupActiveStatus(arg0, arg1) {
         if (hasItem) {
           INACTIVE = hasOwnProperty.POWERUP_ACTIVATED;
         }
-        obj3 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "AnalyticEvents" };
-        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "AnalyticEvents" };
+        obj3 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
+        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
       }
       INACTIVE = hasOwnProperty.INACTIVE;
     } else {
@@ -122,7 +122,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
           if (tmp10 == null) {
             tmp10 = null;
           }
-          obj3 = { type: hasOwnProperty.INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "AnalyticEvents" };
+          obj3 = { type: hasOwnProperty.INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
           if (isActiveFromLevel) {
             obj3 = { type: hasOwnProperty.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };
             const obj4 = { type: hasOwnProperty.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };
@@ -140,7 +140,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
     return obj3;
   });
   if (mapped.length <= 0) {
-    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "type" };
+    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "JSON" };
     let tmp4 = constants;
     first = obj3;
   } else {
@@ -157,10 +157,10 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
   _require = guildId;
   const items = [closure_2];
   const obj = require("get initialized");
-  stateFromStores = obj.useStateFromStores(items, f105040);
+  stateFromStores = obj.useStateFromStores(items, f105438);
   const items1 = [flag];
   const obj2 = require("get initialized");
-  closure_2 = obj2.useStateFromStores(items1, f105041);
+  closure_2 = obj2.useStateFromStores(items1, f105439);
   flag = undefined;
   if (stateFromStores != null) {
     const features = stateFromStores.features;
@@ -189,8 +189,8 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
         if (hasItem) {
           INACTIVE = hasOwnProperty.POWERUP_ACTIVATED;
         }
-        obj3 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "AnalyticEvents" };
-        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "AnalyticEvents" };
+        obj3 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
+        const obj2 = { type: INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
       }
       INACTIVE = hasOwnProperty.INACTIVE;
     } else {
@@ -238,7 +238,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
           if (tmp10 == null) {
             tmp10 = null;
           }
-          obj3 = { type: hasOwnProperty.INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "AnalyticEvents" };
+          obj3 = { type: hasOwnProperty.INACTIVE, powerup: skuId, sourceEntitlement: "isArray", sourcePowerup: "JSON" };
           if (isActiveFromLevel) {
             obj3 = { type: hasOwnProperty.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };
             const obj4 = { type: hasOwnProperty.LEVEL_ACTIVATED, powerup: skuId, sourceEntitlement: levelEntitlement, sourcePowerup: levelPowerup };

@@ -1,10 +1,10 @@
-// Module ID: 5902
-// Function ID: 5903
+// Module ID: 5968
+// Function ID: 5969
 // Name: urlPartToSettingsEnum
 // Dependencies: [2]
 // Exports: default
 
-// Module 5902 (urlPartToSettingsEnum)
+// Module 5968 (urlPartToSettingsEnum)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/urlPartToSettingsEnum.tsx");

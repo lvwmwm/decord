@@ -1,25 +1,25 @@
-// Module ID: 12138
-// Function ID: 12139
+// Module ID: 12033
+// Function ID: 12034
 // Name: PlaintextFilePreviewModal
-// Dependencies: [32, 19, 17, 1082, 21, 5101, 575, 6188, 12137, 8897, 12139, 5780, 12141, 5692, 1112, 7105, 12142, 12150, 7549, 7249, 9125, 7809, 7803, 11686, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 5188, 575, 5757, 12032, 8625, 12034, 5898, 12036, 5710, 1113, 6647, 12037, 12045, 7581, 6830, 9991, 7857, 7851, 12046, 2]
 // Exports: default
 
-// Module 12138 (PlaintextFilePreviewModal)
+// Module 12033 (PlaintextFilePreviewModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import intl4 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 7105 */;
-import NavigatorHeader from "NavigatorHeader" /* 7249 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7549 */;
-import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12137 */;
-import useDownloadedFile from "useDownloadedFile" /* 12141 */;
+import intl4 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6647 */;
+import NavigatorHeader from "NavigatorHeader" /* 6830 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7581 */;
+import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12032 */;
+import useDownloadedFile from "useDownloadedFile" /* 12036 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -45,8 +45,8 @@ function PlaintextFilePreviewContent(arg0) {
   const fileContents = downloadedFile.fileContents;
   if (downloadedFile.hadError) {
     ({ variant: "body-md/normal", color: "text-muted", children: intl.string(intl4.t.fEptJP) });
-    const Text = tmp2(5692).Text;
-    intl = tmp2(1112).intl;
+    const Text = tmp2(5710).Text;
+    intl = tmp2(1113).intl;
     return <metroRequire style={tmp.errorContainer}>{null}</metroRequire>;
   } else if (null == fileContents) {
     return <metroRequire style={tmp.loadingContainer}>{jsx(ActivityIndicator_ActivityIndicator.ActivityIndicator, {})}</metroRequire>;
@@ -103,7 +103,7 @@ export default function PlaintextFilePreviewModal(url) {
   let tmp2 = first(react.useState(true), 2);
   first = tmp2[0];
   react = tmp2[1];
-  const MARKDOWN_LANGUAGES = url(12150).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(12045).MARKDOWN_LANGUAGES;
   const has = MARKDOWN_LANGUAGES.has;
   const parts = str.split(".");
   const hasItem = has(parts.slice(-1)[0]);
@@ -214,5 +214,5 @@ export default function PlaintextFilePreviewModal(url) {
     obj3 = NavigatorHeader;
     return obj;
   }, items1);
-  return jsx(url(11686).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
+  return jsx(url(12046).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
 };

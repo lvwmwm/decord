@@ -1,9 +1,9 @@
-// Module ID: 6226
-// Function ID: 6227
+// Module ID: 6049
+// Function ID: 6050
 // Name: ReadStateConstants
 // Dependencies: [2]
 
-// Module 6226 (ReadStateConstants)
+// Module 6049 (ReadStateConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/read_states/ReadStateConstants.tsx");

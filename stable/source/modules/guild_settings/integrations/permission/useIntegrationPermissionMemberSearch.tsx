@@ -1,21 +1,21 @@
-// Module ID: 20153
-// Function ID: 20154
+// Module ID: 20538
+// Function ID: 20539
 // Name: useIntegrationPermissionMemberSearch
-// Dependencies: [32, 19, 5008, 5013, 5007, 4972, 5033, 1388, 1071, 504, 38, 5038, 20152, 2]
+// Dependencies: [32, 19, 5095, 5100, 5094, 5059, 5120, 1389, 1071, 504, 38, 5125, 20537, 2]
 // Exports: useIntegrationPermissionMemberSearch
 
-// Module 20153 (useIntegrationPermissionMemberSearch)
+// Module 20538 (useIntegrationPermissionMemberSearch)
 import Constants from "Constants" /* 1071 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
-import fuzzysearch from "fuzzysearch" /* 20152 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5125 */;
+import fuzzysearch from "fuzzysearch" /* 20537 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5095 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildRoleStore from "GuildRoleStore" /* 5094 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,17 +1,17 @@
-// Module ID: 12932
-// Function ID: 12933
+// Module ID: 12775
+// Function ID: 12776
 // Name: CheckpointButton
-// Dependencies: [19, 17, 6454, 21, 5101, 12933, 575, 2]
+// Dependencies: [19, 17, 6121, 21, 5188, 12776, 575, 2]
 // Exports: CheckpointButton, CheckpointShadowButton
 
-// Module 12932 (CheckpointButton)
+// Module 12775 (CheckpointButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointPressable from "CheckpointPressable" /* 12933 */;
+import CheckpointPressable from "CheckpointPressable" /* 12776 */;
 import react from "react" /* 19 */;
-import CheckpointConstants from "CheckpointConstants" /* 6454 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import CheckpointConstants from "CheckpointConstants" /* 6121 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointPressableDefault = CheckpointPressable;

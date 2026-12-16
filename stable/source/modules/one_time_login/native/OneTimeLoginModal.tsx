@@ -1,30 +1,30 @@
-// Module ID: 15331
-// Function ID: 15332
+// Module ID: 15211
+// Function ID: 15212
 // Name: OneTimeLoginModal
-// Dependencies: [5, 19, 17, 502, 1388, 1071, 1241, 21, 5101, 575, 1630, 1496, 1360, 1257, 6188, 5277, 1098, 6106, 6110, 7336, 1112, 6110, 6897, 10651, 5271, 5788, 15332, 5692, 7363, 2]
+// Dependencies: [5, 19, 17, 502, 1389, 1071, 1242, 21, 5188, 575, 1633, 1499, 1361, 1258, 5757, 5364, 1099, 5632, 5636, 6919, 1113, 5636, 5858, 10547, 5358, 5906, 15212, 5710, 7268, 2]
 // Exports: default
 
-// Module 15331 (OneTimeLoginModal)
+// Module 15211 (OneTimeLoginModal)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import ClientThemesConstants from "ClientThemesConstants" /* 1241 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import useAlertStore from "useAlertStore" /* 6106 */;
-import AlertModal2 from "AlertModal" /* 6110 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7336 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10651 */;
+import intl4 from "intl" /* 1113 */;
+import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import useAlertStore from "useAlertStore" /* 5632 */;
+import AlertModal2 from "AlertModal" /* 5636 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6919 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10547 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let bottom, c4, c5, dependencyMap, importDefault;
@@ -162,10 +162,10 @@ export default function OneTimeLoginModal(token) {
       str = "current user";
     }
     obj3 = { children: authStore2(AlertActionButton, obj4, "confirm") };
-    AlertActions = tmp(6110).AlertActions;
+    AlertActions = tmp(5636).AlertActions;
     obj4 = { onPress: callback1, text: intl3.string(intl4.t["3PatSz"]) };
-    AlertActionButton = tmp(6110).AlertActionButton;
-    intl3 = tmp(1112).intl;
+    AlertActionButton = tmp(5636).AlertActionButton;
+    intl3 = tmp(1113).intl;
     openAlert("already-logged-in-alert", authStore2(AlertModal, obj));
   }, items3);
   const items4 = [token, callback2, callback3];
@@ -277,30 +277,30 @@ export default function OneTimeLoginModal(token) {
   }, items5);
   let obj = { style: memo, children: items6 };
   let obj2 = { absolute: true, wide: true, tall: true, gradientOverride: closure_11[5], mix: true, angleOverride: 0, mixAmount: obj3 };
-  obj3 = { dark: token(5271).OverlayOpacity.LEVEL_1 };
+  obj3 = { dark: token(5358).OverlayOpacity.LEVEL_1 };
   const tmp11 = ThemedGradientDefault;
   items6 = [closure_12(tmp11, obj2), ];
   let obj4 = { style: tmp.container, children: items9 };
   let obj5 = { style: tmp.centerContent, children: items7 };
-  let obj6 = { source: token(15332), style: tmp.logo };
+  let obj6 = { source: token(15212), style: tmp.logo };
   const tmp12 = FastImageDefault;
   items7 = [closure_12(tmp12, obj6), ];
   let obj7 = { style: tmp.loadingContainer, children: items8 };
   items8 = [closure_12(callback2, {}), ];
-  let obj8 = { variant: "body-lg/semibold", children: intl.string(token(1112).t.W9uNdG) };
-  const Text = token(5692).Text;
-  intl = token(1112).intl;
+  let obj8 = { variant: "body-lg/semibold", children: intl.string(token(1113).t.W9uNdG) };
+  const Text = token(5710).Text;
+  intl = token(1113).intl;
   items8[1] = closure_12(Text, obj8);
   items7[1] = closure_13(callback1, obj7);
   items9 = [closure_13(callback1, obj5), ];
   let obj9 = { style: tmp.bottomContent, children: items10 };
-  let obj10 = { variant: "body-sm/normal", children: intl2.string(token(1112).t["ZXe5/Y"]) };
-  const Text2 = token(5692).Text;
-  intl2 = token(1112).intl;
+  let obj10 = { variant: "body-sm/normal", children: intl2.string(token(1113).t["ZXe5/Y"]) };
+  const Text2 = token(5710).Text;
+  intl2 = token(1113).intl;
   items10 = [closure_12(Text2, obj10), ];
-  let obj11 = { textColor: "text-default", text: intl3.string(token(1112).t.FIEwfG), variant: "body-sm/medium", onPress, textStyle: tmp.link };
-  const LinkButton = token(7363).LinkButton;
-  intl3 = token(1112).intl;
+  let obj11 = { textColor: "text-default", text: intl3.string(token(1113).t.FIEwfG), variant: "body-sm/medium", onPress, textStyle: tmp.link };
+  const LinkButton = token(7268).LinkButton;
+  intl3 = token(1113).intl;
   items10[1] = closure_12(LinkButton, obj11);
   items9[1] = closure_13(callback1, obj9);
   items6[1] = closure_13(callback1, obj4);

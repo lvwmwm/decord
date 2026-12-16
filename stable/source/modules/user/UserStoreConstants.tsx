@@ -1,9 +1,9 @@
-// Module ID: 1405
-// Function ID: 1406
+// Module ID: 1406
+// Function ID: 1407
 // Name: UserStoreConstants
 // Dependencies: [2]
 
-// Module 1405 (UserStoreConstants)
+// Module 1406 (UserStoreConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user/UserStoreConstants.tsx");

@@ -1,9 +1,9 @@
-// Module ID: 14823
-// Function ID: 14824
+// Module ID: 15089
+// Function ID: 15090
 // Name: conjureUsageConnection
 // Dependencies: [572, 2]
 
-// Module 14823 (conjureUsageConnection)
+// Module 15089 (conjureUsageConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

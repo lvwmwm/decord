@@ -1,15 +1,15 @@
-// Module ID: 13490
-// Function ID: 13491
+// Module ID: 8508
+// Function ID: 8509
 // Name: ChangeLogActionCreators
-// Dependencies: [5, 7906, 5003, 572, 4926, 1286, 2]
+// Dependencies: [5, 7956, 5090, 572, 5013, 1287, 2]
 
-// Module 13490 (ChangeLogActionCreators)
+// Module 8508 (ChangeLogActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import ChangelogConstants from "ChangelogConstants" /* 5003 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import ChangelogConstants from "ChangelogConstants" /* 5090 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 7906 */;
+import ChangelogStore from "ChangelogStore" /* 7956 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, changelog;

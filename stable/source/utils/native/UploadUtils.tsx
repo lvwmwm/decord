@@ -1,30 +1,30 @@
-// Module ID: 8195
-// Function ID: 8196
+// Module ID: 6528
+// Function ID: 6529
 // Name: utils/UploadUtils
-// Dependencies: [109, 5, 17, 1194, 6039, 1388, 1071, 7930, 3, 8196, 7931, 8186, 8202, 1380, 5782, 1112, 1444, 2175, 8185, 1148, 8203, 8205, 8206, 8191, 5058, 38, 8207, 8208, 8209, 1256, 8210, 8211, 8212, 6460, 8213, 2]
+// Dependencies: [109, 5, 17, 1195, 5535, 1389, 1071, 6529, 3, 6530, 6536, 6519, 6547, 1381, 5900, 1113, 1446, 2179, 6518, 1149, 6550, 6552, 6553, 6524, 5145, 38, 6554, 6555, 6556, 1257, 6557, 6558, 6559, 6128, 6560, 2]
 // Exports: cancelGetFileInfo, getAppDir, getCaptionLabel, getFileFromUploadItem, getFileInfo, getFileSize, getImageCompressionQuality, getImageDimensionsIfMissing, getType, openImagePicker, resolveModeToVideoQualityForFreeUser, resolveModeToVideoQualityForUserWithFeature, shouldResolveToMediaFilePath
 
-// Module 8195 (utils/UploadUtils)
+// Module 6528 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
-import react_nativeDefault from "react-native" /* 1148 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import react_nativeDefault2 from "react-native" /* 1444 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 7931 */;
-import UploadPlatform from "UploadPlatform" /* 8185 */;
-import FileUtils from "FileUtils" /* 8191 */;
-import ImagePickerDefault from "ImagePicker" /* 8196 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 8203 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 8205 */;
-import UploadLimits from "UploadLimits" /* 8206 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 8213 */;
+import react_nativeDefault from "react-native" /* 1149 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import react_nativeDefault2 from "react-native" /* 1446 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import UploadPlatform from "UploadPlatform" /* 6518 */;
+import FileUtils from "FileUtils" /* 6524 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6529 */;
+import ImagePickerDefault from "ImagePicker" /* 6530 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6536 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 6550 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 6552 */;
+import UploadLimits from "UploadLimits" /* 6553 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6560 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1194 */;
-import NetworkStore from "NetworkStore" /* 6039 */;
-import UserStore from "UserStore" /* 1388 */;
+import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1195 */;
+import NetworkStore from "NetworkStore" /* 5535 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,8 +41,8 @@ let closure_17;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const DeviceUtils = tmp(5058);
-const UploadUtils = tmp(8186);
+const DeviceUtils = tmp(5145);
+const UploadUtils = tmp(6519);
 function openImagePickerUnhandled() {
   return obj(...arguments);
 }

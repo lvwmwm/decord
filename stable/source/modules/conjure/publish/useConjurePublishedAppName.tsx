@@ -1,12 +1,12 @@
-// Module ID: 18783
-// Function ID: 18784
+// Module ID: 19151
+// Function ID: 19152
 // Name: useConjurePublishedAppName
-// Dependencies: [2166, 6992, 504, 2]
+// Dependencies: [2170, 5372, 504, 2]
 // Exports: default
 
-// Module 18783 (useConjurePublishedAppName)
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
+// Module 19151 (useConjurePublishedAppName)
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

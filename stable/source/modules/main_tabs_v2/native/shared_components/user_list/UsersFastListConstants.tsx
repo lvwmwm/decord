@@ -1,9 +1,9 @@
-// Module ID: 10790
-// Function ID: 10791
+// Module ID: 10545
+// Function ID: 10546
 // Name: UsersFastListConstants
 // Dependencies: [575, 2]
 
-// Module 10790 (UsersFastListConstants)
+// Module 10545 (UsersFastListConstants)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

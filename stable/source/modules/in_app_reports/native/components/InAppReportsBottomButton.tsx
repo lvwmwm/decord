@@ -1,19 +1,19 @@
-// Module ID: 14764
-// Function ID: 14765
+// Module ID: 15026
+// Function ID: 15027
 // Name: InAppReportsBottomButton
-// Dependencies: [19, 17, 1082, 21, 5101, 575, 1112, 3033, 5692, 5699, 1187, 2]
+// Dependencies: [19, 17, 1082, 21, 5188, 575, 1113, 3078, 5710, 5724, 1188, 2]
 // Exports: default
 
-// Module 14764 (InAppReportsBottomButton)
+// Module 15026 (InAppReportsBottomButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import intl6 from "intl" /* 1112 */;
-import _modDef3033 from "module_3033" /* 3033 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
+import intl6 from "intl" /* 1113 */;
+import _modDef3078 from "module_3078" /* 3078 */;
+import components_Button_Button from "components/Button/Button" /* 5724 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -33,62 +33,70 @@ const result = size.fileFinishedImporting("modules/in_app_reports/native/compone
 
 export default function InAppReportsBottomButton(button) {
   let closure_129_1;
+  let description;
   let disabled;
   let hasError;
   let isModeratorReport;
   let items;
   let items1;
   button = button.button;
-  ({ onPress: closure_129_1, isModeratorReport } = button);
+  ({ onPress: closure_129_1, isModeratorReport, description } = button);
   ({ disabled, hasError } = button);
   const tmp = closure_6();
   if (null == button) {
     return null;
   } else {
     let str2;
+    let tmp2;
     let stringResult2;
     let string2Result;
     const string3 = intl6.intl.string;
     if ("submit" === button.type) {
       let stringResult;
-      const intl2 = tmp15(1112).intl;
+      let formatResult;
+      const intl2 = tmp15(1113).intl;
       const string = intl2.string;
       if (isModeratorReport) {
-        stringResult = string(_modDef3033.ZUyreS);
+        stringResult = string(_modDef3078.ZUyreS);
+        formatResult = description;
       } else {
         const stringResult1 = string(intl6.t["G+vU89"]);
-        const intl3 = tmp15(1112).intl;
+        const intl3 = tmp15(1113).intl;
+        formatResult = intl3.format(tmp15(1113).t.Q0tSKT, {});
         stringResult = stringResult1;
-        intl3.format(intl6.t.Q0tSKT, {});
       }
       str2 = "destructive";
+      tmp2 = formatResult;
       stringResult2 = stringResult;
     } else if ("next" === button.type) {
-      const intl = tmp15(1112).intl;
-      stringResult2 = intl.string(tmp15(1112).t.PDTjLN);
+      const intl = tmp15(1113).intl;
+      stringResult2 = intl.string(tmp15(1113).t.PDTjLN);
+      tmp2 = description;
     } else {
+      tmp2 = description;
       stringResult2 = tmp17;
       if ("cancel" === button.type) {
-        const intl5 = tmp15(1112).intl;
-        stringResult2 = intl5.string(tmp15(1112).t["ETE/oC"]);
+        const intl5 = tmp15(1113).intl;
+        stringResult2 = intl5.string(tmp15(1113).t["ETE/oC"]);
         str2 = "secondary";
+        tmp2 = description;
       }
     }
-    const intl4 = tmp15(1112).intl;
+    const intl4 = tmp15(1113).intl;
     const string2 = intl4.string;
     if (isModeratorReport) {
-      string2Result = string2(_modDef3033.psKFdJ);
+      string2Result = string2(_modDef3078.psKFdJ);
     } else {
-      string2Result = string2(tmp15(1112).t.h6D8Vy);
+      string2Result = string2(tmp15(1113).t.h6D8Vy);
     }
     const obj = { style: tmp.container, children: items };
     const obj2 = { style: tmp.divider };
     items = [React3(View, obj2), ];
     let tmp12Result = null;
     const obj3 = { style: tmp.paddingHorizontal, children: items1 };
-    if (null != tmp3) {
-      const obj4 = { style: tmp.descriptionText, variant: "body-xs/medium", color: "text-default", children: tmp3 };
-      tmp12Result = tmp12(tmp15(5692).Text, obj4);
+    if (null != tmp2) {
+      const obj4 = { style: tmp.descriptionText, variant: "body-xs/medium", color: "text-default", children: tmp2 };
+      tmp12Result = tmp12(tmp15(5710).Text, obj4);
     }
     items1 = [tmp12Result, , ];
     const obj5 = {
@@ -103,7 +111,7 @@ export default function InAppReportsBottomButton(button) {
     let tmp12Result2 = null;
     if (hasError) {
       const obj6 = { style: tmp.errorText, children: string2Result };
-      tmp12Result2 = tmp12(tmp15(1187).LegacyText, obj6);
+      tmp12Result2 = tmp12(tmp15(1188).LegacyText, obj6);
     }
     items1[2] = tmp12Result2;
     items[1] = hasOwnProperty(View, obj3);

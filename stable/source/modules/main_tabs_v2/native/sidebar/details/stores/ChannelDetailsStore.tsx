@@ -1,11 +1,11 @@
-// Module ID: 9075
-// Function ID: 9076
+// Module ID: 9035
+// Function ID: 9036
 // Name: ChannelDetailsStore
-// Dependencies: [560, 1264, 2]
+// Dependencies: [560, 1265, 2]
 // Exports: deleteChannelDetailsSearchState, deleteChannelStates, getIsChannelDetailsSearchActive, setIsChannelDetailsSearchActive, useChannelDetailsSearchActiveSource, useIsChannelDetailsSearchActive
 
-// Module 9075 (ChannelDetailsStore)
-import react_native from "react-native" /* 1264 */;
+// Module 9035 (ChannelDetailsStore)
+import react_native from "react-native" /* 1265 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ export function deleteChannelStates() {
 }
 export function useIsChannelDetailsSearchActive(arg0) {
   let closure_0 = arg0;
-  const f95413 = (isSearchActive) => isSearchActive.isSearchActive;
+  const f96055 = (isSearchActive) => isSearchActive.isSearchActive;
   return obj((states) => {
     states = states.states;
     let value = states.get(closure_0);
@@ -40,13 +40,13 @@ export function useIsChannelDetailsSearchActive(arg0) {
       const merged = Object.assign(closure_2);
       value = obj;
     }
-    return f95414(value);
+    return f96056(value);
   });
 }
 export function useChannelDetailsSearchActiveSource(arg0) {
   let obj;
   let closure_0 = arg0;
-  const f95414 = (searchActiveSource) => searchActiveSource.searchActiveSource;
+  const f96056 = (searchActiveSource) => searchActiveSource.searchActiveSource;
   return obj((states) => {
     states = states.states;
     let value = states.get(closure_0);
@@ -55,7 +55,7 @@ export function useChannelDetailsSearchActiveSource(arg0) {
       const merged = Object.assign(closure_2);
       value = obj;
     }
-    return f95414(value);
+    return f96056(value);
   });
 }
 export function setIsChannelDetailsSearchActive(arg0, isSearchActive, searchActiveSource) {
@@ -72,7 +72,7 @@ export function setIsChannelDetailsSearchActive(arg0, isSearchActive, searchActi
   const merged2 = Object.assign(obj);
   map = new Map(states);
   const result = map.set(arg0, obj3);
-  const obj5 = map(1264);
+  const obj5 = map(1265);
   obj5.batchUpdates(() => {
     const obj = { states: map };
     return obj.setState(obj);
@@ -94,7 +94,7 @@ export function deleteChannelDetailsSearchState(arg0) {
   const states = obj.getState().states;
   states.delete(arg0);
   map = new Map(states);
-  obj = map(1264);
+  obj = map(1265);
   obj.batchUpdates(() => {
     const obj = { states: map };
     return obj.setState(obj);

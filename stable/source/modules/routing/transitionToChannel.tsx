@@ -1,22 +1,22 @@
-// Module ID: 6184
-// Function ID: 6185
+// Module ID: 5750
+// Function ID: 5751
 // Name: transitionToChannel
-// Dependencies: [4950, 1071, 6185, 6186, 1098, 6187, 38, 2]
+// Dependencies: [5037, 1071, 5751, 5752, 1099, 5753, 38, 2]
 // Exports: transitionToChannel, transitionToMessage, transitionToStaticChannelRoute, transitionToThread, transitionToThreadMessage, tryTransitionToThreadMessage
 
-// Module 6184 (transitionToChannel)
+// Module 5750 (transitionToChannel)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import router_utils from "router_utils" /* 1098 */;
-import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 6185 */;
-import preloadChannelDefault from "preloadChannel" /* 6186 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+import router_utils from "router_utils" /* 1099 */;
+import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5751 */;
+import preloadChannelDefault from "preloadChannel" /* 5752 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
 const result = size.fileFinishedImporting("modules/routing/transitionToChannel.tsx");
 
-export function transitionToChannel(id, transitionExtras) {
+export function transitionToChannel(id, openTextInVoiceIfVoiceChannel) {
   const channel = ChannelStore.getChannel(id);
   if (null != channel) {
     const obj3 = useGuildIdForChannelRoute;
@@ -26,18 +26,18 @@ export function transitionToChannel(id, transitionExtras) {
     const obj = { openChannel: true };
     router_utils;
     const CHANNELResult = Routes.CHANNEL(guildIdForGenericRedirect, channel.id);
-    const merged = Object.assign(transitionExtras);
+    const merged = Object.assign(openTextInVoiceIfVoiceChannel);
     transitionTo(CHANNELResult, obj);
     let prop;
     const tmp7 = importDefault;
-    if (transitionExtras != null) {
-      prop = transitionExtras.openTextInVoiceIfVoiceChannel;
+    if (openTextInVoiceIfVoiceChannel != null) {
+      prop = openTextInVoiceIfVoiceChannel.openTextInVoiceIfVoiceChannel;
     }
     if (prop) {
       prop = channel.isGuildVocal();
     }
     if (prop) {
-      const tmp7Result = tmp7(6187);
+      const tmp7Result = tmp7(5753);
       tmp7Result.updateChatOpen(channel.id, true);
     }
   }
@@ -98,7 +98,7 @@ export function tryTransitionToThreadMessage(parentChannelId, threadId, messageI
         prop = channel1.isGuildVocal();
       }
       if (prop) {
-        const tmp21Result = tmp21(6187);
+        const tmp21Result = tmp21(5753);
         tmp21Result.updateChatOpen(channel1.id, true);
       }
     }

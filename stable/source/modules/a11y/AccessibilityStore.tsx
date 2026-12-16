@@ -1,21 +1,21 @@
-// Module ID: 5102
-// Function ID: 5103
+// Module ID: 5189
+// Function ID: 5190
 // Name: AccessibilityStore
-// Dependencies: [109, 5103, 1193, 1192, 1232, 1071, 5106, 5107, 4926, 504, 510, 5108, 572, 2]
+// Dependencies: [109, 5190, 1194, 1193, 1233, 1071, 5193, 5194, 5013, 504, 510, 5195, 572, 2]
 
-// Module 5102 (AccessibilityStore)
+// Module 5189 (AccessibilityStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage7 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5107 */;
-import shared from "shared" /* 5108 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5194 */;
+import shared from "shared" /* 5195 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import GameModeStore from "GameModeStore" /* 5103 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import GameModeStore from "GameModeStore" /* 5190 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5106 */;
+import MessageConstants from "MessageConstants" /* 5193 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

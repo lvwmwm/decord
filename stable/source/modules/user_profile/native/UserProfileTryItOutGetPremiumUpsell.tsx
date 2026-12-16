@@ -1,15 +1,15 @@
-// Module ID: 16229
-// Function ID: 16230
+// Module ID: 16533
+// Function ID: 16534
 // Name: UserProfileTryItOutGetPremiumUpsell
-// Dependencies: [19, 1071, 21, 9193, 6437, 9159, 9754, 16228, 1112, 2]
+// Dependencies: [19, 1071, 21, 6001, 7612, 10179, 10058, 16518, 1113, 2]
 // Exports: default
 
-// Module 16229 (UserProfileTryItOutGetPremiumUpsell)
+// Module 16533 (UserProfileTryItOutGetPremiumUpsell)
 import Fragment from "Fragment" /* 21 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16228 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7612 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10058 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10179 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16518 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ export default function UserProfileTryItOutGetPremiumUpsell(onLayout) {
   let analyticsLocations;
   let tmp = analyticsLocations;
   onLayout = onLayout.onLayout;
-  let obj = analyticsLocations(9193);
+  let obj = analyticsLocations(6001);
   let nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const items = [analyticsLocations];
@@ -37,13 +37,13 @@ export default function UserProfileTryItOutGetPremiumUpsell(onLayout) {
     const tmp = openPremiumModalDefault;
     tmp(obj);
   }, items);
-  let obj2 = { text: intl.format(analyticsLocations(1112).t.TmfgI2, { onClick: callback }), buttonText: nitroTrialCtaOverride, buttonVariant: "experimental_premium-primary", onButtonPress: callback, onLayout };
+  let obj2 = { text: intl.format(analyticsLocations(1113).t.TmfgI2, { onClick: callback }), buttonText: nitroTrialCtaOverride, buttonVariant: "experimental_premium-primary", onButtonPress: callback, onLayout };
   const tmp6 = UserProfileFloatingUpsellDefault;
-  intl = analyticsLocations(1112).intl;
+  intl = analyticsLocations(1113).intl;
   const tmp5 = jsx;
   if (nitroTrialCtaOverride == null) {
-    const intl2 = tmp(1112).intl;
-    nitroTrialCtaOverride = intl2.string(tmp(1112).t.pj0XBN);
+    const intl2 = tmp(1113).intl;
+    nitroTrialCtaOverride = intl2.string(tmp(1113).t.pj0XBN);
   }
   return tmp5(tmp6, obj2);
 };

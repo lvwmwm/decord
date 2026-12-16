@@ -1,20 +1,20 @@
-// Module ID: 10820
-// Function ID: 10821
+// Module ID: 10817
+// Function ID: 10818
 // Name: markUnread
-// Dependencies: [5, 5035, 4950, 6449, 6990, 1388, 1071, 3, 11, 8172, 1286, 2]
+// Dependencies: [5, 5122, 5037, 6116, 5381, 1389, 1071, 3, 11, 8211, 1287, 2]
 // Exports: default
 
-// Module 10820 (markUnread)
+// Module 10817 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
-import ReadStateStore from "ReadStateStore" /* 6990 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8172 */;
+import ReadStateStore from "ReadStateStore" /* 5381 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8211 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5035 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import MessageStore from "MessageStore" /* 6449 */;
-import UserStore from "UserStore" /* 1388 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5122 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import MessageStore from "MessageStore" /* 6116 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let channel, closure_2, closure_3, closure_4, currentUser, mention_count, messages;

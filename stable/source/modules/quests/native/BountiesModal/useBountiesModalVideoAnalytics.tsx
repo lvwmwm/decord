@@ -1,22 +1,22 @@
-// Module ID: 16608
-// Function ID: 16609
+// Module ID: 16972
+// Function ID: 16973
 // Name: useBountiesModalVideoAnalytics
-// Dependencies: [5, 32, 19, 6039, 1071, 9988, 1270, 8452, 8451, 6934, 16609, 8441, 6936, 8307, 1380, 8440, 10049, 16599, 16610, 5869, 5874, 2]
+// Dependencies: [5, 32, 19, 5535, 1071, 9803, 1271, 9680, 9679, 6059, 16973, 9668, 6061, 9685, 1381, 9636, 9833, 16963, 16974, 5946, 5951, 2]
 // Exports: useBountiesModalVideoAnalytics
 
-// Module 16608 (useBountiesModalVideoAnalytics)
+// Module 16972 (useBountiesModalVideoAnalytics)
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
-import MetricEvents from "MetricEvents" /* 5874 */;
-import AdCreativeType from "AdCreativeType" /* 6936 */;
-import AnalyticsActions from "AnalyticsActions" /* 8441 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10049 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16599 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 16610 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5946 */;
+import MetricEvents from "MetricEvents" /* 5951 */;
+import AdCreativeType from "AdCreativeType" /* 6061 */;
+import AnalyticsActions from "AnalyticsActions" /* 9668 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9833 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16963 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 16974 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NetworkStore from "NetworkStore" /* 6039 */;
+import NetworkStore from "NetworkStore" /* 5535 */;
 import size_mod from "module_2" /* 2 */;
 
 let c5, c6, closure_3, set;

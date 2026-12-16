@@ -1,16 +1,16 @@
-// Module ID: 12478
-// Function ID: 12479
+// Module ID: 12316
+// Function ID: 12317
 // Name: ChannelSelectComponentActionSheet
-// Dependencies: [19, 4950, 4972, 21, 8891, 12474, 12470, 8893, 1187, 8646, 2]
+// Dependencies: [19, 5037, 5059, 21, 8618, 12312, 12308, 8620, 1188, 9188, 2]
 // Exports: default
 
-// Module 12478 (ChannelSelectComponentActionSheet)
+// Module 12316 (ChannelSelectComponentActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import SearchableSelectActionComponentUtils from "SearchableSelectActionComponentUtils" /* 8891 */;
-import NativeSearchableSelectActionComponentUtils from "NativeSearchableSelectActionComponentUtils" /* 8893 */;
+import SearchableSelectActionComponentUtils from "SearchableSelectActionComponentUtils" /* 8618 */;
+import NativeSearchableSelectActionComponentUtils from "NativeSearchableSelectActionComponentUtils" /* 8620 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore from "GuildStore" /* 5059 */;
 import size from "module_2" /* 2 */;
 
 let channel;
@@ -59,7 +59,7 @@ export default function ChannelSelectComponentActionSheet(guildId) {
         let tmp8 = null != channelIconData;
         const tmp5 = require;
         if (tmp8) {
-          tmp8 = jsx(tmp5(1187).Icon, { source: channelIconData });
+          tmp8 = jsx(tmp5(1188).Icon, { source: channelIconData });
         }
         return tmp8;
       }

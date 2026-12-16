@@ -1,8 +1,8 @@
-// Module ID: 13792
-// Function ID: 13793
+// Module ID: 13659
+// Function ID: 13660
 // Dependencies: [2]
 
-// Module 13792
+// Module 13659
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BookIllocon-3x.png.js");

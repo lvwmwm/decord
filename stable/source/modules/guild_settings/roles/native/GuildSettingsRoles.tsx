@@ -1,42 +1,42 @@
-// Module ID: 20167
-// Function ID: 20168
+// Module ID: 20552
+// Function ID: 20553
 // Name: GuildSettingsRoles
-// Dependencies: [32, 19, 17, 5008, 502, 5722, 5007, 4972, 5033, 7544, 20168, 20169, 1071, 21, 5101, 575, 6880, 1257, 20170, 504, 17943, 8632, 1502, 5038, 6071, 20171, 20180, 20181, 6198, 1112, 6210, 13185, 5692, 20182, 5699, 20186, 7809, 13879, 1380, 20178, 7049, 7545, 7464, 8146, 1187, 8618, 18241, 5675, 2]
+// Dependencies: [32, 19, 17, 5095, 502, 5570, 5094, 5059, 5120, 7576, 20553, 20554, 1071, 21, 5188, 575, 5794, 1258, 20555, 504, 18297, 9177, 1505, 5125, 5569, 20556, 20565, 20566, 6893, 1113, 6811, 13044, 5710, 20567, 5724, 20571, 7857, 13748, 1381, 20563, 6582, 7577, 7366, 8185, 1188, 9163, 18614, 7355, 2]
 // Exports: default
 
-// Module 20167 (GuildSettingsRoles)
+// Module 20552 (GuildSettingsRoles)
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import TableRowGroup from "TableRowGroup" /* 6198 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
-import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7545 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20169 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20178 */;
-import actions_GuildActionCreators from "actions/GuildActionCreators" /* 20180 */;
-import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 20181 */;
-import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 20182 */;
-import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 20186 */;
+import intl5 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5095 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5125 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import components_Button_Button from "components/Button/Button" /* 5724 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6582 */;
+import TableRowGroup from "TableRowGroup" /* 6893 */;
+import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7577 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20554 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20563 */;
+import actions_GuildActionCreators from "actions/GuildActionCreators" /* 20565 */;
+import GuildSettingsModalRolesActionCreatorsDefault from "GuildSettingsModalRolesActionCreators" /* 20566 */;
+import MemberRolesAbstractUI from "MemberRolesAbstractUI" /* 20567 */;
+import GuildSettingsRoleItemDefault from "GuildSettingsRoleItem" /* 20571 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5722 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7544 */;
-import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 20168 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5570 */;
+import GuildRoleStore from "GuildRoleStore" /* 5094 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7576 */;
+import GuildSettingsModalRolesStore from "GuildSettingsModalRolesStore" /* 20553 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import TextStyles from "TextStyles" /* 6880 */;
+import createStyles_mod from "createStyles" /* 5188 */;
+import TextStyles from "TextStyles" /* 5794 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,7 +57,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp;
-const GuildSettingsRoleCreateModalActionCreatorsDefault = tmp(20171);
+const GuildSettingsRoleCreateModalActionCreatorsDefault = tmp(20556);
 ({ View: metroRequire, StyleSheet } = react_native);
 const isEveryoneRole = GuildRoleRecord.isEveryoneRole;
 let closure_15 = GuildSettingsConstants.GuildSettingsRoleEditSections;
@@ -89,7 +89,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
   let tmp39Result2;
   let tmp49;
   let tmp54;
-  const f120532 = () => sortedGuildRoles;
+  const f122158 = () => sortedGuildRoles;
   guildId = guildId.guildId;
   let guild;
   let memberCount;
@@ -215,8 +215,8 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
   const tmp13 = guildEveryoneRole(memberCount.useState(""), 2);
   let str = tmp13[0];
   let closure_3 = tmp13[1];
-  [tmp15, c4] = guildEveryoneRole(memberCount.useState(f120532), 2);
-  const tmp14 = guildEveryoneRole(memberCount.useState(f120532), 2);
+  [tmp15, c4] = guildEveryoneRole(memberCount.useState(f122158), 2);
+  const tmp14 = guildEveryoneRole(memberCount.useState(f122158), 2);
   let closure_5 = memberCount.useRef(false);
   const items4 = [sortedGuildRoles];
   const callback = memberCount.useCallback((str) => {
@@ -398,14 +398,14 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
       tmpResult = null;
       if (!closure_14) {
         const obj4 = { accessibilityRole: "button", accessibilityLabel: intl2.string(intl5.t["0dOFq+"]), onPress: callback5, style: closure_1.reorderButton, children: items2 };
-        const PressableOpacity = tmp7(6210).PressableOpacity;
-        intl2 = tmp7(1112).intl;
+        const PressableOpacity = tmp7(6811).PressableOpacity;
+        intl2 = tmp7(1113).intl;
         const obj5 = { color: nativeDefault.colors.TEXT_LINK, size: "sm" };
-        const ArrowsUpDownIcon = tmp7(13185).ArrowsUpDownIcon;
+        const ArrowsUpDownIcon = tmp7(13044).ArrowsUpDownIcon;
         items2 = [closure_20(ArrowsUpDownIcon, obj5), ];
         const obj6 = { style: closure_1.reorderButtonText, variant: "body-sm/medium", color: "text-link", children: intl3.string(intl5.t["0dOFq+"]) };
-        const Text = tmp7(5692).Text;
-        intl3 = tmp7(1112).intl;
+        const Text = tmp7(5710).Text;
+        intl3 = tmp7(1113).intl;
         items2[1] = closure_20(Text, obj6);
         tmpResult = tmp(PressableOpacity, obj4);
       }
@@ -415,8 +415,8 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
     let tmp6Result = null;
     if (first) {
       const obj7 = { style: closure_1.rolesBody, variant: "body-sm/medium", color: "interactive-text-default", children: intl4.string(intl5.t.nHcwVl) };
-      const Text2 = tmp7(5692).Text;
-      intl4 = tmp7(1112).intl;
+      const Text2 = tmp7(5710).Text;
+      intl4 = tmp7(1113).intl;
       tmp6Result = tmp6(Text2, obj7);
     }
     children[1] = tmp6Result;

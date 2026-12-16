@@ -1,14 +1,14 @@
-// Module ID: 7485
-// Function ID: 7486
+// Module ID: 7387
+// Function ID: 7388
 // Name: FastestList
-// Dependencies: [19, 17, 21, 7480, 7474, 7486, 7478, 2]
+// Dependencies: [19, 17, 21, 7382, 7376, 7388, 7380, 2]
 // Exports: default
 
-// Module 7485 (FastestList)
+// Module 7387 (FastestList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import FastestListItemTypeDefault from "FastestListItemType" /* 7478 */;
-import FastList from "FastList" /* 7486 */;
+import FastestListItemTypeDefault from "FastestListItemType" /* 7380 */;
+import FastList from "FastList" /* 7388 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

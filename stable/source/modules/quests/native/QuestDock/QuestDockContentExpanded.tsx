@@ -1,27 +1,27 @@
-// Module ID: 16848
-// Function ID: 16849
+// Module ID: 17207
+// Function ID: 17208
 // Name: QuestDockContentExpanded
-// Dependencies: [19, 17, 6929, 16753, 21, 5101, 16754, 11876, 1655, 16752, 5702, 2]
+// Dependencies: [19, 17, 6054, 17114, 21, 5188, 17115, 11614, 1658, 17113, 5721, 2]
 
-// Module 16848 (QuestDockContentExpanded)
+// Module 17207 (QuestDockContentExpanded)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import spring_spring from "spring/spring" /* 5702 */;
-import QuestConstants from "QuestConstants" /* 6929 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11876 */;
-import QuestDockUtils from "QuestDockUtils" /* 16752 */;
-import QuestDockConstants from "QuestDockConstants" /* 16753 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 16754 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import spring_spring from "spring/spring" /* 5721 */;
+import QuestConstants from "QuestConstants" /* 6054 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11614 */;
+import QuestDockUtils from "QuestDockUtils" /* 17113 */;
+import QuestDockConstants from "QuestDockConstants" /* 17114 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17115 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let maxHeight, num, obj1, obj3, tmp2, tmp3, width, width2, width3;
 
 let obj2;
 let tmp4;
-const _modDef1655 = tmp4(1655);
+const _modDef1658 = tmp4(1658);
 const StyleSheet = react_native.StyleSheet;
 const QuestDockMode = QuestConstants.QuestDockMode;
 let closure_5 = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS;
@@ -57,7 +57,7 @@ const memoResult = react.memo(function QuestDockContentExpanded(arg0) {
   const context = react.useContext(QuestDockGestureContext.QuestDockGestureContext);
   ({ activeQuestDockMode, questDockWrapperSpecs, windowDimensions } = context);
   const tmp5 = useSafeAreaInsetsSharedValueDefault();
-  let tmp6 = _mod1655;
+  let tmp6 = _mod1658;
   let items = [constants, expandedHeightMode, , , , , , , , , , ];
   const useAnimatedStyle = tmp6.useAnimatedStyle;
   items[2] = QuestDockUtils.getQuestDockExpandedHeightLimits;
@@ -120,7 +120,7 @@ const memoResult = react.memo(function QuestDockContentExpanded(arg0) {
   QuestDockContentExpandedTsx1.__initData = tmp7;
   const animatedStyle = useAnimatedStyle(QuestDockContentExpandedTsx1);
   const items2 = [tmp.wrapper, animatedStyle];
-  return jsx(_modDef1655.View, { pointerEvents: "box-none", style: items2, children });
+  return jsx(_modDef1658.View, { pointerEvents: "box-none", style: items2, children });
 });
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockContentExpanded.tsx");

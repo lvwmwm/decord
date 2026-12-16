@@ -1,20 +1,20 @@
-// Module ID: 18786
-// Function ID: 18787
+// Module ID: 19154
+// Function ID: 19155
 // Name: ConjureSetupAskCard
-// Dependencies: [5, 19, 17, 5102, 21, 5101, 575, 18787, 504, 1655, 5702, 5703, 15523, 7380, 18582, 5692, 7583, 5699, 1112, 18788, 18583, 18591, 18584, 4284, 2]
+// Dependencies: [5, 19, 17, 5189, 21, 5188, 575, 19155, 504, 1658, 5721, 5727, 15412, 7284, 18958, 5710, 7628, 5724, 1113, 19156, 18959, 18967, 18960, 4340, 2]
 // Exports: default
 
-// Module 18786 (ConjureSetupAskCard)
+// Module 19154 (ConjureSetupAskCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5702 */;
-import springPresets from "springPresets" /* 5703 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 18788 */;
+import spring_spring from "spring/spring" /* 5721 */;
+import springPresets from "springPresets" /* 5727 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19156 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,14 +86,14 @@ function InlineSettingsForm(projectId) {
   };
   ({ onSaved, onInputFocusChange } = projectId);
   obj = { projectId: projectId.projectId, scopeKeys: projectId.form.request.keys, notifyAgent: true, onSaved, isPreview: true, onInputFocusChange };
-  const tmp = obj(18584)(obj);
+  const tmp = obj(18960)(obj);
   _require = tmp;
   const obj2 = { children: items };
   items = [tmp.fields, ];
   let obj3 = {
     variant: "primary",
     size: "sm",
-    text: intl.string(obj(4284).A7dQd9),
+    text: intl.string(obj(4340).A7dQd9),
     loading: tmp.saving,
     disabled: !tmp.canSave,
     onPress: function handleSave() {

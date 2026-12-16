@@ -1,27 +1,27 @@
-// Module ID: 14382
-// Function ID: 14383
+// Module ID: 14561
+// Function ID: 14562
 // Name: GuildProfileCTA
-// Dependencies: [19, 5820, 1071, 1081, 21, 12436, 9495, 5315, 8659, 7877, 12219, 14383, 5137, 7055, 7072, 7089, 8993, 7053, 5699, 1112, 2]
+// Dependencies: [19, 5808, 1071, 1081, 21, 12277, 10371, 5619, 8938, 7926, 11904, 14562, 5224, 6588, 6610, 6630, 8937, 6586, 5724, 1113, 2]
 // Exports: default
 
-// Module 14382 (GuildProfileCTA)
+// Module 14561 (GuildProfileCTA)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5137 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 7053 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 7055 */;
-import GuildProfileTypes from "GuildProfileTypes" /* 7072 */;
-import transitionToGuild from "transitionToGuild" /* 8659 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8993 */;
-import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 12219 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5224 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6586 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6588 */;
+import GuildProfileTypes from "GuildProfileTypes" /* 6610 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8937 */;
+import transitionToGuild from "transitionToGuild" /* 8938 */;
+import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 11904 */;
 import react_mod from "react" /* 19 */;
-import InviteStore from "InviteStore" /* 5820 */;
+import InviteStore from "InviteStore" /* 5808 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const MemberVerificationModalActionCreators = tmp4(7089);
+const MemberVerificationModalActionCreators = tmp4(6630);
 let react = react_mod;
 const AnalyticsObjects = Constants.AnalyticsObjects;
 const constants = UserSettingsConstants.ProfileCustomizationScrollPositions;
@@ -68,7 +68,7 @@ export default function GuildProfileCTA(profile) {
       const tmp3 = importDefault;
       if (!obj4.handleNSFWGuildInvite(InviteStore.getInvite(validInviteKey), obj)) {
         let obj2 = { inviteKey: validInviteKey, context: { location: "guild_profile" } };
-        const tmp3Result = tmp3(7877);
+        const tmp3Result = tmp3(7926);
         let result = tmp3Result.acceptInviteAndTransitionToInviteChannel(obj2);
       }
     }

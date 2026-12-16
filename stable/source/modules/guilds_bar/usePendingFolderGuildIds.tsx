@@ -1,16 +1,16 @@
-// Module ID: 12437
-// Function ID: 12438
+// Module ID: 12278
+// Function ID: 12279
 // Name: usePendingFolderGuildIds
-// Dependencies: [5135, 4972, 504, 2]
+// Dependencies: [5222, 5059, 504, 2]
 // Exports: default, getPendingFolderGuildIds
 
-// Module 12437 (usePendingFolderGuildIds)
+// Module 12278 (usePendingFolderGuildIds)
 import get_initialized from "get initialized" /* 504 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5135 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5222 */;
+import GuildStore from "GuildStore" /* 5059 */;
 import size from "module_2" /* 2 */;
 
-const f102727 = (item) => null == closure_0[item];
+const f102985 = (item) => null == closure_0[item];
 const result = size.fileFinishedImporting("modules/guilds_bar/usePendingFolderGuildIds.tsx");
 
 export default function usePendingFolderGuildIds() {
@@ -23,7 +23,7 @@ export default function usePendingFolderGuildIds() {
     [obj, obj2] = items;
     const guildIds = obj.computeGuildIds();
     const guilds = obj2.getGuilds();
-    return guildIds.filter(f102727);
+    return guildIds.filter(f102985);
   });
 };
 export function getPendingFolderGuildIds() {
@@ -37,5 +37,5 @@ export function getPendingFolderGuildIds() {
   [obj, obj2] = tmp;
   const guildIds = obj.computeGuildIds();
   const guilds = obj2.getGuilds();
-  return guildIds.filter(f102727);
+  return guildIds.filter(f102985);
 }

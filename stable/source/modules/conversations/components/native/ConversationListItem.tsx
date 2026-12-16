@@ -1,22 +1,22 @@
-// Module ID: 9131
-// Function ID: 9132
+// Module ID: 11892
+// Function ID: 11893
 // Name: ConversationListItem
-// Dependencies: [19, 17, 8361, 5725, 1071, 21, 5101, 575, 1502, 504, 9098, 9116, 9101, 6203, 5692, 1112, 7289, 5656, 9132, 9133, 9136, 2]
+// Dependencies: [19, 17, 8372, 5755, 1071, 21, 5188, 575, 1505, 504, 11876, 11884, 11879, 6804, 5710, 1113, 6870, 5737, 11893, 11894, 11895, 2]
 
-// Module 9131 (ConversationListItem)
+// Module 11892 (ConversationListItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ConversationConstants from "ConversationConstants" /* 5725 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 9098 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 9101 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 9116 */;
-import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 9133 */;
-import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 9136 */;
+import ConversationConstants from "ConversationConstants" /* 5755 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 11876 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11879 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11884 */;
+import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 11894 */;
+import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 11895 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8361 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8372 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

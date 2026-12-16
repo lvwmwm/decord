@@ -1,20 +1,20 @@
-// Module ID: 11996
-// Function ID: 11997
+// Module ID: 11745
+// Function ID: 11746
 // Name: GiftCodeActionCreators
-// Dependencies: [5, 2166, 6369, 6377, 1071, 1390, 572, 5848, 7029, 6368, 5850, 4922, 1243, 1286, 11997, 11998, 2]
+// Dependencies: [5, 2170, 8284, 8292, 1071, 1391, 572, 5938, 7613, 8283, 5863, 5009, 1244, 1287, 11746, 11747, 2]
 // Exports: deliverGiftCodes, reportUnexpectedGiftCodeError, resolveGiftCode
 
-// Module 11996 (GiftCodeActionCreators)
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 4922 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 6377 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11997 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11998 */;
+// Module 11745 (GiftCodeActionCreators)
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5009 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8292 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11746 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11747 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8284 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -192,7 +192,8 @@ let obj = function _resolveGiftCode() {
 function reportUnexpectedGiftCodeError(status) {
   let obj2;
   if (status instanceof errors_V6OrEarlierAPIErrorDefault) {
-    if (404 !== status.status) {
+    const tmp5 = 404 !== status.status && 429 !== status.status;
+    if (tmp5) {
       let str = status.status;
       const captureException = SentryUtilsDefault.captureException;
       const error = status.error;

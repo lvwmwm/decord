@@ -1,27 +1,27 @@
-// Module ID: 18425
-// Function ID: 18426
+// Module ID: 18808
+// Function ID: 18809
 // Name: ICYMIShareModal
-// Dependencies: [32, 5, 19, 17, 4950, 1071, 9002, 5106, 21, 5101, 575, 8654, 1112, 18426, 5783, 5676, 14175, 14187, 5699, 6188, 9003, 1256, 8403, 8303, 1630, 1496, 1380, 9061, 11592, 2]
+// Dependencies: [32, 5, 19, 17, 5037, 1071, 8954, 5193, 21, 5188, 575, 9193, 1113, 18809, 5901, 7298, 14648, 14660, 5724, 5757, 8955, 1257, 8576, 6011, 1633, 1499, 1381, 9014, 13771, 2]
 // Exports: GameShareModal, GuildEventShareModal
 
-// Module 18425 (ICYMIShareModal)
+// Module 18808 (ICYMIShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import MessageConstants from "MessageConstants" /* 5106 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5676 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import ShareEventUtils from "ShareEventUtils" /* 8654 */;
-import UserRowConstants from "UserRowConstants" /* 9002 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 14175 */;
+import intl3 from "intl" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import MessageConstants from "MessageConstants" /* 5193 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7298 */;
+import UserRowConstants from "UserRowConstants" /* 8954 */;
+import ShareEventUtils from "ShareEventUtils" /* 9193 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 14648 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let closure_12;
 let obj2;
 let tmp5;
 let unpackModuleId;
-const ShareChatInputDefault = tmp5(14187);
+const ShareChatInputDefault = tmp5(14660);
 function GravityShareFooter(arg0) {
   let count;
   let handleMessageBlur;
@@ -58,12 +58,12 @@ function GravityShareFooter(arg0) {
     onSend(first);
   }, items);
   if (count <= 1) {
-    const intl2 = tmp7(1112).intl;
-    stringResult = intl2.string(tmp7(1112).t.TXNS7S);
+    const intl2 = tmp7(1113).intl;
+    stringResult = intl2.string(tmp7(1113).t.TXNS7S);
   } else {
-    const intl = tmp7(1112).intl;
+    const intl = tmp7(1113).intl;
     const obj2 = { count };
-    stringResult = intl.formatToPlainString(tmp7(1112).t.jWtYUm, obj2);
+    stringResult = intl.formatToPlainString(tmp7(1113).t.jWtYUm, obj2);
   }
   const items1 = [tmp.footer, insets.bottom];
   let tmp14Result = null;
@@ -73,7 +73,7 @@ function GravityShareFooter(arg0) {
     items2 = [unpackModuleId(ShareChatInputDefault, obj4), ];
     const obj5 = { variant: "primary", size: "md", text: stringResult, disabled: 0 === count, onPress: tmp17, loading: isSending };
     tmp17 = undefined;
-    const Button = tmp7(5699).Button;
+    const Button = tmp7(5724).Button;
     const tmp14 = authStore2;
     const tmp15 = View;
     const tmp16 = unpackModuleId;
@@ -315,13 +315,13 @@ export function GameShareModal(content) {
   let intl;
   content = content.content;
   let obj = {
-    title: intl.string(content(1112).t["59CWHK"]),
+    title: intl.string(content(1113).t["59CWHK"]),
     linkText: "",
     forwardToChannel: function() {
       return closure_0(...arguments);
     }
   };
-  intl = content(1112).intl;
+  intl = content(1113).intl;
   let closure_0 = _asyncToGenerator(async (arg0, value) => {
     let obj3;
     if (c6 === 2) {

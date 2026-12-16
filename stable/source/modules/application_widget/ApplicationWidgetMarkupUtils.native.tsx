@@ -1,16 +1,16 @@
-// Module ID: 14723
-// Function ID: 14724
+// Module ID: 14980
+// Function ID: 14981
 // Name: ApplicationWidgetMarkupUtils
-// Dependencies: [7129, 12, 7130, 14724, 6179, 7237, 2]
+// Dependencies: [6673, 12, 6674, 14981, 5745, 6796, 2]
 // Exports: parseApplicationWidgetText, parseApplicationWidgetTextToAST
 
-// Module 14723 (ApplicationWidgetMarkupUtils)
-import MarkupReactRulesDefault from "MarkupReactRules" /* 6179 */;
-import MarkupRulesDefault from "MarkupRules" /* 7130 */;
-import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 14724 */;
-import combineMarkupRules from "combineMarkupRules" /* 7129 */;
+// Module 14980 (ApplicationWidgetMarkupUtils)
+import MarkupReactRulesDefault from "MarkupReactRules" /* 5745 */;
+import MarkupRulesDefault from "MarkupRules" /* 6674 */;
+import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 14981 */;
+import combineMarkupRules from "combineMarkupRules" /* 6673 */;
 import module_12 from "module_12" /* 12 */;
-import MarkupParser_mod from "markup/MarkupParser" /* 7237 */;
+import MarkupParser_mod from "markup/MarkupParser" /* 6796 */;
 import size from "module_2" /* 2 */;
 
 const items = ["text", "link", "emoji"];
@@ -31,8 +31,8 @@ export function parseApplicationWidgetText(text, arg1) {
   const merged = Object.assign(arg1);
   return closure_0(text, true, obj);
 }
-export function parseApplicationWidgetTextToAST(arg0, arg1) {
+export function parseApplicationWidgetTextToAST(text, arg1) {
   const obj = { allowLinks: true };
   const merged = Object.assign(arg1);
-  return closure_1(arg0, true, obj);
+  return closure_1(text, true, obj);
 }

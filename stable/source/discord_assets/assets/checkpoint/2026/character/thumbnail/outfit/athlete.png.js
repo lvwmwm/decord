@@ -1,8 +1,8 @@
-// Module ID: 6573
-// Function ID: 6574
+// Module ID: 6239
+// Function ID: 6240
 // Dependencies: [2]
 
-// Module 6573
+// Module 6239
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/athlete.png.js");

@@ -1,17 +1,17 @@
-// Module ID: 14572
-// Function ID: 14573
+// Module ID: 14819
+// Function ID: 14820
 // Name: FriendInvite
-// Dependencies: [17, 5043, 5834, 12452, 1112, 5157, 1414, 2]
+// Dependencies: [17, 5130, 5821, 8379, 1113, 5244, 1416, 2]
 // Exports: createFriendInvite
 
-// Module 14572 (FriendInvite)
+// Module 14819 (FriendInvite)
 import react_native from "react-native" /* 17 */;
-import intl4 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import Constants from "Constants" /* 5834 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12452 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
+import intl4 from "intl" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import UserUtilsDefault from "UserUtils" /* 5244 */;
+import Constants from "Constants" /* 5821 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8379 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -79,14 +79,14 @@ export function createFriendInvite(inviter, arg1, arg2, arg3) {
   }
   if (id1 === arg2) {
     ({ acceptLabelDisabledColor, acceptLabelDisabledBackgroundColor } = colors);
-    const intl3 = tmp6(1112).intl;
-    stringResult = intl3.string(tmp6(1112).t.ib7Ng1);
+    const intl3 = tmp6(1113).intl;
+    stringResult = intl3.string(tmp6(1113).t.ib7Ng1);
     flag = false;
   } else {
     ({ acceptLabelGreenColor, acceptLabelGreenBackgroundColor } = colors);
-    const intl2 = tmp6(1112).intl;
+    const intl2 = tmp6(1113).intl;
     const string2 = intl2.string;
-    const t2 = tmp6(1112).t;
+    const t2 = tmp6(1113).t;
     if (isFriendResult) {
       stringResult = string2(t2.xhxnPn);
       flag = true;

@@ -1,30 +1,30 @@
-// Module ID: 7908
-// Function ID: 7909
+// Module ID: 7958
+// Function ID: 7959
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 5043, 1388, 1071, 7909, 7898, 7075, 6104, 7051, 1112, 7910, 7911, 7912, 7913, 7920, 1286, 5157, 5108, 7904, 572, 7903, 2]
+// Dependencies: [32, 5, 5130, 1389, 1071, 7959, 7948, 6613, 5617, 6584, 1113, 7960, 7961, 7962, 7963, 7970, 1287, 5244, 5195, 7954, 572, 7953, 2]
 
-// Module 7908 (RelationshipActionCreators)
+// Module 7958 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl10 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import shared from "shared" /* 5108 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 7051 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 7075 */;
-import Constants2 from "Constants" /* 7898 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7903 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 7904 */;
-import RelationshipConstants from "RelationshipConstants" /* 7909 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7910 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7911 */;
-import FriendsUtils from "FriendsUtils" /* 7912 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7913 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7920 */;
+import intl10 from "intl" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import shared from "shared" /* 5195 */;
+import UserUtilsDefault from "UserUtils" /* 5244 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6584 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6613 */;
+import Constants2 from "Constants" /* 7948 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7953 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 7954 */;
+import RelationshipConstants from "RelationshipConstants" /* 7959 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7960 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7961 */;
+import FriendsUtils from "FriendsUtils" /* 7962 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7963 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 7970 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -97,12 +97,12 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag) {
               }
               humanizeAbortCodeResult = humanizeAbortCode(num, userTag);
             } else {
-              const intl = tmp19(1112).intl;
-              humanizeAbortCodeResult = intl.string(tmp19(1112).t.paDJBM);
+              const intl = tmp19(1113).intl;
+              humanizeAbortCodeResult = intl.string(tmp19(1113).t.paDJBM);
             }
             obj = { title: intl2.string(intl10.t["6moJ8s"]), body: humanizeAbortCodeResult, confirmText: intl3.string(intl10.t.BddRzS) };
-            intl2 = tmp19(1112).intl;
-            intl3 = tmp19(1112).intl;
+            intl2 = tmp19(1113).intl;
+            intl3 = tmp19(1113).intl;
             const tmp19Result2 = ContextMenuActionCreators;
             tmp19Result2.closeContextMenu();
             const obj3 = AlertActionCreatorsDefault;
@@ -126,6 +126,8 @@ function fireFriendRequestSurveyAction(arg0) {
 ({ Endpoints: metroImportAll, AbortCodes: c9, RelationshipTypes: c10 } = Constants);
 const ClearFriendRequestFilters = RelationshipConstants.ClearFriendRequestFilters;
 const SafetyToastType = Constants2.SafetyToastType;
+const items = [, ];
+({ SPAM: arr[0], IGNORED: arr[1] } = ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = { SHOW_ALWAYS: 0, [0]: "SHOW_ALWAYS", SHOW_ONLY_IF_ACTION_NEEDED: 1, [1]: "SHOW_ONLY_IF_ACTION_NEEDED" };
 let obj2 = {
   sendRequest(arg0) {
@@ -251,12 +253,12 @@ let obj2 = {
     }
     dependencyMap = UserStore.getUser(userId);
     const relationshipType = RelationshipStore.getRelationshipType(userId);
-    const HTTP = type(1286).HTTP;
+    const HTTP = type(1287).HTTP;
     const request = { url: closure_8.USER_RELATIONSHIP(userId), body, context, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
     const put = HTTP.put;
     body = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
     const merged = Object.assign(captchaPayload);
-    obj3 = type(1286);
+    obj3 = type(1287);
     const putResult = put(request);
     const nextPromise = putResult.then(() => {
       if (type === constants.BLOCKED) {
@@ -393,7 +395,7 @@ let obj2 = {
     });
   },
   clearPendingSpamAndIgnored() {
-    let items;
+    let filters;
     let obj4;
     let query;
     const HTTP = HTTPUtils.HTTP;
@@ -401,13 +403,12 @@ let obj2 = {
     const del = HTTP.del;
     query = { relationship_type: constants2.PENDING_INCOMING };
     obj2 = { filters: items };
-    items = [, ];
-    ({ SPAM: arr[0], IGNORED: arr[1] } = ClearFriendRequestFilters);
     obj4 = HTTPUtils;
     const delResult = del(request);
     const nextPromise = delResult.then(() => {
       obj = DispatcherDefault;
-      obj.dispatch({ type: "RELATIONSHIP_PENDING_INCOMING_REMOVED" });
+      obj2 = { type: "RELATIONSHIP_PENDING_INCOMING_REMOVED", filters };
+      obj.dispatch(obj2);
     });
     return nextPromise.catch(() => {
       const AccessibilityAnnouncer = require("shared").AccessibilityAnnouncer;

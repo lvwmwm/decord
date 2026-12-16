@@ -1,13 +1,13 @@
-// Module ID: 14383
-// Function ID: 14384
+// Module ID: 14562
+// Function ID: 14563
 // Name: useGetJoinRequestGuild
-// Dependencies: [19, 5135, 504, 7063, 2]
+// Dependencies: [19, 5222, 504, 6602, 2]
 // Exports: default
 
-// Module 14383 (useGetJoinRequestGuild)
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7063 */;
+// Module 14562 (useGetJoinRequestGuild)
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6602 */;
 import react from "react" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5135 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5222 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

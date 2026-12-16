@@ -1,12 +1,12 @@
-// Module ID: 8757
-// Function ID: 8758
+// Module ID: 8948
+// Function ID: 8949
 // Name: MediaViewerOverlayButton
-// Dependencies: [19, 21, 8002, 2]
+// Dependencies: [19, 21, 8041, 2]
 // Exports: default
 
-// Module 8757 (MediaViewerOverlayButton)
+// Module 8948 (MediaViewerOverlayButton)
 import Fragment from "Fragment" /* 21 */;
-import IconButton2 from "IconButton" /* 8002 */;
+import IconButton2 from "IconButton" /* 8041 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

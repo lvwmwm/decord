@@ -1,14 +1,14 @@
-// Module ID: 20147
-// Function ID: 20148
+// Module ID: 20532
+// Function ID: 20533
 // Name: CommandPermissionLockout
-// Dependencies: [5007, 8585, 5753, 1112, 2]
+// Dependencies: [5094, 9131, 8248, 1113, 2]
 // Exports: getCommandPermissionLockout, getCommandPermissionLockoutMessage
 
-// Module 20147 (CommandPermissionLockout)
-import intl4 from "intl" /* 1112 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 8585 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+// Module 20532 (CommandPermissionLockout)
+import intl4 from "intl" /* 1113 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8248 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9131 */;
+import GuildRoleStore from "GuildRoleStore" /* 5094 */;
 import size from "module_2" /* 2 */;
 
 const InvalidAction = { REMOVE_SELF: 0, [0]: "REMOVE_SELF", REMOVE_ROLE: 1, [1]: "REMOVE_ROLE", DENY_ROLE: 2, [2]: "DENY_ROLE" };
@@ -28,7 +28,7 @@ export function getCommandPermissionLockout(guildId, editedTargetPermissions, ar
       obj = { action: obj.REMOVE_ROLE, name: str3 };
       const id = tmp5.id;
       str3 = "@everyone";
-      const tmp6Result = tmp6(8585);
+      const tmp6Result = tmp6(9131);
       if (!tmp6Result.isEveryoneRoleId(guildId, id)) {
         const role = GuildRoleStore.getRole(guildId, id);
         let str4;

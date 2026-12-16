@@ -1,11 +1,11 @@
-// Module ID: 9365
-// Function ID: 9366
+// Module ID: 10230
+// Function ID: 10231
 // Name: purchaseExceptionAlerts
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: getPurchaseExceptionAlert
 
-// Module 9365 (purchaseExceptionAlerts)
-import intl3 from "intl" /* 1112 */;
+// Module 10230 (purchaseExceptionAlerts)
+import intl3 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const re2 = /code:\s*(\d{7})(?!\d)/;

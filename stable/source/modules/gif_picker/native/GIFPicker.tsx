@@ -1,21 +1,21 @@
-// Module ID: 10866
-// Function ID: 10867
+// Module ID: 11104
+// Function ID: 11105
 // Name: GIFPicker
-// Dependencies: [32, 19, 17, 10867, 1071, 21, 5101, 10868, 1257, 7367, 8545, 10871, 12, 10874, 504, 10346, 10875, 10876, 10879, 10880, 10885, 2]
+// Dependencies: [32, 19, 17, 11105, 1071, 21, 5188, 11106, 1258, 7271, 8803, 11111, 12, 11110, 504, 11114, 11115, 11116, 11119, 11120, 11124, 2]
 
-// Module 10866 (GIFPicker)
+// Module 11104 (GIFPicker)
 import react_native from "react-native" /* 17 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import GIFPickerActionCreatorsAll from "GIFPickerActionCreators" /* 10868 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 10871 */;
-import GifPickerUtils from "GifPickerUtils" /* 10874 */;
-import GIFPickerSearchSuggestionsDefault from "GIFPickerSearchSuggestions" /* 10875 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import GIFPickerActionCreatorsAll from "GIFPickerActionCreators" /* 11106 */;
+import GifPickerUtils from "GifPickerUtils" /* 11110 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11111 */;
+import GIFPickerSearchSuggestionsDefault from "GIFPickerSearchSuggestions" /* 11115 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 10867 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11105 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let constants3;

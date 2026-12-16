@@ -1,18 +1,18 @@
-// Module ID: 17182
-// Function ID: 17183
+// Module ID: 17542
+// Function ID: 17543
 // Name: SettingsEmailNotificationsScreen
-// Dependencies: [19, 15296, 9614, 21, 5101, 575, 15919, 17183, 504, 17184, 12030, 1112, 3227, 7453, 6173, 7999, 16256, 2]
+// Dependencies: [19, 15596, 8419, 21, 5188, 575, 16260, 17543, 504, 17544, 11778, 1113, 3272, 7354, 5709, 8038, 16608, 2]
 
-// Module 17182 (SettingsEmailNotificationsScreen)
+// Module 17542 (SettingsEmailNotificationsScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3227 from "module_3227" /* 3227 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
-import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 17184 */;
+import _modDef3272 from "module_3272" /* 3272 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
+import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 17544 */;
 import react from "react" /* 19 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 15296 */;
-import createStyles from "createStyles" /* 5101 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 15596 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let emailSettings;
@@ -70,19 +70,19 @@ const memoResult = react.memo(function SettingsEmailNotificationsScreen() {
     const createList = SettingBuilders.createList;
     SettingBuilders;
     if (isDeclarativeSettingsUIAvailable) {
-      const intl = tmp3(1112).intl;
-      stringResult = intl.string(_modDef3227.dpeWco);
+      const intl = tmp3(1113).intl;
+      stringResult = intl.string(_modDef3272.dpeWco);
     }
     const obj = { label: stringResult, settings: tmp2.categories, subLabel: stringResult1 };
     stringResult1 = undefined;
     if (enabled) {
       let WViBDk;
-      const intl2 = tmp3(1112).intl;
+      const intl2 = tmp3(1113).intl;
       const string = intl2.string;
       if (isDeclarativeSettingsUIAvailable) {
-        WViBDk = _modDef3227.aPtRHt;
+        WViBDk = _modDef3272.aPtRHt;
       } else {
-        WViBDk = tmp3(1112).t.WViBDk;
+        WViBDk = tmp3(1113).t.WViBDk;
       }
       stringResult1 = string(WViBDk);
     }

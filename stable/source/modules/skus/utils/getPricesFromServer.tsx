@@ -1,11 +1,11 @@
-// Module ID: 2171
-// Function ID: 2172
+// Module ID: 2175
+// Function ID: 2176
 // Name: getPricesFromServer
-// Dependencies: [2172, 2]
+// Dependencies: [2176, 2]
 // Exports: default
 
-// Module 2171 (getPricesFromServer)
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2172 */;
+// Module 2175 (getPricesFromServer)
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2176 */;
 import size from "module_2" /* 2 */;
 
 const getPriceFromServer = SubscriptionPlanRecord.getPriceFromServer;

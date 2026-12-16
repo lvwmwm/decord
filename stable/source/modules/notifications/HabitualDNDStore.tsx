@@ -1,18 +1,18 @@
-// Module ID: 15278
-// Function ID: 15279
+// Module ID: 15577
+// Function ID: 15578
 // Name: HabitualDNDStore
-// Dependencies: [7712, 1071, 1088, 4926, 572, 504, 2]
+// Dependencies: [7746, 1071, 1088, 5013, 572, 504, 2]
 
-// Module 15278 (HabitualDNDStore)
+// Module 15577 (HabitualDNDStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7712 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7746 */;
 import size from "module_2" /* 2 */;
 
-const f108746 = (item) => {
+const f109952 = (item) => {
   const timestamp = Date.now();
   return item < timestamp - 3 * DurationsDefault.Millis.DAY;
 };
@@ -60,7 +60,7 @@ let obj = {
           return item > timestamp - 5 * DurationsDefault.Millis.DAY;
         });
         sessionStartsWithDND = found;
-        const someResult = found.length >= 4 && sessionStartsWithDND.some(f108746);
+        const someResult = found.length >= 4 && sessionStartsWithDND.some(f109952);
         if (someResult) {
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => {
@@ -73,8 +73,8 @@ let obj = {
     sessionStartsWithDND = [];
   },
   HABITUAL_DND_CLEAR: function handleDNDClear() {
-    c6 = sessionStartsWithDND.length >= 4 && sessionStartsWithDND.some(f108746);
-    const someResult = sessionStartsWithDND.length >= 4 && sessionStartsWithDND.some(f108746);
+    c6 = sessionStartsWithDND.length >= 4 && sessionStartsWithDND.some(f109952);
+    const someResult = sessionStartsWithDND.length >= 4 && sessionStartsWithDND.some(f109952);
     sessionStartsWithDND = [];
   }
 };

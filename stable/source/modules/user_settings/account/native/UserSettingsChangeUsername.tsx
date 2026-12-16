@@ -1,21 +1,21 @@
-// Module ID: 16273
-// Function ID: 16274
+// Module ID: 16625
+// Function ID: 16626
 // Name: UserSettingsChangeUsername
-// Dependencies: [5, 32, 19, 17, 1388, 1071, 21, 5101, 575, 5894, 16274, 5692, 1112, 1502, 504, 2175, 16275, 7405, 7396, 1286, 1503, 9062, 7332, 7411, 7359, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5188, 575, 5963, 16626, 5710, 1113, 1505, 504, 2179, 16627, 7306, 7301, 1287, 1506, 9015, 6915, 7312, 7264, 2]
 // Exports: default
 
-// Module 16273 (UserSettingsChangeUsername)
+// Module 16625 (UserSettingsChangeUsername)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
+import intl3 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5710 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, importAll, navigation;
@@ -32,18 +32,18 @@ function UsernameStatusMessage(showHint) {
   let P2;
   showHint = showHint.showHint;
   const usernameStatus = showHint.usernameStatus;
-  const str = showHint(5894);
+  const str = showHint(5963);
   const match = str.match(usernameStatus);
-  let obj = { type: showHint(16274).NameValidationState.ERROR, message: P.select() };
+  let obj = { type: showHint(16626).NameValidationState.ERROR, message: P.select() };
   const _with = match.with;
-  P = showHint(5894).P;
+  P = showHint(5963).P;
   const _withResult = _with(obj, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-critical", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);
   });
   const _with2 = _withResult.with;
-  const obj2 = { type: showHint(16274).NameValidationState.AVAILABLE, message: P2.select() };
-  P2 = showHint(5894).P;
+  const obj2 = { type: showHint(16626).NameValidationState.AVAILABLE, message: P2.select() };
+  P2 = showHint(5963).P;
   const _with2Result = _with2(obj2, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-positive", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);

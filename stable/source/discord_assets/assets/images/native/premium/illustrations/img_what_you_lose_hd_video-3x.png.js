@@ -1,0 +1,11 @@
+// Module ID: 10017
+// Function ID: 10018
+// Dependencies: [2]
+
+// Module 10017
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_hd_video-3x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/2b0e486cf2cd142566fec13fc3a04934b8a51437b334908c7ff8c0b6e442cb11.png";
+export const metadata = { fileBytes: 149943 };

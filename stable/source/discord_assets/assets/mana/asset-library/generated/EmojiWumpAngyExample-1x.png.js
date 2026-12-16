@@ -1,8 +1,8 @@
-// Module ID: 13039
-// Function ID: 13040
+// Module ID: 12885
+// Function ID: 12886
 // Dependencies: [2]
 
-// Module 13039
+// Module 12885
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EmojiWumpAngyExample-1x.png.js");

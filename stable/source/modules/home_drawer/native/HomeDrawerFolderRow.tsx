@@ -1,23 +1,23 @@
-// Module ID: 18166
-// Function ID: 18167
+// Module ID: 18537
+// Function ID: 18538
 // Name: HomeDrawerFolderRow
-// Dependencies: [19, 17, 7034, 4972, 6222, 6225, 5749, 1071, 21, 5101, 504, 11565, 5692, 1112, 18167, 5283, 5280, 2]
+// Dependencies: [19, 17, 9018, 5059, 6045, 6048, 5394, 1071, 21, 5188, 504, 10818, 5710, 1113, 18538, 15876, 5367, 2]
 // Exports: default
 
-// Module 18166 (HomeDrawerFolderRow)
+// Module 18537 (HomeDrawerFolderRow)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 11565 */;
+import intl5 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10818 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import SortedGuildStore from "SortedGuildStore" /* 6222 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
-import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9018 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import SortedGuildStore from "SortedGuildStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6048 */;
+import VoiceStateStore from "VoiceStateStore" /* 5394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -258,7 +258,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(5283).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(15876).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "folder-expanded-children" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

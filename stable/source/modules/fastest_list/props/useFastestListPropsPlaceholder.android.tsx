@@ -1,13 +1,13 @@
-// Module ID: 7475
-// Function ID: 7476
+// Module ID: 7377
+// Function ID: 7378
 // Name: useFastestListPropsPlaceholder
-// Dependencies: [19, 17, 7476, 5098, 2]
+// Dependencies: [19, 17, 7378, 5185, 2]
 // Exports: default
 
-// Module 7475 (useFastestListPropsPlaceholder)
+// Module 7377 (useFastestListPropsPlaceholder)
 import react_native from "react-native" /* 17 */;
-import ColorUtils from "ColorUtils" /* 5098 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7476 */;
+import ColorUtils from "ColorUtils" /* 5185 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7378 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ function createNativePlaceholderConfig(listFooter) {
   if (type == null) {
     NONE = FastestListPropsPlaceholder.FastestListPropsPlaceholderType.NONE;
   }
-  size = { borderRadius: "t", borderTopLeftRadius: "disabled", borderTopRightRadius: "flex", borderBottomLeftRadius: "next", borderBottomRightRadius: "Date", divider: "AnalyticEvents", dividerColor: "AnalyticEvents", dividerPaddingLeft: "no", dividerPaddingRight: "Date", placeholderShape: "AnalyticEvents", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "now", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "onPress", placeholderFeedColor: "Date", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "opacity", placeholderFeedLabelSecondarySize: "Date", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "color", placeholderType: NONE, width: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000012114049574281804, height: -763892941201731400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, verticalAlignment: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001213034650196079, horizontalAlignment: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000012141211120412483 };
+  size = { borderRadius: "t", borderTopLeftRadius: "disabled", borderTopRightRadius: "flex", borderBottomLeftRadius: "JSON", borderBottomRightRadius: "Date", divider: "AnalyticEvents", dividerColor: "AnalyticEvents", dividerPaddingLeft: "LengthDelimited", dividerPaddingRight: "Date", placeholderShape: "AnalyticEvents", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "d", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "Map", placeholderFeedColor: "Date", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "Math", placeholderFeedLabelSecondarySize: "Date", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "color", placeholderType: NONE, width: true, height: true, verticalAlignment: true, horizontalAlignment: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004394653284112 };
   if (null == listFooter) {
     return size;
   } else {

@@ -1,15 +1,15 @@
-// Module ID: 18982
-// Function ID: 18983
+// Module ID: 19354
+// Function ID: 19355
 // Name: ConjureDebugAnalytics
-// Dependencies: [19, 21, 18980, 1112, 4284, 18977, 18978, 2]
+// Dependencies: [19, 21, 19352, 1113, 4340, 19349, 19350, 2]
 // Exports: ConjureDebugAgentAnalyticsRows, ConjureDebugWorkerAnalyticsSection
 
-// Module 18982 (ConjureDebugAnalytics)
-import intl7 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 18977 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 18978 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 18980 */;
+// Module 19354 (ConjureDebugAnalytics)
+import intl7 from "intl" /* 1113 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19349 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19350 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19352 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
   let obj8;
   analytics = analytics.analytics;
   if ("ok" !== analytics.status) {
-    const obj2 = { label: intl4.string(_modDef4284.SXP7pD), value: intl5.string(_modDef4284.E5hKVi), hint: obj5.analyticsUnavailableReason(analytics) };
+    const obj2 = { label: intl4.string(_modDef4340.SXP7pD), value: intl5.string(_modDef4340.E5hKVi), hint: obj5.analyticsUnavailableReason(analytics) };
     const DebugStatRow3 = ConjureDebugPrimitives.DebugStatRow;
     intl4 = intl7.intl;
     intl5 = intl7.intl;
@@ -44,7 +44,7 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
       found = objects.find((role) => "agent" === role.role);
     }
     if (null == found) {
-      const obj3 = { label: intl2.string(_modDef4284.SXP7pD), value: "\u2014", hint: intl3.string(_modDef4284.AGvoMJ) };
+      const obj3 = { label: intl2.string(_modDef4340.SXP7pD), value: "\u2014", hint: intl3.string(_modDef4340.AGvoMJ) };
       const DebugStatRow2 = ConjureDebugPrimitives.DebugStatRow;
       intl2 = intl7.intl;
       intl3 = intl7.intl;
@@ -52,7 +52,7 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
     } else {
       const obj6 = ConjureDebugLabels;
       const analyticsMemoryValueResult = obj6.analyticsMemoryValue(found);
-      const obj4 = { label: intl6.string(_modDef4284["H/X+FI"]), value: obj8.formatMs(found.cpu_ms) };
+      const obj4 = { label: intl6.string(_modDef4340["H/X+FI"]), value: obj8.formatMs(found.cpu_ms) };
       const DebugStatRow4 = ConjureDebugPrimitives.DebugStatRow;
       intl6 = intl7.intl;
       obj8 = ConjureDebugFormat;
@@ -63,9 +63,9 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
       const tmp17 = _false;
       const tmp18 = importDefault;
       if (null != analyticsMemoryValueResult) {
-        const obj = { label: intl.string(tmp18(4284).lmFmMO), value: analyticsMemoryValueResult };
-        const DebugStatRow = tmp12(18980).DebugStatRow;
-        intl = tmp12(1112).intl;
+        const obj = { label: intl.string(tmp18(4340).lmFmMO), value: analyticsMemoryValueResult };
+        const DebugStatRow = tmp12(19352).DebugStatRow;
+        intl = tmp12(1113).intl;
         tmp17Result = tmp17(DebugStatRow, obj);
       }
       const obj7 = { children: items };
@@ -82,7 +82,7 @@ export function ConjureDebugWorkerAnalyticsSection(analytics) {
   let tmpResult;
   analytics = analytics.analytics;
   let intl = intl7.intl;
-  const stringResult = intl.string(_modDef4284.LoZwWn);
+  const stringResult = intl.string(_modDef4340.LoZwWn);
   if ("ok" !== analytics.status) {
     let obj2 = { title: stringResult, children: _false(DebugNote2, obj3) };
     const DebugSection2 = ConjureDebugPrimitives.DebugSection;
@@ -105,7 +105,7 @@ export function ConjureDebugWorkerAnalyticsSection(analytics) {
     let obj = { title: stringResult, children: mapped1 };
     const DebugSection = ConjureDebugPrimitives.DebugSection;
     if (0 === found.length) {
-      let obj4 = { children: intl2.string(_modDef4284.AGvoMJ) };
+      let obj4 = { children: intl2.string(_modDef4340.AGvoMJ) };
       const DebugNote = ConjureDebugPrimitives.DebugNote;
       intl2 = intl7.intl;
       mapped1 = tmp5(DebugNote, obj4);
@@ -122,7 +122,7 @@ export function ConjureDebugWorkerAnalyticsSection(analytics) {
         const intl = intl7.intl;
         formatToPlainString = intl.formatToPlainString;
         obj2 = { cpu: obj3.formatMs(object.cpu_ms) };
-        prop = _modDef4284["w/2voO"];
+        prop = _modDef4340["w/2voO"];
         obj3 = ConjureDebugFormat;
         const obj4 = ConjureDebugLabels;
         analyticsMemoryValueResult = obj4.analyticsMemoryValue(object);

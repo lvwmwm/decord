@@ -1,14 +1,14 @@
-// Module ID: 8164
-// Function ID: 8165
+// Module ID: 8203
+// Function ID: 8204
 // Name: useLegacyTextMigrationHighlight
-// Dependencies: [5695, 5101, 575, 504, 2]
+// Dependencies: [5713, 5188, 575, 504, 2]
 // Exports: useLegacyTextMigrationHighlight
 
-// Module 8164 (useLegacyTextMigrationHighlight)
+// Module 8203 (useLegacyTextMigrationHighlight)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import DevSettingsStore from "DevSettingsStore" /* 5695 */;
-import createStyles from "createStyles" /* 5101 */;
+import DevSettingsStore from "DevSettingsStore" /* 5713 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let obj = { highlight: { borderWidth: 1, borderColor: nativeDefault.colors.STATUS_DANGER } };

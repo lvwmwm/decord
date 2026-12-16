@@ -1,9 +1,9 @@
-// Module ID: 15471
-// Function ID: 15472
+// Module ID: 15359
+// Function ID: 15360
 // Name: BackdropConstants
 // Dependencies: [2]
 
-// Module 15471 (BackdropConstants)
+// Module 15359 (BackdropConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Backdrop/native/BackdropConstants.tsx");

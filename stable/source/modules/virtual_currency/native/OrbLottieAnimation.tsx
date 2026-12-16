@@ -1,12 +1,12 @@
-// Module ID: 9505
-// Function ID: 9506
+// Module ID: 10378
+// Function ID: 10379
 // Name: OrbLottieAnimation
-// Dependencies: [19, 21, 5310, 5108, 9506, 9509, 2]
+// Dependencies: [19, 21, 5998, 5195, 10379, 10382, 2]
 
-// Module 9505 (OrbLottieAnimation)
+// Module 10378 (OrbLottieAnimation)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5108 */;
-import useTheme from "useTheme" /* 5310 */;
+import shared from "shared" /* 5195 */;
+import useTheme from "useTheme" /* 5998 */;
 import "react";
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
@@ -45,9 +45,9 @@ class OrbLottieAnimation {
       }
     }));
     if (isThemeLightResult) {
-      SpendEarnOrbsLottie = tmp(9506).SpendEarnOrbsLightThemeLottie;
+      SpendEarnOrbsLottie = tmp(10379).SpendEarnOrbsLightThemeLottie;
     } else {
-      SpendEarnOrbsLottie = tmp(9509).SpendEarnOrbsLottie;
+      SpendEarnOrbsLottie = tmp(10382).SpendEarnOrbsLottie;
     }
     size = { ref: tmp5, size: "custom", width: 60, height: 60, opacity: 0.8, animation: str, useLottieDefaultColors: true };
     str = "spend";

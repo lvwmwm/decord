@@ -1,11 +1,11 @@
-// Module ID: 13417
-// Function ID: 13418
+// Module ID: 13275
+// Function ID: 13276
 // Name: DiceRollUtils
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: getBarText
 
-// Module 13417 (DiceRollUtils)
-import intl3 from "intl" /* 1112 */;
+// Module 13275 (DiceRollUtils)
+import intl3 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dice_roll/DiceRollUtils.tsx");

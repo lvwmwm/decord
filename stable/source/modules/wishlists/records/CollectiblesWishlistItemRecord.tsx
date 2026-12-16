@@ -1,19 +1,19 @@
-// Module ID: 11179
-// Function ID: 11180
+// Module ID: 8726
+// Function ID: 8727
 // Name: CollectiblesWishlistItemRecord
-// Dependencies: [6374, 6373, 2112, 6375, 6376, 2168, 11178, 1071, 2114, 2]
+// Dependencies: [8289, 8288, 2115, 8290, 8291, 2172, 8725, 1071, 2117, 2]
 // Exports: isCollectiblesWishlistItemRecord
 
-// Module 11179 (CollectiblesWishlistItemRecord)
+// Module 8726 (CollectiblesWishlistItemRecord)
 import Constants from "Constants" /* 1071 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 6373 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 6374 */;
-import NameplateRecord from "NameplateRecord" /* 2112 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 6375 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 6376 */;
-import SKURecord from "SKURecord" /* 2168 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 11178 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8288 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8289 */;
+import NameplateRecord from "NameplateRecord" /* 2115 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8290 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8291 */;
+import SKURecord from "SKURecord" /* 2172 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8725 */;
 import size from "module_2" /* 2 */;
 
 function createCollectiblesItemFromServerResponse(collectibles_item) {

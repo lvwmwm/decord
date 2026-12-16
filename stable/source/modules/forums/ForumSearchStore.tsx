@@ -1,12 +1,12 @@
-// Module ID: 8178
-// Function ID: 8179
+// Module ID: 8217
+// Function ID: 8218
 // Name: ForumSearchStore
-// Dependencies: [4950, 504, 572, 2]
+// Dependencies: [5037, 504, 572, 2]
 
-// Module 8178 (ForumSearchStore)
+// Module 8217 (ForumSearchStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, results;

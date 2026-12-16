@@ -1,19 +1,19 @@
-// Module ID: 14373
-// Function ID: 14374
+// Module ID: 14551
+// Function ID: 14552
 // Name: GuildProfileGamesActionSheet
-// Dependencies: [19, 17, 21, 8803, 8812, 6202, 14368, 5101, 14372, 8782, 1112, 5315, 8781, 2121, 5329, 5333, 6198, 2]
+// Dependencies: [19, 17, 21, 9330, 9339, 6802, 14546, 5188, 14550, 8652, 1113, 5619, 9309, 2124, 7598, 6941, 6893, 2]
 // Exports: default
 
-// Module 14373 (GuildProfileGamesActionSheet)
+// Module 14551 (GuildProfileGamesActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import TableRow2 from "TableRow" /* 6202 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 8803 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import TableRow2 from "TableRow" /* 6802 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9330 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9339 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 function GuildProfileGameRow(game) {
@@ -43,25 +43,25 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  let obj = id(14372);
+  let obj = id(14550);
   const allGuildProfileGames = obj.useAllGuildProfileGames(profile);
-  const obj2 = id(8782);
+  const obj2 = id(8652);
   const bottomSheetRef = obj2.useBottomSheetRef().bottomSheetRef;
   const name = profile.name;
-  const intl = id(1112).intl;
+  const intl = id(1113).intl;
   const items = [id];
-  const str = intl.format(id(1112).t.vuAVo7, { serverName: name });
+  const str = intl.format(id(1113).t.vuAVo7, { serverName: name });
   const str1 = str.toString();
   const callback = react.useCallback(() => {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj = { guildId: id };
-    const tmp2 = asyncRequire(8781, dependencyMap.paths);
+    const tmp2 = asyncRequire(9309, dependencyMap.paths);
     openLazy(tmp2, "GuildProfileActionSheet:" + id, obj);
   }, items);
-  const BottomSheet = id(5329).BottomSheet;
-  const BottomSheetScrollView = id(5333).BottomSheetScrollView;
+  const BottomSheet = id(7598).BottomSheet;
+  const BottomSheetScrollView = id(6941).BottomSheetScrollView;
   ({ title: str1, hasIcons: true, children: allGuildProfileGames.map((game) => <GuildProfileGameRow key={arg0.id} game={arg0} activityLevel={gameActivity[arg0.id]} />) });
-  const TableRowGroup = id(6198).TableRowGroup;
+  const TableRowGroup = id(6893).TableRowGroup;
   return <BottomSheet ref={bottomSheetRef} scrollable onDismiss={callback} startHeight={300}>{null}</BottomSheet>;
 };

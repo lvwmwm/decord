@@ -1,20 +1,20 @@
-// Module ID: 9866
-// Function ID: 9867
+// Module ID: 13529
+// Function ID: 13530
 // Name: UserProfileStackedActionSheet
-// Dependencies: [19, 17, 21, 5101, 575, 1630, 7540, 8146, 1380, 5333, 5329, 6210, 1112, 7253, 5692, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 1633, 7572, 8185, 1381, 6941, 7598, 6811, 1113, 6834, 5710, 2]
 // Exports: UserProfileStackedActionSheetList, UserProfileStackedActionSheetSectionList, default
 
-// Module 9866 (UserProfileStackedActionSheet)
+// Module 13529 (UserProfileStackedActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5329 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7253 */;
-import _mod8146 from "module_8146" /* 8146 */;
+import intl2 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6834 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7598 */;
+import _mod8185 from "module_8185" /* 8185 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -62,8 +62,8 @@ export default function UserProfileStackedActionSheet(onBack) {
   let tmp4Result = tmp4Result2;
   if (tmp4Result) {
     const obj3 = { accessibilityRole: "button", accessibilityLabel: intl.string(intl2.t["13/7kX"]), onPress: onBack, children: React3(ArrowLargeLeftIcon.ArrowLargeLeftIcon, { size: "md" }) };
-    const PressableOpacity = tmp5(6210).PressableOpacity;
-    intl = tmp5(1112).intl;
+    const PressableOpacity = tmp5(6811).PressableOpacity;
+    intl = tmp5(1113).intl;
     tmp4Result = tmp4(PressableOpacity, obj3);
   }
   items1 = [tmp4Result, React3(Text_Text.Text, { variant: "heading-md/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: title }), ];
@@ -83,13 +83,13 @@ export function UserProfileStackedActionSheetList(data) {
   const merged = Object.assign(data, Object.assign({ data: 0, contentContainerStyle: 0, renderItem: 0 }));
   const tmp2 = closure_6();
   dependencyMap = tmp2;
-  const bottom = renderItem(1630)().bottom;
+  const bottom = renderItem(1633)().bottom;
   let obj = {
     data,
     style: tmp2.list,
     ItemSeparatorComponent() {
       const obj = { style: divider.divider };
-      return React3(_mod8146.FormDivider, obj);
+      return React3(_mod8185.FormDivider, obj);
     },
     contentContainerStyle: items,
     renderItem(index) {
@@ -98,11 +98,11 @@ export function UserProfileStackedActionSheetList(data) {
       return renderItem(obj);
     }
   };
-  const BottomSheetFlashList = data(7540).BottomSheetFlashList;
+  const BottomSheetFlashList = data(7572).BottomSheetFlashList;
   const merged1 = Object.assign(merged);
   items = [tmp2.contentContainer, , ];
   let num = 0;
-  const obj2 = data(1380);
+  const obj2 = data(1381);
   const tmp3 = renderItem;
   const tmp5 = closure_4;
   if (obj2.isAndroid()) {
@@ -126,10 +126,10 @@ export function UserProfileStackedActionSheetSectionList(renderItem) {
     },
     ItemSeparatorComponent() {
       const obj = { style: divider.divider };
-      return React3(_mod8146.FormDivider, obj);
+      return React3(_mod8185.FormDivider, obj);
     }
   };
-  const BottomSheetSectionList = renderItem(5333).BottomSheetSectionList;
+  const BottomSheetSectionList = renderItem(6941).BottomSheetSectionList;
   const merged1 = Object.assign(merged);
   return closure_4(BottomSheetSectionList, obj);
 }

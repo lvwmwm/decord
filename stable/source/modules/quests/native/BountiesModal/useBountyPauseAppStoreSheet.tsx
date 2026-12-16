@@ -1,18 +1,18 @@
-// Module ID: 16604
-// Function ID: 16605
+// Module ID: 16968
+// Function ID: 16969
 // Name: useBountyPauseAppStoreSheet
-// Dependencies: [19, 6929, 1071, 9958, 9988, 16602, 1107, 6934, 8451, 9990, 8441, 6936, 10044, 16599, 2]
+// Dependencies: [19, 6054, 1071, 9773, 9803, 16966, 1108, 6059, 9679, 9805, 9668, 6061, 9828, 16963, 2]
 // Exports: useBountyPauseAppStoreSheet
 
-// Module 16604 (useBountyPauseAppStoreSheet)
+// Module 16968 (useBountyPauseAppStoreSheet)
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import QuestConstants from "QuestConstants" /* 6929 */;
-import AdCreativeType from "AdCreativeType" /* 6936 */;
-import AnalyticsActions from "AnalyticsActions" /* 8441 */;
-import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 10044 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16599 */;
-import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 16602 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import QuestConstants from "QuestConstants" /* 6054 */;
+import AdCreativeType from "AdCreativeType" /* 6061 */;
+import AnalyticsActions from "AnalyticsActions" /* 9668 */;
+import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9828 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16963 */;
+import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 16966 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -137,7 +137,7 @@ export function useBountyPauseAppStoreSheet(bounty) {
         const tmp3 = require;
         if (arg0 === AdsVideoTypes.PlaybackTriggerSource.USER_INTERACTION) {
           if (null != c5) {
-            if (tmp5 === tmp3(9958).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
+            if (tmp5 === tmp3(9773).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
               if (!ref.current) {
                 tmp9.current = true;
                 const promise = callback1();

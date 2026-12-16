@@ -1,17 +1,17 @@
-// Module ID: 19446
-// Function ID: 19447
+// Module ID: 19827
+// Function ID: 19828
 // Name: useLaunchPadState
-// Dependencies: [19, 12026, 19420, 1655, 13064, 11876, 11854, 1708, 2]
+// Dependencies: [19, 11774, 19801, 1658, 12910, 11614, 11591, 1711, 2]
 // Exports: default
 
-// Module 19446 (useLaunchPadState)
-import _mod1708 from "module_1708" /* 1708 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11854 */;
-import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 11876 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13064 */;
+// Module 19827 (useLaunchPadState)
+import _mod1711 from "module_1711" /* 1711 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11591 */;
+import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 11614 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 12910 */;
 import react from "react" /* 19 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12026 */;
-import LaunchPadPullTabCache_mod from "LaunchPadPullTabCache" /* 19420 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11774 */;
+import LaunchPadPullTabCache_mod from "LaunchPadPullTabCache" /* 19801 */;
 import size from "module_2" /* 2 */;
 
 let LaunchPadPullTabCache;
@@ -102,7 +102,7 @@ export default function useLaunchPadState() {
       items4[4] = useSafeAreaInsetsSharedValue.getSafeAreaInsetsWorklet;
       items4[5] = hasOwnProperty;
       items4[6] = updateSharedValueIfChangedDefault;
-      items4[7] = _mod1708.scheduleOnRN;
+      items4[7] = _mod1711.scheduleOnRN;
       items4[8] = LaunchPadPullTabCache.persistLaunchPadPullTabPosition;
       let c2;
       let c3;

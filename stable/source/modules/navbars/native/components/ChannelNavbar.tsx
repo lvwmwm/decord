@@ -1,38 +1,38 @@
-// Module ID: 13880
-// Function ID: 13881
+// Module ID: 13749
+// Function ID: 13750
 // Name: ChannelNavbar
-// Dependencies: [19, 17, 5907, 4954, 4950, 4972, 6072, 5043, 1388, 1071, 4957, 4947, 21, 5101, 6880, 575, 504, 1112, 7154, 5717, 11423, 13881, 13882, 1187, 13883, 13884, 5788, 13885, 9644, 6210, 5692, 5157, 9582, 12606, 5133, 4934, 11135, 13886, 2]
+// Dependencies: [19, 17, 5764, 5041, 5037, 5059, 5571, 5130, 1389, 1071, 5044, 5034, 21, 5188, 5794, 575, 504, 1113, 6700, 5806, 10557, 13750, 13751, 1188, 13752, 13753, 5906, 13754, 11028, 6811, 5710, 5244, 8829, 12454, 5220, 5021, 11384, 13755, 2]
 // Exports: ChannelButtons, ChannelTitleWithoutRoute
 
-// Module 13880 (ChannelNavbar)
+// Module 13749 (ChannelNavbar)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl10 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import dismissible_content from "dismissible_content" /* 4934 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5133 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import useChannelName from "useChannelName" /* 5717 */;
-import Pressables from "Pressables" /* 6210 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
-import isStreamingDefault from "isStreaming" /* 9582 */;
-import ActivityStatusDefault from "ActivityStatus" /* 11423 */;
+import intl10 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import dismissible_content from "dismissible_content" /* 5021 */;
+import ChannelRecord from "ChannelRecord" /* 5041 */;
+import ChannelConstants from "ChannelConstants" /* 5044 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5220 */;
+import UserUtilsDefault from "UserUtils" /* 5244 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import useChannelName from "useChannelName" /* 5806 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6700 */;
+import Pressables from "Pressables" /* 6811 */;
+import isStreamingDefault from "isStreaming" /* 8829 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10557 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PresenceStore from "PresenceStore" /* 6072 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PresenceStore from "PresenceStore" /* 5571 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import TextStyles from "TextStyles" /* 6880 */;
+import createStyles_mod from "createStyles" /* 5188 */;
+import TextStyles from "TextStyles" /* 5794 */;
 import size_mod from "module_2" /* 2 */;
 
 let onPress;
@@ -120,9 +120,9 @@ function DMChannelName(userId) {
     }
     return str;
   }, items1);
-  const obj2 = { numberOfLines: 1, style, accessibilityLabel: intl.formatToPlainString(userId(1112).t.fYqXVY, { channelName: stateFromStores }), maxFontSizeMultiplier: 1, accessibilityRole: "header", children: stateFromStores };
-  const LegacyText = userId(1187).LegacyText;
-  intl = userId(1112).intl;
+  const obj2 = { numberOfLines: 1, style, accessibilityLabel: intl.formatToPlainString(userId(1113).t.fYqXVY, { channelName: stateFromStores }), maxFontSizeMultiplier: 1, accessibilityRole: "header", children: stateFromStores };
+  const LegacyText = userId(1188).LegacyText;
+  intl = userId(1113).intl;
   return closure_16(LegacyText, obj2);
 }
 function ConnectedStatus(userId) {
@@ -141,8 +141,8 @@ function ConnectedStatus(userId) {
     return obj;
   });
   ({ status, isMobileOnline, isVROnline, streaming } = stateFromStoresObject);
-  const obj2 = { isMobileOnline, isVROnline, status, streaming, size: userId(1187).StatusSizes.SMALL, style };
-  const Status = userId(1187).Status;
+  const obj2 = { isMobileOnline, isVROnline, status, streaming, size: userId(1188).StatusSizes.SMALL, style };
+  const Status = userId(1188).Status;
   return closure_16(Status, obj2);
 }
 const View = react_native.View;

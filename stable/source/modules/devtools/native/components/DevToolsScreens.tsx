@@ -1,58 +1,58 @@
-// Module ID: 17278
-// Function ID: 17279
+// Module ID: 17638
+// Function ID: 17639
 // Name: DevToolsScreens
-// Dependencies: [19, 21, 7060, 17279, 14144, 17280, 17281, 12457, 9102, 17283, 17284, 12476, 17285, 12494, 17311, 16946, 17312, 17313, 17317, 14323, 17320, 5803, 17355, 12181, 17358, 8857, 17363, 11555, 17364, 12664, 17391, 17415, 9683, 17421, 17036, 17423, 12337, 17425, 13170, 17426, 17427, 17429, 17291, 17430, 5797, 17437, 10435, 17438, 17439, 17440, 2]
+// Dependencies: [19, 21, 6599, 17639, 13821, 17640, 17641, 12290, 14603, 17643, 17644, 12314, 17645, 12332, 17671, 17306, 17672, 17673, 17677, 9555, 17680, 5921, 17715, 12078, 17718, 9377, 17723, 10801, 17724, 12506, 17751, 17775, 9990, 17781, 17396, 17783, 12028, 17785, 13028, 17786, 17787, 17789, 17651, 17790, 5915, 17797, 12202, 17798, 17799, 17800, 2]
 
-// Module 17278 (DevToolsScreens)
+// Module 17638 (DevToolsScreens)
 import Fragment from "Fragment" /* 21 */;
-import LinkIcon from "LinkIcon" /* 5797 */;
-import DownloadIcon from "DownloadIcon" /* 5803 */;
-import ClipboardListIcon from "ClipboardListIcon" /* 7060 */;
-import TrophyIcon from "TrophyIcon" /* 8857 */;
-import PaperIcon from "PaperIcon" /* 9102 */;
-import PencilIcon from "PencilIcon" /* 9683 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 10435 */;
-import MagicWandIcon from "MagicWandIcon" /* 11555 */;
-import TimerIcon from "TimerIcon" /* 12181 */;
-import RobotIcon from "RobotIcon" /* 12337 */;
-import DevToolsExperimentsScreen from "DevToolsExperimentsScreen" /* 12457 */;
-import UserIcon from "UserIcon" /* 12476 */;
-import FileUpIcon from "FileUpIcon" /* 12494 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 12664 */;
-import ShopIcon from "ShopIcon" /* 13170 */;
-import RefreshIcon from "RefreshIcon" /* 14144 */;
-import LanguageIcon from "LanguageIcon" /* 14323 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 16946 */;
-import EyeDropperIcon from "EyeDropperIcon" /* 17036 */;
-import DevToolsAnalyticsScreen from "DevToolsAnalyticsScreen" /* 17279 */;
-import openBuildOverridesSettings from "openBuildOverridesSettings" /* 17280 */;
-import BeakerIcon from "BeakerIcon" /* 17281 */;
-import DevToolsLoggingFlagsScreen from "DevToolsLoggingFlagsScreen" /* 17283 */;
-import DevToolsLocalMessageCache from "DevToolsLocalMessageCache" /* 17284 */;
-import DevToolsGeneratedTestUsersScreen from "DevToolsGeneratedTestUsersScreen" /* 17285 */;
-import CompassIcon from "CompassIcon" /* 17291 */;
-import DevToolsDataStorageScreen from "DevToolsDataStorageScreen" /* 17311 */;
-import UserSettingsDesignSystemsScreen from "UserSettingsDesignSystemsScreen" /* 17312 */;
-import DevToolsDismissableContentsScreen from "DevToolsDismissableContentsScreen" /* 17313 */;
-import GameCommunityUpsellDevTools from "GameCommunityUpsellDevTools" /* 17317 */;
-import IntlTestingSettingsPage from "IntlTestingSettingsPage" /* 17320 */;
-import DevToolsOTATestScreen from "DevToolsOTATestScreen" /* 17355 */;
-import DevToolsProfilingScreen from "DevToolsProfilingScreen" /* 17358 */;
-import DevToolsBountyQaScreen from "DevToolsBountyQaScreen" /* 17363 */;
-import DevToolsQuickActionsScreen from "DevToolsQuickActionsScreen" /* 17364 */;
-import DevToolsRevenuePlaygroundScreen from "DevToolsRevenuePlaygroundScreen" /* 17391 */;
-import DevToolsCampaignsScreen from "DevToolsCampaignsScreen" /* 17415 */;
-import UserSettingsSurveyChangelogOverride from "UserSettingsSurveyChangelogOverride" /* 17421 */;
-import DevToolsTogglesScreen from "DevToolsTogglesScreen" /* 17423 */;
-import DevToolsComponentsTestingScreen from "DevToolsComponentsTestingScreen" /* 17425 */;
-import DevToolsShopScreen from "DevToolsShopScreen" /* 17426 */;
-import CollectiblesTool from "CollectiblesTool" /* 17427 */;
-import SlayerStorefrontDevTools from "SlayerStorefrontDevTools" /* 17429 */;
-import DevToolsActionSheetsScreen from "DevToolsActionSheetsScreen" /* 17430 */;
-import DevToolsAccountLinkingScreen from "DevToolsAccountLinkingScreen" /* 17437 */;
-import DevToolsPerformanceTestingScreen from "DevToolsPerformanceTestingScreen" /* 17438 */;
-import DevToolsInAppNotificationTestingScreen from "DevToolsInAppNotificationTestingScreen" /* 17439 */;
-import DevToolsDisplayNameEffectsBenchmarkScreen from "DevToolsDisplayNameEffectsBenchmarkScreen" /* 17440 */;
+import LinkIcon from "LinkIcon" /* 5915 */;
+import DownloadIcon from "DownloadIcon" /* 5921 */;
+import ClipboardListIcon from "ClipboardListIcon" /* 6599 */;
+import TrophyIcon from "TrophyIcon" /* 9377 */;
+import LanguageIcon from "LanguageIcon" /* 9555 */;
+import PencilIcon from "PencilIcon" /* 9990 */;
+import MagicWandIcon from "MagicWandIcon" /* 10801 */;
+import RobotIcon from "RobotIcon" /* 12028 */;
+import TimerIcon from "TimerIcon" /* 12078 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12202 */;
+import DevToolsExperimentsScreen from "DevToolsExperimentsScreen" /* 12290 */;
+import UserIcon from "UserIcon" /* 12314 */;
+import FileUpIcon from "FileUpIcon" /* 12332 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 12506 */;
+import ShopIcon from "ShopIcon" /* 13028 */;
+import RefreshIcon from "RefreshIcon" /* 13821 */;
+import PaperIcon from "PaperIcon" /* 14603 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17306 */;
+import EyeDropperIcon from "EyeDropperIcon" /* 17396 */;
+import DevToolsAnalyticsScreen from "DevToolsAnalyticsScreen" /* 17639 */;
+import openBuildOverridesSettings from "openBuildOverridesSettings" /* 17640 */;
+import BeakerIcon from "BeakerIcon" /* 17641 */;
+import DevToolsLoggingFlagsScreen from "DevToolsLoggingFlagsScreen" /* 17643 */;
+import DevToolsLocalMessageCache from "DevToolsLocalMessageCache" /* 17644 */;
+import DevToolsGeneratedTestUsersScreen from "DevToolsGeneratedTestUsersScreen" /* 17645 */;
+import CompassIcon from "CompassIcon" /* 17651 */;
+import DevToolsDataStorageScreen from "DevToolsDataStorageScreen" /* 17671 */;
+import UserSettingsDesignSystemsScreen from "UserSettingsDesignSystemsScreen" /* 17672 */;
+import DevToolsDismissableContentsScreen from "DevToolsDismissableContentsScreen" /* 17673 */;
+import GameCommunityUpsellDevTools from "GameCommunityUpsellDevTools" /* 17677 */;
+import IntlTestingSettingsPage from "IntlTestingSettingsPage" /* 17680 */;
+import DevToolsOTATestScreen from "DevToolsOTATestScreen" /* 17715 */;
+import DevToolsProfilingScreen from "DevToolsProfilingScreen" /* 17718 */;
+import DevToolsBountyQaScreen from "DevToolsBountyQaScreen" /* 17723 */;
+import DevToolsQuickActionsScreen from "DevToolsQuickActionsScreen" /* 17724 */;
+import DevToolsRevenuePlaygroundScreen from "DevToolsRevenuePlaygroundScreen" /* 17751 */;
+import DevToolsCampaignsScreen from "DevToolsCampaignsScreen" /* 17775 */;
+import UserSettingsSurveyChangelogOverride from "UserSettingsSurveyChangelogOverride" /* 17781 */;
+import DevToolsTogglesScreen from "DevToolsTogglesScreen" /* 17783 */;
+import DevToolsComponentsTestingScreen from "DevToolsComponentsTestingScreen" /* 17785 */;
+import DevToolsShopScreen from "DevToolsShopScreen" /* 17786 */;
+import CollectiblesTool from "CollectiblesTool" /* 17787 */;
+import SlayerStorefrontDevTools from "SlayerStorefrontDevTools" /* 17789 */;
+import DevToolsActionSheetsScreen from "DevToolsActionSheetsScreen" /* 17790 */;
+import DevToolsAccountLinkingScreen from "DevToolsAccountLinkingScreen" /* 17797 */;
+import DevToolsPerformanceTestingScreen from "DevToolsPerformanceTestingScreen" /* 17798 */;
+import DevToolsInAppNotificationTestingScreen from "DevToolsInAppNotificationTestingScreen" /* 17799 */;
+import DevToolsDisplayNameEffectsBenchmarkScreen from "DevToolsDisplayNameEffectsBenchmarkScreen" /* 17800 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

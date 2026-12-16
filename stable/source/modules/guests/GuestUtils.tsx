@@ -1,11 +1,11 @@
-// Module ID: 14567
-// Function ID: 14568
+// Module ID: 14814
+// Function ID: 14815
 // Name: GuestUtils
-// Dependencies: [5019, 1406, 7891, 2]
+// Dependencies: [5106, 1407, 7940, 2]
 
-// Module 14567 (GuestUtils)
-import FlagUtils from "FlagUtils" /* 1406 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
+// Module 14814 (GuestUtils)
+import FlagUtils from "FlagUtils" /* 1407 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5106 */;
 import size from "module_2" /* 2 */;
 
 const GuildMemberFlags = GuildMemberConstants.GuildMemberFlags;
@@ -35,7 +35,7 @@ const obj = {
         if (num2 == null) {
           num2 = 0;
         }
-        hasFlag2Result = hasFlag2(num2, tmp2(7891).GuildInviteFlags.IS_GUEST_INVITE);
+        hasFlag2Result = hasFlag2(num2, tmp2(7940).GuildInviteFlags.IS_GUEST_INVITE);
       }
       tmp = hasFlag2Result;
     }

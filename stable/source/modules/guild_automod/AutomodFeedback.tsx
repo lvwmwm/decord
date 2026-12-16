@@ -1,11 +1,11 @@
-// Module ID: 8300
-// Function ID: 8301
+// Module ID: 8366
+// Function ID: 8367
 // Name: AutomodFeedback
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: generateFeedbackOptions, getMostImportantRaidResolutionType
 
-// Module 8300 (AutomodFeedback)
-import intl3 from "intl" /* 1112 */;
+// Module 8366 (AutomodFeedback)
+import intl3 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const Feedback = { BUG: "BUG", ALLOWED: "ALLOWED", MENTION_RAID_REMOVE_RESTRICTION: "MENTION_RAID_REMOVE_RESTRICTION" };

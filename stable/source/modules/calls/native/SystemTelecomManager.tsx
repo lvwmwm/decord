@@ -1,43 +1,43 @@
-// Module ID: 15909
-// Function ID: 15910
+// Module ID: 16250
+// Function ID: 16251
 // Name: SystemTelecomManager
-// Dependencies: [5, 32, 17, 5907, 4954, 502, 4950, 2133, 5909, 5043, 5004, 1388, 5749, 5912, 1071, 5913, 3, 15910, 572, 15911, 1257, 6071, 6438, 6855, 11, 7907, 6054, 10416, 1270, 15912, 5717, 7905, 1380, 2123, 2]
+// Dependencies: [5, 32, 17, 5764, 5041, 502, 5037, 2136, 5398, 5130, 5091, 1389, 5394, 5399, 1071, 5400, 3, 16251, 572, 16252, 1258, 5569, 7639, 6022, 11, 7957, 5550, 10984, 1271, 16253, 5806, 7955, 1381, 2126, 2]
 
-// Module 15909 (SystemTelecomManager)
+// Module 16250 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import useChannelName from "useChannelName" /* 5717 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7907 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10416 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 15911 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 15912 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import ChannelRecord from "ChannelRecord" /* 5041 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5550 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
+import useChannelName from "useChannelName" /* 5806 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6022 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7639 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7957 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10984 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16252 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 16253 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5749 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5912 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import UserStore from "UserStore" /* 1389 */;
+import VoiceStateStore from "VoiceStateStore" /* 5394 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5399 */;
 import Constants_mod from "Constants" /* 1071 */;
-import Constants_mod2 from "Constants" /* 5913 */;
-import react_native2 from "react-native" /* 15910 */;
-import LifecycleManager from "LifecycleManager" /* 2123 */;
+import Constants_mod2 from "Constants" /* 5400 */;
+import react_native2 from "react-native" /* 16251 */;
+import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5;

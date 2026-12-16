@@ -1,22 +1,22 @@
-// Module ID: 16755
-// Function ID: 16756
+// Module ID: 17116
+// Function ID: 17117
 // Name: useYouBarMargins
-// Dependencies: [16756, 5280, 1630, 11872, 1360, 5665, 575, 2]
+// Dependencies: [17117, 5367, 1633, 11610, 1361, 5701, 575, 2]
 // Exports: useYouBarBottomMargin, useYouBarHorizontalMargin
 
-// Module 16755 (useYouBarMargins)
+// Module 17116 (useYouBarMargins)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import useChatLayoutDefault from "useChatLayout" /* 5280 */;
-import useToken from "useToken" /* 5665 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11872 */;
-import YouBarConstants from "YouBarConstants" /* 16756 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import useChatLayoutDefault from "useChatLayout" /* 5367 */;
+import useToken from "useToken" /* 5701 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11610 */;
+import YouBarConstants from "YouBarConstants" /* 17117 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let tmp2;
-const utils_PlatformUtils = tmp2(1360);
+const utils_PlatformUtils = tmp2(1361);
 ({ YOU_BAR_MARGIN_IOS: c3, YOU_BAR_MARGIN: closure_4 } = YouBarConstants);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/hooks/useYouBarMargins.tsx");
 

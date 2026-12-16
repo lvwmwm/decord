@@ -1,26 +1,26 @@
-// Module ID: 19009
-// Function ID: 19010
+// Module ID: 19381
+// Function ID: 19382
 // Name: SwipeForMemberListWrapper
-// Dependencies: [32, 19, 17, 9075, 9063, 1071, 21, 3, 5101, 575, 6071, 11875, 5280, 1655, 5662, 5310, 7452, 5286, 12050, 1107, 17798, 8678, 17809, 13895, 5278, 5277, 6168, 1503, 18456, 13474, 17802, 17807, 17804, 5361, 19010, 13021, 18449, 10651, 5679, 19011, 13864, 2]
+// Dependencies: [32, 19, 17, 9035, 9016, 1071, 21, 3, 5188, 575, 5569, 11613, 5367, 1658, 5719, 5998, 7353, 5775, 11799, 1108, 18152, 8848, 18163, 14483, 5365, 5364, 5704, 1506, 18839, 13336, 18156, 18161, 18158, 6969, 19382, 12868, 18832, 10547, 7606, 19383, 13733, 2]
 // Exports: default
 
-// Module 19009 (SwipeForMemberListWrapper)
+// Module 19381 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
-import RootNavigationRef from "RootNavigationRef" /* 5278 */;
-import useChatLayout from "useChatLayout" /* 5280 */;
-import ChatInputUtils from "ChatInputUtils" /* 5286 */;
-import react_native from "react-native" /* 9063 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 17809 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5364 */;
+import RootNavigationRef from "RootNavigationRef" /* 5365 */;
+import useChatLayout from "useChatLayout" /* 5367 */;
+import ChatInputUtils from "ChatInputUtils" /* 5775 */;
+import react_native from "react-native" /* 9016 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18163 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9075 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9035 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

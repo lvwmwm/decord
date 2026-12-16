@@ -1,16 +1,16 @@
-// Module ID: 10141
-// Function ID: 10142
+// Module ID: 12402
+// Function ID: 12403
 // Name: useCanToggleCommunicationDisableOnUser
-// Dependencies: [4968, 4972, 5033, 1388, 1071, 5038, 504, 2]
+// Dependencies: [5055, 5059, 5120, 1389, 1071, 5125, 504, 2]
 // Exports: default
 
-// Module 10141 (useCanToggleCommunicationDisableOnUser)
+// Module 12402 (useCanToggleCommunicationDisableOnUser)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 4968 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRecord from "GuildRecord" /* 5055 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5125 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

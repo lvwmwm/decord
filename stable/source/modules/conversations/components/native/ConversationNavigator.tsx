@@ -1,18 +1,19 @@
-// Module ID: 9104
-// Function ID: 9105
+// Module ID: 11881
+// Function ID: 11882
 // Name: ConversationNavigator
-// Dependencies: [32, 19, 9099, 21, 9105, 7413, 9115, 9116, 9117, 575, 9130, 9142, 5278, 9098, 2]
+// Dependencies: [32, 19, 11797, 21, 10620, 7314, 11796, 11882, 11884, 11885, 575, 11891, 11897, 5365, 11876, 2]
 // Exports: default, openConversationNavigator
 
-// Module 9104 (ConversationNavigator)
+// Module 11881 (ConversationNavigator)
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5278 */;
-import useSelectedConversationDefault from "useSelectedConversation" /* 9115 */;
+import RootNavigationRef from "RootNavigationRef" /* 5365 */;
+import useSelectedConversationDefault from "useSelectedConversation" /* 11796 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 11882 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 9099 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11797 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 9105 */;
+import NativeStackView from "NativeStackView" /* 10620 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +22,7 @@ let _require;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const ConversationsActionCreators = tmp(9098);
+const ConversationsActionCreators = tmp(11876);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let Navigator = NativeStackView.createNativeStackNavigator();
 const result = size.fileFinishedImporting("modules/conversations/components/native/ConversationNavigator.tsx");
@@ -32,7 +33,7 @@ export default function ConversationNavigator(route) {
   let closure_0;
   let guildId;
   let items;
-  let tmp8;
+  let tmp9;
   ({ channelId, guildId } = route.route.params);
   _require = undefined;
   let tmp = _require;
@@ -55,52 +56,53 @@ export default function ConversationNavigator(route) {
   }), 1)[0];
   let obj2 = { id: "conversation-navigator", screenOptions: accessibilityNativeStackOptions, initialRouteName: LIST, children: items };
   Navigator = Navigator.Navigator;
-  const tmp5 = closure_7;
+  const tmp6 = AppFrameContainerDefault;
+  const tmp7 = closure_7;
   if (null != first) {
-    LIST = tmp(9116).ConversationNavigatorScreens.FOCUS;
+    LIST = tmp(11884).ConversationNavigatorScreens.FOCUS;
   } else {
-    LIST = tmp(9116).ConversationNavigatorScreens.LIST;
+    LIST = tmp(11884).ConversationNavigatorScreens.LIST;
   }
   items = [, ];
   const obj3 = {
     initialParams: { channelId, guildId },
-    name: tmp(9116).ConversationNavigatorScreens.LIST,
+    name: tmp(11884).ConversationNavigatorScreens.LIST,
     options(arg0) {
       let route;
       ({ route, navigation } = arg0);
-      const obj = closure_0(dependencyMap[8]);
+      const obj = closure_0(dependencyMap[9]);
       const obj2 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
       return obj.conversationNavigatorListHeaderOptions(route, navigation, obj2);
-    },
-    getComponent() {
-      return closure_0(dependencyMap[10]).default;
-    }
-  };
-  items[0] = closure_6(Navigator.Screen, obj3);
-  const Screen = tmp6.Screen;
-  const obj4 = {
-    name: tmp(9116).ConversationNavigatorScreens.FOCUS,
-    initialParams: tmp8,
-    options(arg0) {
-      let route;
-      ({ route, navigation } = arg0);
-      const obj = closure_0(dependencyMap[8]);
-      const obj2 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
-      return obj.conversationNavigatorFocusHeaderOptions(route, navigation, obj2);
     },
     getComponent() {
       return closure_0(dependencyMap[11]).default;
     }
   };
-  tmp8 = undefined;
-  const tmp7 = closure_6;
+  items[0] = closure_6(Navigator.Screen, obj3);
+  const Screen = tmp8.Screen;
+  const obj4 = {
+    name: tmp(11884).ConversationNavigatorScreens.FOCUS,
+    initialParams: tmp9,
+    options(arg0) {
+      let route;
+      ({ route, navigation } = arg0);
+      const obj = closure_0(dependencyMap[9]);
+      const obj2 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
+      return obj.conversationNavigatorFocusHeaderOptions(route, navigation, obj2);
+    },
+    getComponent() {
+      return closure_0(dependencyMap[12]).default;
+    }
+  };
+  tmp9 = undefined;
   if (null != first) {
     const obj5 = { channelId, guildId };
     const merged = Object.assign(first);
-    tmp8 = obj5;
+    tmp9 = obj5;
   }
-  items[1] = tmp7(Screen, obj4);
-  return tmp5(Navigator, obj2);
+  const obj6 = { children: tmp7(Navigator, obj2) };
+  items[1] = closure_6(Screen, obj4);
+  return closure_6(tmp6, obj6);
 };
 export function openConversationNavigator(focusSelectedConversation) {
   let channelId;

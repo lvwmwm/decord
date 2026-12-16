@@ -1,15 +1,15 @@
-// Module ID: 20116
-// Function ID: 20117
+// Module ID: 20501
+// Function ID: 20502
 // Name: GuildSettingsModalSoundboardSoundInfoActionSheet
-// Dependencies: [5, 32, 19, 17, 6981, 21, 504, 20109, 6105, 1112, 1187, 10466, 5782, 5329, 7565, 575, 6198, 6202, 7225, 9683, 20105, 5808, 2]
+// Dependencies: [5, 32, 19, 17, 5397, 21, 504, 20495, 5618, 1113, 1188, 11758, 5900, 7598, 7597, 575, 6893, 6802, 6771, 9990, 20491, 5926, 2]
 
-// Module 20116 (GuildSettingsModalSoundboardSoundInfoActionSheet)
-import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20105 */;
+// Module 20501 (GuildSettingsModalSoundboardSoundInfoActionSheet)
+import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20491 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardStore from "SoundboardStore" /* 6981 */;
+import SoundboardStore from "SoundboardStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

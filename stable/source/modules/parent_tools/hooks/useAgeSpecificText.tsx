@@ -1,18 +1,18 @@
-// Module ID: 12661
-// Function ID: 12662
+// Module ID: 12501
+// Function ID: 12502
 // Name: useAgeSpecificText
-// Dependencies: [8275, 2]
+// Dependencies: [12502, 2]
 // Exports: useAgeSpecificText
 
-// Module 12661 (useAgeSpecificText)
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8275 */;
+// Module 12501 (useAgeSpecificText)
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12502 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useAgeSpecificText.tsx");
 
 export function useAgeSpecificText(stringResult, intl2) {
   let tmp = stringResult;
-  if (useIsInAdultAgeGroupDefault()) {
+  if (useIsParentExperienceDefault()) {
     tmp = intl2;
   }
   return tmp;

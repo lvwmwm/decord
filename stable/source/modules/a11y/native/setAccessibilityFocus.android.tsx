@@ -1,10 +1,10 @@
-// Module ID: 6167
-// Function ID: 6168
+// Module ID: 5703
+// Function ID: 5704
 // Name: react-native
 // Dependencies: [17, 2]
 // Exports: setAccessibilityFocus
 
-// Module 6167 (react-native)
+// Module 5703 (react-native)
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 

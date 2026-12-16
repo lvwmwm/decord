@@ -1,13 +1,13 @@
-// Module ID: 9585
-// Function ID: 9586
+// Module ID: 14707
+// Function ID: 14708
 // Name: useUserProfileGradientColors
-// Dependencies: [19, 5102, 504, 5162, 7592, 9473, 2]
+// Dependencies: [19, 5189, 504, 5249, 7641, 8721, 2]
 // Exports: useUserProfileGradientColors
 
-// Module 9585 (useUserProfileGradientColors)
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 9473 */;
+// Module 14707 (useUserProfileGradientColors)
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8721 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 18216
-// Function ID: 18217
+// Module ID: 18588
+// Function ID: 18589
 // Name: useGuildsBarCreatePendingFolderNode
-// Dependencies: [19, 5135, 6223, 504, 12437, 18217, 7063, 6227, 1112, 2]
+// Dependencies: [19, 5222, 6046, 504, 12278, 18589, 6602, 6050, 1113, 2]
 // Exports: default
 
-// Module 18216 (useGuildsBarCreatePendingFolderNode)
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 7063 */;
-import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12437 */;
+// Module 18588 (useGuildsBarCreatePendingFolderNode)
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6602 */;
+import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12278 */;
 import react from "react" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5135 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6223 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5222 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6046 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/native/hooks/useGuildsBarCreatePendingFolderNode.tsx");
@@ -35,15 +35,15 @@ export default function useGuildsBarCreatePendingFolderNode() {
     }
   }, items2);
   if (arr2.length > 0) {
-    const obj3 = { folderId: stateFromStores(18217).SpecialGuildsNodeIds.PENDING_JOIN_REQUESTS_FOLDER, folderName: intl.string(stateFromStores(1112).t["scsU+l"]), expanded: stateFromStores1, guildIds: arr2 };
-    const createFolderNode = tmp2(6227).createFolderNode;
-    stateFromStores(6227);
-    intl = tmp2(1112).intl;
+    const obj3 = { folderId: stateFromStores(18589).SpecialGuildsNodeIds.PENDING_JOIN_REQUESTS_FOLDER, folderName: intl.string(stateFromStores(1113).t["scsU+l"]), expanded: stateFromStores1, guildIds: arr2 };
+    const createFolderNode = tmp2(6050).createFolderNode;
+    stateFromStores(6050);
+    intl = tmp2(1113).intl;
     const folderNode = createFolderNode(obj3);
     for (const item10054 of arr2) {
       let children = folderNode.children;
       let push = children.push;
-      let obj4 = stateFromStores(6227);
+      let obj4 = stateFromStores(6050);
       let arr = push(obj4.createGuildNode(item10054, folderNode.id));
       continue;
     }

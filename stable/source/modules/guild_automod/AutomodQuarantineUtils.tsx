@@ -1,23 +1,23 @@
-// Module ID: 12598
-// Function ID: 12599
+// Module ID: 12446
+// Function ID: 12447
 // Name: AutomodQuarantineUtils
-// Dependencies: [19, 9496, 502, 5013, 4972, 5033, 5134, 1071, 5019, 1081, 563, 5039, 1112, 9498, 8167, 2]
+// Dependencies: [19, 10372, 502, 5100, 5059, 5120, 5221, 1071, 5106, 1081, 563, 5126, 1113, 10374, 8206, 2]
 // Exports: useCurrentUserHasAutomodQuarantinedProfile, useGuildAutomodProfileQuarantineErrors, useOpenFixQuarantinedProfileModal
 
-// Module 12598 (AutomodQuarantineUtils)
+// Module 12446 (AutomodQuarantineUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import intl4 from "intl" /* 1112 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5039 */;
-import openUserSettings2 from "openUserSettings" /* 8167 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 9498 */;
+import intl4 from "intl" /* 1113 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5106 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5126 */;
+import openUserSettings2 from "openUserSettings" /* 8206 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10374 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 9496 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10372 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
     if (id == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
-    const obj = { nick: "t", bio: "formatToPlainString" };
+    const obj = { nick: "find", bio: "AnalyticEvents" };
     const guild = GuildStore.getGuild(guildId);
     if (null != guild) {
       if (null != guildId) {
@@ -75,10 +75,10 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
           if (automodQuarantinedProfileFlags.has(GuildMemberFlags.AUTOMOD_QUARANTINED_USERNAME_OR_GUILD_NICKNAME)) {
             let items1;
             if (null == tmp) {
-              const intl2 = tmp8(1112).intl;
+              const intl2 = tmp8(1113).intl;
               const formatToPlainString = intl2.formatToPlainString;
               let str = guild.name;
-              const WBUh3O = tmp8(1112).t.WBUh3O;
+              const WBUh3O = tmp8(1113).t.WBUh3O;
               if (str == null) {
                 str = "";
               }
@@ -86,13 +86,13 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
               const items = [formatToPlainString(WBUh3O, obj2)];
               items1 = items;
             } else {
-              const intl = tmp8(1112).intl;
+              const intl = tmp8(1113).intl;
               items1 = [intl.string(intl4.t.EPZCrM)];
             }
             obj.nick = items1;
           }
           if (automodQuarantinedProfileFlags.has(tmp11.AUTOMOD_QUARANTINED_BIO)) {
-            const intl3 = tmp8(1112).intl;
+            const intl3 = tmp8(1113).intl;
             const items2 = [intl3.string(intl4.t.dZh1vz)];
             obj.bio = items2;
           }

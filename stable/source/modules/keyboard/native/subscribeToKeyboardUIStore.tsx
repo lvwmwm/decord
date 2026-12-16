@@ -1,12 +1,12 @@
-// Module ID: 1498
-// Function ID: 1499
+// Module ID: 1501
+// Function ID: 1502
 // Name: subscribeToKeyboardUIStore
-// Dependencies: [1499, 1500, 2]
+// Dependencies: [1502, 1503, 2]
 // Exports: default
 
-// Module 1498 (subscribeToKeyboardUIStore)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1499 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1500 */;
+// Module 1501 (subscribeToKeyboardUIStore)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1502 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1503 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/subscribeToKeyboardUIStore.tsx");

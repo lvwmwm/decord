@@ -1,11 +1,11 @@
-// Module ID: 15468
-// Function ID: 15469
+// Module ID: 15356
+// Function ID: 15357
 // Name: openActivityDMLauncher
-// Dependencies: [5, 1501, 14561, 12358, 6438, 5753, 7029, 7905, 5286, 1628, 2]
+// Dependencies: [5, 1504, 14808, 12159, 7639, 8248, 7613, 7955, 5775, 1631, 2]
 // Exports: default
 
-// Module 15468 (openActivityDMLauncher)
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
+// Module 15356 (openActivityDMLauncher)
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

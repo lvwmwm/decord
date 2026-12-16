@@ -1,10 +1,10 @@
-// Module ID: 1348
-// Function ID: 1349
+// Module ID: 1349
+// Function ID: 1350
 // Name: encodeProperties
 // Dependencies: [2]
 // Exports: encodeProperties
 
-// Module 1348 (encodeProperties)
+// Module 1349 (encodeProperties)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/analytics-utils/encodeProperties.tsx");

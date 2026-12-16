@@ -1,12 +1,12 @@
-// Module ID: 8843
-// Function ID: 8844
+// Module ID: 9363
+// Function ID: 9364
 // Name: useGameProfileNavigation
-// Dependencies: [32, 19, 8844, 8812, 2]
+// Dependencies: [32, 19, 9364, 9339, 2]
 // Exports: default
 
-// Module 8843 (useGameProfileNavigation)
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
-import GameProfileNavTypes from "GameProfileNavTypes" /* 8844 */;
+// Module 9363 (useGameProfileNavigation)
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9339 */;
+import GameProfileNavTypes from "GameProfileNavTypes" /* 9364 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

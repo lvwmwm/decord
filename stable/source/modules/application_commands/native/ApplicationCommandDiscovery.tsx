@@ -1,31 +1,31 @@
-// Module ID: 13434
-// Function ID: 13435
+// Module ID: 13291
+// Function ID: 13292
 // Name: ApplicationCommandDiscovery
-// Dependencies: [32, 19, 17, 7131, 13435, 10850, 1071, 21, 13436, 5101, 575, 5707, 13437, 10155, 2119, 10113, 5110, 1112, 6071, 12, 13438, 5753, 13439, 13440, 1187, 10924, 2]
+// Dependencies: [32, 19, 17, 6675, 13292, 10998, 1071, 21, 13293, 5188, 575, 5731, 13294, 11176, 2122, 9904, 5197, 1113, 5569, 12, 13295, 8248, 13296, 13297, 1188, 11163, 2]
 // Exports: default
 
-// Module 13434 (ApplicationCommandDiscovery)
+// Module 13291 (ApplicationCommandDiscovery)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Server from "Server" /* 2119 */;
-import useFontScale from "useFontScale" /* 5707 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10113 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10850 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10924 */;
-import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13435 */;
-import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13436 */;
-import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13437 */;
-import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13438 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Server from "Server" /* 2122 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
+import useFontScale from "useFontScale" /* 5731 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9904 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10998 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11163 */;
+import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13292 */;
+import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13293 */;
+import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13294 */;
+import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13295 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6675 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -96,7 +96,7 @@ export default function ApplicationCommandDiscovery(channel) {
   ref = ref.useRef(false);
   let obj3 = ApplicationCommandDiscoveryManager;
   const commandDiscoveryManager = obj3.useCommandDiscoveryManager((initialSectionId) => initialSectionId.initialSectionId);
-  let tmp8 = channel(10155);
+  let tmp8 = channel(11176);
   const obj4 = { context: { channel, type: "channel" }, filters: obj5, options: obj6, allowFetch: true };
   obj5 = { commandTypes: items, builtIns: canOnlyUseTextCommands ? BuiltInCommandFilter.ONLY_TEXT : BuiltInCommandFilter.ALLOW, applicationCommands: !canOnlyUseTextCommands };
   const useDiscovery = tmp8.useDiscovery;

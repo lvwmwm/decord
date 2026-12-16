@@ -1,8 +1,8 @@
-// Module ID: 13943
-// Function ID: 13944
+// Module ID: 13972
+// Function ID: 13973
 // Dependencies: [2]
 
-// Module 13943
+// Module 13972
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/tiered_tenure_badging/mobile_upcoming_bronze_badge_large.png.js");

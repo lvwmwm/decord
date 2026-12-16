@@ -1,21 +1,21 @@
-// Module ID: 19466
-// Function ID: 19467
+// Module ID: 19847
+// Function ID: 19848
 // Name: VoicePanelPIPUtils
-// Dependencies: [6991, 6871, 502, 11850, 19467, 5751, 11851, 6874, 10216, 5746, 575, 2]
+// Dependencies: [5382, 5770, 502, 11587, 19848, 5396, 11588, 5771, 11592, 15882, 575, 2]
 // Exports: calculatePIPPositionFromVelocity, clampPIPScale, computePIPParticipantToShow, computePIPSize, createPIPBlockList, getClampedPIPPosition, getPIPMode, getPIPWindowDimensions, getScaledPIPContainerHeight, getVoicePanelPIPBorderRadius, pipXYtoAbsoluteXY
 
-// Module 19466 (VoicePanelPIPUtils)
+// Module 19847 (VoicePanelPIPUtils)
 import nativeDefault from "native" /* 575 */;
-import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 5746 */;
-import CallConstants from "CallConstants" /* 5751 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
-import participantHasVideo from "participantHasVideo" /* 10216 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
+import CallConstants from "CallConstants" /* 5396 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5771 */;
+import participantHasVideo from "participantHasVideo" /* 11592 */;
+import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 15882 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19467 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11851 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19848 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11588 */;
 import size_mod from "module_2" /* 2 */;
 
 let MIN_PIP_TOSS_VELOCITY;

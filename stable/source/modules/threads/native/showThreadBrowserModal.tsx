@@ -1,13 +1,13 @@
-// Module ID: 11569
-// Function ID: 11570
+// Module ID: 10822
+// Function ID: 10823
 // Name: showThreadBrowserModal
-// Dependencies: [11469, 8244, 5278, 2]
+// Dependencies: [10611, 8249, 5365, 2]
 // Exports: default
 
-// Module 11569 (showThreadBrowserModal)
-import RootNavigationRef from "RootNavigationRef" /* 5278 */;
-import ThreadUtils from "ThreadUtils" /* 8244 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11469 */;
+// Module 10822 (showThreadBrowserModal)
+import RootNavigationRef from "RootNavigationRef" /* 5365 */;
+import ThreadUtils from "ThreadUtils" /* 8249 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10611 */;
 import size from "module_2" /* 2 */;
 
 const constants = ChannelDetailsConstants.ChannelDetailsNavigatorScreens;

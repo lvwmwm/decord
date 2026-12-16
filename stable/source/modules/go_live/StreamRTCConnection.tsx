@@ -1,37 +1,37 @@
-// Module ID: 8463
-// Function ID: 8464
+// Module ID: 5769
+// Function ID: 5770
 // Name: StreamRTCConnection
-// Dependencies: [2140, 5920, 6087, 6871, 502, 4950, 8464, 2133, 6039, 5909, 6000, 1071, 5913, 1088, 5915, 8465, 4945, 6874, 8466, 12, 572, 8467, 6018, 5926, 8468, 1257, 5107, 8474, 5885, 6088, 8475, 8476, 14423, 6028, 2]
+// Dependencies: [2143, 5415, 5589, 5770, 502, 5037, 5884, 2136, 5535, 5398, 5494, 1071, 5400, 1088, 5402, 5885, 5032, 5771, 5886, 12, 572, 5887, 5514, 5421, 5888, 1258, 5194, 15439, 5404, 5590, 15440, 15441, 15443, 5524, 2]
 
-// Module 8463 (StreamRTCConnection)
+// Module 5769 (StreamRTCConnection)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5107 */;
-import Constants2 from "Constants" /* 5913 */;
-import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5920 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5926 */;
-import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 6088 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
-import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 8465 */;
-import VideoStreamStatsDefault from "VideoStreamStats" /* 8466 */;
-import _slicedToArrayDefault from "_slicedToArray" /* 8467 */;
-import GameAnalyticsUtils from "GameAnalyticsUtils" /* 8468 */;
-import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 8474 */;
-import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 8475 */;
-import ClipsStore from "ClipsStore" /* 2140 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6087 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5194 */;
+import Constants2 from "Constants" /* 5400 */;
+import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5415 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5421 */;
+import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5590 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5771 */;
+import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 5885 */;
+import VideoStreamStatsDefault from "VideoStreamStats" /* 5886 */;
+import _slicedToArrayDefault from "_slicedToArray" /* 5887 */;
+import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5888 */;
+import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15439 */;
+import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15440 */;
+import ClipsStore from "ClipsStore" /* 2143 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5589 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import HookErrorStore from "HookErrorStore" /* 8464 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import NetworkStore from "NetworkStore" /* 6039 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import RTCRegionStore from "RTCRegionStore" /* 6000 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import HookErrorStore from "HookErrorStore" /* 5884 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import NetworkStore from "NetworkStore" /* 5535 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
+import RTCRegionStore from "RTCRegionStore" /* 5494 */;
 import Constants from "Constants" /* 1071 */;
-import RTCConnection from "RTCConnection" /* 5915 */;
+import RTCConnection from "RTCConnection" /* 5402 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -808,7 +808,7 @@ class StreamRTCConnection extends RTCConnection {
         tmp = null;
         obj3 = CrossPlatformNativeUtilsDefault;
         if (self.isOwner) {
-          tmp = tmp30(6028)();
+          tmp = tmp30(5524)();
         }
         tmp30Result = CrossPlatformNativeUtilsDefault;
         push(obj);
@@ -844,7 +844,7 @@ class StreamRTCConnection extends RTCConnection {
         tmp2 = null;
         const tmp30 = importDefault;
         if (self.isOwner) {
-          tmp2 = tmp30(6028)();
+          tmp2 = tmp30(5524)();
         }
         const result = set(item, obj);
       }

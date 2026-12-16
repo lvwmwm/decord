@@ -1,30 +1,30 @@
-// Module ID: 15948
-// Function ID: 15949
+// Module ID: 16290
+// Function ID: 16291
 // Name: ActivitySessionAnalytics
-// Dependencies: [5, 2166, 6991, 8433, 4950, 5909, 1388, 15949, 4949, 1071, 5752, 1380, 10165, 7031, 10052, 5869, 10166, 1270, 10178, 6099, 1257, 10112, 5874, 10061, 2]
+// Dependencies: [5, 2170, 5382, 9628, 5037, 5398, 1389, 16291, 5036, 1071, 12152, 1381, 14162, 7844, 9836, 5946, 12171, 1271, 12168, 5603, 1258, 9903, 5951, 9845, 2]
 // Exports: getActiveAnalyticsSessionIDs, getShelfItemTrackingProperties, trackFrameSessionEnd, trackFrameSessionStart, trackFrameSessionStartFailed
 
-// Module 15948 (ActivitySessionAnalytics)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import getPlatformDefault from "getPlatform" /* 5752 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 6099 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7031 */;
-import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 10061 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10112 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 10165 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 10178 */;
+// Module 16290 (ActivitySessionAnalytics)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5603 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5946 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7844 */;
+import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 9845 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9903 */;
+import getPlatformDefault from "getPlatform" /* 12152 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12168 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14162 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
-import QuestStore from "QuestStore" /* 8433 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import UserStore from "UserStore" /* 1388 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 15949 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
+import QuestStore from "QuestStore" /* 9628 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
+import UserStore from "UserStore" /* 1389 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16291 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -33,8 +33,8 @@ let embedded_activity_location_kind, location_stack;
 let closure_12;
 let map1;
 let tmp2;
-const QuestMatchingUtils = tmp2(10052);
-const f109686 = (userStatus) => {
+const QuestMatchingUtils = tmp2(9836);
+const f111175 = (userStatus) => {
   userStatus = userStatus.userStatus;
   let enrolledAt;
   if (userStatus != null) {
@@ -90,7 +90,7 @@ function maybeEmitFrameSessionMetricsForQuest(applicationId, name) {
     if (eligibleQuestsForApplicationId.length > 0) {
       const _HermesInternal2 = HermesInternal;
       const items = ["application_id:" + applicationId];
-      const found = eligibleQuestsForApplicationId.find(f109686);
+      const found = eligibleQuestsForApplicationId.find(f111175);
       let id;
       if (found != null) {
         id = found.id;
@@ -312,9 +312,9 @@ export function trackFrameSessionStart(applicationId, analyticsContext) {
         if (null != channel) {
           let PRIVATE_CHANNEL;
           if (null != guildId) {
-            PRIVATE_CHANNEL = tmp2(10166).EmbeddedActivityLocationKind.GUILD_CHANNEL;
+            PRIVATE_CHANNEL = tmp2(12171).EmbeddedActivityLocationKind.GUILD_CHANNEL;
           } else {
-            PRIVATE_CHANNEL = tmp2(10166).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
+            PRIVATE_CHANNEL = tmp2(12171).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
           }
           tmp17 = PRIVATE_CHANNEL;
         }
@@ -379,7 +379,7 @@ export function trackFrameSessionStart(applicationId, analyticsContext) {
         commandContextType = tmp2Result6.computeCommandContextType(channel, applicationId);
       }
       track(ACTIVITY_SESSION_JOINED, obj5);
-      const FRAME_SESSION_JOIN = tmp2(5874).MetricEvents.FRAME_SESSION_JOIN;
+      const FRAME_SESSION_JOIN = tmp2(5951).MetricEvents.FRAME_SESSION_JOIN;
       const application = ApplicationStore.getApplication(applicationId);
       const tmp2Result7 = ApplicationFlagUtils;
       if (tmp2Result7.hasApplicationFlag(application, map1.QUEST)) {
@@ -388,7 +388,7 @@ export function trackFrameSessionStart(applicationId, analyticsContext) {
         if (eligibleQuestsForApplicationId.length > 0) {
           const _HermesInternal2 = HermesInternal;
           const items2 = ["application_id:" + applicationId];
-          const found = eligibleQuestsForApplicationId.find(f109686);
+          const found = eligibleQuestsForApplicationId.find(f111175);
           let id;
           if (found != null) {
             id = found.id;

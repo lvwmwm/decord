@@ -1,9 +1,9 @@
-// Module ID: 8434
-// Function ID: 8435
+// Module ID: 9629
+// Function ID: 9630
 // Name: ConsoleQuestUIStore
 // Dependencies: [560, 2]
 
-// Module 8434 (ConsoleQuestUIStore)
+// Module 9629 (ConsoleQuestUIStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

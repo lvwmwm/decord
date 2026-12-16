@@ -1,24 +1,24 @@
-// Module ID: 12060
-// Function ID: 12061
+// Module ID: 11809
+// Function ID: 11810
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 6221, 11176, 502, 1388, 504, 6367, 11183, 11182, 2]
+// Dependencies: [19, 7789, 8723, 502, 1389, 504, 8732, 8730, 8729, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 12060 (useFetchSocialLayerStorefrontEmbedWishlist)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
-import WishlistFetchSource from "WishlistFetchSource" /* 11182 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 11183 */;
+// Module 11809 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8729 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8730 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8732 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 6221 */;
-import WishlistStore from "WishlistStore" /* 11176 */;
+import UserProfileStore from "UserProfileStore" /* 7789 */;
+import WishlistStore from "WishlistStore" /* 8723 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "defineProperty", wishlist: "nl-SX", updatedAt: "nl", storedUpdatedAt: false, fetching: null, error: null };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "defineProperty", wishlist: null, updatedAt: null, storedUpdatedAt: null, fetching: "base", error: null };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

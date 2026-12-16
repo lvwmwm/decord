@@ -1,24 +1,24 @@
-// Module ID: 8980
-// Function ID: 8981
+// Module ID: 8923
+// Function ID: 8924
 // Name: ICYMIUtils
-// Dependencies: [5, 5833, 4954, 4950, 4972, 8976, 1071, 8975, 8981, 8985, 6451, 8986, 8649, 8987, 1112, 2]
+// Dependencies: [5, 5820, 5041, 5037, 5059, 8918, 1071, 8917, 8924, 8931, 6118, 8932, 8628, 8933, 1113, 2]
 // Exports: compareGravityUnreadIds, contentTypeToText, createGravityMessageFromServer, customScoreToNumber, customStatusToContentInventoryEntry, determineContentType, hydrateItems, isChannelCustomScoreEligible, isGuildItem, isItemNSFW, itemToType, numberToCustomScore
 
-// Module 8980 (ICYMIUtils)
-import intl11 from "intl" /* 1112 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8649 */;
-import ICYMITypes from "ICYMITypes" /* 8975 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
-import generateHydrationId from "generateHydrationId" /* 8985 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 8986 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8987 */;
+// Module 8923 (ICYMIUtils)
+import intl11 from "intl" /* 1113 */;
+import ChannelRecord from "ChannelRecord" /* 5041 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6118 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8628 */;
+import ICYMITypes from "ICYMITypes" /* 8917 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
+import generateHydrationId from "generateHydrationId" /* 8931 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 8932 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8933 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5833 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 8976 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5820 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 8918 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -391,11 +391,11 @@ export function determineContentType(channel, message) {
       let IMAGE;
       obj = ForumPostMediaUtils;
       if (obj.isValidImageAttachment(message.attachments[0])) {
-        IMAGE = tmp6(8975).ContentType.IMAGE;
+        IMAGE = tmp6(8917).ContentType.IMAGE;
       } else {
         const tmp6Result = ForumPostMediaUtils;
         const result = tmp6Result.isValidVideoAttachment(message.attachments[0]);
-        const ContentType = tmp6(8975).ContentType;
+        const ContentType = tmp6(8917).ContentType;
         IMAGE = result ? ContentType.VIDEO : ContentType.FILE;
       }
       INTERESTING = IMAGE;
@@ -413,34 +413,34 @@ export function contentTypeToText(ANNOUNCEMENT, mentioned) {
     flag = false;
   }
   if (ICYMITypes.ContentType.POPULAR_MESSAGE === ANNOUNCEMENT) {
-    const intl10 = tmp(1112).intl;
+    const intl10 = tmp(1113).intl;
     return intl10.string(intl11.t["H/2+cl"]);
   } else if (ICYMITypes.ContentType.IMAGE === ANNOUNCEMENT) {
-    const intl9 = tmp(1112).intl;
+    const intl9 = tmp(1113).intl;
     return intl9.string(intl11.t.gmOWAo);
   } else if (ICYMITypes.ContentType.VIDEO === ANNOUNCEMENT) {
-    const intl8 = tmp(1112).intl;
+    const intl8 = tmp(1113).intl;
     return intl8.string(intl11.t.swhcPM);
   } else if (ICYMITypes.ContentType.LINK === ANNOUNCEMENT) {
-    const intl7 = tmp(1112).intl;
+    const intl7 = tmp(1113).intl;
     return intl7.string(intl11.t.oj5yvD);
   } else if (ICYMITypes.ContentType.THREAD === ANNOUNCEMENT) {
-    const intl6 = tmp(1112).intl;
+    const intl6 = tmp(1113).intl;
     return intl6.string(intl11.t.DwLrLK);
   } else if (ICYMITypes.ContentType.FORUM_POST === ANNOUNCEMENT) {
-    const intl5 = tmp(1112).intl;
+    const intl5 = tmp(1113).intl;
     return intl5.string(intl11.t["Q9/6BS"]);
   } else if (ICYMITypes.ContentType.CHANGED_STATUS === ANNOUNCEMENT) {
-    const intl4 = tmp(1112).intl;
+    const intl4 = tmp(1113).intl;
     return intl4.string(intl11.t.TGrUmi);
   } else if (ICYMITypes.ContentType.INTERESTING === ANNOUNCEMENT) {
-    const intl3 = tmp(1112).intl;
+    const intl3 = tmp(1113).intl;
     return intl3.string(intl11.t["TahE/i"]);
   } else if (ICYMITypes.ContentType.ANNOUNCEMENT === ANNOUNCEMENT) {
     let stringResult;
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const string = intl2.string;
-    const t = tmp(1112).t;
+    const t = tmp(1113).t;
     if (flag) {
       stringResult = string(t.E0MW8I);
     } else {
@@ -448,7 +448,7 @@ export function contentTypeToText(ANNOUNCEMENT, mentioned) {
     }
     return stringResult;
   } else if (ICYMITypes.ContentType.FILE === ANNOUNCEMENT) {
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     return intl.string(intl11.t.pYrnTY);
   }
 }

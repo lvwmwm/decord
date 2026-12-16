@@ -1,19 +1,19 @@
-// Module ID: 17414
-// Function ID: 17415
+// Module ID: 17774
+// Function ID: 17775
 // Name: DevToolsGuildTagBadgesScreen
-// Dependencies: [32, 19, 17, 8638, 21, 5101, 575, 6173, 5692, 5699, 15390, 2]
+// Dependencies: [32, 19, 17, 8377, 21, 5188, 575, 5709, 5710, 5724, 15278, 2]
 // Exports: default
 
-// Module 17414 (DevToolsGuildTagBadgesScreen)
+// Module 17774 (DevToolsGuildTagBadgesScreen)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import badges_GuildBadge from "badges/GuildBadge" /* 15390 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import badges_GuildBadge from "badges/GuildBadge" /* 15278 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildTagConstants from "GuildTagConstants" /* 8638 */;
+import GuildTagConstants from "GuildTagConstants" /* 8377 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

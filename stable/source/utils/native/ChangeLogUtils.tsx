@@ -1,18 +1,18 @@
-// Module ID: 14488
-// Function ID: 14489
+// Module ID: 8510
+// Function ID: 8511
 // Name: utils/ChangeLogUtils
-// Dependencies: [19, 17, 21, 5101, 575, 6926, 6177, 5692, 14489, 7236, 14490, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 6051, 5743, 5710, 8511, 6795, 8512, 2]
 
-// Module 14488 (utils/ChangeLogUtils)
+// Module 8510 (utils/ChangeLogUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment2 from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import LegacyTokens from "LegacyTokens" /* 6926 */;
-import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 14490 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import LegacyTokens from "LegacyTokens" /* 6051 */;
+import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8512 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import CustomMarkup from "CustomMarkup" /* 6177 */;
+import createStyles_mod from "createStyles" /* 5188 */;
+import CustomMarkup from "CustomMarkup" /* 5743 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let closure_4, dependencyMap, item, length;
 let obj2;
 let obj3;
 let tmp2;
-const MarkupRulesUtils = tmp2(7236);
+const MarkupRulesUtils = tmp2(6795);
 function ChangeLogLink(arg0) {
   let node;
   let output;
@@ -100,15 +100,15 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5692).Text;
+    Paragraph = output(5710).Text;
   }
   let tmp6 = dependencyMap;
-  const obj = output(14489);
+  const obj = output(8511);
   const result = obj.splitParagraphAtImages(node.content);
   const tmp5 = output;
   if (true !== state.changelogImagesDisabled) {
     let tmp7;
-    const tmp5Result = tmp5(14489);
+    const tmp5Result = tmp5(8511);
     if (tmp5Result.hasImageSegment(result)) {
       tmp7 = <View key={state.key}>{result.map((type, index) => {
         let tmp6;

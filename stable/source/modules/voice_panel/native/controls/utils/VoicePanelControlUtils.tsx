@@ -1,11 +1,11 @@
-// Module ID: 19634
-// Function ID: 19635
+// Module ID: 20010
+// Function ID: 20011
 // Name: VoicePanelControlUtils
-// Dependencies: [11604, 2]
+// Dependencies: [12970, 2]
 // Exports: getDrawerSpec
 
-// Module 19634 (VoicePanelControlUtils)
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 11604 */;
+// Module 20010 (VoicePanelControlUtils)
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12970 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

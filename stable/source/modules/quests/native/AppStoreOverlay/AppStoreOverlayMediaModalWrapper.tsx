@@ -1,17 +1,17 @@
-// Module ID: 10005
-// Function ID: 10006
+// Module ID: 9824
+// Function ID: 9825
 // Name: AppStoreOverlayMediaModalWrapper
-// Dependencies: [19, 5316, 1071, 21, 10004, 6188, 8927, 8928, 2]
+// Dependencies: [19, 5620, 1071, 21, 9823, 5757, 8868, 8869, 2]
 // Exports: default
 
-// Module 10005 (AppStoreOverlayMediaModalWrapper)
+// Module 9824 (AppStoreOverlayMediaModalWrapper)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import MediaModalSheetWrapperDefault from "MediaModalSheetWrapper" /* 8927 */;
-import MediaModalDefault from "MediaModal" /* 8928 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import MediaModalSheetWrapperDefault from "MediaModalSheetWrapper" /* 8868 */;
+import MediaModalDefault from "MediaModal" /* 8869 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5316 */;
+import ActionSheetStore from "ActionSheetStore" /* 5620 */;
 import size from "module_2" /* 2 */;
 
 const MEDIA_MODAL_KEY = Constants.MEDIA_MODAL_KEY;

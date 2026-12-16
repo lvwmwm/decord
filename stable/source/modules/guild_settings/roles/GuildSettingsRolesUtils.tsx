@@ -1,26 +1,26 @@
-// Module ID: 20178
-// Function ID: 20179
+// Module ID: 20563
+// Function ID: 20564
 // Name: GuildSettingsRolesUtils
-// Dependencies: [19, 5013, 1388, 20169, 1071, 504, 5157, 7545, 7048, 1257, 7046, 1256, 2]
+// Dependencies: [19, 5100, 1389, 20554, 1071, 504, 5244, 7577, 6581, 1258, 6579, 1257, 2]
 // Exports: filterFullMembersByQuery, filterRole, getSectionAnalyticsName, useGuildMembers, useGuildRoleMembers, useQueryGuildMembers
 
-// Module 20178 (GuildSettingsRolesUtils)
+// Module 20563 (GuildSettingsRolesUtils)
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import fuzzysearchDefault from "fuzzysearch" /* 7046 */;
-import GuildUtilsDefault from "GuildUtils" /* 7048 */;
-import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7545 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20169 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6579 */;
+import GuildUtilsDefault from "GuildUtils" /* 6581 */;
+import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7577 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20554 */;
 import react_mod from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, roles, user;
 
 let tmp;
-const AnalyticsUtilsDefault = tmp(1257);
+const AnalyticsUtilsDefault = tmp(1258);
 let react = react_mod;
 const constants = GuildSettingsConstants.GuildSettingsRoleEditSections;
 const AnalyticEvents = Constants.AnalyticEvents;

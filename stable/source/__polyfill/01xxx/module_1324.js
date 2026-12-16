@@ -4,4 +4,4 @@
 
 // Module 1324
 
-export default Math.min;
+export default Math.max;

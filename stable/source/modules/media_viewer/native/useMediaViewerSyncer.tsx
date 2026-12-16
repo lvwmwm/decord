@@ -1,16 +1,16 @@
-// Module ID: 8930
-// Function ID: 8931
+// Module ID: 8871
+// Function ID: 8872
 // Name: useMediaViewerSyncer
-// Dependencies: [32, 19, 8931, 1380, 8864, 1655, 8932, 1630, 1708, 8933, 8868, 5702, 5703, 8934, 2]
+// Dependencies: [32, 19, 8872, 1381, 8842, 1658, 8873, 1633, 1711, 8874, 8846, 5721, 5727, 8875, 2]
 // Exports: useMediaViewerSyncer
 
-// Module 8930 (useMediaViewerSyncer)
-import _mod1655 from "module_1655" /* 1655 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8868 */;
+// Module 8871 (useMediaViewerSyncer)
+import _mod1658 from "module_1658" /* 1658 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8846 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 8931 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import Constants from "Constants" /* 8872 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -71,14 +71,14 @@ export function useMediaViewerSyncer(sources) {
     let obj8;
     let obj9;
     const obj = { selectedIndex: obj2.makeMutable(initialIndex), thumbnailsIndex: obj3.makeMutable(initialIndex), thumbnailsScrolling: obj4.makeMutable(0), thumbnailsAnimateTo: obj5.makeMutable(-1), viewerPos: obj6.makeMutable(initialIndex), viewerScrolling: obj7.makeMutable(0), zoomed: obj8.makeMutable(false), swipeSource: obj9.makeMutable(undefined) };
-    obj2 = _mod1655;
-    obj3 = _mod1655;
-    obj4 = _mod1655;
-    obj5 = _mod1655;
-    obj6 = _mod1655;
-    obj7 = _mod1655;
-    obj8 = _mod1655;
-    obj9 = _mod1655;
+    obj2 = _mod1658;
+    obj3 = _mod1658;
+    obj4 = _mod1658;
+    obj5 = _mod1658;
+    obj6 = _mod1658;
+    obj7 = _mod1658;
+    obj8 = _mod1658;
+    obj9 = _mod1658;
     return obj;
   }, items);
   let items1 = [sources, memo, onEndReached, onEndReachedThreshold];

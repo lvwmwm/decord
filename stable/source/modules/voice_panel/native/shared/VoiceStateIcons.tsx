@@ -1,23 +1,23 @@
-// Module ID: 8707
-// Function ID: 8708
+// Module ID: 9245
+// Function ID: 9246
 // Name: VoiceStateIcons
-// Dependencies: [19, 17, 21, 5101, 575, 8708, 8710, 8712, 8714, 8716, 1256, 1187, 8004, 8718, 8719, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 9243, 9246, 9248, 9250, 9252, 1257, 1188, 8043, 9254, 9255, 2]
 
-// Module 8707 (VoiceStateIcons)
+// Module 9245 (VoiceStateIcons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import inlineStyles from "inlineStyles" /* 8004 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 8708 */;
-import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 8712 */;
-import MicrophoneDenyIcon2 from "MicrophoneDenyIcon" /* 8714 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 8716 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8718 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8719 */;
+import native from "native" /* 1188 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import inlineStyles from "inlineStyles" /* 8043 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9243 */;
+import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9248 */;
+import MicrophoneDenyIcon2 from "MicrophoneDenyIcon" /* 9250 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9252 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9254 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9255 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -75,7 +75,7 @@ const memoResult = react.memo(function MuteDeafenIcon(arg0) {
   if (VoiceStateIconUtils.MuteDeafenIconState.DEAFENED_SERVER === state) {
     const items = [style, ];
     let redTint = null;
-    const HeadphonesDenyIcon = tmp2(8710).HeadphonesDenyIcon;
+    const HeadphonesDenyIcon = tmp2(9246).HeadphonesDenyIcon;
     const tmp10 = React3;
     if (!alwaysWhite) {
       redTint = tmp.redTint;
@@ -89,7 +89,7 @@ const memoResult = react.memo(function MuteDeafenIcon(arg0) {
   } else if (VoiceStateIconUtils.MuteDeafenIconState.MUTED_SERVER === state) {
     const items1 = [style, ];
     let redTint1 = null;
-    const MicrophoneDenyIcon = tmp2(8714).MicrophoneDenyIcon;
+    const MicrophoneDenyIcon = tmp2(9250).MicrophoneDenyIcon;
     const tmp7 = React3;
     if (!alwaysWhite) {
       redTint1 = tmp.redTint;
@@ -115,7 +115,7 @@ const memoResult1 = react.memo(function VideoIcon(state) {
   const tmp2 = closure_6();
   if (VoiceStateIconUtils.VideoIconState.VIDEO_DISABLED_LOCAL_AUTO === state) {
     const obj = { source: AssetRegistryDefault, style: items };
-    const Icon2 = tmp3(1187).Icon;
+    const Icon2 = tmp3(1188).Icon;
     const merged1 = Object.assign(merged);
     items = [merged.style, tmp2.noTint];
     return React3(Icon2, obj);
@@ -125,7 +125,7 @@ const memoResult1 = react.memo(function VideoIcon(state) {
     return React3(VideoDisabledSvgIcon, obj2);
   } else if (VoiceStateIconUtils.VideoIconState.VIDEO_ACTIVE === state) {
     const obj3 = { source: AssetRegistryDefault2 };
-    const Icon = tmp3(1187).Icon;
+    const Icon = tmp3(1188).Icon;
     const merged3 = Object.assign(merged);
     return React3(Icon, obj3);
   } else {

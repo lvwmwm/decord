@@ -1,22 +1,22 @@
-// Module ID: 18915
-// Function ID: 18916
+// Module ID: 19284
+// Function ID: 19285
 // Name: ConjureQueuedSheet
-// Dependencies: [32, 19, 17, 7717, 21, 5101, 575, 504, 18713, 5315, 7604, 7565, 1112, 4284, 5692, 5699, 2]
+// Dependencies: [32, 19, 17, 7751, 21, 5188, 575, 504, 19083, 5619, 7653, 7597, 1113, 4340, 5710, 5724, 2]
 // Exports: default
 
-// Module 18915 (ConjureQueuedSheet)
+// Module 19284 (ConjureQueuedSheet)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 18713 */;
+import intl3 from "intl" /* 1113 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19083 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureChatStore from "ConjureChatStore" /* 7717 */;
+import ConjureChatStore from "ConjureChatStore" /* 7751 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -59,7 +59,7 @@ function ConjureQueuedRow(content) {
   }
   if ("" === content) {
     const obj2 = { style: tmp7, children: metroImportAll(Text, obj3) };
-    obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef4284["07XimM"]) };
+    obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef4340["07XimM"]) };
     Text = Text_Text.Text;
     intl2 = intl3.intl;
     tmp17Result = metroImportAll(metroRequire, obj2);
@@ -74,10 +74,10 @@ function ConjureQueuedRow(content) {
     items2 = [React4(metroRequire, obj5), ];
     let tmp19Result = null;
     if (tmp5) {
-      const Button = tmp20(5699).Button;
-      const intl = tmp20(1112).intl;
+      const Button = tmp20(5724).Button;
+      const intl = tmp20(1113).intl;
       const string = intl.string;
-      const tmp10 = _modDef4284;
+      const tmp10 = _modDef4340;
       const obj7 = {
         variant: "tertiary",
         size: "sm",
@@ -133,10 +133,10 @@ export default function ConjureQueuedSheet(projectId) {
   let tmp7 = null;
   if (0 !== memo.length) {
     const obj2 = { header: closure_8(BottomSheetTitleHeader, obj3), children: closure_8(closure_5, obj4) };
-    const ActionSheet = tmp2(7604).ActionSheet;
-    obj3 = { title: intl.string(stateFromStores(4284).hzgPbZ) };
-    BottomSheetTitleHeader = tmp2(7565).BottomSheetTitleHeader;
-    intl = tmp2(1112).intl;
+    const ActionSheet = tmp2(7653).ActionSheet;
+    obj3 = { title: intl.string(stateFromStores(4340).hzgPbZ) };
+    BottomSheetTitleHeader = tmp2(7597).BottomSheetTitleHeader;
+    intl = tmp2(1113).intl;
     obj4 = {
       style: tmp.scroller,
       nestedScrollEnabled: true,

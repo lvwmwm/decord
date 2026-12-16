@@ -1,9 +1,9 @@
-// Module ID: 18302
-// Function ID: 18303
+// Module ID: 18685
+// Function ID: 18686
 // Name: SoundboardStyleConstants
 // Dependencies: [2]
 
-// Module 18302 (SoundboardStyleConstants)
+// Module 18685 (SoundboardStyleConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardStyleConstants.tsx");

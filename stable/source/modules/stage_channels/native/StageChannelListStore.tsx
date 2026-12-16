@@ -1,17 +1,17 @@
-// Module ID: 10620
-// Function ID: 10621
+// Module ID: 14446
+// Function ID: 14447
 // Name: StageChannelListStore
-// Dependencies: [32, 19, 1259, 1264, 5016, 2]
+// Dependencies: [32, 19, 1260, 1265, 5103, 2]
 // Exports: useActiveSpeakerPillScrollHandler, useActiveSpeakerPillState
 
-// Module 10620 (StageChannelListStore)
-import _slicedToArray2 from "_slicedToArray" /* 5016 */;
+// Module 14446 (StageChannelListStore)
+import _slicedToArray2 from "_slicedToArray" /* 5103 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import module_1259 from "module_1259" /* 1259 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
-let closure_4 = module_1259.createWithEqualityFn((arg0) => {
+let closure_4 = module_1260.createWithEqualityFn((arg0) => {
   let closure_0 = arg0;
   let obj = {
     showActiveSpeakerPill: false,

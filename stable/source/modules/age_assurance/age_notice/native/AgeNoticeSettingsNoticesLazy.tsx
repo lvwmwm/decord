@@ -1,10 +1,10 @@
-// Module ID: 16387
-// Function ID: 16388
+// Module ID: 16740
+// Function ID: 16741
 // Name: AgeNoticeSettingsNoticesLazy
-// Dependencies: [2, 16388]
+// Dependencies: [2, 16741]
 
-// Module 16387 (AgeNoticeSettingsNoticesLazy)
-import AgeNoticeSettingsNotices from "AgeNoticeSettingsNotices" /* 16388 */;
+// Module 16740 (AgeNoticeSettingsNoticesLazy)
+import AgeNoticeSettingsNotices from "AgeNoticeSettingsNotices" /* 16741 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeSettingsNoticesLazy.tsx");
@@ -12,6 +12,7 @@ const result = size.fileFinishedImporting("modules/age_assurance/age_notice/nati
 export const ContentFiltersTeenNotice = AgeNoticeSettingsNotices.ContentFiltersTeenNotice;
 export const ContentFiltersUnconfirmedNotice = AgeNoticeSettingsNotices.ContentFiltersUnconfirmedNotice;
 export const MessageRequestsNotice = AgeNoticeSettingsNotices.MessageRequestsNotice;
+export const ProfilePrivacyNotice = AgeNoticeSettingsNotices.ProfilePrivacyNotice;
 export const shouldShowAgeNoticeTeenNotice = AgeNoticeSettingsNotices.shouldShowTeenNotice;
 export const shouldShowAgeNoticeUnconfirmedNotice = AgeNoticeSettingsNotices.shouldShowUnconfirmedNotice;
 export const useIsAgeNoticeSettingsNoticeEnabled = AgeNoticeSettingsNotices.useIsEnabled;

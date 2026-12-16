@@ -1,13 +1,13 @@
-// Module ID: 8878
-// Function ID: 8879
+// Module ID: 8522
+// Function ID: 8523
 // Name: RedundantLinkUtils
-// Dependencies: [6836, 6835, 5819, 2]
+// Dependencies: [6502, 6501, 5807, 2]
 // Exports: hasOnlySimpleEmbed, isRedundantLink, isSingleLinkContent, readContentLinks
 
-// Module 8878 (RedundantLinkUtils)
-import findCodedLinks from "findCodedLinks" /* 5819 */;
-import EmbedUtils from "EmbedUtils" /* 6835 */;
-import EmbedConstants from "EmbedConstants" /* 6836 */;
+// Module 8522 (RedundantLinkUtils)
+import findCodedLinks from "findCodedLinks" /* 5807 */;
+import EmbedUtils from "EmbedUtils" /* 6501 */;
+import EmbedConstants from "EmbedConstants" /* 6502 */;
 import size from "module_2" /* 2 */;
 
 const SIMPLE_EMBED_TYPES = EmbedConstants.SIMPLE_EMBED_TYPES;

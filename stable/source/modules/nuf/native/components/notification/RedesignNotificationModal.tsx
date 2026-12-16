@@ -1,22 +1,22 @@
-// Module ID: 17784
-// Function ID: 17785
+// Module ID: 18139
+// Function ID: 18140
 // Name: RedesignNotificationModal
-// Dependencies: [19, 17, 13449, 13450, 1071, 21, 5101, 575, 13451, 1257, 13452, 13749, 17785, 1112, 2]
+// Dependencies: [19, 17, 13306, 13311, 1071, 21, 5188, 575, 13312, 1258, 13313, 13616, 18140, 1113, 2]
 // Exports: RedesignNotificationScreen
 
-// Module 17784 (RedesignNotificationModal)
+// Module 18139 (RedesignNotificationModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13449 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13451 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13452 */;
-import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 13749 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13306 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13312 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13313 */;
+import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 13616 */;
 import react from "react" /* 19 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13450 */;
-import createStyles from "createStyles" /* 5101 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13311 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -50,10 +50,10 @@ class RedesignNotificationModal {
         tmp4(true);
       }
     }, items1);
-    let obj2 = { onAllow: callback, onDontAllow: callback1, header: null, headerInsideCard: true, title: intl.string(onComplete(1112).t["3nx0b5"]), subtitle: intl2.string(onComplete(1112).t.Gf7U1T) };
+    let obj2 = { onAllow: callback, onDontAllow: callback1, header: null, headerInsideCard: true, title: intl.string(onComplete(1113).t["3nx0b5"]), subtitle: intl2.string(onComplete(1113).t.Gf7U1T) };
     const tmp4 = NewUserPermissionsOnboardingDefault;
-    intl = onComplete(1112).intl;
-    intl2 = onComplete(1112).intl;
+    intl = onComplete(1113).intl;
+    intl2 = onComplete(1113).intl;
     return <View style={tmp.container}>{null}</View>;
   }
 }

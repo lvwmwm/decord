@@ -1,10 +1,10 @@
 // Module ID: 3013
 // Function ID: 3014
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 3013 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL25pdHJvX3NvdW5kcw==", scales: [1], hash: "2ae95f8a8094e3550deb11b09c058502", name: "hr.messages.2ae95f8a8094e3550deb11b09c058502.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/file_upload", scales: [1], hash: "bb48b14d63cc38b2df65ccf374fa3455", name: "Heron.compiled.messages", type: "jsona" });

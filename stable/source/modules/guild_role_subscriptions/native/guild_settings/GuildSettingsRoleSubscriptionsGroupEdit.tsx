@@ -1,14 +1,14 @@
-// Module ID: 20336
-// Function ID: 20337
+// Module ID: 20721
+// Function ID: 20722
 // Name: GuildSettingsRoleSubscriptionsGroupEdit
-// Dependencies: [5, 32, 19, 17, 1365, 21, 1502, 16896, 20337, 20270, 5676, 20338, 12, 7249, 7809, 1112, 5782, 575, 20340, 20344, 20349, 2]
+// Dependencies: [5, 32, 19, 17, 1366, 21, 1505, 17256, 20722, 20655, 7298, 20723, 12, 6830, 7857, 1113, 5900, 575, 20725, 20729, 20734, 2]
 // Exports: default
 
-// Module 20336 (GuildSettingsRoleSubscriptionsGroupEdit)
+// Module 20721 (GuildSettingsRoleSubscriptionsGroupEdit)
 import react_native from "react-native" /* 17 */;
-import ApplicationConstants from "ApplicationConstants" /* 1365 */;
-import ToastUtils from "ToastUtils" /* 5782 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20349 */;
+import ApplicationConstants from "ApplicationConstants" /* 1366 */;
+import ToastUtils from "ToastUtils" /* 5900 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20734 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -203,8 +203,8 @@ function GuildSettingsRoleSubscriptionsGroupEditInner(guildId) {
       ToastUtils;
       let anyErrorMessage = obj.getAnyErrorMessage();
       if (anyErrorMessage == null) {
-        const intl = tmp(1112).intl;
-        anyErrorMessage = intl.string(tmp(1112).t.ZUEGFn);
+        const intl = tmp(1113).intl;
+        anyErrorMessage = intl.string(tmp(1113).t.ZUEGFn);
       }
       presentError(anyErrorMessage);
     }

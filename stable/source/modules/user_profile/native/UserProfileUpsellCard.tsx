@@ -1,19 +1,19 @@
-// Module ID: 16170
-// Function ID: 16171
+// Module ID: 16565
+// Function ID: 16566
 // Name: UserProfileUpsellCard
-// Dependencies: [19, 17, 7615, 9184, 21, 5101, 575, 1187, 9696, 5692, 5656, 1091, 2]
+// Dependencies: [19, 17, 7663, 5991, 21, 5188, 575, 1188, 8690, 5710, 5737, 1091, 2]
 // Exports: default
 
-// Module 16170 (UserProfileUpsellCard)
+// Module 16565 (UserProfileUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import Constants from "Constants" /* 7615 */;
-import ColorConstants from "ColorConstants" /* 9184 */;
+import LinearGradientDefault from "LinearGradient" /* 5737 */;
+import ColorConstants from "ColorConstants" /* 5991 */;
+import Constants from "Constants" /* 7663 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,7 @@ export default function UserProfileUpsellCard(headerText) {
   if (null != headerText) {
     const obj3 = { style: tmp.titleContainer, children: items3 };
     const obj4 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, size: "xs" };
-    const NitroWheelIcon = tmp3(9696).NitroWheelIcon;
+    const NitroWheelIcon = tmp3(8690).NitroWheelIcon;
     items3 = [closure_6(NitroWheelIcon, obj4), ];
     const obj5 = { variant: "heading-xs/semibold", children: headerText };
     items3[1] = closure_6(require("Text/Text").Text, obj5);
@@ -91,7 +91,7 @@ export default function UserProfileUpsellCard(headerText) {
     renderLinearGradient: fn
   };
   items5 = [tmp.upsellButton, ctaStyle];
-  const ShinyButton = tmp3(1187).ShinyButton;
+  const ShinyButton = tmp3(1188).ShinyButton;
   fn = undefined;
   if (showLinearGradient) {
     fn = () => {

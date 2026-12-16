@@ -1,9 +1,9 @@
-// Module ID: 18407
-// Function ID: 18408
+// Module ID: 18790
+// Function ID: 18791
 // Name: ICYMIItemTypes
 // Dependencies: [2]
 
-// Module 18407 (ICYMIItemTypes)
+// Module 18790 (ICYMIItemTypes)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["end", "loading", "bottomLoading", "icymiHeader", "recommendedGuilds"]);

@@ -1,26 +1,26 @@
-// Module ID: 11668
-// Function ID: 11669
+// Module ID: 9505
+// Function ID: 9506
 // Name: useCollectiblesShopProducts
-// Dependencies: [32, 19, 11340, 11669, 6370, 6371, 11670, 11671, 504, 6368, 11672, 11674, 2]
+// Dependencies: [32, 19, 8705, 9506, 8285, 8286, 9508, 9509, 504, 8283, 9510, 9512, 2]
 // Exports: useCollectiblesShopProduct, useCollectiblesShopProducts, useFetchResolvedAbsent
 
-// Module 11668 (useCollectiblesShopProducts)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 11671 */;
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11672 */;
+// Module 9505 (useCollectiblesShopProducts)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8283 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9509 */;
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9510 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 11340 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 11669 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 6370 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 6371 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8705 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9506 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8285 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8286 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, set, set2;
 
 let tmp;
-const StorefrontCollectionActionCreators = tmp(11674);
+const StorefrontCollectionActionCreators = tmp(9512);
 function computeEntryState(arg0) {
   let needsCategory;
   let product;
@@ -456,10 +456,10 @@ export function useCollectiblesShopProducts(resolvedSkuIds, arg1) {
   }, items6);
   const items7 = [memo1];
   const memo2 = memo.useMemo(() => {
-    const f128866 = (item) => "" !== item;
+    const f128976 = (item) => "" !== item;
     const values = Object.values(memo1);
-    const items = [...new Set(values.filter(f128866))];
-    new Set(values.filter(f128866));
+    const items = [...new Set(values.filter(f128976))];
+    new Set(values.filter(f128976));
     return items;
   }, items7);
   const items8 = [flag, memo2.join(",")];

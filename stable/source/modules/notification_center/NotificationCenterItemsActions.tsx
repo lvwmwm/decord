@@ -1,19 +1,19 @@
-// Module ID: 18335
-// Function ID: 18336
+// Module ID: 18718
+// Function ID: 18719
 // Name: NotificationCenterItemsActions
-// Dependencies: [5, 7006, 1071, 572, 6193, 1265, 4962, 7008, 1286, 4926, 2]
+// Dependencies: [5, 9021, 1071, 572, 5862, 1266, 5049, 9023, 1287, 5013, 2]
 // Exports: bulkMarkNotificationCenterItemsAcked, deleteNotificationCenterItem, fetchNotificationCenterItems, markNotificationCenterItemAcked, markNotificationCenterLocalItemsAcked, markNotificationCenterMentionAcked, resetNotificationCenter, setNotificationCenterActive, setNotificationCenterTabFocused
 
-// Module 18335 (NotificationCenterItemsActions)
+// Module 18718 (NotificationCenterItemsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 7008 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5862 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9023 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 7006 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9021 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

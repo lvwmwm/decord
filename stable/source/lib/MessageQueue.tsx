@@ -1,22 +1,22 @@
-// Module ID: 6848
-// Function ID: 6849
+// Module ID: 6513
+// Function ID: 6514
 // Name: MessageQueue
-// Dependencies: [109, 5695, 502, 6039, 1071, 5106, 1088, 6849, 3, 6071, 6850, 6851, 1286, 6458, 38, 8183, 8186, 8206, 8191, 2]
+// Dependencies: [109, 5713, 502, 5535, 1071, 5193, 1088, 6514, 3, 5569, 6515, 6018, 1287, 6125, 38, 6516, 6519, 6553, 6524, 2]
 // Exports: getFailedMessageId, isMessageDataCommand, isMessageDataEdit, isMessageDataSend
 
-// Module 6848 (MessageQueue)
+// Module 6513 (MessageQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageConstants from "MessageConstants" /* 5106 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import getOverlayMessageAnaylticsLocationDefault from "getOverlayMessageAnaylticsLocation" /* 6850 */;
-import NetStats from "NetStats" /* 6851 */;
+import MessageConstants from "MessageConstants" /* 5193 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
+import NetStats from "NetStats" /* 6018 */;
+import getOverlayMessageAnaylticsLocationDefault from "getOverlayMessageAnaylticsLocation" /* 6515 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import DevSettingsStore from "DevSettingsStore" /* 5695 */;
+import DevSettingsStore from "DevSettingsStore" /* 5713 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NetworkStore from "NetworkStore" /* 6039 */;
+import NetworkStore from "NetworkStore" /* 5535 */;
 import Constants from "Constants" /* 1071 */;
-import Queue from "Queue" /* 6849 */;
+import Queue from "Queue" /* 6514 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ let tmp;
 let tmp2;
 let tmp5;
 let unpackModuleId;
-const HTTPUtils = tmp5(1286);
+const HTTPUtils = tmp5(1287);
 function handleEdit(messageId, fn) {
   let channelId;
   let isCrossposted;

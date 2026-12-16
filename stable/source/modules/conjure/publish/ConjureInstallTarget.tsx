@@ -1,11 +1,11 @@
-// Module ID: 11530
-// Function ID: 11531
+// Module ID: 10770
+// Function ID: 10771
 // Name: ConjureInstallTarget
-// Dependencies: [5, 7725, 2]
+// Dependencies: [5, 7758, 2]
 // Exports: conjureInstallGuildId, repairConjureGuildHints
 
-// Module 11530 (ConjureInstallTarget)
-import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
+// Module 10770 (ConjureInstallTarget)
+import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -82,14 +82,14 @@ let obj = function _repairConjureGuildHints() {
 };
 const result = size.fileFinishedImporting("modules/conjure/publish/ConjureInstallTarget.tsx");
 
-export function conjureInstallGuildId(project, guildId) {
+export function conjureInstallGuildId(project, arg1) {
   let install_scope;
   if (project != null) {
     install_scope = project.install_scope;
   }
-  let guild_id = guildId;
+  let guild_id = arg1;
   if ("guild" === install_scope) {
-    guild_id = guildId;
+    guild_id = arg1;
     if (null != project.guild_id) {
       guild_id = project.guild_id;
     }

@@ -1,18 +1,18 @@
-// Module ID: 12989
-// Function ID: 12990
+// Module ID: 12834
+// Function ID: 12835
 // Name: TraitOptionDetails
-// Dependencies: [19, 17, 21, 5101, 575, 6502, 1112, 3515, 5692, 9159, 6438, 6823, 12990, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 6168, 1113, 3560, 5710, 10179, 7639, 6489, 12835, 2]
 // Exports: default
 
-// Module 12989 (TraitOptionDetails)
+// Module 12834 (TraitOptionDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3515 from "module_3515" /* 3515 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import RarityBadgeDefault from "RarityBadge" /* 12990 */;
+import _modDef3560 from "module_3560" /* 3560 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import RarityBadgeDefault from "RarityBadge" /* 12835 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ function OptionDescription(option) {
   let tmp = closure_7();
   _require = tmp;
   if (option.status === require("CheckpointCharacterAssets").CheckpointTraitOptionStatus.NITRO_LOCKED) {
-    const intl = tmp2(1112).intl;
+    const intl = tmp2(1113).intl;
     let obj = {
       subscribeHook(children, arg1) {
           let obj = {
@@ -52,7 +52,7 @@ function OptionDescription(option) {
           return React3(Text_Text.Text, obj, arg1);
         }
     };
-    formatResult = intl.format(_modDef3515.E6AfCb, obj);
+    formatResult = intl.format(_modDef3560.E6AfCb, obj);
   } else {
     const tmp2Result = require("CheckpointCustomizationUtils");
     formatResult = tmp2Result.getPlaintextAssetDescription(option);

@@ -1,14 +1,14 @@
-// Module ID: 5158
-// Function ID: 5159
+// Module ID: 5245
+// Function ID: 5246
 // Name: StreamerModeStore
-// Dependencies: [502, 1071, 1257, 504, 5159, 572, 2]
+// Dependencies: [502, 1071, 1258, 504, 5246, 572, 2]
 
-// Module 5158 (StreamerModeStore)
+// Module 5245 (StreamerModeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import OverlayV3Experiment from "OverlayV3Experiment" /* 5159 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import OverlayV3Experiment from "OverlayV3Experiment" /* 5246 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

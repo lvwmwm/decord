@@ -1,16 +1,16 @@
-// Module ID: 9073
-// Function ID: 9074
+// Module ID: 9033
+// Function ID: 9034
 // Name: useActiveTheme
-// Dependencies: [1194, 5125, 1239, 1195, 504, 5276, 2]
+// Dependencies: [1195, 5212, 1240, 1196, 504, 5363, 2]
 // Exports: useIsClientThemeOrCustomThemeActive, useIsCustomThemeActive
 
-// Module 9073 (useActiveTheme)
+// Module 9033 (useActiveTheme)
 import get_initialized from "get initialized" /* 504 */;
-import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5276 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5125 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
-import ThemeConstants from "ThemeConstants" /* 1195 */;
+import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5363 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5212 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
+import ThemeConstants from "ThemeConstants" /* 1196 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

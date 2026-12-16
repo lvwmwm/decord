@@ -1,15 +1,15 @@
-// Module ID: 12143
-// Function ID: 12144
+// Module ID: 12038
+// Function ID: 12039
 // Name: PlaintextFileMarkdownParser
-// Dependencies: [12144, 12149, 5846, 7133, 5819, 2]
+// Dependencies: [12039, 12044, 5833, 6677, 5807, 2]
 // Exports: parseMarkdownPreview
 
-// Module 12143 (PlaintextFileMarkdownParser)
-import findCodedLinks from "findCodedLinks" /* 5819 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5846 */;
-import MarkupLinkRule from "MarkupLinkRule" /* 7133 */;
-import _modDef12144 from "module_12144" /* 12144 */;
-import dollarmathPlugin from "dollarmathPlugin" /* 12149 */;
+// Module 12038 (PlaintextFileMarkdownParser)
+import findCodedLinks from "findCodedLinks" /* 5807 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5833 */;
+import MarkupLinkRule from "MarkupLinkRule" /* 6677 */;
+import _modDef12039 from "module_12039" /* 12039 */;
+import dollarmathPlugin from "dollarmathPlugin" /* 12044 */;
 import size from "module_2" /* 2 */;
 
 function createLinkNode(arr) {
@@ -433,7 +433,7 @@ function parseMarkdownTokens(arg0, remaining) {
   }
   return items[0].children;
 }
-let obj = new _modDef12144({ html: false, linkify: false, typographer: false });
+let obj = new _modDef12039({ html: false, linkify: false, typographer: false });
 let closure_2 = obj.use(dollarmathPlugin.dollarmathPlugin, { allow_space: false, allow_digits: false, allow_labels: false });
 const set = new Set(["h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "li", "em", "strong", "s", "blockquote", "table", "thead", "tbody", "tr", "th", "td"]);
 const re4 = /(?:https?|steam):\/\/[^\s<]/i;

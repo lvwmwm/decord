@@ -1,10 +1,10 @@
-// Module ID: 8373
-// Function ID: 8374
+// Module ID: 9741
+// Function ID: 9742
 // Name: GuildsRequiringDeletedIdsSync
-// Dependencies: [5, 4979, 2]
+// Dependencies: [5, 5066, 2]
 
-// Module 8373 (GuildsRequiringDeletedIdsSync)
-import DatabaseDaosDefault from "DatabaseDaos" /* 4979 */;
+// Module 9741 (GuildsRequiringDeletedIdsSync)
+import DatabaseDaosDefault from "DatabaseDaos" /* 5066 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

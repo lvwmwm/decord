@@ -1,11 +1,11 @@
-// Module ID: 10078
-// Function ID: 10079
+// Module ID: 9867
+// Function ID: 9868
 // Name: StatusBar
-// Dependencies: [17, 10079, 2]
+// Dependencies: [17, 9868, 2]
 
-// Module 10078 (StatusBar)
+// Module 9867 (StatusBar)
 import react_native from "react-native" /* 17 */;
-import StatusBarManagerDefault from "StatusBarManager" /* 10079 */;
+import StatusBarManagerDefault from "StatusBarManager" /* 9868 */;
 import size from "module_2" /* 2 */;
 
 const StatusBar = react_native.StatusBar;

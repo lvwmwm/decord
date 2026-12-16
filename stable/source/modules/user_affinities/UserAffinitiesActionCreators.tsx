@@ -1,15 +1,15 @@
-// Module ID: 10506
-// Function ID: 10507
+// Module ID: 10539
+// Function ID: 10540
 // Name: UserAffinitiesActionCreators
-// Dependencies: [6899, 8381, 1071, 572, 1286, 10507, 2]
+// Dependencies: [5860, 8564, 1071, 572, 1287, 10540, 2]
 // Exports: fetchUserAffinitiesV2, setDevToolsUserAffinityOverride
 
-// Module 10506 (UserAffinitiesActionCreators)
+// Module 10539 (UserAffinitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import UserAffinitiesTypes from "UserAffinitiesTypes" /* 10507 */;
-import ConsentStore from "ConsentStore" /* 6899 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import UserAffinitiesTypes from "UserAffinitiesTypes" /* 10540 */;
+import ConsentStore from "ConsentStore" /* 5860 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8564 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

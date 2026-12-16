@@ -1,21 +1,21 @@
-// Module ID: 7850
-// Function ID: 7851
+// Module ID: 7898
+// Function ID: 7899
 // Name: PlayStationLinkSuccess
-// Dependencies: [19, 17, 21, 5101, 7818, 7835, 5788, 5692, 1112, 7538, 5699, 2]
+// Dependencies: [19, 17, 21, 5188, 7866, 7883, 5906, 5710, 1113, 7570, 5724, 2]
 // Exports: PlayStationLinkSuccess
 
-// Module 7850 (PlayStationLinkSuccess)
+// Module 7898 (PlayStationLinkSuccess)
 import react_native from "react-native" /* 17 */;
-import intl4 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7538 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7818 */;
-import _modDef7835 from "module_7835" /* 7835 */;
+import intl4 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import components_Button_Button from "components/Button/Button" /* 5724 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7570 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7866 */;
+import _modDef7883 from "module_7883" /* 7883 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -41,7 +41,7 @@ export function PlayStationLinkSuccess(onClose) {
   const obj2 = { style: twoWayLinkStyles.container, children: items1 };
   const obj3 = { style: twoWayLinkStyles.content, children: items };
   const memo = react.useMemo(() => {
-    const obj = { uri: _modDef7835 };
+    const obj = { uri: _modDef7883 };
     return obj;
   }, []);
   items = [, , ];

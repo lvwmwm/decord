@@ -1,27 +1,27 @@
-// Module ID: 19037
-// Function ID: 19038
+// Module ID: 19409
+// Function ID: 19410
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8364, 4950, 13368, 9077, 19038, 9076, 1071, 4957, 13354, 13385, 1381, 5782, 1112, 7870, 5780, 1502, 13474, 19039, 13357, 9098, 9116, 1107, 6907, 8862, 7905, 6184, 8508, 2121, 6891, 14771, 7139, 7183, 7089, 1098, 13381, 2]
+// Dependencies: [5, 19, 8375, 5037, 13229, 9037, 19410, 9036, 1071, 5044, 13214, 13243, 1382, 5900, 1113, 7918, 5898, 1505, 13336, 19411, 13217, 11876, 11884, 1108, 5881, 8840, 7955, 5750, 9055, 2124, 5852, 15033, 6683, 6729, 6630, 1099, 13236, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
-// Module 19037 (useOnPressSearchItem)
-import intl2 from "intl" /* 1112 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
-import ToastUtils from "ToastUtils" /* 5782 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7870 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
-import TrackingConstants from "TrackingConstants" /* 9076 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13354 */;
-import TrackingDefault from "Tracking" /* 13381 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13385 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19038 */;
+// Module 19409 (useOnPressSearchItem)
+import intl2 from "intl" /* 1113 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import ChannelConstants from "ChannelConstants" /* 5044 */;
+import ToastUtils from "ToastUtils" /* 5900 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7918 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7955 */;
+import TrackingConstants from "TrackingConstants" /* 9036 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13214 */;
+import TrackingDefault from "Tracking" /* 13236 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13243 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19410 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8364 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import SearchQueryStore from "SearchQueryStore" /* 13368 */;
-import SearchConstants from "SearchConstants" /* 9077 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8375 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import SearchQueryStore from "SearchQueryStore" /* 13229 */;
+import SearchConstants from "SearchConstants" /* 9037 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -434,7 +434,7 @@ export function useOnPressMediaItem(searchContext) {
 }
 export function useOnPressGroupDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  obj = searchContext(1502);
+  obj = searchContext(1505);
   navigation = obj.useNavigation();
   const items = [navigation, searchContext];
   return react.useCallback((channelId) => {
@@ -463,7 +463,7 @@ export function useOnPressGroupDMItem(searchContext) {
 }
 export function useOnPressDMItem(searchContext) {
   searchContext = searchContext.searchContext;
-  obj = searchContext(1502);
+  obj = searchContext(1505);
   navigation = obj.useNavigation();
   const items = [navigation, searchContext];
   return react.useCallback((userId, arg1) => {

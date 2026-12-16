@@ -1,14 +1,14 @@
-// Module ID: 12076
-// Function ID: 12077
+// Module ID: 11484
+// Function ID: 11485
 // Name: NativeChatUtils
-// Dependencies: [17, 1380, 12077, 1243, 12078, 12079, 2]
+// Dependencies: [17, 1381, 11485, 1244, 11486, 8607, 2]
 
-// Module 12076 (NativeChatUtils)
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ChatNativeComponent from "ChatNativeComponent" /* 12077 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12078 */;
-import react_nativeDefault from "react-native" /* 12079 */;
+// Module 11484 (NativeChatUtils)
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import react_nativeDefault from "react-native" /* 8607 */;
+import ChatNativeComponent from "ChatNativeComponent" /* 11485 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11486 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj2 = {
           DCDChatManager.scrollTo(tmp15, arg1, undefined !== animated && animated, undefined !== highlight && highlight, TOP);
         }
       } else {
-        const Commands = tmp5(12077).Commands;
+        const Commands = tmp5(11485).Commands;
         Commands.scrollTo(arg0, arg1, undefined !== animated && animated, undefined !== highlight && highlight, TOP);
       }
     }
@@ -54,7 +54,7 @@ let obj2 = {
           DCDChatManager.scrollToBottom(tmp6, arg1);
         }
       } else {
-        const Commands = tmp2(12077).Commands;
+        const Commands = tmp2(11485).Commands;
         Commands.scrollToBottom(arg0, arg1);
       }
     }
@@ -100,7 +100,7 @@ let obj2 = {
           DCDChatManager.scrollIntoView(tmp13, arg1, undefined !== animated && animated, undefined !== highlight && highlight);
         }
       } else {
-        const Commands = tmp4(12077).Commands;
+        const Commands = tmp4(11485).Commands;
         Commands.scrollIntoView(arg0, arg1, undefined !== animated && animated, undefined !== highlight && highlight);
       }
     }
@@ -123,7 +123,7 @@ let obj2 = {
         SentryUtilsDefault;
         obj2 = { changesetUpdateId: andIncrementChangesetIdForChat, opCount: rows.length, forceReload };
         addBreadcrumb(obj);
-        const Commands = tmp32(12077).Commands;
+        const Commands = tmp32(11485).Commands;
         const _JSON2 = JSON;
         const updateRows = Commands.updateRows;
         const json = JSON.stringify(rows.rows);
@@ -185,7 +185,7 @@ let obj2 = {
       if (obj4.isIOS()) {
         const tmp8Result = ChatChangesetUpdateTracker;
         const andIncrementChangesetIdForChat = tmp8Result.getAndIncrementChangesetIdForChat(arg0);
-        const Commands = tmp8(12077).Commands;
+        const Commands = tmp8(11485).Commands;
         Commands.clearRows(arg0, andIncrementChangesetIdForChat);
         return andIncrementChangesetIdForChat;
       } else {

@@ -1,9 +1,9 @@
-// Module ID: 15558
-// Function ID: 15559
+// Module ID: 15900
+// Function ID: 15901
 // Name: UserSettingsVoiceAndVideoConstants
 // Dependencies: [2]
 
-// Module 15558 (UserSettingsVoiceAndVideoConstants)
+// Module 15900 (UserSettingsVoiceAndVideoConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/voice/UserSettingsVoiceAndVideoConstants.tsx");

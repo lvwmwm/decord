@@ -1,28 +1,28 @@
-// Module ID: 9288
-// Function ID: 9289
+// Module ID: 10420
+// Function ID: 10421
 // Name: GPlayManager
-// Dependencies: [109, 5, 19, 17, 9172, 9173, 502, 2180, 9162, 9212, 9163, 1071, 5818, 1390, 21, 3, 9171, 572, 9289, 1252, 9290, 2170, 9181, 4914, 5864, 1257, 6105, 1112, 9291, 2121, 6188, 9160, 2]
+// Dependencies: [109, 5, 19, 17, 10188, 5971, 502, 2184, 5988, 10063, 5989, 1071, 5936, 1391, 21, 3, 8547, 572, 10062, 1253, 10421, 2174, 5984, 5000, 5941, 1258, 5618, 1113, 10220, 2124, 5757, 10180, 2]
 
-// Module 9288 (GPlayManager)
+// Module 10420 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PaymentConstants from "PaymentConstants" /* 5818 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5864 */;
-import premium_ProductIds from "premium/ProductIds" /* 9171 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 9212 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 9289 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PaymentConstants from "PaymentConstants" /* 5936 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5941 */;
+import ProductIds from "ProductIds" /* 8547 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10062 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10063 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 9172 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 9173 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10188 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 5971 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
-import IAPStore from "IAPStore" /* 9162 */;
-import Constants_mod from "Constants" /* 9163 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import IAPStore from "IAPStore" /* 5988 */;
+import Constants_mod from "Constants" /* 5989 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -789,7 +789,7 @@ let closure_26 = null;
 let closure_27 = null;
 let closure_28 = null;
 let closure_29 = null;
-const items = [premium_ProductIds.ProductIds.PREMIUM_TIER_2_MONTHLY];
+const items = [ProductIds.ProductIds.PREMIUM_TIER_2_MONTHLY];
 let obj2 = {
   giftInfoOptionsCache: obj,
   initialize() {

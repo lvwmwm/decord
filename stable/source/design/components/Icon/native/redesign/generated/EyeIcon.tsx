@@ -1,14 +1,14 @@
-// Module ID: 7348
-// Function ID: 7349
+// Module ID: 6931
+// Function ID: 6932
 // Name: EyeIcon
-// Dependencies: [19, 21, 575, 5787, 7349, 2]
+// Dependencies: [19, 21, 575, 5905, 6932, 2]
 // Exports: EyeIcon
 
-// Module 7348 (EyeIcon)
+// Module 6931 (EyeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 7349 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 6932 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

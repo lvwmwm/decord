@@ -1,13 +1,13 @@
-// Module ID: 13690
-// Function ID: 13691
+// Module ID: 13555
+// Function ID: 13556
 // Name: UserProfileAlertUserReported
-// Dependencies: [19, 21, 6110, 1112, 6110, 2]
+// Dependencies: [19, 21, 5636, 1113, 5636, 2]
 // Exports: default
 
-// Module 13690 (UserProfileAlertUserReported)
+// Module 13555 (UserProfileAlertUserReported)
 import Fragment from "Fragment" /* 21 */;
-import intl4 from "intl" /* 1112 */;
-import AlertModal2 from "AlertModal" /* 6110 */;
+import intl4 from "intl" /* 1113 */;
+import AlertModal2 from "AlertModal" /* 5636 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

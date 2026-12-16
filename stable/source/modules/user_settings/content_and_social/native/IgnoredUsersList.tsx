@@ -1,25 +1,25 @@
-// Module ID: 16378
-// Function ID: 16379
+// Module ID: 16731
+// Function ID: 16732
 // Name: IgnoredUsersList
-// Dependencies: [19, 17, 5043, 21, 5101, 575, 6437, 6438, 1187, 16371, 1112, 7538, 5692, 6198, 16379, 504, 2]
+// Dependencies: [19, 17, 5130, 21, 5188, 575, 7612, 7639, 1188, 16724, 1113, 7570, 5710, 6893, 16732, 504, 2]
 // Exports: default
 
-// Module 16378 (IgnoredUsersList)
+// Module 16731 (IgnoredUsersList)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import TableRowGroup2 from "TableRowGroup" /* 6198 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 6437 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7538 */;
-import Blocked from "Blocked" /* 16371 */;
-import IgnoredUserRowDefault from "IgnoredUserRow" /* 16379 */;
+import intl4 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import TableRowGroup2 from "TableRowGroup" /* 6893 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7570 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7612 */;
+import Blocked from "Blocked" /* 16724 */;
+import IgnoredUserRowDefault from "IgnoredUserRow" /* 16732 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;

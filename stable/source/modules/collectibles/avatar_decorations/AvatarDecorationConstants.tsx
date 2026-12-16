@@ -1,10 +1,10 @@
-// Module ID: 1415
-// Function ID: 1416
+// Module ID: 1417
+// Function ID: 1418
 // Name: AvatarDecorationConstants
-// Dependencies: [1416, 2]
+// Dependencies: [1418, 2]
 
-// Module 1415 (AvatarDecorationConstants)
-import AvatarConstants from "AvatarConstants" /* 1416 */;
+// Module 1417 (AvatarDecorationConstants)
+import AvatarConstants from "AvatarConstants" /* 1418 */;
 import size from "module_2" /* 2 */;
 
 const AvatarSizes = AvatarConstants.AvatarSizes;

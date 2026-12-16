@@ -1,27 +1,27 @@
-// Module ID: 12572
-// Function ID: 12573
+// Module ID: 12420
+// Function ID: 12421
 // Name: ConjureRemovedItems
-// Dependencies: [19, 17, 21, 5101, 575, 1112, 8691, 7230, 12337, 7198, 6173, 5692, 5163, 7240, 4284, 6198, 7239, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 1113, 9227, 6776, 12028, 6744, 5709, 5710, 5250, 6821, 4340, 6893, 6801, 2]
 // Exports: ConjureRemoveEverythingField, default, formatWithAppTag
 
-// Module 12572 (ConjureRemovedItems)
+// Module 12420 (ConjureRemovedItems)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import react_native from "react-native" /* 5163 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import Stack_Stack from "Stack/Stack" /* 6173 */;
-import TableRowGroup2 from "TableRowGroup" /* 6198 */;
-import FolderIcon from "FolderIcon" /* 7198 */;
-import AppsIcon from "AppsIcon" /* 7230 */;
-import TableCheckboxRow2 from "TableCheckboxRow" /* 7239 */;
-import FormCheckbox from "FormCheckbox" /* 7240 */;
-import BotTagDefault from "BotTag" /* 8691 */;
-import RobotIcon from "RobotIcon" /* 12337 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import react_native from "react-native" /* 5250 */;
+import Stack_Stack from "Stack/Stack" /* 5709 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import FolderIcon from "FolderIcon" /* 6744 */;
+import AppsIcon from "AppsIcon" /* 6776 */;
+import TableCheckboxRow2 from "TableCheckboxRow" /* 6801 */;
+import FormCheckbox from "FormCheckbox" /* 6821 */;
+import TableRowGroup2 from "TableRowGroup" /* 6893 */;
+import BotTagDefault from "BotTag" /* 9227 */;
+import RobotIcon from "RobotIcon" /* 12028 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -109,7 +109,7 @@ function OptionalItemRow(arg0) {
   }
   obj3 = { direction: "horizontal", spacing: 8, align: "center", children: items };
   const obj4 = { kind: item.kind };
-  Stack = tmp2(6173).Stack;
+  Stack = tmp2(5709).Stack;
   items = [metroRequire(ItemIcon, obj4), , ];
   const obj5 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.optionalLabel, children: item.label };
   items[1] = metroRequire(Text_Text.Text, obj5);
@@ -134,7 +134,7 @@ export default function ConjureRemovedItems(optionalItems) {
   }
   let obj = { spacing: 8, children: items1 };
   const Stack = Stack_Stack.Stack;
-  const obj2 = { variant: "body-md/semibold", color: "text-strong", children: intl.string(_modDef4284["+E2PqP"]) };
+  const obj2 = { variant: "body-md/semibold", color: "text-strong", children: intl.string(_modDef4340["+E2PqP"]) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items1 = [metroRequire(Text, obj2), ];
@@ -175,7 +175,7 @@ export function ConjureRemoveEverythingField(checked) {
   const Stack = Stack_Stack.Stack;
   const obj2 = { hasIcons: false, children: metroRequire(TableCheckboxRow, obj3) };
   const TableRowGroup = TableRowGroup2.TableRowGroup;
-  obj3 = { label: intl.string(_modDef4284.gKA9tU), checked, onPress: onChange };
+  obj3 = { label: intl.string(_modDef4340.gKA9tU), checked, onPress: onChange };
   TableCheckboxRow = TableCheckboxRow2.TableCheckboxRow;
   intl = intl2.intl;
   items1 = [metroRequire(TableRowGroup, obj2), ];

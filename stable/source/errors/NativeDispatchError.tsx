@@ -1,10 +1,10 @@
-// Module ID: 5854
-// Function ID: 5855
+// Module ID: 5867
+// Function ID: 5868
 // Name: NativeDispatchError
-// Dependencies: [5855, 1112, 5856, 2]
+// Dependencies: [5868, 1113, 5869, 2]
 
-// Module 5854 (NativeDispatchError)
-import Constants from "Constants" /* 5855 */;
+// Module 5867 (NativeDispatchError)
+import Constants from "Constants" /* 5868 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

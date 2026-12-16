@@ -1,20 +1,20 @@
-// Module ID: 15306
-// Function ID: 15307
+// Module ID: 15606
+// Function ID: 15607
 // Name: NowPlayingStore
-// Dependencies: [8381, 6072, 1388, 6073, 15307, 504, 572, 2]
+// Dependencies: [8564, 5571, 1389, 5572, 5573, 15607, 504, 572, 2]
 
-// Module 15306 (NowPlayingStore)
+// Module 15606 (NowPlayingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15307 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;
-import PresenceStore from "PresenceStore" /* 6072 */;
-import UserStore from "UserStore" /* 1388 */;
+import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15607 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8564 */;
+import PresenceStore from "PresenceStore" /* 5571 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, timestamps;
 
-const f108800 = (item) => {
+const f110006 = (item) => {
   const tmp = false !== closure_2_9(item) || closure_0;
   closure_0 = tmp;
 };
@@ -27,7 +27,16 @@ function _handlePresenceUpdate(user) {
   if (null == user) {
     return false;
   } else {
-    const found = activities.filter((type) => type.type !== user(dependencyMap[3]).ActivityTypes.CUSTOM_STATUS);
+    const found = activities.filter((type) => {
+      let tmp3 = type.type !== user(dependencyMap[3]).ActivityTypes.CUSTOM_STATUS;
+      const tmp = user;
+      const tmp2 = dependencyMap;
+      if (tmp3) {
+        const tmpResult = tmp(tmp2[4]);
+        tmp3 = !tmpResult.isConjurePresenceActivity(type);
+      }
+      return tmp3;
+    });
     if (0 === found.length) {
       let id = user.id;
       let tmp3 = obj3;
@@ -201,14 +210,14 @@ let obj = {
     let item = guilds.forEach((presences) => {
       presences = presences.presences;
       let closure_0 = false;
-      const item = presences.forEach(f108800);
+      const item = presences.forEach(f110006);
       const tmp2 = closure_0;
       if (tmp2) {
         c0 = true;
       }
     });
     let c0 = false;
-    const item1 = presences.forEach(f108800);
+    const item1 = presences.forEach(f110006);
     const tmp3 = c0;
     if (tmp3) {
       c0 = true;
@@ -226,7 +235,7 @@ let obj = {
   PRESENCES_REPLACE: function handlePresencesReplace(presences) {
     presences = presences.presences;
     let c0 = false;
-    const item = presences.forEach(f108800);
+    const item = presences.forEach(f110006);
     return c0;
   }
 };

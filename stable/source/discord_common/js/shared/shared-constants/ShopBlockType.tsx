@@ -1,9 +1,9 @@
-// Module ID: 5759
-// Function ID: 5760
+// Module ID: 8314
+// Function ID: 8315
 // Name: ShopBlockType
 // Dependencies: [2]
 
-// Module 5759 (ShopBlockType)
+// Module 8314 (ShopBlockType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ShopBlockType.tsx");

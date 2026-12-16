@@ -1,14 +1,14 @@
-// Module ID: 18890
-// Function ID: 18891
+// Module ID: 19259
+// Function ID: 19260
 // Name: MaximizeIcon
-// Dependencies: [19, 21, 575, 5787, 13020, 2]
+// Dependencies: [19, 21, 575, 5905, 12867, 2]
 // Exports: MaximizeIcon
 
-// Module 18890 (MaximizeIcon)
+// Module 19259 (MaximizeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 13020 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 12867 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

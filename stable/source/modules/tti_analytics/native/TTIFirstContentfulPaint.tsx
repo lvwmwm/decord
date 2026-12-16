@@ -1,14 +1,14 @@
-// Module ID: 12638
-// Function ID: 12639
+// Module ID: 12114
+// Function ID: 12115
 // Name: TTIFirstContentfulPaint
-// Dependencies: [19, 21, 5278, 9, 8389, 12639, 2]
+// Dependencies: [19, 21, 5365, 9, 9755, 12115, 2]
 // Exports: TTIFirstContentfulPaint
 
-// Module 12638 (TTIFirstContentfulPaint)
+// Module 12114 (TTIFirstContentfulPaint)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import Fragment from "Fragment" /* 21 */;
-import RootNavigationRef from "RootNavigationRef" /* 5278 */;
-import PostTTIScheduler from "PostTTIScheduler" /* 8389 */;
+import RootNavigationRef from "RootNavigationRef" /* 5365 */;
+import PostTTIScheduler from "PostTTIScheduler" /* 9755 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -32,5 +32,5 @@ export function TTIFirstContentfulPaint(checkFocusedScreen) {
     const obj3 = PostTTIScheduler;
     obj3.notifyAboutTTI();
   }, items);
-  return jsx(checkFocusedScreen(12639).TTIMeasurementView, { onMeasurement });
+  return jsx(checkFocusedScreen(12115).TTIMeasurementView, { onMeasurement });
 }

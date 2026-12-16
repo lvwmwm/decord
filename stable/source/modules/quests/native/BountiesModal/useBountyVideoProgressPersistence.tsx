@@ -1,15 +1,15 @@
-// Module ID: 16607
-// Function ID: 16608
+// Module ID: 16971
+// Function ID: 16972
 // Name: useBountyVideoProgressPersistence
-// Dependencies: [32, 19, 8432, 16603, 13901, 2]
+// Dependencies: [32, 19, 9663, 16967, 14490, 2]
 // Exports: useBountyVideoProgressPersistence
 
-// Module 16607 (useBountyVideoProgressPersistence)
-import BountyActionCreators from "BountyActionCreators" /* 13901 */;
-import useBountiesModalTiming from "useBountiesModalTiming" /* 16603 */;
+// Module 16971 (useBountyVideoProgressPersistence)
+import BountyActionCreators from "BountyActionCreators" /* 14490 */;
+import useBountiesModalTiming from "useBountiesModalTiming" /* 16967 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BountyStore from "BountyStore" /* 8432 */;
+import BountyStore from "BountyStore" /* 9663 */;
 import size from "module_2" /* 2 */;
 
 let _slicedToArray = _slicedToArray_mod;

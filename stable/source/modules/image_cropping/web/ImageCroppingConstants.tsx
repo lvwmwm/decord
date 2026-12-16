@@ -1,10 +1,10 @@
-// Module ID: 7402
-// Function ID: 7403
+// Module ID: 7303
+// Function ID: 7304
 // Name: ImageCroppingConstants
-// Dependencies: [6066, 2]
+// Dependencies: [5564, 2]
 
-// Module 7402 (ImageCroppingConstants)
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 6066 */;
+// Module 7303 (ImageCroppingConstants)
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5564 */;
 import size from "module_2" /* 2 */;
 
 const BACKGROUND_REPLACEMENT_SIZE = VideoBackgroundConstants.BACKGROUND_REPLACEMENT_SIZE;

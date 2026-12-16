@@ -1,30 +1,30 @@
-// Module ID: 12265
-// Function ID: 12266
+// Module ID: 12129
+// Function ID: 12130
 // Name: SummaryActionSheet
-// Dependencies: [19, 17, 4950, 6449, 11864, 1071, 21, 5315, 12265, 2121, 5101, 575, 7686, 12234, 5782, 1112, 6859, 8749, 8172, 8238, 5277, 11, 1098, 5329, 7538, 12266, 5692, 12268, 10518, 12269, 8657, 2]
+// Dependencies: [19, 17, 5037, 6116, 11602, 1071, 21, 5619, 12129, 2124, 5188, 575, 7719, 11947, 5900, 1113, 5797, 8940, 8211, 8237, 5364, 11, 1099, 7598, 7570, 12130, 5710, 12132, 10680, 12133, 8384, 2]
 // Exports: default, openSummaryDividerActionSheet
 
-// Module 12265 (SummaryActionSheet)
+// Module 12129 (SummaryActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import router_utils from "router_utils" /* 1098 */;
-import intl5 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import ToastUtils from "ToastUtils" /* 5782 */;
-import ChannelUtils from "ChannelUtils" /* 6859 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8172 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8238 */;
-import showShareActionSheet from "showShareActionSheet" /* 8749 */;
+import router_utils from "router_utils" /* 1099 */;
+import intl5 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5364 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import ChannelUtils from "ChannelUtils" /* 5797 */;
+import ToastUtils from "ToastUtils" /* 5900 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8211 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8237 */;
+import showShareActionSheet from "showShareActionSheet" /* 8940 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import MessageStore from "MessageStore" /* 6449 */;
-import SummaryStore from "SummaryStore" /* 11864 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import MessageStore from "MessageStore" /* 6116 */;
+import SummaryStore from "SummaryStore" /* 11602 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -94,10 +94,10 @@ export default function SummaryActionSheet(summary) {
       guild_id = tmp4.guild_id;
     }
     if (null != guild_id) {
-      const openLazy = tmp(5315).openLazy;
+      const openLazy = tmp(5619).openLazy;
       let guild_id1;
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(12234, tmp2.paths);
+      const tmp8 = asyncRequire(11947, tmp2.paths);
       if (channel != null) {
         guild_id1 = tmp4.guild_id;
       }
@@ -142,7 +142,7 @@ export default function SummaryActionSheet(summary) {
         NavigationRouteUtils;
         const tmpResult5 = SnowflakeUtilsDefault;
         if (!navigateToCreateThread(guild_id, tmpResult5.castMessageIdAsChannelId(message.id))) {
-          const transitionToGuild = tmp12(1098).transitionToGuild;
+          const transitionToGuild = tmp12(1099).transitionToGuild;
           const guild_id2 = tmp4.guild_id;
           router_utils;
           const tmpResult6 = SnowflakeUtilsDefault;
@@ -222,7 +222,7 @@ export function openSummaryDividerActionSheet(channelId, summaryId) {
     const _HermesInternal = HermesInternal;
     ActionSheetActionCreatorsDefault;
     const obj = { summary: findSummaryResult };
-    const tmp6 = asyncRequire(12265, dependencyMap.paths);
+    const tmp6 = asyncRequire(12129, dependencyMap.paths);
     openLazy(tmp6, "SummaryDivider" + summaryId, obj);
   }
 }

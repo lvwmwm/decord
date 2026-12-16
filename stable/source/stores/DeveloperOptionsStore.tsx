@@ -1,17 +1,17 @@
-// Module ID: 1362
-// Function ID: 1363
+// Module ID: 1363
+// Function ID: 1364
 // Name: DeveloperOptionsStore
-// Dependencies: [1071, 559, 1088, 1286, 1097, 1363, 510, 1243, 504, 572, 2]
+// Dependencies: [1071, 559, 1088, 1287, 1098, 1364, 510, 1244, 504, 572, 2]
 
-// Module 1362 (DeveloperOptionsStore)
+// Module 1363 (DeveloperOptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import TokenManagerAll from "TokenManager" /* 1097 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import TokenManagerAll from "TokenManager" /* 1098 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
 

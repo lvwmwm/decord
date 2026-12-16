@@ -1,15 +1,15 @@
-// Module ID: 17928
-// Function ID: 17929
+// Module ID: 18282
+// Function ID: 18283
 // Name: VoiceUserSummary
-// Dependencies: [19, 17, 21, 1187, 5101, 9072, 9071, 7221, 7225, 2]
+// Dependencies: [19, 17, 21, 1188, 5188, 9032, 9031, 6767, 6771, 2]
 
-// Module 17928 (VoiceUserSummary)
+// Module 18282 (VoiceUserSummary)
 import react_native from "react-native" /* 17 */;
-import native from "native" /* 1187 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9072 */;
+import native from "native" /* 1188 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9032 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -35,13 +35,13 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
   if (useIsUsingClientThemeDefault()) {
     transparentBorder = tmp.transparentBorder;
   }
-  let obj = guildId(9071);
+  let obj = guildId(9031);
   const obj2 = { style: items, children: null };
   items = [noPadding ? tmp.containerNoPadding : tmp.container, obj.useClientThemesOverride()];
   if (renderIcon) {
     let VoiceNormalIcon;
     if (stageIcon) {
-      VoiceNormalIcon = tmp4(7221).StageIcon;
+      VoiceNormalIcon = tmp4(6767).StageIcon;
     }
     const obj3 = { size: "sm", color: "channel-icon", style: tmp.redesignChannelIcon };
     const items1 = [closure_4(VoiceNormalIcon, obj3), ];
@@ -49,7 +49,7 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
       offsetAmount: -6,
       style: tmp.iconContainer,
       overflowStyle: items2,
-      overflowComponent: guildId(1187).OverflowTextSmall,
+      overflowComponent: guildId(1188).OverflowTextSmall,
       items: users,
       max,
       renderItem(user, arg1) {
@@ -65,12 +65,12 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
         }
     };
     items2 = [tmp.overflow, transparentBorder];
-    const SummarizedIconRow = tmp4(1187).SummarizedIconRow;
+    const SummarizedIconRow = tmp4(1188).SummarizedIconRow;
     items1[1] = closure_4(SummarizedIconRow, obj4);
     obj2.children = items1;
     return tmp5(tmp6, obj2);
   }
-  VoiceNormalIcon = tmp4(7225).VoiceNormalIcon;
+  VoiceNormalIcon = tmp4(6771).VoiceNormalIcon;
 });
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/VoiceUserSummary.tsx");
 

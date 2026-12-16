@@ -1,10 +1,10 @@
-// Module ID: 17310
-// Function ID: 17311
+// Module ID: 17670
+// Function ID: 17671
 // Name: GeneratedTestUsersModels
-// Dependencies: [1408, 2]
+// Dependencies: [1409, 2]
 
-// Module 17310 (GeneratedTestUsersModels)
-import Record from "Record" /* 1408 */;
+// Module 17670 (GeneratedTestUsersModels)
+import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 
 class GeneratedTestPoolRecord extends Record {

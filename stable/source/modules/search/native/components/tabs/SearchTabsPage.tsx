@@ -1,31 +1,31 @@
-// Module ID: 19034
-// Function ID: 19035
+// Module ID: 19406
+// Function ID: 19407
 // Name: SearchTabsPage
-// Dependencies: [32, 19, 17, 4950, 9077, 1071, 21, 5101, 504, 6907, 6891, 11845, 11847, 19035, 19098, 19100, 19106, 19107, 19115, 19117, 19118, 19124, 19127, 38, 8678, 2]
+// Dependencies: [32, 19, 17, 5037, 9037, 1071, 21, 5188, 504, 5881, 5852, 11582, 11584, 19407, 19470, 19472, 19478, 19479, 19487, 19489, 19490, 19496, 19499, 38, 8848, 2]
 // Exports: default
 
-// Module 19034 (SearchTabsPage)
+// Module 19406 (SearchTabsPage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8678 */;
-import SearchConstants from "SearchConstants" /* 9077 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11845 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11847 */;
-import RecentScreenDefault from "RecentScreen" /* 19035 */;
-import PeopleScreenDefault from "PeopleScreen" /* 19098 */;
-import MembersScreenDefault from "MembersScreen" /* 19100 */;
-import ChannelsScreenDefault from "ChannelsScreen" /* 19106 */;
-import MediaScreenDefault from "MediaScreen" /* 19107 */;
-import FilesScreenDefault from "FilesScreen" /* 19115 */;
-import LinksScreenDefault from "LinksScreen" /* 19117 */;
-import MessagesScreenDefault from "MessagesScreen" /* 19124 */;
-import messages_PinsScreenDefault from "messages/PinsScreen" /* 19127 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8848 */;
+import SearchConstants from "SearchConstants" /* 9037 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11582 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11584 */;
+import RecentScreenDefault from "RecentScreen" /* 19407 */;
+import PeopleScreenDefault from "PeopleScreen" /* 19470 */;
+import MembersScreenDefault from "MembersScreen" /* 19472 */;
+import ChannelsScreenDefault from "ChannelsScreen" /* 19478 */;
+import MediaScreenDefault from "MediaScreen" /* 19479 */;
+import FilesScreenDefault from "FilesScreen" /* 19487 */;
+import LinksScreenDefault from "LinksScreen" /* 19489 */;
+import MessagesScreenDefault from "MessagesScreen" /* 19496 */;
+import messages_PinsScreenDefault from "messages/PinsScreen" /* 19499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import createStyles from "createStyles" /* 5101 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -58,9 +58,9 @@ function SearchTabsPage(selectMediaTab) {
     }
     return getChannel(channelId);
   });
-  const obj2 = searchContext(6907);
+  const obj2 = searchContext(5881);
   const isChannelSpoilerGated = obj2.useIsChannelSpoilerGated(stateFromStores);
-  searchContext(6891);
+  searchContext(5852);
   const tmp4 = searchContext;
   if (tmp2) {
     if (tab !== SearchTabs.MEMBERS) {
@@ -89,7 +89,7 @@ function SearchTabsPage(selectMediaTab) {
     } else if (SearchTabs.LINKS === tab) {
       return jsx(LinksScreenDefault, { tab, searchContext, isFocused, width });
     } else if (SearchTabs.THREADS === tab) {
-      return jsx(tmp4(19118).SearchTabsThreadScreen, { searchContext });
+      return jsx(tmp4(19490).SearchTabsThreadScreen, { searchContext });
     } else if (SearchTabs.MESSAGES === tab) {
       return jsx(MessagesScreenDefault, { tab, searchContext, isFocused });
     } else if (SearchTabs.PINS === tab) {

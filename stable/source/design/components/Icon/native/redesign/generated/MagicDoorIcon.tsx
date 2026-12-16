@@ -1,14 +1,14 @@
-// Module ID: 17303
-// Function ID: 17304
+// Module ID: 17663
+// Function ID: 17664
 // Name: MagicDoorIcon
-// Dependencies: [19, 21, 575, 5787, 17304, 2]
+// Dependencies: [19, 21, 575, 5905, 17664, 2]
 // Exports: MagicDoorIcon
 
-// Module 17303 (MagicDoorIcon)
+// Module 17663 (MagicDoorIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 17304 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 17664 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,27 +1,27 @@
-// Module ID: 9098
-// Function ID: 9099
+// Module ID: 11876
+// Function ID: 11877
 // Name: ConversationsActionCreators
-// Dependencies: [5, 8361, 8364, 9099, 9100, 5725, 1071, 9096, 572, 1286, 8303, 9101, 7913, 7920, 2]
+// Dependencies: [5, 8372, 8375, 11797, 11877, 5755, 1071, 11878, 572, 1287, 6011, 11879, 7963, 7970, 2]
 // Exports: clearConversationSelection, fetchChannelConversations, requestConversationFocus, setConversationFeedbackRating, setSelectedConversation, toggleConversationHighlighting, trackTopicalNavigationEntrypointImpression
 
-// Module 9098 (ConversationsActionCreators)
+// Module 11876 (ConversationsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ConversationConstants from "ConversationConstants" /* 5725 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7913 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 9101 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import ConversationConstants from "ConversationConstants" /* 5755 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7963 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11879 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8361 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8364 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 9099 */;
-import TopicalNavigationSurveyStore from "TopicalNavigationSurveyStore" /* 9100 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8372 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8375 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11797 */;
+import TopicalNavigationSurveyStore from "TopicalNavigationSurveyStore" /* 11877 */;
 import size from "module_2" /* 2 */;
 
 let _false, _undefined, isJump, requestKey;
 
 let tmp;
-const SurveyActionTypes = tmp(7920);
+const SurveyActionTypes = tmp(7970);
 let obj = function _fetchChannelConversations() {
   obj = _asyncToGenerator(async (channelId) => {
     let closure_4;
@@ -443,7 +443,7 @@ export function setSelectedConversation(channelId, id, arg2) {
       }
       if (null != startMessageId) {
         const obj2 = { channelId, messageId: startMessageId, flash: false };
-        const tmp6Result = tmp6(8303);
+        const tmp6Result = tmp6(6011);
         tmp6Result.jumpToMessage(obj2);
       }
     }

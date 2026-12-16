@@ -1,8 +1,8 @@
-// Module ID: 12894
-// Function ID: 12895
+// Module ID: 12737
+// Function ID: 12738
 // Dependencies: [2]
 
-// Module 12894
+// Module 12737
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_06_takeOutBag.webp.js");

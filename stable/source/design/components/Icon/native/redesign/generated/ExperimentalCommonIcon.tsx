@@ -1,14 +1,14 @@
-// Module ID: 9940
-// Function ID: 9941
+// Module ID: 13943
+// Function ID: 13944
 // Name: ExperimentalCommonIcon
-// Dependencies: [19, 21, 575, 5787, 9941, 2]
+// Dependencies: [19, 21, 575, 5905, 13944, 2]
 // Exports: ExperimentalCommonIcon
 
-// Module 9940 (ExperimentalCommonIcon)
+// Module 13943 (ExperimentalCommonIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 9941 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 13944 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

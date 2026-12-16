@@ -1,21 +1,21 @@
-// Module ID: 19254
-// Function ID: 19255
+// Module ID: 19625
+// Function ID: 19626
 // Name: ChannelSettingsPermissionsList
-// Dependencies: [32, 19, 17, 4950, 5013, 5007, 1388, 1071, 21, 5101, 575, 504, 7046, 1502, 1630, 7463, 7905, 5038, 6202, 10857, 2119, 11496, 7464, 1112, 7469, 1187, 11664, 2]
+// Dependencies: [32, 19, 17, 5037, 5100, 5094, 1389, 1071, 21, 5188, 575, 504, 6579, 1505, 1633, 7365, 7955, 5125, 6802, 11005, 2122, 10649, 7366, 1113, 7371, 1188, 11470, 2]
 
-// Module 19254 (ChannelSettingsPermissionsList)
+// Module 19625 (ChannelSettingsPermissionsList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Server from "Server" /* 2119 */;
+import Server from "Server" /* 2122 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildRoleStore from "GuildRoleStore" /* 5094 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let navigation, user;
@@ -215,7 +215,7 @@ const memoResult = react.memo(function ChannelSettingsPermissionsList(channelId)
         start: 0 === arg1
       };
       const TableRow = channelId(stateFromStores[18]).TableRow;
-      obj5 = { name: null, color: null, colors: null };
+      obj5 = { name: null, color: null, colors: null, guildId };
       ({ name: obj3.name, colorString: obj3.color, colorStrings: obj3.colors } = rows1[arg1]);
       return closure_1_13(TableRow, obj2);
     } else if (constants.MEMBER === id) {
@@ -224,7 +224,7 @@ const memoResult = react.memo(function ChannelSettingsPermissionsList(channelId)
         arrow: true,
         contentHeight: rowContentHeight,
         end: arg1 === tmp5,
-        guildId: tmp6,
+        guildId,
         userId: id,
         onPress() {
             callback(id, Server.PermissionOverwriteType.MEMBER);

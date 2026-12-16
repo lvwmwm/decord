@@ -1,21 +1,22 @@
-// Module ID: 16445
-// Function ID: 16446
+// Module ID: 16800
+// Function ID: 16801
 // Name: FamilyCenterActivityPage
-// Dependencies: [19, 17, 21, 5101, 575, 8270, 7538, 16446, 16448, 16458, 12660, 16462, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 8278, 7570, 16801, 16803, 16805, 16815, 12500, 16819, 2]
 // Exports: default
 
-// Module 16445 (FamilyCenterActivityPage)
+// Module 16800 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7538 */;
-import useUserLinks from "useUserLinks" /* 8270 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12660 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16446 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16448 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16458 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7570 */;
+import useUserLinks from "useUserLinks" /* 8278 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12500 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16801 */;
+import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 16803 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16805 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16815 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -51,12 +52,12 @@ export default function FamilyCenterActivityPage() {
   const tmp4 = React3;
   if (0 === activeLinkUserIds.length) {
     const obj4 = { children: items1 };
-    items1 = [hasOwnProperty(FamilyCenterActivityBannerDefault, {}), hasOwnProperty(FamilyCenterFeatureRowDefault, {}), ];
+    items1 = [hasOwnProperty(FamilyCenterParentVerificationNoticeDefault, {}), hasOwnProperty(FamilyCenterActivityBannerDefault, {}), hasOwnProperty(FamilyCenterFeatureRowDefault, {}), ];
     const obj5 = { style: tmp.dataConfirmation, children: hasOwnProperty(FamilyCenterDataConfirmationDefault, {}) };
-    items1[2] = hasOwnProperty(_false, obj5);
+    items1[3] = hasOwnProperty(_false, obj5);
     tmp3Result = tmp5(metroRequire, obj4);
   } else {
-    tmp3Result = tmp3(tmp7(16462), {});
+    tmp3Result = tmp3(tmp7(16819), {});
   }
   items[1] = tmp3Result;
   obj6 = { bottom: true, children: metroImportDefault(_false, obj3) };

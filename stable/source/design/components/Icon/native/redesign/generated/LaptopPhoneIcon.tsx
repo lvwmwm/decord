@@ -1,14 +1,14 @@
-// Module ID: 16534
-// Function ID: 16535
+// Module ID: 16891
+// Function ID: 16892
 // Name: LaptopPhoneIcon
-// Dependencies: [19, 21, 575, 5787, 16535, 2]
+// Dependencies: [19, 21, 575, 5905, 16892, 2]
 // Exports: LaptopPhoneIcon
 
-// Module 16534 (LaptopPhoneIcon)
+// Module 16891 (LaptopPhoneIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 16535 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 16892 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

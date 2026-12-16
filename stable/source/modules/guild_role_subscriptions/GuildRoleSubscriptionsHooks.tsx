@@ -1,19 +1,19 @@
-// Module ID: 16896
-// Function ID: 16897
+// Module ID: 17256
+// Function ID: 17257
 // Name: GuildRoleSubscriptionsHooks
-// Dependencies: [5, 32, 19, 5907, 5026, 504, 7670, 7112, 16897, 16898, 13237, 1256, 2]
+// Dependencies: [5, 32, 19, 5764, 5113, 504, 7688, 6655, 17257, 17258, 13096, 1257, 2]
 // Exports: useArchiveSubscriptionListing, useCreateSubscriptionGroupListing, useDeleteSubscriptionGroupListing, useDeleteSubscriptionListing, useFetchListingsForSubscriptions, useFetchSubscriptionsSettings, useGroupListingsForGuild, usePublishSubscriptionListing, useSubscriptionGroupListing, useSubscriptionListing, useSubscriptionListingsForGroup, useSubscriptionListingsForGuild, useSubscriptionTrial, useSubscriptionTrialsForGroup, useSubscriptionTrialsForGuild, useSubscriptionsSettings, useUpdateSubscriptionGroupListing, useUpdateSubscriptionsSettings, useUpdateSubscriptionsTrial
 
-// Module 16896 (GuildRoleSubscriptionsHooks)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5026 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7670 */;
-import useRequestDefault from "useRequest" /* 13237 */;
-import subscriptionUtils from "subscriptionUtils" /* 16898 */;
+// Module 17256 (GuildRoleSubscriptionsHooks)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5113 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7688 */;
+import useRequestDefault from "useRequest" /* 13096 */;
+import subscriptionUtils from "subscriptionUtils" /* 17258 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 20454
-// Function ID: 20455
+// Module ID: 20839
+// Function ID: 20840
 // Name: AVErrorStreamSoundshareFailed
-// Dependencies: [6871, 8464, 1071, 6093, 20446, 6874, 2]
+// Dependencies: [5770, 5884, 1071, 5596, 20831, 5771, 2]
 
-// Module 20454 (AVErrorStreamSoundshareFailed)
+// Module 20839 (AVErrorStreamSoundshareFailed)
 import Constants from "Constants" /* 1071 */;
-import AVError from "AVError" /* 6093 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
-import AVErrorContext from "AVErrorContext" /* 20446 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
-import HookErrorStore from "HookErrorStore" /* 8464 */;
+import AVError from "AVError" /* 5596 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5771 */;
+import AVErrorContext from "AVErrorContext" /* 20831 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
+import HookErrorStore from "HookErrorStore" /* 5884 */;
 import size from "module_2" /* 2 */;
 
 const MediaEngineHookTypes = Constants.MediaEngineHookTypes;

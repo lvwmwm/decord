@@ -1,17 +1,17 @@
-// Module ID: 9200
-// Function ID: 9201
+// Module ID: 6008
+// Function ID: 6009
 // Name: ReferralTrialActionCreators
-// Dependencies: [5, 9201, 1407, 5004, 1071, 1286, 559, 1088, 572, 1243, 8303, 2]
+// Dependencies: [5, 6009, 1408, 5091, 1071, 1287, 559, 1088, 572, 1244, 6011, 2]
 // Exports: createReferralTrial, createReferralTrials, fetchReferralEligibleUsers, fetchReferralsRemaining, maybeFetchRecipientEligibility, resolveReferralTrialOffer
 
-// Module 9200 (ReferralTrialActionCreators)
+// Module 6008 (ReferralTrialActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9201 */;
-import UserRecord from "UserRecord" /* 1407 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6009 */;
+import UserRecord from "UserRecord" /* 1408 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
 import Constants from "Constants" /* 1071 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
@@ -69,6 +69,7 @@ obj = function _maybeFetchRecipientEligibility() {
     let c3 = 0;
     return (async (arg0, value) => {
       let obj6;
+      let tmp;
       let users;
       if (c5 === 2) {
         c5 = 3;

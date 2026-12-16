@@ -1,9 +1,9 @@
-// Module ID: 8227
-// Function ID: 8228
+// Module ID: 8226
+// Function ID: 8227
 // Name: ForumConstants
 // Dependencies: [2]
 
-// Module 8227 (ForumConstants)
+// Module 8226 (ForumConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forums/ForumConstants.tsx");

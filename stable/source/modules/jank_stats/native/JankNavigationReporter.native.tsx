@@ -1,13 +1,13 @@
-// Module ID: 19844
-// Function ID: 19845
+// Module ID: 20229
+// Function ID: 20230
 // Name: JankNavigationReporter
-// Dependencies: [5278, 17804, 17808, 17809, 5280, 2]
+// Dependencies: [5365, 18158, 18162, 18163, 5367, 2]
 
-// Module 19844 (JankNavigationReporter)
-import RootNavigationRef from "RootNavigationRef" /* 5278 */;
-import getJankScreenName from "getJankScreenName" /* 17804 */;
-import react_nativeDefault from "react-native" /* 17808 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 17809 */;
+// Module 20229 (JankNavigationReporter)
+import RootNavigationRef from "RootNavigationRef" /* 5365 */;
+import getJankScreenName from "getJankScreenName" /* 18158 */;
+import react_nativeDefault from "react-native" /* 18162 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18163 */;
 import size from "module_2" /* 2 */;
 
 const getJankScreenNameDefault = getJankScreenName;
@@ -102,7 +102,7 @@ class JankNavigationReporter {
         }
         let isChatLockedOpen = null != chatScreens && _screensBeforeDispatch.chatScreens === chatScreens2.chatScreens && _screensBeforeDispatch.expectedScreenIds === chatScreens2.expectedScreenIds;
         if (!isChatLockedOpen) {
-          const tmp4Result = tmp4(5280);
+          const tmp4Result = tmp4(5367);
           isChatLockedOpen = tmp4Result.getChatLayout().isChatLockedOpen;
         }
         tmp6 = isChatLockedOpen;

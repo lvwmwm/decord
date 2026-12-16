@@ -1,18 +1,18 @@
-// Module ID: 7913
-// Function ID: 7914
+// Module ID: 7963
+// Function ID: 7964
 // Name: QualtricsActionCreators
-// Dependencies: [32, 5, 7914, 7916, 7917, 7918, 1071, 1286, 572, 1243, 7919, 2]
+// Dependencies: [32, 5, 7964, 7966, 7967, 7968, 1071, 1287, 572, 1244, 7969, 2]
 // Exports: fetchSurveyDetails, fireSurveyAction, submitSurveyResponse
 
-// Module 7913 (QualtricsActionCreators)
+// Module 7963 (QualtricsActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import QualtricsResponseStore from "QualtricsResponseStore" /* 7916 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import QualtricsResponseStore from "QualtricsResponseStore" /* 7966 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SurveyStore from "SurveyStore" /* 7914 */;
-import QualtricsStore from "QualtricsStore" /* 7917 */;
-import QualtricsConstants from "QualtricsConstants" /* 7918 */;
+import SurveyStore from "SurveyStore" /* 7964 */;
+import QualtricsStore from "QualtricsStore" /* 7967 */;
+import QualtricsConstants from "QualtricsConstants" /* 7968 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, closure_3, closure_4, closure_5, force_survey_id, state;
@@ -384,7 +384,7 @@ obj = function _fireSurveyAction() {
               const request = { url: constants.EMBEDDED_SURVEY_ACTION, query: obj5, body: obj4, rejectWithError: true };
               c6 = 2;
               c7 = 1;
-              obj5 = { force_survey_id, supports_native: false };
+              obj5 = { force_survey_id, supports_native: false, supports_nps: true };
               const obj6 = { value: HTTP.post(request), done: false };
               return obj6;
             }

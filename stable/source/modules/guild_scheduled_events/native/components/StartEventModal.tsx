@@ -1,28 +1,28 @@
-// Module ID: 14392
-// Function ID: 14393
+// Module ID: 14571
+// Function ID: 14572
 // Name: StartEventModal
-// Dependencies: [5, 32, 19, 17, 4950, 4972, 4956, 8533, 21, 5101, 575, 6188, 6210, 1112, 1187, 7502, 5692, 14391, 504, 8530, 14393, 7538, 7927, 14396, 5699, 2]
+// Dependencies: [5, 32, 19, 17, 5037, 5059, 5043, 9080, 21, 5188, 575, 5757, 6811, 1113, 1188, 7404, 5710, 14570, 504, 9077, 14572, 7570, 7976, 14575, 5724, 2]
 // Exports: default
 
-// Module 14392 (StartEventModal)
+// Module 14571 (StartEventModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import Pressables from "Pressables" /* 6210 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7502 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 8533 */;
-import GuildEventCardDefault from "GuildEventCard" /* 14391 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import Pressables from "Pressables" /* 6811 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7404 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9080 */;
+import GuildEventCardDefault from "GuildEventCard" /* 14570 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4956 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5043 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;

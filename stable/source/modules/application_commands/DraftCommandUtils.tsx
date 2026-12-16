@@ -1,13 +1,13 @@
-// Module ID: 13058
-// Function ID: 13059
+// Module ID: 12904
+// Function ID: 12905
 // Name: DraftCommandUtils
-// Dependencies: [7132, 8176, 10155, 2]
+// Dependencies: [6676, 8215, 11176, 2]
 // Exports: resolveDraftCommand, toDraftCommand
 
-// Module 13058 (DraftCommandUtils)
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 7132 */;
-import DraftCommand from "DraftCommand" /* 8176 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10155 */;
+// Module 12904 (DraftCommandUtils)
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6676 */;
+import DraftCommand from "DraftCommand" /* 8215 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11176 */;
 import size from "module_2" /* 2 */;
 
 const COMMAND_SENTINEL = ChannelAutocompleteConstants.COMMAND_SENTINEL;

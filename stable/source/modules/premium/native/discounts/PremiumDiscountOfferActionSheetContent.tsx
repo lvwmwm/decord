@@ -1,26 +1,26 @@
-// Module ID: 19366
-// Function ID: 19367
+// Module ID: 19747
+// Function ID: 19748
 // Name: PremiumDiscountOfferActionSheetContent
-// Dependencies: [19, 17, 1390, 21, 5101, 575, 12476, 1112, 14790, 7198, 8187, 2175, 17394, 5692, 17398, 5699, 9696, 2]
+// Dependencies: [19, 17, 1391, 21, 5188, 575, 12314, 1113, 15057, 6744, 6520, 2179, 17754, 5710, 17758, 5724, 8690, 2]
 
-// Module 19366 (PremiumDiscountOfferActionSheetContent)
+// Module 19747 (PremiumDiscountOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl10 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import FolderIcon from "FolderIcon" /* 7198 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8187 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 9696 */;
-import UserIcon from "UserIcon" /* 12476 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 14790 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17394 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 17398 */;
+import intl10 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import components_Button_Button from "components/Button/Button" /* 5724 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6520 */;
+import FolderIcon from "FolderIcon" /* 6744 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 8690 */;
+import UserIcon from "UserIcon" /* 12314 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15057 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17754 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 17758 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,11 +1,11 @@
-// Module ID: 19551
-// Function ID: 19552
+// Module ID: 19927
+// Function ID: 19928
 // Name: useVoicePanelNavArrowPressed
-// Dependencies: [19, 11848, 11849, 2]
+// Dependencies: [19, 11585, 11586, 2]
 // Exports: default
 
-// Module 19551 (useVoicePanelNavArrowPressed)
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
+// Module 19927 (useVoicePanelNavArrowPressed)
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

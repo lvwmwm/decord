@@ -1,36 +1,36 @@
-// Module ID: 14559
-// Function ID: 14560
+// Module ID: 14805
+// Function ID: 14806
 // Name: CodedLinks
-// Dependencies: [32, 5034, 4972, 1388, 8412, 13002, 5823, 14560, 14565, 14579, 14581, 14573, 14583, 14576, 12043, 12451, 5844, 14584, 14587, 14588, 14590, 14591, 5845, 12158, 14592, 1256, 2]
+// Dependencies: [32, 5121, 5059, 1389, 14806, 12849, 5811, 14807, 14812, 14826, 14828, 14820, 14830, 14823, 11791, 12285, 5831, 14831, 14834, 14835, 14837, 14838, 5832, 11495, 14839, 1257, 2]
 // Exports: createCodedLinkEmbeds
 
-// Module 14559 (CodedLinks)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import CodedLink from "CodedLink" /* 5823 */;
-import storefrontCodedLink from "storefrontCodedLink" /* 5844 */;
-import conjureProjectLink from "conjureProjectLink" /* 5845 */;
-import ApplicationCodedLink from "ApplicationCodedLink" /* 8412 */;
-import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12043 */;
-import LinkedGameOrgInvitesExperiment from "LinkedGameOrgInvitesExperiment" /* 12158 */;
-import ExperimentEmbed from "ExperimentEmbed" /* 12451 */;
-import createAppMessageEmbed from "createAppMessageEmbed" /* 13002 */;
-import createActivityMessageEmbed from "createActivityMessageEmbed" /* 14560 */;
-import InviteEmbed from "InviteEmbed" /* 14565 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14573 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14576 */;
-import GuildTemplateEmbed from "GuildTemplateEmbed" /* 14579 */;
-import BuildOverrideEmbed from "BuildOverrideEmbed" /* 14581 */;
-import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 14583 */;
-import createSocialLayerStorefrontMultiSkuEmbed2 from "createSocialLayerStorefrontMultiSkuEmbed" /* 14584 */;
-import createSocialLayerStorefrontProductDetailsEmbed2 from "createSocialLayerStorefrontProductDetailsEmbed" /* 14587 */;
-import QuestEmbed from "QuestEmbed" /* 14588 */;
-import UserProfileEmbed from "UserProfileEmbed" /* 14590 */;
-import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 14591 */;
-import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 14592 */;
+// Module 14805 (CodedLinks)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import CodedLink from "CodedLink" /* 5811 */;
+import storefrontCodedLink from "storefrontCodedLink" /* 5831 */;
+import conjureProjectLink from "conjureProjectLink" /* 5832 */;
+import LinkedGameOrgInvitesExperiment from "LinkedGameOrgInvitesExperiment" /* 11495 */;
+import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 11791 */;
+import ExperimentEmbed from "ExperimentEmbed" /* 12285 */;
+import createAppMessageEmbed from "createAppMessageEmbed" /* 12849 */;
+import ApplicationCodedLink from "ApplicationCodedLink" /* 14806 */;
+import createActivityMessageEmbed from "createActivityMessageEmbed" /* 14807 */;
+import InviteEmbed from "InviteEmbed" /* 14812 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14820 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14823 */;
+import GuildTemplateEmbed from "GuildTemplateEmbed" /* 14826 */;
+import BuildOverrideEmbed from "BuildOverrideEmbed" /* 14828 */;
+import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 14830 */;
+import createSocialLayerStorefrontMultiSkuEmbed2 from "createSocialLayerStorefrontMultiSkuEmbed" /* 14831 */;
+import createSocialLayerStorefrontProductDetailsEmbed2 from "createSocialLayerStorefrontProductDetailsEmbed" /* 14834 */;
+import QuestEmbed from "QuestEmbed" /* 14835 */;
+import UserProfileEmbed from "UserProfileEmbed" /* 14837 */;
+import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 14838 */;
+import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 14839 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LurkingStore from "LurkingStore" /* 5034 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import UserStore from "UserStore" /* 1388 */;
+import LurkingStore from "LurkingStore" /* 5121 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinks.tsx");
@@ -63,7 +63,7 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
                 return null;
               } else {
                 const applicationId = applicationCodedLinkData.applicationId;
-                const obj2 = { appId: applicationId, channel: tmp47, message, theme };
+                const obj2 = { appId: applicationId, channel: tmp48, message, theme };
                 const tmpResult24 = createAppMessageEmbed;
                 const appLinkGateResult = tmpResult24.getAppLinkGateResult(obj2);
                 if ("unavailable" === appLinkGateResult.state) {
@@ -120,7 +120,7 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
           }
           if (!isStaffResult) {
             isStaffResult = null != GuildStore.getGuild("943265993613008967") && !LurkingStore.isLurking("943265993613008967");
-            const tmp39 = null != GuildStore.getGuild("943265993613008967") && !LurkingStore.isLurking("943265993613008967");
+            const tmp40 = null != GuildStore.getGuild("943265993613008967") && !LurkingStore.isLurking("943265993613008967");
           }
           let buildOverrideEmbed = null;
           if (isStaffResult) {
@@ -182,7 +182,7 @@ export function createCodedLinkEmbeds(message, message2, channel, forcedTheme) {
                               if (id == null) {
                                 id = null;
                               }
-                              return tmp9(code, result, theme, obj7);
+                              return tmp9(code, result, theme, obj7, message.id);
                             } else if (CodedLink.CodedLinkType.GAME_ORGANIZATION_INVITE === type) {
                               let gameOrganizationInviteEmbed = null;
                               const tmpResult39 = LinkedGameOrgInvitesExperiment;

@@ -1,10 +1,10 @@
-// Module ID: 11622
-// Function ID: 11623
+// Module ID: 13797
+// Function ID: 13798
 // Name: react-native
 // Dependencies: [17, 2]
 // Exports: preloadImage
 
-// Module 11622 (react-native)
+// Module 13797 (react-native)
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 

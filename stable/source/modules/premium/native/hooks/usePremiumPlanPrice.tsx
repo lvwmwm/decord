@@ -1,16 +1,16 @@
-// Module ID: 9756
-// Function ID: 9757
+// Module ID: 10060
+// Function ID: 10061
 // Name: usePremiumPlanPrice
-// Dependencies: [19, 2179, 9162, 1071, 1082, 9325, 9327, 504, 9757, 9171, 1380, 5680, 559, 7672, 6383, 2]
+// Dependencies: [19, 2183, 5988, 1071, 1082, 8661, 10061, 504, 10064, 8547, 1381, 6664, 559, 7690, 5978, 2]
 // Exports: default
 
-// Module 9756 (usePremiumPlanPrice)
+// Module 10060 (usePremiumPlanPrice)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7672 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7690 */;
 import react from "react" /* 19 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2179 */;
-import IAPStore from "IAPStore" /* 9162 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
+import IAPStore from "IAPStore" /* 5988 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

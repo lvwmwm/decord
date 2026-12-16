@@ -1,17 +1,17 @@
-// Module ID: 17094
-// Function ID: 17095
+// Module ID: 17454
+// Function ID: 17455
 // Name: DisplayNameStylesAccessibilitySetting
-// Dependencies: [5102, 9614, 504, 15906, 12030, 1112, 3323, 2]
+// Dependencies: [5189, 8419, 504, 16247, 11778, 1113, 3368, 2]
 // Exports: onValueChange, useValue
 
-// Module 17094 (DisplayNameStylesAccessibilitySetting)
+// Module 17454 (DisplayNameStylesAccessibilitySetting)
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef3323 from "module_3323" /* 3323 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 15906 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef3368 from "module_3368" /* 3368 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16247 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 function useValue() {
@@ -27,7 +27,7 @@ const MobileUserSettings = SettingsConstants.MobileUserSettings;
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3323["2gFUEw"]);
+    return intl.string(_modDef3368["2gFUEw"]);
   },
   parent: MobileUserSettings.ACCESSIBILITY,
   useValue,

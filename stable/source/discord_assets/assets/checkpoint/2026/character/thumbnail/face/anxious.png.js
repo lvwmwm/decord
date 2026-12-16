@@ -1,8 +1,8 @@
-// Module ID: 6718
-// Function ID: 6719
+// Module ID: 6384
+// Function ID: 6385
 // Dependencies: [2]
 
-// Module 6718
+// Module 6384
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/face/anxious.png.js");

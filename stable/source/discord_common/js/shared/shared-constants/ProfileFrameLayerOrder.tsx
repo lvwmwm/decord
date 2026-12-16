@@ -1,9 +1,9 @@
-// Module ID: 9555
-// Function ID: 9556
+// Module ID: 8784
+// Function ID: 8785
 // Name: ProfileFrameLayerOrder
 // Dependencies: [2]
 
-// Module 9555 (ProfileFrameLayerOrder)
+// Module 8784 (ProfileFrameLayerOrder)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileFrameLayerOrder.tsx");

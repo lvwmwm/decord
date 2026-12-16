@@ -1,14 +1,14 @@
-// Module ID: 10170
-// Function ID: 10171
+// Module ID: 12376
+// Function ID: 12377
 // Name: installApplicationOnDemandIfNeeded
-// Dependencies: [5, 2144, 2166, 1071, 10159, 7029, 5716, 6071, 5286, 10171, 2]
+// Dependencies: [5, 2147, 2170, 1071, 12154, 7613, 7834, 5569, 5775, 12292, 2]
 // Exports: installApplicationOnDemandIfNeeded
 
-// Module 10170 (installApplicationOnDemandIfNeeded)
+// Module 12376 (installApplicationOnDemandIfNeeded)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 let c4;

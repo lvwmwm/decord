@@ -1,31 +1,31 @@
-// Module ID: 10318
-// Function ID: 10319
+// Module ID: 14282
+// Function ID: 14283
 // Name: StageChannelCallNavigator
-// Dependencies: [32, 19, 17, 1082, 21, 10319, 1655, 5702, 575, 10320, 10407, 10322, 10072, 10071, 9024, 10216, 6187, 10408, 10590, 5162, 10076, 10598, 10599, 10325, 10604, 10614, 10616, 10647, 10648, 5101, 10649, 10354, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 14283, 1658, 5721, 575, 14284, 14345, 14286, 9856, 9855, 8977, 11592, 5753, 14346, 14418, 5249, 9860, 14426, 14427, 14289, 14432, 14440, 14442, 14472, 14473, 5188, 14474, 14306, 2]
 // Exports: default
 
-// Module 10318 (StageChannelCallNavigator)
+// Module 14282 (StageChannelCallNavigator)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import spring_spring from "spring/spring" /* 5702 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
-import MessageManagerDefault from "MessageManager" /* 9024 */;
-import participantHasVideoDefault from "participantHasVideo" /* 10216 */;
-import ModeratorOverlayState from "ModeratorOverlayState" /* 10319 */;
-import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 10320 */;
-import StageActionBarButtons from "StageActionBarButtons" /* 10354 */;
-import JoinStageViewDefault from "JoinStageView" /* 10407 */;
-import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 10649 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import spring_spring from "spring/spring" /* 5721 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5753 */;
+import MessageManagerDefault from "MessageManager" /* 8977 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11592 */;
+import ModeratorOverlayState from "ModeratorOverlayState" /* 14283 */;
+import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14284 */;
+import StageActionBarButtons from "StageActionBarButtons" /* 14306 */;
+import JoinStageViewDefault from "JoinStageView" /* 14345 */;
+import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14474 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-const _modDef1655 = _mod1655;
+const _modDef1658 = _mod1658;
 let importDefault;
 
 let c10;
@@ -53,8 +53,8 @@ function ModeratorViewOverlay(channel) {
   [tmp6, c2] = _slicedToArray(react.useState(first), 2);
   _slicedToArray(react.useState(first), 2);
   const items = [closure_13, , , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
   items[1] = spring_spring.withSpring;
   items[2] = tmp6;
   items[3] = closure_11;
@@ -97,7 +97,7 @@ function ModeratorViewOverlay(channel) {
     const obj3 = { style: items3, children: metroImportAll(ModeratorStartStageViewDefault, obj5) };
     items3 = [hasOwnProperty.absoluteFill, , ];
     const obj4 = { backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_800 };
-    const View = _modDef1655.View;
+    const View = _modDef1658.View;
     items3[1] = obj4;
     items3[2] = animatedStyle;
     obj5 = { channel, onSkip: tmp14 };
@@ -118,8 +118,8 @@ function JoinStageOverlay(channel) {
   channel = channel.channel;
   [first, closure_0] = react.useState(false);
   const items = [closure_15, , , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
   items[1] = spring_spring.withSpring;
   items[2] = first;
   items[3] = closure_11;
@@ -154,7 +154,7 @@ function JoinStageOverlay(channel) {
   const obj2 = { style: items2, children: metroImportAll(JoinStageViewDefault, { channel }) };
   items2 = [hasOwnProperty.absoluteFill, , ];
   const obj3 = { backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_800 };
-  const View = _modDef1655.View;
+  const View = _modDef1658.View;
   items2[1] = obj3;
   items2[2] = animatedStyle;
   return metroImportAll(View, obj2);

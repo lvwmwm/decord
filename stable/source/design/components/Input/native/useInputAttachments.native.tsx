@@ -1,13 +1,13 @@
-// Module ID: 7350
-// Function ID: 7351
+// Module ID: 6933
+// Function ID: 6934
 // Name: useInputAttachments
-// Dependencies: [32, 19, 17, 21, 7351, 5692, 7352, 2]
+// Dependencies: [32, 19, 17, 21, 6934, 5710, 6935, 2]
 // Exports: estimateAttachmentWidth, renderInputAttachment, useInputAttachments
 
-// Module 7350 (useInputAttachments)
+// Module 6933 (useInputAttachments)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import IconSize from "IconSize" /* 7351 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import IconSize from "IconSize" /* 6934 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -63,7 +63,7 @@ export function estimateAttachmentWidth(arg0, arg1) {
   }
   return num;
 }
-export function renderInputAttachment(arg0, leadingText, text) {
+export function renderInputAttachment(arg0, children, style) {
   let tmp3;
   let tmp = arg3;
   if (arg3 === undefined) {
@@ -73,8 +73,8 @@ export function renderInputAttachment(arg0, leadingText, text) {
     tmp3 = jsx(arg0, { size: "xs", color: tmp });
   } else {
     tmp3 = null;
-    if (null != leadingText) {
-      tmp3 = jsx(Text_Text.Text, { variant: "body-md/normal", style: text, children: leadingText });
+    if (null != children) {
+      tmp3 = jsx(Text_Text.Text, { variant: "body-md/normal", style, children });
     }
   }
   return tmp3;
@@ -92,14 +92,14 @@ export function useInputAttachments(merged, leadingPressableProps) {
   let tmp28;
   let tmp29;
   let trailingIcon;
-  const f91378 = () => {
+  const f91671 = () => {
     let num = 0;
     if (null != leadingIcon) {
       num = IconSize.ICON_SIZE.xs + tmp;
     }
     return num;
   };
-  const f91379 = () => {
+  const f91672 = () => {
     let num = 0;
     if (null != trailingIcon) {
       num = IconSize.ICON_SIZE.xs + tmp;
@@ -197,11 +197,11 @@ export function useInputAttachments(merged, leadingPressableProps) {
       let trailingIcon2 = inputStyles.trailingText;
     }
     let num = 2;
-    [tmp25, tmp26] = trailingIcon(react.useState(f91378), 2);
-    trailingIcon(react.useState(f91378), 2);
+    [tmp25, tmp26] = trailingIcon(react.useState(f91671), 2);
+    trailingIcon(react.useState(f91671), 2);
     let num3 = 0;
-    [tmp28, tmp29] = trailingIcon(react.useState(f91379), 2);
-    trailingIcon(react.useState(f91379), 2);
+    [tmp28, tmp29] = trailingIcon(react.useState(f91672), 2);
+    trailingIcon(react.useState(f91672), 2);
     if (null != prop && tmp6 && null != leadingText) {
       num3 = inputStyles.padding.paddingHorizontal;
     }

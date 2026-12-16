@@ -1,11 +1,12 @@
-// Module ID: 6092
-// Function ID: 6093
+// Module ID: 5594
+// Function ID: 5595
 // Name: classifyOutputDevice
-// Dependencies: [5913, 2]
+// Dependencies: [5400, 5595, 2]
 // Exports: default
 
-// Module 6092 (classifyOutputDevice)
-import Constants from "Constants" /* 5913 */;
+// Module 5594 (classifyOutputDevice)
+import Constants from "Constants" /* 5400 */;
+import isBluetoothHardwareIdDefault from "isBluetoothHardwareId" /* 5595 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_DEVICE_ID = Constants.DEFAULT_DEVICE_ID;
@@ -22,12 +23,7 @@ export default function classifyOutputDevice(disabled) {
             if ("Speakers" !== windowsEndpointFormFactor) {
               if ("DigitalAudioDisplayDevice" !== windowsEndpointFormFactor) {
                 if ("SPDIF" !== windowsEndpointFormFactor) {
-                  const hardwareId = disabled.hardwareId;
-                  let startsWithResult;
-                  if (hardwareId != null) {
-                    startsWithResult = hardwareId.startsWith("BTHENUM");
-                  }
-                  if (true === startsWithResult) {
+                  if (isBluetoothHardwareIdDefault(disabled.hardwareId)) {
                     return obj.BLUETOOTH_UNKNOWN;
                   } else {
                     const macosTransportType = disabled.macosTransportType;

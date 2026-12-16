@@ -1,18 +1,18 @@
-// Module ID: 16797
-// Function ID: 16798
+// Module ID: 17156
+// Function ID: 17157
 // Name: QuestProgressIndicator
-// Dependencies: [19, 17, 5102, 21, 1655, 8004, 5101, 575, 504, 5311, 6210, 1112, 5686, 16718, 13902, 2]
+// Dependencies: [19, 17, 5189, 21, 1658, 8043, 5188, 575, 504, 5736, 6811, 1113, 6590, 17080, 14493, 2]
 
-// Module 16797 (QuestProgressIndicator)
+// Module 17156 (QuestProgressIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import inlineStyles from "inlineStyles" /* 8004 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import inlineStyles from "inlineStyles" /* 8043 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1655 from "module_1655" /* 1655 */;
-import createStyles from "createStyles" /* 5101 */;
+import module_1658 from "module_1658" /* 1658 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -28,7 +28,7 @@ react = react_mod;
 let View = react_native.View;
 ({ jsx: c9, jsxs: c10 } = Fragment);
 let closure_11 = ["#666777", "#535564"];
-let closure_12 = module_1655.createAnimatedComponent(inlineStyles.Circle);
+let closure_12 = module_1658.createAnimatedComponent(inlineStyles.Circle);
 const QUEST_PROGRESS_DIAMETER_BY_SIZE = { "x-sm": 40, sm: 64, md: 70, "md-lg": 100, lg: 128 };
 let closure_14 = createStyles.createStyles((arg0) => {
   let items;

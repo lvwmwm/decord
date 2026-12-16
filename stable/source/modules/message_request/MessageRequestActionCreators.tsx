@@ -1,14 +1,14 @@
-// Module ID: 11563
-// Function ID: 11564
+// Module ID: 10811
+// Function ID: 10812
 // Name: MessageRequestActionCreators
-// Dependencies: [5, 1071, 1286, 11564, 572, 6897, 2]
+// Dependencies: [5, 1071, 1287, 10812, 572, 5858, 2]
 // Exports: acceptMessageRequest, clearMessageRequestState, fetchUserCountryCode, markAsMessageRequest, rejectMessageRequest, rejectMessageRequestBatch
 
-// Module 11563 (MessageRequestActionCreators)
+// Module 10811 (MessageRequestActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6897 */;
-import MessageRequestTypes from "MessageRequestTypes" /* 11564 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5858 */;
+import MessageRequestTypes from "MessageRequestTypes" /* 10812 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

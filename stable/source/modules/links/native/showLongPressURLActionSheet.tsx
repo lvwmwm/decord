@@ -1,15 +1,15 @@
-// Module ID: 12134
-// Function ID: 12135
+// Module ID: 11971
+// Function ID: 11972
 // Name: showLongPressURLActionSheet
-// Dependencies: [5317, 1112, 5782, 7596, 5780, 5278, 5277, 8749, 12135, 7601, 2]
+// Dependencies: [5621, 1113, 5900, 7645, 5898, 5365, 5364, 8940, 11972, 7650, 2]
 // Exports: default
 
-// Module 12134 (showLongPressURLActionSheet)
-import LinkingDefault from "Linking" /* 5780 */;
-import ToastUtils from "ToastUtils" /* 5782 */;
-import ClipboardUtils from "ClipboardUtils" /* 7596 */;
-import showShareActionSheet from "showShareActionSheet" /* 8749 */;
-import handleContentLinkingDefault from "handleContentLinking" /* 12135 */;
+// Module 11971 (showLongPressURLActionSheet)
+import LinkingDefault from "Linking" /* 5898 */;
+import ToastUtils from "ToastUtils" /* 5900 */;
+import ClipboardUtils from "ClipboardUtils" /* 7645 */;
+import showShareActionSheet from "showShareActionSheet" /* 8940 */;
+import handleContentLinkingDefault from "handleContentLinking" /* 11972 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/links/native/showLongPressURLActionSheet.tsx");
@@ -169,7 +169,7 @@ export default function showLongPressURLActionSheet(urlString) {
     intl5 = tmp9(tmp10[1]).intl;
     unshift(obj8);
   }
-  const obj9 = { key: "LongPressUrl", header: obj10, options: items1, hasIcons: false };
+  const obj9 = { key: "LongPressUrl", stackingBehavior: "stack", header: obj10, options: items1, hasIcons: false };
   obj10 = { title: intl6.string(str(channelId[1]).t["5oIOLX"]), subtitle: str };
   const showSimpleActionSheet = str(channelId[9]).showSimpleActionSheet;
   str(channelId[9]);

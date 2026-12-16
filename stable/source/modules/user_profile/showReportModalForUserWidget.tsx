@@ -1,12 +1,12 @@
-// Module ID: 14673
-// Function ID: 14674
+// Module ID: 14930
+// Function ID: 14931
 // Name: showReportModalForUserWidget
-// Dependencies: [2166, 6232, 8250, 7029, 2]
+// Dependencies: [2170, 7793, 8255, 7613, 2]
 // Exports: showReportModalForUserWidget
 
-// Module 14673 (showReportModalForUserWidget)
-import ReportModals from "ReportModals" /* 8250 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+// Module 14930 (showReportModalForUserWidget)
+import ReportModals from "ReportModals" /* 8255 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

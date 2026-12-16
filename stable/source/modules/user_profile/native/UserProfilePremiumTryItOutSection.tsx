@@ -1,21 +1,21 @@
-// Module ID: 16195
-// Function ID: 16196
+// Module ID: 16583
+// Function ID: 16584
 // Name: UserProfilePremiumTryItOutSection
-// Dependencies: [19, 17, 21, 5101, 575, 6437, 16196, 9159, 9754, 16218, 1112, 7219, 16219, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 7612, 16495, 10179, 10058, 16519, 1113, 6765, 16520, 2]
 // Exports: default
 
-// Module 16195 (UserProfilePremiumTryItOutSection)
+// Module 16583 (UserProfilePremiumTryItOutSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
-import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16196 */;
-import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16218 */;
-import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16219 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7612 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10058 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10179 */;
+import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16495 */;
+import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16519 */;
+import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16520 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -59,17 +59,17 @@ export default function UserProfilePremiumTryItOutSection(arg0) {
     const tmp = openPremiumModalDefault;
     tmp(obj);
   }, items);
-  let obj = { style: tmp.container, innerStyle: tmp.cardInner, text: intl.format(analyticsLocations(1112).t.TmfgI2, { onClick: callback }), textAlign: "center", buttonText: intl2.string(analyticsLocations(1112).t.PxUx8e), onButtonPress: onPreviewPremium, onLayout, children: items2 };
+  let obj = { style: tmp.container, innerStyle: tmp.cardInner, text: intl.format(analyticsLocations(1113).t.TmfgI2, { onClick: callback }), textAlign: "center", buttonText: intl2.string(analyticsLocations(1113).t.PxUx8e), onButtonPress: onPreviewPremium, onLayout, children: items2 };
   const tmp4 = UserProfileUpsellCardV2Default;
-  intl = analyticsLocations(1112).intl;
-  intl2 = analyticsLocations(1112).intl;
+  intl = analyticsLocations(1113).intl;
+  intl2 = analyticsLocations(1113).intl;
   const obj2 = { style: tmp.divider, children: items1 };
   items1 = [, ];
   const obj3 = { style: tmp.dividerLine };
   items1[0] = closure_5(View, obj3);
   const obj4 = { style: tmp.lockCircle, children: closure_5(LockIcon, obj5) };
   obj5 = { size: "xs", color: nativeDefault.colors.ICON_MUTED, style: tmp.lockIcon };
-  LockIcon = analyticsLocations(7219).LockIcon;
+  LockIcon = analyticsLocations(6765).LockIcon;
   items1[1] = closure_5(View, obj4);
   items2 = [closure_6(View, obj2), closure_5(UserProfileTryItOutFieldsDefault, { currentUser, mode: "entrypoint" })];
   return closure_6(tmp4, obj);

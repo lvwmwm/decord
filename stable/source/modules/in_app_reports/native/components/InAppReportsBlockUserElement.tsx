@@ -1,19 +1,19 @@
-// Module ID: 14755
-// Function ID: 14756
+// Module ID: 15018
+// Function ID: 15019
 // Name: InAppReportsBlockUserElement
-// Dependencies: [19, 4950, 5043, 1071, 21, 504, 6865, 6071, 7908, 7903, 14753, 1112, 9134, 2]
+// Dependencies: [19, 5037, 5130, 1071, 21, 504, 5805, 5569, 7958, 7953, 15015, 1113, 11662, 2]
 // Exports: default
 
-// Module 14755 (InAppReportsBlockUserElement)
+// Module 15018 (InAppReportsBlockUserElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7903 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7908 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5805 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7953 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7958 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,28 +1,28 @@
-// Module ID: 12312
-// Function ID: 12313
+// Module ID: 11468
+// Function ID: 11469
 // Name: ReactionEmojiOptionsActionSheet
-// Dependencies: [19, 17, 5102, 6941, 7111, 5134, 1071, 21, 5101, 575, 9822, 4926, 504, 9600, 1414, 5315, 9821, 5783, 1112, 9825, 9827, 7596, 5782, 9149, 7604, 7546, 5692, 4540, 2189, 6198, 6202, 2]
+// Dependencies: [19, 17, 5189, 6066, 6654, 5221, 1071, 21, 5188, 575, 11074, 5013, 504, 11020, 1416, 5619, 11073, 5901, 1113, 9816, 9818, 7645, 5900, 8390, 7653, 7578, 5710, 4596, 2194, 6893, 6802, 2]
 // Exports: default
 
-// Module 12312 (ReactionEmojiOptionsActionSheet)
+// Module 11468 (ReactionEmojiOptionsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl7 from "intl" /* 1112 */;
-import ToastUtils from "ToastUtils" /* 5782 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 7111 */;
-import ClipboardUtils from "ClipboardUtils" /* 7596 */;
-import ReactionActionCreatorsAll from "ReactionActionCreators" /* 9149 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 9821 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9825 */;
-import StarIcon from "StarIcon" /* 9827 */;
+import intl7 from "intl" /* 1113 */;
+import ToastUtils from "ToastUtils" /* 5900 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6654 */;
+import ClipboardUtils from "ClipboardUtils" /* 7645 */;
+import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8390 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9816 */;
+import StarIcon from "StarIcon" /* 9818 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11073 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import EmojiStore from "EmojiStore" /* 6941 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import EmojiStore from "EmojiStore" /* 6066 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;

@@ -1,14 +1,14 @@
-// Module ID: 13355
-// Function ID: 13356
+// Module ID: 13215
+// Function ID: 13216
 // Name: SuggestedSearchStore
-// Dependencies: [13356, 1456, 13357, 504, 572, 2]
+// Dependencies: [13216, 1458, 13217, 504, 572, 2]
 
-// Module 13355 (SuggestedSearchStore)
+// Module 13215 (SuggestedSearchStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1456 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13357 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13356 */;
+import LRUCacheDefault from "LRUCache" /* 1458 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13217 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13216 */;
 import size from "module_2" /* 2 */;
 
 let MAX_CACHED_SUGGESTED_SEARCH_CHANNELS;
@@ -27,7 +27,7 @@ const React3 = new LRUCacheDefault(obj2);
 const tmp4 = new LRUCacheDefault(obj2);
 const Store = get_initializedDefault.Store;
 class SuggestedSearchStore extends Store {
-  getNextSuggestions(channelIds, arg1) {
+  getNextSuggestions(channelIds, windowSize) {
     let peekResult1;
     let suggestedSearches;
     channelIds = channelIds.channelIds;
@@ -49,14 +49,14 @@ class SuggestedSearchStore extends Store {
       suggestedSearches = items;
     } else if (0 === peekResult1.suggestedSearches.length) {
       suggestedSearches = items;
-    } else if (peekResult1.suggestedSearches.length < arg1) {
+    } else if (peekResult1.suggestedSearches.length < windowSize) {
       suggestedSearches = peekResult1.suggestedSearches;
     } else {
       const suggestedSearches1 = peekResult1.suggestedSearches;
-      const substr = suggestedSearches1.slice(peekResult1.currentIndex, peekResult1.currentIndex + arg1);
-      const result = (peekResult1.currentIndex + arg1) % peekResult1.suggestedSearches.length;
+      const substr = suggestedSearches1.slice(peekResult1.currentIndex, peekResult1.currentIndex + windowSize);
+      const result = (peekResult1.currentIndex + windowSize) % peekResult1.suggestedSearches.length;
       suggestedSearches = substr;
-      if (result < arg1) {
+      if (result < windowSize) {
         const push = substr.push;
         const suggestedSearches2 = peekResult1.suggestedSearches;
         items = [];

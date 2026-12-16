@@ -1,16 +1,16 @@
-// Module ID: 9579
-// Function ID: 9580
+// Module ID: 8826
+// Function ID: 8827
 // Name: UserProfileAvatar
-// Dependencies: [19, 17, 6195, 7615, 21, 9546, 9580, 6439, 9583, 1112, 2]
+// Dependencies: [19, 17, 8716, 7663, 21, 8811, 8827, 8830, 8839, 1113, 2]
 // Exports: OpenableUserProfileAvatar
 
-// Module 9579 (UserProfileAvatar)
+// Module 8826 (UserProfileAvatar)
 import react_native from "react-native" /* 17 */;
-import Constants from "Constants" /* 6195 */;
-import Constants2 from "Constants" /* 7615 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9546 */;
-import HeaderAvatarDefault from "HeaderAvatar" /* 9580 */;
-import openUserProfileAvatarMediaViewerDefault from "openUserProfileAvatarMediaViewer" /* 9583 */;
+import Constants from "Constants" /* 7663 */;
+import Constants2 from "Constants" /* 8716 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8811 */;
+import HeaderAvatarDefault from "HeaderAvatar" /* 8827 */;
+import openUserProfileAvatarMediaViewerDefault from "openUserProfileAvatarMediaViewer" /* 8839 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
@@ -47,8 +47,8 @@ class UserProfileAvatar {
   }
 }
 const View = react_native.View;
-const TrackUserProfileActions = Constants.TrackUserProfileActions;
-const AVATAR_SIZE_VARIANT = Constants2.AVATAR_SIZE_VARIANT;
+const TrackUserProfileActions = Constants2.TrackUserProfileActions;
+const AVATAR_SIZE_VARIANT = Constants.AVATAR_SIZE_VARIANT;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileAvatar.tsx");

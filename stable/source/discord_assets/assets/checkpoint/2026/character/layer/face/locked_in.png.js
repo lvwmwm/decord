@@ -1,8 +1,8 @@
-// Module ID: 6711
-// Function ID: 6712
+// Module ID: 6377
+// Function ID: 6378
 // Dependencies: [2]
 
-// Module 6711
+// Module 6377
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/face/locked_in.png.js");

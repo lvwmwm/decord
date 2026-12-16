@@ -1,11 +1,11 @@
-// Module ID: 4918
-// Function ID: 4919
+// Module ID: 5004
+// Function ID: 5005
 // Name: core/CodeSplittingUtils
-// Dependencies: [4919, 1480, 2]
+// Dependencies: [5005, 1482, 2]
 
-// Module 4918 (core/CodeSplittingUtils)
-import NetworkUtilsDefault from "NetworkUtils" /* 1480 */;
-import CodeSplittingUtils from "CodeSplittingUtils" /* 4919 */;
+// Module 5004 (core/CodeSplittingUtils)
+import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
+import CodeSplittingUtils from "CodeSplittingUtils" /* 5005 */;
 import size from "module_2" /* 2 */;
 
 CodeSplittingUtils.setAwaitOnline(NetworkUtilsDefault.awaitOnline);

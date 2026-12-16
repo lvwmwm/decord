@@ -1,21 +1,21 @@
-// Module ID: 12594
-// Function ID: 12595
+// Module ID: 12442
+// Function ID: 12443
 // Name: GuildAutomodActionCreators
-// Dependencies: [5, 5007, 4972, 5033, 1071, 12595, 1256, 11, 1286, 12588, 6071, 8300, 572, 2]
+// Dependencies: [5, 5094, 5059, 5120, 1071, 12443, 1257, 11, 1287, 12436, 5569, 8366, 572, 2]
 // Exports: clearMentionRaidDetected, createAutomodRule, deleteAutomodRule, executeAlertAction, fetchAutomodRules, removeMentionRaidRestrictionWithFeedback, updateAutomodRule, validateAutomodRule
 
-// Module 12594 (GuildAutomodActionCreators)
+// Module 12442 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import AutomodFeedback from "AutomodFeedback" /* 8300 */;
-import DataUtils from "DataUtils" /* 12595 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
+import AutomodFeedback from "AutomodFeedback" /* 8366 */;
+import DataUtils from "DataUtils" /* 12443 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import GuildRoleStore from "GuildRoleStore" /* 5094 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ function _transformClientRuleToApiRule(id) {
   }
   const actions = id.actions;
   const obj3 = { id: id.id, name: id.name, guild_id: id.guildId, event_type: id.eventType, trigger_type: id.triggerType, trigger_metadata: result, actions: found.map(_transformClientActionToApiAction), enabled: null, creator_id: null, position: null, exempt_channels: from(exemptChannels), exempt_roles: from2Result.filter((item) => null != GuildRoleStore.getRole(guildId.guildId, item)) };
-  found = actions.filter(tmp(1256).isNotNullish);
+  found = actions.filter(tmp(1257).isNotNullish);
   ({ enabled: obj2.enabled, creatorId: obj2.creator_id, position: obj2.position } = id);
   exemptChannels = id.exemptChannels;
   const _Array = Array;

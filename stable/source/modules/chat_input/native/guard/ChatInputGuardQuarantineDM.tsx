@@ -1,13 +1,13 @@
-// Module ID: 13502
-// Function ID: 13503
+// Module ID: 13365
+// Function ID: 13366
 // Name: ChatInputGuardQuarantineDM
-// Dependencies: [19, 13503, 21, 13499, 13504, 1112, 2]
+// Dependencies: [19, 13366, 21, 13362, 13367, 1113, 2]
 
-// Module 13502 (ChatInputGuardQuarantineDM)
+// Module 13365 (ChatInputGuardQuarantineDM)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1112 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13499 */;
-import QuarantineConstants from "QuarantineConstants" /* 13503 */;
+import intl3 from "intl" /* 1113 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13362 */;
+import QuarantineConstants from "QuarantineConstants" /* 13366 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

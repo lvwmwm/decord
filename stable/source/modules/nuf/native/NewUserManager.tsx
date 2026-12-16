@@ -1,24 +1,24 @@
-// Module ID: 19873
-// Function ID: 19874
+// Module ID: 20252
+// Function ID: 20253
 // Name: NewUserManager
-// Dependencies: [5, 7364, 7520, 1388, 5906, 13767, 1071, 13821, 19874, 13737, 13766, 1091, 10488, 572, 7533, 13744, 13852, 2]
+// Dependencies: [5, 7269, 7421, 1389, 5763, 13634, 1071, 13688, 20253, 13604, 13633, 1091, 10654, 572, 7565, 13611, 13721, 2]
 
-// Module 19873 (NewUserManager)
+// Module 20252 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13737 */;
-import NUFActionCreators from "NUFActionCreators" /* 13766 */;
-import NUFConstants from "NUFConstants" /* 13767 */;
-import HubConstants from "HubConstants" /* 13821 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19874 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10654 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13604 */;
+import NUFActionCreators from "NUFActionCreators" /* 13633 */;
+import NUFConstants from "NUFConstants" /* 13634 */;
+import HubConstants from "HubConstants" /* 13688 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20253 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PhoneStore from "PhoneStore" /* 7364 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7520 */;
-import UserStore from "UserStore" /* 1388 */;
-import NewUserStore from "NewUserStore" /* 5906 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+import PhoneStore from "PhoneStore" /* 7269 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7421 */;
+import UserStore from "UserStore" /* 1389 */;
+import NewUserStore from "NewUserStore" /* 5763 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 const NewUserTypes = NUFConstants.NewUserTypes;

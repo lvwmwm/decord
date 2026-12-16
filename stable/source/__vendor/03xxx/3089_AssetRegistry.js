@@ -1,10 +1,10 @@
 // Module ID: 3089
 // Function ID: 3090
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 3089 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hY3Rpdml0eV9wcml2YWN5", scales: [1], hash: "07eb79e5aa883c1f617e509c28ed861c", name: "ro.messages.07eb79e5aa883c1f617e509c28ed861c.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vdmVybGF5L3dlYi92Mw==", scales: [1], hash: "fa7147602b35e307197ffdf39fd68131", name: "fi.messages.fa7147602b35e307197ffdf39fd68131.compiled.messages", type: "jsona" });

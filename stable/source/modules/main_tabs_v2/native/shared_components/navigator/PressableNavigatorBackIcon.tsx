@@ -1,19 +1,19 @@
-// Module ID: 9064
-// Function ID: 9065
+// Module ID: 9017
+// Function ID: 9018
 // Name: PressableNavigatorBackIcon
-// Dependencies: [19, 17, 4950, 7034, 5004, 21, 5101, 1187, 575, 504, 5665, 5271, 9065, 6210, 1112, 5788, 9066, 9067, 2]
+// Dependencies: [19, 17, 5037, 9018, 5091, 21, 5188, 1188, 575, 504, 5701, 5358, 9025, 6811, 1113, 5906, 9026, 9027, 2]
 // Exports: PressableNavigatorBackIcon
 
-// Module 9064 (PressableNavigatorBackIcon)
+// Module 9017 (PressableNavigatorBackIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
+import native from "native" /* 1188 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9018 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let channel, currentlySelectedChannelId, totalMentionCount;

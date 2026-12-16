@@ -1,13 +1,13 @@
-// Module ID: 15090
-// Function ID: 15091
+// Module ID: 15802
+// Function ID: 15803
 // Name: maybeFetchContentInventoryOutbox
-// Dependencies: [11197, 1088, 15091, 2]
+// Dependencies: [8738, 1088, 15803, 2]
 // Exports: default
 
-// Module 15090 (maybeFetchContentInventoryOutbox)
+// Module 15802 (maybeFetchContentInventoryOutbox)
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 15091 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 11197 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 15803 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8738 */;
 import size from "module_2" /* 2 */;
 
 const MINUTE = DurationsDefault.Millis.MINUTE;

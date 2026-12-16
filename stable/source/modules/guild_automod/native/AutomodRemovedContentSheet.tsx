@@ -1,19 +1,19 @@
-// Module ID: 19742
-// Function ID: 19743
+// Module ID: 20126
+// Function ID: 20127
 // Name: AutomodRemovedContentSheet
-// Dependencies: [19, 17, 1071, 21, 8282, 5101, 575, 1112, 6451, 7604, 7565, 9138, 5692, 2]
+// Dependencies: [19, 17, 1071, 21, 8348, 5188, 575, 1113, 6118, 7653, 7597, 9980, 5710, 2]
 // Exports: default
 
-// Module 19742 (AutomodRemovedContentSheet)
+// Module 20126 (AutomodRemovedContentSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
-import RowGeneratorDefault from "RowGenerator" /* 8282 */;
-import ChatItemDefault from "ChatItem" /* 9138 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6118 */;
+import RowGeneratorDefault from "RowGenerator" /* 8348 */;
+import ChatItemDefault from "ChatItem" /* 9980 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -72,14 +72,14 @@ export default function AutomodRemovedContentSheet(action) {
     return messageRecord;
   }, items);
   const tmp5 = message;
-  const ActionSheet = message(7604).ActionSheet;
-  const BottomSheetTitleHeader = message(7565).BottomSheetTitleHeader;
-  let intl = message(1112).intl;
+  const ActionSheet = message(7653).ActionSheet;
+  const BottomSheetTitleHeader = message(7597).BottomSheetTitleHeader;
+  let intl = message(1113).intl;
   const string = intl.string;
   if (null != thread) {
-    StrErG = tmp5(1112).t["8czF24"];
+    StrErG = tmp5(1113).t["8czF24"];
   } else {
-    StrErG = tmp5(1112).t.StrErG;
+    StrErG = tmp5(1113).t.StrErG;
   }
   let obj = { title: string(StrErG), subtitle: name };
   name = undefined;
@@ -94,7 +94,7 @@ export default function AutomodRemovedContentSheet(action) {
     tmp4Result = tmp4(tmp8, obj4);
   } else {
     const obj6 = { variant: "body-md/normal", color: "text-default", children: notice };
-    tmp4Result = tmp4(tmp5(5692).Text, obj6);
+    tmp4Result = tmp4(tmp5(5710).Text, obj6);
   }
   return jsx(ActionSheet, obj2);
 };

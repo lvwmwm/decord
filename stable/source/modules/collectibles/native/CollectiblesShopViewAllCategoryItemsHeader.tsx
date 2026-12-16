@@ -1,20 +1,20 @@
-// Module ID: 17617
-// Function ID: 17618
+// Module ID: 17974
+// Function ID: 17975
 // Name: CollectiblesShopViewAllCategoryItemsHeader
-// Dependencies: [19, 17, 21, 5101, 1502, 13980, 9062, 9066, 1112, 5788, 2]
+// Dependencies: [19, 17, 21, 5188, 1505, 14009, 9015, 9026, 1113, 5906, 2]
 // Exports: default
 
-// Module 17617 (CollectiblesShopViewAllCategoryItemsHeader)
+// Module 17974 (CollectiblesShopViewAllCategoryItemsHeader)
 import react_native from "react-native" /* 17 */;
-import intl3 from "intl" /* 1112 */;
-import useNavigation from "useNavigation" /* 1502 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import HeaderShared from "HeaderShared" /* 9062 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9066 */;
-import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 13980 */;
+import intl3 from "intl" /* 1113 */;
+import useNavigation from "useNavigation" /* 1505 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import HeaderShared from "HeaderShared" /* 9015 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9026 */;
+import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14009 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

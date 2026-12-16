@@ -1,14 +1,14 @@
-// Module ID: 18401
-// Function ID: 18402
+// Module ID: 18784
+// Function ID: 18785
 // Name: ScienceIcon
-// Dependencies: [19, 21, 575, 5787, 12456, 2]
+// Dependencies: [19, 21, 575, 5905, 12289, 2]
 // Exports: ScienceIcon
 
-// Module 18401 (ScienceIcon)
+// Module 18784 (ScienceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 12456 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 12289 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 12187
-// Function ID: 12188
+// Module ID: 12084
+// Function ID: 12085
 // Name: ChannelDetailsUtils
-// Dependencies: [11469, 1092, 2]
+// Dependencies: [10611, 1092, 2]
 // Exports: getChannelDetailsButtons, navigateToChannelDetailsScreen
 
-// Module 12187 (ChannelDetailsUtils)
+// Module 12084 (ChannelDetailsUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11469 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10611 */;
 import size from "module_2" /* 2 */;
 
 const ChannelDetailsButtonTypes = ChannelDetailsConstants.ChannelDetailsButtonTypes;

@@ -1,12 +1,12 @@
-// Module ID: 12531
-// Function ID: 12532
+// Module ID: 12370
+// Function ID: 12371
 // Name: subscribeGuildMembers
-// Dependencies: [19, 6914, 12, 1243, 12153, 2]
+// Dependencies: [19, 6033, 12, 1244, 12049, 2]
 // Exports: useEnsureHydratedGuildUsers, useSubscribeGuildMembers
 
-// Module 12531 (subscribeGuildMembers)
+// Module 12370 (subscribeGuildMembers)
 import react from "react" /* 19 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6914 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6033 */;
 import size from "module_2" /* 2 */;
 
 let c5 = false;

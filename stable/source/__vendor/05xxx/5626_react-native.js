@@ -6,6 +6,6 @@
 // Module 5626 (react-native)
 import react_native from "react-native" /* 17 */;
 
+const TurboModuleRegistry = react_native.TurboModuleRegistry;
 
-export const CompatScroller = react_native.ScrollView;
-export const CompatAnimatedScroller = react_native.Animated.ScrollView;
+export default TurboModuleRegistry.getEnforcing("RNHapticFeedback");

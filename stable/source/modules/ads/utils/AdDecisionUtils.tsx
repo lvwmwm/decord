@@ -1,12 +1,12 @@
-// Module ID: 8422
-// Function ID: 8423
+// Module ID: 9645
+// Function ID: 9646
 // Name: AdDecisionUtils
-// Dependencies: [1088, 6936, 2]
+// Dependencies: [1088, 6061, 2]
 // Exports: getDeliveredAdCreativeId, getDeliveredBounty, getDeliveredPlayable, getDeliveredQuestId, isAdDecisionValid, questAdDecisionFromAdDecision, resolveResponseTtl
 
-// Module 8422 (AdDecisionUtils)
+// Module 9645 (AdDecisionUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import AdCreativeType from "AdCreativeType" /* 6936 */;
+import AdCreativeType from "AdCreativeType" /* 6061 */;
 import size from "module_2" /* 2 */;
 
 const result = 6 * DurationsDefault.Millis.HOUR;
@@ -63,7 +63,7 @@ export function getDeliveredPlayable(creative2) {
   }
   return playable;
 }
-export function isAdDecisionValid(fetchedAt) {
+export function isAdDecisionValid(fetchedAt, arg1) {
   let timestamp = arg1;
   if (arg1 === undefined) {
     const _Date = Date;

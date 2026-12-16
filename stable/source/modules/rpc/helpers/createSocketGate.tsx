@@ -1,10 +1,10 @@
-// Module ID: 15955
-// Function ID: 15956
+// Module ID: 16297
+// Function ID: 16298
 // Name: _asyncToGenerator
 // Dependencies: [5, 2]
 // Exports: default
 
-// Module 15955 (_asyncToGenerator)
+// Module 16297 (_asyncToGenerator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -136,7 +136,7 @@ export default function createSocketGate(cooldownMs) {
   const weakMap = new WeakMap();
   obj = {
     tryAcquire,
-    runExclusive(socket, arg1, arg2) {
+    runExclusive(arg0, arg1, arg2) {
       return obj(...arguments);
     }
   };

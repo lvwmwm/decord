@@ -1,29 +1,29 @@
-// Module ID: 14576
-// Function ID: 14577
+// Module ID: 14823
+// Function ID: 14824
 // Name: EmbeddedActivityInviteEmbed
-// Dependencies: [32, 17, 4949, 7710, 2166, 502, 4950, 5820, 5043, 1388, 13003, 5835, 572, 7709, 12452, 7154, 1112, 5717, 14577, 2]
+// Dependencies: [32, 17, 5036, 7744, 2170, 502, 5037, 5808, 5130, 1389, 12850, 5822, 572, 7743, 8379, 6700, 1113, 5806, 14824, 2]
 // Exports: createEmbeddedActivityInviteEmbed
 
-// Module 14576 (EmbeddedActivityInviteEmbed)
+// Module 14823 (EmbeddedActivityInviteEmbed)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl6 from "intl" /* 1112 */;
-import useChannelName from "useChannelName" /* 5717 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5835 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7709 */;
-import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7710 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12452 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13003 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14577 */;
+import intl6 from "intl" /* 1113 */;
+import useChannelName from "useChannelName" /* 5806 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5822 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6700 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7743 */;
+import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7744 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8379 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12850 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14824 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import InviteStore from "InviteStore" /* 5820 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import InviteStore from "InviteStore" /* 5808 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationAssetsStore = ApplicationAssetsStore2;
@@ -100,13 +100,13 @@ export function createEmbeddedActivityInviteEmbed(theme) {
         if (name1 == null) {
           name1 = null;
         }
-        const string = tmp39(1112).intl.string;
+        const string = tmp39(1113).intl.string;
         if (null != channel1) {
           if (null != name) {
-            const intl2 = tmp39(1112).intl;
+            const intl2 = tmp39(1113).intl;
             const formatToParts = intl2.formatToParts;
             const obj3 = { channelName: tmp39Result7.computeChannelName(channel1, UserStore, RelationshipStore), guildName: name };
-            const omZR7L = tmp39(1112).t.omZR7L;
+            const omZR7L = tmp39(1113).t.omZR7L;
             tmp39Result7 = useChannelName;
             formatToPartsResult = formatToParts(omZR7L, obj3);
           }
@@ -131,15 +131,15 @@ export function createEmbeddedActivityInviteEmbed(theme) {
               const tmp39Result8 = useEmbeddedActivityParticipantAvatarUris;
               embeddedActivityParticipantAvatarUris = tmp39Result8.getEmbeddedActivityParticipantAvatarUris(obj4);
             }
-            const string2 = tmp39(1112).intl.string;
+            const string2 = tmp39(1113).intl.string;
             if (0 === embeddedActivityParticipantAvatarUris.length) {
-              const intl4 = tmp39(1112).intl;
-              stringResult = intl4.string(tmp39(1112).t.I0v0Qv);
+              const intl4 = tmp39(1113).intl;
+              stringResult = intl4.string(tmp39(1113).t.I0v0Qv);
             } else {
               stringResult = tmp29;
               if (tmp24) {
-                const intl3 = tmp39(1112).intl;
-                stringResult = intl3.string(tmp39(1112).t.KC26NR);
+                const intl3 = tmp39(1113).intl;
+                stringResult = intl3.string(tmp39(1113).t.KC26NR);
               }
             }
             const tmp39Result9 = ApplicationAssetUtils;
@@ -155,16 +155,16 @@ export function createEmbeddedActivityInviteEmbed(theme) {
             }
             const obj5 = { channelIcon: tmp15, headerText: name1, acceptLabelBackgroundColor: acceptLabelGreenBackgroundColor, titleText: tmp20, structurableSubtitleText: formatToPartsResult, type: null, extendedType: CodedLinkExtendedType.EMBEDDED_ACTIVITY_INVITE, participantAvatarUris: embeddedActivityParticipantAvatarUris, acceptLabelText: stringResult, splashUrl: assetImage, noParticipantsText: intl5.string(intl6.t.PZLnuD), ctaEnabled: !tmp24 };
             const merged = Object.assign(baseColors);
-            intl5 = tmp39(1112).intl;
+            intl5 = tmp39(1113).intl;
             return obj5;
           }
           embeddedActivityParticipantAvatarUris = [];
         }
         formatToPartsResult = null;
         if (null != name) {
-          const intl = tmp39(1112).intl;
+          const intl = tmp39(1113).intl;
           const obj6 = { guildName: name };
-          formatToPartsResult = intl.formatToParts(tmp39(1112).t.u0vaDE, obj6);
+          formatToPartsResult = intl.formatToParts(tmp39(1113).t.u0vaDE, obj6);
         }
       }
     }

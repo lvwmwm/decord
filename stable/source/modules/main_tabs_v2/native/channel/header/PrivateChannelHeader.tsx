@@ -1,21 +1,21 @@
-// Module ID: 14157
-// Function ID: 14158
+// Module ID: 14630
+// Function ID: 14631
 // Name: PrivateChannelHeader
-// Dependencies: [19, 17, 4950, 6072, 5043, 1388, 1071, 21, 1187, 5101, 575, 504, 14154, 5717, 1112, 11423, 14158, 14159, 11961, 5157, 14161, 2]
+// Dependencies: [19, 17, 5037, 5571, 5130, 1389, 1071, 21, 1188, 5188, 575, 504, 14627, 5806, 1113, 10557, 14631, 14632, 11709, 5244, 14634, 2]
 
-// Module 14157 (PrivateChannelHeader)
+// Module 14630 (PrivateChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import ChannelHeader from "ChannelHeader" /* 14154 */;
+import native from "native" /* 1188 */;
+import ChannelHeader from "ChannelHeader" /* 14627 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import PresenceStore from "PresenceStore" /* 6072 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import PresenceStore from "PresenceStore" /* 5571 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

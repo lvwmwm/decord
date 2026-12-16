@@ -1,9 +1,9 @@
-// Module ID: 6387
-// Function ID: 6388
+// Module ID: 8300
+// Function ID: 8301
 // Name: CollectiblesPurchaseStore
 // Dependencies: [12, 504, 572, 2]
 
-// Module 6387 (CollectiblesPurchaseStore)
+// Module 8300 (CollectiblesPurchaseStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

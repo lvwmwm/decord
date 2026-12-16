@@ -1,13 +1,13 @@
-// Module ID: 5910
-// Function ID: 5911
+// Module ID: 5392
+// Function ID: 5393
 // Name: GameConsoleStore
-// Dependencies: [5911, 5749, 504, 572, 2]
+// Dependencies: [5393, 5394, 504, 572, 2]
 
-// Module 5910 (GameConsoleStore)
+// Module 5392 (GameConsoleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SessionsStore from "SessionsStore" /* 5911 */;
-import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+import SessionsStore from "SessionsStore" /* 5393 */;
+import VoiceStateStore from "VoiceStateStore" /* 5394 */;
 import size from "module_2" /* 2 */;
 
 let c2 = null;

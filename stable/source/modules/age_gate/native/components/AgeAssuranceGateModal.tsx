@@ -1,22 +1,22 @@
-// Module ID: 19729
-// Function ID: 19730
+// Module ID: 20113
+// Function ID: 20114
 // Name: AgeAssuranceGateModal
-// Dependencies: [19, 4950, 1096, 19730, 21, 19731, 7249, 1265, 19732, 11845, 504, 5717, 6883, 6896, 7413, 1112, 2]
+// Dependencies: [19, 5037, 1096, 20114, 21, 20115, 6830, 1266, 20116, 11582, 504, 5806, 5836, 5857, 7314, 1113, 2]
 // Exports: default
 
-// Module 19729 (AgeAssuranceGateModal)
+// Module 20113 (AgeAssuranceGateModal)
 import Fragment from "Fragment" /* 21 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6896 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 19730 */;
-import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 19731 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5857 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20114 */;
+import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20115 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const discord_common_AnalyticsUtils = tmp(1265);
-const NavigatorHeader = tmp(7249);
+const discord_common_AnalyticsUtils = tmp(1266);
+const NavigatorHeader = tmp(6830);
 let react = react_mod;
 const AgeGateSource = AgeGateConstants.AgeGateSource;
 let closure_6 = ExistingUserAgeGateConstants.ExistingUserAgeGateScreens;
@@ -79,7 +79,7 @@ export default function AgeAssuranceGateModal(source) {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.USER_AGE_GATE_VERIFY,
         headerTitle: ageGateNavigationCallbacks.renderHeaderTitle,
         render() {
-          const obj = { source };
+          const obj = { source, onBack };
           return closure_2_7(stateFromStores(closure_2_2[8]), obj);
         }
       };
@@ -98,7 +98,7 @@ export default function AgeAssuranceGateModal(source) {
             guild_id = tmp.guild_id;
           }
           if (null == guild_id) {
-            const obj2 = { source };
+            const obj2 = { source, onBack: onReturnToSafety };
             tmp7 = closure_2_7(stateFromStores(closure_2_2[8]), obj2);
           } else {
             const obj = { guildId: null, channelId: null, onReturnToSafety, returnToSafety: false };

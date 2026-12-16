@@ -1,21 +1,21 @@
-// Module ID: 14158
-// Function ID: 14159
+// Module ID: 14631
+// Function ID: 14632
 // Name: useActivityStatusLabel
-// Dependencies: [6871, 4950, 5033, 6072, 5043, 5749, 504, 6073, 9587, 11425, 11426, 11432, 1112, 11434, 11439, 2]
+// Dependencies: [5770, 5037, 5120, 5571, 5130, 5394, 504, 5572, 10561, 10559, 10560, 10567, 1113, 10570, 10575, 2]
 // Exports: default
 
-// Module 14158 (useActivityStatusLabel)
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 11425 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 11426 */;
-import isGameActivityDefault from "isGameActivity" /* 11432 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 11434 */;
-import VoiceActivityStatus from "VoiceActivityStatus" /* 11439 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import PresenceStore from "PresenceStore" /* 6072 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+// Module 14631 (useActivityStatusLabel)
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10559 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10560 */;
+import isGameActivityDefault from "isGameActivity" /* 10567 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10570 */;
+import VoiceActivityStatus from "VoiceActivityStatus" /* 10575 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import PresenceStore from "PresenceStore" /* 5571 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import VoiceStateStore from "VoiceStateStore" /* 5394 */;
 import size from "module_2" /* 2 */;
 
 let type;
@@ -87,14 +87,14 @@ export default function useActivityStatusLabel(userId) {
       if (null != name) {
         let formatToPlainStringResult;
         if ("" !== name) {
-          const intl2 = tmp4(1112).intl;
+          const intl2 = tmp4(1113).intl;
           const obj5 = { name };
-          formatToPlainStringResult = intl2.formatToPlainString(tmp4(1112).t["0wJXSh"], obj5);
+          formatToPlainStringResult = intl2.formatToPlainString(tmp4(1113).t["0wJXSh"], obj5);
         }
         voiceActivityStatusText = formatToPlainStringResult;
       }
-      const intl = tmp4(1112).intl;
-      formatToPlainStringResult = intl.string(tmp4(1112).t.eXan7B);
+      const intl = tmp4(1113).intl;
+      formatToPlainStringResult = intl.string(tmp4(1113).t.eXan7B);
     } else {
       let found1;
       if (activities != null) {

@@ -1,13 +1,13 @@
-// Module ID: 5274
-// Function ID: 5275
+// Module ID: 5361
+// Function ID: 5362
 // Name: GuildThemePresets
-// Dependencies: [1082, 671, 5275, 2]
+// Dependencies: [1082, 671, 5362, 2]
 // Exports: getDefaultGuildThemePresetSettings, getGuildThemePreset, getGuildThemePresetAppearance, getGuildThemeToneRange, getHueAdjustedColor, getLinearGradientForGuildThemePreset, getRandomSingleColorGuildTheme, getSaturationPinnedColor, getSingleColorGuildThemeGradientColors, getThemeAdjustedToneColor, getToneAdjustedColor
 
-// Module 5274 (GuildThemePresets)
+// Module 5361 (GuildThemePresets)
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
-import CustomThemesRandomUtils from "CustomThemesRandomUtils" /* 5275 */;
+import CustomThemesRandomUtils from "CustomThemesRandomUtils" /* 5362 */;
 import size from "module_2" /* 2 */;
 
 let items1;

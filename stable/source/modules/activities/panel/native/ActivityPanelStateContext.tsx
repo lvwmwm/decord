@@ -1,13 +1,13 @@
-// Module ID: 19483
-// Function ID: 19484
+// Module ID: 19864
+// Function ID: 19865
 // Name: ActivityPanelStateContext
-// Dependencies: [19, 5727, 7487, 2]
+// Dependencies: [19, 5386, 7389, 2]
 
-// Module 19483 (ActivityPanelStateContext)
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
+// Module 19864 (ActivityPanelStateContext)
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5386 */;
 import react from "react" /* 19 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7487 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7389 */;
 import size from "module_2" /* 2 */;
 
 let ReanimatedHelperTypes;

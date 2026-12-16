@@ -1,26 +1,26 @@
-// Module ID: 18477
-// Function ID: 18478
+// Module ID: 18860
+// Function ID: 18861
 // Name: GuildRoleSubscriptionPurchaseCard
-// Dependencies: [32, 19, 17, 21, 5101, 575, 1630, 16909, 18472, 5329, 5692, 1187, 18478, 5333, 1112, 16919, 2]
+// Dependencies: [32, 19, 17, 21, 5188, 575, 1633, 17269, 18855, 7598, 5710, 1188, 18861, 6941, 1113, 17279, 2]
 // Exports: default
 
-// Module 18477 (GuildRoleSubscriptionPurchaseCard)
+// Module 18860 (GuildRoleSubscriptionPurchaseCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5329 */;
-import BottomSheetModal from "BottomSheetModal" /* 5333 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16909 */;
-import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 16919 */;
-import Elements from "Elements" /* 18472 */;
-import SubscribeButtonDefault from "SubscribeButton" /* 18478 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import BottomSheetModal from "BottomSheetModal" /* 6941 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7598 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17269 */;
+import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17279 */;
+import Elements from "Elements" /* 18855 */;
+import SubscribeButtonDefault from "SubscribeButton" /* 18861 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

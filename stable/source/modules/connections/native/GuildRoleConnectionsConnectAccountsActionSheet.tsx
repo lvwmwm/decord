@@ -1,51 +1,51 @@
-// Module ID: 12110
-// Function ID: 12111
+// Module ID: 11851
+// Function ID: 11852
 // Name: GuildRoleConnectionsConnectAccountsActionSheet
-// Dependencies: [5, 32, 19, 17, 6447, 2190, 1407, 502, 4950, 7520, 5013, 5033, 6429, 1071, 21, 5101, 575, 5310, 6236, 1414, 5108, 1187, 7154, 5717, 5692, 1112, 6428, 12111, 7570, 8691, 12112, 12113, 12, 5665, 12114, 38, 5783, 5805, 12117, 5662, 8146, 7590, 504, 6430, 7049, 1257, 6071, 5315, 8167, 12118, 7805, 572, 6188, 7788, 2121, 5716, 12122, 5329, 12123, 7610, 5699, 2]
+// Dependencies: [5, 32, 19, 17, 7554, 2195, 1408, 502, 5037, 7421, 5100, 5120, 7637, 1071, 21, 5188, 575, 5998, 7423, 1416, 5195, 1188, 6700, 5806, 5710, 1113, 7636, 11852, 7615, 9227, 11853, 11854, 12, 5701, 11855, 38, 5901, 5923, 11858, 5719, 8185, 7635, 504, 7638, 6582, 1258, 5569, 5619, 8206, 11859, 7853, 572, 5757, 7836, 2124, 7834, 11864, 7598, 11865, 7659, 5724, 2]
 
-// Module 12110 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 11851 (GuildRoleConnectionsConnectAccountsActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import intl14 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import shared from "shared" /* 5108 */;
-import useThemeDefault from "useTheme" /* 5310 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import useMountEffectDefault from "useMountEffect" /* 5662 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import useChannelNameDefault from "useChannelName" /* 5717 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5805 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import PlatformsDefault from "Platforms" /* 6236 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 6428 */;
-import getConnectionsRolesDefault from "getConnectionsRoles" /* 6430 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7590 */;
-import openUserSettings from "openUserSettings" /* 8167 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12122 */;
+import intl14 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import shared from "shared" /* 5195 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import useMountEffectDefault from "useMountEffect" /* 5719 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import useChannelNameDefault from "useChannelName" /* 5806 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5923 */;
+import useThemeDefault from "useTheme" /* 5998 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6582 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6700 */;
+import PlatformsDefault from "Platforms" /* 7423 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7635 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7636 */;
+import getConnectionsRolesDefault from "getConnectionsRoles" /* 7638 */;
+import openUserSettings from "openUserSettings" /* 8206 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11864 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 6447 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import UserRecord from "UserRecord" /* 1407 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7554 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7520 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import Constants_mod from "Constants" /* 6429 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7421 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import Constants_mod from "Constants" /* 7637 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -111,7 +111,7 @@ function ChannelName(channel) {
   const tmp7 = metroImportAll;
   if (null != channelIcon) {
     const obj3 = { source: channelIcon, style: tmp.channelNameIcon };
-    tmp8 = mostRecentSelectedTextChannelIds(tmp2(1187).Icon, obj3);
+    tmp8 = mostRecentSelectedTextChannelIds(tmp2(1188).Icon, obj3);
   }
   items1 = [tmp8, ];
   const obj4 = { variant: "heading-lg/semibold", color: "text-default", style: tmp.channelNameText, lineClamp: 1, children: tmp5 };
@@ -162,7 +162,7 @@ function ConnectionsCheck(result) {
         }
         dcSDhW = v0BlpbA;
         if (tmp13) {
-          dcSDhW = tmp9(1112).t.dcSDhW;
+          dcSDhW = tmp9(1113).t.dcSDhW;
         }
       } else if (constants2.NOT_EQUAL === operator) {
         dcSDhW = intl14.t.otcpTN;
@@ -474,7 +474,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       }
     }
   }, items3);
-  let obj2 = eligibilityStatesGroups(5665);
+  let obj2 = eligibilityStatesGroups(5701);
   roleColor = obj2.useToken(nativeDefault.unsafe_rawColors.GREEN_330);
   let obj3 = {
     children: sorted.map(function(item) {
@@ -773,7 +773,7 @@ function ConnectedUserAccountOptions(account) {
   let tmp13;
   if (set.has(account.type)) {
     const obj2 = {
-      label: intl.string(account(1112).t["+KCMSi"]),
+      label: intl.string(account(1113).t["+KCMSi"]),
       value: tmp3,
       onValueChange(enabled) {
           _undefined(enabled);
@@ -781,14 +781,14 @@ function ConnectedUserAccountOptions(account) {
           obj.setFriendSync(account.type, account.id, enabled);
         }
     };
-    const FormSwitchRow = account(8146).FormSwitchRow;
-    intl = account(1112).intl;
+    const FormSwitchRow = account(8185).FormSwitchRow;
+    intl = account(1113).intl;
     tmp13 = closure_29(FormSwitchRow, obj2);
   }
   let tmp16;
   if (set2.has(account.type)) {
     const obj3 = {
-      label: intl2.formatToPlainString(account(1112).t["6u6J0q"], obj4),
+      label: intl2.formatToPlainString(account(1113).t["6u6J0q"], obj4),
       value: first,
       onValueChange(show_activity) {
           closure_4(show_activity);
@@ -796,15 +796,15 @@ function ConnectedUserAccountOptions(account) {
           obj.setShowActivity(account.type, account.id, show_activity);
         }
     };
-    const FormSwitchRow2 = account(8146).FormSwitchRow;
-    intl2 = account(1112).intl;
+    const FormSwitchRow2 = account(8185).FormSwitchRow;
+    intl2 = account(1113).intl;
     obj4 = { platform: value.name };
     tmp16 = closure_29(FormSwitchRow2, obj3);
   }
   let tmp19;
   if (true === value.hasMetadata) {
     const obj5 = {
-      label: intl3.string(account(1112).t.FYKGsL),
+      label: intl3.string(account(1113).t.FYKGsL),
       value: first1,
       disabled: !first2,
       onValueChange(arg0) {
@@ -822,13 +822,13 @@ function ConnectedUserAccountOptions(account) {
           const result = setMetadataVisibility(type, id, num);
         }
     };
-    const FormSwitchRow3 = account(8146).FormSwitchRow;
-    intl3 = account(1112).intl;
+    const FormSwitchRow3 = account(8185).FormSwitchRow;
+    intl3 = account(1113).intl;
     tmp19 = closure_29(FormSwitchRow3, obj5);
   }
   const obj6 = { style: tmp.accountConnectedPrivacyOptionsContainer, children: items };
   const obj7 = {
-    label: intl4.string(account(1112).t.f7yOAX),
+    label: intl4.string(account(1113).t.f7yOAX),
     value: first2,
     onValueChange(arg0) {
       let id;
@@ -845,8 +845,8 @@ function ConnectedUserAccountOptions(account) {
       setVisibility(type, id, num);
     }
   };
-  const FormSwitchRow4 = account(8146).FormSwitchRow;
-  intl4 = account(1112).intl;
+  const FormSwitchRow4 = account(8185).FormSwitchRow;
+  intl4 = account(1113).intl;
   items = [closure_29(FormSwitchRow4, obj7), tmp19, tmp16, tmp13];
   return closure_30(closure_8, obj6);
 }
@@ -939,7 +939,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     let tmp4;
     let tmp58;
     let tmp9;
-    const f102075 = () => {
+    const f102226 = () => {
       let tmp3;
       let tmp2 = null;
       if (null != initialAttemptedPlatformType) {
@@ -1046,8 +1046,8 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     const stateFromStores2 = obj3.useStateFromStores(items2, () => first2.getId());
     [first2, closure_13] = react.useState(null);
     [first3, closure_15] = react.useState(null);
-    [tmp27, c16] = react.useState(f102075);
-    _slicedToArray(react.useState(f102075), 2);
+    [tmp27, c16] = react.useState(f102226);
+    _slicedToArray(react.useState(f102226), 2);
     [arr6, c17] = react.useState(null);
     _slicedToArray(react.useState(null), 2);
     const tmp30 = role(initialAttemptedPlatformType[17])();

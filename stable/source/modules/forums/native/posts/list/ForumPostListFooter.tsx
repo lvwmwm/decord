@@ -1,20 +1,20 @@
-// Module ID: 12534
-// Function ID: 12535
+// Module ID: 12373
+// Function ID: 12374
 // Name: ForumPostListFooter
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 12523, 12530, 12524, 12535, 12525, 11970, 2]
+// Dependencies: [19, 17, 1071, 21, 5188, 575, 12361, 12369, 12363, 12374, 12364, 11723, 2]
 // Exports: default
 
-// Module 12534 (ForumPostListFooter)
+// Module 12373 (ForumPostListFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useTypingUsersIds from "useTypingUsersIds" /* 12523 */;
-import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12524 */;
-import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12525 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12530 */;
+import useTypingUsersIds from "useTypingUsersIds" /* 12361 */;
+import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12363 */;
+import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12364 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12369 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -22,7 +22,7 @@ let metroImportDefault;
 let metroRequire;
 let size;
 let tmp2;
-const ForumPostReactions = tmp2(11970);
+const ForumPostReactions = tmp2(11723);
 const View = react_native.View;
 const AnalyticsObjects = Constants.AnalyticsObjects;
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -50,7 +50,7 @@ export default function ForumPostListFooter(parentChannel) {
   items = [hasOwnProperty(ForumPostMessageCountDefault, { thread, hasUnreads }), , , ];
   if (isGameInvitesPost) {
     const obj4 = { channel: thread };
-    isGameInvitesPost = tmp8(tmp9(12535), obj4);
+    isGameInvitesPost = tmp8(tmp9(12374), obj4);
   }
   items[1] = isGameInvitesPost;
   if (tmp6Result) {

@@ -1,27 +1,27 @@
-// Module ID: 16799
-// Function ID: 16800
+// Module ID: 17158
+// Function ID: 17159
 // Name: useVideoQuestPlayerAnalytics
-// Dependencies: [5, 19, 17, 6039, 1071, 9988, 8452, 8451, 6934, 16609, 8441, 8307, 1380, 8420, 8440, 10049, 16800, 16599, 8436, 6932, 16610, 5869, 5874, 6936, 2]
+// Dependencies: [5, 19, 17, 5535, 1071, 9803, 9680, 9679, 6059, 16973, 9668, 9685, 1381, 9673, 9636, 9833, 17159, 16963, 9631, 6057, 16974, 5946, 5951, 6061, 2]
 // Exports: default
 
-// Module 16799 (useVideoQuestPlayerAnalytics)
+// Module 17158 (useVideoQuestPlayerAnalytics)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
-import MetricEvents from "MetricEvents" /* 5874 */;
-import QuestTypes from "QuestTypes" /* 6932 */;
-import QuestContent from "QuestContent" /* 6934 */;
-import AdCreativeType from "AdCreativeType" /* 6936 */;
-import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 8436 */;
-import AnalyticsActions from "AnalyticsActions" /* 8441 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import AdDataUtils from "AdDataUtils" /* 8452 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10049 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16599 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 16610 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5946 */;
+import MetricEvents from "MetricEvents" /* 5951 */;
+import QuestTypes from "QuestTypes" /* 6057 */;
+import QuestContent from "QuestContent" /* 6059 */;
+import AdCreativeType from "AdCreativeType" /* 6061 */;
+import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9631 */;
+import AnalyticsActions from "AnalyticsActions" /* 9668 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9679 */;
+import AdDataUtils from "AdDataUtils" /* 9680 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9833 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16963 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 16974 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import NetworkStore from "NetworkStore" /* 6039 */;
+import NetworkStore from "NetworkStore" /* 5535 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_5;

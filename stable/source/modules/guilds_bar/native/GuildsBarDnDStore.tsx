@@ -1,15 +1,15 @@
-// Module ID: 18146
-// Function ID: 18147
+// Module ID: 18517
+// Function ID: 18518
 // Name: GuildsBarDnDStore
-// Dependencies: [6222, 1259, 1655, 1264, 1243, 5016, 2]
+// Dependencies: [6045, 1260, 1658, 1265, 1244, 5103, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18146 (GuildsBarDnDStore)
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import react_native from "react-native" /* 1264 */;
-import _slicedToArray from "_slicedToArray" /* 5016 */;
-import SortedGuildStore from "SortedGuildStore" /* 6222 */;
-import module_1259 from "module_1259" /* 1259 */;
+// Module 18517 (GuildsBarDnDStore)
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import react_native from "react-native" /* 1265 */;
+import _slicedToArray from "_slicedToArray" /* 5103 */;
+import SortedGuildStore from "SortedGuildStore" /* 6045 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ let _require, set;
 const GuildsNodeType = SortedGuildStore.GuildsNodeType;
 const INITIAL_GESTURE_STATE = { mode: null, initialX: 0, initialY: 0, absoluteX: 0, absoluteY: 0 };
 let c5 = -1;
-const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
+const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
   let closure_5;
   let obj;
   let obj2;
@@ -77,7 +77,7 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "type" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "JSON" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;
@@ -124,11 +124,11 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
       }
     }
   };
-  obj2 = require("module_1655");
-  obj3 = require("module_1655");
-  obj4 = require("module_1655");
-  obj5 = require("module_1655");
-  obj6 = require("module_1655");
+  obj2 = require("module_1658");
+  obj3 = require("module_1658");
+  obj4 = require("module_1658");
+  obj5 = require("module_1658");
+  obj6 = require("module_1658");
   return obj;
 });
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarDnDStore.tsx");

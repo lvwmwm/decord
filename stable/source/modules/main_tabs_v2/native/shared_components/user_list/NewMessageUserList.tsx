@@ -1,25 +1,25 @@
-// Module ID: 13390
-// Function ID: 13391
+// Module ID: 13248
+// Function ID: 13249
 // Name: NewMessageUserList
-// Dependencies: [32, 19, 17, 4950, 5043, 1388, 9002, 21, 5101, 575, 7046, 5157, 5717, 12, 11410, 1112, 5692, 11412, 11414, 11605, 13391, 2]
+// Dependencies: [32, 19, 17, 5037, 5130, 1389, 8954, 21, 5188, 575, 6579, 5244, 5806, 12, 10538, 1113, 5710, 10542, 10544, 13249, 13250, 2]
 // Exports: default, useSearchGDMNames
 
-// Module 13390 (NewMessageUserList)
+// Module 13248 (NewMessageUserList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import useChannelName from "useChannelName" /* 5717 */;
-import fuzzysearchDefault from "fuzzysearch" /* 7046 */;
-import UserRowConstants from "UserRowConstants" /* 9002 */;
+import intl3 from "intl" /* 1113 */;
+import UserUtilsDefault from "UserUtils" /* 5244 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import useChannelName from "useChannelName" /* 5806 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6579 */;
+import UserRowConstants from "UserRowConstants" /* 8954 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let title;
@@ -42,14 +42,14 @@ function matchGroupDMRecipients(trimmed1, recipients) {
         obj.return();
         return 1;
       } else {
-        let tmp19Result = tmp19(5157);
+        let tmp19Result = tmp19(5244);
         let globalName = tmp19Result.getGlobalName(tmp4);
         let toLocaleLowerCaseResult1;
         if (globalName != null) {
           toLocaleLowerCaseResult1 = globalName.toLocaleLowerCase();
         }
         if (null != toLocaleLowerCaseResult1) {
-          if (tmp19(7046)(trimmed1, tmp7)) {
+          if (tmp19(6579)(trimmed1, tmp7)) {
             obj.return();
             return 1;
           }
@@ -60,7 +60,7 @@ function matchGroupDMRecipients(trimmed1, recipients) {
           toLocaleLowerCaseResult2 = nickname.toLocaleLowerCase();
         }
         if (null != toLocaleLowerCaseResult2) {
-          if (tmp19(7046)(trimmed1, tmp12)) {
+          if (tmp19(6579)(trimmed1, tmp12)) {
             obj.return();
             return 1;
           }

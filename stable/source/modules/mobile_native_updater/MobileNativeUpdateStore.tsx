@@ -1,14 +1,14 @@
-// Module ID: 15895
-// Function ID: 15896
+// Module ID: 16236
+// Function ID: 16237
 // Name: MobileNativeUpdateStore
-// Dependencies: [5817, 3, 504, 572, 15379, 2]
+// Dependencies: [5935, 3, 504, 572, 15264, 2]
 
-// Module 15895 (MobileNativeUpdateStore)
+// Module 16236 (MobileNativeUpdateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MobileNativeUpdateUtils from "MobileNativeUpdateUtils" /* 15379 */;
-import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5817 */;
+import MobileNativeUpdateUtils from "MobileNativeUpdateUtils" /* 15264 */;
+import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5935 */;
 import size from "module_2" /* 2 */;
 
 let c3;

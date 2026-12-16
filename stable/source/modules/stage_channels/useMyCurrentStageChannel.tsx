@@ -1,13 +1,13 @@
-// Module ID: 10332
-// Function ID: 10333
+// Module ID: 14293
+// Function ID: 14294
 // Name: useMyCurrentStageChannel
-// Dependencies: [4950, 5004, 504, 2]
+// Dependencies: [5037, 5091, 504, 2]
 // Exports: default
 
-// Module 10332 (useMyCurrentStageChannel)
+// Module 14293 (useMyCurrentStageChannel)
 import get_initialized from "get initialized" /* 504 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 let channel, voiceChannelId;

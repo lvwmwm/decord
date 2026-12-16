@@ -1,29 +1,29 @@
-// Module ID: 18189
-// Function ID: 18190
+// Module ID: 18560
+// Function ID: 18561
 // Name: GuildsBarActivityIndicator
-// Dependencies: [19, 21, 5101, 575, 5665, 7113, 1187, 8667, 8665, 7221, 8165, 13424, 18190, 10699, 18191, 7225, 18192, 7230, 7159, 18188, 2]
+// Dependencies: [19, 21, 5188, 575, 5701, 6656, 1188, 9204, 9202, 6767, 8204, 9517, 18561, 10869, 18562, 6771, 18563, 6776, 6705, 18559, 2]
 // Exports: useActivityIndicatorState
 
-// Module 18189 (GuildsBarActivityIndicator)
+// Module 18560 (GuildsBarActivityIndicator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5665 */;
-import NativeViewDefault from "NativeView" /* 7113 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7159 */;
-import StageIcon from "StageIcon" /* 7221 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 7225 */;
-import AppsIcon from "AppsIcon" /* 7230 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8165 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8665 */;
-import CalendarIcon from "CalendarIcon" /* 8667 */;
-import VideoIcon from "VideoIcon" /* 10699 */;
-import ScreenIcon from "ScreenIcon" /* 13424 */;
-import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18188 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 18190 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 18191 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 18192 */;
+import useToken from "useToken" /* 5701 */;
+import NativeViewDefault from "NativeView" /* 6656 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6705 */;
+import StageIcon from "StageIcon" /* 6767 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6771 */;
+import AppsIcon from "AppsIcon" /* 6776 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8204 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9202 */;
+import CalendarIcon from "CalendarIcon" /* 9204 */;
+import ScreenIcon from "ScreenIcon" /* 9517 */;
+import VideoIcon from "VideoIcon" /* 10869 */;
+import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 18559 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18561 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 18562 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 18563 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -31,7 +31,7 @@ let size;
 let size1;
 let size2;
 let tmp2;
-const native = tmp2(1187);
+const native = tmp2(1188);
 function getMediaIcon(activeEvent) {
   let tmp6;
   if (activeEvent.activeEvent) {

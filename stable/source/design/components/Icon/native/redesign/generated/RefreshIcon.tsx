@@ -1,14 +1,14 @@
-// Module ID: 14144
-// Function ID: 14145
+// Module ID: 13821
+// Function ID: 13822
 // Name: RefreshIcon
-// Dependencies: [19, 21, 575, 5787, 14145, 2]
+// Dependencies: [19, 21, 575, 5905, 13822, 2]
 // Exports: RefreshIcon
 
-// Module 14144 (RefreshIcon)
+// Module 13821 (RefreshIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 14145 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 13822 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,25 +1,25 @@
-// Module ID: 4926
-// Function ID: 4927
+// Module ID: 5013
+// Function ID: 5014
 // Name: UserSettings
-// Dependencies: [4927, 1081, 4928, 1071, 4929, 4930, 1227, 1196, 558, 5762, 12, 504, 5763, 5771, 1237, 2]
+// Dependencies: [5014, 1081, 5015, 1071, 5016, 5017, 1228, 1197, 558, 9038, 12, 504, 5849, 8273, 1238, 2]
 // Exports: explicitContentFromProto, explicitContentToProto, goreContentFromProto, goreContentToProto
 
-// Module 4926 (UserSettings)
+// Module 5013 (UserSettings)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import wrappers from "wrappers" /* 1227 */;
-import GuildThemeSourcePreferenceUtils from "GuildThemeSourcePreferenceUtils" /* 1237 */;
-import StickersConstants from "StickersConstants" /* 4929 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5762 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5763 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 5771 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 4927 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import wrappers from "wrappers" /* 1228 */;
+import GuildThemeSourcePreferenceUtils from "GuildThemeSourcePreferenceUtils" /* 1238 */;
+import StickersConstants from "StickersConstants" /* 5016 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5849 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8273 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9038 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5014 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 4928 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5015 */;
 import Constants from "Constants" /* 1071 */;
-import UserSettingDefinitions_mod from "UserSettingDefinitions" /* 4930 */;
+import UserSettingDefinitions_mod from "UserSettingDefinitions" /* 5017 */;
 import "UserSettingDefinitions";
 import size from "module_2" /* 2 */;
 
@@ -1662,9 +1662,9 @@ UserSettingDefinitions = UserSettingDefinitions_mod;
 const defineProtoSettingResult98 = UserSettingDefinitions.defineProtoSetting("appearance", "uiDensity", (arg0) => {
   let DEFAULT = arg0;
   if (arg0 === preloaded_user_settings.UIDensity.UNSET_UI_DENSITY) {
-    DEFAULT = tmp(1196).UIDensity.DEFAULT;
+    DEFAULT = tmp(1197).UIDensity.DEFAULT;
   } else if (DEFAULT == null) {
-    DEFAULT = tmp(1196).UIDensity.DEFAULT;
+    DEFAULT = tmp(1197).UIDensity.DEFAULT;
   }
   return DEFAULT;
 }, (arg0) => arg0);

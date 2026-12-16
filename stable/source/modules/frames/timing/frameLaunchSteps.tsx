@@ -1,22 +1,22 @@
-// Module ID: 7737
-// Function ID: 7738
+// Module ID: 7772
+// Function ID: 7773
 // Name: frameLaunchSteps
-// Dependencies: [5, 2166, 6994, 6995, 7738, 7743, 7744, 7745, 6997, 7746, 7029, 2]
+// Dependencies: [5, 2170, 5383, 5384, 7773, 7781, 7782, 7783, 5391, 7784, 7613, 2]
 // Exports: loadLaunchCSP, prefetchFrameLaunch
 
-// Module 7737 (frameLaunchSteps)
-import FramesConstants from "FramesConstants" /* 6995 */;
-import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 7738 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7743 */;
+// Module 7772 (frameLaunchSteps)
+import FramesConstants from "FramesConstants" /* 5384 */;
+import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 7773 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7781 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import FramesStore from "FramesStore" /* 6994 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import FramesStore from "FramesStore" /* 5383 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c1, c2, closure_0, closure_2, type;
 
-const f125972 = function() {
+const f127711 = function() {
   return closure_0(...arguments);
 };
 const makeFrameId = FramesConstants.makeFrameId;
@@ -84,7 +84,7 @@ export function loadLaunchCSP(span, c0) {
       }
     })();
   });
-  return span(CSP, f125972);
+  return span(CSP, f127711);
 }
 export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, conjurePreviewSurface) {
   let NOOP_FRAME_LAUNCH_TIMING;
@@ -110,7 +110,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
     NOOP_FRAME_LAUNCH_TIMING = obj.startLaunchTiming(CONJURE_PREVIEW_PREFETCH, tmp, applicationId, conjurePreviewSurface);
   }
   const span = NOOP_FRAME_LAUNCH_TIMING.span;
-  const PROXY_TICKET = tmp13(7743).LaunchStep.PROXY_TICKET;
+  const PROXY_TICKET = tmp13(7781).LaunchStep.PROXY_TICKET;
   _asyncToGenerator(async (arg0) => {
     const status = arg0;
     let c3 = 0;
@@ -172,7 +172,7 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
   const spanResult = span(PROXY_TICKET, function() {
     return closure_0(...arguments);
   });
-  const CSP = tmp11(7743).LaunchStep.CSP;
+  const CSP = tmp11(7781).LaunchStep.CSP;
   _asyncToGenerator(async (arg0) => {
     const status = arg0;
     let c3 = 0;
@@ -227,8 +227,8 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
     })();
   });
   const span3 = NOOP_FRAME_LAUNCH_TIMING.span;
-  const span2Result = span2(CSP, f125972);
-  const APPLICATION = tmp13(7743).LaunchStep.APPLICATION;
+  const span2Result = span2(CSP, f127711);
+  const APPLICATION = tmp13(7781).LaunchStep.APPLICATION;
   _require = _asyncToGenerator(async (arg0, value) => {
     closure_0 = arg0;
     if (c1 === 2) {

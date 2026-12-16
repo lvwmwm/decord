@@ -1,20 +1,20 @@
-// Module ID: 10729
-// Function ID: 10730
+// Module ID: 10898
+// Function ID: 10899
 // Name: MuteSettingsActionSheet
-// Dependencies: [19, 4950, 4972, 5043, 1388, 1071, 21, 5692, 1112, 10730, 5315, 6198, 6202, 1187, 10732, 5717, 10733, 7604, 7565, 2]
+// Dependencies: [19, 5037, 5059, 5130, 1389, 1071, 21, 5710, 1113, 10899, 5619, 6893, 6802, 1188, 10901, 5806, 10902, 7653, 7597, 2]
 // Exports: MuteSettingsHint, default
 
-// Module 10729 (MuteSettingsActionSheet)
+// Module 10898 (MuteSettingsActionSheet)
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 10730 */;
+import intl6 from "intl" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 10899 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore_mod from "GuildStore" /* 4972 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore_mod from "GuildStore" /* 5059 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -172,11 +172,11 @@ export function MuteSettingsHint(guildMessageNotifications) {
     const Text = Text_Text.Text;
     const tmp4 = React4;
     if (guildMessageNotifications === UserNotificationSettings.ALL_MESSAGES) {
-      const intl2 = tmp5(1112).intl;
-      stringResult = intl2.string(tmp5(1112).t.mUbulW);
+      const intl2 = tmp5(1113).intl;
+      stringResult = intl2.string(tmp5(1113).t.mUbulW);
     } else {
-      const intl = tmp5(1112).intl;
-      stringResult = intl.string(tmp5(1112).t.GGAdHV);
+      const intl = tmp5(1113).intl;
+      stringResult = intl.string(tmp5(1113).t.GGAdHV);
     }
     let obj = { variant: "body-sm/medium", color: "text-default", children: stringResult };
     tmp4Result = tmp4(Text, obj);

@@ -1,13 +1,13 @@
-// Module ID: 12291
-// Function ID: 12292
+// Module ID: 11993
+// Function ID: 11994
 // Name: useExplicitMediaAttachmentsForMessage
-// Dependencies: [6449, 563, 10740, 8869, 8874, 2]
+// Dependencies: [6116, 563, 10909, 8593, 8598, 2]
 // Exports: useRedactableMediaAttachmentsForMessage, useRedactableMediaEmbedsForMessage
 
-// Module 12291 (useExplicitMediaAttachmentsForMessage)
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8869 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8874 */;
-import MessageStore from "MessageStore" /* 6449 */;
+// Module 11993 (useExplicitMediaAttachmentsForMessage)
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8593 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8598 */;
+import MessageStore from "MessageStore" /* 6116 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,14 +1,14 @@
-// Module ID: 16505
-// Function ID: 16506
+// Module ID: 16862
+// Function ID: 16863
 // Name: FamilyCenterSettingParentalControlsSetting
-// Dependencies: [9614, 1071, 12030, 1112, 2867, 16506, 2]
+// Dependencies: [8419, 1071, 11778, 1113, 2876, 16863, 2]
 
-// Module 16505 (FamilyCenterSettingParentalControlsSetting)
+// Module 16862 (FamilyCenterSettingParentalControlsSetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef2867 from "module_2867" /* 2867 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef2876 from "module_2876" /* 2876 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const UserSettingsSections = Constants.UserSettingsSections;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef2867.ahKIJO);
+    return intl.string(_modDef2876.ahKIJO);
   },
   parent: MobileUserSettings.FAMILY_CENTER,
   unsearchable: true,

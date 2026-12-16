@@ -1,10 +1,10 @@
 // Module ID: 4049
 // Function ID: 4050
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4049 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wYXJ0bmVyX3BlcmtzL3hib3gvcGFydG5lcl9wYXNz", scales: [1], hash: "b2d550c2b38742ac72762a031d4f76c5", name: "hr.messages.b2d550c2b38742ac72762a031d4f76c5.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/youtube_3pp", scales: [1], hash: "8d30442f785f891f83f6b24f2067b797", name: "Youtube3PP.compiled.messages", type: "jsona" });

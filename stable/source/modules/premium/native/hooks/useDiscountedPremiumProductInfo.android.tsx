@@ -1,12 +1,12 @@
-// Module ID: 9315
-// Function ID: 9316
+// Module ID: 10077
+// Function ID: 10078
 // Name: useDiscountedPremiumProductInfo
-// Dependencies: [19, 1082, 9316, 9171, 6383, 2]
+// Dependencies: [19, 1082, 10078, 8547, 5978, 2]
 // Exports: useDiscountedPremiumProductInfo
 
-// Module 9315 (useDiscountedPremiumProductInfo)
+// Module 10077 (useDiscountedPremiumProductInfo)
 import Constants from "Constants" /* 1082 */;
-import premium_ProductIds from "premium/ProductIds" /* 9171 */;
+import ProductIds from "ProductIds" /* 8547 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export function useDiscountedPremiumProductInfo(premiumDiscountOffer, items3) {
     discountedPriceString: react.useMemo(() => {
       if (null != closure_0) {
         if (null != discountedProduct) {
-          const tmp8 = premium_ProductIds.DiscountIdToProductOfferId[tmp.discountId];
+          const tmp8 = ProductIds.DiscountIdToProductOfferId[tmp.discountId];
           let tmp2;
           const tmp6 = require;
           if (tmp8 != null) {
@@ -54,7 +54,7 @@ export function useDiscountedPremiumProductInfo(premiumDiscountOffer, items3) {
                 if (null != found.pricingPhases) {
                   if (found.pricingPhases.length > 0) {
                     const result = found.pricingPhases[0].price / 100;
-                    const tmp6Result = tmp6(6383);
+                    const tmp6Result = tmp6(5978);
                     return tmp6Result.formatPrice(result, USD, { convertToMajorUnits: false });
                   }
                 }

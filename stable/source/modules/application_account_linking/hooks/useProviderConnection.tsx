@@ -1,14 +1,14 @@
-// Module ID: 7589
-// Function ID: 7590
+// Module ID: 7634
+// Function ID: 7635
 // Name: useProviderConnection
-// Dependencies: [5, 19, 7520, 504, 7590, 2]
+// Dependencies: [5, 19, 7421, 504, 7635, 2]
 // Exports: useProviderConnection
 
-// Module 7589 (useProviderConnection)
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7590 */;
+// Module 7634 (useProviderConnection)
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7635 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7520 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7421 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

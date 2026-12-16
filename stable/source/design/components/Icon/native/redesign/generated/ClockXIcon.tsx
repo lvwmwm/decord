@@ -1,14 +1,14 @@
-// Module ID: 12329
-// Function ID: 12330
+// Module ID: 12020
+// Function ID: 12021
 // Name: ClockXIcon
-// Dependencies: [19, 21, 575, 5787, 12330, 2]
+// Dependencies: [19, 21, 575, 5905, 12021, 2]
 // Exports: ClockXIcon
 
-// Module 12329 (ClockXIcon)
+// Module 12020 (ClockXIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 12330 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 12021 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

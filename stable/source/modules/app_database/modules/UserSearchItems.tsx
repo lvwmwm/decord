@@ -1,18 +1,18 @@
-// Module ID: 8379
-// Function ID: 8380
+// Module ID: 9747
+// Function ID: 9748
 // Name: UserSearchItems
-// Dependencies: [5, 8380, 8381, 5043, 1388, 1071, 3, 4979, 8383, 2]
+// Dependencies: [5, 9748, 8564, 5130, 1389, 1071, 3, 5066, 9749, 2]
 
-// Module 8379 (UserSearchItems)
+// Module 9747 (UserSearchItems)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4979 */;
-import UserSearchUtils from "UserSearchUtils" /* 8383 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5066 */;
+import UserSearchUtils from "UserSearchUtils" /* 9749 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 8380 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9748 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8564 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const RelationshipTypes = Constants.RelationshipTypes;

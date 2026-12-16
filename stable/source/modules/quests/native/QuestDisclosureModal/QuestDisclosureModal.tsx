@@ -1,18 +1,20 @@
-// Module ID: 16773
-// Function ID: 16774
+// Module ID: 17134
+// Function ID: 17135
 // Name: QuestDisclosureModal
-// Dependencies: [21, 7809, 7810, 16772, 1112, 7249, 16774, 7413, 2]
+// Dependencies: [21, 7857, 7858, 17133, 1113, 5719, 5703, 6830, 17135, 7314, 2]
 // Exports: default
 
-// Module 16773 (QuestDisclosureModal)
+// Module 17134 (QuestDisclosureModal)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 7249 */;
-import Navigator2 from "Navigator" /* 7413 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7809 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7810 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16772 */;
-import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 16774 */;
+import intl2 from "intl" /* 1113 */;
+import react_native from "react-native" /* 5703 */;
+import useMountEffect from "useMountEffect" /* 5719 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6830 */;
+import Navigator2 from "Navigator" /* 7314 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7857 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7858 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17133 */;
+import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 17135 */;
 import size from "module_2" /* 2 */;
 
 function CloseButton() {
@@ -30,17 +32,25 @@ const result = size.fileFinishedImporting("modules/quests/native/QuestDisclosure
 export default function QuestDisclosureModal(arg0) {
   let adCreativeType;
   let closure_4;
+  let closure_6;
   let cosponsorName;
   let gamePublisher;
   let gameTitle;
   let isTargetedDisclosure;
   let isVideoQuest;
-  ({ adCreativeType: require, isTargetedDisclosure: importDefault, gamePublisher: dependencyMap, gameTitle: jsx, cosponsorName: closure_4, isVideoQuest: CloseButton } = arg0);
+  let ref;
+  ({ adCreativeType: require, isTargetedDisclosure: importDefault, gamePublisher: dependencyMap, gameTitle: jsx, cosponsorName: closure_4, isVideoQuest: CloseButton, returnRef: closure_6 } = arg0);
   function onClose() {
     const obj = QuestDisclosureModalActionCreatorsDefault;
     return obj.hideModal();
   }
-  let obj = {
+  let obj = useMountEffect;
+  const unmountEffect = obj.useUnmountEffect(() => {
+    const obj = react_native;
+    const obj2 = { ref, delay: 100 };
+    return obj.setAccessibilityFocus(obj2);
+  });
+  let obj2 = {
     headerLeft: CloseButton,
     headerRight: function blank() {
       return null;
@@ -56,5 +66,5 @@ export default function QuestDisclosureModal(arg0) {
   };
   const Navigator = Navigator2.Navigator;
   let intl = intl2.intl;
-  return <Navigator screens={{ [closure_4.DISCLOSURE]: obj }} initialRouteName={constants.DISCLOSURE} headerBackTitle={intl.string(intl2.t["13/7kX"])} />;
+  return <Navigator screens={{ [closure_4.DISCLOSURE]: obj2 }} initialRouteName={constants.DISCLOSURE} headerBackTitle={intl.string(intl2.t["13/7kX"])} />;
 };

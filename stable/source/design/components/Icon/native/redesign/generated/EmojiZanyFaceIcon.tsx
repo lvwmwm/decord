@@ -1,14 +1,14 @@
-// Module ID: 17087
-// Function ID: 17088
+// Module ID: 17447
+// Function ID: 17448
 // Name: EmojiZanyFaceIcon
-// Dependencies: [19, 21, 575, 5787, 17088, 2]
+// Dependencies: [19, 21, 575, 5905, 17448, 2]
 // Exports: EmojiZanyFaceIcon
 
-// Module 17087 (EmojiZanyFaceIcon)
+// Module 17447 (EmojiZanyFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 17088 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 17448 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

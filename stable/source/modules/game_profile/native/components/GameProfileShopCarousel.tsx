@@ -1,22 +1,22 @@
-// Module ID: 14286
-// Function ID: 14287
+// Module ID: 9460
+// Function ID: 9461
 // Name: GameProfileShopCarousel
-// Dependencies: [19, 17, 21, 5101, 575, 11271, 14254, 14261, 14287, 14288, 8812, 6368, 6438, 1112, 7540, 14234, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 9461, 9437, 9447, 9503, 9504, 9339, 8283, 7639, 1113, 7572, 9385, 2]
 // Exports: default
 
-// Module 14286 (GameProfileShopCarousel)
+// Module 9460 (GameProfileShopCarousel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 11271 */;
-import GameProfileSection from "GameProfileSection" /* 14254 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14261 */;
-import SkeletonCardDefault from "SkeletonCard" /* 14287 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7639 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8283 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9339 */;
+import GameProfileSection from "GameProfileSection" /* 9437 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9447 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9461 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9503 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -25,7 +25,7 @@ let obj2;
 let obj3;
 let obj5;
 function HorizontalSpacing() {
-  return <View style={closure_6().horizontalSpacing} />;
+  return <View style={closure_7().horizontalSpacing} />;
 }
 function GameProfileShopCarouselContent(trackAction) {
   let card;
@@ -34,23 +34,23 @@ function GameProfileShopCarouselContent(trackAction) {
   let tmp6;
   ({ collectionId, closeModal } = trackAction);
   trackAction = trackAction.trackAction;
-  const tmp = closure_6();
+  const tmp = closure_7();
   dependencyMap = tmp;
-  let obj = closeModal(14288);
+  let obj = closeModal(9504);
   const gameProfileShopCollectionProducts = obj.useGameProfileShopCollectionProducts(collectionId);
   const products = gameProfileShopCollectionProducts.products;
   let items = [trackAction, closeModal];
   if (gameProfileShopCollectionProducts.isLoading) {
-    tmp6 = <closure_7 />;
+    tmp6 = <closure_8 />;
   } else {
     tmp6 = null;
     if (0 !== products.length) {
       ({ container: obj2.style, header: obj2.headerStyle } = tmp);
-      trackAction(14254);
-      const intl = tmp2(1112).intl;
+      trackAction(9437);
+      const intl = tmp2(1113).intl;
       ({
         horizontal: true,
-        renderScrollComponent: trackAction(14234),
+        renderScrollComponent: trackAction(9385),
         data: products,
         renderItem(item) {
               item = item.item;
@@ -78,16 +78,18 @@ function GameProfileShopCarouselContent(trackAction) {
         ListHeaderComponent: HorizontalSpacing,
         ListFooterComponent: HorizontalSpacing,
         decelerationRate: "fast",
-        snapToInterval: closeModal(11271).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(11271).COLLECTIBLES_SHOP_CARD_GAP
+        snapToInterval: closeModal(9461).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(9461).COLLECTIBLES_SHOP_CARD_GAP,
+        maintainVisibleContentPosition
       });
-      const FlashList = tmp2(7540).FlashList;
-      tmp6 = <tmp11 style={null} headerStyle={null} title={intl.string(tmp2(1112).t["5DYPT8"])} onPressViewAll={tmp5}>{null}</tmp11>;
+      const FlashList = tmp2(7572).FlashList;
+      tmp6 = <tmp11 style={null} headerStyle={null} title={intl.string(tmp2(1113).t["5DYPT8"])} onPressViewAll={tmp5}>{null}</tmp11>;
     }
   }
   return tmp6;
 }
 const View = react_native.View;
 const jsx = Fragment.jsx;
+const maintainVisibleContentPosition = { disabled: true };
 let createStyles = createStyles_mod;
 let obj = { container: obj2, header: obj3, card: { borderRadius: nativeDefault.radii.lg }, skeletonCards: obj5, horizontalSpacing: { width: CollectiblesShopCardV2.COLLECTIBLES_SHOP_CARD_GAP } };
 obj2 = { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 };
@@ -96,9 +98,9 @@ obj3 = { paddingHorizontal: nativeDefault.space.PX_8, marginHorizontal: nativeDe
 ({ borderRadius: nativeDefault.radii.lg });
 obj5 = { paddingHorizontal: CollectiblesShopCardV2.COLLECTIBLES_SHOP_CARD_GAP };
 ({ width: CollectiblesShopCardV2.COLLECTIBLES_SHOP_CARD_GAP });
-let closure_6 = createStyles(obj);
-let closure_7 = react.memo(function GameProfileShopCarouselSkeleton() {
-  const tmp = closure_6();
+let closure_7 = createStyles(obj);
+let closure_8 = react.memo(function GameProfileShopCarouselSkeleton() {
+  const tmp = closure_7();
   const GameProfileSectionSkeleton = GameProfileSection.GameProfileSectionSkeleton;
   ({ gap: CollectiblesShopCardV2.COLLECTIBLES_SHOP_CARD_GAP, contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, arg1) => jsx(SkeletonCardDefault, {}, arg1)) });
   GameProfileSkeletonCardRowDefault;

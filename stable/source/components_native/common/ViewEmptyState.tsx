@@ -1,19 +1,19 @@
-// Module ID: 7467
-// Function ID: 7468
+// Module ID: 7369
+// Function ID: 7370
 // Name: ViewEmptyState
-// Dependencies: [19, 17, 1071, 21, 5101, 6880, 575, 5788, 1187, 2]
+// Dependencies: [19, 17, 1071, 21, 5188, 5794, 575, 5906, 1188, 2]
 // Exports: default
 
-// Module 7467 (ViewEmptyState)
+// Module 7369 (ViewEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1187 */;
-import FastImageDefault from "FastImage" /* 5788 */;
+import native from "native" /* 1188 */;
+import FastImageDefault from "FastImage" /* 5906 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import TextStyles from "TextStyles" /* 6880 */;
+import createStyles_mod from "createStyles" /* 5188 */;
+import TextStyles from "TextStyles" /* 5794 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

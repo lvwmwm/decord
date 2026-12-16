@@ -1,8 +1,8 @@
-// Module ID: 6804
-// Function ID: 6805
+// Module ID: 6470
+// Function ID: 6471
 // Dependencies: [2]
 
-// Module 6804
+// Module 6470
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/aura/luster.png.js");

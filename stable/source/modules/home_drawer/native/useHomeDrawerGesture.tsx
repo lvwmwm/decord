@@ -1,26 +1,26 @@
-// Module ID: 17822
-// Function ID: 17823
+// Module ID: 18176
+// Function ID: 18177
 // Name: useHomeDrawerGesture
-// Dependencies: [32, 19, 17816, 17823, 1071, 11874, 12026, 5283, 1655, 1503, 1257, 5311, 1708, 5317, 1496, 1630, 5280, 12027, 17824, 5277, 5313, 17817, 5361, 7487, 2]
+// Dependencies: [32, 19, 18170, 18177, 1071, 11612, 11774, 15876, 1658, 1506, 1258, 5736, 1711, 5621, 1499, 1633, 5367, 11775, 18178, 5364, 5723, 18171, 6969, 7389, 2]
 // Exports: useDoesLandOnHomeDrawer, useHomeDrawerState, useHomeGesture, useIsHomeDrawerEnabled
 
-// Module 17822 (useHomeDrawerGesture)
+// Module 18176 (useHomeDrawerGesture)
 import Constants from "Constants" /* 1071 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import _mod1708 from "module_1708" /* 1708 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import HapticUtils from "HapticUtils" /* 5317 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12026 */;
-import HomeDrawerStore2 from "HomeDrawerStore" /* 17816 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 17817 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5364 */;
+import HapticUtils from "HapticUtils" /* 5621 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11774 */;
+import HomeDrawerStore2 from "HomeDrawerStore" /* 18170 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18171 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 17823 */;
-import GestureConstants from "GestureConstants" /* 11874 */;
+import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18177 */;
+import GestureConstants from "GestureConstants" /* 11612 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7487 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7389 */;
 import size from "module_2" /* 2 */;
 
 let navigation, set;
@@ -632,7 +632,7 @@ export function useHomeGesture() {
     items2[4] = maxX;
     items2[5] = HomeDrawerAnimations.HOME_DRAWER_SETTLE_TIMING;
     items2[6] = snapX;
-    items2[7] = _mod1708.scheduleOnRN;
+    items2[7] = _mod1711.scheduleOnRN;
     items2[8] = NavigationRouteUtils.setHomeDrawerState;
     [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items2;
     function settleDrawer(arg0) {
@@ -652,11 +652,11 @@ export function useHomeGesture() {
     settleDrawer.__initData = tmp12;
     const items4 = [closure_32, sharedValue7, sharedValue4, sharedValue5, , , , , , , , ];
     let tmp23 = sharedValue5;
-    items4[4] = _mod1655.clamp;
+    items4[4] = _mod1658.clamp;
     items4[5] = derivedValue2;
     items4[6] = 12;
     items4[7] = 16;
-    items4[8] = _mod1655.withSequence;
+    items4[8] = _mod1658.withSequence;
     items4[9] = timing_timing.withTiming;
     items4[10] = HomeDrawerAnimations.HOME_DRAWER_FLING_THROW_TIMING;
     items4[11] = HomeDrawerAnimations.HOME_DRAWER_FLING_RETURN_TIMING;
@@ -717,7 +717,7 @@ export function useHomeGesture() {
     shouldOpenFromPosition.__closure = items9;
     shouldOpenFromPosition.__workletHash = 345325928396;
     shouldOpenFromPosition.__initData = tmp47;
-    const Gesture = tmp8(5361).Gesture;
+    const Gesture = tmp8(6969).Gesture;
     const PanResult = Gesture.Pan();
     const enabledResult = PanResult.enabled(closure_24);
     const manualActivationResult = enabledResult.manualActivation(true);
@@ -822,7 +822,7 @@ export function useHomeGesture() {
     const items16 = [closure_38, sharedValue1, sharedValue, authStore, React4, sharedValue6, fireThrow, c16, , , , , , , , , ];
     const onEnd = onTouchesMoveResult.onChange(useHomeDrawerGestureTsx18).onEnd;
     onTouchesMoveResult.onChange(useHomeDrawerGestureTsx18);
-    items16[8] = _mod1708.scheduleOnRN;
+    items16[8] = _mod1711.scheduleOnRN;
     items16[9] = HapticUtils.triggerHapticFeedback;
     items16[10] = HapticUtils.HapticFeedbackTypes;
     items16[11] = shouldOpenFromPosition;
@@ -887,7 +887,7 @@ export function useHomeGesture() {
     const items18 = [closure_39, gestureState, sharedValue2, settleDrawer, shouldOpenFromPosition, isPanelTouchActive, , , , ];
     const onFinalize = onEnd(useHomeDrawerGestureTsx19).onFinalize;
     onEnd(useHomeDrawerGestureTsx19);
-    items18[6] = _mod1708.scheduleOnRN;
+    items18[6] = _mod1711.scheduleOnRN;
     items18[7] = noteInteraction;
     items18[8] = sharedValue;
     items18[9] = sharedValue1;

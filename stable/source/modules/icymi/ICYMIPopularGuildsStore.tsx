@@ -1,12 +1,12 @@
-// Module ID: 18404
-// Function ID: 18405
+// Module ID: 18787
+// Function ID: 18788
 // Name: ICYMIPopularGuildsStore
-// Dependencies: [4972, 4964, 8993, 504, 572, 2]
+// Dependencies: [5059, 5051, 8937, 504, 572, 2]
 
-// Module 18404 (ICYMIPopularGuildsStore)
+// Module 18787 (ICYMIPopularGuildsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5059 */;
 import size from "module_2" /* 2 */;
 
 let set;

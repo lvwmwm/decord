@@ -1,16 +1,16 @@
-// Module ID: 8424
-// Function ID: 8425
+// Module ID: 9638
+// Function ID: 9639
 // Name: Quest
-// Dependencies: [8425, 8429, 8431, 2]
+// Dependencies: [9639, 9643, 9644, 2]
 // Exports: questCosponsorMetadataFromServer, questFromServerV2
 
-// Module 8424 (Quest)
-import Task from "Task" /* 8425 */;
-import Reward from "Reward" /* 8429 */;
+// Module 9638 (Quest)
+import Task from "Task" /* 9639 */;
+import Reward from "Reward" /* 9643 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const CTA = tmp(8431);
+const CTA = tmp(9644);
 const result = size.fileFinishedImporting("modules/quests/types/v2/Quest.tsx");
 
 export function questFromServerV2(id) {

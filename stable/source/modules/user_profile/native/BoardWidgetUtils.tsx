@@ -1,16 +1,17 @@
-// Module ID: 14745
-// Function ID: 14746
+// Module ID: 15002
+// Function ID: 15003
 // Name: BoardWidgetUtils
-// Dependencies: [6232, 6229, 14637, 2]
-// Exports: reorderBoardWidgets
+// Dependencies: [7793, 7791, 14883, 7794, 2]
+// Exports: hasClipsGalleryWidget, reorderBoardWidgets
 
-// Module 14745 (BoardWidgetUtils)
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6232 */;
-import WidgetUtils from "WidgetUtils" /* 14637 */;
+// Module 15002 (BoardWidgetUtils)
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7793 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7794 */;
+import WidgetUtils from "WidgetUtils" /* 14883 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const UserProfileGameWidgetTypes = tmp(6229);
+const UserProfileGameWidgetTypes = tmp(7791);
 function isBoardWidget(widget) {
   let isGameWidgetResult = widget instanceof UserProfileApplicationWidgetTypes.ApplicationWidget;
   if (!isGameWidgetResult) {
@@ -22,7 +23,10 @@ function isBoardWidget(widget) {
 let result = size.fileFinishedImporting("modules/user_profile/native/BoardWidgetUtils.tsx");
 
 export { isBoardWidget };
-export function reorderBoardWidgets(arg0, arg1) {
+export function reorderBoardWidgets(dragIndex, dropIndex) {
   const obj = WidgetUtils;
-  const result = obj.reorderMovableWidgets(isBoardWidget, arg0, arg1);
+  const result = obj.reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex);
+}
+export function hasClipsGalleryWidget(arr) {
+  return arr.some((item) => item instanceof UserProfileClipsGalleryWidgetTypes.ClipsGalleryWidget);
 }

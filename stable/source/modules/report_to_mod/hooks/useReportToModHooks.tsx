@@ -1,18 +1,18 @@
-// Module ID: 12279
-// Function ID: 12280
+// Module ID: 11981
+// Function ID: 11982
 // Name: useReportToModHooks
-// Dependencies: [19, 4972, 6449, 504, 7682, 8352, 10831, 8303, 6192, 2]
+// Dependencies: [19, 5059, 6116, 504, 7715, 9730, 10975, 6011, 7799, 2]
 // Exports: loadOriginalAuthorFromSnapshot, useIsModeratorReportOrPostChannel, useIsModeratorReportPostChannel, useIsReportToModEnabled, useLoadReportedMessage, useReportToModChannelId
 
-// Module 12279 (useReportToModHooks)
+// Module 11981 (useReportToModHooks)
 import react from "react" /* 19 */;
-import UserActionCreators from "UserActionCreators" /* 6192 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7682 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 8352 */;
-import ReportToModUtils from "ReportToModUtils" /* 10831 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import MessageStore from "MessageStore" /* 6449 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7715 */;
+import UserActionCreators from "UserActionCreators" /* 7799 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9730 */;
+import ReportToModUtils from "ReportToModUtils" /* 10975 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import MessageStore from "MessageStore" /* 6116 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

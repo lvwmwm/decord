@@ -1,20 +1,20 @@
-// Module ID: 12452
-// Function ID: 12453
+// Module ID: 8379
+// Function ID: 8380
 // Name: getEmbedThemeColors
-// Dependencies: [19, 5101, 5108, 575, 5098, 2]
+// Dependencies: [19, 5188, 5195, 575, 5185, 2]
 // Exports: default, useEmbedThemeColors
 
-// Module 12452 (getEmbedThemeColors)
+// Module 8379 (getEmbedThemeColors)
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5108 */;
+import shared from "shared" /* 5195 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let theme;
 
 let tmp;
-const ColorUtils = tmp(5098);
+const ColorUtils = tmp(5185);
 let createStyles = createStyles_mod;
 const result = createStyles.experimental_createToken((theme) => {
   theme = theme.theme;

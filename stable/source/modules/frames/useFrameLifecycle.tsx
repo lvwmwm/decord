@@ -1,14 +1,14 @@
-// Module ID: 18999
-// Function ID: 19000
+// Module ID: 19371
+// Function ID: 19372
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 6995, 10056, 19000, 19001, 7029, 2152, 5742, 2]
+// Dependencies: [32, 5, 19, 5384, 9840, 19372, 19373, 7613, 2156, 5387, 2]
 // Exports: default
 
-// Module 18999 (useFrameLifecycle)
+// Module 19371 (useFrameLifecycle)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FramesConstants from "FramesConstants" /* 6995 */;
+import FramesConstants from "FramesConstants" /* 5384 */;
 import size from "module_2" /* 2 */;
 
 let c3;

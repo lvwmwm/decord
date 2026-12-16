@@ -1,23 +1,23 @@
-// Module ID: 19323
-// Function ID: 19324
+// Module ID: 19694
+// Function ID: 19695
 // Name: RestrictedMessagePreviewList
-// Dependencies: [19, 17, 6449, 21, 5101, 19324, 575, 7205, 5692, 1112, 5805, 4923, 6437, 504, 6191, 8282, 19325, 9138, 6210, 19326, 2]
+// Dependencies: [19, 17, 6116, 21, 5188, 19695, 575, 6751, 5710, 1113, 5923, 5010, 7612, 504, 5761, 8348, 19696, 9980, 6811, 19697, 2]
 // Exports: default
 
-// Module 19323 (RestrictedMessagePreviewList)
+// Module 19694 (RestrictedMessagePreviewList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import DateUtils from "DateUtils" /* 4923 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 7205 */;
-import RestrictedMessagePreviewLayout from "RestrictedMessagePreviewLayout" /* 19324 */;
-import RestrictedBlockedMessageGroupDefault from "RestrictedBlockedMessageGroup" /* 19326 */;
+import intl2 from "intl" /* 1113 */;
+import DateUtils from "DateUtils" /* 5010 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6751 */;
+import RestrictedMessagePreviewLayout from "RestrictedMessagePreviewLayout" /* 19695 */;
+import RestrictedBlockedMessageGroupDefault from "RestrictedBlockedMessageGroup" /* 19697 */;
 import react from "react" /* 19 */;
-import MessageStore from "MessageStore" /* 6449 */;
+import MessageStore from "MessageStore" /* 6116 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

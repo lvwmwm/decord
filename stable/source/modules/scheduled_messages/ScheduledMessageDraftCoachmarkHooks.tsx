@@ -1,12 +1,12 @@
-// Module ID: 13053
-// Function ID: 13054
+// Module ID: 12899
+// Function ID: 12900
 // Name: ScheduledMessageDraftCoachmarkHooks
-// Dependencies: [32, 4934, 9620, 2]
+// Dependencies: [32, 5021, 9646, 2]
 // Exports: useScheduledMessageDraftCoachmarkState
 
-// Module 13053 (ScheduledMessageDraftCoachmarkHooks)
-import dismissible_content from "dismissible_content" /* 4934 */;
-import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9620 */;
+// Module 12899 (ScheduledMessageDraftCoachmarkHooks)
+import dismissible_content from "dismissible_content" /* 5021 */;
+import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9646 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

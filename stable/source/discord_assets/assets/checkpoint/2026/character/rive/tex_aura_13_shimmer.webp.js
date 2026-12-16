@@ -1,8 +1,8 @@
-// Module ID: 12754
-// Function ID: 12755
+// Module ID: 12597
+// Function ID: 12598
 // Dependencies: [2]
 
-// Module 12754
+// Module 12597
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_13_shimmer.webp.js");

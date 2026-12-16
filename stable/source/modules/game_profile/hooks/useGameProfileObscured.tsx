@@ -1,13 +1,13 @@
-// Module ID: 7234
-// Function ID: 7235
+// Module ID: 6781
+// Function ID: 6782
 // Name: useGameProfileObscured
-// Dependencies: [1388, 5730, 504, 2]
+// Dependencies: [1389, 6782, 504, 2]
 // Exports: default, isGameProfileObscured
 
-// Module 7234 (useGameProfileObscured)
+// Module 6781 (useGameProfileObscured)
 import get_initialized from "get initialized" /* 504 */;
-import utils from "utils" /* 5730 */;
-import UserStore from "UserStore" /* 1388 */;
+import utils from "utils" /* 6782 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileObscured.tsx");

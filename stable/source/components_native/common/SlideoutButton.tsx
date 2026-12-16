@@ -1,18 +1,18 @@
-// Module ID: 12310
-// Function ID: 12311
+// Module ID: 11465
+// Function ID: 11466
 // Name: SlideoutButton
-// Dependencies: [19, 17, 1071, 21, 5101, 5098, 575, 6210, 1187, 2]
+// Dependencies: [19, 17, 1071, 21, 5188, 5185, 575, 6811, 1188, 2]
 
-// Module 12310 (SlideoutButton)
+// Module 11465 (SlideoutButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1187 */;
-import Pressables from "Pressables" /* 6210 */;
+import native from "native" /* 1188 */;
+import Pressables from "Pressables" /* 6811 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import ColorUtils_mod from "ColorUtils" /* 5098 */;
+import createStyles_mod from "createStyles" /* 5188 */;
+import ColorUtils_mod from "ColorUtils" /* 5185 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;

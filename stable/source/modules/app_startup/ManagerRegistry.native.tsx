@@ -1,11 +1,11 @@
-// Module ID: 19724
-// Function ID: 19725
+// Module ID: 20108
+// Function ID: 20109
 // Name: ManagerRegistry
-// Dependencies: [19725, 19728, 19737, 19738, 19739, 19740, 9991, 1380, 19743, 19744, 19747, 19748, 19750, 10791, 19751, 19753, 19754, 19758, 19759, 19760, 19762, 13515, 19767, 19768, 19769, 13742, 19770, 19771, 19772, 19774, 19775, 19780, 19781, 19789, 19790, 19793, 19795, 19812, 10856, 8225, 16046, 19813, 19814, 19816, 19818, 19819, 19820, 8663, 19821, 19822, 19823, 19824, 19830, 19831, 19837, 17267, 19839, 19840, 19843, 19847, 19849, 19851, 19852, 9024, 19865, 17004, 19866, 19867, 19872, 19873, 19887, 19912, 19915, 8511, 19916, 19918, 19927, 19928, 19930, 19932, 19933, 19935, 19936, 19939, 19941, 19942, 19944, 19945, 19946, 19947, 19948, 19949, 19953, 19954, 19956, 10357, 19957, 19960, 19961, 19963, 19964, 19968, 7531, 9008, 19969, 19970, 9573, 19971, 19745, 19972, 19973, 20412, 20413, 20414, 20419, 20420, 20421, 20423, 20424, 20426, 20427, 20429, 20430, 20431, 20433, 20434, 20435, 20436, 17384, 20438, 20439, 20442, 20443, 20465, 20468, 20469, 20470, 20473, 20474, 20501, 20502, 20503, 20504, 20505, 20506, 20507, 20508, 20509, 2]
+// Dependencies: [20109, 20112, 20121, 20122, 20123, 20124, 9806, 1381, 20127, 20128, 20131, 20132, 20134, 10958, 20135, 20137, 20138, 20142, 20143, 20144, 20146, 13377, 20151, 20152, 20153, 20154, 13609, 20155, 20156, 20157, 20159, 20160, 20165, 20166, 20174, 20175, 20178, 20180, 20197, 11004, 8224, 16388, 20198, 20199, 20201, 20203, 20204, 20205, 9200, 20206, 20207, 20208, 20209, 20215, 20216, 20222, 17627, 20224, 20225, 20228, 20232, 20234, 20236, 20237, 8977, 20244, 17364, 20245, 20246, 20251, 20252, 20266, 20291, 20293, 20296, 9058, 20297, 20298, 20300, 20309, 20310, 20312, 20315, 20316, 20318, 20319, 20322, 20324, 20325, 20327, 20328, 20329, 20330, 20331, 20332, 20336, 20337, 20339, 14309, 20340, 20343, 20344, 20346, 20347, 20351, 7563, 8960, 20352, 20353, 8821, 20354, 20129, 20355, 20356, 20797, 20798, 20799, 20804, 20805, 20806, 20808, 20809, 20811, 20812, 20814, 20815, 20816, 20818, 20819, 20820, 20821, 17744, 20823, 20824, 20827, 20828, 20850, 20853, 20854, 20855, 20858, 20859, 20885, 20886, 20887, 20888, 20889, 20890, 20891, 20892, 20893, 2]
 
-// Module 19724 (ManagerRegistry)
-import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 20509 */;
+// Module 20108 (ManagerRegistry)
+import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 20893 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -152,6 +152,12 @@ const obj = {
     actions: ["POST_CONNECTION_OPEN"],
     inlineRequire() {
       return require("ConjureProjectReconnectManager").default;
+    }
+  },
+  ConjureProjectRemovalManager: {
+    actions: ["CONJURE_PROJECT_UPDATE"],
+    inlineRequire() {
+      return require("ConjureProjectRemovalManager").default;
     }
   },
   ConjureTurnNotificationManager: {
@@ -462,6 +468,13 @@ const obj = {
       return require("RedesignNewUserManager").default;
     }
   },
+  NPSTriggerManager: {
+    actions: ["POST_CONNECTION_OPEN", "LOGOUT"],
+    inlineRequire() {
+      return require("NPSTriggerManager").default;
+    },
+    neverLoadBeforeConnectionOpen: true
+  },
   NotificationsManager: {
     actions: ["MESSAGE_CREATE", "MESSAGE_REACTION_ADD", "INVITE_ACCEPT_SUCCESS", "RELATIONSHIP_ADD", "POST_CONNECTION_OPEN", "APP_STATE_UPDATE"],
     inlineRequire() {
@@ -483,6 +496,12 @@ const obj = {
       return require("NUFChannelsManager").default;
     },
     loadAfterConnectionOpen: true
+  },
+  PollsInteractionManager: {
+    actions: ["LOGOUT"],
+    inlineRequire() {
+      return require("PollsInteractionManager").default;
+    }
   },
   ParentalConsentManager: {
     actions: ["CONNECTION_OPEN_SUPPLEMENTAL", "POST_CONNECTION_OPEN", "APP_STATE_UPDATE", "LOGOUT"],
@@ -661,7 +680,7 @@ const obj = {
     neverLoadBeforeConnectionOpen: true
   },
   FavoriteManager: {
-    actions: ["THREAD_CREATE", "CHANNEL_DELETE", "CATEGORY_COLLAPSE", "CATEGORY_EXPAND", "CATEGORY_COLLAPSE_ALL", "CATEGORY_EXPAND_ALL", "LOGOUT", "THREAD_MEMBERS_UPDATE", "THREAD_MEMBER_UPDATE"],
+    actions: ["THREAD_CREATE", "CHANNEL_DELETE", "CATEGORY_COLLAPSE", "CATEGORY_EXPAND", "CATEGORY_COLLAPSE_ALL", "CATEGORY_EXPAND_ALL", "LOGOUT", "THREAD_MEMBERS_UPDATE", "THREAD_MEMBER_UPDATE", "THREAD_UPDATE"],
     inlineRequire() {
       return require("FavoriteManager").default;
     }

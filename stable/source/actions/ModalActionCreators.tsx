@@ -1,15 +1,15 @@
-// Module ID: 6188
-// Function ID: 6189
+// Module ID: 5757
+// Function ID: 5758
 // Name: ModalActionCreators
-// Dependencies: [1071, 6175, 5277, 6189, 5285, 572, 5278, 6190, 2]
+// Dependencies: [1071, 5718, 5364, 5758, 5759, 572, 5365, 5760, 2]
 
-// Module 6188 (ModalActionCreators)
+// Module 5757 (ModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
-import Types from "Types" /* 5285 */;
-import uniqueIdDefault from "uniqueId" /* 6175 */;
-import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 6189 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5364 */;
+import uniqueIdDefault from "uniqueId" /* 5718 */;
+import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5758 */;
+import Types from "Types" /* 5759 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,11 +77,11 @@ let obj = {
     const obj2 = DispatcherDefault;
     obj2.dispatch({ type: "MODAL_POP" });
   },
-  popWithKey(PREMIUM_KEY, onExited) {
+  popWithKey(c3, onExited) {
     const obj = NavigationRouteUtils;
-    obj.popModal(PREMIUM_KEY, onExited);
+    obj.popModal(c3, onExited);
     const obj2 = DispatcherDefault;
-    const obj3 = { type: "MODAL_POP", key: PREMIUM_KEY, onExited };
+    const obj3 = { type: "MODAL_POP", key: c3, onExited };
     obj2.dispatch(obj3);
   },
   popAboveKey(voiceChannelKey) {

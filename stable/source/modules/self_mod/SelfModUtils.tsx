@@ -1,11 +1,11 @@
-// Module ID: 8996
-// Function ID: 8997
+// Module ID: 8600
+// Function ID: 8601
 // Name: SelfModUtils
-// Dependencies: [1388, 2]
+// Dependencies: [1389, 2]
 // Exports: isCurrentUserTeen
 
-// Module 8996 (SelfModUtils)
-import UserStore from "UserStore" /* 1388 */;
+// Module 8600 (SelfModUtils)
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/self_mod/SelfModUtils.tsx");

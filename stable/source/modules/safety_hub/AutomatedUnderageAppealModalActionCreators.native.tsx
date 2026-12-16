@@ -1,16 +1,16 @@
-// Module ID: 12611
-// Function ID: 12612
+// Module ID: 12459
+// Function ID: 12460
 // Name: AutomatedUnderageAppealModalActionCreators
-// Dependencies: [5, 7944, 6885, 21, 12608, 572, 5315, 12612, 2121, 7943, 12610, 6886, 7968, 7928, 6188, 7980, 12613, 2]
+// Dependencies: [5, 7983, 5845, 21, 12456, 572, 5619, 12460, 2124, 7982, 12458, 5846, 8007, 7977, 5757, 8019, 12461, 2]
 
-// Module 12611 (AutomatedUnderageAppealModalActionCreators)
+// Module 12459 (AutomatedUnderageAppealModalActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 6885 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5845 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7944 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7983 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ let _require, c3, dependencyMap, importDefault, paths;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const ModalActionCreatorsDefault = tmp(6188);
+const ModalActionCreatorsDefault = tmp(5757);
 ({ AGE_APPEAL_ACTION_SHEET_NAME: closure_4, AGE_CHECK_POLL_DELAY_MS: hasOwnProperty } = SafetyHubConstants);
 let closure_6 = AgeVerificationConstants.AGE_VERIFICATION_GET_STARTED_MODAL_KEY;
 const jsx = Fragment.jsx;
@@ -29,7 +29,7 @@ let obj = {
     obj.dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_MODAL_OPEN" });
     const obj2 = ActionSheetActionCreatorsDefault;
     const obj3 = { classificationId, onClose };
-    obj2.openLazy(asyncRequire(12612, dependencyMap.paths), React3, obj3);
+    obj2.openLazy(asyncRequire(12460, dependencyMap.paths), React3, obj3);
   },
   openV2(classificationId, onClose) {
     _require = classificationId;
@@ -41,8 +41,8 @@ let obj = {
     let tmp4 = _require;
     let obj2 = require("SafetyHubUtils");
     if (obj2.isCurrentUserSuspended()) {
-      const tmp4Result = tmp4(12610);
-      if (tmp4Result.isExpressiveModalV2Enabled(tmp4(6886).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS)) {
+      const tmp4Result = tmp4(12458);
+      if (tmp4Result.isExpressiveModalV2Enabled(tmp4(5846).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS)) {
         let tmp6 = globalThis;
         const _Math = Math;
         const _Date = Date;

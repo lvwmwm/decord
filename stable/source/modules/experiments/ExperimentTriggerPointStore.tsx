@@ -1,15 +1,15 @@
-// Module ID: 15248
-// Function ID: 15249
+// Module ID: 15536
+// Function ID: 15537
 // Name: ExperimentTriggerPointStore
-// Dependencies: [5718, 1247, 15249, 15250, 504, 572, 2]
+// Dependencies: [5608, 1248, 15537, 15538, 504, 572, 2]
 
-// Module 15248 (ExperimentTriggerPointStore)
+// Module 15536 (ExperimentTriggerPointStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Dispatcher2 from "Dispatcher" /* 572 */;
-import ConnectionOpenTriggerPoint2 from "ConnectionOpenTriggerPoint" /* 15250 */;
-import ExperimentStore from "ExperimentStore" /* 5718 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
-import DebugExperiment from "DebugExperiment" /* 15249 */;
+import ConnectionOpenTriggerPoint2 from "ConnectionOpenTriggerPoint" /* 15538 */;
+import ExperimentStore from "ExperimentStore" /* 5608 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+import DebugExperiment from "DebugExperiment" /* 15537 */;
 import size from "module_2" /* 2 */;
 
 const Dispatcher = Dispatcher2;

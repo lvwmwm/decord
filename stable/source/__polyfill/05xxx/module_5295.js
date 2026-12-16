@@ -1,55 +1,39 @@
 // Module ID: 5295
 // Function ID: 5296
-// Dependencies: [19, 5296, 5297]
-// Exports: usePortal
+// Dependencies: [32, 5280, 5293]
+// Exports: useRiveString
 
 // Module 5295
-import ACTIONS from "ACTIONS" /* 5297 */;
-import react from "react" /* 19 */;
+import react from "react" /* 5280 */;
+import _mod5293 from "module_5293" /* 5293 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 
-let dependencyMap;
+function getStringProperty(stringProperty, arg1) {
+  return stringProperty.stringProperty(arg1);
+}
 
-let c2;
-let c3;
-({ useCallback: c2, useContext: c3 } = react);
-
-export const usePortal = function() {
-  let closure_1;
-  let str = arg0;
-  if (arg0 === undefined) {
-    str = "root";
+export function useRiveString(LVL, instance) {
+  let tmp3;
+  let tmp4;
+  let tmp5;
+  const obj = react;
+  const cResult = obj.c(4);
+  const obj2 = _mod5293;
+  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, LVL, getStringProperty);
+  _slicedToArray(obj2.useRiveProperty(instance, LVL, getStringProperty), 3);
+  if (cResult[0] === tmp5) {
+    if (cResult[1] === tmp4) {
+      let tmp6;
+      if (cResult[2] === tmp3) {
+        tmp6 = cResult[3];
+      }
+      return tmp6;
+    }
   }
-  const tmp = closure_3(str(5296).PortalDispatchContext);
-  dependencyMap = tmp;
-  if (null === tmp) {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error = new Error("'PortalDispatchContext' cannot be null, please add 'PortalProvider' to the root component.");
-    throw error;
-  } else {
-    const tmp3 = closure_2(() => {
-      const obj = { type: ACTIONS.ACTIONS.REGISTER_HOST, hostName: str };
-      closure_1(obj);
-    }, []);
-    const tmp4 = closure_2(() => {
-      const obj = { type: ACTIONS.ACTIONS.DEREGISTER_HOST, hostName: str };
-      closure_1(obj);
-    }, []);
-    const tmp5 = closure_2((portalName, node) => {
-      const obj = { type: ACTIONS.ACTIONS.ADD_UPDATE_PORTAL, hostName: str, portalName, node };
-      closure_1(obj);
-    }, []);
-    let obj = {
-      registerHost: tmp3,
-      deregisterHost: tmp4,
-      addPortal: tmp5,
-      updatePortal: tmp5,
-      removePortal: closure_2((portalName) => {
-          const obj = { type: ACTIONS.ACTIONS.REMOVE_PORTAL, hostName: str, portalName };
-          closure_1(obj);
-        }, [])
-    };
-    return obj;
-  }
-};
+  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
+  cResult[0] = tmp5;
+  cResult[1] = tmp4;
+  cResult[2] = tmp3;
+  cResult[3] = obj3;
+  tmp6 = obj3;
+}

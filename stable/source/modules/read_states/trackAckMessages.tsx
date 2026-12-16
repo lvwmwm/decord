@@ -1,16 +1,16 @@
-// Module ID: 7038
-// Function ID: 7039
+// Module ID: 15874
+// Function ID: 15875
 // Name: trackAckMessages
-// Dependencies: [4950, 7034, 4972, 6225, 1071, 6071, 2]
+// Dependencies: [5037, 9018, 5059, 6048, 1071, 5569, 2]
 // Exports: default
 
-// Module 7038 (trackAckMessages)
+// Module 15874 (trackAckMessages)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9018 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6048 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

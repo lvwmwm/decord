@@ -1,10 +1,10 @@
-// Module ID: 1380
-// Function ID: 1381
+// Module ID: 1381
+// Function ID: 1382
 // Name: PlatformUtils
-// Dependencies: [2, 1360]
+// Dependencies: [2, 1361]
 
-// Module 1380 (PlatformUtils)
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+// Module 1381 (PlatformUtils)
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/PlatformUtils.tsx");

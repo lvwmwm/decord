@@ -1,15 +1,15 @@
-// Module ID: 10082
-// Function ID: 10083
+// Module ID: 9872
+// Function ID: 9873
 // Name: ChannelCallLifecycleStore
-// Dependencies: [5004, 10069, 8968, 1345, 504, 572, 2]
+// Dependencies: [5091, 9853, 8909, 1346, 504, 572, 2]
 
-// Module 10082 (ChannelCallLifecycleStore)
+// Module 9872 (ChannelCallLifecycleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import DeviceOrientation from "DeviceOrientation" /* 8968 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10069 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import DeviceOrientation from "DeviceOrientation" /* 8909 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9853 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
 import size_mod from "module_2" /* 2 */;
 
 let voiceChannelId;
@@ -20,10 +20,10 @@ let c5 = false;
 let c6 = false;
 let visible = false;
 let obj = {};
-let size = { x: "t", y: "Symbol", width: "color", height: "user", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1070512209>", isVisible: "GAME_MENTIONS" };
+let size = { x: "t", y: "Symbol", width: "color", height: "length", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:171798692>", isInitialized: "<string:1069589463>", isVisible: "numpad ." };
 const VOICE_CONTROLS_TOGGLE_BUTTON = VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON;
 obj[VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "color", height: "user", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1070512209>", isVisible: "GAME_MENTIONS" };
+const size1 = { x: "t", y: "Symbol", width: "color", height: "length", screenOrientation: DeviceOrientation.OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:171798692>", isInitialized: "<string:1069589463>", isVisible: "numpad ." };
 const CAMERA_PREVIEW_PICTURE_IN_PICTURE = VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE;
 obj[CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let c10 = true;

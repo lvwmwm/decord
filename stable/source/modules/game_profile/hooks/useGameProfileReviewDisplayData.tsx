@@ -1,14 +1,14 @@
-// Module ID: 14249
-// Function ID: 14250
+// Module ID: 9400
+// Function ID: 9401
 // Name: useGameProfileReviewDisplayData
-// Dependencies: [19, 8824, 14239, 2163, 1112, 14240, 2]
+// Dependencies: [19, 9344, 9390, 2167, 1113, 9391, 2]
 // Exports: useGameProfileReviewDisplayData
 
-// Module 14249 (useGameProfileReviewDisplayData)
-import GameDetectionTypes from "GameDetectionTypes" /* 2163 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 8824 */;
-import calculateSteamReviewScoreDescription from "calculateSteamReviewScoreDescription" /* 14239 */;
-import GameProfileReviewUtils from "GameProfileReviewUtils" /* 14240 */;
+// Module 9400 (useGameProfileReviewDisplayData)
+import GameDetectionTypes from "GameDetectionTypes" /* 2167 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9344 */;
+import calculateSteamReviewScoreDescription from "calculateSteamReviewScoreDescription" /* 9390 */;
+import GameProfileReviewUtils from "GameProfileReviewUtils" /* 9391 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -62,7 +62,7 @@ export function useGameProfileReviewDisplayData(game, steamWebsiteUrl) {
     } else if (steam != null) {
       ratingCount = steam.ratingCount;
     }
-    t = tmp3(1112).t;
+    t = tmp3(1113).t;
     tmp3Result2 = GameProfileReviewUtils;
     return obj;
   }, items);

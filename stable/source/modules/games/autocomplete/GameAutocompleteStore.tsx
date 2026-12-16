@@ -1,14 +1,14 @@
-// Module ID: 7232
-// Function ID: 7233
+// Module ID: 6778
+// Function ID: 6779
 // Name: GameAutocompleteStore
-// Dependencies: [1088, 1456, 504, 7233, 572, 2]
+// Dependencies: [1088, 1458, 504, 6779, 572, 2]
 
-// Module 7232 (GameAutocompleteStore)
+// Module 6778 (GameAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import LRUCacheDefault from "LRUCache" /* 1456 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7233 */;
+import LRUCacheDefault from "LRUCache" /* 1458 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6779 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,9 +27,9 @@ let tmp4 = new LRUCacheDefault(obj2);
 const hasOwnProperty = tmp4;
 const Store = get_initializedDefault.Store;
 class GameAutocompleteStore extends Store {
-  getResults(name, arg1) {
+  getResults(arr3, arg1) {
     const obj = GameAutocompleteUtils;
-    const result = obj.normalizeGameAutocompleteQuery(name);
+    const result = obj.normalizeGameAutocompleteQuery(arr3);
     let peekResult;
     if (null != result) {
       const _HermesInternal = HermesInternal;
@@ -67,15 +67,15 @@ class GameAutocompleteStore extends Store {
       const hasItem = navigation.has(combined);
       let result1 = !hasItem && !set.has(combined);
       if (result1) {
-        const tmpResult = tmp(7233);
+        const tmpResult = tmp(6779);
         result1 = tmpResult.shouldSuppressAutocompleteFetch(result, (arg0) => navigation.peek("" + closure_0 + ":" + arg0));
       }
       return result1;
     }
   }
-  isFetching(name, arg1) {
+  isFetching(arr3, arg1) {
     const obj = GameAutocompleteUtils;
-    const result = obj.normalizeGameAutocompleteQuery(name);
+    const result = obj.normalizeGameAutocompleteQuery(arr3);
     let hasItem = null != result;
     if (hasItem) {
       const _HermesInternal = HermesInternal;

@@ -1,11 +1,11 @@
-// Module ID: 11706
-// Function ID: 11707
+// Module ID: 9502
+// Function ID: 9503
 // Name: PremiumGroupExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 // Exports: default
 
-// Module 11706 (PremiumGroupExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 9502 (PremiumGroupExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2025-12-katsudon", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

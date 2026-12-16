@@ -1,14 +1,14 @@
-// Module ID: 19688
-// Function ID: 19689
+// Module ID: 20070
+// Function ID: 20071
 // Name: MediaPlaybackPanelStateContext
-// Dependencies: [19, 16050, 11851, 7487, 2]
+// Dependencies: [19, 16392, 11588, 7389, 2]
 
-// Module 19688 (MediaPlaybackPanelStateContext)
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11851 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16050 */;
+// Module 20070 (MediaPlaybackPanelStateContext)
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11588 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16392 */;
 import react from "react" /* 19 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7487 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7389 */;
 import size from "module_2" /* 2 */;
 
 let MorphablePanelModes;

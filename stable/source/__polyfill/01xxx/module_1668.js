@@ -1,31 +1,57 @@
 // Module ID: 1668
 // Function ID: 1669
-// Dependencies: [1669, 1672, 1673, 1684, 1677]
+// Dependencies: [1669]
+// Exports: applyCSSAnimations, markNodeAsRemovable, registerCSSKeyframes, registerPseudoStyles, runCSSTransition, setCSSEventHandler, setViewStyle, unmarkNodeAsRemovable, unregisterCSSAnimations, unregisterCSSKeyframes, unregisterCSSTransition, unregisterPseudoStyles
 
 // Module 1668
-import FONT_WEIGHT_MAPPINGS from "FONT_WEIGHT_MAPPINGS" /* 1669 */;
-import ReanimatedLogLevel from "ReanimatedLogLevel" /* 1672 */;
-import _mod1673 from "module_1673" /* 1673 */;
-import _mod1677 from "module_1677" /* 1677 */;
-import ValueProcessorTarget from "ValueProcessorTarget" /* 1684 */;
+import ReanimatedModule2 from "ReanimatedModule" /* 1669 */;
 
-for (const key10013 in FONT_WEIGHT_MAPPINGS) {
-  exports[key10013] = FONT_WEIGHT_MAPPINGS[key10013];
-  continue;
+
+export function setViewStyle(arg0, arg1) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  ReanimatedModule.setViewStyle(arg0, arg1);
 }
-for (const key10017 in ReanimatedLogLevel) {
-  exports[key10017] = ReanimatedLogLevel[key10017];
-  continue;
+export function setCSSEventHandler(arg0) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  ReanimatedModule.setCSSEventHandler(arg0);
 }
-for (const key10021 in _mod1673) {
-  exports[key10021] = _mod1673[key10021];
-  continue;
+export function markNodeAsRemovable(arg0) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  ReanimatedModule.markNodeAsRemovable(arg0);
 }
-for (const key10025 in ValueProcessorTarget) {
-  exports[key10025] = ValueProcessorTarget[key10025];
-  continue;
+export function unmarkNodeAsRemovable(arg0) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  const result = ReanimatedModule.unmarkNodeAsRemovable(arg0);
 }
-for (const key10029 in _mod1677) {
-  exports[key10029] = _mod1677[key10029];
-  continue;
+export function registerCSSKeyframes(arg0, arg1, arg2) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  ReanimatedModule.registerCSSKeyframes(arg0, arg1, arg2);
+}
+export function unregisterCSSKeyframes(arg0, arg1) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  const result = ReanimatedModule.unregisterCSSKeyframes(arg0, arg1);
+}
+export function applyCSSAnimations(arg0, arg1, arg2) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  ReanimatedModule.applyCSSAnimations(arg0, arg1, arg2);
+}
+export function unregisterCSSAnimations(arg0) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  const result = ReanimatedModule.unregisterCSSAnimations(arg0);
+}
+export function runCSSTransition(arg0, arg1, arg2) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  ReanimatedModule.runCSSTransition(arg0, arg1, arg2);
+}
+export function unregisterCSSTransition(arg0) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  const result = ReanimatedModule.unregisterCSSTransition(arg0);
+}
+export function registerPseudoStyles(arg0, arg1) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  ReanimatedModule.registerPseudoStyles(arg0, arg1);
+}
+export function unregisterPseudoStyles(arg0) {
+  const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
+  const result = ReanimatedModule.unregisterPseudoStyles(arg0);
 }

@@ -1,11 +1,11 @@
-// Module ID: 9078
-// Function ID: 9079
+// Module ID: 9039
+// Function ID: 9040
 // Name: useChannelChatUnread
-// Dependencies: [6990, 504, 2]
+// Dependencies: [5381, 504, 2]
 // Exports: useChannelChatUnread
 
-// Module 9078 (useChannelChatUnread)
-import ReadStateStore from "ReadStateStore" /* 6990 */;
+// Module 9039 (useChannelChatUnread)
+import ReadStateStore from "ReadStateStore" /* 5381 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

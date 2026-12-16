@@ -1,12 +1,12 @@
-// Module ID: 11695
-// Function ID: 11696
+// Module ID: 14768
+// Function ID: 14769
 // Name: useOpenNitroSubscribeActionSheet
-// Dependencies: [19, 1071, 1390, 6437, 9174, 2]
+// Dependencies: [19, 1071, 1391, 7612, 5972, 2]
 // Exports: default
 
-// Module 11695 (useOpenNitroSubscribeActionSheet)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9174 */;
+// Module 14768 (useOpenNitroSubscribeActionSheet)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5972 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

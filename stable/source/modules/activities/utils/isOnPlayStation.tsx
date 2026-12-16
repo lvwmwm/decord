@@ -1,11 +1,11 @@
-// Module ID: 14968
-// Function ID: 14969
+// Module ID: 15684
+// Function ID: 15685
 // Name: isOnPlayStation
-// Dependencies: [7826, 2]
+// Dependencies: [7874, 2]
 // Exports: default
 
-// Module 14968 (isOnPlayStation)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7826 */;
+// Module 15684 (isOnPlayStation)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7874 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isOnPlayStation.tsx");

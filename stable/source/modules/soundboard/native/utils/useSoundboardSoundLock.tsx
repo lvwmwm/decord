@@ -1,19 +1,19 @@
-// Module ID: 18312
-// Function ID: 18313
+// Module ID: 18695
+// Function ID: 18696
 // Name: useSoundboardSoundLock
-// Dependencies: [19, 1388, 6983, 504, 10464, 2175, 9653, 9656, 5783, 1112, 9423, 2]
+// Dependencies: [19, 1389, 6690, 504, 14370, 2179, 9956, 9959, 5901, 1113, 10072, 2]
 // Exports: useSoundboardSoundLock
 
-// Module 18312 (useSoundboardSoundLock)
-import intl3 from "intl" /* 1112 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import SoundboardConstants from "SoundboardConstants" /* 6983 */;
-import BoostGemIcon from "BoostGemIcon" /* 9423 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9653 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9656 */;
+// Module 18695 (useSoundboardSoundLock)
+import intl3 from "intl" /* 1113 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
+import SoundboardConstants from "SoundboardConstants" /* 6690 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9956 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9959 */;
+import BoostGemIcon from "BoostGemIcon" /* 10072 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,11 +59,11 @@ export function useSoundboardSoundLock(sound, channel) {
   if (!result) {
     let stringResult;
     if (tmp7) {
-      const intl2 = tmp(1112).intl;
-      stringResult = intl2.string(tmp(1112).t.BARTXV);
+      const intl2 = tmp(1113).intl;
+      stringResult = intl2.string(tmp(1113).t.BARTXV);
     } else if (!sound.available) {
-      let intl = tmp(1112).intl;
-      stringResult = intl.string(tmp(1112).t.MDOXJR);
+      let intl = tmp(1113).intl;
+      stringResult = intl.string(tmp(1113).t.MDOXJR);
     }
     lockedAccessibilityHint = stringResult;
   }

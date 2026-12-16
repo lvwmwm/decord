@@ -1,23 +1,23 @@
-// Module ID: 18478
-// Function ID: 18479
+// Module ID: 18861
+// Function ID: 18862
 // Name: SubscribeButton
-// Dependencies: [5, 32, 19, 17, 5004, 5026, 1071, 4957, 21, 16909, 504, 9327, 5692, 6105, 1112, 7089, 2170, 1187, 18472, 5315, 18479, 2121, 18468, 7183, 5699, 9780, 2]
+// Dependencies: [5, 32, 19, 17, 5091, 5113, 1071, 5044, 21, 17269, 504, 10061, 5710, 5618, 1113, 6630, 2174, 1188, 18855, 5619, 18862, 2124, 18851, 6729, 5724, 11032, 2]
 // Exports: default
 
-// Module 18478 (SubscribeButton)
+// Module 18861 (SubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
+import intl4 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ChannelConstants from "ChannelConstants" /* 5044 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5618 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5710 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5026 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5113 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -37,28 +37,28 @@ function SwitchTiersButton(activeSubscription) {
   activeSubscription = activeSubscription.activeSubscription;
   const activeListingId = activeSubscription.activeListingId;
   const changeToListingId = activeSubscription.changeToListingId;
-  let obj = changeToListingId(16909);
+  let obj = changeToListingId(17269);
   const first = _slicedToArray(obj.useName(activeListingId), 1)[0];
   const obj3 = { children: items };
-  const obj2 = activeListingId(2170)(activeSubscription.currentPeriodEnd);
-  const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(activeSubscription(1112).t.lA7ztO, obj5) };
+  const obj2 = activeListingId(2174)(activeSubscription.currentPeriodEnd);
+  const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(activeSubscription(1113).t.lA7ztO, obj5) };
   const formatResult = obj2.format("MMMM Do");
-  const Text = activeSubscription(5692).Text;
-  intl = activeSubscription(1112).intl;
+  const Text = activeSubscription(5710).Text;
+  intl = activeSubscription(1113).intl;
   obj5 = { activeListingName: first, billingEndDate: formatResult, emphasisHook };
-  items = [closure_12(Text, obj4), closure_12(activeSubscription(1187).Spacer, { size: 16 }), ];
+  items = [closure_12(Text, obj4), closure_12(activeSubscription(1188).Spacer, { size: 16 }), ];
   const obj6 = {
-    text: intl2.string(activeSubscription(1112).t.SACegK),
+    text: intl2.string(activeSubscription(1113).t.SACegK),
     onPress: function handleSwitchTiers() {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activeSubscription, activeListingId, changeToListingId };
-      const tmp2 = asyncRequire(18479, dependencyMap.paths);
+      const tmp2 = asyncRequire(18862, dependencyMap.paths);
       openLazy(tmp2, "ChangeSubscriptionCard:" + changeToListingId, obj);
     }
   };
-  const ArrowButton = activeSubscription(18472).ArrowButton;
-  intl2 = activeSubscription(1112).intl;
+  const ArrowButton = activeSubscription(18855).ArrowButton;
+  intl2 = activeSubscription(1113).intl;
   items[2] = closure_12(ArrowButton, obj6);
   return closure_13(View, obj3);
 }

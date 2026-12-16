@@ -1,27 +1,27 @@
-// Module ID: 10500
-// Function ID: 10501
+// Module ID: 10664
+// Function ID: 10665
 // Name: HubProgressActionCreators
-// Dependencies: [4972, 10501, 1071, 4931, 1406, 2]
+// Dependencies: [5059, 10665, 1071, 5018, 1407, 2]
 // Exports: setHubProgressActionComplete, skipHubProgress
 
-// Module 10500 (HubProgressActionCreators)
+// Module 10664 (HubProgressActionCreators)
 import Constants from "Constants" /* 1071 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import HubProgressBarConstants from "HubProgressBarConstants" /* 10501 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import HubProgressBarConstants from "HubProgressBarConstants" /* 10665 */;
+import GuildStore from "GuildStore" /* 5059 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f98153 = (hubProgress) => {
+const f99250 = (hubProgress) => {
   let flag = false;
   for (const item10008 of HUB_PROGRESS_STEP_ORDER) {
     let tmp = item10008;
     let tmp2 = require;
     let obj = FlagUtils;
     if (!obj.hasFlag(hubProgress.hubProgress, item10008)) {
-      let tmp2Result = tmp2(1406);
+      let tmp2Result = tmp2(1407);
       hubProgress.hubProgress = tmp2Result.addFlag(hubProgress.hubProgress, tmp);
       flag = true;
     }
@@ -43,13 +43,13 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
     }
     if (hasItem) {
       const items = [JOIN_GUILD];
-      const obj = items(4931);
-      const result = obj.updateUserGuildSettings(guildId, f98153, items(4931).UserSettingsDelay.INFREQUENT_USER_ACTION);
+      const obj = items(5018);
+      const result = obj.updateUserGuildSettings(guildId, f99250, items(5018).UserSettingsDelay.INFREQUENT_USER_ACTION);
     }
   }
 }
 export function skipHubProgress(id) {
   _require = HUB_PROGRESS_STEP_ORDER;
   let obj = require("UserSettingsProtoActionCreators");
-  const result = obj.updateUserGuildSettings(id, f98153, require("UserSettingsProtoActionCreators").UserSettingsDelay.INFREQUENT_USER_ACTION);
+  const result = obj.updateUserGuildSettings(id, f99250, require("UserSettingsProtoActionCreators").UserSettingsDelay.INFREQUENT_USER_ACTION);
 }

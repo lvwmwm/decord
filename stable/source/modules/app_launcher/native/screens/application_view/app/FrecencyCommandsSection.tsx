@@ -1,20 +1,20 @@
-// Module ID: 13181
-// Function ID: 13182
+// Module ID: 13040
+// Function ID: 13041
 // Name: FrecencyCommandsSection
-// Dependencies: [19, 17, 1071, 21, 5101, 13157, 13182, 6071, 10149, 5692, 1112, 5753, 2]
+// Dependencies: [19, 17, 1071, 21, 5188, 13015, 13041, 5569, 12121, 5710, 1113, 8248, 2]
 // Exports: default
 
-// Module 13181 (FrecencyCommandsSection)
+// Module 13040 (FrecencyCommandsSection)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 10149 */;
-import AppDetailContent from "AppDetailContent" /* 13157 */;
-import useFilterAndSortToOnlyFrecentCommandsDefault from "useFilterAndSortToOnlyFrecentCommands" /* 13182 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5569 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8248 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12121 */;
+import AppDetailContent from "AppDetailContent" /* 13015 */;
+import useFilterAndSortToOnlyFrecentCommandsDefault from "useFilterAndSortToOnlyFrecentCommands" /* 13041 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -57,9 +57,9 @@ export default function FrecencyCommandsSection(context) {
   if (0 !== arr.length) {
     let obj = { style: tmp.container, children: items1 };
     const obj2 = { style: tmp.header, children: arr(Heading, obj3) };
-    obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(context(1112).t.acSE0h) };
-    Heading = context(5692).Heading;
-    intl = context(1112).intl;
+    obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(context(1113).t.acSE0h) };
+    Heading = context(5710).Heading;
+    intl = context(1113).intl;
     items1 = [
       arr(View, obj2),
       arr.map((command, index) => {

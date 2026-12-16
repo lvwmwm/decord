@@ -1,11 +1,11 @@
-// Module ID: 12463
-// Function ID: 12464
+// Module ID: 12301
+// Function ID: 12302
 // Name: GiftIntentMessagePlaceholder
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: getGiftIntentCustomMessagePlaceholder
 
-// Module 12463 (GiftIntentMessagePlaceholder)
-import intl2 from "intl" /* 1112 */;
+// Module 12301 (GiftIntentMessagePlaceholder)
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/native/GiftIntentMessagePlaceholder.tsx");

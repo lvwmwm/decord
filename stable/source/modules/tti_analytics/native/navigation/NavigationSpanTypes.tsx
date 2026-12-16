@@ -1,9 +1,9 @@
-// Module ID: 12636
-// Function ID: 12637
+// Module ID: 12112
+// Function ID: 12113
 // Name: NavigationSpanTypes
 // Dependencies: [2]
 
-// Module 12636 (NavigationSpanTypes)
+// Module 12112 (NavigationSpanTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/tti_analytics/native/navigation/NavigationSpanTypes.tsx");
