@@ -1,19 +1,19 @@
-// Module ID: 15868
-// Function ID: 15869
+// Module ID: 15958
+// Function ID: 15959
 // Name: UserProfileEditNoteModal
-// Dependencies: [32, 19, 21, 1506, 5809, 7369, 1361, 1113, 5762, 6885, 15869, 2]
+// Dependencies: [32, 19, 21, 1507, 5878, 7439, 1362, 1114, 5831, 6955, 15959, 2]
 // Exports: default
 
-// Module 15868 (UserProfileEditNoteModal)
+// Module 15958 (UserProfileEditNoteModal)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import useNavigation from "useNavigation" /* 1506 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import Navigator2 from "Navigator" /* 7369 */;
-import UserProfileEditNote from "UserProfileEditNote" /* 15869 */;
+import intl2 from "intl" /* 1114 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
+import useNavigation from "useNavigation" /* 1507 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import Navigator2 from "Navigator" /* 7439 */;
+import UserProfileEditNote from "UserProfileEditNote" /* 15959 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -72,7 +72,7 @@ export default function UserProfileEditNoteModal(arg0) {
       return jsx(UserProfileEditNote.default, { userId: require, onSave: importDefault, onClose: handleClose, shouldFocusInput });
     }
   };
-  intl = tmp(1113).intl;
+  intl = tmp(1114).intl;
   tmpResult2 = NavigatorHeader;
   return tmp7(Navigator, obj3);
 };

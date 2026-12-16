@@ -1,16 +1,16 @@
-// Module ID: 11820
-// Function ID: 11821
+// Module ID: 11896
+// Function ID: 11897
 // Name: GuildActionSheetMemberCount
-// Dependencies: [19, 17, 21, 5244, 575, 1361, 1113, 5762, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 1362, 1114, 5831, 2]
 
-// Module 11820 (GuildActionSheetMemberCount)
+// Module 11896 (GuildActionSheetMemberCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
+import intl3 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
+import createStyles_mod from "createStyles" /* 5310 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -48,9 +48,9 @@ const memoResult = react.memo(function MemberCount(arg0) {
     const intl2 = intl3.intl;
     const string = intl2.string;
     if ("online" === type) {
-      v3DzP7x = tmp5(1113).t["3DzP7x"];
+      v3DzP7x = tmp5(1114).t["3DzP7x"];
     } else {
-      v3DzP7x = tmp5(1113).t["5SWsJX"];
+      v3DzP7x = tmp5(1114).t["5SWsJX"];
     }
     stringResult = string(v3DzP7x);
     tmp4 = tmp5;
@@ -59,9 +59,9 @@ const memoResult = react.memo(function MemberCount(arg0) {
     const intl = intl3.intl;
     const format = intl.format;
     if ("online" === type) {
-      etqpUG = tmp(1113).t.PIikks;
+      etqpUG = tmp(1114).t.PIikks;
     } else {
-      etqpUG = tmp(1113).t.etqpUG;
+      etqpUG = tmp(1114).t.etqpUG;
     }
     const obj = { count };
     stringResult = format(etqpUG, obj);
@@ -80,7 +80,7 @@ const memoResult = react.memo(function MemberCount(arg0) {
   const obj4 = { style: items, children: _false(View, { style: items1 }) };
   items1 = [tmp8.dot, "online" === type ? tmp8.onlineDot : tmp8.offlineDot];
   items2 = [_false(View, obj4), ];
-  const Text = tmp4(5762).Text;
+  const Text = tmp4(5831).Text;
   if (textVariant == null) {
     textVariant = "body-sm/normal";
   }

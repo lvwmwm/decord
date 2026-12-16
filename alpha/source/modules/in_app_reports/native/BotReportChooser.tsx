@@ -1,20 +1,20 @@
-// Module ID: 15796
-// Function ID: 15797
+// Module ID: 15886
+// Function ID: 15887
 // Name: BotReportChooser
-// Dependencies: [19, 2171, 21, 7709, 5762, 1113, 7711, 5671, 8323, 504, 7668, 2]
+// Dependencies: [19, 2172, 21, 7779, 5831, 1114, 7781, 5740, 8395, 504, 7738, 2]
 // Exports: default
 
-// Module 15796 (BotReportChooser)
+// Module 15886 (BotReportChooser)
 import get_initialized from "get initialized" /* 504 */;
-import intl3 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7668 */;
-import ActionSheet2 from "ActionSheet" /* 7709 */;
-import ActionSheetRow2 from "ActionSheetRow" /* 7711 */;
-import ReportModals from "ReportModals" /* 8323 */;
+import intl3 from "intl" /* 1114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7738 */;
+import ActionSheet2 from "ActionSheet" /* 7779 */;
+import ActionSheetRow2 from "ActionSheetRow" /* 7781 */;
+import ReportModals from "ReportModals" /* 8395 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

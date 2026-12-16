@@ -1,24 +1,24 @@
-// Module ID: 20986
-// Function ID: 20987
+// Module ID: 21141
+// Function ID: 21142
 // Name: GuildRoleSubscriptionTierDesignModal
-// Dependencies: [32, 19, 17, 17385, 1071, 21, 5244, 575, 5753, 17418, 20951, 20961, 17406, 7700, 20946, 6948, 1113, 20952, 20987, 20953, 2]
+// Dependencies: [32, 19, 17, 17475, 1071, 21, 5310, 575, 5822, 17508, 21106, 21116, 17496, 7770, 21101, 7018, 1114, 21107, 21142, 21108, 2]
 // Exports: GuildRoleSubscriptionTierDesignTab, default
 
-// Module 20986 (GuildRoleSubscriptionTierDesignModal)
+// Module 21141 (GuildRoleSubscriptionTierDesignModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import useToken5 from "useToken" /* 5753 */;
-import RoleIconUtils from "RoleIconUtils" /* 7700 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17385 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17406 */;
-import GuildRoleSubscriptionMemberPreview from "GuildRoleSubscriptionMemberPreview" /* 17418 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20953 */;
+import intl4 from "intl" /* 1114 */;
+import useToken5 from "useToken" /* 5822 */;
+import RoleIconUtils from "RoleIconUtils" /* 7770 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17475 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17496 */;
+import GuildRoleSubscriptionMemberPreview from "GuildRoleSubscriptionMemberPreview" /* 17508 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21108 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ function Content() {
   let role;
   let tmp7;
   let tmp8;
-  const tmp3 = role(20951)();
+  const tmp3 = role(21106)();
   let obj = require("EditStateContextProvider");
   const editStateContext = obj.useEditStateContext();
   ({ editStateId, guildId } = editStateContext);
@@ -105,8 +105,8 @@ function Content() {
   items2 = [closure_9(MemberPreviews, { role }), , ];
   const obj7 = { children: items3 };
   const obj8 = { title: intl.string(require("intl").t.sEr1zr) };
-  const TableRowGroupTitle = tmp4(6948).TableRowGroupTitle;
-  intl = tmp4(1113).intl;
+  const TableRowGroupTitle = tmp4(7018).TableRowGroupTitle;
+  intl = tmp4(1114).intl;
   items3 = [closure_9(TableRowGroupTitle, obj8), ];
   const obj9 = {
     description: intl2.string(require("intl").t.Glqj9m),
@@ -120,13 +120,13 @@ function Content() {
     },
     disabled: roleSubscriptionSettingsDisabled
   };
-  const tmpResult = role(20952);
-  intl2 = tmp4(1113).intl;
+  const tmpResult = role(21107);
+  intl2 = tmp4(1114).intl;
   items3[1] = closure_9(tmpResult, obj9);
   items2[1] = closure_10(View, obj7);
-  const obj10 = { title: intl3.string(require("intl").t["W7hH+z"]), hasIcons: true, children: closure_9(role(20987), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled }) };
-  const TableRowGroup = tmp4(6948).TableRowGroup;
-  intl3 = tmp4(1113).intl;
+  const obj10 = { title: intl3.string(require("intl").t["W7hH+z"]), hasIcons: true, children: closure_9(role(21142), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled }) };
+  const TableRowGroup = tmp4(7018).TableRowGroup;
+  intl3 = tmp4(1114).intl;
   items2[2] = closure_9(TableRowGroup, obj10);
   return closure_10(View, obj6);
 }

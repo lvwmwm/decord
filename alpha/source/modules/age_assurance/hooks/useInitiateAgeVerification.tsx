@@ -1,20 +1,20 @@
-// Module ID: 8095
-// Function ID: 8096
+// Module ID: 8167
+// Function ID: 8168
 // Name: useInitiateAgeVerification
-// Dependencies: [5, 32, 19, 1389, 1071, 8010, 8015, 8096, 504, 572, 8040, 8097, 8044, 2]
+// Dependencies: [5, 32, 19, 1390, 1071, 8082, 8087, 8168, 504, 572, 8112, 8169, 8116, 2]
 // Exports: useInitiateAgeVerification, useInitiateAgeVerificationV2
 
-// Module 8095 (useInitiateAgeVerification)
+// Module 8167 (useInitiateAgeVerification)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 8010 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8044 */;
-import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8096 */;
+import Constants2 from "Constants" /* 8082 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8087 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8116 */;
+import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8168 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let v2;
@@ -75,7 +75,7 @@ function useAgeVerificationRunner(onComplete) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -176,7 +176,7 @@ function useAgeVerificationRunner(onComplete) {
             tmp80(false);
           }
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp80) {
           if (0 === c5) {
             c7 = 3;

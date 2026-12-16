@@ -1,14 +1,14 @@
-// Module ID: 14878
-// Function ID: 14879
+// Module ID: 14965
+// Function ID: 14966
 // Name: CollectiblesPromotionDiscountCtaUtils
-// Dependencies: [8771, 8775, 8781, 8777, 1113, 2]
+// Dependencies: [8846, 8850, 8856, 8852, 1114, 2]
 // Exports: useDiscountPromotionPurchaseCtaText
 
-// Module 14878 (CollectiblesPromotionDiscountCtaUtils)
-import useCollectiblesPromotionForProduct from "useCollectiblesPromotionForProduct" /* 8771 */;
-import CollectiblesStorefrontPricingIntegrationExperiment from "CollectiblesStorefrontPricingIntegrationExperiment" /* 8775 */;
-import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8777 */;
-import CollectiblesTargetedOfferPromotionUtils from "CollectiblesTargetedOfferPromotionUtils" /* 8781 */;
+// Module 14965 (CollectiblesPromotionDiscountCtaUtils)
+import useCollectiblesPromotionForProduct from "useCollectiblesPromotionForProduct" /* 8846 */;
+import CollectiblesStorefrontPricingIntegrationExperiment from "CollectiblesStorefrontPricingIntegrationExperiment" /* 8850 */;
+import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8852 */;
+import CollectiblesTargetedOfferPromotionUtils from "CollectiblesTargetedOfferPromotionUtils" /* 8856 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesPromotionDiscountCtaUtils.tsx");
@@ -31,11 +31,11 @@ export function useDiscountPromotionPurchaseCtaText(product) {
       let stringResult;
       const tmpResult = CollectiblesPromotionDiscountUtils;
       if (100 === tmpResult.getPromotionFiatPercentOff(collectiblesPromotionForProduct)) {
-        const intl2 = tmp(1113).intl;
-        stringResult = intl2.string(tmp(1113).t["302tKP"]);
+        const intl2 = tmp(1114).intl;
+        stringResult = intl2.string(tmp(1114).t["302tKP"]);
       } else {
-        const intl = tmp(1113).intl;
-        stringResult = intl.string(tmp(1113).t["7EGhnE"]);
+        const intl = tmp(1114).intl;
+        stringResult = intl.string(tmp(1114).t["7EGhnE"]);
       }
       tmp6 = stringResult;
     } else {

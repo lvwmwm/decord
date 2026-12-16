@@ -1,10 +1,10 @@
 // Module ID: 6770
 // Function ID: 6771
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 6770 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "cb3e9c62b8b2529f17e6e1b9b76c6ce0", name: "StageLockIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/auth/native/images", width: 330, height: 717, scales: [1], hash: "b1362f1f417418db6366da6b57e07d77", name: "login-bg-tall", type: "webp" });

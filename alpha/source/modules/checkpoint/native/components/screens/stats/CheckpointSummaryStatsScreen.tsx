@@ -1,37 +1,37 @@
-// Module ID: 12934
-// Function ID: 12935
+// Module ID: 13065
+// Function ID: 13066
 // Name: CheckpointSummaryStatsScreen
-// Dependencies: [19, 17, 5245, 12639, 6173, 21, 575, 5244, 1361, 12882, 504, 12872, 6198, 8878, 12935, 12874, 1113, 3599, 1500, 1416, 8223, 3567, 6708, 5762, 6544, 11192, 12910, 5190, 7633, 5958, 12904, 12873, 2]
+// Dependencies: [19, 17, 5311, 12770, 6243, 21, 575, 5310, 1362, 13013, 504, 13003, 6268, 8953, 13066, 13005, 1114, 3669, 1501, 1417, 8295, 3637, 6778, 5831, 6614, 11268, 13041, 5256, 7703, 6027, 13035, 13004, 2]
 // Exports: default
 
-// Module 12934 (CheckpointSummaryStatsScreen)
+// Module 13065 (CheckpointSummaryStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _modDef3567 from "module_3567" /* 3567 */;
-import _modDef3599 from "module_3599" /* 3599 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6198 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6544 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import EmojiDefault from "Emoji" /* 7633 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8878 */;
-import FlagIcon from "FlagIcon" /* 11192 */;
-import CheckpointScreen from "CheckpointScreen" /* 12872 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12873 */;
-import CheckpointTextDefault from "CheckpointText" /* 12874 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12882 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12904 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12910 */;
-import CheckpointRecapCard from "CheckpointRecapCard" /* 12935 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import _modDef3637 from "module_3637" /* 3637 */;
+import _modDef3669 from "module_3669" /* 3669 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5256 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6268 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6614 */;
+import GuildIcon from "GuildIcon" /* 6778 */;
+import EmojiDefault from "Emoji" /* 7703 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8953 */;
+import FlagIcon from "FlagIcon" /* 11268 */;
+import CheckpointScreen from "CheckpointScreen" /* 13003 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13004 */;
+import CheckpointTextDefault from "CheckpointText" /* 13005 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13013 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13035 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13041 */;
+import CheckpointRecapCard from "CheckpointRecapCard" /* 13066 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import CheckpointStore from "CheckpointStore" /* 12639 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import CheckpointStore from "CheckpointStore" /* 12770 */;
+import CheckpointConstants from "CheckpointConstants" /* 6243 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
+import createStyles_mod from "createStyles" /* 5310 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1362 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -57,7 +57,7 @@ let obj8;
 let obj9;
 let size;
 let tmp2;
-const intl14 = tmp2(1113);
+const intl14 = tmp2(1114);
 function GlobalSummaryStats() {
   let character;
   let intl;
@@ -106,7 +106,7 @@ function GlobalSummaryStats() {
   if (!tmp7) {
     noDataDescriptionText = tmp.noDataDescriptionText;
   }
-  obj6 = { variant: "body-md/medium", style: items3, children: intl.string(_modDef3599["GL+yOs"]) };
+  obj6 = { variant: "body-md/medium", style: items3, children: intl.string(_modDef3669["GL+yOs"]) };
   items3 = [noDataDescriptionText, { color: primaryBackgroundColor }];
   intl = intl14.intl;
   items2[1] = metroImportAll(View, obj5);
@@ -188,7 +188,7 @@ function UserSummaryStats(stats) {
   const checkpointScreenContentHeight = tmp5Result7.useCheckpointScreenContentHeight(tmp4);
   ({ height, ref, onLayout } = useMeasuredLayoutDefault());
   useMeasuredLayoutDefault();
-  size = tmp2(1500)({ ignoreKeyboard: true });
+  size = tmp2(1501)({ ignoreKeyboard: true });
   let num = 1;
   if (Math.min(size.width, size.height) >= 600) {
     num = 1.4;
@@ -202,14 +202,14 @@ function UserSummaryStats(stats) {
     let num2 = 240;
     const _Math = Math;
     if (1 < num) {
-      num2 = tmp5(12935).CARD_HEIGHT * num;
+      num2 = tmp5(13066).CARD_HEIGHT * num;
     }
     minResult = min(num2, checkpointScreenContentHeight);
   }
   if (null != diff) {
     const _Math2 = Math;
     const _Math3 = Math;
-    map1 = PX_24 + Math.min(Math.max(diff - tmp5(12935).CARD_HEIGHT * num, 0), PX_48 - PX_24);
+    map1 = PX_24 + Math.min(Math.max(diff - tmp5(13066).CARD_HEIGHT * num, 0), PX_48 - PX_24);
   } else {
     map1 = PX_24;
   }
@@ -246,13 +246,13 @@ function UserSummaryStats(stats) {
     const tmp2Result6 = AvatarUtilsDefault;
     applicationIconURL = tmp2Result6.getApplicationIconURL(obj3);
   }
-  let tmp28Result6 = metroImportAll(tmp5(8223).UnknownGameIcon, { size: "md", color: primaryBackgroundColor });
-  const intl = tmp5(1113).intl;
-  const stringResult = intl.string(_modDef3599.s4qVni);
+  let tmp28Result6 = metroImportAll(tmp5(8295).UnknownGameIcon, { size: "md", color: primaryBackgroundColor });
+  const intl = tmp5(1114).intl;
+  const stringResult = intl.string(_modDef3669.s4qVni);
   const toLocaleUpperCaseResult = stringResult.toLocaleUpperCase();
-  const intl2 = tmp5(1113).intl;
+  const intl2 = tmp5(1114).intl;
   let icon;
-  const stringResult1 = intl2.string(_modDef3567.y4M1na);
+  const stringResult1 = intl2.string(_modDef3637.y4M1na);
   const toLocaleUpperCaseResult1 = stringResult1.toLocaleUpperCase();
   if (first != null) {
     icon = first.guild.icon;
@@ -268,7 +268,7 @@ function UserSummaryStats(stats) {
       items2 = [, ];
       ({ itemIcon: arr14[0], guildAcronym: arr14[1] } = tmp);
       obj6 = { variant: "body-md/semibold", color: "text-overlay-light", allowFontScaling: false, children: tmp5Result8.getGuildAcronymCharacter(first.guild.name) };
-      Text = tmp5(5762).Text;
+      Text = tmp5(5831).Text;
       tmp5Result8 = CheckpointStatsUtils;
       tmp28Result = tmp28(View, obj5);
     }
@@ -305,9 +305,9 @@ function UserSummaryStats(stats) {
     let tmp39 = tmp4;
     if (tmp39) {
       let CARD_HEIGHT = minResult;
-      const CARD_WIDTH = tmp5(12935).CARD_WIDTH;
+      const CARD_WIDTH = tmp5(13066).CARD_WIDTH;
       if (minResult == null) {
-        CARD_HEIGHT = tmp5(12935).CARD_HEIGHT;
+        CARD_HEIGHT = tmp5(13066).CARD_HEIGHT;
       }
       const obj12 = { width: result / CheckpointRecapCard.CARD_HEIGHT };
       result = CARD_WIDTH * CARD_HEIGHT;
@@ -338,8 +338,8 @@ function UserSummaryStats(stats) {
   const obj18 = { style: items8, ref, onLayout, children: items10 };
   items8[2] = wideStatsExpanded;
   const obj19 = { style: items3, children: items9 };
-  const obj20 = { style: wideLeftStat, label: intl3.string(_modDef3599.MSrV9z), statType: "voice", value: round(num6), color: primaryBackgroundColor };
-  intl3 = tmp5(1113).intl;
+  const obj20 = { style: wideLeftStat, label: intl3.string(_modDef3669.MSrV9z), statType: "voice", value: round(num6), color: primaryBackgroundColor };
+  intl3 = tmp5(1114).intl;
   num6 = undefined;
   const _Math4 = Math;
   round = Math.round;
@@ -350,8 +350,8 @@ function UserSummaryStats(stats) {
     num6 = 0;
   }
   items9 = [metroImportAll(NumberStat, obj20), ];
-  const obj21 = { style: wideRightStat, label: intl4.string(_modDef3599.hhh11L), statType: "messages", value: round2(num7), color: primaryBackgroundColor };
-  intl4 = tmp5(1113).intl;
+  const obj21 = { style: wideRightStat, label: intl4.string(_modDef3669.hhh11L), statType: "messages", value: round2(num7), color: primaryBackgroundColor };
+  intl4 = tmp5(1114).intl;
   num7 = undefined;
   const _Math5 = Math;
   round2 = Math.round;
@@ -364,8 +364,8 @@ function UserSummaryStats(stats) {
   items9[1] = metroImportAll(NumberStat, obj21);
   items10 = [React4(View, obj19), , , ];
   const obj22 = { style: items3, children: items11 };
-  const obj23 = { style: wideLeftStat, label: intl5.string(_modDef3599["f5S+pt"]), statType: "topServerDays", value: round3(num8), color: primaryBackgroundColor };
-  intl5 = tmp5(1113).intl;
+  const obj23 = { style: wideLeftStat, label: intl5.string(_modDef3669["f5S+pt"]), statType: "topServerDays", value: round3(num8), color: primaryBackgroundColor };
+  intl5 = tmp5(1114).intl;
   num8 = undefined;
   const _Math6 = Math;
   round3 = Math.round;
@@ -376,19 +376,19 @@ function UserSummaryStats(stats) {
     num8 = 0;
   }
   items11 = [metroImportAll(NumberStat, obj23), ];
-  const obj24 = { style: wideRightStat, singleLine: tmp4, label: intl6.string(_modDef3567["8XPMJj"]), name, color: primaryBackgroundColor, icon: tmp28Result };
-  intl6 = tmp5(1113).intl;
+  const obj24 = { style: wideRightStat, singleLine: tmp4, label: intl6.string(_modDef3637["8XPMJj"]), name, color: primaryBackgroundColor, icon: tmp28Result };
+  intl6 = tmp5(1114).intl;
   if (null != first) {
     name = first.guild.name;
   } else {
-    const intl7 = tmp5(1113).intl;
-    name = intl7.string(tmp2(3599).GultYJ);
+    const intl7 = tmp5(1114).intl;
+    name = intl7.string(tmp2(3669).GultYJ);
   }
   items11[1] = metroImportAll(ItemStat, obj24);
   items10[1] = React4(View, obj22);
   const obj25 = { style: items3, children: items12 };
-  const obj26 = { style: wideLeftStat, label: intl8.string(_modDef3599.xVSlv3), statType: "emoji", value: round4(num9), color: primaryBackgroundColor };
-  intl8 = tmp5(1113).intl;
+  const obj26 = { style: wideLeftStat, label: intl8.string(_modDef3669.xVSlv3), statType: "emoji", value: round4(num9), color: primaryBackgroundColor };
+  intl8 = tmp5(1114).intl;
   num9 = undefined;
   const _Math7 = Math;
   round4 = Math.round;
@@ -399,11 +399,11 @@ function UserSummaryStats(stats) {
     num9 = 0;
   }
   items12 = [metroImportAll(NumberStat, obj26), ];
-  const obj27 = { style: wideRightStat, singleLine: tmp4, label: intl9.string(_modDef3567["3sARW7"]), name: stringResult2, color: primaryBackgroundColor, icon: tmp28Result5 };
-  intl9 = tmp5(1113).intl;
+  const obj27 = { style: wideRightStat, singleLine: tmp4, label: intl9.string(_modDef3637["3sARW7"]), name: stringResult2, color: primaryBackgroundColor, icon: tmp28Result5 };
+  intl9 = tmp5(1114).intl;
   if (null == first1) {
-    const intl10 = tmp5(1113).intl;
-    stringResult2 = intl10.string(tmp5(1113).t.PoWNfe);
+    const intl10 = tmp5(1114).intl;
+    stringResult2 = intl10.string(tmp5(1114).t.PoWNfe);
   } else if (null == first1.id) {
     const tmp2Result9 = UnicodeEmojisDefault;
     stringResult2 = tmp2Result9.convertSurrogateToName(first1.name);
@@ -425,8 +425,8 @@ function UserSummaryStats(stats) {
   items12[1] = metroImportAll(ItemStat, obj27);
   items10[2] = React4(View, obj25);
   const obj29 = { style: items3, children: items13 };
-  const obj30 = { style: wideLeftStat, label: intl11.string(_modDef3599.y2Y1DD), statType: "gameDays", value: round5(num10), color: primaryBackgroundColor };
-  intl11 = tmp5(1113).intl;
+  const obj30 = { style: wideLeftStat, label: intl11.string(_modDef3669.y2Y1DD), statType: "gameDays", value: round5(num10), color: primaryBackgroundColor };
+  intl11 = tmp5(1114).intl;
   num10 = undefined;
   const _Math8 = Math;
   round5 = Math.round;
@@ -437,18 +437,18 @@ function UserSummaryStats(stats) {
     num10 = 0;
   }
   items13 = [metroImportAll(NumberStat, obj30), ];
-  const obj31 = { style: wideRightStat, singleLine: tmp4, label: intl12.string(_modDef3567.RbT4Zq), name: name2, color: primaryBackgroundColor, icon: tmp28Result6 };
-  intl12 = tmp5(1113).intl;
+  const obj31 = { style: wideRightStat, singleLine: tmp4, label: intl12.string(_modDef3637.RbT4Zq), name: name2, color: primaryBackgroundColor, icon: tmp28Result6 };
+  intl12 = tmp5(1114).intl;
   if (null != game) {
     name2 = game.name;
   } else {
-    const intl13 = tmp5(1113).intl;
-    name2 = intl13.string(tmp5(1113).t.PoWNfe);
+    const intl13 = tmp5(1114).intl;
+    name2 = intl13.string(tmp5(1114).t.PoWNfe);
   }
   if (null != applicationIconURL) {
     const obj32 = { source: obj34, style: tmp.itemIcon };
     obj34 = { uri: applicationIconURL };
-    tmp28Result6 = tmp28(tmp2(5958), obj32);
+    tmp28Result6 = tmp28(tmp2(6027), obj32);
   }
   items13[1] = metroImportAll(ItemStat, obj31);
   items10[3] = React4(View, obj29);

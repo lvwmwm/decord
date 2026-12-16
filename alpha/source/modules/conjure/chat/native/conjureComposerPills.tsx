@@ -1,19 +1,19 @@
-// Module ID: 19493
-// Function ID: 19494
+// Module ID: 19615
+// Function ID: 19616
 // Name: conjureComposerPills
-// Dependencies: [32, 17, 1389, 19164, 10985, 5299, 19335, 1113, 4381, 12460, 2]
+// Dependencies: [32, 17, 1390, 19248, 11062, 5365, 19379, 1114, 4451, 12591, 2]
 // Exports: conjureFilePillIcon, conjurePillNodes, conjurePillText, conjureUserPillLabel, decodeConjurePills, encodeConjurePills
 
-// Module 19493 (conjureComposerPills)
+// Module 19615 (conjureComposerPills)
 import react_native from "react-native" /* 17 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import UserUtils from "UserUtils" /* 5299 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10985 */;
-import ChatInputParser from "ChatInputParser" /* 12460 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import UserUtils from "UserUtils" /* 5365 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11062 */;
+import ChatInputParser from "ChatInputParser" /* 12591 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19164 */;
+import UserStore from "UserStore" /* 1390 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19248 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -67,7 +67,7 @@ export function conjureUserPillLabel(id) {
 export function decodeConjurePills(draft) {
   map = new Map();
   let obj = {
-    text: draft.replace(map(19335).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
+    text: draft.replace(map(19379).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
       let combined;
       let uri;
       if (null != arg1) {
@@ -87,7 +87,7 @@ export function decodeConjurePills(draft) {
         }
         if (combined == null) {
           const intl = intl2.intl;
-          combined = intl.string(_modDef4381.ff9Q4C);
+          combined = intl.string(_modDef4451.ff9Q4C);
         }
       }
       const combined1 = "\u2060" + combined;

@@ -1,22 +1,22 @@
-// Module ID: 11218
-// Function ID: 11219
+// Module ID: 11294
+// Function ID: 11295
 // Name: GIFPickerItemActionSheet
-// Dependencies: [19, 17, 21, 5244, 575, 11208, 11202, 1500, 5671, 5953, 1113, 11219, 7701, 5952, 5776, 7653, 5958, 6092, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 11284, 11278, 1501, 5740, 6022, 1114, 11295, 7771, 6021, 5845, 7723, 6027, 6162, 2]
 // Exports: default
 
-// Module 11218 (GIFPickerItemActionSheet)
+// Module 11294 (GIFPickerItemActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11202 */;
-import GifIcon from "GifIcon" /* 11219 */;
+import intl3 from "intl" /* 1114 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11278 */;
+import GifIcon from "GifIcon" /* 11295 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -102,9 +102,9 @@ export default function GIFPickerItemActionSheet(item) {
       str = "destructive";
     }
     const obj = { variant: str, onPress: callback1, text: stringResult, grow: true };
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     const string = intl.string;
-    const t = tmp2(1113).t;
+    const t = tmp2(1114).t;
     if (isFavoriteGIF) {
       stringResult = string(t["5/NS74"]);
     } else {

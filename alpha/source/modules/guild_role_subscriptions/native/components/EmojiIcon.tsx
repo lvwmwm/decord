@@ -1,15 +1,15 @@
-// Module ID: 17421
-// Function ID: 17422
+// Module ID: 17511
+// Function ID: 17512
 // Name: EmojiIcon
-// Dependencies: [19, 21, 17422, 5958, 11129, 7633, 1416, 2]
+// Dependencies: [19, 21, 17512, 6027, 11205, 7703, 1417, 2]
 // Exports: default
 
-// Module 17421 (EmojiIcon)
+// Module 17511 (EmojiIcon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import EmojiDefault from "Emoji" /* 7633 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11129 */;
-import useEmojiByIdOrName from "useEmojiByIdOrName" /* 17422 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import EmojiDefault from "Emoji" /* 7703 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11205 */;
+import useEmojiByIdOrName from "useEmojiByIdOrName" /* 17512 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -75,7 +75,7 @@ export default function EmojiIcon(size) {
     if (null != emojiByIdOrName.id) {
       const obj6 = { id: null, animated: null, size: num };
       ({ id: obj4.id, animated: obj4.animated } = emojiByIdOrName);
-      const tmp9Result = tmp9(1416);
+      const tmp9Result = tmp9(1417);
       url = tmp9Result.getEmojiURL(obj6);
     } else {
       url = emojiByIdOrName.url;

@@ -1,10 +1,10 @@
-// Module ID: 2119
-// Function ID: 2120
+// Module ID: 2120
+// Function ID: 2121
 // Name: nameplates/constants
-// Dependencies: [2120, 2]
+// Dependencies: [2121, 2]
 
-// Module 2119 (nameplates/constants)
-import types from "types" /* 2120 */;
+// Module 2120 (nameplates/constants)
+import types from "types" /* 2121 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

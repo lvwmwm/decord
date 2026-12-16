@@ -1,10 +1,10 @@
-// Module ID: 13890
-// Function ID: 13891
+// Module ID: 13969
+// Function ID: 13970
 // Name: showChannelTabLimitToast
 // Dependencies: [2]
 // Exports: ensureRoomForChannelTab
 
-// Module 13890 (showChannelTabLimitToast)
+// Module 13969 (showChannelTabLimitToast)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/tabs/showChannelTabLimitToast.native.tsx");

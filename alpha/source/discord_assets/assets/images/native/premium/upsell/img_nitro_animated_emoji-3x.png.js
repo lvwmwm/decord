@@ -1,8 +1,8 @@
-// Module ID: 10002
-// Function ID: 10003
+// Module ID: 10079
+// Function ID: 10080
 // Dependencies: [2]
 
-// Module 10002
+// Module 10079
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/upsell/img_nitro_animated_emoji-3x.png.js");

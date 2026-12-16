@@ -1,15 +1,15 @@
-// Module ID: 16586
-// Function ID: 16587
+// Module ID: 16675
+// Function ID: 16676
 // Name: useUploadAvatar
-// Dependencies: [5, 19, 1389, 1071, 1391, 563, 9995, 5671, 6581, 2180, 16574, 8726, 8724, 8721, 8723, 2]
+// Dependencies: [5, 19, 1390, 1071, 1392, 563, 10072, 5740, 6651, 2181, 16663, 8801, 8799, 8796, 8798, 2]
 // Exports: default
 
-// Module 16586 (useUploadAvatar)
+// Module 16675 (useUploadAvatar)
 import react from "react" /* 19 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9995 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10072 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -70,7 +70,7 @@ export default function useUploadAvatar(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ export default function useUploadAvatar(guildId) {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp38) {
         c3 = 3;

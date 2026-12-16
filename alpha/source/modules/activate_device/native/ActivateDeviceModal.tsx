@@ -1,10 +1,10 @@
-// Module ID: 15348
-// Function ID: 15349
+// Module ID: 15437
+// Function ID: 15438
 // Name: ActivateDeviceModal
-// Dependencies: [19, 21, 15347, 7919, 7920, 1113, 15349, 7369, 2]
+// Dependencies: [19, 21, 15436, 7991, 7992, 1114, 15438, 7439, 2]
 // Exports: default
 
-// Module 15348 (ActivateDeviceModal)
+// Module 15437 (ActivateDeviceModal)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -43,7 +43,7 @@ export default function ActivateDeviceModal(userCode) {
     };
     return { [closure_2_5.ACTIVATE_DEVICE]: obj };
   }, items);
-  const Navigator = userCode(7369).Navigator;
-  let intl = userCode(1113).intl;
-  return <Navigator screens={memo} initialRouteName={constants.ACTIVATE_DEVICE} headerBackTitle={intl.string(userCode(1113).t["13/7kX"])} />;
+  const Navigator = userCode(7439).Navigator;
+  let intl = userCode(1114).intl;
+  return <Navigator screens={memo} initialRouteName={constants.ACTIVATE_DEVICE} headerBackTitle={intl.string(userCode(1114).t["13/7kX"])} />;
 };

@@ -1,19 +1,19 @@
-// Module ID: 18507
-// Function ID: 18508
+// Module ID: 18607
+// Function ID: 18608
 // Name: DirectoryChannel
-// Dependencies: [19, 5093, 5174, 5799, 6101, 21, 5244, 575, 563, 1099, 10682, 18418, 9262, 2]
+// Dependencies: [19, 5162, 5241, 5868, 6171, 21, 5310, 575, 563, 1100, 10759, 18519, 9339, 2]
 
-// Module 18507 (DirectoryChannel)
+// Module 18607 (DirectoryChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import router_utils from "router_utils" /* 1099 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
+import router_utils from "router_utils" /* 1100 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5868 */;
+import ReadStateConstants from "ReadStateConstants" /* 6171 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10759 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import createStyles from "createStyles" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -54,9 +54,9 @@ const memoResult = react.memo(function DirectoryChannel(guildId) {
   let tmp7 = null;
   if (null != stateFromStores) {
     const obj3 = { channel: stateFromStores };
-    id(18418);
+    id(18519);
     const obj4 = { selected };
-    tmp7 = <tmp10 onPress={callback} onLongPress={tmp6} style={tmp.container} accessible accessibilityRole="button" accessibilityLabel={id(9262)(obj3)} accessibilityState={obj4} channel={stateFromStores} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
+    tmp7 = <tmp10 onPress={callback} onLongPress={tmp6} style={tmp.container} accessible accessibilityRole="button" accessibilityLabel={id(9339)(obj3)} accessibilityState={obj4} channel={stateFromStores} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
   }
   return tmp7;
 });

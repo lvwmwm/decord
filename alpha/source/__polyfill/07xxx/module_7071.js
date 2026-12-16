@@ -1,56 +1,47 @@
 // Module ID: 7071
 // Function ID: 7072
-// Dependencies: [19, 7048, 7060, 7072, 7073, 7074, 7075, 7076]
-// Exports: useDetectorUpdater
+// Dependencies: [7072, 7074, 7076, 7081, 7082, 7091, 7092, 7246, 7247, 7250, 7251, 7252, 7253, 7254, 7255, 7256, 7257]
 
 // Module 7071
-import react from "react" /* 19 */;
-import react_nativeDefault from "react-native" /* 7060 */;
-import assignRef from "assignRef" /* 7072 */;
-import needsToReattach from "needsToReattach" /* 7073 */;
-import dropHandlers from "dropHandlers" /* 7074 */;
-import attachHandlers from "attachHandlers" /* 7075 */;
-import _mod7076 from "module_7076" /* 7076 */;
+import react from "react" /* 7072 */;
+import react2 from "react" /* 7074 */;
+import react3 from "react" /* 7076 */;
+import react4 from "react" /* 7081 */;
+import _mod7082 from "module_7082" /* 7082 */;
+import _mod7091 from "module_7091" /* 7091 */;
+import useScrollHandler from "useScrollHandler" /* 7092 */;
+import useGestureHandler from "useGestureHandler" /* 7246 */;
+import useGestureEventsHandlersDefault from "useGestureEventsHandlersDefault" /* 7247 */;
+import react5 from "react" /* 7250 */;
+import useKeyboard from "useKeyboard" /* 7251 */;
+import react6 from "react" /* 7252 */;
+import _mod7253 from "module_7253" /* 7253 */;
+import useAnimatedSnapPoints from "useAnimatedSnapPoints" /* 7254 */;
+import react7 from "react" /* 7255 */;
+import react8 from "react" /* 7256 */;
+import useBottomSheetContentContainerStyle from "useBottomSheetContentContainerStyle" /* 7257 */;
 
-const require = globalThis.__r;
-let _require, dependencyMap;
+const useScrollHandler_export = useScrollHandler.useScrollHandler;
+const useGestureHandler_export = useGestureHandler.useGestureHandler;
+const useGestureEventsHandlersDefault_export = useGestureEventsHandlersDefault.useGestureEventsHandlersDefault;
+const useKeyboard_export = useKeyboard.useKeyboard;
+const useAnimatedSnapPoints_export = useAnimatedSnapPoints.useAnimatedSnapPoints;
+const useBottomSheetContentContainerStyle_export = useBottomSheetContentContainerStyle.useBottomSheetContentContainerStyle;
 
-react.useCallback;
-
-export function useDetectorUpdater(current, current2, gesturesToAttach, gesture, webEventHandlers) {
-  let gestureConfig;
-  _require = current;
-  const preparedGesture = current2;
-  dependencyMap = gesturesToAttach;
-  const webEventHandlersRef = webEventHandlers;
-  let obj = require("ALLOWED_PROPS");
-  const forceRender = obj.useForceRender();
-  const items = [forceRender, gesture, gesturesToAttach, current2, current, webEventHandlers];
-  return gesture((arg0) => {
-    const tmp2 = react_nativeDefault;
-    const obj = assignRef;
-    const tmp2Result = tmp2(obj.resolveHostInstance(current.viewRef));
-    if (tmp2Result === current.previousViewTag) {
-      const tmp3Result = needsToReattach;
-      const tmp7 = preparedGesture;
-      const tmp8 = gesturesToAttach;
-      if (!tmp3Result.needsToReattach(preparedGesture, gesturesToAttach)) {
-        const tmp9 = arg0;
-        if (!tmp9) {
-          const tmp3Result4 = _mod7076;
-          tmp3Result4.updateHandlers(tmp7, gestureConfig, tmp8);
-        }
-      }
-    }
-    const tmp3Result5 = dropHandlers;
-    tmp3Result5.dropHandlers(preparedGesture);
-    const obj2 = { preparedGesture, gestureConfig, gesturesToAttach, webEventHandlersRef, viewTag: tmp2Result };
-    const tmp3Result6 = attachHandlers;
-    tmp3Result6.attachHandlers(obj2);
-    if (tmp2Result !== current.previousViewTag) {
-      current.previousViewTag = tmp2Result;
-      current.forceRebuildReanimatedEvent = true;
-      forceRender();
-    }
-  }, items);
-}
+export const useBottomSheet = react.useBottomSheet;
+export const useBottomSheetInternal = react2.useBottomSheetInternal;
+export const useBottomSheetModal = react3.useBottomSheetModal;
+export const useBottomSheetModalInternal = react4.useBottomSheetModalInternal;
+export const useScrollable = _mod7082.useScrollable;
+export const useScrollableSetter = _mod7091.useScrollableSetter;
+export { useScrollHandler_export as useScrollHandler };
+export { useGestureHandler_export as useGestureHandler };
+export { useGestureEventsHandlersDefault_export as useGestureEventsHandlersDefault };
+export const useBottomSheetGestureHandlers = react5.useBottomSheetGestureHandlers;
+export { useKeyboard_export as useKeyboard };
+export const useStableCallback = react6.useStableCallback;
+export const usePropsValidator = _mod7253.usePropsValidator;
+export { useAnimatedSnapPoints_export as useAnimatedSnapPoints };
+export const useReactiveSharedValue = react7.useReactiveSharedValue;
+export const useBoundingClientRect = react8.useBoundingClientRect;
+export { useBottomSheetContentContainerStyle_export as useBottomSheetContentContainerStyle };

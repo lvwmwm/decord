@@ -1,14 +1,14 @@
-// Module ID: 5947
-// Function ID: 5948
+// Module ID: 6016
+// Function ID: 6017
 // Name: handleURL
-// Dependencies: [5, 17, 5672, 1071, 3, 5948, 5949, 5950, 5951, 2074, 5952, 1113, 5982, 1381, 5671, 5985, 1384, 5986, 6021, 6022, 2]
+// Dependencies: [5, 17, 5741, 1071, 3, 6017, 6018, 6019, 6020, 2075, 6021, 1114, 6051, 1382, 5740, 6054, 1385, 6055, 6090, 6091, 2]
 // Exports: default
 
-// Module 5947 (handleURL)
+// Module 6016 (handleURL)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -164,7 +164,7 @@ let obj = function _handleURL() {
             }
             openInBrowser();
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             tryHandleUniversalLink = closure_132_1(closure_132_2[15])(tryHandleUniversalLink);
             const obj6 = /^https?:/i;
@@ -218,7 +218,7 @@ let obj = function _handleURL() {
       } else if (2 === tmp4) {
         c6 = 0;
         c8 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } else if (3 === tmp4) {
         if (arg0 === 1) {
           c8 = 3;
@@ -271,7 +271,7 @@ let obj = function _handleURL() {
           let tmp7 = openInBrowser();
         }
       }
-      await "JSON";
+      await "IconComponent";
       tryHandleUniversalLink = closure_0;
       let obj4 = closure_2;
       if (closure_2 === undefined) {
@@ -334,7 +334,7 @@ let obj = function _handleURL() {
           presentFailedToast(intl.string(closure_2_0(tmp2[11]).t.XiqzAp));
         }
       };
-      return "formatToPlainString";
+      return "format";
     })();
     let nextResult = iter.next();
     return iter;

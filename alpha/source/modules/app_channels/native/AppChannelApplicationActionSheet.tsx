@@ -1,13 +1,13 @@
-// Module ID: 9217
-// Function ID: 9218
+// Module ID: 9294
+// Function ID: 9295
 // Name: AppChannelApplicationActionSheet
-// Dependencies: [19, 21, 9214, 5671, 7709, 7652, 1113, 6946, 6949, 9218, 9216, 2]
+// Dependencies: [19, 21, 9291, 5740, 7779, 7722, 1114, 7016, 7019, 9295, 9293, 2]
 // Exports: default
 
-// Module 9217 (AppChannelApplicationActionSheet)
+// Module 9294 (AppChannelApplicationActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9218 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9295 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ export default function AppChannelApplicationActionSheet(arg0) {
   let selectedApplicationId;
   ({ selectedApplicationId, onChange } = arg0);
   ({ guildId, channelId } = arg0);
-  let obj = onChange(9214);
+  let obj = onChange(9291);
   const options = obj.useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId).options;
   const items = [onChange];
   const callback = react.useCallback((arg0) => {
@@ -31,12 +31,12 @@ export default function AppChannelApplicationActionSheet(arg0) {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
   }, items);
-  const ActionSheet = onChange(7709).ActionSheet;
-  ({ title: intl.string(onChange(1113).t.F2FMFR) });
-  const BottomSheetTitleHeader = onChange(7652).BottomSheetTitleHeader;
-  intl = onChange(1113).intl;
+  const ActionSheet = onChange(7779).ActionSheet;
+  ({ title: intl.string(onChange(1114).t.F2FMFR) });
+  const BottomSheetTitleHeader = onChange(7722).BottomSheetTitleHeader;
+  intl = onChange(1114).intl;
   ({
-    accessibilityLabel: intl2.string(onChange(1113).t.F2FMFR),
+    accessibilityLabel: intl2.string(onChange(1114).t.F2FMFR),
     value: selectedApplicationId,
     onChange: callback,
     hasIcons: true,
@@ -48,8 +48,8 @@ export default function AppChannelApplicationActionSheet(arg0) {
       return <TableRadioRow key={application.id} value={application.id} label={application.name} subLabel={getAppChannelApplicationUnsupportedTextDefault(status)} disabled={!status.supported} icon={null} />;
     })
   });
-  const TableRadioGroup = onChange(6946).TableRadioGroup;
-  intl2 = onChange(1113).intl;
+  const TableRadioGroup = onChange(7016).TableRadioGroup;
+  intl2 = onChange(1114).intl;
   if (selectedApplicationId == null) {
     selectedApplicationId = "";
   }

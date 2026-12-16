@@ -1,17 +1,17 @@
-// Module ID: 12509
-// Function ID: 12510
+// Module ID: 12640
+// Function ID: 12641
 // Name: ColorBlock
-// Dependencies: [19, 17, 21, 5244, 575, 1089, 6866, 5241, 1188, 11968, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 1089, 6936, 5307, 1189, 12098, 2]
 
-// Module 12509 (ColorBlock)
+// Module 12640 (ColorBlock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import ColorUtils from "ColorUtils" /* 5241 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11968 */;
+import ColorUtils from "ColorUtils" /* 5307 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12098 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let color;
@@ -57,7 +57,7 @@ const memoResult = react.memo((color) => {
       style: items,
       children: tmp7Result
     };
-    const PressableOpacity = tmp2(6866).PressableOpacity;
+    const PressableOpacity = tmp2(6936).PressableOpacity;
     hexToColorName = ColorUtils.hexToColorName;
     ColorUtils;
     items = [tmp.colorBlock, style, ];
@@ -69,7 +69,7 @@ const memoResult = react.memo((color) => {
     tmp2Result5 = utils_ColorUtils;
     if (selected) {
       const obj5 = { source: AssetRegistryDefault, color: BLACK2 };
-      const Icon2 = tmp2(1188).Icon;
+      const Icon2 = tmp2(1189).Icon;
       if (v < 0.5) {
         BLACK2 = tmp10(575).unsafe_rawColors.WHITE;
       } else {
@@ -88,7 +88,7 @@ const memoResult = react.memo((color) => {
     tmp2Result6 = utils_ColorUtils;
     if (selected) {
       const obj8 = { source: AssetRegistryDefault, color: BLACK };
-      const Icon = tmp2(1188).Icon;
+      const Icon = tmp2(1189).Icon;
       if (v < 0.5) {
         BLACK = tmp4(575).unsafe_rawColors.WHITE;
       } else {

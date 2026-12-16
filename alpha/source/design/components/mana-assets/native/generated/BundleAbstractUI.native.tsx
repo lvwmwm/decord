@@ -1,26 +1,26 @@
-// Module ID: 20000
-// Function ID: 20001
+// Module ID: 20125
+// Function ID: 20126
 // Name: BundleAbstractUI
-// Dependencies: [19, 21, 20001, 20002, 20003, 6957, 5958, 2]
+// Dependencies: [19, 21, 20126, 20127, 20128, 7027, 6027, 2]
 // Exports: BundleAbstractUI
 
-// Module 20000 (BundleAbstractUI)
+// Module 20125 (BundleAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef20001 from "module_20001" /* 20001 */;
-import _modDef20002 from "module_20002" /* 20002 */;
-import _modDef20003 from "module_20003" /* 20003 */;
+import react_native from "react-native" /* 7027 */;
+import _modDef20126 from "module_20126" /* 20126 */;
+import _modDef20127 from "module_20127" /* 20127 */;
+import _modDef20128 from "module_20128" /* 20128 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20001 };
+let obj2 = { uri: _modDef20126 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20002 };
+let obj3 = { uri: _modDef20127 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20003 };
-({ uri: _modDef20003 });
+obj[3] = { uri: _modDef20128 };
+({ uri: _modDef20128 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BundleAbstractUI.native.tsx");
 

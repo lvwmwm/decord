@@ -1,14 +1,14 @@
-// Module ID: 12404
-// Function ID: 12405
+// Module ID: 12535
+// Function ID: 12536
 // Name: openConjureSharedProjectRemixSheet
-// Dependencies: [19, 21, 10864, 5671, 10823, 2]
+// Dependencies: [19, 21, 10941, 5740, 10900, 2]
 // Exports: default
 
-// Module 12404 (openConjureSharedProjectRemixSheet)
+// Module 12535 (openConjureSharedProjectRemixSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10823 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10864 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10900 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10941 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

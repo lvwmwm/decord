@@ -1,10 +1,10 @@
-// Module ID: 19926
-// Function ID: 19927
+// Module ID: 20051
+// Function ID: 20052
 // Name: ActivityPanelNativeConstants
-// Dependencies: [5437, 2]
+// Dependencies: [5503, 2]
 
-// Module 19926 (ActivityPanelNativeConstants)
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
+// Module 20051 (ActivityPanelNativeConstants)
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
 import size from "module_2" /* 2 */;
 
 const obj = { top: { disable: false, override: ActivityPanelConstants.ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT } };

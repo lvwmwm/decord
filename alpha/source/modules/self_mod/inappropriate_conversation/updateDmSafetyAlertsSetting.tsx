@@ -1,11 +1,11 @@
-// Module ID: 16907
-// Function ID: 16908
+// Module ID: 16998
+// Function ID: 16999
 // Name: updateDmSafetyAlertsSetting
-// Dependencies: [5073, 1228, 2]
+// Dependencies: [5143, 1229, 2]
 // Exports: updateDmSafetyAlertsSetting
 
-// Module 16907 (updateDmSafetyAlertsSetting)
-import wrappers from "wrappers" /* 1228 */;
+// Module 16998 (updateDmSafetyAlertsSetting)
+import wrappers from "wrappers" /* 1229 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,22 +1,22 @@
-// Module ID: 13794
-// Function ID: 13795
+// Module ID: 13873
+// Function ID: 13874
 // Name: AcceptInviteContainer
-// Dependencies: [5, 19, 5156, 5115, 5860, 1071, 5162, 21, 3, 5244, 575, 1506, 504, 6885, 1407, 7465, 2125, 5871, 9153, 13795, 7988, 5064, 12020, 13796, 7625, 5304, 2]
+// Dependencies: [5, 19, 5223, 5174, 5929, 1071, 5229, 21, 3, 5310, 575, 1507, 504, 6955, 1408, 7535, 2126, 5940, 9230, 13874, 8060, 5134, 12149, 13875, 7695, 5370, 2]
 // Exports: default
 
-// Module 13794 (AcceptInviteContainer)
+// Module 13873 (AcceptInviteContainer)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5229 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import InviteStore from "InviteStore" /* 5860 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import InviteStore from "InviteStore" /* 5929 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c1, closure_2, closure_3, navigation;
@@ -122,7 +122,7 @@ export default function AcceptInviteContainer(code) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -185,7 +185,7 @@ export default function AcceptInviteContainer(code) {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp14) {
         c3 = 3;
         throw tmp14;
@@ -208,7 +208,7 @@ export default function AcceptInviteContainer(code) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -244,7 +244,7 @@ export default function AcceptInviteContainer(code) {
                     } else if (arg0 === 2) {
                       return { value, done: true };
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     try {
@@ -268,7 +268,7 @@ export default function AcceptInviteContainer(code) {
                               }
                               if (null == prop) {
                                 c6 = 3;
-                                return { value: "JSON", done: "JSON" };
+                                return { value: "IconComponent", done: "IconComponent" };
                               } else {
                                 closure_1();
                                 const tmp8Result = closure_2_0(transitionToInviteChannel[18]);
@@ -298,7 +298,7 @@ export default function AcceptInviteContainer(code) {
                             closure_1();
                           }
                           c6 = 3;
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "IconComponent", done: "IconComponent" };
                         }
                       } else if (1 === c5) {
                         c4 = 0;
@@ -353,7 +353,7 @@ export default function AcceptInviteContainer(code) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   let c3;
@@ -382,7 +382,7 @@ export default function AcceptInviteContainer(code) {
                             }
                             if (state === constants.ACCEPTING) {
                               c5 = 3;
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "IconComponent", done: "IconComponent" };
                             } else {
                               let obj6;
                               c3 = 1;
@@ -448,7 +448,7 @@ export default function AcceptInviteContainer(code) {
                         c3 = 0;
                       }
                       c5 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } catch (tmp34) {
                     closure_2 = tmp34;
@@ -482,7 +482,7 @@ export default function AcceptInviteContainer(code) {
           return obj;
         }
         code = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp4) {
         code = 3;
         throw tmp4;

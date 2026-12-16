@@ -1,25 +1,25 @@
-// Module ID: 16830
-// Function ID: 16831
+// Module ID: 16921
+// Function ID: 16922
 // Name: TwoFASetupSuccess
-// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 5925, 1113, 16819, 7330, 16820, 5958, 16831, 5762, 1188, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5310, 575, 5994, 1114, 16910, 7400, 16911, 6027, 16922, 5831, 1189, 5845, 2]
 // Exports: default
 
-// Module 16830 (TwoFASetupSuccess)
+// Module 16921 (TwoFASetupSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7330 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16820 */;
-import AssetRegistry from "AssetRegistry" /* 16831 */;
+import intl5 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7400 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16911 */;
+import AssetRegistry from "AssetRegistry" /* 16922 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -84,9 +84,9 @@ export default function TwoFASetupSuccess() {
           obj.close();
           c4 = 0;
         }
-        await "JSON";
+        await "IconComponent";
         ({ ticket: c0, credential: c1 } = closure_0);
-        return "formatToPlainString";
+        return "format";
       });
       return obj(...arguments);
     };

@@ -1,10 +1,10 @@
-// Module ID: 7885
-// Function ID: 7886
+// Module ID: 7957
+// Function ID: 7958
 // Name: ConjurePerfTraceCategorySet
 // Dependencies: [2]
 // Exports: perfCategoryColorSlot, perfCategoryColorSlotById
 
-// Module 7885 (ConjurePerfTraceCategorySet)
+// Module 7957 (ConjurePerfTraceCategorySet)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceCategorySet.tsx");

@@ -1,17 +1,17 @@
-// Module ID: 8704
-// Function ID: 8705
+// Module ID: 8779
+// Function ID: 8780
 // Name: useHeroColors
-// Dependencies: [32, 19, 5245, 1193, 8703, 8362, 8705, 1089, 671, 504, 2]
+// Dependencies: [32, 19, 5311, 1194, 8778, 8435, 8780, 1089, 671, 504, 2]
 // Exports: default, getHeroColors
 
-// Module 8704 (useHeroColors)
+// Module 8779 (useHeroColors)
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import _modDef8362 from "module_8362" /* 8362 */;
+import _modDef8435 from "module_8435" /* 8435 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;
 
 let c7 = 0.725;
@@ -28,9 +28,9 @@ export default function useHeroColors(pendingAvatarSrc) {
   let obj2 = first(504);
   const items1 = [ThemeStore];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => theme.theme);
-  let obj3 = first(8705);
+  let obj3 = first(8780);
   const fallbackHeroColor = obj3.getFallbackHeroColor(stateFromStores1, stateFromStores);
-  let obj4 = first(8703);
+  let obj4 = first(8778);
   [first, tmp6] = obj4.useAvatarColors(pendingAvatarSrc, fallbackHeroColor);
   let closure_1 = tmp6;
   const items2 = [first, tmp6];
@@ -98,13 +98,13 @@ export function getHeroColors(iconURL) {
   const tmp = AccessibilityStore;
   const saturation = AccessibilityStore.saturation;
   const theme = ThemeStore.theme;
-  let obj = num(8705);
+  let obj = num(8780);
   const fallbackHeroColor = obj.getFallbackHeroColor(theme, saturation);
   num = 1;
   if (AccessibilityStore.desaturateUserColors) {
     num = tmp.saturation;
   }
-  const useColorStore = tmp2(8703).useColorStore;
+  const useColorStore = tmp2(8778).useColorStore;
   const arr = useColorStore.getState().palette[iconURL];
   let mapped;
   if (arr != null) {
@@ -116,11 +116,11 @@ export function getHeroColors(iconURL) {
       let tmp2;
       let tmp3;
       [tmp, tmp2, tmp3] = item;
-      const obj = _modDef8362({ r: tmp, g: tmp2, b: tmp3 });
+      const obj = _modDef8435({ r: tmp, g: tmp2, b: tmp3 });
       ({ h, s, l } = obj.toHsl());
       const obj2 = { h, s: s * num, l };
       obj.toHsl();
-      const obj3 = _modDef8362(obj2);
+      const obj3 = _modDef8435(obj2);
       return obj3.toHexString();
     });
   }

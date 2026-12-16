@@ -1,15 +1,15 @@
-// Module ID: 18511
-// Function ID: 18512
+// Module ID: 18611
+// Function ID: 18612
 // Name: HubSideBarProgressOverview
-// Dependencies: [19, 10739, 21, 13708, 1113, 13503, 15471, 5671, 13712, 2125, 2]
+// Dependencies: [19, 10816, 21, 13787, 1114, 13584, 15560, 5740, 13791, 2126, 2]
 // Exports: default
 
-// Module 18511 (HubSideBarProgressOverview)
+// Module 18611 (HubSideBarProgressOverview)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import react from "react" /* 19 */;
-import HubProgressBarConstants from "HubProgressBarConstants" /* 10739 */;
+import HubProgressBarConstants from "HubProgressBarConstants" /* 10816 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -21,35 +21,35 @@ const result = size.fileFinishedImporting("modules/hub/native/components/progres
 
 export default function HubSidebarProgressOverview(guild) {
   guild = guild.guild;
-  let obj = guild(13708);
+  let obj = guild(13787);
   const hubProgressBarCompletedSteps = obj.useHubProgressBarCompletedSteps(guild);
-  let obj2 = guild(13708);
+  let obj2 = guild(13787);
   const nextHubProgressStep = obj2.getNextHubProgressStep(hubProgressBarCompletedSteps);
   if (null == nextHubProgressStep) {
     return null;
   } else {
     let formatToPlainStringResult;
     size = hubProgressBarCompletedSteps.size;
-    const tmpResult = guild(13708);
+    const tmpResult = guild(13787);
     const hubProgressTitleForStep = tmpResult.getHubProgressTitleForStep(nextHubProgressStep);
     if (size < total) {
-      const intl2 = tmp(1113).intl;
+      const intl2 = tmp(1114).intl;
       const formatToPlainString = intl2.formatToPlainString;
       const _HermesInternal = HermesInternal;
       const obj3 = { number: "" + size, total };
-      const v9j7xDu = tmp(1113).t["9j7xDu"];
+      const v9j7xDu = tmp(1114).t["9j7xDu"];
       formatToPlainStringResult = formatToPlainString(v9j7xDu, obj3);
     } else {
-      const intl = tmp(1113).intl;
-      formatToPlainStringResult = intl.string(tmp(1113).t["+Gyklt"]);
+      const intl = tmp(1114).intl;
+      formatToPlainStringResult = intl.string(tmp(1114).t["+Gyklt"]);
     }
     const _Math = Math;
-    const bound = Math.max(tmp(13503).MIN_PROGRESS_PERCENT, 100 * size / tmp12);
-    return jsx(guild(15471).GuildProgressOverviewView, {
+    const bound = Math.max(tmp(13584).MIN_PROGRESS_PERCENT, 100 * size / tmp12);
+    return jsx(guild(15560).GuildProgressOverviewView, {
       onPress: function handlePress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guild, analyticsSource: "Channels Sidebar" };
-          obj.openLazy(asyncRequire(13712, dependencyMap.paths), _false, obj2);
+          obj.openLazy(asyncRequire(13791, dependencyMap.paths), _false, obj2);
         },
       title: hubProgressTitleForStep,
       subtitle: formatToPlainStringResult,

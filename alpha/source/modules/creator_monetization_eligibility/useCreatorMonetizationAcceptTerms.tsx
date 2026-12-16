@@ -1,16 +1,16 @@
-// Module ID: 20880
-// Function ID: 20881
+// Module ID: 21035
+// Function ID: 21036
 // Name: useCreatorMonetizationAcceptTerms
-// Dependencies: [5, 32, 19, 5111, 5115, 1389, 504, 7750, 20881, 5916, 2]
+// Dependencies: [5, 32, 19, 5180, 5174, 1390, 504, 7820, 21036, 5985, 2]
 // Exports: default
 
-// Module 20880 (useCreatorMonetizationAcceptTerms)
-import GuildRecord from "GuildRecord" /* 5111 */;
+// Module 21035 (useCreatorMonetizationAcceptTerms)
+import GuildRecord from "GuildRecord" /* 5180 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ export default function useCreateCreatorMonetizationAcceptTermsRequest(arg0, arg
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -135,7 +135,7 @@ export default function useCreateCreatorMonetizationAcceptTermsRequest(arg0, arg
             closure_129_4(false);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp41) {
           if (0 === c3) {
             c5 = 3;

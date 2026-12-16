@@ -1,17 +1,17 @@
-// Module ID: 19077
-// Function ID: 19078
+// Module ID: 19179
+// Function ID: 19180
 // Name: JoinRequestOtherApplications
-// Dependencies: [19, 17, 21, 5244, 575, 5279, 7683, 6980, 19078, 5762, 1113, 19074, 5065, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5345, 7753, 7050, 19180, 5831, 1114, 19176, 5135, 2]
 
-// Module 19077 (JoinRequestOtherApplications)
+// Module 19179 (JoinRequestOtherApplications)
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 5065 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import DateUtils from "DateUtils" /* 5135 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
+import Text_Text from "Text/Text" /* 5831 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,11 +28,11 @@ function ApplicationStatusIcon(status) {
   status = status.status;
   if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.APPROVED === status) {
     const obj2 = { size: "sm", color: nativeDefault.colors.STATUS_POSITIVE_BACKGROUND, secondaryColor: nativeDefault.colors.STATUS_POSITIVE_TEXT };
-    const CircleCheckIcon = tmp(7683).CircleCheckIcon;
+    const CircleCheckIcon = tmp(7753).CircleCheckIcon;
     return metroRequire(CircleCheckIcon, obj2);
   } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.REJECTED === status) {
     const obj = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, secondaryColor: nativeDefault.colors.WHITE };
-    const CircleXIcon = tmp(6980).CircleXIcon;
+    const CircleXIcon = tmp(7050).CircleXIcon;
     return metroRequire(CircleXIcon, obj);
   } else {
     return null;
@@ -62,9 +62,9 @@ const memoResult = react.memo(function JoinRequestOtherApplications(arg0) {
   let tmp4 = null;
   if (0 !== otherGuildJoinRequestsForUser.length) {
     let obj2 = { children: items };
-    let obj3 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl.string(tmp2(1113).t["hxa+G3"]) };
-    let Text = tmp2(5762).Text;
-    intl = tmp2(1113).intl;
+    let obj3 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl.string(tmp2(1114).t["hxa+G3"]) };
+    let Text = tmp2(5831).Text;
+    intl = tmp2(1114).intl;
     items = [closure_6(Text, obj3), ];
     let obj4 = {
       style: tmp.container,

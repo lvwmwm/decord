@@ -1,10 +1,10 @@
-// Module ID: 2166
-// Function ID: 2167
+// Module ID: 2167
+// Function ID: 2168
 // Name: CachedEntriesMap
-// Dependencies: [2167, 2]
+// Dependencies: [2168, 2]
 
-// Module 2166 (CachedEntriesMap)
-import FunctionUtils from "FunctionUtils" /* 2167 */;
+// Module 2167 (CachedEntriesMap)
+import FunctionUtils from "FunctionUtils" /* 2168 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("lib/CachedEntriesMap.tsx");

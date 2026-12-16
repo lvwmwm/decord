@@ -1,20 +1,20 @@
-// Module ID: 13501
-// Function ID: 13502
+// Module ID: 13582
+// Function ID: 13583
 // Name: GuildProgressHooks
-// Dependencies: [19, 502, 5093, 5174, 5622, 5115, 13502, 6168, 5176, 1071, 504, 9266, 11, 12, 6627, 2]
+// Dependencies: [19, 502, 5162, 5241, 5691, 5174, 13583, 6238, 5242, 1071, 504, 9343, 11, 12, 6697, 2]
 // Exports: useChannelsMessaged, useCompletedStates, useGuildChannelCreated, useGuildMessaged, useGuildPersonalized, useGuildPopulated, usePermissions
 
-// Module 13501 (GuildProgressHooks)
-import canViewInviteModal from "canViewInviteModal" /* 9266 */;
+// Module 13582 (GuildProgressHooks)
+import canViewInviteModal from "canViewInviteModal" /* 9343 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5174 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import LayerStore from "LayerStore" /* 13502 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5241 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import LayerStore from "LayerStore" /* 13583 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let closure_14;
 let closure_15;
 let metroImportDefault;
 let metroRequire;
-const f106384 = () => {
+const f106849 = () => {
   let systemChannelId;
   const getChannel = ChannelStore.getChannel;
   if (guild != null) {
@@ -33,8 +33,8 @@ const f106384 = () => {
   }
   return getChannel(systemChannelId);
 };
-const f106387 = () => LayerStore.hasLayers();
-const f106388 = () => {
+const f106852 = () => LayerStore.hasLayers();
+const f106853 = () => {
   id = undefined;
   getGuild = getGuild.getGuild;
   if (id != null) {
@@ -42,7 +42,7 @@ const f106388 = () => {
   }
   return getGuild(id);
 };
-const f106389 = () => id.getId();
+const f106854 = () => id.getId();
 let GuildChannelStore = GuildChannelStore_mod;
 ({ GUILD_SELECTABLE_CHANNELS_KEY: metroRequire, GUILD_VOCAL_CHANNELS_KEY: metroImportDefault } = GuildChannelStore);
 GuildChannelStore = GuildChannelStore_mod;
@@ -103,7 +103,7 @@ export function useGuildPopulated(guild) {
   _require = guild;
   const items = [ChannelStore];
   const obj = require("get initialized");
-  let closure_1 = obj.useStateFromStores(items, f106384);
+  let closure_1 = obj.useStateFromStores(items, f106849);
   const items1 = [MessageStore];
   const obj2 = require("get initialized");
   stateFromStoresArray = obj2.useStateFromStoresArray(items1, () => {
@@ -137,10 +137,10 @@ export function useGuildPersonalized(guild) {
   _require = guild;
   const items = [LayerStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f106387);
+  const stateFromStores = obj.useStateFromStores(items, f106852);
   const items1 = [GuildStore];
   const obj2 = require("get initialized");
-  const stateFromStores1 = obj2.useStateFromStores(items1, f106388);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f106853);
   let icon;
   if (stateFromStores1 != null) {
     icon = stateFromStores1.icon;
@@ -151,7 +151,7 @@ export function useChannelsMessaged(items3) {
   _require = items3;
   const items = [AuthenticationStore];
   const obj = require("get initialized");
-  let closure_1 = obj.useStateFromStores(items, f106389);
+  let closure_1 = obj.useStateFromStores(items, f106854);
   const items1 = [MessageStore];
   const obj2 = require("get initialized");
   return obj2.useStateFromStores(items1, () => {
@@ -192,7 +192,7 @@ export function useGuildMessaged(arg0) {
   }, items1);
   const items2 = [AuthenticationStore];
   const obj2 = require("get initialized");
-  let closure_1 = obj2.useStateFromStores(items2, f106389);
+  let closure_1 = obj2.useStateFromStores(items2, f106854);
   const items3 = [MessageStore];
   const obj3 = require("get initialized");
   return obj3.useStateFromStores(items3, () => {
@@ -276,7 +276,7 @@ export function useCompletedStates(guild) {
   let tmp2 = stateFromStoresArray;
   let obj2 = require("get initialized");
   let items = [ChannelStore];
-  obj2.useStateFromStores(items, f106384);
+  obj2.useStateFromStores(items, f106849);
   const items1 = [MessageStore];
   const obj3 = require("get initialized");
   stateFromStoresArray = obj3.useStateFromStoresArray(items1, () => {
@@ -315,16 +315,16 @@ export function useCompletedStates(guild) {
   }, items5);
   const items6 = [AuthenticationStore];
   const obj6 = require("get initialized");
-  let closure_1 = obj6.useStateFromStores(items6, f106389);
+  let closure_1 = obj6.useStateFromStores(items6, f106854);
   items7 = [MessageStore];
   obj7 = require("get initialized");
   _require = guild;
   const items8 = [LayerStore];
   const obj8 = require("get initialized");
-  stateFromStores1 = obj8.useStateFromStores(items8, f106387);
+  stateFromStores1 = obj8.useStateFromStores(items8, f106852);
   const items9 = [GuildStore];
   const obj9 = require("get initialized");
-  const stateFromStores2 = obj9.useStateFromStores(items9, f106388);
+  const stateFromStores2 = obj9.useStateFromStores(items9, f106853);
   icon = undefined;
   if (stateFromStores2 != null) {
     icon = stateFromStores2.icon;

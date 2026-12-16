@@ -1,22 +1,22 @@
-// Module ID: 14047
-// Function ID: 14048
+// Module ID: 14128
+// Function ID: 14129
 // Name: TieredTenureBadgePerkCard
-// Dependencies: [19, 17, 1389, 1071, 21, 5244, 14048, 14049, 14051, 504, 14053, 1258, 14019, 8792, 5671, 14078, 2125, 14078, 1113, 14081, 5762, 14079, 10363, 5958, 2]
+// Dependencies: [19, 17, 1390, 1071, 21, 5310, 14129, 14130, 14132, 504, 14134, 1259, 14100, 8867, 5740, 14159, 2126, 14159, 1114, 14162, 5831, 14160, 10440, 6027, 2]
 // Exports: TieredTenureBadgePerkCard
 
-// Module 14047 (TieredTenureBadgePerkCard)
+// Module 14128 (TieredTenureBadgePerkCard)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import BadgeId from "BadgeId" /* 8792 */;
-import openBadgeDetailsSheet2 from "openBadgeDetailsSheet" /* 14019 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 14078 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import BadgeId from "BadgeId" /* 8867 */;
+import openBadgeDetailsSheet2 from "openBadgeDetailsSheet" /* 14100 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 14159 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

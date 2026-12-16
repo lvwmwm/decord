@@ -1,16 +1,16 @@
-// Module ID: 13146
-// Function ID: 13147
+// Module ID: 13275
+// Function ID: 13276
 // Name: useIsPrimaryEntryPointDisabled
-// Dependencies: [2148, 12965, 13044, 12299, 12273, 1381, 1113, 2]
+// Dependencies: [2149, 13096, 13176, 12428, 12402, 1382, 1114, 2]
 // Exports: default
 
-// Module 13146 (useIsPrimaryEntryPointDisabled)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import getPlatformDefault from "getPlatform" /* 12273 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12299 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12965 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 13044 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+// Module 13275 (useIsPrimaryEntryPointDisabled)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import getPlatformDefault from "getPlatform" /* 12402 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12428 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13096 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 13176 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/hooks/useIsPrimaryEntryPointDisabled.tsx");
@@ -61,7 +61,7 @@ export default function useIsPrimaryEntryPointDisabled(arg0) {
           isGuildVoiceResult1 = channel.isGuildVoice();
         }
         if (isGuildVoiceResult1) {
-          flag = embeddedActivityLaunchability !== tmp2(12965).EmbeddedActivityLaunchability.CAN_LAUNCH;
+          flag = embeddedActivityLaunchability !== tmp2(13096).EmbeddedActivityLaunchability.CAN_LAUNCH;
         } else {
           flag = false;
           const tmp2Result3 = ActivitiesInTextUtils;
@@ -81,16 +81,16 @@ export default function useIsPrimaryEntryPointDisabled(arg0) {
     const tmp12Result = tmp12(tmp2Result4.getOS());
     if (flag) {
       if (embeddedActivityLaunchability === getEmbeddedActivityLaunchability.EmbeddedActivityLaunchability.CHANNEL_CONTENT_GATED) {
-        const intl3 = tmp2(1113).intl;
-        reason = intl3.string(tmp2(1113).t.pKLV22);
+        const intl3 = tmp2(1114).intl;
+        reason = intl3.string(tmp2(1114).t.pKLV22);
         disabled = flag;
       }
     }
     if (null != tmp10) {
       const supported_platforms = tmp10.supported_platforms;
       if (!supported_platforms.includes(tmp12Result)) {
-        const intl = tmp2(1113).intl;
-        reason = intl.string(tmp2(1113).t.z2YTgJ);
+        const intl = tmp2(1114).intl;
+        reason = intl.string(tmp2(1114).t.z2YTgJ);
         disabled = false;
       }
     }
@@ -100,15 +100,15 @@ export default function useIsPrimaryEntryPointDisabled(arg0) {
     }
     disabled = flag;
     if (isThreadResult) {
-      const intl2 = tmp2(1113).intl;
-      reason = intl2.string(tmp2(1113).t.ddSR3v);
+      const intl2 = tmp2(1114).intl;
+      reason = intl2.string(tmp2(1114).t.ddSR3v);
       disabled = true;
     }
   }
   const tmp15 = disabled && null == reason;
   if (tmp15) {
-    const intl4 = tmp2(1113).intl;
-    reason = intl4.string(tmp2(1113).t.f41E1g);
+    const intl4 = tmp2(1114).intl;
+    reason = intl4.string(tmp2(1114).t.f41E1g);
   }
   return { disabled, reason };
 };

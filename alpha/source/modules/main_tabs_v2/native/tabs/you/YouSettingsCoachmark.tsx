@@ -1,13 +1,13 @@
-// Module ID: 19771
-// Function ID: 19772
+// Module ID: 19893
+// Function ID: 19894
 // Name: YouSettingsCoachmark
-// Dependencies: [19772, 19777, 11559, 2]
+// Dependencies: [19894, 19899, 11635, 2]
 // Exports: default, useYouSettingsCoachmark
 
-// Module 19771 (YouSettingsCoachmark)
-import useCoachmark from "useCoachmark" /* 11559 */;
-import useConsoleConnectionCoachmark from "useConsoleConnectionCoachmark" /* 19772 */;
-import useReferralProgramCoachmark from "useReferralProgramCoachmark" /* 19777 */;
+// Module 19893 (YouSettingsCoachmark)
+import useCoachmark from "useCoachmark" /* 11635 */;
+import useConsoleConnectionCoachmark from "useConsoleConnectionCoachmark" /* 19894 */;
+import useReferralProgramCoachmark from "useReferralProgramCoachmark" /* 19899 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/YouSettingsCoachmark.tsx");

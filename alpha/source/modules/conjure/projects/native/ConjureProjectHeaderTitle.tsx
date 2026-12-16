@@ -1,78 +1,55 @@
-// Module ID: 19248
-// Function ID: 19249
+// Module ID: 19334
+// Function ID: 19335
 // Name: ConjureProjectHeaderTitle
-// Dependencies: [19, 17, 21, 5244, 575, 6866, 1113, 4381, 10886, 5762, 6873, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 6936, 1114, 4451, 10963, 5831, 2]
 // Exports: default
 
-// Module 19248 (ConjureProjectHeaderTitle)
+// Module 19334 (ConjureProjectHeaderTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import Pressables from "Pressables" /* 6866 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10886 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import Pressables from "Pressables" /* 6936 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10963 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let obj2;
-let obj3;
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 const hitSlop = { top: 12, bottom: 12, left: 12, right: 12 };
-let createStyles = createStyles_mod;
-let obj = { row: obj2, titles: obj3, titleText: { flexShrink: 1 } };
-obj2 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
-createStyles = createStyles.createStyles;
-obj3 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
-let closure_7 = createStyles(obj);
+let obj = { row: obj2, titleText: { flexShrink: 1 } };
+obj2 = { maxWidth: "100%", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_8 };
+let closure_7 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectHeaderTitle.tsx");
 
-export default function ConjureProjectHeaderTitle(arg0) {
-  let draft;
+export default function ConjureProjectHeaderTitle(project) {
   let intl;
-  let intl2;
   let items;
-  let items1;
   let obj3;
-  let obj7;
   let onPressIcon;
-  let project;
   let title;
-  ({ project, draft } = arg0);
-  ({ title, onPressIcon } = arg0);
-  if (draft === undefined) {
-    draft = false;
-  }
+  project = project.project;
+  ({ title, onPressIcon } = project);
   const tmp = closure_7();
   let tmp4 = null;
   const obj = { style: tmp.row, children: items };
+  const tmp2 = hasOwnProperty;
+  const tmp3 = View;
   if (null != project) {
-    const obj2 = { onPress: onPressIcon, hitSlop, accessibilityRole: "button", accessibilityLabel: intl.string(_modDef4381.FzfmQ8), children: React3(ConjureProjectIconDefault, obj3) };
+    const obj2 = { onPress: onPressIcon, hitSlop, accessibilityRole: "button", accessibilityLabel: intl.string(_modDef4451.FzfmQ8), children: React3(ConjureProjectIconDefault, obj3) };
     const PressableOpacity = Pressables.PressableOpacity;
-    intl = intl3.intl;
-    obj3 = { project, size: "list" };
+    intl = intl2.intl;
+    obj3 = { project, size: "title" };
     tmp4 = React3(PressableOpacity, obj2);
   }
   items = [tmp4, ];
-  const obj4 = { style: tmp.titles, children: items1 };
-  items1 = [, ];
-  const obj5 = { accessibilityRole: "header", "aria-level": "1", lineClamp: 1, maxFontSizeMultiplier: 2, variant: "heading-md/semibold", color: "mobile-text-heading-primary", style: tmp.titleText, children: title };
-  items1[0] = React3(Text_Text.Text, obj5);
-  let tmp10Result = null;
-  const tmp10 = React3;
-  if (draft) {
-    const obj6 = { type: obj7, variant: "secondary" };
-    obj7 = { text: intl2.string(_modDef4381["2+GiMw"]) };
-    const Badge = tmp11(6873).Badge;
-    intl2 = tmp11(1113).intl;
-    tmp10Result = tmp10(Badge, obj6);
-  }
-  items1[1] = tmp10Result;
-  items[1] = hasOwnProperty(View, obj4);
-  return hasOwnProperty(View, obj);
+  const obj4 = { accessibilityRole: "header", "aria-level": "1", lineClamp: 1, maxFontSizeMultiplier: 2, variant: "body-md/medium", color: "text-default", style: tmp.titleText, children: title };
+  items[1] = React3(Text_Text.Text, obj4);
+  return tmp2(tmp3, obj);
 };

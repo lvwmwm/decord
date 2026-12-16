@@ -1,18 +1,18 @@
-// Module ID: 12872
-// Function ID: 12873
+// Module ID: 13003
+// Function ID: 13004
 // Name: CheckpointScreen
-// Dependencies: [19, 17, 6173, 21, 575, 5244, 1500, 1634, 1381, 1659, 1648, 2]
+// Dependencies: [19, 17, 6243, 21, 575, 5310, 1501, 1635, 1382, 1660, 1649, 2]
 // Exports: default, useCheckpointScreenContentHeight, useCheckpointScreenFrame
 
-// Module 12872 (CheckpointScreen)
+// Module 13003 (CheckpointScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
-import createStyles from "createStyles" /* 5244 */;
+import CheckpointConstants from "CheckpointConstants" /* 6243 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

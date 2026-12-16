@@ -1,24 +1,24 @@
-// Module ID: 19570
-// Function ID: 19571
+// Module ID: 19692
+// Function ID: 19693
 // Name: ThreadParentMessage
-// Dependencies: [19, 8439, 6168, 21, 8416, 504, 6866, 1099, 10060, 2]
+// Dependencies: [19, 8514, 6238, 21, 8491, 504, 6936, 1100, 10137, 2]
 // Exports: ThreadChannelStarterMessage, ThreadCreationStarterMessage
 
-// Module 19570 (ThreadParentMessage)
+// Module 19692 (ThreadParentMessage)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import router_utils from "router_utils" /* 1099 */;
-import RowGeneratorDefault from "RowGenerator" /* 8416 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8439 */;
-import ChatItemDefault from "ChatItem" /* 10060 */;
+import router_utils from "router_utils" /* 1100 */;
+import RowGeneratorDefault from "RowGenerator" /* 8491 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8514 */;
+import ChatItemDefault from "ChatItem" /* 10137 */;
 import react from "react" /* 19 */;
-import MessageStore from "MessageStore" /* 6168 */;
+import MessageStore from "MessageStore" /* 6238 */;
 import size from "module_2" /* 2 */;
 
 const ReferencedMessageStore = ReferencedMessageStore2;
 
 let tmp;
-const Pressables = tmp(6866);
+const Pressables = tmp(6936);
 const ReferencedMessageState = ReferencedMessageStore2.ReferencedMessageState;
 const jsx = Fragment.jsx;
 let rowGenerator = new RowGeneratorDefault();

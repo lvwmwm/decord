@@ -4,4 +4,4 @@
 
 // Module 1323
 
-export default Math.floor;
+export default Math.abs;

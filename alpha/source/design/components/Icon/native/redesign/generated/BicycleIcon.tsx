@@ -1,14 +1,14 @@
-// Module ID: 11188
-// Function ID: 11189
+// Module ID: 11264
+// Function ID: 11265
 // Name: BicycleIcon
-// Dependencies: [19, 21, 575, 5957, 11189, 2]
+// Dependencies: [19, 21, 575, 6026, 11265, 2]
 // Exports: BicycleIcon
 
-// Module 11188 (BicycleIcon)
+// Module 11264 (BicycleIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 11189 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 11265 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

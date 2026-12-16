@@ -1,16 +1,16 @@
-// Module ID: 12293
-// Function ID: 12294
+// Module ID: 12422
+// Function ID: 12423
 // Name: confirmActivityChangeAlert
-// Dependencies: [5186, 1389, 5858, 5669, 1113, 2159, 2]
+// Dependencies: [5252, 1390, 5927, 5738, 1114, 2160, 2]
 // Exports: default
 
-// Module 12293 (confirmActivityChangeAlert)
-import intl7 from "intl" /* 1113 */;
-import StringUtils from "StringUtils" /* 2159 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 12422 (confirmActivityChangeAlert)
+import intl7 from "intl" /* 1114 */;
+import StringUtils from "StringUtils" /* 2160 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/confirmActivityChangeAlert.tsx");
@@ -41,14 +41,14 @@ export default function confirmActivityChangeModal(name, channel, onConfirm, onC
     name = name.name;
   }
   if (name == null) {
-    const intl5 = tmp7(1113).intl;
-    name = intl5.string(tmp7(1113).t.G99XFs);
+    const intl5 = tmp7(1114).intl;
+    name = intl5.string(tmp7(1114).t.G99XFs);
   }
   obj3 = { currentApplicationName: name, currentApplicationChannelName: str };
   const tmp7Result = StringUtils;
   if (tmp7Result.isNullOrEmpty(str)) {
-    const intl6 = tmp7(1113).intl;
-    str = intl6.string(tmp7(1113).t.OGUjmt);
+    const intl6 = tmp7(1114).intl;
+    str = intl6.string(tmp7(1114).t.OGUjmt);
   }
   show(obj2);
 };

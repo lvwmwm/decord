@@ -1,9 +1,9 @@
 // Module ID: 11410
 // Function ID: 11411
-// Dependencies: [41, 42, 93, 95, 98, 11303]
+// Dependencies: [41, 42, 93, 95, 98, 11382]
 
 // Module 11410
-import _mod11303 from "module_11303" /* 11303 */;
+import _mod11382 from "module_11382" /* 11382 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import map from "_possibleConstructorReturn" /* 93 */;
@@ -42,12 +42,12 @@ if (!fn) {
     return tmp2;
   };
 }
-class ZHHansMergeDateRangeRefiner {
+class DEMergeDateTimeRefiner {
   constructor() {
     let constructResult;
     const self = this;
-    _classCallCheck(this, ZHHansMergeDateRangeRefiner);
-    const obj = _getPrototypeOf(ZHHansMergeDateRangeRefiner);
+    _classCallCheck(this, DEMergeDateTimeRefiner);
+    const obj = _getPrototypeOf(DEMergeDateTimeRefiner);
     const tmp2 = _getPrototypeOf;
     const tmp3 = map;
     if (_isNativeReflectConstruct()) {
@@ -59,13 +59,14 @@ class ZHHansMergeDateRangeRefiner {
     return tmp3(self, constructResult);
   }
 }
-_inherits(ZHHansMergeDateRangeRefiner, fn(_mod11303).default);
+_inherits(DEMergeDateTimeRefiner, fn(_mod11382).default);
 const entry = {
   key: "patternBetween",
   value: function patternBetween() {
-    return /^\s*(至|到|-|~|～|－|ー)\s*$/i;
+    const regExp = new RegExp("^\\s*(T|um|am|,|-)?\\s*$");
+    return regExp;
   }
 };
 const items = [entry];
 
-export default _createClass(ZHHansMergeDateRangeRefiner, items);
+export default _createClass(DEMergeDateTimeRefiner, items);

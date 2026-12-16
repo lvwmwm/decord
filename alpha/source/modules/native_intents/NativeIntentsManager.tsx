@@ -1,24 +1,24 @@
-// Module ID: 21076
-// Function ID: 21077
+// Module ID: 21231
+// Function ID: 21232
 // Name: NativeIntentsManager
-// Dependencies: [32, 5093, 5115, 5176, 5186, 5147, 1389, 1071, 21077, 21078, 5858, 14935, 1416, 1257, 5299, 7620, 2]
+// Dependencies: [32, 5162, 5174, 5242, 5252, 5214, 1390, 1071, 21232, 21233, 5927, 15022, 1417, 1258, 5365, 7690, 2]
 
-// Module 21076 (NativeIntentsManager)
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import getChannelIcon from "getChannelIcon" /* 14935 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21077 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 21078 */;
+// Module 21231 (NativeIntentsManager)
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import getChannelIcon from "getChannelIcon" /* 15022 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21232 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 21233 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let id;
@@ -201,7 +201,7 @@ function setChannelActivity(channelId) {
       if (channel.type === unpackModuleId.DM) {
         const recipients = channel.recipients;
         const mapped = recipients.map(tmp12.getUser);
-        const first = _slicedToArray(mapped.filter(tmp11(1257).isNotNullish), 1)[0];
+        const first = _slicedToArray(mapped.filter(tmp11(1258).isNotNullish), 1)[0];
         if (null != first) {
           const tmpResult = UserUtilsDefault;
           const globalName = tmpResult.getGlobalName(first);

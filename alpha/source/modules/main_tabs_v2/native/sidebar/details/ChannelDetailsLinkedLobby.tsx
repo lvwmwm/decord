@@ -1,18 +1,18 @@
-// Module ID: 19722
-// Function ID: 19723
+// Module ID: 19844
+// Function ID: 19845
 // Name: ChannelDetailsLinkedLobby
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 7673, 5762, 1113, 2195, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 575, 7743, 5831, 1114, 2196, 2]
 // Exports: default
 
-// Module 19722 (ChannelDetailsLinkedLobby)
+// Module 19844 (ChannelDetailsLinkedLobby)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7673 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7743 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -50,23 +50,23 @@ export default function ChannelDetailsLinkedLobby(channel) {
     let formatResult;
     const obj = { style: items, children: items2 };
     items = [tmp.container, containerStyle];
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5831).Text;
     const tmp11 = hasOwnProperty;
     if (null != getOrFetchApplication) {
-      const intl2 = tmp2(1113).intl;
+      const intl2 = tmp2(1114).intl;
       const obj2 = { applicationName: getOrFetchApplication.name };
-      formatResult = intl2.format(tmp2(1113).t.SgxMJs, obj2);
+      formatResult = intl2.format(tmp2(1114).t.SgxMJs, obj2);
     } else {
-      const intl = tmp2(1113).intl;
-      formatResult = intl.string(tmp2(1113).t.yQqVss);
+      const intl = tmp2(1114).intl;
+      formatResult = intl.string(tmp2(1114).t.yQqVss);
     }
     const obj3 = { variant: "body-sm/normal", color: "text-default", children: metroRequire(tmp11, obj4) };
     obj4 = { children: items1 };
     items1 = [formatResult, "  \u2022  ", ];
-    const intl3 = tmp2(1113).intl;
+    const intl3 = tmp2(1114).intl;
     const format = intl3.format;
     const obj5 = { helpdeskArticle: obj6.getArticleURL(HelpdeskArticles.LINKED_LOBBIES) };
-    const BPDKoA = tmp2(1113).t.BPDKoA;
+    const BPDKoA = tmp2(1114).t.BPDKoA;
     obj6 = HelpdeskUtilsDefault;
     items1[2] = format(BPDKoA, obj5);
     items2 = [metroImportDefault(Text, obj3), ];

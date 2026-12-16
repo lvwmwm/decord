@@ -1,15 +1,15 @@
-// Module ID: 19614
-// Function ID: 19615
+// Module ID: 19736
+// Function ID: 19737
 // Name: Separators
-// Dependencies: [19, 17, 9111, 21, 5244, 2]
+// Dependencies: [19, 17, 9188, 21, 5310, 2]
 // Exports: CardVerticalSeparator, MediaVerticalSeparator, MessageVerticalSeparator
 
-// Module 19614 (Separators)
+// Module 19736 (Separators)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import SearchConstants from "SearchConstants" /* 9111 */;
-import createStyles from "createStyles" /* 5244 */;
+import SearchConstants from "SearchConstants" /* 9188 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let FILES_OR_LINKS_GAP_WIDTH;

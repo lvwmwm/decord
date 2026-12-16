@@ -1,12 +1,12 @@
-// Module ID: 1367
-// Function ID: 1368
+// Module ID: 1368
+// Function ID: 1369
 // Name: shim
-// Dependencies: [1368, 2, 1371]
+// Dependencies: [1369, 2, 1372]
 // Exports: consumeLogs, getExperimentCacher, getHttpClientAPI, isBlockedDomain, isUnsupportedBrowser, startFetchingBlockedDomains
 
-// Module 1367 (shim)
-import ExperimentCacher from "ExperimentCacher" /* 1368 */;
-import initLibdiscore from "initLibdiscore" /* 1371 */;
+// Module 1368 (shim)
+import ExperimentCacher from "ExperimentCacher" /* 1369 */;
+import initLibdiscore from "initLibdiscore" /* 1372 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("../discord_common/js/packages/libdiscore/js_shim/js/shim.native.tsx");

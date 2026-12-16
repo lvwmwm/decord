@@ -1,11 +1,11 @@
-// Module ID: 5856
-// Function ID: 5857
+// Module ID: 5925
+// Function ID: 5926
 // Name: MediaFormatParamUtils
-// Dependencies: [1382, 2]
+// Dependencies: [1383, 2]
 // Exports: withMediaFormat
 
-// Module 5856 (MediaFormatParamUtils)
-import URLUtilsDefault from "URLUtils" /* 1382 */;
+// Module 5925 (MediaFormatParamUtils)
+import URLUtilsDefault from "URLUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/media/MediaFormatParamUtils.tsx");

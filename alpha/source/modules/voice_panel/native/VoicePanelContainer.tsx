@@ -1,18 +1,18 @@
-// Module ID: 20115
-// Function ID: 20116
+// Module ID: 20240
+// Function ID: 20241
 // Name: VoicePanelContainer
-// Dependencies: [19, 5093, 8005, 21, 504, 20116, 20138, 18830, 5159, 5304, 2]
+// Dependencies: [19, 5162, 8077, 21, 504, 20241, 20263, 18931, 5226, 5370, 2]
 
-// Module 20115 (VoicePanelContainer)
+// Module 20240 (VoicePanelContainer)
 import Fragment from "Fragment" /* 21 */;
-import _slicedToArray from "_slicedToArray" /* 5159 */;
-import native from "native" /* 5304 */;
-import CallTransferDock from "CallTransferDock" /* 18830 */;
-import VoicePanelControllerDefault from "VoicePanelController" /* 20116 */;
-import VoicePanelUIDefault from "VoicePanelUI" /* 20138 */;
+import _slicedToArray from "_slicedToArray" /* 5226 */;
+import native from "native" /* 5370 */;
+import CallTransferDock from "CallTransferDock" /* 18931 */;
+import VoicePanelControllerDefault from "VoicePanelController" /* 20241 */;
+import VoicePanelUIDefault from "VoicePanelUI" /* 20263 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import VoicePanelStore from "VoicePanelStore" /* 8005 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import VoicePanelStore from "VoicePanelStore" /* 8077 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

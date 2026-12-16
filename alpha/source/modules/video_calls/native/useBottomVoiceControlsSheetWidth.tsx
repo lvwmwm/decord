@@ -1,12 +1,12 @@
-// Module ID: 9957
-// Function ID: 9958
+// Module ID: 10034
+// Function ID: 10035
 // Name: useBottomVoiceControlsSheetWidth
-// Dependencies: [9926, 1500, 2]
+// Dependencies: [10003, 1501, 2]
 // Exports: default
 
-// Module 9957 (useBottomVoiceControlsSheetWidth)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9926 */;
+// Module 10034 (useBottomVoiceControlsSheetWidth)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10003 */;
 import size from "module_2" /* 2 */;
 
 let c2;

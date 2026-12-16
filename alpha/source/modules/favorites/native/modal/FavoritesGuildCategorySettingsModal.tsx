@@ -1,22 +1,22 @@
-// Module ID: 18414
-// Function ID: 18415
+// Module ID: 18515
+// Function ID: 18516
 // Name: FavoritesGuildCategorySettingsModal
-// Dependencies: [32, 19, 17, 5096, 5106, 21, 5244, 575, 1506, 504, 5118, 10802, 9089, 1113, 5669, 1188, 5761, 6970, 6948, 6857, 5978, 10691, 10693, 2]
+// Dependencies: [32, 19, 17, 5517, 5518, 21, 5310, 575, 1507, 504, 5519, 10879, 9166, 1114, 5738, 1189, 5830, 7040, 7018, 6927, 6047, 10768, 10770, 2]
 // Exports: default
 
-// Module 18414 (FavoritesGuildCategorySettingsModal)
+// Module 18515 (FavoritesGuildCategorySettingsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import FavoritesConstants from "FavoritesConstants" /* 5106 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10802 */;
+import intl5 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import FavoritesConstants from "FavoritesConstants" /* 5518 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10879 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5096 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -167,16 +167,16 @@ export default function FavoritesGuildCategorySettingsModal(categoryId) {
   let intl;
   categoryId = categoryId.categoryId;
   let onGoBack;
-  onGoBack = onGoBack(10691)().onGoBack;
+  onGoBack = onGoBack(10768)().onGoBack;
   let obj = {
     screenKey: "favoritesGuildCategorySettings",
-    title: intl.string(categoryId(1113).t["/uELTj"]),
+    title: intl.string(categoryId(1114).t["/uELTj"]),
     render() {
       const obj = { categoryId, onGoBack };
       return metroImportAll(FavoritesGuildCategorySettings, obj);
     }
   };
-  const tmp = onGoBack(10693);
-  intl = categoryId(1113).intl;
+  const tmp = onGoBack(10770);
+  intl = categoryId(1114).intl;
   return closure_8(tmp, obj);
 };

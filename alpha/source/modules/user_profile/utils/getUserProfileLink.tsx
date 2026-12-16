@@ -1,10 +1,10 @@
-// Module ID: 15792
-// Function ID: 15793
+// Module ID: 15882
+// Function ID: 15883
 // Name: getUserProfileLink
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 15792 (getUserProfileLink)
+// Module 15882 (getUserProfileLink)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

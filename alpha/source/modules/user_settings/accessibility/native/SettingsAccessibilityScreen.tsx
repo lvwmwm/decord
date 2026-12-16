@@ -1,20 +1,20 @@
-// Module ID: 17517
-// Function ID: 17518
+// Module ID: 17607
+// Function ID: 17608
 // Name: SettingsAccessibilityScreen
-// Dependencies: [19, 5245, 5069, 8486, 1071, 21, 1113, 2195, 3375, 8274, 7408, 17518, 1506, 563, 11884, 16750, 2]
+// Dependencies: [19, 5311, 5139, 8561, 1071, 21, 1114, 2196, 3445, 8346, 7478, 17608, 1507, 563, 11960, 16841, 2]
 // Exports: default
 
-// Module 17517 (SettingsAccessibilityScreen)
+// Module 17607 (SettingsAccessibilityScreen)
 import Fragment from "Fragment" /* 21 */;
-import intl15 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import _modDef3375 from "module_3375" /* 3375 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
-import getSettingsOverrideReasonDefault from "getSettingsOverrideReason" /* 17518 */;
+import intl15 from "intl" /* 1114 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import _modDef3445 from "module_3445" /* 3445 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
+import getSettingsOverrideReasonDefault from "getSettingsOverrideReason" /* 17608 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5069 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5139 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -96,7 +96,7 @@ export default function SettingsAccessibilityScreen() {
     items2 = [MobileUserSettings.OFFICIAL_MESSAGE_STYLE];
     intl2 = intl15.intl;
     items1[1] = obj4;
-    const obj5 = { settings: items3, subLabel: intl3.format(_modDef3375.L8U56h, obj6) };
+    const obj5 = { settings: items3, subLabel: intl3.format(_modDef3445.L8U56h, obj6) };
     items3 = [MobileUserSettings.DISPLAY_NAME_STYLES_ACCESSIBILITY];
     intl3 = intl15.intl;
     obj6 = {
@@ -169,10 +169,10 @@ export default function SettingsAccessibilityScreen() {
     items14 = [, ];
     ({ YOU_BAR_NAMEPLATE_ACCESSIBILITY: arr15[0], YOU_BAR_AVATAR_DECO_ACCESSSIBILITY: arr15[1] } = MobileUserSettings);
     null != animateStickersOverrideReason && getSettingsOverrideReasonDefault(animateStickersOverrideReason);
-    intl13 = tmp(1113).intl;
-    const intl14 = tmp(1113).intl;
+    intl13 = tmp(1114).intl;
+    const intl14 = tmp(1114).intl;
     string = intl14.string;
-    t = tmp(1113).t;
+    t = tmp(1114).t;
     items1[13] = obj20;
     const obj21 = { sections: items1.filter((item) => null != item) };
     return createList(obj21);

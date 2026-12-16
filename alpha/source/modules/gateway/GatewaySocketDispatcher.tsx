@@ -1,16 +1,16 @@
-// Module ID: 15588
-// Function ID: 15589
+// Module ID: 15677
+// Function ID: 15678
 // Name: GatewaySocketDispatcher
-// Dependencies: [32, 15589, 3, 15590, 15593, 5455, 15592, 15594, 504, 15595, 2]
+// Dependencies: [32, 15678, 3, 15679, 15682, 5524, 15681, 15683, 504, 15684, 2]
 
-// Module 15588 (GatewaySocketDispatcher)
+// Module 15677 (GatewaySocketDispatcher)
 import LoggerDefault from "Logger" /* 3 */;
-import TimeUtils from "TimeUtils" /* 5455 */;
-import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15589 */;
-import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15592 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15593 */;
-import ConnectionStateDefault from "ConnectionState" /* 15594 */;
-import ActionBatcherDefault from "ActionBatcher" /* 15595 */;
+import TimeUtils from "TimeUtils" /* 5524 */;
+import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15678 */;
+import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15681 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15682 */;
+import ConnectionStateDefault from "ConnectionState" /* 15683 */;
+import ActionBatcherDefault from "ActionBatcher" /* 15684 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -30,11 +30,11 @@ let result = size.fileFinishedImporting("modules/gateway/GatewaySocketDispatcher
 class GatewaySocketDispatcher {
   constructor(socket) {
     const obj3 = Object.create(new.target.prototype);
-    let obj = obj3(15590);
+    let obj = obj3(15679);
     obj3.scheduler = obj.createDispatcherWorkScheduler();
     obj3.queue = [];
     obj3.paused = true;
-    const obj2 = obj3(15593);
+    const obj2 = obj3(15682);
     obj3.resumeAnalytics = obj2.createResumeAnalytics();
     obj3.getDispatchHandler = null;
     obj3.flush = function flush(arg0) {
@@ -121,15 +121,26 @@ class GatewaySocketDispatcher {
     self.flush();
   }
   receiveDispatch(data, type, compressionAnalytics) {
+    let identifyInstallationToken;
     let obj2;
     const self = this;
     if (null == this.getDispatchHandler) {
       const _Error = Error;
       throw Error("getDispatchHandler needs to be passed in first!");
     } else {
-      const obj = { data, type, compressionAnalytics, status: closure_10.NotStarted, preloadPromise: null, preloadedData: null, receivedAt: obj2.now() };
-      const queue = self.queue;
+      const obj = { data, type, compressionAnalytics, status: closure_10.NotStarted, preloadPromise: null, preloadedData: null, receivedAt: obj2.now(), previousInstallation: identifyInstallationToken };
       obj2 = TimeUtils;
+      if ("READY" === type) {
+        const apex_experiments = data.apex_experiments;
+        let installation;
+        if (apex_experiments != null) {
+          installation = apex_experiments.installation;
+        }
+        if (null != installation) {
+          identifyInstallationToken = self.socket.identifyInstallationToken;
+        }
+      }
+      const queue = self.queue;
       queue.push(obj);
       if (!self.maybePreload(obj)) {
         self.scheduleFlush(type);
@@ -302,7 +313,7 @@ class GatewaySocketDispatcher {
         if (closure_5.length > 0) {
           let telemetry = self.scheduler.telemetry;
           let tmp8 = closure_5;
-          telemetry.measure(tmp21(15592).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
+          telemetry.measure(tmp21(15681).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
           const queue = self.queue;
           const unshift = queue.unshift;
           let tmp10 = closure_5;
@@ -332,10 +343,11 @@ class GatewaySocketDispatcher {
     let compressionAnalytics;
     let data;
     let preloadedData;
+    let previousInstallation;
     let receivedAt;
     let type;
     const self = this;
-    ({ data, type, compressionAnalytics, preloadedData, receivedAt } = arg0);
+    ({ data, type, compressionAnalytics, preloadedData, receivedAt, previousInstallation } = arg0);
     const nowResult = performance.now();
     if (this.socket.connectionState === ConnectionStateDefault.RESUMING) {
       const diff = nowResult - self.resumeAnalytics.lastUpdateTime;
@@ -353,30 +365,35 @@ class GatewaySocketDispatcher {
     const tmp2Result = ActionBatcherDefault;
     tmp2Result.flush(type, data);
     if ("READY" === type) {
-      const obj6 = GatewaySocketAnalytics;
-      const readyPayloadByteSizeAnalytics = obj6.getReadyPayloadByteSizeAnalytics(data);
+      const obj7 = GatewaySocketAnalytics;
+      const readyPayloadByteSizeAnalytics = obj7.getReadyPayloadByteSizeAnalytics(data);
       const dispatchHandler = self.getDispatchHandler(type);
-      const tmp16 = require;
+      const tmp17 = require;
       if (dispatchHandler != null) {
-        dispatchHandler.dispatch(data, type, preloadedData, receivedAt);
+        dispatchHandler.dispatch(data, type, preloadedData, receivedAt, previousInstallation);
       }
-      const tmp16Result = tmp16(15593);
-      const result = tmp16Result.logReadyPayloadReceived(self.socket, data, nowResult, compressionAnalytics, readyPayloadByteSizeAnalytics);
+      const tmp17Result = tmp17(15682);
+      const result = tmp17Result.logReadyPayloadReceived(self.socket, data, nowResult, compressionAnalytics, readyPayloadByteSizeAnalytics);
     } else if ("RESUMED" === type) {
       const dispatchHandler1 = self.getDispatchHandler(type);
       if (dispatchHandler1 != null) {
         dispatchHandler1.dispatch(data, type, preloadedData, receivedAt);
       }
-      const obj4 = GatewaySocketAnalytics;
-      obj4.logResumeAnalytics(self.resumeAnalytics);
+      const obj5 = GatewaySocketAnalytics;
+      obj5.logResumeAnalytics(self.resumeAnalytics);
       const socket = self.socket;
       const result1 = socket.handleResumeDispatched();
-      const obj5 = GatewaySocketAnalytics;
-      self.resumeAnalytics = obj5.createResumeAnalytics();
-    } else {
+      const obj6 = GatewaySocketAnalytics;
+      self.resumeAnalytics = obj6.createResumeAnalytics();
+    } else if ("STATE_UPDATE" === type) {
       const dispatchHandler2 = self.getDispatchHandler(type);
       if (dispatchHandler2 != null) {
-        dispatchHandler2.dispatch(data, type, preloadedData, receivedAt);
+        dispatchHandler2.dispatch(data, type, preloadedData, receivedAt, previousInstallation);
+      }
+    } else {
+      const dispatchHandler3 = self.getDispatchHandler(type);
+      if (dispatchHandler3 != null) {
+        dispatchHandler3.dispatch(data, type, preloadedData, receivedAt);
       }
     }
     if (self.socket.connectionState === ConnectionStateDefault.RESUMING) {

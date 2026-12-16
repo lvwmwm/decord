@@ -1,10 +1,10 @@
 // Module ID: 7531
 // Function ID: 7532
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 7531 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/platforms", width: 255, height: 255, scales: [1], hash: "412b00e0557a8edbc2c8786ed6908d87", name: "img_account_sync_spotify_light_and_dark", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_member_verification/images", width: 88, height: 80, scales: [2, 3], hash: "09e26e901d7a526750ca45756111519a", name: "updateAppIcon", type: "png" });

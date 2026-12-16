@@ -1,13 +1,13 @@
-// Module ID: 8275
-// Function ID: 8276
+// Module ID: 8347
+// Function ID: 8348
 // Name: UserSettingsAccountStore
-// Dependencies: [1389, 1071, 504, 572, 2]
+// Dependencies: [1390, 1071, 504, 572, 2]
 
-// Module 8275 (UserSettingsAccountStore)
+// Module 8347 (UserSettingsAccountStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 function handleFormClose() {

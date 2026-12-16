@@ -4,4 +4,4 @@
 
 // Module 1320
 
-export default URIError;
+export default SyntaxError;

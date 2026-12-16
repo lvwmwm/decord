@@ -1,20 +1,20 @@
-// Module ID: 9618
-// Function ID: 9619
+// Module ID: 9695
+// Function ID: 9696
 // Name: GameDetectionReportModal
-// Dependencies: [32, 19, 17, 21, 5244, 575, 1506, 9413, 9037, 9619, 9040, 5809, 1113, 7919, 6941, 6885, 5762, 6946, 6949, 6970, 5776, 7455, 7369, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 1507, 9490, 9113, 9696, 9116, 5878, 1114, 7991, 7011, 6955, 5831, 7016, 7019, 7040, 5845, 7525, 7439, 2]
 // Exports: default
 
-// Module 9618 (GameDetectionReportModal)
+// Module 9695 (GameDetectionReportModal)
 import nativeDefault from "native" /* 575 */;
-import intl10 from "intl" /* 1113 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import Navigator from "Navigator" /* 7369 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
+import intl10 from "intl" /* 1114 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import Navigator from "Navigator" /* 7439 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let navigation, results;

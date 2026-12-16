@@ -1,13 +1,13 @@
-// Module ID: 8268
-// Function ID: 8269
+// Module ID: 8340
+// Function ID: 8341
 // Name: FormRadioGroup
-// Dependencies: [19, 17, 21, 6947, 6946, 8262, 2]
+// Dependencies: [19, 17, 21, 7017, 7016, 8334, 2]
 // Exports: default
 
-// Module 8268 (FormRadioGroup)
+// Module 8340 (FormRadioGroup)
 import react_native from "react-native" /* 17 */;
-import RedesignCompat from "RedesignCompat" /* 6947 */;
-import FormSectionDefault from "FormSection" /* 8262 */;
+import RedesignCompat from "RedesignCompat" /* 7017 */;
+import FormSectionDefault from "FormSection" /* 8334 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 let hasOwnProperty;
 let metroRequire;
 let tmp2;
-const TableRadioGroup = tmp2(6946);
+const TableRadioGroup = tmp2(7016);
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const result = size.fileFinishedImporting("design/void/Form/native/FormRadioGroup.tsx");

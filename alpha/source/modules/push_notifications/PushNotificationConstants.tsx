@@ -1,13 +1,13 @@
-// Module ID: 5913
-// Function ID: 5914
+// Module ID: 5982
+// Function ID: 5983
 // Name: PushNotificationConstants
-// Dependencies: [1380, 1631, 1381, 2]
+// Dependencies: [1381, 1632, 1382, 2]
 // Exports: getDevicePushProvider
 
-// Module 5913 (PushNotificationConstants)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import react_native_mod from "react-native" /* 1380 */;
-import MetaQuestUtils_mod from "MetaQuestUtils" /* 1631 */;
+// Module 5982 (PushNotificationConstants)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import react_native_mod from "react-native" /* 1381 */;
+import MetaQuestUtils_mod from "MetaQuestUtils" /* 1632 */;
 import size from "module_2" /* 2 */;
 
 let react_native = react_native_mod;

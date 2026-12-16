@@ -1,22 +1,22 @@
-// Module ID: 5614
-// Function ID: 5615
+// Module ID: 5683
+// Function ID: 5684
 // Name: applyBackgroundOption
-// Dependencies: [5, 1389, 5615, 5616, 1071, 5617, 5472, 5631, 1416, 5636, 5620, 5619, 5637, 2]
+// Dependencies: [5, 1390, 5684, 5685, 1071, 5686, 5541, 5700, 1417, 5705, 5689, 5688, 5706, 2]
 // Exports: applyBackgroundOptionPreview, applyInitialVideoBackgroundOption
 
-// Module 5614 (applyBackgroundOption)
+// Module 5683 (applyBackgroundOption)
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5617 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5619 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5631 */;
-import getFilterImageDefault from "getFilterImage" /* 5636 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5637 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5541 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5686 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5688 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5700 */;
+import getFilterImageDefault from "getFilterImage" /* 5705 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5706 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5615 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5616 */;
+import UserStore from "UserStore" /* 1390 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5684 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5685 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9;
@@ -71,7 +71,7 @@ obj = function _applyBackgroundOption() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c7;
@@ -95,11 +95,11 @@ obj = function _applyBackgroundOption() {
             if (null == closure_2) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.NONE);
               c9 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } else if (closure_2 === metroImportDefault) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.BACKGROUND_BLUR);
               c9 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               if (typeof closure_2 !== "string") {
                 let isAnimatedIconHashResult;
@@ -184,7 +184,7 @@ obj = function _applyBackgroundOption() {
           }
         }
         c9 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp47) {
         let closure_6 = tmp47;
         if (0 === c7) {
@@ -220,14 +220,14 @@ obj = function _applyBackgroundOptionLive() {
         obj = closure_131_0(closure_131_2[10]);
         const result = obj.trackBackgroundOptionUpdated(closure_0, location, "Enabled");
       }
-      await "JSON";
+      await "IconComponent";
       flag = track.track;
-      const tmp22 = track;
+      const tmp14 = track;
       if (flag === undefined) {
         flag = true;
       }
-      location = tmp22.location;
-      return "formatToPlainString";
+      location = tmp14.location;
+      return "format";
     })();
     iter.next();
     return iter;
@@ -255,14 +255,14 @@ obj = function _applyBackgroundOptionPreview() {
         obj = closure_132_0(closure_132_2[10]);
         const result1 = obj.trackBackgroundOptionUpdated(closure_0, location, "Preview");
       }
-      await "JSON";
+      await "IconComponent";
       flag = track.track;
       const tmp15 = track;
       if (flag === undefined) {
         flag = true;
       }
       location = tmp15.location;
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;

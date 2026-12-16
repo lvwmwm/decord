@@ -1,14 +1,14 @@
-// Module ID: 11619
-// Function ID: 11620
+// Module ID: 11695
+// Function ID: 11696
 // Name: SavedMessageHelpers
-// Dependencies: [5, 11613, 1071, 11620, 11616, 5669, 1113, 11608, 11609, 5953, 5980, 11621, 5253, 1381, 2]
+// Dependencies: [5, 11689, 1071, 11696, 11692, 5738, 1114, 11684, 11685, 6022, 6049, 11697, 5319, 1382, 2]
 // Exports: addOrUpdateSavedMessage, removeSavedMessage
 
-// Module 11619 (SavedMessageHelpers)
+// Module 11695 (SavedMessageHelpers)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11613 */;
-import SavedMessagesConstants from "SavedMessagesConstants" /* 11620 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11689 */;
+import SavedMessagesConstants from "SavedMessagesConstants" /* 11696 */;
 import size from "module_2" /* 2 */;
 
 let text;
@@ -34,7 +34,7 @@ let obj = function _addOrUpdateSavedMessage() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -57,7 +57,7 @@ let obj = function _addOrUpdateSavedMessage() {
               BookmarkIcon = undefined;
               text = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === text) {
             if (arg0 === 1) {
@@ -181,7 +181,7 @@ let obj = function _addOrUpdateSavedMessage() {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp43) {
           c4 = 3;
@@ -210,7 +210,7 @@ obj = function _removeSavedMessage() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -235,7 +235,7 @@ obj = function _removeSavedMessage() {
             ClockIcon = undefined;
             text = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -317,7 +317,7 @@ obj = function _removeSavedMessage() {
             stringResult = intl2.string(closure_130_0(closure_130_2[6]).t.D0tS02);
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp51) {
         c4 = 3;

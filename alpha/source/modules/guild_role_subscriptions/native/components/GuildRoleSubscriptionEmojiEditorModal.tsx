@@ -1,21 +1,21 @@
-// Module ID: 20977
-// Function ID: 20978
+// Module ID: 21132
+// Function ID: 21133
 // Name: GuildRoleSubscriptionEmojiEditorModal
-// Dependencies: [5, 32, 19, 17, 5199, 21, 5244, 575, 20969, 504, 5958, 1416, 20975, 1113, 5669, 5794, 6856, 20965, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 5265, 21, 5310, 575, 21124, 504, 6027, 1417, 21130, 1114, 5738, 5863, 6926, 21120, 5831, 2]
 // Exports: default
 
-// Module 20977 (GuildRoleSubscriptionEmojiEditorModal)
+// Module 21132 (GuildRoleSubscriptionEmojiEditorModal)
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import AlertDefault from "Alert" /* 5794 */;
+import intl5 from "intl" /* 1114 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import AlertDefault from "Alert" /* 5863 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5199 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5265 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, roles, set;
@@ -71,7 +71,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -109,7 +109,7 @@ export default function GuildRoleSubscriptionEmojiEditorModal(guildId) {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp11) {
           let closure_2 = tmp11;

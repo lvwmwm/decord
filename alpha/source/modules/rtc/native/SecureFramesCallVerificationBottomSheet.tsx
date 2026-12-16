@@ -1,17 +1,17 @@
-// Module ID: 18818
-// Function ID: 18819
+// Module ID: 18919
+// Function ID: 18920
 // Name: SecureFramesCallVerificationBottomSheet
-// Dependencies: [19, 5449, 1071, 21, 504, 9352, 9014, 9364, 1113, 9349, 2]
+// Dependencies: [19, 5515, 1071, 21, 504, 9429, 9090, 9441, 1114, 9426, 2]
 // Exports: default
 
-// Module 18818 (SecureFramesCallVerificationBottomSheet)
+// Module 18919 (SecureFramesCallVerificationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import showShareActionSheet from "showShareActionSheet" /* 9014 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9352 */;
-import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 9364 */;
+import showShareActionSheet from "showShareActionSheet" /* 9090 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9429 */;
+import SecureFramesVerificationBottomSheetDefault from "SecureFramesVerificationBottomSheet" /* 9441 */;
 import react from "react" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 import size from "module_2" /* 2 */;
 
 let secureFramesState;
@@ -43,12 +43,12 @@ export default function SecureFramesCallVerificationBottomSheet(channelId) {
     obj3.showShareActionSheet(obj4, AnalyticsSections.SECURE_FRAMES_STREAM_BOTTOM_SHEET);
   }, items1);
   SecureFramesVerificationBottomSheetDefault;
-  const intl = channelId(1113).intl;
-  const intl2 = channelId(1113).intl;
-  const intl3 = channelId(1113).intl;
+  const intl = channelId(1114).intl;
+  const intl2 = channelId(1114).intl;
+  const intl3 = channelId(1114).intl;
   const format = intl3.format;
   let obj3 = { helpArticle: obj4.getSecureFramesHelpdeskArticle() };
-  const wKxADe = channelId(1113).t.wKxADe;
-  obj4 = channelId(9349);
-  return <tmp3 title={intl.string(channelId(1113).t.cTQI5t)} subtitle={intl2.string(channelId(1113).t["MPp7+C"])} footer={format(wKxADe, obj3)} epochAuthenticator={stateFromStores} onShareClick={callback} />;
+  const wKxADe = channelId(1114).t.wKxADe;
+  obj4 = channelId(9426);
+  return <tmp3 title={intl.string(channelId(1114).t.cTQI5t)} subtitle={intl2.string(channelId(1114).t["MPp7+C"])} footer={format(wKxADe, obj3)} epochAuthenticator={stateFromStores} onShareClick={callback} />;
 };

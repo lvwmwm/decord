@@ -1,15 +1,15 @@
-// Module ID: 8826
-// Function ID: 8827
+// Module ID: 8901
+// Function ID: 8902
 // Name: IndicatorDot
-// Dependencies: [17, 21, 575, 5244, 8827, 2]
+// Dependencies: [17, 21, 575, 5310, 8902, 2]
 // Exports: IndicatorDot
 
-// Module 8826 (IndicatorDot)
+// Module 8901 (IndicatorDot)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import IndicatorDotShared from "IndicatorDotShared" /* 8827 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import IndicatorDotShared from "IndicatorDotShared" /* 8902 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = react_native.View;

@@ -1,29 +1,29 @@
-// Module ID: 8499
-// Function ID: 8500
+// Module ID: 8574
+// Function ID: 8575
 // Name: SystemMessageUtils
-// Dependencies: [32, 5187, 502, 5093, 5115, 5186, 1389, 1071, 1113, 11, 6851, 8500, 5857, 5858, 8501, 8503, 6546, 6170, 8504, 8505, 8432, 8461, 2]
+// Dependencies: [32, 5253, 502, 5162, 5174, 5252, 1390, 1071, 1114, 11, 6921, 8575, 5926, 5927, 8576, 8578, 6616, 6240, 8579, 8580, 8507, 8536, 2]
 
-// Module 8499 (SystemMessageUtils)
+// Module 8574 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import intl21 from "intl" /* 1113 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import useMessageAuthor from "useMessageAuthor" /* 6546 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6851 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8461 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8500 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8501 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8503 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8504 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8505 */;
+import intl21 from "intl" /* 1114 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
+import useMessageAuthor from "useMessageAuthor" /* 6616 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6921 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8536 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8575 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8576 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8578 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8579 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8580 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5187 */;
+import MessageRecord from "MessageRecord" /* 5253 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -135,10 +135,10 @@ let obj = {
       const intl16 = intl21.intl;
       const formatToParts2 = intl16.formatToParts;
       if (isForumPost.isForumPost()) {
-        prop1 = tmp102(1113).t["qa0e/n"];
+        prop1 = tmp102(1114).t["qa0e/n"];
       } else {
         const isThreadResult = isForumPost.isThread();
-        const t = tmp102(1113).t;
+        const t = tmp102(1114).t;
         prop1 = isThreadResult ? t.yREUp4 : t.XCPMEG;
       }
       const obj7 = { username: name, usernameOnClick, channelName: mentions.content };
@@ -318,21 +318,21 @@ let obj = {
                     if (AutomodNotificationEmbedTypeKeys.AutomodNotificationEmbedTypeKeys.ACTIVITY_ALERTS_ENABLED === value) {
                       const astToString5 = markup_MarkupParser.astToString;
                       markup_MarkupParser;
-                      const intl5 = tmp36(1113).intl;
+                      const intl5 = tmp36(1114).intl;
                       const obj27 = { guildName: guild.name };
-                      astToString5Result = astToString5(intl5.formatToParts(tmp36(1113).t.wt3ZUM, obj27));
+                      astToString5Result = astToString5(intl5.formatToParts(tmp36(1114).t.wt3ZUM, obj27));
                     } else if (AutomodNotificationEmbedTypeKeys.AutomodNotificationEmbedTypeKeys.INTERACTION_BLOCKED === value) {
                       const astToString4 = markup_MarkupParser.astToString;
                       markup_MarkupParser;
-                      const intl4 = tmp36(1113).intl;
+                      const intl4 = tmp36(1114).intl;
                       const obj28 = { guildName: guild.name };
-                      astToString5Result = astToString4(intl4.formatToParts(tmp36(1113).t.AkqI0g, obj28));
+                      astToString5Result = astToString4(intl4.formatToParts(tmp36(1114).t.AkqI0g, obj28));
                     } else {
                       const astToString3 = markup_MarkupParser.astToString;
                       markup_MarkupParser;
-                      const intl3 = tmp36(1113).intl;
+                      const intl3 = tmp36(1114).intl;
                       const obj29 = { guildName: guild.name };
-                      astToString5Result = astToString3(intl3.formatToParts(tmp36(1113).t["a+lJKl"], obj29));
+                      astToString5Result = astToString3(intl3.formatToParts(tmp36(1114).t["a+lJKl"], obj29));
                     }
                   }
                 }
@@ -361,7 +361,7 @@ let obj = {
                     const self = this;
                     const self2 = this;
                     const date = new Date(content);
-                    str = date.toLocaleString(tmp24(1113).intl.currentLocale, { hour: "numeric", minute: "2-digit" });
+                    str = date.toLocaleString(tmp24(1114).intl.currentLocale, { hour: "numeric", minute: "2-digit" });
                   }
                   astToString2Result = astToString2(formatToParts(iOuWPk, obj30));
                 }

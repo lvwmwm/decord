@@ -1,10 +1,10 @@
-// Module ID: 17364
-// Function ID: 17365
+// Module ID: 17450
+// Function ID: 17451
 // Name: QuestBarStartQuestOnClickExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 
-// Module 17364 (QuestBarStartQuestOnClickExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 17450 (QuestBarStartQuestOnClickExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-quest-bar-start-quest-on-click", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

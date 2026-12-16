@@ -1,10 +1,10 @@
 // Module ID: 3894
 // Function ID: 3895
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 3894 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/tenure_reward", scales: [1], hash: "06ea6515959c10cef1d7469b9bfa3b67", name: "TenureReward.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3ByZW1pdW1fZ3JvdXA=", scales: [1], hash: "fc0dd6663381d1f9db882b94a7817af7", name: "zh-CN.messages.fc0dd6663381d1f9db882b94a7817af7.compiled.messages", type: "jsona" });

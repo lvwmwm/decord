@@ -1,10 +1,10 @@
-// Module ID: 20317
-// Function ID: 20318
+// Module ID: 20442
+// Function ID: 20443
 // Name: GuildLimitedAccessUtils
 // Dependencies: [1071, 2]
 // Exports: isLimitedAccessErrorCode
 
-// Module 20317 (GuildLimitedAccessUtils)
+// Module 20442 (GuildLimitedAccessUtils)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

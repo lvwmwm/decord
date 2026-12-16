@@ -1,8 +1,8 @@
-// Module ID: 6228
-// Function ID: 6229
+// Module ID: 6298
+// Function ID: 6299
 // Dependencies: [2]
 
-// Module 6228
+// Module 6298
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/base/galactic.png.js");

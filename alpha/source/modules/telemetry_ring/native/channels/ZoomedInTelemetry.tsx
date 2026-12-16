@@ -1,13 +1,13 @@
-// Module ID: 2128
-// Function ID: 2129
+// Module ID: 2129
+// Function ID: 2130
 // Name: ZoomedInTelemetry
-// Dependencies: [5, 2129, 2130, 2132, 2134, 1258, 2]
+// Dependencies: [5, 2130, 2131, 2133, 2135, 1259, 2]
 
-// Module 2128 (ZoomedInTelemetry)
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2129 */;
-import TelemetryRingNative2 from "TelemetryRingNative" /* 2132 */;
+// Module 2129 (ZoomedInTelemetry)
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2130 */;
+import TelemetryRingNative2 from "TelemetryRingNative" /* 2133 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BaseTelemetryExportChannel from "BaseTelemetryExportChannel" /* 2130 */;
+import BaseTelemetryExportChannel from "BaseTelemetryExportChannel" /* 2131 */;
 import size from "module_2" /* 2 */;
 
 const TelemetryRingNative = TelemetryRingNative2;
@@ -50,7 +50,7 @@ class ZoomedInTelemetryImpl extends BaseTelemetryExportChannel {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         while (true) {

@@ -1,14 +1,14 @@
-// Module ID: 14815
-// Function ID: 14816
+// Module ID: 14901
+// Function ID: 14902
 // Name: MediaViewerPager
-// Dependencies: [32, 19, 21, 8948, 8921, 8920, 12093, 14813, 1659, 14814, 5827, 7024, 8916, 1381, 14816, 14819, 14820, 2]
+// Dependencies: [32, 19, 21, 9024, 8996, 8995, 12222, 14899, 1660, 14900, 5896, 7094, 8991, 1382, 14902, 14905, 14906, 2]
 
-// Module 14815 (MediaViewerPager)
+// Module 14901 (MediaViewerPager)
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8916 */;
-import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 14816 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8991 */;
+import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 14902 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
@@ -21,6 +21,7 @@ let closure_7 = { code: "(function MediaViewerPagerTsx2(_,manager){let[isPaging]
 let closure_8 = { code: "(function MediaViewerPagerTsx3(){let[zoomScale]=this.__closure;return zoomScale.get()>1;})" };
 let closure_9 = { code: "(function MediaViewerPagerTsx4(isZoomed,previous){let[zoomed,isInteracting]=this.__closure;if(previous===isZoomed)return;zoomed.set(isZoomed);isInteracting.set(isZoomed);})" };
 const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver) {
+  let firstIndex;
   let height2;
   let isClosing;
   let isInteracting;
@@ -30,6 +31,7 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
   let pagerIndex;
   let panGestureConfig;
   let renderMedia;
+  let sources;
   let tmp10Result2;
   let tmp19;
   let tmp20;
@@ -39,6 +41,7 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
   let tmp34;
   let tmp35;
   let tmp36;
+  let usePagerProps;
   let width2;
   entranceAnimationDriver = entranceAnimationDriver.entranceAnimationDriver;
   const onLongPress = entranceAnimationDriver.onLongPress;
@@ -46,7 +49,7 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
   ({ panGestureConfig, renderMedia } = entranceAnimationDriver);
   const syncer = entranceAnimationDriver.syncer;
   const index = syncer.index;
-  const sources = syncer.sources;
+  const getSource = syncer.getSource;
   const zoomed = syncer.zoomed;
   pagerIndex = undefined;
   let c11;
@@ -62,7 +65,7 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
   let callback3;
   let tmp = entranceAnimationDriver;
   let tmp2 = originLayout;
-  const usePagerProps = syncer.usePagerProps;
+  ({ sources, firstIndex, usePagerProps } = syncer);
   let obj = entranceAnimationDriver(originLayout[3]);
   size = obj.useMediaViewerDimensions();
   const width = size.width;
@@ -71,11 +74,12 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
   ({ onScrollWorklets, pagerIndex } = pagerProps);
   const tmp4 = renderMedia(index.useState(() => pagerIndex.get()), 2);
   const first = tmp4[0];
-  let flattenSourceResult;
   let tmp6 = tmp4[1];
-  if (null != sources[first]) {
+  const source = getSource(first);
+  let flattenSourceResult;
+  if (null != source) {
     const tmpResult = tmp(tmp2[4]);
-    flattenSourceResult = tmpResult.flattenSource(tmp7);
+    flattenSourceResult = tmpResult.flattenSource(source);
   }
   c11 = flattenSourceResult;
   const tmpResult7 = tmp(tmp2[5]);
@@ -87,8 +91,8 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
   }
   const tmp11Result = tmp11(channelId);
   closure_13 = tmp11Result;
-  ({ width: width2, height: height2, maximumZoomScale } = onLongPress(tmp2[7])(width, height, sources[first]));
-  onLongPress(tmp2[7])(width, height, sources[first]);
+  ({ width: width2, height: height2, maximumZoomScale } = onLongPress(tmp2[7])(width, height, source));
+  onLongPress(tmp2[7])(width, height, source);
   ref = obj2.useRef(null);
   ref1 = obj2.useRef(undefined);
   const tmpResult8 = tmp(tmp2[8]);
@@ -205,14 +209,14 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
     if (obj.isAndroid()) {
       num = 20;
     }
-    const Gesture = tmp(7024).Gesture;
+    const Gesture = tmp(7094).Gesture;
     const TapResult = Gesture.Tap();
     const runOnJSResult = TapResult.runOnJS(true);
     const enabledResult = runOnJSResult.enabled(!mediaItemHasSpoiler);
     const numberOfTapsResult = enabledResult.numberOfTaps(2);
     const maxDistanceResult = numberOfTapsResult.maxDistance(num);
     const onStartResult = maxDistanceResult.onStart(callback2);
-    const Gesture2 = tmp(7024).Gesture;
+    const Gesture2 = tmp(7094).Gesture;
     const TapResult1 = Gesture2.Tap();
     let tmp6 = !mediaItemHasSpoiler;
     const enabled = TapResult1.runOnJS(true).enabled;
@@ -227,16 +231,16 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
     const enabledResult1 = enabled(tmp6);
     const maxDistanceResult1 = enabledResult1.maxDistance(num);
     const onStartResult1 = maxDistanceResult1.onStart(callback1);
-    const Gesture3 = tmp(7024).Gesture;
+    const Gesture3 = tmp(7094).Gesture;
     const LongPressResult = Gesture3.LongPress();
     const runOnJSResult2 = LongPressResult.runOnJS(true);
     const enabledResult2 = runOnJSResult2.enabled(!mediaItemHasSpoiler);
     const onStartResult2 = enabledResult2.onStart(callback3);
-    const Gesture4 = tmp(7024).Gesture;
+    const Gesture4 = tmp(7094).Gesture;
     const Simultaneous = Gesture4.Simultaneous;
-    const Gesture5 = tmp(7024).Gesture;
+    const Gesture5 = tmp(7094).Gesture;
     const RaceResult = Gesture5.Race(onFinalizeResult, mediaViewerPanGesture);
-    const Gesture6 = tmp(7024).Gesture;
+    const Gesture6 = tmp(7094).Gesture;
     return Simultaneous(RaceResult, Gesture6.Exclusive(onStartResult, onStartResult1), onStartResult2);
   }, items7);
   const items8 = [height, sharedValue1];
@@ -269,14 +273,17 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
   MediaViewerPagerTsx4.__workletHash = 3436017293841;
   MediaViewerPagerTsx4.__initData = tmp34;
   const animatedReaction = tmpResult12.useAnimatedReaction(MediaViewerPagerTsx3, MediaViewerPagerTsx4);
-  const items12 = [entranceAnimationDriver, originLayout, overlayEnabled, renderMedia, index, sources, width, height];
-  const callback5 = obj2.useCallback((index) => jsx(MediaViewerItemPresenterDefault, { selectedIndex: index, index, source: sources[index], originLayout, renderMedia, windowWidth: width, windowHeight: height, entranceAnimationDriver, overlayEnabled }), items12);
-  const obj3 = { ref, zoomScale: sharedValue1, onCreateGesture: callback, gestureEnabled: !mediaItemHasSpoiler, contentWidth: width2, contentHeight: height2, maximumZoomScale, children: sources(tmp10Result2, obj4) };
-  obj4 = { selectedPage: pagerIndex, onPageChanged: tmp6, isPaging: sharedValue, pageCount: sources.length, onCreateGesture: callback4, onRenderPage: callback5, width, height, gestureRef: ref1, gestureEnabled: derivedValue };
+  const items12 = [entranceAnimationDriver, getSource, originLayout, overlayEnabled, renderMedia, index, width, height];
+  const callback5 = obj2.useCallback((index) => {
+    MediaViewerItemPresenterDefault;
+    return <tmp selectedIndex={index} index={arg0} source={getSource(arg0)} originLayout={originLayout} renderMedia={renderMedia} windowWidth={width} windowHeight={height} entranceAnimationDriver={entranceAnimationDriver} overlayEnabled={overlayEnabled} />;
+  }, items12);
+  const obj3 = { ref, zoomScale: sharedValue1, onCreateGesture: callback, gestureEnabled: !mediaItemHasSpoiler, contentWidth: width2, contentHeight: height2, maximumZoomScale, children: getSource(tmp10Result2, obj4) };
+  obj4 = { selectedPage: pagerIndex, onPageChanged: tmp6, isPaging: sharedValue, firstPage: firstIndex, pageCount: sources.length, onCreateGesture: callback4, onRenderPage: callback5, width, height, gestureRef: ref1, gestureEnabled: derivedValue };
   const tmp10Result = onLongPress(tmp2[15]);
   tmp10Result2 = onLongPress(tmp2[16]);
   const merged = Object.assign(onScrollWorklets);
-  return sources(tmp10Result, obj3);
+  return getSource(tmp10Result, obj3);
 });
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/media_viewer/native/components/MediaViewerPager.tsx");

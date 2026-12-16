@@ -1,17 +1,17 @@
-// Module ID: 20562
-// Function ID: 20563
+// Module ID: 20687
+// Function ID: 20688
 // Name: SubscriptionManager
-// Dependencies: [5, 1389, 2181, 2185, 8400, 1391, 7620, 2114, 5993, 8403, 2]
+// Dependencies: [5, 1390, 2182, 2186, 8473, 1392, 7690, 2115, 6062, 8476, 2]
 
-// Module 20562 (SubscriptionManager)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+// Module 20687 (SubscriptionManager)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
-import BillingInfoStore from "BillingInfoStore" /* 2181 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import EntitlementStore from "EntitlementStore" /* 8400 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import UserStore from "UserStore" /* 1390 */;
+import BillingInfoStore from "BillingInfoStore" /* 2182 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import EntitlementStore from "EntitlementStore" /* 8473 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, currentUser, isFetchingMostRecentSubscription;
@@ -45,7 +45,7 @@ class SubscriptionManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -77,7 +77,7 @@ class SubscriptionManager extends AutomaticLifecycleManager {
                 }
               }
               currentUser = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (1 === c2) {
             if (arg0 === 1) {
@@ -161,7 +161,7 @@ class SubscriptionManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -194,7 +194,7 @@ class SubscriptionManager extends AutomaticLifecycleManager {
             return obj;
           }
           applyArgumentsResult = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp7) {
           applyArgumentsResult = 3;
           throw tmp7;
@@ -213,7 +213,7 @@ class SubscriptionManager extends AutomaticLifecycleManager {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -259,7 +259,7 @@ class SubscriptionManager extends AutomaticLifecycleManager {
               return obj;
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp12) {
           c2 = 3;

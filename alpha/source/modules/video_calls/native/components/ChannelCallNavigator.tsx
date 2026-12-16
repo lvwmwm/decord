@@ -1,28 +1,28 @@
-// Module ID: 14393
-// Function ID: 14394
+// Module ID: 14477
+// Function ID: 14478
 // Name: ChannelCallNavigator
-// Dependencies: [5, 32, 19, 17, 14394, 9926, 1071, 12414, 21, 5244, 1500, 10920, 1659, 1712, 14395, 10919, 9929, 5904, 5809, 7898, 2125, 1108, 14456, 11686, 5411, 14407, 1381, 5304, 13867, 7369, 2]
+// Dependencies: [5, 32, 19, 17, 14478, 10003, 1071, 12545, 21, 5310, 1501, 10997, 1660, 1713, 14479, 10996, 10006, 5973, 5878, 7970, 2126, 1109, 14540, 11762, 5477, 14491, 1382, 5370, 13946, 7439, 2]
 // Exports: default
 
-// Module 14393 (ChannelCallNavigator)
+// Module 14477 (ChannelCallNavigator)
 import Constants from "Constants" /* 1071 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9926 */;
-import VoiceChatModalContext from "VoiceChatModalContext" /* 10920 */;
-import Constants2 from "Constants" /* 12414 */;
-import reactDefault from "react" /* 13867 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10003 */;
+import VoiceChatModalContext from "VoiceChatModalContext" /* 10997 */;
+import Constants2 from "Constants" /* 12545 */;
+import reactDefault from "react" /* 13946 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14394 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14478 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 let _Math, abs, c3, flag, obj1, paths, state, tmp2, tmp4, tmp5;
 
 let StyleSheet;
@@ -65,7 +65,7 @@ function CallWithVoiceChat(channel) {
   let c0;
   let c1;
   [tmp8, tmp9, tmp10] = items;
-  const tmp5Result = _mod1659;
+  const tmp5Result = _mod1660;
   class ChannelCallNavigatorTsx1 {
     constructor() {
       obj = { width: closure_0, transform: null };
@@ -89,9 +89,9 @@ function CallWithVoiceChat(channel) {
   ChannelCallNavigatorTsx1.__initData = tmp8;
   const animatedStyle = tmp5Result.useAnimatedStyle(ChannelCallNavigatorTsx1);
   const items2 = [closure_16, , , ];
-  const useAnimatedStyle = tmp5(1659).useAnimatedStyle;
-  _mod1659;
-  items2[1] = _mod1659.interpolate;
+  const useAnimatedStyle = tmp5(1660).useAnimatedStyle;
+  _mod1660;
+  items2[1] = _mod1660.interpolate;
   items2[2] = translateX;
   items2[3] = result;
   c0 = undefined;
@@ -135,7 +135,7 @@ function CallWithVoiceChat(channel) {
   const items4 = [closure_17, translateX];
   c0 = undefined;
   [tmp23, tmp24] = items4;
-  const tmp5Result4 = _mod1659;
+  const tmp5Result4 = _mod1660;
   class ChannelCallNavigatorTsx3 {
     constructor() {
       obj = closure_0;
@@ -157,7 +157,7 @@ function CallWithVoiceChat(channel) {
   ChannelCallNavigatorTsx3.__initData = tmp23;
   const items6 = [closure_18, , ];
   const useAnimatedReaction = tmp5Result4.useAnimatedReaction;
-  items6[1] = _mod1712.scheduleOnRN;
+  items6[1] = _mod1713.scheduleOnRN;
   items6[2] = tmp21;
   c0 = undefined;
   c1 = undefined;
@@ -186,22 +186,22 @@ function CallWithVoiceChat(channel) {
   let obj2 = { style: items8, children: items11 };
   items8 = [tmp.textInVoiceContainer, animatedStyle];
   const obj3 = { style: tmp.voiceContainer, children: items9 };
-  const View = tmp2(1659).View;
+  const View = tmp2(1660).View;
   let tmp31 = null;
   if (channel.isGuildStageVoice()) {
     const obj4 = { channel };
-    tmp31 = authStore2(tmp2(14395), obj4);
+    tmp31 = authStore2(tmp2(14479), obj4);
   }
   items9 = [tmp31, ];
   const obj5 = { pointerEvents: "box-none", style: items10 };
   items10 = [animatedStyle1, StyleSheet.absoluteFill];
-  items9[1] = authStore2(_modDef1659.View, obj5);
+  items9[1] = authStore2(_modDef1660.View, obj5);
   items11 = [map1(metroRequire, obj3), ];
   const obj6 = { style: tmp.textContainer, children: tmp33Result };
   tmp33Result = null;
   if (tmp20) {
     const obj7 = { channel };
-    tmp33Result = tmp33(tmp2(10919), obj7);
+    tmp33Result = tmp33(tmp2(10996), obj7);
   }
   items11[1] = authStore2(metroRequire, obj6);
   return map1(View, obj2);
@@ -215,7 +215,7 @@ function MainCallScreen(channel) {
   let isConnectedToVoiceChannel;
   let tmp3 = dependencyMap;
   let tmp = closure_14();
-  let obj = isConnectedToVoiceChannel(9929);
+  let obj = isConnectedToVoiceChannel(10006);
   isConnectedToVoiceChannel = obj.useIsConnectedToVoiceChannel(channel);
   const id = react.useId();
   const items = [isConnectedToVoiceChannel, id];
@@ -230,7 +230,7 @@ function MainCallScreen(channel) {
       const safeAreaDisableLock = state.requestSafeAreaDisableLock(obj);
     };
   }, items);
-  let obj2 = isConnectedToVoiceChannel(5904);
+  let obj2 = isConnectedToVoiceChannel(5973);
   const isChannelContentGated = obj2.useIsChannelContentGated(channel);
   const effect1 = react.useEffect(() => {
     function dismissOAuthModal() {
@@ -258,7 +258,7 @@ function MainCallScreen(channel) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -294,7 +294,7 @@ function MainCallScreen(channel) {
             } else {
               c0 = true;
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp6) {
             c3 = 3;
@@ -319,11 +319,11 @@ function MainCallScreen(channel) {
       }
     };
   }, []);
-  isConnectedToVoiceChannel(14456);
+  isConnectedToVoiceChannel(14540);
   if (isChannelContentGated) {
-    let obj3 = { onReturnToSafety: id(5809).pop, guildId: null, channelId: null };
+    let obj3 = { onReturnToSafety: id(5878).pop, guildId: null, channelId: null };
     ({ guild_id: obj6.guildId, id: obj6.channelId } = channel);
-    const tmp20 = id(11686);
+    const tmp20 = id(11762);
     tmp14Result2 = closure_12(tmp20, obj3);
     tmp11 = closure_12;
   } else {
@@ -340,16 +340,16 @@ function MainCallScreen(channel) {
     if (channel.isGuildStageVoice()) {
       let tmp17 = id;
       const obj7 = { channel };
-      tmp14Result = tmp14(id(14395), obj7);
+      tmp14Result = tmp14(id(14479), obj7);
     }
     tmp14Result2 = tmp14(tmp15, obj5);
     tmp11 = tmp14;
   }
-  const tmp21 = id(5411)();
-  const tmp22 = id(14407);
-  const tmp2Result = isConnectedToVoiceChannel(1381);
+  const tmp21 = id(5477)();
+  const tmp22 = id(14491);
+  const tmp2Result = isConnectedToVoiceChannel(1382);
   const tmp23 = tmp2Result.isAndroid() || !isConnectedToVoiceChannel;
-  const obj8 = { forceHide: tmp23, showWhenParticipantOnScreen: !isConnectedToVoiceChannel, children: tmp11(isConnectedToVoiceChannel(5304).ThemeContextProvider, { gradient: tmp21, children: tmp14Result2 }) };
+  const obj8 = { forceHide: tmp23, showWhenParticipantOnScreen: !isConnectedToVoiceChannel, children: tmp11(isConnectedToVoiceChannel(5370).ThemeContextProvider, { gradient: tmp21, children: tmp14Result2 }) };
   return tmp11(tmp22, obj8);
 }
 ({ View: metroRequire, StyleSheet } = react_native);
@@ -384,7 +384,7 @@ export default function ChannelCallNavigator(channel) {
   if (guild_id == null) {
     guild_id = null;
   }
-  let obj = { value: guild_id, children: closure_12(channel(7369).Navigator, obj2) };
+  let obj = { value: guild_id, children: closure_12(channel(7439).Navigator, obj2) };
   obj2 = { screens: { [tmp.MAIN_CALL_SCREEN]: obj3 }, initialRouteName: MAIN_CALL_SCREEN };
   obj3 = {
     headerShown: false,

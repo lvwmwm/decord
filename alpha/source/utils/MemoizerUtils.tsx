@@ -1,9 +1,9 @@
-// Module ID: 16011
-// Function ID: 16012
+// Module ID: 16101
+// Function ID: 16102
 // Name: MemoizerUtils
 // Dependencies: [2]
 
-// Module 16011 (MemoizerUtils)
+// Module 16101 (MemoizerUtils)
 import size from "module_2" /* 2 */;
 
 let map;

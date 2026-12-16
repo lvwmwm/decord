@@ -1,11 +1,11 @@
-// Module ID: 2114
-// Function ID: 2115
+// Module ID: 2115
+// Function ID: 2116
 // Name: PremiumTypeUtils
-// Dependencies: [1391, 2]
+// Dependencies: [1392, 2]
 // Exports: isPremium, isPremiumAtLeast, isPremiumAtMost, isPremiumExactly
 
-// Module 2114 (PremiumTypeUtils)
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+// Module 2115 (PremiumTypeUtils)
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 function isPremiumAtLeast(premiumType, TIER_2) {

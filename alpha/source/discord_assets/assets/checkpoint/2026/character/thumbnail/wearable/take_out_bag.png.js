@@ -1,8 +1,8 @@
-// Module ID: 6494
-// Function ID: 6495
+// Module ID: 6564
+// Function ID: 6565
 // Dependencies: [2]
 
-// Module 6494
+// Module 6564
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/take_out_bag.png.js");

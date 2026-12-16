@@ -1,15 +1,15 @@
-// Module ID: 20057
-// Function ID: 20058
+// Module ID: 20182
+// Function ID: 20183
 // Name: getFrameIFrameQueryParams
-// Dependencies: [7838, 14344, 20058, 20059, 20054, 2]
+// Dependencies: [14428, 20183, 20184, 20179, 7909, 2]
 // Exports: default, useFrameIFrameQueryParams
 
-// Module 20057 (getFrameIFrameQueryParams)
-import DiscordEnvironment from "DiscordEnvironment" /* 14344 */;
-import react from "react" /* 20054 */;
-import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 20058 */;
-import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 20059 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
+// Module 20182 (getFrameIFrameQueryParams)
+import frameLaunchTracing from "frameLaunchTracing" /* 7909 */;
+import DiscordEnvironment from "DiscordEnvironment" /* 14428 */;
+import react from "react" /* 20179 */;
+import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 20183 */;
+import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 20184 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/getFrameIFrameQueryParams.tsx");
@@ -27,10 +27,12 @@ export default function getFrameIFrameQueryParams(data, platform, arg2, discord_
   if (null != discord_trace_grant) {
     obj2.discord_trace_grant = discord_trace_grant;
   }
+  if (data.data.proxyTicketForRefresh) {
+    obj2.discord_frame_refresh = "true";
+  }
   return obj2;
 };
 export function useFrameIFrameQueryParams(data, platform) {
-  let grant;
   let obj = react;
   const items = [data.data.url];
   const memoOne = obj.useMemoOne(() => {
@@ -39,7 +41,10 @@ export function useFrameIFrameQueryParams(data, platform) {
   }, items);
   const items1 = [data.data.proxyTicket];
   const obj2 = react;
-  const memoOne1 = obj2.useMemoOne(() => grant.getGrant(), items1);
+  const memoOne1 = obj2.useMemoOne(() => {
+    const obj = frameLaunchTracing;
+    return obj.getLaunchTraceGrant();
+  }, items1);
   let discordEnvQueryParams = memoOne;
   if (memoOne === undefined) {
     const tmpResult = DiscordEnvironment;
@@ -51,6 +56,9 @@ export function useFrameIFrameQueryParams(data, platform) {
   const merged2 = Object.assign(getFrameSurfaceQueryParamsDefault(data.surface));
   if (null != memoOne1) {
     obj3.discord_trace_grant = memoOne1;
+  }
+  if (data.data.proxyTicketForRefresh) {
+    obj3.discord_frame_refresh = "true";
   }
   return obj3;
 }

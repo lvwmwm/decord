@@ -1,8 +1,8 @@
-// Module ID: 20921
-// Function ID: 20922
+// Module ID: 21076
+// Function ID: 21077
 // Dependencies: [2]
 
-// Module 20921
+// Module 21076
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StarKeySpotIllustration-3x.png.js");

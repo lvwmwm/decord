@@ -1,23 +1,23 @@
-// Module ID: 16737
-// Function ID: 16738
+// Module ID: 16828
+// Function ID: 16829
 // Name: GuildSelectComponentActionSheet
-// Dependencies: [32, 19, 17, 5115, 6097, 21, 5244, 6181, 1113, 5671, 12429, 6708, 5857, 1188, 5762, 6104, 2]
+// Dependencies: [32, 19, 17, 5174, 6167, 21, 5310, 6251, 1114, 5740, 12560, 6778, 5926, 1189, 5831, 6174, 2]
 // Exports: default
 
-// Module 16737 (GuildSelectComponentActionSheet)
+// Module 16828 (GuildSelectComponentActionSheet)
 import react_native from "react-native" /* 17 */;
-import native from "native" /* 1188 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6181 */;
-import SelectComponentActionSheetDefault from "SelectComponentActionSheet" /* 12429 */;
+import native from "native" /* 1189 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6251 */;
+import SelectComponentActionSheetDefault from "SelectComponentActionSheet" /* 12560 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import SortedGuildStore from "SortedGuildStore" /* 6167 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,7 +26,7 @@ let dependencyMap, flattenedGuildIds, record;
 let c9;
 let metroImportAll;
 let tmp5;
-const intl2 = tmp5(1113);
+const intl2 = tmp5(1114);
 const View = react_native.View;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let closure_10 = createStyles.createStyles({ guildIdentity: { flexDirection: "row", alignItems: "center" }, iconContainer: { marginRight: 16 }, avatar: { marginRight: 4 } });

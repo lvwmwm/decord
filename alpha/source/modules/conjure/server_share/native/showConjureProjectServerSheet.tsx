@@ -1,18 +1,18 @@
-// Module ID: 19477
-// Function ID: 19478
+// Module ID: 19598
+// Function ID: 19599
 // Name: showConjureProjectServerSheet
-// Dependencies: [5, 19, 17, 21, 5244, 575, 19221, 5671, 5953, 7709, 7652, 1113, 4381, 6946, 6949, 19476, 5762, 5776, 2]
+// Dependencies: [5, 19, 17, 21, 5310, 575, 19327, 5740, 6022, 7779, 7722, 1114, 4451, 7016, 7019, 19597, 5831, 5845, 2]
 // Exports: default
 
-// Module 19477 (showConjureProjectServerSheet)
+// Module 19598 (showConjureProjectServerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import TableRadioRow from "TableRadioRow" /* 6949 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
+import TableRadioRow from "TableRadioRow" /* 7019 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ function ConjureProjectServerSheet(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -87,11 +87,11 @@ function ConjureProjectServerSheet(projectId) {
               obj2.open(closure_1_7, obj7);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
-        } catch (tmp17) {
+        } catch (tmp14) {
           c3 = 3;
-          throw tmp17;
+          throw tmp14;
         }
       }
     });

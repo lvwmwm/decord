@@ -1,14 +1,14 @@
-// Module ID: 12497
-// Function ID: 12498
+// Module ID: 12628
+// Function ID: 12629
 // Name: installApplicationOnDemandIfNeeded
-// Dependencies: [5, 2148, 2171, 1071, 12275, 7668, 7896, 5621, 5827, 12413, 2]
+// Dependencies: [5, 2149, 2172, 1071, 12404, 7738, 7968, 5690, 5896, 12544, 2]
 // Exports: installApplicationOnDemandIfNeeded
 
-// Module 12497 (installApplicationOnDemandIfNeeded)
+// Module 12628 (installApplicationOnDemandIfNeeded)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
 import size from "module_2" /* 2 */;
 
 let c4;
@@ -32,7 +32,7 @@ let obj = function _installApplicationOnDemandIfNeeded() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -65,7 +65,7 @@ let obj = function _installApplicationOnDemandIfNeeded() {
             let scopes;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else {
           if (1 === tmp4) {

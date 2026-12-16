@@ -1,14 +1,14 @@
-// Module ID: 15377
-// Function ID: 15378
+// Module ID: 15466
+// Function ID: 15467
 // Name: ShareUtils
-// Dependencies: [5, 8282, 5249, 5953, 5975, 9988, 8305, 6570, 6568, 8650, 9974, 6063, 2]
+// Dependencies: [5, 8354, 5315, 6022, 6044, 10065, 8377, 6640, 6638, 8725, 10051, 6133, 2]
 // Exports: sendShareMessage, showInformationToast
 
-// Module 15377 (ShareUtils)
-import MessageConstants from "MessageConstants" /* 5249 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import DraftStore from "DraftStore" /* 8282 */;
+// Module 15466 (ShareUtils)
+import MessageConstants from "MessageConstants" /* 5315 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
+import DraftStore from "DraftStore" /* 8354 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _sendShareMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ let obj = function _sendShareMessage() {
             future = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

@@ -1,11 +1,11 @@
-// Module ID: 15037
-// Function ID: 15038
+// Module ID: 15126
+// Function ID: 15127
 // Name: SortableHaptics
-// Dependencies: [551, 5673, 2]
+// Dependencies: [551, 5742, 2]
 // Exports: dragAndDropHaptic, longPressHaptic
 
-// Module 15037 (SortableHaptics)
-import HapticUtils from "HapticUtils" /* 5673 */;
+// Module 15126 (SortableHaptics)
+import HapticUtils from "HapticUtils" /* 5742 */;
 import debounce from "debounce" /* 551 */;
 import size from "module_2" /* 2 */;
 

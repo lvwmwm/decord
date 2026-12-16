@@ -1,30 +1,30 @@
-// Module ID: 21136
-// Function ID: 21137
+// Module ID: 21293
+// Function ID: 21294
 // Name: native_required_assets_misc
-// Dependencies: [1419, 1420, 1421, 1422, 1423, 1424, 1437, 1438, 1439, 1440, 1441, 1442, 1443, 1444, 21137, 21138, 21139, 21140, 21141, 21142, 21143, 2]
+// Dependencies: [1420, 1421, 1422, 1423, 1424, 1425, 1438, 1439, 1440, 1441, 1442, 1443, 1444, 1445, 21294, 21295, 21296, 21297, 21298, 21299, 21300, 2]
 
-// Module 21136 (native_required_assets_misc)
-import AssetRegistryDefault from "AssetRegistry" /* 1419 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 1420 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 1421 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 1422 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 1423 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 1424 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 1437 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 1438 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 1439 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 1440 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 1441 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 1442 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 1443 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 1444 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 21137 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 21138 */;
-import AssetRegistryDefault17 from "AssetRegistry" /* 21139 */;
-import AssetRegistryDefault18 from "AssetRegistry" /* 21140 */;
-import AssetRegistryDefault19 from "AssetRegistry" /* 21141 */;
-import AssetRegistryDefault20 from "AssetRegistry" /* 21142 */;
-import AssetRegistryDefault21 from "AssetRegistry" /* 21143 */;
+// Module 21293 (native_required_assets_misc)
+import AssetRegistryDefault from "AssetRegistry" /* 1420 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 1421 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 1422 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 1423 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 1424 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 1425 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 1438 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 1439 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 1440 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 1441 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 1442 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 1443 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 1444 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 1445 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 21294 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 21295 */;
+import AssetRegistryDefault17 from "AssetRegistry" /* 21296 */;
+import AssetRegistryDefault18 from "AssetRegistry" /* 21297 */;
+import AssetRegistryDefault19 from "AssetRegistry" /* 21298 */;
+import AssetRegistryDefault20 from "AssetRegistry" /* 21299 */;
+import AssetRegistryDefault21 from "AssetRegistry" /* 21300 */;
 import size from "module_2" /* 2 */;
 
 const obj = { DefaultAvatar0: AssetRegistryDefault, DefaultAvatar1: AssetRegistryDefault2, DefaultAvatar2: AssetRegistryDefault3, DefaultAvatar3: AssetRegistryDefault4, DefaultAvatar4: AssetRegistryDefault5, DefaultAvatar5: AssetRegistryDefault6, DefaultGroup0: AssetRegistryDefault7, DefaultGroup1: AssetRegistryDefault8, DefaultGroup2: AssetRegistryDefault9, DefaultGroup3: AssetRegistryDefault10, DefaultGroup4: AssetRegistryDefault11, DefaultGroup5: AssetRegistryDefault12, DefaultGroup6: AssetRegistryDefault13, DefaultGroup7: AssetRegistryDefault14, PoopDark: AssetRegistryDefault15, PoopLight: AssetRegistryDefault16, RoleSubscriptionBadge: AssetRegistryDefault17, RoleSubscriptionLanyard: AssetRegistryDefault18, RoleSubscriptionPurchaseCard: AssetRegistryDefault19, SummaryIndicatorEnd: AssetRegistryDefault20, SummaryIndicatorStart: AssetRegistryDefault21 };

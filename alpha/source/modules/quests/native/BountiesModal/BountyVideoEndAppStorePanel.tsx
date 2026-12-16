@@ -1,27 +1,27 @@
-// Module ID: 17160
-// Function ID: 17161
+// Module ID: 17249
+// Function ID: 17250
 // Name: BountyVideoEndAppStorePanel
-// Dependencies: [19, 17, 1193, 7654, 21, 5244, 575, 9885, 5771, 1659, 9741, 5946, 9880, 7024, 1712, 5788, 6696, 7658, 504, 5304, 2]
+// Dependencies: [19, 17, 1194, 7724, 21, 5310, 575, 9962, 5840, 1660, 9818, 6015, 9957, 7094, 1713, 5857, 6766, 7728, 504, 5370, 2]
 // Exports: default
 
-// Module 17160 (BountyVideoEndAppStorePanel)
+// Module 17249 (BountyVideoEndAppStorePanel)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import native from "native" /* 5304 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import openURLDefault from "openURL" /* 5946 */;
-import timingPresets from "timingPresets" /* 6696 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9880 */;
-import AppStoreOverlayBody from "AppStoreOverlayBody" /* 9885 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import native from "native" /* 5370 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import openURLDefault from "openURL" /* 6015 */;
+import timingPresets from "timingPresets" /* 6766 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9957 */;
+import AppStoreOverlayBody from "AppStoreOverlayBody" /* 9962 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let num, tmp2;
@@ -68,13 +68,14 @@ function BountyVideoEndAppStorePanelInner(metadata) {
   const tmp4 = revealProgress;
   let obj2 = metadata(revealProgress[8]);
   const unmountEffect = obj2.useUnmountEffect(onPress);
+  const CLAMP = metadata(revealProgress[9]).Extrapolation.CLAMP;
   const tmp6 = metadata(revealProgress[9]);
   let items1 = [closure_10, , , , ];
   const useAnimatedStyle = tmp6.useAnimatedStyle;
   items1[1] = metadata(revealProgress[9]).interpolate;
   items1[2] = revealProgress;
   items1[3] = sheetHeight;
-  items1[4] = metadata(revealProgress[9]).Extrapolation;
+  items1[4] = CLAMP;
   let c0;
   let c1;
   let c2;
@@ -85,7 +86,7 @@ function BountyVideoEndAppStorePanelInner(metadata) {
       let items;
       let items1;
       const obj = { transform: items1 };
-      const obj2 = { translateY: _undefined(_undefined2.get(), [0, 1], items, _undefined3.CLAMP) };
+      const obj2 = { translateY: _undefined(_undefined2.get(), [0, 1], items, c3) };
       items = [c2, 0];
       items1 = [obj2];
       return obj;
@@ -93,7 +94,7 @@ function BountyVideoEndAppStorePanelInner(metadata) {
   }
   let items2 = [tmp8, tmp9, tmp10, tmp11];
   BountyVideoEndAppStorePanelTsx1.__closure = items2;
-  BountyVideoEndAppStorePanelTsx1.__workletHash = 12486357955860;
+  BountyVideoEndAppStorePanelTsx1.__workletHash = 6368536110633;
   BountyVideoEndAppStorePanelTsx1.__initData = tmp7;
   let items3 = [metadata.storeUrl, onInstallPress];
   const animatedStyle = useAnimatedStyle(BountyVideoEndAppStorePanelTsx1);
@@ -167,7 +168,7 @@ function BountyVideoEndAppStorePanelInner(metadata) {
     const items4 = [closure_13, tmp4, 0.5, 800, , , , ];
     const onEnd = onBeginResult.onUpdate(BountyVideoEndAppStorePanelTsx3).onEnd;
     onBeginResult.onUpdate(BountyVideoEndAppStorePanelTsx3);
-    items4[4] = _mod1712.scheduleOnRN;
+    items4[4] = _mod1713.scheduleOnRN;
     items4[5] = callback;
     items4[6] = timing_timing.withTiming;
     items4[7] = timingPresets.timingStandard;
@@ -241,7 +242,7 @@ obj2 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, bo
 createStyles = createStyles.createStyles;
 obj3 = { paddingBottom: AppStoreOverlayBody.APP_STORE_OVERLAY_FOOTER_GRADIENT_HEIGHT };
 let closure_9 = createStyles(obj);
-let closure_10 = { code: "(function BountyVideoEndAppStorePanelTsx1(){let[interpolate,revealProgress,sheetHeight,Extrapolation]=this.__closure;return{transform:[{translateY:interpolate(revealProgress.get(),[0,1],[sheetHeight,0],Extrapolation.CLAMP)}]};})" };
+let closure_10 = { code: "(function BountyVideoEndAppStorePanelTsx1(){let[interpolate,revealProgress,sheetHeight,workletExtrapolationClamp]=this.__closure;return{transform:[{translateY:interpolate(revealProgress.get(),[0,1],[sheetHeight,0],workletExtrapolationClamp)}]};})" };
 let closure_11 = { code: "(function BountyVideoEndAppStorePanelTsx2(){let[dragStartProgress,revealProgress]=this.__closure;dragStartProgress.set(revealProgress.get());})" };
 let closure_12 = { code: "(function BountyVideoEndAppStorePanelTsx3(event){let[revealProgress,dragStartProgress,sheetHeight]=this.__closure;revealProgress.set(Math.max(0,Math.min(1,dragStartProgress.get()-event.translationY/sheetHeight)));})" };
 let closure_13 = { code: "(function BountyVideoEndAppStorePanelTsx4(event){let[revealProgress,DISMISS_PROGRESS_THRESHOLD,DISMISS_VELOCITY_THRESHOLD,scheduleOnRN,handleDismiss,withTiming,timingStandard]=this.__closure;if(revealProgress.get()<DISMISS_PROGRESS_THRESHOLD||event.velocityY>DISMISS_VELOCITY_THRESHOLD){scheduleOnRN(handleDismiss);return;}revealProgress.set(withTiming(1,timingStandard));})" };

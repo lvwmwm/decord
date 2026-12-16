@@ -1,19 +1,19 @@
-// Module ID: 14866
-// Function ID: 14867
+// Module ID: 14952
+// Function ID: 14953
 // Name: ProductDetailsActionSheetVariants
-// Dependencies: [19, 17, 21, 5244, 575, 8872, 6866, 1113, 9570, 7636, 8363, 5762, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 8947, 6936, 1114, 9647, 7706, 8436, 5831, 2]
 // Exports: default
 
-// Module 14866 (ProductDetailsActionSheetVariants)
+// Module 14952 (ProductDetailsActionSheetVariants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Pressables from "Pressables" /* 6866 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7636 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8872 */;
-import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9570 */;
+import Pressables from "Pressables" /* 6936 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7706 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8947 */;
+import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9647 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -38,9 +38,9 @@ function VariantOption(arg0) {
   const obj2 = { role: "radio", "aria-checked": isSelected, accessibilityLabel: name, disabled, onPress: onSelect, style: tmp.variantOption, children: React3(tmp5, obj4) };
   const PressableOpacity = Pressables.PressableOpacity;
   if (isPurchased) {
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     const obj3 = { variantLabel: variant.name };
-    name = intl.formatToPlainString(tmp2(1113).t["SfQB4+"], obj3);
+    name = intl.formatToPlainString(tmp2(1114).t["SfQB4+"], obj3);
   } else {
     name = variant.name;
   }

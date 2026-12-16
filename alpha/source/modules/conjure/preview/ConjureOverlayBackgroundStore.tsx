@@ -1,9 +1,9 @@
-// Module ID: 7874
-// Function ID: 7875
+// Module ID: 7945
+// Function ID: 7946
 // Name: ConjureOverlayBackgroundStore
 // Dependencies: [504, 572, 2]
 
-// Module 7874 (ConjureOverlayBackgroundStore)
+// Module 7945 (ConjureOverlayBackgroundStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

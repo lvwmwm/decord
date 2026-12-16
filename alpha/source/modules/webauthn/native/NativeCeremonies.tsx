@@ -1,12 +1,12 @@
-// Module ID: 7330
-// Function ID: 7331
+// Module ID: 7400
+// Function ID: 7401
 // Name: NativeCeremonies
-// Dependencies: [5, 3, 5929, 5925, 1113, 1381, 7331, 7332, 1631, 2]
+// Dependencies: [5, 3, 5998, 5994, 1114, 1382, 7401, 7402, 1632, 2]
 
-// Module 7330 (NativeCeremonies)
+// Module 7400 (NativeCeremonies)
 import LoggerDefault from "Logger" /* 3 */;
-import intl2 from "intl" /* 1113 */;
-import react_nativeDefault from "react-native" /* 5929 */;
+import intl2 from "intl" /* 1114 */;
+import react_nativeDefault from "react-native" /* 5998 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _promptForRegisterCredential() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -56,7 +56,7 @@ let obj = function _promptForRegisterCredential() {
             challenge = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -135,7 +135,7 @@ obj = {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -151,7 +151,7 @@ obj = {
                 closure_2 = tmp;
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "format", done: true };
               }
             } else {
               let self;
@@ -219,7 +219,7 @@ obj = {
   },
   registerAndroidCredentialManagerPasskey(setError) {
     let setRegistering;
-    const registerPasskey = setRegistering(5929).registerPasskey;
+    const registerPasskey = setRegistering(5998).registerPasskey;
     setError = undefined;
     setError = setError.setError;
     setRegistering = setError.setRegistering;
@@ -250,7 +250,7 @@ obj = {
   },
   registerAndroidDevicePasskey(setError) {
     let setRegistering;
-    const register = setRegistering(5929).register;
+    const register = setRegistering(5998).register;
     setError = undefined;
     setError = setError.setError;
     setRegistering = setError.setRegistering;
@@ -282,9 +282,9 @@ obj = {
   registerPasskey(setError) {
     let cleanupPromise;
     let setRegistering;
-    obj = setError(1381);
+    obj = setError(1382);
     const isAndroidResult = obj.isAndroid();
-    const tmp2 = setRegistering(5929);
+    const tmp2 = setRegistering(5998);
     if (isAndroidResult) {
       const registerPasskey = tmp2.registerPasskey;
       setError = undefined;
@@ -347,7 +347,7 @@ obj = {
     let setRegistering;
     let register = fn;
     if (fn === undefined) {
-      register = setRegistering(5929).register;
+      register = setRegistering(5998).register;
     }
     setError = undefined;
     setError = setError.setError;
@@ -386,7 +386,7 @@ Object.defineProperty(obj, "shouldDisplayAndroidFidoSelector", {
     let isAndroidResult = obj.isAndroid();
     const tmp = require;
     if (isAndroidResult) {
-      const tmpResult = tmp(1631);
+      const tmpResult = tmp(1632);
       isAndroidResult = !tmpResult.isMetaQuest();
     }
     return isAndroidResult;

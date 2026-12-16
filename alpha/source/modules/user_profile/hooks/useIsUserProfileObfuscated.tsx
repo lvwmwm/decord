@@ -1,11 +1,11 @@
-// Module ID: 11896
-// Function ID: 11897
+// Module ID: 11972
+// Function ID: 11973
 // Name: useIsUserProfileObfuscated
-// Dependencies: [7852, 504, 2]
+// Dependencies: [7923, 504, 2]
 // Exports: default
 
-// Module 11896 (useIsUserProfileObfuscated)
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+// Module 11972 (useIsUserProfileObfuscated)
+import UserProfileStore from "UserProfileStore" /* 7923 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

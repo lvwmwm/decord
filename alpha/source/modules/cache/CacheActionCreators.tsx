@@ -1,14 +1,14 @@
-// Module ID: 17775
-// Function ID: 17776
+// Module ID: 17865
+// Function ID: 17866
 // Name: CacheActionCreators
-// Dependencies: [5, 5093, 9760, 572, 2]
+// Dependencies: [5, 5162, 9837, 572, 2]
 // Exports: clearCaches, writeCaches
 
-// Module 17775 (CacheActionCreators)
+// Module 17865 (CacheActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CacheStore from "CacheStore" /* 9760 */;
+import CacheStore from "CacheStore" /* 9837 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -58,13 +58,13 @@ let obj = function _writeCaches() {
       obj = { value, done: true };
       return obj;
     }
-    await "JSON";
+    await "IconComponent";
     promisesToWaitOn = tmp;
     flag = closure_0;
     if (closure_0 === undefined) {
       flag = false;
     }
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };

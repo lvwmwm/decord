@@ -1,20 +1,20 @@
-// Module ID: 8495
-// Function ID: 8496
+// Module ID: 8570
+// Function ID: 8571
 // Name: ChangeChannelNameSystemMessage
-// Dependencies: [5093, 8465, 8472, 8474, 1113, 8476, 8479, 2]
+// Dependencies: [5162, 8540, 8547, 8549, 1114, 8551, 8554, 2]
 // Exports: createChangeChannelNameSystemMessage
 
-// Module 8495 (ChangeChannelNameSystemMessage)
-import intl3 from "intl" /* 1113 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8465 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8479 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+// Module 8570 (ChangeChannelNameSystemMessage)
+import intl3 from "intl" /* 1114 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8540 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8554 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const createCommonMessageDefault = tmp2(8476);
+const createCommonMessageDefault = tmp2(8551);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ChangeChannelNameSystemMessage.tsx");
 
 export function createChangeChannelNameSystemMessage(message) {
@@ -53,12 +53,12 @@ export function createChangeChannelNameSystemMessage(message) {
     flag2 = false;
   }
   if ("" === message.content) {
-    rk0be9 = tmp5(1113).t.hToFyf;
+    rk0be9 = tmp5(1114).t.hToFyf;
   } else {
-    rk0be9 = tmp5(1113).t.rk0be9;
+    rk0be9 = tmp5(1114).t.rk0be9;
   }
   const tmp9 = createCommonMessageDefault(message);
-  const intl = tmp5(1113).intl;
+  const intl = tmp5(1114).intl;
   const formatToParts = intl.formatToParts;
   if (flag) {
     let linkColor;
@@ -71,7 +71,7 @@ export function createChangeChannelNameSystemMessage(message) {
   } else {
     let prop;
     const isForumPost = message.isForumPost;
-    const t = tmp5(1113).t;
+    const t = tmp5(1114).t;
     if (isForumPost) {
       prop = t["qa0e/n"];
     } else {
@@ -92,7 +92,7 @@ export function createChangeChannelNameSystemMessage(message) {
     items = [];
     const obj7 = { label: intl2.string(intl3.t["5Q9+/L"]), name: MessageAccessibilityActions.MessageAccessibilityAction.EDIT_GDM };
     const arraySpreadResult = HermesBuiltin.arraySpread(items, accessibilityActions, 0);
-    intl2 = tmp5(1113).intl;
+    intl2 = tmp5(1114).intl;
     items[arraySpreadResult] = obj7;
     tmp14 = obj6;
   }

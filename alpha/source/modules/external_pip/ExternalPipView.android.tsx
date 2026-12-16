@@ -1,17 +1,17 @@
-// Module ID: 20060
-// Function ID: 20061
+// Module ID: 20185
+// Function ID: 20186
 // Name: ExternalPipView
-// Dependencies: [32, 19, 8945, 21, 20061, 5559, 20063, 20064, 2]
+// Dependencies: [32, 19, 9020, 21, 20186, 5628, 20188, 20189, 2]
 // Exports: default
 
-// Module 20060 (ExternalPipView)
+// Module 20185 (ExternalPipView)
 import Fragment from "Fragment" /* 21 */;
-import ExternalPipDefault from "ExternalPip" /* 5559 */;
-import ExternalPipAutoEnterExperiment from "ExternalPipAutoEnterExperiment" /* 20063 */;
-import ExternalPipViewVideoDefault from "ExternalPipViewVideo" /* 20064 */;
+import ExternalPipDefault from "ExternalPip" /* 5628 */;
+import ExternalPipAutoEnterExperiment from "ExternalPipAutoEnterExperiment" /* 20188 */;
+import ExternalPipViewVideoDefault from "ExternalPipViewVideo" /* 20189 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AppFreezeStore from "AppFreezeStore" /* 8945 */;
+import AppFreezeStore from "AppFreezeStore" /* 9020 */;
 import size from "module_2" /* 2 */;
 
 let state;
@@ -42,8 +42,8 @@ export default function ExternalPipView() {
   let obj2;
   let tmp3;
   let obj = { disabled: !obj2.isSupported() };
-  const tmp = callback(20061);
-  obj2 = callback(5559);
+  const tmp = callback(20186);
+  obj2 = callback(5628);
   const externalPipEnabled = tmp(obj).externalPipEnabled;
   c0 = undefined;
   [tmp3, c0] = _slicedToArray(react.useState(false), 2);

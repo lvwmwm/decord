@@ -1,11 +1,11 @@
-// Module ID: 5999
-// Function ID: 6000
+// Module ID: 6068
+// Function ID: 6069
 // Name: ReleaseChannelUtils
-// Dependencies: [1380, 1381, 2]
+// Dependencies: [1381, 1382, 2]
 
-// Module 5999 (ReleaseChannelUtils)
-import react_native from "react-native" /* 1380 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+// Module 6068 (ReleaseChannelUtils)
+import react_native from "react-native" /* 1381 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const ReleaseChannel = react_native.getConstants().ReleaseChannel;

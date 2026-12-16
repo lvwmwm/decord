@@ -1,11 +1,11 @@
-// Module ID: 5274
-// Function ID: 5275
+// Module ID: 5340
+// Function ID: 5341
 // Name: HexagonCampaignExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getIsHexagonCampaignEnabled, useIsHexagonCampaignEnabled
 
-// Module 5274 (HexagonCampaignExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 5340 (HexagonCampaignExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2026-09-hexagon-campaign-client", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true }, 2: { enabled: true } } };

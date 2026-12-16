@@ -1,28 +1,28 @@
-// Module ID: 9093
-// Function ID: 9094
+// Module ID: 9170
+// Function ID: 9171
 // Name: RecentMentionsStore
-// Dependencies: [5187, 502, 5093, 6168, 5432, 5186, 5276, 6100, 1389, 1071, 510, 6170, 5904, 6551, 12, 5455, 6627, 9094, 504, 572, 2]
+// Dependencies: [5253, 502, 5162, 6238, 5498, 5252, 5342, 6170, 1390, 1071, 510, 6240, 5973, 6621, 12, 5524, 6697, 9171, 504, 572, 2]
 
-// Module 9093 (RecentMentionsStore)
+// Module 9170 (RecentMentionsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5455 */;
-import AgeGateUtils from "AgeGateUtils" /* 5904 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import isMessageMentioned from "isMessageMentioned" /* 6551 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6627 */;
-import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9094 */;
-import MessageRecord from "MessageRecord" /* 5187 */;
+import TimeUtils from "TimeUtils" /* 5524 */;
+import AgeGateUtils from "AgeGateUtils" /* 5973 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
+import isMessageMentioned from "isMessageMentioned" /* 6621 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6697 */;
+import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9171 */;
+import MessageRecord from "MessageRecord" /* 5253 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -32,14 +32,14 @@ let closure_14;
 let closure_15;
 let closure_16;
 let map1;
-const f97021 = (getChannelId) => {
+const f97480 = (getChannelId) => {
   if (null == closure_1_19[getChannelId.getChannelId(getChannelId)]) {
     closure_1_19[getChannelId.getChannelId()] = 0;
   }
   const channelId = getChannelId.getChannelId();
   closure_1_19[channelId] = closure_1_19[channelId] + 1;
 };
-const f97022 = (getChannelId) => {
+const f97481 = (getChannelId) => {
   if (null != closure_1_19[getChannelId.getChannelId(getChannelId)]) {
     const _Math = Math;
     const channelId = getChannelId.getChannelId();
@@ -169,10 +169,10 @@ function deleteMessage(arg0) {
     arr2 = _modDef12;
     const tmp5 = importDefault;
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f97021);
+      const item = addedMessages.forEach(f97480);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f97022);
+      const item1 = deletedMessages.forEach(f97481);
     }
     const tmp5Result = tmp5(12);
     substr = tmp5Result.filter(substr, (id) => id.id !== id);
@@ -190,10 +190,10 @@ function handleMessageDelete(id) {
     arr = _modDef12;
     const tmp = importDefault;
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f97021);
+      const item = addedMessages.forEach(f97480);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f97022);
+      const item1 = deletedMessages.forEach(f97481);
     }
     const tmpResult = tmp(12);
     substr = tmpResult.filter(substr, (id) => id.id !== id);
@@ -252,10 +252,10 @@ function handleRelationshipUpdate() {
   ({ addedMessages, deletedMessages } = obj);
   arr = _modDef12;
   if (null != addedMessages) {
-    const item = addedMessages.forEach(f97021);
+    const item = addedMessages.forEach(f97480);
   }
   if (null != deletedMessages) {
-    const item1 = deletedMessages.forEach(f97022);
+    const item1 = deletedMessages.forEach(f97481);
   }
   substr = substr.filter((item) => !RelationshipStore.isBlockedOrIgnoredForMessage(item));
 }
@@ -276,10 +276,10 @@ function handleDeleteChannel(channel) {
   });
   ({ addedMessages, deletedMessages } = { deletedMessages: items });
   if (null != addedMessages) {
-    const item = addedMessages.forEach(f97021);
+    const item = addedMessages.forEach(f97480);
   }
   if (null != deletedMessages) {
-    const item1 = deletedMessages.forEach(f97022);
+    const item1 = deletedMessages.forEach(f97481);
   }
 }
 const RecentMentionsFilters = Constants.RecentMentionsFilters;
@@ -407,10 +407,10 @@ let obj2 = {
     const mapped = arr.map(messages, findOrCreateMessageRecord);
     ({ addedMessages, deletedMessages } = { addedMessages: mapped });
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f97021);
+      const item = addedMessages.forEach(f97480);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f97022);
+      const item1 = deletedMessages.forEach(f97481);
     }
     if (isAfter) {
       substr = substr.concat(mapped);
@@ -446,10 +446,10 @@ let obj2 = {
     ({ addedMessages, deletedMessages } = { deletedMessages: substr.slice(size) });
     ({ deletedMessages: substr.slice(size) });
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f97021);
+      const item = addedMessages.forEach(f97480);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f97022);
+      const item1 = deletedMessages.forEach(f97481);
     }
     let sum = size;
     if (size < substr.length) {
@@ -497,10 +497,10 @@ let obj2 = {
     });
     ({ addedMessages, deletedMessages } = { deletedMessages: items });
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f97021);
+      const item = addedMessages.forEach(f97480);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f97022);
+      const item1 = deletedMessages.forEach(f97481);
     }
   },
   MESSAGE_CREATE: function handleIncomingMessage(message) {
@@ -511,9 +511,9 @@ let obj2 = {
     let channelId = message.channelId;
     const currentUser = UserStore.getCurrentUser();
     if (null != currentUser) {
-      const obj3 = { rawMessage: message, userId: currentUser.id, suppressRoles: false, suppressEveryone: false };
-      const obj2 = isMessageMentioned;
-      if (obj2.isRawMessageMentioned(obj3)) {
+      const obj2 = { rawMessage: message, userId: currentUser.id, suppressRoles: false, suppressEveryone: false };
+      const obj = isMessageMentioned;
+      if (obj.isRawMessageMentioned(obj2)) {
         const tmp3 = parseMessage(message, channelId);
         if (null == tmp3) {
           return false;
@@ -521,14 +521,14 @@ let obj2 = {
           substr = substr.slice();
           substr.unshift(tmp3);
           closure_20[tmp3.id] = true;
-          const obj = { addedMessages: items };
+          const obj3 = { addedMessages: items };
           items = [tmp3];
-          ({ addedMessages, deletedMessages } = obj);
+          ({ addedMessages, deletedMessages } = obj3);
           if (null != addedMessages) {
-            const item = addedMessages.forEach(f97021);
+            const item = addedMessages.forEach(f97480);
           }
           if (null != deletedMessages) {
-            const item1 = deletedMessages.forEach(f97022);
+            const item1 = deletedMessages.forEach(f97481);
           }
         }
       }

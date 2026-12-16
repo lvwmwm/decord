@@ -1,11 +1,11 @@
-// Module ID: 6695
-// Function ID: 6696
+// Module ID: 6765
+// Function ID: 6766
 // Name: useAuthBackgroundVariant
-// Dependencies: [32, 19, 1500, 2]
+// Dependencies: [32, 19, 1501, 2]
 // Exports: default, getInitialAuthBackgroundVariant, getNextAuthBackgroundVariant
 
-// Module 6695 (useAuthBackgroundVariant)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+// Module 6765 (useAuthBackgroundVariant)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

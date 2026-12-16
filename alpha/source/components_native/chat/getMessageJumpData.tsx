@@ -1,22 +1,22 @@
-// Module ID: 11906
-// Function ID: 11907
+// Module ID: 11982
+// Function ID: 11983
 // Name: getMessageJumpData
-// Dependencies: [32, 19, 1502, 1389, 1381, 2027, 6559, 11, 2]
+// Dependencies: [32, 19, 1503, 1390, 1382, 2028, 6629, 11, 2]
 // Exports: default, useMessageJumpAndroidKeyboardHeight
 
-// Module 11906 (getMessageJumpData)
+// Module 11982 (getMessageJumpData)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import flow_Client from "flow/Client" /* 6559 */;
+import flow_Client from "flow/Client" /* 6629 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
-import UserStore from "UserStore" /* 1389 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1503 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 let tmp4;
-const PlatformUtils = tmp4(1381);
-const useSystemKeyboardHeight = tmp(2027);
+const PlatformUtils = tmp4(1382);
+const useSystemKeyboardHeight = tmp(2028);
 const result = size.fileFinishedImporting("components_native/chat/getMessageJumpData.tsx");
 
 export default function getMessageJumpData(messages, isAtBottom, messages2) {

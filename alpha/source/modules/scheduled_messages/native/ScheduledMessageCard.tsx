@@ -1,21 +1,21 @@
-// Module ID: 10049
-// Function ID: 10050
+// Module ID: 10126
+// Function ID: 10127
 // Name: ScheduledMessageCard
-// Dependencies: [19, 17, 5093, 1071, 21, 5244, 575, 504, 1099, 5809, 10050, 6859, 1113, 10057, 6702, 10059, 10064, 5762, 10044, 10066, 10067, 2]
+// Dependencies: [19, 17, 5162, 1071, 21, 5310, 575, 504, 1100, 5878, 10127, 6929, 1114, 10134, 6772, 10136, 10141, 5831, 10121, 10143, 10144, 2]
 
-// Module 10049 (ScheduledMessageCard)
+// Module 10126 (ScheduledMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import router_utils from "router_utils" /* 1099 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10044 */;
-import ForLaterCardStatusHeader2 from "ForLaterCardStatusHeader" /* 10066 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10067 */;
+import router_utils from "router_utils" /* 1100 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10121 */;
+import ForLaterCardStatusHeader2 from "ForLaterCardStatusHeader" /* 10143 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10144 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -34,13 +34,13 @@ function ScheduledMessageCardStatusHeader(scheduledMessage) {
   const ForLaterCardStatusHeader = ForLaterCardStatusHeader2.ForLaterCardStatusHeader;
   const tmp4 = metroImportDefault;
   if (!isError) {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     const formatToPlainString = intl.formatToPlainString;
     const _Date = Date;
     const self = this;
     const self2 = this;
     const obj3 = { timestamp: date.valueOf() };
-    const ZN3tIx = tmp(1113).t.ZN3tIx;
+    const ZN3tIx = tmp(1114).t.ZN3tIx;
     date = new Date(scheduledMessage.sendAtTimestamp);
     stateMessage = formatToPlainString(ZN3tIx, obj3);
   }

@@ -1,13 +1,13 @@
-// Module ID: 17481
-// Function ID: 17482
+// Module ID: 17571
+// Function ID: 17572
 // Name: SettingsAppearanceActivityCardsItem
-// Dependencies: [19, 21, 7627, 575, 17482, 2]
+// Dependencies: [19, 21, 7697, 575, 17572, 2]
 // Exports: default
 
-// Module 17481 (SettingsAppearanceActivityCardsItem)
+// Module 17571 (SettingsAppearanceActivityCardsItem)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SettingsAppearanceActivityCardItemDefault from "SettingsAppearanceActivityCardItem" /* 17482 */;
+import SettingsAppearanceActivityCardItemDefault from "SettingsAppearanceActivityCardItem" /* 17572 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ export default function ActivityCardsItem(animatedStyles) {
   animatedStyles = animatedStyles.animatedStyles;
   const cards = animatedStyles.cards;
   const obj2 = { paddingVertical: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 };
-  const FlashList = animatedStyles(7627).FlashList;
+  const FlashList = animatedStyles(7697).FlashList;
   return <FlashList contentContainerStyle={obj2} data={cards} renderItem={function renderItem(item) {
     item = item.item;
     SettingsAppearanceActivityCardItemDefault;

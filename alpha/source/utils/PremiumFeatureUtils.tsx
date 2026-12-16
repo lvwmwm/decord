@@ -1,16 +1,16 @@
-// Module ID: 9996
-// Function ID: 9997
+// Module ID: 10073
+// Function ID: 10074
 // Name: PremiumFeatureUtils
-// Dependencies: [1390, 1071, 1391, 2114, 6572, 9997, 2]
+// Dependencies: [1391, 1071, 1392, 2115, 6642, 10074, 2]
 // Exports: getUserMaxFileSize, hasEclairUploadLimit
 
-// Module 9996 (PremiumFeatureUtils)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6572 */;
-import EclairExperiment2 from "EclairExperiment" /* 9997 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
+// Module 10073 (PremiumFeatureUtils)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6642 */;
+import EclairExperiment2 from "EclairExperiment" /* 10074 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let c3;

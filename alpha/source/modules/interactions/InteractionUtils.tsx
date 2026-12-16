@@ -1,20 +1,20 @@
-// Module ID: 8687
-// Function ID: 8688
+// Module ID: 8762
+// Function ID: 8763
 // Name: InteractionUtils
-// Dependencies: [5, 502, 8436, 1071, 11, 8279, 8688, 6177, 1287, 2123, 6063, 8689, 572, 6178, 2, 6175]
+// Dependencies: [5, 502, 8511, 1071, 11, 8351, 8763, 6247, 1288, 2124, 6133, 8764, 572, 6248, 2, 6245]
 // Exports: canRetryInteractionData, executeMessageComponentInteraction, getInteractionInitialResponseDeadlineTimestamp, getInteractionStatusViewState, getInteractionTimeoutTimestamp
 
-// Module 8687 (InteractionUtils)
+// Module 8762 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2123 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6175 */;
-import InteractionTypes from "InteractionTypes" /* 6177 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8688 */;
-import _slicedToArray from "_slicedToArray" /* 8689 */;
+import Server from "Server" /* 2124 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6245 */;
+import InteractionTypes from "InteractionTypes" /* 6247 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8763 */;
+import _slicedToArray from "_slicedToArray" /* 8764 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8436 */;
+import InteractionStore from "InteractionStore" /* 8511 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -70,7 +70,7 @@ let obj = function _executeMessageComponentInteraction() {
       } else if (2 === tmp4) {
         custom_id = 0;
         application_id = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } else if (3 === tmp4) {
         if (arg0 === 1) {
           application_id = 3;
@@ -129,9 +129,9 @@ let obj = function _executeMessageComponentInteraction() {
         obj = { value, done: true };
         return obj;
       }
-      await "JSON";
+      await "IconComponent";
       ({ componentType: c0, messageId: c1, messageFlags: c2, customId: c3, componentId: c4, applicationId: c5, channelId: c6, guildId: c7, localState: c8 } = closure_0);
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;
@@ -205,7 +205,7 @@ function handleInteractionResponse(nonce, ok, applicationId, channelId, guildId)
                   dispatch2(obj2);
                 }
                 let message;
-                const setFailed2 = tmp26(8688).setFailed;
+                const setFailed2 = tmp26(8763).setFailed;
                 InteractionActionCreators;
                 if (firstSkemaError != null) {
                   message = firstSkemaError.message;
@@ -380,7 +380,7 @@ export function canRetryInteractionData(interactionData) {
           } else {
             tmp4 = options1;
             items = options1;
-            if (options1[0].type !== tmp7(2123).ApplicationCommandOptionType.SUB_COMMAND) {
+            if (options1[0].type !== tmp7(2124).ApplicationCommandOptionType.SUB_COMMAND) {
               break;
             }
           }

@@ -1,16 +1,16 @@
-// Module ID: 20750
-// Function ID: 20751
+// Module ID: 20879
+// Function ID: 20880
 // Name: showCommandPermissionLockoutAlert
-// Dependencies: [1071, 5670, 1113, 20749, 5950, 2195, 2]
+// Dependencies: [1071, 5739, 1114, 20878, 6019, 2196, 2]
 // Exports: default
 
-// Module 20750 (showCommandPermissionLockoutAlert)
+// Module 20879 (showCommandPermissionLockoutAlert)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import CommandPermissionLockout from "CommandPermissionLockout" /* 20749 */;
+import intl3 from "intl" /* 1114 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import CommandPermissionLockout from "CommandPermissionLockout" /* 20878 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

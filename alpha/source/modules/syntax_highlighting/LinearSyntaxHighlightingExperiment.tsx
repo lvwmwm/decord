@@ -1,13 +1,13 @@
-// Module ID: 8578
-// Function ID: 8579
+// Module ID: 8653
+// Function ID: 8654
 // Name: LinearSyntaxHighlightingExperiment
-// Dependencies: [1453, 5998, 6003, 2]
+// Dependencies: [1454, 6067, 6072, 2]
 // Exports: measureHighlight, usesLinearHighlighter
 
-// Module 8578 (LinearSyntaxHighlightingExperiment)
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 8653 (LinearSyntaxHighlightingExperiment)
+import MonitoringAgentDefault from "MonitoringAgent" /* 6067 */;
+import MetricEvents from "MetricEvents" /* 6072 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-12-syntax-highlighting-2", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };
@@ -32,8 +32,8 @@ export function measureHighlight(v2, message, fn) {
     distribution(obj, Math.round(1000 * (performance.now() - nowResult)));
     const tmp8 = require;
     if (null == tmp4) {
-      const obj2 = { name: tmp8(6003).MetricEvents.SYNTAX_HIGHLIGHTING_PLAINTEXT, tags: items };
-      const increment = tmp5(5998).increment;
+      const obj2 = { name: tmp8(6072).MetricEvents.SYNTAX_HIGHLIGHTING_PLAINTEXT, tags: items };
+      const increment = tmp5(6067).increment;
       MonitoringAgentDefault;
       increment(obj2);
     }
@@ -47,8 +47,8 @@ export function measureHighlight(v2, message, fn) {
     distribution2(obj3, Math.round(1000 * (performance.now() - nowResult)));
     const tmp18 = require;
     if (null == tmp) {
-      const obj4 = { name: tmp18(6003).MetricEvents.SYNTAX_HIGHLIGHTING_PLAINTEXT, tags: items };
-      const increment2 = tmp15(5998).increment;
+      const obj4 = { name: tmp18(6072).MetricEvents.SYNTAX_HIGHLIGHTING_PLAINTEXT, tags: items };
+      const increment2 = tmp15(6067).increment;
       MonitoringAgentDefault;
       increment2(obj4);
     }

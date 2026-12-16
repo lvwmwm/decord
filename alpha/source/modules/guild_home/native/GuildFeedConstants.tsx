@@ -1,9 +1,9 @@
-// Module ID: 19047
-// Function ID: 19048
+// Module ID: 19149
+// Function ID: 19150
 // Name: GuildFeedConstants
 // Dependencies: [2]
 
-// Module 19047 (GuildFeedConstants)
+// Module 19149 (GuildFeedConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_home/native/GuildFeedConstants.tsx");

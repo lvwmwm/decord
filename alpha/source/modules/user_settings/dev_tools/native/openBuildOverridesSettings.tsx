@@ -1,14 +1,14 @@
-// Module ID: 17785
-// Function ID: 17786
+// Module ID: 17875
+// Function ID: 17876
 // Name: openBuildOverridesSettings
-// Dependencies: [8486, 5671, 5809, 8274, 2]
+// Dependencies: [8561, 5740, 5878, 8346, 2]
 // Exports: openBuildOverridesSettings
 
-// Module 17785 (openBuildOverridesSettings)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
+// Module 17875 (openBuildOverridesSettings)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import openUserSettings from "openUserSettings" /* 8346 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

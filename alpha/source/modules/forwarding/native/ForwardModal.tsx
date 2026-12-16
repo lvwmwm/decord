@@ -1,37 +1,37 @@
-// Module ID: 9026
-// Function ID: 9027
+// Module ID: 9102
+// Function ID: 9103
 // Name: ForwardModal
-// Dependencies: [5, 32, 19, 17, 8440, 8986, 5093, 6168, 9013, 9027, 9028, 21, 5244, 575, 1500, 9029, 504, 9024, 9023, 6891, 9046, 5953, 1113, 1257, 9049, 5684, 9050, 9051, 5802, 9084, 9085, 5849, 5673, 5674, 5952, 7701, 1381, 9088, 7919, 5967, 10621, 13882, 14764, 13892, 2]
+// Dependencies: [5, 32, 19, 17, 8515, 9062, 5162, 6238, 9089, 9103, 9104, 21, 5310, 575, 1501, 9105, 504, 9100, 9099, 6961, 9122, 6022, 1114, 1258, 9125, 5753, 9126, 9127, 5871, 9161, 9162, 5918, 5742, 5743, 6021, 7771, 1382, 9165, 7991, 6036, 10698, 13961, 14850, 13971, 2]
 // Exports: default
 
-// Module 9026 (ForwardModal)
+// Module 9102 (ForwardModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import ChannelUtils from "ChannelUtils" /* 5849 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import LinkIcon from "LinkIcon" /* 5967 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9023 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9024 */;
-import ForwardConstants from "ForwardConstants" /* 9027 */;
-import UserRowConstants from "UserRowConstants" /* 9028 */;
-import formatResults from "formatResults" /* 9029 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9046 */;
+import intl7 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5743 */;
+import ChannelUtils from "ChannelUtils" /* 5918 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import LinkIcon from "LinkIcon" /* 6036 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7991 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9099 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9100 */;
+import ForwardConstants from "ForwardConstants" /* 9103 */;
+import UserRowConstants from "UserRowConstants" /* 9104 */;
+import formatResults from "formatResults" /* 9105 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9122 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8440 */;
-import ICYMIStore from "ICYMIStore" /* 8986 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9013 */;
+import ConversationStore from "ConversationStore" /* 8515 */;
+import ICYMIStore from "ICYMIStore" /* 9062 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9089 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let failedDestinations;
@@ -205,7 +205,7 @@ export default function ForwardModal(message) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -362,7 +362,7 @@ export default function ForwardModal(message) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp94) {
           c4 = 3;
           throw tmp94;

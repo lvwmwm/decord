@@ -1,21 +1,21 @@
-// Module ID: 20200
-// Function ID: 20201
+// Module ID: 20325
+// Function ID: 20326
 // Name: VoicePanelGamesSection
-// Dependencies: [19, 21, 9379, 9404, 9413, 1113, 9381, 6857, 20201, 9316, 2]
+// Dependencies: [19, 21, 9456, 9481, 9490, 1114, 9458, 6927, 20326, 9393, 2]
 
-// Module 20200 (VoicePanelGamesSection)
+// Module 20325 (VoicePanelGamesSection)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import FormComponents from "FormComponents" /* 9316 */;
-import useGame from "useGame" /* 9379 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9404 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
-import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 20201 */;
+import intl3 from "intl" /* 1114 */;
+import FormComponents from "FormComponents" /* 9393 */;
+import useGame from "useGame" /* 9456 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9481 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
+import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 20326 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const GameActivityIconDefault = tmp3(9381);
+const GameActivityIconDefault = tmp3(9458);
 function GameRow(gameId) {
   let intl2;
   let obj6;
@@ -34,11 +34,11 @@ function GameRow(gameId) {
     if ("" !== data.name) {
       name = data.name;
     } else {
-      const intl = tmp(1113).intl;
-      name = intl.string(tmp(1113).t.GIWFlF);
+      const intl = tmp(1114).intl;
+      name = intl.string(tmp(1114).t.GIWFlF);
     }
     const tmp7 = jsx(GameActivityIconDefault, { game: data, size: 32, fallback: "placeholder" });
-    const TableRow = tmp(6857).TableRow;
+    const TableRow = tmp(6927).TableRow;
     const tmp6 = jsx;
     if (null == tmp4Result) {
       obj5 = { icon: tmp7, label: name, disabled: true };
@@ -54,7 +54,7 @@ function GameRow(gameId) {
         accessibilityRole: "button",
         accessibilityLabel: intl2.formatToPlainString(intl3.t["9sZWVp"], obj6)
       };
-      intl2 = tmp(1113).intl;
+      intl2 = tmp(1114).intl;
       obj6 = { gameName: name };
     }
     return tmp6(TableRow, obj5);

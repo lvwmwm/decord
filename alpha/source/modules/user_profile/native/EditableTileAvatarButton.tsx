@@ -1,21 +1,21 @@
-// Module ID: 16623
-// Function ID: 16624
+// Module ID: 16712
+// Function ID: 16713
 // Name: EditableTileAvatarButton
-// Dependencies: [19, 5245, 21, 1188, 504, 5068, 8726, 1416, 16618, 1113, 16588, 2]
+// Dependencies: [19, 5311, 21, 1189, 504, 5138, 8801, 1417, 16707, 1114, 16677, 2]
 // Exports: default
 
-// Module 16623 (EditableTileAvatarButton)
+// Module 16712 (EditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8726 */;
-import SpinAnimationDefault from "SpinAnimation" /* 16588 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16618 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8801 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16677 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16707 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -60,13 +60,13 @@ export default function EditableTileAvatarButtonBase(disabled) {
     defaultAvatarURL = tmp8 ? getAvatarURL(undefined, tmp6, tmp4) : getAvatarURL(guildId, tmp6, tmp4);
   }
   UserProfileEditableTileBaseDefault;
-  const intl = tmp(1113).intl;
+  const intl = tmp(1114).intl;
   SpinAnimationDefault;
   if (tmp4) {
     tmp4 = enableSpinAnimation;
   }
   ({ source: tmpResult4.makeSource(pendingAvatarSrc), size: tmp5 });
-  const Avatar = tmp(1188).Avatar;
+  const Avatar = tmp(1189).Avatar;
   tmpResult4 = AvatarUtils;
   return <tmp11 accessibilityLabel={intl.string(intl2.t.lqaIxI)} accessibilityValue={accessibilityValue} onPress={onPress} disabled={disabled}>{null}</tmp11>;
 };

@@ -1,21 +1,21 @@
-// Module ID: 18944
-// Function ID: 18945
+// Module ID: 19046
+// Function ID: 19047
 // Name: ItemDetailsActionSheet
-// Dependencies: [19, 17, 5093, 5115, 8986, 21, 5244, 575, 504, 5858, 6887, 6708, 1188, 8997, 7709, 11602, 18945, 6948, 6857, 2]
+// Dependencies: [19, 17, 5162, 5174, 9062, 21, 5310, 575, 504, 5927, 6957, 6778, 1189, 9073, 7779, 11678, 19047, 7018, 6927, 2]
 // Exports: default
 
-// Module 18944 (ItemDetailsActionSheet)
+// Module 19046 (ItemDetailsActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6887 */;
+import useChannelNameDefault from "useChannelName" /* 5927 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6957 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ICYMIStore from "ICYMIStore" /* 8986 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import ICYMIStore from "ICYMIStore" /* 9062 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -24,15 +24,15 @@ let metroImportDefault;
 let obj2;
 let tmp;
 let tmp5;
-const native = tmp(1188);
-const GuildIcon = tmp(6708);
-const GuildIconDefault = tmp5(6708);
-const TableRow2 = tmp(6857);
-const TableRowGroup2 = tmp(6948);
-const ActionSheet2 = tmp(7709);
-const ICYMIUtils = tmp(8997);
-const ActionSheetIconHeader2 = tmp(11602);
-const ICYMIContentSettingControl = tmp(18945);
+const native = tmp(1189);
+const GuildIcon = tmp(6778);
+const GuildIconDefault = tmp5(6778);
+const TableRow2 = tmp(6927);
+const TableRowGroup2 = tmp(7018);
+const ActionSheet2 = tmp(7779);
+const ICYMIUtils = tmp(9073);
+const ActionSheetIconHeader2 = tmp(11678);
+const ICYMIContentSettingControl = tmp(19047);
 const View = react_native.View;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { divider: obj2 };

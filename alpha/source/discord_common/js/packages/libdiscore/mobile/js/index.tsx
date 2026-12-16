@@ -1,13 +1,13 @@
-// Module ID: 1368
-// Function ID: 1369
+// Module ID: 1369
+// Function ID: 1370
 // Name: ExperimentCacher
-// Dependencies: [17, 1369, 2, 1370]
+// Dependencies: [17, 1370, 2, 1371]
 // Exports: consumeLogs, crash, generateLaunchSignature, getFluxApi, getHttpClientAPI, registerDevLogListener, rustMultiply
 
-// Module 1368 (ExperimentCacher)
+// Module 1369 (ExperimentCacher)
 import react_native from "react-native" /* 17 */;
-import global_types from "global_types" /* 1369 */;
-import clock from "clock" /* 1370 */;
+import global_types from "global_types" /* 1370 */;
+import clock from "clock" /* 1371 */;
 import size from "module_2" /* 2 */;
 
 let LibDiscoreModule;

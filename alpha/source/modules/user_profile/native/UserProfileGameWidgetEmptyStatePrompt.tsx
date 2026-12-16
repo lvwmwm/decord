@@ -1,13 +1,13 @@
-// Module ID: 15043
-// Function ID: 15044
+// Module ID: 15132
+// Function ID: 15133
 // Name: UserProfileGameWidgetEmptyStatePrompt
-// Dependencies: [19, 21, 15001, 5762, 1113, 2]
+// Dependencies: [19, 21, 15088, 5831, 1114, 2]
 // Exports: default
 
-// Module 15043 (UserProfileGameWidgetEmptyStatePrompt)
+// Module 15132 (UserProfileGameWidgetEmptyStatePrompt)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import WidgetUtils from "WidgetUtils" /* 15001 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import WidgetUtils from "WidgetUtils" /* 15088 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,12 +25,12 @@ export default function UserProfileGameWidgetEmptyStatePrompt(arg0) {
   const Text = Text_Text.Text;
   const tmp4 = jsx;
   if (1 === widgetMaxGamesResult) {
-    const intl2 = tmp(1113).intl;
-    stringResult = intl2.string(tmp(1113).t["3FdPBT"]);
+    const intl2 = tmp(1114).intl;
+    stringResult = intl2.string(tmp(1114).t["3FdPBT"]);
   } else {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     const obj3 = { maxGames: widgetMaxGamesResult };
-    stringResult = intl.formatToPlainString(tmp(1113).t.W8K2GH, obj3);
+    stringResult = intl.formatToPlainString(tmp(1114).t.W8K2GH, obj3);
   }
   return tmp4(Text, obj2);
 };

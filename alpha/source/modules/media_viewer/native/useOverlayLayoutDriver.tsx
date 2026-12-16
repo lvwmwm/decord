@@ -1,13 +1,13 @@
-// Module ID: 14784
-// Function ID: 14785
+// Module ID: 14870
+// Function ID: 14871
 // Name: useOverlayLayoutDriver
-// Dependencies: [19, 1659, 8948, 5788, 1188, 2]
+// Dependencies: [19, 1660, 9024, 5857, 1189, 2]
 // Exports: useFooterLayoutAnimation, useHeaderLayoutAnimation, useOverlayLayoutDriver
 
-// Module 14784 (useOverlayLayoutDriver)
-import native from "native" /* 1188 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
+// Module 14870 (useOverlayLayoutDriver)
+import native from "native" /* 1189 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import timing_timing from "timing/timing" /* 5857 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -19,9 +19,9 @@ let result = size.fileFinishedImporting("modules/media_viewer/native/useOverlayL
 
 export function useOverlayLayoutDriver() {
   let sharedValue;
-  let obj = sharedValue(1659);
+  let obj = sharedValue(1660);
   sharedValue = obj.useSharedValue(0);
-  let obj2 = sharedValue(8948);
+  let obj2 = sharedValue(9024);
   const mediaViewerDimensions = obj2.useMediaViewerDimensions();
   const items = [sharedValue, , ];
   ({ height: arr[1], width: arr[2] } = mediaViewerDimensions);
@@ -38,9 +38,9 @@ export function useHeaderLayoutAnimation(animationDriver) {
   let tmp3;
   let tmp4;
   let items = [closure_3, , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
-  items[1] = _mod1659.interpolate;
+  const useAnimatedStyle = _mod1660.useAnimatedStyle;
+  _mod1660;
+  items[1] = _mod1660.interpolate;
   items[2] = animationDriver;
   let c0;
   let c1;
@@ -63,9 +63,9 @@ export function useFooterLayoutAnimation(overlayLayoutDriver) {
   let tmp3;
   let tmp4;
   let items = [closure_4, , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
-  items[1] = _mod1659.interpolate;
+  const useAnimatedStyle = _mod1660.useAnimatedStyle;
+  _mod1660;
+  items[1] = _mod1660.interpolate;
   items[2] = overlayLayoutDriver;
   let c0;
   let c1;

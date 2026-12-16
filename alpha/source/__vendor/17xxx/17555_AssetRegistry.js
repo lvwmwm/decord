@@ -1,10 +1,10 @@
 // Module ID: 17555
 // Function ID: 17556
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 17555 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "3feea67804381f17d046d28e82abf627", name: "EmojiAngryFaceWithHornsIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/main_tabs_v2/native/images", width: 16, height: 16, scales: [2, 3], hash: "955606b779bd0af2f35b03edec1b08c0", name: "arrow-sm-down", type: "png" });

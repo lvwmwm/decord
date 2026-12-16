@@ -1,20 +1,10 @@
 // Module ID: 7002
 // Function ID: 7003
 // Name: react
-// Dependencies: [19, 7003]
-// Exports: useBottomSheet
+// Dependencies: [6987]
 
 // Module 7002 (react)
-import react from "react" /* 19 */;
-import react2 from "react" /* 7003 */;
+import react from "react" /* 6987 */;
 
-const useContext = react.useContext;
 
-export const useBottomSheet = () => {
-  const tmp = useContext(react2.BottomSheetContext);
-  if (null === tmp) {
-    throw "'useBottomSheet' cannot be used out of the BottomSheet!";
-  } else {
-    return tmp;
-  }
-};
+export const HeaderHeightContext = react.getNamedContext("HeaderHeightContext", undefined);

@@ -1,12 +1,12 @@
-// Module ID: 19518
-// Function ID: 19519
+// Module ID: 19640
+// Function ID: 19641
 // Name: createConjureProject
-// Dependencies: [5, 7863, 7814, 19218, 2]
+// Dependencies: [5, 7934, 7884, 19302, 2]
 // Exports: default
 
-// Module 19518 (createConjureProject)
+// Module 19640 (createConjureProject)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_3, guild_id;
@@ -29,7 +29,7 @@ let obj = function _createConjureProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -49,7 +49,7 @@ let obj = function _createConjureProject() {
               value = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {

@@ -1,15 +1,15 @@
-// Module ID: 19456
-// Function ID: 19457
+// Module ID: 19577
+// Function ID: 19578
 // Name: conjurePickedFiles
-// Dependencies: [5, 6583, 6569, 6570, 19294, 6581, 6571, 2]
+// Dependencies: [5, 6653, 6639, 6640, 19417, 6651, 6641, 2]
 // Exports: pickConjurePhotos, pickedName, uploadConjurePickedFile
 
-// Module 19456 (conjurePickedFiles)
-import UploadDefault from "Upload" /* 6569 */;
-import UploadPlatform from "UploadPlatform" /* 6570 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6581 */;
-import ImagePickerDefault from "ImagePicker" /* 6583 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19294 */;
+// Module 19577 (conjurePickedFiles)
+import UploadDefault from "Upload" /* 6639 */;
+import UploadPlatform from "UploadPlatform" /* 6640 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6651 */;
+import ImagePickerDefault from "ImagePicker" /* 6653 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19417 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _pickConjurePhotos() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -142,7 +142,7 @@ obj = function _uploadConjurePickedFile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

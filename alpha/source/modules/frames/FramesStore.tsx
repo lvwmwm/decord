@@ -1,22 +1,23 @@
-// Module ID: 5434
-// Function ID: 5435
+// Module ID: 5500
+// Function ID: 5501
 // Name: FramesStore
-// Dependencies: [5435, 5437, 1082, 5438, 1382, 504, 5441, 5442, 572, 2]
+// Dependencies: [5501, 5503, 1082, 5504, 1383, 504, 5507, 5508, 572, 2]
 
-// Module 5434 (FramesStore)
+// Module 5500 (FramesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5438 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5441 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5504 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5507 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5508 */;
+import FramesConstants from "FramesConstants" /* 5501 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 let c3;
+let c9;
 let closure_4;
 let hasOwnProperty;
 let metroImportAll;
@@ -29,7 +30,7 @@ function findFrameByIframeId(iframeId) {
   const values = map.values();
   for (const item10009 of values) {
     let tmp2 = item10009;
-    if (metroImportDefault(item10009)) {
+    if (metroImportAll(item10009)) {
       if (tmp2.data.iframeId === iframeId) {
         obj.return();
         return item10009;
@@ -38,18 +39,19 @@ function findFrameByIframeId(iframeId) {
     continue;
   }
 }
-({ asLaunched: c3, FrameIntent: closure_4, FrameLayoutModes: hasOwnProperty, getFrameIntentForSurface: metroRequire, isLaunched: metroImportDefault, makeFrameId: metroImportAll } = FramesConstants);
+({ asLaunched: c3, FRAME_HOST_STATE_MAX_AGE_MS: closure_4, FrameIntent: hasOwnProperty, FrameLayoutModes: metroRequire, getFrameIntentForSurface: metroImportDefault, isLaunched: metroImportAll, makeFrameId: c9 } = FramesConstants);
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 const NOOP_TRUE = Constants.NOOP_TRUE;
 const map = new Map();
-let closure_12 = { audible: false };
+let closure_13 = { audible: false };
 let frameId = null;
+const map1 = new Map();
 let muted = false;
 const Store = get_initializedDefault.Store;
 class FramesStoreClass extends Store {
   isPageLoaded(frameId, iframeId) {
     const value = map.get(frameId);
-    const pageLoaded = metroImportDefault(value) && value.data.iframeId === iframeId && value.data.pageLoaded;
+    const pageLoaded = metroImportAll(value) && value.data.iframeId === iframeId && value.data.pageLoaded;
     return pageLoaded;
   }
   getFrame(frameId) {
@@ -59,12 +61,12 @@ class FramesStoreClass extends Store {
   }
   isFramePooled(frameId) {
     const value = map.get(frameId);
-    const tmp2 = metroImportDefault(value) && "unpooled" !== value.data.poolVisibility;
+    const tmp2 = metroImportAll(value) && "unpooled" !== value.data.poolVisibility;
     return tmp2;
   }
   isFrameVisible(id) {
     const value = map.get(id);
-    const tmp2 = metroImportDefault(value);
+    const tmp2 = metroImportAll(value);
     let tmp3 = !tmp2;
     if (tmp2) {
       tmp3 = "hidden" !== value.data.poolVisibility;
@@ -102,12 +104,12 @@ class FramesStoreClass extends Store {
     }
   }
   getFrameBySurface(arg0, arg1) {
-    return map.get(metroImportAll(arg0, arg1));
+    return map.get(React4(arg0, arg1));
   }
   getFramesForSurface(arg0) {
     let closure_0 = arg0;
     const arr = Array.from(map.values());
-    return arr.filter((applicationId) => metroImportAll(applicationId.applicationId, closure_0) === applicationId.id);
+    return arr.filter((applicationId) => React4(applicationId.applicationId, closure_0) === applicationId.id);
   }
   getFramesForChannel(id) {
     let closure_0 = id;
@@ -127,7 +129,7 @@ let obj = {
     let surface;
     ({ frameId, surface, hostWindowKey } = arg0);
     ({ applicationId, launch, invite, launchRequestId } = arg0);
-    const obj = { id: frameId, applicationId, intent: metroRequire(surface), surface, state: "loading", data: null, hostWindowKey, launch, invite, launchRequestId };
+    const obj = { id: frameId, applicationId, intent: metroImportDefault(surface), surface, state: "loading", data: null, hostWindowKey, launch, invite, launchRequestId };
     set = map.set;
     if (hostWindowKey == null) {
       hostWindowKey = null;
@@ -141,6 +143,7 @@ let obj = {
     let launchRequestId;
     let obj4;
     let proxyTicket;
+    let tmp9;
     ({ frameId, launch, hostWindowKey, launchRequestId } = arg0);
     ({ proxyTicket, invite } = arg0);
     const value = map.get(frameId);
@@ -153,7 +156,7 @@ let obj = {
         if (null != tmp5) {
           tmp6 = tmp5;
           if (null != launch.path) {
-            const tmp3Result = tmp3(1382);
+            const tmp3Result = tmp3(1383);
             const str = tmp3Result.toURLSafe(launch.path, tmp5);
             let str1;
             if (str != null) {
@@ -168,12 +171,19 @@ let obj = {
             frameId = null;
           }
         } else {
-          const obj2 = { id: null, applicationId: null, intent: null, surface: null, launchRequestId: null, state: "launched", data: obj4 };
-          ({ id: obj3.id, applicationId: obj3.applicationId, intent: obj3.intent, surface: obj3.surface, launchRequestId: obj3.launchRequestId } = value);
-          const _Date = Date;
-          obj4 = { url: tmp6, connectedSince: Date.now(), layoutMode: hasOwnProperty.FOCUSED, activityPanelMode: ActivityPanelModes.PANEL, proxyTicket, proxyTicketRefreshing: false, orientationLock: null, pipOrientationLock: null, runsInBackground: false, pictureInPictureInteractive: false, poolVisibility: "unpooled", muted, userMuted: false, iframeId: null, pageLoaded: false, hostWindowKey, launch, invite };
+          const applicationId = value.applicationId;
+          const obj2 = { id: value.id, applicationId, intent: null, surface: null, launchRequestId: null, state: "launched", data: obj4 };
+          ({ intent: obj3.intent, surface: obj3.surface, launchRequestId: obj3.launchRequestId } = value);
+          const _Date2 = Date;
+          obj4 = { url: tmp6, connectedSince: Date.now(), layoutMode: metroRequire.FOCUSED, activityPanelMode: ActivityPanelModes.PANEL, proxyTicket, proxyTicketRefreshing: false, proxyTicketForRefresh: tmp9, orientationLock: null, pipOrientationLock: null, runsInBackground: false, pictureInPictureInteractive: false, poolVisibility: "unpooled", muted, userMuted: false, iframeId: null, pageLoaded: false, hostWindowKey, launch, invite };
           set = map.set;
-          const merged = Object.assign(closure_12);
+          const value2 = map1.get(applicationId);
+          tmp9 = null != value2;
+          if (tmp9) {
+            const _Date = Date;
+            tmp9 = Date.now() - value2 < React3;
+          }
+          const merged = Object.assign(closure_13);
           if (hostWindowKey == null) {
             hostWindowKey = null;
           }
@@ -207,7 +217,7 @@ let obj = {
       frameId = null;
     }
     const arr = Array.from(obj.values());
-    if (!arr.some(metroImportDefault)) {
+    if (!arr.some(metroImportAll)) {
       muted = false;
     }
   },
@@ -230,7 +240,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp6 = metroImportDefault(value);
+      let tmp6 = metroImportAll(value);
       const tmp3 = map;
       if (tmp6) {
         let flag2 = tmp2(value.data);
@@ -255,7 +265,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp6 = metroImportDefault(value);
+      let tmp6 = metroImportAll(value);
       const tmp3 = map;
       if (tmp6) {
         let flag2 = tmp2(value.data);
@@ -282,7 +292,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp5 = metroImportDefault(value);
+      let tmp5 = metroImportAll(value);
       const tmp2 = map;
       if (tmp5) {
         let flag2 = tmp(value.data);
@@ -314,7 +324,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp6 = metroImportDefault(value);
+      let tmp6 = metroImportAll(value);
       const tmp3 = map;
       if (tmp6) {
         let flag2 = tmp2(value.data);
@@ -339,7 +349,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp6 = metroImportDefault(value);
+      let tmp6 = metroImportAll(value);
       const tmp3 = map;
       if (tmp6) {
         let flag2 = tmp2(value.data);
@@ -364,7 +374,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp6 = metroImportDefault(value);
+      let tmp6 = metroImportAll(value);
       const tmp3 = map;
       if (tmp6) {
         let flag2 = tmp2(value.data);
@@ -383,28 +393,38 @@ let obj = {
     }
     return flag;
   },
-  FRAME_UPDATE_PROXY_TICKET: function handleUpdateProxyTicket(frameId) {
+  FRAME_UPDATE_PROXY_TICKET: function handleUpdateProxyTicket(arg0) {
     let obj2;
-    frameId = frameId.frameId;
+    let refresh;
+    ({ frameId, refresh } = arg0);
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp6 = metroImportDefault(value);
-      const tmp3 = map;
-      if (tmp6) {
-        let flag2 = tmp2(value.data);
+      let tmp7 = metroImportAll(value);
+      const tmp4 = map;
+      if (tmp7) {
+        let flag2 = tmp3(value.data);
         if (flag2) {
           const obj = { data: obj2 };
-          set = tmp3.set;
+          set = tmp4.set;
           const merged = Object.assign(value);
-          obj2 = { proxyTicket: tmp };
+          obj2 = { proxyTicket: tmp2, proxyTicketForRefresh: refresh };
           const merged1 = Object.assign(value.data);
+          if (!refresh) {
+            const value2 = map1.get(tmp);
+            let tmp15 = null != value2;
+            if (tmp15) {
+              const _Date = Date;
+              tmp15 = Date.now() - value2 < React3;
+            }
+            refresh = tmp15;
+          }
           const result = set(frameId, obj);
           flag2 = true;
         }
-        tmp6 = flag2;
+        tmp7 = flag2;
       }
-      flag = tmp6;
+      flag = tmp7;
     }
     return flag;
   },
@@ -415,7 +435,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp5 = metroImportDefault(value);
+      let tmp5 = metroImportAll(value);
       const tmp2 = map;
       if (tmp5) {
         let flag2 = tmp(value.data);
@@ -441,7 +461,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp4 = metroImportDefault(value);
+      let tmp4 = metroImportAll(value);
       const tmp = map;
       if (tmp4) {
         let flag2 = value.data.userMuted !== muted;
@@ -472,7 +492,7 @@ let obj = {
       const nextResult = iter.next();
       while (iter !== undefined) {
         let tmp4 = nextResult;
-        if (metroImportDefault(nextResult)) {
+        if (metroImportAll(nextResult)) {
           let obj = { data: obj2 };
           set = map.set;
           let id = tmp4.id;
@@ -495,7 +515,7 @@ let obj = {
       let flag = false;
       if (null != id) {
         const value = map.get(id);
-        let tmp7 = metroImportDefault(value);
+        let tmp7 = metroImportAll(value);
         const tmp4 = map;
         if (tmp7) {
           let flag2 = tmp3(value.data);
@@ -525,7 +545,7 @@ let obj = {
       let flag = false;
       if (null != id) {
         const value = map.get(id);
-        let tmp7 = metroImportDefault(value);
+        let tmp7 = metroImportAll(value);
         const tmp4 = map;
         if (tmp7) {
           let flag2 = tmp3(value.data);
@@ -535,7 +555,7 @@ let obj = {
             const merged = Object.assign(value);
             obj2 = {};
             const merged1 = Object.assign(value.data);
-            const merged2 = Object.assign(closure_12);
+            const merged2 = Object.assign(closure_13);
             const result = set(id, obj);
             flag2 = true;
           }
@@ -553,7 +573,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp5 = metroImportDefault(value);
+      let tmp5 = metroImportAll(value);
       const tmp2 = map;
       if (tmp5) {
         const data = value.data;
@@ -580,7 +600,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp4 = metroImportDefault(value);
+      let tmp4 = metroImportAll(value);
       const tmp = map;
       if (tmp4) {
         let flag2 = value.data.iframeId !== iframeId;
@@ -590,7 +610,7 @@ let obj = {
           const merged = Object.assign(value);
           obj2 = { iframeId, pageLoaded: false, pictureInPictureInteractive: false };
           const merged1 = Object.assign(value.data);
-          const merged2 = Object.assign(closure_12);
+          const merged2 = Object.assign(closure_13);
           const result = set(frameId, obj);
           flag2 = true;
         }
@@ -606,7 +626,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp5 = metroImportDefault(value);
+      let tmp5 = metroImportAll(value);
       const tmp2 = map;
       if (tmp5) {
         let flag2 = value.data.iframeId === tmp;
@@ -616,7 +636,7 @@ let obj = {
           const merged = Object.assign(value);
           obj2 = { iframeId: null, pictureInPictureInteractive: false };
           const merged1 = Object.assign(value.data);
-          const merged2 = Object.assign(closure_12);
+          const merged2 = Object.assign(closure_13);
           const result = set(frameId, obj);
           flag2 = true;
         }
@@ -632,7 +652,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp6 = metroImportDefault(value);
+      let tmp6 = metroImportAll(value);
       const tmp3 = map;
       if (tmp6) {
         let flag2 = tmp2(value.data);
@@ -657,7 +677,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(frameId);
-      let tmp5 = metroImportDefault(value);
+      let tmp5 = metroImportAll(value);
       const tmp2 = map;
       if (tmp5) {
         let flag2 = value.data.hostWindowKey === tmp;
@@ -681,7 +701,7 @@ let obj = {
     let flag = false;
     if (null != frameId) {
       const value = map.get(tmp);
-      let tmp6 = metroImportDefault(value);
+      let tmp6 = metroImportAll(value);
       const tmp3 = map;
       if (tmp6) {
         let flag2 = tmp2(value.data);
@@ -689,7 +709,7 @@ let obj = {
           const obj = { data: obj2 };
           set = tmp3.set;
           const merged = Object.assign(value);
-          obj2 = { layoutMode: hasOwnProperty.PIP };
+          obj2 = { layoutMode: metroRequire.PIP };
           const merged1 = Object.assign(value.data);
           const result = set(tmp, obj);
           flag2 = true;
@@ -699,6 +719,14 @@ let obj = {
       flag = tmp6;
     }
     return flag;
+  },
+  APPLICATION_FRAME_UPDATE: function handleApplicationFrameUpdate(applicationId) {
+    const result = map1.set(applicationId.applicationId, Date.now());
+    return false;
+  },
+  CONNECTION_OPEN: function handleConnectionOpen() {
+    map1.clear();
+    return false;
   }
 };
 const framesStoreClass = new FramesStoreClass(DispatcherDefault, obj);

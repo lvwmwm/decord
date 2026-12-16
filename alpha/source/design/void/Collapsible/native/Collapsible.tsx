@@ -1,21 +1,21 @@
-// Module ID: 16122
-// Function ID: 16123
+// Module ID: 16212
+// Function ID: 16213
 // Name: Collapsible
-// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 5773, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 1660, 5842, 2]
 // Exports: default
 
-// Module 16122 (Collapsible)
+// Module 16212 (Collapsible)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import spring_spring from "spring/spring" /* 5842 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 let metroImportDefault;
 let metroRequire;
@@ -70,8 +70,8 @@ export default function Collapsible(isExpanded) {
     num = 0;
     const sum = first1 + num;
     const items1 = [closure_10, , , ];
-    const useAnimatedStyle = _mod1659.useAnimatedStyle;
-    _mod1659;
+    const useAnimatedStyle = _mod1660.useAnimatedStyle;
+    _mod1660;
     items1[1] = spring_spring.withSpring;
     items1[2] = sum;
     items1[3] = closure_8;
@@ -97,7 +97,7 @@ export default function Collapsible(isExpanded) {
     }, items3);
     const items4 = [tmp.collapsible, ];
     let tmp28 = null;
-    View = _modDef1659.View;
+    View = _modDef1660.View;
     tmp26 = metroImportDefault;
     if (sum > 0) {
       tmp28 = animatedStyle;

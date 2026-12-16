@@ -1,21 +1,21 @@
-// Module ID: 8016
-// Function ID: 8017
+// Module ID: 8088
+// Function ID: 8089
 // Name: SafetyToastsUtils
-// Dependencies: [5093, 1389, 8010, 5857, 5299, 1113, 6683, 4989, 3603, 3085, 2881, 2]
+// Dependencies: [5162, 1390, 8082, 5926, 5365, 1114, 6753, 5059, 3673, 3155, 2889, 2]
 // Exports: getSafetyToastTypeContent
 
-// Module 8016 (SafetyToastsUtils)
-import intl21 from "intl" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import _modDef3085 from "module_3085" /* 3085 */;
-import _modDef3603 from "module_3603" /* 3603 */;
-import _modDef4989 from "module_4989" /* 4989 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
-import Constants from "Constants" /* 8010 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 8088 (SafetyToastsUtils)
+import intl21 from "intl" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import _modDef3155 from "module_3155" /* 3155 */;
+import _modDef3673 from "module_3673" /* 3673 */;
+import _modDef5059 from "module_5059" /* 5059 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6753 */;
+import Constants from "Constants" /* 8082 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const SafetyToastType = Constants.SafetyToastType;
@@ -72,16 +72,16 @@ export function getSafetyToastTypeContent(BLOCK_SUCCESS, id, channelId) {
     const string = intl13.string;
     const pickCopyRefreshV3Split = CopyRefreshV3Split.pickCopyRefreshV3Split;
     CopyRefreshV3Split;
-    return string(pickCopyRefreshV3Split(intl21.t.c6kn6F, _modDef4989.IK9rxE));
+    return string(pickCopyRefreshV3Split(intl21.t.c6kn6F, _modDef5059.IK9rxE));
   } else if (SafetyToastType.AGE_VERIFICATION_FAE_FAILED === BLOCK_SUCCESS) {
     const intl12 = intl21.intl;
-    return intl12.string(_modDef3603["9F2y52"]);
+    return intl12.string(_modDef3673["9F2y52"]);
   } else if (SafetyToastType.AGE_VERIFICATION_ID_FAILED === BLOCK_SUCCESS) {
     const intl11 = intl21.intl;
-    return intl11.string(_modDef3603["40UKek"]);
+    return intl11.string(_modDef3673["40UKek"]);
   } else if (SafetyToastType.AGE_VERIFICATION_UNDERAGE === BLOCK_SUCCESS) {
     const intl10 = intl21.intl;
-    return intl10.string(_modDef3603.XBGt7g);
+    return intl10.string(_modDef3673.XBGt7g);
   } else if (SafetyToastType.AGE_VERIFICATION_VERIFIED === BLOCK_SUCCESS) {
     const intl9 = intl21.intl;
     return intl9.string(intl21.t["7nKAXx"]);
@@ -90,7 +90,7 @@ export function getSafetyToastTypeContent(BLOCK_SUCCESS, id, channelId) {
     return intl8.string(intl21.t.zBpoc7);
   } else if (SafetyToastType.REPORT_TO_MOD_SUCCESS === BLOCK_SUCCESS) {
     const intl7 = intl21.intl;
-    return intl7.string(_modDef3085.iBypeZ);
+    return intl7.string(_modDef3155.iBypeZ);
   } else if (SafetyToastType.SAFETY_FEEDBACK_SUCCESS === BLOCK_SUCCESS) {
     const intl6 = intl21.intl;
     return intl6.string(intl21.t.TcFR5k);
@@ -99,13 +99,13 @@ export function getSafetyToastTypeContent(BLOCK_SUCCESS, id, channelId) {
     return intl5.string(intl21.t["susqq/"]);
   } else if (SafetyToastType.AGE_VERIFICATION_METHOD_UNAVAILABLE === BLOCK_SUCCESS) {
     const intl4 = intl21.intl;
-    return intl4.string(_modDef3603.vVwFCK);
+    return intl4.string(_modDef3673.vVwFCK);
   } else if (SafetyToastType.FAMILY_CENTER_TEEN_SETTINGS_SAVE_ERROR === BLOCK_SUCCESS) {
     const intl3 = intl21.intl;
-    return intl3.string(_modDef2881.fZG8IY);
+    return intl3.string(_modDef2889.fZG8IY);
   } else if (SafetyToastType.FAMILY_CENTER_TEEN_SETTINGS_LOAD_ERROR === BLOCK_SUCCESS) {
     const intl2 = intl21.intl;
-    return intl2.string(_modDef2881.onKDuP);
+    return intl2.string(_modDef2889.onKDuP);
   } else {
     const intl = intl21.intl;
     return intl.string(intl21.t["+c5xtT"]);

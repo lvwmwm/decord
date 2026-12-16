@@ -1,11 +1,11 @@
-// Module ID: 11900
-// Function ID: 11901
+// Module ID: 11976
+// Function ID: 11977
 // Name: getMutualGuildsLabel
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: default
 
-// Module 11900 (getMutualGuildsLabel)
-import intl4 from "intl" /* 1113 */;
+// Module 11976 (getMutualGuildsLabel)
+import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/getMutualGuildsLabel.tsx");

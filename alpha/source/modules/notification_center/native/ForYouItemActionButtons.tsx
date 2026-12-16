@@ -1,37 +1,37 @@
-// Module ID: 18905
-// Function ID: 18906
+// Module ID: 19007
+// Function ID: 19008
 // Name: ForYouItemActionButtons
-// Dependencies: [5, 32, 19, 17, 5093, 1389, 1071, 21, 5244, 1108, 1659, 1712, 5788, 5761, 5776, 1113, 5762, 563, 8487, 18345, 5986, 6022, 10626, 9096, 8017, 8020, 5953, 12099, 1258, 2]
+// Dependencies: [5, 32, 19, 17, 5162, 1390, 1071, 21, 5310, 1109, 1660, 1713, 5857, 5830, 5845, 1114, 5831, 563, 8562, 18446, 6055, 6091, 10703, 9173, 8089, 8092, 6022, 12228, 1259, 2]
 // Exports: ForYouItemActionButtons, useItemActionButtonPropsV2
 
-// Module 18905 (ForYouItemActionButtons)
+// Module 19007 (ForYouItemActionButtons)
 import react_native from "react-native" /* 17 */;
-import intl20 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import parseURLDefault from "parseURL" /* 5986 */;
-import handleSupportedURLDefault from "handleSupportedURL" /* 6022 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9096 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10626 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18345 */;
+import intl20 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import parseURLDefault from "parseURL" /* 6055 */;
+import handleSupportedURLDefault from "handleSupportedURL" /* 6091 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9173 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10703 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18446 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 let _require, dependencyMap;
 
 let c10;
@@ -114,7 +114,7 @@ class IncomingFriendRequestActions {
     let items = [closure_18, pressed];
     let c0;
     [tmp8, tmp9] = items;
-    const tmp7 = _mod1659;
+    const tmp7 = _mod1660;
     class ForYouItemActionButtonsTsx1 {
       constructor() {
         return _undefined.get();
@@ -126,7 +126,7 @@ class IncomingFriendRequestActions {
     ForYouItemActionButtonsTsx1.__initData = tmp8;
     const items2 = [closure_19, , ];
     const useAnimatedReaction = tmp7.useAnimatedReaction;
-    items2[1] = _mod1712.scheduleOnRN;
+    items2[1] = _mod1713.scheduleOnRN;
     items2[2] = tmp4;
     c0 = undefined;
     let c1;
@@ -143,17 +143,17 @@ class IncomingFriendRequestActions {
     ForYouItemActionButtonsTsx2.__workletHash = 2690533484351;
     ForYouItemActionButtonsTsx2.__initData = tmp10;
     const animatedReaction = useAnimatedReaction(ForYouItemActionButtonsTsx1, ForYouItemActionButtonsTsx2);
-    const tmp5Result = _mod1659;
+    const tmp5Result = _mod1660;
     sharedValue = tmp5Result.useSharedValue(0);
-    const tmp5Result9 = _mod1659;
+    const tmp5Result9 = _mod1660;
     sharedValue1 = tmp5Result9.useSharedValue(-1);
-    const tmp5Result10 = _mod1659;
+    const tmp5Result10 = _mod1660;
     sharedValue2 = tmp5Result10.useSharedValue(-1);
-    const tmp5Result11 = _mod1659;
+    const tmp5Result11 = _mod1660;
     sharedValue3 = tmp5Result11.useSharedValue(-1);
     const items4 = [closure_20, , ];
-    const useAnimatedStyle = _mod1659.useAnimatedStyle;
-    _mod1659;
+    const useAnimatedStyle = _mod1660.useAnimatedStyle;
+    _mod1660;
     items4[1] = timing_timing.withTiming;
     items4[2] = pressed;
     c0 = undefined;
@@ -182,8 +182,8 @@ class IncomingFriendRequestActions {
     ForYouItemActionButtonsTsx3.__initData = tmp19;
     const animatedStyle = useAnimatedStyle(ForYouItemActionButtonsTsx3);
     const items6 = [closure_21, pressed, sharedValue, sharedValue1, ];
-    const useAnimatedStyle2 = _mod1659.useAnimatedStyle;
-    _mod1659;
+    const useAnimatedStyle2 = _mod1660.useAnimatedStyle;
+    _mod1660;
     items6[4] = timing_timing.withTiming;
     c0 = undefined;
     c1 = undefined;
@@ -233,7 +233,7 @@ class IncomingFriendRequestActions {
     c0 = undefined;
     c1 = undefined;
     [tmp30, tmp31, tmp32] = items8;
-    const tmp5Result14 = _mod1659;
+    const tmp5Result14 = _mod1660;
     class ForYouItemActionButtonsTsx5 {
       constructor() {
         let items;
@@ -251,13 +251,13 @@ class IncomingFriendRequestActions {
     ForYouItemActionButtonsTsx5.__initData = tmp30;
     const animatedStyle1 = tmp5Result14.useAnimatedStyle(ForYouItemActionButtonsTsx5);
     const items10 = [closure_23, , , , , , , ];
-    const useAnimatedStyle3 = _mod1659.useAnimatedStyle;
-    _mod1659;
-    items10[1] = _mod1659.withDelay;
-    items10[2] = _mod1659.withRepeat;
+    const useAnimatedStyle3 = _mod1660.useAnimatedStyle;
+    _mod1660;
+    items10[1] = _mod1660.withDelay;
+    items10[2] = _mod1660.withRepeat;
     items10[3] = timing_timing.withTiming;
     items10[4] = pressed;
-    items10[5] = _mod1659.Easing;
+    items10[5] = _mod1660.Easing;
     items10[6] = sharedValue2;
     items10[7] = sharedValue3;
     c0 = undefined;
@@ -297,7 +297,7 @@ class IncomingFriendRequestActions {
     const items12 = [closure_24, pressed];
     c0 = undefined;
     [tmp44, tmp45] = items12;
-    const tmp5Result16 = _mod1659;
+    const tmp5Result16 = _mod1660;
     class ForYouItemActionButtonsTsx7 {
       constructor() {
         const value = _undefined.get();
@@ -311,17 +311,17 @@ class IncomingFriendRequestActions {
     const animatedProps = tmp5Result16.useAnimatedProps(ForYouItemActionButtonsTsx7);
     let obj = { style: items14, "aria-hidden": first, children: gesture(Stack, obj5) };
     items14 = [tmp.actionButtonsContainer, animatedStyle];
-    const View = _modDef1659.View;
+    const View = _modDef1660.View;
     let obj2 = {
       onLayout: function handleAcceptButtonLayout(nativeEvent) {
         const result = sharedValue.set(nativeEvent.nativeEvent.layout.width);
       },
       children: map1(Button, obj3, "accept_friend_request")
     };
-    Stack = tmp5(5761).Stack;
+    Stack = tmp5(5830).Stack;
     obj3 = { text: intl.string(intl20.t.zf5jU5), variant: "primary", size: str2, onPress: onAccept };
-    Button = tmp5(5776).Button;
-    intl = tmp5(1113).intl;
+    Button = tmp5(5845).Button;
+    intl = tmp5(1114).intl;
     let str = "md";
     str2 = "md";
     if (compactMode) {
@@ -329,8 +329,8 @@ class IncomingFriendRequestActions {
     }
     const items15 = [map1(View2, obj2), ];
     const obj4 = { text: intl2.string(intl20.t.EBN847), variant: "secondary", size: str3, onPress: onIgnore };
-    const Button2 = tmp5(5776).Button;
-    intl2 = tmp5(1113).intl;
+    const Button2 = tmp5(5845).Button;
+    intl2 = tmp5(1114).intl;
     str3 = str;
     if (compactMode) {
       str3 = "sm";
@@ -346,13 +346,13 @@ class IncomingFriendRequestActions {
       "aria-hidden": !first,
       children: map1(Button3, obj7)
     };
-    View2 = tmp50(1659).View;
+    View2 = tmp50(1660).View;
     const merged = Object.assign(animatedProps);
     obj7 = { variant: "secondary", text: intl3.string(intl20.t.n8nU4W), icon: map1(View3, obj8), size: str, onPress: onWavePress };
-    Button3 = tmp5(5776).Button;
-    intl3 = tmp5(1113).intl;
+    Button3 = tmp5(5845).Button;
+    intl3 = tmp5(1114).intl;
     obj8 = { style: animatedStyle1, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: map1(View4, obj9) };
-    View3 = tmp50(1659).View;
+    View3 = tmp50(1660).View;
     obj9 = {
       style: animatedStyle3,
       onLayout: function handleWaveLayout(nativeEvent) {
@@ -361,7 +361,7 @@ class IncomingFriendRequestActions {
       },
       children: map1(Text_Text.Text, { maxFontSizeMultiplier: 2, variant: "body-sm/normal", children: "\u{1F44B}" })
     };
-    View4 = tmp50(1659).View;
+    View4 = tmp50(1660).View;
     if (compactMode) {
       str = "sm";
     }
@@ -478,7 +478,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
     }
     onSoftAckItem(other_user);
   }, items1);
-  const tmp2Result = tmp2(1659);
+  const tmp2Result = tmp2(1660);
   sharedValue = tmp2Result.useSharedValue(false);
   const items2 = [forceHoistItem, sharedValue, other_user, id, arg6];
   const items3 = [, , ];
@@ -586,7 +586,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -621,7 +621,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
         closure_128_1();
         focusChatInput(closure_128_0.message_channel_id);
         navigation = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp17) {
         navigation = 3;
         throw tmp17;
@@ -648,72 +648,72 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
     let obj3 = { actionButtons: [] };
     return obj3;
   } else {
-    if (other_user.type !== tmp2(9096).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
-      if (other_user.type !== tmp2(9096).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-        if (other_user.type !== tmp2(9096).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
-          if (other_user.type === tmp2(9096).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
+    if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
+      if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+        if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
+          if (other_user.type === tmp2(9173).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
             let obj4 = { actionButtons: items9, accessibilityActions: items10, onAccessibilityAction: callback3 };
-            let obj5 = { id: "view_friend_requests", text: intl15.string(tmp2(1113).t["lMR96+"]), variant: "secondary", size: "md", onPress: callback3 };
-            intl15 = tmp2(1113).intl;
+            let obj5 = { id: "view_friend_requests", text: intl15.string(tmp2(1114).t["lMR96+"]), variant: "secondary", size: "md", onPress: callback3 };
+            intl15 = tmp2(1114).intl;
             items9 = [obj5];
-            let obj6 = { name: constants3.ACTION, label: intl16.string(tmp2(1113).t["lMR96+"]) };
-            intl16 = tmp2(1113).intl;
+            let obj6 = { name: constants3.ACTION, label: intl16.string(tmp2(1114).t["lMR96+"]) };
+            intl16 = tmp2(1114).intl;
             items10 = [obj6];
             return obj4;
-          } else if (other_user.type === tmp2(9096).NotificationCenterItems.GO_LIVE_PUSH) {
+          } else if (other_user.type === tmp2(9173).NotificationCenterItems.GO_LIVE_PUSH) {
             const obj7 = { actionButtons: items11, accessibilityActions: items12, onAccessibilityAction: callback };
-            const obj8 = { id: "join_stream", text: intl13.string(tmp2(1113).t["Pqj7h+"]), variant: "secondary", size: "md", onPress: callback };
-            intl13 = tmp2(1113).intl;
+            const obj8 = { id: "join_stream", text: intl13.string(tmp2(1114).t["Pqj7h+"]), variant: "secondary", size: "md", onPress: callback };
+            intl13 = tmp2(1114).intl;
             items11 = [obj8];
-            const obj9 = { name: constants3.ACTION, label: intl14.string(tmp2(1113).t["Pqj7h+"]) };
-            intl14 = tmp2(1113).intl;
+            const obj9 = { name: constants3.ACTION, label: intl14.string(tmp2(1114).t["Pqj7h+"]) };
+            intl14 = tmp2(1114).intl;
             items12 = [obj9];
             return obj7;
           } else {
-            if (other_user.type !== tmp2(9096).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-              if (other_user.type !== tmp2(9096).NotificationCenterItems.DM_FRIEND_NUDGE) {
-                if (other_user.type !== tmp2(9096).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
-                  if (other_user.type !== tmp2(9096).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
-                    if (other_user.type === tmp2(9096).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
+            if (other_user.type !== tmp2(9173).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+              if (other_user.type !== tmp2(9173).NotificationCenterItems.DM_FRIEND_NUDGE) {
+                if (other_user.type !== tmp2(9173).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
+                  if (other_user.type !== tmp2(9173).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
+                    if (other_user.type === tmp2(9173).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
                       const obj10 = { actionButtons: items13, accessibilityActions: items14, onAccessibilityAction: callback5 };
-                      const obj11 = { id: "add_friend", text: intl9.string(tmp2(1113).t["boL/YX"]), variant: "secondary", size: "md", onPress: callback5 };
-                      intl9 = tmp2(1113).intl;
+                      const obj11 = { id: "add_friend", text: intl9.string(tmp2(1114).t["boL/YX"]), variant: "secondary", size: "md", onPress: callback5 };
+                      intl9 = tmp2(1114).intl;
                       items13 = [obj11];
-                      const obj12 = { name: constants3.ACTION, label: intl10.string(tmp2(1113).t["boL/YX"]) };
-                      intl10 = tmp2(1113).intl;
+                      const obj12 = { name: constants3.ACTION, label: intl10.string(tmp2(1114).t["boL/YX"]) };
+                      intl10 = tmp2(1114).intl;
                       items14 = [obj12];
                       return obj10;
-                    } else if (other_user.type === tmp2(9096).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
+                    } else if (other_user.type === tmp2(9173).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
                       const obj13 = { actionButtons: items15, accessibilityActions: items16, onAccessibilityAction: callback };
-                      const obj14 = { id: "join_event", text: intl7.string(tmp2(1113).t.hRKdcn), variant: "secondary", size: "md", onPress: callback };
-                      intl7 = tmp2(1113).intl;
+                      const obj14 = { id: "join_event", text: intl7.string(tmp2(1114).t.hRKdcn), variant: "secondary", size: "md", onPress: callback };
+                      intl7 = tmp2(1114).intl;
                       items15 = [obj14];
-                      const obj15 = { name: constants3.ACTION, label: intl8.string(tmp2(1113).t.hRKdcn) };
-                      intl8 = tmp2(1113).intl;
+                      const obj15 = { name: constants3.ACTION, label: intl8.string(tmp2(1114).t.hRKdcn) };
+                      intl8 = tmp2(1114).intl;
                       items16 = [obj15];
                       return obj13;
-                    } else if (other_user.type === tmp2(9096).NotificationCenterItems.LIFECYCLE_ITEM) {
+                    } else if (other_user.type === tmp2(9173).NotificationCenterItems.LIFECYCLE_ITEM) {
                       let stringResult;
                       let str2;
                       const item_enum = other_user.item_enum;
-                      if (tmp2(9096).ItemEnum.UPDATE_PROFILE === item_enum) {
-                        const intl6 = tmp2(1113).intl;
-                        stringResult = intl6.string(tmp2(1113).t.zMRcWL);
+                      if (tmp2(9173).ItemEnum.UPDATE_PROFILE === item_enum) {
+                        const intl6 = tmp2(1114).intl;
+                        stringResult = intl6.string(tmp2(1114).t.zMRcWL);
                         str2 = "update_profile";
-                      } else if (tmp2(9096).ItemEnum.FIND_FRIENDS === item_enum) {
-                        const intl5 = tmp2(1113).intl;
-                        stringResult = intl5.string(tmp2(1113).t["vwL/4s"]);
+                      } else if (tmp2(9173).ItemEnum.FIND_FRIENDS === item_enum) {
+                        const intl5 = tmp2(1114).intl;
+                        stringResult = intl5.string(tmp2(1114).t["vwL/4s"]);
                         str2 = "find_friends";
-                      } else if (tmp2(9096).ItemEnum.ADD_FRIEND === item_enum) {
-                        const intl4 = tmp2(1113).intl;
-                        stringResult = intl4.string(tmp2(1113).t["boL/YX"]);
+                      } else if (tmp2(9173).ItemEnum.ADD_FRIEND === item_enum) {
+                        const intl4 = tmp2(1114).intl;
+                        stringResult = intl4.string(tmp2(1114).t["boL/YX"]);
                         str2 = "add_friend";
                       } else {
                         str2 = null;
                         stringResult = null;
-                        if (tmp2(9096).ItemEnum.FIRST_MESSAGE === item_enum) {
-                          const intl19 = tmp2(1113).intl;
-                          stringResult = intl19.string(tmp2(1113).t["GuUH7/"]);
+                        if (tmp2(9173).ItemEnum.FIRST_MESSAGE === item_enum) {
+                          const intl19 = tmp2(1114).intl;
+                          stringResult = intl19.string(tmp2(1114).t["GuUH7/"]);
                           str2 = "send_message";
                         }
                       }
@@ -731,11 +731,11 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                       obj16 = { actionButtons: [] };
                       const obj19 = { actionButtons: [] };
                     } else {
-                      if (other_user.type !== tmp2(9096).NotificationCenterItems.RECENT_MENTION) {
-                        if (other_user.type !== tmp2(9096).NotificationCenterItems.REPLY_MENTION) {
-                          if (other_user.type === tmp2(9096).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER) {
-                            const intl3 = tmp2(1113).intl;
-                            const stringResult1 = intl3.string(tmp2(1113).t.TI8qgg);
+                      if (other_user.type !== tmp2(9173).NotificationCenterItems.RECENT_MENTION) {
+                        if (other_user.type !== tmp2(9173).NotificationCenterItems.REPLY_MENTION) {
+                          if (other_user.type === tmp2(9173).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER) {
+                            const intl3 = tmp2(1114).intl;
+                            const stringResult1 = intl3.string(tmp2(1114).t.TI8qgg);
                             const obj20 = { id: "share_trials", text: stringResult1, variant: str, size: "md", onPress: callback };
                             str = "primary";
                             if (flag) {
@@ -748,13 +748,13 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                             return obj21;
                           } else {
                             let obj26;
-                            if (other_user.type === tmp2(9096).NotificationCenterItems.TRENDING_CONTENT) {
+                            if (other_user.type === tmp2(9173).NotificationCenterItems.TRENDING_CONTENT) {
                               const obj23 = { actionButtons: items21, accessibilityActions: items22, onAccessibilityAction: callback7 };
-                              const obj24 = { id: "read_summary", text: intl.string(tmp2(1113).t.k0Q31F), variant: "secondary", size: "md", onPress: callback7 };
-                              intl = tmp2(1113).intl;
+                              const obj24 = { id: "read_summary", text: intl.string(tmp2(1114).t.k0Q31F), variant: "secondary", size: "md", onPress: callback7 };
+                              intl = tmp2(1114).intl;
                               items21 = [obj24];
-                              const obj25 = { name: constants3.ACTION, label: intl2.string(tmp2(1113).t.k0Q31F) };
-                              intl2 = tmp2(1113).intl;
+                              const obj25 = { name: constants3.ACTION, label: intl2.string(tmp2(1114).t.k0Q31F) };
+                              intl2 = tmp2(1114).intl;
                               items22 = [obj25];
                               obj26 = obj23;
                             } else {
@@ -768,11 +768,11 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
                         let obj27;
                         if (type !== POLL_RESULT) {
                           obj27 = { actionButtons: items23, accessibilityActions: items24, onAccessibilityAction: callback6 };
-                          const obj28 = { id: "send_reply", text: intl17.string(tmp2(1113).t.vBq3iT), variant: "secondary", size: "md", onPress: callback6 };
-                          intl17 = tmp2(1113).intl;
+                          const obj28 = { id: "send_reply", text: intl17.string(tmp2(1114).t.vBq3iT), variant: "secondary", size: "md", onPress: callback6 };
+                          intl17 = tmp2(1114).intl;
                           items23 = [obj28];
-                          const obj29 = { name: constants3.ACTION, label: intl18.string(tmp2(1113).t.vBq3iT) };
-                          intl18 = tmp2(1113).intl;
+                          const obj29 = { name: constants3.ACTION, label: intl18.string(tmp2(1114).t.vBq3iT) };
+                          intl18 = tmp2(1114).intl;
                           items24 = [obj29];
                         }
                         return obj27;
@@ -785,11 +785,11 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
               }
             }
             const obj31 = { actionButtons: items25, accessibilityActions: items26, onAccessibilityAction: callback4 };
-            const obj32 = { id: "send_message", text: intl11.string(tmp2(1113).t["GuUH7/"]), variant: "secondary", size: "md", onPress: callback4 };
-            intl11 = tmp2(1113).intl;
+            const obj32 = { id: "send_message", text: intl11.string(tmp2(1114).t["GuUH7/"]), variant: "secondary", size: "md", onPress: callback4 };
+            intl11 = tmp2(1114).intl;
             items25 = [obj32];
-            const obj33 = { name: constants3.ACTION, label: intl12.string(tmp2(1113).t["GuUH7/"]) };
-            intl12 = tmp2(1113).intl;
+            const obj33 = { name: constants3.ACTION, label: intl12.string(tmp2(1114).t["GuUH7/"]) };
+            intl12 = tmp2(1114).intl;
             items26 = [obj33];
             return obj31;
           }

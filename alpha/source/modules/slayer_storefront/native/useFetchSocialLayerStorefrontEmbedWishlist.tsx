@@ -1,24 +1,24 @@
-// Module ID: 11921
-// Function ID: 11922
+// Module ID: 11997
+// Function ID: 11998
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 7852, 8798, 502, 1389, 504, 8807, 8805, 8804, 2]
+// Dependencies: [19, 7923, 8873, 502, 1390, 504, 8882, 8880, 8879, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 11921 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8804 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8805 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8807 */;
+// Module 11997 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8879 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8880 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
-import WishlistStore from "WishlistStore" /* 8798 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import WishlistStore from "WishlistStore" /* 8873 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "en-CK", updatedAt: "en-001", storedUpdatedAt: "<string:1375732161>", fetching: "<string:520094159>", error: "<string:721420751>" };
+let closure_8 = { user: "Array", profile: "format", wishlistId: "data", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

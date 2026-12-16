@@ -1,32 +1,34 @@
-// Module ID: 19780
-// Function ID: 19781
+// Module ID: 19902
+// Function ID: 19903
 // Name: CustomTypingIndicatorProfileCoachmark
-// Dependencies: [19, 17, 1071, 5090, 21, 5244, 575, 1113, 4383, 7667, 7694, 8274, 11559, 12993, 1402, 12996, 12997, 2]
+// Dependencies: [19, 17, 1071, 5159, 21, 5310, 575, 1114, 4453, 7737, 7764, 8346, 11635, 13125, 1403, 13128, 13129, 2]
 // Exports: default
 
-// Module 19780 (CustomTypingIndicatorProfileCoachmark)
+// Module 19902 (CustomTypingIndicatorProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import user from "user" /* 1402 */;
-import _modDef4383 from "module_4383" /* 4383 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 12993 */;
-import _modDef12996 from "module_12996" /* 12996 */;
-import _modDef12997 from "module_12997" /* 12997 */;
+import intl3 from "intl" /* 1114 */;
+import user from "user" /* 1403 */;
+import _modDef4453 from "module_4453" /* 4453 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
+import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 13125 */;
+import _modDef13128 from "module_13128" /* 13128 */;
+import _modDef13129 from "module_13129" /* 13129 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 function CoachmarkPreview() {
+  let intl;
   let items;
   const tmp = closure_8();
-  ({ name: "Locke", suggestion: user.TypingSuggestion.YAPPING, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: tmp.typingText, emojiSource: items });
+  ({ name: intl.string(_modDef4453.B2ps3O), suggestion: user.TypingSuggestion.YAPPING, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: tmp.typingText, emojiSource: items });
   CustomTypingIndicatorDynamicAssetDefault;
-  items = [_modDef12996, _modDef12997, _modDef12996];
+  intl = intl3.intl;
+  items = [_modDef13128, _modDef13129, _modDef13128];
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }
 let react = react_mod;
@@ -74,7 +76,7 @@ export default function CustomTypingIndicatorProfileCoachmark(visible) {
       renderImgComponent() {
         return closure_1_7(closure_1_9, {});
       },
-      buttonLabel: intl.string(_modDef4383["6NP6ic"]),
+      buttonLabel: intl.string(_modDef4453["6NP6ic"]),
       buttonVariant: "primary",
       onButtonPress() {
         let obj3;

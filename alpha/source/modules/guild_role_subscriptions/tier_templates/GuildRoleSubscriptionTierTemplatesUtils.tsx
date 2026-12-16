@@ -1,28 +1,28 @@
-// Module ID: 17412
-// Function ID: 17413
+// Module ID: 17502
+// Function ID: 17503
 // Name: GuildRoleSubscriptionTierTemplatesUtils
-// Dependencies: [5, 19, 5093, 5169, 17407, 17413, 1071, 5100, 563, 1407, 572, 9204, 7749, 15367, 2]
+// Dependencies: [5, 19, 5162, 5236, 17497, 17503, 1071, 5168, 563, 1408, 572, 9281, 7819, 15456, 2]
 // Exports: announceCreateTemplateChannels, announceDeleteTemplateChannels, createChannelsFromTemplateTierBenefits, getTemplateTierCreationAnalyticsContext, isEligibleForNewBadge, useChannelWithTemplateFallback, useSuggestedUnusedPrices
 
-// Module 17412 (GuildRoleSubscriptionTierTemplatesUtils)
+// Module 17502 (GuildRoleSubscriptionTierTemplatesUtils)
 import react from "react" /* 19 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7749 */;
-import GuildRoleSubscriptionEditStore from "GuildRoleSubscriptionEditStore" /* 17407 */;
+import FlagUtilsAll from "FlagUtils" /* 1408 */;
+import ChannelConstants from "ChannelConstants" /* 5168 */;
+import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7819 */;
+import GuildRoleSubscriptionEditStore from "GuildRoleSubscriptionEditStore" /* 17497 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5169 */;
-import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 17413 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5236 */;
+import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 17503 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c3, c4, set;
 
 let tmp;
-const GuildRoleSubscriptionsExperimentUtils = tmp(15367);
+const GuildRoleSubscriptionsExperimentUtils = tmp(15456);
 function getUsedTemplateChannelsForGuild(arg0) {
   const arr = useEditStateStore.getState().editStateIdsForGroup[arg0];
   const listings = useEditStateStore.getState().listings;
@@ -70,7 +70,7 @@ let obj = function _createChannelsFromTemplateTierBenefits() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -146,7 +146,7 @@ let obj = function _createChannelsFromTemplateTierBenefits() {
           });
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp8) {
         c4 = 3;
         throw tmp8;

@@ -1,26 +1,26 @@
-// Module ID: 13886
-// Function ID: 13887
+// Module ID: 13965
+// Function ID: 13966
 // Name: ChannelTabRoutes
-// Dependencies: [1071, 5100, 1072, 5294, 1113, 2881, 4381, 2913, 3439, 1100, 5281, 2]
+// Dependencies: [1071, 5168, 1072, 5360, 1114, 2889, 4451, 2921, 3509, 1101, 5347, 2]
 // Exports: getChannelTabPage, getChannelTabPageName, getFriendsTabLocation, getTabLocationForPath, isSameTabLocation
 
-// Module 13886 (ChannelTabRoutes)
+// Module 13965 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
-import _mod1100 from "module_1100" /* 1100 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import _modDef2913 from "module_2913" /* 2913 */;
-import _modDef3439 from "module_3439" /* 3439 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import RouteUtils from "RouteUtils" /* 5294 */;
+import _mod1101 from "module_1101" /* 1101 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import _modDef2921 from "module_2921" /* 2921 */;
+import _modDef3509 from "module_3509" /* 3509 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import RouteUtils from "RouteUtils" /* 5360 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
+import ChannelConstants from "ChannelConstants" /* 5168 */;
 import size from "module_2" /* 2 */;
 
 let Routes;
 let c3;
 let tmp;
-const matchPathCompat = tmp(5281);
+const matchPathCompat = tmp(5347);
 function getRouteTabForLocation(location) {
   let pathname;
   let search;
@@ -38,7 +38,7 @@ function getRouteTabForLocation(location) {
     if (!pathname.startsWith("" + tmp.APP + "/")) {
       const _HermesInternal = HermesInternal;
       const combined = "" + pathname + search + str;
-      const obj = _mod1100;
+      const obj = _mod1101;
       const pathname2 = obj.parsePath(combined).pathname;
       let str2 = "";
       if (undefined !== pathname2) {
@@ -62,8 +62,8 @@ function getRouteTabForLocation(location) {
             stringResult = tmp13();
           }
           if (stringResult == null) {
-            const intl = tmp3(1113).intl;
-            stringResult = intl.string(tmp3(1113).t["/7xJCF"]);
+            const intl = tmp3(1114).intl;
+            stringResult = intl.string(tmp3(1114).t["/7xJCF"]);
           }
           tmp12 = obj4;
         } else {
@@ -153,11 +153,11 @@ let obj3 = {
   },
   family_center() {
     const intl = intl2.intl;
-    return intl.string(_modDef2881.RZqaJn);
+    return intl.string(_modDef2889.RZqaJn);
   },
   my_projects() {
     const intl = intl2.intl;
-    return intl.string(_modDef4381.uk6jhJ);
+    return intl.string(_modDef4451.uk6jhJ);
   },
   notifications() {
     const intl = intl2.intl;
@@ -166,11 +166,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4451.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4451.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = intl2.intl;
@@ -206,11 +206,11 @@ obj3[StaticChannelRoute.CUSTOMIZE_COMMUNITY] = () => {
 };
 obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef2913.yv3DJJ);
+  return intl.string(_modDef2921.yv3DJJ);
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef3439.vCzwM7);
+  return intl.string(_modDef3509.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = intl2.intl;
@@ -223,7 +223,7 @@ obj3[StaticChannelRoute.GUILD_SPACE] = () => {
 const result = size.fileFinishedImporting("modules/tabs/ChannelTabRoutes.tsx");
 
 export function getChannelTabPage(routePath) {
-  const obj = _mod1100;
+  const obj = _mod1101;
   const pathname = obj.parsePath(routePath).pathname;
   let str = "";
   if (undefined !== pathname) {
@@ -263,7 +263,7 @@ export function getChannelTabPage(routePath) {
 }
 export function getChannelTabPageName(routePath) {
   let str2;
-  let obj = _mod1100;
+  let obj = _mod1101;
   const pathname = obj.parsePath(routePath).pathname;
   let str = "";
   if (undefined !== pathname) {
@@ -321,7 +321,7 @@ export function getFriendsTabLocation() {
 export { getRouteTabForLocation };
 export function getTabLocationForPath(path) {
   let tmp9;
-  const obj = _mod1100;
+  const obj = _mod1101;
   const parsePathResult = obj.parsePath(path);
   const pathname = parsePathResult.pathname;
   const obj2 = { pathname, search: parsePathResult.search, hash: parsePathResult.hash };

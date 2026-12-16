@@ -1,16 +1,16 @@
-// Module ID: 12866
-// Function ID: 12867
+// Module ID: 12997
+// Function ID: 12998
 // Name: useCheckpointCharacterTextureSwaps
 // Dependencies: [32, 5, 19, 2]
 // Exports: useCheckpointCharacterTextureSwaps
 
-// Module 12866 (useCheckpointCharacterTextureSwaps)
+// Module 12997 (useCheckpointCharacterTextureSwaps)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let c4, map, map1, set;
+let c4, map, map1, map2, set;
 
 let obj = function _swapTextures() {
   obj = _asyncToGenerator(async function(arg0, value) {
@@ -68,7 +68,7 @@ let obj = function _swapTextures() {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "IconComponent", done: "IconComponent" };
                         }
                       } else {
                         try {
@@ -102,7 +102,7 @@ let obj = function _swapTextures() {
                               const result = closure_1_5.set(closure_0, closure_1);
                             }
                             c4 = 3;
-                            return { value: "JSON", done: "JSON" };
+                            return { value: "IconComponent", done: "IconComponent" };
                           }
                         } catch (tmp16) {
                           c4 = 3;
@@ -132,7 +132,7 @@ let obj = function _swapTextures() {
         const _Map = Map;
         const self = this;
         const self2 = this;
-        const map2 = new Map();
+        map2 = new Map();
         const item1 = map.forEach((item, index) => {
           const value = closure_1_5.get(item);
           if (null != value) {
@@ -146,7 +146,7 @@ let obj = function _swapTextures() {
       const _Array = Array;
       c0.release(Array.from(map1.values()));
     }
-    await "JSON";
+    await "IconComponent";
     if (arg0 === 1) {
       throw value;
     }
@@ -155,7 +155,7 @@ let obj = function _swapTextures() {
     }
     let closure_1 = tmp;
     ({ textureManager: c0, shownUrls: c1, referencedAssets: c2, isStale: c3 } = closure_0);
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };
@@ -210,7 +210,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -251,7 +251,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
                 closure_2_4(referencedAssets);
               }
               c2 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp12) {
             c2 = 3;

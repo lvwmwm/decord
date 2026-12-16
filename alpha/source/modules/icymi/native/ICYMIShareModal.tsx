@@ -1,27 +1,27 @@
-// Module ID: 18988
-// Function ID: 18989
+// Module ID: 19090
+// Function ID: 19091
 // Name: ICYMIShareModal
-// Dependencies: [32, 5, 19, 17, 5093, 1071, 9028, 5249, 21, 5244, 575, 9267, 1113, 18989, 5953, 7353, 14765, 14777, 5776, 5809, 9029, 1257, 8650, 6063, 1634, 1500, 1381, 9088, 13882, 2]
+// Dependencies: [32, 5, 19, 17, 5162, 1071, 9104, 5315, 21, 5310, 575, 9344, 1114, 19091, 6022, 7423, 14851, 14863, 5845, 5878, 9105, 1258, 8725, 6133, 1635, 1501, 1382, 9165, 13961, 2]
 // Exports: GameShareModal, GuildEventShareModal
 
-// Module 18988 (ICYMIShareModal)
+// Module 19090 (ICYMIShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MessageConstants from "MessageConstants" /* 5249 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
-import UserRowConstants from "UserRowConstants" /* 9028 */;
-import ShareEventUtils from "ShareEventUtils" /* 9267 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 14765 */;
+import intl3 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import MessageConstants from "MessageConstants" /* 5315 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;
+import UserRowConstants from "UserRowConstants" /* 9104 */;
+import ShareEventUtils from "ShareEventUtils" /* 9344 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 14851 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let closure_12;
 let obj2;
 let tmp5;
 let unpackModuleId;
-const ShareChatInputDefault = tmp5(14777);
+const ShareChatInputDefault = tmp5(14863);
 function GravityShareFooter(arg0) {
   let count;
   let handleMessageBlur;
@@ -58,12 +58,12 @@ function GravityShareFooter(arg0) {
     onSend(first);
   }, items);
   if (count <= 1) {
-    const intl2 = tmp7(1113).intl;
-    stringResult = intl2.string(tmp7(1113).t.TXNS7S);
+    const intl2 = tmp7(1114).intl;
+    stringResult = intl2.string(tmp7(1114).t.TXNS7S);
   } else {
-    const intl = tmp7(1113).intl;
+    const intl = tmp7(1114).intl;
     const obj2 = { count };
-    stringResult = intl.formatToPlainString(tmp7(1113).t.jWtYUm, obj2);
+    stringResult = intl.formatToPlainString(tmp7(1114).t.jWtYUm, obj2);
   }
   const items1 = [tmp.footer, insets.bottom];
   let tmp14Result = null;
@@ -73,7 +73,7 @@ function GravityShareFooter(arg0) {
     items2 = [unpackModuleId(ShareChatInputDefault, obj4), ];
     const obj5 = { variant: "primary", size: "md", text: stringResult, disabled: 0 === count, onPress: tmp17, loading: isSending };
     tmp17 = undefined;
-    const Button = tmp7(5776).Button;
+    const Button = tmp7(5845).Button;
     const tmp14 = authStore2;
     const tmp15 = View;
     const tmp16 = unpackModuleId;
@@ -119,7 +119,7 @@ class ICYMIShareModal {
               let obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -167,7 +167,7 @@ class ICYMIShareModal {
                         const obj3 = { value, done: true };
                         return obj3;
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } else {
                       try {
@@ -213,7 +213,7 @@ class ICYMIShareModal {
                           return obj;
                         }
                         c1 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "IconComponent", done: "IconComponent" };
                       } catch (tmp16) {
                         c1 = 3;
                         throw tmp16;
@@ -228,7 +228,7 @@ class ICYMIShareModal {
                 const arr3 = tmp2(closure_2[19]);
                 arr3.pop();
                 c4 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp6) {
               c4 = 3;
@@ -315,13 +315,13 @@ export function GameShareModal(content) {
   let intl;
   content = content.content;
   let obj = {
-    title: intl.string(content(1113).t["59CWHK"]),
+    title: intl.string(content(1114).t["59CWHK"]),
     linkText: "",
     forwardToChannel: function() {
       return closure_0(...arguments);
     }
   };
-  intl = content(1113).intl;
+  intl = content(1114).intl;
   let closure_0 = _asyncToGenerator(async (arg0, value) => {
     let obj3;
     if (c6 === 2) {
@@ -334,7 +334,7 @@ export function GameShareModal(content) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -392,7 +392,7 @@ export function GameShareModal(content) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp32) {
         closure_3 = tmp32;

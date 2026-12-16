@@ -1,33 +1,33 @@
-// Module ID: 18697
-// Function ID: 18698
+// Module ID: 18798
+// Function ID: 18799
 // Name: HomeDrawerGuildRow
-// Dependencies: [19, 17, 5178, 5097, 5093, 5174, 9092, 5115, 5432, 5186, 6100, 1389, 1071, 6101, 21, 5244, 504, 16007, 5418, 11631, 10912, 5762, 18698, 18699, 5858, 11, 18700, 18701, 12486, 18702, 18703, 18704, 18706, 18707, 18689, 2]
+// Dependencies: [19, 17, 5244, 5165, 5162, 5241, 9169, 5174, 5498, 5252, 6170, 1390, 1071, 6171, 21, 5310, 504, 16097, 5484, 11707, 10989, 5831, 18799, 18800, 5927, 11, 18801, 18802, 12617, 18803, 18804, 18805, 18807, 18808, 18790, 2]
 // Exports: default
 
-// Module 18697 (HomeDrawerGuildRow)
+// Module 18798 (HomeDrawerGuildRow)
 import react_native from "react-native" /* 17 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 18702 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 18703 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 18704 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 18706 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 18707 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import ReadStateConstants from "ReadStateConstants" /* 6171 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 18803 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 18804 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 18805 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 18807 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 18808 */;
 import react_mod from "react" /* 19 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import UserStore from "UserStore" /* 1389 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_15;
@@ -90,9 +90,9 @@ function GuildRowWrapper(guild) {
     if (memo.isMuted) {
       let BellSlashIcon;
       if (memo.isTemporary) {
-        BellSlashIcon = tmp3(11631).BellZIcon;
+        BellSlashIcon = tmp3(11707).BellZIcon;
       } else {
-        BellSlashIcon = tmp3(10912).BellSlashIcon;
+        BellSlashIcon = tmp3(10989).BellSlashIcon;
       }
       tmp2 = BellSlashIcon;
     } else {
@@ -170,7 +170,7 @@ function GuildRowWrapper(guild) {
     const tmp = unreadChannel.getMutableGuildStates()[guild.id];
     guild = tmp;
     if (null == tmp) {
-      return { mentionChannel: "fileBytes", mentionChannelName: "AnalyticEvents", mentionChannelCount: null };
+      return { mentionChannel: "exports", mentionChannelName: "AnalyticEvents", mentionChannelCount: null };
     } else {
       let tmp8 = disableSubtitle;
       const obj3 = disableSubtitle(onActiveHookChange[25]);
@@ -348,7 +348,7 @@ export default function HomeDrawerGuildRow(guildId) {
   const items = [GuildStore];
   const obj = guildId(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(16007).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16097).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "guild-row" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

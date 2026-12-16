@@ -1,19 +1,19 @@
-// Module ID: 13995
-// Function ID: 13996
+// Module ID: 14076
+// Function ID: 14077
 // Name: GiftingPostPurchaseSection
-// Dependencies: [19, 17, 21, 5244, 575, 13627, 10506, 5980, 5762, 13797, 13996, 12955, 1659, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 13706, 10583, 6049, 5831, 13876, 14077, 13086, 1660, 2]
 // Exports: default
 
-// Module 13995 (GiftingPostPurchaseSection)
+// Module 14076 (GiftingPostPurchaseSection)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ClockIcon2 from "ClockIcon" /* 5980 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13627 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13797 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ClockIcon2 from "ClockIcon" /* 6049 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13706 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13876 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,7 +29,7 @@ let obj6;
 let obj7;
 let size;
 let tmp5;
-const GiftingBadgeIconDefault = tmp5(10506);
+const GiftingBadgeIconDefault = tmp5(10583);
 function ProgressRing(iconUrl) {
   let items;
   let tmp4Result;
@@ -121,7 +121,7 @@ export default function GiftingPostPurchaseSection(id) {
   let tmp14Result = null != subtitle;
   if (tmp14Result) {
     const obj3 = { variant: "body-sm/medium", color: "text-muted", children: subtitle };
-    tmp14Result = tmp14(tmp15(5762).Text, obj3);
+    tmp14Result = tmp14(tmp15(5831).Text, obj3);
   }
   items2[1] = tmp14Result;
   let tmp14Result5 = null != timeRemaining;
@@ -135,9 +135,9 @@ export default function GiftingPostPurchaseSection(id) {
   if (tmp14Result6) {
     let ChevronSmallDownIcon;
     if (isExpanded) {
-      ChevronSmallDownIcon = tmp15(13996).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp15(14077).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp15(12955).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp15(13086).ChevronSmallDownIcon;
     }
     const obj5 = { color: nativeDefault.colors.ICON_SUBTLE };
     tmp14Result6 = tmp14(ChevronSmallDownIcon, obj5);
@@ -145,7 +145,7 @@ export default function GiftingPostPurchaseSection(id) {
   items1[2] = tmp14Result6;
   const tmp8Result = metroImportDefault(tmp9, { children: items1 });
   const obj6 = { style: tmp.card, layout, children: items5 };
-  const View = tmp2(1659).View;
+  const View = tmp2(1660).View;
   if (null != isExpanded) {
     const items3 = [tmp.header, ];
     let headerWithContent = tmp14Result8;
@@ -166,7 +166,7 @@ export default function GiftingPostPurchaseSection(id) {
   items5 = [tmp14Result7, ];
   if (tmp14Result8) {
     const obj10 = { entering, exiting, children };
-    tmp14Result8 = tmp14(tmp2(1659).View, obj10);
+    tmp14Result8 = tmp14(tmp2(1660).View, obj10);
   }
   items5[1] = tmp14Result8;
   return metroImportDefault(View, obj6);

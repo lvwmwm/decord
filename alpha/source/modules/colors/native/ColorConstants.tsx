@@ -1,12 +1,12 @@
-// Module ID: 6043
-// Function ID: 6044
+// Module ID: 6113
+// Function ID: 6114
 // Name: ColorConstants
-// Dependencies: [1391, 575, 2]
+// Dependencies: [1392, 575, 2]
 // Exports: getPremiumGradientColor
 
-// Module 6043 (ColorConstants)
+// Module 6113 (ColorConstants)
 import nativeDefault from "native" /* 575 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let items;

@@ -1,25 +1,25 @@
-// Module ID: 20739
-// Function ID: 20740
+// Module ID: 20868
+// Function ID: 20869
 // Name: useModifyPermissions
-// Dependencies: [32, 19, 5093, 5150, 5115, 5176, 1389, 20738, 1071, 504, 12, 20740, 8314, 8315, 8316, 38, 1257, 2]
+// Dependencies: [32, 19, 5162, 5217, 5174, 5242, 1390, 20867, 1071, 504, 12, 20869, 8386, 8387, 8388, 38, 1258, 2]
 // Exports: default
 
-// Module 20739 (useModifyPermissions)
+// Module 20868 (useModifyPermissions)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8315 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
-import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20740 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8387 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
+import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 20869 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import UserStore from "UserStore" /* 1389 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20738 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20867 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

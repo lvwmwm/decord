@@ -1,11 +1,11 @@
-// Module ID: 9358
-// Function ID: 9359
+// Module ID: 9435
+// Function ID: 9436
 // Name: useIsPersistentSecureFramesFingerprint
-// Dependencies: [5, 32, 19, 9350, 9349, 2]
+// Dependencies: [5, 32, 19, 9427, 9426, 2]
 // Exports: useIsPersistentSecureFramesFingerprint
 
-// Module 9358 (useIsPersistentSecureFramesFingerprint)
-import SecureFramesConstants from "SecureFramesConstants" /* 9350 */;
+// Module 9435 (useIsPersistentSecureFramesFingerprint)
+import SecureFramesConstants from "SecureFramesConstants" /* 9427 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -52,7 +52,7 @@ export function useIsPersistentSecureFramesFingerprint(userId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let tmp47;
@@ -126,7 +126,7 @@ export function useIsPersistentSecureFramesFingerprint(userId) {
           c5 = 0;
           closure_2(false);
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp47) {
         if (0 === c5) {

@@ -1,10 +1,10 @@
-// Module ID: 15618
-// Function ID: 15619
+// Module ID: 15707
+// Function ID: 15708
 // Name: StateManager
-// Dependencies: [1346, 2]
+// Dependencies: [1347, 2]
 
-// Module 15618 (StateManager)
-import _modDef1346 from "module_1346" /* 1346 */;
+// Module 15707 (StateManager)
+import _modDef1347 from "module_1347" /* 1347 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/StateManager.tsx");
@@ -51,7 +51,7 @@ class StateManager {
     const merged1 = Object.assign(obj);
     const nextState = getNextState(obj2);
     if (flag) {
-      const tmp14 = _modDef1346;
+      const tmp14 = _modDef1347;
       self.dirty = !tmp14(nextState, self.getInitialState());
     } else {
       const _Object = Object;
@@ -60,7 +60,7 @@ class StateManager {
         let tmp8 = item10021;
         let dirty = self.dirty;
         if (!dirty) {
-          dirty = !_modDef1346(self.state[tmp8], nextState[tmp8]);
+          dirty = !_modDef1347(self.state[tmp8], nextState[tmp8]);
         }
         self.dirty = dirty;
         continue;

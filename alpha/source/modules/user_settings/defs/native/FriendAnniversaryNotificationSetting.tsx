@@ -1,16 +1,16 @@
-// Module ID: 17702
-// Function ID: 17703
+// Module ID: 17792
+// Function ID: 17793
 // Name: FriendAnniversaryNotificationSetting
-// Dependencies: [8486, 11884, 1113, 5068, 17703, 3279, 17680, 2]
+// Dependencies: [8561, 11960, 1114, 5138, 17793, 3349, 17770, 2]
 
-// Module 17702 (FriendAnniversaryNotificationSetting)
-import intl2 from "intl" /* 1113 */;
-import _modDef3279 from "module_3279" /* 3279 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17680 */;
-import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 17703 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11884 */;
+// Module 17792 (FriendAnniversaryNotificationSetting)
+import intl2 from "intl" /* 1114 */;
+import _modDef3349 from "module_3349" /* 3349 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17770 */;
+import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 17793 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -34,7 +34,7 @@ const createToggle = SettingBuilders.createToggle;
 const obj2 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3279.KEDd8y);
+    return intl.string(_modDef3349.KEDd8y);
   },
   useDescription: undefined,
   parent: MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY

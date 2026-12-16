@@ -1,11 +1,11 @@
-// Module ID: 9824
-// Function ID: 9825
+// Module ID: 9902
+// Function ID: 9903
 // Name: FriendSuggestionActionCreators
-// Dependencies: [5, 1071, 1287, 572, 2]
+// Dependencies: [5, 1071, 1288, 572, 2]
 
-// Module 9824 (FriendSuggestionActionCreators)
+// Module 9902 (FriendSuggestionActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -73,7 +73,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp19) {
           let closure_2 = tmp19;

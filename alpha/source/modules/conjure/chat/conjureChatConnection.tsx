@@ -1,17 +1,17 @@
-// Module ID: 7879
-// Function ID: 7880
+// Module ID: 7951
+// Function ID: 7952
 // Name: conjureChatConnection
-// Dependencies: [572, 7811, 1113, 4381, 7880, 7823, 7814, 2]
+// Dependencies: [572, 7881, 1114, 4451, 7952, 7893, 7884, 2]
 // Exports: appendTurnStep, sendFailedStep, sendQueuedMessageAction
 
-// Module 7879 (conjureChatConnection)
+// Module 7951 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7811 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7880 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7881 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7952 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -126,7 +126,7 @@ let obj2 = {
       obj5.dispatch(obj);
     } else {
       const intl = intl2.intl;
-      const stringResult = intl.string(_modDef4381["913RMa"]);
+      const stringResult = intl.string(_modDef4451["913RMa"]);
       let tmp = obj4;
       const tmp13 = importDefault;
       if (obj4 === undefined) {
@@ -137,7 +137,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(7880).trackConjureErrored;
+      const trackConjureErrored = tmp11(7952).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);
@@ -189,14 +189,40 @@ let obj2 = {
       obj.dispatch(obj2);
     }
   },
-  saving(phase, projectId) {
-    let tmp = "start" !== phase.phase;
+  retry(phase, projectId) {
+    let obj2;
+    let seq;
+    let turn_id;
+    projectId = projectId.projectId;
+    ({ turn_id, seq } = phase);
+    if ("start" === phase.phase) {
+      if (null != phase.attempt) {
+        let num = phase.backoff_ms;
+        if (num == null) {
+          num = 0;
+        }
+        const obj = { type: "CONJURE_CHAT_RETRY_SET", projectId, retry: obj2, turnId: turn_id, seq };
+        const _performance = performance;
+        obj2 = { attempt: phase.attempt, backoffMs: num, retryAt: performance.now() + num, turnId: turn_id, seq };
+        const dispatch = DispatcherDefault.dispatch;
+        DispatcherDefault;
+        dispatch(obj);
+      }
+    }
+    if ("end" === phase.phase) {
+      obj4 = { type: "CONJURE_CHAT_RETRY_SET", projectId, retry: null, turnId: turn_id, seq };
+      obj3 = DispatcherDefault;
+      obj3.dispatch(obj4);
+    }
+  },
+  saving(handleRoleSelectionChange, projectId) {
+    let tmp = "start" !== handleRoleSelectionChange.phase;
     projectId = projectId.projectId;
     if (tmp) {
-      tmp = "end" !== phase.phase;
+      tmp = "end" !== handleRoleSelectionChange.phase;
     }
     if (!tmp) {
-      const obj2 = { type: "CONJURE_CHAT_SAVING_SET", projectId, saving: "start" === phase.phase };
+      const obj2 = { type: "CONJURE_CHAT_SAVING_SET", projectId, saving: "start" === handleRoleSelectionChange.phase };
       const obj = DispatcherDefault;
       obj.dispatch(obj2);
     }
@@ -227,7 +253,7 @@ let obj2 = {
       obj5.dispatch(obj);
     } else {
       const intl = intl2.intl;
-      const stringResult = intl.string(_modDef4381["0+RUWx"]);
+      const stringResult = intl.string(_modDef4451["0+RUWx"]);
       let tmp = obj4;
       const tmp13 = importDefault;
       if (obj4 === undefined) {
@@ -238,7 +264,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(7880).trackConjureErrored;
+      const trackConjureErrored = tmp11(7952).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);

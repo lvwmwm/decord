@@ -1,14 +1,14 @@
-// Module ID: 5742
-// Function ID: 5743
+// Module ID: 5811
+// Function ID: 5812
 // Name: AccessibilityView
-// Dependencies: [19, 17, 21, 5743, 1659, 2]
+// Dependencies: [19, 17, 21, 5812, 1660, 2]
 
-// Module 5742 (AccessibilityView)
+// Module 5811 (AccessibilityView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useAccessibilityViewIsModalToggleDefault from "useAccessibilityViewIsModalToggle" /* 5743 */;
+import useAccessibilityViewIsModalToggleDefault from "useAccessibilityViewIsModalToggle" /* 5812 */;
 import react from "react" /* 19 */;
-import module_1659 from "module_1659" /* 1659 */;
+import module_1660 from "module_1660" /* 1660 */;
 import size from "module_2" /* 2 */;
 
 class AccessibilityView {
@@ -48,7 +48,7 @@ class AccessibilityView {
 }
 const View = react_native.View;
 const jsx = Fragment.jsx;
-const animatedComponent = module_1659.createAnimatedComponent(AccessibilityView);
+const animatedComponent = module_1660.createAnimatedComponent(AccessibilityView);
 const result = size.fileFinishedImporting("design/components/AccessibilityView/AccessibilityView.native.tsx");
 
 export { AccessibilityView };

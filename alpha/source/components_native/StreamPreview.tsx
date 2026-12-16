@@ -1,23 +1,23 @@
-// Module ID: 14572
-// Function ID: 14573
+// Module ID: 14658
+// Function ID: 14659
 // Name: StreamPreview
-// Dependencies: [19, 17, 1193, 21, 5244, 575, 5304, 5958, 5251, 14573, 14574, 1113, 6866, 14575, 504, 2]
+// Dependencies: [19, 17, 1194, 21, 5310, 575, 5370, 6027, 5317, 14659, 14660, 1114, 6936, 14661, 504, 2]
 // Exports: default
 
-// Module 14572 (StreamPreview)
+// Module 14658 (StreamPreview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import native from "native" /* 5304 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import Pressables from "Pressables" /* 6866 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14575 */;
+import intl2 from "intl" /* 1114 */;
+import shared from "shared" /* 5317 */;
+import native from "native" /* 5370 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import Pressables from "Pressables" /* 6936 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14661 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -50,9 +50,9 @@ class DefaultFallback extends PureComponent {
     const obj3 = shared;
     const tmp3 = _false;
     if (obj3.isThemeDark(theme)) {
-      tmp4Result = tmp4(14573);
+      tmp4Result = tmp4(14659);
     } else {
-      tmp4Result = tmp4(14574);
+      tmp4Result = tmp4(14660);
     }
     return hasOwnProperty(tmp3, obj);
   }
@@ -61,7 +61,7 @@ const prototype = DefaultFallback.prototype;
 DefaultFallback.contextType = native.ThemeContext;
 createStyles = createStyles_mod;
 let obj4 = { touchable: size, imageContainer: { flex: 1, backgroundColor: nativeDefault.unsafe_rawColors.BLACK }, image: { flex: 1 } };
-size = { flex: 1, width: "100%", height: "_desired", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
+size = { flex: 1, width: "100%", height: "set", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 const createLegacyClassComponentStyles2 = createStyles.createLegacyClassComponentStyles;
 ({ flex: 1, backgroundColor: nativeDefault.unsafe_rawColors.BLACK });
 const React4 = createLegacyClassComponentStyles2(obj4);

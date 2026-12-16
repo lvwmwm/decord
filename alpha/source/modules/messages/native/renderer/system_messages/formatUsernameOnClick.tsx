@@ -1,16 +1,16 @@
-// Module ID: 8474
-// Function ID: 8475
+// Module ID: 8549
+// Function ID: 8550
 // Name: formatUsernameOnClick
-// Dependencies: [1389, 8473, 8475, 2]
+// Dependencies: [1390, 8548, 8550, 2]
 // Exports: default
 
-// Module 8474 (formatUsernameOnClick)
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8473 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 8549 (formatUsernameOnClick)
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8548 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const createDisplayNameStylesMobile = tmp(8475);
+const createDisplayNameStylesMobile = tmp(8550);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/formatUsernameOnClick.tsx");
 
 export default function formatUsernameOnClick(arg0) {

@@ -1,9 +1,9 @@
-// Module ID: 8430
-// Function ID: 8431
+// Module ID: 8505
+// Function ID: 8506
 // Name: AutomodDecisionOutcomeEmbedKeys
 // Dependencies: [2]
 
-// Module 8430 (AutomodDecisionOutcomeEmbedKeys)
+// Module 8505 (AutomodDecisionOutcomeEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodDecisionOutcomeEmbedKeys.tsx");

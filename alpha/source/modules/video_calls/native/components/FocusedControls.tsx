@@ -1,25 +1,25 @@
-// Module ID: 14402
-// Function ID: 14403
+// Module ID: 14486
+// Function ID: 14487
 // Name: FocusedControls
-// Dependencies: [19, 17, 1071, 21, 5244, 1188, 1659, 11649, 5788, 7625, 1500, 8109, 14403, 14407, 9933, 5745, 7667, 7694, 13048, 14411, 1258, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 1189, 1660, 11725, 5857, 7695, 1501, 8181, 14487, 14491, 10010, 5814, 7737, 7764, 13180, 14495, 1259, 2]
 
-// Module 14402 (FocusedControls)
+// Module 14486 (FocusedControls)
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1188 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import inlineStyles from "inlineStyles" /* 8109 */;
-import RevealProvider from "RevealProvider" /* 9933 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11649 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14403 */;
-import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14407 */;
+import native from "native" /* 1189 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5814 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import inlineStyles from "inlineStyles" /* 8181 */;
+import RevealProvider from "RevealProvider" /* 10010 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11725 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14487 */;
+import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14491 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, obj1;
@@ -29,7 +29,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let tmp8;
-const _modDef1659 = tmp8(1659);
+const _modDef1660 = tmp8(1660);
 function FocusedControlsHeader(arg0) {
   let SafeAreaPaddingView;
   let header;
@@ -46,7 +46,7 @@ function FocusedControlsHeader(arg0) {
   let tmp6;
   ({ header, reveal, isTouchingLeftScreenEdge } = arg0);
   const tmp = closure_9();
-  obj = _mod1659;
+  obj = _mod1660;
   let items = [closure_11, reveal, 54];
   let c0;
   let c1;
@@ -68,8 +68,8 @@ function FocusedControlsHeader(arg0) {
   const derivedValue = obj.useDerivedValue(FocusedControlsTsx1);
   const items2 = [closure_12, , , ];
   const tmp9 = useIsInvitedToSpeakDefault();
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle = _mod1660.useAnimatedStyle;
+  _mod1660;
   items2[1] = timing_timing.withTiming;
   items2[2] = derivedValue;
   items2[3] = obj;
@@ -93,10 +93,10 @@ function FocusedControlsHeader(arg0) {
   FocusedControlsTsx2.__initData = tmp11;
   const animatedStyle = useAnimatedStyle(FocusedControlsTsx2);
   const obj2 = { style: animatedStyle, children: metroImportDefault(SafeAreaPaddingView, rect) };
-  const View = _modDef1659.View;
+  const View = _modDef1660.View;
   rect = { top: !tmp9, left: isTouchingLeftScreenEdge, right: true, children: metroImportDefault(hasOwnProperty, obj3) };
   obj3 = { style: tmp.headerContainer, children: header };
-  SafeAreaPaddingView = tmp2(7625).SafeAreaPaddingView;
+  SafeAreaPaddingView = tmp2(7695).SafeAreaPaddingView;
   return metroImportDefault(View, obj2);
 }
 function FocusedControlsHeaderGradient() {
@@ -174,7 +174,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   const globalStatusIndicatorState = obj.useGlobalStatusIndicatorState();
   const obj2 = GlobalStatusIndicator;
   const globalStatusIndicatorHeightSharedValue = obj2.useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
-  const tmp6 = analyticsLocations(11649)();
+  const tmp6 = analyticsLocations(11725)();
   let reveal = react.useContext(RevealProvider.RevealContext).reveal;
   const obj3 = useIsScreenReaderEnabled;
   const isScreenReaderEnabled = obj3.useIsScreenReaderEnabled();
@@ -188,7 +188,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   let c0;
   let c1;
   [tmp8, tmp9, tmp10] = items;
-  const tmpResult = _mod1659;
+  const tmpResult = _mod1660;
   class FocusedControlsTsx3 {
     constructor() {
       let num = 0;
@@ -206,7 +206,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   const items2 = [closure_16, reveal];
   c0 = undefined;
   [tmp12, tmp13] = items2;
-  const tmpResult3 = _mod1659;
+  const tmpResult3 = _mod1660;
   class FocusedControlsTsx4 {
     constructor() {
       let num = 0;
@@ -222,8 +222,8 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   FocusedControlsTsx4.__initData = tmp12;
   const derivedValue1 = tmpResult3.useDerivedValue(FocusedControlsTsx4);
   const items4 = [closure_17, , , , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle = _mod1660.useAnimatedStyle;
+  _mod1660;
   items4[1] = timing_timing.withTiming;
   items4[2] = derivedValue;
   items4[3] = obj;
@@ -244,10 +244,10 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   FocusedControlsTsx5.__workletHash = 13660104452358;
   FocusedControlsTsx5.__initData = tmp16;
   const animatedStyle = useAnimatedStyle(FocusedControlsTsx5);
-  const tmp5Result = analyticsLocations(7667);
-  analyticsLocations = tmp5Result(tmp5(7694).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13048)();
-  const View = tmp5(1659).View;
+  const tmp5Result = analyticsLocations(7737);
+  analyticsLocations = tmp5Result(tmp5(7764).FOCUSED_VOICE_CONTROLS).analyticsLocations;
+  dependencyMap = tmp5(13180)();
+  const View = tmp5(1660).View;
   const tmp23 = closure_8;
   if (containerStyle == null) {
     containerStyle = absoluteFill.absoluteFill;
@@ -294,7 +294,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
         reveal,
         children
       };
-      tmp28Result = tmp28(tmp5(14411), obj5);
+      tmp28Result = tmp28(tmp5(14495), obj5);
     }
   }
   items7[2] = tmp28Result;

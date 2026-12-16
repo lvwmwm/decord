@@ -1,19 +1,19 @@
-// Module ID: 1259
-// Function ID: 1260
+// Module ID: 1260
+// Function ID: 1261
 // Name: ImpressionStore
-// Dependencies: [1260, 1265, 1266, 2]
+// Dependencies: [1261, 1266, 1267, 2]
 // Exports: cleanupImpression, getImpressionStack, getLocation, setCurrentImpression, setDebugTrackedData
 
-// Module 1259 (ImpressionStore)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import module_1260 from "module_1260" /* 1260 */;
+// Module 1260 (ImpressionStore)
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
 let closure_2 = Object.freeze({ debugTrackedData: null, impressions: [] });
-const withEqualityFn = module_1260.createWithEqualityFn(() => closure_2);
+const withEqualityFn = module_1261.createWithEqualityFn(() => closure_2);
 const result = size.fileFinishedImporting("modules/app_analytics/ImpressionStore.tsx");
 
 export function setCurrentImpression(arg0) {

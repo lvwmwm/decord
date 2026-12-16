@@ -1,155 +1,177 @@
 // Module ID: 7286
 // Function ID: 7287
-// Dependencies: [17, 19, 21, 7254, 7287, 7288, 7289]
-// Exports: useSecondaryProps
+// Dependencies: [19, 21, 1660, 7070, 7284, 7067, 7077, 7260, 5903]
+// Exports: default
 
 // Module 7286
-import react2 from "react" /* 19 */;
+import GESTURE_SOURCE from "GESTURE_SOURCE" /* 7067 */;
+import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7287 */;
-import react3 from "react" /* 7288 */;
-import react_native2 from "react-native" /* 7289 */;
-import react_native3 from "react-native" /* 17 */;
-
-const react = react2;
 
 let c2;
 let c3;
-({ Animated: c2, RefreshControl: c3 } = react_native3);
-const useMemo = react2.useMemo;
-const jsx = Fragment.jsx;
+let closure_4;
+let hasOwnProperty;
+let metroRequire;
+let react = react_mod;
+({ useCallback: c2, useMemo: c3, useRef: closure_4 } = react);
+react = react_mod;
+({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 
-export function useSecondaryProps(ListHeaderComponent) {
-  let items5;
-  let tmp;
-  let tmp5Result;
-  ListHeaderComponent = ListHeaderComponent.ListHeaderComponent;
-  const ListHeaderComponentStyle = ListHeaderComponent.ListHeaderComponentStyle;
-  const ListFooterComponent = ListHeaderComponent.ListFooterComponent;
-  const ListFooterComponentStyle = ListHeaderComponent.ListFooterComponentStyle;
-  const ListEmptyComponent = ListHeaderComponent.ListEmptyComponent;
-  const ListEmptyComponentStyle = ListHeaderComponent.ListEmptyComponentStyle;
-  const renderScrollComponent = ListHeaderComponent.renderScrollComponent;
-  const refreshing = ListHeaderComponent.refreshing;
-  const progressViewOffset = ListHeaderComponent.progressViewOffset;
-  const onRefresh = ListHeaderComponent.onRefresh;
-  const data = ListHeaderComponent.data;
-  const refreshControl = ListHeaderComponent.refreshControl;
-  const stickyHeaderConfig = ListHeaderComponent.stickyHeaderConfig;
-  let invertedTransformStyle;
-  if (ListHeaderComponent.inverted) {
-    let tmp3 = ListHeaderComponent;
-    let tmp4 = ListHeaderComponentStyle;
-    let obj = ListHeaderComponent(ListHeaderComponentStyle[3]);
-    invertedTransformStyle = obj.getInvertedTransformStyle(tmp);
-  }
-  const tmp5 = ListEmptyComponentStyle;
-  let items = [onRefresh, refreshing, progressViewOffset, refreshControl];
-  const items1 = [ListHeaderComponent, ListHeaderComponentStyle, invertedTransformStyle];
-  const items2 = [ListFooterComponent, ListFooterComponentStyle, invertedTransformStyle];
-  const tmp6 = ListEmptyComponentStyle(() => {
-    let tmp = refreshControl;
-    if (!tmp) {
-      let tmp3;
-      if (onRefresh) {
-        const _Boolean = Boolean;
-        tmp3 = <_false refreshing={Boolean(refreshing)} progressViewOffset={progressViewOffset} onRefresh={tmp2} />;
-      }
-      tmp = tmp3;
-    }
-    return tmp;
-  }, items);
-  let tmp7 = ListEmptyComponentStyle(() => {
-    let tmp2 = null;
-    if (ListHeaderComponent) {
-      const items = [ListHeaderComponentStyle, invertedTransformStyle];
-      const CompatView = react_native.CompatView;
-      tmp2 = <CompatView style={items}>{react3.getValidComponent(tmp)}</CompatView>;
-    }
-    return tmp2;
-  }, items1);
-  const items3 = [ListEmptyComponent, data, invertedTransformStyle, ListEmptyComponentStyle];
-  const tmp8 = ListEmptyComponentStyle(() => {
-    let tmp2 = null;
-    if (ListFooterComponent) {
-      const items = [ListFooterComponentStyle, invertedTransformStyle];
-      const CompatView = react_native.CompatView;
-      tmp2 = <CompatView style={items}>{react3.getValidComponent(tmp)}</CompatView>;
-    }
-    return tmp2;
-  }, items2);
-  let backdropComponent;
-  const tmp9 = ListEmptyComponentStyle(() => {
-    if (ListEmptyComponent) {
-      let tmp7;
-      const obj = react3;
-      const validComponent = obj.getValidComponent(tmp);
-      const tmp2 = require;
-      if (invertedTransformStyle) {
-        const items = [ListEmptyComponentStyle, tmp5];
-        tmp7 = jsx(tmp2(7287).CompatView, { style: items, children: validComponent });
-      } else {
-        tmp7 = validComponent;
-      }
-      return tmp7;
-    }
-    return null;
-  }, items3);
-  if (stickyHeaderConfig != null) {
-    backdropComponent = stickyHeaderConfig.backdropComponent;
-  }
-  const items4 = [backdropComponent, invertedTransformStyle];
-  let obj2 = {
-    refreshControl: tmp6,
-    renderHeader: tmp7,
-    renderFooter: tmp8,
-    renderEmpty: tmp9,
-    CompatScrollView: tmp5(() => {
-      let forwardRefResult;
-      const CompatAnimatedScroller = react_native2.CompatAnimatedScroller;
-      if (typeof renderScrollComponent === "function") {
-        const tmpResult = react3;
-        if (!tmpResult.isComponentClass(renderScrollComponent)) {
-          forwardRefResult = react.forwardRef((arg0, ref) => {
-            const obj = { ref };
-            const merged = Object.assign(arg0);
-            return renderScrollComponent(obj);
-          });
-          forwardRefResult.displayName = "CustomScrollView";
+export default function _default(children) {
+  let BottomSheetModalInternalProvider;
+  let items2;
+  let obj4;
+  let sharedValue;
+  let sharedValue1;
+  let closure_3;
+  let mountSheet;
+  children = children.children;
+  let obj = sharedValue(sharedValue1[2]);
+  sharedValue = obj.useSharedValue(sharedValue(sharedValue1[3]).INITIAL_CONTAINER_HEIGHT);
+  const obj2 = sharedValue(sharedValue1[2]);
+  sharedValue1 = obj2.useSharedValue(sharedValue(sharedValue1[3]).INITIAL_CONTAINER_OFFSET);
+  let tmp3 = closure_3(() => {
+    const obj = sharedValue(sharedValue1[4]);
+    return "bottom-sheet-portal-" + obj.id();
+  }, []);
+  const hostName = tmp3;
+  closure_3 = mountSheet([]);
+  let tmp4 = hostName((key, current, arg2) => {
+    let closure_0 = key;
+    const current1 = closure_3.current;
+    const substr = current1.slice();
+    const findIndexResult = substr.findIndex((key) => key.key === closure_0);
+    const tmp = closure_3;
+    if (-1 === findIndexResult) {
+      const tmp5 = substr[substr.length - 1] && !substr[substr.length - 1].willUnmount;
+      if (tmp5) {
+        const tmp7 = require;
+        if (arg2 === GESTURE_SOURCE.MODAL_STACK_BEHAVIOR.replace) {
+          if (substr[substr.length - 1].ref != null) {
+            const current2 = ref2.current;
+            if (current2 != null) {
+              current2.dismiss();
+            }
+          }
+        } else if (arg2 === tmp7(7067).MODAL_STACK_BEHAVIOR.switch) {
+          if (substr[substr.length - 1].ref != null) {
+            current = ref.current;
+            if (current != null) {
+              current.minimize();
+            }
+          }
         }
-        return React2.createAnimatedComponent(forwardRefResult);
       }
-      forwardRefResult = CompatAnimatedScroller;
-      if (renderScrollComponent) {
-        forwardRefResult = tmp3;
+      if (-1 !== findIndexResult) {
+        substr.splice(findIndexResult, 1);
+        if (current != null) {
+          const current3 = current.current;
+          if (current3 != null) {
+            current3.restore();
+          }
+        }
       }
-    }, items5),
-    renderStickyHeaderBackdrop: tmp5Result
-  };
-  items5 = [renderScrollComponent];
-  tmp5Result = tmp5(() => {
-    let backdropComponent1;
-    let getValidComponent;
-    let items;
-    let backdropComponent;
-    if (stickyHeaderConfig != null) {
-      backdropComponent = tmp.backdropComponent;
+      const obj = { key, ref: current, willUnmount: false };
+      substr.push(obj);
+      tmp.current = substr;
     }
-    let tmp4Result = null;
-    if (backdropComponent) {
-      const obj = { style: items, children: getValidComponent(backdropComponent1) };
-      items = [{ position: "absolute", inset: 0, pointerEvents: "none" }, invertedTransformStyle];
-      const CompatView = react_native.CompatView;
-      backdropComponent1 = undefined;
-      getValidComponent = react3.getValidComponent;
-      react3;
-      const tmp4 = jsx;
-      if (stickyHeaderConfig != null) {
-        backdropComponent1 = tmp.backdropComponent;
-      }
-      tmp4Result = tmp4(CompatView, obj);
+  }, []);
+  mountSheet = tmp4;
+  let tmp5 = hostName((arg0) => {
+    let closure_0 = arg0;
+    const current1 = closure_3.current;
+    const substr = current1.slice();
+    const findIndexResult = substr.findIndex((key) => key.key === closure_0);
+    let tmp3 = findIndexResult === substr.length - 1;
+    substr.splice(findIndexResult, 1);
+    closure_3.current = substr;
+    if (tmp3) {
+      tmp3 = closure_3.current.length > 0;
     }
-    return tmp4Result;
-  }, items4);
-  return obj2;
-}
+    if (tmp3) {
+      tmp3 = tmp5;
+    }
+    if (tmp3) {
+      tmp3 = !tmp5.willUnmount;
+    }
+    if (tmp3) {
+      const ref = closure_3.current[closure_3.current.length - 1].ref;
+      if (ref != null) {
+        const current = ref.current;
+        if (current != null) {
+          current.restore();
+        }
+      }
+    }
+  }, []);
+  const unmountSheet = tmp5;
+  const tmp6 = hostName((arg0) => {
+    let closure_0 = arg0;
+    const current1 = closure_3.current;
+    const substr = current1.slice();
+    const findIndexResult = substr.findIndex((key) => key.key === closure_0);
+    const diff = substr.length - 1;
+    const tmp = closure_3;
+    if (-1 !== findIndexResult) {
+      substr[findIndexResult].willUnmount = true;
+    }
+    const tmp4 = findIndexResult === diff && substr.length > 1;
+    if (tmp4) {
+      if (substr[substr.length - 2].ref != null) {
+        const current = ref.current;
+        if (current != null) {
+          current.restore();
+        }
+      }
+    }
+    tmp.current = substr;
+  }, []);
+  const willUnmountSheet = tmp6;
+  let tmp7 = hostName((arg0) => {
+    let found;
+    let closure_0 = arg0;
+    const current1 = closure_3.current;
+    if (arg0) {
+      found = current1.find((key) => key.key === closure_0);
+    } else {
+      found = current1[tmp.current.length - 1];
+    }
+    let flag = found;
+    if (flag) {
+      flag = true;
+      if (found.ref != null) {
+        const current = ref.current;
+        flag = true;
+        if (current != null) {
+          current.dismiss();
+          flag = true;
+        }
+      }
+    }
+    return flag;
+  }, []);
+  const dismiss = tmp7;
+  const tmp8 = hostName(() => {
+    let current = closure_3.current;
+    const mapped = current.map((ref) => {
+      if (ref.ref != null) {
+        const current = ref.current;
+        if (current != null) {
+          current.dismiss();
+        }
+      }
+    });
+  }, []);
+  const dismissAll = tmp8;
+  const items = [tmp7, tmp8];
+  const items1 = [tmp3, sharedValue, sharedValue1, tmp4, tmp5, tmp6];
+  const tmp9 = closure_3(() => ({ dismiss, dismissAll }), items);
+  const obj3 = { value: tmp9, children: willUnmountSheet(BottomSheetModalInternalProvider, obj4) };
+  const tmp10 = closure_3(() => ({ hostName, containerHeight: sharedValue, containerOffset: sharedValue1, mountSheet, unmountSheet, willUnmountSheet }), items1);
+  const BottomSheetModalProvider = sharedValue(sharedValue1[6]).BottomSheetModalProvider;
+  obj4 = { value: tmp10, children: items2 };
+  BottomSheetModalInternalProvider = sharedValue(sharedValue1[6]).BottomSheetModalInternalProvider;
+  items2 = [unmountSheet(sharedValue(sharedValue1[7]).BottomSheetHostingContainer, { containerOffset: sharedValue1, containerHeight: sharedValue }), unmountSheet(sharedValue(sharedValue1[8]).PortalProvider, { rootHostName: tmp3, children })];
+  return unmountSheet(BottomSheetModalProvider, obj3);
+};

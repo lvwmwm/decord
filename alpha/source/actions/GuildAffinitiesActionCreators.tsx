@@ -1,13 +1,13 @@
-// Module ID: 8989
-// Function ID: 8990
+// Module ID: 9065
+// Function ID: 9066
 // Name: GuildAffinitiesActionCreators
-// Dependencies: [1071, 1287, 572, 2]
+// Dependencies: [1071, 1288, 572, 2]
 // Exports: fetchGuildAffinities
 
-// Module 8989 (GuildAffinitiesActionCreators)
+// Module 9065 (GuildAffinitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

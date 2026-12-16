@@ -1,9 +1,9 @@
-// Module ID: 5054
-// Function ID: 5055
+// Module ID: 5124
+// Function ID: 5125
 // Name: DiscordNative
 // Dependencies: [2]
 
-// Module 5054 (DiscordNative)
+// Module 5124 (DiscordNative)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/DiscordNative.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 15912
-// Function ID: 15913
+// Module ID: 16002
+// Function ID: 16003
 // Name: UserProfileWidgetOptionAddButton
-// Dependencies: [19, 17, 21, 575, 5244, 15015, 5958, 15913, 15915, 13133, 5762, 2]
+// Dependencies: [19, 17, 21, 575, 5310, 15102, 6027, 16003, 16005, 12069, 5831, 2]
 // Exports: default
 
-// Module 15912 (UserProfileWidgetOptionAddButton)
+// Module 16002 (UserProfileWidgetOptionAddButton)
 import nativeDefault from "native" /* 575 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15015 */;
-import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 15913 */;
-import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 15915 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15102 */;
+import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 16003 */;
+import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 16005 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -26,7 +26,7 @@ let obj5;
 let obj6;
 let obj7;
 let tmp2;
-const FastImageDefault = tmp2(5958);
+const FastImageDefault = tmp2(6027);
 function PlaceholderCover(arg0) {
   let gameId;
   let items;
@@ -182,10 +182,10 @@ export default function UserProfileWidgetOptionAddButton(onPress) {
   items = [tmp9, ];
   const obj7 = { style: tmp3.overlay, children: items1 };
   const obj8 = { size: "md", color: nativeDefault.colors.TEXT_DEFAULT };
-  const CirclePlusIcon = tmp4(13133).CirclePlusIcon;
+  const CirclePlusIcon = tmp4(12069).CirclePlusIcon;
   items1 = [hasOwnProperty(CirclePlusIcon, obj8), ];
   const obj9 = { variant: "body-md/medium", color: "text-strong", children: tmp4Result.getAddWidgetTitle(widget) };
-  const Text = tmp4(5762).Text;
+  const Text = tmp4(5831).Text;
   tmp4Result = AddWidgetButtonConfig;
   items1[1] = hasOwnProperty(Text, obj9);
   items[1] = metroRequire(React3, obj7);

@@ -1,9 +1,9 @@
-// Module ID: 20069
-// Function ID: 20070
+// Module ID: 20194
+// Function ID: 20195
 // Name: VoicePanelPIPConstants
 // Dependencies: [2]
 
-// Module 20069 (VoicePanelPIPConstants)
+// Module 20194 (VoicePanelPIPConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/pip/VoicePanelPIPConstants.tsx");

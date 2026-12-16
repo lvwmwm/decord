@@ -1,12 +1,12 @@
-// Module ID: 10819
-// Function ID: 10820
+// Module ID: 10896
+// Function ID: 10897
 // Name: DismissibleContentFrameworkActionCreators
-// Dependencies: [5084, 572, 2]
+// Dependencies: [5154, 572, 2]
 // Exports: handleDCActioned, handleDCDismissed, handleDCShownToUser, overrideDCFLastDCDismissed, overrideDismissibleContentFramework, overrideNewUserMinAgeRequired, overrideUpsellBackoff, resetDismissibleContentFrameworkStore
 
-// Module 10819 (DismissibleContentFrameworkActionCreators)
+// Module 10896 (DismissibleContentFrameworkActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5084 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const resetFatigueCooldown = DismissibleContentShownStateStore.resetFatigueCooldown;

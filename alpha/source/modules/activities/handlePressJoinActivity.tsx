@@ -1,22 +1,22 @@
-// Module ID: 14341
-// Function ID: 14342
+// Module ID: 14425
+// Function ID: 14426
 // Name: handlePressJoinActivity
-// Dependencies: [5, 2148, 5093, 5115, 5176, 1389, 5445, 5092, 14338, 14277, 5669, 1113, 7668, 5904, 9961, 12286, 2]
+// Dependencies: [5, 2149, 5162, 5174, 5242, 1390, 5511, 5161, 14422, 14361, 5738, 1114, 7738, 5973, 10038, 12415, 2]
 // Exports: maybeJoinEmbeddedActivity
 
-// Module 14341 (handlePressJoinActivity)
-import intl11 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14277 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14338 */;
+// Module 14425 (handlePressJoinActivity)
+import intl11 from "intl" /* 1114 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14361 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14422 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 let application, currentUser;
@@ -46,36 +46,36 @@ function handlePressJoinActivity(arg0) {
     const obj2 = { title: intl9.string(intl11.t.PtobXW), body: intl10.string(intl11.t.UXoQTp), hideActionSheet: false };
     const show5 = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl9 = tmp(1113).intl;
-    intl10 = tmp(1113).intl;
+    intl9 = tmp(1114).intl;
+    intl10 = tmp(1114).intl;
     show5(obj2);
   } else if (getEmbeddedActivityJoinability.EmbeddedActivityJoinability.ACTIVITY_NOT_SUPPORTED_ON_OS === embeddedActivityJoinability) {
     const obj3 = { title: intl7.string(intl11.t.PtobXW), body: intl8.string(intl11.t.uGDCcw), hideActionSheet: false };
     const show4 = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl7 = tmp(1113).intl;
-    intl8 = tmp(1113).intl;
+    intl7 = tmp(1114).intl;
+    intl8 = tmp(1114).intl;
     show4(obj3);
   } else if (getEmbeddedActivityJoinability.EmbeddedActivityJoinability.ACTIVITY_AGE_GATED === embeddedActivityJoinability) {
     const obj4 = { title: intl5.string(intl11.t.PtobXW), body: intl6.string(intl11.t["4WuFRE"]), hideActionSheet: false };
     const show3 = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl5 = tmp(1113).intl;
-    intl6 = tmp(1113).intl;
+    intl5 = tmp(1114).intl;
+    intl6 = tmp(1114).intl;
     show3(obj4);
   } else if (getEmbeddedActivityJoinability.EmbeddedActivityJoinability.CHANNEL_CONTENT_GATED === embeddedActivityJoinability) {
     const obj5 = { title: intl3.string(intl11.t.PtobXW), body: intl4.string(intl11.t.pKLV22), hideActionSheet: false };
     const show2 = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl3 = tmp(1113).intl;
-    intl4 = tmp(1113).intl;
+    intl3 = tmp(1114).intl;
+    intl4 = tmp(1114).intl;
     show2(obj5);
   } else {
     obj = { title: intl.string(intl11.t.PtobXW), body: intl2.string(intl11.t.FUCQco), hideActionSheet: false };
     const show = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl = tmp(1113).intl;
-    intl2 = tmp(1113).intl;
+    intl = tmp(1114).intl;
+    intl2 = tmp(1114).intl;
     show(obj);
   }
 }
@@ -155,7 +155,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
           tmp50(obj9);
         }
       }
-      await "JSON";
+      await "IconComponent";
       if (arg0 === 1) {
         throw value;
       }
@@ -182,7 +182,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -211,7 +211,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } catch (tmp12) {
               c0 = 3;
               throw tmp12;
@@ -220,7 +220,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
         });
         return obj(...arguments);
       };
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;

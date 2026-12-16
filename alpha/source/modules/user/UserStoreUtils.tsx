@@ -1,13 +1,13 @@
-// Module ID: 1405
-// Function ID: 1406
+// Module ID: 1406
+// Function ID: 1407
 // Name: UserStoreUtils
-// Dependencies: [1406, 1071, 38, 1407, 2]
+// Dependencies: [1407, 1071, 38, 1408, 2]
 // Exports: getEnv, getPremiumTypeFromRawValue, isStaffEnv, isStaffEnvRawData, validatePremiumType
 
-// Module 1405 (UserStoreUtils)
+// Module 1406 (UserStoreUtils)
 import _modDef38 from "module_38" /* 38 */;
-import UserStoreConstants from "UserStoreConstants" /* 1406 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
+import UserStoreConstants from "UserStoreConstants" /* 1407 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

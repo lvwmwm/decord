@@ -1,11 +1,11 @@
-// Module ID: 19232
-// Function ID: 19233
+// Module ID: 19308
+// Function ID: 19309
 // Name: ConjureMcpUiExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: useIsConjureMcpUiEnabled
 
-// Module 19232 (ConjureMcpUiExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 19308 (ConjureMcpUiExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,10 +1,10 @@
-// Module ID: 5772
-// Function ID: 5773
+// Module ID: 5841
+// Function ID: 5842
 // Name: react
 // Dependencies: [19, 2]
 // Exports: default, useMountLayoutEffect, useUnmountEffect
 
-// Module 5772 (react)
+// Module 5841 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

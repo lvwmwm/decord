@@ -1,9 +1,9 @@
-// Module ID: 17508
-// Function ID: 17509
+// Module ID: 17598
+// Function ID: 17599
 // Name: RemoteFetchData
 // Dependencies: [5, 2]
 
-// Module 17508 (RemoteFetchData)
+// Module 17598 (RemoteFetchData)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -107,7 +107,7 @@ class RemoteFetchData {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;

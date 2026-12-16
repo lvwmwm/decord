@@ -1,27 +1,27 @@
-// Module ID: 9878
-// Function ID: 9879
+// Module ID: 9955
+// Function ID: 9956
 // Name: QuestPlatformUtils
-// Dependencies: [6106, 1071, 9749, 6114, 9740, 9842, 6113, 7915, 1113, 1381, 9861, 5982, 9879, 9741, 1108, 9874, 5946, 9880, 9883, 1271, 9899, 9901, 9902, 9752, 8274, 572, 2]
+// Dependencies: [6176, 1071, 9826, 6184, 9817, 9919, 6183, 7987, 1114, 1382, 9938, 6051, 9956, 9818, 1109, 9951, 6015, 9957, 9960, 1272, 9976, 9978, 9979, 9829, 8346, 572, 2]
 // Exports: getExpiredCredentialsHintMessage, getPlatformTypeForHintMessage, isQuestSupportedOnWeb, openAdGameLinkDirectly, openAddConsoleConnectionModal, openAuthorizationConnectionModal, openConsoleConnectionSettings, openGameLinkDirectly, openSingleConsoleConnectionModal, supportedTaskPlatforms
 
-// Module 9878 (QuestPlatformUtils)
+// Module 9955 (QuestPlatformUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import BrowserManager from "BrowserManager" /* 5982 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6114 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import captureAdUserAction3 from "captureAdUserAction" /* 9740 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9879 */;
-import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9901 */;
-import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 9902 */;
+import intl from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import BrowserManager from "BrowserManager" /* 6051 */;
+import QuestConstants from "QuestConstants" /* 6176 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6184 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7987 */;
+import openUserSettings from "openUserSettings" /* 8346 */;
+import captureAdUserAction3 from "captureAdUserAction" /* 9817 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9956 */;
+import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9978 */;
+import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 9979 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ function supportedConsoles(quest) {
     let tmp2 = require;
     if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX === item10013) {
       let arr = items.push(metroRequire.XBOX);
-    } else if (tmp2(6114).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === item10013) {
+    } else if (tmp2(6184).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === item10013) {
       let arr3 = items.push(metroRequire.PLAYSTATION);
     }
     continue;
@@ -480,7 +480,7 @@ export function openGameLinkDirectly(quest, impressionId) {
   if (null != impressionId) {
     const ctaConfig2 = quest.config.ctaConfig;
     let iosAppId;
-    const getIosAttributionClickFramework = tmp(9899).getIosAttributionClickFramework;
+    const getIosAttributionClickFramework = tmp(9976).getIosAttributionClickFramework;
     require("IosAttributionEligibility");
     if (ctaConfig2 != null) {
       const ios = ctaConfig2.ios;
@@ -490,7 +490,7 @@ export function openGameLinkDirectly(quest, impressionId) {
     }
     iosAttributionClickFramework = getIosAttributionClickFramework(null != iosAppId, impressionId.sourceQuestContent, quest.id);
   }
-  const ComponentDispatch = tmp(1108).ComponentDispatch;
+  const ComponentDispatch = tmp(1109).ComponentDispatch;
   ComponentDispatch.dispatch(constants.QUEST_GAME_LINK_OPENED);
   const ctaConfig3 = quest.config.ctaConfig;
   let tmp13 = null;
@@ -587,15 +587,15 @@ export function openAdGameLinkDirectly(adCreativeType, impressionId) {
   if (null != tmp) {
     url = tmp;
   }
-  const ComponentDispatch = adContentId(1108).ComponentDispatch;
+  const ComponentDispatch = adContentId(1109).ComponentDispatch;
   ComponentDispatch.dispatch(constants.QUEST_GAME_LINK_OPENED);
   impressionId = impressionId.impressionId;
   let iosAttributionClickFramework = null;
   if (null != impressionId) {
     const ios = cta.ios;
     let iosAppId;
-    const getIosAttributionClickFramework = tmp2(9899).getIosAttributionClickFramework;
-    adContentId(9899);
+    const getIosAttributionClickFramework = tmp2(9976).getIosAttributionClickFramework;
+    adContentId(9976);
     if (ios != null) {
       iosAppId = ios.iosAppId;
     }

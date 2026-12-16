@@ -1,19 +1,19 @@
-// Module ID: 13453
-// Function ID: 13454
+// Module ID: 13534
+// Function ID: 13535
 // Name: VoicePanelDockRimLight
-// Dependencies: [19, 21, 1659, 13454, 13458, 2]
+// Dependencies: [19, 21, 1660, 13535, 13539, 2]
 // Exports: VoicePanelDockRimLevel
 
-// Module 13453 (VoicePanelDockRimLight)
+// Module 13534 (VoicePanelDockRimLight)
 import Fragment from "Fragment" /* 21 */;
-import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13454 */;
-import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13458 */;
+import useVoicePanelDockLevelProps from "useVoicePanelDockLevelProps" /* 13535 */;
+import LiveVoiceLevelViewDefault from "LiveVoiceLevelView" /* 13539 */;
 import react from "react" /* 19 */;
-import module_1659 from "module_1659" /* 1659 */;
+import module_1660 from "module_1660" /* 1660 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
-const mutable = module_1659.makeMutable(0);
+const mutable = module_1660.makeMutable(0);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockRimLight.tsx");
 
 export const voicePanelDockRimOpacity = mutable;

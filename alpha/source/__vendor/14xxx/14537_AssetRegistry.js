@@ -1,10 +1,10 @@
 // Module ID: 14537
 // Function ID: 14538
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 14537 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons/voice_calls/light_theme", width: 24, height: 24, scales: [2, 3], hash: "f879d4980a2e6ef68873178eb4fe3d9c", name: "voice_bar_deafen_on", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stage_channels/native/images", width: 24, height: 24, scales: [2, 3], hash: "7f514c360fe5a7d11a0a5e9470d8501a", name: "ic_raised_hand", type: "png" });

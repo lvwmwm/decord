@@ -1,13 +1,13 @@
-// Module ID: 9562
-// Function ID: 9563
+// Module ID: 9639
+// Function ID: 9640
 // Name: useOrderSigning
-// Dependencies: [5, 32, 19, 5988, 5995, 5917, 6037, 9563, 1113, 6038, 2]
+// Dependencies: [5, 32, 19, 6057, 5986, 6064, 6107, 9640, 1114, 6108, 2]
 // Exports: useOrderSigning
 
-// Module 9562 (useOrderSigning)
-import BillingErrorDefault from "BillingError" /* 5917 */;
-import PaymentConstants from "PaymentConstants" /* 5988 */;
-import ClientBillingError2 from "ClientBillingError" /* 5995 */;
+// Module 9639 (useOrderSigning)
+import BillingErrorDefault from "BillingError" /* 5986 */;
+import PaymentConstants from "PaymentConstants" /* 6057 */;
+import ClientBillingError2 from "ClientBillingError" /* 6064 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -49,7 +49,7 @@ export function useOrderSigning(order) {
   let closure_6;
   [first, _slicedToArray] = closure_6(null);
   const items = [onError];
-  const tmp3 = closure_5((arg0) => {
+  let tmp3 = closure_5((arg0) => {
     closure_4(arg0);
     if (onError != null) {
       onError(arg0);
@@ -57,25 +57,25 @@ export function useOrderSigning(order) {
   }, items);
   closure_5 = tmp3;
   const items1 = [errorSource, tmp3];
-  let tmp4 = closure_5(function(arg0, extra, arg2) {
+  const tmp4 = closure_5(function(arg0, extra, arg2) {
     let obj2;
+    let tmp3 = arg0;
+    if (!(arg0 instanceof BillingErrorDefault)) {
+      const self = this;
+      const self2 = this;
+      tmp3 = new tmp(5986)(arg0);
+    }
     const ClientBillingError = ClientBillingError2.ClientBillingError;
     const obj = { site: "order_sign", tags: obj2, extra };
     obj2 = { flow: errorSource };
     ClientBillingError.report(obj, arg0);
-    let tmp4 = arg0;
-    if (!(arg0 instanceof BillingErrorDefault)) {
-      const self = this;
-      const self2 = this;
-      tmp4 = new tmp3(5917)(arg0);
-    }
     if (null != arg2) {
       const self3 = this;
       const self4 = this;
-      tmp4 = new tmp3(5917)(arg2);
+      tmp3 = new tmp(5986)(arg2);
     }
-    closure_5(tmp4);
-    return tmp4;
+    closure_5(tmp3);
+    return tmp3;
   }, items1);
   closure_6 = tmp4;
   let obj = {
@@ -101,7 +101,7 @@ export function useOrderSigning(order) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -134,7 +134,7 @@ export function useOrderSigning(order) {
                 orderSigningError = undefined;
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "format", done: true };
               }
             } else if (1 === c5) {
               if (arg0 === 1) {
@@ -146,7 +146,7 @@ export function useOrderSigning(order) {
               } else if (null == closure_130_0) {
                 const self3 = this;
                 const self4 = this;
-                const tmp86 = new loadId(purchaseToken[5])("Order not created yet");
+                const tmp86 = new loadId(purchaseToken[4])("Order not created yet");
                 closure_130_5(tmp86);
                 c6 = 3;
                 return { value: { type: "failed" }, done: true };

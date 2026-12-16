@@ -1,25 +1,25 @@
-// Module ID: 1504
-// Function ID: 1505
+// Module ID: 1505
+// Function ID: 1506
 // Name: KeyboardUIStore
-// Dependencies: [1505, 1229, 1630, 510, 1632, 1633, 1634, 1381, 1646, 558, 1265, 1647, 560, 1648, 2023, 2024, 1635, 1503, 2]
+// Dependencies: [1506, 1230, 1631, 510, 1633, 1634, 1635, 1382, 1647, 558, 1266, 1648, 560, 1649, 2024, 2025, 1636, 1504, 2]
 // Exports: addKeyboardTypeChangedListener, addKeyboardWillOpenChangedListener, setKeyboardContext, setKeyboardType
 
-// Module 1504 (KeyboardUIStore)
+// Module 1505 (KeyboardUIStore)
 import Storage5 from "Storage" /* 510 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
-import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import ChatInputFocused from "ChatInputFocused" /* 1633 */;
-import useSafeAreaInsets from "useSafeAreaInsets" /* 1634 */;
-import react_nativeDefault from "react-native" /* 1646 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1648 */;
-import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2023 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1504 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1631 */;
+import KeyboardTypes from "KeyboardTypes" /* 1633 */;
+import ChatInputFocused from "ChatInputFocused" /* 1634 */;
+import useSafeAreaInsets from "useSafeAreaInsets" /* 1635 */;
+import react_nativeDefault from "react-native" /* 1647 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1649 */;
+import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2024 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import module_560 from "module_560" /* 560 */;
-import SafeAreaStore from "SafeAreaStore" /* 1635 */;
+import SafeAreaStore from "SafeAreaStore" /* 1636 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -137,8 +137,8 @@ function computeEntryState(arg0, keyboardDuration, DEFAULT_APP_ENTRY_KEY) {
                 const obj3 = {};
                 const merged = Object.assign(tmp.keyboardContexts);
                 const obj4 = { keyboardWillOpen: false };
-                const SYSTEM = tmp2(1632).KeyboardTypes.SYSTEM;
-                const merged1 = Object.assign(tmp.keyboardContexts[tmp2(undefined, 1632).KeyboardTypes.SYSTEM]);
+                const SYSTEM = tmp2(1633).KeyboardTypes.SYSTEM;
+                const merged1 = Object.assign(tmp.keyboardContexts[tmp2(undefined, 1633).KeyboardTypes.SYSTEM]);
                 obj3[SYSTEM] = obj4;
                 tmp21 = obj3;
               }
@@ -194,14 +194,14 @@ function createInitialEntryState(main) {
     num = 253;
   }
   const obj = { customKeyboardHeight: num, customKeyboardHeightExcludingSafeAreaInsets: num2 - tmpResult.getSafeAreaInsets(main).bottom, keyboardContexts: { [KeyboardTypes.KeyboardTypes.SYSTEM]: { keyboardWillOpen: false }, [KeyboardTypes.KeyboardTypes.EXPRESSION]: obj2, [KeyboardTypes.KeyboardTypes.MEDIA]: obj3, [KeyboardTypes.KeyboardTypes.APP_LAUNCHER]: obj4 }, keyboardDuration: 0, keyboardHeight: num3, keyboardHeightExcludingSafeAreaInsets: num4, systemKeyboardOpen: false, keyboardType: KeyboardTypes.KeyboardTypes.SYSTEM, keyboardTypePrevious: KeyboardTypes.KeyboardTypes.SYSTEM };
-  const SYSTEM2 = tmp(1632).KeyboardTypes.SYSTEM;
-  const SYSTEM3 = tmp(1632).KeyboardTypes.SYSTEM;
+  const SYSTEM2 = tmp(1633).KeyboardTypes.SYSTEM;
+  const SYSTEM3 = tmp(1633).KeyboardTypes.SYSTEM;
   const Storage2 = tmp(510).Storage;
   num2 = Storage2.get(tmp3, 253);
   if (num2 == null) {
     num2 = 253;
   }
-  const SYSTEM4 = tmp(1632).KeyboardTypes.SYSTEM;
+  const SYSTEM4 = tmp(1633).KeyboardTypes.SYSTEM;
   num3 = 0;
   obj2 = { type: ExpressionPickerViewType.EMOJI };
   obj3 = { target: MediaKeyboardTarget.CHAT };
@@ -251,7 +251,7 @@ KeyboardEvents.addListener(str, (height) => {
   const result = obj.reactNativeKeyboardDidShow(height, "KeyboardUIStore");
   const obj2 = { keyboardHeight: height, keyboardDuration: duration, systemKeyboardOpen: height > 0 };
   importDefault = undefined;
-  const obj3 = obj2(1265);
+  const obj3 = obj2(1266);
   obj3.batchUpdates(() => state.setState((byAppEntry) => {
     let APP_ENTRY_KEYS;
     if (null != DEFAULT_APP_ENTRY_KEY) {
@@ -282,7 +282,7 @@ KeyboardEvents.addListener(str, (height) => {
     }
     return tmp4;
   }));
-  const obj4 = obj2(2024);
+  const obj4 = obj2(2025);
   obj4.onKeyboardChanged(true);
   const item = set1.forEach((fn) => fn(false));
 });

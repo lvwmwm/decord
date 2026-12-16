@@ -1,11 +1,11 @@
-// Module ID: 2979
-// Function ID: 2980
-// Dependencies: [1117, 2980, 1153, 2]
+// Module ID: 2987
+// Function ID: 2988
+// Dependencies: [1118, 2988, 1154, 2]
 
-// Module 2979
-import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
-import AssetRegistry from "AssetRegistry" /* 2980 */;
-import module_1153_mod from "module_1153" /* 1153 */;
+// Module 2987
+import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 2988 */;
+import module_1154_mod from "module_1154" /* 1154 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -15,10 +15,10 @@ let obj = {
     return jsonAsset.then((result) => ({ default: result }));
   }
 };
-let module_1153 = module_1153_mod;
-const loader = module_1153.createLoader(obj, "en-US");
-module_1153 = module_1153_mod;
-const messagesProxy = module_1153.makeMessagesProxy(loader);
+let module_1154 = module_1154_mod;
+const loader = module_1154.createLoader(obj, "en-US");
+module_1154 = module_1154_mod;
+const messagesProxy = module_1154.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgeTier.messages.js");
 
 export default messagesProxy;

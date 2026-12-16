@@ -1,21 +1,21 @@
-// Module ID: 10855
-// Function ID: 10856
+// Module ID: 10932
+// Function ID: 10933
 // Name: useConjureRemixFlow
-// Dependencies: [32, 5, 19, 5245, 502, 5115, 5423, 7875, 1113, 4381, 10825, 7814, 10856, 5363, 7845, 10857, 10865, 10866, 2]
+// Dependencies: [32, 5, 19, 5311, 502, 5174, 5489, 7947, 1114, 4451, 10902, 7884, 10933, 5429, 7916, 10934, 10942, 10943, 2]
 // Exports: default
 
-// Module 10855 (useConjureRemixFlow)
-import intl6 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+// Module 10932 (useConjureRemixFlow)
+import intl6 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7875 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7947 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
@@ -24,14 +24,14 @@ function progressSubtitle(arg0, server) {
   let stringResult;
   if ("customize" === arg0) {
     const intl3 = intl6.intl;
-    stringResult = intl3.string(_modDef4381.nPHAZU);
+    stringResult = intl3.string(_modDef4451.nPHAZU);
   } else if (null != server) {
     const intl2 = intl6.intl;
     obj = { server };
-    stringResult = intl2.formatToPlainString(_modDef4381["4PdfX/"], obj);
+    stringResult = intl2.formatToPlainString(_modDef4451["4PdfX/"], obj);
   } else {
     const intl = intl6.intl;
-    stringResult = intl.string(_modDef4381.JdEug0);
+    stringResult = intl.string(_modDef4451.JdEug0);
   }
   return stringResult;
 }
@@ -41,20 +41,20 @@ function stepLabels(arg0, server, arg2) {
   let tmp9;
   if ("customize" === arg0) {
     const intl3 = intl6.intl;
-    stringResult = intl3.string(_modDef4381.f18FQe);
+    stringResult = intl3.string(_modDef4451.f18FQe);
     tmp7 = importDefault;
     tmp9 = require;
   } else if (null != server) {
     const intl2 = intl6.intl;
     obj = { server };
-    stringResult = intl2.formatToPlainString(_modDef4381.kixDyu, obj);
+    stringResult = intl2.formatToPlainString(_modDef4451.kixDyu, obj);
     tmp7 = importDefault;
     tmp9 = require;
   } else {
     let FUZyEf;
     const intl = intl6.intl;
     const string = intl.string;
-    const tmp5 = _modDef4381;
+    const tmp5 = _modDef4451;
     const tmp2 = require;
     if (arg2) {
       FUZyEf = tmp5.FUZyEf;
@@ -66,10 +66,10 @@ function stepLabels(arg0, server, arg2) {
     stringResult = string(FUZyEf);
     tmp9 = tmp2;
   }
-  const intl4 = tmp9(1113).intl;
-  const items = [intl4.string(tmp7(4381).hnnqud), , ];
-  const intl5 = tmp9(1113).intl;
-  items[1] = intl5.string(tmp7(4381).b4zSWD);
+  const intl4 = tmp9(1114).intl;
+  const items = [intl4.string(tmp7(4451).hnnqud), , ];
+  const intl5 = tmp9(1114).intl;
+  items[1] = intl5.string(tmp7(4451).b4zSWD);
   items[2] = stringResult;
   return items;
 }
@@ -318,7 +318,7 @@ let obj = function _preparePersonalCopyLive() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -395,7 +395,7 @@ let obj = function _preparePersonalCopyLive() {
                 const result = obj.setConjureCopyWidgetOffered(tmp.application_id, true);
               }
               c8 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
             if (sameAccount()) {
               const obj8 = closure_133_0(closure_133_2[12]);
@@ -480,7 +480,7 @@ export default function useConjureRemixFlow(remix) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c6;
@@ -540,7 +540,7 @@ export default function useConjureRemixFlow(remix) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else {
           let updatePhase;
@@ -639,7 +639,7 @@ export default function useConjureRemixFlow(remix) {
                       } else if (arg0 === 2) {
                         return { value, done: true };
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } else {
                       try {
@@ -685,7 +685,7 @@ export default function useConjureRemixFlow(remix) {
                           }
                         }
                         c8 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "IconComponent", done: "IconComponent" };
                       } catch (tmp24) {
                         c8 = 3;
                         throw tmp24;

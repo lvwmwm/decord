@@ -1,10 +1,10 @@
-// Module ID: 20132
-// Function ID: 20133
+// Module ID: 20257
+// Function ID: 20258
 // Name: VoicePanelPIPScaleCache
 // Dependencies: [510, 2]
 // Exports: getVoicePanelPIPScaleCached, setVoicePanelPIPScaleCached
 
-// Module 20132 (VoicePanelPIPScaleCache)
+// Module 20257 (VoicePanelPIPScaleCache)
 import Storage2 from "Storage" /* 510 */;
 import size from "module_2" /* 2 */;
 

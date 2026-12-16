@@ -1,16 +1,16 @@
-// Module ID: 16469
-// Function ID: 16470
+// Module ID: 16558
+// Function ID: 16559
 // Name: soundboard
-// Dependencies: [5, 5448, 1389, 5920, 1082, 5878, 11863, 6747, 14360, 14487, 14483, 7791, 14489, 7694, 2]
+// Dependencies: [5, 5514, 1390, 5989, 1082, 5947, 11939, 6817, 14444, 14572, 14567, 7861, 14574, 7764, 2]
 
-// Module 16469 (soundboard)
-import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11863 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14360 */;
+// Module 16558 (soundboard)
+import OAuth2Scopes from "OAuth2Scopes" /* 5947 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11939 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14444 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SoundboardStore from "SoundboardStore" /* 5448 */;
-import UserStore from "UserStore" /* 1389 */;
-import Constants_mod from "Constants" /* 5920 */;
+import SoundboardStore from "SoundboardStore" /* 5514 */;
+import UserStore from "UserStore" /* 1390 */;
+import Constants_mod from "Constants" /* 5989 */;
 import Constants_mod2 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -122,7 +122,7 @@ let obj4 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ let obj4 = {
                   playSound(tmp4, id, items);
                 }
                 c3 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 const obj8 = { errorCode: constants.INVALID_PERMISSIONS };
                 const self3 = this;

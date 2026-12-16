@@ -1,12 +1,12 @@
-// Module ID: 17774
-// Function ID: 17775
+// Module ID: 17864
+// Function ID: 17865
 // Name: CacheActionsStorageDiagnostics
-// Dependencies: [5, 32, 19, 21, 5953, 5975, 17772, 1113, 5761, 5762, 5776, 2]
+// Dependencies: [5, 32, 19, 21, 6022, 6044, 17862, 1114, 5830, 5831, 5845, 2]
 // Exports: default
 
-// Module 17774 (CacheActionsStorageDiagnostics)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+// Module 17864 (CacheActionsStorageDiagnostics)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -49,7 +49,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -124,7 +124,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
             closure_129_0(false);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp41) {
           ref = tmp41;
           if (0 === c3) {
@@ -144,22 +144,22 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
   [tmp2, c1] = tmp;
   dependencyMap = react.useRef(false);
   obj = { children: items };
-  const Stack = onBusyChange(5761).Stack;
-  let obj2 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(onBusyChange(1113).t.Fzi4HX) };
-  const Text = onBusyChange(5762).Text;
-  intl = onBusyChange(1113).intl;
+  const Stack = onBusyChange(5830).Stack;
+  let obj2 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(onBusyChange(1114).t.Fzi4HX) };
+  const Text = onBusyChange(5831).Text;
+  intl = onBusyChange(1114).intl;
   items = [closure_6(Text, obj2), ];
   let obj3 = {
     variant: "secondary",
-    text: intl2.string(onBusyChange(1113).t.VSunuT),
+    text: intl2.string(onBusyChange(1114).t.VSunuT),
     loading: tmp2,
     disabled: tmp2,
     onPress: function handleUpload() {
       return obj(...arguments);
     }
   };
-  const Button = onBusyChange(5776).Button;
-  intl2 = onBusyChange(1113).intl;
+  const Button = onBusyChange(5845).Button;
+  intl2 = onBusyChange(1114).intl;
   items[1] = closure_6(Button, obj3);
   return closure_7(Stack, obj);
 };

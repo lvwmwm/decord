@@ -1,11 +1,11 @@
-// Module ID: 2026
-// Function ID: 2027
+// Module ID: 2027
+// Function ID: 2028
 // Name: react-native
-// Dependencies: [1353, 2]
+// Dependencies: [1354, 2]
 // Exports: readScreenSizeForAppEntry, readWindowSizeForAppEntry
 
-// Module 2026 (react-native)
-import react_nativeDefault from "react-native" /* 1353 */;
+// Module 2027 (react-native)
+import react_nativeDefault from "react-native" /* 1354 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/screen/native/readAppEntryWindowMetrics.android.tsx");

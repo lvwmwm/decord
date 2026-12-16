@@ -1,30 +1,30 @@
-// Module ID: 10262
-// Function ID: 10263
+// Module ID: 10339
+// Function ID: 10340
 // Name: IAPUtils
-// Dependencies: [5, 17, 5765, 5890, 1389, 6040, 1071, 1391, 1381, 10263, 10264, 3, 38, 10283, 8621, 12, 1271, 5056, 504, 10284, 1380, 5201, 10285, 2]
+// Dependencies: [5, 17, 5834, 5959, 1390, 6110, 1071, 1392, 1382, 10340, 10341, 3, 38, 10360, 8696, 12, 1272, 5126, 504, 10361, 1381, 5267, 10362, 2]
 // Exports: makeIAPRequest, manageSubscription, shouldMockIAPForceEnable, useCanPurchaseIAP
 
-// Module 10262 (IAPUtils)
+// Module 10339 (IAPUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
-import v1 from "v1" /* 1271 */;
-import react_nativeAll from "react-native" /* 1380 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import DeviceUtils from "DeviceUtils" /* 5201 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 5890 */;
-import react_native2 from "react-native" /* 10263 */;
-import _mod10264 from "module_10264" /* 10264 */;
-import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10283 */;
-import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10284 */;
-import iapProducts from "iapProducts" /* 10285 */;
+import v1 from "v1" /* 1272 */;
+import react_nativeAll from "react-native" /* 1381 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import DeviceUtils from "DeviceUtils" /* 5267 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 5959 */;
+import react_native2 from "react-native" /* 10340 */;
+import _mod10341 from "module_10341" /* 10341 */;
+import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10360 */;
+import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10361 */;
+import iapProducts from "iapProducts" /* 10362 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5765 */;
-import UserStore from "UserStore" /* 1389 */;
-import IAPStore from "IAPStore" /* 6040 */;
+import DevSettingsStore from "DevSettingsStore" /* 5834 */;
+import UserStore from "UserStore" /* 1390 */;
+import IAPStore from "IAPStore" /* 6110 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let _require, arr4, c4, closure_3, closure_4, closure_5;
 let IOS_BUNDLE_ID;
 let metroImportAll;
 let tmp;
-const ProductIds = tmp(8621);
+const ProductIds = tmp(8696);
 function serializePurchaseResponse(originalTransactionDate) {
   let parsed;
   _modDef38(null != originalTransactionDate.transactionId, "should have transactionId");
@@ -69,7 +69,7 @@ let obj = function _makeIAPRequest() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -98,8 +98,8 @@ let obj = function _makeIAPRequest() {
               } else {
                 c6 = 1;
                 const obj5 = { requestJSONString: tmp45, sku: tmp46, appAccountToken: convertToUUID(currentUser.id), andDangerouslyFinishTransactionAutomaticallyIOS: false, useACOM: tmp47 };
-                const requestPurchase = require("module_10264").requestPurchase;
-                require("module_10264");
+                const requestPurchase = require("module_10341").requestPurchase;
+                require("module_10341");
                 c7 = 2;
                 c8 = 1;
                 const obj6 = { value: requestPurchase(obj5), done: false };
@@ -174,7 +174,7 @@ obj = function _purchaseProduct() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -199,7 +199,7 @@ obj = function _purchaseProduct() {
                 c5 = 1;
                 c6 = 1;
                 const obj5 = { value: obj7.clearTransactionIOS(), done: false };
-                obj7 = require("module_10264");
+                obj7 = require("module_10341");
                 return obj5;
               }
             }
@@ -267,7 +267,7 @@ obj = function _restorePurchases() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -290,7 +290,7 @@ obj = function _restorePurchases() {
               closure_3 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {
@@ -464,7 +464,7 @@ obj = function _fetchStoreFront() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -488,7 +488,7 @@ obj = function _fetchStoreFront() {
               c4 = 2;
               c5 = 1;
               const obj6 = { value: obj4.getStorefront(), done: false };
-              obj4 = require("module_10264");
+              obj4 = require("module_10341");
               return obj6;
             } else {
               c5 = 3;
@@ -547,7 +547,7 @@ let _default = null;
 if (PlatformUtils.isIOS()) {
   _default = react_native2.default;
 }
-let items = [_mod10264.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED, _mod10264.ErrorCode.E_UNKNOWN];
+let items = [_mod10341.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED, _mod10341.ErrorCode.E_UNKNOWN];
 let set = new Set(items);
 new LoggerDefault("IAPUtils.tsx");
 obj = {

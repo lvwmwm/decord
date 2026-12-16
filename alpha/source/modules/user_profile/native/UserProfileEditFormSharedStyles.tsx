@@ -1,12 +1,12 @@
-// Module ID: 16582
-// Function ID: 16583
+// Module ID: 16671
+// Function ID: 16672
 // Name: UserProfileEditFormSharedStyles
-// Dependencies: [7719, 5244, 575, 2]
+// Dependencies: [7789, 5310, 575, 2]
 
-// Module 16582 (UserProfileEditFormSharedStyles)
+// Module 16671 (UserProfileEditFormSharedStyles)
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 7719 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import Constants from "Constants" /* 7789 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let ARBITRARY_LARGE_OFFSET;

@@ -1,11 +1,11 @@
-// Module ID: 5618
-// Function ID: 5619
+// Module ID: 5687
+// Function ID: 5688
 // Name: VideoFilterImageError
-// Dependencies: [1287, 1113, 2]
+// Dependencies: [1288, 1114, 2]
 
-// Module 5618 (VideoFilterImageError)
-import intl3 from "intl" /* 1113 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+// Module 5687 (VideoFilterImageError)
+import intl3 from "intl" /* 1114 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import size from "module_2" /* 2 */;
 
 const React2 = { ASSET_SIZE: "BINARY_TYPE_MAX_SIZE" };
@@ -26,7 +26,7 @@ class VideoFilterImageError extends V8APIError {
       tmp7 = code === constants.ASSET_SIZE;
     }
     if (tmp7) {
-      const intl2 = tmp4(1113).intl;
+      const intl2 = tmp4(1114).intl;
       tmp32.message = intl2.string(intl3.t.mrlScX);
     }
     return tmp32;

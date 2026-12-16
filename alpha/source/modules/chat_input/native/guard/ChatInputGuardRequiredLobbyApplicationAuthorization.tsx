@@ -1,16 +1,16 @@
-// Module ID: 13488
-// Function ID: 13489
+// Module ID: 13569
+// Function ID: 13570
 // Name: ChatInputGuardRequiredLobbyApplicationAuthorization
-// Dependencies: [19, 21, 5244, 575, 13476, 5958, 1113, 5950, 2]
+// Dependencies: [19, 21, 5310, 575, 13557, 6027, 1114, 6019, 2]
 
-// Module 13488 (ChatInputGuardRequiredLobbyApplicationAuthorization)
+// Module 13569 (ChatInputGuardRequiredLobbyApplicationAuthorization)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13476 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13557 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -37,20 +37,20 @@ const memoResult = react.memo(function ChatInputGuardRequiredLobbyApplicationAut
       }
       if (shouldRelaunchLinkedLobbyApplication) {
         ChatInputGuardDefault;
-        const intl3 = connectionEntrypointUrl(1113).intl;
+        const intl3 = connectionEntrypointUrl(1114).intl;
         const obj3 = { name: requiredLinkedLobbyApplication.name };
-        return <tmp16 type="simple-action" icon={tmp6} message={intl3.format(connectionEntrypointUrl(1113).t["SU2mY/"], obj3)} />;
+        return <tmp16 type="simple-action" icon={tmp6} message={intl3.format(connectionEntrypointUrl(1114).t["SU2mY/"], obj3)} />;
       } else {
         connectionEntrypointUrl = requiredLinkedLobbyApplication.connectionEntrypointUrl;
-        const obj4 = { type: "simple-action", icon: tmp6, message: intl.format(connectionEntrypointUrl(1113).t.EvDn1D, obj5), actionLabel: stringResult, actionOnPress: fn };
+        const obj4 = { type: "simple-action", icon: tmp6, message: intl.format(connectionEntrypointUrl(1114).t.EvDn1D, obj5), actionLabel: stringResult, actionOnPress: fn };
         const tmp10 = ChatInputGuardDefault;
-        intl = connectionEntrypointUrl(1113).intl;
+        intl = connectionEntrypointUrl(1114).intl;
         stringResult = undefined;
         obj5 = { name: requiredLinkedLobbyApplication.name };
         const tmp7 = jsx;
         if (null != connectionEntrypointUrl) {
-          const intl2 = tmp11(1113).intl;
-          stringResult = intl2.string(tmp11(1113).t.S0W8Z5);
+          const intl2 = tmp11(1114).intl;
+          stringResult = intl2.string(tmp11(1114).t.S0W8Z5);
         }
         fn = undefined;
         if (null != connectionEntrypointUrl) {

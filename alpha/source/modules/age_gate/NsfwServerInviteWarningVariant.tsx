@@ -1,15 +1,15 @@
-// Module ID: 12023
-// Function ID: 12024
+// Module ID: 12152
+// Function ID: 12153
 // Name: NsfwServerInviteWarningVariant
-// Dependencies: [1071, 5906, 1113, 5931, 5888, 12024, 2]
+// Dependencies: [1071, 5975, 1114, 6000, 5957, 12153, 2]
 // Exports: getNsfwServerInviteWarningAgeGroupForError, getNsfwServerInviteWarningVariant, useGatedAgeGroup
 
-// Module 12023 (NsfwServerInviteWarningVariant)
+// Module 12152 (NsfwServerInviteWarningVariant)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
-import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5906 */;
-import AgeGroup2 from "AgeGroup" /* 5931 */;
+import intl3 from "intl" /* 1114 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
+import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5975 */;
+import AgeGroup2 from "AgeGroup" /* 6000 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;
@@ -26,7 +26,7 @@ export function getNsfwServerInviteWarningVariant(arg0) {
   if (AgeGroup2.AgeGroup.ADULT === arg0) {
     const obj3 = { description: tmp3, confirm: obj4, goBackIsPrimary: false };
     obj4 = { text: intl2.string(intl3.t.wVq7uo), joins: true };
-    intl2 = tmp(1113).intl;
+    intl2 = tmp(1114).intl;
     return obj3;
   } else if (AgeGroup2.AgeGroup.TEEN === arg0) {
     return { description: tmp3, confirm: obj2, goBackIsPrimary: true };
@@ -61,7 +61,7 @@ export function getNsfwServerInviteWarningAgeGroupForError(arg0) {
     return null;
   }
   let tmp7 = null;
-  const tmp3Result = tmp3(12024);
+  const tmp3Result = tmp3(12153);
   if (tmp3Result.getIsInviteAcceptAgeGroupErrorsEnabled("invite_accept_error")) {
     tmp7 = UNVERIFIED;
   }

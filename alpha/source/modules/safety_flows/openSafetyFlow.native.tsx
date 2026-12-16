@@ -1,13 +1,13 @@
-// Module ID: 21081
-// Function ID: 21082
+// Module ID: 21236
+// Function ID: 21237
 // Name: openSafetyFlow
-// Dependencies: [5, 5086, 1071, 21082, 20487, 20577, 5809, 20518, 21083, 8227, 21084, 2125, 2]
+// Dependencies: [5, 5156, 1071, 21237, 20612, 20702, 5878, 20643, 21238, 8299, 21239, 2126, 2]
 // Exports: openSafetyFlow
 
-// Module 21081 (openSafetyFlow)
+// Module 21236 (openSafetyFlow)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5156 */;
 import size from "module_2" /* 2 */;
 
 let c6;
@@ -87,7 +87,7 @@ let obj = function _openSafetyFlow() {
       } else {
         c5 = 0;
         c7 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let task;
@@ -105,7 +105,7 @@ let obj = function _openSafetyFlow() {
           if (null == task) {
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             const obj20 = closure_131_0(closure_131_2[7]);
             if (!obj20.isAppStoreConsentReinstatementEnabledForSession()) {
@@ -148,7 +148,7 @@ let obj = function _openSafetyFlow() {
         if (null == value) {
           c5 = 0;
           c7 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       }
       let initialScreen = getInitialScreenForTask(task);
@@ -159,7 +159,7 @@ let obj = function _openSafetyFlow() {
       pushLazy(tmp27, obj21, closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
       c5 = 0;
     }
-    await "JSON";
+    await "IconComponent";
     initialScreen = tmp;
     task = tmp4;
     let obj6 = closure_0;
@@ -167,7 +167,7 @@ let obj = function _openSafetyFlow() {
       obj6 = {};
     }
     requiredAction = obj6.requiredAction;
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };

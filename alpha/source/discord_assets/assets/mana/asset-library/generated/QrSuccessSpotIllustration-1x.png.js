@@ -1,8 +1,8 @@
-// Module ID: 15339
-// Function ID: 15340
+// Module ID: 15428
+// Function ID: 15429
 // Dependencies: [2]
 
-// Module 15339
+// Module 15428
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/QrSuccessSpotIllustration-1x.png.js");

@@ -1,11 +1,11 @@
-// Module ID: 17128
-// Function ID: 17129
+// Module ID: 17217
+// Function ID: 17218
 // Name: AdsVideoUtils
-// Dependencies: [1381, 2]
+// Dependencies: [1382, 2]
 // Exports: isSourceError
 
-// Module 17128 (AdsVideoUtils)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+// Module 17217 (AdsVideoUtils)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = [-1000, -1003, -1004, -1008];

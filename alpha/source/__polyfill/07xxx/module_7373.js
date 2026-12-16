@@ -1,79 +1,51 @@
 // Module ID: 7373
 // Function ID: 7374
-// Dependencies: [19, 21, 1507, 7374]
-// Exports: createStackNavigator
+// Dependencies: [7307, 19, 7325]
+// Exports: useRecyclingState
 
 // Module 7373
-import Fragment from "Fragment" /* 21 */;
+import _mod7325 from "module_7325" /* 7325 */;
+import _slicedToArray from "_slicedToArray" /* 7307 */;
 import react from "react" /* 19 */;
-import Link from "Link" /* 1507 */;
 
-let focused, navigation;
+let c3;
+let closure_4;
+let hasOwnProperty;
+({ useCallback: c3, useMemo: closure_4, useRef: hasOwnProperty } = react);
 
-function StackNavigator(arg0) {
-  let NavigationContent;
-  let UNSTABLE_routeNamesChangeBehavior;
-  let UNSTABLE_router;
-  let children;
-  let describe;
-  let descriptors;
-  let id;
-  let initialRouteName;
-  let layout;
-  let screenLayout;
-  let screenListeners;
-  let screenOptions;
-  ({ id, initialRouteName, UNSTABLE_routeNamesChangeBehavior, children, layout, screenListeners, screenOptions, screenLayout, UNSTABLE_router } = arg0);
-  let merged = Object.assign(arg0, Object.assign({ id: 0, initialRouteName: 0, UNSTABLE_routeNamesChangeBehavior: 0, children: 0, layout: 0, screenListeners: 0, screenOptions: 0, screenLayout: 0, UNSTABLE_router: 0 }));
-  let state;
-  navigation = undefined;
-  let obj = state(navigation[2]);
-  const direction = obj.useLocale().direction;
-  const obj2 = state(navigation[2]);
-  const navigationBuilder = obj2.useNavigationBuilder(state(navigation[2]).StackRouter, { id, initialRouteName, UNSTABLE_routeNamesChangeBehavior, children, layout, screenListeners, screenOptions, screenLayout, UNSTABLE_router });
-  state = navigationBuilder.state;
-  navigation = navigationBuilder.navigation;
-  const items = [navigation, , ];
-  ({ index: arr[1], key: arr[2] } = state);
-  ({ describe, descriptors, NavigationContent } = navigationBuilder);
-  const effect = react.useEffect(() => {
-    let index;
-    const addListener = navigation.addListener;
-    let addListenerResult;
-    if (addListener != null) {
-      addListenerResult = addListener("tabPress", (arg0) => {
-        let closure_1;
-        const defaultPrevented = arg0;
-        focused = focused.isFocused();
-        const animationFrame = requestAnimationFrame(() => {
-          let tmp2 = index.index > 0;
-          const tmp = index;
-          if (tmp2) {
-            tmp2 = closure_1;
-          }
-          if (tmp2) {
-            tmp2 = !defaultPrevented.defaultPrevented;
-          }
-          if (tmp2) {
-            const dispatch = focused.dispatch;
-            const obj = { target: tmp.key };
-            const StackActions = state(navigation[2]).StackActions;
-            const merged = Object.assign(StackActions.popToTop());
-            dispatch(obj);
-          }
-        });
-      });
+export function useRecyclingState(arg0, arg1, arg2) {
+  let tmp3;
+  let closure_0 = arg0;
+  let closure_1 = arg2;
+  let tmp = hasOwnProperty(undefined);
+  let closure_2 = tmp;
+  const obj = _mod7325;
+  const tmp2 = _slicedToArray(obj.useLayoutState(0), 2);
+  [r10015, tmp3] = tmp2;
+  let c3 = tmp3;
+  React3(() => {
+    let tmpResult = closure_0;
+    if (typeof closure_0 === "function") {
+      tmpResult = tmp();
     }
-    return addListenerResult;
-  }, items);
-  const StackView = state(navigation[3]).StackView;
-  const merged1 = Object.assign(merged);
-  return <NavigationContent>{null}</NavigationContent>;
+    ref.current = tmpResult;
+    if (closure_1 != null) {
+      tmp3();
+    }
+  }, arg1);
+  const items = [tmp3];
+  const items1 = [
+    tmp.current,
+    _false((fn, arg1) => {
+      let tmp = fn;
+      if (typeof fn === "function") {
+        tmp = fn(ref.current);
+      }
+      if (tmp !== ref.current) {
+        tmp2.current = tmp;
+        arg1((arg0) => arg0 + 1, arg1);
+      }
+    }, items)
+  ];
+  return items1;
 }
-const jsx = Fragment.jsx;
-
-export function createStackNavigator(arg0) {
-  const obj = Link;
-  return obj.createNavigatorFactory(StackNavigator)(arg0);
-}
-export const createStackScreen = Link.createScreenFactory();

@@ -1,23 +1,23 @@
-// Module ID: 8547
-// Function ID: 8548
+// Module ID: 8622
+// Function ID: 8623
 // Name: RoleSubscriptionPurchaseSystemMessage
-// Dependencies: [5093, 5115, 1071, 6546, 8472, 8506, 8507, 8501, 1418, 1416, 8474, 1113, 8476, 2]
+// Dependencies: [5162, 5174, 1071, 6616, 8547, 8581, 8582, 8576, 1419, 1417, 8549, 1114, 8551, 2]
 // Exports: createRoleSubscriptionPurchaseSystemMessage
 
-// Module 8547 (RoleSubscriptionPurchaseSystemMessage)
+// Module 8622 (RoleSubscriptionPurchaseSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import useMessageAuthor from "useMessageAuthor" /* 6546 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8501 */;
-import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8506 */;
-import transformSticker2 from "transformSticker" /* 8507 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import intl2 from "intl" /* 1114 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
+import useMessageAuthor from "useMessageAuthor" /* 6616 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8576 */;
+import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8581 */;
+import transformSticker2 from "transformSticker" /* 8582 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 const SystemChannelFlags = Constants.SystemChannelFlags;
@@ -83,7 +83,7 @@ export function createRoleSubscriptionPurchaseSystemMessage(message) {
       const obj6 = { content: getRoleSubscriptionPurchaseSystemMessageContentMobile(obj5), totalMonthsSubscribed: roleSubscriptionData.total_months_subscribed, username: messageAuthorWithProcessedColor.nick, avatarURL: tmp18Result.uri, sticker: transformStickerResult, stickerLabel: tmp5Result12.getRoleSubscriptionPurchaseStickerCTA(message.id, false), welcomeLabel: intl.string(intl2.t.piPHvY) };
       obj7 = { message, author: messageAuthorWithProcessedColor, roleStyle: tmp };
       tmp5Result12 = GuildRoleSubscriptionSystemMessageUtils;
-      intl = tmp5(1113).intl;
+      intl = tmp5(1114).intl;
       const merged = Object.assign(createCommonMessageDefault(message));
       return obj6;
     }

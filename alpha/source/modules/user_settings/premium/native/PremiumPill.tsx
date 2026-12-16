@@ -1,16 +1,16 @@
-// Module ID: 6049
-// Function ID: 6050
+// Module ID: 6119
+// Function ID: 6120
 // Name: PremiumPill
-// Dependencies: [19, 17, 21, 5244, 575, 6050, 6051, 6053, 1113, 5762, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 6120, 6121, 6123, 1114, 5831, 2]
 // Exports: PremiumPill
 
-// Module 6049 (PremiumPill)
+// Module 6119 (PremiumPill)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
+import intl5 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

@@ -1,21 +1,21 @@
-// Module ID: 8323
-// Function ID: 8324
+// Module ID: 8395
+// Function ID: 8396
 // Name: ReportModals
-// Dependencies: [5, 5098, 5187, 1408, 1071, 8324, 8325, 8326, 8329, 5107, 5621, 2]
+// Dependencies: [5, 5166, 5253, 1409, 1071, 8396, 8397, 8398, 8401, 5183, 5690, 2]
 // Exports: showReportModalForApp, showReportModalForFirstDM, showReportModalForGuild, showReportModalForGuildDirectoryEntry, showReportModalForGuildScheduledEvent, showReportModalForInappropriateConversationSafetyAlert, showReportModalForMessage, showReportModalForStageChannel, showReportModalForUser, showReportModalForVoiceCall, showReportModalForWidget, showReportToModMessageModal, showStaffTestReportModalForGuild, showStaffTestReportModalForMessage, showStaffTestReportModalForUser, showUnauthenticatedReportModalForGuild, showUnauthenticatedReportModalForMessage, showUnauthenticatedReportModalForTida, showUnauthenticatedReportModalForUser, submitHamReportForFirstDM, submitReportForInappropriateConversationSafetyAlert
 
-// Module 8323 (ReportModals)
+// Module 8395 (ReportModals)
 import Constants from "Constants" /* 1071 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import MenuTypes from "MenuTypes" /* 8324 */;
-import showReportModal2 from "showReportModal" /* 8325 */;
-import VoiceCallReportSession from "VoiceCallReportSession" /* 8326 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8329 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
+import MenuTypes from "MenuTypes" /* 8396 */;
+import showReportModal2 from "showReportModal" /* 8397 */;
+import VoiceCallReportSession from "VoiceCallReportSession" /* 8398 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8401 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StageInstanceStore from "StageInstanceStore" /* 5098 */;
-import MessageRecord from "MessageRecord" /* 5187 */;
-import UserRecord from "UserRecord" /* 1408 */;
+import StageInstanceStore from "StageInstanceStore" /* 5166 */;
+import MessageRecord from "MessageRecord" /* 5253 */;
+import UserRecord from "UserRecord" /* 1409 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, record;
@@ -36,7 +36,7 @@ let obj = function _submitHamReportForFirstDM() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -77,7 +77,7 @@ let obj = function _submitHamReportForFirstDM() {
               c4 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp7) {
           if (0 === c4) {
@@ -109,7 +109,7 @@ obj = function _submitReportForInappropriateConversationSafetyAlert() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -154,7 +154,7 @@ obj = function _submitReportForInappropriateConversationSafetyAlert() {
               c5 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp9) {
           if (0 === c5) {
@@ -252,7 +252,7 @@ export function showReportModalForVoiceCall(id, location) {
   if (null == reportId) {
     const obj3 = { channel_id: null, guild_id: null };
     ({ id: obj2.channel_id, guild_id: obj2.guild_id } = id);
-    const VOICE_CALL = tmp(8324).ReportNames.VOICE_CALL;
+    const VOICE_CALL = tmp(8396).ReportNames.VOICE_CALL;
     const obj4 = { report_type: VOICE_CALL, location };
     const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
     const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
@@ -396,7 +396,7 @@ export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
   obj = { report_type: MESSAGE, location: "isArray" };
   AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "t", channel_id: "formatToPlainString" });
+  const merged = Object.assign({ message_id: "AnalyticEvents", channel_id: "String" });
   trackWithMetadata(IAR_MODAL_OPEN, obj);
   const obj2 = showReportModal2;
   const obj3 = { name: MenuTypes.UnauthenticatedReportNames.MESSAGE, record: tmp };

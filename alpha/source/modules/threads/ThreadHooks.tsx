@@ -1,26 +1,26 @@
-// Module ID: 7775
-// Function ID: 7776
+// Module ID: 7845
+// Function ID: 7846
 // Name: ThreadHooks
-// Dependencies: [32, 19, 5659, 5097, 502, 5093, 5176, 6164, 7776, 1071, 504, 1083, 6627, 11, 12, 12166, 12167, 9964, 12490, 5887, 5904, 2]
+// Dependencies: [32, 19, 5728, 5165, 502, 5162, 5242, 6234, 7846, 1071, 504, 1083, 6697, 11, 12, 12295, 12296, 10041, 12621, 5956, 5973, 2]
 // Exports: computeCanStartPrivateThread, computeCanStartPublicThread, computeIsReadOnlyThread, getIsActiveChannelOrUnarchivableThread, isNonModInLockedThread, isThreadModerator, useCanJoinThreadVoice, useCanManageThread, useCanRemoveThreadMember, useCanStartPublicThread, useCanStartThread, useCanViewThreadForMessage, useHasActiveThreads, useHasPermissionToJoinThreadVoice, useIsActiveChannelOrUnarchivableThread, useIsNonModInLockedThread, useIsThreadMember, useIsThreadModerator
 
-// Module 7775 (ThreadHooks)
+// Module 7845 (ThreadHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6627 */;
-import useIsRemoteDefault from "useIsRemote" /* 9964 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12166 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12167 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6697 */;
+import useIsRemoteDefault from "useIsRemote" /* 10041 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12295 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12296 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createExperiment from "createExperiment" /* 5659 */;
+import createExperiment from "createExperiment" /* 5728 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7776 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6234 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7846 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let closure_12;
 let closure_14;
 let items;
 let map1;
-const f94098 = () => {
+const f94543 = () => {
   let SEND_MESSAGES;
   const tmp = channel;
   if (channel.isForumLikeChannel()) {
@@ -42,7 +42,7 @@ const f94098 = () => {
   }
   return PermissionStore.can(SEND_MESSAGES, tmp);
 };
-const f94102 = () => {
+const f94547 = () => {
   const items = [PermissionStore];
   const first = _slicedToArray(items, 1)[0];
   let canResult = null != channel;
@@ -52,7 +52,7 @@ const f94102 = () => {
   }
   return canResult;
 };
-const f94103 = () => PermissionStore.can(constants.CONNECT, channel);
+const f94548 = () => PermissionStore.can(constants.CONNECT, channel);
 function useCanStartPrivateThread(type) {
   _require = type;
   let obj = require("get initialized");
@@ -101,7 +101,7 @@ function useCanUnarchiveThread(channel) {
   }, items2);
   const items3 = [PermissionStore];
   const obj3 = require("get initialized");
-  const stateFromStores2 = obj3.useStateFromStores(items3, f94102);
+  const stateFromStores2 = obj3.useStateFromStores(items3, f94547);
   if (stateFromStores) {
     stateFromStores = stateFromStores1;
   }
@@ -162,7 +162,7 @@ export function useCanStartPublicThread(type, arg1) {
   const items1 = [type];
   let flag = false;
   const obj = require("get initialized");
-  if (obj.useStateFromStores(items, f94098, items1)) {
+  if (obj.useStateFromStores(items, f94543, items1)) {
     flag = false;
     if (THREADED_CHANNEL_TYPES.has(type.type)) {
       flag = true;
@@ -239,7 +239,7 @@ export function useCanStartThread(channel) {
   const items = [PermissionStore];
   const items1 = [channel];
   let flag = false;
-  if (obj.useStateFromStores(items, f94098, items1)) {
+  if (obj.useStateFromStores(items, f94543, items1)) {
     let tmp = THREADED_CHANNEL_TYPES;
     flag = false;
     if (THREADED_CHANNEL_TYPES.has(channel.type)) {
@@ -405,7 +405,7 @@ export function useIsThreadModerator(channel) {
   _require = channel;
   const items = [PermissionStore];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f94102);
+  return obj.useStateFromStores(items, f94547);
 }
 export function isThreadModerator(arg0) {
   let tmp = arg1;
@@ -480,7 +480,7 @@ export function useHasPermissionToJoinThreadVoice(isThread) {
   _require = isThread;
   const items = [PermissionStore];
   const obj = require("get initialized");
-  let stateFromStores = obj.useStateFromStores(items, f94103);
+  let stateFromStores = obj.useStateFromStores(items, f94548);
   let tmp3 = null != isThread;
   if (tmp3) {
     const isThreadResult = isThread.isThread();
@@ -515,7 +515,7 @@ export function useCanJoinThreadVoice(channel) {
   const items = [PermissionStore];
   const tmp2 = useIsRemoteDefault();
   const obj = require("get initialized");
-  let stateFromStores = obj.useStateFromStores(items, f94103);
+  let stateFromStores = obj.useStateFromStores(items, f94548);
   let tmp6 = null != channel;
   if (tmp6) {
     const isThreadResult = channel.isThread();
@@ -572,7 +572,7 @@ export function useIsNonModInLockedThread(channel) {
   _require = channel;
   let items = [PermissionStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f94102);
+  const stateFromStores = obj.useStateFromStores(items, f94547);
   const tmp2 = channel.isLockedThread() && !stateFromStores;
   return tmp2;
 }

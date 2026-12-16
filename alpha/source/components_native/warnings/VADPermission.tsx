@@ -1,13 +1,13 @@
-// Module ID: 19942
-// Function ID: 19943
+// Module ID: 20067
+// Function ID: 20068
 // Name: VADPermission
-// Dependencies: [19, 21, 19939, 5794, 1113, 2]
+// Dependencies: [19, 21, 20064, 5863, 1114, 2]
 
-// Module 19942 (VADPermission)
+// Module 20067 (VADPermission)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import AlertDefault from "Alert" /* 5794 */;
-import PermissionActionCreatorsDefault from "PermissionActionCreators" /* 19939 */;
+import intl3 from "intl" /* 1114 */;
+import AlertDefault from "Alert" /* 5863 */;
+import PermissionActionCreatorsDefault from "PermissionActionCreators" /* 20064 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 18050
-// Function ID: 18051
+// Module ID: 18140
+// Function ID: 18141
 // Name: AnimatedAsset
-// Dependencies: [32, 19, 17, 21, 5258, 1361, 18051, 18052, 18053, 18054, 8953, 5958, 18056, 18057, 5244, 2]
+// Dependencies: [32, 19, 17, 21, 5324, 1362, 18141, 18142, 18143, 18144, 9029, 6027, 18146, 18147, 5310, 2]
 // Exports: AnimatedAsset
 
-// Module 18050 (AnimatedAsset)
-import react2 from "react" /* 5258 */;
-import AnimatedAssetAndroidMaskedVideoExperiment from "AnimatedAssetAndroidMaskedVideoExperiment" /* 18051 */;
-import AnimatedAssetSelection from "AnimatedAssetSelection" /* 18052 */;
+// Module 18140 (AnimatedAsset)
+import react2 from "react" /* 5324 */;
+import AnimatedAssetAndroidMaskedVideoExperiment from "AnimatedAssetAndroidMaskedVideoExperiment" /* 18141 */;
+import AnimatedAssetSelection from "AnimatedAssetSelection" /* 18142 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import createStyles from "createStyles" /* 5244 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1362 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

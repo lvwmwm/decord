@@ -1,26 +1,26 @@
-// Module ID: 18696
-// Function ID: 18697
+// Module ID: 18797
+// Function ID: 18798
 // Name: GuildsBarGuild
-// Dependencies: [19, 5111, 6099, 9092, 5115, 5276, 6097, 18668, 18665, 1071, 21, 5244, 575, 5753, 18677, 18324, 18327, 18697, 504, 6708, 18708, 18709, 5669, 1113, 1258, 18627, 18715, 18669, 18716, 1659, 5773, 5958, 18719, 2]
+// Dependencies: [19, 5180, 6169, 9169, 5174, 5342, 6167, 18769, 18766, 1071, 21, 5310, 575, 5822, 18778, 18425, 18428, 18798, 504, 6778, 18809, 18810, 5738, 1114, 1259, 18727, 18816, 18770, 18817, 1660, 5842, 6027, 18820, 2]
 
-// Module 18696 (GuildsBarGuild)
+// Module 18797 (GuildsBarGuild)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl10 from "intl" /* 1113 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18665 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18668 */;
-import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18669 */;
-import getGuildsBarGuildAccessibilityActionsDefault from "getGuildsBarGuildAccessibilityActions" /* 18716 */;
+import intl10 from "intl" /* 1114 */;
+import GuildIcon from "GuildIcon" /* 6778 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18766 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18769 */;
+import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18770 */;
+import getGuildsBarGuildAccessibilityActionsDefault from "getGuildsBarGuildAccessibilityActions" /* 18817 */;
 import react_mod from "react" /* 19 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6169 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9169 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import SortedGuildStore from "SortedGuildStore" /* 6167 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let guildIds, set;

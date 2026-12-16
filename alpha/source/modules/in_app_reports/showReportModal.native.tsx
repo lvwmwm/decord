@@ -1,12 +1,12 @@
-// Module ID: 8325
-// Function ID: 8326
+// Module ID: 8397
+// Function ID: 8398
 // Name: showReportModal
-// Dependencies: [5, 1071, 8324, 8326, 5621, 8327, 8328, 8329, 5809, 8330, 2125, 2]
+// Dependencies: [5, 1071, 8396, 8398, 5690, 8399, 8400, 8401, 5878, 8402, 2126, 2]
 // Exports: hideReportModal, showReportModal
 
-// Module 8325 (showReportModal)
+// Module 8397 (showReportModal)
 import Constants from "Constants" /* 1071 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -96,14 +96,14 @@ let obj = function _showReportModal() {
           return { value, done: true };
         }
       }
-      await "JSON";
+      await "IconComponent";
       ({ onSubmit: c2, isEligibleForFeedback } = closure_2);
       const tmp60 = closure_2;
       if (isEligibleForFeedback === undefined) {
         isEligibleForFeedback = true;
       }
       location = tmp60.location;
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;

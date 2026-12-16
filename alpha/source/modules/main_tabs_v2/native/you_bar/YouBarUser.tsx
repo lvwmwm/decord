@@ -1,17 +1,17 @@
-// Module ID: 18773
-// Function ID: 18774
+// Module ID: 18874
+// Function ID: 18875
 // Name: YouBarUser
-// Dependencies: [19, 17, 1389, 17244, 21, 5244, 575, 504, 1659, 5773, 5299, 18774, 18775, 18776, 2]
+// Dependencies: [19, 17, 1390, 17332, 21, 5310, 575, 504, 1660, 5842, 5365, 18875, 18876, 18877, 2]
 
-// Module 18773 (YouBarUser)
+// Module 18874 (YouBarUser)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5773 */;
+import spring_spring from "spring/spring" /* 5842 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17244 */;
+import UserStore from "UserStore" /* 1390 */;
+import YouBarConstants from "YouBarConstants" /* 17332 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ const memoResult = react.memo(function YouBarUser(isCondensed) {
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   const tmp2 = _require;
   _require = tmp5;
-  const obj2 = require("module_1659");
+  const obj2 = require("module_1660");
   const sharedValue = obj2.useSharedValue(isCondensed ? closure_8 : closure_7);
   const items1 = [!isCondensed, sharedValue];
   const effect = react.useEffect(() => {
@@ -67,7 +67,7 @@ const memoResult = react.memo(function YouBarUser(isCondensed) {
   const items2 = [closure_12, sharedValue];
   let c0;
   [tmp8, tmp9] = items2;
-  const tmp2Result = tmp2(1659);
+  const tmp2Result = tmp2(1660);
   class YouBarUserTsx1 {
     constructor() {
       const obj = { marginLeft: _undefined.get() };
@@ -79,28 +79,28 @@ const memoResult = react.memo(function YouBarUser(isCondensed) {
   YouBarUserTsx1.__workletHash = 12382860773339;
   YouBarUserTsx1.__initData = tmp8;
   const animatedStyle = tmp2Result.useAnimatedStyle(YouBarUserTsx1);
-  const obj4 = sharedValue(5299);
+  const obj4 = sharedValue(5365);
   const name = obj4.useName(stateFromStores);
   if (null != stateFromStores) {
     let obj3;
     if (null != name) {
       obj3 = { style: tmp.youButton, children: items4 };
       const obj5 = { isLargeAvatar: !isCondensed, onPress: onAvatarPress, coachmarkAnchorRef: avatarCoachmarkAnchorRef };
-      items4 = [closure_9(sharedValue(18775), obj5), ];
-      const obj6 = { style: items5, children: closure_9(sharedValue(18776), obj7) };
+      items4 = [closure_9(sharedValue(18876), obj5), ];
+      const obj6 = { style: items5, children: closure_9(sharedValue(18877), obj7) };
       items5 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
-      const View2 = tmp11(1659).View;
+      const View2 = tmp11(1660).View;
       obj7 = { userId: stateFromStores.id, username: name };
       items4[1] = closure_9(View2, obj6);
     }
     return tmp13(View, obj3);
   }
   const obj8 = { style: tmp.youButton, children: items6 };
-  items6 = [closure_9(sharedValue(18774), { isLarge: !isCondensed }), ];
+  items6 = [closure_9(sharedValue(18875), { isLarge: !isCondensed }), ];
   const obj9 = { style: items7, children: closure_9(View, obj10) };
   items7 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
   obj10 = { style: tmp.placeholder };
-  View = tmp11(1659).View;
+  View = tmp11(1660).View;
   items6[1] = closure_9(View, obj9);
   obj3 = obj8;
 });

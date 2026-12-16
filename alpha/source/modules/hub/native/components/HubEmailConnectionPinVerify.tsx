@@ -1,20 +1,20 @@
-// Module ID: 13824
-// Function ID: 13825
+// Module ID: 13903
+// Function ID: 13904
 // Name: HubEmailConnectionPinVerify
-// Dependencies: [32, 5, 19, 17, 5115, 21, 5244, 5953, 7451, 13825, 12244, 12, 13815, 1113, 5915, 9012, 13809, 5958, 13826, 5762, 7450, 2]
+// Dependencies: [32, 5, 19, 17, 5174, 21, 5310, 6022, 7521, 13904, 12373, 12, 13894, 1114, 5984, 9088, 13888, 6027, 13905, 5831, 7520, 2]
 // Exports: default
 
-// Module 13824 (HubEmailConnectionPinVerify)
+// Module 13903 (HubEmailConnectionPinVerify)
 import react_native from "react-native" /* 17 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import EnvelopeIcon from "EnvelopeIcon" /* 7451 */;
-import HubJoinManagerDefault from "HubJoinManager" /* 13825 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import EnvelopeIcon from "EnvelopeIcon" /* 7521 */;
+import HubJoinManagerDefault from "HubJoinManager" /* 13904 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -58,7 +58,7 @@ export default function HubEmailConnectionPinVerify(email) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c4;
@@ -112,7 +112,7 @@ export default function HubEmailConnectionPinVerify(email) {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp34) {
           closure_3 = tmp34;
@@ -157,7 +157,7 @@ export default function HubEmailConnectionPinVerify(email) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -216,7 +216,7 @@ export default function HubEmailConnectionPinVerify(email) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp34) {
         closure_3 = tmp34;

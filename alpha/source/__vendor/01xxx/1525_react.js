@@ -1,10 +1,14 @@
 // Module ID: 1525
 // Function ID: 1526
 // Name: react
-// Dependencies: [19]
+// Dependencies: [19, 1526]
+// Exports: useNavigationIndependentTree
 
 // Module 1525 (react)
+import react2 from "react" /* 1526 */;
 import react from "react" /* 19 */;
 
 
-export const NavigationIndependentTreeContext = react.createContext(false);
+export function useNavigationIndependentTree() {
+  return react.useContext(react2.NavigationIndependentTreeContext);
+}

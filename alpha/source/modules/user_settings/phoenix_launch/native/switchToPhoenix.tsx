@@ -1,14 +1,14 @@
-// Module ID: 17964
-// Function ID: 17965
+// Module ID: 18054
+// Function ID: 18055
 // Name: switchToPhoenix
-// Dependencies: [5, 17, 3, 17959, 5953, 1113, 17961, 1381, 5669, 4861, 2]
+// Dependencies: [5, 17, 3, 18049, 6022, 1114, 18051, 1382, 5738, 4931, 2]
 // Exports: cancelSwitchToPhoenix, default
 
-// Module 17964 (switchToPhoenix)
+// Module 18054 (switchToPhoenix)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 17959 */;
-import LaunchClient from "LaunchClient" /* 17961 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 18049 */;
+import LaunchClient from "LaunchClient" /* 18051 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let obj = function _storeOrToast() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -111,7 +111,7 @@ obj = function _switchToPhoenix() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ obj = function _switchToPhoenix() {
             }
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp23) {
         c2 = 3;
@@ -176,7 +176,7 @@ obj = function _cancelSwitchToPhoenix() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -204,7 +204,7 @@ obj = function _cancelSwitchToPhoenix() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp7) {
         c0 = 3;

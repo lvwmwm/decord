@@ -1,17 +1,17 @@
-// Module ID: 10622
-// Function ID: 10623
+// Module ID: 10699
+// Function ID: 10700
 // Name: useCustomThemeDisplaySettings
-// Dependencies: [32, 1240, 504, 1241, 2]
+// Dependencies: [32, 1241, 504, 1242, 2]
 // Exports: useCustomThemeDisplaySettings
 
-// Module 10622 (useCustomThemeDisplaySettings)
+// Module 10699 (useCustomThemeDisplaySettings)
 import get_initialized from "get initialized" /* 504 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ClientThemesUtils = tmp(1241);
+const ClientThemesUtils = tmp(1242);
 const result = size.fileFinishedImporting("modules/client_themes/native/useCustomThemeDisplaySettings.tsx");
 
 export function useCustomThemeDisplaySettings(stateFromStores) {
@@ -19,14 +19,14 @@ export function useCustomThemeDisplaySettings(stateFromStores) {
   let tmp5;
   let tmp6;
   let tmpResult;
-  const f100079 = () => {
+  const f100538 = () => {
     const items = [CustomThemeMobileStore.getCustomTheme(), CustomThemeMobileStore.getBaseTheme(), CustomThemeMobileStore.getPreviewTheme()];
     return items;
   };
   let items = [CustomThemeMobileStore];
   const obj = get_initialized;
-  [tmp4, tmp5, tmp6] = obj.useStateFromStoresArray(items, f100079);
-  _slicedToArray(obj.useStateFromStoresArray(items, f100079), 3);
+  [tmp4, tmp5, tmp6] = obj.useStateFromStoresArray(items, f100538);
+  _slicedToArray(obj.useStateFromStoresArray(items, f100538), 3);
   if (undefined !== tmp6) {
     return tmp6;
   } else {

@@ -1,22 +1,22 @@
-// Module ID: 8568
-// Function ID: 8569
+// Module ID: 8643
+// Function ID: 8644
 // Name: MarkupParsers
-// Dependencies: [1071, 1088, 1457, 6724, 6851, 8569, 8573, 8578, 8579, 8593, 8597, 1244, 2]
+// Dependencies: [1071, 1088, 1458, 6794, 6921, 8644, 8648, 8653, 8654, 8668, 8672, 1245, 2]
 // Exports: parseEmbedDescriptionMarkup, parseEmbedTitleMarkup, parseEmbedTitleMarkupWithoutLinks, parseMessageMarkup, parsePollMarkup
 
-// Module 8568 (MarkupParsers)
+// Module 8643 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6851 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8569 */;
-import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8573 */;
-import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8578 */;
-import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8579 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8593 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8597 */;
-import LRUCache_mod from "LRUCache" /* 1457 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6794 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6921 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8644 */;
+import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8648 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8653 */;
+import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8654 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8668 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8672 */;
+import LRUCache_mod from "LRUCache" /* 1458 */;
 import size from "module_2" /* 2 */;
 
 let LRUCache;

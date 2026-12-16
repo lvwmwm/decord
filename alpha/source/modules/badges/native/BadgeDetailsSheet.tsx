@@ -1,36 +1,36 @@
-// Module ID: 14020
-// Function ID: 14021
+// Module ID: 14101
+// Function ID: 14102
 // Name: BadgeDetailsSheet
-// Dependencies: [5, 32, 19, 17, 5245, 1389, 14018, 8907, 1071, 7654, 21, 5244, 575, 5975, 5762, 1659, 14016, 504, 14021, 14022, 14023, 1712, 14024, 2159, 1393, 14025, 14034, 14035, 5671, 14019, 14011, 8274, 1113, 6873, 14036, 14015, 14041, 14044, 5776, 14045, 8912, 5788, 1634, 14017, 13974, 8727, 7656, 7653, 6996, 7658, 2]
+// Dependencies: [5, 32, 19, 17, 5311, 1390, 14099, 8982, 1071, 7724, 21, 5310, 575, 6044, 5831, 1660, 14097, 504, 14102, 14103, 14104, 1713, 14105, 2160, 1394, 14106, 14115, 14116, 5740, 14100, 14092, 8346, 1114, 6943, 14117, 14096, 14122, 14125, 5845, 14126, 8987, 5857, 1635, 14098, 14055, 8802, 7726, 7723, 7066, 7728, 2]
 // Exports: default
 
-// Module 14020 (BadgeDetailsSheet)
+// Module 14101 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import CircleInformationIcon2 from "CircleInformationIcon" /* 5975 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
-import BadgeUtils from "BadgeUtils" /* 14016 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14017 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14019 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14035 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import CircleInformationIcon2 from "CircleInformationIcon" /* 6044 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8987 */;
+import BadgeUtils from "BadgeUtils" /* 14097 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14098 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14100 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14116 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14018 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import UserStore from "UserStore" /* 1390 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14099 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 let c2, set;
 
 let Platform;
@@ -98,7 +98,7 @@ function BadgeUnlockLabel(unlock) {
   unlock = unlock.unlock;
   const opacity = unlock.opacity;
   const tmp = closure_16();
-  let obj = _mod1659;
+  let obj = _mod1660;
   const items = [closure_19, opacity];
   let c0;
   [tmp4, tmp5] = items;
@@ -115,9 +115,9 @@ function BadgeUnlockLabel(unlock) {
   const animatedStyle = obj.useAnimatedStyle(BadgeDetailsSheetTsx1);
   const obj2 = { style: items2, pointerEvents: "none", "aria-hidden": true, children: map1(Text, obj3) };
   items2 = [tmp.unlockLabel, animatedStyle];
-  const View = _modDef1659.View;
+  const View = _modDef1660.View;
   obj3 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.centeredText, children: tmp2Result.getBadgeUnlockLabel(unlock.badge, unlock.previousTierKey) };
-  Text = tmp2(5762).Text;
+  Text = tmp2(5831).Text;
   tmp2Result = BadgeUtils;
   return map1(View, obj2);
 }
@@ -876,7 +876,7 @@ export default function BadgeDetailsSheet(badgeId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -907,7 +907,7 @@ export default function BadgeDetailsSheet(badgeId) {
             } else {
               closure_1_6(true);
               c2 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp10) {
             c2 = 3;

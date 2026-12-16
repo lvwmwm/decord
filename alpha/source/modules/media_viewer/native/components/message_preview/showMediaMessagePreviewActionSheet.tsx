@@ -1,14 +1,14 @@
-// Module ID: 14797
-// Function ID: 14798
+// Module ID: 14883
+// Function ID: 14884
 // Name: showMediaMessagePreviewActionSheet
-// Dependencies: [5093, 1389, 5671, 14798, 2125, 2]
+// Dependencies: [5162, 1390, 5740, 14884, 2126, 2]
 // Exports: default
 
-// Module 14797 (showMediaMessagePreviewActionSheet)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 14883 (showMediaMessagePreviewActionSheet)
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_viewer/native/components/message_preview/showMediaMessagePreviewActionSheet.tsx");
@@ -23,7 +23,7 @@ export default function showMediaMessagePreviewActionSheet(message) {
       if (null != user) {
         const obj2 = { channel, message, user, closeMediaModal };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(14798, dependencyMap.paths), "MediaMessagePreviewActionSheet", obj2);
+        obj.openLazy(asyncRequire(14884, dependencyMap.paths), "MediaMessagePreviewActionSheet", obj2);
       }
     }
   }

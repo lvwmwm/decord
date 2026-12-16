@@ -1,12 +1,12 @@
-// Module ID: 12658
-// Function ID: 12659
+// Module ID: 12789
+// Function ID: 12790
 // Name: useCheckpointCharacterImages
-// Dependencies: [19, 6195, 12659, 2]
+// Dependencies: [19, 6265, 12790, 2]
 // Exports: default
 
-// Module 12658 (useCheckpointCharacterImages)
-import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6195 */;
-import useCompositeImagesLoadedDefault from "useCompositeImagesLoaded" /* 12659 */;
+// Module 12789 (useCheckpointCharacterImages)
+import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6265 */;
+import useCompositeImagesLoadedDefault from "useCompositeImagesLoaded" /* 12790 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

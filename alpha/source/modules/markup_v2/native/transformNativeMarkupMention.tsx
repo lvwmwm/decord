@@ -1,15 +1,15 @@
-// Module ID: 8605
-// Function ID: 8606
+// Module ID: 8680
+// Function ID: 8681
 // Name: transformNativeMarkupMention
-// Dependencies: [6754, 6729, 5796, 6737, 8606, 2]
+// Dependencies: [6824, 6799, 5865, 6807, 8681, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8605 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5796 */;
-import MarkupRules from "MarkupRules" /* 6729 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6737 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6754 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8606 */;
+// Module 8680 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5865 */;
+import MarkupRules from "MarkupRules" /* 6799 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6807 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6824 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8681 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -37,10 +37,10 @@ export function transformNativeMention(value, allowGameMentions) {
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "unsafe_rawColors" }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "assign", everyoneOrHere: "postformat" }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
-    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: "unsafe_rawColors" }, allowGameMentions);
+    return obj14.hydrateUserMention({ fullMatch: "@here", id: "assign", everyoneOrHere: "postformat" }, allowGameMentions);
   } else if ("role" === type) {
     const obj13 = MarkupRules;
     const str8 = value.value;

@@ -1,14 +1,14 @@
-// Module ID: 15154
-// Function ID: 15155
+// Module ID: 15243
+// Function ID: 15244
 // Name: GuildVerificationUtils
-// Dependencies: [5277, 1071, 5279, 6640, 6685, 2]
+// Dependencies: [5343, 1071, 5345, 6710, 6755, 2]
 // Exports: inviteGuildHasPendingMemberDisabledVerification, openVerificationModalOrTransitionToApplication
 
-// Module 15154 (GuildVerificationUtils)
+// Module 15243 (GuildVerificationUtils)
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6685 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6755 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5343 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;
@@ -35,7 +35,7 @@ export function openVerificationModalOrTransitionToApplication(id) {
   if (null != request) {
     const tmp2 = require;
     if (request.applicationStatus !== MemberVerificationTypes.GuildJoinRequestApplicationStatuses.STARTED) {
-      const tmp2Result = tmp2(6640);
+      const tmp2Result = tmp2(6710);
       const result = tmp2Result.transitionToMemberVerification(id);
     }
   }

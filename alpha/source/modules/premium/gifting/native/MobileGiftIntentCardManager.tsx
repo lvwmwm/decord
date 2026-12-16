@@ -1,19 +1,19 @@
-// Module ID: 20529
-// Function ID: 20530
+// Module ID: 20654
+// Function ID: 20655
 // Name: MobileGiftIntentCardManager
-// Dependencies: [8638, 5093, 6168, 5147, 8646, 1391, 20530, 1092, 5068, 10501, 5769, 1266, 5087, 10613, 2]
+// Dependencies: [8713, 5162, 6238, 5214, 8721, 1392, 20655, 1092, 5138, 10578, 5838, 1267, 5157, 10690, 2]
 
-// Module 20529 (MobileGiftIntentCardManager)
+// Module 20654 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Timers from "Timers" /* 5087 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10613 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8646 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20530 */;
+import Timers from "Timers" /* 5157 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10690 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8721 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20655 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,12 +41,12 @@ class MobileGiftIntentCardManager extends GiftIntentReconcilingManager {
           if (MessageStore.isReady(id)) {
             const tmp6 = constants2;
             if (self.trySendGiftingPromptSystemMessage(id, constants2.FRIEND_ANNIVERSARY, found, constants.SEND_MESSAGE)) {
-              const tmpResult = tmp(10501);
+              const tmpResult = tmp(10578);
               const result = tmpResult.logMessageGiftIntentShown(found);
               const userAffinity = self.getUserAffinity(found);
-              const obj = { name: tmp(1266).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1266).ImpressionTypes.VIEW, properties: obj2 };
-              const trackImpression = tmp(5769).trackImpression;
-              tmp(5769);
+              const obj = { name: tmp(1267).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1267).ImpressionTypes.VIEW, properties: obj2 };
+              const trackImpression = tmp(5838).trackImpression;
+              tmp(5838);
               obj2 = { gift_intent_type: tmp6.FRIEND_ANNIVERSARY, dm_affinity: dmProbability, channel_id: id };
               dmProbability = undefined;
               if (userAffinity != null) {

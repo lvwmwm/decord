@@ -1,14 +1,14 @@
-// Module ID: 11865
-// Function ID: 11866
+// Module ID: 11941
+// Function ID: 11942
 // Name: GiftSubscriptionRenewalNotice
-// Dependencies: [19, 1391, 21, 1113, 2945, 5762, 2]
+// Dependencies: [19, 1392, 21, 1114, 2953, 5831, 2]
 // Exports: GiftSubscriptionRenewalNotice
 
-// Module 11865 (GiftSubscriptionRenewalNotice)
+// Module 11941 (GiftSubscriptionRenewalNotice)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef2945 from "module_2945" /* 2945 */;
+import intl2 from "intl" /* 1114 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import _modDef2953 from "module_2953" /* 2953 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,11 +25,11 @@ export function GiftSubscriptionRenewalNotice(renews) {
     const string = intl.string;
     const tmp8 = require;
     if (tmp === SubscriptionIntervalTypes.MONTH) {
-      RdrnRc = _modDef2945.p3wUY4;
+      RdrnRc = _modDef2953.p3wUY4;
     } else {
-      RdrnRc = _modDef2945.RdrnRc;
+      RdrnRc = _modDef2953.RdrnRc;
     }
     string(RdrnRc);
-    return jsx(tmp8(5762).Text, { variant: "body-md/medium", style: tmp2, children: string(RdrnRc) });
+    return jsx(tmp8(5831).Text, { variant: "body-md/medium", style: tmp2, children: string(RdrnRc) });
   }
 }

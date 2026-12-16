@@ -1,13 +1,13 @@
-// Module ID: 18849
-// Function ID: 18850
+// Module ID: 18950
+// Function ID: 18951
 // Name: VoicePanelMaxCapacityAlert
-// Dependencies: [19, 5093, 21, 563, 5688, 5688, 18847, 1113, 2]
+// Dependencies: [19, 5162, 21, 563, 5757, 5757, 18948, 1114, 2]
 // Exports: default
 
-// Module 18849 (VoicePanelMaxCapacityAlert)
+// Module 18950 (VoicePanelMaxCapacityAlert)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -30,14 +30,14 @@ export default function VoicePanelMaxCapacityAlert(channelId) {
     }
     return num;
   }, items1);
-  const obj2 = channelId(5688);
+  const obj2 = channelId(5757);
   const dismissModalCallback = obj2.useDismissModalCallback();
-  const AlertModal = channelId(5688).AlertModal;
-  const intl = channelId(1113).intl;
-  const intl2 = channelId(1113).intl;
-  ({ variant: "secondary", text: intl3.string(channelId(1113).t["NX+WJN"]), onPress: dismissModalCallback });
-  const AlertActionButton = channelId(5688).AlertActionButton;
-  intl3 = channelId(1113).intl;
-  return <AlertModal header={null} title={intl.string(channelId(1113).t.hHbsQj)} content={intl2.formatToPlainString(channelId(1113).t["387SQH"], { count: stateFromStores })} actions={null} />;
+  const AlertModal = channelId(5757).AlertModal;
+  const intl = channelId(1114).intl;
+  const intl2 = channelId(1114).intl;
+  ({ variant: "secondary", text: intl3.string(channelId(1114).t["NX+WJN"]), onPress: dismissModalCallback });
+  const AlertActionButton = channelId(5757).AlertActionButton;
+  intl3 = channelId(1114).intl;
+  return <AlertModal header={null} title={intl.string(channelId(1114).t.hHbsQj)} content={intl2.formatToPlainString(channelId(1114).t["387SQH"], { count: stateFromStores })} actions={null} />;
 };
 export const VOICE_PANEL_MAX_CAPACITY_KEY = "voice-panel-max-capacity";

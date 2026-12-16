@@ -1,15 +1,15 @@
-// Module ID: 17363
-// Function ID: 17364
+// Module ID: 17454
+// Function ID: 17455
 // Name: QuestDockUnenrolledBackground
-// Dependencies: [19, 6106, 17241, 21, 17275, 17235, 5753, 575, 17364, 17360, 9752, 17365, 2]
+// Dependencies: [19, 6176, 17329, 21, 17362, 17323, 5822, 575, 17450, 17451, 9829, 17455, 2]
 
-// Module 17363 (QuestDockUnenrolledBackground)
+// Module 17454 (QuestDockUnenrolledBackground)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import QuestDockConstants from "QuestDockConstants" /* 17241 */;
-import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17365 */;
+import QuestConstants from "QuestConstants" /* 6176 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import QuestDockConstants from "QuestDockConstants" /* 17329 */;
+import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17455 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,31 +20,33 @@ const memoResult = react.memo(function QuestDockUnenrolledBackground() {
   let handleAcceptQuest;
   let mimetype;
   let staticUrl;
-  let tmp10;
+  let tmp15;
   let url;
   let videoAsset;
-  const obj = handleAcceptQuest(17275);
+  const obj = handleAcceptQuest(17362);
   const questDockQuest = obj.useQuestDockQuest();
-  const obj2 = handleAcceptQuest(17235);
+  const obj2 = handleAcceptQuest(17323);
   const questDockHeroAsset = obj2.useQuestDockHeroAsset(questDockQuest);
   ({ videoAsset, staticUrl } = questDockHeroAsset);
-  const obj3 = handleAcceptQuest(5753);
+  const obj3 = handleAcceptQuest(5822);
   const token = obj3.useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
-  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17364).QuestBarStartQuestOnClickExperiment;
-  const obj4 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  let enabled = QuestBarStartQuestOnClickExperiment.useConfig(obj4).enabled;
-  const obj5 = handleAcceptQuest(17360);
-  const questDockAcceptQuest = obj5.useQuestDockAcceptQuest();
+  const obj4 = handleAcceptQuest(17323);
+  const hasWatchVideoOnMobileTasks = obj4.useHasWatchVideoOnMobileTasks(questDockQuest.config);
+  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17450).QuestBarStartQuestOnClickExperiment;
+  const obj5 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
+  let tmp8 = QuestBarStartQuestOnClickExperiment.useConfig(obj5, { autoTrackExposure: hasWatchVideoOnMobileTasks }).enabled && hasWatchVideoOnMobileTasks;
+  const tmpResult = handleAcceptQuest(17451);
+  const questDockAcceptQuest = tmpResult.useQuestDockAcceptQuest();
   handleAcceptQuest = questDockAcceptQuest.handleAcceptQuest;
   const items = [handleAcceptQuest];
   const isEnrolling = questDockAcceptQuest.isEnrolling;
   const callback = react.useCallback(() => {
     handleAcceptQuest(AnalyticsTypes.QuestContentCTA.QUEST_BAR_HERO);
   }, items);
-  const obj6 = { expandedHeight, imageUrl: staticUrl, videoUrl: url, videoMimetype: mimetype, gradientBaseColor: token, onPress: tmp10, disabled: enabled };
+  const obj6 = { expandedHeight, imageUrl: staticUrl, videoUrl: url, videoMimetype: mimetype, gradientBaseColor: token, onPress: tmp15, disabled: tmp8 };
   url = undefined;
-  const tmp6 = jsx;
-  const tmp7 = QuestDockVideoBackgroundDefault;
+  const tmp11 = jsx;
+  const tmp5Result = QuestDockVideoBackgroundDefault;
   if (videoAsset != null) {
     url = videoAsset.url;
   }
@@ -55,14 +57,14 @@ const memoResult = react.memo(function QuestDockUnenrolledBackground() {
   if (mimetype == null) {
     mimetype = null;
   }
-  tmp10 = undefined;
-  if (enabled) {
-    tmp10 = callback;
+  tmp15 = undefined;
+  if (tmp8) {
+    tmp15 = callback;
   }
-  if (enabled) {
-    enabled = isEnrolling;
+  if (tmp8) {
+    tmp8 = isEnrolling;
   }
-  return tmp6(tmp7, obj6);
+  return tmp11(tmp5Result, obj6);
 });
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockUnenrolledBackground.tsx");
 

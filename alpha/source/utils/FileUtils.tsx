@@ -1,20 +1,20 @@
-// Module ID: 6577
-// Function ID: 6578
+// Module ID: 6647
+// Function ID: 6648
 // Name: FileUtils
-// Dependencies: [5115, 1389, 1071, 1391, 12, 6578, 2180, 6571, 1113, 5921, 2]
+// Dependencies: [5174, 1390, 1071, 1392, 12, 6648, 2181, 6641, 1114, 5990, 2]
 // Exports: classifyFile, classifyFileName, fileUploadLimitRoadblockDescription, makeFile, maxFileSize, sizeString, transformNativeFile, uploadSumTooLarge
 
-// Module 6577 (FileUtils)
+// Module 6647 (FileUtils)
 import _modDef12 from "module_12" /* 12 */;
-import intl2 from "intl" /* 1113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import FileSizeUtils from "FileSizeUtils" /* 5921 */;
-import UploadUtils from "UploadUtils" /* 6571 */;
-import _modDef6578 from "module_6578" /* 6578 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import UserStore from "UserStore" /* 1389 */;
+import intl2 from "intl" /* 1114 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import FileSizeUtils from "FileSizeUtils" /* 5990 */;
+import UploadUtils from "UploadUtils" /* 6641 */;
+import _modDef6648 from "module_6648" /* 6648 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let reType;
@@ -22,7 +22,7 @@ let reType;
 let GuildFeatures;
 let hasOwnProperty;
 let tmp3;
-const PremiumUtils = tmp3(2180);
+const PremiumUtils = tmp3(2181);
 function getUploadFileSizeSum(arg0) {
   let num = 0;
   const tmp = arg0[Symbol.iterator]();
@@ -129,7 +129,7 @@ export function classifyFileName(str, arg1) {
   return str2;
 }
 export function sizeString(currentSize) {
-  const obj = _modDef6578;
+  const obj = _modDef6648;
   return obj.filesize(currentSize);
 }
 export function maxFileSize(guildId) {

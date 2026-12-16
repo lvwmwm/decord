@@ -1,13 +1,13 @@
-// Module ID: 9612
-// Function ID: 9613
+// Module ID: 9689
+// Function ID: 9690
 // Name: MobileWebHandoffLinking
-// Dependencies: [5, 502, 1071, 5809, 9613, 9615, 1258, 1256, 9616, 1382, 5950, 2]
+// Dependencies: [5, 502, 1071, 5878, 9690, 9692, 1259, 1257, 9693, 1383, 6019, 2]
 
-// Module 9612 (MobileWebHandoffLinking)
-import FingerprintUtils from "FingerprintUtils" /* 1256 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import SimpleLoadingModal from "SimpleLoadingModal" /* 9613 */;
-import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9615 */;
+// Module 9689 (MobileWebHandoffLinking)
+import FingerprintUtils from "FingerprintUtils" /* 1257 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import SimpleLoadingModal from "SimpleLoadingModal" /* 9690 */;
+import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9692 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
@@ -20,7 +20,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const AnalyticsUtilsDefault = tmp(1258);
+const AnalyticsUtilsDefault = tmp(1259);
 function createHandoffTokenWithLoadingModal(arg0) {
   let authenticated;
   let fingerprint;
@@ -114,7 +114,7 @@ let obj = function _redirectWithHandoffToken() {
     } else {
       obj2.performURLNavigation(uRL.href);
     }
-    await "JSON";
+    await "IconComponent";
     closure_4 = tmp4;
     let obj7 = closure_1;
     if (closure_1 === undefined) {
@@ -122,7 +122,7 @@ let obj = function _redirectWithHandoffToken() {
     }
     flag2 = obj7.forceExternalBrowser ?? false;
     nonce = Object.assign(obj7, Object.assign({ forceExternalBrowser: 0 }));
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };
@@ -141,7 +141,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
             const obj5 = closure_131_1(closure_131_2[10]);
             obj5.performURLNavigation(uRL.href);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp6) {
           c5 = 3;

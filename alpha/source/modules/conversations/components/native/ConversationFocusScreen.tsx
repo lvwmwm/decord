@@ -1,15 +1,15 @@
-// Module ID: 12013
-// Function ID: 12014
+// Module ID: 12142
+// Function ID: 12143
 // Name: ConversationFocusScreen
-// Dependencies: [19, 8440, 11908, 21, 1509, 504, 12014, 2]
+// Dependencies: [19, 8515, 11984, 21, 1510, 504, 12143, 2]
 // Exports: default
 
-// Module 12013 (ConversationFocusScreen)
+// Module 12142 (ConversationFocusScreen)
 import Fragment from "Fragment" /* 21 */;
-import ConversationFocusViewDefault from "ConversationFocusView" /* 12014 */;
+import ConversationFocusViewDefault from "ConversationFocusView" /* 12143 */;
 import react from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8440 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11908 */;
+import ConversationStore from "ConversationStore" /* 8515 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11984 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -22,7 +22,7 @@ export default function ConversationFocusScreen() {
   let isFullFetchPending;
   let messageId;
   let startMessageId;
-  let obj = channelId(1509);
+  let obj = channelId(1510);
   const params = obj.useRoute().params;
   channelId = params.channelId;
   ({ conversationId, messageId } = params);

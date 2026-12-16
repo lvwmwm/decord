@@ -1,19 +1,19 @@
-// Module ID: 10740
-// Function ID: 10741
+// Module ID: 10817
+// Function ID: 10818
 // Name: useMobileInviteSuggestions
-// Dependencies: [32, 19, 5156, 5115, 10741, 5450, 1071, 1082, 504, 1258, 5874, 10742, 10743, 2]
+// Dependencies: [32, 19, 5223, 5174, 10818, 5516, 1071, 1082, 504, 1259, 5943, 10819, 10820, 2]
 // Exports: default
 
-// Module 10740 (useMobileInviteSuggestions)
+// Module 10817 (useMobileInviteSuggestions)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10741 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10818 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

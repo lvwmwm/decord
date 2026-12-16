@@ -1,9 +1,9 @@
-// Module ID: 7875
-// Function ID: 7876
+// Module ID: 7947
+// Function ID: 7948
 // Name: ConjureRemixStore
 // Dependencies: [504, 572, 2]
 
-// Module 7875 (ConjureRemixStore)
+// Module 7947 (ConjureRemixStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 20095
-// Function ID: 20096
+// Module ID: 20220
+// Function ID: 20221
 // Name: InviteActivityButton
-// Dependencies: [19, 7803, 7802, 21, 5671, 20096, 2125, 504, 12269, 5776, 10898, 1113, 2]
+// Dependencies: [19, 7873, 7872, 21, 5740, 20221, 2126, 504, 12398, 5845, 10975, 1114, 2]
 
-// Module 20095 (InviteActivityButton)
+// Module 20220 (InviteActivityButton)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12269 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12398 */;
 import react from "react" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7803 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
+import LocalActivityStore from "LocalActivityStore" /* 7873 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -24,16 +24,16 @@ const memoResult = react.memo(function InviteActivityButton(applicationId) {
   const stateFromStores = obj.useStateFromStores(items, () => getCurrentUserPresenceActivityDefault(LocalActivityStore, SelfPresenceStore, applicationId), items1);
   let tmp4 = null;
   if (null != stateFromStores) {
-    const Button = tmp(5776).Button;
-    const intl = tmp(1113).intl;
-    const intl2 = tmp(1113).intl;
+    const Button = tmp(5845).Button;
+    const intl = tmp(1114).intl;
+    const intl2 = tmp(1114).intl;
     tmp4 = <Button onPress={function onPress() {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activity: stateFromStores };
-      const tmp2 = asyncRequire(20096, dependencyMap.paths);
+      const tmp2 = asyncRequire(20221, dependencyMap.paths);
       openLazy(tmp2, "ActivityInviteSheet-" + stateFromStores.session_id, obj);
-    }} icon={stateFromStores(10898)} text={intl.string(tmp(1113).t["OzOM/q"])} accessibilityLabel={intl2.string(tmp(1113).t["OzOM/q"])} variant="secondary-overlay" size="sm" shrink maxFontSizeMultiplier={1} />;
+    }} icon={stateFromStores(10975)} text={intl.string(tmp(1114).t["OzOM/q"])} accessibilityLabel={intl2.string(tmp(1114).t["OzOM/q"])} variant="secondary-overlay" size="sm" shrink maxFontSizeMultiplier={1} />;
   }
   return tmp4;
 });

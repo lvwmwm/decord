@@ -1,17 +1,17 @@
-// Module ID: 19784
-// Function ID: 19785
+// Module ID: 19906
+// Function ID: 19907
 // Name: DisplayNameStylesFlywheelProfileCoachmark
-// Dependencies: [19, 17, 1389, 5090, 21, 5244, 504, 2180, 1113, 3375, 11559, 19785, 2]
+// Dependencies: [19, 17, 1390, 5159, 21, 5310, 504, 2181, 1114, 3445, 11635, 19907, 2]
 // Exports: default
 
-// Module 19784 (DisplayNameStylesFlywheelProfileCoachmark)
+// Module 19906 (DisplayNameStylesFlywheelProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19785 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
+import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19907 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5244 */;
+import UserStore from "UserStore" /* 1390 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -41,11 +41,11 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
   const items = [UserStore];
   const obj = visible(504);
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const obj2 = markAsDismissed(2180);
+  const obj2 = markAsDismissed(2181);
   const result = obj2.canUsePremiumProfileCustomization(stateFromStores);
-  const intl = visible(1113).intl;
+  const intl = visible(1114).intl;
   const string = intl.string;
-  const tmp6 = markAsDismissed(3375);
+  const tmp6 = markAsDismissed(3445);
   const tmp4 = markAsDismissed;
   if (result) {
     stringResult = string(tmp6.h6sykk);
@@ -53,9 +53,9 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
     stringResult = string(tmp6.M5amXH);
   }
   dependencyMap = stringResult;
-  const intl2 = tmp(1113).intl;
+  const intl2 = tmp(1114).intl;
   const string2 = intl2.string;
-  const tmp4Result = tmp4(3375);
+  const tmp4Result = tmp4(3445);
   if (result) {
     string2Result = string2(tmp4Result.TyUdka);
   } else {
@@ -77,7 +77,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
       return closure_1_7(closure_1_9, {});
     }
   }), items2);
-  const tmpResult = visible(11559);
+  const tmpResult = visible(11635);
   const coachmark = tmpResult.useCoachmark(targetRef, memo);
   return null;
 };

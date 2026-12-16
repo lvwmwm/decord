@@ -1,16 +1,16 @@
-// Module ID: 5096
-// Function ID: 5097
+// Module ID: 5517
+// Function ID: 5518
 // Name: FavoriteStore
-// Dependencies: [1233, 5097, 5106, 1071, 1197, 12, 504, 572, 2]
+// Dependencies: [1234, 5165, 5518, 1071, 1198, 12, 504, 572, 2]
 
-// Module 5096 (FavoriteStore)
+// Module 5517 (FavoriteStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import FavoritesConstants from "FavoritesConstants" /* 5106 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import FavoritesConstants from "FavoritesConstants" /* 5518 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -148,12 +148,12 @@ class FavoriteStore extends Store {
   isFavorite(arg0) {
     return null != arg0 && null != obj[arg0];
   }
-  isChannelOrParentFavorited(channel) {
+  isChannelOrParentFavorited(id) {
     const self = this;
-    let isFavoriteResult = this.isFavorite(channel.id);
+    let isFavoriteResult = this.isFavorite(id.id);
     if (!isFavoriteResult) {
-      isFavoriteResult = channel.isThread() && self.isFavorite(channel.parent_id);
-      channel.isThread() && self.isFavorite(channel.parent_id);
+      isFavoriteResult = id.isThread() && self.isFavorite(id.parent_id);
+      id.isThread() && self.isFavorite(id.parent_id);
     }
     return isFavoriteResult;
   }

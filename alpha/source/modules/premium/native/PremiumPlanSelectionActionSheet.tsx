@@ -1,40 +1,40 @@
-// Module ID: 6025
-// Function ID: 6026
+// Module ID: 6094
+// Function ID: 6095
 // Name: PremiumPlanSelectionActionSheet
-// Dependencies: [109, 5, 32, 19, 17, 6026, 2196, 6040, 6023, 1391, 1071, 1192, 5988, 1082, 21, 5244, 575, 2180, 5762, 1113, 38, 6042, 2031, 504, 14232, 6030, 5776, 7694, 15315, 5745, 5755, 10486, 10258, 6050, 6054, 8628, 10149, 8727, 7667, 6719, 10292, 6018, 5771, 10307, 1258, 5671, 10356, 1631, 5670, 10487, 5993, 10148, 5251, 10156, 10296, 10297, 1381, 2195, 7653, 10289, 7658, 10157, 8262, 15316, 1188, 8103, 10488, 10563, 2]
+// Dependencies: [109, 5, 32, 19, 17, 6095, 2197, 6110, 6092, 1392, 1071, 1193, 6057, 1082, 21, 5310, 575, 2181, 5831, 1114, 38, 6112, 2032, 504, 14316, 6099, 5845, 7764, 15404, 5814, 5824, 10563, 10335, 6120, 6124, 8703, 10226, 8802, 7737, 6789, 10369, 6087, 5840, 10384, 1259, 5740, 10433, 1632, 5739, 10564, 6062, 10225, 5317, 10233, 10373, 10374, 1382, 2196, 7723, 10366, 7728, 10234, 8334, 15405, 1189, 8175, 10565, 10640, 2]
 // Exports: getItemsByPremiumTypePredicate
 
-// Module 6025 (PremiumPlanSelectionActionSheet)
+// Module 6094 (PremiumPlanSelectionActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import intl12 from "intl" /* 1113 */;
-import FormConstants from "FormConstants" /* 1192 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import PremiumUtils from "PremiumUtils" /* 2180 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import react_native from "react-native" /* 5755 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 6026 */;
-import PremiumPlanActionSheetHeaderDefault from "PremiumPlanActionSheetHeader" /* 6042 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10307 */;
-import NativeCheckoutStoreProviderDefault from "NativeCheckoutStoreProvider" /* 10563 */;
+import intl12 from "intl" /* 1114 */;
+import FormConstants from "FormConstants" /* 1193 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import PremiumUtils from "PremiumUtils" /* 2181 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import react_native from "react-native" /* 5824 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 6095 */;
+import PremiumPlanActionSheetHeaderDefault from "PremiumPlanActionSheetHeader" /* 6112 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10384 */;
+import NativeCheckoutStoreProviderDefault from "NativeCheckoutStoreProvider" /* 10640 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import IAPStore from "IAPStore" /* 6040 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6023 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import IAPStore from "IAPStore" /* 6110 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6092 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import Constants_mod from "Constants" /* 1071 */;
-import PaymentConstants from "PaymentConstants" /* 5988 */;
+import PaymentConstants from "PaymentConstants" /* 6057 */;
 import Constants_mod2 from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ let obj3;
 let obj4;
 let size;
 let tmp;
-const MobileWebRedirectCheckoutUtils = tmp(6018);
+const MobileWebRedirectCheckoutUtils = tmp(6087);
 function Header(arg0) {
   let discountOffer;
   let intl;
@@ -82,12 +82,12 @@ function Header(arg0) {
   let premiumType;
   let selectedPremiumType;
   let trialOffer;
-  const f91628 = (orderRequired) => ({ orderRequired: orderRequired.orderRequired, orderRecord: orderRequired.orderRecord });
+  const f92073 = (orderRequired) => ({ orderRequired: orderRequired.orderRequired, orderRecord: orderRequired.orderRecord });
   ({ premiumType, isPaymentSuccess, trialOffer } = arg0);
   ({ selectedPremiumType, discountOffer } = arg0);
   const tmp = closure_38();
-  ({ orderRequired, orderRecord } = useNativeCheckoutStore(f91628));
-  useNativeCheckoutStore(f91628);
+  ({ orderRequired, orderRecord } = useNativeCheckoutStore(f92073));
+  useNativeCheckoutStore(f92073);
   if (null == premiumType) {
     if (!isPaymentSuccess) {
       const obj = { style: tmp.headerText, variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", children: intl.string(intl12.t.vLz3Zs) };
@@ -201,7 +201,7 @@ function PlanOption(premiumItem) {
   let trialOffer;
   let userIsEligibleForBogoPromotion;
   let v02Gmgm;
-  const f91630 = (orderRequired) => ({ orderRequired: orderRequired.orderRequired, orderRecord: orderRequired.orderRecord });
+  const f92075 = (orderRequired) => ({ orderRequired: orderRequired.orderRequired, orderRecord: orderRequired.orderRecord });
   premiumItem = premiumItem.premiumItem;
   ({ customBadgeComponent, trialOffer, discountOffer, userIsEligibleForBogoPromotion } = premiumItem);
   ({ selectedProductId, optionNeedsProductNameLabel, discountedPriceString } = premiumItem);
@@ -217,28 +217,28 @@ function PlanOption(premiumItem) {
   const items = [IAPStore];
   const obj = premiumItem(504);
   const stateFromStores = obj.useStateFromStores(items, () => IAPStore.getProduct(premiumItem.productId));
-  const obj2 = premiumItem(14232);
+  const obj2 = premiumItem(14316);
   let checkoutPlanPriceString = obj2.useCheckoutPlanPriceString(premiumItem.productId, stateFromStores);
   const obj3 = { discountedPriceString, regularPriceString: priceString };
   priceString = undefined;
-  const useCheckoutPlanDiscountPrices = premiumItem(14232).useCheckoutPlanDiscountPrices;
+  const useCheckoutPlanDiscountPrices = premiumItem(14316).useCheckoutPlanDiscountPrices;
   const productId = premiumItem.productId;
-  premiumItem(14232);
+  premiumItem(14316);
   if (stateFromStores != null) {
     priceString = stateFromStores.priceString;
   }
   const checkoutPlanDiscountPrices = useCheckoutPlanDiscountPrices(productId, obj3);
-  ({ orderRequired, orderRecord } = useNativeCheckoutStore(f91630));
+  ({ orderRequired, orderRecord } = useNativeCheckoutStore(f92075));
   const premiumTier = premiumItem.premiumTier;
   let tmp12 = null != trialOffer && null != premiumTier;
-  useNativeCheckoutStore(f91630);
+  useNativeCheckoutStore(f92075);
   if (tmp12) {
     const subscriptionTrial = trialOffer.subscriptionTrial;
     let skuId;
     if (subscriptionTrial != null) {
       skuId = subscriptionTrial.skuId;
     }
-    const obj4 = first(2180);
+    const obj4 = first(2181);
     tmp12 = skuId === obj4.getSkuIdForPremiumType(premiumTier);
   }
   let tmp15 = tmp12;
@@ -260,9 +260,9 @@ function PlanOption(premiumItem) {
     }
     tmp15 = tmp16;
   }
-  const tmp4Result = premiumItem(2180);
+  const tmp4Result = premiumItem(2181);
   const tierDisplayNameByPlanId = tmp4Result.getTierDisplayNameByPlanId(premiumItem.basePlanId);
-  const obj6 = first(2180);
+  const obj6 = first(2181);
   const intervalString = obj6.getIntervalString(premiumItem.interval, false);
   let tmp21 = tmp15;
   const basePlanId = premiumItem.basePlanId;
@@ -295,15 +295,15 @@ function PlanOption(premiumItem) {
   }
   let formatRateResult = null;
   if (null != checkoutPlanDiscountPrices) {
-    const tmp4Result5 = premiumItem(6030);
+    const tmp4Result5 = premiumItem(6099);
     formatRateResult = tmp4Result5.formatRate(checkoutPlanDiscountPrices.discountedPrice, tmp27.interval, tmp27.intervalCount);
   }
   if (tmp15) {
-    const intl = tmp4(1113).intl;
+    const intl = tmp4(1114).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj5 = { price: tmp4Result6.formatPrice(0, USD, { minimumFractionDigits: 0, maximumFractionDigits: 0 }) };
-    const hXcaLT = tmp4(1113).t.hXcaLT;
-    tmp4Result6 = premiumItem(6030);
+    const hXcaLT = tmp4(1114).t.hXcaLT;
+    tmp4Result6 = premiumItem(6099);
     formatToPlainStringResult = formatToPlainString(hXcaLT, obj5);
   } else {
     formatToPlainStringResult = undefined;
@@ -318,8 +318,8 @@ function PlanOption(premiumItem) {
     }
   }
   let regularPrice;
-  const formatRate = premiumItem(6030).formatRate;
-  premiumItem(6030);
+  const formatRate = premiumItem(6099).formatRate;
+  premiumItem(6099);
   if (checkoutPlanDiscountPrices != null) {
     regularPrice = checkoutPlanDiscountPrices.regularPrice;
   }
@@ -341,7 +341,7 @@ function PlanOption(premiumItem) {
     planOptionPriceContainer = tmp.planOptionPriceContainer;
   }
   const obj9 = { style: tmp.planOptionContainer, children: items3 };
-  const Text = tmp4(5762).Text;
+  const Text = tmp4(5831).Text;
   if (null != discountOffer) {
     str3 = "body-lg/medium";
   } else {
@@ -366,18 +366,18 @@ function PlanOption(premiumItem) {
     if (!tmp21) {
       let tmp35Result;
       if (userIsEligibleForBogoPromotion) {
-        const obj13 = { text: intl3.string(premiumItem(1113).t.iQTfWx) };
-        intl3 = tmp4(1113).intl;
+        const obj13 = { text: intl3.string(premiumItem(1114).t.iQTfWx) };
+        intl3 = tmp4(1114).intl;
         tmp35Result = tmp35(PlanOptionBadgeComponent, obj13);
       } else {
         tmp35Result = null;
         if (null != tmp23) {
           const obj14 = { text: format(IAybsG, obj15) };
-          const intl2 = tmp4(1113).intl;
+          const intl2 = tmp4(1114).intl;
           format = intl2.format;
           obj15 = { discount: tmp4Result8.formatPercent(locale, tmp23 / 100) };
-          IAybsG = tmp4(1113).t.IAybsG;
-          tmp4Result8 = premiumItem(2031);
+          IAybsG = tmp4(1114).t.IAybsG;
+          tmp4Result8 = premiumItem(2032);
           tmp35Result = tmp35(PlanOptionBadgeComponent, obj14);
         }
       }
@@ -388,7 +388,7 @@ function PlanOption(premiumItem) {
   items4 = [customBadgeComponent, ];
   const obj16 = { style: tmp.priceText, variant: "body-lg/medium", color: str8, children: formatToPlainStringResult };
   str8 = str4;
-  const Text2 = tmp4(5762).Text;
+  const Text2 = tmp4(5831).Text;
   if (productId2 === selectedProductId) {
     str8 = "interactive-text-active";
   }
@@ -397,25 +397,25 @@ function PlanOption(premiumItem) {
   let tmp35Result4 = null;
   if (tmp15) {
     let str9 = str4;
-    const Text3 = tmp4(5762).Text;
+    const Text3 = tmp4(5831).Text;
     if (productId2 === selectedProductId) {
       str9 = "text-default";
     }
     const obj17 = { variant: "body-xs/medium", color: str9, children: formatToPlainString3Result };
     if (premiumItem.interval === constants.YEAR) {
-      const intl5 = tmp4(1113).intl;
+      const intl5 = tmp4(1114).intl;
       const formatToPlainString3 = intl5.formatToPlainString;
-      const ECT4A5 = tmp4(1113).t.ECT4A5;
+      const ECT4A5 = tmp4(1114).t.ECT4A5;
       if (checkoutPlanPriceString == null) {
         checkoutPlanPriceString = closure_18;
       }
       const obj18 = { price: checkoutPlanPriceString };
       formatToPlainString3Result = formatToPlainString3(ECT4A5, obj18);
     } else {
-      const intl4 = tmp4(1113).intl;
+      const intl4 = tmp4(1114).intl;
       const formatToPlainString2 = intl4.formatToPlainString;
       let tmp45 = checkoutPlanPriceString;
-      const v9QeON = tmp4(1113).t.v9QeON;
+      const v9QeON = tmp4(1114).t.v9QeON;
       if (checkoutPlanPriceString == null) {
         tmp45 = closure_18;
       }
@@ -442,17 +442,17 @@ function PlanOption(premiumItem) {
       tmp35Result5 = null;
       if (null == selectedPremiumType) {
         let str10 = str4;
-        const Text4 = tmp4(5762).Text;
+        const Text4 = tmp4(5831).Text;
         if (productId2 === selectedProductId) {
           str10 = "text-default";
         }
         const obj21 = { variant: "body-sm/medium", color: str10, children: formatToPlainString4(v02Gmgm, obj22) };
-        const intl6 = tmp4(1113).intl;
+        const intl6 = tmp4(1114).intl;
         formatToPlainString4 = intl6.formatToPlainString;
         const discount = discountOffer.discount;
         obj22 = { discountedPrice: formatRateResult, numMonths: num2 };
         num2 = undefined;
-        v02Gmgm = tmp4(1113).t["02Gmgm"];
+        v02Gmgm = tmp4(1114).t["02Gmgm"];
         if (discount != null) {
           num2 = discount.intervalCount;
         }
@@ -466,17 +466,17 @@ function PlanOption(premiumItem) {
   items6 = [tmp35Result5, ];
   let tmp35Result6 = null != checkoutPlanDiscountPrices && null != discountOffer;
   if (tmp35Result6) {
-    const Text5 = tmp4(5762).Text;
+    const Text5 = tmp4(5831).Text;
     if (productId2 === selectedProductId) {
       str4 = "text-default";
     }
     const obj23 = { variant: "body-sm/medium", color: str4, children: formatToPlainString5(prop, obj24) };
-    const intl7 = tmp4(1113).intl;
+    const intl7 = tmp4(1114).intl;
     formatToPlainString5 = intl7.formatToPlainString;
     const discount2 = discountOffer.discount;
     obj24 = { regularPrice: formatRateResult1, numMonths: num3 };
     num3 = undefined;
-    prop = tmp4(1113).t["vZk+c/"];
+    prop = tmp4(1114).t["vZk+c/"];
     if (discount2 != null) {
       num3 = discount2.intervalCount;
     }
@@ -610,7 +610,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c4;
@@ -663,7 +663,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
                 }
               }
               c6 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (1 === c5) {
             c4 = 0;
@@ -682,7 +682,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
             c4 = 0;
             closure_130_23.current = false;
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
           closure_130_22(found);
           c4 = 0;
@@ -984,14 +984,14 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
     } else {
       c4 = 0;
     }
-    yield "JSON";
+    yield "IconComponent";
     premiumItems = tmp;
     let obj6 = application_id;
     if (application_id === undefined) {
       obj6 = { shouldRedirectToMobileWeb: false };
     }
     shouldRedirectToMobileWeb = obj6.shouldRedirectToMobileWeb;
-    return "formatToPlainString";
+    return "format";
   }), items7);
   memo1 = obj4.useMemo(() => {
     let obj2;
@@ -1436,7 +1436,7 @@ class PremiumPlanSelectionActionSheetWithOrderCTX {
       sortFn = (interval, interval2) => interval2.interval - interval.interval;
     }
     const tmp7 = _objectWithoutProperties(predicate, closure_3);
-    const tmpResult = tmp(6054);
+    const tmpResult = tmp(6124);
     const premiumTrialOffer = tmpResult.usePremiumTrialOffer();
     const premiumType = predicate.premiumType;
     let tmp9 = null != premiumTrialOffer && null != premiumType;
@@ -1455,13 +1455,13 @@ class PremiumPlanSelectionActionSheetWithOrderCTX {
       tmp12 = obj2;
       obj4 = { subscription_trial_id: premiumTrialOffer.trialId };
     }
-    const tmpResult6 = tmp(10488);
+    const tmpResult6 = tmp(10565);
     const isEligibleForBogoOffer = tmpResult6.useIsEligibleForBogoOffer();
     if (null == sortFn) {
-      const tmpResult7 = tmp(10148);
+      const tmpResult7 = tmp(10225);
       premiumBundlesWithPredicate = tmpResult7.getPremiumBundlesWithPredicate(fn);
     } else {
-      const tmpResult8 = tmp(10148);
+      const tmpResult8 = tmp(10225);
       const premiumBundlesWithPredicate1 = tmpResult8.getPremiumBundlesWithPredicate(fn);
       premiumBundlesWithPredicate = premiumBundlesWithPredicate1.sort(sortFn);
     }
@@ -1473,7 +1473,7 @@ class PremiumPlanSelectionActionSheetWithOrderCTX {
       found = premiumBundlesWithPredicate.find(fn2);
     }
     if (null != found) {
-      const tmpResult9 = tmp(10148);
+      const tmpResult9 = tmp(10225);
       const subscriptionItemsForProduct = tmpResult9.getSubscriptionItemsForProduct(found.productId);
       mapped = subscriptionItemsForProduct.map((planId) => {
         let castPremiumSubscriptionAsSkuId;
@@ -1487,7 +1487,7 @@ class PremiumPlanSelectionActionSheetWithOrderCTX {
     } else {
       const obj5 = { subscriptionPlanId: closure_21.PREMIUM_YEAR_TIER_2, skuId: tmpResult10.castPremiumSubscriptionAsSkuId(TIER_2.TIER_2), quantity: 1 };
       mapped = [obj5];
-      tmpResult10 = tmp(2180);
+      tmpResult10 = tmp(2181);
     }
     const obj6 = {
       paymentGateway: GOOGLE,

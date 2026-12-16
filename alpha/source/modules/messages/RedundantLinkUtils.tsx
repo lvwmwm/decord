@@ -1,13 +1,13 @@
-// Module ID: 8595
-// Function ID: 8596
+// Module ID: 8670
+// Function ID: 8671
 // Name: RedundantLinkUtils
-// Dependencies: [6554, 6553, 5859, 8596, 2]
+// Dependencies: [6624, 6623, 5928, 8671, 2]
 // Exports: hasOnlySimpleEmbed, isRedundantLink, isSingleLinkContent, readContentLinks
 
-// Module 8595 (RedundantLinkUtils)
-import findCodedLinks from "findCodedLinks" /* 5859 */;
-import EmbedUtils from "EmbedUtils" /* 6553 */;
-import EmbedConstants from "EmbedConstants" /* 6554 */;
+// Module 8670 (RedundantLinkUtils)
+import findCodedLinks from "findCodedLinks" /* 5928 */;
+import EmbedUtils from "EmbedUtils" /* 6623 */;
+import EmbedConstants from "EmbedConstants" /* 6624 */;
 import size from "module_2" /* 2 */;
 
 const SIMPLE_EMBED_TYPES = EmbedConstants.SIMPLE_EMBED_TYPES;
@@ -61,7 +61,7 @@ export function isRedundantLink(target, arg1) {
       const obj2 = findCodedLinks;
       const tmp6 = require;
       if (null != obj2.parseGameOrganizationInviteCode(target)) {
-        const tmp6Result = tmp6(8596);
+        const tmp6Result = tmp6(8671);
         stripGameServerShareLinks = tmp6Result.getLinkedGameOrgInvitesEnabled("redundant_link");
       }
       tmp5 = stripGameServerShareLinks;

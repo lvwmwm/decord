@@ -1,10 +1,10 @@
 // Module ID: 3598
 // Function ID: 3599
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 3598 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/checkpoint", scales: [1], hash: "30b18ab673e67fb2e9939532317cd2a9", name: "Checkpoint.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy92b2ljZV9wYW5lbC9uYXRpdmUvZG9jaw==", scales: [1], hash: "c23f0b7ee764c8fa90382c16f6ff4651", name: "th.messages.c23f0b7ee764c8fa90382c16f6ff4651.compiled.messages", type: "jsona" });

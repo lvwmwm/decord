@@ -1,35 +1,35 @@
-// Module ID: 13724
-// Function ID: 13725
+// Module ID: 13803
+// Function ID: 13804
 // Name: RedesignContactSyncModal
-// Dependencies: [5, 32, 19, 17, 1389, 2124, 13716, 13717, 1071, 6582, 21, 5244, 575, 6943, 13715, 5762, 1113, 13719, 13725, 1634, 1506, 504, 13723, 1381, 1091, 1258, 5671, 13726, 2125, 6589, 10621, 13727, 13728, 13732, 13735, 13736, 13737, 13738, 13740, 1266, 6885, 13742, 13743, 7369, 2]
+// Dependencies: [5, 32, 19, 17, 1390, 2125, 13795, 13796, 1071, 6652, 21, 5310, 575, 7013, 13794, 5831, 1114, 13798, 13804, 1635, 1507, 504, 13802, 1382, 1091, 1259, 5740, 13805, 2126, 6659, 10698, 13806, 13807, 13811, 13814, 13815, 13816, 13817, 13819, 1267, 6955, 13821, 13822, 7439, 2]
 // Exports: ContactSyncOnboardingModal
 
-// Module 13724 (RedesignContactSyncModal)
+// Module 13803 (RedesignContactSyncModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13715 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13719 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13725 */;
+import intl3 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6652 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import NavigatorConstants from "NavigatorConstants" /* 7013 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13794 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13798 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13804 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13716 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13717 */;
+import UserStore from "UserStore" /* 1390 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13795 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13796 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c3, dependencyMap, navigation;
@@ -132,7 +132,7 @@ function ContactSyncLandingScreen(openSettingsSheet) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -179,7 +179,7 @@ function ContactSyncLandingScreen(openSettingsSheet) {
               const _setTimeout = setTimeout;
               const timerId = setTimeout(() => closure_1_1(false), 2000);
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (arg0 === 1) {
             c3 = 3;
@@ -221,7 +221,7 @@ function ContactSyncLandingScreen(openSettingsSheet) {
       const obj = AnalyticsUtilsDefault;
       obj.track(AnalyticEvents.OPEN_POPOUT, obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(13726, dependencyMap.paths), "Contact Sync Info Settings");
+      obj3.openLazy(asyncRequire(13805, dependencyMap.paths), "Contact Sync Info Settings");
     }
   }, items4);
   const items5 = [onNext, onComplete];
@@ -239,7 +239,7 @@ function ContactSyncLandingScreen(openSettingsSheet) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -275,7 +275,7 @@ function ContactSyncLandingScreen(openSettingsSheet) {
             const result = obj.closeContactSyncModal(obj7);
           }
           onComplete = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp14) {
         onComplete = 3;
@@ -340,13 +340,13 @@ function ContactSyncNameInputScreen(navigateToLandingPage) {
   let onNext;
   navigateToLandingPage = navigateToLandingPage.navigateToLandingPage;
   const tmp = closure_19();
-  let obj = navigation(1506);
+  let obj = navigation(1507);
   navigation = obj.useNavigation();
   [loading, dependencyMap] = react.useState(false);
   const tmp5 = closure_10();
   const name = tmp5.name;
   ({ isNameFromContactBook, error } = tmp5);
-  loading(13735)(navigation, navigateToLandingPage);
+  loading(13814)(navigation, navigateToLandingPage);
   const useCallback = react.useCallback;
   let closure_0 = onNext(function*(arg0, value) {
     let obj2;
@@ -362,7 +362,7 @@ function ContactSyncNameInputScreen(navigateToLandingPage) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -396,7 +396,7 @@ function ContactSyncNameInputScreen(navigateToLandingPage) {
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => v1(false), 2000);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp16) {
         c3 = 3;
@@ -429,7 +429,7 @@ function ContactSyncNameInputScreen(navigateToLandingPage) {
   obj3 = { onNext, error, loading, initialName: str, prefilledFromContactBook: tmp12 };
   str = name;
   const tmp10 = View;
-  tmp11 = loading(13737);
+  tmp11 = loading(13816);
   if (name == null) {
     str = "";
   }

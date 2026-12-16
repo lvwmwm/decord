@@ -1,34 +1,34 @@
-// Module ID: 15333
-// Function ID: 15334
+// Module ID: 15422
+// Function ID: 15423
 // Name: RemoteAuthModal
-// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 1634, 13797, 6694, 5958, 15332, 1659, 1287, 12, 15334, 5762, 1113, 1188, 6092, 5776, 5809, 15338, 6702, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 1635, 13876, 6764, 6027, 15421, 1660, 1288, 12, 15423, 5831, 1114, 1189, 6162, 5845, 5878, 15427, 6772, 2]
 // Exports: default
 
-// Module 15333 (RemoteAuthModal)
+// Module 15422 (RemoteAuthModal)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import ButtonGroup2 from "ButtonGroup" /* 6092 */;
-import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6694 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6702 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13797 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15332 */;
-import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15334 */;
-import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15338 */;
+import intl5 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import ButtonGroup2 from "ButtonGroup" /* 6162 */;
+import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6764 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6772 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13876 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15421 */;
+import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15423 */;
+import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15427 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -39,7 +39,7 @@ let metroImportDefault;
 let obj2;
 let obj3;
 let tmp8;
-const _modDef1659 = tmp8(1659);
+const _modDef1660 = tmp8(1660);
 function RemoteAuthBody(remoteAuthFingerprint) {
   let closure_1;
   let entering;
@@ -98,7 +98,7 @@ function RemoteAuthBody(remoteAuthFingerprint) {
     tmp14 = closure_7(RemoteAuthNotFound, {});
   }
   const obj2 = { style: tmp.step, entering, exiting, children: tmp14 };
-  return tmp12(_modDef1659.View, obj2, tmp4);
+  return tmp12(_modDef1660.View, obj2, tmp4);
 }
 function RemoteAuthLogin(arg0) {
   let _undefined;
@@ -272,10 +272,10 @@ export default function RemoteAuth(arg0) {
   items[1] = metroImportDefault(tmp2, obj2);
   const obj3 = { style: tmp.container, children: metroImportDefault(LayoutAnimationConfig, obj4) };
   obj4 = { skipEntering: true, children: metroImportDefault(View, obj5) };
-  LayoutAnimationConfig = _mod1659.LayoutAnimationConfig;
+  LayoutAnimationConfig = _mod1660.LayoutAnimationConfig;
   obj5 = { style: tmp.mainCard, layout, children: metroImportDefault(RemoteAuthBody, obj6) };
   obj6 = {};
-  View = _modDef1659.View;
+  View = _modDef1660.View;
   const merged = Object.assign(arg0);
   items[2] = metroImportDefault(View, obj3);
   return metroImportAll(View, obj);

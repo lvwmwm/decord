@@ -1,12 +1,12 @@
-// Module ID: 20849
-// Function ID: 20850
+// Module ID: 21004
+// Function ID: 21005
 // Name: CommunityRequirementSatisfiedForm
-// Dependencies: [19, 17, 21, 5952, 20839, 6866, 2]
+// Dependencies: [19, 17, 21, 6021, 20994, 6936, 2]
 // Exports: default
 
-// Module 20849 (CommunityRequirementSatisfiedForm)
+// Module 21004 (CommunityRequirementSatisfiedForm)
 import react_native from "react-native" /* 17 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -22,7 +22,7 @@ export default function CommunityRequirementSatisfiedForm(formSwitchDisabled) {
   formSwitchDisabled = formSwitchDisabled.formSwitchDisabled;
   const children = formSwitchDisabled.children;
   let tmp = formSwitchDisabled;
-  let obj = formSwitchDisabled(20839);
+  let obj = formSwitchDisabled(20994);
   const enableCommunitySharedStyles = obj.useEnableCommunitySharedStyles();
   const obj2 = { style: enableCommunitySharedStyles.communityRequirementSatisfiedFormWrapper, children: items };
   items = [children, ];
@@ -41,7 +41,7 @@ export default function CommunityRequirementSatisfiedForm(formSwitchDisabled) {
           }
         }
     };
-    tmp6 = closure_3(tmp(6866).PressableOpacity, obj3);
+    tmp6 = closure_3(tmp(6936).PressableOpacity, obj3);
   }
   items[1] = tmp6;
   return tmp4(tmp5, obj2);

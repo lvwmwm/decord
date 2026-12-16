@@ -1,12 +1,12 @@
-// Module ID: 18767
-// Function ID: 18768
+// Module ID: 18868
+// Function ID: 18869
 // Name: FocusModeOptionsActionSheet
-// Dependencies: [19, 21, 1088, 1113, 10938, 7709, 6948, 6857, 2]
+// Dependencies: [19, 21, 1088, 1114, 11015, 7779, 7018, 6927, 2]
 // Exports: default
 
-// Module 18767 (FocusModeOptionsActionSheet)
+// Module 18868 (FocusModeOptionsActionSheet)
 import DurationsDefault from "Durations" /* 1088 */;
-import intl5 from "intl" /* 1113 */;
+import intl5 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -70,28 +70,28 @@ export default function FocusModeOptionsActionSheet(onSelect) {
   let intl3;
   let intl4;
   onSelect = onSelect.onSelect;
-  let obj = onSelect(10938);
+  let obj = onSelect(11015);
   const focusModeEnabled = obj.useFocusModeEnabled();
-  const ActionSheet = onSelect(7709).ActionSheet;
-  const obj2 = { title: intl.string(onSelect(1113).t["sNX1E+"]), hasIcons: false, children: items };
-  const TableRowGroup = onSelect(6948).TableRowGroup;
-  intl = onSelect(1113).intl;
+  const ActionSheet = onSelect(7779).ActionSheet;
+  const obj2 = { title: intl.string(onSelect(1114).t["sNX1E+"]), hasIcons: false, children: items };
+  const TableRowGroup = onSelect(7018).TableRowGroup;
+  intl = onSelect(1114).intl;
   let tmp4Result = null;
   const tmp5 = closure_3;
   if (focusModeEnabled) {
     const obj3 = {
-      accessibilityLabel: intl2.string(onSelect(1113).t.rk35Gm),
-      accessibilityHint: intl3.string(onSelect(1113).t.rk35Gm),
+      accessibilityLabel: intl2.string(onSelect(1114).t.rk35Gm),
+      accessibilityHint: intl3.string(onSelect(1114).t.rk35Gm),
       onPress() {
           onSelect(false, undefined);
         },
       trailing: null,
-      label: intl4.string(onSelect(1113).t.rk35Gm)
+      label: intl4.string(onSelect(1114).t.rk35Gm)
     };
-    let TableRow = tmp(6857).TableRow;
-    intl2 = tmp(1113).intl;
-    intl3 = tmp(1113).intl;
-    intl4 = tmp(1113).intl;
+    let TableRow = tmp(6927).TableRow;
+    intl2 = tmp(1114).intl;
+    intl3 = tmp(1114).intl;
+    intl4 = tmp(1114).intl;
     tmp4Result = tmp4(TableRow, obj3);
   }
   items = [tmp4Result, ];

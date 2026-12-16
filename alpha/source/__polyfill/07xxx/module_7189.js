@@ -1,43 +1,30 @@
 // Module ID: 7189
 // Function ID: 7190
-// Dependencies: [19, 21, 7001, 1659, 6997, 7007]
-// Exports: default
+// Dependencies: [7165, 7182, 7156]
+// Exports: useLongPressGesture
 
 // Module 7189
-import react2 from "react" /* 19 */;
-import Fragment from "Fragment" /* 21 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 6997 */;
-import _mod7001 from "module_7001" /* 7001 */;
-import BottomSheetContext from "BottomSheetContext" /* 7007 */;
+import ComposedGestureName from "ComposedGestureName" /* 7156 */;
+import _mod7165 from "module_7165" /* 7165 */;
+import _mod7182 from "module_7182" /* 7182 */;
 
-const useMemo = react2.useMemo;
-const jsx = Fragment.jsx;
-
-export default function _default(gestureEventsHandlersHook) {
-  let animatedContentGestureState;
-  let animatedHandleGestureState;
-  let handleOnChange;
-  let handleOnEnd;
-  let handleOnFinalize;
-  let handleOnStart;
-  let useGestureEventsHandlersDefault = gestureEventsHandlersHook.gestureEventsHandlersHook;
-  if (useGestureEventsHandlersDefault === undefined) {
-    useGestureEventsHandlersDefault = _mod7001.useGestureEventsHandlersDefault;
+function transformLongPressProps(shouldCancelWhenOutside) {
+  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
+    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
   }
-  const children = gestureEventsHandlersHook.children;
-  const obj = _mod1659;
-  const sharedValue = obj.useSharedValue(GESTURE_SOURCE.GESTURE_SOURCE.UNDETERMINED);
-  const obj2 = _mod7001;
-  const bottomSheetInternal = obj2.useBottomSheetInternal();
-  ({ animatedHandleGestureState, animatedContentGestureState } = bottomSheetInternal);
-  ({ handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize } = useGestureEventsHandlersDefault());
-  useGestureEventsHandlersDefault();
-  const obj3 = _mod7001;
-  const gestureHandler = obj3.useGestureHandler(GESTURE_SOURCE.GESTURE_SOURCE.CONTENT, animatedContentGestureState, sharedValue, handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize);
-  const obj4 = _mod7001;
-  const gestureHandler1 = obj4.useGestureHandler(GESTURE_SOURCE.GESTURE_SOURCE.HANDLE, animatedHandleGestureState, sharedValue, handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize);
-  const items = [gestureHandler, gestureHandler1, sharedValue];
-  const value = useMemo(() => ({ contentPanGestureHandler: gestureHandler, handlePanGestureHandler: gestureHandler1, animatedGestureSource: sharedValue }), items);
-  return jsx(BottomSheetContext.BottomSheetGestureHandlersContext.Provider, { value, children });
-};
+  return shouldCancelWhenOutside;
+}
+const items = [["minDuration", "minDurationMs"], ["maxDistance", "maxDist"]];
+const map = new Map(items);
+let closure_4 = {};
+
+export function useLongPressGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_4;
+  }
+  const obj = _mod7165;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformLongPressProps);
+  const obj2 = _mod7182;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.LongPress, clonedAndRemappedConfig);
+}

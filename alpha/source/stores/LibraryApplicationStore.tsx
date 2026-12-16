@@ -1,16 +1,16 @@
-// Module ID: 2169
-// Function ID: 2170
+// Module ID: 2170
+// Function ID: 2171
 // Name: LibraryApplicationStore
-// Dependencies: [2170, 502, 1071, 510, 8401, 1407, 504, 12, 572, 2]
+// Dependencies: [2171, 502, 1071, 510, 8474, 1408, 504, 12, 572, 2]
 
-// Module 2169 (LibraryApplicationStore)
+// Module 2170 (LibraryApplicationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage6 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8401 */;
-import LibraryApplicationRecord from "LibraryApplicationRecord" /* 2170 */;
+import FlagUtilsAll from "FlagUtils" /* 1408 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8474 */;
+import LibraryApplicationRecord from "LibraryApplicationRecord" /* 2171 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -149,7 +149,7 @@ class LibraryApplicationStore extends Store {
         obj2 = closure_10[comboId];
       }
       if (null != obj2) {
-        const tmp2Result = tmp2(8401);
+        const tmp2Result = tmp2(8474);
         if (tmp2Result.isUserEntitledToLibraryApplication(obj2)) {
           return obj2;
         }

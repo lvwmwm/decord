@@ -1,19 +1,19 @@
-// Module ID: 12582
-// Function ID: 12583
+// Module ID: 12713
+// Function ID: 12714
 // Name: AppealIngestionSpeedBump
-// Dependencies: [19, 17, 8072, 8046, 21, 5244, 504, 12576, 12583, 1113, 12581, 12584, 12589, 12590, 5762, 2]
+// Dependencies: [19, 17, 8144, 8118, 21, 5310, 504, 12707, 12714, 1114, 12712, 12715, 12720, 12721, 5831, 2]
 // Exports: default
 
-// Module 12582 (AppealIngestionSpeedBump)
+// Module 12713 (AppealIngestionSpeedBump)
 import react_native from "react-native" /* 17 */;
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12584 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12589 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12590 */;
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12715 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12720 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12721 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8072 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8046 */;
+import SafetyHubStore from "SafetyHubStore" /* 8144 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8118 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -67,11 +67,11 @@ export default function AppealIngestionSpeedBump(arg0) {
   if (flagged_content == null) {
     flagged_content = [];
   }
-  const intl = tmp2(1113).intl;
+  const intl = tmp2(1114).intl;
   const stringResult = intl.string(require("intl").t["C5q+pW"]);
-  const intl2 = tmp2(1113).intl;
+  const intl2 = tmp2(1114).intl;
   const stringResult1 = intl2.string(require("intl").t.URt7VI);
-  const AppealIngestionModalScreen = tmp2(12581).AppealIngestionModalScreen;
+  const AppealIngestionModalScreen = tmp2(12712).AppealIngestionModalScreen;
   const items1 = [closure_7(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   let tmp9Result = flagged_content.length > 0;
   const obj4 = { style: tmp.container, children: items2 };
@@ -93,7 +93,7 @@ export default function AppealIngestionSpeedBump(arg0) {
         }
     };
     const tmp13Result = AppealIngestionExternalLinkDefault;
-    intl3 = tmp2(1113).intl;
+    intl3 = tmp2(1114).intl;
     tmp9Result3 = tmp9(tmp13Result, obj7);
   }
   items2[2] = tmp9Result3;
@@ -106,7 +106,7 @@ export default function AppealIngestionSpeedBump(arg0) {
         }
     };
     const tmp13Result3 = AppealIngestionExternalLinkDefault;
-    intl4 = tmp2(1113).intl;
+    intl4 = tmp2(1114).intl;
     isDeveloperClassification = tmp9(tmp13Result3, obj8);
   }
   items2[3] = isDeveloperClassification;
@@ -120,14 +120,14 @@ export default function AppealIngestionSpeedBump(arg0) {
         }
     };
     const tmp13Result4 = AppealIngestionExternalLinkDefault;
-    intl5 = tmp2(1113).intl;
+    intl5 = tmp2(1114).intl;
     tmp9Result4 = tmp9(tmp13Result4, obj9);
   }
   items2[4] = tmp9Result4;
   if (isDsaEligible) {
     const obj10 = { variant: "body-xs/normal", children: intl6.format(require("intl").t.WMUgCX, {}) };
-    const Text = tmp2(5762).Text;
-    intl6 = tmp2(1113).intl;
+    const Text = tmp2(5831).Text;
+    intl6 = tmp2(1114).intl;
     isDsaEligible = tmp9(Text, obj10);
   }
   const obj11 = { children: items1 };

@@ -1,14 +1,14 @@
-// Module ID: 9522
-// Function ID: 9523
+// Module ID: 9599
+// Function ID: 9600
 // Name: AnnouncementMessageUtils
-// Dependencies: [5187, 2123, 6180, 5854, 1089, 9523, 6170, 9524, 1113, 1450, 1382, 2]
+// Dependencies: [5253, 2124, 6250, 5923, 1089, 9600, 6240, 9601, 1114, 1451, 1383, 2]
 // Exports: getAnnouncementMediaURL, getPollExpiryLabel, getPosterUrl, toAnnouncementMessages
 
-// Module 9522 (AnnouncementMessageUtils)
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import MessageRecord from "MessageRecord" /* 5187 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9524 */;
+// Module 9599 (AnnouncementMessageUtils)
+import URLUtilsDefault from "URLUtils" /* 1383 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import MessageRecord from "MessageRecord" /* 5253 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9601 */;
 import size from "module_2" /* 2 */;
 
 let reactions;
@@ -268,8 +268,8 @@ export function getPollExpiryLabel(poll) {
   const obj = useFormattedExpirationLabel;
   let result = obj.formatExpirationLabel(poll.expiry);
   if (result == null) {
-    const intl = tmp(1113).intl;
-    result = intl.string(tmp(1113).t["e+J3JZ"]);
+    const intl = tmp(1114).intl;
+    result = intl.string(tmp(1114).t["e+J3JZ"]);
   }
   return result;
 }

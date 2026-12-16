@@ -1,29 +1,28 @@
-// Module ID: 19600
-// Function ID: 19601
+// Module ID: 19722
+// Function ID: 19723
 // Name: SearchTabsLayout
-// Dependencies: [19, 17, 8310, 13343, 13359, 9111, 1071, 21, 5244, 12, 13350, 19601, 13336, 19602, 13351, 13328, 19704, 13450, 7024, 1659, 13357, 13358, 13368, 13369, 1108, 19705, 19707, 19708, 13655, 504, 19709, 19710, 19711, 19712, 2]
+// Dependencies: [19, 17, 8382, 12043, 12060, 9188, 1071, 21, 5310, 12, 12050, 19723, 12036, 19724, 12051, 12028, 19826, 13531, 7094, 1660, 12058, 12072, 12073, 12059, 1109, 19827, 19829, 19830, 13734, 504, 19831, 19832, 19833, 19834, 2]
 // Exports: default
 
-// Module 19600 (SearchTabsLayout)
+// Module 19722 (SearchTabsLayout)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import SearchUtils from "SearchUtils" /* 13336 */;
-import TrackingDefault from "Tracking" /* 13350 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13351 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13357 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13358 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 13368 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13369 */;
-import SearchTabsPageDefault from "SearchTabsPage" /* 19602 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import SearchUtils from "SearchUtils" /* 12036 */;
+import TrackingDefault from "Tracking" /* 12050 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12051 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12058 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12072 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12073 */;
+import SearchTabsPageDefault from "SearchTabsPage" /* 19724 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8310 */;
-import SearchQueryStore from "SearchQueryStore" /* 13343 */;
-import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 13359 */;
-import SearchConstants from "SearchConstants" /* 9111 */;
+import SearchMessageStore from "SearchMessageStore" /* 8382 */;
+import SearchQueryStore from "SearchQueryStore" /* 12043 */;
+import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12060 */;
+import SearchConstants from "SearchConstants" /* 9188 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +35,7 @@ let closure_14;
 let map1;
 let metroImportAll;
 let tmp;
-const SearchPlatformUtilsDefault = tmp(13328);
+const SearchPlatformUtilsDefault = tmp(12028);
 const View = react_native.View;
 ({ MESSAGE_SEARCH_RESULT_TABS_SET: metroImportAll, SEARCH_MESSAGE_TAB_SENTINEL: c9, SearchTabs: c10 } = SearchConstants);
 const ComponentActions = Constants.ComponentActions;
@@ -82,6 +81,7 @@ let closure_20 = react.memo(function SearchTabsLayout(searchContext) {
   channelId = undefined;
   let screenIndex;
   let callback5;
+  const contextualProperties = searchContext.contextualProperties;
   let tmp = closure_15();
   let tmp2 = searchContext;
   let tmp3 = visibleTabCounts;
@@ -134,6 +134,7 @@ let closure_20 = react.memo(function SearchTabsLayout(searchContext) {
   let obj3 = searchContext(visibleTabCounts[16]);
   const searchSegmentedControlState = obj3.useSearchSegmentedControlState({ items: memo, visibleTabs, onSelectedTabChange: callback, width });
   ({ segmentedControlState, selectedTab } = searchSegmentedControlState);
+  const resetSelectedTab = searchSegmentedControlState.resetSelectedTab;
   const setActiveIndex = segmentedControlState.setActiveIndex;
   let closure_2 = width.useRef(() => {
     setActiveIndex(visibleTabs.findIndex((item) => item === constants.MEDIA));
@@ -229,25 +230,29 @@ let closure_20 = react.memo(function SearchTabsLayout(searchContext) {
   callback5 = obj2.useCallback(() => {
     const obj = SmartSearchAnalyticsManagerDefault;
     obj.resetSession(SearchSessionAnalyticsManagerDefault);
-    const obj2 = SearchPlatformActionCreatorsDefault;
-    obj2.deleteSearchQuery(searchContext);
+    const obj2 = SearchActionCreatorsDefault;
+    const result = obj2.clearAllSearchMesssages();
     const obj3 = SearchActionCreatorsDefault;
-    const result = obj3.clearAllSearchMesssages();
-    const obj4 = SearchActionCreatorsDefault;
-    const result1 = obj4.clearSearchRecentMessages();
-    const obj5 = SearchUtils;
-    const searchContextId = obj5.getSearchContextId(searchContext);
-    const obj6 = SearchTabsFetchManagerDefault;
-    obj6.cleanUp(searchContextId);
+    const result1 = obj3.clearSearchRecentMessages();
+    const obj4 = SearchUtils;
+    const searchContextId = obj4.getSearchContextId(searchContext);
+    const obj5 = SearchTabsFetchManagerDefault;
+    obj5.cleanUp(searchContextId);
   }, items14);
-  const items15 = [context, callback5];
-  const effect1 = obj2.useEffect(() => null == context ? (() => callback5()) : undefined, items15);
-  const items16 = [channelId, screenIndex, setActiveIndex, context, callback5];
+  const items15 = [context, searchContext, callback5];
+  const effect1 = obj2.useEffect(() => null == context ? (() => {
+    const obj = visibleTabs(visibleTabCounts[23]);
+    obj.deleteSearchQuery(searchContext);
+    callback5();
+  }) : undefined, items15);
+  const items16 = [channelId, screenIndex, resetSelectedTab, context, searchContext, callback5];
   const effect2 = obj2.useEffect(() => {
     function handleChannelDetailsHidden(channelId) {
       const tmp2 = channelId.channelId === channelId && tmp === screenIndex;
       if (tmp2) {
-        setActiveIndex(0, false, true);
+        resetSelectedTab();
+        const obj = visibleTabs(visibleTabCounts[23]);
+        obj.updateSearchQuery(handleChannelDetailsHidden, (reset) => reset.reset());
         callback5();
       }
     }
@@ -265,12 +270,12 @@ let closure_20 = react.memo(function SearchTabsLayout(searchContext) {
   if (0 === segmentedControlState.items.length) {
     let tmp33 = null;
     if (canShowNoSearchResults) {
-      let obj5 = { searchContext };
+      let obj5 = { searchContext, contextualProperties };
       tmp33 = closure_12(visibleTabs(tmp3[25]), obj5);
     }
     tmp36Result = tmp33;
   } else {
-    let obj6 = { style: tmp.controls, children: items17 };
+    const obj6 = { style: tmp.controls, children: items17 };
     const obj7 = { state: segmentedControlState };
     items17 = [closure_12(visibleTabs(tmp3[26]), obj7), ];
     const obj8 = { state: segmentedControlState };
@@ -315,22 +320,23 @@ export default function ConnectedSearchTabsLayout(searchContext) {
   const items = [SearchTabsLayoutStore];
   const items1 = [searchContext];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
-    const obj = { visibleTabs: SearchTabsLayoutStore.getVisibleTabs(searchContext), visibleTabCounts: SearchTabsLayoutStore.getVisibleTabCounts(searchContext), candidateTabs: SearchTabsLayoutStore.getCandidateTabs(searchContext) };
+    const obj = { visibleTabs: SearchTabsLayoutStore.getVisibleTabs(searchContext), visibleTabCounts: SearchTabsLayoutStore.getVisibleTabCounts(searchContext), contextualProperties: SearchTabsLayoutStore.getContextualProperties(searchContext), candidateTabs: SearchTabsLayoutStore.getCandidateTabs(searchContext) };
     return obj;
   }, items1);
   ({ visibleTabs, visibleTabCounts, candidateTabs } = stateFromStoresObject);
+  const contextualProperties = stateFromStoresObject.contextualProperties;
   const items2 = [candidateTabs];
   const memo = react.useMemo(() => {
     set = new Set(candidateTabs);
     return set;
   }, items2);
-  const obj3 = searchContext(19709);
+  const obj3 = searchContext(19831);
   const autoSearchGuildChannelTab = obj3.useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
-  const obj4 = searchContext(19710);
+  const obj4 = searchContext(19832);
   const autoSearchMembersTab = obj4.useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
-  const obj5 = searchContext(19711);
+  const obj5 = searchContext(19833);
   const autoSearchPeopleTab = obj5.useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj6 = searchContext(19712);
-  const autoTrackSearchTabCountsViewedAnalytics = obj6.useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, visibleTabCounts, visibleTabs });
-  return closure_12(closure_20, { searchContext, visibleTabs, visibleTabCounts, width });
+  const obj6 = searchContext(19834);
+  const autoTrackSearchTabCountsViewedAnalytics = obj6.useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, contextualProperties, visibleTabCounts, visibleTabs });
+  return closure_12(closure_20, { searchContext, contextualProperties, visibleTabs, visibleTabCounts, width });
 };

@@ -1,27 +1,27 @@
-// Module ID: 14522
-// Function ID: 14523
+// Module ID: 14608
+// Function ID: 14609
 // Name: GameConsoleDeviceListActionSheet
-// Dependencies: [5, 32, 19, 17, 5443, 1071, 21, 5244, 575, 7625, 5776, 1113, 14523, 5958, 5762, 14524, 504, 14513, 38, 14515, 5671, 1108, 1188, 11869, 7653, 7652, 6996, 2]
+// Dependencies: [5, 32, 19, 17, 5509, 1071, 21, 5310, 575, 7695, 5845, 1114, 14609, 6027, 5831, 14610, 504, 14599, 38, 14601, 5740, 1109, 1189, 11945, 7723, 7722, 7066, 2]
 // Exports: default
 
-// Module 14522 (GameConsoleDeviceListActionSheet)
+// Module 14608 (GameConsoleDeviceListActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14513 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14523 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14524 */;
+import intl4 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14599 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14609 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14610 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import GameConsoleStore from "GameConsoleStore" /* 5509 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,7 +50,7 @@ function TransferFooter(arg0) {
   if (!transferring) {
     transferring = null == onPress;
   }
-  intl = tmp3(1113).intl;
+  intl = tmp3(1114).intl;
   return unpackModuleId(SafeAreaPaddingView, obj);
 }
 function DeviceOption(name) {
@@ -137,7 +137,7 @@ export default function GameConsoleListActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -173,7 +173,7 @@ export default function GameConsoleListActionSheet(arg0) {
             const ComponentDispatch = tmp3(c2[21]).ComponentDispatch;
             ComponentDispatch.dispatch(constants.TOGGLE_CALL_CONTROL_DRAWER);
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp12) {
           c2 = 3;

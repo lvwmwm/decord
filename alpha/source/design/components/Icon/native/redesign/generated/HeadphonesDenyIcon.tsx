@@ -1,14 +1,14 @@
-// Module ID: 9320
-// Function ID: 9321
+// Module ID: 9397
+// Function ID: 9398
 // Name: HeadphonesDenyIcon
-// Dependencies: [19, 21, 575, 5957, 9321, 2]
+// Dependencies: [19, 21, 575, 6026, 9398, 2]
 // Exports: HeadphonesDenyIcon
 
-// Module 9320 (HeadphonesDenyIcon)
+// Module 9397 (HeadphonesDenyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 9321 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 9398 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

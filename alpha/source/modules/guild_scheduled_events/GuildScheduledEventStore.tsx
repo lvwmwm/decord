@@ -1,17 +1,17 @@
-// Module ID: 5872
-// Function ID: 5873
+// Module ID: 5941
+// Function ID: 5942
 // Name: GuildScheduledEventStore
-// Dependencies: [502, 5156, 5099, 5171, 12, 11, 504, 572, 2]
+// Dependencies: [502, 5223, 5167, 5238, 12, 11, 504, 572, 2]
 // Exports: eventScheduledToStartWithin, isEventUpcoming, isGuildEventEnded, isGuildScheduledEventActive, scheduledEventSort
 
-// Module 5872 (GuildScheduledEventStore)
+// Module 5941 (GuildScheduledEventStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5171 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5238 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 let closure_12, closure_13;

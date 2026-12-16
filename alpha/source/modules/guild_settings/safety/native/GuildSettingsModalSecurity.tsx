@@ -1,21 +1,21 @@
-// Module ID: 20768
-// Function ID: 20769
+// Module ID: 20897
+// Function ID: 20898
 // Name: GuildSettingsModalSecurity
-// Dependencies: [19, 17, 5111, 5115, 1389, 9252, 1071, 21, 5244, 575, 504, 9251, 5762, 1113, 5776, 5958, 16831, 7410, 2]
+// Dependencies: [19, 17, 5180, 5174, 1390, 9329, 1071, 21, 5310, 575, 504, 9328, 5831, 1114, 5845, 6027, 16922, 7480, 2]
 // Exports: default
 
-// Module 20768 (GuildSettingsModalSecurity)
+// Module 20897 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -89,15 +89,15 @@ export default function GuildSettingsModalSecurity(guildId) {
       obj.updateMFALevel(obj2);
     }
   }, items2);
-  const obj5 = { style: tmp.label, variant: "body-md/medium", color: "mobile-text-heading-primary", children: intl.string(guildId(1113).t.Wi9LEV) };
-  const Text = tmp2(5762).Text;
-  intl = tmp2(1113).intl;
+  const obj5 = { style: tmp.label, variant: "body-md/medium", color: "mobile-text-heading-primary", children: intl.string(guildId(1114).t.Wi9LEV) };
+  const Text = tmp2(5831).Text;
+  intl = tmp2(1114).intl;
   items4 = [closure_12(Text, obj5), , ];
   const obj6 = { style: tmp.button, children: closure_12(Button, obj7) };
-  Button = tmp2(5776).Button;
-  const intl2 = tmp2(1113).intl;
+  Button = tmp2(5845).Button;
+  const intl2 = tmp2(1114).intl;
   const string = intl2.string;
-  const t = tmp2(1113).t;
+  const t = tmp2(1114).t;
   const tmp15 = closure_14;
   const tmp16 = closure_5;
   if (stateFromStores1 === constants2.ELEVATED) {
@@ -118,24 +118,24 @@ export default function GuildSettingsModalSecurity(guildId) {
   }
   let tmp18Result = null;
   if (hasItem) {
-    const obj8 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(guildId(1113).t["KG1V/E"]) };
-    const Text2 = tmp2(5762).Text;
-    intl3 = tmp2(1113).intl;
+    const obj8 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(guildId(1114).t["KG1V/E"]) };
+    const Text2 = tmp2(5831).Text;
+    intl3 = tmp2(1114).intl;
     tmp18Result = tmp18(Text2, obj8);
   }
   const obj9 = { children: items7 };
   items4[2] = tmp18Result;
   items5 = [closure_13(closure_4, obj4), ];
   const obj10 = { style: tmp.center, children: items6 };
-  const obj11 = { source: stateFromStores(16831), style: tmp.image, resizeMode: "contain" };
-  const tmp23 = stateFromStores(5958);
+  const obj11 = { source: stateFromStores(16922), style: tmp.image, resizeMode: "contain" };
+  const tmp23 = stateFromStores(6027);
   items6 = [closure_12(tmp23, obj11), ];
   const obj12 = { style: tmp.infoWrapper, children: closure_12(Text3, obj13) };
-  obj13 = { variant: "body-sm/medium", color: "text-muted", children: intl4.format(guildId(1113).t["FK0+iX"], {}) };
-  Text3 = tmp2(5762).Text;
-  intl4 = tmp2(1113).intl;
+  obj13 = { variant: "body-sm/medium", color: "text-muted", children: intl4.format(guildId(1114).t["FK0+iX"], {}) };
+  Text3 = tmp2(5831).Text;
+  intl4 = tmp2(1114).intl;
   items6[1] = closure_12(closure_4, obj12);
   items5[1] = closure_13(closure_4, obj10);
-  items7 = [closure_13(tmp16, obj3), closure_12(tmp2(7410).NavScrim, {})];
+  items7 = [closure_13(tmp16, obj3), closure_12(tmp2(7480).NavScrim, {})];
   return closure_13(tmp15, obj9);
 };

@@ -1,17 +1,17 @@
-// Module ID: 6005
-// Function ID: 6006
+// Module ID: 6074
+// Function ID: 6075
 // Name: BillingPaymentGatewayActionCreators
-// Dependencies: [5, 1071, 1082, 3, 1113, 5994, 6006, 572, 38, 6007, 6008, 1287, 5917, 5915, 2]
+// Dependencies: [5, 1071, 1082, 3, 1114, 6063, 6075, 572, 38, 6076, 6077, 1288, 5986, 5984, 2]
 // Exports: confirmCardPaymentSource, confirmEPS, confirmPaymentElementSource, confirmPrzelewy24, createAdyenPaymentSourceToken, createAdyenPrepaidPaymentSource, createAdyenVaultablePaymentSource, createBraintreePaymentSource, createCardToken, createExpressCheckoutPaymentMethod, createPaymentSourceToken, createStripePaymentSource, paymentIntentSucceeded, submitElementsAndCreateStripePaymentMethod
 
-// Module 6005 (BillingPaymentGatewayActionCreators)
+// Module 6074 (BillingPaymentGatewayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl2 from "intl" /* 1113 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 5994 */;
-import react from "react" /* 6006 */;
-import StripeUtilsAll from "StripeUtils" /* 6008 */;
+import intl2 from "intl" /* 1114 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6063 */;
+import react from "react" /* 6075 */;
+import StripeUtilsAll from "StripeUtils" /* 6077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 1082 */;
@@ -56,7 +56,7 @@ let obj = function _createCardToken() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ obj = function _confirmEPS() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -286,7 +286,7 @@ obj = function _confirmPrzelewy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -433,7 +433,7 @@ obj = function _submitElementsForPaymentElement() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -459,7 +459,7 @@ obj = function _submitElementsForPaymentElement() {
             value = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -523,7 +523,7 @@ obj = function _createStripePaymentMethodWithElements() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -552,7 +552,7 @@ obj = function _createStripePaymentMethodWithElements() {
               error = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -640,7 +640,7 @@ obj = function _createExpressCheckoutPaymentMethod() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -665,7 +665,7 @@ obj = function _createExpressCheckoutPaymentMethod() {
             billingAddressToken = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -732,7 +732,7 @@ obj = function _confirmPaymentElementSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -771,31 +771,31 @@ obj = function _confirmPaymentElementSource() {
                 closure_2 = closure_0;
                 let closure_4;
                 elements = iter2;
-                let tmp92 = iter2 === undefined;
-                closure_3 = tmp92;
+                let tmp106 = iter2 === undefined;
+                closure_3 = tmp106;
                 if (!closure_3) {
                   closure_4 = iter2.next();
                 }
                 closure_0 = closure_4;
                 closure_4 = undefined;
-                let iter = tmp157;
-                if (!tmp92) {
+                let iter = tmp171;
+                if (!tmp106) {
                   elements = iter3;
-                  closure_3 = tmp91;
-                  tmp92 = tmp91;
+                  closure_3 = tmp105;
+                  tmp106 = tmp105;
                   iter = iter3;
                   if (iter2 !== undefined) {
                     closure_4 = iter3.next();
-                    tmp92 = tmp91;
+                    tmp106 = tmp105;
                     iter = iter3;
                   }
                 }
                 elements = closure_4;
                 c9 = 0;
                 closure_4 = undefined;
-                if (!tmp92) {
+                if (!tmp106) {
                   elements = iter;
-                  closure_3 = tmp96;
+                  closure_3 = tmp110;
                   if (iter !== undefined) {
                     closure_4 = iter.next();
                   }
@@ -803,17 +803,17 @@ obj = function _confirmPaymentElementSource() {
                 ({ billingAddress: c2, paymentSourceType: c3, lastConfirmedSetupIntentRef: c4, createSetupIntent: c5 } = closure_4);
                 c9 = 0;
                 closure_4 = undefined;
-                let tmp98 = closure_3;
-                if (!tmp98) {
-                  closure_3 = tmp101;
-                  tmp98 = tmp101;
-                  if (!tmp98) {
+                let tmp112 = closure_3;
+                if (!tmp112) {
+                  closure_3 = tmp115;
+                  tmp112 = tmp115;
+                  if (!tmp112) {
                     closure_4 = elements.next();
-                    tmp98 = tmp101;
+                    tmp112 = tmp115;
                   }
                 }
                 analyticsLocation = closure_4;
-                if (!tmp98) {
+                if (!tmp112) {
                   elements.return();
                 }
                 billingAddressToken = undefined;
@@ -828,7 +828,7 @@ obj = function _confirmPaymentElementSource() {
                 billing_details = undefined;
                 c10 = 3;
                 c11 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "format", done: true };
               }
               break;
             }
@@ -836,8 +836,8 @@ obj = function _confirmPaymentElementSource() {
             {
               c9 = 0;
               closure_5 = closure_8;
-              const tmp85 = closure_3;
-              if (!tmp85) {
+              const tmp99 = closure_3;
+              if (!tmp99) {
                 elements.return();
               }
               throw closure_5;
@@ -929,6 +929,7 @@ obj = function _confirmPaymentElementSource() {
                         const obj13 = { value: closure_135_21(closure_0, elements, paymentSourceType), done: false };
                         return obj13;
                       } else {
+                        closure_135_17(elements, paymentSourceType);
                         c10 = 8;
                         c11 = 1;
                         const obj14 = { redirect: "if_required", elements };
@@ -937,6 +938,7 @@ obj = function _confirmPaymentElementSource() {
                       }
                     }
                   } else {
+                    closure_135_17(elements, paymentSourceType);
                     c10 = 6;
                     c11 = 1;
                     const obj16 = { value: closure_135_21(closure_0, elements, paymentSourceType), done: false };
@@ -1035,6 +1037,7 @@ obj = function _confirmPaymentElementSource() {
                 c11 = 3;
                 return { value, done: true };
               } else {
+                closure_135_17(elements, paymentSourceType);
                 obj = { redirect: "if_required", clientSecret: client_secret, elements };
                 c10 = 11;
                 c11 = 1;
@@ -1057,12 +1060,12 @@ obj = function _confirmPaymentElementSource() {
               break;
             }
           }
-        } catch (tmp124) {
-          closure_8 = tmp124;
+        } catch (tmp138) {
+          closure_8 = tmp138;
           if (0 === c9) {
             c11 = 3;
-            throw tmp124;
-          } else if (1 === tmp126) {
+            throw tmp138;
+          } else if (1 === tmp140) {
             c10 = 1;
           } else {
             c10 = 2;
@@ -1098,7 +1101,7 @@ obj = function _confirmCardPaymentSource() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let token;
@@ -1133,7 +1136,7 @@ obj = function _confirmCardPaymentSource() {
             closure_10 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -1261,7 +1264,7 @@ obj = function _createStripePaymentSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1384,7 +1387,7 @@ obj = function _createAdyenPrepaidPaymentSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1457,7 +1460,7 @@ obj = function _createAdyenVaultablePaymentSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1486,7 +1489,7 @@ obj = function _createAdyenVaultablePaymentSource() {
               adyen_redirect_url = undefined;
               c12 = 1;
               c13 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === c12) {
             if (arg0 === 1) {
@@ -1622,7 +1625,7 @@ obj = function _createStripePaymentSourceToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1815,7 +1818,7 @@ obj = function _paymentIntentSucceeded() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

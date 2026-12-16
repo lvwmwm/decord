@@ -1,24 +1,24 @@
-// Module ID: 17530
-// Function ID: 17531
+// Module ID: 17620
+// Function ID: 17621
 // Name: DisplayNameStylesEffectPickerSheet
-// Dependencies: [32, 19, 17, 1398, 21, 5244, 575, 8727, 17525, 5673, 5671, 7653, 17528, 1113, 3375, 5776, 5761, 10473, 10470, 10471, 2]
+// Dependencies: [32, 19, 17, 1399, 21, 5310, 575, 8802, 17615, 5742, 5740, 7723, 17618, 1114, 3445, 5845, 5830, 10550, 10547, 10548, 2]
 // Exports: default
 
-// Module 17530 (DisplayNameStylesEffectPickerSheet)
+// Module 17620 (DisplayNameStylesEffectPickerSheet)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
-import _modDef3375 from "module_3375" /* 3375 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10470 */;
-import types from "types" /* 10471 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10473 */;
+import intl3 from "intl" /* 1114 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1399 */;
+import _modDef3445 from "module_3445" /* 3445 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10547 */;
+import types from "types" /* 10548 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10550 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -47,7 +47,7 @@ function EffectTile(arg0) {
   const string = intl.string;
   let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[effectId];
   if (OpWJ3f == null) {
-    OpWJ3f = _modDef3375.OpWJ3f;
+    OpWJ3f = _modDef3445.OpWJ3f;
   }
   const stringResult = string(OpWJ3f);
   const items = [tmp.effectCard, ];
@@ -113,9 +113,9 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   let closure_7;
   let tmp = closure_10();
   let tmp3 = dependencyMap;
-  let obj = userId(8727);
+  let obj = userId(8802);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
-  let obj2 = userId(17525);
+  let obj2 = userId(17615);
   const displayNameStylesNewEffects = obj2.useDisplayNameStylesNewEffects(closure_7);
   ({ dotEffectIds: c2, dismissEffectDot: c3 } = displayNameStylesNewEffects);
   [first, closure_5] = first.useState(selectedEffectId);
@@ -128,13 +128,13 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   let tmp9 = null;
   if (null != userId) {
     const obj3 = { ref: bottomSheetRef, header: closure_8(tmp12, obj4), children: closure_8(closure_5, obj6) };
-    const BottomSheet = tmp2(7653).BottomSheet;
-    obj4 = { title: intl.string(onSelectEffect(3375).RVtMxT), trailing: closure_8(Button, obj5) };
-    tmp12 = onSelectEffect(17528);
-    intl = tmp2(1113).intl;
-    obj5 = { text: intl2.string(userId(1113).t.XqMe3N), onPress: tmp8, variant: "primary", size: "sm" };
-    Button = tmp2(5776).Button;
-    intl2 = tmp2(1113).intl;
+    const BottomSheet = tmp2(7723).BottomSheet;
+    obj4 = { title: intl.string(onSelectEffect(3445).RVtMxT), trailing: closure_8(Button, obj5) };
+    tmp12 = onSelectEffect(17618);
+    intl = tmp2(1114).intl;
+    obj5 = { text: intl2.string(userId(1114).t.XqMe3N), onPress: tmp8, variant: "primary", size: "sm" };
+    Button = tmp2(5845).Button;
+    intl2 = tmp2(1114).intl;
     obj6 = { style: tmp.container, children: closure_8(closure_5, obj7) };
     obj7 = { style: tmp.contentContainer, children: closure_8(Stack, obj8) };
     obj8 = {
@@ -159,7 +159,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
           return closure_1_8(EffectTile, obj, effectId);
         })
     };
-    Stack = tmp2(5761).Stack;
+    Stack = tmp2(5830).Stack;
     tmp9 = closure_8(BottomSheet, obj3);
   }
   return tmp9;

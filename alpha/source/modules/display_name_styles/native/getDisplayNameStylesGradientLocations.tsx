@@ -1,12 +1,12 @@
-// Module ID: 17542
-// Function ID: 17543
+// Module ID: 17632
+// Function ID: 17633
 // Name: getDisplayNameStylesGradientLocations
-// Dependencies: [1398, 1400, 558, 2]
+// Dependencies: [1399, 1401, 558, 2]
 // Exports: default
 
-// Module 17542 (getDisplayNameStylesGradientLocations)
+// Module 17632 (getDisplayNameStylesGradientLocations)
 import shallowEqual from "shallowEqual" /* 558 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1399 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

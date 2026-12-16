@@ -1,23 +1,23 @@
-// Module ID: 14816
-// Function ID: 14817
+// Module ID: 14902
+// Function ID: 14903
 // Name: MediaViewerItemPresenter
-// Dependencies: [19, 17, 21, 1381, 5201, 14817, 8920, 14813, 8923, 1659, 14796, 14818, 2]
+// Dependencies: [19, 17, 21, 1382, 5267, 14903, 8995, 14899, 8998, 1660, 14882, 14904, 2]
 // Exports: default
 
-// Module 14816 (MediaViewerItemPresenter)
+// Module 14902 (MediaViewerItemPresenter)
 import Fragment from "Fragment" /* 21 */;
-import DeviceUtils from "DeviceUtils" /* 5201 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14796 */;
-import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 14818 */;
+import DeviceUtils from "DeviceUtils" /* 5267 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14882 */;
+import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 14904 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
 let closure_4;
 let tmp;
-const MediaViewerItemTransformPresenter = tmp(14818);
+const MediaViewerItemTransformPresenter = tmp(14904);
 function MediaViewerItemPresenter(windowHeight) {
   let diff;
   let diff1;
@@ -109,11 +109,12 @@ function MediaViewerItemPresenter(windowHeight) {
     height2 = height;
     width2 = width;
   }
+  const CLAMP = tmp(tmp2[9]).Extrapolation.CLAMP;
   let items2 = [closure_9, entranceAnimationDriver, , , , , , , , , , ];
   const useAnimatedStyle = windowWidth(index[9]).useAnimatedStyle;
   windowWidth(index[9]);
   items2[2] = windowWidth(index[9]).interpolate;
-  items2[3] = windowWidth(index[9]).Extrapolation;
+  items2[3] = CLAMP;
   items2[4] = height2;
   items2[5] = height;
   items2[6] = width2;
@@ -144,13 +145,13 @@ function MediaViewerItemPresenter(windowHeight) {
       let items5;
       let items6;
       const value = _undefined.get();
-      size = { height: _undefined2(value, [0, 1], items, _undefined3.CLAMP), width: _undefined2(value, [0, 1], items1, _undefined3.CLAMP), top: _undefined2(value, [0, 1], items2, _undefined3.CLAMP), left: _undefined2(value, [0, 1], items3, _undefined3.CLAMP), borderRadius: _undefined2(value, [0, 0.25], items4, _undefined3.CLAMP), transform: items6 };
+      size = { height: _undefined2(value, [0, 1], items, c2), width: _undefined2(value, [0, 1], items1, c2), top: _undefined2(value, [0, 1], items2, c2), left: _undefined2(value, [0, 1], items3, c2), borderRadius: _undefined2(value, [0, 0.25], items4, c2), transform: items6 };
       items = [c3, c4];
       items1 = [c5, c6];
       items2 = [c7, 0];
       items3 = [c8, 0];
       items4 = [16, c9];
-      const obj = { scale: _undefined2(value, [0, 1], items5, _undefined3.CLAMP) };
+      const obj = { scale: _undefined2(value, [0, 1], items5, c2) };
       items5 = [c10, 1];
       items6 = [obj];
       return size;
@@ -158,7 +159,7 @@ function MediaViewerItemPresenter(windowHeight) {
   }
   let items3 = [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34];
   MediaViewerItemPresenterTsx1.__closure = items3;
-  MediaViewerItemPresenterTsx1.__workletHash = 5465877012081;
+  MediaViewerItemPresenterTsx1.__workletHash = 9631865854156;
   MediaViewerItemPresenterTsx1.__initData = tmp23;
   let items4 = [windowWidth, windowHeight, width, height];
   const animatedStyle = useAnimatedStyle(MediaViewerItemPresenterTsx1);
@@ -185,7 +186,7 @@ if (PlatformUtils.isAndroid()) {
     num = StyleSheet.hairlineWidth;
   }
 }
-let closure_9 = { code: "(function MediaViewerItemPresenterTsx1(){let[entranceAnimationDriver,interpolate,Extrapolation,startHeight,sourceHeight,startWidth,sourceWidth,startTranslateY,startTranslateX,BORDER_RADIUS_END,startScale]=this.__closure;const entranceValue=entranceAnimationDriver.get();function interpolateProxy(from,to){return interpolate(entranceValue,from,to,Extrapolation.CLAMP);}return{height:interpolateProxy([0,1],[startHeight,sourceHeight]),width:interpolateProxy([0,1],[startWidth,sourceWidth]),top:interpolateProxy([0,1],[startTranslateY,0]),left:interpolateProxy([0,1],[startTranslateX,0]),borderRadius:interpolateProxy([0,0.25],[16,BORDER_RADIUS_END]),transform:[{scale:interpolateProxy([0,1],[startScale,1])}]};})" };
+let closure_9 = { code: "(function MediaViewerItemPresenterTsx1(){let[entranceAnimationDriver,interpolate,workletExtrapolationClamp,startHeight,sourceHeight,startWidth,sourceWidth,startTranslateY,startTranslateX,BORDER_RADIUS_END,startScale]=this.__closure;const entranceValue=entranceAnimationDriver.get();function interpolateProxy(from,to){return interpolate(entranceValue,from,to,workletExtrapolationClamp);}return{height:interpolateProxy([0,1],[startHeight,sourceHeight]),width:interpolateProxy([0,1],[startWidth,sourceWidth]),top:interpolateProxy([0,1],[startTranslateY,0]),left:interpolateProxy([0,1],[startTranslateX,0]),borderRadius:interpolateProxy([0,0.25],[16,BORDER_RADIUS_END]),transform:[{scale:interpolateProxy([0,1],[startScale,1])}]};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/media_viewer/native/components/MediaViewerItemPresenter.tsx");
 

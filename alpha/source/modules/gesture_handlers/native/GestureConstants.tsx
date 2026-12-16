@@ -1,21 +1,21 @@
-// Module ID: 11716
-// Function ID: 11717
+// Module ID: 11792
+// Function ID: 11793
 // Name: GestureConstants
-// Dependencies: [1659, 2]
+// Dependencies: [1660, 2]
 
-// Module 11716 (GestureConstants)
-import _mod1659 from "module_1659" /* 1659 */;
+// Module 11792 (GestureConstants)
+import _mod1660 from "module_1660" /* 1660 */;
 import size from "module_2" /* 2 */;
 
 let Easing2;
 let Easing3;
 let out;
 const obj = { duration: 200, easing: out(Easing2.poly(4)) };
-const Easing = _mod1659.Easing;
+const Easing = _mod1660.Easing;
 out = Easing.out;
-Easing2 = _mod1659.Easing;
+Easing2 = _mod1660.Easing;
 const obj2 = { duration: 200, easing: Easing3.bezier(0, 0, 0.2, 1) };
-Easing3 = _mod1659.Easing;
+Easing3 = _mod1660.Easing;
 const result = size.fileFinishedImporting("modules/gesture_handlers/native/GestureConstants.tsx");
 
 export const PULL_GESTURE_ACTIVATION_DISTANCE = 10;

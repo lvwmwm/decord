@@ -1,11 +1,11 @@
-// Module ID: 21080
-// Function ID: 21081
+// Module ID: 21235
+// Function ID: 21236
 // Name: SafetyFlowsManager
-// Dependencies: [21081, 7620, 2]
+// Dependencies: [21236, 7690, 2]
 
-// Module 21080 (SafetyFlowsManager)
-import openSafetyFlow from "openSafetyFlow" /* 21081 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 21235 (SafetyFlowsManager)
+import openSafetyFlow from "openSafetyFlow" /* 21236 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 function handleConnectionOpenSupplemental() {

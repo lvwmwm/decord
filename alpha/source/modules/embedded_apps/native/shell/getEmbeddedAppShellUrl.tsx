@@ -1,12 +1,12 @@
-// Module ID: 14379
-// Function ID: 14380
+// Module ID: 14463
+// Function ID: 14464
 // Name: getEmbeddedAppShellUrl
-// Dependencies: [14380, 1382, 2]
+// Dependencies: [14464, 1383, 2]
 // Exports: getEmbeddedAppShellUrl
 
-// Module 14379 (getEmbeddedAppShellUrl)
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 14380 */;
+// Module 14463 (getEmbeddedAppShellUrl)
+import URLUtilsDefault from "URLUtils" /* 1383 */;
+import getNativeShellOriginForEmbeddedApp from "getNativeShellOriginForEmbeddedApp" /* 14464 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/getEmbeddedAppShellUrl.tsx");

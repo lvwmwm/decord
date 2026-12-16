@@ -1,22 +1,22 @@
-// Module ID: 20049
-// Function ID: 20050
+// Module ID: 20174
+// Function ID: 20175
 // Name: ParentalConsentWarningBanner
-// Dependencies: [19, 17, 8348, 1071, 21, 575, 5244, 1634, 16938, 16937, 20050, 14403, 5753, 8362, 1258, 8349, 8274, 5762, 5789, 1113, 2881, 2]
+// Dependencies: [19, 17, 8420, 1071, 21, 575, 5310, 1635, 17029, 17028, 20175, 14487, 5822, 8435, 1259, 8422, 8346, 5831, 5858, 1114, 2889, 2]
 // Exports: default
 
-// Module 20049 (ParentalConsentWarningBanner)
+// Module 20174 (ParentalConsentWarningBanner)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8349 */;
-import _modDef8362 from "module_8362" /* 8362 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import openUserSettings from "openUserSettings" /* 8346 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8422 */;
+import _modDef8435 from "module_8435" /* 8435 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -79,7 +79,7 @@ export default function ParentalConsentWarningBanner(children) {
   daysRemaining = undefined;
   const memo = react.useMemo(() => {
     const items = [token, ];
-    const obj = _modDef8362(token);
+    const obj = _modDef8435(token);
     const setAlphaResult = obj.setAlpha(0);
     items[1] = setAlphaResult.toRgbString();
     return items;

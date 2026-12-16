@@ -1,11 +1,11 @@
-// Module ID: 18758
-// Function ID: 18759
+// Module ID: 18859
+// Function ID: 18860
 // Name: YouConstants
-// Dependencies: [1188, 575, 2]
+// Dependencies: [1189, 575, 2]
 
-// Module 18758 (YouConstants)
+// Module 18859 (YouConstants)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
+import native from "native" /* 1189 */;
 import size from "module_2" /* 2 */;
 
 const tmp2 = native.AVATAR_SIZE_MAP[native.AvatarSizes.XXLARGE];

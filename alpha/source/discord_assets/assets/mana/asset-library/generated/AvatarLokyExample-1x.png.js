@@ -1,8 +1,8 @@
-// Module ID: 20907
-// Function ID: 20908
+// Module ID: 21062
+// Function ID: 21063
 // Dependencies: [2]
 
-// Module 20907
+// Module 21062
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarLokyExample-1x.png.js");

@@ -1,12 +1,12 @@
-// Module ID: 6605
-// Function ID: 6606
+// Module ID: 6675
+// Function ID: 6676
 // Name: VideoUploadUtils
-// Dependencies: [1195, 3, 2]
+// Dependencies: [1196, 3, 2]
 // Exports: calculateOptimalBitrate, calculateTargetDimensions, canSkipVideoTranscode, logEncoderSettings, logSourceMetadata
 
-// Module 6605 (VideoUploadUtils)
+// Module 6675 (VideoUploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import size_mod from "module_2" /* 2 */;
 
 const VideoCompressionQuality = UnsyncedUserSettingsStore.VideoCompressionQuality;

@@ -1,10 +1,10 @@
-// Module ID: 10500
-// Function ID: 10501
+// Module ID: 10577
+// Function ID: 10578
 // Name: GiftPromotionReminderExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 
-// Module 10500 (GiftPromotionReminderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 10577 (GiftPromotionReminderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

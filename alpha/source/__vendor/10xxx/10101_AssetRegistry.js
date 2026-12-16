@@ -1,10 +1,10 @@
 // Module ID: 10101
 // Function ID: 10102
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 10101 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/custom_app_icons/AppIcon", width: 60, height: 60, scales: [2, 3], hash: "2a589a040df4c6bcca56de9fa304d36a", name: "AppIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 98, height: 57, scales: [1], hash: "0329afa6216fbd67aa77a59bda7a4c32", name: "img_nitro_longer_message_upsell_light_placeholder", type: "png" });

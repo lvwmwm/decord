@@ -1,11 +1,11 @@
-// Module ID: 19209
-// Function ID: 19210
+// Module ID: 19293
+// Function ID: 19294
 // Name: useConjureDatabaseLastBackups
-// Dependencies: [32, 5, 19, 19185, 19188, 2]
+// Dependencies: [32, 5, 19, 19269, 19272, 2]
 // Exports: default
 
-// Module 19209 (useConjureDatabaseLastBackups)
-import conjureHistoryRequests from "conjureHistoryRequests" /* 19188 */;
+// Module 19293 (useConjureDatabaseLastBackups)
+import conjureHistoryRequests from "conjureHistoryRequests" /* 19272 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -95,7 +95,7 @@ export default function useConjureDatabaseLastBackups(projectId, arg1, arg2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -154,7 +154,7 @@ export default function useConjureDatabaseLastBackups(projectId, arg1, arg2) {
                 live(obj);
               }
               live = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp21) {
             live = 3;

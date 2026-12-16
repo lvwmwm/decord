@@ -1,11 +1,11 @@
-// Module ID: 9564
-// Function ID: 9565
+// Module ID: 9641
+// Function ID: 9642
 // Name: Stripe3DSChallenge
-// Dependencies: [5, 6008, 2]
+// Dependencies: [5, 6077, 2]
 // Exports: authenticateStripePaymentIntent
 
-// Module 9564 (Stripe3DSChallenge)
-import StripeUtils from "StripeUtils" /* 6008 */;
+// Module 9641 (Stripe3DSChallenge)
+import StripeUtils from "StripeUtils" /* 6077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _getLoadedStripe() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -117,7 +117,7 @@ obj = function _confirmCardPayment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -152,7 +152,7 @@ obj = function _confirmCardPayment() {
             throw error;
           } else {
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         }
       } catch (tmp13) {
@@ -212,11 +212,11 @@ obj = function _authenticateStripePaymentIntent() {
         return obj;
       }
     }
-    await "JSON";
+    await "IconComponent";
     closure_3 = tmp4;
     ({ client_secret: c0, payment_method_id: c1 } = closure_0);
     closure_2 = closure_1;
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };

@@ -1,75 +1,93 @@
 // Module ID: 7146
 // Function ID: 7147
-// Dependencies: [7028, 7029]
+// Dependencies: [7118, 7127, 7123, 7125, 7097]
+// Exports: updateHandlers
 
 // Module 7146
-import tagMessage from "tagMessage" /* 7028 */;
-import State from "State" /* 7029 */;
+import handlerIDToTag from "handlerIDToTag" /* 7097 */;
+import ALLOWED_PROPS from "ALLOWED_PROPS" /* 7118 */;
+import react_nativeDefault from "react-native" /* 7123 */;
+import selectProperties from "selectProperties" /* 7125 */;
 
-let activate;
-let deactivate;
-let fail;
-let tmp10;
-let tmp11;
-let tmp12;
-let tmp2;
-let tmp3;
-let tmp4;
-let tmp5;
-let tmp6;
-let tmp7;
-let tmp8;
-let tmp9;
-const items = [{ code: "(function pnpm_gestureStateManagerTs1(handlerTag,state){let[tagMessage]=this.__closure;if(globalThis._setGestureStateSync){globalThis._setGestureStateSync(handlerTag,state);}else if(globalThis._setGestureStateAsync){globalThis._setGestureStateAsync(handlerTag,state);}else{throw new Error(tagMessage('Failed to set gesture state'));}})" }, tagMessage.tagMessage];
-[tmp2, tmp3] = items;
-function pnpm_gestureStateManagerTs1(arg0, arg1) {
-  const _globalThis = globalThis;
-  if (globalThis._setGestureStateSync) {
-    _globalThis._setGestureStateSync(arg0, arg1);
-  } else if (_globalThis._setGestureStateAsync) {
-    const _globalThis2 = globalThis;
-    const result = globalThis._setGestureStateAsync(arg0, arg1);
-  } else {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error = new Error(_undefined("Failed to set gesture state"));
-    throw error;
+const require = globalThis.__r;
+let _require;
+
+
+export function updateHandlers(attachedGestures, prepare, arg2) {
+  let num;
+  _require = attachedGestures;
+  let closure_1 = arg2;
+  prepare.prepare();
+  for (let num = 0; num < arg2.length; num = num + 1) {
+    let tmp2 = attachedGestures.attachedGestures[num];
+    let tmp3 = _require;
+    let tmp4 = attachedGestures;
+    let obj = require("ALLOWED_PROPS");
+    let result = obj.checkGestureCallbacksForWorklets(tmp2);
+    let tmp6 = num;
+    if (arg2[num].handlerTag !== tmp2.handlerTag) {
+      ({ handlerTag: arg2[num].handlerTag, handlerTag: arg2[num].handlers.handlerTag } = tmp2);
+    }
   }
+  attachedGestures = attachedGestures.attachedGestures;
+  attachedGestures.hasExternalRelations = true;
+  let obj2 = require("ghQueueMicrotask");
+  obj2.ghQueueMicrotask(() => {
+    let arr2;
+    if (attachedGestures.isMounted) {
+      let arr = attachedGestures;
+      if (attachedGestures === tmp.attachedGestures) {
+        let tmp25 = closure_1;
+        let tmp23 = arr.length !== closure_1.length;
+        let num = 0;
+        let tmp24 = tmp23;
+        if (0 < closure_1.length) {
+          do {
+            let tmp3 = attachedGestures[num];
+            arr2 = closure_1;
+            let tmp4 = tmp3.handlers.gestureId !== closure_1[num].handlers.gestureId;
+            let flag = tmp23;
+            let tmp2 = attachedGestures;
+            if (tmp4) {
+              let tmp6 = arr2[num].shouldUseReanimated || tmp3.shouldUseReanimated;
+              tmp4 = tmp6;
+            }
+            if (tmp4) {
+              flag = true;
+            }
+            tmp3.config = arr2[num].config;
+            tmp3.handlers = arr2[num].handlers;
+            let tmp9 = react_nativeDefault;
+            let setGestureHandlerConfig = tmp9.setGestureHandlerConfig;
+            let handlerTag = tmp3.handlerTag;
+            let obj = selectProperties;
+            let result = setGestureHandlerConfig(handlerTag, obj.filterConfig(tmp3.config, ALLOWED_PROPS.ALLOWED_PROPS));
+            let tmp16 = react_nativeDefault;
+            let configureRelations = tmp16.configureRelations;
+            let handlerTag2 = tmp3.handlerTag;
+            let obj2 = ALLOWED_PROPS;
+            let configureRelationsResult = configureRelations(handlerTag2, obj2.extractGestureRelations(tmp3));
+            let obj3 = handlerIDToTag;
+            let registerHandlerResult = obj3.registerHandler(tmp3.handlerTag, tmp3, tmp3.config.testId);
+            num = num + 1;
+            tmp23 = flag;
+            tmp24 = flag;
+            tmp25 = arr2;
+            arr = tmp2;
+          } while (num < arr2.length);
+        }
+        const obj4 = ALLOWED_PROPS;
+        attachedGestures.hasExternalRelations = obj4.hasExternalRelations(tmp25);
+        const tmp26 = attachedGestures;
+        if (attachedGestures.animatedHandlers) {
+          if (tmp24) {
+            const found = arr.filter((shouldUseReanimated) => shouldUseReanimated.shouldUseReanimated);
+            tmp26.animatedHandlers.value = found.map((handlers) => handlers.handlers);
+          }
+        }
+        const obj5 = selectProperties;
+        const result1 = obj5.scheduleFlushOperations();
+      }
+    }
+  });
 }
-const items1 = [tmp3];
-pnpm_gestureStateManagerTs1.__closure = items1;
-pnpm_gestureStateManagerTs1.__workletHash = 7329582373210;
-pnpm_gestureStateManagerTs1.__initData = tmp2;
-const items2 = [{ code: "(function activate_Pnpm_gestureStateManagerTs2(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.ACTIVE);})" }, pnpm_gestureStateManagerTs1, State.State];
-[tmp4, tmp5, tmp6] = items2;
-const obj = { activate, fail, deactivate };
-activate = function activate(arg0) {
-  _undefined(arg0, _undefined2.ACTIVE);
-};
-const items3 = [tmp5, tmp6];
-activate.__closure = items3;
-activate.__workletHash = 1857335023251;
-activate.__initData = tmp4;
-const items4 = [{ code: "(function fail_Pnpm_gestureStateManagerTs3(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.FAILED);})" }, pnpm_gestureStateManagerTs1, State.State];
-[tmp7, tmp8, tmp9] = items4;
-fail = function fail(arg0) {
-  _undefined(arg0, _undefined2.FAILED);
-};
-const items5 = [tmp8, tmp9];
-fail.__closure = items5;
-fail.__workletHash = 2377190791686;
-fail.__initData = tmp7;
-const items6 = [{ code: "(function deactivate_Pnpm_gestureStateManagerTs4(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.END);})" }, pnpm_gestureStateManagerTs1, State.State];
-let c0;
-let c1;
-[tmp10, tmp11, tmp12] = items6;
-deactivate = function deactivate(arg0) {
-  _undefined(arg0, _undefined2.END);
-};
-const items7 = [tmp11, tmp12];
-deactivate.__closure = items7;
-deactivate.__workletHash = 3880091307703;
-deactivate.__initData = tmp10;
-
-export const GestureStateManager = obj;

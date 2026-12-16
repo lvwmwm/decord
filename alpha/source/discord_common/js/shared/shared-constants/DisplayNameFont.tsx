@@ -1,9 +1,9 @@
-// Module ID: 1399
-// Function ID: 1400
+// Module ID: 1400
+// Function ID: 1401
 // Name: DisplayNameFont
 // Dependencies: [2]
 
-// Module 1399 (DisplayNameFont)
+// Module 1400 (DisplayNameFont)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/DisplayNameFont.tsx");

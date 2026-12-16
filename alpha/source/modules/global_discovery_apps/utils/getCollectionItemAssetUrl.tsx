@@ -1,13 +1,13 @@
-// Module ID: 13122
-// Function ID: 13123
+// Module ID: 13254
+// Function ID: 13255
 // Name: getCollectionItemAssetUrl
-// Dependencies: [1071, 1450, 1416, 2]
+// Dependencies: [1071, 1451, 1417, 2]
 // Exports: getCollectionItemAssetUrl
 
-// Module 13122 (getCollectionItemAssetUrl)
+// Module 13254 (getCollectionItemAssetUrl)
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
 import size from "module_2" /* 2 */;
 
 let c3;

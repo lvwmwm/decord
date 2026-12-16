@@ -1,12 +1,12 @@
-// Module ID: 12420
-// Function ID: 12421
+// Module ID: 12551
+// Function ID: 12552
 // Name: PremiumGiftingIntentUtils
-// Dependencies: [1391, 1071, 2]
+// Dependencies: [1392, 1071, 2]
 // Exports: getGiftIntentTypeForLocation, getPremiumGiftingIntentAnalyticsLocation, parseGiftIntentType
 
-// Module 12420 (PremiumGiftingIntentUtils)
+// Module 12551 (PremiumGiftingIntentUtils)
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const GiftIntentType = PremiumConstants.GiftIntentType;

@@ -1,14 +1,14 @@
-// Module ID: 14902
-// Function ID: 14903
+// Module ID: 14989
+// Function ID: 14990
 // Name: transformUploaderAttachments
-// Dependencies: [8417, 5854, 8697, 1113, 6568, 2]
+// Dependencies: [8492, 5923, 8772, 1114, 6638, 2]
 // Exports: default
 
-// Module 14902 (transformUploaderAttachments)
-import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
-import CloudUpload from "CloudUpload" /* 6568 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8697 */;
+// Module 14989 (transformUploaderAttachments)
+import MediaFormatTesters from "MediaFormatTesters" /* 5923 */;
+import CloudUpload from "CloudUpload" /* 6638 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8492 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8772 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;
@@ -92,17 +92,17 @@ export default function createUploaderAttachments(uploaderFile) {
           num6 = item.height;
         }
       }
-      const intl = tmp(1113).intl;
+      const intl = tmp(1114).intl;
       const string = intl.string;
-      const t = tmp(1113).t;
+      const t = tmp(1114).t;
       if (isVideoFileResult) {
         stringResult = string(t["BEWw/7"]);
       } else {
         stringResult = string(t.IPzNKE);
       }
-      const intl2 = tmp(1113).intl;
+      const intl2 = tmp(1114).intl;
       const string2 = intl2.string;
-      const t2 = tmp(1113).t;
+      const t2 = tmp(1114).t;
       if (isVideoFileResult) {
         string2Result = string2(t2["/SCpvi"]);
       } else {

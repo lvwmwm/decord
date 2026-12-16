@@ -1,23 +1,23 @@
-// Module ID: 20344
-// Function ID: 20345
+// Module ID: 20469
+// Function ID: 20470
 // Name: AudioSessionModeManager
-// Dependencies: [17, 5092, 6082, 5822, 502, 5093, 2137, 5147, 5445, 2124, 1071, 1381, 20345, 7620, 2]
+// Dependencies: [17, 5161, 6152, 5891, 502, 5162, 2138, 5214, 5511, 2125, 1071, 1382, 20470, 7690, 2]
 
-// Module 20344 (AudioSessionModeManager)
+// Module 20469 (AudioSessionModeManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import VoicePermissionManager from "VoicePermissionManager" /* 20345 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import VoicePermissionManager from "VoicePermissionManager" /* 20470 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6152 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let map;

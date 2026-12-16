@@ -1,18 +1,18 @@
-// Module ID: 13373
-// Function ID: 13374
+// Module ID: 12077
+// Function ID: 12078
 // Name: SmartSearchActionCreators
-// Dependencies: [5, 5186, 13332, 13329, 13330, 1071, 13331, 13354, 13374, 13333, 13357, 572, 1287, 6170, 2]
+// Dependencies: [5, 5252, 12032, 12029, 12030, 1071, 12031, 12054, 12078, 12033, 12058, 572, 1288, 6240, 2]
 // Exports: fetchAnswer, setResultFeedback
 
-// Module 13373 (SmartSearchActionCreators)
+// Module 12077 (SmartSearchActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13330 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13332 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13357 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 12030 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12032 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12058 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13329 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 12029 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _fetchAnswer() {
@@ -151,10 +151,10 @@ let obj = function _fetchAnswer() {
       const result1 = trackSmartSearchAnswerReturned2(obj15);
       c4 = 0;
     }
-    await "JSON";
+    await "IconComponent";
     let closure_2 = tmp;
     ({ searchContext: c0, searchQueryString: c1, SearchSessionAnalyticsManager: c2 } = closure_0);
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };

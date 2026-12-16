@@ -1,27 +1,27 @@
-// Module ID: 17418
-// Function ID: 17419
+// Module ID: 17508
+// Function ID: 17509
 // Name: GuildRoleSubscriptionMemberPreview
-// Dependencies: [19, 17, 1389, 21, 5244, 575, 1113, 504, 5857, 1416, 7700, 5958, 5762, 1089, 1188, 7717, 17419, 2]
+// Dependencies: [19, 17, 1390, 21, 5310, 575, 1114, 504, 5926, 1417, 7770, 6027, 5831, 1089, 1189, 7787, 17509, 2]
 // Exports: GuildRoleSubscriptionMemberPreview
 
-// Module 17418 (GuildRoleSubscriptionMemberPreview)
+// Module 17508 (GuildRoleSubscriptionMemberPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import RoleIconUtils from "RoleIconUtils" /* 7700 */;
-import RoleIconDefault from "RoleIcon" /* 7717 */;
-import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17419 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import RoleIconUtils from "RoleIconUtils" /* 7770 */;
+import RoleIconDefault from "RoleIcon" /* 7787 */;
+import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17509 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -89,7 +89,7 @@ export function GuildRoleSubscriptionMemberPreview(content) {
     const obj5 = { style: tmp3.contextRow, children: items3 };
     const obj6 = { variant: "body-md/semibold", color: "interactive-text-active", style: obj7, children: tmp8 };
     obj7 = { color: obj11.int2hex(color) };
-    const Text = tmp4(5762).Text;
+    const Text = tmp4(5831).Text;
     obj11 = utils_ColorUtilsAll;
     items3 = [metroRequire(Text, obj6), , , ];
     let tmp12Result = null;
@@ -104,7 +104,7 @@ export function GuildRoleSubscriptionMemberPreview(content) {
     items3[1] = tmp12Result;
     items3[2] = metroRequire(native.Spacer, { size: 8 });
     const obj10 = { variant: "body-xs/medium", color: "text-muted", children: getGuildRoleSubscriptionPreviewTimeDefault() };
-    const Text2 = tmp4(5762).Text;
+    const Text2 = tmp4(5831).Text;
     items3[3] = metroRequire(Text2, obj10);
     items5 = [metroImportAll(View, obj5), ];
     const obj12 = { variant: "body-md/normal", color: "text-default", style: textStyle, children: content };

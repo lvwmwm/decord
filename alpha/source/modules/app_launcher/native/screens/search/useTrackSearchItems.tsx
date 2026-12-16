@@ -1,10 +1,10 @@
-// Module ID: 13103
-// Function ID: 13104
+// Module ID: 13235
+// Function ID: 13236
 // Name: useTrackSearchItems
-// Dependencies: [19, 12241, 5769, 1266, 8316, 2]
+// Dependencies: [19, 12370, 5838, 1267, 8388, 2]
 // Exports: useTrackSearchItems
 
-// Module 13103 (useTrackSearchItems)
+// Module 13235 (useTrackSearchItems)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

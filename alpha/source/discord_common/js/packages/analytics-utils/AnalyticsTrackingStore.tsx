@@ -1,15 +1,15 @@
-// Module ID: 1267
-// Function ID: 1268
+// Module ID: 1268
+// Function ID: 1269
 // Name: AnalyticsTrackingStore
-// Dependencies: [1082, 4, 1268, 1256, 1271, 1287, 504, 2]
+// Dependencies: [1082, 4, 1269, 1257, 1272, 1288, 504, 2]
 // Exports: analyticsTrackingStoreMaker
 
-// Module 1267 (AnalyticsTrackingStore)
+// Module 1268 (AnalyticsTrackingStore)
 import logger_Logger from "logger/Logger" /* 4 */;
-import FingerprintUtils from "FingerprintUtils" /* 1256 */;
-import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1268 */;
-import v1 from "v1" /* 1271 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import FingerprintUtils from "FingerprintUtils" /* 1257 */;
+import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1269 */;
+import v1 from "v1" /* 1272 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import Constants from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 
@@ -67,7 +67,7 @@ let closure_31 = [];
 let c32 = null;
 let c33 = false;
 function defaultGetSessionId() {
-  return Promise.resolve({ sessionId: "fileFinishedImporting" });
+  return Promise.resolve({ sessionId: "fileBytes" });
 }
 let result = size.fileFinishedImporting("../discord_common/js/packages/analytics-utils/AnalyticsTrackingStore.tsx");
 
@@ -354,14 +354,14 @@ export const analyticsTrackingStoreMaker = (getLaunchSignature) => {
       obj = {
         type: "timeout",
         id: setTimeout(() => {
-            const f145374 = () => {
+            const f146066 = () => {
               sendTelemetryEvent();
               if (typeof scheduleNextHeartbeat === "function") {
                 const result = 0.1 * scheduleDrain;
                 const _Math = Math;
                 const _Math2 = Math;
                 const _Math3 = Math;
-                ({ type: "timeout", id: setTimeout(f145374, Math.max(scheduleDrain + (Math.floor(Math.random() * result * 2) - result), drainEventsQueue)) });
+                ({ type: "timeout", id: setTimeout(f146066, Math.max(scheduleDrain + (Math.floor(Math.random() * result * 2) - result), drainEventsQueue)) });
                 const _setTimeout = setTimeout;
               } else {
                 throw new TypeError("Trying to call a non-function");
@@ -373,7 +373,7 @@ export const analyticsTrackingStoreMaker = (getLaunchSignature) => {
               let _Math = Math;
               let _Math2 = Math;
               let _Math3 = Math;
-              obj = { type: "timeout", id: setTimeout(f145374, Math.max(c8 + (Math.floor(Math.random() * result * 2) - result), c9)) };
+              obj = { type: "timeout", id: setTimeout(f146066, Math.max(c8 + (Math.floor(Math.random() * result * 2) - result), c9)) };
               let _setTimeout = setTimeout;
             } else {
               throw new TypeError("Trying to call a non-function");

@@ -1,13 +1,13 @@
-// Module ID: 11599
-// Function ID: 11600
+// Module ID: 11675
+// Function ID: 11676
 // Name: ThreadNotificationSettingsBottomSheet
-// Dependencies: [1112, 21, 10932, 7709, 7652, 1113, 6946, 8279, 6949, 2]
+// Dependencies: [1113, 21, 11009, 7779, 7722, 1114, 7016, 8351, 7019, 2]
 // Exports: default
 
-// Module 11599 (ThreadNotificationSettingsBottomSheet)
+// Module 11675 (ThreadNotificationSettingsBottomSheet)
 import Fragment from "Fragment" /* 21 */;
-import ThreadConstants from "ThreadConstants" /* 1112 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8279 */;
+import ThreadConstants from "ThreadConstants" /* 1113 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8351 */;
 import size from "module_2" /* 2 */;
 
 let setting;
@@ -21,12 +21,12 @@ export default function ThreadNotificationsBottomSheet(channel) {
   let intl;
   let intl2;
   channel = channel.channel;
-  let obj = channel(10932);
+  let obj = channel(11009);
   const threadNotificationSetting = obj.useThreadNotificationSetting(channel);
-  const ActionSheet = channel(7709).ActionSheet;
-  ({ title: intl.string(channel(1113).t.h850Ss) });
-  const BottomSheetTitleHeader = channel(7652).BottomSheetTitleHeader;
-  intl = channel(1113).intl;
+  const ActionSheet = channel(7779).ActionSheet;
+  ({ title: intl.string(channel(1114).t.h850Ss) });
+  const BottomSheetTitleHeader = channel(7722).BottomSheetTitleHeader;
+  intl = channel(1114).intl;
   ({
     hasIcons: false,
     value: threadNotificationSetting,
@@ -35,15 +35,15 @@ export default function ThreadNotificationsBottomSheet(channel) {
       const obj2 = { flags };
       return obj.setNotificationSettings(channel, obj2);
     },
-    accessibilityLabel: intl2.string(channel(1113).t.h850Ss),
+    accessibilityLabel: intl2.string(channel(1114).t.h850Ss),
     children: arr.map((setting) => {
       setting = setting.setting;
       const label = setting.label;
       return jsx(channel(dependencyMap[8]).TableRadioRow, { value: setting, label }, "" + setting);
     })
   });
-  const TableRadioGroup = channel(6946).TableRadioGroup;
-  intl2 = channel(1113).intl;
+  const TableRadioGroup = channel(7016).TableRadioGroup;
+  intl2 = channel(1114).intl;
   arr = closure_3();
   return <ActionSheet header={null}>{null}</ActionSheet>;
 };

@@ -1,12 +1,12 @@
-// Module ID: 16574
-// Function ID: 16575
+// Module ID: 16663
+// Function ID: 16664
 // Name: ProfilePendingImageUtils
-// Dependencies: [7360, 1257, 2]
+// Dependencies: [7430, 1258, 2]
 // Exports: createPendingImage
 
-// Module 16574 (ProfilePendingImageUtils)
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7360 */;
+// Module 16663 (ProfilePendingImageUtils)
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7430 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/profile_customization/ProfilePendingImageUtils.tsx");

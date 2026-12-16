@@ -1,15 +1,15 @@
-// Module ID: 20718
-// Function ID: 20719
+// Module ID: 20847
+// Function ID: 20848
 // Name: GuildSettingsModalSoundboardSoundInfoActionSheet
-// Dependencies: [5, 32, 19, 17, 5448, 21, 504, 20712, 5670, 1113, 1188, 11863, 5952, 7653, 7652, 575, 6948, 6857, 6826, 10051, 20708, 5978, 2]
+// Dependencies: [5, 32, 19, 17, 5514, 21, 504, 20841, 5739, 1114, 1189, 11939, 6021, 7723, 7722, 575, 7018, 6927, 6896, 10128, 20837, 6047, 2]
 
-// Module 20718 (GuildSettingsModalSoundboardSoundInfoActionSheet)
-import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20708 */;
+// Module 20847 (GuildSettingsModalSoundboardSoundInfoActionSheet)
+import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20837 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardStore from "SoundboardStore" /* 5448 */;
+import SoundboardStore from "SoundboardStore" /* 5514 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -62,7 +62,7 @@ const memoResult = react.memo(function GuildSettingsModalSoundboardSoundInfoActi
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -136,7 +136,7 @@ const memoResult = react.memo(function GuildSettingsModalSoundboardSoundInfoActi
             closure_128_2();
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp56) {
           closure_2 = tmp56;
           if (0 === c3) {

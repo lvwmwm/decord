@@ -1,21 +1,21 @@
-// Module ID: 8661
-// Function ID: 8662
+// Module ID: 8736
+// Function ID: 8737
 // Name: GuildSpaceLeaderboardSystemMessage
-// Dependencies: [5093, 1389, 5244, 575, 5164, 8464, 5857, 8472, 1113, 8474, 8448, 8662, 8476, 2]
+// Dependencies: [5162, 1390, 5310, 575, 5231, 8539, 5926, 8547, 1114, 8549, 8523, 8737, 8551, 2]
 // Exports: createGuildSpaceLeaderboardSystemMessage
 
-// Module 8661 (GuildSpaceLeaderboardSystemMessage)
+// Module 8736 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5164 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8464 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8662 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5244 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5231 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5926 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8539 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8737 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import UserStore from "UserStore" /* 1390 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_MUTED };
@@ -89,7 +89,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
             userAuthorWithProcessedColor1 = tmpResult8.getUserAuthorWithProcessedColor(previousLeader, channel);
           }
           const tmp16 = closure_5(theme);
-          const intl = tmp(1113).intl;
+          const intl = tmp(1114).intl;
           const formatToParts = intl.formatToParts;
           const message2 = mobileLeaderboardSystemMessage.message;
           const obj2 = { usernameOnClick: tmp26Result3(obj3), previousUsernameOnClick: tmp26Result2Result };
@@ -123,7 +123,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
           }
           const obj5 = { content: formatToParts(message2, obj2), iconUrl: tmpResult10.getAssetUriForEmbed(AssetRegistryDefault), iconTintColor: tmp16.iconTintColor };
           tmpResult10 = renderer_EmbedUtils;
-          const merged1 = Object.assign(tmp26(8476)(theme));
+          const merged1 = Object.assign(tmp26(8551)(theme));
           return obj5;
         }
       }

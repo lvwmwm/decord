@@ -1,11 +1,11 @@
-// Module ID: 20139
-// Function ID: 20140
+// Module ID: 20264
+// Function ID: 20265
 // Name: useControlsLock
-// Dependencies: [19, 11690, 2]
+// Dependencies: [19, 11766, 2]
 // Exports: default
 
-// Module 20139 (useControlsLock)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
+// Module 20264 (useControlsLock)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

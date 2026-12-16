@@ -1,17 +1,17 @@
-// Module ID: 17242
-// Function ID: 17243
+// Module ID: 17330
+// Function ID: 17331
 // Name: QuestDockGestureContext
-// Dependencies: [19, 17239, 6106, 17241, 21, 7444, 1500, 1659, 17243, 1634, 17240, 13021, 2]
+// Dependencies: [19, 17327, 6176, 17329, 21, 7514, 1501, 1660, 17331, 1635, 17328, 13153, 2]
 
-// Module 17242 (QuestDockGestureContext)
+// Module 17330 (QuestDockGestureContext)
 import Fragment from "Fragment" /* 21 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13021 */;
-import QuestDockConstants from "QuestDockConstants" /* 17241 */;
+import QuestConstants from "QuestConstants" /* 6176 */;
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13153 */;
+import QuestDockConstants from "QuestDockConstants" /* 17329 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17239 */;
+import QuestDockStore from "QuestDockStore" /* 17327 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7444 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7514 */;
 import size_mod from "module_2" /* 2 */;
 
 let ReanimatedHelperTypes;

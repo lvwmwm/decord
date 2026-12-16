@@ -1,16 +1,16 @@
-// Module ID: 19545
-// Function ID: 19546
+// Module ID: 19666
+// Function ID: 19667
 // Name: ConjurePerfTraceStatusDot
-// Dependencies: [19, 17, 21, 5244, 575, 19537, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 19658, 2]
 // Exports: default
 
-// Module 19545 (ConjurePerfTraceStatusDot)
+// Module 19666 (ConjurePerfTraceStatusDot)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19537 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19658 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

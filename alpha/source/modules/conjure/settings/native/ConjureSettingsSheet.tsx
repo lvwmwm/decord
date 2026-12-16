@@ -1,25 +1,26 @@
-// Module ID: 19133
-// Function ID: 19134
+// Module ID: 19206
+// Function ID: 19207
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7863, 7873, 5423, 21, 4381, 5244, 575, 5671, 8878, 504, 13911, 19134, 19146, 19179, 19181, 19182, 12403, 10864, 19184, 2125, 19184, 5776, 1113, 7709, 7652, 19151, 7710, 5762, 7625, 5761, 19203, 19206, 19208, 19210, 19211, 6702, 9286, 13652, 9287, 2]
+// Dependencies: [5, 32, 19, 17, 7934, 7944, 5489, 21, 4451, 5310, 575, 5740, 8953, 504, 13990, 19207, 19231, 19263, 19265, 19266, 12534, 10941, 19268, 2126, 19268, 5845, 1114, 7779, 7722, 19235, 7780, 5831, 7695, 5830, 19287, 19290, 19292, 19294, 19295, 6772, 9363, 13731, 9364, 2]
+// Exports: openConjureProjectSettings
 
-// Module 19133 (ConjureSettingsSheet)
+// Module 19206 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import openConjureProject from "openConjureProject" /* 12403 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19182 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19184 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
+import openConjureProject from "openConjureProject" /* 12534 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 19266 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 19268 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7873 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5423 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7944 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5489 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +32,7 @@ let c9;
 let closure_12;
 let map1;
 let tmp;
-const openConjureHomeScreenDefault = tmp(10864);
+const openConjureHomeScreenDefault = tmp(10941);
 function openLinkedAppSettings(projectId) {
   let obj3;
   obj = ActionSheetActionCreatorsDefault;
@@ -228,7 +229,7 @@ class ConjureSettingsSheet {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, initialTab: "database" };
-      const tmp3 = asyncRequire(19184, dependencyMap.paths);
+      const tmp3 = asyncRequire(19268, dependencyMap.paths);
       openLazy(tmp3, ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, obj2);
     }, items8);
     const tmp30 = stateFromStores1(obj.useState(null), 2);
@@ -270,7 +271,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -364,7 +365,7 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;
@@ -634,7 +635,7 @@ let ConjureProjectStore = ConjureProjectStore_mod;
 ConjureProjectStore = ConjureProjectStore_mod;
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 const ConjureSettingsSheet_str = "ConjureSettingsSheet";
-let obj = { project: _modDef4381.W0eQfN, app: _modDef4381.lFaJYF, secrets: _modDef4381.vDpCPU, permissions: _modDef4381.mfJiDj, model: _modDef4381.Rs3qc9, linked: _modDef4381.fBEHdq, database: _modDef4381["8sBs86"], experimental: _modDef4381["0Pe9uw"] };
+let obj = { project: _modDef4451.W0eQfN, app: _modDef4451.lFaJYF, secrets: _modDef4451.vDpCPU, permissions: _modDef4451.mfJiDj, model: _modDef4451.Rs3qc9, linked: _modDef4451.fBEHdq, database: _modDef4451["8sBs86"], experimental: _modDef4451["0Pe9uw"] };
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 } };
   ({ gap: nativeDefault.space.PX_16, paddingBottom });
@@ -645,3 +646,11 @@ const result = size.fileFinishedImporting("modules/conjure/settings/native/Conju
 
 export default ConjureSettingsSheet;
 export const CONJURE_SETTINGS_SHEET_KEY = "ConjureSettingsSheet";
+export function openConjureProjectSettings(id, guildId, callback5) {
+  let obj2;
+  obj = { key: ConjureSettingsSheet_str, content: authStore2(ConjureSettingsSheet, obj2) };
+  const showActionSheet = ActionSheetActionCreators.showActionSheet;
+  obj2 = { projectId: id, guildId, isPreview: true, onOpenChat: callback5 };
+  ActionSheetActionCreators;
+  showActionSheet(obj);
+}

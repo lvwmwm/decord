@@ -1,13 +1,13 @@
-// Module ID: 19117
-// Function ID: 19118
+// Module ID: 19214
+// Function ID: 19215
 // Name: conjureProjectNameError
-// Dependencies: [1113, 4381, 5424, 2]
+// Dependencies: [1114, 4451, 5490, 2]
 // Exports: conjureProjectNameError
 
-// Module 19117 (conjureProjectNameError)
-import intl3 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+// Module 19214 (conjureProjectNameError)
+import intl3 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureProjectNameError.tsx");
@@ -16,14 +16,14 @@ export function conjureProjectNameError(trimmed) {
   let stringResult;
   if ("" === trimmed) {
     const intl2 = intl3.intl;
-    stringResult = intl2.string(_modDef4381.l669D8);
+    stringResult = intl2.string(_modDef4451.l669D8);
   } else {
     stringResult = null;
     if (trimmed.length < ConjureProjectTypes.MIN_PROJECT_NAME_LENGTH) {
-      const intl = tmp5(1113).intl;
+      const intl = tmp5(1114).intl;
       const formatToPlainString = intl.formatToPlainString;
       const range = { min: ConjureProjectTypes.MIN_PROJECT_NAME_LENGTH, max: ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH };
-      const ONSqYd = tmp5(1113).t.ONSqYd;
+      const ONSqYd = tmp5(1114).t.ONSqYd;
       stringResult = formatToPlainString(ONSqYd, range);
     }
   }

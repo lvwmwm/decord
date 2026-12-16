@@ -1,23 +1,23 @@
-// Module ID: 7415
-// Function ID: 7416
+// Module ID: 7485
+// Function ID: 7486
 // Name: AddPhone
-// Dependencies: [5, 32, 19, 17, 7324, 5086, 1389, 1071, 1082, 21, 5244, 575, 504, 6959, 7416, 5915, 5762, 1113, 7417, 7344, 5809, 7418, 2125, 5776, 5670, 7447, 2]
+// Dependencies: [5, 32, 19, 17, 7394, 5156, 1390, 1071, 1082, 21, 5310, 575, 504, 7029, 7486, 5984, 5831, 1114, 7487, 7414, 5878, 7488, 2126, 5845, 5739, 7517, 2]
 // Exports: default
 
-// Module 7415 (AddPhone)
+// Module 7485 (AddPhone)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PhoneStore from "PhoneStore" /* 7324 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1389 */;
+import PhoneStore from "PhoneStore" /* 7394 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5156 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ export default function AddPhone(reason) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -156,7 +156,7 @@ export default function AddPhone(reason) {
             c3 = 0;
             closure_129_12(false);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp38) {
           closure_2 = tmp38;

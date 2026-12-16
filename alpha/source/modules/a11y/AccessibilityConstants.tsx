@@ -1,9 +1,9 @@
-// Module ID: 1365
-// Function ID: 1366
+// Module ID: 1366
+// Function ID: 1367
 // Name: AccessibilityConstants
 // Dependencies: [2]
 
-// Module 1365 (AccessibilityConstants)
+// Module 1366 (AccessibilityConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/a11y/AccessibilityConstants.tsx");

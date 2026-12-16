@@ -1,19 +1,19 @@
-// Module ID: 16609
-// Function ID: 16610
+// Module ID: 16698
+// Function ID: 16699
 // Name: ProfileCustomizationProfileSelector
-// Dependencies: [19, 17, 16610, 21, 5244, 575, 6948, 6857, 1113, 6708, 10569, 12955, 5687, 5671, 16611, 2125, 2]
+// Dependencies: [19, 17, 16699, 21, 5310, 575, 7018, 6927, 1114, 6778, 10646, 13086, 5756, 5740, 16700, 2126, 2]
 // Exports: default
 
-// Module 16609 (ProfileCustomizationProfileSelector)
+// Module 16698 (ProfileCustomizationProfileSelector)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import react_nativeDefault from "react-native" /* 5687 */;
-import GuildIconDefault from "GuildIcon" /* 6708 */;
-import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16610 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import react_nativeDefault from "react-native" /* 5756 */;
+import GuildIconDefault from "GuildIcon" /* 6778 */;
+import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16699 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let id;
@@ -42,16 +42,16 @@ export default function ProfileCustomizationProfileSelector(guild) {
   guild = guild.guild;
   ({ onBeforeOpen: importDefault, onSelectMainProfile: dependencyMap, onSelectGuild: View } = guild);
   let obj = { style: closure_6().container, children: tmp(TableRowGroup, obj6) };
-  TableRowGroup = guild(6948).TableRowGroup;
+  TableRowGroup = guild(7018).TableRowGroup;
   let name;
-  const TableRow = guild(6857).TableRow;
+  const TableRow = guild(6927).TableRow;
   const tmp2 = View;
   if (guild != null) {
     name = guild.name;
   }
   if (name == null) {
-    const intl = tmp3(1113).intl;
-    name = intl.string(tmp3(1113).t["2p07FR"]);
+    const intl = tmp3(1114).intl;
+    name = intl.string(tmp3(1114).t["2p07FR"]);
   }
   let obj2 = {
     label: name,
@@ -59,7 +59,7 @@ export default function ProfileCustomizationProfileSelector(guild) {
     icon: tmpResult,
     trailing: tmp(ChevronSmallDownIcon, obj5),
     accessibilityLabel: formatToPlainString(u9XiCz, { profileName: name1 }),
-    accessibilityHint: intl4.string(guild(1113).t["5h07Mp"]),
+    accessibilityHint: intl4.string(guild(1114).t["5h07Mp"]),
     onPress: function handlePress() {
       let onSelectGuild;
       let onSelectMainProfile;
@@ -79,30 +79,30 @@ export default function ProfileCustomizationProfileSelector(guild) {
     }
   };
   if (null != guild) {
-    const obj3 = { guild, size: guild(6708).GuildIconSizes.XSMALL };
+    const obj3 = { guild, size: guild(6778).GuildIconSizes.XSMALL };
     const tmp10 = GuildIconDefault;
     tmpResult = tmp(tmp10, obj3);
     tmp8 = importDefault;
   } else {
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp3(10569).ClydeIcon;
+    const ClydeIcon = tmp3(10646).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj4);
     tmp8 = importDefault;
   }
   obj5 = { size: "sm", color: tmp8(575).colors.ICON_SUBTLE };
-  ChevronSmallDownIcon = tmp3(12955).ChevronSmallDownIcon;
-  const intl2 = tmp3(1113).intl;
+  ChevronSmallDownIcon = tmp3(13086).ChevronSmallDownIcon;
+  const intl2 = tmp3(1114).intl;
   formatToPlainString = intl2.formatToPlainString;
   name1 = undefined;
-  u9XiCz = tmp3(1113).t.u9XiCz;
+  u9XiCz = tmp3(1114).t.u9XiCz;
   if (guild != null) {
     name1 = guild.name;
   }
   if (name1 == null) {
-    const intl3 = tmp3(1113).intl;
-    name1 = intl3.string(tmp3(1113).t["2p07FR"]);
+    const intl3 = tmp3(1114).intl;
+    name1 = intl3.string(tmp3(1114).t["2p07FR"]);
   }
   obj6 = { hasIcons: true, children: jsx(TableRow, obj2) };
-  intl4 = tmp3(1113).intl;
+  intl4 = tmp3(1114).intl;
   return jsx(tmp2, obj);
 };

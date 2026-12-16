@@ -1,16 +1,16 @@
-// Module ID: 14507
-// Function ID: 14508
+// Module ID: 14593
+// Function ID: 14594
 // Name: VoicePanelRiveMicButton
-// Dependencies: [19, 17, 21, 5244, 6989, 5392, 9326, 12664, 2]
+// Dependencies: [19, 17, 21, 5310, 7059, 5458, 9403, 12795, 2]
 // Exports: VoicePanelRiveMicButton
 
-// Module 14507 (VoicePanelRiveMicButton)
+// Module 14593 (VoicePanelRiveMicButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import MicrophoneRive2 from "MicrophoneRive" /* 5392 */;
-import IconSize from "IconSize" /* 6989 */;
+import MicrophoneRive2 from "MicrophoneRive" /* 5458 */;
+import IconSize from "IconSize" /* 7059 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -36,9 +36,9 @@ export function VoicePanelRiveMicButton(arg0) {
     str = "Off";
   }
   if (muted) {
-    let MicrophoneIcon = tmp3(9326).MicrophoneSlashIcon;
+    let MicrophoneIcon = tmp3(9403).MicrophoneSlashIcon;
   } else {
-    MicrophoneIcon = tmp3(12664).MicrophoneIcon;
+    MicrophoneIcon = tmp3(12795).MicrophoneIcon;
   }
   return <tmp2 style={closure_4(size).container}>{null}</tmp2>;
 }

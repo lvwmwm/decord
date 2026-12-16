@@ -1,12 +1,12 @@
-// Module ID: 17315
-// Function ID: 17316
+// Module ID: 17403
+// Function ID: 17404
 // Name: useQuestJoinServerBarCopy
-// Dependencies: [14611, 9749, 1113, 2]
+// Dependencies: [14697, 9826, 1114, 2]
 // Exports: useQuestJoinServerBarCopy
 
-// Module 17315 (useQuestJoinServerBarCopy)
-import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14611 */;
+// Module 17403 (useQuestJoinServerBarCopy)
+import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14697 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/QuestJoinServer/useQuestJoinServerBarCopy.tsx");
@@ -29,19 +29,19 @@ export function useQuestJoinServerBarCopy(quest) {
     }
     let stringResult = questBarTitle;
     if (null != completedAt) {
-      const intl = tmp(1113).intl;
-      stringResult = intl.string(tmp(1113).t["ij5E/5"]);
+      const intl = tmp(1114).intl;
+      stringResult = intl.string(tmp(1114).t["ij5E/5"]);
     }
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     if (null == completedAt) {
       let IlqtL9;
       if (null == claimedAt) {
-        IlqtL9 = tmp(1113).t.CLq3uY;
+        IlqtL9 = tmp(1114).t.CLq3uY;
       }
       const tmp9Result = tmp9(IlqtL9);
       if (null != claimedAt) {
-        const intl3 = tmp(1113).intl;
-        stringResult = intl3.string(tmp(1113).t.B2FrZ9);
+        const intl3 = tmp(1114).intl;
+        stringResult = intl3.string(tmp(1114).t.B2FrZ9);
       }
       const obj3 = { title: stringResult, subtitle: tmp9Result, progress: num };
       if (null != completedAt) {
@@ -51,7 +51,7 @@ export function useQuestJoinServerBarCopy(quest) {
       }
       return obj3;
     }
-    IlqtL9 = tmp(1113).t.IlqtL9;
+    IlqtL9 = tmp(1114).t.IlqtL9;
   } else {
     return null;
   }

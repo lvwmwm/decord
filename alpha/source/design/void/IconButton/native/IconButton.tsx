@@ -1,14 +1,14 @@
-// Module ID: 14126
-// Function ID: 14127
+// Module ID: 14207
+// Function ID: 14208
 // Name: IconButton/IconButton
-// Dependencies: [19, 21, 5244, 575, 6103, 6866, 1188, 2]
+// Dependencies: [19, 21, 5310, 575, 6173, 6936, 1189, 2]
 
-// Module 14126 (IconButton/IconButton)
+// Module 14207 (IconButton/IconButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LegacyTokens from "LegacyTokens" /* 6103 */;
+import LegacyTokens from "LegacyTokens" /* 6173 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -47,17 +47,17 @@ class SquareIconButton {
       }
     }, items);
     let tmp6;
-    const PressableOpacity = size(6866).PressableOpacity;
+    const PressableOpacity = size(6936).PressableOpacity;
     if (!accessibilityHidden) {
       tmp6 = accessibilityLabel;
     }
     const obj = { accessibilityRole: "button", accessibilityLabel: tmp6, accessibilityElementsHidden: accessibilityHidden, onPress, disabled, style: items1, children: tmp3(Icon, obj2) };
     items1 = [tmp.container, style, memo];
-    Icon = tmp4(1188).Icon;
+    Icon = tmp4(1189).Icon;
     if (size === obj.LARGE_40) {
-      REFRESH_SMALL_16 = tmp4(1188).Icon.Sizes.MEDIUM;
+      REFRESH_SMALL_16 = tmp4(1189).Icon.Sizes.MEDIUM;
     } else {
-      REFRESH_SMALL_16 = tmp4(1188).Icon.Sizes.REFRESH_SMALL_16;
+      REFRESH_SMALL_16 = tmp4(1189).Icon.Sizes.REFRESH_SMALL_16;
     }
     let icon = null;
     obj2 = { size: REFRESH_SMALL_16, style: items2, disableColor, source };

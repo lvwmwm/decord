@@ -1,11 +1,11 @@
-// Module ID: 17215
-// Function ID: 17216
+// Module ID: 17304
+// Function ID: 17305
 // Name: OrbsArcadeWindowUtils
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: formatOrbsArcadeTimeUntil
 
-// Module 17215 (OrbsArcadeWindowUtils)
-import intl4 from "intl" /* 1113 */;
+// Module 17304 (OrbsArcadeWindowUtils)
+import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/orbs_arcade/utils/OrbsArcadeWindowUtils.tsx");

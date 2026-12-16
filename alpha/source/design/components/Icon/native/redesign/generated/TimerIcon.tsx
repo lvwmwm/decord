@@ -1,14 +1,14 @@
-// Module ID: 12197
-// Function ID: 12198
+// Module ID: 12326
+// Function ID: 12327
 // Name: TimerIcon
-// Dependencies: [19, 21, 575, 5957, 12198, 2]
+// Dependencies: [19, 21, 575, 6026, 12327, 2]
 // Exports: TimerIcon
 
-// Module 12197 (TimerIcon)
+// Module 12326 (TimerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 12198 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 12327 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

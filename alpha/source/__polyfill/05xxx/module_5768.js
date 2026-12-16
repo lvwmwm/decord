@@ -1,15 +1,50 @@
 // Module ID: 5768
 // Function ID: 5769
-// Dependencies: [17, 26, 65]
+// Dependencies: [19, 17, 5764]
+// Exports: useTabsHost
 
 // Module 5768
 import react_native from "react-native" /* 17 */;
-import _mod26 from "module_26" /* 26 */;
-import module_65 from "module_65" /* 65 */;
+import RNSLog2 from "RNSLog" /* 5764 */;
+import react_mod from "react" /* 19 */;
 
-const codegenNativeComponent = react_native.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNPlainText", validAttributes: { text: true, color: _mod26.colorAttribute, fontSize: true, fontFamily: true, fontWeight: true, fontStyle: true, fontVariant: true, fontVariationSettings: true, lineHeight: true, letterSpacing: true, hasLetterSpacing: true, textAlign: true, textAlignVertical: true, textDecorationLine: true, textTransform: true, numberOfLines: true, ellipsizeMode: true, allowFontScaling: true, maxFontSizeMultiplier: true, experiment: true, lineHeightClippingIos: true, includeFontPadding: true } };
-({ text: true, color: _mod26.colorAttribute, fontSize: true, fontFamily: true, fontWeight: true, fontStyle: true, fontVariant: true, fontVariationSettings: true, lineHeight: true, letterSpacing: true, hasLetterSpacing: true, textAlign: true, textAlignVertical: true, textDecorationLine: true, textTransform: true, numberOfLines: true, ellipsizeMode: true, allowFontScaling: true, maxFontSizeMultiplier: true, experiment: true, lineHeightClippingIos: true, includeFontPadding: true });
+let react = react_mod;
+const findNodeHandle = react_native.findNodeHandle;
 
-export default module_65.get("RNPlainText", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export function useTabsHost(arg0) {
+  let items;
+  let onTabSelected;
+  let ref;
+  let ref2;
+  ({ componentNodeRef: require, onTabSelected } = arg0);
+  react = undefined;
+  react = react.useRef(-1);
+  const effect = react.useEffect(() => {
+    if (null != require.current) {
+      let num2 = findNodeHandle(tmp.current);
+      const tmp3 = ref2;
+      if (num2 == null) {
+        num2 = -1;
+      }
+      tmp3.current = num2;
+    } else {
+      ref2.current = -1;
+    }
+  }, []);
+  const obj = {
+    onTabSelected: react.useCallback((nativeEvent) => {
+      const RNSLog = RNSLog2.RNSLog;
+      let num = ref2.current;
+      const log = RNSLog.log;
+      if (num == null) {
+        num = -1;
+      }
+      log("TabsHost [" + num + "] onTabSelected: " + JSON.stringify(nativeEvent.nativeEvent));
+      if (onTabSelected != null) {
+        onTabSelected(nativeEvent);
+      }
+    }, items)
+  };
+  items = [onTabSelected];
+  return obj;
+}

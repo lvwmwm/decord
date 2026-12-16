@@ -1,12 +1,12 @@
-// Module ID: 9790
-// Function ID: 9791
+// Module ID: 9868
+// Function ID: 9869
 // Name: isSpam
-// Dependencies: [1389, 1071, 8424, 2]
+// Dependencies: [1390, 1071, 8499, 2]
 // Exports: isSpam, isSpamSupported, isSpammer
 
-// Module 9790 (isSpam)
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8424 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 9868 (isSpam)
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8499 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 18447
-// Function ID: 18448
+// Module ID: 18547
+// Function ID: 18548
 // Name: ChannelReorderActions
-// Dependencies: [1113, 4991, 5671, 18448, 2125, 2]
+// Dependencies: [1114, 5061, 5740, 18548, 2126, 2]
 // Exports: getReorderAccessibilityProps, getReorderOptions, openChannelReorderActionSheet
 
-// Module 18447 (ChannelReorderActions)
-import intl6 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import _modDef4991 from "module_4991" /* 4991 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+// Module 18547 (ChannelReorderActions)
+import intl6 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import _modDef5061 from "module_5061" /* 5061 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import size from "module_2" /* 2 */;
 
-const f116620 = (action) => null != action.action;
+const f117156 = (action) => null != action.action;
 const result = size.fileFinishedImporting("modules/guild_settings/native/ChannelReorderActions.tsx");
 
 export function getReorderOptions(reorderActions) {
@@ -24,10 +24,10 @@ export function getReorderOptions(reorderActions) {
   const obj2 = { name: "movedown", label: intl2.string(intl6.t["5PbXSy"]), action: reorderActions.moveDown };
   intl2 = intl6.intl;
   items[1] = obj2;
-  const obj3 = { name: "movetocategory", label: intl3.string(_modDef4991.FINzph), action: reorderActions.moveToCategory };
+  const obj3 = { name: "movetocategory", label: intl3.string(_modDef5061.FINzph), action: reorderActions.moveToCategory };
   intl3 = intl6.intl;
   items[2] = obj3;
-  return items.filter(f116620);
+  return items.filter(f117156);
 }
 export function getReorderAccessibilityProps(reorderActions) {
   let intl;
@@ -40,10 +40,10 @@ export function getReorderAccessibilityProps(reorderActions) {
   const obj2 = { name: "movedown", label: intl2.string(intl6.t["5PbXSy"]), action: reorderActions.moveDown };
   intl2 = intl6.intl;
   items[1] = obj2;
-  const obj3 = { name: "movetocategory", label: intl3.string(_modDef4991.FINzph), action: reorderActions.moveToCategory };
+  const obj3 = { name: "movetocategory", label: intl3.string(_modDef5061.FINzph), action: reorderActions.moveToCategory };
   intl3 = intl6.intl;
   items[2] = obj3;
-  let found = items.filter(f116620);
+  let found = items.filter(f117156);
   const obj4 = {
     accessibilityActions: found.map((name) => ({ name: name.name, label: name.label })),
     accessibilityHint: joined,
@@ -62,9 +62,9 @@ export function getReorderAccessibilityProps(reorderActions) {
   };
   joined = undefined;
   if (found.length > 0) {
-    const intl4 = tmp(1113).intl;
+    const intl4 = tmp(1114).intl;
     const items1 = [intl4.string(intl6.t["4lAcxv"]), ];
-    const intl5 = tmp(1113).intl;
+    const intl5 = tmp(1114).intl;
     items1[1] = intl5.string(intl6.t.X2x0MF);
     joined = items1.join(". ");
   }
@@ -82,6 +82,6 @@ export function openChannelReorderActionSheet(arg0) {
   if (0 !== options.length) {
     const obj2 = { sheetKey: key, name, title, options, returnRef, onClose };
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(18448, dependencyMap.paths), key, obj2);
+    obj.openLazy(asyncRequire(18548, dependencyMap.paths), key, obj2);
   }
 }

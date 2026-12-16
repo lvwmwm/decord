@@ -1,15 +1,15 @@
-// Module ID: 9683
-// Function ID: 9684
+// Module ID: 9760
+// Function ID: 9761
 // Name: shop_gift_icon
-// Dependencies: [32, 1198, 2]
+// Dependencies: [32, 1199, 2]
 
-// Module 9683 (shop_gift_icon)
-import _mod1198 from "module_1198" /* 1198 */;
+// Module 9760 (shop_gift_icon)
+import _mod1199 from "module_1199" /* 1199 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const MessageType = _mod1198.MessageType;
+const MessageType = _mod1199.MessageType;
 class ShopGiftIcon$Type extends MessageType {
   constructor() {
     const items = [{ no: 1, name: "trinket_animation", kind: "scalar", T: 9 }];
@@ -20,9 +20,9 @@ class ShopGiftIcon$Type extends MessageType {
     const obj = { trinketAnimation: "" };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
-    _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
+    _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
-      const tmpResult = _mod1198;
+      const tmpResult = _mod1199;
       const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
     }
     return obj;
@@ -59,7 +59,7 @@ class ShopGiftIcon$Type extends MessageType {
             let skipResult = pos.skip(tmp6);
             if (false !== onRead) {
               if (true === onRead) {
-                onRead = _mod1198.UnknownFieldHandler.onRead;
+                onRead = _mod1199.UnknownFieldHandler.onRead;
               }
               let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
             }
@@ -71,13 +71,13 @@ class ShopGiftIcon$Type extends MessageType {
   }
   internalBinaryWrite(trinketAnimation, tag, writeUnknownFields) {
     if ("" !== trinketAnimation.trinketAnimation) {
-      const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
+      const tagResult = tag.tag(1, _mod1199.WireType.LengthDelimited);
       tagResult.string(trinketAnimation.trinketAnimation);
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
-        onWrite = _mod1198.UnknownFieldHandler.onWrite;
+        onWrite = _mod1199.UnknownFieldHandler.onWrite;
       }
       const self = this;
       onWrite(this.typeName, trinketAnimation, tag);

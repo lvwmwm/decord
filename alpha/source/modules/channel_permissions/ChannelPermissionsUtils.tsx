@@ -1,25 +1,25 @@
-// Module ID: 9205
-// Function ID: 9206
+// Module ID: 9282
+// Function ID: 9283
 // Name: ChannelPermissionsUtils
-// Dependencies: [5097, 5111, 5151, 5156, 1389, 8012, 1071, 5154, 1113, 1083, 11, 5299, 1257, 5181, 9206, 2123, 5849, 2]
+// Dependencies: [5165, 5180, 5218, 5223, 1390, 8084, 1071, 5221, 1114, 1083, 11, 5365, 1258, 5247, 9283, 2124, 5918, 2]
 // Exports: canCreatePrivateChannel, extractPermissionOverwrites, flipEveryonePermission, getAllExistingRolesWithPermission, getExistingMembers, getExistingMembersRows, getExistingRoles, getExistingRolesRowWithPermissionDisabled, getExistingRolesRows, getMembersRows, getNoRolesRow, getPrivateChannelHintText, getRemoveTooltipHint, getRolesRows, getRolesRowsWithPermissionDisabled, getRowTypeLabel, grantUserChannelAccess, isEveryoneRoleId, isPrivateGuildChannel, isPrivateTextChannel, toggleChannelEveryonePermission
 
-// Module 9205 (ChannelPermissionsUtils)
+// Module 9282 (ChannelPermissionsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import intl8 from "intl" /* 1113 */;
-import Server from "Server" /* 2123 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5154 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import ChannelUtils from "ChannelUtils" /* 5849 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8012 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9206 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import UserStore from "UserStore" /* 1389 */;
+import intl8 from "intl" /* 1114 */;
+import Server from "Server" /* 2124 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5221 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import ChannelUtils from "ChannelUtils" /* 5918 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8084 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9283 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5218 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -340,8 +340,8 @@ export function getExistingRolesRows(guild, sortedGuildRoles, channel, accessPer
     const intl2 = require("intl").intl;
     let stringResult = intl2.string(require("intl").t.nZfHsf);
     if (stringResult === undefined) {
-      const intl = tmp4(1113).intl;
-      stringResult = intl.string(tmp4(1113).t["gnsna/"]);
+      const intl = tmp4(1114).intl;
+      stringResult = intl.string(tmp4(1114).t["gnsna/"]);
     }
     let obj = { rowType: RowType.EMPTY_STATE, colorString, name: stringResult, disabled: true, id: "EMPTY_STATE" };
     const tmp2 = RowType;
@@ -406,8 +406,8 @@ export function getExistingRolesRowWithPermissionDisabled(guild, sortedGuildRole
     const intl2 = require("intl").intl;
     let stringResult = intl2.string(require("intl").t.nZfHsf);
     if (stringResult === undefined) {
-      const intl = tmp4(1113).intl;
-      stringResult = intl.string(tmp4(1113).t["gnsna/"]);
+      const intl = tmp4(1114).intl;
+      stringResult = intl.string(tmp4(1114).t["gnsna/"]);
     }
     let obj = { rowType: RowType.EMPTY_STATE, colorString, name: stringResult, disabled: true, id: "EMPTY_STATE" };
     const tmp2 = RowType;

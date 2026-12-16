@@ -1,13 +1,13 @@
-// Module ID: 12332
-// Function ID: 12333
+// Module ID: 12461
+// Function ID: 12462
 // Name: useTrackCreateGuildViewed
-// Dependencies: [19, 6067, 1071, 1258, 2]
+// Dependencies: [19, 6137, 1071, 1259, 2]
 // Exports: default
 
-// Module 12332 (useTrackCreateGuildViewed)
+// Module 12461 (useTrackCreateGuildViewed)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6067 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6137 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

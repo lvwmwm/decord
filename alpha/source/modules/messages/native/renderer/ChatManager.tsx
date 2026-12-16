@@ -1,12 +1,12 @@
-// Module ID: 11938
-// Function ID: 11939
+// Module ID: 12014
+// Function ID: 12015
 // Name: ChatManager
-// Dependencies: [8417, 11939, 1346, 2]
+// Dependencies: [8492, 12015, 1347, 2]
 
-// Module 11938 (ChatManager)
-import _modDef1346 from "module_1346" /* 1346 */;
-import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 11939 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
+// Module 12014 (ChatManager)
+import _modDef1347 from "module_1347" /* 1347 */;
+import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 12015 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8492 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -186,7 +186,7 @@ class ChatManager {
               hasItem = updateMessageIds.has(message.id);
             }
             if (!hasItem) {
-              INSERT = _modDef1346(tmp, message) ? tmp5.NOOP : tmp5.UPDATE;
+              INSERT = _modDef1347(tmp, message) ? tmp5.NOOP : tmp5.UPDATE;
             }
           }
           INSERT = constants.UPDATE;

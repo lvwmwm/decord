@@ -1,18 +1,18 @@
-// Module ID: 19138
-// Function ID: 19139
+// Module ID: 19213
+// Function ID: 19214
 // Name: ConjureRoleIds
 // Dependencies: [2]
 // Exports: haveSameRoleIds
 
-// Module 19138 (ConjureRoleIds)
+// Module 19213 (ConjureRoleIds)
 import size from "module_2" /* 2 */;
 
 let set;
 
 const result = size.fileFinishedImporting("modules/conjure/settings/ConjureRoleIds.tsx");
 
-export function haveSameRoleIds(first1, roleIds) {
-  set = new Set(first1);
+export function haveSameRoleIds(first2, roleIds) {
+  set = new Set(first2);
   const tmp2 = set.size === roleIds.length && roleIds.every((item) => set.has(item));
   return tmp2;
 }

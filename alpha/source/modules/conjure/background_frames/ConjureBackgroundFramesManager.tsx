@@ -1,11 +1,11 @@
-// Module ID: 20367
-// Function ID: 20368
+// Module ID: 20492
+// Function ID: 20493
 // Name: ConjureBackgroundFramesManager
-// Dependencies: [5, 7620, 5436, 16487, 2125, 2]
+// Dependencies: [5, 7690, 5502, 16576, 2126, 2]
 
-// Module 20367 (ConjureBackgroundFramesManager)
+// Module 20492 (ConjureBackgroundFramesManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -44,9 +44,9 @@ let actions = function _handleFrameLaunchStart() {
     } else {
       const result = value.closeBackgroundedConjureAppFrames(c0, c1);
     }
-    await "JSON";
+    await "IconComponent";
     ({ applicationId: c0, frameId: c1, surface: c2 } = closure_0);
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };

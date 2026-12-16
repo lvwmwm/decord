@@ -1,18 +1,12 @@
 // Module ID: 1291
 // Function ID: 1292
-// Dependencies: []
+// Dependencies: [1292, 1293, 1295]
 
 // Module 1291
-let obj2;
-const re1 = /%20/g;
-const obj = { default: "RFC3986", formatters: obj2, RFC1738: "RFC1738", RFC3986: "RFC3986" };
-obj2 = {
-  RFC1738(arg0) {
-    return replace.call(arg0, re1, "+");
-  },
-  RFC3986(arg0) {
-    return String(arg0);
-  }
-};
+import _mod1292 from "module_1292" /* 1292 */;
+import _mod1293 from "module_1293" /* 1293 */;
+import _mod1295 from "module_1295" /* 1295 */;
 
-export default obj;
+({ formats: _mod1292, parse: _mod1293, stringify: _mod1295 });
+
+export default { formats: _mod1292, parse: _mod1293, stringify: _mod1295 };

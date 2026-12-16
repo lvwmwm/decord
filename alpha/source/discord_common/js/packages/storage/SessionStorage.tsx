@@ -1,9 +1,9 @@
-// Module ID: 1362
-// Function ID: 1363
+// Module ID: 1363
+// Function ID: 1364
 // Name: SessionStorage
 // Dependencies: [2, 511]
 
-// Module 1362 (SessionStorage)
+// Module 1363 (SessionStorage)
 import storage_Storage from "storage/Storage" /* 511 */;
 import size from "module_2" /* 2 */;
 

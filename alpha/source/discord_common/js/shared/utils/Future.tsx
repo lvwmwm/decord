@@ -1,21 +1,21 @@
-// Module ID: 9974
-// Function ID: 9975
+// Module ID: 10051
+// Function ID: 10052
 // Name: Future
 // Dependencies: [2]
 // Exports: Future
 
-// Module 9974 (Future)
+// Module 10051 (Future)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/Future.tsx");
 
 export function Future() {
-  const f99258 = (resolve, reject) => {
+  const f99717 = (resolve, reject) => {
     obj.resolve = resolve;
     obj.reject = reject;
   };
   const obj = Object.create(new.target.prototype);
-  obj.promise = new Promise(f99258);
-  new Promise(f99258);
+  obj.promise = new Promise(f99717);
+  new Promise(f99717);
   return obj;
 }

@@ -1,34 +1,34 @@
-// Module ID: 17162
-// Function ID: 17163
+// Module ID: 17251
+// Function ID: 17252
 // Name: BountiesModalContent
-// Dependencies: [5, 32, 19, 17, 9737, 6106, 17108, 1071, 1082, 21, 1500, 1634, 5244, 575, 504, 9556, 17117, 14604, 17123, 17126, 17121, 9741, 6113, 9752, 6111, 9906, 17104, 17129, 14614, 17163, 17161, 7625, 17154, 1659, 5788, 6696, 9879, 1108, 17118, 17160, 9746, 5304, 2]
+// Dependencies: [5, 32, 19, 17, 9814, 6176, 17197, 1071, 1082, 21, 1501, 1635, 5310, 575, 504, 9633, 17206, 14690, 17212, 17215, 17210, 9818, 6183, 9829, 6181, 9983, 17193, 17218, 14700, 17252, 17250, 7695, 17243, 1660, 5857, 6766, 9956, 1109, 17207, 17249, 9823, 5370, 2]
 // Exports: default
 
-// Module 17162 (BountiesModalContent)
+// Module 17251 (BountiesModalContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import QuestContent from "QuestContent" /* 6111 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import timingPresets from "timingPresets" /* 6696 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import QuestDataUtils from "QuestDataUtils" /* 9746 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9879 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14614 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17104 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import QuestConstants from "QuestConstants" /* 6176 */;
+import QuestContent from "QuestContent" /* 6181 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import timingPresets from "timingPresets" /* 6766 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import QuestDataUtils from "QuestDataUtils" /* 9823 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9956 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9983 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14700 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17193 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BountyStore from "BountyStore" /* 9737 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 17108 */;
+import BountyStore from "BountyStore" /* 9814 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 17197 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, set;
@@ -173,7 +173,7 @@ function BountiesModalContentInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -227,7 +227,7 @@ function BountiesModalContentInner(bounty) {
             closure_129_6(current + closure_1_8);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp31) {
         dismissVideoEndAppStoreOverlay = tmp31;

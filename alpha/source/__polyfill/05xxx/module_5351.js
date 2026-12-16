@@ -1,39 +1,32 @@
 // Module ID: 5351
 // Function ID: 5352
-// Dependencies: [32, 5335, 5348]
-// Exports: useRiveBoolean
+// Dependencies: [5352]
 
 // Module 5351
-import react from "react" /* 5335 */;
-import _mod5348 from "module_5348" /* 5348 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+function emptyFunction() {
 
-function getBooleanProperty(booleanProperty, arg1) {
-  return booleanProperty.booleanProperty(arg1);
 }
+function emptyFunctionWithReset() {
 
-export function useRiveBoolean(reducedMotion, instance) {
-  let tmp3;
-  let tmp4;
-  let tmp5;
-  const obj = react;
-  const cResult = obj.c(4);
-  const obj2 = _mod5348;
-  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, reducedMotion, getBooleanProperty);
-  _slicedToArray(obj2.useRiveProperty(instance, reducedMotion, getBooleanProperty), 3);
-  if (cResult[0] === tmp5) {
-    if (cResult[1] === tmp4) {
-      let tmp6;
-      if (cResult[2] === tmp3) {
-        tmp6 = cResult[3];
-      }
-      return tmp6;
+}
+emptyFunctionWithReset.resetWarningCache = emptyFunction;
+
+export default () => {
+  let obj;
+  function shim(arg0, arg1, arg2, arg3, arg4, arg5) {
+    if (arg5 !== shim(dependencyMap[0])) {
+      const _Error = Error;
+      const self = this;
+      const self2 = this;
+      const error = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+      error.name = "Invariant Violation";
+      throw error;
     }
   }
-  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
-  cResult[0] = tmp5;
-  cResult[1] = tmp4;
-  cResult[2] = tmp3;
-  cResult[3] = obj3;
-  tmp6 = obj3;
-}
+  function getShim() {
+    return shim;
+  }
+  shim.isRequired = shim;
+  obj = { array: shim, bool: shim, func: shim, number: shim, object: shim, string: shim, symbol: shim, any: shim, arrayOf: getShim, element: shim, elementType: shim, instanceOf: getShim, node: shim, objectOf: getShim, oneOf: getShim, oneOfType: getShim, shape: getShim, exact: getShim, checkPropTypes: emptyFunctionWithReset, resetWarningCache: emptyFunction, PropTypes: obj };
+  return obj;
+};

@@ -110,7 +110,7 @@ export const mobileReplayIntegration = () => {
                     const obj = { value, done: true };
                     return obj;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   let c3;

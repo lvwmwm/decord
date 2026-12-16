@@ -1,12 +1,12 @@
-// Module ID: 20706
-// Function ID: 20707
+// Module ID: 20835
+// Function ID: 20836
 // Name: SoundboardAudioNative
-// Dependencies: [32, 5, 19, 17, 1381, 5201, 2]
+// Dependencies: [32, 5, 19, 17, 1382, 5267, 2]
 // Exports: loadSoundboardAudioPreview, trimSoundboardAudio, useIsSoundboardSoundCreationSupported
 
-// Module 20706 (SoundboardAudioNative)
+// Module 20835 (SoundboardAudioNative)
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -37,7 +37,7 @@ let obj = function _checkOpusEncoderAvailable() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -113,7 +113,7 @@ obj = function _isSoundboardSoundCreationSupported() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -215,7 +215,7 @@ export function useIsSoundboardSoundCreationSupported() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -251,7 +251,7 @@ export function useIsSoundboardSoundCreationSupported() {
                 tmp(tmp);
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp12) {
             c3 = 3;

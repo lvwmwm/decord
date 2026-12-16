@@ -1,16 +1,16 @@
-// Module ID: 10438
-// Function ID: 10439
+// Module ID: 10515
+// Function ID: 10516
 // Name: useMaybeFetchCollectiblesCategoriesShared
-// Dependencies: [32, 19, 5660, 8352, 1073, 504, 8398, 8351, 2]
+// Dependencies: [32, 19, 5729, 8425, 1073, 504, 8471, 8424, 2]
 // Exports: useMaybeFetchCollectiblesCategoriesShared
 
-// Module 10438 (useMaybeFetchCollectiblesCategoriesShared)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8398 */;
+// Module 10515 (useMaybeFetchCollectiblesCategoriesShared)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8471 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
+import ExperimentStore from "ExperimentStore" /* 5729 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import size from "module_2" /* 2 */;
 
@@ -93,7 +93,7 @@ export function useMaybeFetchCollectiblesCategoriesShared(arg0, noOp, arg2, skip
               tmp20 = Date.now() - metroImportAll < metroImportDefault;
             }
             if (!tmp20) {
-              const tmp12Result = tmp12(8351);
+              const tmp12Result = tmp12(8424);
               const collectiblesCategories = tmp12Result.fetchCollectiblesCategories(obj, noOp, closure_2);
             }
           }

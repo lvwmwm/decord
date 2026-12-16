@@ -1,8 +1,8 @@
-// Module ID: 6261
-// Function ID: 6262
+// Module ID: 6331
+// Function ID: 6332
 // Dependencies: [2]
 
-// Module 6261
+// Module 6331
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/shoes/bionic.png.js");

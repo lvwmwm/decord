@@ -1,17 +1,17 @@
-// Module ID: 8723
-// Function ID: 8724
+// Module ID: 8798
+// Function ID: 8799
 // Name: ProfileCustomizationUtils
-// Dependencies: [19, 8717, 7852, 5156, 504, 5251, 1113, 2]
+// Dependencies: [19, 8792, 7923, 5223, 504, 5317, 1114, 2]
 // Exports: announcePendingAvatarChange, getProfilePreviewValue, resolveCollectiblesOverride, showRemoveAvatar, showRemoveBanner, useAvatarDecorationSettings, useAvatarsWithGuilds, useGuildMemberAndUserPendingNameplate, useGuildMemberOrUserPendingDisplayNameStyles, useProfileEffectSettings, useProfileFrameSettings, useUserAvatarDecoration, useUserProfileEffect, useUserProfileFrame
 
-// Module 8723 (ProfileCustomizationUtils)
+// Module 8798 (ProfileCustomizationUtils)
 import get_initialized from "get initialized" /* 504 */;
-import intl4 from "intl" /* 1113 */;
-import shared from "shared" /* 5251 */;
+import intl4 from "intl" /* 1114 */;
+import shared from "shared" /* 5317 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -79,20 +79,20 @@ export function useGuildMemberAndUserPendingNameplate(user, guildId) {
   }
   return obj3;
 }
-export function useGuildMemberOrUserPendingDisplayNameStyles(stateFromStores, guildId) {
+export function useGuildMemberOrUserPendingDisplayNameStyles(user, guildId) {
   let displayNameStyles1;
   let pendingDisplayNameStyles;
   let pendingErrors;
   let tryItOutDisplayNameStyles;
-  _require = stateFromStores;
+  _require = user;
   dependencyMap = guildId;
   let obj = require("get initialized");
   const items = [GuildMemberStore];
-  stateFromStores = obj.useStateFromStores(items, () => {
+  const stateFromStores = obj.useStateFromStores(items, () => {
     let member = null;
     if (undefined !== guildId) {
       member = null;
-      if (null != stateFromStores) {
+      if (null != user) {
         member = GuildMemberStore.getMember(tmp, tmp3.id);
       }
     }
@@ -106,8 +106,8 @@ export function useGuildMemberOrUserPendingDisplayNameStyles(stateFromStores, gu
   });
   let displayNameStyles;
   ({ pendingDisplayNameStyles, tryItOutDisplayNameStyles, pendingErrors } = stateFromStoresObject);
-  if (stateFromStores != null) {
-    displayNameStyles = stateFromStores.displayNameStyles;
+  if (user != null) {
+    displayNameStyles = user.displayNameStyles;
   }
   const obj3 = { userDisplayNameStyles: displayNameStyles, guildDisplayNameStyles: displayNameStyles1, pendingDisplayNameStyles, tryItOutDisplayNameStyles, pendingErrors };
   displayNameStyles1 = undefined;

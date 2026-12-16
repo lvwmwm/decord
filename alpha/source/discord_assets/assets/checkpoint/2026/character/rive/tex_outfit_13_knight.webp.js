@@ -1,8 +1,8 @@
-// Module ID: 12819
-// Function ID: 12820
+// Module ID: 12950
+// Function ID: 12951
 // Dependencies: [2]
 
-// Module 12819
+// Module 12950
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_13_knight.webp.js");

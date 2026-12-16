@@ -1,13 +1,13 @@
-// Module ID: 12345
-// Function ID: 12346
+// Module ID: 12474
+// Function ID: 12475
 // Name: ApplyBuildOverrideUtils
-// Dependencies: [5, 502, 11023, 1287, 1378, 8024, 2]
+// Dependencies: [5, 502, 11100, 1288, 1379, 8096, 2]
 // Exports: applyPublicBuildOverride, applyStaffBuildOverride, clearBuildOverride, getPublicBuildOverrideLink
 
-// Module 12345 (ApplyBuildOverrideUtils)
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import BuildOverrideUtils from "BuildOverrideUtils" /* 1378 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8024 */;
+// Module 12474 (ApplyBuildOverrideUtils)
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import BuildOverrideUtils from "BuildOverrideUtils" /* 1379 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8096 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ let obj = function _applyStaffBuildOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -128,7 +128,7 @@ obj = function _applyPublicBuildOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -233,7 +233,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -262,7 +262,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp7) {
       c1 = 3;

@@ -1,11 +1,11 @@
-// Module ID: 5486
-// Function ID: 5487
+// Module ID: 5555
+// Function ID: 5556
 // Name: VideoQualityManager
-// Dependencies: [5451, 5487, 2]
+// Dependencies: [5520, 5556, 2]
 
-// Module 5486 (VideoQualityManager)
-import MediaSinkWantsLadder from "MediaSinkWantsLadder" /* 5487 */;
-import Constants from "Constants" /* 5451 */;
+// Module 5555 (VideoQualityManager)
+import MediaSinkWantsLadder from "MediaSinkWantsLadder" /* 5556 */;
+import Constants from "Constants" /* 5520 */;
 import size_mod from "module_2" /* 2 */;
 
 let framerate;

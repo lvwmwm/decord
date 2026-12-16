@@ -1,27 +1,27 @@
-// Module ID: 16386
-// Function ID: 16387
+// Module ID: 16475
+// Function ID: 16476
 // Name: NotificationTokenManager
-// Dependencies: [17, 1248, 13428, 15373, 502, 16387, 1071, 2127, 1381, 16390, 572, 13421, 16393, 1244, 1113, 3279, 16394, 1258, 13427, 2]
+// Dependencies: [17, 1249, 13509, 15462, 502, 16476, 1071, 2128, 1382, 16479, 572, 13502, 16482, 1245, 1114, 3349, 16483, 1259, 13508, 2]
 
-// Module 16386 (NotificationTokenManager)
+// Module 16475 (NotificationTokenManager)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import intl32 from "intl" /* 1113 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef3279 from "module_3279" /* 3279 */;
-import PushNotificationDefault from "PushNotification" /* 13421 */;
-import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13427 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16387 */;
-import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16393 */;
-import react_nativeDefault from "react-native" /* 16394 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import MultiAccountStore from "MultiAccountStore" /* 13428 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15373 */;
+import intl32 from "intl" /* 1114 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import _modDef3349 from "module_3349" /* 3349 */;
+import PushNotificationDefault from "PushNotification" /* 13502 */;
+import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13508 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16476 */;
+import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16482 */;
+import react_nativeDefault from "react-native" /* 16483 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
+import MultiAccountStore from "MultiAccountStore" /* 13509 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15462 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import LifecycleManager from "LifecycleManager" /* 2127 */;
+import LifecycleManager from "LifecycleManager" /* 2128 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -108,10 +108,10 @@ class NotificationTokenManager extends LifecycleManager {
   }
   _initialize() {
     const self = this;
-    const obj = self(1381);
+    const obj = self(1382);
     const tmp = self;
     if (obj.isAndroid()) {
-      const tmpResult = tmp(16390);
+      const tmpResult = tmp(16479);
       self._denylistUnsubscribe = tmpResult.initializeClientNotifDenylist();
     }
     if (null != self.token) {
@@ -218,7 +218,7 @@ class NotificationTokenManager extends LifecycleManager {
     const registerNotificationCategories = NativeModules.DCDNotificationCategoryUtils.registerNotificationCategories;
     const registerNotificationCategoriesAndGroups = NativeModules.DCDNotificationCategoryUtils.registerNotificationCategoriesAndGroups;
     if (null != registerNotificationCategoriesAndGroups) {
-      const obj = { calls: intl.string(_modDef3279["IUH/Oe"]), mediaConnections: intl2.string(_modDef3279.VeBD1N), messages: intl3.string(_modDef3279["4qWUAO"]), directMessages: intl4.string(_modDef3279.NGdNZb), friendRequests: intl5.string(_modDef3279.NxgGZA), polls: intl6.string(_modDef3279.MOjygY), social: intl7.string(_modDef3279["UzRF+8"]), stageLive: intl8.string(_modDef3279["4n388K"]), guildEventLive: intl9.string(_modDef3279["40TIqW"]), guildHighlights: intl10.string(intl32.t.p5jg9S), forumThreadCreated: intl11.string(_modDef3279.HibKoy), systemMessages: intl12.string(_modDef3279.zJlwvV), other: intl13.string(_modDef3279.kIrLfg), default: intl14.string(_modDef3279["T+79Eo"]), reactions: intl15.string(intl32.t.gHp0C4) };
+      const obj = { calls: intl.string(_modDef3349["IUH/Oe"]), mediaConnections: intl2.string(_modDef3349.VeBD1N), messages: intl3.string(_modDef3349["4qWUAO"]), directMessages: intl4.string(_modDef3349.NGdNZb), friendRequests: intl5.string(_modDef3349.NxgGZA), polls: intl6.string(_modDef3349.MOjygY), social: intl7.string(_modDef3349["UzRF+8"]), stageLive: intl8.string(_modDef3349["4n388K"]), guildEventLive: intl9.string(_modDef3349["40TIqW"]), guildHighlights: intl10.string(intl32.t.p5jg9S), forumThreadCreated: intl11.string(_modDef3349.HibKoy), systemMessages: intl12.string(_modDef3349.zJlwvV), other: intl13.string(_modDef3349.kIrLfg), default: intl14.string(_modDef3349["T+79Eo"]), reactions: intl15.string(intl32.t.gHp0C4) };
       intl = intl32.intl;
       intl2 = intl32.intl;
       intl3 = intl32.intl;
@@ -234,7 +234,7 @@ class NotificationTokenManager extends LifecycleManager {
       intl13 = intl32.intl;
       intl14 = intl32.intl;
       intl15 = intl32.intl;
-      const obj2 = { realtime: intl16.string(_modDef3279.S5cB9e), social: intl17.string(_modDef3279["UzRF+8"]), server: intl18.string(_modDef3279.zRKbpz), other: intl19.string(_modDef3279.q5M7HV) };
+      const obj2 = { realtime: intl16.string(_modDef3349.S5cB9e), social: intl17.string(_modDef3349["UzRF+8"]), server: intl18.string(_modDef3349.zRKbpz), other: intl19.string(_modDef3349.q5M7HV) };
       intl16 = intl32.intl;
       intl17 = intl32.intl;
       intl18 = intl32.intl;
@@ -278,7 +278,7 @@ class NotificationTokenManager extends LifecycleManager {
             return hasItem;
           });
           const obj2 = { disabled_channels: found.map((channelId) => channelId.channelId) };
-          const track = tmp4(1258).track;
+          const track = tmp4(1259).track;
           const ANDROID_NOTIFICATION_CHANNELS_SYNCED = AnalyticEvents.ANDROID_NOTIFICATION_CHANNELS_SYNCED;
           AnalyticsUtilsDefault;
           track(ANDROID_NOTIFICATION_CHANNELS_SYNCED, obj2);

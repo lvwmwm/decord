@@ -1,20 +1,20 @@
-// Module ID: 17995
-// Function ID: 17996
+// Module ID: 18085
+// Function ID: 18086
 // Name: UserSettingsDesignSystemButtonGroup
-// Dependencies: [19, 17, 21, 5244, 5761, 5762, 6092, 5776, 8106, 10751, 2]
+// Dependencies: [19, 17, 21, 5310, 5830, 5831, 6162, 5845, 8178, 10828, 2]
 // Exports: default
 
-// Module 17995 (UserSettingsDesignSystemButtonGroup)
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ButtonGroup4 from "ButtonGroup" /* 6092 */;
-import IconButton4 from "IconButton" /* 8106 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10751 */;
+// Module 18085 (UserSettingsDesignSystemButtonGroup)
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ButtonGroup4 from "ButtonGroup" /* 6162 */;
+import IconButton4 from "IconButton" /* 8178 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10828 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c3;

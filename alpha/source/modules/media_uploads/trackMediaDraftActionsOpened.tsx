@@ -1,12 +1,12 @@
-// Module ID: 11494
-// Function ID: 11495
+// Module ID: 11570
+// Function ID: 11571
 // Name: trackMediaDraftActionsOpened
-// Dependencies: [1071, 1258, 2]
+// Dependencies: [1071, 1259, 2]
 // Exports: trackMediaDraftActionsOpened
 
-// Module 11494 (trackMediaDraftActionsOpened)
+// Module 11570 (trackMediaDraftActionsOpened)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

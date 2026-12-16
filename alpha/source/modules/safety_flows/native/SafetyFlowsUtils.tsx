@@ -1,20 +1,20 @@
-// Module ID: 21087
-// Function ID: 21088
+// Module ID: 21242
+// Function ID: 21243
 // Name: SafetyFlowsUtils
-// Dependencies: [5, 19, 1389, 21082, 21083, 5809, 20577, 5953, 1113, 3247, 1506, 21086, 2]
+// Dependencies: [5, 19, 1390, 21237, 21238, 5878, 20702, 6022, 1114, 3317, 1507, 21241, 2]
 // Exports: getScreensForTaskType, useOnTaskComplete
 
-// Module 21087 (SafetyFlowsUtils)
-import intl2 from "intl" /* 1113 */;
-import _modDef3247 from "module_3247" /* 3247 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import constants from "constants" /* 20577 */;
-import types from "types" /* 21082 */;
-import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 21083 */;
+// Module 21242 (SafetyFlowsUtils)
+import intl2 from "intl" /* 1114 */;
+import _modDef3317 from "module_3317" /* 3317 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import constants from "constants" /* 20702 */;
+import types from "types" /* 21237 */;
+import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 21238 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let c2, closure_1, closure_2, data, navigation;
@@ -36,7 +36,7 @@ let obj = function _fetchAndUpdateTask() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -85,7 +85,7 @@ function navigateToScreenForTask(arr, task_type) {
   if (null == task_type) {
     obj = ModalActionCreatorsDefault;
     obj.popWithKey(constants.SAFETY_FLOWS_MODAL_KEY);
-    const obj2 = { text: intl.string(_modDef3247["/fHz9S"]), variant: "success" };
+    const obj2 = { text: intl.string(_modDef3317["/fHz9S"]), variant: "success" };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
     intl = intl2.intl;
@@ -165,7 +165,7 @@ export function useOnTaskComplete() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -211,7 +211,7 @@ export function useOnTaskComplete() {
             data = value;
             closure_2_8(data, data);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp14) {
           c4 = 3;

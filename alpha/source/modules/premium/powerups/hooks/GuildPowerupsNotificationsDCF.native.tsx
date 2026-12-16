@@ -1,17 +1,17 @@
-// Module ID: 13531
-// Function ID: 13532
+// Module ID: 13612
+// Function ID: 13613
 // Name: GuildPowerupsNotificationsDCF
-// Dependencies: [9720, 5076, 13527, 13532, 2]
-// Exports: useBoostToUnlockCoachmarkDCF, useExpiringPowerupCoachmarkDCF, useGuildPowerupNotificationDCF, useNewGamesCoachmarkDC, useNewPerkAvailableCoachmarkDCF, usePerksCoachmarkDCF
+// Dependencies: [9797, 5146, 13608, 13613, 2]
+// Exports: useBoostToUnlockCoachmarkDCF, useGuildPowerupNotificationDCF, useNewGamesCoachmarkDC, useNewPerkAvailableCoachmarkDCF, usePerksCoachmarkDCF
 
-// Module 13531 (GuildPowerupsNotificationsDCF)
-import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9720 */;
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13527 */;
-import BoostToUnlockMobileCoachmarkExperimentDefault from "BoostToUnlockMobileCoachmarkExperiment" /* 13532 */;
+// Module 13612 (GuildPowerupsNotificationsDCF)
+import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9797 */;
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13608 */;
+import BoostToUnlockMobileCoachmarkExperimentDefault from "BoostToUnlockMobileCoachmarkExperiment" /* 13613 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const dismissible_content = tmp(5076);
+const dismissible_content = tmp(5146);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/GuildPowerupsNotificationsDCF.native.tsx");
 
 export function usePerksCoachmarkDCF(arg0) {
@@ -43,7 +43,7 @@ export function useGuildPowerupNotificationDCF(arg0) {
   const useSelectedTimeRecurringDismissibleContent = useSelectedDismissibleContent2.useSelectedTimeRecurringDismissibleContent;
   useSelectedDismissibleContent2;
   if (arg0) {
-    prop = tmp(5076).DismissibleContent.GUILD_POWERUP_NOTIFICATION;
+    prop = tmp(5146).DismissibleContent.GUILD_POWERUP_NOTIFICATION;
   }
   const obj = { cooldownDurationMs: GuildPowerupsNotification.GUILD_POWERUP_NOTIFICATION_COOLDOWN };
   return useSelectedTimeRecurringDismissibleContent(prop, obj);
@@ -71,18 +71,9 @@ export function useBoostToUnlockCoachmarkDCF(arg0, id, GUILD_HEADER_TOOLTIPS) {
   if (arg0) {
     prop = null;
     if (showCoachmark) {
-      prop = tmp3(5076).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK;
+      prop = tmp3(5146).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK;
     }
   }
   const obj = { cooldownDurationMs: GuildPowerupsNotification.BOOST_TO_UNLOCK_COACHMARK_COOLDOWN, numTimesToRecur: GuildPowerupsNotification.BOOST_TO_UNLOCK_COACHMARK_MAX_TIMES_TO_RECUR };
   return useSelectedTimeRecurringGuildDismissibleContent(prop, id, obj, GUILD_HEADER_TOOLTIPS);
-}
-export function useExpiringPowerupCoachmarkDCF() {
-  const items = [
-    null,
-    () => {
-
-    }
-  ];
-  return items;
 }

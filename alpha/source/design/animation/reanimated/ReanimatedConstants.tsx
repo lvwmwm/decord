@@ -1,13 +1,13 @@
-// Module ID: 5774
-// Function ID: 5775
+// Module ID: 5843
+// Function ID: 5844
 // Name: ReanimatedConstants
-// Dependencies: [1659, 2]
+// Dependencies: [1660, 2]
 
-// Module 5774 (ReanimatedConstants)
-import _mod1659 from "module_1659" /* 1659 */;
+// Module 5843 (ReanimatedConstants)
+import _mod1660 from "module_1660" /* 1660 */;
 import size from "module_2" /* 2 */;
 
-const obj = { duration: 1, reduceMotion: _mod1659.ReduceMotion.Always };
+const obj = { duration: 1, reduceMotion: _mod1660.ReduceMotion.Always };
 const obj2 = { reduceMotion: undefined };
 const merged = Object.assign(obj);
 const result = size.fileFinishedImporting("design/animation/reanimated/ReanimatedConstants.tsx");

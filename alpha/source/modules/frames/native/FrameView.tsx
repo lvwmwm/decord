@@ -1,22 +1,21 @@
-// Module ID: 20053
-// Function ID: 20054
+// Module ID: 20178
+// Function ID: 20179
 // Name: FrameView
-// Dependencies: [32, 19, 5423, 7838, 5435, 21, 7668, 504, 20054, 572, 7850, 20055, 14342, 20056, 5670, 1113, 5441, 20057, 14359, 16494, 14387, 2]
+// Dependencies: [32, 19, 5489, 5501, 21, 7738, 504, 20179, 7909, 572, 7921, 20180, 14426, 20181, 5739, 1114, 5507, 20182, 14443, 16583, 14471, 2]
 // Exports: default
 
-// Module 20053 (FrameView)
+// Module 20178 (FrameView)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl3 from "intl" /* 1113 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import leaveFrame from "leaveFrame" /* 7850 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16494 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20055 */;
+import intl3 from "intl" /* 1114 */;
+import FramesConstants from "FramesConstants" /* 5501 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
+import leaveFrame from "leaveFrame" /* 7921 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16583 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20180 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import size from "module_2" /* 2 */;
 
 const FrameLayoutModes = FramesConstants.FrameLayoutModes;
@@ -24,7 +23,6 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
 
 export default function FrameView(frame) {
-  let grant;
   let isLandscape;
   let isResetting;
   let obj4;
@@ -40,11 +38,11 @@ export default function FrameView(frame) {
   const tmp2 = layoutMode;
   const onActivityCrash = frame.onActivityCrash;
   const landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;
-  let obj = frame(layoutMode[6]);
+  let obj = frame(layoutMode[5]);
   const data = obj.useApplication(frame.applicationId).data;
   const orientationLock = frame.data.orientationLock;
   const items = [ConjureProjectStore];
-  const tmpResult = frame(tmp2[7]);
+  const tmpResult = frame(tmp2[6]);
   let stateFromStores = tmpResult.useStateFromStores(items, () => ConjureProjectStore.isConjureProjectApplication(frame.applicationId));
   if (!stateFromStores) {
     let conjureProjectId;
@@ -56,8 +54,11 @@ export default function FrameView(frame) {
   [tmp6, tmp7] = react.useState(true);
   _slicedToArray(react.useState(true), 2);
   const items1 = [frame.data.proxyTicket];
-  const tmpResult4 = frame(tmp2[8]);
-  const memoOne = tmpResult4.useMemoOne(() => grant.getGrant(), items1);
+  const tmpResult4 = frame(tmp2[7]);
+  const memoOne = tmpResult4.useMemoOne(() => {
+    const obj = frame(layoutMode[8]);
+    return obj.getLaunchTraceGrant();
+  }, items1);
   const items2 = [layoutMode, , ];
   ({ applicationId: arr3[1], id: arr3[2] } = frame);
   const layoutEffect = react.useLayoutEffect(() => {

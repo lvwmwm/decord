@@ -1,12 +1,12 @@
-// Module ID: 6109
-// Function ID: 6110
+// Module ID: 6179
+// Function ID: 6180
 // Name: QuestTypes
-// Dependencies: [6110, 2, 6111, 6112]
+// Dependencies: [6180, 2, 6181, 6182]
 
-// Module 6109 (QuestTypes)
-import QuestRewardCodePlatforms from "QuestRewardCodePlatforms" /* 6110 */;
-import QuestContent from "QuestContent" /* 6111 */;
-import AdPlacement from "AdPlacement" /* 6112 */;
+// Module 6179 (QuestTypes)
+import QuestRewardCodePlatforms from "QuestRewardCodePlatforms" /* 6180 */;
+import QuestContent from "QuestContent" /* 6181 */;
+import AdPlacement from "AdPlacement" /* 6182 */;
 import size from "module_2" /* 2 */;
 
 const values = Object.values(QuestRewardCodePlatforms.QuestRewardCodePlatforms);

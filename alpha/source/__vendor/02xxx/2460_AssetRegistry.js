@@ -1,10 +1,10 @@
 // Module ID: 2460
 // Function ID: 2461
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 2460 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vcmJfdm9pZA==", scales: [1], hash: "9e8b9d288985b207b4b17d0fccefe3a6", name: "es-419.messages.9e8b9d288985b207b4b17d0fccefe3a6.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/virtual_currency/messages", scales: [1], hash: "16bfac0e1757a9ef7097b492fce7935a", name: "OrbWallet.compiled.messages", type: "jsona" });

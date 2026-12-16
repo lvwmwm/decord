@@ -1,10 +1,10 @@
-// Module ID: 1410
-// Function ID: 1411
+// Module ID: 1411
+// Function ID: 1412
 // Name: PrimaryGuildUtils
 // Dependencies: [2]
 // Exports: ensureUserPrimaryGuild, isUserPrimaryGuildEqual
 
-// Module 1410 (PrimaryGuildUtils)
+// Module 1411 (PrimaryGuildUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_tag/PrimaryGuildUtils.tsx");

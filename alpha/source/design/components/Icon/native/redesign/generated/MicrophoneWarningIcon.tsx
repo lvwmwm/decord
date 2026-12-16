@@ -1,14 +1,14 @@
-// Module ID: 15125
-// Function ID: 15126
+// Module ID: 15214
+// Function ID: 15215
 // Name: MicrophoneWarningIcon
-// Dependencies: [19, 21, 575, 5957, 15126, 2]
+// Dependencies: [19, 21, 575, 6026, 15215, 2]
 // Exports: MicrophoneWarningIcon
 
-// Module 15125 (MicrophoneWarningIcon)
+// Module 15214 (MicrophoneWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 15126 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 15215 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

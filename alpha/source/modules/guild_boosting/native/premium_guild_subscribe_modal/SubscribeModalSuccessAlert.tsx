@@ -1,28 +1,28 @@
-// Module ID: 15279
-// Function ID: 15280
+// Module ID: 15368
+// Function ID: 15369
 // Name: SubscribeModalSuccessAlert
-// Dependencies: [32, 19, 17, 5115, 6043, 21, 5244, 575, 15280, 15281, 504, 6050, 5794, 1113, 5670, 6093, 5789, 1091, 5958, 5251, 15282, 15283, 5762, 2]
+// Dependencies: [32, 19, 17, 5174, 6113, 21, 5310, 575, 15369, 15370, 504, 6120, 5863, 1114, 5739, 6163, 5858, 1091, 6027, 5317, 15371, 15372, 5831, 2]
 // Exports: default
 
-// Module 15279 (SubscribeModalSuccessAlert)
+// Module 15368 (SubscribeModalSuccessAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import intl4 from "intl" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import AlertDefault from "Alert" /* 5794 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import ColorConstants from "ColorConstants" /* 6043 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15280 */;
-import AssetRegistry from "AssetRegistry" /* 15281 */;
+import intl4 from "intl" /* 1114 */;
+import shared from "shared" /* 5317 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import AlertDefault from "Alert" /* 5863 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import ColorConstants from "ColorConstants" /* 6113 */;
+import useThemeDefault from "useTheme" /* 6120 */;
+import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15369 */;
+import AssetRegistry from "AssetRegistry" /* 15370 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -95,7 +95,7 @@ export default function SubscribeModalSuccessAlert(arg0) {
   [first1, dependencyMap] = react.useState(false);
   let obj2 = {
     style: tmp.wrapper,
-    confirmText: intl.string(tmp2(1113).t.YKxJCI),
+    confirmText: intl.string(tmp2(1114).t.YKxJCI),
     onConfirm() {
       const obj = closure_1(closure_2[14]);
       obj.close();
@@ -106,7 +106,7 @@ export default function SubscribeModalSuccessAlert(arg0) {
   };
   const tmp11 = useThemeDefault();
   const tmp13 = AlertDefault;
-  intl = tmp2(1113).intl;
+  intl = tmp2(1114).intl;
   items1 = [, ];
   const obj3 = {
     nextScene: first,
@@ -127,17 +127,17 @@ export default function SubscribeModalSuccessAlert(arg0) {
   tmp17 = FastImageDefault;
   const tmp2Result = shared;
   if (tmp2Result.isThemeLight(tmp11)) {
-    tmp10Result = tmp10(15282);
+    tmp10Result = tmp10(15371);
   } else {
-    tmp10Result = tmp10(15283);
+    tmp10Result = tmp10(15372);
   }
   const items2 = [closure_8(tmp16, obj4), ];
   const obj7 = { style: tmp.successInfo, children: items3 };
   const obj8 = { style: tmp.text, variant: "body-sm/medium", children: stringResult };
-  const Text = tmp2(5762).Text;
-  const intl2 = tmp2(1113).intl;
+  const Text = tmp2(5831).Text;
+  const intl2 = tmp2(1114).intl;
   const string = intl2.string;
-  const t = tmp2(1113).t;
+  const t = tmp2(1114).t;
   if (someResult) {
     stringResult = string(t.RMmWY3);
   } else {
@@ -146,8 +146,8 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const obj9 = { children: items2 };
   items3 = [closure_8(Text, obj8), ];
   const obj10 = { style: tmp.text, variant: "body-sm/medium", children: intl3.format(intl4.t.r0IGsP, obj11) };
-  const Text2 = tmp2(5762).Text;
-  intl3 = tmp2(1113).intl;
+  const Text2 = tmp2(5831).Text;
+  intl3 = tmp2(1114).intl;
   obj11 = { guildName: stateFromStores.name, guildSubscriptionQuantity: num };
   items3[1] = closure_8(Text2, obj10);
   items2[1] = closure_9(View, obj7);

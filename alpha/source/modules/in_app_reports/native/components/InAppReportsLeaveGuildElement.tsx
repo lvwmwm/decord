@@ -1,21 +1,21 @@
-// Module ID: 15131
-// Function ID: 15132
+// Module ID: 15220
+// Function ID: 15221
 // Name: InAppReportsLeaveGuildElement
-// Dependencies: [32, 19, 1071, 21, 9251, 5621, 15132, 1113, 5762, 5670, 5794, 13871, 2]
+// Dependencies: [32, 19, 1071, 21, 9328, 5690, 15221, 1114, 5831, 5739, 5863, 13950, 2]
 // Exports: default
 
-// Module 15131 (InAppReportsLeaveGuildElement)
+// Module 15220 (InAppReportsLeaveGuildElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1113 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import intl5 from "intl" /* 1114 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const AlertDefault = tmp(5794);
+const AlertDefault = tmp(5863);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -81,8 +81,8 @@ export default function LeaveGuildElement(guild) {
       if (guild != null) {
         name = guild.name;
       }
-      intl3 = tmp4(1113).intl;
-      intl4 = tmp4(1113).intl;
+      intl3 = tmp4(1114).intl;
+      intl4 = tmp4(1114).intl;
       show(obj);
     },
     icon: tmp5(tmp8(reportId[11]).DoorExitIcon, { color: "text-feedback-critical" })

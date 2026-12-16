@@ -1,14 +1,14 @@
-// Module ID: 18598
-// Function ID: 18599
+// Module ID: 18698
+// Function ID: 18699
 // Name: useWaterwheelsDiscoverGameMetadata
-// Dependencies: [5, 32, 19, 2146, 9380, 2]
+// Dependencies: [5, 32, 19, 2147, 9457, 2]
 // Exports: default
 
-// Module 18598 (useWaterwheelsDiscoverGameMetadata)
+// Module 18698 (useWaterwheelsDiscoverGameMetadata)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2146 */;
+import GameStore from "GameStore" /* 2147 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, set;
@@ -60,7 +60,7 @@ export default function useWaterwheelsDiscoverGameMetadata(arg0, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c3;
@@ -118,7 +118,7 @@ export default function useWaterwheelsDiscoverGameMetadata(arg0, arg1) {
                 tmp34(c1);
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp34) {
             if (0 === c3) {

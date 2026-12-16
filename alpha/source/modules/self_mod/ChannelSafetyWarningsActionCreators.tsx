@@ -1,14 +1,14 @@
-// Module ID: 11748
-// Function ID: 11749
+// Module ID: 11824
+// Function ID: 11825
 // Name: ChannelSafetyWarningsActionCreators
-// Dependencies: [10684, 1071, 572, 1287, 2]
+// Dependencies: [10761, 1071, 572, 1288, 2]
 // Exports: acknowledgeChannelSafetyWarningTooltip, clearChannelSafetyWarnings, dismissChannelSafetyWarnings, markAsStrangerDanger, reportFalsePositive, setChannelSafetyWarningFeedback
 
-// Module 11748 (ChannelSafetyWarningsActionCreators)
+// Module 11824 (ChannelSafetyWarningsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10684 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10761 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;

@@ -1,13 +1,13 @@
-// Module ID: 9559
-// Function ID: 9560
+// Module ID: 9636
+// Function ID: 9637
 // Name: VirtualCurrencyActionCreators
-// Dependencies: [5, 1071, 572, 1287, 5915, 2]
+// Dependencies: [5, 1071, 572, 1288, 5984, 2]
 // Exports: dispatchVirtualCurrencyRedeemSuccess, fetchVirtualCurrencyBalance, fetchVirtualCurrencyTotalRedeemed, setBalancePillOverlay
 
-// Module 9559 (VirtualCurrencyActionCreators)
+// Module 9636 (VirtualCurrencyActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let obj = function _fetchVirtualCurrencyBalance() {
     const obj7 = { type: "VIRTUAL_CURRENCY_BALANCE_FETCH_FAIL", error: billingError };
     const obj5 = closure_129_1(closure_129_2[2]);
     obj5.dispatch(obj7);
-    closure_0 = await "JSON";
+    closure_0 = await "IconComponent";
     const balance = closure_0.body.balance;
     const obj9 = { type: "VIRTUAL_CURRENCY_BALANCE_FETCH_SUCCESS", balance };
     obj = closure_129_1(closure_129_2[2]);
@@ -70,7 +70,7 @@ obj = function _fetchVirtualCurrencyTotalRedeemed() {
     const obj7 = { type: "VIRTUAL_CURRENCY_TOTAL_REDEEMED_FETCH_FAIL", error: billingError };
     const obj5 = closure_129_1(closure_129_2[2]);
     obj5.dispatch(obj7);
-    closure_0 = await "JSON";
+    closure_0 = await "IconComponent";
     const total_redeemed = closure_0.body.total_redeemed;
     const obj9 = { type: "VIRTUAL_CURRENCY_TOTAL_REDEEMED_FETCH_SUCCESS", totalRedeemed: total_redeemed };
     obj = closure_129_1(closure_129_2[2]);

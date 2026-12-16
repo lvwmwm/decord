@@ -1,9 +1,9 @@
-// Module ID: 9230
-// Function ID: 9231
+// Module ID: 9307
+// Function ID: 9308
 // Name: PinotTypes
 // Dependencies: [2]
 
-// Module 9230 (PinotTypes)
+// Module 9307 (PinotTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { CHANNEL_SUMMARIES: "channel_summaries", CHANNEL_MESSAGES: "channel_messages" };

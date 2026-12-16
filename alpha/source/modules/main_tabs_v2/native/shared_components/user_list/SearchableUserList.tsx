@@ -1,22 +1,22 @@
-// Module ID: 10611
-// Function ID: 10612
+// Module ID: 10688
+// Function ID: 10689
 // Name: SearchableUserList
-// Dependencies: [32, 19, 17, 1389, 9028, 21, 5244, 575, 10612, 1257, 10615, 5251, 1113, 10616, 10618, 13364, 10621, 9238, 2]
+// Dependencies: [32, 19, 17, 1390, 9104, 21, 5310, 575, 10689, 1258, 10692, 5317, 1114, 10693, 10695, 12065, 10698, 9315, 2]
 // Exports: default
 
-// Module 10611 (SearchableUserList)
+// Module 10688 (SearchableUserList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import shared from "shared" /* 5251 */;
-import UserRowConstants from "UserRowConstants" /* 9028 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 10615 */;
+import intl2 from "intl" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import shared from "shared" /* 5317 */;
+import UserRowConstants from "UserRowConstants" /* 9104 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 10692 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -29,7 +29,7 @@ const View = react_native.View;
 const UserRowModes = UserRowConstants.UserRowModes;
 ({ jsx: metroImportAll, Fragment: c9, jsxs: c10 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { searchBarContainer: obj2, searchBar: { height: "fileBytes", minHeight: false }, searchBarRowContainer: obj3, noResults: obj4 };
+let obj = { searchBarContainer: obj2, searchBar: { height: "exports", minHeight: false }, searchBarRowContainer: obj3, noResults: obj4 };
 obj2 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 createStyles = createStyles.createStyles;
 obj3 = { paddingTop: nativeDefault.space.PX_8 };

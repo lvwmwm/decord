@@ -1,20 +1,20 @@
-// Module ID: 19051
-// Function ID: 19052
+// Module ID: 19153
+// Function ID: 19154
 // Name: ResourcesRow
-// Dependencies: [19, 17, 19052, 21, 5244, 575, 19053, 13274, 5671, 19054, 2125, 6866, 5762, 1113, 2]
+// Dependencies: [19, 17, 19154, 21, 5310, 575, 19155, 13403, 5740, 19156, 2126, 6936, 5831, 1114, 2]
 // Exports: default
 
-// Module 19051 (ResourcesRow)
+// Module 19153 (ResourcesRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13274 */;
-import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19052 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19053 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13403 */;
+import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19154 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19155 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -71,14 +71,14 @@ export default function ResourcesRow(guildId) {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guildId };
-          obj.openLazy(asyncRequire(19054, dependencyMap.paths), closure_4, obj2);
+          obj.openLazy(asyncRequire(19156, dependencyMap.paths), closure_4, obj2);
         },
       children: closure_5(Text, obj3)
     };
-    let PressableOpacity = guildId(6866).PressableOpacity;
-    obj3 = { variant: "body-md/medium", color: "text-default", children: intl.format(guildId(1113).t.F6iMs4, obj4) };
-    Text = guildId(5762).Text;
-    intl = guildId(1113).intl;
+    let PressableOpacity = guildId(6936).PressableOpacity;
+    obj3 = { variant: "body-md/medium", color: "text-default", children: intl.format(guildId(1114).t.F6iMs4, obj4) };
+    Text = guildId(5831).Text;
+    intl = guildId(1114).intl;
     obj4 = { count: arr.length - 2 };
     tmp6 = closure_5(PressableOpacity, obj2);
   }

@@ -1,16 +1,16 @@
-// Module ID: 5619
-// Function ID: 5620
+// Module ID: 5688
+// Function ID: 5689
 // Name: LastUsedVideoBackgroundOption
-// Dependencies: [19, 1195, 1233, 1389, 5620, 2180, 504, 2]
+// Dependencies: [19, 1196, 1234, 1390, 5689, 2181, 504, 2]
 // Exports: getLastUsedVideoBackgroundOption, useLastUsedVideoBackgroundOption
 
-// Module 5619 (LastUsedVideoBackgroundOption)
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5620 */;
+// Module 5688 (LastUsedVideoBackgroundOption)
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5689 */;
 import react from "react" /* 19 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import UserStore from "UserStore" /* 1389 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video_backgrounds/LastUsedVideoBackgroundOption.tsx");
@@ -66,7 +66,7 @@ export function useLastUsedVideoBackgroundOption() {
           tmp8 = tmp3;
         } else {
           tmp8 = null;
-          tmp4(5620);
+          tmp4(5689);
         }
         tmp7 = tmp8;
       } else {

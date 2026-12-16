@@ -1,18 +1,18 @@
-// Module ID: 11992
-// Function ID: 11993
+// Module ID: 12122
+// Function ID: 12123
 // Name: ChannelConversationsStore
-// Dependencies: [32, 5093, 5147, 11909, 8440, 11908, 5807, 1457, 11, 1257, 572, 2]
+// Dependencies: [32, 5162, 5214, 11985, 8515, 11984, 5876, 1458, 11, 1258, 572, 2]
 
-// Module 11992 (ChannelConversationsStore)
+// Module 12122 (ChannelConversationsStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
+import LRUCacheDefault from "LRUCache" /* 1458 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 11909 */;
-import ConversationStore from "ConversationStore" /* 8440 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11908 */;
-import ConversationConstants from "ConversationConstants" /* 5807 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11985 */;
+import ConversationStore from "ConversationStore" /* 8515 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11984 */;
+import ConversationConstants from "ConversationConstants" /* 5876 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -214,7 +214,7 @@ let obj2 = {
         conversationIds = [];
       }
       const mapped1 = conversationIds.map((item) => ConversationStore.getConversation(item));
-      const found1 = mapped1.filter(tmp5(1257).isNotNullish);
+      const found1 = mapped1.filter(tmp5(1258).isNotNullish);
       _require = SelectedConversationStore.getSelectedConversationId(channelId);
       let found2 = found1;
       if (isJump) {
@@ -343,7 +343,7 @@ let obj2 = {
         const self3 = this;
         const self4 = this;
         const obj4 = { max };
-        prop = new set(1457)(obj4);
+        prop = new set(1458)(obj4);
       }
       if (null != peekResult) {
         const _Object = Object;

@@ -1,13 +1,13 @@
-// Module ID: 9793
-// Function ID: 9794
+// Module ID: 9871
+// Function ID: 9872
 // Name: GuildMemberSafetyPagination
-// Dependencies: [32, 5156, 9781, 2]
+// Dependencies: [32, 5223, 9859, 2]
 // Exports: createDefaultMemberSafetyPaginationState, getSearchChunkLimit
 
-// Module 9793 (GuildMemberSafetyPagination)
-import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9781 */;
+// Module 9871 (GuildMemberSafetyPagination)
+import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9859 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import size from "module_2" /* 2 */;
 
 let items = [12, 25, 50, 100];

@@ -1,11 +1,11 @@
-// Module ID: 16020
-// Function ID: 16021
+// Module ID: 16110
+// Function ID: 16111
 // Name: intlFormatDate
-// Dependencies: [2196, 16017, 1113, 2]
+// Dependencies: [2197, 16107, 1114, 2]
 // Exports: makeFormatter
 
-// Module 16020 (intlFormatDate)
-import LocaleStore from "LocaleStore" /* 2196 */;
+// Module 16110 (intlFormatDate)
+import LocaleStore from "LocaleStore" /* 2197 */;
 import size from "module_2" /* 2 */;
 
 function makeIntlFormatter(locale, arg1) {

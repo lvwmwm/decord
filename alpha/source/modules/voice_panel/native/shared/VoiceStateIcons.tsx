@@ -1,23 +1,23 @@
-// Module ID: 9319
-// Function ID: 9320
+// Module ID: 9396
+// Function ID: 9397
 // Name: VoiceStateIcons
-// Dependencies: [19, 17, 21, 5244, 575, 9317, 9320, 9322, 9324, 9326, 1257, 1188, 8109, 9328, 9329, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 9394, 9397, 9399, 9401, 9403, 1258, 1189, 8181, 9405, 9406, 2]
 
-// Module 9319 (VoiceStateIcons)
+// Module 9396 (VoiceStateIcons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import inlineStyles from "inlineStyles" /* 8109 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9317 */;
-import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9322 */;
-import MicrophoneDenyIcon2 from "MicrophoneDenyIcon" /* 9324 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9326 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9328 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9329 */;
+import native from "native" /* 1189 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import inlineStyles from "inlineStyles" /* 8181 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9394 */;
+import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9399 */;
+import MicrophoneDenyIcon2 from "MicrophoneDenyIcon" /* 9401 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9403 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9405 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9406 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -58,7 +58,7 @@ function VideoDisabledSvgIcon(size) {
 const StyleSheet = react_native.StyleSheet;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { redTint: obj2, defaultTint: obj3, noTint: { tintColor: "fileFinishedImporting" } };
+let obj = { redTint: obj2, defaultTint: obj3, noTint: { tintColor: "fileBytes" } };
 obj2 = { tintColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
 createStyles = createStyles.createStyles;
 obj3 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
@@ -75,7 +75,7 @@ const memoResult = react.memo(function MuteDeafenIcon(arg0) {
   if (VoiceStateIconUtils.MuteDeafenIconState.DEAFENED_SERVER === state) {
     const items = [style, ];
     let redTint = null;
-    const HeadphonesDenyIcon = tmp2(9320).HeadphonesDenyIcon;
+    const HeadphonesDenyIcon = tmp2(9397).HeadphonesDenyIcon;
     const tmp10 = React3;
     if (!alwaysWhite) {
       redTint = tmp.redTint;
@@ -89,7 +89,7 @@ const memoResult = react.memo(function MuteDeafenIcon(arg0) {
   } else if (VoiceStateIconUtils.MuteDeafenIconState.MUTED_SERVER === state) {
     const items1 = [style, ];
     let redTint1 = null;
-    const MicrophoneDenyIcon = tmp2(9324).MicrophoneDenyIcon;
+    const MicrophoneDenyIcon = tmp2(9401).MicrophoneDenyIcon;
     const tmp7 = React3;
     if (!alwaysWhite) {
       redTint1 = tmp.redTint;
@@ -115,7 +115,7 @@ const memoResult1 = react.memo(function VideoIcon(state) {
   const tmp2 = closure_6();
   if (VoiceStateIconUtils.VideoIconState.VIDEO_DISABLED_LOCAL_AUTO === state) {
     const obj = { source: AssetRegistryDefault, style: items };
-    const Icon2 = tmp3(1188).Icon;
+    const Icon2 = tmp3(1189).Icon;
     const merged1 = Object.assign(merged);
     items = [merged.style, tmp2.noTint];
     return React3(Icon2, obj);
@@ -125,7 +125,7 @@ const memoResult1 = react.memo(function VideoIcon(state) {
     return React3(VideoDisabledSvgIcon, obj2);
   } else if (VoiceStateIconUtils.VideoIconState.VIDEO_ACTIVE === state) {
     const obj3 = { source: AssetRegistryDefault2 };
-    const Icon = tmp3(1188).Icon;
+    const Icon = tmp3(1189).Icon;
     const merged3 = Object.assign(merged);
     return React3(Icon, obj3);
   } else {

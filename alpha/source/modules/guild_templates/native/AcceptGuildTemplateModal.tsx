@@ -1,20 +1,20 @@
-// Module ID: 12331
-// Function ID: 12332
+// Module ID: 12460
+// Function ID: 12461
 // Name: AcceptGuildTemplateModal
-// Dependencies: [5, 32, 19, 6066, 1071, 21, 5244, 6943, 504, 6634, 12332, 7625, 12333, 6581, 12343, 12330, 6885, 7369, 2]
+// Dependencies: [5, 32, 19, 6136, 1071, 21, 5310, 7013, 504, 6704, 12461, 7695, 12462, 6651, 12472, 12459, 6955, 7439, 2]
 // Exports: default
 
-// Module 12331 (AcceptGuildTemplateModal)
+// Module 12460 (AcceptGuildTemplateModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12343 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import NavigatorConstants from "NavigatorConstants" /* 7013 */;
+import AcceptGuildTemplateActionCreatorsDefault from "AcceptGuildTemplateActionCreators" /* 12472 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6066 */;
-import createStyles from "createStyles" /* 5244 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6136 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap;
@@ -38,12 +38,12 @@ function ConnectedAcceptGuildTemplate(code) {
   const items = [GuildTemplateStore];
   const stateFromStores = obj.useStateFromStores(items, () => GuildTemplateStore.getGuildTemplate(code));
   const useState = react.useState;
-  let obj2 = name(6634);
+  let obj2 = name(6704);
   [name, dependencyMap] = useState(obj2.getGuildNameSuggestion());
   [first1, _slicedToArray] = react.useState(null);
   [first2, react] = react.useState(null);
-  stateFromStores(12332)(stateFromStores);
-  const SafeAreaPaddingView = code(7625).SafeAreaPaddingView;
+  stateFromStores(12461)(stateFromStores);
+  const SafeAreaPaddingView = code(7695).SafeAreaPaddingView;
   let obj4 = {
     code,
     guildTemplate: stateFromStores,
@@ -65,7 +65,7 @@ function ConnectedAcceptGuildTemplate(code) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ function ConnectedAcceptGuildTemplate(code) {
               closure_129_5(base64);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp16) {
           c3 = 3;
@@ -121,7 +121,7 @@ function ConnectedAcceptGuildTemplate(code) {
       }
     }
   };
-  stateFromStores(12333);
+  stateFromStores(12462);
   return <SafeAreaPaddingView top style={tmp.container}>{null}</SafeAreaPaddingView>;
 }
 let _slicedToArray = _slicedToArray_mod;
@@ -158,5 +158,5 @@ export default function AcceptGuildTemplateModal(code) {
     obj4 = NavigatorHeader;
     return obj2;
   }, items);
-  return jsx(code(7369).Navigator, { initialRouteName: ACCEPT_GUILD_TEMPLATE, screens: memo });
+  return jsx(code(7439).Navigator, { initialRouteName: ACCEPT_GUILD_TEMPLATE, screens: memo });
 };

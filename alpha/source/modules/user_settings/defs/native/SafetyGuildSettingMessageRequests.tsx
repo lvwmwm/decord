@@ -1,24 +1,24 @@
-// Module ID: 18158
-// Function ID: 18159
+// Module ID: 18259
+// Function ID: 18260
 // Name: SafetyGuildSettingMessageRequests
-// Dependencies: [5115, 18148, 8486, 11885, 18159, 16888, 5068, 5669, 1113, 5794, 18160, 8040, 5898, 7365, 18151, 11884, 2]
+// Dependencies: [5174, 18249, 8561, 11961, 18260, 16979, 5138, 5738, 1114, 5863, 18261, 8112, 5967, 7435, 18252, 11960, 2]
 
-// Module 18158 (SafetyGuildSettingMessageRequests)
-import intl5 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import AlertDefault from "Alert" /* 5794 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11885 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16888 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18151 */;
-import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18159 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18160 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18148 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+// Module 18259 (SafetyGuildSettingMessageRequests)
+import intl5 from "intl" /* 1114 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import AlertDefault from "Alert" /* 5863 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7435 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11961 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16979 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18252 */;
+import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18260 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18261 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18249 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -110,9 +110,9 @@ let obj = {
     const shouldDisableMessageRequestSettings = tmpResult.useShouldDisableMessageRequestSettings();
     const tmpResult2 = useParentalControlSettings;
     const isParentallyControlled1 = tmpResult2.useIsParentallyControlled();
-    const MessageRequestRestrictedDefault = tmp(5068).MessageRequestRestrictedDefault;
+    const MessageRequestRestrictedDefault = tmp(5138).MessageRequestRestrictedDefault;
     const tmp12 = !MessageRequestRestrictedDefault.useSetting();
-    const MessageRequestRestrictedGuildIds = tmp(5068).MessageRequestRestrictedGuildIds;
+    const MessageRequestRestrictedGuildIds = tmp(5138).MessageRequestRestrictedGuildIds;
     const setting1 = MessageRequestRestrictedGuildIds.useSetting();
     let tmp13 = !setting1.includes(selectedGuildId);
     let tmp14 = shouldDisableMessageRequestSettings;
@@ -168,7 +168,7 @@ let obj = {
       const obj = DefaultDMSettingsExperiment;
       const tmp2 = require;
       if (obj.shouldAgeVerifyForDMDefaultOff()) {
-        const obj2 = { entryPoint: tmp2(5898).AgeVerificationModalEntryPoint.MESSAGE_REQUESTS_SETTINGS };
+        const obj2 = { entryPoint: tmp2(5967).AgeVerificationModalEntryPoint.MESSAGE_REQUESTS_SETTINGS };
         const showAgeVerificationGetStartedModal = AgeVerificationActionCreatorsDefault.showAgeVerificationGetStartedModal;
         AgeVerificationActionCreatorsDefault;
         const result = showAgeVerificationGetStartedModal(obj2);
@@ -186,7 +186,7 @@ let obj = {
       } else {
         sanitizedMessageRequestRestrictedGuilds.add(tmp7);
       }
-      const MessageRequestRestrictedGuildIds = tmp8(5068).MessageRequestRestrictedGuildIds;
+      const MessageRequestRestrictedGuildIds = tmp8(5138).MessageRequestRestrictedGuildIds;
       const _Array = Array;
       MessageRequestRestrictedGuildIds.updateSetting(Array.from(sanitizedMessageRequestRestrictedGuilds));
     }

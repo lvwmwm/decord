@@ -1,14 +1,14 @@
-// Module ID: 10653
-// Function ID: 10654
+// Module ID: 10730
+// Function ID: 10731
 // Name: XLargeIcon
-// Dependencies: [19, 21, 575, 5957, 10654, 2]
+// Dependencies: [19, 21, 575, 6026, 10731, 2]
 // Exports: XLargeIcon
 
-// Module 10653 (XLargeIcon)
+// Module 10730 (XLargeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 10654 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 10731 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

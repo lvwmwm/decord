@@ -1,14 +1,14 @@
-// Module ID: 13671
-// Function ID: 13672
+// Module ID: 13750
+// Function ID: 13751
 // Name: useProvisionalAccountExplanationText
-// Dependencies: [19, 1071, 13672, 1113, 2195, 2]
+// Dependencies: [19, 1071, 13751, 1114, 2196, 2]
 // Exports: useProvisionalAccountExplanationText
 
-// Module 13671 (useProvisionalAccountExplanationText)
+// Module 13750 (useProvisionalAccountExplanationText)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import useProvisionalAccountApplicationDefault from "useProvisionalAccountApplication" /* 13672 */;
+import intl3 from "intl" /* 1114 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import useProvisionalAccountApplicationDefault from "useProvisionalAccountApplication" /* 13751 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

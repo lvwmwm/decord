@@ -1,16 +1,16 @@
-// Module ID: 9270
-// Function ID: 9271
+// Module ID: 9347
+// Function ID: 9348
 // Name: ThrottledButton
-// Dependencies: [19, 21, 5776, 2]
+// Dependencies: [19, 21, 5845, 2]
 // Exports: default, useThrottledActionHandler
 
-// Module 9270 (ThrottledButton)
+// Module 9347 (ThrottledButton)
 import Fragment from "Fragment" /* 21 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const f97505 = () => {
+const f97964 = () => {
   let ref;
   return () => clearTimeout(ref.current);
 };
@@ -32,7 +32,7 @@ export default function ThrottledButton(throttleMs) {
     num = 500;
   }
   let closure_1 = react.useRef(null);
-  const effect = react.useEffect(f97505, []);
+  const effect = react.useEffect(f97964, []);
   const Button = components_Button_Button.Button;
   const merged1 = Object.assign(merged);
   return <Button onPress={(arg0) => {
@@ -82,7 +82,7 @@ export function useThrottledActionHandler() {
     num = 500;
   }
   let closure_1 = react.useRef(null);
-  const effect = react.useEffect(f97505, []);
+  const effect = react.useEffect(f97964, []);
   return function createThrottleActionHandler(arg0) {
     let ref;
     let closure_0 = arg0;

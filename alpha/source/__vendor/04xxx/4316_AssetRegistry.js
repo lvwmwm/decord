@@ -1,10 +1,10 @@
 // Module ID: 4316
 // Function ID: 4317
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 4316 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/spatial_audio", scales: [1], hash: "057adeaab4e1e98798e5b230b2a1d439", name: "SpatialAudio.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zbGF5ZXJfc3RvcmVmcm9udC9pbnRs", scales: [1], hash: "e784a56aceb490453a7900f264a40ae0", name: "uk.messages.e784a56aceb490453a7900f264a40ae0.compiled.messages", type: "jsona" });

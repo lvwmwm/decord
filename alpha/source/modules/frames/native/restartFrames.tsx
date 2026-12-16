@@ -1,20 +1,20 @@
-// Module ID: 14728
-// Function ID: 14729
+// Module ID: 14814
+// Function ID: 14815
 // Name: restartFrames
-// Dependencies: [5434, 5435, 9913, 2]
+// Dependencies: [5500, 5501, 9990, 2]
 // Exports: restartAppFrames
 
-// Module 14728 (restartFrames)
-import FramesConstants from "FramesConstants" /* 5435 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
-import FramesStore from "FramesStore" /* 5434 */;
+// Module 14814 (restartFrames)
+import FramesConstants from "FramesConstants" /* 5501 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
+import FramesStore from "FramesStore" /* 5500 */;
 import size from "module_2" /* 2 */;
 
-function restartFrame(frame) {
+function restartFrame(frame, arg1) {
   const tmp = isLaunched(frame) && !frame.data.proxyTicketRefreshing;
   if (tmp) {
     const obj = FramesActionCreatorsDefault;
-    const refreshProxyTicketResult = obj.refreshProxyTicket(frame.id);
+    const refreshProxyTicketResult = obj.refreshProxyTicket(frame.id, arg1);
     refreshProxyTicketResult.catch(() => {
 
     });
@@ -24,12 +24,12 @@ const isLaunched = FramesConstants.isLaunched;
 const result = size.fileFinishedImporting("modules/frames/native/restartFrames.tsx");
 
 export { restartFrame };
-export function restartAppFrames(application_id) {
+export function restartAppFrames(application_id, arg1) {
   if (null != application_id) {
     const allFrames = FramesStore.getAllFrames();
-    for (const item10010 of allFrames) {
-      if (item10010.applicationId === application_id) {
-        let tmp8 = restartFrame(tmp5);
+    for (const item10011 of allFrames) {
+      if (item10011.applicationId === application_id) {
+        let tmp8 = restartFrame(tmp5, arg1);
       }
       continue;
     }

@@ -1,24 +1,24 @@
-// Module ID: 20236
-// Function ID: 20237
+// Module ID: 20361
+// Function ID: 20362
 // Name: VoicePanelFloatingCTAContainer
-// Dependencies: [32, 19, 5093, 11691, 11694, 1082, 21, 13196, 575, 5244, 5761, 8255, 5304, 11690, 20123, 9721, 563, 20120, 20237, 1659, 13269, 13080, 5773, 11481, 2]
+// Dependencies: [32, 19, 5162, 11767, 11770, 1082, 21, 13325, 575, 5310, 5830, 8327, 5370, 11766, 20248, 9798, 563, 20245, 20362, 1660, 13398, 13212, 5842, 11557, 2]
 // Exports: getFloatingCTATotalViewHeight, renderVoicePanelFloatingCTA
 
-// Module 20236 (VoicePanelFloatingCTAContainer)
+// Module 20361 (VoicePanelFloatingCTAContainer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import native from "native" /* 5304 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import RowButton2 from "RowButton" /* 8255 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11694 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13196 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20120 */;
+import native from "native" /* 5370 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import RowButton2 from "RowButton" /* 8327 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11767 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11770 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13325 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20245 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import createStyles from "createStyles" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let rect;

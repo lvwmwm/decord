@@ -1,16 +1,16 @@
-// Module ID: 8018
-// Function ID: 8019
+// Module ID: 8090
+// Function ID: 8091
 // Name: ChangelogStore
-// Dependencies: [2196, 1233, 5146, 510, 5068, 504, 572, 2]
+// Dependencies: [2197, 1234, 5213, 510, 5138, 504, 572, 2]
 
-// Module 8018 (ChangelogStore)
+// Module 8090 (ChangelogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChangelogConstants from "ChangelogConstants" /* 5146 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChangelogConstants from "ChangelogConstants" /* 5213 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

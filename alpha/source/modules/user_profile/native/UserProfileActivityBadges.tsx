@@ -1,23 +1,23 @@
-// Module ID: 15817
-// Function ID: 15818
+// Module ID: 15907
+// Function ID: 15908
 // Name: UserProfileActivityBadges
-// Dependencies: [19, 17, 21, 5244, 15115, 9374, 5625, 6831, 5624, 10638, 10643, 7924, 15818, 15819, 575, 15820, 8706, 6814, 5762, 12251, 2]
+// Dependencies: [19, 17, 21, 5310, 15204, 9451, 5694, 6901, 5693, 10715, 10720, 7996, 15908, 15909, 575, 15910, 8781, 6884, 5831, 12380, 2]
 // Exports: EpisodeBadge, PartyBadge, TimestampBadge
 
-// Module 15817 (UserProfileActivityBadges)
+// Module 15907 (UserProfileActivityBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5625 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import utils from "utils" /* 8706 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9374 */;
-import useTimestampTickedNow from "useTimestampTickedNow" /* 15818 */;
-import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 15819 */;
-import Badges from "Badges" /* 15820 */;
+import ActivityTypes from "ActivityTypes" /* 5693 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5694 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import utils from "utils" /* 8781 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9451 */;
+import useTimestampTickedNow from "useTimestampTickedNow" /* 15908 */;
+import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 15909 */;
+import Badges from "Badges" /* 15910 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -63,21 +63,21 @@ export function TimestampBadge(activity) {
         flag2 = false;
       }
       if (flag2) {
-        AppsIcon = tmp2(15115).HourglassIcon;
+        AppsIcon = tmp2(15204).HourglassIcon;
       } else {
         if (!isEmbeddedActivityDefault(activity)) {
           const tmp2Result = conjurePresenceActivity;
           if (!tmp2Result.isConjurePresenceActivity(activity)) {
             if (activity.type === ActivityTypes.ActivityTypes.WATCHING) {
-              AppsIcon = tmp2(10638).TvIcon;
+              AppsIcon = tmp2(10715).TvIcon;
             } else if (activity.type === ActivityTypes.ActivityTypes.LISTENING) {
-              AppsIcon = tmp2(10643).MusicIcon;
+              AppsIcon = tmp2(10720).MusicIcon;
             } else {
-              AppsIcon = tmp2(7924).GameControllerIcon;
+              AppsIcon = tmp2(7996).GameControllerIcon;
             }
           }
         }
-        AppsIcon = tmp2(6831).AppsIcon;
+        AppsIcon = tmp2(6901).AppsIcon;
       }
       const obj2 = { style: tmp.container, children: items };
       const obj3 = { size: "xxs", color: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE };
@@ -102,7 +102,7 @@ export function PartyBadge(activity) {
       if (null != richGameStateBadgeText) {
         const obj = { style: tmp.container, children: items };
         const obj2 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-        const GroupIcon = tmp9(6814).GroupIcon;
+        const GroupIcon = tmp9(6884).GroupIcon;
         items = [React3(GroupIcon, obj2), ];
         const obj3 = { variant: "body-sm/medium", color: "text-muted", children: richGameStateBadgeText };
         items[1] = React3(Text_Text.Text, obj3);
@@ -129,7 +129,7 @@ export function EpisodeBadge(activity) {
   if (null != episodeBadgeText) {
     const obj = { style: tmp.container, children: items };
     const obj2 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-    const TopicsIcon = tmp2(12251).TopicsIcon;
+    const TopicsIcon = tmp2(12380).TopicsIcon;
     items = [React3(TopicsIcon, obj2), ];
     const obj3 = { variant: "body-sm/medium", color: "text-muted", children: episodeBadgeText };
     items[1] = React3(Text_Text.Text, obj3);

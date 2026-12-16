@@ -1,28 +1,28 @@
-// Module ID: 14571
-// Function ID: 14572
+// Module ID: 14657
+// Function ID: 14658
 // Name: TouchableStreamPreview
-// Dependencies: [19, 17, 5443, 5822, 502, 5093, 5115, 5176, 5445, 1071, 21, 5244, 5241, 575, 5849, 504, 1113, 6074, 12025, 12054, 5805, 5823, 5771, 14572, 5762, 2]
+// Dependencies: [19, 17, 5509, 5891, 502, 5162, 5174, 5242, 5511, 1071, 21, 5310, 5307, 575, 5918, 504, 1114, 6144, 12154, 12183, 5874, 5892, 5840, 14658, 5831, 2]
 // Exports: default
 
-// Module 14571 (TouchableStreamPreview)
+// Module 14657 (TouchableStreamPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import StreamActionCreators from "StreamActionCreators" /* 12025 */;
-import transitionToStreamDefault from "transitionToStream" /* 12054 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
+import StreamActionCreators from "StreamActionCreators" /* 12154 */;
+import transitionToStreamDefault from "transitionToStream" /* 12183 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameConsoleStore from "GameConsoleStore" /* 5443 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import GameConsoleStore from "GameConsoleStore" /* 5509 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import ColorUtils_mod from "ColorUtils" /* 5241 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+import createStyles_mod from "createStyles" /* 5310 */;
+import ColorUtils_mod from "ColorUtils" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ let closure_4;
 let obj2;
 let obj3;
 let tmp5;
-const StreamKeyUtils = tmp5(5823);
+const StreamKeyUtils = tmp5(5892);
 function StreamPreviewContainer(disableTransition) {
   let flag;
   let remoteSessionId;

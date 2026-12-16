@@ -1,19 +1,19 @@
-// Module ID: 8019
-// Function ID: 8020
+// Module ID: 8091
+// Function ID: 8092
 // Name: CallActionCreators
-// Dependencies: [5093, 5186, 1389, 1071, 6074, 1287, 1258, 5669, 1113, 8020, 8034, 572, 2]
+// Dependencies: [5162, 5252, 1390, 1071, 6144, 1288, 1259, 5738, 1114, 8092, 8106, 572, 2]
 
-// Module 8019 (CallActionCreators)
+// Module 8091 (CallActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl5 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import useCanRing from "useCanRing" /* 8034 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore_mod from "RelationshipStore" /* 5186 */;
-import UserStore_mod from "UserStore" /* 1389 */;
+import intl5 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
+import useCanRing from "useCanRing" /* 8106 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import RelationshipStore_mod from "RelationshipStore" /* 5252 */;
+import UserStore_mod from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -84,8 +84,8 @@ let obj = {
           if (null != user) {
             str = user.username;
           }
-          intl3 = tmp4(1113).intl;
-          intl4 = tmp4(1113).intl;
+          intl3 = tmp4(1114).intl;
+          intl4 = tmp4(1114).intl;
           show(obj2);
         });
       }
@@ -109,7 +109,7 @@ let obj = {
       const result = obj5.canRingUsersInChannel(channel);
       const tmp8 = require;
       if (result) {
-        const HTTP = tmp8(1287).HTTP;
+        const HTTP = tmp8(1288).HTTP;
         const request = { url: metroRequire.CALL_RING(channelId), body: obj2, oldFormErrors: true, rejectWithError: true };
         const post = HTTP.post;
         obj2 = { recipients: items, analytics_location: gdm_invite };

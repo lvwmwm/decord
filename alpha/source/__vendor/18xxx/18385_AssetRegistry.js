@@ -1,10 +1,10 @@
 // Module ID: 18385
 // Function ID: 18386
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 18385 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "1b172806bdf2366bf9d2dd1881f3c7ff", name: "SpotifyNeutralIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/auth/native/images", width: 192.33333333333334, height: 416, scales: [3], hash: "950ed1a59e00e0a2f0700a2a2cd2a284", name: "welcome-bg", type: "webp" });

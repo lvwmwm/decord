@@ -1,17 +1,17 @@
-// Module ID: 13669
-// Function ID: 13670
+// Module ID: 13748
+// Function ID: 13749
 // Name: ProvisionalAccountExplainer
-// Dependencies: [19, 17, 21, 5244, 575, 13670, 13671, 6859, 5762, 1113, 6974, 7718, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 13749, 13750, 6929, 5831, 1114, 7044, 7788, 2]
 // Exports: ChatProvisionalAccountExplainerCard, UserProfileProvisionalAccountExplainerCard
 
-// Module 13669 (ProvisionalAccountExplainer)
+// Module 13748 (ProvisionalAccountExplainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7718 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13670 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7788 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13749 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -44,17 +44,17 @@ export function ChatProvisionalAccountExplainerCard(iconSize) {
     const obj = { application, textVariant, iconSize };
     return hasOwnProperty(ApplicationIconAndNameDefault, obj, application.id);
   }, items);
-  const obj = iconSize(13671);
+  const obj = iconSize(13750);
   const provisionalAccountExplanationText = obj.useProvisionalAccountExplanationText({ userId, renderApplicationName: callback });
   const obj2 = { style: items1, children: items3 };
   items1 = [tmp.chatContainer, style];
   const obj3 = { style: tmp.header, children: items2 };
-  const Card = iconSize(6859).Card;
-  const obj4 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(iconSize(1113).t.Iyka0U) };
-  const Text = iconSize(5762).Text;
-  intl = iconSize(1113).intl;
-  items2 = [closure_5(Text, obj4), closure_5(iconSize(6974).CircleErrorIcon, { size: "xs", color: "text-default" })];
-  items3 = [closure_6(View, obj3), closure_5(iconSize(5762).Text, { variant: "body-sm/normal", color: "text-default", children: provisionalAccountExplanationText })];
+  const Card = iconSize(6929).Card;
+  const obj4 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(iconSize(1114).t.Iyka0U) };
+  const Text = iconSize(5831).Text;
+  intl = iconSize(1114).intl;
+  items2 = [closure_5(Text, obj4), closure_5(iconSize(7044).CircleErrorIcon, { size: "xs", color: "text-default" })];
+  items3 = [closure_6(View, obj3), closure_5(iconSize(5831).Text, { variant: "body-sm/normal", color: "text-default", children: provisionalAccountExplanationText })];
   return closure_6(Card, obj2);
 }
 export function UserProfileProvisionalAccountExplainerCard(iconSize) {
@@ -70,10 +70,10 @@ export function UserProfileProvisionalAccountExplainerCard(iconSize) {
     const obj = { application, textVariant, iconSize };
     return hasOwnProperty(ApplicationIconAndNameDefault, obj, application.id);
   }, items);
-  let obj = iconSize(13671);
+  let obj = iconSize(13750);
   const provisionalAccountExplanationText = obj.useProvisionalAccountExplanationText({ userId, renderApplicationName: callback });
-  const obj2 = { style, title: intl.string(iconSize(1113).t.Iyka0U), titleIcon: closure_5(iconSize(6974).CircleErrorIcon, { size: "xs", color: "text-default" }), children: closure_5(iconSize(5762).Text, { variant: "body-md/normal", color: "text-default", children: provisionalAccountExplanationText }) };
+  const obj2 = { style, title: intl.string(iconSize(1114).t.Iyka0U), titleIcon: closure_5(iconSize(7044).CircleErrorIcon, { size: "xs", color: "text-default" }), children: closure_5(iconSize(5831).Text, { variant: "body-md/normal", color: "text-default", children: provisionalAccountExplanationText }) };
   const tmp3 = UserProfileCardDefault;
-  intl = iconSize(1113).intl;
+  intl = iconSize(1114).intl;
   return closure_5(tmp3, obj2);
 }

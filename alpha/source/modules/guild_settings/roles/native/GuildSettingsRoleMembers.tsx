@@ -1,24 +1,24 @@
-// Module ID: 20802
-// Function ID: 20803
+// Module ID: 20931
+// Function ID: 20932
 // Name: GuildSettingsRoleMembers
-// Dependencies: [32, 19, 17, 7631, 1071, 21, 5244, 575, 5953, 1113, 20780, 12491, 504, 5669, 9251, 1188, 1258, 5671, 20781, 2125, 10723, 8106, 6980, 7421, 5975, 5762, 6857, 13133, 2]
+// Dependencies: [32, 19, 17, 7701, 1071, 21, 5310, 575, 6022, 1114, 20909, 12622, 504, 5738, 9328, 1189, 1259, 5740, 20910, 2126, 10800, 8178, 7050, 7491, 6044, 5831, 6927, 12069, 2]
 // Exports: default
 
-// Module 20802 (GuildSettingsRoleMembers)
+// Module 20931 (GuildSettingsRoleMembers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import intl5 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7631 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7701 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let item;
@@ -147,7 +147,7 @@ export default function GuildSettingsRoleMembers(guild) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj2 = { guild, role };
-    const tmp3 = asyncRequire(20781, dependencyMap.paths);
+    const tmp3 = asyncRequire(20910, dependencyMap.paths);
     openLazy(tmp3, "role-add-members-" + guild.id + "-" + role.id, obj2);
   }, items3);
   closure_6 = found.useCallback((item) => {

@@ -1,31 +1,31 @@
-// Module ID: 16445
-// Function ID: 16446
+// Module ID: 16534
+// Function ID: 16535
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 5093, 1389, 5092, 9028, 5249, 21, 5244, 575, 504, 9029, 13130, 16444, 7673, 1257, 16446, 6063, 8650, 5953, 1113, 7701, 5952, 1500, 1381, 9088, 7919, 5967, 10621, 13882, 13892, 2]
+// Dependencies: [5, 32, 19, 17, 5162, 1390, 5161, 9104, 5315, 21, 5310, 575, 504, 9105, 13262, 16533, 7743, 1258, 16535, 6133, 8725, 6022, 1114, 7771, 6021, 1501, 1382, 9165, 7991, 6036, 10698, 13961, 13971, 2]
 // Exports: default
 
-// Module 16445 (ActivityShareLinkModal)
+// Module 16534 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MessageConstants from "MessageConstants" /* 5249 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import LinkIcon from "LinkIcon" /* 5967 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
-import UserRowConstants from "UserRowConstants" /* 9028 */;
-import formatResults from "formatResults" /* 9029 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13130 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16444 */;
+import intl4 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import MessageConstants from "MessageConstants" /* 5315 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import LinkIcon from "LinkIcon" /* 6036 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7991 */;
+import UserRowConstants from "UserRowConstants" /* 9104 */;
+import formatResults from "formatResults" /* 9105 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13262 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16533 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import UserStore from "UserStore" /* 1390 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, channel, closure_0;
@@ -132,7 +132,7 @@ export default function ActivityShareLinkModal(applicationId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -186,7 +186,7 @@ export default function ActivityShareLinkModal(applicationId) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -221,7 +221,7 @@ export default function ActivityShareLinkModal(applicationId) {
                       return obj;
                     }
                     c1 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   } catch (tmp12) {
                     c1 = 3;
                     throw tmp12;
@@ -243,7 +243,7 @@ export default function ActivityShareLinkModal(applicationId) {
             const result = obj8.closeActivityShareLinkModal();
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp10) {
           c3 = 3;
           throw tmp10;

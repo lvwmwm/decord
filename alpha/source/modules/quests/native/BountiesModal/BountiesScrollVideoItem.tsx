@@ -1,21 +1,21 @@
-// Module ID: 17115
-// Function ID: 17116
+// Module ID: 17204
+// Function ID: 17205
 // Name: BountiesScrollVideoItem
-// Dependencies: [5, 32, 19, 17, 9558, 9737, 6106, 21, 17116, 504, 17117, 14604, 17123, 17125, 17126, 17121, 17129, 14614, 6113, 6111, 17151, 2]
+// Dependencies: [5, 32, 19, 17, 9635, 9814, 6176, 21, 17205, 504, 17206, 14690, 17212, 17214, 17215, 17210, 17218, 14700, 6183, 6181, 17240, 2]
 // Exports: BountiesScrollVideoItem
 
-// Module 17115 (BountiesScrollVideoItem)
+// Module 17204 (BountiesScrollVideoItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import QuestContent from "QuestContent" /* 6111 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14614 */;
+import QuestConstants from "QuestConstants" /* 6176 */;
+import QuestContent from "QuestContent" /* 6181 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14700 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9558 */;
-import BountyStore from "BountyStore" /* 9737 */;
+import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9635 */;
+import BountyStore from "BountyStore" /* 9814 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;
@@ -58,7 +58,7 @@ function BountiesScrollVideoItemInner(bounty) {
   let tmp23;
   let tmp7;
   let tmp8;
-  const f113608 = () => {
+  const f114092 = () => {
     let currentBalance = null;
     if (isActive) {
       currentBalance = VirtualCurrencyStore.getCurrentBalance();
@@ -136,9 +136,9 @@ function BountiesScrollVideoItemInner(bounty) {
   }, items2);
   [tmp19, tmp20] = isActive(obj.useState(isActive), 2);
   isActive(obj.useState(isActive), 2);
-  [tmp22, tmp23] = isActive(obj.useState(f113608), 2);
+  [tmp22, tmp23] = isActive(obj.useState(f114092), 2);
   VirtualCurrencyStore = tmp23;
-  isActive(obj.useState(f113608), 2);
+  isActive(obj.useState(f114092), 2);
   const first = tmp5(obj.useState(0), 2)[0];
   isActive(obj.useState(0), 2);
   const tmp12 = flushProgress;
@@ -167,7 +167,7 @@ function BountiesScrollVideoItemInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -223,7 +223,7 @@ function BountiesScrollVideoItemInner(bounty) {
             });
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp24) {
         width = tmp24;
@@ -359,14 +359,14 @@ export function BountiesScrollVideoItem(bounty) {
   }
   const obj = {
     adContentId: bounty.id,
-    adCreativeType: bounty(6113).AdCreativeType.BOUNTY,
-    questContent: bounty(6111).QuestContent.VIDEO_MODAL_MOBILE,
+    adCreativeType: bounty(6183).AdCreativeType.BOUNTY,
+    questContent: bounty(6181).QuestContent.VIDEO_MODAL_MOBILE,
     sourceQuestContent,
     overrideVisibility: isActive,
     children() {
       return <BountiesScrollVideoItemInner bounty={bounty} sourceQuestContent={sourceQuestContent} width={dependencyMap} height={_asyncToGenerator} index={_slicedToArray} isActive={isActive} isRecapPageRevealed={flag} isRecapPageOnTop={flag2} isScrollingInBoundsSharedValue={BountyStore} shouldLoadHls={shouldLoadHls} softDownloadCapsEnabled={flag3} isScrollIndicatorEnabled={flag4} />;
     }
   };
-  const BillableAdPlacementImpressionTrackerNative = bounty(14614).BillableAdPlacementImpressionTrackerNative;
+  const BillableAdPlacementImpressionTrackerNative = bounty(14700).BillableAdPlacementImpressionTrackerNative;
   return flag3(BillableAdPlacementImpressionTrackerNative, obj);
 }

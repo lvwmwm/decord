@@ -1,9 +1,9 @@
-// Module ID: 12237
-// Function ID: 12238
+// Module ID: 12366
+// Function ID: 12367
 // Name: TTIMeasurementNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 12237 (TTIMeasurementNativeComponent)
+// Module 12366 (TTIMeasurementNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

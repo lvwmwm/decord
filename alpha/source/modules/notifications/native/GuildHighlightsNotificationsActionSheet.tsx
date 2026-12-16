@@ -1,26 +1,26 @@
-// Module ID: 12063
-// Function ID: 12064
+// Module ID: 12192
+// Function ID: 12193
 // Name: GuildHighlightsNotificationsActionSheet
-// Dependencies: [32, 19, 17, 5115, 6100, 1071, 12064, 21, 5244, 575, 6708, 5762, 12065, 563, 1113, 12066, 1634, 7653, 6996, 2195, 6859, 8253, 7621, 7616, 5671, 2]
+// Dependencies: [32, 19, 17, 5174, 6170, 1071, 12193, 21, 5310, 575, 6778, 5831, 12194, 563, 1114, 12195, 1635, 7723, 7066, 2196, 6929, 8325, 7691, 7686, 5740, 2]
 // Exports: default
 
-// Module 12063 (GuildHighlightsNotificationsActionSheet)
+// Module 12192 (GuildHighlightsNotificationsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
-import Constants2 from "Constants" /* 12064 */;
-import PushFeedbackActions from "PushFeedbackActions" /* 12065 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import GuildIcon from "GuildIcon" /* 6778 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7686 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7691 */;
+import Constants2 from "Constants" /* 12193 */;
+import PushFeedbackActions from "PushFeedbackActions" /* 12194 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

@@ -1,16 +1,16 @@
-// Module ID: 9861
-// Function ID: 9862
+// Module ID: 9938
+// Function ID: 9939
 // Name: QuestCopyUtils
-// Dependencies: [6106, 1113, 6113, 9740, 9842, 7701, 2]
+// Dependencies: [6176, 1114, 6183, 9817, 9919, 7771, 2]
 // Exports: copyShareLink, getContextualEntrypointHeading, getCtaLink, getDefaultReward, getDisclosureText, getExternalCtaLabel, getFilterGroupHeadingText, getFilterTypeText, getQuestUrl, getSortMethodText
 
-// Module 9861 (QuestCopyUtils)
-import intl7 from "intl" /* 1113 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import captureAdUserAction from "captureAdUserAction" /* 9740 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
+// Module 9938 (QuestCopyUtils)
+import intl7 from "intl" /* 1114 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import captureAdUserAction from "captureAdUserAction" /* 9817 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import QuestConstants from "QuestConstants" /* 6176 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -86,18 +86,18 @@ export function getDisclosureText(arg0) {
   if (isTargetedDisclosure) {
     let stringResult1;
     if (isContextualDisclosure) {
-      const intl5 = tmp(1113).intl;
-      stringResult1 = intl5.string(tmp(1113).t.nPg6f1);
+      const intl5 = tmp(1114).intl;
+      stringResult1 = intl5.string(tmp(1114).t.nPg6f1);
     } else {
       let formatToPlainStringResult;
       if (null == cosponsorName) {
-        const intl4 = tmp(1113).intl;
+        const intl4 = tmp(1114).intl;
         const obj2 = { gamePublisher };
-        formatToPlainStringResult = intl4.formatToPlainString(tmp(1113).t.Piihy1, obj2);
+        formatToPlainStringResult = intl4.formatToPlainString(tmp(1114).t.Piihy1, obj2);
       } else {
-        const intl3 = tmp(1113).intl;
+        const intl3 = tmp(1114).intl;
         const obj3 = { gamePublisher, cosponsorName };
-        formatToPlainStringResult = intl3.formatToPlainString(tmp(1113).t.DV47Gy, obj3);
+        formatToPlainStringResult = intl3.formatToPlainString(tmp(1114).t.DV47Gy, obj3);
       }
       const _HermesInternal = HermesInternal;
       stringResult1 = "" + formatToPlainStringResult + " " + stringResult;
@@ -107,9 +107,9 @@ export function getDisclosureText(arg0) {
     tmp4 = stringResult;
     if (adCreativeType === AdCreativeType.AdCreativeType.QUEST) {
       let formatToPlainStringResult1;
-      const intl2 = tmp(1113).intl;
+      const intl2 = tmp(1114).intl;
       const formatToPlainString = intl2.formatToPlainString;
-      const t = tmp(1113).t;
+      const t = tmp(1114).t;
       if (isVideoQuest) {
         const obj4 = { gamePublisher };
         formatToPlainStringResult1 = formatToPlainString(t.rctMRl, obj4);

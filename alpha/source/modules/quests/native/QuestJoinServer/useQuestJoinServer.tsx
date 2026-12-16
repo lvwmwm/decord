@@ -1,10 +1,10 @@
-// Module ID: 17273
-// Function ID: 17274
+// Module ID: 17361
+// Function ID: 17362
 // Name: useQuestJoinServer
-// Dependencies: [5, 32, 19, 9738, 2]
+// Dependencies: [5, 32, 19, 9815, 2]
 // Exports: useQuestJoinServer
 
-// Module 17273 (useQuestJoinServer)
+// Module 17361 (useQuestJoinServer)
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -50,7 +50,7 @@ export function useQuestJoinServer(quest) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -138,7 +138,7 @@ export function useQuestJoinServer(quest) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp56) {
           ref = tmp56;
           if (0 === c3) {

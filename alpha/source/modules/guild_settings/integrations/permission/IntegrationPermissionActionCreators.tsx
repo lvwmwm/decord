@@ -1,16 +1,16 @@
-// Module ID: 20741
-// Function ID: 20742
+// Module ID: 20870
+// Function ID: 20871
 // Name: IntegrationPermissionActionCreators
-// Dependencies: [5, 1071, 572, 1287, 8306, 12, 8315, 8316, 8314, 2]
+// Dependencies: [5, 1071, 572, 1288, 8378, 12, 8387, 8388, 8386, 2]
 // Exports: clearIntegrationPermissions, editPermissions, getApplicationCommandPermissions, getApplicationCommands, initIntegrationPermissions, resetPermissions, saveApplicationPermissions, saveCommandPermissions
 
-// Module 20741 (IntegrationPermissionActionCreators)
+// Module 20870 (IntegrationPermissionActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8315 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8387 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _getApplicationCommandPermissions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -85,7 +85,7 @@ let obj = function _getApplicationCommandPermissions() {
             closure_132_1(closure_132_3[2]);
             dispatch(obj9);
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp25) {
           status = tmp25;
@@ -150,9 +150,9 @@ obj = function _updateApplicationCommandPermissions() {
       obj = closure_130_1(closure_130_3[2]);
       const obj8 = { type: "INTEGRATION_PERMISSION_SETTINGS_COMMAND_UPDATE", applicationId, commandId, guildId, permissions: body.body.permissions };
       obj.dispatch(obj8);
-      await "JSON";
+      await "IconComponent";
       ({ applicationId: c0, commandId: c1, defaultEveryoneValue: c2, defaultEverywhereValue: c3, guildId: c4, permissions: c5 } = closure_0);
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;

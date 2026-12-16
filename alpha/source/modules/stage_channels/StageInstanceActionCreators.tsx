@@ -1,12 +1,12 @@
-// Module ID: 8038
-// Function ID: 8039
+// Module ID: 8110
+// Function ID: 8111
 // Name: StageInstanceActionCreators
-// Dependencies: [5, 1071, 1287, 2]
+// Dependencies: [5, 1071, 1288, 2]
 // Exports: endStageInstance, startStageInstance, updateStageInstance
 
-// Module 8038 (StageInstanceActionCreators)
+// Module 8110 (StageInstanceActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 6811
-// Function ID: 6812
+// Module ID: 6881
+// Function ID: 6882
 // Name: ForumLockIcon
-// Dependencies: [19, 21, 575, 5957, 6791, 2]
+// Dependencies: [19, 21, 575, 6026, 6861, 2]
 // Exports: ForumLockIcon
 
-// Module 6811 (ForumLockIcon)
+// Module 6881 (ForumLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 6791 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 6861 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

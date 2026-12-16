@@ -1,19 +1,19 @@
-// Module ID: 10885
-// Function ID: 10886
+// Module ID: 10962
+// Function ID: 10963
 // Name: ConjureProgressCard
-// Dependencies: [19, 17, 21, 5244, 575, 10886, 5762, 7683, 6980, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 10963, 5831, 7753, 7050, 2]
 // Exports: default
 
-// Module 10885 (ConjureProgressCard)
+// Module 10962 (ConjureProgressCard)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import CircleXIcon2 from "CircleXIcon" /* 6980 */;
-import CircleCheckIcon2 from "CircleCheckIcon" /* 7683 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10886 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import CircleXIcon2 from "CircleXIcon" /* 7050 */;
+import CircleCheckIcon2 from "CircleCheckIcon" /* 7753 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10963 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -125,7 +125,7 @@ export default function ConjureProgressCard(arg0) {
   const tmp6 = _require;
   if (null != error) {
     let obj5 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp4Result = tmp4(tmp6(5762).Text, obj5);
+    tmp4Result = tmp4(tmp6(5831).Text, obj5);
   }
   items2[2] = tmp4Result;
   return tmp2(tmp3, obj);

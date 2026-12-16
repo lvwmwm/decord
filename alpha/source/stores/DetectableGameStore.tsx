@@ -1,21 +1,21 @@
-// Module ID: 2165
-// Function ID: 2166
+// Module ID: 2166
+// Function ID: 2167
 // Name: DetectableGameStore
-// Dependencies: [2148, 1071, 1366, 1088, 2166, 1381, 2168, 504, 11, 1257, 2123, 1258, 572, 2]
+// Dependencies: [2149, 1071, 1367, 1088, 2167, 1382, 2169, 504, 11, 1258, 2124, 1259, 572, 2]
 
-// Module 2165 (DetectableGameStore)
+// Module 2166 (DetectableGameStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ApplicationConstants from "ApplicationConstants" /* 1366 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import CachedEntriesMapDefault from "CachedEntriesMap" /* 2166 */;
-import GameDetectionTypes from "GameDetectionTypes" /* 2168 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ApplicationConstants from "ApplicationConstants" /* 1367 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
+import CachedEntriesMapDefault from "CachedEntriesMap" /* 2167 */;
+import GameDetectionTypes from "GameDetectionTypes" /* 2169 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -165,11 +165,11 @@ class DetectableGameStore extends PersistedStore {
   }
   getState() {
     let obj3;
-    const f85849 = (source) => source.source;
+    const f86223 = (source) => source.source;
     const obj = PlatformUtils;
     if (obj.isDesktop()) {
-      obj3 = { detectableGamesEtag: etag, detectableGames: closure_7.values(), blocklistEtag: etag, blocklistExecutables, blocklistPatterns: closure_18.map(f85849) };
-      const obj2 = { detectableGamesEtag: etag, detectableGames: closure_7.values(), blocklistEtag: etag, blocklistExecutables, blocklistPatterns: closure_18.map(f85849) };
+      obj3 = { detectableGamesEtag: etag, detectableGames: closure_7.values(), blocklistEtag: etag, blocklistExecutables, blocklistPatterns: closure_18.map(f86223) };
+      const obj2 = { detectableGamesEtag: etag, detectableGames: closure_7.values(), blocklistEtag: etag, blocklistExecutables, blocklistPatterns: closure_18.map(f86223) };
     } else {
       obj3 = { detectableGamesEtag: "", detectableGames: [], blocklistEtag: "", blocklistExecutables: [], blocklistPatterns: [] };
     }

@@ -1,23 +1,23 @@
-// Module ID: 8828
-// Function ID: 8829
+// Module ID: 8903
+// Function ID: 8904
 // Name: BundleSampleV2
-// Dependencies: [19, 17, 8829, 21, 5958, 5244, 575, 38, 2118, 2115, 8830, 8840, 8847, 1188, 2]
+// Dependencies: [19, 17, 8904, 21, 6027, 5310, 575, 38, 2119, 2116, 8905, 8915, 8922, 1189, 2]
 // Exports: default
 
-// Module 8828 (BundleSampleV2)
+// Module 8903 (BundleSampleV2)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import utils from "utils" /* 2115 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8829 */;
-import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8830 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8840 */;
-import NameplateDummyUserPreview2 from "NameplateDummyUserPreview" /* 8847 */;
+import utils from "utils" /* 2116 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8904 */;
+import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8905 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8915 */;
+import NameplateDummyUserPreview2 from "NameplateDummyUserPreview" /* 8922 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -161,9 +161,9 @@ function BundleSampleV2Composed(arg0) {
     obj8 = { width: BUNDLE_PREVIEW_CONFIG[size].nameplatePreviewWidth, avatarSize: XSMALL_20, nameplate: nameplateData };
     NameplateDummyUserPreview = NameplateDummyUserPreview2.NameplateDummyUserPreview;
     if ("large" === size) {
-      XSMALL_20 = tmp22(1188).AvatarSizes.NORMAL;
+      XSMALL_20 = tmp22(1189).AvatarSizes.NORMAL;
     } else {
-      XSMALL_20 = tmp22(1188).AvatarSizes.XSMALL_20;
+      XSMALL_20 = tmp22(1189).AvatarSizes.XSMALL_20;
     }
     tmp21Result = tmp21(tmp11, obj7);
   }

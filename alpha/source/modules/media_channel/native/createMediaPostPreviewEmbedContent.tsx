@@ -1,28 +1,28 @@
-// Module ID: 14977
-// Function ID: 14978
+// Module ID: 15064
+// Function ID: 15065
 // Name: createMediaPostPreviewEmbedContent
-// Dependencies: [17, 5765, 5093, 5115, 5276, 1389, 11843, 5852, 5806, 1113, 8472, 8474, 575, 5854, 5856, 14978, 8673, 5888, 5853, 2]
+// Dependencies: [17, 5834, 5162, 5174, 5342, 1390, 11919, 5921, 5875, 1114, 8547, 8549, 575, 5923, 5925, 15065, 8748, 5957, 5922, 2]
 // Exports: default
 
-// Module 14977 (createMediaPostPreviewEmbedContent)
+// Module 15064 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1113 */;
-import LinkUtils from "LinkUtils" /* 5806 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5852 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5853 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5856 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8673 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11843 */;
+import intl7 from "intl" /* 1114 */;
+import LinkUtils from "LinkUtils" /* 5875 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5921 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5922 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5923 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5925 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8748 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 11919 */;
 import react_native from "react-native" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5765 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import UserStore from "UserStore" /* 1389 */;
+import DevSettingsStore from "DevSettingsStore" /* 5834 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const MediaPostEmbedStore = MediaPostEmbedStore2;
@@ -85,10 +85,10 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
               if (null != user) {
                 const tmpResult10 = useAuthorWithProcessedColor;
                 const userAuthorWithProcessedColor = tmpResult10.getUserAuthorWithProcessedColor(user, mediaPostEmbedCommonData.postThread);
-                const intl6 = tmp(1113).intl;
+                const intl6 = tmp(1114).intl;
                 const formatToParts = intl6.formatToParts;
                 const obj3 = { username: mediaPostEmbedCommonData.authorName, usernameOnClick: formatUsernameOnClickDefault(obj4), channelName: mediaPostEmbedCommonData.channelName };
-                const mCytFr = tmp(1113).t.mCytFr;
+                const mCytFr = tmp(1114).t.mCytFr;
                 obj4 = { userId: user.id, message, author: userAuthorWithProcessedColor, roleStyle, messageChannelId: mediaPostEmbedCommonData.threadId };
                 formatToPartsResult = formatToParts(mCytFr, obj3);
               }
@@ -110,7 +110,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
                 mediaPostEmbedCommonData.coverImage = tmpResult12.withMediaFormat(mediaPostEmbedCommonData.coverImage, "webp");
               }
               if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
-                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(14978)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
+                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(15065)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
                 const merged = Object.assign(mediaPostEmbedCommonData);
                 return obj5;
               } else {
@@ -138,13 +138,13 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
                     str8 = "";
                     str9 = "";
                     if (true === mediaPostEmbedCommonData.shouldSpoiler) {
-                      const intl4 = tmp(1113).intl;
+                      const intl4 = tmp(1114).intl;
                       const str10 = intl4.string(intl7.t["F+x38C"]);
                       str9 = str10.toUpperCase();
                     }
                     if (value) {
-                      const intl5 = tmp(1113).intl;
-                      str8 = intl5.string(tmp(1113).t.SpxcUR);
+                      const intl5 = tmp(1114).intl;
+                      str8 = intl5.string(tmp(1114).t.SpxcUR);
                     }
                     obj7 = obj6;
                     tmpResult16 = MediaPostThumbnailUtils;
@@ -156,20 +156,20 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
                 str5 = "";
                 str6 = "";
                 if (true === mediaPostEmbedCommonData.shouldSpoiler) {
-                  const intl2 = tmp(1113).intl;
+                  const intl2 = tmp(1114).intl;
                   const str7 = intl2.string(intl7.t["F+x38C"]);
                   str6 = str7.toUpperCase();
                 }
                 if (value) {
-                  const intl3 = tmp(1113).intl;
-                  str5 = intl3.string(tmp(1113).t.SpxcUR);
+                  const intl3 = tmp(1114).intl;
+                  str5 = intl3.string(tmp(1114).t.SpxcUR);
                 }
               }
             }
           }
-          const intl = tmp(1113).intl;
+          const intl = tmp(1114).intl;
           const obj9 = { guildName: mediaPostEmbedCommonData.guildName };
-          formatToPartsResult = intl.formatToParts(tmp(1113).t.p4VdWJ, obj9);
+          formatToPartsResult = intl.formatToParts(tmp(1114).t.p4VdWJ, obj9);
         }
       }
     }

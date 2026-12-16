@@ -1,18 +1,17 @@
-// Module ID: 5115
-// Function ID: 5116
+// Module ID: 5174
+// Function ID: 5175
 // Name: GuildStore
-// Dependencies: [5108, 5116, 5111, 502, 5106, 5110, 5118, 11, 5107, 5119, 2]
+// Dependencies: [5175, 5178, 5180, 502, 5177, 5182, 11, 5183, 5186, 2]
 
-// Module 5115 (GuildStore)
+// Module 5174 (GuildStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import FavoritesConstants from "FavoritesConstants" /* 5106 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5107 */;
-import SetUtils from "SetUtils" /* 5110 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5116 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5119 */;
-import PlainRecord from "PlainRecord" /* 5108 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
+import SetUtils from "SetUtils" /* 5177 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5178 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5183 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5186 */;
+import PlainRecord from "PlainRecord" /* 5175 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +50,6 @@ function createGuildRecordFromRust(features) {
 ({ constructInPlace: closure_4, set: hasOwnProperty } = PlainRecord);
 const LibdiscoreStore = LibdiscoreStore2.LibdiscoreStore;
 ({ GuildRecordTypeTag: metroRequire, updateJoinedAt: metroImportDefault, updateGameApplications: metroImportAll } = GuildRecord);
-const FAVORITES_GUILD_RECORD = FavoritesConstants.FAVORITES_GUILD_RECORD;
 class GuildStore extends LibdiscoreStore {
   constructor() {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
@@ -59,15 +57,17 @@ class GuildStore extends LibdiscoreStore {
     applyArgumentsResult.database = applyArgumentsResult.addKVDatabase("guilds", createGuildRecordFromRust);
     applyArgumentsResult.getGuild = function getGuild(guildId) {
       if (null != guildId) {
-        let value;
-        const obj = FavoritesUtils;
-        if (obj.isFavoritesGuildId(guildId)) {
-          value = FAVORITES_GUILD_RECORD;
+        let guildRecord;
+        const obj = PseudoGuildLookup;
+        const pseudoGuild = obj.getPseudoGuild(guildId);
+        if (null != pseudoGuild) {
+          const identity = pseudoGuild.identity;
+          guildRecord = identity.getGuildRecord();
         } else {
           const database = require.database;
-          value = database.get(guildId);
+          guildRecord = database.get(guildId);
         }
-        return value;
+        return guildRecord;
       }
     };
     let database = applyArgumentsResult.database;

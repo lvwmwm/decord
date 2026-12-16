@@ -1,21 +1,21 @@
-// Module ID: 17756
-// Function ID: 17757
+// Module ID: 17846
+// Function ID: 17847
 // Name: LogoutSetting
-// Dependencies: [21, 510, 1091, 6074, 13421, 7361, 5910, 5684, 5688, 1113, 11884, 13871, 2]
+// Dependencies: [21, 510, 1091, 6144, 13502, 7431, 5979, 5753, 5757, 1114, 11960, 13950, 2]
 
-// Module 17756 (LogoutSetting)
+// Module 17846 (LogoutSetting)
 import Storage2 from "Storage" /* 510 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import intl5 from "intl" /* 1113 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
-import AlertModal2 from "AlertModal" /* 5688 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
-import PushNotificationDefault from "PushNotification" /* 13421 */;
-import DoorExitIcon from "DoorExitIcon" /* 13871 */;
+import intl5 from "intl" /* 1114 */;
+import useAlertStore from "useAlertStore" /* 5753 */;
+import AlertModal2 from "AlertModal" /* 5757 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5979 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7431 */;
+import PushNotificationDefault from "PushNotification" /* 13502 */;
+import DoorExitIcon from "DoorExitIcon" /* 13950 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 let set;

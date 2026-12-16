@@ -1,17 +1,17 @@
-// Module ID: 14015
-// Function ID: 14016
+// Module ID: 14096
+// Function ID: 14097
 // Name: BadgeArtImage
-// Dependencies: [32, 5, 19, 17, 21, 5363, 1088, 5455, 8109, 5958, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5429, 1088, 5524, 8181, 6027, 2]
 // Exports: default
 
-// Module 14015 (BadgeArtImage)
+// Module 14096 (BadgeArtImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
-import TimeUtils from "TimeUtils" /* 5455 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import inlineStyles from "inlineStyles" /* 8109 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5429 */;
+import TimeUtils from "TimeUtils" /* 5524 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import inlineStyles from "inlineStyles" /* 8181 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -38,7 +38,7 @@ let obj = function _timeOut() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ function SvgArt(url) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -193,7 +193,7 @@ function SvgArt(url) {
                   c2 = 0;
                 }
                 c4 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp18) {
               if (0 === c2) {
@@ -235,7 +235,7 @@ function SvgArt(url) {
       let tmp11 = url;
       let tmp12 = dependencyMap;
       size = { width, height };
-      tmp9 = jsx(url(8109).SvgAst, { ast: tmp2, override: size });
+      tmp9 = jsx(url(8181).SvgAst, { ast: tmp2, override: size });
     }
     fallback = tmp9;
   }

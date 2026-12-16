@@ -1,13 +1,13 @@
-// Module ID: 17073
-// Function ID: 17074
+// Module ID: 17162
+// Function ID: 17163
 // Name: PremiumGuildBoostingSetting
-// Dependencies: [1071, 11884, 1113, 10144, 14177, 2]
+// Dependencies: [1071, 11960, 1114, 10221, 14258, 2]
 
-// Module 17073 (PremiumGuildBoostingSetting)
+// Module 17162 (PremiumGuildBoostingSetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import BoostGemIcon from "BoostGemIcon" /* 10144 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import intl2 from "intl" /* 1114 */;
+import BoostGemIcon from "BoostGemIcon" /* 10221 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

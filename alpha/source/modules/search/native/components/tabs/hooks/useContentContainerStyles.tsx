@@ -1,11 +1,11 @@
-// Module ID: 19675
-// Function ID: 19676
+// Module ID: 19797
+// Function ID: 19798
 // Name: useContentContainerStyles
-// Dependencies: [9111, 5244, 2]
+// Dependencies: [9188, 5310, 2]
 
-// Module 19675 (useContentContainerStyles)
-import SearchConstants from "SearchConstants" /* 9111 */;
-import createStyles from "createStyles" /* 5244 */;
+// Module 19797 (useContentContainerStyles)
+import SearchConstants from "SearchConstants" /* 9188 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let SEARCH_LIST_HORIZONTAL_PADDING;

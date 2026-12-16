@@ -1,9 +1,9 @@
-// Module ID: 13517
-// Function ID: 13518
+// Module ID: 13598
+// Function ID: 13599
 // Name: GameServerStatus
 // Dependencies: [2]
 
-// Module 13517 (GameServerStatus)
+// Module 13598 (GameServerStatus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GameServerStatus.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 11648
-// Function ID: 11649
+// Module ID: 11724
+// Function ID: 11725
 // Name: StageSpeakInviteNotification
-// Dependencies: [19, 17, 10943, 21, 5244, 575, 5858, 1113, 11649, 11650, 10988, 10998, 11652, 5761, 8106, 6941, 8009, 7636, 11654, 5762, 8004, 2]
+// Dependencies: [19, 17, 11020, 21, 5310, 575, 5927, 1114, 11725, 11726, 11065, 11075, 11728, 5830, 8178, 7011, 8081, 7706, 11730, 5831, 8076, 2]
 
-// Module 11648 (StageSpeakInviteNotification)
+// Module 11724 (StageSpeakInviteNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8004 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10943 */;
-import speakOnStageDefault from "speakOnStage" /* 11654 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8076 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8081 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11020 */;
+import speakOnStageDefault from "speakOnStage" /* 11730 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -55,17 +55,17 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
   const channel = notification.channel;
   const guild = notification.guild;
   let tmp = closure_8();
-  let stringResult = guild(5858)(channel);
+  let stringResult = guild(5927)(channel);
   if (stringResult == null) {
-    const intl = channel(1113).intl;
-    stringResult = intl.string(channel(1113).t["/YzI63"]);
+    const intl = channel(1114).intl;
+    stringResult = intl.string(channel(1114).t["/YzI63"]);
   }
   dependencyMap = stringResult;
-  const tmp6 = guild(11649)();
+  const tmp6 = guild(11725)();
   react = tmp6;
-  let obj = channel(11650);
+  let obj = channel(11726);
   isVoicePanelOpen = obj.useIsVoicePanelOpen(channel.id);
-  const obj2 = channel(10988);
+  const obj2 = channel(11065);
   handleDismissNotification = obj2.useInAppNotificationContext().handleDismissNotification;
   ref = react.useRef(false);
   const items = [handleDismissNotification];
@@ -112,41 +112,41 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
     notification
   };
   obj4 = { style: tmp.iconContainer, children: ref(HandRequestSpeakIcon, obj5) };
-  const NotificationPressable = channel(10998).NotificationPressable;
+  const NotificationPressable = channel(11075).NotificationPressable;
   obj5 = { size: "md", color: guild(575).colors.WHITE };
-  HandRequestSpeakIcon = channel(11652).HandRequestSpeakIcon;
+  HandRequestSpeakIcon = channel(11728).HandRequestSpeakIcon;
   obj6 = { direction: "horizontal", spacing: guild(575).space.PX_8, style: tmp.actions, children: items4 };
-  Stack = channel(5761).Stack;
+  Stack = channel(5830).Stack;
   const obj7 = {
     size: "sm",
     variant: "secondary",
-    icon: ref(channel(6941).XSmallIcon, {}),
-    accessibilityLabel: intl2.string(channel(1113).t["1YDv7a"]),
+    icon: ref(channel(7011).XSmallIcon, {}),
+    accessibilityLabel: intl2.string(channel(1114).t["1YDv7a"]),
     onPress() {
       const obj = StageChannelActionCreators;
       const result = obj.audienceAckRequestToSpeak(channel, true);
       callback("declined");
     }
   };
-  const IconButton = channel(8106).IconButton;
-  intl2 = channel(1113).intl;
+  const IconButton = channel(8178).IconButton;
+  intl2 = channel(1114).intl;
   items4 = [ref(IconButton, obj7), ];
   const obj8 = {
     size: "sm",
     variant: "primary",
-    icon: ref(channel(7636).CheckmarkSmallIcon, { color: "white" }),
-    accessibilityLabel: intl3.string(channel(1113).t.MpO0px),
+    icon: ref(channel(7706).CheckmarkSmallIcon, { color: "white" }),
+    accessibilityLabel: intl3.string(channel(1114).t.MpO0px),
     onPress() {
       speakOnStageDefault(channel);
       callback("accepted");
     }
   };
-  const IconButton2 = channel(8106).IconButton;
-  intl3 = channel(1113).intl;
+  const IconButton2 = channel(8178).IconButton;
+  intl3 = channel(1114).intl;
   items4[1] = ref(IconButton2, obj8);
-  obj9 = { variant: "heading-sm/medium", color: "text-subtle", lineClamp: handleDismissNotification, children: intl4.string(channel(1113).t.Ul1RJQ) };
-  Text = channel(5762).Text;
-  intl4 = channel(1113).intl;
+  obj9 = { variant: "heading-sm/medium", color: "text-subtle", lineClamp: handleDismissNotification, children: intl4.string(channel(1114).t.Ul1RJQ) };
+  Text = channel(5831).Text;
+  intl4 = channel(1114).intl;
   return ref(NotificationPressable, obj3);
 });
 size = size_mod;

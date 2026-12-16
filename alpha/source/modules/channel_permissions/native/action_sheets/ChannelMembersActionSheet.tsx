@@ -1,36 +1,36 @@
-// Module ID: 12201
-// Function ID: 12202
+// Module ID: 12330
+// Function ID: 12331
 // Name: ChannelMembersActionSheet
-// Dependencies: [19, 17, 5093, 5156, 5150, 5115, 5176, 1071, 21, 5244, 575, 1634, 504, 1506, 5858, 12202, 9205, 1113, 7653, 7652, 6866, 5671, 8277, 12203, 10750, 8255, 12200, 10897, 8103, 6996, 9234, 5762, 2]
+// Dependencies: [19, 17, 5162, 5223, 5217, 5174, 5242, 1071, 21, 5310, 575, 1635, 504, 1507, 5927, 12331, 9282, 1114, 7723, 7722, 6936, 5740, 8349, 12332, 10827, 8327, 12329, 10974, 8175, 7066, 9311, 5831, 2]
 // Exports: default
 
-// Module 12201 (ChannelMembersActionSheet)
+// Module 12330 (ChannelMembersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1113 */;
-import useNavigation from "useNavigation" /* 1506 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8277 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9205 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9234 */;
-import SettingsIcon from "SettingsIcon" /* 10750 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 10897 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12200 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12202 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12203 */;
+import intl7 from "intl" /* 1114 */;
+import useNavigation from "useNavigation" /* 1507 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useChannelNameDefault from "useChannelName" /* 5927 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8349 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9282 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9311 */;
+import SettingsIcon from "SettingsIcon" /* 10827 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 10974 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12329 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12331 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12332 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, guildId;
@@ -126,16 +126,16 @@ export default function ChannelMembersActionSheet(arg0) {
         const obj6 = { title: intl4.string(intl7.t["LPJmL/"]), data: existingRolesRows };
         const existingMembersRows = tmp5Result2.getExistingMembersRows(stateFromStoresArray, stateFromStores, guild, stateFromStores.accessPermissions, obj5);
         const push = items5.push;
-        intl4 = tmp5(1113).intl;
+        intl4 = tmp5(1114).intl;
         push(obj6);
         const push2 = items5.push;
         const obj7 = { title: intl5.string(intl7.t["9Oq93m"]), data: existingMembersRows };
-        intl5 = tmp5(1113).intl;
+        intl5 = tmp5(1114).intl;
         push2(obj7);
-        const BottomSheet = tmp5(7653).BottomSheet;
+        const BottomSheet = tmp5(7723).BottomSheet;
         const obj8 = { title: intl6.string(intl7.t.ES4CC6), subtitle: "#" + tmp9, trailing: tmp32Result };
-        const BottomSheetTitleHeader = tmp5(7652).BottomSheetTitleHeader;
-        intl6 = tmp5(1113).intl;
+        const BottomSheetTitleHeader = tmp5(7722).BottomSheetTitleHeader;
+        intl6 = tmp5(1114).intl;
         const _HermesInternal = HermesInternal;
         tmp32Result = canResult;
         if (tmp32Result) {
@@ -152,8 +152,8 @@ export default function ChannelMembersActionSheet(arg0) {
             accessibilityLabel: intl.string(intl7.t.XPDhcc),
             children: closure_11(SettingsIcon.SettingsIcon, {})
           };
-          const PressableOpacity = tmp5(6866).PressableOpacity;
-          intl = tmp5(1113).intl;
+          const PressableOpacity = tmp5(6936).PressableOpacity;
+          intl = tmp5(1114).intl;
           tmp32Result = tmp32(PressableOpacity, obj9);
         }
         const obj10 = { scrollable: true, header: closure_11(BottomSheetTitleHeader, obj8), startExpanded: true, children: tmp13(stateFromStores, obj11) };
@@ -168,14 +168,14 @@ export default function ChannelMembersActionSheet(arg0) {
                     },
             icon: closure_11(GroupPlusIcon.GroupPlusIcon, {})
           };
-          const RowButton = tmp5(8255).RowButton;
-          intl3 = tmp5(1113).intl;
+          const RowButton = tmp5(8327).RowButton;
+          intl3 = tmp5(1114).intl;
           tmp32Result2 = tmp32(RowButton, obj12);
         } else {
           const obj13 = { style: tmp.warning, children: closure_11(InlineNotice, obj14) };
           obj14 = { type: "info", message: intl2.string(intl7.t.VOuiSj), role: "none" };
-          InlineNotice = tmp5(8103).InlineNotice;
-          intl2 = tmp5(1113).intl;
+          InlineNotice = tmp5(8175).InlineNotice;
+          intl2 = tmp5(1114).intl;
           tmp32Result2 = tmp32(tmp14, obj13);
         }
         items6 = [tmp32Result2, ];
@@ -205,7 +205,7 @@ export default function ChannelMembersActionSheet(arg0) {
           stickySectionHeadersEnabled: false
         };
         obj16 = { paddingBottom: tmp4.bottom + nativeDefault.space.PX_16 };
-        const BottomSheetSectionList = tmp5(6996).BottomSheetSectionList;
+        const BottomSheetSectionList = tmp5(7066).BottomSheetSectionList;
         items6[1] = closure_11(BottomSheetSectionList, obj15);
         return closure_11(BottomSheet, obj10);
       }

@@ -1,9 +1,9 @@
-// Module ID: 2153
-// Function ID: 2154
+// Module ID: 2154
+// Function ID: 2155
 // Name: EmbeddedActivityFocusedLayout
 // Dependencies: [2]
 
-// Module 2153 (EmbeddedActivityFocusedLayout)
+// Module 2154 (EmbeddedActivityFocusedLayout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EmbeddedActivityFocusedLayout.tsx");

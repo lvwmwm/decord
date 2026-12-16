@@ -1,14 +1,14 @@
-// Module ID: 14030
-// Function ID: 14031
+// Module ID: 14111
+// Function ID: 14112
 // Name: ExperimentalEpicIcon
-// Dependencies: [19, 21, 575, 5957, 14031, 2]
+// Dependencies: [19, 21, 575, 6026, 14112, 2]
 // Exports: ExperimentalEpicIcon
 
-// Module 14030 (ExperimentalEpicIcon)
+// Module 14111 (ExperimentalEpicIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 14031 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 14112 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

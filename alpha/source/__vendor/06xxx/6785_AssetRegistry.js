@@ -1,10 +1,10 @@
 // Module ID: 6785
 // Function ID: 6786
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 6785 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "7dca654a69aa65c531edd1e710ff1525", name: "ExperimentalLfgIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 23, scales: [2, 3], hash: "dad967f4b91a8b9097664b2a63d76758", name: "ic_verified_guild_icon_black_24px", type: "png" });

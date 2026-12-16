@@ -1,14 +1,14 @@
-// Module ID: 19086
-// Function ID: 19087
+// Module ID: 19188
+// Function ID: 19189
 // Name: useConjureExternalAppCopy
-// Dependencies: [19, 7827, 504, 1113, 4381, 2]
+// Dependencies: [19, 7897, 504, 1114, 4451, 2]
 // Exports: default
 
-// Module 19086 (useConjureExternalAppCopy)
-import intl3 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
+// Module 19188 (useConjureExternalAppCopy)
+import intl3 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
 import react from "react" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,14 +69,14 @@ export default function useConjureExternalAppCopy(arg0) {
       let stringResult = externalAppTitle;
       if (externalAppTitle == null) {
         const intl = intl3.intl;
-        stringResult = intl.string(_modDef4381.sU2td9);
+        stringResult = intl.string(_modDef4451.sU2td9);
       }
       const obj = { title: stringResult, body: formatResult, disabled: externalAppDisabled };
       formatResult = externalAppBody;
       if (externalAppBody == null) {
         const intl2 = intl3.intl;
         const obj2 = { app: tmp };
-        formatResult = intl2.format(_modDef4381.BaALfi, obj2);
+        formatResult = intl2.format(_modDef4451.BaALfi, obj2);
       }
       tmp2 = obj;
     }

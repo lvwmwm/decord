@@ -1,18 +1,18 @@
-// Module ID: 18631
-// Function ID: 18632
+// Module ID: 18731
+// Function ID: 18732
 // Name: useInterestGameSearch
-// Dependencies: [5, 32, 19, 6833, 9040, 6834, 9039, 9619, 9038, 2]
+// Dependencies: [5, 32, 19, 6903, 9116, 6904, 9115, 9696, 9114, 2]
 // Exports: default
 
-// Module 18631 (useInterestGameSearch)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6834 */;
-import GameSearchSession from "GameSearchSession" /* 9039 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9040 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 9619 */;
+// Module 18731 (useInterestGameSearch)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6904 */;
+import GameSearchSession from "GameSearchSession" /* 9115 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9116 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9696 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6833 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6903 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, dependencyMap, results;
@@ -75,7 +75,7 @@ export default function useInterestGameSearch(arr3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c4;
@@ -105,7 +105,7 @@ export default function useInterestGameSearch(arr3) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } else {
                   results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;
@@ -135,7 +135,7 @@ export default function useInterestGameSearch(arr3) {
               return obj;
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp39) {
             closure_3 = tmp39;
             if (0 === c4) {

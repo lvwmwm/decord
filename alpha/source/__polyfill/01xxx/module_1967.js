@@ -1,16 +1,10 @@
 // Module ID: 1967
 // Function ID: 1968
-// Dependencies: [1672]
-// Exports: createAnimatedPropAdapter
+// Dependencies: []
+// Exports: getUseOfValueInStyleWarning
 
 // Module 1967
-import _mod1672 from "module_1672" /* 1672 */;
 
-let logger;
-
-
-export function createAnimatedPropAdapter(arg0, arg1) {
-  logger = _mod1672.logger;
-  logger.warn("`createAnimatedPropAdapter` is no longer necessary in Reanimated 4 and will be removed in next version. Please remove this call from your code and pass the adapter function directly.");
-  return arg0;
+export function getUseOfValueInStyleWarning() {
+  return "It looks like you might be using shared value's .value inside reanimated inline style. If you want a component to update when shared value changes you should use the shared value directly instead of its current state represented by `.value`. See documentation here: https://docs.swmansion.com/react-native-reanimated/docs/fundamentals/glossary/#animations-in-inline-styling";
 }

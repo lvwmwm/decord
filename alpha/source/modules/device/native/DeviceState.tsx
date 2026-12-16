@@ -1,10 +1,10 @@
-// Module ID: 5591
-// Function ID: 5592
+// Module ID: 5660
+// Function ID: 5661
 // Name: device/DeviceState
-// Dependencies: [5, 3, 1445, 5592, 2]
+// Dependencies: [5, 3, 1446, 5661, 2]
 // Exports: getDeviceState
 
-// Module 5591 (device/DeviceState)
+// Module 5660 (device/DeviceState)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ let obj = function _getDeviceState() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -49,7 +49,7 @@ let obj = function _getDeviceState() {
             fallback = obj5.fallback;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else {
           let DEFAULT_DEVICE_STATE;

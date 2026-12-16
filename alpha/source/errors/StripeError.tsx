@@ -1,10 +1,10 @@
-// Module ID: 5918
-// Function ID: 5919
+// Module ID: 5987
+// Function ID: 5988
 // Name: StripeError
-// Dependencies: [5917, 2]
+// Dependencies: [5986, 2]
 
-// Module 5918 (StripeError)
-import BillingError from "BillingError" /* 5917 */;
+// Module 5987 (StripeError)
+import BillingError from "BillingError" /* 5986 */;
 import size from "module_2" /* 2 */;
 
 class StripeError extends BillingError {

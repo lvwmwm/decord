@@ -1,12 +1,12 @@
-// Module ID: 8678
-// Function ID: 8679
+// Module ID: 8753
+// Function ID: 8754
 // Name: utils
-// Dependencies: [1071, 1407, 2]
+// Dependencies: [1071, 1408, 2]
 // Exports: isContentInventoryFallbackEmbed
 
-// Module 8678 (utils)
+// Module 8753 (utils)
 import Constants from "Constants" /* 1071 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 const MessageEmbedFlags = Constants.MessageEmbedFlags;

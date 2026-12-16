@@ -1,19 +1,19 @@
-// Module ID: 8298
-// Function ID: 8299
+// Module ID: 8370
+// Function ID: 8371
 // Name: hasPendingMemberAction
-// Dependencies: [5093, 5156, 5115, 7765, 8299, 1071, 5162, 7768, 1407, 2]
+// Dependencies: [5162, 5223, 5174, 7835, 8371, 1071, 5229, 7838, 1408, 2]
 // Exports: hasPendingMemberAction
 
-// Module 8298 (hasPendingMemberAction)
+// Module 8370 (hasPendingMemberAction)
 import Constants from "Constants" /* 1071 */;
-import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
-import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7768 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8299 */;
+import FlagUtilsAll from "FlagUtils" /* 1408 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5229 */;
+import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7838 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8371 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;

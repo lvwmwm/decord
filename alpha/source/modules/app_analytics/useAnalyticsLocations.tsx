@@ -1,13 +1,13 @@
-// Module ID: 7667
-// Function ID: 7668
+// Module ID: 7737
+// Function ID: 7738
 // Name: useAnalyticsLocations
-// Dependencies: [32, 19, 21, 12, 1346, 2]
+// Dependencies: [32, 19, 21, 12, 1347, 2]
 // Exports: AnalyticsLocationProvider, default, useLocationStackFromLocationContext
 
-// Module 7667 (useAnalyticsLocations)
+// Module 7737 (useAnalyticsLocations)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
-import _modDef1346 from "module_1346" /* 1346 */;
+import _modDef1347 from "module_1347" /* 1347 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -54,7 +54,7 @@ export default function useAnalyticsLocations() {
   const items3 = [items, first];
   const effect = context.useEffect(() => {
     const tmp = items;
-    if (!_modDef1346(items, first)) {
+    if (!_modDef1347(items, first)) {
       closure_2(tmp);
     }
   }, items3);

@@ -1,13 +1,13 @@
-// Module ID: 18886
-// Function ID: 18887
+// Module ID: 18988
+// Function ID: 18989
 // Name: useVoicePanelDockMicLive
-// Dependencies: [19, 5093, 504, 11717, 13456, 13457, 1659, 5788, 2]
+// Dependencies: [19, 5162, 504, 11793, 13537, 13538, 1660, 5857, 2]
 // Exports: default
 
-// Module 18886 (useVoicePanelDockMicLive)
-import timing_timing from "timing/timing" /* 5788 */;
+// Module 18988 (useVoicePanelDockMicLive)
+import timing_timing from "timing/timing" /* 5857 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ export default function useVoicePanelDockMicLive(channelId) {
   importDefault = tmp5;
   let num = 1;
   const useSharedValue = tmp(tmp2[6]).useSharedValue;
-  require("module_1659");
+  require("module_1660");
   if (tmp5) {
     num = 0;
   }

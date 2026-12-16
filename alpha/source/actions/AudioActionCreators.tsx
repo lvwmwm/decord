@@ -1,28 +1,28 @@
-// Module ID: 5602
-// Function ID: 5603
+// Module ID: 5671
+// Function ID: 5672
 // Name: AudioActionCreators
-// Dependencies: [5, 5603, 5606, 5093, 2137, 5449, 5147, 1389, 1071, 5608, 5451, 3, 1258, 5609, 551, 572, 5610, 5566, 5614, 5640, 2]
+// Dependencies: [5, 5672, 5675, 5162, 2138, 5515, 5214, 1390, 1071, 5677, 5520, 3, 1259, 5678, 551, 572, 5679, 5635, 5683, 5709, 2]
 
-// Module 5602 (AudioActionCreators)
+// Module 5671 (AudioActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 5451 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5566 */;
-import Constants3 from "Constants" /* 5608 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5609 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5610 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5614 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5640 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import Constants2 from "Constants" /* 5520 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5635 */;
+import Constants3 from "Constants" /* 5677 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5678 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5679 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 5683 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5709 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5603 */;
-import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5606 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import UserStore from "UserStore" /* 1389 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5672 */;
+import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5675 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -435,7 +435,7 @@ let obj2 = {
       }
       const obj4 = { volume, location_stack: tmp, voice_channel_type: type };
       type = undefined;
-      const track = tmp3(1258).track;
+      const track = tmp3(1259).track;
       const MEDIA_INPUT_VOLUME_CHANGED = constants2.MEDIA_INPUT_VOLUME_CHANGED;
       AnalyticsUtilsDefault;
       if (channel != null) {
@@ -459,7 +459,7 @@ let obj2 = {
       }
       const obj4 = { volume, location_stack: tmp, voice_channel_type: type };
       type = undefined;
-      const track = tmp3(1258).track;
+      const track = tmp3(1259).track;
       const MEDIA_OUTPUT_VOLUME_CHANGED = constants2.MEDIA_OUTPUT_VOLUME_CHANGED;
       AnalyticsUtilsDefault;
       if (channel != null) {
@@ -696,7 +696,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -730,7 +730,7 @@ let obj2 = {
             obj = c1(c2[15]);
             obj.dispatch(obj6);
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp17) {
           c2 = 3;
@@ -786,7 +786,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -820,7 +820,7 @@ let obj2 = {
             obj = c1(c2[15]);
             obj.dispatch(obj6);
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp17) {
           c2 = 3;

@@ -1,14 +1,14 @@
-// Module ID: 19734
-// Function ID: 19735
+// Module ID: 19856
+// Function ID: 19857
 // Name: usePostableChannelCount
-// Dependencies: [5174, 5176, 1071, 504, 1083, 2]
+// Dependencies: [5241, 5242, 1071, 504, 1083, 2]
 // Exports: default
 
-// Module 19734 (usePostableChannelCount)
+// Module 19856 (usePostableChannelCount)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5241 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

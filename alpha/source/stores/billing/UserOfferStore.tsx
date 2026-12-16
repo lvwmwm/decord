@@ -1,26 +1,26 @@
-// Module ID: 6057
-// Function ID: 6058
+// Module ID: 6127
+// Function ID: 6128
 // Name: UserOfferStore
-// Dependencies: [6058, 6059, 8631, 6061, 1389, 8400, 2185, 1391, 1082, 15312, 12, 504, 1453, 15313, 2180, 15314, 572, 2]
+// Dependencies: [6128, 6129, 8706, 6131, 1390, 8473, 2186, 1392, 1082, 15401, 12, 504, 1454, 15402, 2181, 15403, 572, 2]
 
-// Module 6057 (UserOfferStore)
+// Module 6127 (UserOfferStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
-import PremiumUtils from "PremiumUtils" /* 2180 */;
-import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15312 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15313 */;
-import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15314 */;
-import DiscountRecord from "DiscountRecord" /* 6058 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8631 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6061 */;
-import UserStore from "UserStore" /* 1389 */;
-import EntitlementStore from "EntitlementStore" /* 8400 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
+import PremiumUtils from "PremiumUtils" /* 2181 */;
+import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15401 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15402 */;
+import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15403 */;
+import DiscountRecord from "DiscountRecord" /* 6128 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6129 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8706 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6131 */;
+import UserStore from "UserStore" /* 1390 */;
+import EntitlementStore from "EntitlementStore" /* 8473 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,23 +1,23 @@
-// Module ID: 11893
-// Function ID: 11894
+// Module ID: 11969
+// Function ID: 11970
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 5245, 8638, 1233, 5093, 5156, 5186, 6097, 5300, 1389, 7852, 11894, 504, 1453, 11901, 2]
+// Dependencies: [19, 5311, 8713, 1234, 5162, 5223, 5252, 6167, 5366, 1390, 7923, 11970, 504, 1454, 11977, 2]
 // Exports: default
 
-// Module 11893 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11894 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11901 */;
+// Module 11969 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11970 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11977 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import StreamerModeStore from "StreamerModeStore" /* 5300 */;
-import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8713 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import SortedGuildStore from "SortedGuildStore" /* 6167 */;
+import StreamerModeStore from "StreamerModeStore" /* 5366 */;
+import UserStore from "UserStore" /* 1390 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

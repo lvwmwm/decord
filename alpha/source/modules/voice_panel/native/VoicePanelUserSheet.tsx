@@ -1,23 +1,23 @@
-// Module ID: 20172
-// Function ID: 20173
+// Module ID: 20297
+// Function ID: 20298
 // Name: VoicePanelUserSheet
-// Dependencies: [5, 19, 17, 5093, 5186, 1389, 1071, 21, 5244, 575, 7667, 7694, 15781, 8905, 504, 12930, 5068, 15779, 5813, 1113, 15795, 8017, 5952, 1659, 10052, 7913, 5857, 15851, 20171, 8870, 7653, 1188, 5958, 5762, 15806, 15854, 2]
+// Dependencies: [5, 19, 17, 5162, 5252, 1390, 1071, 21, 5310, 575, 7737, 7764, 15871, 8980, 504, 13061, 5138, 15869, 5882, 1114, 15885, 8089, 6021, 1660, 10129, 7985, 5926, 15941, 20296, 8945, 7723, 1189, 6027, 5831, 15896, 15944, 2]
 // Exports: default
 
-// Module 20172 (VoicePanelUserSheet)
+// Module 20297 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import UserProfileActivity from "UserProfileActivity" /* 15806 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20171 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import UserProfileActivity from "UserProfileActivity" /* 15896 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20296 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap;
@@ -135,7 +135,7 @@ function OverflowMenu(userId) {
       let closure_0;
       let closure_1;
       let closure_2;
-      let obj4;
+      let obj7;
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -146,7 +146,7 @@ function OverflowMenu(userId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -158,18 +158,18 @@ function OverflowMenu(userId) {
               throw value;
             } else if (arg0 === 2) {
               c5 = 3;
-              const obj5 = { value, done: true };
-              return obj5;
+              const obj4 = { value, done: true };
+              return obj4;
             } else {
               userId = tmp4;
-              const obj6 = { action: "SEND_MESSAGE", analyticsLocations };
-              trackUserProfileAction(obj6);
+              const obj5 = { action: "SEND_MESSAGE", analyticsLocations };
+              trackUserProfileAction(obj5);
               c3 = 1;
-              const obj7 = { recipientIds: stateFromStores.id };
+              const obj6 = { recipientIds: stateFromStores.id };
               c4 = 2;
               c5 = 1;
-              const obj8 = { value: obj4.openPrivateChannel(obj7), done: false };
-              obj4 = tmp(analyticsLocations[21]);
+              const obj8 = { value: obj7.openPrivateChannel(obj6), done: false };
+              obj7 = tmp(analyticsLocations[21]);
               return obj8;
             }
           } else {
@@ -190,13 +190,13 @@ function OverflowMenu(userId) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
-        } catch (tmp19) {
-          analyticsLocations = tmp19;
+        } catch (tmp13) {
+          analyticsLocations = tmp13;
           if (0 === c3) {
             c5 = 3;
-            throw tmp19;
+            throw tmp13;
           } else {
             c4 = 1;
           }
@@ -267,9 +267,9 @@ export default function VoicePanelUserSheet(userId) {
   const items2 = [UserStore];
   const obj4 = channelId(504);
   const stateFromStores2 = obj4.useStateFromStores(items2, () => currentUser.getCurrentUser());
-  const obj5 = channelId(5857);
+  const obj5 = channelId(5926);
   const name = obj5.useName(guildId, channelId, stateFromStores);
-  const live = userId(15851)(userId).live;
+  const live = userId(15941)(userId).live;
   let closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -286,27 +286,27 @@ export default function VoicePanelUserSheet(userId) {
         let tmp11Result;
         const avatarURL = stateFromStores.getAvatarURL(guildId, 48, false);
         if (null != avatarURL) {
-          const tmp2Result = channelId(8870);
+          const tmp2Result = channelId(8945);
           cachedSourceFromURI = tmp2Result.getCachedSourceFromURI(avatarURL);
         }
         const avatarDecoration = stateFromStores.avatarDecoration;
         const obj2 = { style: tmp.wrapper, children: items6 };
         const obj6 = { style: tmp.header, children: items5 };
         const obj7 = { style: tmp.user, children: items4 };
-        const BottomSheet = tmp2(7653).BottomSheet;
+        const BottomSheet = tmp2(7723).BottomSheet;
         if (null != avatarDecoration) {
-          const obj8 = { source: cachedSourceFromURI, size: channelId(1188).AvatarSizes.LARGE_48, avatarDecoration };
-          const Avatar = tmp2(1188).Avatar;
+          const obj8 = { source: cachedSourceFromURI, size: channelId(1189).AvatarSizes.LARGE_48, avatarDecoration };
+          const Avatar = tmp2(1189).Avatar;
           tmp11Result = tmp11(Avatar, obj8);
         } else {
           size = { source: cachedSourceFromURI, resizeMode: "stretch", width: 48, height: 48, style: tmp.avatar };
-          const tmp7Result = userId(5958);
+          const tmp7Result = userId(6027);
           tmp11Result = tmp11(tmp7Result, size);
         }
         items4 = [tmp11Result, ];
         const obj10 = { variant: "body-md/semibold", style: tmp.username, lineClamp: 1, children: name };
         const obj9 = { children: closure_12(closure_5, obj2) };
-        items4[1] = closure_11(channelId(5762).Text, obj10);
+        items4[1] = closure_11(channelId(5831).Text, obj10);
         items5 = [closure_12(closure_5, obj7), ];
         const obj11 = { userId: stateFromStores.id, currentUserId: stateFromStores2.id, channelId, guildId };
         items5[1] = closure_11(OverflowMenu, obj11);
@@ -325,7 +325,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_11(userId(15854), obj12);
+        items6[2] = closure_11(userId(15944), obj12);
         return closure_11(BottomSheet, obj9);
       }
     }

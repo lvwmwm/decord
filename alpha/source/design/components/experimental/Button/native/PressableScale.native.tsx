@@ -1,24 +1,24 @@
-// Module ID: 9173
-// Function ID: 9174
+// Module ID: 9250
+// Function ID: 9251
 // Name: PressableScale
-// Dependencies: [109, 19, 17, 21, 1659, 5782, 2]
+// Dependencies: [109, 19, 17, 21, 1660, 5851, 2]
 // Exports: PressableScale
 
-// Module 9173 (PressableScale)
+// Module 9250 (PressableScale)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import ButtonHooks from "ButtonHooks" /* 5782 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import ButtonHooks from "ButtonHooks" /* 5851 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const module_1659 = _mod1659;
+const module_1660 = _mod1660;
 
 let closure_2 = ["style"];
 const Pressable = react_native.Pressable;
 const jsx = Fragment.jsx;
-let closure_5 = module_1659.createAnimatedComponent(Pressable);
+let closure_5 = module_1660.createAnimatedComponent(Pressable);
 const result = size.fileFinishedImporting("design/components/experimental/Button/native/PressableScale.native.tsx");
 
 export function PressableScale(scaleAmountInPx) {
@@ -33,7 +33,7 @@ export function PressableScale(scaleAmountInPx) {
   const onLayout = scaleAmountInPx.onLayout;
   ({ onPressIn, onPressOut, ref } = scaleAmountInPx);
   const merged = Object.assign(scaleAmountInPx, Object.assign({ style: 0, scaleAmountInPx: 0, onLayout: 0, onPressIn: 0, onPressOut: 0, ref: 0 }));
-  const obj = _mod1659;
+  const obj = _mod1660;
   const sharedValue = obj.useSharedValue(0);
   const obj2 = ButtonHooks;
   const buttonPressAnimationProps = obj2.useButtonPressAnimationProps(sharedValue, num, onLayout, onPressIn, onPressOut);

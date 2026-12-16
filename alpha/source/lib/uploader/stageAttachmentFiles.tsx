@@ -1,10 +1,10 @@
-// Module ID: 11084
-// Function ID: 11085
+// Module ID: 11161
+// Function ID: 11162
 // Name: stageAttachmentFiles
-// Dependencies: [5, 1071, 6568, 2]
+// Dependencies: [5, 1071, 6638, 2]
 // Exports: default
 
-// Module 11084 (stageAttachmentFiles)
+// Module 11161 (stageAttachmentFiles)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -72,13 +72,13 @@ let obj = function _stageAttachmentFiles() {
     });
     let tmp7 = globalThis;
     await Promise.all(constants);
-    await "JSON";
+    await "IconComponent";
     constants = tmp;
     let flag = closure_1;
     if (closure_1 === undefined) {
       flag = false;
     }
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };

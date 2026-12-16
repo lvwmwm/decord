@@ -1,11 +1,11 @@
-// Module ID: 16396
-// Function ID: 16397
+// Module ID: 16485
+// Function ID: 16486
 // Name: AndroidCallWifiLockExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: shouldAcquireCallWifiLock
 
-// Module 16396 (AndroidCallWifiLockExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 16485 (AndroidCallWifiLockExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

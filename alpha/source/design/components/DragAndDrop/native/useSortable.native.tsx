@@ -1,12 +1,12 @@
-// Module ID: 15028
-// Function ID: 15029
+// Module ID: 15115
+// Function ID: 15116
 // Name: useSortable
-// Dependencies: [19, 15029, 1659, 5773, 1113, 2265, 2]
+// Dependencies: [19, 15116, 1660, 5842, 1114, 2266, 2]
 // Exports: useSortable
 
-// Module 15028 (useSortable)
-import intl4 from "intl" /* 1113 */;
-import _modDef2265 from "module_2265" /* 2265 */;
+// Module 15115 (useSortable)
+import intl4 from "intl" /* 1114 */;
+import _modDef2266 from "module_2266" /* 2266 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -68,18 +68,18 @@ export function useSortable(id, accessibilityLabel) {
   let ref = moveItem.useRef(accessibilityLabel);
   ref.current = accessibilityLabel;
   const getAccessibilityLabel = moveItem.useCallback(() => ref.current, []);
-  let obj4 = require("module_1659");
+  let obj4 = require("module_1660");
   const animatedRef = obj4.useAnimatedRef();
-  const obj5 = require("module_1659");
+  const obj5 = require("module_1660");
   const sharedValue = obj5.useSharedValue(false);
-  const obj6 = require("module_1659");
+  const obj6 = require("module_1660");
   const sharedValue1 = obj6.useSharedValue(id);
-  const obj7 = require("module_1659");
+  const obj7 = require("module_1660");
   const sharedValue2 = obj7.useSharedValue(disabled);
   ref = moveItem.useRef(disabled);
   let items = [dragDisabled, sharedValue, disabled, dragDisabled, dragSource, id, dropTarget, sharedValue2, gap, , ];
-  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
-  const tmp10 = require("module_1659");
+  const useAnimatedStyle = require("module_1660").useAnimatedStyle;
+  const tmp10 = require("module_1660");
   items[9] = require("spring/spring").withSpring;
   items[10] = dropTarget;
   let c6;
@@ -336,7 +336,7 @@ export function useSortable(id, accessibilityLabel) {
       const tmp2 = dragDisabled;
       if (!tmp2) {
         obj = {
-          accessibilityHint: intl.string(_modDef2265.IdLbJn),
+          accessibilityHint: intl.string(_modDef2266.IdLbJn),
           accessibilityActions: items,
           onAccessibilityAction(nativeEvent) {
                 const actionName = nativeEvent.nativeEvent.actionName;
@@ -348,16 +348,16 @@ export function useSortable(id, accessibilityLabel) {
               }
         };
         intl = intl4.intl;
-        const obj2 = { name: "move-up", label: intl2.string(_modDef2265.mRmvIb) };
+        const obj2 = { name: "move-up", label: intl2.string(_modDef2266.mRmvIb) };
         intl2 = intl4.intl;
         items = [obj2, ];
-        const obj3 = { name: "move-down", label: intl3.string(_modDef2265.xjVHBb) };
+        const obj3 = { name: "move-down", label: intl3.string(_modDef2266.xjVHBb) };
         intl3 = intl4.intl;
         items[1] = obj3;
       }
       return obj;
     }
-    obj = { accessibilityHint: "t", accessibilityActions: "code", onAccessibilityAction: "applicationId" };
+    obj = { accessibilityHint: "right", accessibilityActions: "unicodeVersion", onAccessibilityAction: "guild_id" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

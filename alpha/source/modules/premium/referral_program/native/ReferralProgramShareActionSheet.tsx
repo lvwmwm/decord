@@ -1,25 +1,25 @@
-// Module ID: 14089
-// Function ID: 14090
+// Module ID: 14170
+// Function ID: 14171
 // Name: ReferralProgramShareActionSheet
-// Dependencies: [5, 32, 19, 17, 1389, 6059, 1071, 21, 5244, 575, 504, 14090, 38, 1257, 10615, 14091, 1113, 5253, 14092, 7667, 7694, 1258, 6060, 5671, 14093, 2125, 5952, 7652, 5762, 5958, 14098, 14099, 10616, 6702, 5776, 7653, 9238, 10618, 2]
+// Dependencies: [5, 32, 19, 17, 1390, 6129, 1071, 21, 5310, 575, 504, 14171, 38, 1258, 10692, 14172, 1114, 5319, 14173, 7737, 7764, 1259, 6130, 5740, 14174, 2126, 6021, 7722, 5831, 6027, 14179, 14180, 10693, 6772, 5845, 7723, 9315, 10695, 2]
 // Exports: default
 
-// Module 14089 (ReferralProgramShareActionSheet)
+// Module 14170 (ReferralProgramShareActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl8 from "intl" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 10615 */;
-import ReferralProgramShareActionSheetUtils from "ReferralProgramShareActionSheetUtils" /* 14092 */;
+import intl8 from "intl" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 10692 */;
+import ReferralProgramShareActionSheetUtils from "ReferralProgramShareActionSheetUtils" /* 14173 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
+import UserStore from "UserStore" /* 1390 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6129 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_2, trialCreationResult, v3;
@@ -202,7 +202,7 @@ export default function ReferralProgramShareActionSheet(actionSheetKey) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -252,7 +252,7 @@ export default function ReferralProgramShareActionSheet(actionSheetKey) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp16) {
           if (0 === c3) {

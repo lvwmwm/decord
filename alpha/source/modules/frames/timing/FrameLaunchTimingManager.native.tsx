@@ -1,11 +1,11 @@
-// Module ID: 7843
-// Function ID: 7844
+// Module ID: 7914
+// Function ID: 7915
 // Name: FrameLaunchTimingManager
-// Dependencies: [7842, 2]
+// Dependencies: [7913, 2]
 // Exports: getFrameLaunchTiming, getFrameLaunchTimingForIframe, startLaunchTiming
 
-// Module 7843 (FrameLaunchTimingManager)
-import noopFrameLaunchTiming from "noopFrameLaunchTiming" /* 7842 */;
+// Module 7914 (FrameLaunchTimingManager)
+import noopFrameLaunchTiming from "noopFrameLaunchTiming" /* 7913 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/FrameLaunchTimingManager.native.tsx");

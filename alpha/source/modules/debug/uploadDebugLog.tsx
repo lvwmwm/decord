@@ -1,12 +1,12 @@
-// Module ID: 11022
-// Function ID: 11023
+// Module ID: 11099
+// Function ID: 11100
 // Name: uploadDebugLog
-// Dependencies: [1071, 1287, 2]
+// Dependencies: [1071, 1288, 2]
 // Exports: default
 
-// Module 11022 (uploadDebugLog)
+// Module 11099 (uploadDebugLog)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

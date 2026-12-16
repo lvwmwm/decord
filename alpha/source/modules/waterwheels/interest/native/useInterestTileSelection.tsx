@@ -1,15 +1,15 @@
-// Module ID: 18643
-// Function ID: 18644
+// Module ID: 18743
+// Function ID: 18744
 // Name: useInterestTileSelection
-// Dependencies: [19, 18615, 1659, 5773, 5788, 2]
+// Dependencies: [19, 18715, 1660, 5842, 5857, 2]
 // Exports: default, interestTileFrame
 
-// Module 18643 (useInterestTileSelection)
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import timing_timing from "timing/timing" /* 5788 */;
+// Module 18743 (useInterestTileSelection)
+import _mod1660 from "module_1660" /* 1660 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import timing_timing from "timing/timing" /* 5857 */;
 import react from "react" /* 19 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18615 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18715 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -157,8 +157,8 @@ export default function useInterestTileSelection(selected) {
         const _Date = Date;
         const diff = Date.now() - ref2.current;
         set = sharedValue.set;
-        const withSequence = _mod1659.withSequence;
-        _mod1659;
+        const withSequence = _mod1660.withSequence;
+        _mod1660;
         let num = 45;
         const withTiming = timing_timing.withTiming;
         if (diff < 120) {
@@ -196,14 +196,14 @@ export default function useInterestTileSelection(selected) {
       ref2.current = Date.now();
       const result = sharedValue3.set(true);
       set = sharedValue.set;
-      const withSequence = _mod1659.withSequence;
-      _mod1659;
+      const withSequence = _mod1660.withSequence;
+      _mod1660;
       const obj = spring_spring;
       const withSpringResult = obj.withSpring(0.65, closure_3);
-      const obj2 = { duration: 330, easing: Easing.out(_mod1659.Easing.cubic) };
+      const obj2 = { duration: 330, easing: Easing.out(_mod1660.Easing.cubic) };
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      Easing = _mod1659.Easing;
+      Easing = _mod1660.Easing;
       const result1 = set(withSequence(withSpringResult, withTiming(1, obj2)));
     }
   }, items5);

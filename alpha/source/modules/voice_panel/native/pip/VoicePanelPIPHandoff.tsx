@@ -1,11 +1,11 @@
-// Module ID: 11699
-// Function ID: 11700
+// Module ID: 11775
+// Function ID: 11776
 // Name: VoicePanelPIPHandoff
-// Dependencies: [19, 11700, 2]
+// Dependencies: [19, 11776, 2]
 // Exports: usePIPCardsSettled, usePIPPanelLayoutCommitted
 
-// Module 11699 (VoicePanelPIPHandoff)
-import VoicePanelPIPCardThawDefault from "VoicePanelPIPCardThaw" /* 11700 */;
+// Module 11775 (VoicePanelPIPHandoff)
+import VoicePanelPIPCardThawDefault from "VoicePanelPIPCardThaw" /* 11776 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

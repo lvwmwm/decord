@@ -1,10 +1,10 @@
-// Module ID: 16108
-// Function ID: 16109
+// Module ID: 16198
+// Function ID: 16199
 // Name: ReactCompilerGating
 // Dependencies: [2]
 // Exports: isReactCompilerBuild, isReactCompilerEnabled
 
-// Module 16108 (ReactCompilerGating)
+// Module 16198 (ReactCompilerGating)
 import size from "module_2" /* 2 */;
 
 let c0 = false;

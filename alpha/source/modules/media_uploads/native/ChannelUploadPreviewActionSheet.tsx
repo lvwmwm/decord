@@ -1,16 +1,16 @@
-// Module ID: 11490
-// Function ID: 11491
+// Module ID: 11566
+// Function ID: 11567
 // Name: ChannelUploadPreviewActionSheet
-// Dependencies: [19, 8282, 8289, 21, 11491, 11492, 38, 6570, 11493, 9988, 11528, 2]
+// Dependencies: [19, 8354, 8361, 21, 11567, 11568, 38, 6640, 11569, 10065, 11604, 2]
 // Exports: default
 
-// Module 11490 (ChannelUploadPreviewActionSheet)
+// Module 11566 (ChannelUploadPreviewActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import DraftStore from "DraftStore" /* 8282 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11528 */;
+import DraftStore from "DraftStore" /* 8354 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
+import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11604 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
 import size from "module_2" /* 2 */;
 
 const DraftType = DraftStore.DraftType;

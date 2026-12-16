@@ -1,10 +1,10 @@
 // Module ID: 4958
 // Function ID: 4959
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 4958 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2Fubm91bmNlbWVudA==", scales: [1], hash: "865d5f838f7e8507e43786f048c4d2a4", name: "bg.messages.865d5f838f7e8507e43786f048c4d2a4.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL3Bob2VuaXhfbGF1bmNo", scales: [1], hash: "4e16a31e9d816e82a22d6e3695d785f0", name: "uk.messages.4e16a31e9d816e82a22d6e3695d785f0.compiled.messages", type: "jsona" });

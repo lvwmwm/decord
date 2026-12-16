@@ -1,9 +1,9 @@
-// Module ID: 8863
-// Function ID: 8864
+// Module ID: 8938
+// Function ID: 8939
 // Name: DefaultProfileFrameDimensions
 // Dependencies: [2]
 
-// Module 8863 (DefaultProfileFrameDimensions)
+// Module 8938 (DefaultProfileFrameDimensions)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/DefaultProfileFrameDimensions.tsx");

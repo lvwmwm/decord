@@ -1,21 +1,21 @@
-// Module ID: 8436
-// Function ID: 8437
+// Module ID: 8511
+// Function ID: 8512
 // Name: InteractionStore
-// Dependencies: [32, 502, 5093, 1088, 6178, 6177, 6063, 504, 572, 2]
+// Dependencies: [32, 502, 5162, 1088, 6248, 6247, 6133, 504, 572, 2]
 
-// Module 8436 (InteractionStore)
+// Module 8511 (InteractionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import InteractionTypes from "InteractionTypes" /* 6177 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6178 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
+import InteractionTypes from "InteractionTypes" /* 6247 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6248 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
-let closure_10, closure_12, closure_8, closure_9;
+let closure_10, closure_8, closure_9;
 
 function deleteNonce(nonce) {
   if (null == closure_12[nonce]) {
@@ -39,7 +39,7 @@ const metroImportAll = {};
 const React4 = {};
 const authStore = {};
 let obj;
-const authStore2 = {};
+let closure_12 = {};
 const Store = get_initializedDefault.Store;
 class InteractionStore extends Store {
   initialize() {
@@ -77,21 +77,6 @@ class InteractionStore extends Store {
   }
   getIFrameModal() {
     return obj;
-  }
-  getInteractionDebugContext(nonce) {
-    if (null != nonce) {
-      if (null != closure_8[nonce]) {
-        return { interaction: closure_8[nonce], messageId: closure_10[nonce] };
-      } else {
-        let tmp5;
-        if (null != closure_12[nonce]) {
-          obj = { interaction: null, messageId: null };
-          ({ interaction: obj.interaction, messageId: obj.messageId } = closure_12[nonce]);
-          tmp5 = obj;
-        }
-        return tmp5;
-      }
-    }
   }
 }
 const prototype = InteractionStore.prototype;
@@ -140,7 +125,7 @@ obj = {
       if (null != closure_8[nonce]) {
         const tmp4 = require;
         if (closure_8[nonce].state === interactions_InteractionTypes.InteractionState.QUEUED) {
-          closure_8[nonce].state = tmp4(6178).InteractionState.CREATED;
+          closure_8[nonce].state = tmp4(6248).InteractionState.CREATED;
           const onCreate = tmp3.onCreate;
           if (onCreate != null) {
             onCreate(tmp);
@@ -206,7 +191,7 @@ obj = {
           delete closure_12[nonce];
         }
       } else {
-        obj = { state: tmp7(6178).InteractionState.FAILED, errorCode, errorMessage, reasonCode };
+        obj = { state: tmp7(6248).InteractionState.FAILED, errorCode, errorMessage, reasonCode };
         const merged = Object.assign(tmp21);
         closure_8[nonce] = obj;
       }
@@ -258,7 +243,7 @@ obj = {
   },
   INTERACTION_IFRAME_MODAL_CREATE: function handleIFrameModalCreate(applicationId) {
     const nonce = applicationId.nonce;
-    obj = { applicationId: applicationId.application.id, interactionId: applicationId.id, customId: applicationId.customId, channelId: applicationId.channelId, modalKey: "getId" };
+    obj = { applicationId: applicationId.application.id, interactionId: applicationId.id, customId: applicationId.customId, channelId: applicationId.channelId, modalKey: "getCurrentUser" };
     if (null != nonce) {
       if (null != closure_8[nonce]) {
         const onSuccess = tmp10.onSuccess;

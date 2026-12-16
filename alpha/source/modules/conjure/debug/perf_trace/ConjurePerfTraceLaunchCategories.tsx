@@ -1,15 +1,15 @@
-// Module ID: 19543
-// Function ID: 19544
+// Module ID: 19664
+// Function ID: 19665
 // Name: ConjurePerfTraceLaunchCategories
-// Dependencies: [7885, 2]
+// Dependencies: [7957, 2]
 
-// Module 19543 (ConjurePerfTraceLaunchCategories)
-import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7885 */;
+// Module 19664 (ConjurePerfTraceLaunchCategories)
+import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7957 */;
 import size from "module_2" /* 2 */;
 
 let items;
 let items1;
-const LaunchCategory = { CLIENT: "client", API: "api", APPLICATION_ROUTER: "application_router", CONJURE_ROUTER: "conjure_router", APP: "app", NETWORK: "network", BROWSER_CACHE: "browser_cache", UNATTRIBUTED: "unattributed" };
+const LaunchCategory = { CLIENT: "client", API: "api", APPLICATION_ROUTER: "application_router", CONJURE_ROUTER: "conjure_router", APP: "app", NETWORK: "network", BROWSER_CACHE: "browser_cache", CONJURE_MARK: "conjure_mark", UNATTRIBUTED: "unattributed" };
 const obj2 = {
   categories: items,
   colorSlots: items1,
@@ -22,7 +22,7 @@ const obj2 = {
   },
   summary: null
 };
-items = [, , , , , , , ];
+items = [, , , , , , , , ];
 const obj3 = { id: LaunchCategory.CLIENT, label: "Discord client" };
 items[0] = obj3;
 items[1] = { id: LaunchCategory.API, label: "Discord API" };
@@ -31,8 +31,9 @@ items[3] = { id: LaunchCategory.CONJURE_ROUTER, label: "Conjure router" };
 items[4] = { id: LaunchCategory.APP, label: "App" };
 items[5] = { id: LaunchCategory.NETWORK, label: "Network" };
 items[6] = { id: LaunchCategory.BROWSER_CACHE, label: "Browser cache" };
-items[7] = { id: LaunchCategory.UNATTRIBUTED, label: "Unattributed" };
-items1 = [0, 7, 2, 4, 1, 6, 3, ConjurePerfTraceCategorySet.PERF_NEUTRAL_COLOR_SLOT];
+items[7] = { id: LaunchCategory.CONJURE_MARK, label: "Conjure marks" };
+items[8] = { id: LaunchCategory.UNATTRIBUTED, label: "Unattributed" };
+items1 = [0, 7, 2, 4, 1, 6, 3, 5, ConjurePerfTraceCategorySet.PERF_NEUTRAL_COLOR_SLOT];
 const result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceLaunchCategories.tsx");
 
 export { LaunchCategory };

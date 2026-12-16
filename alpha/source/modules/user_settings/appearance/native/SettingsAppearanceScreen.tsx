@@ -1,20 +1,20 @@
-// Module ID: 17446
-// Function ID: 17447
+// Module ID: 17536
+// Function ID: 17537
 // Name: SettingsAppearanceScreen
-// Dependencies: [19, 5268, 1194, 1193, 17447, 8486, 1071, 21, 1506, 1381, 9089, 1113, 5801, 1265, 3961, 2195, 5771, 17448, 563, 11884, 16750, 2]
+// Dependencies: [19, 5334, 1195, 1194, 17537, 8561, 1071, 21, 1507, 1382, 9166, 1114, 5870, 1266, 4031, 2196, 5840, 17538, 563, 11960, 16841, 2]
 
-// Module 17446 (SettingsAppearanceScreen)
+// Module 17536 (SettingsAppearanceScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import HeaderShared from "HeaderShared" /* 9089 */;
+import intl6 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import HeaderShared from "HeaderShared" /* 9166 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
-import FontScaleStore from "FontScaleStore" /* 17447 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
+import FontScaleStore from "FontScaleStore" /* 17537 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
   let gradientPresetId;
   let nativeStackNavigation;
   let theme;
-  const tmp = nativeStackNavigation(5771)(() => {
+  const tmp = nativeStackNavigation(5840)(() => {
     if (SelectivelySyncedUserSettingsStore.shouldSync("appearance")) {
       const obj = closure_0(dependencyMap[17]);
       const userCustomThemes = obj.fetchUserCustomThemes();
@@ -68,7 +68,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
     if (obj.isAndroid()) {
       if (closure_0.persistedFontScale === closure_0.fontScale) {
         if (closure_0.persistedIsClassicChatFontScaleEnabled === closure_0.isClassicChatFontScaleEnabled) {
-          nativeStackNavigation.setOptions({ headerRight: "fileFinishedImporting" });
+          nativeStackNavigation.setOptions({ headerRight: "fileBytes" });
         }
       }
       const setOptions = nativeStackNavigation.setOptions;
@@ -80,7 +80,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
       };
       getRenderHeaderTextButton = HeaderShared.getRenderHeaderTextButton;
       HeaderShared;
-      intl = tmp(1113).intl;
+      intl = tmp(1114).intl;
       setOptions(obj2);
     }
   }, items1);
@@ -147,7 +147,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
     items1[7] = obj11;
     return createList(obj);
   }, []);
-  nativeStackNavigation(16750);
+  nativeStackNavigation(16841);
   return <tmp8 key={"" + theme + "-" + gradientPresetId} node={node} />;
 });
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceScreen.tsx");

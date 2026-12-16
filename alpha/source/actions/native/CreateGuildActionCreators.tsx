@@ -1,12 +1,12 @@
-// Module ID: 13830
-// Function ID: 13831
+// Module ID: 13909
+// Function ID: 13910
 // Name: CreateGuildActionCreators
-// Dependencies: [5174, 1071, 10728, 2]
+// Dependencies: [5241, 1071, 10805, 2]
 // Exports: showInstantInviteModal
 
-// Module 13830 (CreateGuildActionCreators)
+// Module 13909 (CreateGuildActionCreators)
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
 import size from "module_2" /* 2 */;
 
 const InstantInviteSources = Constants.InstantInviteSources;

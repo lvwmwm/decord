@@ -1,21 +1,21 @@
-// Module ID: 16393
-// Function ID: 16394
+// Module ID: 16482
+// Function ID: 16483
 // Name: NotifSettingsUtils
-// Dependencies: [16387, 1113, 16391, 16394, 1244, 2]
+// Dependencies: [16476, 1114, 16480, 16483, 1245, 2]
 
-// Module 16393 (NotifSettingsUtils)
-import intl2 from "intl" /* 1113 */;
-import react_nativeDefault from "react-native" /* 16394 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16387 */;
+// Module 16482 (NotifSettingsUtils)
+import intl2 from "intl" /* 1114 */;
+import react_nativeDefault from "react-native" /* 16483 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16476 */;
 import size from "module_2" /* 2 */;
 
-let map, map1, set, set2;
+let map, map1, map2, set, set2;
 
 let c3;
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const SentryUtilsDefault = tmp2(1244);
+const SentryUtilsDefault = tmp2(1245);
 function inferImportanceFromBehavior(visibility) {
   if (!("ringtone" in visibility)) {
     let HIGH;
@@ -89,7 +89,7 @@ function buildChannelsAndMapping() {
       ({ channelId: arr[0], importance: arr[1] } = item);
       return items;
     }));
-    const map2 = new Map(set2.map((id) => {
+    map2 = new Map(set2.map((id) => {
       items = [id.id, id];
       return items;
     }));

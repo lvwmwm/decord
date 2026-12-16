@@ -1,21 +1,21 @@
-// Module ID: 19986
-// Function ID: 19987
+// Module ID: 20111
+// Function ID: 20112
 // Name: IncentivizedAccountLinkConfirmationBottomSheet
-// Dependencies: [19, 1071, 21, 19987, 1113, 3861, 5776, 14760, 575, 5671, 5950, 2195, 2]
+// Dependencies: [19, 1071, 21, 20112, 1114, 3931, 5845, 14846, 575, 5740, 6019, 2196, 2]
 // Exports: default
 
-// Module 19986 (IncentivizedAccountLinkConfirmationBottomSheet)
+// Module 20111 (IncentivizedAccountLinkConfirmationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import _modDef3861 from "module_3861" /* 3861 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import WindowLaunchIcon2 from "WindowLaunchIcon" /* 14760 */;
-import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19987 */;
+import intl4 from "intl" /* 1114 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import _modDef3931 from "module_3931" /* 3931 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import WindowLaunchIcon2 from "WindowLaunchIcon" /* 14846 */;
+import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 20112 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -48,5 +48,5 @@ export default function IncentivizedAccountLinkConfirmationBottomSheet(orbCount)
   intl3 = intl4.intl;
   ({ size: "sm", color: nativeDefault.colors.WHITE });
   const WindowLaunchIcon = WindowLaunchIcon2.WindowLaunchIcon;
-  return <tmp title={intl.formatToPlainString(_modDef3861.g56Cg0, { orbCount })} description={intl2.string(_modDef3861["Mh/Ooc"])} actions={null} />;
+  return <tmp title={intl.formatToPlainString(_modDef3931.g56Cg0, { orbCount })} description={intl2.string(_modDef3931["Mh/Ooc"])} actions={null} />;
 };

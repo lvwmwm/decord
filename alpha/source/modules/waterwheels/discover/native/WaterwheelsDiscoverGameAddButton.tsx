@@ -1,22 +1,22 @@
-// Module ID: 18614
-// Function ID: 18615
+// Module ID: 18714
+// Function ID: 18715
 // Name: WaterwheelsDiscoverGameAddButton
-// Dependencies: [19, 2146, 8999, 18615, 21, 504, 18616, 1113, 2689, 5673, 5953, 5253, 18617, 8106, 7636, 13839, 2]
+// Dependencies: [19, 2147, 9075, 18715, 21, 504, 18716, 1114, 2697, 5742, 6022, 5319, 18717, 8178, 7706, 13918, 2]
 // Exports: default
 
-// Module 18614 (WaterwheelsDiscoverGameAddButton)
+// Module 18714 (WaterwheelsDiscoverGameAddButton)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import _modDef2689 from "module_2689" /* 2689 */;
-import AccessibilityAnnouncer3 from "AccessibilityAnnouncer" /* 5253 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18615 */;
-import InterestPickerGameAvailability from "InterestPickerGameAvailability" /* 18616 */;
-import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18617 */;
+import intl3 from "intl" /* 1114 */;
+import _modDef2697 from "module_2697" /* 2697 */;
+import AccessibilityAnnouncer3 from "AccessibilityAnnouncer" /* 5319 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18715 */;
+import InterestPickerGameAvailability from "InterestPickerGameAvailability" /* 18716 */;
+import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18717 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2146 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8999 */;
+import GameStore from "GameStore" /* 2147 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9075 */;
 import size from "module_2" /* 2 */;
 
 const MAX_SELECTIONS = InterestGamePickerConstants.MAX_SELECTIONS;
@@ -79,7 +79,7 @@ export default function WaterwheelsDiscoverGameAddButton(gameId) {
       if (picks.length >= MAX_SELECTIONS) {
         const intl = intl3.intl;
         const obj = { max: tmp3 };
-        const formatToPlainStringResult = intl.formatToPlainString(_modDef2689.EKVE9x, obj);
+        const formatToPlainStringResult = intl.formatToPlainString(_modDef2697.EKVE9x, obj);
         const obj2 = HapticUtils;
         const result = obj2.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.NOTIFICATION_WARNING);
         const obj4 = { text: formatToPlainStringResult };
@@ -97,7 +97,7 @@ export default function WaterwheelsDiscoverGameAddButton(gameId) {
         const announce = AccessibilityAnnouncer2.announce;
         const intl2 = intl3.intl;
         const obj6 = { game: gameName };
-        announce(intl2.formatToPlainString(_modDef2689["4N+QTM"], obj6));
+        announce(intl2.formatToPlainString(_modDef2697["4N+QTM"], obj6));
       }
     }
   };

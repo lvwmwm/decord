@@ -1,11 +1,11 @@
-// Module ID: 2159
-// Function ID: 2160
+// Module ID: 2160
+// Function ID: 2161
 // Name: StringUtils
-// Dependencies: [2, 2160]
+// Dependencies: [2, 2161]
 // Exports: isNullOrEmpty
 
-// Module 2159 (StringUtils)
-import utils_StringUtils from "utils/StringUtils" /* 2160 */;
+// Module 2160 (StringUtils)
+import utils_StringUtils from "utils/StringUtils" /* 2161 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/StringUtils.tsx");

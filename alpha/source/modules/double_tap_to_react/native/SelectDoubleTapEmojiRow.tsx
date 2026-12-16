@@ -1,22 +1,22 @@
-// Module ID: 13388
-// Function ID: 13389
+// Module ID: 13469
+// Function ID: 13470
 // Name: SelectDoubleTapEmojiRow
-// Dependencies: [19, 17, 5245, 7654, 1392, 21, 5244, 1381, 575, 504, 6866, 7633, 1416, 11115, 1500, 5194, 8480, 11553, 8458, 9528, 2]
+// Dependencies: [19, 17, 5311, 7724, 1393, 21, 5310, 1382, 575, 504, 6936, 7703, 1417, 11192, 1501, 5260, 8555, 11629, 8533, 9605, 2]
 
-// Module 13388 (SelectDoubleTapEmojiRow)
+// Module 13469 (SelectDoubleTapEmojiRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmojiDefault from "Emoji" /* 7633 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11553 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import EmojiDefault from "Emoji" /* 7703 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11629 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import EmojiConstants from "EmojiConstants" /* 1392 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import EmojiConstants from "EmojiConstants" /* 1393 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import createStyles_mod from "createStyles" /* 5310 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -89,7 +89,7 @@ let closure_13 = react.memo(function EmojiButton(emoji) {
   };
   items1 = [tmp.emojiPressable, ];
   let prop;
-  const PressableOpacity = emoji(6866).PressableOpacity;
+  const PressableOpacity = emoji(6936).PressableOpacity;
   if (selected) {
     prop = tmp.selectedEmojiPressable;
   }
@@ -111,7 +111,7 @@ let closure_13 = react.memo(function EmojiButton(emoji) {
   if (null != emoji.id) {
     const obj5 = { id: emoji.id, animated, size };
     animated = !stateFromStores;
-    const getEmojiURL = tmp8(1416).getEmojiURL;
+    const getEmojiURL = tmp8(1417).getEmojiURL;
     AvatarUtilsDefault;
     if (!stateFromStores) {
       animated = emoji.animated;

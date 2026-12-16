@@ -1,25 +1,25 @@
-// Module ID: 14903
-// Function ID: 14904
+// Module ID: 14990
+// Function ID: 14991
 // Name: transformMessageAttachments
-// Dependencies: [8417, 1071, 1407, 11586, 5854, 8677, 5856, 1381, 8676, 1113, 12162, 8699, 8922, 6578, 8697, 2]
+// Dependencies: [8492, 1071, 1408, 11662, 5923, 8752, 5925, 1382, 8751, 1114, 12291, 8774, 8997, 6648, 8772, 2]
 // Exports: default
 
-// Module 14903 (transformMessageAttachments)
+// Module 14990 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
-import intl8 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5856 */;
-import _modDef6578 from "module_6578" /* 6578 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
-import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8676 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8677 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8697 */;
-import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8699 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8922 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11586 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12162 */;
+import intl8 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5923 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5925 */;
+import _modDef6648 from "module_6648" /* 6648 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8492 */;
+import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8751 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8752 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8772 */;
+import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8774 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8997 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11662 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12291 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;
@@ -167,7 +167,7 @@ export default function transformMessageAttachments(arg0) {
         let tmp34;
         if (hasFlag2(flags, tmp11.IS_CLIP)) {
           const obj6 = { attachmentTagText: intl.string(intl8.t.gESDiU), attachmentTagIconType: "clip", attachmentTagBackgroundColor: null, attachmentTagTextColor: null };
-          intl = tmp(1113).intl;
+          intl = tmp(1114).intl;
           ({ clipTagBackgroundColor: obj9.attachmentTagBackgroundColor, clipTagTextColor: obj9.attachmentTagTextColor } = closure_9);
           tmp34 = obj6;
         }
@@ -197,29 +197,29 @@ export default function transformMessageAttachments(arg0) {
         }
         stringResult = undefined;
         if (result3) {
-          const intl2 = tmp(1113).intl;
-          stringResult = intl2.string(tmp(1113).t["HO/oXl"]);
+          const intl2 = tmp(1114).intl;
+          stringResult = intl2.string(tmp(1114).t["HO/oXl"]);
         }
         stringResult1 = undefined;
         if (result3) {
-          const intl3 = tmp(1113).intl;
-          stringResult1 = intl3.string(tmp(1113).t["0PQYk3"]);
+          const intl3 = tmp(1114).intl;
+          stringResult1 = intl3.string(tmp(1114).t["0PQYk3"]);
         }
-        obj13 = _modDef6578;
-        const intl4 = tmp(1113).intl;
+        obj13 = _modDef6648;
+        const intl4 = tmp(1114).intl;
         str6 = intl4.string(intl8.t.jCV1Tz);
-        intl5 = tmp(1113).intl;
-        const intl6 = tmp(1113).intl;
+        intl5 = tmp(1114).intl;
+        const intl6 = tmp(1114).intl;
         const string = intl6.string;
-        const t = tmp(1113).t;
+        const t = tmp(1114).t;
         if (isVideoFileResult) {
           stringResult2 = string(t["BEWw/7"]);
         } else {
           stringResult2 = string(t.IPzNKE);
         }
-        const intl7 = tmp(1113).intl;
+        const intl7 = tmp(1114).intl;
         const string2 = intl7.string;
-        const t2 = tmp(1113).t;
+        const t2 = tmp(1114).t;
         if (isVideoFileResult) {
           string2Result = string2(t2["/SCpvi"]);
         } else if (tmp14) {

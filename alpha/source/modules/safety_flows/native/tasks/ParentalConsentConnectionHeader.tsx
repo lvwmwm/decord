@@ -1,23 +1,23 @@
-// Module ID: 21094
-// Function ID: 21095
+// Module ID: 21249
+// Function ID: 21250
 // Name: ParentalConsentConnectionHeader
-// Dependencies: [19, 17, 1389, 21, 5244, 6943, 575, 1634, 504, 5762, 5910, 1113, 3247, 2]
+// Dependencies: [19, 17, 1390, 21, 5310, 7013, 575, 1635, 504, 5831, 5979, 1114, 3317, 2]
 // Exports: ParentalConsentConnectionNavbar
 
-// Module 21094 (ParentalConsentConnectionHeader)
+// Module 21249 (ParentalConsentConnectionHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _modDef3247 from "module_3247" /* 3247 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
-import NavigatorConstants from "NavigatorConstants" /* 6943 */;
+import intl2 from "intl" /* 1114 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import _modDef3317 from "module_3317" /* 3317 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5979 */;
+import NavigatorConstants from "NavigatorConstants" /* 7013 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
@@ -64,7 +64,7 @@ export function ParentalConsentConnectionNavbar() {
       const obj = AuthenticationActionCreatorsDefault;
       return obj.logout("safety_flows_parental_consent_connection");
     },
-    children: intl.string(_modDef3247["3HuGuY"])
+    children: intl.string(_modDef3317["3HuGuY"])
   };
   const Text = Text_Text.Text;
   intl = intl2.intl;

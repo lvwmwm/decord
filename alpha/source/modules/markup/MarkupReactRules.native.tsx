@@ -1,46 +1,46 @@
-// Module ID: 5797
-// Function ID: 5798
+// Module ID: 5866
+// Function ID: 5867
 // Name: MarkupReactRules
-// Dependencies: [19, 17, 5245, 5093, 5150, 1071, 5100, 1082, 21, 575, 5798, 5762, 5244, 5802, 5806, 5416, 5809, 5813, 5669, 1113, 7701, 5952, 6708, 1188, 1382, 7980, 5950, 12018, 12087, 6850, 504, 5241, 8473, 5671, 12164, 2125, 11, 8573, 12152, 5068, 5958, 11161, 11969, 15993, 15995, 5967, 11951, 15997, 12238, 10977, 5796, 1381, 6729, 6755, 10974, 10978, 2]
+// Dependencies: [19, 17, 5311, 5162, 5217, 1071, 5168, 1082, 21, 575, 5867, 5831, 5310, 5871, 5875, 5482, 5878, 5882, 5738, 1114, 7771, 6021, 6778, 1189, 1383, 8052, 6019, 12147, 12216, 6920, 504, 5307, 8548, 5740, 12293, 2126, 11, 8648, 12281, 5138, 6027, 11237, 12099, 16083, 16085, 6036, 12081, 16087, 12367, 11054, 5865, 1382, 6799, 6825, 11051, 11055, 2]
 // Exports: default, plainMentionRenderer, plainSpoilerRenderer
 
-// Module 5797 (MarkupReactRules)
+// Module 5866 (MarkupReactRules)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import intl4 from "intl" /* 1113 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Spoiler from "Spoiler" /* 5798 */;
-import transitionToChannel from "transitionToChannel" /* 5802 */;
-import LinkUtils from "LinkUtils" /* 5806 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6850 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8573 */;
-import MarkupReactGameMentionRule from "MarkupReactGameMentionRule" /* 10974 */;
-import TimestampDefault from "Timestamp" /* 10978 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11161 */;
-import openStaticChannelRouteDefault from "openStaticChannelRoute" /* 11951 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12087 */;
-import MarkupReactCommandRuleDefault from "MarkupReactCommandRule" /* 12238 */;
+import intl4 from "intl" /* 1114 */;
+import URLUtilsDefault from "URLUtils" /* 1383 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ChannelConstants from "ChannelConstants" /* 5168 */;
+import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Spoiler from "Spoiler" /* 5867 */;
+import transitionToChannel from "transitionToChannel" /* 5871 */;
+import LinkUtils from "LinkUtils" /* 5875 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6920 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8648 */;
+import MarkupReactGameMentionRule from "MarkupReactGameMentionRule" /* 11051 */;
+import TimestampDefault from "Timestamp" /* 11055 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11237 */;
+import openStaticChannelRouteDefault from "openStaticChannelRoute" /* 12081 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12216 */;
+import MarkupReactCommandRuleDefault from "MarkupReactCommandRule" /* 12367 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10977 */;
+import createStyles_mod from "createStyles" /* 5310 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 11054 */;
 import size_mod from "module_2" /* 2 */;
 
 const SpoilerDefault = Spoiler;
@@ -62,7 +62,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp3;
-const Text_Text = tmp3(5762);
+const Text_Text = tmp3(5831);
 class MarkupText {
   constructor(color) {
     let items;
@@ -78,7 +78,7 @@ class MarkupText {
     let tmp = null;
     const merged = Object.assign(color, Object.assign({ children: 0, color: 0, variant: 0 }));
     if (react.useContext(Spoiler.SpoilerHiddenContext)) {
-      const obj = { style: items, onPress: "backgroundColor", onLongPress: "name", accessibilityRole: "d" };
+      const obj = { style: items, onPress: "assign", onLongPress: "fileBytes", accessibilityRole: "metadata" };
       items = [merged.style, obj.spoilerHiddenText];
       tmp = obj;
     }
@@ -177,8 +177,8 @@ function MarkupLink(arg0) {
     children: smartOutput(node, output, obj2)
   };
   obj2 = { inLink: true };
-  smartOutput = node(6850).smartOutput;
-  node(6850);
+  smartOutput = node(6920).smartOutput;
+  node(6920);
   const merged = Object.assign(state);
   return closure_12(MarkupText, obj, state.key);
 }
@@ -273,13 +273,13 @@ function MarkupMention(styles) {
           const obj2 = { guildId: null, roleId: null, channelId: null };
           ({ guildId: obj5.guildId, roleId: obj5.roleId, channelId: obj5.channelId } = node);
           const obj4 = ActionSheetActionCreatorsDefault;
-          obj4.openLazy(asyncRequire(12164, dependencyMap.paths), "RoleMembersActionSheet", obj2, "stack");
+          obj4.openLazy(asyncRequire(12293, dependencyMap.paths), "RoleMembersActionSheet", obj2, "stack");
         }
       }
       if ("@everyone" === node.roleName) {
         if (null != node.guildId) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
-          const tmp13 = asyncRequire(12164, dependencyMap.paths);
+          const tmp13 = asyncRequire(12293, dependencyMap.paths);
           const obj6 = { guildId: node.guildId, roleId: obj3.castGuildIdAsEveryoneGuildRoleId(node.guildId), channelId: node.channelId };
           obj3 = SnowflakeUtilsDefault;
           openLazy(tmp13, "RoleMembersActionSheet", obj6, "stack");
@@ -396,7 +396,7 @@ function MarkupInlineCode(arg0) {
       }
     };
   }
-  obj3 = node(6850);
+  obj3 = node(6920);
   return tmp4(tmp5, obj2, state.key);
 }
 function MarkupCodeBlock(arg0) {
@@ -456,7 +456,7 @@ function MarkupCodeBlock(arg0) {
           const obj = MobileCodeHighlighter;
           const tmp4 = require;
           if (obj.shipsLinearGrammar(linearHighlightLanguage)) {
-            const tmp4Result = tmp4(8573);
+            const tmp4Result = tmp4(8648);
             highlightMobileCodeResult = tmp4Result.highlightMobileCode(tmp, str);
           }
           tmp3 = highlightMobileCodeResult;
@@ -494,7 +494,7 @@ function MarkupCustomEmoji(styles) {
   let useReducedMotion;
   ({ state, node } = styles);
   styles = styles.styles;
-  const AnimateEmoji = node(5068).AnimateEmoji;
+  const AnimateEmoji = node(5138).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
   let obj = node(504);
   const items = [AccessibilityStore];
@@ -533,7 +533,7 @@ function MarkupCustomEmoji(styles) {
           tmp13Result2 = tmp13Result;
           if (!state.inLink) {
             let str = state.textVariant;
-            const Text = tmp(5762).Text;
+            const Text = tmp(5831).Text;
             if (str == null) {
               str = "text-sm/medium";
             }
@@ -587,7 +587,7 @@ function MarkupChannelMention(state) {
   const tmp4 = state;
   const tmp3 = closure_13;
   let str2 = variants.channelMentionText;
-  const Text = state(5762).Text;
+  const Text = state(5831).Text;
   if (str2 == null) {
     str2 = "body-xs/medium";
   }
@@ -599,8 +599,8 @@ function MarkupChannelMention(state) {
   items = [outputResult, , ];
   let tmp8Result = null;
   if (null != node.inContent) {
-    const obj3 = { themedColor: node(575).colors.MENTION_FOREGROUND, style: size, source: tmp9(11969), size: tmp4(1188).Icon.Sizes.CUSTOM };
-    const ThemedIcon = tmp4(1188).ThemedIcon;
+    const obj3 = { themedColor: node(575).colors.MENTION_FOREGROUND, style: size, source: tmp9(12099), size: tmp4(1189).Icon.Sizes.CUSTOM };
+    const ThemedIcon = tmp4(1189).ThemedIcon;
     const fontScale = closure_4.getFontScale();
     const tmp8 = closure_12;
     tmp9 = node;
@@ -612,7 +612,7 @@ function MarkupChannelMention(state) {
     tmp8Result = tmp8(ThemedIcon, obj3);
   }
   items[1] = tmp8Result;
-  const tmp4Result = tmp4(6850);
+  const tmp4Result = tmp4(6920);
   items[2] = tmp4Result.smartOutput(node, output, obj);
   const tmp3Result = tmp3(Text, obj2, state.key);
   let tmp14Result = tmp3Result;
@@ -697,25 +697,25 @@ function MarkupStaticRouteLink(state) {
   const node = state.node;
   ({ output, styles, variants } = state);
   let tmp = closure_16();
-  let SignPostIcon = state(15993).SignPostIcon;
+  let SignPostIcon = state(16083).SignPostIcon;
   const channelId = node.channelId;
   if (StaticChannelId.GUILD_HOME !== channelId) {
     if (StaticChannelId.SERVER_GUIDE !== channelId) {
       if (StaticChannelId.CHANNEL_BROWSER !== channelId) {
         if (StaticChannelId.CUSTOMIZE_COMMUNITY !== channelId) {
           if (StaticChannelId.LINKED_ROLES === channelId) {
-            SignPostIcon = tmp2(5967).LinkIcon;
+            SignPostIcon = tmp2(6036).LinkIcon;
           }
         }
       }
-      SignPostIcon = tmp2(15995).ChannelListMagnifyingGlassIcon;
+      SignPostIcon = tmp2(16085).ChannelListMagnifyingGlassIcon;
     }
     let str = "button";
     if (state.noStyleAndInteraction) {
       str = "text";
     }
     let str2 = variants.channelMentionText;
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5831).Text;
     const tmp5 = closure_13;
     if (str2 == null) {
       str2 = "body-xs/medium";
@@ -733,7 +733,7 @@ function MarkupStaticRouteLink(state) {
       str3 = str4;
     }
     items = [closure_12(closure_6, obj2), ];
-    const tmp2Result = state(6850);
+    const tmp2Result = state(6920);
     items[1] = tmp2Result.smartOutput(node, output, state);
     const tmp5Result = tmp5(Text, obj, state.key);
     if (state.disablePressableChannelMention) {
@@ -782,7 +782,7 @@ function MarkupStaticRouteLink(state) {
       return tmp7Result;
     }
   }
-  SignPostIcon = tmp2(15993).SignPostIcon;
+  SignPostIcon = tmp2(16083).SignPostIcon;
 }
 function MarkupAttachmentLink(state) {
   let SMALL;
@@ -802,24 +802,24 @@ function MarkupAttachmentLink(state) {
     str = "text";
   }
   let str2 = variants.channelMentionText;
-  const Text = state(5762).Text;
+  const Text = state(5831).Text;
   const tmp2 = closure_13;
   if (str2 == null) {
     str2 = "body-xs/medium";
   }
   let obj = { variant: str2, style: tmp.channelMentionText, children: items };
-  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15997), size: SMALL };
-  const ThemedIcon = tmp3(1188).ThemedIcon;
+  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(16087), size: SMALL };
+  const ThemedIcon = tmp3(1189).ThemedIcon;
   const fontScale = closure_4.getFontScale();
   if (fontScale < 1) {
-    SMALL = tmp3(1188).Icon.Sizes.EXTRA_SMALL_10;
+    SMALL = tmp3(1189).Icon.Sizes.EXTRA_SMALL_10;
   } else if (fontScale < 1.25) {
-    SMALL = tmp3(1188).Icon.Sizes.EXTRA_SMALL;
+    SMALL = tmp3(1189).Icon.Sizes.EXTRA_SMALL;
   } else {
-    SMALL = tmp3(1188).Icon.Sizes.SMALL;
+    SMALL = tmp3(1189).Icon.Sizes.SMALL;
   }
   items = [tmp5(ThemedIcon, obj2), ];
-  const tmp3Result = state(6850);
+  const tmp3Result = state(6920);
   items[1] = tmp3Result.smartOutput(node, output, state);
   const tmp2Result = tmp2(Text, obj, state.key);
   let tmp5Result = tmp2Result;

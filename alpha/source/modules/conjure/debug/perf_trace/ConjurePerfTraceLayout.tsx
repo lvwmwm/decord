@@ -1,18 +1,18 @@
-// Module ID: 7884
-// Function ID: 7885
+// Module ID: 7956
+// Function ID: 7957
 // Name: ConjurePerfTraceLayout
-// Dependencies: [32, 7885, 2]
+// Dependencies: [32, 7957, 2]
 // Exports: collapsedView, expandSubtree, expandedView, extendView, findPerfTraceNode, formatSpanAttrs, overviewView, perfSpanSelfTimes, perfTimelineTicks, perfTraceExtent, perfTraceFinished, perfTraceInterrupted, perfTraceKeys, perfTraceRoot, perfTraceStatus, perfTraceTree, toggleNode, visiblePerfTraceRows
 
-// Module 7884 (ConjurePerfTraceLayout)
+// Module 7956 (ConjurePerfTraceLayout)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 let map, marker, set, set2;
 
-const f94460 = (parent) => null == parent.parent;
-const f94461 = (end) => null != end.end;
-const f944622 = (depth) => {
+const f94915 = (parent) => null == parent.parent;
+const f94916 = (end) => null != end.end;
+const f949172 = (depth) => {
   let tmp = depth.depth > 0;
   if (tmp) {
     const children = depth.children;
@@ -20,7 +20,7 @@ const f944622 = (depth) => {
   }
   return tmp;
 };
-const f94463 = (item) => {
+const f94918 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -80,6 +80,14 @@ function describePerfSpan(nextResult) {
     }
     cmd = label;
   }
+  if (cmd == null) {
+    const attrs4 = nextResult.attrs;
+    let summary;
+    if (attrs4 != null) {
+      summary = attrs4.summary;
+    }
+    cmd = summary;
+  }
   const obj = { service: substr, operation: combined };
   combined = formatted;
   if (typeof cmd === "string") {
@@ -98,7 +106,7 @@ function foldKey(attrs) {
   if (null != attrs) {
     const _Object = Object;
     const entries = Object.entries(attrs);
-    const mapped = entries.map(f94463);
+    const mapped = entries.map(f94918);
     str = mapped.join(" ");
   }
   return "" + name + " " + str;
@@ -167,7 +175,7 @@ let result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/Conjur
 
 export function perfTraceRoot(spans) {
   spans = spans.spans;
-  let found = spans.find(f94460);
+  let found = spans.find(f94915);
   if (found == null) {
     found = null;
   }
@@ -192,7 +200,7 @@ export function perfTraceStatus(trace) {
   let str = "error";
   if (!spans.some((error) => null != error.error)) {
     const spans1 = trace.spans;
-    let found = spans1.find(f94460);
+    let found = spans1.find(f94915);
     if (found == null) {
       found = null;
     }
@@ -208,13 +216,13 @@ export function perfTraceStatus(trace) {
       let tmp4 = !trace.live;
       if (tmp4) {
         const spans2 = trace.spans;
-        tmp4 = !spans2.every(f94461);
+        tmp4 = !spans2.every(f94916);
       }
       str = "error";
       if (!tmp4) {
         const spans3 = trace.spans;
         let str2 = "running";
-        if (spans3.every(f94461)) {
+        if (spans3.every(f94916)) {
           str2 = "ok";
         }
         str = str2;
@@ -225,36 +233,55 @@ export function perfTraceStatus(trace) {
 }
 export function perfTraceFinished(timingTrace) {
   const spans = timingTrace.spans;
-  return spans.every(f94461);
+  return spans.every(f94916);
 }
 export function perfTraceInterrupted(live) {
   let tmp = !live.live;
   if (tmp) {
     const spans = live.spans;
-    tmp = !spans.every(f94461);
+    tmp = !spans.every(f94916);
   }
   return tmp;
 }
 export function perfTraceTree(spans, arg1) {
+  let build;
   let closure_1 = arg1;
-  function isLeaf(buildResult) {
-    const hasItem = map.has(buildResult.id);
-    return !hasItem && null != buildResult.end && null == buildResult.error;
+  function visibleWork(buildResult) {
+    let flatMapResult;
+    if (buildResult.browserPhase) {
+      let items = map.get(buildResult.id);
+      if (items == null) {
+        items = [];
+      }
+      flatMapResult = items.flatMap(visibleWork);
+    } else {
+      flatMapResult = [buildResult];
+    }
+    return flatMapResult;
   }
-  map = childrenByParent(spans);
+  function isFoldable(requestTiming) {
+    requestTiming = requestTiming.requestTiming;
+    let phases;
+    if (requestTiming != null) {
+      phases = requestTiming.phases;
+    }
+    const tmp2 = null == phases && !map.has(requestTiming.id) && null != requestTiming.end && null == requestTiming.error;
+    return tmp2;
+  }
+  map = build(spans);
   spans = spans.spans;
-  let found = spans.find(f94460);
+  let found = spans.find(f94915);
   if (found == null) {
     found = null;
   }
   if (null == found) {
     return null;
   } else {
-    function build(items, depth, arg2, arg3) {
+    build = function build(items, depth, arg2, arg3) {
       let children;
       let combined;
       let diff;
-      let item10152;
+      let item10154;
       let items2;
       let items3;
       let obj2;
@@ -262,7 +289,7 @@ export function perfTraceTree(spans, arg1) {
       let service;
       spans = items;
       closure_1 = depth;
-      map = arg2;
+      set = arg2;
       const first = items[0];
       items = [...items.map((start) => start.start)];
       const applyResult = Math.min.apply(items);
@@ -284,8 +311,8 @@ export function perfTraceTree(spans, arg1) {
         return as_of - end.start;
       });
       if (1 === items.length) {
-        let tmp4 = map;
-        let items4 = map.get(first.id);
+        let tmp4 = set;
+        let items4 = set.get(first.id);
         let tmp5 = null;
         if (items4 == null) {
           items4 = [];
@@ -294,21 +321,22 @@ export function perfTraceTree(spans, arg1) {
       } else {
         items2 = [];
       }
-      let tmp6 = 1 === items.length;
-      if (tmp6) {
-        tmp6 = null != first.marker;
+      let flatMapResult = items2;
+      if (null != first.requestTiming) {
+        flatMapResult = items2.flatMap(visibleWork);
       }
-      let tmp8 = tmp6;
-      if (tmp8) {
-        tmp8 = null != spans.ended_at;
+      visibleWork = flatMapResult;
+      let tmp9 = tmp8;
+      if (tmp9) {
+        tmp9 = null != spans.ended_at;
       }
-      if (tmp8) {
+      if (tmp9) {
         let str = "end";
-        tmp8 = "end" === first.marker;
+        tmp9 = "end" === first.marker;
       }
       const tmp12 = null != spans.ended_at && applyResult >= spans.ended_at;
-      ({ service, operation } = closure_4(first));
-      const tmp13 = closure_4(first);
+      ({ service, operation } = isFoldable(first));
+      const tmp13 = isFoldable(first);
       const categorizeResult = closure_1.categorize(first, service);
       const tmp14 = closure_1;
       if (1 === items.length) {
@@ -328,7 +356,7 @@ export function perfTraceTree(spans, arg1) {
         end: applyResult1,
         totalMs: mapped.reduce((acc, item) => acc + item, 0),
         maxMs: Math.max.apply(items3),
-        selfMs: diff - coveredMs(tmp11, items2, applyResult, applyResult1),
+        selfMs: diff - coveredMs(tmp11, flatMapResult, applyResult, applyResult1),
         running: null == first.end,
         failed: null != first.error,
         parallel: items.some((item) => set.some((end) => {
@@ -360,8 +388,8 @@ export function perfTraceTree(spans, arg1) {
         category: categorizeResult,
         colorSlot: obj2.perfCategoryColorSlotById(tmp14, categorizeResult),
         significant: false,
-        marker: tmp6,
-        endMark: tmp8,
+        marker: 1 === items.length && null != first.marker,
+        endMark: tmp9,
         children: [],
         descendants: children.reduce((acc, count) => acc + count.count + count.descendants, 0)
       };
@@ -369,12 +397,12 @@ export function perfTraceTree(spans, arg1) {
       diff = applyResult1 - applyResult;
       obj2 = spans(closure_1[1]);
       map = new Map();
-      for (const item10126 of items2) {
-        let tmp18 = item10126;
-        if (items2(item10126)) {
+      for (const item10128 of flatMapResult) {
+        let tmp18 = item10128;
+        if (obj(item10128)) {
           set = map.set;
-          let tmp22 = build(tmp18);
-          let num = map.get(build(tmp18)) ?? 0;
+          let tmp22 = closure_5(tmp18);
+          let num = map.get(closure_5(tmp18)) ?? 0;
           let result = set(tmp22, num + 1);
         }
         continue;
@@ -384,21 +412,21 @@ export function perfTraceTree(spans, arg1) {
       if (!obj.marker) {
         num2 = applyResult1;
       }
-      for (const item10152 of items2) {
+      for (const item10154 of flatMapResult) {
         let tmp25Result = tmp25();
         continue;
       }
       children = obj.children;
       return obj;
-    }
+    };
     let items = [found];
     let num = Infinity;
     let num2 = 0;
     let tmp2 = items;
     const buildResult = build(items, 0, [], Infinity);
-    let closure_4 = 0.1 * (buildResult.end - buildResult.start);
-    let tmp4 = isLeaf;
-    let tmp5 = isLeaf(buildResult, (marker) => {
+    let closure_5 = 0.1 * (buildResult.end - buildResult.start);
+    let tmp4 = visibleWork;
+    let tmp5 = visibleWork(buildResult, (marker) => {
       marker = marker.marker;
       if (!marker) {
         let totalMs;
@@ -407,7 +435,7 @@ export function perfTraceTree(spans, arg1) {
         } else {
           totalMs = marker.end - marker.start;
         }
-        marker = totalMs >= closure_4;
+        marker = totalMs >= closure_5;
       }
       marker.significant = marker;
     });
@@ -489,10 +517,10 @@ export function visiblePerfTraceRows(key, arg1) {
   return items;
 }
 export function overviewView(children) {
-  const f94462 = f944622;
+  const f94917 = f949172;
   const obj = { collapsed: set, revealed: new Set() };
   function walk(children) {
-    const tmp = children.children.length > 0 && f94478(children);
+    const tmp = children.children.length > 0 && f94934(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -508,9 +536,9 @@ export function overviewView(children) {
   return obj;
 }
 export function extendView(collapsed, memo, current) {
-  const f94462 = f944622;
+  const f94917 = f949172;
   function walk(children) {
-    const tmp = children.children.length > 0 && f94478(children);
+    const tmp = children.children.length > 0 && f94934(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -547,12 +575,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   let set1;
-  const f94477 = () => true;
+  const f94933 = () => true;
   const obj = { collapsed: new Set(), revealed: set1 };
   new Set();
   set1 = new Set();
   function walk(children) {
-    const tmp = children.children.length > 0 && f94478(children);
+    const tmp = children.children.length > 0 && f94934(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -566,11 +594,11 @@ export function expandedView(children) {
   return obj;
 }
 export function collapsedView(children) {
-  const f94478 = (depth) => depth.depth > 0;
+  const f94934 = (depth) => depth.depth > 0;
   const obj = { collapsed: set, revealed: new Set() };
   set = new Set();
   function walk(children) {
-    const tmp = children.children.length > 0 && f94478(children);
+    const tmp = children.children.length > 0 && f94934(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -685,7 +713,7 @@ export function formatSpanAttrs(attrs) {
   if (null != attrs) {
     const _Object = Object;
     const entries = Object.entries(attrs);
-    const mapped = entries.map(f94463);
+    const mapped = entries.map(f94918);
     str = mapped.join(" ");
   }
   return str;

@@ -1,15 +1,15 @@
-// Module ID: 19258
-// Function ID: 19259
+// Module ID: 19361
+// Function ID: 19362
 // Name: FrameRenderTarget
-// Dependencies: [19, 17, 21, 5244, 19259, 16494, 8056, 2]
+// Dependencies: [19, 17, 21, 5310, 19362, 16583, 8128, 2]
 // Exports: default
 
-// Module 19258 (FrameRenderTarget)
-import FramePoolManagerDefault from "FramePoolManager" /* 16494 */;
+// Module 19361 (FrameRenderTarget)
+import FramePoolManagerDefault from "FramePoolManager" /* 16583 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -45,14 +45,14 @@ export default function FrameRenderTarget(frameId) {
   const landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;
   const items = [layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig];
   const memo = react.useMemo(() => ({ layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig }), items);
-  const tmp4 = webViewKey(19259)(frameId, level, memo);
+  const tmp4 = webViewKey(19362)(frameId, level, memo);
   webViewKey = tmp4.webViewKey;
   const temporaryParentNodeTag = tmp4.temporaryParentNodeTag;
   if (null == webViewKey) {
     return null;
   } else {
     const obj2 = { webViewKey, temporaryParentNodeTag, style: tmp.target };
-    const tmp13 = closure_6(frameId(8056).WebViewTarget, obj2);
+    const tmp13 = closure_6(frameId(8128).WebViewTarget, obj2);
     let tmp6Result = tmp13;
     if (spinnerWhileLoading) {
       let obj = { style: tmp.target, children: items1 };

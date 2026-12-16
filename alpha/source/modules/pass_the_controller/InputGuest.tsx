@@ -1,15 +1,15 @@
-// Module ID: 15581
-// Function ID: 15582
+// Module ID: 15670
+// Function ID: 15671
 // Name: InputGuest
-// Dependencies: [5, 1071, 15578, 3, 15576, 1258, 572, 2]
+// Dependencies: [5, 1071, 15667, 3, 15665, 1259, 572, 2]
 
-// Module 15581 (InputGuest)
+// Module 15670 (InputGuest)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import InputEvent from "InputEvent" /* 15576 */;
-import PtcAnalytics from "PtcAnalytics" /* 15578 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import InputEvent from "InputEvent" /* 15665 */;
+import PtcAnalytics from "PtcAnalytics" /* 15667 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -160,7 +160,7 @@ class InputGuest {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -239,7 +239,7 @@ class InputGuest {
               closure_128_0.isMouseCaptured = true;
             }
             constants = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp30) {
           closure_2 = tmp30;

@@ -1,18 +1,15 @@
-// Module ID: 5803
-// Function ID: 5804
+// Module ID: 5872
+// Function ID: 5873
 // Name: useGuildIdForChannelRoute
-// Dependencies: [5096, 5276, 1071, 504, 5118, 2]
+// Dependencies: [5342, 504, 5182, 2]
 // Exports: default, getGuildIdForGenericRedirect
 
-// Module 5803 (useGuildIdForChannelRoute)
+// Module 5872 (useGuildIdForChannelRoute)
 import get_initialized from "get initialized" /* 504 */;
-import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import FavoriteStore from "FavoriteStore" /* 5096 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 import size from "module_2" /* 2 */;
 
-const FAVORITES = Constants.FAVORITES;
 const result = size.fileFinishedImporting("modules/routing/useGuildIdForChannelRoute.tsx");
 
 export default function useGuildIdForChannelRoute(getGuildId) {
@@ -26,12 +23,15 @@ export default function useGuildIdForChannelRoute(getGuildId) {
   return stateFromStores;
 };
 export function getGuildIdForGenericRedirect(channel) {
-  let guildId;
-  const obj = FavoritesUtils;
-  if (!obj.isFavoritesGuildId(SelectedGuildStore.getGuildId())) {
-    guildId = channel.getGuildId();
-  } else if (FavoriteStore.isFavorite(channel.id)) {
-    guildId = FAVORITES;
+  const obj = PseudoGuildLookup;
+  const pseudoGuild = obj.getPseudoGuild(SelectedGuildStore.getGuildId());
+  if (null != pseudoGuild) {
+    let id;
+    const channels = pseudoGuild.channels;
+    if (channels.containsChannel(channel)) {
+      id = pseudoGuild.identity.id;
+    }
+    return id;
   }
-  return guildId;
+  id = channel.getGuildId();
 }

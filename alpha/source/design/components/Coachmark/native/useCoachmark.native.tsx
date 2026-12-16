@@ -1,12 +1,12 @@
-// Module ID: 11559
-// Function ID: 11560
+// Module ID: 11635
+// Function ID: 11636
 // Name: useCoachmark
-// Dependencies: [19, 21, 1271, 8757, 7662, 11560, 2]
+// Dependencies: [19, 21, 1272, 8832, 7732, 11636, 2]
 // Exports: useCoachmark
 
-// Module 11559 (useCoachmark)
+// Module 11635 (useCoachmark)
 import Fragment from "Fragment" /* 21 */;
-import AnimatedCoachmark2 from "AnimatedCoachmark" /* 11560 */;
+import AnimatedCoachmark2 from "AnimatedCoachmark" /* 11636 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

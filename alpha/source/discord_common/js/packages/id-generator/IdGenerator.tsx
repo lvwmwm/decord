@@ -1,11 +1,11 @@
-// Module ID: 1268
-// Function ID: 1269
+// Module ID: 1269
+// Function ID: 1270
 // Name: discord_common/IdGenerator
-// Dependencies: [14, 1269, 2]
+// Dependencies: [14, 1270, 2]
 
-// Module 1268 (discord_common/IdGenerator)
+// Module 1269 (discord_common/IdGenerator)
 import _modDef14 from "module_14" /* 14 */;
-import Buffer from "Buffer" /* 1269 */;
+import Buffer from "Buffer" /* 1270 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/id-generator/IdGenerator.tsx");

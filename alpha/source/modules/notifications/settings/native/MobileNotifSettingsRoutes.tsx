@@ -1,18 +1,18 @@
-// Module ID: 18200
-// Function ID: 18201
+// Module ID: 18301
+// Function ID: 18302
 // Name: MobileNotifSettingsRoutes
-// Dependencies: [11884, 1113, 9269, 16391, 18201, 18202, 3279, 17680, 18211, 18212, 18213, 18214, 18215, 15626, 16388, 18216, 2]
+// Dependencies: [11960, 1114, 9346, 16480, 18302, 18303, 3349, 17770, 18312, 18313, 18314, 18315, 18316, 15715, 16477, 18317, 2]
 
-// Module 18200 (MobileNotifSettingsRoutes)
-import intl4 from "intl" /* 1113 */;
-import _modDef3279 from "module_3279" /* 3279 */;
-import BellIcon from "BellIcon" /* 9269 */;
-import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15626 */;
-import NotifSettings from "NotifSettings" /* 16388 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16391 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17680 */;
-import MobileNotifSettingsSections from "MobileNotifSettingsSections" /* 18201 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11884 */;
+// Module 18301 (MobileNotifSettingsRoutes)
+import intl4 from "intl" /* 1114 */;
+import _modDef3349 from "module_3349" /* 3349 */;
+import BellIcon from "BellIcon" /* 9346 */;
+import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 15715 */;
+import NotifSettings from "NotifSettings" /* 16477 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16480 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17770 */;
+import MobileNotifSettingsSections from "MobileNotifSettingsSections" /* 18302 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,11 +60,11 @@ const createRoute2 = SettingBuilders.createRoute;
 const obj3 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279.gbaIfD);
+    return intl.string(_modDef3349.gbaIfD);
   },
   useDescription() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279.EDuIWR);
+    return intl.string(_modDef3349.EDuIWR);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -80,11 +80,11 @@ const createRoute3 = SettingBuilders.createRoute;
 const obj5 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279["ZwNQS+"]);
+    return intl.string(_modDef3349["ZwNQS+"]);
   },
   useDescription() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279["/8n8hE"]);
+    return intl.string(_modDef3349["/8n8hE"]);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -100,11 +100,11 @@ const createRoute4 = SettingBuilders.createRoute;
 const obj7 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279.BBcVf5);
+    return intl.string(_modDef3349.BBcVf5);
   },
   useDescription() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279.F8hJUK);
+    return intl.string(_modDef3349.F8hJUK);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -120,7 +120,7 @@ const createRoute5 = SettingBuilders.createRoute;
 const obj9 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279.vcrTV5);
+    return intl.string(_modDef3349.vcrTV5);
   },
   unsearchable: true,
   parent: MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY,
@@ -137,11 +137,11 @@ const createRoute6 = SettingBuilders.createRoute;
 const obj11 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279.qxdDqr);
+    return intl.string(_modDef3349.qxdDqr);
   },
   useDescription() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279.fEt8MH);
+    return intl.string(_modDef3349.fEt8MH);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
@@ -157,20 +157,20 @@ const createRoute7 = SettingBuilders.createRoute;
 const obj13 = {
   useTitle() {
     const intl = intl4.intl;
-    return intl.string(_modDef3279.sMUINc);
+    return intl.string(_modDef3349.sMUINc);
   },
   useTrailing() {
     const obj = settings_NotifSettingsUtils;
     const notifSettingRadioValue = obj.useNotifSettingRadioValue(NotifSettings.NotifSettings.REACTIONS_CHOICE);
     if (2 === notifSettingRadioValue) {
-      const intl3 = tmp(1113).intl;
-      return intl3.string(_modDef3279.Lq41PP);
+      const intl3 = tmp(1114).intl;
+      return intl3.string(_modDef3349.Lq41PP);
     } else if (1 === notifSettingRadioValue) {
-      const intl2 = tmp(1113).intl;
-      return intl2.string(_modDef3279.RoC4aT);
+      const intl2 = tmp(1114).intl;
+      return intl2.string(_modDef3349.RoC4aT);
     } else if (0 === notifSettingRadioValue) {
-      const intl = tmp(1113).intl;
-      return intl.string(_modDef3279.kKc6Gs);
+      const intl = tmp(1114).intl;
+      return intl.string(_modDef3349.kKc6Gs);
     } else {
       return null;
     }

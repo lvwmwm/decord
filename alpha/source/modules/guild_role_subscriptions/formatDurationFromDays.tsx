@@ -1,11 +1,11 @@
-// Module ID: 20886
-// Function ID: 20887
+// Module ID: 21041
+// Function ID: 21042
 // Name: formatDurationFromDays
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: default
 
-// Module 20886 (formatDurationFromDays)
-import intl3 from "intl" /* 1113 */;
+// Module 21041 (formatDurationFromDays)
+import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/formatDurationFromDays.tsx");

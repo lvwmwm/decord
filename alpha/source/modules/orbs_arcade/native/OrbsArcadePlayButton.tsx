@@ -1,21 +1,21 @@
-// Module ID: 17214
-// Function ID: 17215
+// Module ID: 17303
+// Function ID: 17304
 // Name: OrbsArcadePlayButton
-// Dependencies: [19, 17, 9733, 17191, 21, 5244, 1113, 8769, 575, 5762, 5781, 17215, 7667, 17216, 504, 17217, 17200, 5671, 17218, 17192, 17211, 5776, 5777, 2]
+// Dependencies: [19, 17, 9810, 17280, 21, 5310, 1114, 8844, 575, 5831, 5850, 17304, 7737, 17305, 504, 17306, 17289, 5740, 17307, 17281, 17300, 5845, 5846, 2]
 // Exports: default
 
-// Module 17214 (OrbsArcadePlayButton)
+// Module 17303 (OrbsArcadePlayButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ButtonConstants from "ButtonConstants" /* 5781 */;
-import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9733 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17200 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17218 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ButtonConstants from "ButtonConstants" /* 5850 */;
+import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9810 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17289 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17307 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17191 */;
-import createStyles from "createStyles" /* 5244 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17280 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const QuestHomeNavigationStore = QuestHomeNavigationStore2;
@@ -25,7 +25,7 @@ function OrbsArcadePaidPlayLabel(size) {
   const orbCost = size.orbCost;
   const tmp = closure_9();
   let closure_1 = tmp;
-  const intl = size(1113).intl;
+  const intl = size(1114).intl;
   const obj = {
     count: orbCost,
     orbIconHook() {
@@ -33,7 +33,7 @@ function OrbsArcadePaidPlayLabel(size) {
       return <OrbsIcon key="orbs-icon" size="xs" color={closure_1(dependencyMap[8]).colors.CONTROL_PRIMARY_TEXT_DEFAULT} />;
     }
   };
-  const formatResult = intl.format(size(1113).t.oSWYca, obj);
+  const formatResult = intl.format(size(1114).t.oSWYca, obj);
   let arr = formatResult;
   if (!Array.isArray(formatResult)) {
     const items = [formatResult];

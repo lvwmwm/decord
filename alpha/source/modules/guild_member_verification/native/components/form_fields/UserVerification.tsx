@@ -1,15 +1,15 @@
-// Module ID: 6878
-// Function ID: 6879
+// Module ID: 6948
+// Function ID: 6949
 // Name: UserVerification
-// Dependencies: [19, 21, 5244, 5279, 6879, 5762, 1113, 2]
+// Dependencies: [19, 21, 5310, 5345, 6949, 5831, 1114, 2]
 // Exports: default
 
-// Module 6878 (UserVerification)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
-import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6879 */;
+// Module 6948 (UserVerification)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
+import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6949 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -41,14 +41,14 @@ export default function UserVerification(arg0) {
     const tmp8 = IdentityVerificationFieldDefault;
     items[1] = _false(tmp8, obj2);
     const obj3 = { style: tmp.emailPhoneNote, variant: "body-xs/medium", color: "text-default", children: stringResult };
-    const Text = tmp12(5762).Text;
+    const Text = tmp12(5831).Text;
     const tmp6 = _false;
     if (platform === MemberVerificationTypes.UserVerificationFieldPlatforms.PHONE) {
-      const intl2 = tmp12(1113).intl;
-      stringResult = intl2.string(tmp12(1113).t["jMh+TY"]);
+      const intl2 = tmp12(1114).intl;
+      stringResult = intl2.string(tmp12(1114).t["jMh+TY"]);
     } else {
-      const intl = tmp12(1113).intl;
-      stringResult = intl.string(tmp12(1113).t.Vgv9ip);
+      const intl = tmp12(1114).intl;
+      stringResult = intl.string(tmp12(1114).t.Vgv9ip);
     }
     const obj4 = { children: items };
     items[2] = tmp6(Text, obj3);

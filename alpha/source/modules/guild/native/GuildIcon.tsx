@@ -1,17 +1,17 @@
-// Module ID: 6708
-// Function ID: 6709
+// Module ID: 6778
+// Function ID: 6779
 // Name: GuildIcon
-// Dependencies: [32, 19, 6709, 5111, 1071, 21, 5244, 575, 2159, 6710, 2029, 5958, 6711, 299, 2]
+// Dependencies: [32, 19, 6779, 5180, 1071, 21, 5310, 575, 2160, 6780, 2030, 6027, 6781, 299, 2]
 
-// Module 6708 (GuildIcon)
+// Module 6778 (GuildIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6709 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6779 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

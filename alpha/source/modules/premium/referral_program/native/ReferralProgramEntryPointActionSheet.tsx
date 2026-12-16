@@ -1,20 +1,20 @@
-// Module ID: 19989
-// Function ID: 19990
+// Module ID: 20114
+// Function ID: 20115
 // Name: ReferralProgramEntryPointActionSheet
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 5671, 14089, 2125, 7653, 5958, 8622, 5762, 1113, 5776, 2]
+// Dependencies: [19, 17, 5159, 21, 5310, 575, 5740, 14170, 2126, 7723, 6027, 8697, 5831, 1114, 5845, 2]
 // Exports: default
 
-// Module 19989 (ReferralProgramEntryPointActionSheet)
+// Module 20114 (ReferralProgramEntryPointActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import _modDef8622 from "module_8622" /* 8622 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import _modDef8697 from "module_8697" /* 8697 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -53,30 +53,30 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const callback = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.PRIMARY);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(14089, dependencyMap.paths), "referral-program-share-action-sheet");
+    obj.openLazy(asyncRequire(14170, dependencyMap.paths), "referral-program-share-action-sheet");
   }, items);
   const callback1 = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.USER_DISMISS);
   }, items1);
   let obj = { onDismiss: callback1, children: closure_7(View, obj2) };
   obj2 = { style: tmp.container, children: items2 };
-  const BottomSheet = markAsDismissed(7653).BottomSheet;
+  const BottomSheet = markAsDismissed(7723).BottomSheet;
   const obj3 = { source: obj4, style: tmp.image };
-  obj4 = { uri: _modDef8622 };
+  obj4 = { uri: _modDef8697 };
   const tmp4 = FastImageDefault;
   items2 = [closure_6(tmp4, obj3), , , ];
-  const obj5 = { style: tmp.header, color: "mobile-text-heading-primary", variant: "heading-lg/semibold", children: intl.string(markAsDismissed(1113).t.u1CFbS) };
-  const Text = markAsDismissed(5762).Text;
-  intl = markAsDismissed(1113).intl;
+  const obj5 = { style: tmp.header, color: "mobile-text-heading-primary", variant: "heading-lg/semibold", children: intl.string(markAsDismissed(1114).t.u1CFbS) };
+  const Text = markAsDismissed(5831).Text;
+  intl = markAsDismissed(1114).intl;
   items2[1] = closure_6(Text, obj5);
-  const obj6 = { style: tmp.body, color: "text-default", variant: "body-sm/normal", children: intl2.string(markAsDismissed(1113).t.k2ibMz) };
-  const Text2 = markAsDismissed(5762).Text;
-  intl2 = markAsDismissed(1113).intl;
+  const obj6 = { style: tmp.body, color: "text-default", variant: "body-sm/normal", children: intl2.string(markAsDismissed(1114).t.k2ibMz) };
+  const Text2 = markAsDismissed(5831).Text;
+  intl2 = markAsDismissed(1114).intl;
   items2[2] = closure_6(Text2, obj6);
   const obj7 = { style: tmp.buttonContainer, children: closure_6(Button, obj8) };
-  obj8 = { text: intl3.string(markAsDismissed(1113).t.TI8qgg), size: "lg", onPress: callback, variant: "primary" };
-  Button = markAsDismissed(5776).Button;
-  intl3 = markAsDismissed(1113).intl;
+  obj8 = { text: intl3.string(markAsDismissed(1114).t.TI8qgg), size: "lg", onPress: callback, variant: "primary" };
+  Button = markAsDismissed(5845).Button;
+  intl3 = markAsDismissed(1114).intl;
   items2[3] = closure_6(View, obj7);
   return closure_6(BottomSheet, obj);
 };

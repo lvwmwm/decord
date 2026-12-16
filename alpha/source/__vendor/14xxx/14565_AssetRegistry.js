@@ -1,10 +1,10 @@
 // Module ID: 14565
 // Function ID: 14566
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 14565 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stage_channels/native/images", width: 16, height: 16, scales: [2, 3], hash: "f264aa1cb976cb371590708c58fff12b", name: "ic_moderator", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Slider/native/images", width: 130, height: 130, scales: [1], hash: "7921e5de0110b886c8f0f2c298ac5582", name: "SliderThumbLight", type: "png" });

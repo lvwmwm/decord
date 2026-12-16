@@ -1,19 +1,19 @@
-// Module ID: 14479
-// Function ID: 14480
+// Module ID: 14563
+// Function ID: 14564
 // Name: Slider
-// Dependencies: [32, 19, 17, 21, 5244, 575, 5304, 8933, 5673, 5674, 5404, 14480, 14481, 1381, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 5370, 9008, 5742, 5743, 5470, 14564, 14565, 1382, 2]
 // Exports: Slider, useLatestSliderValue
 
-// Module 14479 (Slider)
+// Module 14563 (Slider)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import _modDef8933 from "module_8933" /* 8933 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5743 */;
+import _modDef9008 from "module_9008" /* 9008 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -96,7 +96,7 @@ export function Slider(maxValue) {
   ({ accessibilityLabel, accessibilityHint, testID } = maxValue);
   const tmp = closure_8();
   const tmp2 = step;
-  let obj = step(5304);
+  let obj = step(5370);
   const theme = obj.useThemeContext().theme;
   [first, _slicedToArray] = react.useState(false);
   let tmp7 = defaultValue;
@@ -182,15 +182,15 @@ export function Slider(maxValue) {
     testID,
     onResponderGrant: fn
   };
-  const tmp24 = _modDef8933;
+  const tmp24 = _modDef9008;
   if (value == null) {
     value = first1;
   }
-  const tmp2Result = tmp2(5404);
+  const tmp2Result = tmp2(5470);
   if (tmp2Result.isThemeDark(theme)) {
-    tmp2Result3 = tmp2(14480);
+    tmp2Result3 = tmp2(14564);
   } else {
-    tmp2Result3 = tmp2(14481);
+    tmp2Result3 = tmp2(14565);
   }
   tmp26 = undefined;
   if (null != formatValue) {
@@ -198,7 +198,7 @@ export function Slider(maxValue) {
     const obj6 = { text: formatValue(first2) };
   }
   fn = undefined;
-  const tmp2Result4 = tmp2(1381);
+  const tmp2Result4 = tmp2(1382);
   if (tmp2Result4.isAndroid()) {
     fn = () => true;
   }

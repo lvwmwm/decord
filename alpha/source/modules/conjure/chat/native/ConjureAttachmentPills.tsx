@@ -1,16 +1,16 @@
-// Module ID: 19347
-// Function ID: 19348
+// Module ID: 19470
+// Function ID: 19471
 // Name: ConjureAttachmentPills
-// Dependencies: [19, 17, 21, 5244, 575, 19165, 5950, 6859, 1113, 4381, 5762, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 19249, 6019, 6929, 1114, 4451, 5831, 2]
 // Exports: default
 
-// Module 19347 (ConjureAttachmentPills)
+// Module 19470 (ConjureAttachmentPills)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19165 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19249 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,21 +1,21 @@
-// Module ID: 10759
-// Function ID: 10760
+// Module ID: 10836
+// Function ID: 10837
 // Name: InstantInviteQRCodeActionSheet
-// Dependencies: [19, 17, 5115, 1389, 1071, 21, 5244, 575, 6708, 504, 1113, 572, 5952, 7709, 7652, 10760, 5762, 2]
+// Dependencies: [19, 17, 5174, 1390, 1071, 21, 5310, 575, 6778, 504, 1114, 572, 6021, 7779, 7722, 10837, 5831, 2]
 // Exports: default
 
-// Module 10759 (InstantInviteQRCodeActionSheet)
+// Module 10836 (InstantInviteQRCodeActionSheet)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6708 */;
-import components_native_QRCodeDefault from "components_native/QRCode" /* 10760 */;
+import GuildIconDefault from "GuildIcon" /* 6778 */;
+import components_native_QRCodeDefault from "components_native/QRCode" /* 10837 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -60,12 +60,12 @@ export default function InstantInviteQRCodeActionSheet(link) {
   const tmp = closure_11();
   const tmp2 = constants;
   if (link.location === constants.ADD_FRIENDS_MODAL) {
-    const intl2 = presentFriendRequestAcceptedToast(1113).intl;
-    stringResult = intl2.string(presentFriendRequestAcceptedToast(1113).t.VUNqoc);
+    const intl2 = presentFriendRequestAcceptedToast(1114).intl;
+    stringResult = intl2.string(presentFriendRequestAcceptedToast(1114).t.VUNqoc);
     tmp6 = presentFriendRequestAcceptedToast;
   } else {
-    const intl = presentFriendRequestAcceptedToast(1113).intl;
-    stringResult = intl.string(presentFriendRequestAcceptedToast(1113).t.DqE26p);
+    const intl = presentFriendRequestAcceptedToast(1114).intl;
+    stringResult = intl.string(presentFriendRequestAcceptedToast(1114).t.DqE26p);
     tmp6 = presentFriendRequestAcceptedToast;
   }
   ({ channel, location: _location } = link);
@@ -75,10 +75,10 @@ export default function InstantInviteQRCodeActionSheet(link) {
   if (null != channel) {
     const guild = GuildStore.getGuild(channel.guild_id);
     if (null != guild) {
-      let obj = { visible: intl5.format(tmp6(1113).t.VK3zyF, obj2), plainText: intl6.formatToPlainString(tmp6(1113).t.VK3zyF, obj3) };
-      intl5 = tmp6(1113).intl;
+      let obj = { visible: intl5.format(tmp6(1114).t.VK3zyF, obj2), plainText: intl6.formatToPlainString(tmp6(1114).t.VK3zyF, obj3) };
+      intl5 = tmp6(1114).intl;
       obj2 = { name: guild.name };
-      intl6 = tmp6(1113).intl;
+      intl6 = tmp6(1114).intl;
       tmp12 = obj;
       obj3 = { name: guild.name };
     }
@@ -88,12 +88,12 @@ export default function InstantInviteQRCodeActionSheet(link) {
       tmp13 = null;
       const obj8 = GuildStore;
       if (null != GuildStore.getGuild(channel2.guild_id)) {
-        const obj4 = { guild: obj8.getGuild(channel2.guild_id), size: tmp6(6708).GuildIconSizes.LARGE };
+        const obj4 = { guild: obj8.getGuild(channel2.guild_id), size: tmp6(6778).GuildIconSizes.LARGE };
         const tmp16 = GuildIconDefault;
         tmp13 = closure_9(tmp16, obj4);
       }
     }
-    presentFriendRequestAcceptedToast = tmp6(5952).presentFriendRequestAcceptedToast;
+    presentFriendRequestAcceptedToast = tmp6(6021).presentFriendRequestAcceptedToast;
     const items1 = [presentFriendRequestAcceptedToast];
     const effect = react.useEffect(() => {
       function handleRelationshipAdd(relationship) {
@@ -109,8 +109,8 @@ export default function InstantInviteQRCodeActionSheet(link) {
         obj.unsubscribe("RELATIONSHIP_ADD", handleRelationshipAdd);
       };
     }, items1);
-    const obj5 = { header: closure_9(tmp6(7652).BottomSheetTitleHeader, obj6), children: closure_10(View, obj7) };
-    const ActionSheet = tmp6(7709).ActionSheet;
+    const obj5 = { header: closure_9(tmp6(7722).BottomSheetTitleHeader, obj6), children: closure_10(View, obj7) };
+    const ActionSheet = tmp6(7779).ActionSheet;
     const obj9 = { text: link, size: 240, style: tmp.code, accessibilityLabel: plainText };
     plainText = undefined;
     obj6 = { title: stringResult };
@@ -132,7 +132,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
     let tmp19Result2 = null != tmp12;
     if (tmp19Result2) {
       const obj13 = { variant: "body-md/normal", children: tmp12.visible };
-      tmp19Result2 = tmp19(tmp6(5762).Text, obj13);
+      tmp19Result2 = tmp19(tmp6(5831).Text, obj13);
     }
     items3[1] = tmp19Result2;
     return closure_9(ActionSheet, obj5);
@@ -141,10 +141,10 @@ export default function InstantInviteQRCodeActionSheet(link) {
   if (_location === tmp2.ADD_FRIENDS_MODAL) {
     tmp12 = null;
     if (null != stateFromStores) {
-      const obj14 = { visible: intl3.format(tmp6(1113).t.zDGAfl, obj15), plainText: intl4.formatToPlainString(tmp6(1113).t.zDGAfl, obj16) };
-      intl3 = tmp6(1113).intl;
+      const obj14 = { visible: intl3.format(tmp6(1114).t.zDGAfl, obj15), plainText: intl4.formatToPlainString(tmp6(1114).t.zDGAfl, obj16) };
+      intl3 = tmp6(1114).intl;
       obj15 = { name: stateFromStores.username };
-      intl4 = tmp6(1113).intl;
+      intl4 = tmp6(1114).intl;
       tmp12 = obj14;
       obj16 = { name: stateFromStores.username };
     }

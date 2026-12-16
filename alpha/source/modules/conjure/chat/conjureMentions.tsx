@@ -1,16 +1,16 @@
-// Module ID: 19335
-// Function ID: 19336
+// Module ID: 19379
+// Function ID: 19380
 // Name: conjureMentions
-// Dependencies: [19, 1389, 19164, 5299, 19158, 11928, 504, 1113, 4381, 2]
+// Dependencies: [19, 1390, 19248, 5365, 19242, 12004, 504, 1114, 4451, 2]
 // Exports: filterConjureMentionCandidates, findConjureMentionQuery, matchesConjureMentionQuery, resolveConjureTypedMentions, useConjureMentionNames, useRequestConjureMentionedUsers, withConjureMentionNames
 
-// Module 19335 (conjureMentions)
-import UserUtils from "UserUtils" /* 5299 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11928 */;
-import conjureFileMentions from "conjureFileMentions" /* 19158 */;
+// Module 19379 (conjureMentions)
+import UserUtils from "UserUtils" /* 5365 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12004 */;
+import conjureFileMentions from "conjureFileMentions" /* 19242 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19164 */;
+import UserStore from "UserStore" /* 1390 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19248 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -157,7 +157,7 @@ export function useRequestConjureMentionedUsers(text) {
   _require = text;
   let items = [text];
   const memo = react.useMemo(() => {
-    const f137825 = (kind) => {
+    const f138386 = (kind) => {
       let items1;
       if ("mention" === kind.kind) {
         const items = [kind.userId];
@@ -168,8 +168,8 @@ export function useRequestConjureMentionedUsers(text) {
       return items1;
     };
     const obj = splitConjureMentions(_require);
-    let items = [...new Set(obj.flatMap(f137825))];
-    new Set(obj.flatMap(f137825));
+    let items = [...new Set(obj.flatMap(f138386))];
+    new Set(obj.flatMap(f138386));
     return items;
   }, items);
   let items1 = [memo];
@@ -188,15 +188,15 @@ export function useRequestConjureMentionedUsers(text) {
     return memo.filter((item) => null != user.getUser(item)).length;
   }, items3);
 }
-export function withConjureMentionNames(body) {
+export function withConjureMentionNames(text) {
   let attachment;
   let user;
-  const f119460 = (arg0) => user.getUser(arg0);
-  const f119461 = (arg0) => attachment.getAttachment(arg0);
-  return body.replace(closure_6, (arg0, arg1, arg2) => {
+  const f119735 = (arg0) => user.getUser(arg0);
+  const f119736 = (arg0) => attachment.getAttachment(arg0);
+  return text.replace(closure_6, (arg0, arg1, arg2) => {
     if (null == arg1) {
       let str2 = arg2;
-      const tmp7 = f137828;
+      const tmp7 = f138389;
       if (arg2 == null) {
         str2 = "";
       }
@@ -206,35 +206,35 @@ export function withConjureMentionNames(body) {
         name = tmp7Result.name;
       }
       if (name == null) {
-        const intl = trimmed(closure_2_2[7]).intl;
+        const intl = closure_2_0(closure_2_2[7]).intl;
         name = intl.string(closure_2_1(closure_2_2[8]).ff9Q4C);
       }
       const _HermesInternal2 = HermesInternal;
       return "@" + name;
     } else {
       let combined = arg0;
-      const tmp3 = f137827(arg1);
+      const tmp3 = f138388(arg1);
       if (null != tmp3) {
         const _HermesInternal = HermesInternal;
-        const obj = trimmed(closure_2_2[3]);
+        const obj = closure_2_0(closure_2_2[3]);
         combined = "@" + obj.getName(tmp3);
       }
       return combined;
     }
   });
 }
-export function useConjureMentionNames(trimmed) {
-  _require = trimmed;
+export function useConjureMentionNames(text) {
+  _require = text;
   let obj = require("get initialized");
   const items = [UserStore, ConjureStoredAttachmentStore];
-  const items1 = [trimmed];
+  const items1 = [text];
   return obj.useStateFromStores(items, () => {
-    const f137827 = (arg0) => user.getUser(arg0);
-    const f137828 = (arg0) => attachment.getAttachment(arg0);
-    return trimmed.replace(re6, (arg0, arg1, arg2) => {
+    const f138388 = (arg0) => user.getUser(arg0);
+    const f138389 = (arg0) => attachment.getAttachment(arg0);
+    return text.replace(re6, (arg0, arg1, arg2) => {
       if (null == arg1) {
         let str2 = arg2;
-        const tmp7 = f137828;
+        const tmp7 = f138389;
         if (arg2 == null) {
           str2 = "";
         }
@@ -244,17 +244,17 @@ export function useConjureMentionNames(trimmed) {
           name = tmp7Result.name;
         }
         if (name == null) {
-          const intl = trimmed(closure_2_2[7]).intl;
+          const intl = closure_2_0(closure_2_2[7]).intl;
           name = intl.string(closure_2_1(closure_2_2[8]).ff9Q4C);
         }
         const _HermesInternal2 = HermesInternal;
         return "@" + name;
       } else {
         let combined = arg0;
-        const tmp3 = f137827(arg1);
+        const tmp3 = f138388(arg1);
         if (null != tmp3) {
           const _HermesInternal = HermesInternal;
-          const obj = trimmed(closure_2_2[3]);
+          const obj = closure_2_0(closure_2_2[3]);
           combined = "@" + obj.getName(tmp3);
         }
         return combined;

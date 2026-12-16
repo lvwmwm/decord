@@ -1,10 +1,10 @@
 // Module ID: 18619
 // Function ID: 18620
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 18619 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/waterwheels/discover/native/assets", width: 62, height: 62, scales: [2, 3], hash: "c621a199c95499adcb1829de46370771", name: "discover-steam-badge", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "01ba5b6e261b3f78c312695fe4f7b0d7", name: "BoostTier2Icon", type: "png" });

@@ -1,23 +1,23 @@
-// Module ID: 1378
-// Function ID: 1379
+// Module ID: 1379
+// Function ID: 1380
 // Name: BuildOverrideUtils
-// Dependencies: [1379, 1380, 1381, 1257, 1382, 1287, 1384, 1386, 1387, 2]
+// Dependencies: [1380, 1381, 1382, 1258, 1383, 1288, 1385, 1387, 1388, 2]
 // Exports: getAPIEndpoint, getBuildOverride, getBuildOverrideExperiments, getBuildOverrideMeta, isBuildOverrideLink, isManualBuildOverrideLink, manualOverrideLinkMeta, probablyHasBuildOverride, validateURL
 
-// Module 1378 (BuildOverrideUtils)
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import BuildOverrideConstants from "BuildOverrideConstants" /* 1379 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import urlParseAll from "urlParse" /* 1384 */;
-import AdsManagerBuildOverrideUtils from "AdsManagerBuildOverrideUtils" /* 1386 */;
-import _modDef1387 from "module_1387" /* 1387 */;
-import react_native_mod from "react-native" /* 1380 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+// Module 1379 (BuildOverrideUtils)
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import BuildOverrideConstants from "BuildOverrideConstants" /* 1380 */;
+import URLUtilsDefault from "URLUtils" /* 1383 */;
+import urlParseAll from "urlParse" /* 1385 */;
+import AdsManagerBuildOverrideUtils from "AdsManagerBuildOverrideUtils" /* 1387 */;
+import _modDef1388 from "module_1388" /* 1388 */;
+import react_native_mod from "react-native" /* 1381 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let Version;
 let tmp;
-const HTTPUtils = tmp(1287);
+const HTTPUtils = tmp(1288);
 let closure_4 = BuildOverrideConstants.BUILD_OVERRIDE_COOKIE_NAME;
 let react_native = react_native_mod;
 react_native = react_native.getConstants();
@@ -131,7 +131,7 @@ export function getBuildOverrideMeta(url) {
         }
         const _window = window;
         safeParseWithQueryResult.host = window.location.host;
-        const HTTP = tmp(1287).HTTP;
+        const HTTP = tmp(1288).HTTP;
         const get = HTTP.get;
         const obj7 = { url: obj4.format(safeParseWithQueryResult), oldFormErrors: true, rejectWithError: false };
         obj4 = urlParseAll;
@@ -149,7 +149,7 @@ export function getBuildOverrideExperiments() {
   try {
     let obj2;
     const _window = window;
-    const obj = _modDef1387;
+    const obj = _modDef1388;
     const tmp5 = obj.parse(window.document.cookie)[closure_4];
     if (null == tmp5) {
       obj2 = {};

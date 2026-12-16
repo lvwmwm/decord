@@ -1,22 +1,22 @@
-// Module ID: 13350
-// Function ID: 13351
+// Module ID: 12050
+// Function ID: 12051
 // Name: Tracking
-// Dependencies: [5093, 5276, 13343, 9110, 1071, 13351, 13336, 5621, 5118, 13355, 13356, 1271, 5068, 13357, 2]
+// Dependencies: [5162, 5342, 12043, 9187, 1071, 12051, 12036, 5690, 5519, 12056, 12057, 1272, 5138, 12058, 2]
 
-// Module 13350 (Tracking)
-import v1 from "v1" /* 1271 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import TrackingConstants from "TrackingConstants" /* 9110 */;
-import SearchUtils from "SearchUtils" /* 13336 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13351 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13355 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13356 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13357 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import SearchQueryStore from "SearchQueryStore" /* 13343 */;
+// Module 12050 (Tracking)
+import v1 from "v1" /* 1272 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import FavoritesUtils from "FavoritesUtils" /* 5519 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
+import TrackingConstants from "TrackingConstants" /* 9187 */;
+import SearchUtils from "SearchUtils" /* 12036 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12051 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 12056 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 12057 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12058 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import SearchQueryStore from "SearchQueryStore" /* 12043 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,6 +25,20 @@ let metroImportDefault;
 let closure_6 = TrackingConstants.SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
 ({ SearchTokenTypes: metroImportDefault, AnalyticEvents: metroImportAll } = Constants);
 let obj = {
+  getQueryContextualProperties(searchContext) {
+    let str;
+    let str2;
+    let tmp = null;
+    if (!SearchQueryStore.isInitialSearchQuery(searchContext)) {
+      const obj2 = { search_query_length: str.trim().length, search_query_content_length: str2.trim().length };
+      const obj3 = SearchUtils;
+      const merged = Object.assign(obj3.getSearchAnalyticsContext(searchContext, SearchSessionAnalyticsManagerDefault));
+      str = SearchQueryStore.getQueryString(searchContext);
+      tmp = obj2;
+      str2 = SearchQueryStore.getTextInputValue(searchContext);
+    }
+    return tmp;
+  },
   trackSearchOpened(arg0) {
     let obj4;
     let obj5;
@@ -132,99 +146,75 @@ let obj = {
       trackWithMetadata(SEARCH_RESULT_CLICKED_MOBILE, obj4);
     }
   },
-  trackSearchResultReturned(searchContext) {
+  trackSearchResultReturned(arg0) {
     let SearchResultExactCountEnabled;
-    let numChannelTabReturnedResults;
-    let numFileTabReturnedResults;
-    let numLinkTabReturnedResults;
-    let numMediaTabReturnedResults;
-    let numMemberTabReturnedResults;
-    let numMessageTabReturnedResults;
-    let numPeopleTabReturnedResults;
-    let obj5;
-    let obj6;
-    let obj7;
-    let searchResultTotalCount;
+    let contextualProperties;
+    let searchContext;
     let type;
-    searchContext = searchContext.searchContext;
-    ({ searchResultTotalCount, numMemberTabReturnedResults, numChannelTabReturnedResults, numPeopleTabReturnedResults, numMessageTabReturnedResults, numMediaTabReturnedResults, numFileTabReturnedResults, numLinkTabReturnedResults } = searchContext);
-    if (!SearchQueryStore.isInitialSearchQuery(searchContext)) {
+    ({ contextualProperties, searchContext } = arg0);
+    if (null != contextualProperties) {
+      const obj = SearchUtils;
+      const guildIdFromSearchContext = obj.getGuildIdFromSearchContext(searchContext);
       const obj2 = SearchUtils;
-      const guildIdFromSearchContext = obj2.getGuildIdFromSearchContext(searchContext);
-      const obj3 = SearchUtils;
-      const channelIdFromSearchContext = obj3.getChannelIdFromSearchContext(searchContext);
+      const channelIdFromSearchContext = obj2.getChannelIdFromSearchContext(searchContext);
       const channel = ChannelStore.getChannel(channelIdFromSearchContext);
-      const str = SearchQueryStore.getQueryString(searchContext);
-      const str2 = SearchQueryStore.getTextInputValue(searchContext);
-      const obj4 = { search_session_id: obj5.getSessionId(searchContext), search_location: obj6.getLocation(searchContext), search_query_id: obj7.getQueryId(searchContext), search_query_length: str.trim().length, search_query_content_length: str2.trim().length, search_result_total_count: searchResultTotalCount, num_member_tab_returned_results: numMemberTabReturnedResults, num_channel_tab_returned_results: numChannelTabReturnedResults, num_people_tab_returned_results: numPeopleTabReturnedResults, num_message_tab_returned_results: numMessageTabReturnedResults, num_media_tab_returned_results: numMediaTabReturnedResults, num_file_tab_returned_results: numFileTabReturnedResults, num_link_tab_returned_results: numLinkTabReturnedResults, exact_search_result_count_setting_enabled: SearchResultExactCountEnabled.getSetting(), guild_id: guildIdFromSearchContext, channel_id: channelIdFromSearchContext, channel_type: type };
+      const obj3 = { search_result_total_count: tmp, num_member_tab_returned_results: tmp2, num_channel_tab_returned_results: tmp3, num_people_tab_returned_results: tmp4, num_message_tab_returned_results: tmp5, num_media_tab_returned_results: tmp6, num_file_tab_returned_results: tmp7, num_link_tab_returned_results: tmp8, exact_search_result_count_setting_enabled: SearchResultExactCountEnabled.getSetting(), guild_id: guildIdFromSearchContext, channel_id: channelIdFromSearchContext, channel_type: type };
       const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
       const SEARCH_RESULT_RETURNED_MOBILE = metroImportAll.SEARCH_RESULT_RETURNED_MOBILE;
       AppAnalyticsUtilsDefault;
-      obj5 = SearchSessionAnalyticsManagerDefault;
-      obj6 = SearchSessionAnalyticsManagerDefault;
-      obj7 = SearchSessionAnalyticsManagerDefault;
+      const merged = Object.assign(contextualProperties);
       type = undefined;
       SearchResultExactCountEnabled = UserSettings.SearchResultExactCountEnabled;
       if (channel != null) {
         type = channel.type;
       }
-      trackWithMetadata(SEARCH_RESULT_RETURNED_MOBILE, obj4);
+      trackWithMetadata(SEARCH_RESULT_RETURNED_MOBILE, obj3);
     }
   },
-  trackSearchEmptyResult(searchContext) {
-    let obj5;
-    let obj6;
-    let obj7;
+  trackSearchEmptyResult(arg0) {
+    let contextualProperties;
+    let searchContext;
     let type;
-    searchContext = searchContext.searchContext;
-    if (!SearchQueryStore.isInitialSearchQuery(searchContext)) {
+    ({ searchContext, contextualProperties } = arg0);
+    if (null != contextualProperties) {
+      const obj = SearchUtils;
+      const guildIdFromSearchContext = obj.getGuildIdFromSearchContext(searchContext);
       const obj2 = SearchUtils;
-      const guildIdFromSearchContext = obj2.getGuildIdFromSearchContext(searchContext);
-      const obj3 = SearchUtils;
-      const channelIdFromSearchContext = obj3.getChannelIdFromSearchContext(searchContext);
+      const channelIdFromSearchContext = obj2.getChannelIdFromSearchContext(searchContext);
       const channel = ChannelStore.getChannel(channelIdFromSearchContext);
-      const str = SearchQueryStore.getQueryString(searchContext);
-      const str2 = SearchQueryStore.getTextInputValue(searchContext);
-      const obj4 = { search_session_id: obj5.getSessionId(searchContext), search_location: obj6.getLocation(searchContext), search_query_id: obj7.getQueryId(searchContext), search_query_length: str.trim().length, search_query_content_length: str2.trim().length, guild_id: guildIdFromSearchContext, channel_id: channelIdFromSearchContext, channel_type: type };
+      const obj3 = { guild_id: guildIdFromSearchContext, channel_id: channelIdFromSearchContext, channel_type: type };
       const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
       const SEARCH_EMPTY_RESULT_MOBILE = metroImportAll.SEARCH_EMPTY_RESULT_MOBILE;
       AppAnalyticsUtilsDefault;
-      obj5 = SearchSessionAnalyticsManagerDefault;
-      obj6 = SearchSessionAnalyticsManagerDefault;
+      const merged = Object.assign(contextualProperties);
       type = undefined;
-      obj7 = SearchSessionAnalyticsManagerDefault;
       if (channel != null) {
         type = channel.type;
       }
-      trackWithMetadata(SEARCH_EMPTY_RESULT_MOBILE, obj4);
+      trackWithMetadata(SEARCH_EMPTY_RESULT_MOBILE, obj3);
     }
   },
-  trackSearchEmptyMessageResult(searchContext) {
-    let obj5;
-    let obj6;
-    let obj7;
+  trackSearchEmptyMessageResult(arg0) {
+    let contextualProperties;
+    let searchContext;
     let type;
-    searchContext = searchContext.searchContext;
-    if (!SearchQueryStore.isInitialSearchQuery(searchContext)) {
+    ({ searchContext, contextualProperties } = arg0);
+    if (null != contextualProperties) {
+      const obj = SearchUtils;
+      const guildIdFromSearchContext = obj.getGuildIdFromSearchContext(searchContext);
       const obj2 = SearchUtils;
-      const guildIdFromSearchContext = obj2.getGuildIdFromSearchContext(searchContext);
-      const obj3 = SearchUtils;
-      const channelIdFromSearchContext = obj3.getChannelIdFromSearchContext(searchContext);
+      const channelIdFromSearchContext = obj2.getChannelIdFromSearchContext(searchContext);
       const channel = ChannelStore.getChannel(channelIdFromSearchContext);
-      const str = SearchQueryStore.getQueryString(searchContext);
-      const str2 = SearchQueryStore.getTextInputValue(searchContext);
-      const obj4 = { search_session_id: obj5.getSessionId(searchContext), search_location: obj6.getLocation(searchContext), search_query_id: obj7.getQueryId(searchContext), search_query_length: str.trim().length, search_query_content_length: str2.trim().length, guild_id: guildIdFromSearchContext, channel_id: channelIdFromSearchContext, channel_type: type };
+      const obj3 = { guild_id: guildIdFromSearchContext, channel_id: channelIdFromSearchContext, channel_type: type };
       const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
       const SEARCH_EMPTY_MESSAGE_RESULT_MOBILE = metroImportAll.SEARCH_EMPTY_MESSAGE_RESULT_MOBILE;
       AppAnalyticsUtilsDefault;
-      obj5 = SearchSessionAnalyticsManagerDefault;
-      obj6 = SearchSessionAnalyticsManagerDefault;
+      const merged = Object.assign(contextualProperties);
       type = undefined;
-      obj7 = SearchSessionAnalyticsManagerDefault;
       if (channel != null) {
         type = channel.type;
       }
-      trackWithMetadata(SEARCH_EMPTY_MESSAGE_RESULT_MOBILE, obj4);
+      trackWithMetadata(SEARCH_EMPTY_MESSAGE_RESULT_MOBILE, obj3);
     }
   },
   trackSearchClosed(searchContext) {

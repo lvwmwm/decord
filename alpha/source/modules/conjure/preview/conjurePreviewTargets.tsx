@@ -1,15 +1,15 @@
-// Module ID: 19093
-// Function ID: 19094
+// Module ID: 19195
+// Function ID: 19196
 // Name: conjurePreviewTargets
-// Dependencies: [5436, 10868, 1113, 4381, 19094, 2]
+// Dependencies: [5502, 10945, 1114, 4451, 19196, 2]
 // Exports: activePreviewTarget, getPreviewTabLabel, previewTargetKey, previewTargets, selectPreviewTarget
 
-// Module 19093 (conjurePreviewTargets)
-import intl5 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 10868 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19094 */;
+// Module 19195 (conjurePreviewTargets)
+import intl5 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 10945 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19196 */;
 import size from "module_2" /* 2 */;
 
 function getPreviewTargetLabel(mode) {
@@ -26,31 +26,31 @@ function getPreviewTargetLabel(mode) {
       const intl4 = intl5.intl;
       const formatToPlainString = intl4.formatToPlainString;
       const obj = { surface: obj2.getPreviewFrameSurfaceLabel(mode.surface), channel: mode.appChannel };
-      const prop = _modDef4381["6xVl+N"];
+      const prop = _modDef4451["6xVl+N"];
       obj2 = ConjurePreviewMode;
       name = formatToPlainString(prop, obj);
     }
     return name;
   } else if ("widget" === mode) {
     const intl3 = intl5.intl;
-    return intl3.string(_modDef4381.y5GiL1);
+    return intl3.string(_modDef4451.y5GiL1);
   } else if ("overlay" === mode) {
     const intl2 = intl5.intl;
-    return intl2.string(_modDef4381["2940LX"]);
+    return intl2.string(_modDef4451["2940LX"]);
   } else if ("bot" === mode) {
     const intl = intl5.intl;
-    return intl.string(_modDef4381.tjpaGN);
+    return intl.string(_modDef4451.tjpaGN);
   }
 }
 const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewTargets.tsx");
 
-export function previewTargets(modes, frameSurfaceOptions, stateFromStores3, stateFromStores4) {
-  let items = stateFromStores3;
-  if (stateFromStores3 === undefined) {
+export function previewTargets(modes, frameSurfaceOptions, previewAppChannels, views) {
+  let items = previewAppChannels;
+  if (previewAppChannels === undefined) {
     items = [];
   }
-  let items1 = stateFromStores4;
-  if (stateFromStores4 === undefined) {
+  let items1 = views;
+  if (views === undefined) {
     items1 = [];
   }
   return modes.flatMap((mode) => {
@@ -87,19 +87,19 @@ export function previewTargets(modes, frameSurfaceOptions, stateFromStores3, sta
     }
   });
 }
-export function previewTargetKey(target) {
+export function previewTargetKey(activeTarget) {
   let mode;
-  if ("frame" !== target.mode) {
-    mode = target.mode;
-  } else if (null != target.view) {
+  if ("frame" !== activeTarget.mode) {
+    mode = activeTarget.mode;
+  } else if (null != activeTarget.view) {
     const _HermesInternal3 = HermesInternal;
-    mode = "frame-view-" + target.view.id;
-  } else if (null == target.appChannel) {
+    mode = "frame-view-" + activeTarget.view.id;
+  } else if (null == activeTarget.appChannel) {
     const _HermesInternal2 = HermesInternal;
-    mode = "frame-" + target.surface;
+    mode = "frame-" + activeTarget.surface;
   } else {
     const _HermesInternal = HermesInternal;
-    mode = "frame-" + target.surface + "-" + target.appChannel;
+    mode = "frame-" + activeTarget.surface + "-" + activeTarget.appChannel;
   }
   return mode;
 }
@@ -132,10 +132,10 @@ export function activePreviewTarget(activeMode, frameSurface, appChannel, view) 
   return tmp3;
 }
 export { getPreviewTargetLabel };
-export function getPreviewTabLabel(mode, arg1) {
+export function getPreviewTabLabel(mode, item) {
   if ("bot" === mode.mode) {
     const intl = intl5.intl;
-    return intl.string(_modDef4381.gThNz6);
+    return intl.string(_modDef4451.gThNz6);
   } else {
     if ("frame" === mode.mode) {
       if (null != mode.view) {
@@ -146,7 +146,7 @@ export function getPreviewTabLabel(mode, arg1) {
       if (mode.surface === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
         let appChannel = mode.appChannel;
         if (appChannel == null) {
-          appChannel = slugConjureChannelNameDefault(arg1);
+          appChannel = slugConjureChannelNameDefault(item);
         }
         if ("" !== appChannel) {
           const _HermesInternal = HermesInternal;
@@ -157,19 +157,19 @@ export function getPreviewTabLabel(mode, arg1) {
     return getPreviewTargetLabel(mode);
   }
 }
-export function selectPreviewTarget(mode, fn, fn2, fn3, fn4) {
+export function selectPreviewTarget(mode, setMode, setFrameSurface, setAppChannel, setView) {
   if ("frame" === mode.mode) {
-    fn2(mode.surface);
+    setFrameSurface(mode.surface);
     if (null != mode.appChannel) {
-      if (fn3 != null) {
-        fn3(mode.appChannel);
+      if (setAppChannel != null) {
+        setAppChannel(mode.appChannel);
       }
     }
     if (null != mode.view) {
-      if (fn4 != null) {
-        fn4(mode.view.id);
+      if (setView != null) {
+        setView(mode.view.id);
       }
     }
   }
-  fn(mode.mode);
+  setMode(mode.mode);
 }

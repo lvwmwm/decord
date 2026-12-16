@@ -1,10 +1,10 @@
 // Module ID: 3090
 // Function ID: 3091
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 3090 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vdmVybGF5L3dlYi92Mw==", scales: [1], hash: "236bb86045c6128b0b99360294713a94", name: "da.messages.236bb86045c6128b0b99360294713a94.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/web", scales: [1], hash: "e931764a865c5951a80e5f48d1f7ba5b", name: "BrandRefreshSubscription.compiled.messages", type: "jsona" });

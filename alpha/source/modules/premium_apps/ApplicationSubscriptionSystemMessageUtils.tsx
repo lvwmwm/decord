@@ -1,11 +1,11 @@
-// Module ID: 8504
-// Function ID: 8505
+// Module ID: 8579
+// Function ID: 8580
 // Name: ApplicationSubscriptionSystemMessageUtils
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: getApplicationSubscriptionSystemMessageASTContent
 
-// Module 8504 (ApplicationSubscriptionSystemMessageUtils)
-import intl3 from "intl" /* 1113 */;
+// Module 8579 (ApplicationSubscriptionSystemMessageUtils)
+import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium_apps/ApplicationSubscriptionSystemMessageUtils.tsx");

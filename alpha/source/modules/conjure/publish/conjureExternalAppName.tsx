@@ -1,9 +1,9 @@
-// Module ID: 19100
-// Function ID: 19101
+// Module ID: 19203
+// Function ID: 19204
 // Name: conjureExternalAppName
 // Dependencies: [2]
 
-// Module 19100 (conjureExternalAppName)
+// Module 19203 (conjureExternalAppName)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjureExternalAppName.tsx");

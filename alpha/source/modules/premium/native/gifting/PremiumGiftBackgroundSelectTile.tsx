@@ -1,34 +1,30 @@
-// Module ID: 13959
-// Function ID: 13960
+// Module ID: 14040
+// Function ID: 14041
 // Name: PremiumGiftBackgroundSelectTile
-// Dependencies: [19, 17, 1391, 13960, 21, 13961, 13962, 13963, 13964, 13965, 13966, 13967, 13968, 13969, 5244, 575, 1113, 2945, 5958, 2]
+// Dependencies: [19, 17, 1392, 14041, 21, 14042, 14043, 14044, 14045, 14046, 14047, 14048, 14049, 14050, 5310, 575, 1114, 2953, 6027, 2]
 // Exports: default
 
-// Module 13959 (PremiumGiftBackgroundSelectTile)
+// Module 14040 (PremiumGiftBackgroundSelectTile)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef2945 from "module_2945" /* 2945 */;
-import PremiumGiftingConstants from "PremiumGiftingConstants" /* 13960 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13961 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13962 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13963 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 13964 */;
-import _modDef13965 from "module_13965" /* 13965 */;
-import _modDef13966 from "module_13966" /* 13966 */;
-import _modDef13967 from "module_13967" /* 13967 */;
-import _modDef13968 from "module_13968" /* 13968 */;
-import _modDef13969 from "module_13969" /* 13969 */;
+import intl3 from "intl" /* 1114 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import _modDef2953 from "module_2953" /* 2953 */;
+import PremiumGiftingConstants from "PremiumGiftingConstants" /* 14041 */;
+import _modDef14042 from "module_14042" /* 14042 */;
+import _modDef14043 from "module_14043" /* 14043 */;
+import _modDef14044 from "module_14044" /* 14044 */;
+import _modDef14045 from "module_14045" /* 14045 */;
+import _modDef14046 from "module_14046" /* 14046 */;
+import _modDef14047 from "module_14047" /* 14047 */;
+import _modDef14048 from "module_14048" /* 14048 */;
+import _modDef14049 from "module_14049" /* 14049 */;
+import _modDef14050 from "module_14050" /* 14050 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
-let CAKE;
-let CHEST;
-let COFFEE;
-let STANDARD_BOX;
 let c3;
 let closure_4;
 let metroImportDefault;
@@ -37,21 +33,28 @@ let metroRequire;
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;
 const GIFT_STYLE_DESCRIPTIONS = PremiumGiftingConstants.GIFT_STYLE_DESCRIPTIONS;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-const GIFT_STYLE_IMG = { [STANDARD_BOX]: AssetRegistryDefault, [CAKE]: AssetRegistryDefault2, [CHEST]: AssetRegistryDefault3, [COFFEE]: AssetRegistryDefault4 };
-({ STANDARD_BOX, CAKE, CHEST, COFFEE } = PremiumGiftStyles);
-let obj2 = { uri: _modDef13965 };
-GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = obj2;
+const GIFT_STYLE_IMG = {};
+let obj2 = { uri: _modDef14042 };
+GIFT_STYLE_IMG[PremiumGiftStyles.STANDARD_BOX] = obj2;
+let obj3 = { uri: _modDef14043 };
+GIFT_STYLE_IMG[PremiumGiftStyles.CAKE] = obj3;
+let obj4 = { uri: _modDef14044 };
+GIFT_STYLE_IMG[PremiumGiftStyles.CHEST] = obj4;
+GIFT_STYLE_IMG[PremiumGiftStyles.COFFEE] = { uri: _modDef14045 };
+({ uri: _modDef14045 });
+GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = { uri: _modDef14046 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SNOWGLOBE] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.BOX] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.CUP] = null;
-let obj3 = { uri: _modDef13966 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = obj3;
-let obj4 = { uri: _modDef13967 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = obj4;
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef13968 };
-({ uri: _modDef13968 });
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef13969 };
-({ uri: _modDef13969 });
+({ uri: _modDef14046 });
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = { uri: _modDef14047 };
+({ uri: _modDef14047 });
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = { uri: _modDef14048 };
+({ uri: _modDef14048 });
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef14049 };
+({ uri: _modDef14049 });
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef14050 };
+({ uri: _modDef14050 });
 let closure_9 = createStyles.createStyles((arg0) => {
   let num;
   let size1;
@@ -85,7 +88,7 @@ export default function GiftBackgroundSelectTile(onPress) {
     const intl = intl3.intl;
     formatToPlainString = intl.formatToPlainString;
     obj2 = { giftStyle: intl2.string(GIFT_STYLE_DESCRIPTIONS[giftStyle]) };
-    prop = _modDef2945["+utqaz"];
+    prop = _modDef2953["+utqaz"];
     intl2 = intl3.intl;
     const tmp4 = metroImportDefault;
     const tmp5 = React3;
@@ -96,7 +99,7 @@ export default function GiftBackgroundSelectTile(onPress) {
     }
     items = [selected, ];
     const obj4 = { resizeMode: "contain", style: tmp.image, source: obj[giftStyle] };
-    items[1] = metroRequire(tmp8(5958), obj4);
+    items[1] = metroRequire(tmp8(6027), obj4);
     tmp4Result = tmp4(tmp5, obj);
   }
   return tmp4Result;

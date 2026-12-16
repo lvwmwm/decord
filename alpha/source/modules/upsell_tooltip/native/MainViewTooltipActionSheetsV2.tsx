@@ -1,23 +1,23 @@
-// Module ID: 19948
-// Function ID: 19949
+// Module ID: 20073
+// Function ID: 20074
 // Name: MainViewTooltipActionSheetsV2
-// Dependencies: [5, 32, 19, 5672, 1233, 1071, 5090, 21, 19949, 2125, 19951, 19952, 19953, 17926, 19955, 17898, 19957, 19963, 19965, 19972, 19977, 19978, 19981, 12992, 19982, 19989, 19990, 19996, 20004, 5076, 5083, 1258, 5080, 11482, 5275, 5077, 20005, 5415, 504, 11481, 2]
+// Dependencies: [5, 32, 19, 5741, 1234, 1071, 5159, 21, 20074, 2126, 20076, 20077, 20078, 18016, 20080, 17988, 20082, 20088, 20090, 20097, 20102, 20103, 20106, 13124, 20107, 20114, 20115, 20121, 20129, 5146, 5153, 1259, 5150, 11558, 5341, 5147, 20130, 5481, 504, 11557, 2]
 // Exports: default
 
-// Module 19948 (MainViewTooltipActionSheetsV2)
+// Module 20073 (MainViewTooltipActionSheetsV2)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5083 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5153 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import "react";
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5672 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_7;
@@ -27,51 +27,51 @@ let metroImportDefault;
 let metroRequire;
 let tmp3;
 function ReferralProgramEntryPointActionSheetImporter() {
-  return asyncRequire(19989, dependencyMap.paths);
+  return asyncRequire(20114, dependencyMap.paths);
 }
 function GiftingBadgesCoachmarkImporter() {
-  return asyncRequire(19963, dependencyMap.paths);
+  return asyncRequire(20088, dependencyMap.paths);
 }
 function AppIconsCoachMarkImporter() {
-  return asyncRequire(19949, dependencyMap.paths);
+  return asyncRequire(20074, dependencyMap.paths);
 }
 function RobloxConnectionCoachmarkImporter() {
-  return asyncRequire(19952, dependencyMap.paths);
+  return asyncRequire(20077, dependencyMap.paths);
 }
 function DisplayNameStylesFlywheelMobileActionSheetImporter() {
-  return asyncRequire(19957, dependencyMap.paths);
+  return asyncRequire(20082, dependencyMap.paths);
 }
 function CollectiblesMobileAnnouncementActionSheetImporter() {
-  return asyncRequire(19965, dependencyMap.paths);
+  return asyncRequire(20090, dependencyMap.paths);
 }
 function NitroFileUploadAnnouncementPromoSheetImporter() {
-  return asyncRequire(19972, dependencyMap.paths);
+  return asyncRequire(20097, dependencyMap.paths);
 }
 function NitroFileUploadUpsellPromoSheetImporter() {
-  return asyncRequire(19977, dependencyMap.paths);
+  return asyncRequire(20102, dependencyMap.paths);
 }
 function EclairAnnouncementPromoSheetImporter() {
-  return asyncRequire(19978, dependencyMap.paths);
+  return asyncRequire(20103, dependencyMap.paths);
 }
 function EclairUpsellPromoSheetImporter() {
-  return asyncRequire(19981, dependencyMap.paths);
+  return asyncRequire(20106, dependencyMap.paths);
 }
 function BloonsTDBattlesAccountLinkUpsellImporter() {
-  return asyncRequire(19990, dependencyMap.paths);
+  return asyncRequire(20115, dependencyMap.paths);
 }
 class GiftingPromotionCoachmarkImporter {
   constructor() {
-    return asyncRequire(19951, dependencyMap.paths);
+    return asyncRequire(20076, dependencyMap.paths);
   }
 }
 class PremiumMarketingMomentActionSheetImporter {
   constructor() {
-    return asyncRequire(17926, dependencyMap.paths);
+    return asyncRequire(18016, dependencyMap.paths);
   }
 }
 class CustomTypingIndicatorAnnounceActionSheetImporter {
   constructor() {
-    return asyncRequire(12992, dependencyMap.paths);
+    return asyncRequire(13124, dependencyMap.paths);
   }
 }
 function trackActionSheetImpression(actionSheetConfig) {
@@ -98,7 +98,7 @@ function trackActionSheetImpression(actionSheetConfig) {
     }
     str = str2;
   }
-  CONTENT_TYPES_WITH_BYPASS_FATIGUE = tmp4(5080).CONTENT_TYPES_WITH_BYPASS_FATIGUE;
+  CONTENT_TYPES_WITH_BYPASS_FATIGUE = tmp4(5150).CONTENT_TYPES_WITH_BYPASS_FATIGUE;
   track(MAIN_VIEW_ACTION_SHEET_SELECTED, obj);
 }
 function TrackedDismissibleActionSheet(actionSheetConfig) {
@@ -112,7 +112,7 @@ function TrackedDismissibleActionSheet(actionSheetConfig) {
       trackActionSheetImpression(actionSheetConfig);
     }
   }, items);
-  const DismissibleActionSheet = actionSheetConfig(11482).DismissibleActionSheet;
+  const DismissibleActionSheet = actionSheetConfig(11558).DismissibleActionSheet;
   const merged1 = Object.assign(merged);
   return <DismissibleActionSheet />;
 }
@@ -126,28 +126,28 @@ const MainViewTooltipActionSheets = "MainViewTooltipActionSheets";
 let obj = {
   id: dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
   importer: function HexagonCampaignExpiredPromoSheetImporter() {
-    return asyncRequire(19996, dependencyMap.paths);
+    return asyncRequire(20121, dependencyMap.paths);
   }
 };
 let items = [obj, , , ];
 let obj2 = {
   id: dismissible_content.DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
   importer: function GooglePlayPriceChangeActionSheetImporter() {
-    return asyncRequire(19953, dependencyMap.paths);
+    return asyncRequire(20078, dependencyMap.paths);
   }
 };
 items[1] = obj2;
 let obj3 = {
   id: dismissible_content.DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
   importer: function PremiumDiscountOfferActionSheetImporter() {
-    return asyncRequire(19955, dependencyMap.paths);
+    return asyncRequire(20080, dependencyMap.paths);
   }
 };
 items[2] = obj3;
 let obj4 = {
   id: dismissible_content.DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
   importer: function PremiumTrialOfferActionSheetImporter() {
-    return asyncRequire(17898, dependencyMap.paths);
+    return asyncRequire(17988, dependencyMap.paths);
   }
 };
 items[3] = obj4;
@@ -155,7 +155,7 @@ let items1 = [...items];
 let obj5 = {
   id: dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
   importer: function HexagonCampaignExpiringPromoSheetImporter() {
-    return asyncRequire(20004, dependencyMap.paths);
+    return asyncRequire(20129, dependencyMap.paths);
   }
 };
 items1[tmp3] = obj5;
@@ -169,7 +169,7 @@ const sum2 = sum1 + 1;
 let obj8 = {
   id: dismissible_content.DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
   importer: function LaunchAccountLinkingCampaignActionSheetImporter() {
-    return asyncRequire(19982, dependencyMap.paths);
+    return asyncRequire(20107, dependencyMap.paths);
   }
 };
 items1[sum2] = obj8;
@@ -223,6 +223,7 @@ export default function MainViewTooltipActionSheetsV2() {
   let closure_3;
   let first;
   let hasTrackedRef;
+  let hideSheetOnUnmount;
   let mainViewTooltipActionSheetMap;
   let obj6;
   let ref;
@@ -246,9 +247,9 @@ export default function MainViewTooltipActionSheetsV2() {
   items1 = [obj6];
   stateFromStores = obj3.useStateFromStores(items1, () => obj6.getKey() === MainViewTooltipActionSheets);
   let obj4 = mainViewTooltipActionSheetMap(first[38]);
-  const items2 = [UserSettingsProtoStore];
+  const items2 = [hideSheetOnUnmount];
   const stateFromStores1 = obj4.useStateFromStores(items2, () => {
-    const userContent = UserSettingsProtoStore.settings.userContent;
+    const userContent = hideSheetOnUnmount.settings.userContent;
     let dismissedContents;
     if (userContent != null) {
       dismissedContents = userContent.dismissedContents;
@@ -256,12 +257,12 @@ export default function MainViewTooltipActionSheetsV2() {
     return dismissedContents;
   });
   let obj5 = mainViewTooltipActionSheetMap(first[38]);
-  const items3 = [UserSettingsProtoStore];
+  const items3 = [hideSheetOnUnmount];
   const items4 = [
     mainViewTooltipActionSheetMap,
     stateFromStores1,
     obj5.useStateFromStores(items3, () => {
-      const userContent = UserSettingsProtoStore.settings.userContent;
+      const userContent = hideSheetOnUnmount.settings.userContent;
       let prop;
       if (userContent != null) {
         prop = userContent.recurringDismissibleContentStates;
@@ -271,46 +272,69 @@ export default function MainViewTooltipActionSheetsV2() {
   ];
   const tmp10 = closure_7(() => {
     let found = items1.find((id) => {
-      let isEligible;
-      if (closure_1_0[id.id] != null) {
-        isEligible = tmp.isEligible;
-      }
-      if (isEligible) {
-        id = id.id;
-        let tmp3 = null == tmp;
-        if (!tmp3) {
-          let isDismissed;
-          const obj = mainViewTooltipActionSheetMap(first[30]);
-          if (obj.isSnowflakeBoundDismissibleContent(id)) {
-            let isDismissed3 = null == tmp.newSnowflakeId;
-            if (!isDismissed3) {
-              const tmp4Result = mainViewTooltipActionSheetMap(first[34]);
-              isDismissed3 = tmp4Result.UNSAFE_isSnowflakeBoundDismissibleContentDismissed(id, tmp.newSnowflakeId).isDismissed;
+      if (id.id === mainViewTooltipActionSheetMap(first[29]).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL) {
+        let newSnowflakeId;
+        if (closure_1_0[id.id] != null) {
+          newSnowflakeId = tmp4.newSnowflakeId;
+        }
+        if (null != newSnowflakeId) {
+          if ("" !== closure_1_0[id.id].newSnowflakeId) {
+            const actionSheetProperties = tmp4.actionSheetProperties;
+            let bottomSheetData;
+            if (actionSheetProperties != null) {
+              bottomSheetData = actionSheetProperties.bottomSheetData;
             }
-            isDismissed = isDismissed3;
-          } else {
-            const tmp4Result6 = mainViewTooltipActionSheetMap(first[30]);
-            if (tmp4Result6.isVersionedDismissibleContent(id)) {
-              const tmp4Result7 = mainViewTooltipActionSheetMap(first[35]);
-              isDismissed = tmp4Result7.isVersionedDismissibleContentDismissed(id, tmp.latestVersion).isDismissed;
-            } else {
-              const tmp4Result8 = mainViewTooltipActionSheetMap(first[30]);
-              if (tmp4Result8.isTimeRecurringDismissibleContent(id)) {
-                let isDismissed2 = null == tmp.cooldownConfig;
-                if (!isDismissed2) {
-                  const tmp4Result9 = mainViewTooltipActionSheetMap(first[35]);
-                  isDismissed2 = tmp4Result9.isTimeRecurringDismissibleContentDismissed(id, tmp.cooldownConfig).isDismissed;
-                }
-                isDismissed = isDismissed2;
-              } else {
-                const tmp4Result10 = mainViewTooltipActionSheetMap(first[34]);
-                isDismissed = tmp4Result10.UNSAFE_isDismissibleContentDismissed(id);
+            if (null != bottomSheetData) {
+              const actionSheetProperties2 = tmp4.actionSheetProperties;
+              let copy;
+              if (actionSheetProperties2 != null) {
+                copy = actionSheetProperties2.copy;
               }
             }
           }
-          tmp3 = isDismissed;
         }
-        isEligible = !tmp3;
+        return false;
+      }
+      let isEligible;
+      if (closure_1_0[id.id] != null) {
+        isEligible = tmp9.isEligible;
+      }
+      if (isEligible) {
+        id = id.id;
+        let tmp11 = null == tmp9;
+        if (!tmp11) {
+          let isDismissed;
+          const tmpResult = mainViewTooltipActionSheetMap(first[30]);
+          if (tmpResult.isSnowflakeBoundDismissibleContent(id)) {
+            let isDismissed3 = null == tmp9.newSnowflakeId;
+            if (!isDismissed3) {
+              const tmpResult7 = mainViewTooltipActionSheetMap(first[34]);
+              isDismissed3 = tmpResult7.UNSAFE_isSnowflakeBoundDismissibleContentDismissed(id, tmp9.newSnowflakeId).isDismissed;
+            }
+            isDismissed = isDismissed3;
+          } else {
+            const tmpResult8 = mainViewTooltipActionSheetMap(first[30]);
+            if (tmpResult8.isVersionedDismissibleContent(id)) {
+              const tmpResult9 = mainViewTooltipActionSheetMap(first[35]);
+              isDismissed = tmpResult9.isVersionedDismissibleContentDismissed(id, tmp9.latestVersion).isDismissed;
+            } else {
+              const tmpResult10 = mainViewTooltipActionSheetMap(first[30]);
+              if (tmpResult10.isTimeRecurringDismissibleContent(id)) {
+                let isDismissed2 = null == tmp9.cooldownConfig;
+                if (!isDismissed2) {
+                  const tmpResult11 = mainViewTooltipActionSheetMap(first[35]);
+                  isDismissed2 = tmpResult11.isTimeRecurringDismissibleContentDismissed(id, tmp9.cooldownConfig).isDismissed;
+                }
+                isDismissed = isDismissed2;
+              } else {
+                const tmpResult12 = mainViewTooltipActionSheetMap(first[34]);
+                isDismissed = tmpResult12.UNSAFE_isDismissibleContentDismissed(id);
+              }
+            }
+          }
+          tmp11 = isDismissed;
+        }
+        isEligible = !tmp11;
       }
       return isEligible;
     });
@@ -322,7 +346,7 @@ export default function MainViewTooltipActionSheetsV2() {
   closure_7 = tmp10;
   ref2 = ref2(null);
   const items5 = [tmp10, stateFromStores, isModalOpen];
-  stateFromStores(() => {
+  let tmp11 = stateFromStores(() => {
     let c0 = false;
     const tmp = ref2;
     if (null != ref2.current) {
@@ -357,7 +381,7 @@ export default function MainViewTooltipActionSheetsV2() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -408,7 +432,7 @@ export default function MainViewTooltipActionSheetsV2() {
                 }
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } catch (tmp23) {
               c3 = 3;
               throw tmp23;
@@ -433,9 +457,32 @@ export default function MainViewTooltipActionSheetsV2() {
     if (obj6 == null) {
       obj6 = {};
     }
+    hideSheetOnUnmount = first.id === tmp(tmp2[29]).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL || first.id === tmp(tmp2[29]).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL;
+    const tmp12 = first.id === tmp(tmp2[29]).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL || first.id === tmp(tmp2[29]).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL;
+    if (hideSheetOnUnmount) {
+      if (true === obj6.isEligible) {
+        if (null != obj6.newSnowflakeId) {
+          if ("" !== obj6.newSnowflakeId) {
+            let actionSheetProperties = obj6.actionSheetProperties;
+            let bottomSheetData;
+            if (actionSheetProperties != null) {
+              bottomSheetData = actionSheetProperties.bottomSheetData;
+            }
+            if (null != bottomSheetData) {
+              let actionSheetProperties2 = obj6.actionSheetProperties;
+              let copy;
+              if (actionSheetProperties2 != null) {
+                copy = actionSheetProperties2.copy;
+              }
+            }
+          }
+        }
+      }
+      return null;
+    }
     let id = first.id;
+    let tmpResult = tmp(tmp2[30]);
     let str2 = "snowflake_bound";
-    const tmpResult = tmp(tmp2[30]);
     if (!tmpResult.isSnowflakeBoundDismissibleContent(id)) {
       let str3 = "versioned";
       const tmpResult3 = tmp(tmp2[30]);
@@ -458,22 +505,23 @@ export default function MainViewTooltipActionSheetsV2() {
               let tmp3 = null;
               if (visibleContent.visibleContent === first.id) {
                 const merged = Object.assign(obj6.actionSheetProperties);
-                tmp3 = <TrackedDismissibleActionSheet actionSheetConfig={first} hasTrackedRef={hasTrackedRef} actionSheetKey={MainViewTooltipActionSheets} importer={first.importer} markAsDismissed={tmp} />;
+                tmp3 = <TrackedDismissibleActionSheet actionSheetConfig={first} hasTrackedRef={hasTrackedRef} actionSheetKey={MainViewTooltipActionSheets} hideSheetOnUnmount={hideSheetOnUnmount} importer={first.importer} markAsDismissed={tmp} />;
               }
               return tmp3;
             }
       };
       str6 = obj6.newSnowflakeId;
       const SelectedSnowflakeBoundDismissibleContent = tmp(tmp2[39]).SelectedSnowflakeBoundDismissibleContent;
-      const tmp19 = jsx;
+      const tmp22 = jsx;
       if (str6 == null) {
         str6 = "";
       }
-      return tmp19(SelectedSnowflakeBoundDismissibleContent, obj7);
+      const tmp23 = constants;
+      return tmp22(SelectedSnowflakeBoundDismissibleContent, obj7);
     } else if ("versioned" === str2) {
       let num = obj6.latestVersion;
       const SelectedVersionedDismissibleContent = tmp(tmp2[39]).SelectedVersionedDismissibleContent;
-      const tmp17 = jsx;
+      const tmp20 = jsx;
       if (num == null) {
         num = 0;
       }
@@ -490,7 +538,7 @@ export default function MainViewTooltipActionSheetsV2() {
               return tmp3;
             }
       };
-      return tmp17(SelectedVersionedDismissibleContent, obj8);
+      return tmp20(SelectedVersionedDismissibleContent, obj8);
     } else if ("time_recurring" === str2) {
       const SelectedTimeRecurringDismissibleContent = tmp(tmp2[39]).SelectedTimeRecurringDismissibleContent;
       return <SelectedTimeRecurringDismissibleContent contentType={first.id} timeRecurringConfig={obj6.cooldownConfig} groupName={constants.MAIN_VIEW_TOOLTIPS} bypassAutoDismiss={first.id === tmp(tmp2[29]).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET}>{function children(visibleContent) {

@@ -1,24 +1,24 @@
-// Module ID: 19147
-// Function ID: 19148
+// Module ID: 19232
+// Function ID: 19233
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 2171, 5093, 5174, 5156, 5150, 5115, 5186, 5300, 1389, 5423, 1071, 1083, 504, 7737, 5181, 6635, 19148, 5858, 5857, 2]
+// Dependencies: [19, 2172, 5162, 5241, 5223, 5217, 5174, 5252, 5366, 1390, 5489, 1071, 1083, 504, 7807, 5247, 6705, 19218, 5927, 5926, 2]
 // Exports: conjureBotCanAccessChannel, conjureSettingPickedIds, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 19147 (useConjureSettingPickerOptions)
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import ConjureUtils from "ConjureUtils" /* 7737 */;
+// Module 19232 (useConjureSettingPickerOptions)
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
+import ConjureUtils from "ConjureUtils" /* 7807 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import StreamerModeStore from "StreamerModeStore" /* 5300 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import StreamerModeStore from "StreamerModeStore" /* 5366 */;
+import UserStore from "UserStore" /* 1390 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -32,17 +32,16 @@ let closure_15;
 let closure_17 = BigFlagUtils.combine(Permissions.VIEW_CHANNEL, Permissions.SEND_MESSAGES);
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureSettingPickerOptions.tsx");
 
-export default function useConjureSettingPickerOptions(arg0, type) {
-  let closure_0;
+export default function useConjureSettingPickerOptions(guildId, type) {
   let conjureGuildRoles;
-  _require = arg0;
+  _require = guildId;
   const tmp = _require;
   let obj = require("get initialized");
   const items = [GuildChannelStore];
-  const items1 = [arg0, type.type];
+  const items1 = [guildId, type.type];
   const stateFromStores = obj.useStateFromStores(items, () => {
     let channels = null;
-    if (null != closure_0) {
+    if (null != guildId) {
       channels = null;
       if ("channel" === type.type) {
         channels = GuildChannelStore.getChannels(tmp);
@@ -54,14 +53,14 @@ export default function useConjureSettingPickerOptions(arg0, type) {
   let tmp5 = null;
   const useConjureGuildRoles = tmp4.useConjureGuildRoles;
   if ("role" === type.type) {
-    tmp5 = arg0;
+    tmp5 = guildId;
   }
   conjureGuildRoles = useConjureGuildRoles(tmp5);
   let tmp8 = null;
   const useConjureGuildMemberUsers = tmp(tmp2[17]).useConjureGuildMemberUsers;
   tmp(conjureGuildRoles[17]);
   if ("user" === type.type) {
-    tmp8 = arg0;
+    tmp8 = guildId;
   }
   const conjureGuildMemberUsers = useConjureGuildMemberUsers(tmp8);
   const items2 = [StreamerModeStore];
@@ -69,7 +68,7 @@ export default function useConjureSettingPickerOptions(arg0, type) {
   const stateFromStores1 = tmpResult2.useStateFromStores(items2, () => StreamerModeStore.hidePersonalInformation);
   const items3 = [stateFromStores, , , , , , ];
   ({ channel_filter: arr4[1], type: arr4[2] } = type);
-  items3[3] = arg0;
+  items3[3] = guildId;
   items3[4] = stateFromStores1;
   items3[5] = conjureGuildRoles;
   items3[6] = conjureGuildMemberUsers;
@@ -83,7 +82,7 @@ export default function useConjureSettingPickerOptions(arg0, type) {
         mapped = result.map((id) => {
           let obj2;
           const obj = { id: id.id, label: obj2.computeChannelName(id, closure_1_13, closure_1_11) };
-          obj2 = closure_1_0(conjureGuildRoles[18]);
+          obj2 = guildId(conjureGuildRoles[18]);
           return obj;
         });
       }

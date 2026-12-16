@@ -1,12 +1,12 @@
-// Module ID: 10082
-// Function ID: 10083
+// Module ID: 10159
+// Function ID: 10160
 // Name: openScheduledMessagesLimitUpsell
-// Dependencies: [10031, 10034, 2]
+// Dependencies: [10108, 10111, 2]
 // Exports: default
 
-// Module 10082 (openScheduledMessagesLimitUpsell)
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10031 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10034 */;
+// Module 10159 (openScheduledMessagesLimitUpsell)
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10108 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10111 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/scheduled_messages/native/openScheduledMessagesLimitUpsell.tsx");

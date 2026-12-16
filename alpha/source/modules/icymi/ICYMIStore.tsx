@@ -1,34 +1,34 @@
-// Module ID: 8986
-// Function ID: 8987
+// Module ID: 9062
+// Function ID: 9063
 // Name: ICYMIStore
-// Dependencies: [32, 8987, 5660, 1248, 5872, 502, 5093, 8988, 5115, 6168, 5176, 5432, 5186, 6100, 1389, 8990, 8992, 1071, 8994, 1088, 8995, 8996, 8997, 8991, 9008, 8702, 8706, 8815, 9009, 9010, 8993, 9005, 9011, 6170, 504, 572, 2]
+// Dependencies: [32, 9063, 5729, 1249, 5941, 502, 5162, 9064, 5174, 6238, 5242, 5498, 5252, 6170, 1390, 9066, 9068, 1071, 9070, 1088, 9071, 9072, 9073, 9067, 9084, 8777, 8781, 8890, 9085, 9086, 9069, 9081, 9087, 6240, 504, 572, 2]
 
-// Module 8986 (ICYMIStore)
+// Module 9062 (ICYMIStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ICYMITypes from "ICYMITypes" /* 8991 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 8994 */;
-import DiscoverRequestState from "DiscoverRequestState" /* 8995 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8996 */;
-import ICYMIUtils from "ICYMIUtils" /* 8997 */;
+import ICYMITypes from "ICYMITypes" /* 9067 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 9070 */;
+import DiscoverRequestState from "DiscoverRequestState" /* 9071 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9072 */;
+import ICYMIUtils from "ICYMIUtils" /* 9073 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8987 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5872 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 9063 */;
+import ExperimentStore from "ExperimentStore" /* 5729 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5941 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildAffinitiesStore from "GuildAffinitiesStore" /* 8988 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import UserStore from "UserStore" /* 1389 */;
-import ICYMIFiltersStore from "ICYMIFiltersStore" /* 8990 */;
-import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 8992 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildAffinitiesStore from "GuildAffinitiesStore" /* 9064 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import UserStore from "UserStore" /* 1390 */;
+import ICYMIFiltersStore from "ICYMIFiltersStore" /* 9066 */;
+import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 9068 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ let closure_24;
 let closure_25;
 let metroImportAll;
 let metroImportDefault;
-const f96516 = (id) => id.id;
+const f96975 = (id) => id.id;
 function handleDiscoverSessionReset() {
   const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
   discoverRequestGuard.resetSession();
@@ -72,9 +72,9 @@ function handleDiscoverGateChange() {
       isAuthenticatedResult = authSessionIdHash === tmp17.authSessionIdHash;
     }
     if (!isAuthenticatedResult) {
-      const discoverRequestGuard2 = tmp(8995).discoverRequestGuard;
+      const discoverRequestGuard2 = tmp(9071).discoverRequestGuard;
       discoverRequestGuard2.resetSession();
-      closure_60 = tmp(8995).EMPTY_DISCOVER_SNAPSHOT;
+      closure_60 = tmp(9071).EMPTY_DISCOVER_SNAPSHOT;
       identity = null;
       flag = true;
     }
@@ -84,14 +84,14 @@ function handleDiscoverGateChange() {
   if (tmp13) {
     let matchesResult = null == identity;
     if (!matchesResult) {
-      const discoverRequestGuard3 = tmp(8995).discoverRequestGuard;
+      const discoverRequestGuard3 = tmp(9071).discoverRequestGuard;
       matchesResult = discoverRequestGuard3.matches(identity);
     }
     tmp13 = matchesResult;
   }
   let flag2 = !tmp13;
   if (flag2) {
-    closure_60 = tmp(8995).EMPTY_DISCOVER_SNAPSHOT;
+    closure_60 = tmp(9071).EMPTY_DISCOVER_SNAPSHOT;
     identity = null;
     flag2 = true;
   }
@@ -127,7 +127,7 @@ function filterStaffGuild(data) {
     obj = ICYMIUtils;
     const tmp2 = require;
     if (obj.isGuildItem(data)) {
-      if (data.data.guild_id === tmp2(8991).GAME_CONTENT_GUILD_ID) {
+      if (data.data.guild_id === tmp2(9067).GAME_CONTENT_GUILD_ID) {
         return true;
       } else {
         const guild = GuildStore.getGuild(data.data.guild_id);
@@ -495,9 +495,9 @@ function getNewUnreadItems(arr10, channelId) {
       if (!set.has(tmp2.id)) {
         let tmp7 = null == ICYMIUnreadStateStore.getReadTimestamp(tmp2.id);
         if (tmp7) {
-          let tmp9 = tmp2.type !== tmp3(8991).ICYMIItemTypes.MESSAGE;
+          let tmp9 = tmp2.type !== tmp3(9067).ICYMIItemTypes.MESSAGE;
           if (!tmp9) {
-            let tmp3Result = tmp3(8993);
+            let tmp3Result = tmp3(9069);
             let result = tmp3Result.isItemUnreadInChannel(tmp2.data.channel_id, tmp2.data.message_id);
             if (result) {
               result = tmp2.data.channel_id !== channelId;
@@ -517,7 +517,7 @@ function getNewUnreadItems(arr10, channelId) {
 }
 function maybeFilterChannelItems(channelId, score) {
   let closure_30;
-  const f96531 = (data) => {
+  const f96990 = (data) => {
     obj = channelId(dependencyMap[22]);
     const isGuildItemResult = obj.isGuildItem(data);
     let tmp2 = !isGuildItemResult;
@@ -530,17 +530,17 @@ function maybeFilterChannelItems(channelId, score) {
   const numberToCustomScoreResult = obj.numberToCustomScore(score);
   if (numberToCustomScoreResult === require("ICYMIUtils").ICYMICustomScore.MUTED) {
     let tmp2 = channelId;
-    dehydratedItems = dehydratedItems.filter(f96531);
-    closure_48 = closure_48.filter(f96531);
-    closure_49 = closure_49.filter(f96531);
-    closure_33 = closure_33.filter(f96531);
+    dehydratedItems = dehydratedItems.filter(f96990);
+    closure_48 = closure_48.filter(f96990);
+    closure_49 = closure_49.filter(f96990);
+    closure_33 = closure_33.filter(f96990);
     _require = channelId;
-    closure_34 = closure_34.filter(f96531);
+    closure_34 = closure_34.filter(f96990);
   }
 }
 function maybeFilterGuildItems(guildId, guildScore) {
   let closure_30;
-  const f96532 = (data) => {
+  const f96991 = (data) => {
     obj = guildId(dependencyMap[22]);
     const isGuildItemResult = obj.isGuildItem(data);
     let tmp2 = !isGuildItemResult;
@@ -553,12 +553,12 @@ function maybeFilterGuildItems(guildId, guildScore) {
   const numberToCustomScoreResult = obj.numberToCustomScore(guildScore);
   if (numberToCustomScoreResult === require("ICYMIUtils").ICYMICustomScore.MUTED) {
     let tmp2 = guildId;
-    dehydratedItems = dehydratedItems.filter(f96532);
-    closure_48 = closure_48.filter(f96532);
-    closure_49 = closure_49.filter(f96532);
-    closure_33 = closure_33.filter(f96532);
+    dehydratedItems = dehydratedItems.filter(f96991);
+    closure_48 = closure_48.filter(f96991);
+    closure_49 = closure_49.filter(f96991);
+    closure_33 = closure_33.filter(f96991);
     _require = guildId;
-    closure_34 = closure_34.filter(f96532);
+    closure_34 = closure_34.filter(f96991);
   }
 }
 function handleReaction(colors) {
@@ -658,7 +658,7 @@ function handleAck(channelId) {
         const _Set = Set;
         const self = this;
         const self2 = this;
-        new Set(items1.map(f96516));
+        new Set(items1.map(f96975));
         const substr = arr9.slice(0, 20);
         flag = substr.filter((id) => set1.has(id.id)).length >= 3;
       }
@@ -686,7 +686,6 @@ const icymi_store = "icymi_store";
 let closure_29 = 3 * DurationsDefault.Millis.DAY;
 let dehydratedItems = [];
 let c31 = null;
-const lastOpened = 0;
 let closure_33 = [];
 let closure_34 = [];
 let newTrackingProps = {};
@@ -1016,7 +1015,7 @@ obj = {
       }
       if (isAuthenticatedResult) {
         if (clearSnapshot) {
-          closure_60 = tmp(8995).EMPTY_DISCOVER_SNAPSHOT;
+          closure_60 = tmp(9071).EMPTY_DISCOVER_SNAPSHOT;
           identity = null;
         }
         const obj2 = { type: "commit", enabled: waterwheelsDiscoverEnabled };
@@ -1169,12 +1168,12 @@ obj = {
     }
     let tmp2 = set;
     let tmp3 = dependencyMap;
-    set = new Set(set(8991).SUPPORTED_ITEM_TYPES);
+    set = new Set(set(9067).SUPPORTED_ITEM_TYPES);
     const self = this;
     map = new Map();
-    obj = set(8996);
+    obj = set(9072);
     if (obj.getWaterwheelsDiscoverEnabled(icymi_store)) {
-      let tmp2Result = tmp2(9008);
+      let tmp2Result = tmp2(9084);
       discoverSnapshot = tmp2Result.selectDiscoverSnapshot(items, (arg0, arg1) => map.set(arg0, arg1));
     } else {
       discoverSnapshot = [];
@@ -1251,7 +1250,7 @@ obj = {
             const _Date = Date;
             let tmp9 = closure_60;
             const diff = Date.now() - closure_60.loadedAt;
-            if (diff < tmp2(8995).DISCOVER_SNAPSHOT_MAX_AGE_MS) {
+            if (diff < tmp2(9071).DISCOVER_SNAPSHOT_MAX_AGE_MS) {
               const obj2 = { status: "success", retryAfterAt: null };
               const merged = Object.assign(closure_60);
               closure_60 = obj2;
@@ -1262,7 +1261,7 @@ obj = {
     }
     if (null != discoverRequest) {
       const obj3 = { type: "success", items: discoverSnapshot, loadId };
-      const tmp2Result4 = tmp2(8995);
+      const tmp2Result4 = tmp2(9071);
       closure_60 = tmp2Result4.reduceDiscoverSnapshot(closure_60, obj3);
     }
     finalizeNewDehydratedItemsContent();
@@ -1339,16 +1338,16 @@ obj = {
             if (c41 > 0) {
               let c46 = null;
             }
-            const tmp26 = arr12.length > tmp2(8991).MIN_ITEMS_FOR_NEW_PILL;
+            const tmp26 = arr12.length > tmp2(9067).MIN_ITEMS_FOR_NEW_PILL;
             if (!isReloading) {
               hasNewContent = tmp26;
             }
             if (tmp26) {
               const items6 = [];
-              const hydrateItems = tmp2(8997).hydrateItems;
-              const tmp2Result5 = tmp2(8997);
+              const hydrateItems = tmp2(9073).hydrateItems;
+              const tmp2Result5 = tmp2(9073);
               HermesBuiltin.arraySpread(items6, arr11, HermesBuiltin.arraySpread(items6, arr10, 0));
-              hydrateItems(items6, 0, tmp2(8991).ICYMI_PAGE_SIZE, closure_37);
+              hydrateItems(items6, 0, tmp2(9067).ICYMI_PAGE_SIZE, closure_37);
               if (arr10.length + arr11.length === 0) {
                 c57 = true;
               }
@@ -1356,8 +1355,8 @@ obj = {
           }
           const obj5 = { newTrackingProps: obj4, hasNewContent, unreadFeedItems: arr10, readFeedItems: arr11, homeSessionId: str2 };
           str2 = "background_load";
-          const trackFeedLoaded = tmp2(9010).trackFeedLoaded;
-          tmp2(9010);
+          const trackFeedLoaded = tmp2(9086).trackFeedLoaded;
+          tmp2(9086);
           if (focused) {
             str2 = "foreground_load";
           }
@@ -1375,7 +1374,7 @@ obj = {
           const _Set = Set;
           const self2 = this;
           const self3 = this;
-          const set1 = new Set(arr10.map(f96516));
+          const set1 = new Set(arr10.map(f96975));
           const substr = arr14.slice(0, 20);
           flag2 = substr.filter((id) => set1.has(id.id)).length >= 3;
         }

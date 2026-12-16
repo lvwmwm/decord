@@ -1,10 +1,10 @@
-// Module ID: 18381
-// Function ID: 18382
+// Module ID: 18482
+// Function ID: 18483
 // Name: EmojiSourceUtils
-// Dependencies: [5, 5194, 1416, 2029, 2]
+// Dependencies: [5, 5260, 1417, 2030, 2]
 // Exports: getEmojiSource
 
-// Module 18381 (EmojiSourceUtils)
+// Module 18482 (EmojiSourceUtils)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _getEmojiSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -53,7 +53,7 @@ let obj = function _getEmojiSource() {
               closure_3 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {

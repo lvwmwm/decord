@@ -1,18 +1,18 @@
-// Module ID: 10479
-// Function ID: 10480
+// Module ID: 10556
+// Function ID: 10557
 // Name: PremiumGiftModal
-// Dependencies: [32, 19, 1389, 21, 10292, 5244, 575, 504, 8797, 1113, 6885, 10480, 13983, 13985, 13989, 2977, 13971, 10478, 7694, 7667, 6719, 1271, 5809, 2193, 10576, 10481, 14010, 7369, 2]
+// Dependencies: [32, 19, 1390, 21, 10369, 5310, 575, 504, 8872, 1114, 6955, 10557, 14064, 14066, 14070, 2985, 14052, 10555, 7764, 7737, 6789, 1272, 5878, 2194, 10653, 10558, 14091, 7439, 2]
 // Exports: default
 
-// Module 10479 (PremiumGiftModal)
+// Module 10556 (PremiumGiftModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10369 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5244 */;
+import UserStore from "UserStore" /* 1390 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let user;

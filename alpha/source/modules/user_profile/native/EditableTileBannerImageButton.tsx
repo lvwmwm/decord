@@ -1,28 +1,28 @@
-// Module ID: 16626
-// Function ID: 16627
+// Module ID: 16717
+// Function ID: 16718
 // Name: EditableTileBannerImageButton
-// Dependencies: [19, 17, 5245, 21, 1089, 575, 504, 5068, 16627, 16618, 1113, 5958, 1416, 2]
+// Dependencies: [19, 17, 5311, 21, 1089, 575, 504, 5138, 16718, 16707, 1114, 6027, 1417, 2]
 // Exports: default
 
-// Module 16626 (EditableTileBannerImageButton)
+// Module 16717 (EditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16618 */;
-import useDesaturatedUserColorValueDefault from "useDesaturatedUserColorValue" /* 16627 */;
+import intl2 from "intl" /* 1114 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16707 */;
+import useDesaturatedUserColorValueDefault from "useDesaturatedUserColorValue" /* 16718 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import ColorUtils from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let tmp8;
-const FastImageDefault = tmp8(5958);
+const FastImageDefault = tmp8(6027);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 const jsx = Fragment.jsx;
 let closure_7 = ColorUtils.hex2int(nativeDefault.unsafe_rawColors.PRIMARY_800);
@@ -61,7 +61,7 @@ export default function EditableTileBannerImageButtonBase(displayProfile) {
   }
   const hex = useDesaturatedUserColorValueDefault(primaryColor).hex;
   UserProfileEditableTileBaseDefault;
-  const intl = tmp(1113).intl;
+  const intl = tmp(1114).intl;
   if (null != previewBanner) {
     const obj3 = { source: tmpResult.makeSource(previewBanner), style: _false.absoluteFill, resizeMode: "cover" };
     const tmp8Result = FastImageDefault;

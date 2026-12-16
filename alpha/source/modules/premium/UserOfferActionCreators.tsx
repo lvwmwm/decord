@@ -1,18 +1,18 @@
-// Module ID: 8630
-// Function ID: 8631
+// Module ID: 8705
+// Function ID: 8706
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8631, 6061, 6057, 1391, 1071, 1381, 572, 1258, 1287, 1244, 5275, 5076, 5073, 2]
+// Dependencies: [5, 8706, 6131, 6127, 1392, 1071, 1382, 572, 1259, 1288, 1245, 5341, 5146, 5143, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8630 (UserOfferActionCreators)
+// Module 8705 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8631 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6061 */;
-import UserOfferStore from "UserOfferStore" /* 6057 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8706 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6131 */;
+import UserOfferStore from "UserOfferStore" /* 6127 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ let obj = function _fetchUserOffer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "fileFinishedImporting" };
+                obj5 = { offerId: "fileBytes" };
               }
               offerId = undefined;
               payment_gateway = undefined;
@@ -100,7 +100,7 @@ let obj = function _fetchUserOffer() {
               error = undefined;
               c12 = 1;
               c13 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === c12) {
             if (arg0 === 1) {
@@ -256,7 +256,7 @@ obj = function _fetchExistingChurnDiscountOffer() {
     await HTTP.get(obj4);
     const obj6 = closure_130_1(closure_130_2[7]);
     obj6.dispatch({ type: "BILLING_USER_OFFER_FETCH_FAIL" });
-    await "JSON";
+    await "IconComponent";
     const offer = arg1.body.offer;
     let c0 = offer;
     if (offer == null) {
@@ -405,7 +405,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
     }
     const _JSON = JSON;
     const obj5 = { payment_gateway: GOOGLE, trigger_type: triggerType, trigger_location_stack, trigger_metadata: JSON.stringify(tmp6), trigger_uptime_app: obj.getUptimeForTrigger() };
-    const HTTP = tmp7(1287).HTTP;
+    const HTTP = tmp7(1288).HTTP;
     const request = { url: constants.USER_OFFER_TRIGGER, body: obj5, rejectWithError: true };
     const postResult = HTTP.post(request);
     postResult.then((body) => {

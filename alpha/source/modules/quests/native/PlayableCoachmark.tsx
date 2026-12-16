@@ -1,27 +1,27 @@
-// Module ID: 19923
-// Function ID: 19924
+// Module ID: 20048
+// Function ID: 20049
 // Name: PlayableCoachmark
-// Dependencies: [32, 19, 17, 2124, 17236, 1071, 5090, 21, 5244, 575, 572, 9865, 6891, 1113, 4829, 19924, 11559, 504, 1091, 16494, 9720, 5076, 7661, 2]
+// Dependencies: [32, 19, 17, 2125, 17324, 1071, 5159, 21, 5310, 575, 572, 9942, 6961, 1114, 4899, 20049, 11635, 504, 1091, 16583, 9797, 5146, 7731, 2]
 // Exports: default
 
-// Module 19923 (PlayableCoachmark)
+// Module 20048 (PlayableCoachmark)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import intl4 from "intl" /* 1113 */;
-import _modDef4829 from "module_4829" /* 4829 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import PlayableTypes from "PlayableTypes" /* 9865 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16494 */;
-import _modDef19924 from "module_19924" /* 19924 */;
+import intl4 from "intl" /* 1114 */;
+import _modDef4899 from "module_4899" /* 4899 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
+import PlayableTypes from "PlayableTypes" /* 9942 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16583 */;
+import _modDef20049 from "module_20049" /* 20049 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
-import PlayableStore from "PlayableStore" /* 17236 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
+import PlayableStore from "PlayableStore" /* 17324 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -64,12 +64,12 @@ function SelectedCoachmark(frameId) {
     let intl2;
     let intl3;
     let obj2;
-    const obj = { visible: true, position: "bottom", title: intl.string(_modDef4829.YMCuYt), description: intl2.string(_modDef4829["Ss+LJZ"]), buttonLabel: intl3.string(_modDef4829.sf26RQ), buttonVariant: "primary", onButtonPress: onDismiss, onDismiss, graphic: obj2 };
+    const obj = { visible: true, position: "bottom", title: intl.string(_modDef4899.YMCuYt), description: intl2.string(_modDef4899["Ss+LJZ"]), buttonLabel: intl3.string(_modDef4899.sf26RQ), buttonVariant: "primary", onButtonPress: onDismiss, onDismiss, graphic: obj2 };
     intl = intl4.intl;
     intl2 = intl4.intl;
     intl3 = intl4.intl;
-    obj2 = { type: "image", src: { uri: _modDef19924 }, aspectRatio: "16/9" };
-    ({ uri: _modDef19924 });
+    obj2 = { type: "image", src: { uri: _modDef20049 }, aspectRatio: "16/9" };
+    ({ uri: _modDef20049 });
     return obj;
   }, items2);
   let obj2 = frameId(onPresentationChange[16]);

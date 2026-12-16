@@ -1,12 +1,12 @@
-// Module ID: 19932
-// Function ID: 19933
+// Module ID: 20057
+// Function ID: 20058
 // Name: showLaunchPad
-// Dependencies: [1071, 1108, 2]
+// Dependencies: [1071, 1109, 2]
 // Exports: default
 
-// Module 19932 (showLaunchPad)
+// Module 20057 (showLaunchPad)
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import size from "module_2" /* 2 */;
 
 const ComponentActions = Constants.ComponentActions;

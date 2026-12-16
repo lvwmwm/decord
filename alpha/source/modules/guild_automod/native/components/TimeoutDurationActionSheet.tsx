@@ -1,16 +1,16 @@
-// Module ID: 20641
-// Function ID: 20642
+// Module ID: 20767
+// Function ID: 20768
 // Name: TimeoutDurationActionSheet
-// Dependencies: [19, 12558, 5158, 21, 20620, 7709, 7652, 5762, 1113, 6946, 5671, 6949, 2]
+// Dependencies: [19, 12689, 5225, 21, 20746, 7779, 7722, 5831, 1114, 7016, 5740, 7019, 2]
 // Exports: default
 
-// Module 20641 (TimeoutDurationActionSheet)
-import intl3 from "intl" /* 1113 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5158 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import TableRadioRow2 from "TableRadioRow" /* 6949 */;
-import Constants from "Constants" /* 12558 */;
-import getActionInfo from "getActionInfo" /* 20620 */;
+// Module 20767 (TimeoutDurationActionSheet)
+import intl3 from "intl" /* 1114 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5225 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import TableRadioRow2 from "TableRadioRow" /* 7019 */;
+import Constants from "Constants" /* 12689 */;
+import getActionInfo from "getActionInfo" /* 20746 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -40,9 +40,9 @@ export default function TimeoutDurationActionSheet(triggerType) {
   if (action != null) {
     durationSeconds = action.metadata.durationSeconds;
   }
-  const ActionSheet = tmp(7709).ActionSheet;
+  const ActionSheet = tmp(7779).ActionSheet;
   let str;
-  const BottomSheetTitleHeader = tmp(7652).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = tmp(7722).BottomSheetTitleHeader;
   if (actionInfo != null) {
     str = actionInfo.headerText;
   }
@@ -51,11 +51,11 @@ export default function TimeoutDurationActionSheet(triggerType) {
   }
   const obj2 = { startExpanded: true, header: closure_5(BottomSheetTitleHeader, { title: str }), children: items };
   const obj3 = { variant: "body-md/normal", children: intl.string(intl3.t.DWGBAh) };
-  const Text = tmp(5762).Text;
-  intl = tmp(1113).intl;
+  const Text = tmp(5831).Text;
+  intl = tmp(1114).intl;
   items = [tmp6(Text, obj3), ];
   let headerText;
-  const TableRadioGroup = tmp(6946).TableRadioGroup;
+  const TableRadioGroup = tmp(7016).TableRadioGroup;
   if (actionInfo != null) {
     headerText = actionInfo.headerText;
   }
@@ -81,8 +81,8 @@ export default function TimeoutDurationActionSheet(triggerType) {
     str2 = String(durationSeconds);
   }
   const obj5 = { value: "", label: intl2.string(intl3.t.PoWNfe) };
-  let TableRadioRow = tmp(6949).TableRadioRow;
-  intl2 = tmp(1113).intl;
+  let TableRadioRow = tmp(7019).TableRadioRow;
+  intl2 = tmp(1114).intl;
   items1 = [
     tmp6(TableRadioRow, obj5),
     arr.map((item) => {

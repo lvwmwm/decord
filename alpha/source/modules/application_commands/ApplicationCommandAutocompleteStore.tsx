@@ -1,16 +1,16 @@
-// Module ID: 8307
-// Function ID: 8308
+// Module ID: 8379
+// Function ID: 8380
 // Name: ApplicationCommandAutocompleteStore
-// Dependencies: [8308, 1071, 1381, 2123, 5621, 504, 572, 2]
+// Dependencies: [8380, 1071, 1382, 2124, 5690, 504, 572, 2]
 
-// Module 8307 (ApplicationCommandAutocompleteStore)
+// Module 8379 (ApplicationCommandAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Server from "Server" /* 2123 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8308 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import Server from "Server" /* 2124 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8380 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -30,7 +30,7 @@ function getOrCreateChannelState(id) {
     const _Map = Map;
     const self = this;
     const self2 = this;
-    const obj3 = { commandId: id, optionName: obj2.getActiveOptionName(id), optionNameToAutocompleteQueries: map, optionNameToLastResults: map1, optionNameToNonce: map2, optionNameToLastQuery: map3, optionNameToContextKey: map4, optionNameToFailedQuery: map5, lastErrored: false, lastResponseNonce: "Array" };
+    const obj3 = { commandId: id, optionName: obj2.getActiveOptionName(id), optionNameToAutocompleteQueries: map, optionNameToLastResults: map1, optionNameToNonce: map2, optionNameToLastQuery: map3, optionNameToContextKey: map4, optionNameToFailedQuery: map5, lastErrored: false, lastResponseNonce: "code" };
     const _Map2 = Map;
     const self3 = this;
     const self4 = this;

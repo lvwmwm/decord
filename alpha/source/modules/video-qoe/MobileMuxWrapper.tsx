@@ -1,11 +1,11 @@
-// Module ID: 17294
-// Function ID: 17295
+// Module ID: 17381
+// Function ID: 17382
 // Name: MobileMuxWrapper
-// Dependencies: [4, 17295, 2]
+// Dependencies: [4, 17382, 2]
 
-// Module 17294 (MobileMuxWrapper)
+// Module 17381 (MobileMuxWrapper)
 import logger_Logger from "logger/Logger" /* 4 */;
-import MobileCustomMuxIntegration from "MobileCustomMuxIntegration" /* 17295 */;
+import MobileCustomMuxIntegration from "MobileCustomMuxIntegration" /* 17382 */;
 import size_mod from "module_2" /* 2 */;
 
 const logger = new logger_Logger.Logger("MobileMuxWrapper");

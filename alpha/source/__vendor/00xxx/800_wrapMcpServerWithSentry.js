@@ -64,7 +64,7 @@ export function wrapMcpServerWithSentry(arg0, recordInputs) {
               } else if (arg0 === 2) {
                 return { value, done: true };
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } else {
               try {
@@ -85,7 +85,7 @@ export function wrapMcpServerWithSentry(arg0, recordInputs) {
                     value = undefined;
                     c6 = 1;
                     c7 = 1;
-                    return { value: "formatToPlainString", done: true };
+                    return { value: "format", done: true };
                   }
                 } else if (1 === tmp5) {
                   if (arg0 === 1) {

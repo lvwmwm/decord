@@ -1,16 +1,16 @@
-// Module ID: 11005
-// Function ID: 11006
+// Module ID: 11082
+// Function ID: 11083
 // Name: MessageFailedToSendNotification
-// Dependencies: [19, 17, 21, 5244, 575, 1113, 5802, 6559, 10998, 11006, 10960, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 1114, 5871, 6629, 11075, 11083, 11037, 2]
 
-// Module 11005 (MessageFailedToSendNotification)
+// Module 11082 (MessageFailedToSendNotification)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5802 */;
-import flow_Client from "flow/Client" /* 6559 */;
+import transitionToChannel from "transitionToChannel" /* 5871 */;
+import flow_Client from "flow/Client" /* 6629 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -24,9 +24,9 @@ const memoResult = react.memo(function MessageFailedToSendNotification(notificat
   let intl2;
   notification = notification.notification;
   let channelId;
-  let obj = { type: "simple", text: intl.string(channelId(1113).t.Q0x94X) };
+  let obj = { type: "simple", text: intl.string(channelId(1114).t.Q0x94X) };
   const tmp = closure_6();
-  intl = channelId(1113).intl;
+  intl = channelId(1114).intl;
   channelId = notification.channelId;
   const messageId = notification.messageId;
   const items = [channelId, messageId];
@@ -35,12 +35,12 @@ const memoResult = react.memo(function MessageFailedToSendNotification(notificat
     const obj2 = { jumpType: flow_Client.JumpType.INSTANT };
     obj.transitionToMessage(channelId, messageId, obj2);
   }, items);
-  const NotificationPressable = channelId(10998).NotificationPressable;
+  const NotificationPressable = channelId(11075).NotificationPressable;
   ({ size: "md", color: messageId(575).colors.ICON_SUBTLE });
-  const RetryIcon = channelId(11006).RetryIcon;
-  ({ text: intl2.string(channelId(1113).t.xxRPOT) });
-  const SystemMessageText = channelId(10960).SystemMessageText;
-  intl2 = channelId(1113).intl;
+  const RetryIcon = channelId(11083).RetryIcon;
+  ({ text: intl2.string(channelId(1114).t.xxRPOT) });
+  const SystemMessageText = channelId(11037).SystemMessageText;
+  intl2 = channelId(1114).intl;
   return <NotificationPressable icon={null} header={obj} onPress={callback} notification={notification}>{null}</NotificationPressable>;
 });
 size = size_mod;

@@ -1,22 +1,22 @@
-// Module ID: 11713
-// Function ID: 11714
+// Module ID: 11789
+// Function ID: 11790
 // Name: useChannelSafeAreaHeightSharedValue
-// Dependencies: [19, 1634, 5753, 575, 11714, 11722, 11724, 5829, 11725, 1659, 11726, 11721, 5773, 11727, 1632, 2]
+// Dependencies: [19, 1635, 5822, 575, 11790, 11798, 11800, 5898, 11801, 1660, 11802, 11797, 5842, 11803, 1633, 2]
 // Exports: default, useChannelSafeAreaRestingHeight
 
-// Module 11713 (useChannelSafeAreaHeightSharedValue)
+// Module 11789 (useChannelSafeAreaHeightSharedValue)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import useToken from "useToken" /* 5753 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11714 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11727 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import useToken from "useToken" /* 5822 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11790 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11803 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
-let closure_4 = { code: "(function useChannelSafeAreaHeightSharedValueAndroidTsx1(){let[dockHeightValue,chatInputSpaceBottom,keyboardOpenOrOpening,keyboardWillOpenSharedValue,keyboardOpenedHeight,insets,keyboardTypeSharedValue,KeyboardTypes,customKeyboardSheetHeightSV]=this.__closure;const dockSpace=dockHeightValue.get();function resolveBottom(bottom){return Math.max(bottom,chatInputSpaceBottom,dockSpace);}if(keyboardOpenOrOpening.get()||keyboardWillOpenSharedValue.get()){const systemKeyboardHeight=keyboardOpenedHeight.get();if(systemKeyboardHeight<=0){return resolveBottom(insets.get().bottom);}return systemKeyboardHeight;}if(keyboardTypeSharedValue.get()===KeyboardTypes.SYSTEM){return resolveBottom(insets.get().bottom);}return customKeyboardSheetHeightSV.get();})" };
+let closure_4 = { code: "(function useChannelSafeAreaHeightSharedValueAndroidTsx1(){let[dockHeightValue,chatInputSpaceBottom,keyboardOpenOrOpening,keyboardWillOpenSharedValue,keyboardOpenedHeight,insets,keyboardTypeSharedValue,workletKeyboardTypesSystem,customKeyboardSheetHeightSV]=this.__closure;const dockSpace=dockHeightValue.get();function resolveBottom(bottom){return Math.max(bottom,chatInputSpaceBottom,dockSpace);}if(keyboardOpenOrOpening.get()||keyboardWillOpenSharedValue.get()){const systemKeyboardHeight=keyboardOpenedHeight.get();if(systemKeyboardHeight<=0){return resolveBottom(insets.get().bottom);}return systemKeyboardHeight;}if(keyboardTypeSharedValue.get()===workletKeyboardTypesSystem){return resolveBottom(insets.get().bottom);}return customKeyboardSheetHeightSV.get();})" };
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/useChannelSafeAreaHeightSharedValue.android.tsx");
 
 export default function useChannelSafeAreaHeightSharedValue() {
@@ -25,6 +25,7 @@ export default function useChannelSafeAreaHeightSharedValue() {
   let keyboardOpenOrOpening;
   let keyboardOpenedHeight;
   let sharedValue1;
+  let tmp11;
   let tmp12;
   let tmp13;
   let tmp14;
@@ -34,7 +35,6 @@ export default function useChannelSafeAreaHeightSharedValue() {
   let tmp18;
   let tmp19;
   let tmp20;
-  let tmp21;
   const tmp = sharedValue1(isChannelFullyOpen[5])();
   ({ keyboardOpenOrOpening, keyboardOpenedHeight } = sharedValue1(isChannelFullyOpen[6])());
   const tmp2 = sharedValue1(isChannelFullyOpen[6])();
@@ -66,11 +66,8 @@ export default function useChannelSafeAreaHeightSharedValue() {
     }
     const result = set(withSpringResult);
   }, items);
-  const items1 = [closure_4, sharedValue1, token, keyboardOpenOrOpening, keyboardWillOpenSharedValue, keyboardOpenedHeight, tmp, keyboardTypeSharedValue, , ];
-  const useDerivedValue = channelDockHeight(isChannelFullyOpen[9]).useDerivedValue;
-  const tmp11 = channelDockHeight(isChannelFullyOpen[9]);
-  items1[8] = channelDockHeight(isChannelFullyOpen[14]).KeyboardTypes;
-  items1[9] = sharedValue;
+  const SYSTEM = channelDockHeight(isChannelFullyOpen[14]).KeyboardTypes.SYSTEM;
+  const items1 = [closure_4, sharedValue1, token, keyboardOpenOrOpening, keyboardWillOpenSharedValue, keyboardOpenedHeight, tmp, keyboardTypeSharedValue, SYSTEM, sharedValue];
   let c0;
   let c1;
   let c2;
@@ -80,17 +77,17 @@ export default function useChannelSafeAreaHeightSharedValue() {
   let c6;
   let c7;
   let c8;
-  [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items1;
+  [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items1;
   function useChannelSafeAreaHeightSharedValueAndroidTsx1() {
     const value = _undefined.get();
     if (!_undefined2.get()) {
       if (!_undefined3.get()) {
         let bound;
-        if (_undefined6.get() === _undefined7.SYSTEM) {
+        if (_undefined6.get() === c7) {
           const _Math = Math;
           bound = Math.max(_undefined5.get().bottom, c1, value);
         } else {
-          bound = _undefined8.get();
+          bound = _undefined7.get();
         }
         return bound;
       }
@@ -102,11 +99,12 @@ export default function useChannelSafeAreaHeightSharedValue() {
     }
     return value2;
   }
-  const items2 = [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21];
+  const items2 = [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20];
   useChannelSafeAreaHeightSharedValueAndroidTsx1.__closure = items2;
-  useChannelSafeAreaHeightSharedValueAndroidTsx1.__workletHash = 15573495853475;
-  useChannelSafeAreaHeightSharedValueAndroidTsx1.__initData = tmp12;
-  return useDerivedValue(useChannelSafeAreaHeightSharedValueAndroidTsx1);
+  useChannelSafeAreaHeightSharedValueAndroidTsx1.__workletHash = 10433930952968;
+  useChannelSafeAreaHeightSharedValueAndroidTsx1.__initData = tmp11;
+  const obj9 = channelDockHeight(isChannelFullyOpen[9]);
+  return obj9.useDerivedValue(useChannelSafeAreaHeightSharedValueAndroidTsx1);
 };
 export function useChannelSafeAreaRestingHeight() {
   const bottom = useSafeAreaInsetsDefault().bottom;

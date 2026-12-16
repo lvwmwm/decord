@@ -1,22 +1,22 @@
-// Module ID: 21150
-// Function ID: 21151
+// Module ID: 21307
+// Function ID: 21308
 // Name: executeHeadlessTask
-// Dependencies: [5, 17, 502, 20294, 1071, 3, 1244, 11078, 15, 9, 15615, 1258, 1266, 20397, 5087, 2]
+// Dependencies: [5, 17, 502, 20419, 1071, 3, 1245, 11155, 15, 9, 15704, 1259, 1267, 20522, 5157, 2]
 // Exports: default
 
-// Module 21150 (executeHeadlessTask)
+// Module 21307 (executeHeadlessTask)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import fast_connect from "fast_connect" /* 15 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11078 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15615 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11155 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15704 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NativeAppStartup from "NativeAppStartup" /* 20294 */;
+import NativeAppStartup from "NativeAppStartup" /* 20419 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_7, closure_8, duration_ms, value2;
@@ -48,7 +48,7 @@ let obj = function _executeHeadlessTask() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -360,7 +360,7 @@ let obj = function _executeHeadlessTask() {
               closure_8 = closure_10;
               value.warn("Failed to submit analytics", closure_8);
               c12 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
             case 13:
             {

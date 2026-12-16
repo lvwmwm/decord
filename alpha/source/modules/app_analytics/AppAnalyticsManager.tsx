@@ -1,23 +1,23 @@
-// Module ID: 20338
-// Function ID: 20339
+// Module ID: 20463
+// Function ID: 20464
 // Name: AppAnalyticsManager
-// Dependencies: [2145, 2137, 5449, 7802, 6081, 5450, 1071, 1088, 7620, 5087, 5621, 5624, 19735, 5941, 2]
+// Dependencies: [2146, 2138, 5515, 7872, 6151, 5516, 1071, 1088, 7690, 5157, 5690, 5693, 19857, 6010, 2]
 
-// Module 20338 (AppAnalyticsManager)
+// Module 20463 (AppAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import Timers from "Timers" /* 5087 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 5941 */;
-import getGamePlatformDefault from "getGamePlatform" /* 19735 */;
-import RunningGameStore from "RunningGameStore" /* 2145 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
-import SpeakingStore from "SpeakingStore" /* 6081 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import Timers from "Timers" /* 5157 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
+import ActivityTypes from "ActivityTypes" /* 5693 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6010 */;
+import getGamePlatformDefault from "getGamePlatform" /* 19857 */;
+import RunningGameStore from "RunningGameStore" /* 2146 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7872 */;
+import SpeakingStore from "SpeakingStore" /* 6151 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5516 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let map;

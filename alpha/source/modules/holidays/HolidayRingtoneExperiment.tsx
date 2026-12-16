@@ -1,10 +1,10 @@
-// Module ID: 20430
-// Function ID: 20431
+// Module ID: 20555
+// Function ID: 20556
 // Name: HolidayRingtoneExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 
-// Module 20430 (HolidayRingtoneExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 20555 (HolidayRingtoneExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-holiday-ringtone", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

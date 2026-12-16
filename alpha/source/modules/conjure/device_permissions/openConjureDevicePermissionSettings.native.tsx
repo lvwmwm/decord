@@ -1,13 +1,13 @@
-// Module ID: 14729
-// Function ID: 14730
+// Module ID: 14815
+// Function ID: 14816
 // Name: openConjureDevicePermissionSettings
-// Dependencies: [5671, 14730, 2125, 14730, 2]
+// Dependencies: [5740, 14816, 2126, 14816, 2]
 // Exports: default
 
-// Module 14729 (openConjureDevicePermissionSettings)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ConjureDevicePermissionSettingsSheet from "ConjureDevicePermissionSettingsSheet" /* 14730 */;
+// Module 14815 (openConjureDevicePermissionSettings)
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ConjureDevicePermissionSettingsSheet from "ConjureDevicePermissionSettingsSheet" /* 14816 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/device_permissions/openConjureDevicePermissionSettings.native.tsx");
@@ -18,6 +18,6 @@ export default function _default(arg0) {
   ({ applicationId, appName } = arg0);
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(14730, dependencyMap.paths);
+  const tmp2 = asyncRequire(14816, dependencyMap.paths);
   openLazy(tmp2, ConjureDevicePermissionSettingsSheet.CONJURE_DEVICE_PERMISSION_SETTINGS_SHEET_KEY, { applicationId, appName });
 };

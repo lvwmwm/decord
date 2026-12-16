@@ -1,10 +1,9 @@
 // Module ID: 7108
 // Function ID: 7109
-// Dependencies: []
-// Exports: useNativeGestureRole
+// Dependencies: [7109]
 
 // Module 7108
+import _modDef7109 from "module_7109" /* 7109 */;
 
-export function useNativeGestureRole(arg0, children) {
 
-}
+export default _modDef7109;

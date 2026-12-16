@@ -1,28 +1,28 @@
-// Module ID: 12452
-// Function ID: 12453
+// Module ID: 12583
+// Function ID: 12584
 // Name: FileUploadActionComponent
-// Dependencies: [5, 19, 17, 5093, 8282, 1071, 21, 5244, 5921, 6857, 12453, 1113, 6172, 7683, 11036, 8106, 6941, 8684, 38, 504, 12455, 6606, 6577, 12456, 2123, 5669, 6581, 12457, 9988, 11496, 2024, 11495, 6579, 5761, 575, 6948, 2]
+// Dependencies: [5, 19, 17, 5162, 8354, 1071, 21, 5310, 5990, 6927, 12584, 1114, 6242, 7753, 11113, 8178, 7011, 8759, 38, 504, 12586, 6676, 6647, 12587, 2124, 5738, 6651, 12588, 10065, 11572, 2025, 11571, 6649, 5830, 575, 7018, 2]
 // Exports: default
 
-// Module 12452 (FileUploadActionComponent)
+// Module 12583 (FileUploadActionComponent)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import FileSizeUtils from "FileSizeUtils" /* 5921 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
-import TableRow2 from "TableRow" /* 6857 */;
-import XSmallIcon from "XSmallIcon" /* 6941 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
-import DraftStore from "DraftStore" /* 8282 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import AttachmentPreview from "AttachmentPreview" /* 11036 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
-import FileUpIcon from "FileUpIcon" /* 12453 */;
+import intl3 from "intl" /* 1114 */;
+import FileSizeUtils from "FileSizeUtils" /* 5990 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6242 */;
+import TableRow2 from "TableRow" /* 6927 */;
+import XSmallIcon from "XSmallIcon" /* 7011 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7753 */;
+import DraftStore from "DraftStore" /* 8354 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
+import AttachmentPreview from "AttachmentPreview" /* 11113 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11571 */;
+import FileUpIcon from "FileUpIcon" /* 12584 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const AttachmentPreviewDefault = AttachmentPreview;
@@ -85,8 +85,8 @@ function File(upload) {
   filename = upload.filename;
   tmp5 = AttachmentPreviewDefault;
   if (filename == null) {
-    const intl = tmp3(1113).intl;
-    filename = intl.string(tmp3(1113).t.ZMirp0);
+    const intl = tmp3(1114).intl;
+    filename = intl.string(tmp3(1114).t.ZMirp0);
   }
   obj4 = {
     variant: "tertiary",
@@ -97,8 +97,8 @@ function File(upload) {
     },
     accessibilityLabel: intl2.string(intl3.t.N86XcP)
   };
-  IconButton = tmp3(8106).IconButton;
-  intl2 = tmp3(1113).intl;
+  IconButton = tmp3(8178).IconButton;
+  intl2 = tmp3(1114).intl;
   return React4(TableRow, obj);
 }
 const View = react_native.View;
@@ -184,7 +184,7 @@ export default function FileUploadActionComponent(maxValues) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -223,7 +223,7 @@ export default function FileUploadActionComponent(maxValues) {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (1 === tmp5) {
           c6 = 0;

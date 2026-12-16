@@ -1,14 +1,14 @@
-// Module ID: 8915
-// Function ID: 8916
+// Module ID: 8990
+// Function ID: 8991
 // Name: openMediaModal
-// Dependencies: [32, 5, 5672, 1071, 1500, 8916, 2125, 8917, 8918, 38, 5671, 8943, 5809, 8944, 2]
+// Dependencies: [32, 5, 5741, 1071, 1501, 8991, 2126, 8992, 8993, 38, 5740, 9018, 5878, 9019, 2]
 // Exports: openMediaModal
 
-// Module 8915 (openMediaModal)
+// Module 8990 (openMediaModal)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj = function _openMediaModal() {
@@ -85,7 +85,7 @@ let obj = function _openMediaModal() {
       closure_1_11.markSessionStarted(obj4);
       closure_1_12();
     });
-    await "JSON";
+    await "IconComponent";
     initialIndex = tmp;
     ({ originViewOrOriginLayout: c0, initialIndex } = closure_0);
     if (initialIndex === undefined) {
@@ -97,7 +97,7 @@ let obj = function _openMediaModal() {
     }
     let obj4 = {};
     let closure_7 = Object.assign(tmp24, Object.assign({ originViewOrOriginLayout: 0, initialIndex: 0, initialSources: 0, analyticsSource: 0, channelId: 0, onClose: 0, openAs: 0 }));
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };

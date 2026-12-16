@@ -1,22 +1,22 @@
-// Module ID: 11970
-// Function ID: 11971
+// Module ID: 12100
+// Function ID: 12101
 // Name: OfficialConnectionIcon
-// Dependencies: [19, 17, 1071, 21, 5244, 7699, 7717, 575, 1089, 1188, 11971, 11972, 2]
+// Dependencies: [19, 17, 1071, 21, 5310, 7769, 7787, 575, 1089, 1189, 12101, 12102, 2]
 // Exports: default
 
-// Module 11970 (OfficialConnectionIcon)
+// Module 12100 (OfficialConnectionIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import native from "native" /* 1188 */;
-import useRoleIconProps2 from "useRoleIconProps" /* 7699 */;
-import RoleIconDefault from "RoleIcon" /* 7717 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11971 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11972 */;
+import native from "native" /* 1189 */;
+import useRoleIconProps2 from "useRoleIconProps" /* 7769 */;
+import RoleIconDefault from "RoleIcon" /* 7787 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12101 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12102 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -92,11 +92,11 @@ export default function OfficialConnectionIcon(arg0) {
   items1 = [style, size1];
   const obj5 = { style: items2, size: native.Icon.Sizes.CUSTOM, source: AssetRegistryDefault, color: roleColor };
   items2 = [tmp.verifiedCheck, size1];
-  const Icon = tmp2(1188).Icon;
+  const Icon = tmp2(1189).Icon;
   items3 = [metroRequire(Icon, obj5), ];
   const obj6 = { style: items4, size: native.Icon.Sizes.CUSTOM, source: AssetRegistryDefault2, color: PRIMARY_630 };
   items4 = [tmp.verifiedCheck, size1];
-  const Icon2 = tmp2(1188).Icon;
+  const Icon2 = tmp2(1189).Icon;
   items3[1] = metroRequire(Icon2, obj6);
   return metroImportDefault(View, obj4);
 };

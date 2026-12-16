@@ -1,12 +1,12 @@
-// Module ID: 17871
-// Function ID: 17872
+// Module ID: 17961
+// Function ID: 17962
 // Name: mfa/MFAActionCreators
-// Dependencies: [17872, 17873, 17882, 2]
+// Dependencies: [17962, 17963, 17972, 2]
 // Exports: openMFAModal
 
-// Module 17871 (mfa/MFAActionCreators)
-import MFAConstants from "MFAConstants" /* 17872 */;
-import MFA from "MFA" /* 17882 */;
+// Module 17961 (mfa/MFAActionCreators)
+import MFAConstants from "MFAConstants" /* 17962 */;
+import MFA from "MFA" /* 17972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

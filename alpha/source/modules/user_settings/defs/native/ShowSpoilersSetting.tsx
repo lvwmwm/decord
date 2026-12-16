@@ -1,15 +1,15 @@
-// Module ID: 17662
-// Function ID: 17663
+// Module ID: 17752
+// Function ID: 17753
 // Name: ShowSpoilersSetting
-// Dependencies: [19, 8486, 1071, 5068, 1113, 11884, 2]
+// Dependencies: [19, 8561, 1071, 5138, 1114, 11960, 2]
 
-// Module 17662 (ShowSpoilersSetting)
+// Module 17752 (ShowSpoilersSetting)
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
+import intl4 from "intl" /* 1114 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

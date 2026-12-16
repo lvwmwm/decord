@@ -1,14 +1,14 @@
-// Module ID: 20884
-// Function ID: 20885
+// Module ID: 21039
+// Function ID: 21040
 // Name: useIsMFAEnabled
-// Dependencies: [9252, 1389, 1071, 563, 2]
+// Dependencies: [9329, 1390, 1071, 563, 2]
 // Exports: useIsMFAEnabled
 
-// Module 20884 (useIsMFAEnabled)
+// Module 21039 (useIsMFAEnabled)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import Constants from "Constants" /* 1071 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const MFALevels = Constants.MFALevels;

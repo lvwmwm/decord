@@ -1,12 +1,12 @@
-// Module ID: 16749
-// Function ID: 16750
+// Module ID: 16840
+// Function ID: 16841
 // Name: SafetySettingsUtils
-// Dependencies: [1071, 1258, 2]
+// Dependencies: [1071, 1259, 2]
 // Exports: trackSafetySettingsNoticeAnalytics
 
-// Module 16749 (SafetySettingsUtils)
+// Module 16840 (SafetySettingsUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

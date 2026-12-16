@@ -1,16 +1,16 @@
-// Module ID: 12405
-// Function ID: 12406
+// Module ID: 12536
+// Function ID: 12537
 // Name: ExperimentEmbedPlatformUtils
-// Dependencies: [5671, 12406, 2125, 11903, 11904, 5865, 5664, 2]
+// Dependencies: [5740, 12537, 2126, 11979, 11980, 5934, 5733, 2]
 // Exports: handleCodedLinkExperimentEmbedTap
 
-// Module 12405 (ExperimentEmbedPlatformUtils)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ExperimentManager from "ExperimentManager" /* 5664 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5865 */;
-import useLegacyExperiments from "useLegacyExperiments" /* 11903 */;
-import useApexExperiments from "useApexExperiments" /* 11904 */;
+// Module 12536 (ExperimentEmbedPlatformUtils)
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ExperimentManager from "ExperimentManager" /* 5733 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5934 */;
+import useLegacyExperiments from "useLegacyExperiments" /* 11979 */;
+import useApexExperiments from "useApexExperiments" /* 11980 */;
 import size from "module_2" /* 2 */;
 
 const regExp = new RegExp("^dev://experiment/([-\\w._0-9]+)(?:/([0-9]+))?$", "i");
@@ -60,5 +60,5 @@ export function handleCodedLinkExperimentEmbedTap(experimentFromEmbedURL, experi
   }
   const obj3 = { id: experimentFromEmbedURL };
   const obj6 = ActionSheetActionCreatorsDefault;
-  obj6.openLazy(asyncRequire(12406, dependencyMap.paths), "ExperimentOverrideSheet", obj3);
+  obj6.openLazy(asyncRequire(12537, dependencyMap.paths), "ExperimentOverrideSheet", obj3);
 }

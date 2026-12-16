@@ -1,12 +1,12 @@
-// Module ID: 15419
-// Function ID: 15420
+// Module ID: 15508
+// Function ID: 15509
 // Name: GuildBadgeSun
-// Dependencies: [19, 21, 15399, 8109, 2]
+// Dependencies: [19, 21, 15488, 8181, 2]
 // Exports: GuildBadgeSun
 
-// Module 15419 (GuildBadgeSun)
-import inlineStyles from "inlineStyles" /* 8109 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15399 */;
+// Module 15508 (GuildBadgeSun)
+import inlineStyles from "inlineStyles" /* 8181 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15488 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

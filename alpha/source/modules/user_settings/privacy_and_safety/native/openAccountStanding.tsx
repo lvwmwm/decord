@@ -1,12 +1,12 @@
-// Module ID: 12598
-// Function ID: 12599
+// Module ID: 12729
+// Function ID: 12730
 // Name: openAccountStanding
-// Dependencies: [1071, 8274, 2]
+// Dependencies: [1071, 8346, 2]
 // Exports: openAccountStanding
 
-// Module 12598 (openAccountStanding)
+// Module 12729 (openAccountStanding)
 import Constants from "Constants" /* 1071 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
+import openUserSettings from "openUserSettings" /* 8346 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

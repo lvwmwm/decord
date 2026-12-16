@@ -1,8 +1,8 @@
-// Module ID: 12042
-// Function ID: 12043
+// Module ID: 12171
+// Function ID: 12172
 // Dependencies: [2]
 
-// Module 12042
+// Module 12171
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/plant_vase.png.js");

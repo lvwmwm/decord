@@ -1,10 +1,10 @@
-// Module ID: 6052
-// Function ID: 6053
+// Module ID: 6122
+// Function ID: 6123
 // Name: useInterval
 // Dependencies: [19, 38, 2]
 // Exports: default
 
-// Module 6052 (useInterval)
+// Module 6122 (useInterval)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 13534
-// Function ID: 13535
+// Module ID: 13615
+// Function ID: 13616
 // Name: useBoostToUnlockFeaturedPowerup
-// Dependencies: [32, 19, 5115, 8525, 8526, 1071, 8445, 504, 8521, 2]
+// Dependencies: [32, 19, 5174, 8600, 8601, 1071, 8520, 504, 8596, 2]
 // Exports: default
 
-// Module 13534 (useBoostToUnlockFeaturedPowerup)
+// Module 13615 (useBoostToUnlockFeaturedPowerup)
 import Constants from "Constants" /* 1071 */;
-import Powerups from "Powerups" /* 8445 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
+import Powerups from "Powerups" /* 8520 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8600 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

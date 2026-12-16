@@ -1,12 +1,12 @@
-// Module ID: 9555
-// Function ID: 9556
+// Module ID: 9632
+// Function ID: 9633
 // Name: useVirtualCurrencyData
-// Dependencies: [19, 8363, 9556, 2]
+// Dependencies: [19, 8436, 9633, 2]
 // Exports: useVirtualCurrencyData
 
-// Module 9555 (useVirtualCurrencyData)
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
-import _mod9556 from "module_9556" /* 9556 */;
+// Module 9632 (useVirtualCurrencyData)
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
+import _mod9633 from "module_9633" /* 9633 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ export function useVirtualCurrencyData(product, canUseShopDiscountsResult) {
   const obj = CollectiblesProductUtils;
   const obj2 = { product, hasShopDiscount: canUseShopDiscountsResult };
   const productOrbPrice = obj.getProductOrbPrice(obj2);
-  const obj3 = _mod9556;
+  const obj3 = _mod9633;
   const balance = obj3.useFetchVirtualCurrencyBalance().balance;
   const items = [productOrbPrice, balance];
   const obj4 = {

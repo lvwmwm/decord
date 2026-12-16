@@ -1,13 +1,13 @@
-// Module ID: 16652
-// Function ID: 16653
+// Module ID: 16743
+// Function ID: 16744
 // Name: UserProfileClipsWidgetNotice
-// Dependencies: [19, 21, 1113, 14997, 15119, 8103, 2]
+// Dependencies: [19, 21, 1114, 15084, 15208, 8175, 2]
 // Exports: default
 
-// Module 16652 (UserProfileClipsWidgetNotice)
+// Module 16743 (UserProfileClipsWidgetNotice)
 import Fragment from "Fragment" /* 21 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14997 */;
-import BoardWidgetUtils from "BoardWidgetUtils" /* 15119 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15084 */;
+import BoardWidgetUtils from "BoardWidgetUtils" /* 15208 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,11 +34,11 @@ export default function _default(variant) {
     const InlineNotice = require("InlineNotice").InlineNotice;
     const tmp4 = jsx;
     if (obj.EDIT === variant) {
-      const intl2 = tmp5(1113).intl;
-      stringResult = intl2.string(tmp5(1113).t.YNkH4t);
+      const intl2 = tmp5(1114).intl;
+      stringResult = intl2.string(tmp5(1114).t.YNkH4t);
     } else if (tmp6.REORDER === variant) {
-      const intl = tmp5(1113).intl;
-      stringResult = intl.string(tmp5(1113).t.kHGYj3);
+      const intl = tmp5(1114).intl;
+      stringResult = intl.string(tmp5(1114).t.kHGYj3);
     }
     obj = { type: "info", role: "none", message: stringResult };
     tmp4Result = tmp4(InlineNotice, obj);

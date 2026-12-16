@@ -1,11 +1,11 @@
-// Module ID: 8835
-// Function ID: 8836
+// Module ID: 8910
+// Function ID: 8911
 // Name: ProfileEffectUtils
-// Dependencies: [8836, 2]
+// Dependencies: [8911, 2]
 // Exports: calculateProfileEffectHeight, shouldAnimate
 
-// Module 8835 (ProfileEffectUtils)
-import getAssetWHRatio from "getAssetWHRatio" /* 8836 */;
+// Module 8910 (ProfileEffectUtils)
+import getAssetWHRatio from "getAssetWHRatio" /* 8911 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_effects/native/ProfileEffectUtils.tsx");

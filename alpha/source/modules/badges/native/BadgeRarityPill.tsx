@@ -1,25 +1,25 @@
-// Module ID: 14025
-// Function ID: 14026
+// Module ID: 14106
+// Function ID: 14107
 // Name: BadgeRarityPill
-// Dependencies: [19, 17, 21, 575, 1393, 14026, 1113, 14028, 5241, 14030, 14032, 5244, 5251, 6050, 5762, 2]
+// Dependencies: [19, 17, 21, 575, 1394, 14107, 1114, 14109, 5307, 14111, 14113, 5310, 5317, 6120, 5831, 2]
 // Exports: default
 
-// Module 14025 (BadgeRarityPill)
+// Module 14106 (BadgeRarityPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import BadgeRarity from "BadgeRarity" /* 1393 */;
-import ColorUtils from "ColorUtils" /* 5241 */;
-import shared from "shared" /* 5251 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14026 */;
-import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14028 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14030 */;
-import ExperimentalMythicIcon from "ExperimentalMythicIcon" /* 14032 */;
+import intl5 from "intl" /* 1114 */;
+import BadgeRarity from "BadgeRarity" /* 1394 */;
+import ColorUtils from "ColorUtils" /* 5307 */;
+import shared from "shared" /* 5317 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useThemeDefault from "useTheme" /* 6120 */;
+import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14107 */;
+import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14109 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14111 */;
+import ExperimentalMythicIcon from "ExperimentalMythicIcon" /* 14113 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -52,24 +52,24 @@ export default function BadgeRarityPill(rarity) {
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   if (BadgeRarity.BadgeRarity.COMMON === rarity) {
     const obj2 = { Icon: ExperimentalCommonIcon.ExperimentalCommonIcon, label: intl3.string(intl5.t.L0K5ci), background: null, border: null, text: isThemeLightResult ? unsafe_rawColors.NEUTRAL_45 : unsafe_rawColors.NEUTRAL_15 };
-    intl3 = tmp2(1113).intl;
+    intl3 = tmp2(1114).intl;
     ({ OPACITY_24: obj6.background, NEUTRAL_35: obj6.border } = unsafe_rawColors);
     tmp5 = obj2;
   } else if (BadgeRarity.BadgeRarity.RARE === rarity) {
     const obj3 = { Icon: ExperimentalRareIcon.ExperimentalRareIcon, label: intl2.string(intl5.t["sTx/5z"]), background: tmp2Result.hexOpacityToRgba(unsafe_rawColors.ILLO_BLUE_40, c6), border: unsafe_rawColors.ILLO_BLUE_40, text: isThemeLightResult ? unsafe_rawColors.ILLO_BLUE_50 : unsafe_rawColors.ILLO_BLUE_30 };
-    intl2 = tmp2(1113).intl;
+    intl2 = tmp2(1114).intl;
     tmp5 = obj3;
     tmp2Result = ColorUtils;
   } else if (BadgeRarity.BadgeRarity.EPIC === rarity) {
     const obj4 = { Icon: ExperimentalEpicIcon.ExperimentalEpicIcon, label: intl.string(intl5.t.RD8RiN), background: tmp2Result3.hexOpacityToRgba(unsafe_rawColors.ILLO_PURPLE_40, c6), border: unsafe_rawColors.ILLO_PURPLE_40, text: isThemeLightResult ? unsafe_rawColors.ILLO_PURPLE_50 : unsafe_rawColors.ILLO_PURPLE_30 };
-    intl = tmp2(1113).intl;
+    intl = tmp2(1114).intl;
     tmp5 = obj4;
     tmp2Result3 = ColorUtils;
   } else {
     tmp5 = null;
     if (BadgeRarity.BadgeRarity.MYTHIC === rarity) {
       const obj5 = { Icon: ExperimentalMythicIcon.ExperimentalMythicIcon, label: intl4.string(intl5.t.vqc1ol), background: tmp2Result4.hexOpacityToRgba(unsafe_rawColors.ILLO_ORANGE_40, c6), border: unsafe_rawColors.ILLO_ORANGE_40, text: isThemeLightResult ? unsafe_rawColors.ILLO_ORANGE_50 : unsafe_rawColors.ILLO_ORANGE_30 };
-      intl4 = tmp2(1113).intl;
+      intl4 = tmp2(1114).intl;
       tmp5 = obj5;
       tmp2Result4 = ColorUtils;
     }

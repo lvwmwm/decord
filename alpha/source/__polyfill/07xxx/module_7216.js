@@ -1,177 +1,75 @@
 // Module ID: 7216
 // Function ID: 7217
-// Dependencies: [19, 21, 1659, 7000, 7214, 6997, 7007, 7190, 5834]
-// Exports: default
+// Dependencies: [7098, 7099]
 
 // Module 7216
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 6997 */;
-import react_mod from "react" /* 19 */;
-import Fragment from "Fragment" /* 21 */;
+import tagMessage from "tagMessage" /* 7098 */;
+import State from "State" /* 7099 */;
 
-let c2;
-let c3;
-let closure_4;
-let hasOwnProperty;
-let metroRequire;
-let react = react_mod;
-({ useCallback: c2, useMemo: c3, useRef: closure_4 } = react);
-react = react_mod;
-({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-
-export default function _default(children) {
-  let BottomSheetModalInternalProvider;
-  let items2;
-  let obj4;
-  let sharedValue;
-  let sharedValue1;
-  let closure_3;
-  let mountSheet;
-  children = children.children;
-  let obj = sharedValue(sharedValue1[2]);
-  sharedValue = obj.useSharedValue(sharedValue(sharedValue1[3]).INITIAL_CONTAINER_HEIGHT);
-  const obj2 = sharedValue(sharedValue1[2]);
-  sharedValue1 = obj2.useSharedValue(sharedValue(sharedValue1[3]).INITIAL_CONTAINER_OFFSET);
-  let tmp3 = closure_3(() => {
-    const obj = sharedValue(sharedValue1[4]);
-    return "bottom-sheet-portal-" + obj.id();
-  }, []);
-  const hostName = tmp3;
-  closure_3 = mountSheet([]);
-  let tmp4 = hostName((key, current, arg2) => {
-    let closure_0 = key;
-    const current1 = closure_3.current;
-    const substr = current1.slice();
-    const findIndexResult = substr.findIndex((key) => key.key === closure_0);
-    const tmp = closure_3;
-    if (-1 === findIndexResult) {
-      const tmp5 = substr[substr.length - 1] && !substr[substr.length - 1].willUnmount;
-      if (tmp5) {
-        const tmp7 = require;
-        if (arg2 === GESTURE_SOURCE.MODAL_STACK_BEHAVIOR.replace) {
-          if (substr[substr.length - 1].ref != null) {
-            const current2 = ref2.current;
-            if (current2 != null) {
-              current2.dismiss();
-            }
-          }
-        } else if (arg2 === tmp7(6997).MODAL_STACK_BEHAVIOR.switch) {
-          if (substr[substr.length - 1].ref != null) {
-            current = ref.current;
-            if (current != null) {
-              current.minimize();
-            }
-          }
-        }
-      }
-      if (-1 !== findIndexResult) {
-        substr.splice(findIndexResult, 1);
-        if (current != null) {
-          const current3 = current.current;
-          if (current3 != null) {
-            current3.restore();
-          }
-        }
-      }
-      const obj = { key, ref: current, willUnmount: false };
-      substr.push(obj);
-      tmp.current = substr;
-    }
-  }, []);
-  mountSheet = tmp4;
-  let tmp5 = hostName((arg0) => {
-    let closure_0 = arg0;
-    const current1 = closure_3.current;
-    const substr = current1.slice();
-    const findIndexResult = substr.findIndex((key) => key.key === closure_0);
-    let tmp3 = findIndexResult === substr.length - 1;
-    substr.splice(findIndexResult, 1);
-    closure_3.current = substr;
-    if (tmp3) {
-      tmp3 = closure_3.current.length > 0;
-    }
-    if (tmp3) {
-      tmp3 = tmp5;
-    }
-    if (tmp3) {
-      tmp3 = !tmp5.willUnmount;
-    }
-    if (tmp3) {
-      const ref = closure_3.current[closure_3.current.length - 1].ref;
-      if (ref != null) {
-        const current = ref.current;
-        if (current != null) {
-          current.restore();
-        }
-      }
-    }
-  }, []);
-  const unmountSheet = tmp5;
-  const tmp6 = hostName((arg0) => {
-    let closure_0 = arg0;
-    const current1 = closure_3.current;
-    const substr = current1.slice();
-    const findIndexResult = substr.findIndex((key) => key.key === closure_0);
-    const diff = substr.length - 1;
-    const tmp = closure_3;
-    if (-1 !== findIndexResult) {
-      substr[findIndexResult].willUnmount = true;
-    }
-    const tmp4 = findIndexResult === diff && substr.length > 1;
-    if (tmp4) {
-      if (substr[substr.length - 2].ref != null) {
-        const current = ref.current;
-        if (current != null) {
-          current.restore();
-        }
-      }
-    }
-    tmp.current = substr;
-  }, []);
-  const willUnmountSheet = tmp6;
-  let tmp7 = hostName((arg0) => {
-    let found;
-    let closure_0 = arg0;
-    const current1 = closure_3.current;
-    if (arg0) {
-      found = current1.find((key) => key.key === closure_0);
-    } else {
-      found = current1[tmp.current.length - 1];
-    }
-    let flag = found;
-    if (flag) {
-      flag = true;
-      if (found.ref != null) {
-        const current = ref.current;
-        flag = true;
-        if (current != null) {
-          current.dismiss();
-          flag = true;
-        }
-      }
-    }
-    return flag;
-  }, []);
-  const dismiss = tmp7;
-  const tmp8 = hostName(() => {
-    let current = closure_3.current;
-    const mapped = current.map((ref) => {
-      if (ref.ref != null) {
-        const current = ref.current;
-        if (current != null) {
-          current.dismiss();
-        }
-      }
-    });
-  }, []);
-  const dismissAll = tmp8;
-  const items = [tmp7, tmp8];
-  const items1 = [tmp3, sharedValue, sharedValue1, tmp4, tmp5, tmp6];
-  const tmp9 = closure_3(() => ({ dismiss, dismissAll }), items);
-  const obj3 = { value: tmp9, children: willUnmountSheet(BottomSheetModalInternalProvider, obj4) };
-  const tmp10 = closure_3(() => ({ hostName, containerHeight: sharedValue, containerOffset: sharedValue1, mountSheet, unmountSheet, willUnmountSheet }), items1);
-  const BottomSheetModalProvider = sharedValue(sharedValue1[6]).BottomSheetModalProvider;
-  obj4 = { value: tmp10, children: items2 };
-  BottomSheetModalInternalProvider = sharedValue(sharedValue1[6]).BottomSheetModalInternalProvider;
-  items2 = [unmountSheet(sharedValue(sharedValue1[7]).BottomSheetHostingContainer, { containerOffset: sharedValue1, containerHeight: sharedValue }), unmountSheet(sharedValue(sharedValue1[8]).PortalProvider, { rootHostName: tmp3, children })];
-  return unmountSheet(BottomSheetModalProvider, obj3);
+let activate;
+let deactivate;
+let fail;
+let tmp10;
+let tmp11;
+let tmp12;
+let tmp2;
+let tmp3;
+let tmp4;
+let tmp5;
+let tmp6;
+let tmp7;
+let tmp8;
+let tmp9;
+const items = [{ code: "(function pnpm_gestureStateManagerTs1(handlerTag,state){let[tagMessage]=this.__closure;if(globalThis._setGestureStateSync){globalThis._setGestureStateSync(handlerTag,state);}else if(globalThis._setGestureStateAsync){globalThis._setGestureStateAsync(handlerTag,state);}else{throw new Error(tagMessage('Failed to set gesture state'));}})" }, tagMessage.tagMessage];
+[tmp2, tmp3] = items;
+function pnpm_gestureStateManagerTs1(arg0, arg1) {
+  const _globalThis = globalThis;
+  if (globalThis._setGestureStateSync) {
+    _globalThis._setGestureStateSync(arg0, arg1);
+  } else if (_globalThis._setGestureStateAsync) {
+    const _globalThis2 = globalThis;
+    const result = globalThis._setGestureStateAsync(arg0, arg1);
+  } else {
+    const _Error = Error;
+    const self = this;
+    const self2 = this;
+    const error = new Error(_undefined("Failed to set gesture state"));
+    throw error;
+  }
+}
+const items1 = [tmp3];
+pnpm_gestureStateManagerTs1.__closure = items1;
+pnpm_gestureStateManagerTs1.__workletHash = 7329582373210;
+pnpm_gestureStateManagerTs1.__initData = tmp2;
+const items2 = [{ code: "(function activate_Pnpm_gestureStateManagerTs2(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.ACTIVE);})" }, pnpm_gestureStateManagerTs1, State.State];
+[tmp4, tmp5, tmp6] = items2;
+const obj = { activate, fail, deactivate };
+activate = function activate(arg0) {
+  _undefined(arg0, _undefined2.ACTIVE);
 };
+const items3 = [tmp5, tmp6];
+activate.__closure = items3;
+activate.__workletHash = 1857335023251;
+activate.__initData = tmp4;
+const items4 = [{ code: "(function fail_Pnpm_gestureStateManagerTs3(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.FAILED);})" }, pnpm_gestureStateManagerTs1, State.State];
+[tmp7, tmp8, tmp9] = items4;
+fail = function fail(arg0) {
+  _undefined(arg0, _undefined2.FAILED);
+};
+const items5 = [tmp8, tmp9];
+fail.__closure = items5;
+fail.__workletHash = 2377190791686;
+fail.__initData = tmp7;
+const items6 = [{ code: "(function deactivate_Pnpm_gestureStateManagerTs4(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.END);})" }, pnpm_gestureStateManagerTs1, State.State];
+let c0;
+let c1;
+[tmp10, tmp11, tmp12] = items6;
+deactivate = function deactivate(arg0) {
+  _undefined(arg0, _undefined2.END);
+};
+const items7 = [tmp11, tmp12];
+deactivate.__closure = items7;
+deactivate.__workletHash = 3880091307703;
+deactivate.__initData = tmp10;
+
+export const GestureStateManager = obj;

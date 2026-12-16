@@ -1,24 +1,24 @@
-// Module ID: 14041
-// Function ID: 14042
+// Module ID: 14122
+// Function ID: 14123
 // Name: BadgeSocialComparison
-// Dependencies: [19, 17, 1389, 8907, 21, 5244, 575, 8792, 14042, 1113, 2159, 14015, 5762, 5958, 14043, 1659, 504, 14016, 2]
+// Dependencies: [19, 17, 1390, 8982, 21, 5310, 575, 8867, 14123, 1114, 2160, 14096, 5831, 6027, 14124, 1660, 504, 14097, 2]
 // Exports: default
 
-// Module 14041 (BadgeSocialComparison)
+// Module 14122 (BadgeSocialComparison)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import StringUtils from "StringUtils" /* 2159 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import BadgeId from "BadgeId" /* 8792 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14015 */;
-import BadgeUtils from "BadgeUtils" /* 14016 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import StringUtils from "StringUtils" /* 2160 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import BadgeId from "BadgeId" /* 8867 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14096 */;
+import BadgeUtils from "BadgeUtils" /* 14097 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
+import UserStore from "UserStore" /* 1390 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -33,9 +33,9 @@ function getActivityStatCount(badge) {
   const tmp3 = badge_id === BadgeId.BadgeId.GAME_VARIETY || badge_id === BadgeId.BadgeId.STREAMING || badge_id === BadgeId.BadgeId.GAME_TIME;
   if (tmp3) {
     if (badge.badge_id === BadgeId.BadgeId.GAME_VARIETY) {
-      let HOURS = tmp(14042).BadgeUnit.GAMES;
+      let HOURS = tmp(14123).BadgeUnit.GAMES;
     } else {
-      HOURS = tmp(14042).BadgeUnit.HOURS;
+      HOURS = tmp(14123).BadgeUnit.HOURS;
     }
     const stats = badge.stats;
     let value;
@@ -81,12 +81,12 @@ function EligibleBadgeSocialComparison(arg0) {
   ({ contentOpacity, viewerTier, displayedTier } = arg0);
   const tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = displayedUserId(14043);
+  let obj = displayedUserId(14124);
   const badgeSocialComparisonMobileEnabled = obj.useBadgeSocialComparisonMobileEnabled({ location: "BadgeSocialComparisonMobile" });
   const items = [closure_11, contentOpacity];
   let c0;
   [tmp5, tmp6] = items;
-  const obj2 = displayedUserId(1659);
+  const obj2 = displayedUserId(1660);
   class BadgeSocialComparisonTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -113,12 +113,12 @@ function EligibleBadgeSocialComparison(arg0) {
     tmp13Result = null;
     if (tmp9) {
       const badge_id = badge.badge_id;
-      const tmp11 = badge_id === displayedUserId(8792).BadgeId.GAME_VARIETY || badge_id === displayedUserId(8792).BadgeId.STREAMING || badge_id === displayedUserId(8792).BadgeId.GAME_TIME;
+      const tmp11 = badge_id === displayedUserId(8867).BadgeId.GAME_VARIETY || badge_id === displayedUserId(8867).BadgeId.STREAMING || badge_id === displayedUserId(8867).BadgeId.GAME_TIME;
       if (!tmp11) {
         const obj3 = { style: items6, pointerEvents: str, "aria-hidden": !isContentShown, children: tmp15(tmp16, obj4) };
         items6 = [tmp.wrapper, animatedStyle];
         str = "none";
-        View = _modDef1659.View;
+        View = _modDef1660.View;
         if (isContentShown) {
           str = "auto";
         }
@@ -130,7 +130,7 @@ function EligibleBadgeSocialComparison(arg0) {
         if (stateFromStores != null) {
           avatarURL = stateFromStores.getAvatarURL(undefined, 32, false);
         }
-        const string = tmp2(1113).intl.string;
+        const string = tmp2(1114).intl.string;
         class BadgeSocialComparisonTsx1 {
           constructor() {
             const obj = { opacity: _undefined.get() };
@@ -151,8 +151,8 @@ function EligibleBadgeSocialComparison(arg0) {
           targetUsername = username;
         }
         if (targetUsername == null) {
-          const intl = tmp2(1113).intl;
-          targetUsername = intl.string(tmp2(1113).t.KD6OJJ);
+          const intl = tmp2(1114).intl;
+          targetUsername = intl.string(tmp2(1114).t.KD6OJJ);
         }
         items7[1] = closure_6(closure_10, obj6);
         tmp13Result = tmp13(View, obj3);
@@ -245,23 +245,23 @@ let closure_10 = react.memo(function ComparisonCard(arg0) {
           const result1 = diff1 % 12;
           if (rounded > 0) {
             if (0 < result1) {
-              const intl4 = tmp2(1113).intl;
+              const intl4 = tmp2(1114).intl;
               const obj = { years: rounded, months: result1 };
-              formatToPlainStringResult = intl4.formatToPlainString(tmp2(1113).t.X3Qd8c, obj);
+              formatToPlainStringResult = intl4.formatToPlainString(tmp2(1114).t.X3Qd8c, obj);
             }
             formatToPlainStringResult1 = formatToPlainStringResult;
           }
           if (rounded > 0) {
-            const intl3 = tmp2(1113).intl;
+            const intl3 = tmp2(1114).intl;
             const obj2 = { years: rounded };
-            formatToPlainStringResult = intl3.formatToPlainString(tmp2(1113).t.PClsrw, obj2);
+            formatToPlainStringResult = intl3.formatToPlainString(tmp2(1114).t.PClsrw, obj2);
           } else if (0 < result1) {
-            const intl2 = tmp2(1113).intl;
+            const intl2 = tmp2(1114).intl;
             const obj3 = { months: result1 };
-            formatToPlainStringResult = intl2.formatToPlainString(tmp2(1113).t.kridzK, obj3);
+            formatToPlainStringResult = intl2.formatToPlainString(tmp2(1114).t.kridzK, obj3);
           } else {
-            const intl = tmp2(1113).intl;
-            formatToPlainStringResult = intl.string(tmp2(1113).t["0GsO43"]);
+            const intl = tmp2(1114).intl;
+            formatToPlainStringResult = intl.string(tmp2(1114).t["0GsO43"]);
           }
         }
       }
@@ -288,13 +288,13 @@ let closure_10 = react.memo(function ComparisonCard(arg0) {
     } else {
       const badge_id = badge.badge_id;
       if (BadgeId.BadgeId.GAME_VARIETY === badge_id) {
-        const intl6 = tmp2(1113).intl;
+        const intl6 = tmp2(1114).intl;
         const obj4 = { count: tmp33 };
-        formatToPlainStringResult1 = intl6.formatToPlainString(tmp2(1113).t["r/EUap"], obj4);
+        formatToPlainStringResult1 = intl6.formatToPlainString(tmp2(1114).t["r/EUap"], obj4);
       } else {
-        const intl5 = tmp2(1113).intl;
+        const intl5 = tmp2(1114).intl;
         const obj5 = { hours: tmp33 };
-        formatToPlainStringResult1 = intl5.formatToPlainString(tmp2(1113).t.xCjYxK, obj5);
+        formatToPlainStringResult1 = intl5.formatToPlainString(tmp2(1114).t.xCjYxK, obj5);
       }
     }
   }

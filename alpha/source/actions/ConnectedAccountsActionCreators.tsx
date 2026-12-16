@@ -1,18 +1,18 @@
-// Module ID: 7690
-// Function ID: 7691
+// Module ID: 7760
+// Function ID: 7761
 // Name: ConnectedAccountsActionCreators
-// Dependencies: [5, 7476, 1071, 3, 1287, 7607, 1258, 7691, 7608, 5914, 1266, 572, 2]
+// Dependencies: [5, 7546, 1071, 3, 1288, 7677, 1259, 7761, 7678, 5983, 1267, 572, 2]
 
-// Module 7690 (ConnectedAccountsActionCreators)
+// Module 7760 (ConnectedAccountsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
-import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7607 */;
-import postConnectionCallback from "postConnectionCallback" /* 7608 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
+import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7677 */;
+import postConnectionCallback from "postConnectionCallback" /* 7678 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -216,7 +216,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -324,7 +324,7 @@ let obj = {
       } else {
         logger.error("Two-way link: missing authorize location");
       }
-      await "JSON";
+      await "IconComponent";
       return arg1;
     })();
   },

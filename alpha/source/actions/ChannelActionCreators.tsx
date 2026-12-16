@@ -1,25 +1,25 @@
-// Module ID: 8017
-// Function ID: 8018
+// Module ID: 8089
+// Function ID: 8090
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 8018, 5097, 5093, 5432, 1071, 8019, 1287, 8026, 8033, 6637, 5416, 5802, 6074, 572, 7984, 1258, 1099, 5251, 1113, 8036, 5804, 5992, 2]
+// Dependencies: [32, 5, 8090, 5165, 5162, 5498, 1071, 8091, 1288, 8098, 8105, 6707, 5482, 5871, 6144, 572, 8056, 1259, 1100, 5317, 1114, 8108, 5873, 6061, 2]
 
-// Module 8017 (ChannelActionCreators)
+// Module 8089 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl2 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import shared from "shared" /* 5251 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import preloadChannelDefault from "preloadChannel" /* 5804 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7984 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8026 */;
+import intl2 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import shared from "shared" /* 5317 */;
+import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+import preloadChannelDefault from "preloadChannel" /* 5873 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8056 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8098 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 8018 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
+import ChangelogStore from "ChangelogStore" /* 8090 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let map1;
 let tmp;
 let tmp5;
 let unpackModuleId;
-const transitionToChannel = tmp5(5802);
-const SurveyActionTypes = tmp(8033);
+const transitionToChannel = tmp5(5871);
+const SurveyActionTypes = tmp(8105);
 let closure_6 = ChannelRecord.createChannelRecordFromServer;
 ({ AnalyticEvents: c9, AbortCodes: c10, Endpoints: unpackModuleId, Routes: closure_12, ChannelTypes: map1 } = Constants);
 let obj = {
@@ -76,7 +76,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -316,7 +316,7 @@ let obj = {
         const tmp6 = require;
         if (null != obj2.getRootNavigationRef()) {
           const obj4 = { navigationReplace: flag2 };
-          const tmp6Result = tmp6(5802);
+          const tmp6Result = tmp6(5871);
           tmp6Result.transitionToChannel(channel.id, obj4);
           tmp3 = channel;
         } else {
@@ -371,7 +371,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -492,17 +492,17 @@ let obj = {
     if (flag3 == null) {
       flag3 = false;
     }
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "unicodeVersion" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     tmpResult2.dispatch(obj2);
     if (flag) {
-      const obj5 = flag3(1099);
+      const obj5 = flag3(1100);
       obj5.transitionTo(constants2.FRIENDS);
     }
-    const HTTP = flag3(1287).HTTP;
+    const HTTP = flag3(1288).HTTP;
     const request = { url: closure_11.CHANNEL(id), query: { silent: flag2 }, oldFormErrors: true, rejectWithError: obj7.rejectWithMigratedError() };
     const del = HTTP.del;
-    obj7 = flag3(1287);
+    obj7 = flag3(1288);
     const delResult = del(request);
     const nextPromise = delResult.then(() => {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
@@ -680,7 +680,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -827,7 +827,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -1034,7 +1034,7 @@ let obj = {
       let closure_1;
       closure_0 = tmp4;
       await self.fetchChannel(closure_0);
-      closure_0 = await "JSON";
+      closure_0 = await "IconComponent";
       const tmp = closure_1_6(closure_0);
       const obj6 = { type: "CHANNEL_CREATE", channel: tmp };
       const obj = tmp(c2[15]);

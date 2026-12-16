@@ -1,13 +1,13 @@
-// Module ID: 21024
-// Function ID: 21025
+// Module ID: 21179
+// Function ID: 21180
 // Name: isVoiceRecordingAllowedForUser
-// Dependencies: [502, 2144, 15564, 2]
+// Dependencies: [502, 2145, 15653, 2]
 // Exports: isVoiceRecordingAllowedForUser
 
-// Module 21024 (isVoiceRecordingAllowedForUser)
-import isClipsEnabled from "isClipsEnabled" /* 15564 */;
+// Module 21179 (isVoiceRecordingAllowedForUser)
+import isClipsEnabled from "isClipsEnabled" /* 15653 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ClipsStore from "ClipsStore" /* 2144 */;
+import ClipsStore from "ClipsStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/clips/isVoiceRecordingAllowedForUser.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 19985
-// Function ID: 19986
+// Module ID: 20110
+// Function ID: 20111
 // Name: AccountLinkStore
-// Dependencies: [7609, 504, 572, 2]
+// Dependencies: [7679, 504, 572, 2]
 
-// Module 19985 (AccountLinkStore)
+// Module 20110 (AccountLinkStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7609 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7679 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();

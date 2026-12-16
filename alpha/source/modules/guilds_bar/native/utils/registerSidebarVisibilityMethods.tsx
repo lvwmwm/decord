@@ -1,13 +1,13 @@
-// Module ID: 18478
-// Function ID: 18479
+// Module ID: 18578
+// Function ID: 18579
 // Name: registerSidebarVisibilityMethods
-// Dependencies: [9739, 5115, 6097, 2]
+// Dependencies: [9816, 5174, 6167, 2]
 // Exports: registerFastListChannelVisibilityMethod, registerGuildVisibilityMethod
 
-// Module 18478 (registerSidebarVisibilityMethods)
-import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9739 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 18578 (registerSidebarVisibilityMethods)
+import SortedGuildStore2 from "SortedGuildStore" /* 6167 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9816 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 const SortedGuildStore = SortedGuildStore2;

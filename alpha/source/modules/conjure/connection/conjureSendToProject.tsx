@@ -1,11 +1,11 @@
-// Module ID: 10860
-// Function ID: 10861
+// Module ID: 10937
+// Function ID: 10938
 // Name: conjureSendToProject
-// Dependencies: [5, 7824, 10861, 2]
+// Dependencies: [5, 7894, 10938, 2]
 // Exports: publishConjureProjectOnSocket, sendConjureMessageToProject
 
-// Module 10860 (conjureSendToProject)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7824 */;
+// Module 10937 (conjureSendToProject)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7894 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _sendConjureMessageToProject() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c6;
@@ -155,7 +155,7 @@ let obj = function _sendConjureMessageToProject() {
           clearTimeout(c2);
           conjureWebSocket.close();
           c8 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp28) {
         url = tmp28;
@@ -187,7 +187,7 @@ obj = function _publishConjureProjectOnSocket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;

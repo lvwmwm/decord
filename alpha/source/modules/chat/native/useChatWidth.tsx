@@ -1,14 +1,14 @@
-// Module ID: 11911
-// Function ID: 11912
+// Module ID: 11987
+// Function ID: 11988
 // Name: useChatWidth
-// Dependencies: [19, 11912, 5418, 5420, 11913, 2]
+// Dependencies: [19, 11988, 5484, 5486, 11989, 2]
 // Exports: default
 
-// Module 11911 (useChatWidth)
-import useChatLayoutDefault from "useChatLayout" /* 5418 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5420 */;
-import reactDefault from "react" /* 11912 */;
-import useDrawerWidth from "useDrawerWidth" /* 11913 */;
+// Module 11987 (useChatWidth)
+import useChatLayoutDefault from "useChatLayout" /* 5484 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5486 */;
+import reactDefault from "react" /* 11988 */;
+import useDrawerWidth from "useDrawerWidth" /* 11989 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 15567
-// Function ID: 15568
+// Module ID: 15656
+// Function ID: 15657
 // Name: ScreenShareDtxAvSyncExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getScreenShareDtxAvSyncConfig
 
-// Module 15567 (ScreenShareDtxAvSyncExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15656 (ScreenShareDtxAvSyncExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const defaultConfig = { dtxEnabled: false, avSyncDisabled: false };

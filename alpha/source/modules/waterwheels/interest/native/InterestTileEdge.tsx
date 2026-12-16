@@ -1,16 +1,16 @@
-// Module ID: 18639
-// Function ID: 18640
+// Module ID: 18739
+// Function ID: 18740
 // Name: InterestTileEdge
-// Dependencies: [19, 18615, 21, 5244, 575, 1659, 2]
+// Dependencies: [19, 18715, 21, 5310, 575, 1660, 2]
 // Exports: default
 
-// Module 18639 (InterestTileEdge)
+// Module 18739 (InterestTileEdge)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18615 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18715 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const GRID_COVER_HAIRLINE_WIDTH = InterestGamePickerConstants.GRID_COVER_HAIRLINE_WIDTH;
@@ -26,5 +26,5 @@ export default function InterestTileEdge(style) {
   style = style.style;
   const items = [closure_4(style.radius).edge, style];
   closure_4(style.radius);
-  return jsx(_modDef1659.View, { accessible: false, pointerEvents: "none", style: items });
+  return jsx(_modDef1660.View, { accessible: false, pointerEvents: "none", style: items });
 };

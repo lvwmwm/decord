@@ -1,11 +1,11 @@
-// Module ID: 20088
-// Function ID: 20089
+// Module ID: 20213
+// Function ID: 20214
 // Name: MorphablePanelUtils
-// Dependencies: [11692, 2]
+// Dependencies: [11768, 2]
 // Exports: calculatePIPPositionFromVelocity, calculateXYDiff, getClampedPIPPosition, getPIPWindowDimensions, pipXYtoAbsoluteXY
 
-// Module 20088 (MorphablePanelUtils)
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
+// Module 20213 (MorphablePanelUtils)
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11768 */;
 import size from "module_2" /* 2 */;
 
 let tmp10;

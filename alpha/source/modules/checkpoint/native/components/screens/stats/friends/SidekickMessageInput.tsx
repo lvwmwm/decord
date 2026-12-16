@@ -1,21 +1,21 @@
-// Module ID: 12929
-// Function ID: 12930
+// Module ID: 13060
+// Function ID: 13061
 // Name: SidekickMessageInput
-// Dependencies: [5, 17, 6173, 21, 575, 5244, 1500, 5419, 12930, 12647, 5952, 1113, 1188, 12637, 10478, 7694, 12616, 5969, 2]
+// Dependencies: [5, 17, 6243, 21, 575, 5310, 1501, 5485, 13061, 12778, 6021, 1114, 1189, 12768, 10555, 7764, 12747, 6038, 2]
 // Exports: default, useSidekickMessageInputKeyboardOffset
 
-// Module 12929 (SidekickMessageInput)
+// Module 13060 (SidekickMessageInput)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5419 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10478 */;
-import Tracking from "Tracking" /* 12637 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5485 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10555 */;
+import Tracking from "Tracking" /* 12768 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import CheckpointConstants from "CheckpointConstants" /* 6243 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ export default function SidekickMessageInput(user) {
     obj = _asyncToGenerator(async (arg0, value) => {
       let closure_0;
       let obj2;
-      const f146273 = (arg0) => {
+      const f146968 = (arg0) => {
         obj = { isSending: false };
         const merged = Object.assign(arg0);
         return obj;
@@ -87,7 +87,7 @@ export default function SidekickMessageInput(user) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -120,7 +120,7 @@ export default function SidekickMessageInput(user) {
             }
           } else if (1 === c4) {
             c3 = 0;
-            closure_129_1(f146273);
+            closure_129_1(f146968);
             throw closure_2;
           } else {
             if (2 === c4) {
@@ -134,7 +134,7 @@ export default function SidekickMessageInput(user) {
               throw value;
             } else if (arg0 === 2) {
               c3 = 0;
-              closure_129_1(f146273);
+              closure_129_1(f146968);
               c5 = 3;
               obj = { value, done: true };
               return obj;
@@ -147,10 +147,10 @@ export default function SidekickMessageInput(user) {
               c3 = 1;
             }
             c3 = 0;
-            closure_129_1(f146273);
+            closure_129_1(f146968);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp34) {
           closure_2 = tmp34;
           if (0 === c3) {

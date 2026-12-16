@@ -1,31 +1,32 @@
-// Module ID: 14780
-// Function ID: 14781
+// Module ID: 14866
+// Function ID: 14867
 // Name: MediaModalOverlay
-// Dependencies: [32, 19, 17, 21, 5244, 575, 7625, 12575, 1113, 14781, 14529, 14782, 14783, 14784, 8919, 9896, 1381, 5748, 14785, 8948, 14787, 1659, 14791, 8918, 14792, 14793, 14786, 8916, 8921, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 7695, 12706, 1114, 14867, 14615, 14868, 14869, 14870, 8994, 9973, 9021, 1382, 5817, 14871, 9024, 14873, 1660, 14877, 8993, 14878, 14879, 14872, 8991, 8996, 2]
 // Exports: default
 
-// Module 14780 (MediaModalOverlay)
+// Module 14866 (MediaModalOverlay)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8916 */;
-import useVideoControls from "useVideoControls" /* 8918 */;
-import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8919 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
-import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 8948 */;
-import useMediaModalFooterAction from "useMediaModalFooterAction" /* 9896 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12575 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14784 */;
-import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 14785 */;
-import MediaModalOverlayHeader from "MediaModalOverlayHeader" /* 14787 */;
+import intl2 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5817 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8991 */;
+import useVideoControls from "useVideoControls" /* 8993 */;
+import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8994 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8996 */;
+import useMediaViewerSyncer from "useMediaViewerSyncer" /* 9021 */;
+import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9024 */;
+import useMediaModalFooterAction from "useMediaModalFooterAction" /* 9973 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12706 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14870 */;
+import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 14871 */;
+import MediaModalOverlayHeader from "MediaModalOverlayHeader" /* 14873 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -34,8 +35,8 @@ let metroImportDefault;
 let obj2;
 let obj3;
 let rect;
-let tmp23;
-const MediaModalOverlayAltTextDefault = tmp23(14791);
+let tmp24;
+const MediaModalOverlayAltTextDefault = tmp24(14877);
 function OverlayMuteButton(isMuted) {
   let stringResult;
   isMuted = isMuted.isMuted;
@@ -51,7 +52,7 @@ function OverlayMuteButton(isMuted) {
   } else {
     stringResult = string(t.w4m945);
   }
-  const obj = { accessibilityRole: "button", accessibilityLabel: stringResult, source: importDefault(isMuted ? 14781 : 14529), color: nativeDefault.unsafe_rawColors.WHITE, onPress: onToggleMute, style: tmp.overlayButton, iconStyle: tmp.overlayButtonIcon };
+  const obj = { accessibilityRole: "button", accessibilityLabel: stringResult, source: importDefault(isMuted ? 14867 : 14615), color: nativeDefault.unsafe_rawColors.WHITE, onPress: onToggleMute, style: tmp.overlayButton, iconStyle: tmp.overlayButtonIcon };
   const rect = { left: true, right: true, children: tmp2(tmp5, obj) };
   return metroImportDefault(SafeAreaPaddingView, rect);
 }
@@ -62,7 +63,7 @@ function OverlayObscureToggleButton(arg0) {
   ({ spoilerActive, onToggleObscure } = arg0);
   const tmp = closure_10();
   const SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
-  const obj = { accessibilityRole: "button", accessibilityLabel: intl.string(intl2.t.UIsxUw), source: importDefault(spoilerActive ? 14782 : 14783), color: nativeDefault.unsafe_rawColors.WHITE, onPress: onToggleObscure, style: null, iconStyle: null };
+  const obj = { accessibilityRole: "button", accessibilityLabel: intl.string(intl2.t.UIsxUw), source: importDefault(spoilerActive ? 14868 : 14869), color: nativeDefault.unsafe_rawColors.WHITE, onPress: onToggleObscure, style: null, iconStyle: null };
   const tmp5 = TouchableHitBoxDefault;
   intl = intl2.intl;
   const rect = { left: true, right: true, children: metroImportDefault(tmp5, obj) };
@@ -75,8 +76,8 @@ function MediaModalOverlay(getVideoControls) {
   let source;
   ({ source, index } = getVideoControls);
   const videoControls = getVideoControls.getVideoControls(index, source);
-  const tmp2 = videoControls(8918)(index, source, videoControls);
-  let obj = index(14786);
+  const tmp2 = videoControls(8993)(index, source, videoControls);
+  let obj = index(14872);
   const items = [index];
   const first = _slicedToArray(obj.useMediaItemSpoilerState(index), 1)[0];
   const items1 = [videoControls];
@@ -128,8 +129,8 @@ let closure_13 = react.memo(function MediaModalOverlayMemo(arg0) {
   let source;
   let spoilerActive;
   let syncer;
-  let tmp20Result;
-  let tmp22Result5;
+  let tmp21Result;
+  let tmp23Result5;
   let tmp7;
   let tmp8;
   let toggleObscure;
@@ -146,77 +147,79 @@ let closure_13 = react.memo(function MediaModalOverlayMemo(arg0) {
   const mediaPlayerMutedStore = obj3.useMediaPlayerMutedStore((isMuted) => isMuted.isMuted);
   const obj4 = useMediaModalFooterAction;
   const mediaModalFooterActionStore = obj4.useMediaModalFooterActionStore((footerAction) => footerAction.footerAction);
+  const obj5 = useMediaViewerSyncer;
+  const hasThumbnails = obj5.useHasThumbnails(syncer);
   if (null != slider) {
     const rect = { bottom: true, left: true, right: true, style: { paddingTop: 8 }, children: items };
-    const SafeAreaPaddingView = tmp2(7625).SafeAreaPaddingView;
+    const SafeAreaPaddingView = tmp2(7695).SafeAreaPaddingView;
     const tmp2Result = PlatformUtils;
     let isIOSResult = tmp2Result.isIOS();
-    const tmp12 = metroImportAll;
+    const tmp13 = metroImportAll;
     if (isIOSResult) {
-      const obj5 = { blurTheme: "dark", style: StyleSheet.absoluteFill };
-      isIOSResult = metroImportDefault(VisualEffectViewDefault, obj5);
+      const obj6 = { blurTheme: "dark", style: StyleSheet.absoluteFill };
+      isIOSResult = metroImportDefault(VisualEffectViewDefault, obj6);
     }
     items = [isIOSResult, slider, ];
-    let tmp17 = null;
-    if (syncer.sources.length > 1) {
-      const obj6 = { syncer };
-      tmp17 = metroImportDefault(MediaViewerThumbnailsDefault, obj6);
+    let tmp18 = null;
+    if (hasThumbnails) {
+      const obj7 = { syncer };
+      tmp18 = metroImportDefault(MediaViewerThumbnailsDefault, obj7);
     }
-    items[2] = tmp17;
-    tmp22Result5 = tmp12(SafeAreaPaddingView, rect);
+    items[2] = tmp18;
+    tmp23Result5 = tmp13(SafeAreaPaddingView, rect);
   } else {
-    tmp22Result5 = null;
+    tmp23Result5 = null;
   }
   const tmp2Result2 = MediaViewerDimensionsContext;
   const height = tmp2Result2.useMediaViewerDimensions().height;
   const items1 = [, ];
-  const obj7 = { animationDriver: overlayLayoutDriver, disableDownload, disableMediaOverlayButton, source, shareable, contextName, contextIcon, onClose, channelId: source.channelId };
-  items1[0] = metroImportDefault(MediaModalOverlayHeader.MediaModalOverlayHeader, obj7);
-  const obj8 = { style: items2, children: items3 };
+  const obj8 = { animationDriver: overlayLayoutDriver, disableDownload, disableMediaOverlayButton, source, shareable, contextName, contextIcon, onClose, channelId: source.channelId };
+  items1[0] = metroImportDefault(MediaModalOverlayHeader.MediaModalOverlayHeader, obj8);
+  const obj9 = { style: items2, children: items3 };
   items2 = [tmp.portraitFooterButtons, footerLayoutAnimation];
-  let tmp22Result = !tmp7;
-  View = _modDef1659.View;
-  const tmp21 = React4;
+  let tmp23Result = !tmp7;
+  View = _modDef1660.View;
+  const tmp22 = React4;
   if (!tmp7) {
-    const obj9 = { description: source.description };
-    tmp22Result = tmp22(MediaModalOverlayAltTextDefault, obj9);
+    const obj10 = { description: source.description };
+    tmp23Result = tmp23(MediaModalOverlayAltTextDefault, obj10);
   }
-  items3 = [tmp22Result, , ];
+  items3 = [tmp23Result, , ];
   if (null != slider) {
-    let tmp22Result3 = null != slider;
-    const obj10 = { style: tmp.overlayIcons, children: items4 };
-    const tmp26 = View;
-    if (tmp22Result3) {
-      const obj11 = { isMuted: mediaPlayerMutedStore, onToggleMute: useVideoControls.toggleMuted };
-      tmp22Result3 = tmp22(OverlayMuteButton, obj11);
+    let tmp23Result3 = null != slider;
+    const obj11 = { style: tmp.overlayIcons, children: items4 };
+    const tmp27 = View;
+    if (tmp23Result3) {
+      const obj12 = { isMuted: mediaPlayerMutedStore, onToggleMute: useVideoControls.toggleMuted };
+      tmp23Result3 = tmp23(OverlayMuteButton, obj12);
     }
-    items4 = [tmp22Result3, ];
-    let tmp22Result4 = null;
+    items4 = [tmp23Result3, ];
+    let tmp23Result4 = null;
     if (obscure) {
-      const obj12 = { spoilerActive, onToggleObscure: toggleObscure };
-      tmp22Result4 = tmp22(OverlayObscureToggleButton, obj12);
+      const obj13 = { spoilerActive, onToggleObscure: toggleObscure };
+      tmp23Result4 = tmp23(OverlayObscureToggleButton, obj13);
     }
-    items4[1] = tmp22Result4;
-    tmp20Result = tmp20(tmp26, obj10);
+    items4[1] = tmp23Result4;
+    tmp21Result = tmp21(tmp27, obj11);
   } else {
-    tmp20Result = null;
+    tmp21Result = null;
   }
-  items3[1] = tmp20Result;
+  items3[1] = tmp21Result;
   if (null != mediaModalFooterActionStore) {
-    const obj13 = { footerAction: mediaModalFooterActionStore, sliderElement: slider, syncer };
-    tmp22Result5 = tmp22(tmp2(14792).MediaModalOverlayFooterAction, obj13);
+    const obj14 = { footerAction: mediaModalFooterActionStore, sliderElement: slider, syncer };
+    tmp23Result5 = tmp23(tmp2(14878).MediaModalOverlayFooterAction, obj14);
   } else if (disableMediaOverlayFooter) {
-    const obj14 = { bottom: true, style: tmp.invisibleFooter };
-    tmp22Result5 = tmp22(tmp2(7625).SafeAreaPaddingView, obj14);
+    const obj15 = { bottom: true, style: tmp.invisibleFooter };
+    tmp23Result5 = tmp23(tmp2(7695).SafeAreaPaddingView, obj15);
   } else if (height >= 600) {
-    const obj15 = { sliderElement: slider, syncer, guildId: null, channelId: null, messageId: null, onClose, onFullViewToggled: tmp8, overlayEnabled, entranceAnimationDriver };
-    ({ guildId: obj16.guildId, channelId: obj16.channelId, messageId: obj16.messageId } = source);
-    tmp22Result5 = tmp22(tmp2(14793).MediaModalOverlayFooter, obj15);
+    const obj16 = { sliderElement: slider, syncer, guildId: null, channelId: null, messageId: null, onClose, onFullViewToggled: tmp8, overlayEnabled, entranceAnimationDriver };
+    ({ guildId: obj17.guildId, channelId: obj17.channelId, messageId: obj17.messageId } = source);
+    tmp23Result5 = tmp23(tmp2(14879).MediaModalOverlayFooter, obj16);
   }
-  const obj17 = { children: items1 };
-  items3[2] = tmp22Result5;
-  items1[1] = metroImportAll(View, obj8);
-  return metroImportAll(tmp21, obj17);
+  const obj18 = { children: items1 };
+  items3[2] = tmp23Result5;
+  items1[1] = metroImportAll(View, obj9);
+  return metroImportAll(tmp22, obj18);
 });
 let result = size.fileFinishedImporting("modules/media_viewer/native/components/overlay/MediaModalOverlay.tsx");
 

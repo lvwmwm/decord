@@ -1,14 +1,14 @@
-// Module ID: 15395
-// Function ID: 15396
+// Module ID: 15484
+// Function ID: 15485
 // Name: GuildTagActionCreators
-// Dependencies: [5, 1389, 1071, 1287, 572, 2]
+// Dependencies: [5, 1390, 1071, 1288, 572, 2]
 // Exports: adoptGuildIdentity
 
-// Module 15395 (GuildTagActionCreators)
+// Module 15484 (GuildTagActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3;
@@ -32,7 +32,7 @@ let obj = function _adoptGuildIdentity() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

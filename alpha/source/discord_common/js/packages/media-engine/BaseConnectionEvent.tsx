@@ -1,9 +1,9 @@
-// Module ID: 5489
-// Function ID: 5490
+// Module ID: 5558
+// Function ID: 5559
 // Name: discord_common/BaseConnectionEvent
 // Dependencies: [2]
 
-// Module 5489 (discord_common/BaseConnectionEvent)
+// Module 5558 (discord_common/BaseConnectionEvent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/BaseConnectionEvent.tsx");

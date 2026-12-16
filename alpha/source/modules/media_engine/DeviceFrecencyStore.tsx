@@ -1,17 +1,17 @@
-// Module ID: 5454
-// Function ID: 5455
+// Module ID: 5523
+// Function ID: 5524
 // Name: DeviceFrecencyStore
-// Dependencies: [2137, 1389, 5451, 5455, 5463, 504, 12, 572, 2]
+// Dependencies: [2138, 1390, 5520, 5524, 5532, 504, 12, 572, 2]
 
-// Module 5454 (DeviceFrecencyStore)
+// Module 5523 (DeviceFrecencyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5455 */;
-import FrecencyDefault from "Frecency" /* 5463 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 5451 */;
+import TimeUtils from "TimeUtils" /* 5524 */;
+import FrecencyDefault from "Frecency" /* 5532 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import UserStore from "UserStore" /* 1390 */;
+import Constants from "Constants" /* 5520 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -47,10 +47,10 @@ let obj3 = {};
 const AUDIO_INPUT2 = DeviceTypes.AUDIO_INPUT;
 obj3[AUDIO_INPUT2] = new FrecencyDefault(obj);
 const AUDIO_OUTPUT2 = DeviceTypes.AUDIO_OUTPUT;
-new FrecencyDefault(obj);
+const tmp6 = new FrecencyDefault(obj);
 obj3[AUDIO_OUTPUT2] = new FrecencyDefault(obj);
 const VIDEO_INPUT2 = DeviceTypes.VIDEO_INPUT;
-new FrecencyDefault(obj);
+const tmp7 = new FrecencyDefault(obj);
 obj3[VIDEO_INPUT2] = new FrecencyDefault(obj);
 const tmp8 = new FrecencyDefault(obj);
 const PersistedStore = get_initializedDefault.PersistedStore;

@@ -1,20 +1,20 @@
-// Module ID: 10866
-// Function ID: 10867
+// Module ID: 10943
+// Function ID: 10944
 // Name: publishConjureCopy
-// Dependencies: [5, 502, 5115, 5176, 5423, 1071, 10867, 7814, 7817, 10830, 10869, 10839, 10871, 1113, 4381, 572, 10849, 10882, 10831, 2]
+// Dependencies: [5, 502, 5174, 5242, 5489, 1071, 10944, 7884, 7887, 10907, 10946, 10916, 10948, 1114, 4451, 572, 10926, 10959, 10908, 2]
 // Exports: publishConjureCopy, resolveConjureCopyDestination
 
-// Module 10866 (publishConjureCopy)
+// Module 10943 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import openConjureDestination from "openConjureDestination" /* 10831 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10867 */;
-import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 10882 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+import openConjureDestination from "openConjureDestination" /* 10908 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10944 */;
+import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 10959 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3, c5, c6, closure_6, message, ok;
@@ -71,7 +71,7 @@ let obj = function _allowConjureRemixPermissions() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -245,7 +245,7 @@ function waitForPreviewReady(arg0, aborted) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             let c2;
@@ -283,7 +283,7 @@ function waitForPreviewReady(arg0, aborted) {
                 }
                 c1();
                 c3 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp11) {
               if (0 === c2) {
@@ -320,7 +320,7 @@ obj = function _publishConjureCopy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

@@ -1,21 +1,21 @@
-// Module ID: 8953
-// Function ID: 8954
+// Module ID: 9029
+// Function ID: 9030
 // Name: common/Video
-// Dependencies: [32, 19, 17, 21, 5244, 575, 8954, 5304, 8915, 7408, 5958, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 9030, 5370, 8990, 7478, 6027, 1114, 2]
 // Exports: createVideoControls
 
-// Module 8953 (common/Video)
+// Module 9029 (common/Video)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 5304 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7408 */;
-import openMediaModal2 from "openMediaModal" /* 8915 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 5370 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7478 */;
+import openMediaModal2 from "openMediaModal" /* 8990 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_0;
@@ -79,7 +79,7 @@ class VideoComponent {
     }
     closure_1 = undefined;
     ({ httpEngine, useTextureView } = paused);
-    const _default = pauseWhileAppInactive(8954).default;
+    const _default = pauseWhileAppInactive(9030).default;
     [first, closure_1] = react.useState("active" === currentState.currentState);
     const items = [pauseWhileAppInactive];
     const effect = react.useEffect(() => {

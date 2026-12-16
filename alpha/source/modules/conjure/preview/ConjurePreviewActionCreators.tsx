@@ -1,22 +1,22 @@
-// Module ID: 7892
-// Function ID: 7893
+// Module ID: 7964
+// Function ID: 7965
 // Name: ConjurePreviewActionCreators
-// Dependencies: [5, 5097, 5423, 7893, 1071, 7894, 5424, 572, 7850, 7830, 15197, 1287, 2]
+// Dependencies: [5, 5165, 5489, 7965, 1071, 7966, 5490, 572, 7921, 7900, 15286, 1288, 2]
 // Exports: loadConjurePreviewDm, pauseConjurePreview, reloadConjureAppFrames, reloadConjureProjectFrames, resumeConjurePreview, selectConjureGameCapture, setBuilderPreviewApplicationId, setBuilderPreviewLandscape, setBuilderPreviewMobile, wakeConjurePreview
 
-// Module 7892 (ConjurePreviewActionCreators)
+// Module 7964 (ConjurePreviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
-import leaveFrame from "leaveFrame" /* 7850 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7894 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15197 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7900 */;
+import leaveFrame from "leaveFrame" /* 7921 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7966 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 7893 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 7965 */;
 import size from "module_2" /* 2 */;
 
 function leaveConjureBuilderPreviewFrames(projectId) {
@@ -58,16 +58,16 @@ let closure_4 = ChannelRecord.createChannelRecordFromServer;
 const Endpoints = Constants.Endpoints;
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewActionCreators.tsx");
 
-export function reloadConjureAppFrames(applicationId) {
+export function reloadConjureAppFrames(applicationId, arg1) {
   obj = ConjurePlatformUtilsDefault;
-  obj.reloadAppFrames(applicationId);
+  obj.reloadAppFrames(applicationId, arg1);
 }
 export function reloadConjureProjectFrames(projectId) {
   const project = ConjureProjectStore.getProject(projectId);
   if (null != project) {
     const application_id = project.application_id;
     obj = ConjurePlatformUtilsDefault;
-    obj.reloadAppFrames(application_id);
+    obj.reloadAppFrames(application_id, { refresh: true });
     const obj2 = ConjureProjectTypes;
     const tmp2 = importDefault;
     if (obj2.usesPreviewApp(project)) {
@@ -75,8 +75,8 @@ export function reloadConjureProjectFrames(projectId) {
       if (prop == null) {
         prop = null;
       }
-      const tmp2Result = tmp2(7894);
-      tmp2Result.reloadAppFrames(prop);
+      const tmp2Result = tmp2(7966);
+      tmp2Result.reloadAppFrames(prop, undefined);
     }
   }
 }

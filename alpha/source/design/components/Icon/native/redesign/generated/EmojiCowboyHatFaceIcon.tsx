@@ -1,14 +1,14 @@
-// Module ID: 17558
-// Function ID: 17559
+// Module ID: 17648
+// Function ID: 17649
 // Name: EmojiCowboyHatFaceIcon
-// Dependencies: [19, 21, 575, 5957, 17559, 2]
+// Dependencies: [19, 21, 575, 6026, 17649, 2]
 // Exports: EmojiCowboyHatFaceIcon
 
-// Module 17558 (EmojiCowboyHatFaceIcon)
+// Module 17648 (EmojiCowboyHatFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17559 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 17649 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

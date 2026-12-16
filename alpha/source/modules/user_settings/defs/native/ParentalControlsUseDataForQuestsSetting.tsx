@@ -1,23 +1,23 @@
-// Module ID: 18184
-// Function ID: 18185
+// Module ID: 18285
+// Function ID: 18286
 // Name: ParentalControlsUseDataForQuestsSetting
-// Dependencies: [8347, 8486, 16889, 16893, 1113, 2881, 11884, 2]
+// Dependencies: [8419, 8561, 16980, 16984, 1114, 2889, 11960, 2]
 
-// Module 18184 (ParentalControlsUseDataForQuestsSetting)
-import intl2 from "intl" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16889 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16893 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+// Module 18285 (ParentalControlsUseDataForQuestsSetting)
+import intl2 from "intl" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16980 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16984 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8419 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const obj = {
   useTitle: function useDataForQuestsSettingTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef2881.ZhaNu8);
+    return intl.string(_modDef2889.ZhaNu8);
   },
   parent: MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useDataToSupportQuestsSettingValue() {

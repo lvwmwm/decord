@@ -1,28 +1,28 @@
-// Module ID: 13253
-// Function ID: 13254
+// Module ID: 13382
+// Function ID: 13383
 // Name: VoiceMessageButton
-// Dependencies: [5, 32, 19, 17, 5672, 11847, 5093, 8282, 12984, 12985, 1071, 5249, 6582, 21, 5415, 9129, 13254, 1659, 11718, 11911, 1500, 12568, 6568, 6570, 6063, 9990, 12099, 1108, 5953, 1113, 10933, 5416, 6589, 5952, 1712, 9242, 7024, 13256, 13233, 10982, 12664, 2]
+// Dependencies: [5, 32, 19, 17, 5741, 11923, 5162, 8354, 13115, 13116, 1071, 5315, 6652, 21, 5481, 9206, 13383, 1660, 11794, 11987, 1501, 12699, 6638, 6640, 6133, 10067, 12228, 1109, 6022, 1114, 11010, 5482, 6659, 6021, 1713, 9319, 7094, 13385, 13362, 11059, 12795, 2]
 
-// Module 13253 (VoiceMessageButton)
+// Module 13382 (VoiceMessageButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import MessageConstants from "MessageConstants" /* 5249 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import isChannelFocused from "isChannelFocused" /* 10933 */;
-import VoiceMessageUtils from "VoiceMessageUtils" /* 13254 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import MessageConstants from "MessageConstants" /* 5315 */;
+import RootNavigationRef from "RootNavigationRef" /* 5482 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6652 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import isChannelFocused from "isChannelFocused" /* 11010 */;
+import VoiceMessageUtils from "VoiceMessageUtils" /* 13383 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5672 */;
-import PendingReplyStore from "PendingReplyStore" /* 11847 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import DraftStore from "DraftStore" /* 8282 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12984 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12985 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
+import PendingReplyStore from "PendingReplyStore" /* 11923 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import DraftStore from "DraftStore" /* 8354 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13115 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13116 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -55,8 +55,8 @@ const MessageSendLocation = MessageConstants.MessageSendLocation;
 const NativePermissionTypes = NativePermissionConstants.NativePermissionTypes;
 const jsx = Fragment.jsx;
 let closure_27 = { code: "(function VoiceMessageButtonTsx1(newValue){let[voiceMessageAnimationState,scheduleOnRN,triggerHapticGuarded]=this.__closure;if(voiceMessageAnimationState.get()[1]===newValue)return;const prevValue=voiceMessageAnimationState.get()[1];voiceMessageAnimationState.set([prevValue,newValue]);scheduleOnRN(triggerHapticGuarded);})" };
-let closure_28 = { code: "(function VoiceMessageButtonTsx2(e){let[isGestureActiveValue,scheduleOnRN,setIsUsingHoldGesture,voiceMessageAnimationState,VoiceMessageAnimationState,startRecording]=this.__closure;if(e.numberOfTouches>1)return;if(isGestureActiveValue.get())return;scheduleOnRN(setIsUsingHoldGesture,true);voiceMessageAnimationState.set([VoiceMessageAnimationState.SENDING,VoiceMessageAnimationState.SENDING]);scheduleOnRN(startRecording);})" };
-let closure_29 = { code: "(function VoiceMessageButtonTsx3(e){let[isGestureActiveValue,LOCK_THRESHOLD,cancelThresholdX,handleUpdateValue,VoiceMessageAnimationState]=this.__closure;if(!isGestureActiveValue.get())return;if(e.translationY<=-LOCK_THRESHOLD&&e.absoluteX>=cancelThresholdX){handleUpdateValue(VoiceMessageAnimationState.LOCKING);}else if(e.absoluteX<cancelThresholdX){handleUpdateValue(VoiceMessageAnimationState.CANCELLING);}else if(e.absoluteX>=cancelThresholdX){handleUpdateValue(VoiceMessageAnimationState.SENDING);}})" };
+let closure_28 = { code: "(function VoiceMessageButtonTsx2(e){let[isGestureActiveValue,scheduleOnRN,setIsUsingHoldGesture,voiceMessageAnimationState,workletVoiceMessageAnimationStateSending,startRecording]=this.__closure;if(e.numberOfTouches>1)return;if(isGestureActiveValue.get())return;scheduleOnRN(setIsUsingHoldGesture,true);voiceMessageAnimationState.set([workletVoiceMessageAnimationStateSending,workletVoiceMessageAnimationStateSending]);scheduleOnRN(startRecording);})" };
+let closure_29 = { code: "(function VoiceMessageButtonTsx3(e){let[isGestureActiveValue,LOCK_THRESHOLD,cancelThresholdX,handleUpdateValue,workletVoiceMessageAnimationStateLocking,workletVoiceMessageAnimationStateCancelling,workletVoiceMessageAnimationStateSending]=this.__closure;if(!isGestureActiveValue.get())return;if(e.translationY<=-LOCK_THRESHOLD&&e.absoluteX>=cancelThresholdX){handleUpdateValue(workletVoiceMessageAnimationStateLocking);}else if(e.absoluteX<cancelThresholdX){handleUpdateValue(workletVoiceMessageAnimationStateCancelling);}else if(e.absoluteX>=cancelThresholdX){handleUpdateValue(workletVoiceMessageAnimationStateSending);}})" };
 let closure_30 = { code: "(function VoiceMessageButtonTsx4(){let[scheduleOnRN,handleFinalize]=this.__closure;scheduleOnRN(handleFinalize);})" };
 const memoResult = react.memo(function VoiceMessageButton(disabled) {
   let MicrophoneIcon;
@@ -82,15 +82,15 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
   let c14;
   let tmp = disabled;
   let tmp2 = dependencyMap;
-  let obj = disabled(11718);
+  let obj = disabled(11794);
   const isMobileRTCV2Enabled = obj.useIsMobileRTCV2Enabled("VoiceMessageButton");
   let tmp4 = state((voiceMessageAnimationState) => voiceMessageAnimationState.voiceMessageAnimationState);
   dependencyMap = tmp4;
-  let obj2 = disabled(1659);
+  let obj2 = disabled(1660);
   const sharedValue = obj2.useSharedValue(0);
   let obj3 = react;
   const ref = react.useRef(false);
-  let obj4 = disabled(1659);
+  let obj4 = disabled(1660);
   const sharedValue1 = obj4.useSharedValue(false);
   let items = [ref, sharedValue1];
   let items1 = [
@@ -111,8 +111,8 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
   let closure_8 = react.useRef(AppState.currentState);
   let closure_9 = react.useRef(null);
   const tmp12 = channelId;
-  const tmp13 = channelId(11911)();
-  const width = channelId(1500)().width;
+  const tmp13 = channelId(11987)();
+  const width = channelId(1501)().width;
   const tmp14 = sharedValue;
   const useCallback = react.useCallback;
   _require = sharedValue(function*(arg0, value) {
@@ -131,7 +131,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -169,7 +169,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
             sendMessageOptionsForReply = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -252,7 +252,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
               obj.deletePendingReply(closure_1);
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         }
       } catch (tmp46) {
@@ -327,7 +327,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
       }
     };
   }, items4);
-  let obj5 = disabled(5415);
+  let obj5 = disabled(5481);
   let items5 = [first, tmp11, channelId];
   const isModalOpen = obj5.useIsModalOpen();
   const effect4 = react.useEffect(() => {
@@ -349,7 +349,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -387,7 +387,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
               const result = obj.emitVoiceMessageRecorded(cancel(handleActionSheetChange[21]).VoiceMessageRecordingResult.CANCELLED_GESTURE_CONFLICT, tmp4.data.durationSecs, tmp4.startTimeMillis);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp20) {
             c3 = 3;
             throw tmp20;
@@ -466,7 +466,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -560,7 +560,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp51) {
           closure_2 = tmp51;
           if (0 === c3) {
@@ -575,7 +575,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
   }), items7);
   const items8 = [closure_27, tmp4, , ];
   const useCallback2 = react.useCallback;
-  items8[2] = disabled(1712).scheduleOnRN;
+  items8[2] = disabled(1713).scheduleOnRN;
   items8[3] = triggerHapticGuarded;
   let c0;
   let c1;
@@ -611,7 +611,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
         const items = [, ];
         ({ LOCKING: arr[0], LOCKED: arr[1] } = constants);
         const result = obj2.set(items);
-        const obj4 = _mod1712;
+        const obj4 = _mod1713;
         obj4.scheduleOnRN(triggerHapticGuarded);
       } else {
         const obj3 = VoiceMessageUtils;
@@ -622,7 +622,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
       obj.endAudioRecording();
     }
   }, items11);
-  const tmp12Result = tmp12(9242);
+  const tmp12Result = tmp12(9319);
   const tmp14Result = tmp14(function*(arg0, value) {
     if (c2 === 2) {
       c2 = 3;
@@ -634,7 +634,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -671,20 +671,22 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
           const result = closure_128_2.set(items);
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp12) {
         c2 = 3;
         throw tmp12;
       }
     }
   });
-  let intl = tmp(1113).intl;
+  let intl = tmp(1114).intl;
   const sum = 0.5 * tmp13 + (width - tmp13);
   c14 = sum;
   const items12 = [disabled, tmp10, tmp4, callback1, sum, callback2, callback3];
-  ({ accessibilityActions, onAccessibilityAction } = tmp12Result(tmp14Result, intl.string(tmp(1113).t.lwy6aX)));
-  tmp12Result(tmp14Result, intl.string(tmp(1113).t.lwy6aX));
+  ({ accessibilityActions, onAccessibilityAction } = tmp12Result(tmp14Result, intl.string(tmp(1114).t.lwy6aX)));
+  tmp12Result(tmp14Result, intl.string(tmp(1114).t.lwy6aX));
   const memo = obj3.useMemo(() => {
+    let CANCELLING;
+    let LOCKING;
     let tmp10;
     let tmp11;
     let tmp12;
@@ -694,13 +696,17 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
     let tmp16;
     let tmp17;
     let tmp18;
-    let tmp20;
+    let tmp19;
     let tmp21;
     let tmp22;
+    let tmp23;
+    let tmp5;
     let tmp6;
     let tmp7;
     let tmp8;
     let tmp9;
+    const SENDING = constants.SENDING;
+    ({ CANCELLING, LOCKING } = constants);
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const enabledResult = PanResult.enabled(!disabled);
@@ -708,10 +714,10 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
     const onTouchesDown = enabledResult.minDistance(0).onTouchesDown;
     const tmp4 = closure_5;
     enabledResult.minDistance(0);
-    items[2] = _mod1712.scheduleOnRN;
+    items[2] = _mod1713.scheduleOnRN;
     items[3] = authStore2;
     items[4] = closure_2;
-    items[5] = closure_18;
+    items[5] = SENDING;
     items[6] = callback1;
     let c0;
     let c1;
@@ -719,7 +725,7 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
     let c3;
     let c4;
     let c5;
-    [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12] = items;
+    [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11] = items;
     class VoiceMessageButtonTsx2 {
       constructor(arg0) {
         value = arg0.numberOfTouches > 1;
@@ -735,7 +741,8 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
           tmp6 = closure_3;
           tmp7 = closure_4;
           items = [, ];
-          ({ SENDING: arr[0], SENDING: arr[1] } = closure_4);
+          items[0] = closure_4;
+          items[1] = closure_4;
           result = closure_3.set(items);
           tmp9 = closure_5;
           tmp10 = closure_1(closure_5);
@@ -743,17 +750,19 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
         return;
       }
     }
-    const items1 = [tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
+    const items1 = [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11];
     VoiceMessageButtonTsx2.__closure = items1;
-    VoiceMessageButtonTsx2.__workletHash = 956711562734;
-    VoiceMessageButtonTsx2.__initData = tmp6;
-    const items2 = [closure_29, tmp4, 40, c14, callback2, closure_18];
+    VoiceMessageButtonTsx2.__workletHash = 11895544398094;
+    VoiceMessageButtonTsx2.__initData = tmp5;
+    const items2 = [closure_29, tmp4, 40, c14, callback2, LOCKING, CANCELLING, SENDING];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
     c3 = undefined;
     c4 = undefined;
-    [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18] = items2;
+    c5 = undefined;
+    let c6;
+    [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19] = items2;
     const onTouchesDownResult = onTouchesDown(VoiceMessageButtonTsx2);
     class VoiceMessageButtonTsx3 {
       constructor(arg0) {
@@ -765,57 +774,57 @@ const memoResult = react.memo(function VoiceMessageButton(disabled) {
             if (arg0.absoluteX >= closure_2) {
               tmp11 = closure_3;
               tmp12 = closure_4;
-              tmp13 = closure_3(closure_4.LOCKING);
+              tmp13 = closure_3(closure_4);
             }
           }
           if (arg0.absoluteX < closure_2) {
             tmp8 = closure_3;
-            tmp9 = closure_4;
-            tmp10 = closure_3(closure_4.CANCELLING);
+            tmp9 = closure_5;
+            tmp10 = closure_3(closure_5);
           } else if (arg0.absoluteX >= tmp4) {
             tmp5 = closure_3;
-            tmp6 = closure_4;
-            tmp7 = closure_3(closure_4.SENDING);
+            tmp6 = closure_6;
+            tmp7 = closure_3(closure_6);
           }
         }
         return;
       }
     }
-    const items3 = [tmp14, tmp15, tmp16, tmp17, tmp18];
+    const items3 = [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19];
     VoiceMessageButtonTsx3.__closure = items3;
-    VoiceMessageButtonTsx3.__workletHash = 8623483491566;
-    VoiceMessageButtonTsx3.__initData = tmp13;
+    VoiceMessageButtonTsx3.__workletHash = 17049172671037;
+    VoiceMessageButtonTsx3.__initData = tmp12;
     const items4 = [closure_30, , ];
     const onFinalize = onTouchesDownResult.onUpdate(VoiceMessageButtonTsx3).onFinalize;
     onTouchesDownResult.onUpdate(VoiceMessageButtonTsx3);
-    items4[1] = _mod1712.scheduleOnRN;
+    items4[1] = _mod1713.scheduleOnRN;
     items4[2] = callback3;
     c0 = undefined;
     c1 = undefined;
-    [tmp20, tmp21, tmp22] = items4;
+    [tmp21, tmp22, tmp23] = items4;
     class VoiceMessageButtonTsx4 {
       constructor() {
         tmp = closure_0(closure_1);
         return;
       }
     }
-    const items5 = [tmp21, tmp22];
+    const items5 = [tmp22, tmp23];
     VoiceMessageButtonTsx4.__closure = items5;
     VoiceMessageButtonTsx4.__workletHash = 7736461965009;
-    VoiceMessageButtonTsx4.__initData = tmp20;
+    VoiceMessageButtonTsx4.__initData = tmp21;
     return onFinalize(VoiceMessageButtonTsx4);
   }, items12);
-  const tooltipTargetRef = tmp12(13256)().tooltipTargetRef;
+  const tooltipTargetRef = tmp12(13385)().tooltipTargetRef;
   let obj6 = { gesture: memo, children: tmp35(tmp12Result2, obj7) };
-  const GestureDetector = tmp(7024).GestureDetector;
-  obj7 = { ref: tooltipTargetRef, IconComponent: MicrophoneIcon, active: false, accessibilityLabel: intl2.string(tmp(1113).t.lwy6aX), accessibilityActions, onAccessibilityAction, disabled };
-  tmp12Result2 = tmp12(13233);
+  const GestureDetector = tmp(7094).GestureDetector;
+  obj7 = { ref: tooltipTargetRef, IconComponent: MicrophoneIcon, active: false, accessibilityLabel: intl2.string(tmp(1114).t.lwy6aX), accessibilityActions, onAccessibilityAction, disabled };
+  tmp12Result2 = tmp12(13362);
   if (isMobileRTCV2Enabled) {
-    MicrophoneIcon = tmp(10982).WaveformIcon;
+    MicrophoneIcon = tmp(11059).WaveformIcon;
   } else {
-    MicrophoneIcon = tmp(12664).MicrophoneIcon;
+    MicrophoneIcon = tmp(12795).MicrophoneIcon;
   }
-  intl2 = tmp(1113).intl;
+  intl2 = tmp(1114).intl;
   return jsx(GestureDetector, obj6);
 });
 let result = size.fileFinishedImporting("modules/voice_messages/native/components/VoiceMessageButton.tsx");

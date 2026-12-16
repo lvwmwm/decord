@@ -1,14 +1,14 @@
-// Module ID: 8530
-// Function ID: 8531
+// Module ID: 8605
+// Function ID: 8606
 // Name: ChannelFollowAddSystemMessage
-// Dependencies: [8472, 1113, 8474, 8476, 2]
+// Dependencies: [8547, 1114, 8549, 8551, 2]
 // Exports: createChannelFollowAddSystemMessage
 
-// Module 8530 (ChannelFollowAddSystemMessage)
-import intl2 from "intl" /* 1113 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8476 */;
+// Module 8605 (ChannelFollowAddSystemMessage)
+import intl2 from "intl" /* 1114 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ChannelFollowAddSystemMessage.tsx");

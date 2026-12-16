@@ -1,25 +1,25 @@
-// Module ID: 19591
-// Function ID: 19592
+// Module ID: 19713
+// Function ID: 19714
 // Name: SearchFilterSuggestions
-// Dependencies: [32, 19, 17, 9110, 21, 5244, 575, 19592, 6857, 5762, 1659, 5773, 5779, 5304, 1712, 19586, 19595, 13328, 2]
+// Dependencies: [32, 19, 17, 9187, 21, 5310, 575, 19714, 6927, 5831, 1660, 5370, 5842, 5848, 1713, 19708, 19717, 12028, 2]
 
-// Module 19591 (SearchFilterSuggestions)
+// Module 19713 (SearchFilterSuggestions)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5304 */;
-import TrackingConstants from "TrackingConstants" /* 9110 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13328 */;
-import SearchFilterUtils from "SearchFilterUtils" /* 19592 */;
+import native from "native" /* 5370 */;
+import TrackingConstants from "TrackingConstants" /* 9187 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12028 */;
+import SearchFilterUtils from "SearchFilterUtils" /* 19714 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap, set, token;
+let _undefined, dependencyMap, set, token;
 
 let obj2;
-const f120104 = (text) => text.text;
+const f120680 = (text) => text.text;
 function SearchFilterPrefixRow(text) {
   text = text.text;
   const require = text;
@@ -50,7 +50,7 @@ function SearchFilterPrefixRow(text) {
   return <TableRow icon={memo} onPress={callback} label={null} subLabel={memo1} />;
 }
 function getSuggestionsKey(arr) {
-  const mapped = arr.map(f120104);
+  const mapped = arr.map(f120680);
   return mapped.join(" ");
 }
 function AnimatedEnterExitContainer(state) {
@@ -68,18 +68,19 @@ function AnimatedEnterExitContainer(state) {
   state = state.state;
   ({ children, cleanUp } = state);
   let tmp = dependencyMap;
-  let obj = state(1659);
+  let obj = state(1660);
   const sharedValue = obj.useSharedValue(0);
-  const tmp3 = state(1659);
+  const YEETED = state(5370).TransitionStates.YEETED;
+  const tmp3 = state(1660);
   let items = [closure_12, , , , , , , , ];
   const useAnimatedStyle = tmp3.useAnimatedStyle;
-  items[1] = state(5773).withSpring;
+  items[1] = state(5842).withSpring;
   items[2] = sharedValue;
-  items[3] = state(5779).springStandard;
+  items[3] = state(5848).springStandard;
   items[4] = closure_11;
   items[5] = state;
-  items[6] = state(5304).TransitionStates;
-  items[7] = state(1712).scheduleOnRN;
+  items[6] = YEETED;
+  items[7] = state(1713).scheduleOnRN;
   items[8] = cleanUp;
   let c0;
   let c1;
@@ -92,7 +93,6 @@ function AnimatedEnterExitContainer(state) {
   [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12] = items;
   class SearchFilterSuggestionsTsx2 {
     constructor() {
-      let _undefined;
       let items2;
       let tmp4;
       let tmp5;
@@ -115,7 +115,7 @@ function AnimatedEnterExitContainer(state) {
           if (tmp) {
             tmp2 = closure_0;
             tmp3 = closure_1;
-            tmp = closure_0 === closure_1.YEETED;
+            tmp = closure_0 === closure_1;
           }
           if (tmp) {
             tmp4 = closure_2;
@@ -127,7 +127,7 @@ function AnimatedEnterExitContainer(state) {
       }
       const items1 = [tmp5, tmp6, tmp7, tmp8];
       SearchFilterSuggestionsTsx1.__closure = items1;
-      SearchFilterSuggestionsTsx1.__workletHash = 9856383139449;
+      SearchFilterSuggestionsTsx1.__workletHash = 16086481943739;
       SearchFilterSuggestionsTsx1.__initData = tmp4;
       let num = -15;
       if (1 === obj.get()) {
@@ -140,7 +140,7 @@ function AnimatedEnterExitContainer(state) {
   }
   let items1 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
   SearchFilterSuggestionsTsx2.__closure = items1;
-  SearchFilterSuggestionsTsx2.__workletHash = 16725655687152;
+  SearchFilterSuggestionsTsx2.__workletHash = 3224614330269;
   SearchFilterSuggestionsTsx2.__initData = tmp4;
   let items2 = [sharedValue, state];
   const style = useAnimatedStyle(SearchFilterSuggestionsTsx2);
@@ -152,7 +152,7 @@ function AnimatedEnterExitContainer(state) {
     }
     const result = set(num);
   }, items2);
-  return jsx(sharedValue(1659).View, { style, children });
+  return jsx(sharedValue(1660).View, { style, children });
 }
 const View = react_native.View;
 const SearchFilterAddLocations = TrackingConstants.SearchFilterAddLocations;
@@ -163,8 +163,8 @@ obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borde
 createStyles = createStyles.createStyles;
 let merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 let closure_8 = createStyles(obj);
-let closure_11 = { code: "(function SearchFilterSuggestionsTsx1(finished){let[state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}})" };
-let closure_12 = { code: "(function SearchFilterSuggestionsTsx2(){let[withSpring,opacity,springStandard,_worklet_9856383139449_init_data,state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function SearchFilterSuggestionsTsx1Factory([_worklet_9856383139449_init_data,state,TransitionStates,scheduleOnRN,cleanUp]){const SearchFilterSuggestionsTsx1=function(finished){if(finished&&state===TransitionStates.YEETED){scheduleOnRN(cleanUp);}};SearchFilterSuggestionsTsx1.__closure=[state,TransitionStates,scheduleOnRN,cleanUp];SearchFilterSuggestionsTsx1.__workletHash=9856383139449;SearchFilterSuggestionsTsx1.__initData=_worklet_9856383139449_init_data;return SearchFilterSuggestionsTsx1;}([_worklet_9856383139449_init_data,state,TransitionStates,scheduleOnRN,cleanUp])),transform:[{translateY:withSpring(opacity.get()===1?0:-15,springStandard)}]};})" };
+let closure_11 = { code: "(function SearchFilterSuggestionsTsx1(finished){let[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}})" };
+let closure_12 = { code: "(function SearchFilterSuggestionsTsx2(){let[withSpring,opacity,springStandard,_worklet_16086481943739_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;return{opacity:withSpring(opacity.get(),springStandard,'respect-motion-settings',function SearchFilterSuggestionsTsx1Factory([_worklet_16086481943739_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const SearchFilterSuggestionsTsx1=function(finished){if(finished&&state===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}};SearchFilterSuggestionsTsx1.__closure=[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];SearchFilterSuggestionsTsx1.__workletHash=16086481943739;SearchFilterSuggestionsTsx1.__initData=_worklet_16086481943739_init_data;return SearchFilterSuggestionsTsx1;}([_worklet_16086481943739_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp])),transform:[{translateY:withSpring(opacity.get()===1?0:-15,springStandard)}]};})" };
 let closure_14 = [];
 let closure_15 = { code: "(function SearchFilterSuggestionsTsx3(){let[dismissed]=this.__closure;return dismissed.get();})" };
 let closure_16 = { code: "(function SearchFilterSuggestionsTsx4(isDismissed){let[scheduleOnRN,setSuggestions,EMPTY_SEARCH_FILTER_ROWS]=this.__closure;if(isDismissed){scheduleOnRN(setSuggestions,EMPTY_SEARCH_FILTER_ROWS);}})" };
@@ -183,12 +183,12 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
   let tmp = memo();
   dependencyMap = tmp;
   let tmp2 = searchContext;
-  let obj = searchContext(19586);
+  let obj = searchContext(19708);
   const searchSuggestionsContext = obj.useSearchSuggestionsContext();
   const suggestionsRef = searchSuggestionsContext.suggestionsRef;
   const suggestionsMounted = searchSuggestionsContext.suggestionsMounted;
   const dismissed = searchSuggestionsContext.dismissed;
-  let obj2 = searchContext(19595);
+  let obj2 = searchContext(19717);
   const validFilterTokens = obj2.useValidFilterTokens(searchContext);
   const tmp6 = suggestionsRef(suggestionsMounted.useState([]), 2);
   const first = tmp6[0];
@@ -222,10 +222,10 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
               }
             });
             closure_7((arr) => {
-              const mapped = arr.map(f120104);
+              const mapped = arr.map(f120680);
               let tmp2 = closure_1;
               const joined = mapped.join(" ");
-              const mapped1 = closure_1.map(f120104);
+              const mapped1 = closure_1.map(f120680);
               if (joined === mapped1.join(" ")) {
                 tmp2 = arr;
               }
@@ -242,7 +242,7 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
   let items1 = [closure_15, dismissed];
   let c0;
   [tmp11, tmp12] = items1;
-  const tmp10 = searchContext(1659);
+  const tmp10 = searchContext(1660);
   class SearchFilterSuggestionsTsx3 {
     constructor() {
       return _undefined.get();
@@ -254,7 +254,7 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
   SearchFilterSuggestionsTsx3.__initData = tmp11;
   const items3 = [closure_16, , , ];
   const useAnimatedReaction = tmp10.useAnimatedReaction;
-  items3[1] = tmp2(1712).scheduleOnRN;
+  items3[1] = tmp2(1713).scheduleOnRN;
   items3[2] = tmp6[1];
   items3[3] = closure_14;
   c0 = undefined;
@@ -308,7 +308,7 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
     });
     return <AnimatedEnterExitContainer key={arg0} state={arg2} cleanUp={arg3}>{null}</AnimatedEnterExitContainer>;
   }, items8);
-  return jsx(tmp2(5304).TransitionGroup, { items: memo1, renderItem: callback, getItemKey: getSuggestionsKey });
+  return jsx(tmp2(5370).TransitionGroup, { items: memo1, renderItem: callback, getItemKey: getSuggestionsKey });
 });
 let result = size.fileFinishedImporting("modules/search/native/components/layout/autocomplete/SearchFilterSuggestions.tsx");
 

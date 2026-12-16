@@ -1,17 +1,17 @@
-// Module ID: 21005
-// Function ID: 21006
+// Module ID: 21160
+// Function ID: 21161
 // Name: GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet
-// Dependencies: [32, 19, 17, 1082, 21, 5244, 575, 7653, 6996, 5762, 1113, 1188, 6030, 6946, 6949, 17410, 6092, 5776, 5671, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 5310, 575, 7723, 7066, 5831, 1114, 1189, 6099, 7016, 7019, 17500, 6162, 5845, 5740, 2]
 // Exports: default
 
-// Module 21005 (GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet)
+// Module 21160 (GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

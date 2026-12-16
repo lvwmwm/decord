@@ -1,24 +1,24 @@
-// Module ID: 12114
-// Function ID: 12115
+// Module ID: 12243
+// Function ID: 12244
 // Name: PollsActionCreators
-// Dependencies: [5, 5177, 8439, 502, 5093, 8282, 6076, 6168, 8289, 11845, 1071, 38, 5669, 1113, 6635, 6639, 12115, 12117, 5621, 12, 504, 572, 8458, 12126, 5251, 12120, 6063, 9990, 5915, 2]
+// Dependencies: [5, 5243, 8514, 502, 5162, 8354, 6146, 6238, 8361, 11921, 1071, 38, 5738, 1114, 6705, 6709, 12244, 12246, 5690, 12, 504, 572, 8533, 12255, 5317, 12249, 6133, 10067, 5984, 2]
 
-// Module 12114 (PollsActionCreators)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6639 */;
-import DraftStore from "DraftStore" /* 8282 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 12115 */;
+// Module 12243 (PollsActionCreators)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6709 */;
+import DraftStore from "DraftStore" /* 8354 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 12244 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5177 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8439 */;
+import LurkingStore from "LurkingStore" /* 5243 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8514 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11845 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6146 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8361 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11921 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -74,8 +74,8 @@ function showLurkingAlert(guildId) {
   obj = {
     title,
     body,
-    confirmText: intl.string(guildId(1113).t["9VLmlZ"]),
-    cancelText: intl2.string(guildId(1113).t["2m+Sqk"]),
+    confirmText: intl.string(guildId(1114).t["9VLmlZ"]),
+    cancelText: intl2.string(guildId(1114).t["2m+Sqk"]),
     onConfirm() {
       obj = GuildActionCreatorsDefault;
       const obj2 = { source: constants.POLL_ALERT };
@@ -85,8 +85,8 @@ function showLurkingAlert(guildId) {
   };
   const show = AlertActionCreatorsDefault.show;
   AlertActionCreatorsDefault;
-  intl = guildId(1113).intl;
-  intl2 = guildId(1113).intl;
+  intl = guildId(1114).intl;
+  intl2 = guildId(1114).intl;
   show(obj);
 }
 function handleShowVotesForAnswer(messageId) {
@@ -100,15 +100,15 @@ function handleShowVotesForAnswer(messageId) {
   if (null != channel) {
     if (LurkingStore.isLurking(channel.guild_id)) {
       const guild_id = channel.guild_id;
-      const intl = guild_id(1113).intl;
-      const stringResult = intl.string(guild_id(1113).t["7LpysO"]);
-      const intl2 = guild_id(1113).intl;
-      const stringResult1 = intl2.string(guild_id(1113).t["5sHHoy"]);
+      const intl = guild_id(1114).intl;
+      const stringResult = intl.string(guild_id(1114).t["7LpysO"]);
+      const intl2 = guild_id(1114).intl;
+      const stringResult1 = intl2.string(guild_id(1114).t["5sHHoy"]);
       let obj2 = {
         title: stringResult,
         body: stringResult1,
-        confirmText: intl3.string(guild_id(1113).t["9VLmlZ"]),
-        cancelText: intl4.string(guild_id(1113).t["2m+Sqk"]),
+        confirmText: intl3.string(guild_id(1114).t["9VLmlZ"]),
+        cancelText: intl4.string(guild_id(1114).t["2m+Sqk"]),
         onConfirm() {
               obj = GuildActionCreatorsDefault;
               const obj2 = { source: constants.POLL_ALERT };
@@ -118,8 +118,8 @@ function handleShowVotesForAnswer(messageId) {
       };
       const show = AlertActionCreatorsDefault.show;
       AlertActionCreatorsDefault;
-      intl3 = guild_id(1113).intl;
-      intl4 = guild_id(1113).intl;
+      intl3 = guild_id(1114).intl;
+      intl4 = guild_id(1114).intl;
       show(obj2);
     } else {
       const message = MessageStore.getMessage(channelId, messageId);
@@ -236,10 +236,10 @@ let obj = function _optimisticallySetAnswers() {
         obj = { value, done: true };
         return obj;
       }
-      await "JSON";
+      await "IconComponent";
       closure_2 = tmp;
       ({ channelId: c0, messageId: c1, answerIds: c2 } = channelId);
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;
@@ -397,10 +397,10 @@ obj = function _handlePollSubmitVote() {
           }
         });
       }
-      await "JSON";
+      await "IconComponent";
       answerIds = tmp5;
       ({ channelId: c0, messageId: c1 } = closure_0);
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;
@@ -426,7 +426,7 @@ obj = function _handleClearPollVote() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -446,7 +446,7 @@ obj = function _handleClearPollVote() {
               channel = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -485,7 +485,7 @@ obj = function _handleClearPollVote() {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -615,9 +615,9 @@ obj = function _handlePollActionTapped() {
         obj = { value, done: true };
         return obj;
       }
-      await "JSON";
+      await "IconComponent";
       ({ channelId: c0, messageId: c1, type: c2 } = closure_0);
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;
@@ -653,7 +653,7 @@ obj = function _createPoll() {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -681,7 +681,7 @@ obj = function _createPoll() {
                 obj5 = undefined;
                 layout_type = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "format", done: true };
               }
             } else if (1 === layout_type) {
               if (arg0 === 1) {
@@ -786,7 +786,7 @@ obj = function _createPoll() {
                 duration = 0;
               }
               c6 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp33) {
             closure_3 = tmp33;
@@ -845,9 +845,9 @@ obj = function _endPollEarly() {
         c4 = 3;
         return { value, done: true };
       }
-      await "JSON";
+      await "IconComponent";
       ({ channelId: c0, messageId: c1 } = closure_0);
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;

@@ -1,35 +1,35 @@
-// Module ID: 15624
-// Function ID: 15625
+// Module ID: 15713
+// Function ID: 15714
 // Name: dispatchSocketMessage
-// Dependencies: [109, 5097, 8520, 1408, 502, 5093, 5156, 1389, 5445, 2184, 2185, 3, 5624, 15595, 15582, 9, 504, 15625, 1235, 15626, 9776, 15642, 15751, 572, 1411, 12, 8320, 2111, 1397, 5164, 11609, 8458, 15753, 5993, 7746, 7862, 8912, 6012, 6172, 12033, 2110, 15754, 2]
+// Dependencies: [109, 5165, 8595, 1409, 502, 5162, 5223, 1390, 5511, 2185, 2186, 3, 5693, 15684, 15671, 9, 504, 15714, 1236, 15715, 9854, 15731, 15840, 572, 1412, 12, 8392, 2112, 1398, 5231, 15842, 11685, 8533, 15843, 6062, 7816, 7933, 8987, 6081, 6242, 12162, 2111, 15844, 2]
 // Exports: default
 
-// Module 15624 (dispatchSocketMessage)
+// Module 15713 (dispatchSocketMessage)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore2 from "ChannelStore" /* 5093 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import SubscriptionPlanActionCreatorsAll from "SubscriptionPlanActionCreators" /* 7746 */;
-import UserActionCreatorsAll from "UserActionCreators" /* 7862 */;
-import convertServerThreadMemberDefault from "convertServerThreadMember" /* 8320 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15582 */;
-import ReadyPayloadUtilsAll from "ReadyPayloadUtils" /* 15625 */;
-import isUserSettingsOpen from "isUserSettingsOpen" /* 15753 */;
-import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15754 */;
+import ChannelStore2 from "ChannelStore" /* 5162 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import SubscriptionPlanActionCreatorsAll from "SubscriptionPlanActionCreators" /* 7816 */;
+import UserActionCreatorsAll from "UserActionCreators" /* 7933 */;
+import convertServerThreadMemberDefault from "convertServerThreadMember" /* 8392 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8987 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15671 */;
+import ReadyPayloadUtilsAll from "ReadyPayloadUtils" /* 15714 */;
+import isUserSettingsOpen from "isUserSettingsOpen" /* 15843 */;
+import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15844 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8520 */;
-import UserRecord from "UserRecord" /* 1408 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8595 */;
+import UserRecord from "UserRecord" /* 1409 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import ActionBatcher_mod from "ActionBatcher" /* 15595 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import UserStore from "UserStore" /* 1390 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2185 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
+import ActionBatcher_mod from "ActionBatcher" /* 15684 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,8 +37,8 @@ const ChannelStore = ChannelStore2;
 let _require, from_session_id, importDefault, op, purchase_token_hash, timestamps;
 
 let tmp3;
-const actions_BillingActionCreators = tmp3(5993);
-const f110543 = (sessionId) => {
+const actions_BillingActionCreators = tmp3(6062);
+const f111017 = (sessionId) => {
   let activities;
   let hidden_activities;
   const obj = {
@@ -163,11 +163,11 @@ function dispatchGuildMemberAdd(guild_id, author, member) {
   ({ roles, nick, avatar, avatar_decoration_data, flags, premium_since, pending, joined_at, communication_disabled_until, unusual_dm_activity_until } = member);
   ({ collectibles, display_name_styles, member_gaming_leaderboard_data } = member);
   member = GuildMemberStore.getMember(guild_id, author.id);
-  const obj = obj5(2111);
+  const obj = obj5(2112);
   const result = obj.parseServerUserCollectibles(collectibles);
-  const obj2 = obj5(1397);
+  const obj2 = obj5(1398);
   const result1 = obj2.parseServerDisplayNameStyles(display_name_styles);
-  const obj3 = obj5(5164);
+  const obj3 = obj5(5231);
   const result2 = obj3.parseServerMemberGamingLeaderboardData(member_gaming_leaderboard_data);
   let isEqualResult = null != member && member.nick === nick && member.avatar === avatar;
   if (isEqualResult) {
@@ -176,8 +176,8 @@ function dispatchGuildMemberAdd(guild_id, author, member) {
   }
   if (isEqualResult) {
     let avatarDecoration = member.avatarDecoration;
-    const isEqualAvatarDecoration = tmp2(2110).isEqualAvatarDecoration;
-    obj5(2110);
+    const isEqualAvatarDecoration = tmp2(2111).isEqualAvatarDecoration;
+    obj5(2111);
     if (avatarDecoration == null) {
       avatarDecoration = null;
     }
@@ -421,7 +421,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
           let activities1;
           activities = activities.activities;
           const tmp = id;
-          const tmp2 = presences(items[41]);
+          const tmp2 = presences(items[42]);
           if (activities == null) {
             activities = [];
           }
@@ -473,7 +473,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
         let activities1;
         activities = activities.activities;
         const tmp = id;
-        const tmp2 = presences(items[41]);
+        const tmp2 = presences(items[42]);
         if (activities == null) {
           activities = [];
         }
@@ -620,10 +620,11 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
     [tmp] = result;
     return tmp;
   });
-}, (user, arg1, arg2) => {
+}, (user, arg1, arg2, arg3, arg4) => {
   let closure_1;
   let closure_0 = user;
   importDefault = arg2;
+  let closure_2 = arg4;
   if (user.user.bot) {
     let obj = { type: "LOGOUT" };
     let obj2 = DispatcherDefault;
@@ -639,11 +640,12 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
     const tmp2 = dependencyMap;
     const ready = TTITrackerDefault.ready;
     let measureResult = ready.measure(() => {
+      let previousInstallation;
       const Emitter = get_initializedDefault.Emitter;
       Emitter.batched(() => {
         const hydrateReady = closure_1_1(closure_1_3[15]).hydrateReady;
         const measureResult = hydrateReady.measure(() => {
-          const obj = closure_2_2(closure_2_3[17]);
+          const obj = previousInstallation(closure_2_3[17]);
           return obj.hydrateReadyPayloadPrioritized(initialPrivateChannels, user(closure_2_3[14]).socket.identifyStartTime, unavailableGuilds);
         });
         const private_channels = measureResult.private_channels;
@@ -682,7 +684,7 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
           let regional_feature_config;
           let relationships;
           let sessions;
-          let obj = { type: "CONNECTION_OPEN", sessionId: user.session_id, authSessionIdHash: user.auth_session_id_hash, staticAuthSessionId: user.static_client_session_id, user: user.user, users: user.users, guilds, initialPrivateChannels, unavailableGuilds, readState: user.read_state, userGuildSettings: user.user_guild_settings, tutorial: user.tutorial, relationships, gameRelationships: user.game_relationships, friendSuggestionCount: user.friend_suggestion_count, analyticsToken: user.analytics_token, experiments: user.experiments, connectedAccounts: user.connected_accounts, guildExperiments: user.guild_experiments, apexExperiments: apex_experiments, requiredAction: user.required_action, consents: user.consents, sessions: sessions.map(f110543), pendingPayments: user.pending_payments, countryCode: country_code, guildJoinRequests: guild_join_requests, userSettingsProto: result, apiCodeVersion: user.api_code_version, auth: user.auth, notificationSettings: obj2, geoRestrictedGuilds, explicitContentScanVersion: user.explicit_content_scan_version, failedStates: user.failed_states, linkedUsers: linked_users, regionalFeatureConfig: regional_feature_config, qosToken: qos_token };
+          let obj = { type: "CONNECTION_OPEN", sessionId: user.session_id, authSessionIdHash: user.auth_session_id_hash, staticAuthSessionId: user.static_client_session_id, user: user.user, users: user.users, guilds, initialPrivateChannels, unavailableGuilds, readState: user.read_state, userGuildSettings: user.user_guild_settings, tutorial: user.tutorial, relationships, gameRelationships: user.game_relationships, friendSuggestionCount: user.friend_suggestion_count, analyticsToken: user.analytics_token, experiments: user.experiments, connectedAccounts: user.connected_accounts, guildExperiments: user.guild_experiments, apexExperiments: apex_experiments, previousInstallation, requiredAction: user.required_action, consents: user.consents, sessions: sessions.map(f111017), pendingPayments: user.pending_payments, countryCode: country_code, guildJoinRequests: guild_join_requests, userSettingsProto: result, apiCodeVersion: user.api_code_version, auth: user.auth, notificationSettings: obj2, geoRestrictedGuilds, explicitContentScanVersion: user.explicit_content_scan_version, failedStates: user.failed_states, linkedUsers: linked_users, regionalFeatureConfig: regional_feature_config, qosToken: qos_token };
           relationships = user.relationships;
           if (relationships == null) {
             relationships = [];
@@ -750,9 +752,9 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
     });
   }
 });
-defineSimpleDispatch(["STATE_UPDATE"], (apex_experiments) => {
+defineSimpleDispatch(["STATE_UPDATE"], (apex_experiments, arg1, arg2, arg3, previousInstallation) => {
   apex_experiments = apex_experiments.apex_experiments;
-  const obj = { type: "CONNECTION_OPEN_STATE_UPDATE", apexExperiments: apex_experiments };
+  const obj = { type: "CONNECTION_OPEN_STATE_UPDATE", apexExperiments: apex_experiments, previousInstallation };
   const obj2 = DispatcherDefault;
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -774,9 +776,9 @@ defineSimpleDispatch(["EXPERIMENT_SESSION_OVERRIDE_DELETE"], (experimentName) =>
 });
 defineSimpleDispatch(["RESUMED"], () => {
   let obj;
-  const localPresenceState = obj(15582).localPresenceState;
+  const localPresenceState = obj(15671).localPresenceState;
   localPresenceState.forceUpdate();
-  const localVoiceState = obj(15582).localVoiceState;
+  const localVoiceState = obj(15671).localVoiceState;
   localVoiceState.forceUpdate();
   obj = { type: "CONNECTION_RESUMED" };
   const obj2 = DispatcherDefault;
@@ -794,7 +796,7 @@ defineSimpleDispatch(["TYPING_START"], (guildId) => {
     dispatchGuildMemberAdd(guildId.guild_id, guildId.member.user, guildId.member);
   }
   const obj = { type: "TYPING_START", guildId: guildId.guild_id, channelId: guildId.channel_id, userId: guildId.user_id, customTypingIndicatorConfig: obj2.parseServerTypingIndicatorStyle(guildId.typing_indicator_style) };
-  obj2 = obj(1411);
+  obj2 = obj(1412);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -1398,7 +1400,7 @@ defineSimpleDispatch(["GUILD_MEMBERS_CHUNK"], (arg0) => {
         let activities1;
         activities = activities.activities;
         const tmp = id;
-        const tmp2 = presences(items[41]);
+        const tmp2 = presences(items[42]);
         if (activities == null) {
           activities = [];
         }
@@ -1469,7 +1471,7 @@ defineSimpleDispatch(["THREAD_MEMBER_LIST_UPDATE"], (arg0) => {
         let activities1;
         activities = activities.activities;
         const tmp = id;
-        const tmp2 = presences(items[41]);
+        const tmp2 = presences(items[42]);
         if (activities == null) {
           activities = [];
         }
@@ -1523,9 +1525,9 @@ defineSimpleDispatch(["GUILD_BAN_ADD", "GUILD_BAN_REMOVE", "GUILD_MEMBER_ADD", "
   let obj3;
   let obj4;
   const obj = { type, guildId: guildId.guild_id, user: guildId.user, avatar: guildId.avatar, avatarDecoration: guildId.avatar_decoration_data, roles: guildId.roles, nick: guildId.nick, premiumSince: guildId.premium_since, isPending: guildId.pending, joinedAt: guildId.joined_at, communicationDisabledUntil: guildId.communication_disabled_until, unusualDMActivityUntil: guildId.unusual_dm_activity_until, flags: guildId.flags, collectibles: obj2.parseServerUserCollectibles(guildId.collectibles), displayNameStyles: obj3.parseServerDisplayNameStyles(guildId.display_name_styles), gamingLeaderboardData: obj4.parseServerMemberGamingLeaderboardData(guildId.member_gaming_leaderboard_data) };
-  obj2 = obj(2111);
-  obj3 = obj(1397);
-  obj4 = obj(5164);
+  obj2 = obj(2112);
+  obj3 = obj(1398);
+  obj4 = obj(5231);
   const obj5 = DispatcherDefault;
   const dispatchResult = obj5.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -1643,7 +1645,7 @@ defineSimpleDispatch(["USER_UPDATE"], (user) => {
 defineSimpleDispatch(["USER_SETTINGS_PROTO_UPDATE"], (settings) => {
   let obj2;
   let obj3;
-  const obj = obj2(1235);
+  const obj = obj2(1236);
   const b64ToProtoWithTypeResult = obj.b64ToProtoWithType(settings.settings.type, settings.settings.proto);
   if (null != b64ToProtoWithTypeResult) {
     if (typeof b64ToProtoWithTypeResult === "string") {
@@ -1829,7 +1831,7 @@ defineSimpleDispatch(["PRESENCES_REPLACE"], (arr) => {
       let activities1;
       activities = activities.activities;
       const tmp = id;
-      const tmp2 = presences(items[41]);
+      const tmp2 = presences(items[42]);
       if (activities == null) {
         activities = [];
       }
@@ -1883,7 +1885,7 @@ defineSimpleDispatch(["PRESENCES_REPLACE"], (arr) => {
   });
 });
 defineSimpleDispatch(["SESSIONS_REPLACE"], (arr) => {
-  const obj = { type: "SESSIONS_REPLACE", sessions: arr.map(f110543) };
+  const obj = { type: "SESSIONS_REPLACE", sessions: arr.map(f111017) };
   const obj2 = DispatcherDefault;
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -1912,9 +1914,11 @@ defineSimpleDispatch(["VOICE_SERVER_UPDATE"], (guildId) => {
   });
 });
 defineSimpleDispatch(["CALL_CREATE"], (channelId) => {
-  let obj = { type: "CALL_CREATE", channelId: channelId.channel_id, messageId: channelId.message_id, region: channelId.region, ongoingRings: channelId.ongoing_rings };
-  const obj2 = DispatcherDefault;
-  const dispatchResult = obj2.dispatch(obj);
+  let obj2;
+  let obj = { type: "CALL_CREATE", channelId: channelId.channel_id, messageId: channelId.message_id, region: channelId.region, ongoingRings: obj2.removeBlockedOrIgnoredRing(channelId.ongoing_rings) };
+  obj2 = obj(15842);
+  const obj3 = DispatcherDefault;
+  const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
     const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
@@ -1923,7 +1927,7 @@ defineSimpleDispatch(["CALL_CREATE"], (channelId) => {
   });
   const voice_states = channelId.voice_states;
   if (null != voice_states) {
-    const obj3 = {
+    const obj4 = {
       type: "VOICE_STATE_UPDATES",
       voiceStates: voice_states.map((userId) => {
           let flag;
@@ -1940,8 +1944,8 @@ defineSimpleDispatch(["CALL_CREATE"], (channelId) => {
           return obj;
         })
     };
-    const tmpResult = DispatcherDefault;
-    const dispatchResult1 = tmpResult.dispatch(obj3);
+    const tmp2Result = DispatcherDefault;
+    const dispatchResult1 = tmp2Result.dispatch(obj4);
     dispatchResult1.catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
       const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
@@ -1951,9 +1955,11 @@ defineSimpleDispatch(["CALL_CREATE"], (channelId) => {
   }
 });
 defineSimpleDispatch(["CALL_UPDATE"], (channelId) => {
-  const obj = { type: "CALL_UPDATE", channelId: channelId.channel_id, messageId: channelId.message_id, region: channelId.region, ongoingRings: channelId.ongoing_rings };
-  const obj2 = DispatcherDefault;
-  const dispatchResult = obj2.dispatch(obj);
+  let obj2;
+  const obj = { type: "CALL_UPDATE", channelId: channelId.channel_id, messageId: channelId.message_id, region: channelId.region, ongoingRings: obj2.removeBlockedOrIgnoredRing(channelId.ongoing_rings) };
+  obj2 = obj(15842);
+  const obj3 = DispatcherDefault;
+  const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
     const socket = initialPrivateChannels(geoRestrictedGuilds[14]).socket;
@@ -2022,8 +2028,8 @@ defineSimpleDispatch(["SAVED_MESSAGE_CREATE"], (body) => {
   let obj3;
   const obj = { type: "SAVED_MESSAGE_CREATE", savedMessage: obj2.savedMessageCreateObjectToClient(body), messages: obj3.getSavedMessagesRawMessages(items) };
   items = [body];
-  obj2 = obj(11609);
-  obj3 = obj(11609);
+  obj2 = obj(11685);
+  obj3 = obj(11685);
   const obj4 = DispatcherDefault;
   const dispatchResult = obj4.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -2036,7 +2042,7 @@ defineSimpleDispatch(["SAVED_MESSAGE_CREATE"], (body) => {
 defineSimpleDispatch(["SAVED_MESSAGE_DELETE"], (channelId) => {
   let obj2;
   const obj = { type: "SAVED_MESSAGE_DELETE", savedMessageData: obj2.savedMessageDeleteObjectToClient(channelId) };
-  obj2 = obj(11609);
+  obj2 = obj(11685);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -2081,10 +2087,10 @@ defineSimpleDispatch(["WEBHOOKS_UPDATE"], (guildId) => {
 });
 defineSimpleDispatch(["MESSAGE_REACTION_ADD", "MESSAGE_REACTION_REMOVE"], (type, type2) => {
   let obj;
-  let hasItem = type.type !== obj(8458).ReactionTypes.SOUND;
+  let hasItem = type.type !== obj(8533).ReactionTypes.SOUND;
   const tmp = obj;
   if (hasItem) {
-    const SUPPORTED_REACTION_TYPES = tmp(8458).SUPPORTED_REACTION_TYPES;
+    const SUPPORTED_REACTION_TYPES = tmp(8533).SUPPORTED_REACTION_TYPES;
     hasItem = SUPPORTED_REACTION_TYPES.has(type.type);
   }
   if (hasItem) {
@@ -2106,7 +2112,7 @@ defineSimpleDispatch(["MESSAGE_POLL_VOTE_ADD", "MESSAGE_POLL_VOTE_REMOVE"], (cha
   if ("MESSAGE_POLL_VOTE_ADD" === arg1) {
     str = "MESSAGE_REACTION_ADD";
   }
-  obj = { type: str, channelId: channelId.channel_id, messageId: channelId.message_id, userId: channelId.user_id, emoji: { id: channelId.answer_id, name: "" }, reactionType: obj(8458).ReactionTypes.VOTE };
+  obj = { type: str, channelId: channelId.channel_id, messageId: channelId.message_id, userId: channelId.user_id, emoji: { id: channelId.answer_id, name: "" }, reactionType: obj(8533).ReactionTypes.VOTE };
   const obj2 = DispatcherDefault;
   const dispatchResult = obj2.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -2123,7 +2129,7 @@ defineSimpleDispatch(["MESSAGE_POLL_VOTE_ADD_MANY"], (channelId) => {
     channelId: channelId.channel_id,
     messageId: channelId.message_id,
     reactions: votes.map((answer_id) => {
-      obj = { emoji: { id: answer_id.answer_id, name: "" }, reactionType: obj(dependencyMap[31]).ReactionTypes.VOTE };
+      obj = { emoji: { id: answer_id.answer_id, name: "" }, reactionType: obj(dependencyMap[32]).ReactionTypes.VOTE };
       const merged = Object.assign(answer_id);
       return obj;
     })
@@ -2214,10 +2220,10 @@ defineSimpleDispatch(["USER_PAYMENT_SOURCES_UPDATE"], () => {
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
-  const obj3 = obj(15753);
+  const obj3 = obj(15843);
   const tmp3 = obj;
   if (obj3.isUserSettingsOpen()) {
-    const tmp3Result = tmp3(5993);
+    const tmp3Result = tmp3(6062);
     const paymentSources = tmp3Result.fetchPaymentSources();
     const obj5 = SubscriptionPlanActionCreatorsAll;
     const subscriptionPlansBySKUs = obj5.fetchSubscriptionPlansBySKUs(SubscriptionPlanStore.getFetchedSKUIDs());
@@ -2687,7 +2693,7 @@ defineSimpleDispatch(["INTERACTION_MODAL_CREATE"], (id) => {
   let obj2;
   const obj = { type: "INTERACTION_MODAL_CREATE", id: id.id, channelId: id.channel_id, customId: id.custom_id, application: id.application, title: id.title, components: obj2.transformComponents(id.components), nonce: null, resolved: null };
   ({ nonce: obj.nonce, resolved: obj.resolved } = id);
-  obj2 = obj(6172);
+  obj2 = obj(6242);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -3195,7 +3201,7 @@ defineSimpleDispatch(["NOTIFICATION_SETTINGS_UPDATE"], (flags) => {
   }
   let result;
   if (null != prop) {
-    const obj = obj2(15626);
+    const obj = obj2(15715);
     result = obj.b64ToDeclarativeSettingsProto(flags.declarative_settings_proto);
   }
   obj2 = { type: "NOTIFICATION_SETTINGS_UPDATE", settings: { flags: flags.flags, declarativeSettings: result } };
@@ -3388,7 +3394,7 @@ defineSimpleDispatch(["SOCIAL_LAYER_SKU_PURCHASE_ELIGIBILITY_RESPONSE"], (intera
 defineSimpleDispatch(["GUILD_ROOM_CONNECT"], (body, type) => {
   let obj2;
   const obj = { type, room: obj2.serverGuildRoomToClient(body) };
-  obj2 = obj(12033);
+  obj2 = obj(12162);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {
@@ -3412,7 +3418,7 @@ defineSimpleDispatch(["GUILD_ROOM_DISCONNECT"], (userId, type) => {
 defineSimpleDispatch(["GUILD_ROOM_UPDATE"], (body, type) => {
   let obj2;
   const obj = { type, room: obj2.serverGuildRoomToClient(body) };
-  obj2 = obj(12033);
+  obj2 = obj(12162);
   const obj3 = DispatcherDefault;
   const dispatchResult = obj3.dispatch(obj);
   dispatchResult.catch((error) => {

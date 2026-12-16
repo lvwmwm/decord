@@ -1,17 +1,17 @@
-// Module ID: 19088
-// Function ID: 19089
+// Module ID: 19190
+// Function ID: 19191
 // Name: useUserApplicationWidgetData
-// Dependencies: [32, 19, 2171, 7847, 7852, 7815, 15108, 504, 7673, 7846, 8807, 7856, 2]
+// Dependencies: [32, 19, 2172, 7918, 7923, 7885, 15197, 504, 7743, 7917, 8882, 7927, 2]
 // Exports: default
 
-// Module 19088 (useUserApplicationWidgetData)
-import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7815 */;
-import UserApplicationIdentityStore2 from "UserApplicationIdentityStore" /* 7847 */;
-import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 15108 */;
+// Module 19190 (useUserApplicationWidgetData)
+import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7885 */;
+import UserApplicationIdentityStore2 from "UserApplicationIdentityStore" /* 7918 */;
+import useApplicationWidgetConfigsDefault from "useApplicationWidgetConfigs" /* 15197 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,7 +35,7 @@ export default function useUserApplicationWidgetData(arg0, applicationId) {
   let tmp7;
   let tmp8;
   let userApplicationIdentity;
-  const f137396 = () => {
+  const f138041 = () => {
     if (null == closure_0) {
       const items = [false, null];
       return items;
@@ -53,11 +53,11 @@ export default function useUserApplicationWidgetData(arg0, applicationId) {
       return items1;
     }
   };
-  const f137397 = () => {
+  const f138042 = () => {
     const result = null != closure_0 && first2.isFetchingApplication(tmp);
     return result;
   };
-  const f137401 = () => {
+  const f138046 = () => {
     let items1;
     if (null != closure_0) {
       const items = [UserProfileStore.isFetchingProfile(closure_0), ];
@@ -86,21 +86,21 @@ export default function useUserApplicationWidgetData(arg0, applicationId) {
   let obj = require("get initialized");
   const items2 = [ApplicationWidgetConfigStore];
   const items3 = [applicationId];
-  [tmp7, tmp8] = _slicedToArray(obj.useStateFromStoresArray(items2, f137396, items3), 2);
+  [tmp7, tmp8] = _slicedToArray(obj.useStateFromStoresArray(items2, f138041, items3), 2);
   importDefault = tmp8;
   let tmp9 = null;
-  const tmp6 = _slicedToArray(obj.useStateFromStoresArray(items2, f137396, items3), 2);
+  const tmp6 = _slicedToArray(obj.useStateFromStoresArray(items2, f138041, items3), 2);
   if (null != tmp8) {
     tmp9 = applicationId;
   }
   _require = tmp9;
-  const tmp4Result = tmp4(7673);
+  const tmp4Result = tmp4(7743);
   let getOrFetchApplication = tmp4Result.useGetOrFetchApplication(tmp9);
   const items4 = [first2];
   const items5 = [tmp9];
   const tmp4Result5 = tmp4(504);
-  const items6 = [tmp4Result5.useStateFromStores(items4, f137397, items5) && null == getOrFetchApplication, ];
-  tmp4Result5.useStateFromStores(items4, f137397, items5) && null == getOrFetchApplication;
+  const items6 = [tmp4Result5.useStateFromStores(items4, f138042, items5) && null == getOrFetchApplication, ];
+  tmp4Result5.useStateFromStores(items4, f138042, items5) && null == getOrFetchApplication;
   if (getOrFetchApplication == null) {
     getOrFetchApplication = null;
   }
@@ -165,10 +165,10 @@ export default function useUserApplicationWidgetData(arg0, applicationId) {
   const items12 = [UserProfileStore];
   const items13 = [tmp23];
   const tmp4Result8 = tmp4(504);
-  [tmp25, tmp26] = _slicedToArray(tmp4Result8.useStateFromStoresArray(items12, f137401, items13), 2);
+  [tmp25, tmp26] = _slicedToArray(tmp4Result8.useStateFromStoresArray(items12, f138046, items13), 2);
   applicationWidgetConfig = tmp27;
   const items14 = [null != tmp23 && !tmp25 && null == tmp26, tmp23];
-  _slicedToArray(tmp4Result8.useStateFromStoresArray(items12, f137401, items13), 2);
+  _slicedToArray(tmp4Result8.useStateFromStoresArray(items12, f138046, items13), 2);
   const effect1 = obj5.useEffect(() => {
     const tmp = closure_1 && null != closure_0;
     if (tmp) {

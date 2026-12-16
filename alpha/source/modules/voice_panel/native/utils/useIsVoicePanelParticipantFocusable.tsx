@@ -1,17 +1,17 @@
-// Module ID: 20127
-// Function ID: 20128
+// Module ID: 20252
+// Function ID: 20253
 // Name: useIsVoicePanelParticipantFocusable
-// Dependencies: [5092, 5433, 5822, 2137, 5447, 11696, 1257, 504, 2]
+// Dependencies: [5161, 5499, 5891, 2138, 5513, 11772, 1258, 504, 2]
 // Exports: default
 
-// Module 20127 (useIsVoicePanelParticipantFocusable)
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import participantHasVideo from "participantHasVideo" /* 11696 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import CallConstants from "CallConstants" /* 5447 */;
+// Module 20252 (useIsVoicePanelParticipantFocusable)
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import participantHasVideo from "participantHasVideo" /* 11772 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5891 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import CallConstants from "CallConstants" /* 5513 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

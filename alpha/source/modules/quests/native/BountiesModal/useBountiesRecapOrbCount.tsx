@@ -1,13 +1,13 @@
-// Module ID: 17114
-// Function ID: 17115
+// Module ID: 17203
+// Function ID: 17204
 // Name: useBountiesRecapOrbCount
-// Dependencies: [32, 19, 1659, 17113, 1712, 2]
+// Dependencies: [32, 19, 1660, 17202, 1713, 2]
 // Exports: useBountiesRecapOrbCount
 
-// Module 17114 (useBountiesRecapOrbCount)
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17113 */;
+// Module 17203 (useBountiesRecapOrbCount)
+import _mod1660 from "module_1660" /* 1660 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17202 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -72,8 +72,8 @@ export function useBountiesRecapOrbCount(arg0) {
     _undefined(0);
   }, []);
   const items = [closure_5, enabled, recapRevealHeight, , , , , , ];
-  const useAnimatedReaction = _mod1659.useAnimatedReaction;
-  _mod1659;
+  const useAnimatedReaction = _mod1660.useAnimatedReaction;
+  _mod1660;
   items[3] = useBountiesRecapScroll.getRevealProgress;
   items[4] = scrollY;
   items[5] = lastBountyScrollOffset;
@@ -106,7 +106,7 @@ export function useBountiesRecapOrbCount(arg0) {
   useBountiesRecapOrbCountTsx2.__closure = items1;
   useBountiesRecapOrbCountTsx2.__workletHash = 758066957163;
   useBountiesRecapOrbCountTsx2.__initData = tmp8;
-  const items2 = [closure_6, _mod1712.scheduleOnRN, callback1, callback];
+  const items2 = [closure_6, _mod1713.scheduleOnRN, callback1, callback];
   c0 = undefined;
   let c1;
   let c2;

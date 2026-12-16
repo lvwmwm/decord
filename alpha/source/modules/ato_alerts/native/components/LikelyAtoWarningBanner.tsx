@@ -1,27 +1,27 @@
-// Module ID: 11745
-// Function ID: 11746
+// Module ID: 11821
+// Function ID: 11822
 // Name: LikelyAtoWarningBanner
-// Dependencies: [19, 10684, 11746, 1071, 1081, 21, 5244, 575, 11747, 11748, 5809, 10993, 8015, 5950, 11749, 1113, 11752, 2125, 5762, 11762, 2]
+// Dependencies: [19, 10761, 11822, 1071, 1081, 21, 5310, 575, 11823, 11824, 5878, 11070, 8087, 6019, 11825, 1114, 11828, 2126, 5831, 11838, 2]
 
-// Module 11745 (LikelyAtoWarningBanner)
+// Module 11821 (LikelyAtoWarningBanner)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import intl5 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10684 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 10993 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11747 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11748 */;
-import LikelyAtoMoreTipsModalActionItemsDefault from "LikelyAtoMoreTipsModalActionItems" /* 11762 */;
+import intl5 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8087 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10761 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 11070 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11823 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11824 */;
+import LikelyAtoMoreTipsModalActionItemsDefault from "LikelyAtoMoreTipsModalActionItems" /* 11838 */;
 import react_mod from "react" /* 19 */;
-import Constants from "Constants" /* 11746 */;
+import Constants from "Constants" /* 11822 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -113,7 +113,7 @@ class LikelyAtoWarningBanner {
           learnMore: authStore(Text, obj3)
         };
         ModalActionCreatorsDefault;
-        const tmp2 = asyncRequire(11752, dependencyMap.paths);
+        const tmp2 = asyncRequire(11828, dependencyMap.paths);
         intl = intl5.intl;
         obj2 = {
           senderId,

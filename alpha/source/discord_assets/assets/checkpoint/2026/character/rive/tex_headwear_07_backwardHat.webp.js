@@ -1,8 +1,8 @@
-// Module ID: 12750
-// Function ID: 12751
+// Module ID: 12881
+// Function ID: 12882
 // Dependencies: [2]
 
-// Module 12750
+// Module 12881
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_07_backwardHat.webp.js");

@@ -1,14 +1,14 @@
-// Module ID: 7421
-// Function ID: 7422
+// Module ID: 7491
+// Function ID: 7492
 // Name: SearchBar
-// Dependencies: [19, 21, 6977, 1113, 7422, 2]
+// Dependencies: [19, 21, 7047, 1114, 7492, 2]
 // Exports: SearchBar
 
-// Module 7421 (SearchBar)
+// Module 7491 (SearchBar)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import TextField2 from "TextField" /* 6977 */;
-import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7422 */;
+import intl2 from "intl" /* 1114 */;
+import TextField2 from "TextField" /* 7047 */;
+import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7492 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,23 +1,23 @@
-// Module ID: 20203
-// Function ID: 20204
+// Module ID: 20328
+// Function ID: 20329
 // Name: VoicePanelVoiceChannelApp
-// Dependencies: [19, 17, 5093, 8005, 11689, 21, 5244, 575, 11690, 5753, 2027, 20139, 1659, 20204, 1712, 20205, 18883, 20163, 504, 2]
+// Dependencies: [19, 17, 5162, 8077, 11765, 21, 5310, 575, 11766, 5822, 2028, 20264, 1660, 20329, 1713, 20330, 18985, 20288, 504, 2]
 // Exports: default
 
-// Module 20203 (VoicePanelVoiceChannelApp)
+// Module 20328 (VoicePanelVoiceChannelApp)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2027 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18883 */;
-import useControlsLockDefault from "useControlsLock" /* 20139 */;
-import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 20163 */;
+import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2028 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11765 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18985 */;
+import useControlsLockDefault from "useControlsLock" /* 20264 */;
+import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 20288 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import VoicePanelStore from "VoicePanelStore" /* 8005 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import VoicePanelStore from "VoicePanelStore" /* 8077 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ let _require;
 
 let obj2;
 let tmp2;
-const _modDef1659 = tmp2(1659);
+const _modDef1660 = tmp2(1660);
 function VoiceChannelAppLayer(channel) {
   let closure_0;
   let safeArea;
@@ -61,7 +61,7 @@ function VoiceChannelAppLayer(channel) {
   const items1 = [closure_9, controlsSpecs];
   let c0;
   [tmp11, tmp12] = items1;
-  const tmp10 = require("module_1659");
+  const tmp10 = require("module_1660");
   class VoicePanelVoiceChannelAppTsx1 {
     constructor() {
       return _undefined.get().mode;
@@ -74,7 +74,7 @@ function VoiceChannelAppLayer(channel) {
   const items3 = [closure_10, , , ];
   const useAnimatedReaction = tmp10.useAnimatedReaction;
   items3[1] = require("voiceChannelAppLayerLayout").shouldRestoreVoiceChannelAppControls;
-  items3[2] = require("module_1712").scheduleOnRN;
+  items3[2] = require("module_1713").scheduleOnRN;
   items3[3] = showControls;
   c0 = undefined;
   let c1;
@@ -93,8 +93,8 @@ function VoiceChannelAppLayer(channel) {
   VoicePanelVoiceChannelAppTsx2.__initData = tmp13;
   const animatedReaction = useAnimatedReaction(VoicePanelVoiceChannelAppTsx1, VoicePanelVoiceChannelAppTsx2);
   const items5 = [closure_11, , , , , ];
-  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
-  require("module_1659");
+  const useAnimatedStyle = require("module_1660").useAnimatedStyle;
+  require("module_1660");
   items5[1] = require("voiceChannelAppLayerLayout").getVoiceChannelAppLayerInsets;
   items5[2] = safeArea;
   items5[3] = token;
@@ -118,7 +118,7 @@ function VoiceChannelAppLayer(channel) {
   VoicePanelVoiceChannelAppTsx3.__initData = tmp19;
   const animatedStyle = useAnimatedStyle(VoicePanelVoiceChannelAppTsx3);
   const items7 = [tmp.layer, animatedStyle];
-  const View = _modDef1659.View;
+  const View = _modDef1660.View;
   return <View style={items7}>{null}</View>;
 }
 function VoicePanelVoiceChannelAppForChannel(channel) {

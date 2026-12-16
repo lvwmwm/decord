@@ -1,11 +1,11 @@
-// Module ID: 9833
-// Function ID: 9834
+// Module ID: 9910
+// Function ID: 9911
 // Name: AppStartInfo
-// Dependencies: [32, 5, 9834, 9832, 2]
+// Dependencies: [32, 5, 9911, 9909, 2]
 
-// Module 9833 (AppStartInfo)
-import react_nativeDefault from "react-native" /* 9832 */;
-import react_nativeDefault2 from "react-native" /* 9834 */;
+// Module 9910 (AppStartInfo)
+import react_nativeDefault from "react-native" /* 9909 */;
+import react_nativeDefault2 from "react-native" /* 9911 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

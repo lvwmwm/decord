@@ -1,21 +1,21 @@
-// Module ID: 15051
-// Function ID: 15052
+// Module ID: 15140
+// Function ID: 15141
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2196, 502, 21, 5244, 575, 15052, 15053, 15102, 15103, 15104, 15105, 5783, 504, 15054, 7673, 9379, 9404, 9413, 15106, 7670, 7667, 7694, 8905, 13631, 15110, 15093, 15114, 5878, 7721, 15010, 7718, 5762, 1113, 5776, 15115, 6866, 11006, 2]
+// Dependencies: [19, 17, 2197, 502, 21, 5310, 575, 15141, 15142, 15191, 15192, 15193, 15194, 5852, 504, 15143, 7743, 9456, 9481, 9490, 15195, 7740, 7737, 7764, 8980, 13710, 15199, 15182, 15203, 5947, 7791, 15097, 7788, 5831, 1114, 5845, 15204, 6936, 11083, 2]
 // Exports: default, renderTopLayout
 
-// Module 15051 (UserProfileApplicationWidgetCard)
+// Module 15140 (UserProfileApplicationWidgetCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 15052 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15053 */;
-import _mod15054 from "module_15054" /* 15054 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15102 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 15141 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15142 */;
+import _mod15143 from "module_15143" /* 15143 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15191 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -95,7 +95,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   stateFromStores = obj2.useStateFromStores(items, () => token.locale);
   const items1 = [stateFromStores];
   const memo = hasAlreadyLinked.useMemo(() => {
-    const obj = _mod15054;
+    const obj = _mod15143;
     return obj.createCompactNumberFormat(stateFromStores);
   }, items1);
   const items2 = [analyticsLocations];
@@ -349,7 +349,7 @@ export function renderTopLayout(arg0) {
     if (ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_TOP_HERO === layoutName) {
       const obj2 = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
       return metroImportDefault(UserProfileApplicationWidgetTopHeroLayoutDefault, obj2);
-    } else if (tmp5(15052).ApplicationWidgetLayoutName.WIDGET_TOP_CONTAINED === layoutName) {
+    } else if (tmp5(15141).ApplicationWidgetLayoutName.WIDGET_TOP_CONTAINED === layoutName) {
       const obj = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
       return metroImportDefault(UserProfileApplicationWidgetTopContainedLayoutDefault, obj);
     } else {

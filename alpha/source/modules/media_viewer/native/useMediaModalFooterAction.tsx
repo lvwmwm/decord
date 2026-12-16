@@ -1,11 +1,11 @@
-// Module ID: 9896
-// Function ID: 9897
+// Module ID: 9973
+// Function ID: 9974
 // Name: useMediaModalFooterAction
-// Dependencies: [560, 1265, 2]
+// Dependencies: [560, 1266, 2]
 // Exports: clearMediaModalFooterAction, setMediaModalFooterAction
 
-// Module 9896 (useMediaModalFooterAction)
-import react_native from "react-native" /* 1265 */;
+// Module 9973 (useMediaModalFooterAction)
+import react_native from "react-native" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -27,5 +27,5 @@ export function setMediaModalFooterAction(footerAction) {
 export function clearMediaModalFooterAction() {
   let state;
   const obj = react_native;
-  obj.batchUpdates(() => state.setState({ footerAction: "fileFinishedImporting" }));
+  obj.batchUpdates(() => state.setState({ footerAction: "fileBytes" }));
 }

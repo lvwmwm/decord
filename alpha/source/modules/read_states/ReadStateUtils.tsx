@@ -1,13 +1,13 @@
-// Module ID: 9044
-// Function ID: 9045
+// Module ID: 9120
+// Function ID: 9121
 // Name: ReadStateUtils
-// Dependencies: [5432, 6100, 6101, 504, 2]
+// Dependencies: [5498, 6170, 6171, 504, 2]
 // Exports: getHasImportantUnread, useHasImportantUnread
 
-// Module 9044 (ReadStateUtils)
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+// Module 9120 (ReadStateUtils)
+import ReadStateConstants from "ReadStateConstants" /* 6171 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 13120
-// Function ID: 13121
+// Module ID: 13252
+// Function ID: 13253
 // Name: useAppsInThisServer
-// Dependencies: [19, 9971, 1389, 6730, 504, 11273, 2123, 9979, 13118, 12, 11275, 2]
+// Dependencies: [19, 10048, 1390, 6800, 504, 11349, 2124, 10056, 13250, 12, 11351, 2]
 // Exports: default
 
-// Module 13120 (useAppsInThisServer)
+// Module 13252 (useAppsInThisServer)
 import _modDef12 from "module_12" /* 12 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,19 +1,19 @@
-// Module ID: 7691
-// Function ID: 7692
+// Module ID: 7761
+// Function ID: 7762
 // Name: ConnectionsUtils
-// Dependencies: [5150, 5115, 7692, 1071, 1382, 38, 1113, 12, 7693, 2]
+// Dependencies: [5217, 5174, 7762, 1071, 1383, 38, 1114, 12, 7763, 2]
 // Exports: getCallbackParamsFromURL, getConnectionsCheckText, getCreatedAtDate, getVisibleConnectionsRole, isVerifiedRolesChannelVisible
 
-// Module 7691 (ConnectionsUtils)
+// Module 7761 (ConnectionsUtils)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants2 from "Constants" /* 1071 */;
-import intl29 from "intl" /* 1113 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import getConnectionsRolesDefault from "getConnectionsRoles" /* 7693 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import Constants from "Constants" /* 7692 */;
+import intl29 from "intl" /* 1114 */;
+import URLUtilsDefault from "URLUtils" /* 1383 */;
+import getConnectionsRolesDefault from "getConnectionsRoles" /* 7763 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import Constants from "Constants" /* 7762 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -74,7 +74,7 @@ export function getConnectionsCheckText(value) {
     }
     prop = H97H4S;
     if (tmp14) {
-      prop = tmp11(1113).t["N95b+f"];
+      prop = tmp11(1114).t["N95b+f"];
     }
   } else if (constants2.NOT_EQUAL === operator) {
     prop = require("intl").t["D9B/q2"];

@@ -1,12 +1,12 @@
-// Module ID: 10434
-// Function ID: 10435
+// Module ID: 10511
+// Function ID: 10512
 // Name: useAvatarDecorationPreviewSizes
-// Dependencies: [1500, 8840, 2]
+// Dependencies: [1501, 8915, 2]
 // Exports: useAvatarDecorationPreviewSizes
 
-// Module 10434 (useAvatarDecorationPreviewSizes)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8840 */;
+// Module 10511 (useAvatarDecorationPreviewSizes)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8915 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;

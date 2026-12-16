@@ -1,10 +1,10 @@
-// Module ID: 1364
-// Function ID: 1365
+// Module ID: 1365
+// Function ID: 1366
 // Name: DeveloperOptionsActionCreators
 // Dependencies: [572, 2]
 // Exports: setDeveloperOptionSettings, setRoutingKeyTags
 
-// Module 1364 (DeveloperOptionsActionCreators)
+// Module 1365 (DeveloperOptionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

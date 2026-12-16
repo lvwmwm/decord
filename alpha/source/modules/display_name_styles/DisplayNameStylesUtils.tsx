@@ -1,17 +1,17 @@
-// Module ID: 1397
-// Function ID: 1398
+// Module ID: 1398
+// Function ID: 1399
 // Name: DisplayNameStylesUtils
-// Dependencies: [32, 1398, 558, 1401, 1400, 671, 1089, 2]
+// Dependencies: [32, 1399, 558, 1402, 1401, 671, 1089, 2]
 // Exports: areDisplayNameStylesEqual, buildGummyColors, createColorPaletteList, doesEffectImpactLayout, generateColorVariants, generateRandomDisplayNameStyles, getEffectColorCount, hasNonLatinLetters, hueToGummyColor, isSolidPresetColor, normalizeDisplayNameStylesForApply, parseServerDisplayNameStyles, rebuildGummySourceColor, toEditorDisplayNameStyles, wrapHue
 
-// Module 1397 (DisplayNameStylesUtils)
+// Module 1398 (DisplayNameStylesUtils)
 import shallowEqual from "shallowEqual" /* 558 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
-import ColorPaletteUtils from "ColorPaletteUtils" /* 1401 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1401 */;
+import ColorPaletteUtils from "ColorPaletteUtils" /* 1402 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1399 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

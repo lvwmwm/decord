@@ -1,20 +1,20 @@
-// Module ID: 6862
-// Function ID: 6863
+// Module ID: 6932
+// Function ID: 6933
 // Name: BaseIconButton
-// Dependencies: [19, 21, 5244, 5781, 1659, 5778, 5782, 5784, 5786, 2]
+// Dependencies: [19, 21, 5310, 5850, 1660, 5847, 5851, 5853, 5855, 2]
 // Exports: BaseIconButton
 
-// Module 6862 (BaseIconButton)
+// Module 6932 (BaseIconButton)
 import Fragment from "Fragment" /* 21 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import IconDefault from "Icon" /* 5778 */;
-import ButtonConstants from "ButtonConstants" /* 5781 */;
-import ButtonHooks from "ButtonHooks" /* 5782 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import IconDefault from "Icon" /* 5847 */;
+import ButtonConstants from "ButtonConstants" /* 5850 */;
+import ButtonHooks from "ButtonHooks" /* 5851 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
-const module_1659 = _mod1659;
+const module_1660 = _mod1660;
 
 const jsx = Fragment.jsx;
 let closure_4 = createStyles.createStyles((arg0, arg1) => {
@@ -38,7 +38,7 @@ let closure_4 = createStyles.createStyles((arg0, arg1) => {
   const merged = Object.assign(obj);
   return obj5;
 });
-const Icon = module_1659.createAnimatedComponent(IconDefault);
+const Icon = module_1660.createAnimatedComponent(IconDefault);
 const result = size.fileFinishedImporting("design/components/Button/native/BaseIconButton.native.tsx");
 
 export function BaseIconButton(ref) {
@@ -68,7 +68,7 @@ export function BaseIconButton(ref) {
     num = scaleAmountInPx;
   }
   const tmp4 = closure_4(str, DEFAULT_BUTTON_SIZE);
-  const obj = _mod1659;
+  const obj = _mod1660;
   const sharedValue = obj.useSharedValue(0);
   const obj2 = ButtonHooks;
   const iconTintStyles = obj2.useIconTintStyles(str, sharedValue);
@@ -76,17 +76,17 @@ export function BaseIconButton(ref) {
   const iconSizeStyles = obj3.useIconSizeStyles(DEFAULT_BUTTON_SIZE, true, maxFontSizeMultiplier);
   let MEDIUM_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;
   if ("sm" === DEFAULT_BUTTON_SIZE) {
-    MEDIUM_BUTTON_HEIGHT = tmp5(5781).SMALL_BUTTON_HEIGHT;
+    MEDIUM_BUTTON_HEIGHT = tmp5(5850).SMALL_BUTTON_HEIGHT;
   } else if ("md" === DEFAULT_BUTTON_SIZE) {
-    MEDIUM_BUTTON_HEIGHT = tmp5(5781).MEDIUM_BUTTON_HEIGHT;
+    MEDIUM_BUTTON_HEIGHT = tmp5(5850).MEDIUM_BUTTON_HEIGHT;
   }
-  const bound = Math.max((tmp5(5781).MINIMUM_HIT_AREA - MEDIUM_BUTTON_HEIGHT) / 2, 0);
-  const BaseButton = tmp5(5784).BaseButton;
+  const bound = Math.max((tmp5(5850).MINIMUM_HIT_AREA - MEDIUM_BUTTON_HEIGHT) / 2, 0);
+  const BaseButton = tmp5(5853).BaseButton;
   const merged1 = Object.assign(merged);
   const items = [tmp4.button, style];
   const items1 = [tmp4.pill, pillStyle];
   let str3 = "xs";
-  const ButtonPill = tmp5(5786).ButtonPill;
+  const ButtonPill = tmp5(5855).ButtonPill;
   if ("lg" === DEFAULT_BUTTON_SIZE) {
     str3 = "sm";
   }

@@ -1,15 +1,15 @@
-// Module ID: 15147
-// Function ID: 15148
+// Module ID: 15236
+// Function ID: 15237
 // Name: shouldShowVoiceChannelChangeConfirmation
-// Dependencies: [5443, 1195, 502, 5115, 5445, 2]
+// Dependencies: [5509, 1196, 502, 5174, 5511, 2]
 // Exports: shouldShowVoiceChannelChangeConfirmation
 
-// Module 15147 (shouldShowVoiceChannelChangeConfirmation)
-import GameConsoleStore from "GameConsoleStore" /* 5443 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+// Module 15236 (shouldShowVoiceChannelChangeConfirmation)
+import GameConsoleStore from "GameConsoleStore" /* 5509 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/shouldShowVoiceChannelChangeConfirmation.tsx");

@@ -1,27 +1,27 @@
-// Module ID: 7653
-// Function ID: 7654
+// Module ID: 7723
+// Function ID: 7724
 // Name: Sheet/BottomSheet
-// Dependencies: [32, 19, 17, 7654, 21, 5244, 575, 1381, 1634, 5745, 7655, 6996, 6943, 5789, 1091, 1500, 1659, 7656, 5258, 7657, 5771, 1712, 7658, 7659, 7410, 5411, 7660, 7661, 5304, 2]
+// Dependencies: [32, 19, 17, 7724, 21, 5310, 575, 1382, 1635, 5814, 7725, 7066, 7013, 5858, 1091, 1501, 1660, 7726, 5324, 7727, 5840, 1713, 7728, 7729, 7480, 5477, 7730, 7731, 5370, 2]
 // Exports: BottomSheet, useBottomSheetContainerStyle, useBottomSheetWidth
 
-// Module 7653 (Sheet/BottomSheet)
+// Module 7723 (Sheet/BottomSheet)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7655 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7658 */;
-import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 7659 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5814 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import BottomSheetModal from "BottomSheetModal" /* 7066 */;
+import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7725 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7728 */;
+import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 7729 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let Platform;
@@ -40,9 +40,9 @@ let metroRequire;
 let tmp2;
 let tmp4;
 let unpackModuleId;
-const NavigatorConstants = tmp4(6943);
-const BottomSheetModalDefault = tmp2(6996);
-const NavScrim = tmp2(7410);
+const NavigatorConstants = tmp4(7013);
+const BottomSheetModalDefault = tmp2(7066);
+const NavScrim = tmp2(7480);
 function Background(arg0) {
   const obj = {};
   const merged = Object.assign(arg0);

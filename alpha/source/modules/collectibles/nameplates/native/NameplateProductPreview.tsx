@@ -1,22 +1,22 @@
-// Module ID: 14852
-// Function ID: 14853
+// Module ID: 14938
+// Function ID: 14939
 // Name: NameplateProductPreview
-// Dependencies: [19, 17, 5245, 21, 5244, 575, 8728, 2115, 1113, 5762, 5789, 8735, 8903, 8723, 504, 5299, 6547, 10470, 10471, 1188, 10678, 6857, 2]
+// Dependencies: [19, 17, 5311, 21, 5310, 575, 8803, 2116, 1114, 5831, 5858, 8810, 8978, 8798, 504, 5365, 6617, 10547, 10548, 1189, 10755, 6927, 2]
 // Exports: default
 
-// Module 14852 (NameplateProductPreview)
+// Module 14938 (NameplateProductPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import utils from "utils" /* 2115 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import TableRow2 from "TableRow" /* 6857 */;
-import useShopProductItems from "useShopProductItems" /* 8728 */;
+import intl4 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import utils from "utils" /* 2116 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import TableRow2 from "TableRow" /* 6927 */;
+import useShopProductItems from "useShopProductItems" /* 8803 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ function NameplateUser(arg0) {
   }
   const items1 = [currentUser, tmp5Result, stateFromStores];
   const icon = react.useMemo(() => {
-    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: null, "aria-hidden": "\u{1F939}" };
+    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: null, "aria-hidden": false };
     const Avatar = native.Avatar;
     return metroRequire(Avatar, obj);
   }, items1);
@@ -120,14 +120,14 @@ export default function NameplateProductPreview(arg0) {
   let tmp6 = null;
   if (null != nameplateData) {
     const obj4 = { style: tmp.container, pointerEvents: "box-none", accessibilityLabel: intl.formatToPlainString(intl4.t.YJig7C, obj5), accessibilityRole: "image", accessible: true, children: items3 };
-    intl = tmp2(1113).intl;
+    intl = tmp2(1114).intl;
     obj5 = { a11y_text: nameplateData.imgAlt };
     const obj6 = { style: tmp.memberListContainer, children: items };
     const obj7 = { user: nameplateSampleUsers.mallow, end: true };
     items = [metroRequire(PlaceholderUser, obj7), , , , , , ];
     const obj8 = { maxFontSizeMultiplier: 2, variant: "body-sm/semibold", accessibilityRole: "header", color: "interactive-text-default", style: tmp.memberListTitle, children: items1 };
-    const Text = tmp2(5762).Text;
-    const intl2 = tmp2(1113).intl;
+    const Text = tmp2(5831).Text;
+    const intl2 = tmp2(1114).intl;
     items1 = [intl2.string(intl4.t["yzW/fZ"]), " \u2014 3"];
     items[1] = metroImportDefault(Text, obj8);
     const obj9 = { user: nameplateSampleUsers.phibi, start: true };
@@ -137,8 +137,8 @@ export default function NameplateProductPreview(arg0) {
     const obj11 = { user: nameplateSampleUsers.locke, end: true };
     items[4] = metroRequire(PlaceholderUser, obj11);
     const obj12 = { maxFontSizeMultiplier: 2, variant: "body-sm/semibold", accessibilityRole: "header", color: "interactive-text-default", style: tmp.memberListTitle, children: items2 };
-    const Text2 = tmp2(5762).Text;
-    const intl3 = tmp2(1113).intl;
+    const Text2 = tmp2(5831).Text;
+    const intl3 = tmp2(1114).intl;
     items2 = [intl3.string(intl4.t["NG43/6"]), " \u2014 12"];
     items[5] = metroImportDefault(Text2, obj12);
     const obj13 = { user: nameplateSampleUsers.boom, start: true };

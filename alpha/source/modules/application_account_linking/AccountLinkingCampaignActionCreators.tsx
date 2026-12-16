@@ -1,17 +1,17 @@
-// Module ID: 19988
-// Function ID: 19989
+// Module ID: 20113
+// Function ID: 20114
 // Name: AccountLinkingCampaignActionCreators
-// Dependencies: [5, 1389, 19983, 7671, 15698, 1287, 572, 2]
+// Dependencies: [5, 1390, 20108, 7741, 15787, 1288, 572, 2]
 // Exports: dismissAccountLinkingCampaign, fetchAccountLinkingCampaignDetectableApps, fetchAccountLinkingCampaigns
 
-// Module 19988 (AccountLinkingCampaignActionCreators)
+// Module 20113 (AccountLinkingCampaignActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7671 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15698 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7741 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15787 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19983 */;
+import UserStore from "UserStore" /* 1390 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 20108 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_4;
@@ -77,7 +77,7 @@ let obj = function _fetchAccountLinkingCampaignDetectableApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -169,7 +169,7 @@ obj = function _fetchAccountLinkingCampaigns() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let tmp33;
@@ -202,7 +202,7 @@ obj = function _fetchAccountLinkingCampaigns() {
             tmp33 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {

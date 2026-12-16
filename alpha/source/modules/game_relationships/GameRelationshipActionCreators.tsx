@@ -1,13 +1,13 @@
-// Module ID: 10627
-// Function ID: 10628
+// Module ID: 10704
+// Function ID: 10705
 // Name: GameRelationshipActionCreators
-// Dependencies: [5, 1071, 5915, 5669, 1113, 1287, 5251, 2]
+// Dependencies: [5, 1071, 5984, 5738, 1114, 1288, 5317, 2]
 
-// Module 10627 (GameRelationshipActionCreators)
-import intl3 from "intl" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
+// Module 10704 (GameRelationshipActionCreators)
+import intl3 from "intl" /* 1114 */;
+import shared from "shared" /* 5317 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5984 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -23,8 +23,8 @@ function showRequestFailedAlert(arg0) {
   AlertActionCreatorsDefault;
   intl = intl3.intl;
   if (null == anyErrorMessage) {
-    const intl2 = tmp(1113).intl;
-    anyErrorMessage = intl2.string(tmp(1113).t.fEptJP);
+    const intl2 = tmp(1114).intl;
+    anyErrorMessage = intl2.string(tmp(1114).t.fEptJP);
   }
   show(obj);
 }
@@ -58,10 +58,10 @@ let obj = function _deleteGameRelationship() {
       tmp();
       c4 = 0;
     }
-    await "JSON";
+    await "IconComponent";
     let closure_2 = tmp;
     ({ userId: c0, applicationId: c1, onSuccess: c2 } = closure_0);
-    return "formatToPlainString";
+    return "format";
   });
   return obj(...arguments);
 };
@@ -85,9 +85,9 @@ obj = function _removeGameFriend() {
         }
       };
       await closure_130_7(obj5);
-      await "JSON";
+      await "IconComponent";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;
@@ -114,9 +114,9 @@ obj = function _cancelGameFriendRequest() {
         }
       };
       await closure_130_7(obj5);
-      await "JSON";
+      await "IconComponent";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;
@@ -136,7 +136,7 @@ obj = {
     }
     ({ userId, applicationId } = arg0);
     const FRIEND = constants.FRIEND;
-    const HTTP = onSuccess(1287).HTTP;
+    const HTTP = onSuccess(1288).HTTP;
     const request = { url: closure_4.USER_GAME_RELATIONSHIP(userId, applicationId), body: { type: FRIEND }, oldFormErrors: true, rejectWithError: false };
     const putResult = HTTP.put(request);
     const nextPromise = putResult.then(() => {

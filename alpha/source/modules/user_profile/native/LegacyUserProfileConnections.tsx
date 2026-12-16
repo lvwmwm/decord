@@ -1,29 +1,29 @@
-// Module ID: 11980
-// Function ID: 11981
+// Module ID: 12110
+// Function ID: 12111
 // Name: LegacyUserProfileConnections
-// Dependencies: [19, 17, 2196, 1408, 5300, 7852, 1071, 1192, 7692, 21, 5244, 575, 7691, 11981, 7478, 1416, 5251, 1188, 11984, 11985, 5753, 11986, 11987, 5673, 7701, 5952, 1113, 7980, 5621, 5950, 6866, 5762, 5304, 504, 9786, 11988, 2]
+// Dependencies: [19, 17, 2197, 1409, 5366, 7923, 1071, 1193, 7762, 21, 5310, 575, 7761, 12111, 7548, 1417, 5317, 1189, 12114, 12115, 5822, 12116, 12117, 5742, 7771, 6021, 1114, 8052, 5690, 6019, 6936, 5831, 5370, 504, 9864, 12118, 2]
 // Exports: default, useAppplicationRoleConnectionItems, useConnectedAccountItems
 
-// Module 11980 (LegacyUserProfileConnections)
+// Module 12110 (LegacyUserProfileConnections)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import FormConstants from "FormConstants" /* 1192 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import Constants2 from "Constants" /* 7692 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import FormConstants from "FormConstants" /* 1193 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import Constants2 from "Constants" /* 7762 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import StreamerModeStore from "StreamerModeStore" /* 5300 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import UserRecord from "UserRecord" /* 1409 */;
+import StreamerModeStore from "StreamerModeStore" /* 5366 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,8 +45,8 @@ let obj6;
 let size;
 let size1;
 let unpackModuleId;
-const f103329 = () => LocaleStore.locale;
-const f103331 = () => LocaleStore.locale;
+const f103954 = () => LocaleStore.locale;
+const f103956 = () => LocaleStore.locale;
 class ConnectedUserAccount {
   constructor(account) {
     let _undefined;
@@ -86,54 +86,54 @@ class ConnectedUserAccount {
     }
     let createdAtDate = null;
     if (showMetadata) {
-      let obj2 = account(7691);
+      let obj2 = account(7761);
       createdAtDate = obj2.getCreatedAtDate(metadata[MetadataFields.CREATED_AT], locale);
     }
     if (showMetadata) {
       const type = account.type;
       if (constants.REDDIT === type) {
-        const obj8 = account(11981);
+        const obj8 = account(12111);
         redditMetadataItems = obj8.generateRedditMetadataItems(metadata, tmp.metadataItem);
       } else if (constants.STEAM === type) {
-        const obj7 = account(11981);
+        const obj7 = account(12111);
         redditMetadataItems = obj7.generateSteamMetadataItems(metadata, tmp.metadataItem);
       } else if (constants.LETTERBOXD === type) {
-        const obj6 = account(11981);
+        const obj6 = account(12111);
         redditMetadataItems = obj6.generateLetterboxdMetadataItems(metadata, tmp.metadataItem);
       } else {
         if (constants.BLUESKY !== type) {
           if (constants.MASTODON !== type) {
             if (constants.TWITTER !== type) {
               if (constants.PAYPAL === type) {
-                const obj4 = account(11981);
+                const obj4 = account(12111);
                 redditMetadataItems = obj4.generatePaypalMetadataItems(metadata, tmp.metadataItem);
               } else if (constants.EBAY === type) {
-                let obj3 = account(11981);
+                let obj3 = account(12111);
                 redditMetadataItems = obj3.generateEbayMetadataItems(metadata, tmp.metadataItem);
               } else if (constants.TIKTOK === type) {
-                const obj28 = account(11981);
+                const obj28 = account(12111);
                 redditMetadataItems = obj28.generateTikTokMetadataItems(metadata, tmp.metadataItem);
               }
             }
           }
         }
-        const obj5 = account(11981);
+        const obj5 = account(12111);
         const twitterMetadataItems = obj5.generateTwitterMetadataItems(metadata, tmp.metadataItem);
         let str = "1";
         redditMetadataItems = twitterMetadataItems;
         if ("1" === metadata[MetadataFields.TWITTER_VERIFIED]) {
-          const obj29 = userId(7478);
+          const obj29 = userId(7548);
           color = obj29.get(tmp6.TWITTER).color;
           redditMetadataItems = twitterMetadataItems;
         }
       }
     }
-    const obj9 = userId(7478);
+    const obj9 = userId(7548);
     const value = obj9.get(account.type);
     dependencyMap = value;
-    const makeSource = account(1416).makeSource;
-    account(1416);
-    const obj10 = account(5251);
+    const makeSource = account(1417).makeSource;
+    account(1417);
+    const obj10 = account(5317);
     if (obj10.isThemeDark(theme)) {
       let darkPNG;
       if (value != null) {
@@ -154,14 +154,14 @@ class ConnectedUserAccount {
     if (null != showInvisibleIcon) {
       let PressableOpacity;
       if (showInvisibleIcon) {
-        let obj = { style: tmp.connectedAccountOpenHide, source: userId(11984) };
-        const Icon2 = tmp24(1188).Icon;
+        let obj = { style: tmp.connectedAccountOpenHide, source: userId(12114) };
+        const Icon2 = tmp24(1189).Icon;
         tmp30 = closure_14(Icon2, obj);
       }
-      const tmp24Result = account(5753);
+      const tmp24Result = account(5822);
       const token = tmp24Result.useToken(tmp21(575).colors.BACKGROUND_MOD_MUTED, theme);
-      const useToken = account(5753).useToken;
-      account(5753);
+      const useToken = account(5822).useToken;
+      account(5822);
       const INTERACTIVE_TEXT_ACTIVE = tmp21(575).colors.INTERACTIVE_TEXT_ACTIVE;
       if (null != color) {
         theme = constants2.DARK;
@@ -175,11 +175,11 @@ class ConnectedUserAccount {
       let tmp37 = null;
       if (account.verified) {
         const obj11 = { style: tmp.verifiedCheckContainer, children: items };
-        const obj12 = { style: tmp.verifiedCheck, size: account(1188).Icon.Sizes.REFRESH_SMALL_16, source: userId(11986), color: tmp36 };
-        const Icon3 = tmp24(1188).Icon;
+        const obj12 = { style: tmp.verifiedCheck, size: account(1189).Icon.Sizes.REFRESH_SMALL_16, source: userId(12116), color: tmp36 };
+        const Icon3 = tmp24(1189).Icon;
         items = [closure_14(Icon3, obj12), ];
-        const obj13 = { style: tmp.verifiedCheck, size: account(1188).Icon.Sizes.REFRESH_SMALL_16, source: userId(11987), color: WHITE };
-        const Icon4 = tmp24(1188).Icon;
+        const obj13 = { style: tmp.verifiedCheck, size: account(1189).Icon.Sizes.REFRESH_SMALL_16, source: userId(12117), color: WHITE };
+        const Icon4 = tmp24(1189).Icon;
         items[1] = closure_14(Icon4, obj13);
         tmp37 = closure_15(closure_5, obj11);
       }
@@ -241,7 +241,7 @@ class ConnectedUserAccount {
         }
       }, items3);
       if (null != platformUserUrl) {
-        PressableOpacity = tmp24(6866).PressableOpacity;
+        PressableOpacity = tmp24(6936).PressableOpacity;
       } else {
         PressableOpacity = closure_4;
       }
@@ -253,19 +253,19 @@ class ConnectedUserAccount {
       obj15 = { style: items4, children: closure_15(closure_5, obj16) };
       items4 = [tmp.connectedAccountContainer, style];
       obj16 = { style: tmp.connectedAccount, children: items5 };
-      const obj18 = { size: account(1188).Icon.Sizes.MEDIUM, source, disableColor: true };
-      const Icon5 = tmp24(1188).Icon;
+      const obj18 = { size: account(1189).Icon.Sizes.MEDIUM, source, disableColor: true };
+      const Icon5 = tmp24(1189).Icon;
       items5 = [closure_14(Icon5, obj18), , ];
       const obj19 = { style: tmp.connectedAccountNameContainer, children: items7 };
       const obj20 = { style: tmp.connectedAccountName, children: items6 };
       const obj21 = { variant: "body-md/semibold", style: tmp.connectedAccountNameText, children: account.name };
-      items6 = [closure_14(account(5762).Text, obj21), tmp37];
+      items6 = [closure_14(account(5831).Text, obj21), tmp37];
       items7 = [closure_15(closure_5, obj20), , ];
       let tmp45Result = null;
       if (null != createdAtDate) {
-        const obj22 = { variant: "body-xs/medium", style: tmp.connectedAccountNameCreatedAtText, children: intl.format(account(1113).t["9rfonh"], obj23) };
-        const Text = tmp24(5762).Text;
-        intl = tmp24(1113).intl;
+        const obj22 = { variant: "body-xs/medium", style: tmp.connectedAccountNameCreatedAtText, children: intl.format(account(1114).t["9rfonh"], obj23) };
+        const Text = tmp24(5831).Text;
+        intl = tmp24(1114).intl;
         obj23 = { date: createdAtDate };
         tmp45Result = tmp45(Text, obj22);
       }
@@ -285,8 +285,8 @@ class ConnectedUserAccount {
     }
     tmp30 = null;
     if (null != platformUserUrl) {
-      const obj25 = { style: tmp.connectedAccountOpenLink, source: userId(11985) };
-      const Icon = tmp24(1188).Icon;
+      const obj25 = { style: tmp.connectedAccountOpenLink, source: userId(12115) };
+      const Icon = tmp24(1189).Icon;
       tmp30 = closure_14(Icon, obj25);
     }
   }
@@ -307,7 +307,7 @@ class ConnectedApplicationUserRoleAccount {
     let closure_1 = tmp;
     let tmp2 = applicationRoleConnection;
     const tmp3 = dependencyMap;
-    let obj = applicationRoleConnection(11981);
+    let obj = applicationRoleConnection(12111);
     const roleConnectionMetadataItems = obj.generateRoleConnectionMetadataItems(applicationRoleConnection);
     let tmp5 = closure_5;
     let obj2 = { style: items, children: items1 };
@@ -315,14 +315,14 @@ class ConnectedApplicationUserRoleAccount {
     let tmp6 = null;
     if (null != applicationRoleConnection.platform_name) {
       let obj3 = { variant: "body-sm/medium", color: "interactive-text-default", children: applicationRoleConnection.platform_name };
-      tmp6 = closure_14(tmp2(5762).Text, obj3);
+      tmp6 = closure_14(tmp2(5831).Text, obj3);
     }
     items1 = [tmp6, , , ];
     const obj4 = { style: tmp.appConnectionNameContainer, children: tmp8Result };
     tmp8Result = null;
     if (null != applicationRoleConnection.platform_username) {
       const obj5 = { variant: "body-md/semibold", color: "interactive-text-active", children: applicationRoleConnection.platform_username };
-      tmp8Result = tmp8(tmp2(5762).Text, obj5);
+      tmp8Result = tmp8(tmp2(5831).Text, obj5);
     }
     items1[1] = closure_14(tmp5, obj4);
     let tmp8Result2 = null;
@@ -336,9 +336,9 @@ class ConnectedApplicationUserRoleAccount {
     items1[2] = tmp8Result2;
     const obj7 = { style: { flexDirection: "row" }, children: items2 };
     const obj8 = { style: tmp.connectedAccountPoweredByContainer, children: closure_14(Text, obj9) };
-    obj9 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(tmp2(1113).t.zIT9YA, obj10) };
-    Text = tmp2(5762).Text;
-    intl = tmp2(1113).intl;
+    obj9 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(tmp2(1114).t.zIT9YA, obj10) };
+    Text = tmp2(5831).Text;
+    intl = tmp2(1114).intl;
     obj10 = {
       applicationHook() {
         let items;
@@ -437,11 +437,11 @@ export default function LegacyUserProfileConnections(user) {
     return connectedAccounts;
   }, items3);
   let c0;
-  const tmpResult = user(5304);
+  const tmpResult = user(5370);
   tmpResult.useThemeContext().theme;
   const items4 = [LocaleStore];
   const tmpResult5 = user(504);
-  let closure_2 = tmpResult5.useStateFromStores(items4, f103329);
+  let closure_2 = tmpResult5.useStateFromStores(items4, f103954);
   const mapped = memo.map((applicationRoleConnection, index) => {
     let obj2;
     const Fragment = React.Fragment;
@@ -451,12 +451,12 @@ export default function LegacyUserProfileConnections(user) {
   });
   const id = user.id;
   let c1;
-  const tmpResult6 = user(5304);
+  const tmpResult6 = user(5370);
   const theme = tmpResult6.useThemeContext().theme;
   const items5 = [LocaleStore];
   const tmpResult7 = user(504);
-  React = tmpResult7.useStateFromStores(items5, f103331);
-  const tmpResult8 = user(9786);
+  React = tmpResult7.useStateFromStores(items5, f103956);
+  const tmpResult8 = user(9864);
   let closure_4 = tmpResult8.usePlatformAllowed({ forUserProfile: true });
   const found = memo2.filter((type) => {
     const obj = stateFromStores(dependencyMap[14]);
@@ -475,16 +475,16 @@ export default function LegacyUserProfileConnections(user) {
         tmp11 = mapped.length > 0;
       }
       if (tmp11) {
-        const obj3 = { title: intl.string(user(1113).t.PHjkRE), showContainer: true, children: mapped };
-        const tmp14 = stateFromStores(11988);
-        intl = tmp(1113).intl;
+        const obj3 = { title: intl.string(user(1114).t.PHjkRE), showContainer: true, children: mapped };
+        const tmp14 = stateFromStores(12118);
+        intl = tmp(1114).intl;
         tmp11 = closure_14(tmp14, obj3);
       }
       const obj4 = { children: items6 };
       items6 = [tmp11, ];
-      const obj5 = { title: intl2.string(user(1113).t["3fe7U5"]), showContainer: true, children: tmp9 };
-      const tmp17 = stateFromStores(11988);
-      intl2 = tmp(1113).intl;
+      const obj5 = { title: intl2.string(user(1114).t["3fe7U5"]), showContainer: true, children: tmp9 };
+      const tmp17 = stateFromStores(12118);
+      intl2 = tmp(1114).intl;
       items6[1] = closure_14(tmp17, obj5);
       tmp18Result = tmp18(tmp19, obj4);
     }
@@ -501,7 +501,7 @@ export function useAppplicationRoleConnectionItems(arr, arg1) {
   const theme = obj.useThemeContext().theme;
   const items = [LocaleStore];
   const obj2 = require("get initialized");
-  dependencyMap = obj2.useStateFromStores(items, f103329);
+  dependencyMap = obj2.useStateFromStores(items, f103954);
   return arr.map((applicationRoleConnection, index) => {
     let obj2;
     const Fragment = React.Fragment;
@@ -517,7 +517,7 @@ export function useConnectedAccountItems(arr, userId, style) {
   theme = obj.useThemeContext().theme;
   let obj2 = require("get initialized");
   const items = [LocaleStore];
-  const locale = obj2.useStateFromStores(items, f103331);
+  const locale = obj2.useStateFromStores(items, f103956);
   const obj3 = require("ConnectionsHooks");
   let closure_4 = obj3.usePlatformAllowed({ forUserProfile: true });
   const found = arr.filter((type) => {

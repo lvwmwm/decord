@@ -1,17 +1,17 @@
-// Module ID: 12286
-// Function ID: 12287
+// Module ID: 12415
+// Function ID: 12416
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2171, 5093, 5147, 1389, 5092, 2150, 12287, 5165, 9924, 12288, 12291, 11837, 12298, 12299, 12300, 9970, 2]
+// Dependencies: [5, 2172, 5162, 5214, 1390, 5161, 2151, 12416, 5232, 10001, 12417, 12420, 11913, 12427, 12428, 12429, 10047, 2]
 // Exports: default
 
-// Module 12286 (handleJoinEmbeddedActivity)
-import Constants from "Constants" /* 2150 */;
+// Module 12415 (handleJoinEmbeddedActivity)
+import Constants from "Constants" /* 2151 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import UserStore from "UserStore" /* 1390 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -81,7 +81,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
               let closure_17;
               analyticsLocations = 1;
               componentId = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === analyticsLocations) {
             if (arg0 === 1) {

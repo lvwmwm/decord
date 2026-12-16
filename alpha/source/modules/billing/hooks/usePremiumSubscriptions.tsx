@@ -1,14 +1,14 @@
-// Module ID: 14174
-// Function ID: 14175
+// Module ID: 14255
+// Function ID: 14256
 // Name: usePremiumSubscriptions
-// Dependencies: [19, 502, 2185, 1082, 504, 2]
+// Dependencies: [19, 502, 2186, 1082, 504, 2]
 // Exports: default
 
-// Module 14174 (usePremiumSubscriptions)
+// Module 14255 (usePremiumSubscriptions)
 import Constants from "Constants" /* 1082 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 import size from "module_2" /* 2 */;
 
 const SubscriptionTypes = Constants.SubscriptionTypes;

@@ -1,24 +1,24 @@
-// Module ID: 8793
-// Function ID: 8794
+// Module ID: 8868
+// Function ID: 8869
 // Name: SKUPreview
-// Dependencies: [19, 17, 8356, 1071, 21, 5244, 8794, 575, 8728, 8828, 2118, 8840, 8830, 8852, 8868, 8869, 5753, 5400, 1257, 2]
+// Dependencies: [19, 17, 8429, 1071, 21, 5310, 8869, 575, 8803, 8903, 2119, 8915, 8905, 8927, 8943, 8944, 5822, 5466, 1258, 2]
 // Exports: default
 
-// Module 8793 (SKUPreview)
+// Module 8868 (SKUPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import useToken from "useToken" /* 5753 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8356 */;
-import useShopProductItems from "useShopProductItems" /* 8728 */;
-import WishlistItemCardBase from "WishlistItemCardBase" /* 8794 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8852 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8869 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import useToken from "useToken" /* 5822 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8429 */;
+import useShopProductItems from "useShopProductItems" /* 8803 */;
+import WishlistItemCardBase from "WishlistItemCardBase" /* 8869 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8927 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8944 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 class CollectiblesPreview {
@@ -66,7 +66,7 @@ function CollectiblesSKUPreview(sku) {
   sku = sku.sku;
   let DEFAULT_ITEM_SIZE = sku.size;
   if (DEFAULT_ITEM_SIZE === undefined) {
-    DEFAULT_ITEM_SIZE = sku(8794).DEFAULT_ITEM_SIZE;
+    DEFAULT_ITEM_SIZE = sku(8869).DEFAULT_ITEM_SIZE;
   }
   const items = [sku];
   const memo = react.useMemo(() => closure_5(sku), items);

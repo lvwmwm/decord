@@ -1,20 +1,20 @@
-// Module ID: 19751
-// Function ID: 19752
+// Module ID: 19873
+// Function ID: 19874
 // Name: IncomingRequestRow
-// Dependencies: [19, 5245, 2171, 9028, 1071, 21, 1659, 563, 1113, 5299, 18345, 13670, 10624, 18924, 19752, 2]
+// Dependencies: [19, 5311, 2172, 9104, 1071, 21, 1660, 563, 1114, 5365, 18446, 13749, 10701, 19026, 19874, 2]
 // Exports: ConnectedIncomingGameFriendRequestRow, IncomingFriendRequestRow
 
-// Module 19751 (IncomingRequestRow)
+// Module 19873 (IncomingRequestRow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import UserRowConstants from "UserRowConstants" /* 9028 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13670 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18345 */;
+import intl6 from "intl" /* 1114 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import UserRowConstants from "UserRowConstants" /* 9104 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13749 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18446 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
 import size from "module_2" /* 2 */;
 
 function IncomingRequestRow(user) {
@@ -116,21 +116,21 @@ function IncomingGameFriendRequestRow(arg0) {
   const merged = Object.assign(arg0, Object.assign({ user: 0, application: 0 }));
   const obj = UserUtilsDefault;
   const userTag = obj.useUserTag(user);
-  const intl = application(1113).intl;
-  const intl2 = application(1113).intl;
+  const intl = application(1114).intl;
+  const intl2 = application(1114).intl;
   const obj3 = {
     applicationNameHook() {
       return jsx(ApplicationIconAndNameDefault, { application, textVariant: "body-xs/medium", iconSize: 12 }, application.id);
     }
   };
-  const intl3 = application(1113).intl;
+  const intl3 = application(1114).intl;
   const obj4 = { name: userTag, applicationName: application.name };
-  const intl4 = application(1113).intl;
+  const intl4 = application(1114).intl;
   const obj5 = { name: userTag, applicationName: application.name };
-  const intl5 = application(1113).intl;
+  const intl5 = application(1114).intl;
   const obj6 = { name: userTag, applicationName: application.name };
   const merged1 = Object.assign(merged);
-  return <IncomingRequestRow user={user} applicationId={application.id} accessibilityLabel={intl.formatToPlainString(application(1113).t.u6lp4x, { name: userTag })} acceptedRequestLabel={intl2.format(application(1113).t.gRgJGR, obj3)} acceptedRequestAccessibilityLabel={intl3.formatToPlainString(application(1113).t.Ke6fRJ, obj4)} acceptRequestAccessibilityLabel={intl4.formatToPlainString(application(1113).t.kMUpdH, obj5)} ignoreRequestAccessibilityLabel={intl5.formatToPlainString(application(1113).t.d8Cw5e, obj6)} />;
+  return <IncomingRequestRow user={user} applicationId={application.id} accessibilityLabel={intl.formatToPlainString(application(1114).t.u6lp4x, { name: userTag })} acceptedRequestLabel={intl2.format(application(1114).t.gRgJGR, obj3)} acceptedRequestAccessibilityLabel={intl3.formatToPlainString(application(1114).t.Ke6fRJ, obj4)} acceptRequestAccessibilityLabel={intl4.formatToPlainString(application(1114).t.kMUpdH, obj5)} ignoreRequestAccessibilityLabel={intl5.formatToPlainString(application(1114).t.d8Cw5e, obj6)} />;
 }
 const UserRowModes = UserRowConstants.UserRowModes;
 const RelationshipTypes = Constants.RelationshipTypes;

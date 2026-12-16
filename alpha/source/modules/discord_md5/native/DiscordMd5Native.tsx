@@ -1,11 +1,11 @@
-// Module ID: 6600
-// Function ID: 6601
+// Module ID: 6670
+// Function ID: 6671
 // Name: DiscordMd5Native
-// Dependencies: [6601, 1149, 2]
+// Dependencies: [6671, 1150, 2]
 
-// Module 6600 (DiscordMd5Native)
-import react_nativeDefault from "react-native" /* 1149 */;
-import DiscordMd5 from "DiscordMd5" /* 6601 */;
+// Module 6670 (DiscordMd5Native)
+import react_nativeDefault from "react-native" /* 1150 */;
+import DiscordMd5 from "DiscordMd5" /* 6671 */;
 import size from "module_2" /* 2 */;
 
 class DiscordMd5Native extends DiscordMd5 {

@@ -1,35 +1,35 @@
-// Module ID: 15950
-// Function ID: 15951
+// Module ID: 16040
+// Function ID: 16041
 // Name: UserProfileConnections
-// Dependencies: [19, 17, 2196, 5300, 7719, 1071, 7692, 21, 1188, 5244, 575, 11981, 5753, 5251, 11986, 11987, 8905, 7691, 7478, 1416, 7980, 5621, 5950, 5673, 7701, 5952, 1113, 5762, 6857, 5957, 12504, 5304, 504, 15951, 7718, 6948, 15954, 2]
+// Dependencies: [19, 17, 2197, 5366, 7789, 1071, 7762, 21, 1189, 5310, 575, 12111, 5822, 5317, 12116, 12117, 8980, 7761, 7548, 1417, 8052, 5690, 6019, 5742, 7771, 6021, 1114, 5831, 6927, 6026, 12635, 5370, 504, 16041, 7788, 7018, 16044, 2]
 // Exports: UserProfileAccountConnectionsCard, UserProfileApplicationRoleConnectionsCard
 
-// Module 15950 (UserProfileConnections)
+// Module 16040 (UserProfileConnections)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5251 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import useToken from "useToken" /* 5753 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import TableRowGroup from "TableRowGroup" /* 6948 */;
-import Constants2 from "Constants" /* 7692 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
-import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 11981 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11986 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11987 */;
-import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 15954 */;
+import intl3 from "intl" /* 1114 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import shared from "shared" /* 5317 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import useToken from "useToken" /* 5822 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import TableRowGroup from "TableRowGroup" /* 7018 */;
+import Constants2 from "Constants" /* 7762 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8052 */;
+import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12111 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12116 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12117 */;
+import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 16044 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import StreamerModeStore from "StreamerModeStore" /* 5300 */;
-import Constants_mod from "Constants" /* 7719 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import StreamerModeStore from "StreamerModeStore" /* 5366 */;
+import Constants_mod from "Constants" /* 7789 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import native_mod from "native" /* 1188 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import native_mod from "native" /* 1189 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -46,7 +46,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const UserProfileCardDefault = tmp2(7718);
+const UserProfileCardDefault = tmp2(7788);
 function VerifiedIcon(arg0) {
   let isTwitterVerifiedAccount;
   let items;
@@ -70,11 +70,11 @@ function VerifiedIcon(arg0) {
     }
     const obj3 = { style: tmp.verifiedIconContainer, children: items };
     const obj4 = { source: AssetRegistryDefault, color: PLATFORM_TWITTER };
-    const Icon = tmp2(1188).Icon;
+    const Icon = tmp2(1189).Icon;
     const merged = Object.assign(obj);
     items = [authStore2(Icon, obj4), ];
     const obj5 = { source: AssetRegistryDefault2, color: WHITE };
-    const Icon2 = tmp2(1188).Icon;
+    const Icon2 = tmp2(1189).Icon;
     const merged1 = Object.assign(obj);
     items[1] = authStore2(Icon2, obj5);
     return map1(View, obj3);
@@ -409,7 +409,7 @@ const memoResult = react.memo(function UserAccountConnection(applicationRoleConn
     tmp7 = null;
     if (null != applicationRoleConnection.platform_username) {
       const obj4 = { variant: "body-xs/medium", color: "text-subtle", children: applicationRoleConnection.platform_username };
-      tmp7 = authStore2(tmp2(5762).Text, obj4);
+      tmp7 = authStore2(tmp2(5831).Text, obj4);
     }
   }
   const items = [tmp7, , ];
@@ -425,8 +425,8 @@ const memoResult = react.memo(function UserAccountConnection(applicationRoleConn
   items[1] = tmp9;
   const obj7 = { style: tmp.poweredByContainer, children: authStore2(Text, obj8) };
   obj8 = { variant: "body-xs/medium", color: "text-muted", children: intl.format(intl3.t.zIT9YA, obj9) };
-  Text = tmp2(5762).Text;
-  intl = tmp2(1113).intl;
+  Text = tmp2(5831).Text;
+  intl = tmp2(1114).intl;
   obj9 = {
     applicationHook() {
       return applicationRoleConnection.application.name;
@@ -435,7 +435,7 @@ const memoResult = react.memo(function UserAccountConnection(applicationRoleConn
   items[2] = authStore2(View, obj7);
   let name = applicationRoleConnection.platform_name;
   const tmp5Result = tmp5(tmp6, obj6);
-  const TableRow = tmp2(6857).TableRow;
+  const TableRow = tmp2(6927).TableRow;
   if (name == null) {
     name = applicationRoleConnection.platform_username;
   }
@@ -444,7 +444,7 @@ const memoResult = react.memo(function UserAccountConnection(applicationRoleConn
   }
   const obj10 = { label: name, subLabel: tmp5Result, icon: authStore2(Icon, obj11) };
   obj11 = { size: native.Icon.Sizes.MEDIUM, source: applicationIconSource, disableColor: true };
-  Icon = tmp2(1188).Icon;
+  Icon = tmp2(1189).Icon;
   return authStore2(TableRow, obj10);
 });
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileConnections.tsx");
@@ -460,7 +460,7 @@ export function UserProfileAccountConnectionsCard(userId) {
   userId = userId.userId;
   const style = userId.style;
   const tmp2 = closure_16();
-  let obj = userId(5304);
+  let obj = userId(5370);
   const theme = obj.useThemeContext().theme;
   const items = [LocaleStore];
   const obj2 = userId(504);
@@ -468,8 +468,8 @@ export function UserProfileAccountConnectionsCard(userId) {
   const items1 = [StreamerModeStore];
   const obj3 = userId(504);
   const stateFromStores = obj3.useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
-  ({ connections, appIdentities } = theme(15951)(userId));
-  theme(15951)(userId);
+  ({ connections, appIdentities } = theme(16041)(userId));
+  theme(16041)(userId);
   const tmp6 = theme;
   if (!stateFromStores) {
     const items2 = [];
@@ -482,9 +482,9 @@ export function UserProfileAccountConnectionsCard(userId) {
       const obj = { identity, application: application.application };
       return closure_1_12(closure_1_19, obj, "" + identity.application_id + "-" + identity.provider_issued_user_id);
     }), arraySpreadResult);
-    const obj4 = { title: intl.string(userId(1113).t["3fe7U5"]), style, titleStyle: tmp2.refreshCardTitle, children: closure_12(userId(6948).TableRowGroup, obj5) };
-    const tmp6Result = tmp6(7718);
-    intl = tmp3(1113).intl;
+    const obj4 = { title: intl.string(userId(1114).t["3fe7U5"]), style, titleStyle: tmp2.refreshCardTitle, children: closure_12(userId(7018).TableRowGroup, obj5) };
+    const tmp6Result = tmp6(7788);
+    intl = tmp3(1114).intl;
     obj5 = { hasIcons: true, children: items2 };
     return closure_12(tmp6Result, obj4);
   }
@@ -508,7 +508,7 @@ export function UserProfileApplicationRoleConnectionsCard(arg0) {
       });
       const obj2 = { title: intl.string(intl3.t.PHjkRE), style, titleStyle: tmp.refreshCardTitle, children: authStore2(TableRowGroup.TableRowGroup, obj3) };
       const tmp2Result = UserProfileCardDefault;
-      intl = tmp4(1113).intl;
+      intl = tmp4(1114).intl;
       obj3 = { hasIcons: true, children: mapped };
       return authStore2(tmp2Result, obj2);
     }

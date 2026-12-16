@@ -1,12 +1,12 @@
-// Module ID: 13887
-// Function ID: 13888
+// Module ID: 13966
+// Function ID: 13967
 // Name: TabsExperiment
-// Dependencies: [1453, 1361, 2]
+// Dependencies: [1454, 1362, 2]
 // Exports: getTabsExperimentEnabled, useTabsExperimentEnabled
 
-// Module 13887 (TabsExperiment)
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 13966 (TabsExperiment)
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-12-desktop-channel-tabs", kind: "user", defaultConfig: { enabled: false, newTabExperience: "popout" }, variations: { 0: { enabled: false, newTabExperience: "popout" }, 1: { enabled: true, newTabExperience: "popout" }, 2: { enabled: true, newTabExperience: "friends" } } };

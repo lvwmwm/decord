@@ -1,11 +1,11 @@
-// Module ID: 8849
-// Function ID: 8850
+// Module ID: 8924
+// Function ID: 8925
 // Name: NameplateUtils
-// Dependencies: [2112, 2]
+// Dependencies: [2113, 2]
 // Exports: getNameplateAssets
 
-// Module 8849 (NameplateUtils)
-import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2112 */;
+// Module 8924 (NameplateUtils)
+import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/nameplates/native/NameplateUtils.tsx");

@@ -1,17 +1,17 @@
-// Module ID: 7365
-// Function ID: 7366
+// Module ID: 7435
+// Function ID: 7436
 // Name: UserSettingsUtils
-// Dependencies: [6099, 5115, 1071, 5068, 5621, 7366, 1113, 1108, 2]
+// Dependencies: [6169, 5174, 1071, 5138, 5690, 7436, 1114, 1109, 2]
 // Exports: computeFlags, generateNonSpamRetrainingOptInSettingOptions, getSanitizedActivityJoiningRestrictedGuilds, getSanitizedActivityRestrictedGuilds, getSanitizedMessageRequestRestrictedGuilds, getSanitizedRestrictedGuilds, shakeUserSettings, trackUserSettingsPaneViewed
 
-// Module 7365 (UserSettingsUtils)
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import intl7 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7366 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 7435 (UserSettingsUtils)
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import intl7 from "intl" /* 1114 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
+import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7436 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6169 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

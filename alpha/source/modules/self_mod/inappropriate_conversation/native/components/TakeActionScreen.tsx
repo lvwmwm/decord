@@ -1,24 +1,23 @@
-// Module ID: 17938
-// Function ID: 17939
+// Module ID: 18028
+// Function ID: 18029
 // Name: TakeActionScreen
-// Dependencies: [5, 32, 19, 17, 5186, 1389, 11734, 21, 5244, 575, 504, 11775, 11778, 1506, 8020, 8015, 11747, 8323, 5952, 1113, 5776, 11786, 11193, 6775, 12505, 5950, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 5252, 1390, 11810, 21, 5310, 575, 504, 11851, 11854, 1507, 8092, 8087, 11823, 8395, 6021, 1114, 5845, 11862, 11269, 6845, 12636, 6019, 5831, 2]
 // Exports: default
 
-// Module 17938 (TakeActionScreen)
+// Module 18028 (TakeActionScreen)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11747 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11823 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 11734 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
+import Constants from "Constants" /* 11810 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const react_mod = react2;
@@ -94,11 +93,19 @@ export default function TakeActionButtons(senderId) {
   }, items2);
   const items3 = [senderId, channelId, trackAnalyticsEvent];
   const callback1 = react.useCallback(() => {
-    const obj = RelationshipActionCreatorsDefault;
+    let obj = RelationshipActionCreatorsDefault;
     const obj2 = { location: _location };
-    obj.unblockUser(senderId, obj2, channelId);
-    const obj3 = SafetyToastsActionCreatorsDefault;
-    const result = obj3.showUnblockSuccessToast(senderId, channelId);
+    const obj3 = {
+      onSuccess() {
+        const obj = channelId(setReported[15]);
+        return obj.showUnblockSuccessToast(senderId, closure_1_1);
+      },
+      onError() {
+        const obj = channelId(setReported[15]);
+        return obj.showFailedToast();
+      }
+    };
+    obj.unblockUser(senderId, obj2, channelId, obj3);
     trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_UNBLOCK);
   }, items3);
   const items4 = [senderId, channelId, setReported, lastChannelMessage, trackAnalyticsEvent];
@@ -115,7 +122,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -160,7 +167,7 @@ export default function TakeActionButtons(senderId) {
           closure_128_3(tmp3(setReported[16]).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
         }
         setReported = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp16) {
         setReported = 3;
         throw tmp16;

@@ -1,8 +1,8 @@
-// Module ID: 6328
-// Function ID: 6329
+// Module ID: 6398
+// Function ID: 6399
 // Dependencies: [2]
 
-// Module 6328
+// Module 6398
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/streamer_stripes.png.js");

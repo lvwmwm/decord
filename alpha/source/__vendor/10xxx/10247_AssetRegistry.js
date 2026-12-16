@@ -1,10 +1,10 @@
 // Module ID: 10247
 // Function ID: 10248
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 10247 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/premium/illustrations", width: 271, height: 163, scales: [2, 3], hash: "37b687db1cd86ac8059d1a0342f2319c", name: "img_tier_2_clouds_bigger", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 138, height: 45, scales: [1], hash: "9ab008309af272466a676f0ce20e00cd", name: "img_boost_subheader_resub_mobile", type: "png" });

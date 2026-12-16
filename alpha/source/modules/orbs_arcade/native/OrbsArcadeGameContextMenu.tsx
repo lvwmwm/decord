@@ -1,18 +1,18 @@
-// Module ID: 17232
-// Function ID: 17233
+// Module ID: 17321
+// Function ID: 17322
 // Name: OrbsArcadeGameContextMenu
-// Dependencies: [5, 19, 1389, 21, 17197, 5953, 1113, 504, 10465, 17200, 17201, 13932, 10052, 8106, 7914, 2]
+// Dependencies: [5, 19, 1390, 21, 17286, 6022, 1114, 504, 10542, 17289, 17290, 14013, 10129, 8178, 7986, 2]
 // Exports: default
 
-// Module 17232 (OrbsArcadeGameContextMenu)
+// Module 17321 (OrbsArcadeGameContextMenu)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 10465 */;
-import RefreshIcon from "RefreshIcon" /* 13932 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17197 */;
+import intl3 from "intl" /* 1114 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 10542 */;
+import RefreshIcon from "RefreshIcon" /* 14013 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, currentUser;
@@ -32,7 +32,7 @@ let obj = function _handleResetGame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -75,7 +75,7 @@ let obj = function _handleResetGame() {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp17) {
         if (0 === c3) {
@@ -147,7 +147,7 @@ export default function OrbsArcadeGameContextMenu(game) {
     const items = [obj];
     return items;
   }, items2);
-  const ContextMenu = game(10052).ContextMenu;
+  const ContextMenu = game(10129).ContextMenu;
   const tmp4 = jsx;
   if (stateFromStores) {
     const items3 = [memo, memo1];

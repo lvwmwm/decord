@@ -1,12 +1,12 @@
-// Module ID: 20683
-// Function ID: 20684
+// Module ID: 20809
+// Function ID: 20810
 // Name: showEmojiOverflowActionSheet
-// Dependencies: [5671, 20684, 2125, 2]
+// Dependencies: [5740, 20810, 2126, 2]
 // Exports: default
 
-// Module 20683 (showEmojiOverflowActionSheet)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+// Module 20809 (showEmojiOverflowActionSheet)
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/native/showEmojiOverflowActionSheet.tsx");
@@ -20,7 +20,7 @@ export default function showEmojiOverflowActionSheet(arg0) {
     }
   };
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(20684, dependencyMap.paths);
+  const tmp2 = asyncRequire(20810, dependencyMap.paths);
   const merged = Object.assign(arg0);
   openLazy(tmp2, "EmojiOverflowActionSheet", obj);
 };

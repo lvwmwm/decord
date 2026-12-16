@@ -1,20 +1,20 @@
-// Module ID: 19871
-// Function ID: 19872
+// Module ID: 19996
+// Function ID: 19997
 // Name: ContextMenuCommandItem
-// Dependencies: [19, 17, 21, 5244, 575, 6857, 12, 1113, 13225, 5958, 2123, 5969, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 6927, 12, 1114, 13354, 6027, 2124, 6038, 2]
 // Exports: ContextMenuCommandAppItem, ContextMenuCommandEmptyItem, ContextMenuCommandLoadingItem, default
 
-// Module 19871 (ContextMenuCommandItem)
+// Module 19996 (ContextMenuCommandItem)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import TableRow2 from "TableRow" /* 6857 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13225 */;
+import intl2 from "intl" /* 1114 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import TableRow2 from "TableRow" /* 6927 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13354 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -50,10 +50,10 @@ export default function ContextMenuCommandItem(item) {
   items[1] = name;
   const memo = useMemo(() => {
     const type = item.type;
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     const formatToPlainString = intl.formatToPlainString;
     let name;
-    const Pk4Mz3 = tmp2(1113).t.Pk4Mz3;
+    const Pk4Mz3 = tmp2(1114).t.Pk4Mz3;
     const tmp = item;
     if (section != null) {
       name = section.name;
@@ -61,13 +61,13 @@ export default function ContextMenuCommandItem(item) {
     const obj = { applicationName: name, commandName: tmp.displayName };
     return formatToPlainString(Pk4Mz3, obj);
   }, items);
-  let obj = item(13225);
+  let obj = item(13354);
   const applicationCommandsIconSource = obj.getApplicationCommandsIconSource(section);
   let tmp8Result = null != applicationCommandsIconSource;
-  const TableRow = item(6857).TableRow;
+  const TableRow = item(6927).TableRow;
   if (tmp8Result) {
     const obj3 = { style: tmp.commandIcon, source: applicationCommandsIconSource };
-    tmp8Result = tmp8(section(5958), obj3);
+    tmp8Result = tmp8(section(6027), obj3);
   }
   return <TableRow accessibilityLabel={memo} onPress={onPress} label={item.displayName} icon={tmp8Result} trailing={null} start={start} end={end} />;
 };

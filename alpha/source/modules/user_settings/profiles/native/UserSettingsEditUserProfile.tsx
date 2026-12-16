@@ -1,20 +1,20 @@
-// Module ID: 16697
-// Function ID: 16698
+// Module ID: 16788
+// Function ID: 16789
 // Name: UserSettingsEditUserProfile
-// Dependencies: [19, 1389, 21, 7667, 7694, 504, 8807, 16698, 2]
+// Dependencies: [19, 1390, 21, 7737, 7764, 504, 8882, 16789, 2]
 // Exports: default
 
-// Module 16697 (UserSettingsEditUserProfile)
+// Module 16788 (UserSettingsEditUserProfile)
 import Fragment from "Fragment" /* 21 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8807 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const UserProfileEditFormDefault = tmp(16698);
+const UserProfileEditFormDefault = tmp(16789);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/UserSettingsEditUserProfile.tsx");
 
@@ -36,7 +36,7 @@ export default function UserSettingsEditUserProfile(arg0) {
   }, items1);
   let tmp7 = null;
   if (null != stateFromStores) {
-    const AnalyticsLocationProvider = tmp4(7667).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider = tmp4(7737).AnalyticsLocationProvider;
     UserProfileEditFormDefault;
     const merged = Object.assign(arg0);
     tmp7 = <AnalyticsLocationProvider value={analyticsLocations}>{null}</AnalyticsLocationProvider>;

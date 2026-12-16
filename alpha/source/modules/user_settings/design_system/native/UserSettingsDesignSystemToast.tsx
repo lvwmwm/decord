@@ -1,25 +1,25 @@
-// Module ID: 18015
-// Function ID: 18016
+// Module ID: 18105
+// Function ID: 18106
 // Name: UserSettingsDesignSystemToast
-// Dependencies: [19, 17, 21, 5244, 575, 6859, 5761, 5762, 5776, 5954, 5953, 5975, 5971, 5194, 15542, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 6929, 5830, 5831, 5845, 6023, 6022, 6044, 6040, 5260, 15631, 2]
 // Exports: default
 
-// Module 18015 (UserSettingsDesignSystemToast)
+// Module 18105 (UserSettingsDesignSystemToast)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import EmojiUtils from "EmojiUtils" /* 5194 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import toastUtils from "toastUtils" /* 5954 */;
-import CopyIcon from "CopyIcon" /* 5971 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import Card_Card from "Card/Card" /* 6859 */;
-import Toast4 from "Toast" /* 15542 */;
+import EmojiUtils from "EmojiUtils" /* 5260 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import toastUtils from "toastUtils" /* 6023 */;
+import CopyIcon from "CopyIcon" /* 6040 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
+import Card_Card from "Card/Card" /* 6929 */;
+import Toast4 from "Toast" /* 15631 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let currentToastMap, queuedToastsMap;

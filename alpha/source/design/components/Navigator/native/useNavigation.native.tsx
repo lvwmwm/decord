@@ -1,11 +1,11 @@
-// Module ID: 1506
-// Function ID: 1507
+// Module ID: 1507
+// Function ID: 1508
 // Name: useNavigation
-// Dependencies: [1507, 2]
+// Dependencies: [1508, 2]
 // Exports: useNativeStackNavigation, useNavigation, useStackNavigation, useTabNavigation
 
-// Module 1506 (useNavigation)
-import Link from "Link" /* 1507 */;
+// Module 1507 (useNavigation)
+import Link from "Link" /* 1508 */;
 import size from "module_2" /* 2 */;
 
 function useNavigation() {

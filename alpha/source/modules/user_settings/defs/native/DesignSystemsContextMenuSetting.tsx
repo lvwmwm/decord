@@ -1,12 +1,12 @@
-// Module ID: 18010
-// Function ID: 18011
+// Module ID: 18100
+// Function ID: 18101
 // Name: DesignSystemsContextMenuSetting
-// Dependencies: [8486, 1071, 11884, 18011, 2]
+// Dependencies: [8561, 1071, 11960, 18101, 2]
 
-// Module 18010 (DesignSystemsContextMenuSetting)
+// Module 18100 (DesignSystemsContextMenuSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

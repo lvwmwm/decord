@@ -1,19 +1,19 @@
-// Module ID: 20253
-// Function ID: 20254
+// Module ID: 20378
+// Function ID: 20379
 // Name: SoundboardButtonCoachmark
-// Dependencies: [19, 17, 5090, 21, 5244, 20254, 18854, 1113, 13559, 11559, 2]
+// Dependencies: [19, 17, 5159, 21, 5310, 20379, 18955, 1114, 13638, 11635, 2]
 // Exports: default
 
-// Module 20253 (SoundboardButtonCoachmark)
+// Module 20378 (SoundboardButtonCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl4 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13559 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18854 */;
-import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 20254 */;
+import intl4 from "intl" /* 1114 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13638 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18955 */;
+import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 20379 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 function SoundboardButtonCoachmarkImage() {

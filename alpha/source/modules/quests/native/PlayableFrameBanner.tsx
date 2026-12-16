@@ -1,23 +1,23 @@
-// Module ID: 19918
-// Function ID: 19919
+// Module ID: 20043
+// Function ID: 20044
 // Name: PlayableFrameBanner
-// Dependencies: [5, 32, 19, 17236, 1071, 21, 3, 575, 5244, 1634, 504, 9876, 5982, 1108, 572, 9865, 9878, 6113, 9752, 6109, 17149, 17148, 2]
+// Dependencies: [5, 32, 19, 17324, 1071, 21, 3, 575, 5310, 1635, 504, 9953, 6051, 1109, 572, 9942, 9955, 6183, 9829, 6179, 17238, 17237, 2]
 // Exports: default
 
-// Module 19918 (PlayableFrameBanner)
+// Module 20043 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import PlayableTypes from "PlayableTypes" /* 9865 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import QuestTypes from "QuestTypes" /* 6179 */;
+import PlayableTypes from "PlayableTypes" /* 9942 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17236 */;
-import createStyles from "createStyles" /* 5244 */;
+import PlayableStore from "PlayableStore" /* 17324 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let ref2;
@@ -112,7 +112,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -180,7 +180,7 @@ export default function PlayableFrameBanner(frameId) {
           ref2.current = false;
         }
         ref2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp35) {
         if (0 === c4) {
           ref2 = 3;

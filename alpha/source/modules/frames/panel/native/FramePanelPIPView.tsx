@@ -1,16 +1,16 @@
-// Module ID: 20110
-// Function ID: 20111
+// Module ID: 20235
+// Function ID: 20236
 // Name: FramePanelPIPView
-// Dependencies: [19, 5434, 5435, 19926, 21, 504, 20087, 20108, 19258, 16496, 2]
+// Dependencies: [19, 5500, 5501, 20051, 21, 504, 20212, 20233, 19361, 16585, 2]
 
-// Module 20110 (FramePanelPIPView)
+// Module 20235 (FramePanelPIPView)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19926 */;
-import ActivityPanelPIPView from "ActivityPanelPIPView" /* 20087 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20108 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20051 */;
+import ActivityPanelPIPView from "ActivityPanelPIPView" /* 20212 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20233 */;
 import react_mod from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5434 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
+import FramesStore from "FramesStore" /* 5500 */;
+import FramesConstants from "FramesConstants" /* 5501 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -18,8 +18,8 @@ let metroImportDefault;
 let metroRequire;
 let tmp2;
 let tmp6;
-const FrameStackLevel = tmp2(16496);
-const FrameRenderTargetDefault = tmp6(19258);
+const FrameStackLevel = tmp2(16585);
+const FrameRenderTargetDefault = tmp6(19361);
 let react = react_mod;
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: metroRequire, getPipOrientationLockStateForFrame: metroImportDefault } = FramesConstants);
 let closure_8 = ActivityPanelNativeConstants.DEFAULT_PORTRAIT_LETTERBOX_CONFIG;

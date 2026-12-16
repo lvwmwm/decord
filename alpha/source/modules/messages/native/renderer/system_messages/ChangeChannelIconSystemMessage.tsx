@@ -1,20 +1,20 @@
-// Module ID: 8496
-// Function ID: 8497
+// Module ID: 8571
+// Function ID: 8572
 // Name: ChangeChannelIconSystemMessage
-// Dependencies: [5093, 8465, 8472, 8474, 8476, 1113, 8479, 2]
+// Dependencies: [5162, 8540, 8547, 8549, 8551, 1114, 8554, 2]
 // Exports: createChangeChannelIconSystemMessage
 
-// Module 8496 (ChangeChannelIconSystemMessage)
-import intl3 from "intl" /* 1113 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8465 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8479 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+// Module 8571 (ChangeChannelIconSystemMessage)
+import intl3 from "intl" /* 1114 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8540 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8554 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const createCommonMessageDefault = tmp2(8476);
+const createCommonMessageDefault = tmp2(8551);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ChangeChannelIconSystemMessage.tsx");
 
 export function createChangeChannelIconSystemMessage(message) {
@@ -42,9 +42,9 @@ export function createChangeChannelIconSystemMessage(message) {
     flag = false;
   }
   const tmp9 = createCommonMessageDefault(message);
-  const intl = tmp5(1113).intl;
+  const intl = tmp5(1114).intl;
   const formatToParts = intl.formatToParts;
-  const t = tmp5(1113).t;
+  const t = tmp5(1114).t;
   if (flag) {
     let linkColor;
     const hfeYXC = t.hfeYXC;
@@ -70,7 +70,7 @@ export function createChangeChannelIconSystemMessage(message) {
     items = [];
     const obj7 = { label: intl2.string(intl3.t["5Q9+/L"]), name: MessageAccessibilityActions.MessageAccessibilityAction.EDIT_GDM };
     const arraySpreadResult = HermesBuiltin.arraySpread(items, accessibilityActions, 0);
-    intl2 = tmp5(1113).intl;
+    intl2 = tmp5(1114).intl;
     items[arraySpreadResult] = obj7;
     tmp13 = obj6;
   }

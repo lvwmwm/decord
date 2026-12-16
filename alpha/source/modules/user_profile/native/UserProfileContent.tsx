@@ -1,48 +1,48 @@
-// Module ID: 15871
-// Function ID: 15872
+// Module ID: 15961
+// Function ID: 15962
 // Name: UserProfileContent
-// Dependencies: [32, 19, 17, 8907, 8798, 5115, 5186, 1389, 8717, 7852, 8791, 7719, 1071, 7654, 5090, 21, 15872, 8886, 504, 5671, 14834, 2125, 14827, 14823, 8905, 7667, 8020, 5299, 8106, 15873, 1113, 13661, 15874, 5963, 8891, 15876, 9720, 5076, 15879, 5857, 7701, 5952, 14836, 15880, 10444, 15804, 5776, 10051, 575, 9914, 15896, 15930, 15762, 15768, 1634, 15936, 15875, 15940, 15941, 12491, 14835, 8726, 8912, 15942, 8884, 8795, 8797, 15117, 15922, 15039, 15943, 8878, 15944, 15945, 13669, 15946, 15806, 15949, 14846, 7697, 15862, 15950, 15955, 15865, 15961, 15971, 15977, 9286, 8901, 1659, 15978, 15769, 15772, 7661, 15979, 15980, 15985, 15986, 15937, 13652, 15990, 2]
+// Dependencies: [32, 19, 17, 8982, 8873, 5174, 5252, 1390, 8792, 7923, 8866, 7789, 1071, 7724, 5159, 21, 15962, 8961, 504, 5740, 14920, 2126, 14913, 14909, 8980, 7737, 8092, 5365, 8178, 15963, 1114, 13740, 15964, 6032, 8966, 15966, 9797, 5146, 15969, 5926, 7771, 6021, 14922, 15970, 10521, 15894, 5845, 10128, 575, 9991, 15986, 16020, 15852, 15858, 1635, 16026, 15965, 16030, 16031, 12622, 14921, 8801, 8987, 16032, 8959, 8870, 8872, 15206, 16012, 15128, 16033, 8953, 16034, 16035, 13748, 16036, 15896, 16039, 14932, 7767, 15952, 16040, 16045, 15955, 16051, 16061, 16067, 9363, 8976, 1660, 16068, 15859, 15862, 7731, 16069, 16070, 16075, 16076, 16027, 13731, 16080, 2]
 
-// Module 15871 (UserProfileContent)
+// Module 15961 (UserProfileContent)
 import react_native from "react-native" /* 17 */;
 import Constants2 from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import Constants3 from "Constants" /* 8791 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8886 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 9914 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13661 */;
-import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 13669 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14846 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 15806 */;
-import WishlistUtils from "WishlistUtils" /* 15872 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 15896 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 15930 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15942 */;
-import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 15945 */;
-import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 15946 */;
-import UserProfileConnections from "UserProfileConnections" /* 15950 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 15955 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15961 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15971 */;
-import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 15980 */;
+import intl6 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
+import Constants3 from "Constants" /* 8866 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8961 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8987 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 9991 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13740 */;
+import ProvisionalAccountExplainer from "ProvisionalAccountExplainer" /* 13748 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14932 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 15896 */;
+import WishlistUtils from "WishlistUtils" /* 15962 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 15986 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 16020 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16032 */;
+import UserProfilePrivateInfoBannerDefault from "UserProfilePrivateInfoBanner" /* 16035 */;
+import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 16036 */;
+import UserProfileConnections from "UserProfileConnections" /* 16040 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 16045 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 16051 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 16061 */;
+import UserProfileIncomingFriendRequestDefault from "UserProfileIncomingFriendRequest" /* 16070 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
-import WishlistStore from "WishlistStore" /* 8798 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
-import Constants from "Constants" /* 7719 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
+import WishlistStore from "WishlistStore" /* 8873 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import Constants from "Constants" /* 7789 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -91,7 +91,7 @@ function CustomStatusBubble(guildId) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, guildId, channelId };
-    obj.openLazy(asyncRequire(14834, dependencyMap.paths), "UserProfileCustomStatusActionSheet", obj2, "stack");
+    obj.openLazy(asyncRequire(14920, dependencyMap.paths), "UserProfileCustomStatusActionSheet", obj2, "stack");
   }, items2);
   const useRef = react.useRef;
   if (null == customStatusActivity) {
@@ -162,7 +162,7 @@ function RemoveGameFriendIconButton(user) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, guildId, channelId };
-    obj.openLazy(asyncRequire(15874, dependencyMap.paths), "UserProfileGameFriendActionSheet", obj2, "stack");
+    obj.openLazy(asyncRequire(15964, dependencyMap.paths), "UserProfileGameFriendActionSheet", obj2, "stack");
   }, items);
   let obj = { size: "sm", variant: "secondary-overlay", icon: closure_19(user(channelId[33]).UserPlatformIcon, { size: "sm", color: "white" }), accessibilityLabel: intl.string(user(channelId[30]).t.cvSt1J), onPress: callback };
   const IconButton = user(channelId[28]).IconButton;
@@ -198,12 +198,12 @@ class PrimaryInfo {
       showBadgeDirectoryNuxCoachmark = false;
     }
     let trackUserProfileAction;
-    let obj = trackUserProfileAction(5299);
+    let obj = trackUserProfileAction(5365);
     const userTag = obj.useUserTag(user);
     let obj2 = { userId: user.id, enabled: showBadgeDirectoryNuxCoachmark, fetchCatalog: false };
-    const tmp4 = trackUserProfileAction(8891)(displayProfile);
-    const useBadgeDirectoryNuxCoachmarkVariant = userTag(15876).useBadgeDirectoryNuxCoachmarkVariant;
-    userTag(15876);
+    const tmp4 = trackUserProfileAction(8966)(displayProfile);
+    const useBadgeDirectoryNuxCoachmarkVariant = userTag(15966).useBadgeDirectoryNuxCoachmarkVariant;
+    userTag(15966);
     if (showBadgeDirectoryNuxCoachmark) {
       let flag;
       if (displayProfile != null) {
@@ -215,21 +215,21 @@ class PrimaryInfo {
       showBadgeDirectoryNuxCoachmark = flag;
     }
     const variantProps = useBadgeDirectoryNuxCoachmarkVariant(obj2).variantProps;
-    const useSelectedDismissibleContent = userTag(9720).useSelectedDismissibleContent;
-    userTag(9720);
+    const useSelectedDismissibleContent = userTag(9797).useSelectedDismissibleContent;
+    userTag(9797);
     if (null != variantProps) {
-      const items = [userTag(5076).DismissibleContent.BADGE_DIRECTORY_NUX_POPOVER];
+      const items = [userTag(5146).DismissibleContent.BADGE_DIRECTORY_NUX_POPOVER];
       items1 = items;
     } else {
       items1 = [];
     }
     [tmp10, tmp11] = useSelectedDismissibleContent(items1);
     _slicedToArray(useSelectedDismissibleContent(items1), 2);
-    const tmp12 = tmp10 === userTag(5076).DismissibleContent.BADGE_DIRECTORY_NUX_POPOVER;
-    const tmp5Result3 = userTag(15879);
+    const tmp12 = tmp10 === userTag(5146).DismissibleContent.BADGE_DIRECTORY_NUX_POPOVER;
+    const tmp5Result3 = userTag(15969);
     const badgeDirectoryNuxEntryPoint = tmp5Result3.useBadgeDirectoryNuxEntryPoint(tmp12, tmp11);
     ({ entryPointRef, onOpenBadgeDirectory } = badgeDirectoryNuxEntryPoint);
-    const tmpResult = trackUserProfileAction(5857);
+    const tmpResult = trackUserProfileAction(5926);
     const name = tmpResult.useName(guildId, channelId, user);
     let tmp15 = name;
     if (null != displayNameOverride) {
@@ -238,7 +238,7 @@ class PrimaryInfo {
         tmp15 = displayNameOverride;
       }
     }
-    const tmp5Result4 = userTag(8905);
+    const tmp5Result4 = userTag(8980);
     trackUserProfileAction = tmp5Result4.useUserProfileAnalyticsContext().trackUserProfileAction;
     const items2 = [trackUserProfileAction, userTag];
     const callback = react.useCallback(() => {
@@ -248,10 +248,10 @@ class PrimaryInfo {
       const obj2 = ToastUtils;
       const result = obj2.presentUsernameCopied();
     }, items2);
-    const obj3 = { user, guildId, displayName: tmp15, pronouns: pronounsOverride, badges: badgesOverride, style, badgeContainerBackground, onPressDisplayName: tmp22, displayNameAccessibilityHint: intl.string(userTag(1113).t.y5MwJy), onPressUserTag: tmp23, onPressPronouns: handlePressPronouns, showBadgeToastOnPress: !isPreviewingChanges, canOpenBadgeDirectory: true, badgeDirectoryEntryPointRef: entryPointRef, onOpenBadgeDirectory, pendingDisplayNameStyles };
+    const obj3 = { user, guildId, displayName: tmp15, pronouns: pronounsOverride, badges: badgesOverride, style, badgeContainerBackground, onPressDisplayName: tmp22, displayNameAccessibilityHint: intl.string(userTag(1114).t.y5MwJy), onPressUserTag: tmp23, onPressPronouns: handlePressPronouns, showBadgeToastOnPress: !isPreviewingChanges, canOpenBadgeDirectory: true, badgeDirectoryEntryPointRef: entryPointRef, onOpenBadgeDirectory, pendingDisplayNameStyles };
     const tmp17 = closure_21;
     const tmp18 = closure_20;
-    const tmpResult2 = trackUserProfileAction(14836);
+    const tmpResult2 = trackUserProfileAction(14922);
     if (pronounsOverride == null) {
       let pronouns;
       if (displayProfile != null) {
@@ -266,7 +266,7 @@ class PrimaryInfo {
     if (!isPreviewingChanges) {
       tmp22 = callback;
     }
-    intl = tmp5(1113).intl;
+    intl = tmp5(1114).intl;
     tmp23 = undefined;
     if (!isPreviewingChanges) {
       tmp23 = callback;
@@ -283,7 +283,7 @@ class PrimaryInfo {
     let tmp19Result = null != variantProps;
     if (tmp19Result) {
       const obj4 = { targetRef: entryPointRef, userId: user.id, variantProps, visible: tmp12, markAsDismissed: tmp11 };
-      tmp19Result = tmp19(tmp(15880), obj4);
+      tmp19Result = tmp19(tmp(15970), obj4);
     }
     children[1] = tmp19Result;
     return tmp17(tmp18, { children });
@@ -303,15 +303,15 @@ function EditSection(guildId) {
   guildId = guildId.guildId;
   let trackUserProfileAction;
   const initialEditingTab = guildId.initialEditingTab;
-  const tmp3 = trackUserProfileAction(8886)();
-  let obj = guildId(8905);
+  const tmp3 = trackUserProfileAction(8961)();
+  let obj = guildId(8980);
   const tmp = trackUserProfileAction;
   trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
   const items = [GuildStore];
   const obj2 = guildId(504);
   const stateFromStores = obj2.useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  dependencyMap = trackUserProfileAction(10444)({ initialTab: initialEditingTab });
-  let closure_3 = trackUserProfileAction(10444)({ guild: stateFromStores });
+  dependencyMap = trackUserProfileAction(10521)({ initialTab: initialEditingTab });
+  let closure_3 = trackUserProfileAction(10521)({ guild: stateFromStores });
   const obj3 = { style: tmp3.primaryButtons, maxWidth: ACTION_SHEET_MAX_WIDTH, primaryButton: closure_19(Button, obj4), secondaryButton: tmp6Result };
   obj4 = {
     variant: "primary",
@@ -326,23 +326,23 @@ function EditSection(guildId) {
     },
     grow: true
   };
-  const tmp7 = trackUserProfileAction(15804);
-  Button = guildId(5776).Button;
+  const tmp7 = trackUserProfileAction(15894);
+  Button = guildId(5845).Button;
   obj5 = { size: "sm", color: trackUserProfileAction(575).colors.WHITE };
-  PencilIcon = guildId(10051).PencilIcon;
+  PencilIcon = guildId(10128).PencilIcon;
   if (null != stateFromStores) {
-    const intl2 = tmp4(1113).intl;
-    stringResult = intl2.string(tmp4(1113).t.HmFaFB);
+    const intl2 = tmp4(1114).intl;
+    stringResult = intl2.string(tmp4(1114).t.HmFaFB);
   } else {
-    const intl = tmp4(1113).intl;
-    stringResult = intl.string(tmp4(1113).t.s5vZlQ);
+    const intl = tmp4(1114).intl;
+    stringResult = intl.string(tmp4(1114).t.s5vZlQ);
   }
   tmp6Result = undefined;
   if (null != stateFromStores) {
     const obj6 = {
       variant: "primary",
       icon: closure_19(PencilIcon2, obj7),
-      text: intl3.string(guildId(1113).t["PKQB/H"]),
+      text: intl3.string(guildId(1114).t["PKQB/H"]),
       onPress: function handleEditGuildProfile() {
           trackUserProfileAction({ action: "EDIT_GUILD_PROFILE" });
           const obj = ActionSheetActionCreatorsDefault;
@@ -352,10 +352,10 @@ function EditSection(guildId) {
         },
       grow: true
     };
-    const Button2 = tmp4(5776).Button;
+    const Button2 = tmp4(5845).Button;
     obj7 = { size: "sm", color: tmp(575).colors.WHITE };
-    PencilIcon2 = tmp4(10051).PencilIcon;
-    intl3 = tmp4(1113).intl;
+    PencilIcon2 = tmp4(10128).PencilIcon;
+    intl3 = tmp4(1114).intl;
     tmp6Result = tmp6(Button2, obj6);
   }
   return closure_19(tmp7, obj3);
@@ -751,7 +751,7 @@ const memoResult = react.memo(function UserProfileContent(user) {
         let tmp18Result = userProfileGameFriendApplicationIds.length > 0;
         if (tmp18Result) {
           const obj7 = { userId: user.id, applicationIds: tmp22 };
-          tmp18Result = tmp18(tmp19(15949), obj7);
+          tmp18Result = tmp18(tmp19(16039), obj7);
         }
         items2[4] = tmp18Result;
         const obj9 = { userId: user.id, displayProfile, pendingBio: tmp26 };
@@ -764,7 +764,7 @@ const memoResult = react.memo(function UserProfileContent(user) {
         let tmp18Result4 = null != tmp21;
         if (tmp18Result4) {
           obj10 = { userId: user.id, guildId };
-          tmp18Result4 = tmp18(tmp19(7697), obj10);
+          tmp18Result4 = tmp18(tmp19(7767), obj10);
         }
         items2[6] = tmp18Result4;
         let guild_id;
@@ -775,7 +775,7 @@ const memoResult = react.memo(function UserProfileContent(user) {
         if (tmp18Result5) {
           const obj11 = { user, currentUser: stateFromStores, guildId: null, channelId: null, showUserProfile: showUserProfileActionSheet };
           ({ guild_id: obj8.guildId, id: obj8.channelId } = channel);
-          tmp18Result5 = tmp18(tmp19(15862), obj11);
+          tmp18Result5 = tmp18(tmp19(15952), obj11);
         }
         items2[7] = tmp18Result5;
         const obj12 = { userId: user.id };
@@ -787,7 +787,7 @@ const memoResult = react.memo(function UserProfileContent(user) {
         isCurrentUser && !isPreviewingChanges && hasCustomProfileTheme(CheckpointProfileEntrypointDefault, { source: "user_profile_action_sheet" });
         if (tmp18Result6) {
           const obj25 = { userId: user.id, onBack: showUserProfileActionSheet };
-          tmp18Result6 = tmp18(tmp19(15865), obj25);
+          tmp18Result6 = tmp18(tmp19(15955), obj25);
         }
         items2[11] = tmp18Result6;
         return tmp39(tmp40, obj3);
@@ -849,7 +849,7 @@ const memoResult = react.memo(function UserProfileContent(user) {
     if (tmp3) {
       const push = items.push;
       const obj2 = { id: "board", label: intl2.string(intl6.t.laViwx), page: hasCustomProfileTheme(UserProfileWidgetsBoardContainer, obj3) };
-      intl2 = tmp(1113).intl;
+      intl2 = tmp(1114).intl;
       obj3 = { userId: user.id, isVisible: isVisible2, isCurrentUser, containerBackground };
       push(obj2);
     }
@@ -857,7 +857,7 @@ const memoResult = react.memo(function UserProfileContent(user) {
     if (tmp11) {
       const push2 = items.push;
       const obj4 = { id: "activity", label: intl3.string(intl6.t.chq59f), page: tmp12(tmp13, obj5) };
-      intl3 = tmp(1113).intl;
+      intl3 = tmp(1114).intl;
       obj5 = { user, currentUser: stateFromStores, guildId, channelId: id, containerBackground };
       id = undefined;
       tmp12 = hasCustomProfileTheme;
@@ -871,11 +871,11 @@ const memoResult = react.memo(function UserProfileContent(user) {
     if (tmp21) {
       const push3 = items.push;
       const obj6 = { id: "wishlist", label: intl4.string(intl6.t["7lZ31J"]), page: callback4(), indicatorDot: tmp24 };
-      intl4 = tmp(1113).intl;
+      intl4 = tmp(1114).intl;
       tmp24 = undefined;
       if (closure_26) {
         const obj7 = { accessibilityLabel: intl5.string(intl6.t.ceMCll) };
-        intl5 = tmp(1113).intl;
+        intl5 = tmp(1114).intl;
         tmp24 = obj7;
       }
       push3(obj6);

@@ -1,15 +1,15 @@
-// Module ID: 19342
-// Function ID: 19343
+// Module ID: 19465
+// Function ID: 19466
 // Name: ConjureSelectedMention
-// Dependencies: [19, 21, 5244, 575, 5762, 2]
+// Dependencies: [19, 21, 5310, 575, 5831, 2]
 // Exports: default
 
-// Module 19342 (ConjureSelectedMention)
+// Module 19465 (ConjureSelectedMention)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5831 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

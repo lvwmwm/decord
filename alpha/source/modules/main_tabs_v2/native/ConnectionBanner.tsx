@@ -1,28 +1,28 @@
-// Module ID: 18784
-// Function ID: 18785
+// Module ID: 18885
+// Function ID: 18886
 // Name: ConnectionBanner
-// Dependencies: [32, 19, 17, 15657, 17244, 1071, 21, 5244, 575, 1113, 5753, 18785, 18787, 5762, 504, 671, 1659, 6925, 5789, 1258, 17243, 5773, 1712, 15658, 2]
+// Dependencies: [32, 19, 17, 15746, 17332, 1071, 21, 5310, 575, 1114, 5822, 18886, 18888, 5831, 504, 671, 1660, 6995, 5858, 1259, 17331, 5842, 1713, 15747, 2]
 // Exports: default
 
-// Module 18784 (ConnectionBanner)
+// Module 18885 (ConnectionBanner)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5753 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import _modDef6925 from "module_6925" /* 6925 */;
-import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15657 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import useToken from "useToken" /* 5822 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import _modDef6995 from "module_6995" /* 6995 */;
+import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15746 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import YouBarConstants from "YouBarConstants" /* 17244 */;
+import YouBarConstants from "YouBarConstants" /* 17332 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ let metroRequire;
 let obj2;
 let rect;
 let tmp2;
-const _mod1712 = tmp2(1712);
+const _mod1713 = tmp2(1713);
 function ConnectionBannerIcon(state) {
   let ConnectionFineIcon;
   let ConnectionUnknownIcon;
@@ -57,14 +57,14 @@ function ConnectionBannerIcon(state) {
         if (constants.BACK_ONLINE === state) {
           const obj = { style: tmp.leadingSlot, children: authStore2(ConnectionFineIcon, obj4) };
           obj4 = { size: "xs", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-          ConnectionFineIcon = tmp2(18787).ConnectionFineIcon;
+          ConnectionFineIcon = tmp2(18888).ConnectionFineIcon;
           return authStore2(metroRequire, obj);
         }
       }
     }
     const obj5 = { style: tmp.leadingSlot, children: authStore2(ConnectionUnknownIcon, obj6) };
     obj6 = { size: "xs", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
-    ConnectionUnknownIcon = tmp2(18785).ConnectionUnknownIcon;
+    ConnectionUnknownIcon = tmp2(18886).ConnectionUnknownIcon;
     return authStore2(metroRequire, obj5);
   }
 }
@@ -101,18 +101,18 @@ function ConnectionBannerLabel(arg0) {
     num = Math.max(1, Math.ceil((countdownTo - first) / 1000));
   }
   if (constants.WAITING_FOR_NETWORK === state) {
-    const intl3 = tmp5(1113).intl;
-    stringResult = intl3.string(tmp5(1113).t.XKk1gp);
+    const intl3 = tmp5(1114).intl;
+    stringResult = intl3.string(tmp5(1114).t.XKk1gp);
   } else if (constants.WAITING_TO_RETRY === state) {
-    const intl2 = tmp5(1113).intl;
+    const intl2 = tmp5(1114).intl;
     const obj2 = { seconds: num };
-    stringResult = intl2.formatToPlainString(tmp5(1113).t["1TVkQp"], obj2);
+    stringResult = intl2.formatToPlainString(tmp5(1114).t["1TVkQp"], obj2);
   } else if (constants.NO_CONNECTION === state) {
-    const intl = tmp5(1113).intl;
-    stringResult = intl.string(tmp5(1113).t.zPerw8);
+    const intl = tmp5(1114).intl;
+    stringResult = intl.string(tmp5(1114).t.zPerw8);
   } else if (constants.BACK_ONLINE === state) {
-    const intl4 = tmp5(1113).intl;
-    stringResult = intl4.string(tmp5(1113).t.j8lYE2);
+    const intl4 = tmp5(1114).intl;
+    stringResult = intl4.string(tmp5(1114).t.j8lYE2);
   }
   return tmp4(Text, obj);
 }
@@ -140,7 +140,7 @@ function BackOnlineGlow(progress) {
   let token;
   progress = progress.progress;
   const tmp = closure_21();
-  let obj = token(5753);
+  let obj = token(5822);
   token = obj.useToken(nativeDefault.colors.ICON_FEEDBACK_POSITIVE);
   let items = [token];
   const memo = react.useMemo(() => {
@@ -158,11 +158,11 @@ function BackOnlineGlow(progress) {
   }, items);
   const obj2 = { style: items1, pointerEvents: "none", children: closure_12(tmp4, obj3) };
   items1 = [tmp.glow, { opacity: progress }];
-  const View = _modDef1659.View;
+  const View = _modDef1660.View;
   obj3 = { style: tmp.glow, maskElement: closure_12(LinearGradientDefault, obj4), children: closure_12(LinearGradientDefault, obj5) };
   obj4 = { style: tmp.glowMaskGradient, colors, locations, start, end };
   obj5 = { style: tmp.glowMaskGradient, colors: memo, locations: locations2, start: start2, end: end2 };
-  tmp4 = _modDef6925;
+  tmp4 = _modDef6995;
   return closure_12(View, obj2);
 }
 function ConnectionBannerInner() {
@@ -220,7 +220,7 @@ function ConnectionBannerInner() {
     if (closure_0) {
       num = 1;
     }
-    const items = [closure_26, tmp5, _mod1712.scheduleOnRN, _slicedToArray];
+    const items = [closure_26, tmp5, _mod1713.scheduleOnRN, _slicedToArray];
     let c0;
     let c1;
     let c2;
@@ -277,7 +277,7 @@ function ConnectionBannerInner() {
   const obj3 = { pointerEvents: "none", style: items5, children: items6 };
   items5 = [tmp.container, { height: youBarBottomMargin + CONNECTION_BANNER_HEIGHT }, animatedStyle];
   let tmp25 = null;
-  const View = require("module_1659").View;
+  const View = require("module_1660").View;
   const tmp24 = closure_13;
   if (tmp12 === tmp6.BACK_ONLINE) {
     const obj5 = { progress: sharedValue };
@@ -319,7 +319,7 @@ export default function ConnectionBanner() {
   let ref;
   let state;
   let stateFromStores;
-  let obj = stateFromStores(15658);
+  let obj = stateFromStores(15747);
   const config = obj.useConfig({ location: "ConnectionBanner" });
   const hidden = config.hidden;
   const timeoutMs = config.timeoutMs;

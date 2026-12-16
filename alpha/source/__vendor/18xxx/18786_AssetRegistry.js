@@ -1,10 +1,10 @@
 // Module ID: 18786
 // Function ID: 18787
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 18786 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "094f7a21d1b60a74d620c68e16db5be6", name: "ConnectionUnknownIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/community", width: 16, height: 16, scales: [2, 3], hash: "c441a933ba8590ca808c363551c43aa6", name: "ic-application-required", type: "png" });

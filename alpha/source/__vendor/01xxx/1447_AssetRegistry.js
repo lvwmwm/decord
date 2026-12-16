@@ -1,10 +1,10 @@
 // Module ID: 1447
 // Function ID: 1448
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 1447 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images", width: 400, height: 400, scales: [1], hash: "7614aa337918064c198fc8b166e4d0af", name: "nitro_wumpus_avatar", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images", width: 498, height: 498, scales: [1], hash: "3cf765b0220220c40aa4cd0ea0bf5fd2", name: "clyde-avatar", type: "png" });

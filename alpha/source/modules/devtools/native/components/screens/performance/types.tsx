@@ -1,9 +1,9 @@
-// Module ID: 17948
-// Function ID: 17949
+// Module ID: 18038
+// Function ID: 18039
 // Name: types
 // Dependencies: [2]
 
-// Module 17948 (types)
+// Module 18038 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/devtools/native/components/screens/performance/types.tsx");

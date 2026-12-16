@@ -1,14 +1,14 @@
-// Module ID: 17453
-// Function ID: 17454
+// Module ID: 17543
+// Function ID: 17544
 // Name: ThemeMidnightIcon
-// Dependencies: [19, 21, 575, 5957, 17454, 2]
+// Dependencies: [19, 21, 575, 6026, 17544, 2]
 // Exports: ThemeMidnightIcon
 
-// Module 17453 (ThemeMidnightIcon)
+// Module 17543 (ThemeMidnightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17454 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 17544 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

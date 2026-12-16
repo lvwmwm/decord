@@ -1,25 +1,25 @@
-// Module ID: 12168
-// Function ID: 12169
+// Module ID: 12297
+// Function ID: 12298
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 11592, 5093, 5176, 5186, 1389, 10619, 1071, 11589, 21, 5244, 563, 12169, 12170, 9205, 12172, 12177, 7420, 12178, 12189, 12190, 1113, 10898, 10897, 5275, 5076, 12192, 12199, 10750, 12200, 2024, 10728, 5761, 8255, 12204, 12206, 2685, 2]
+// Dependencies: [32, 19, 17, 11668, 5162, 5242, 5252, 1390, 10696, 1071, 11665, 21, 5310, 563, 12298, 12299, 9282, 12301, 12306, 7490, 12307, 12318, 12319, 1114, 10975, 10974, 5341, 5146, 12321, 12328, 10827, 12329, 2025, 10805, 5830, 8327, 12333, 12335, 2693, 2]
 // Exports: default
 
-// Module 12168 (useMemberListAction)
+// Module 12297 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10619 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12169 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12178 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10696 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11665 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12298 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12307 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore_mod from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11668 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PermissionStore_mod from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PA
 ({ Permissions: closure_12, AnalyticsSections: map1, InstantInviteSources: closure_14 } = Constants);
 let closure_15 = GameOrganizationInviteConstants.GameOrganizationInviteSources;
 ({ jsx: closure_16, jsxs: closure_17 } = Fragment);
-let closure_18 = { listActionRenderer: "t", listActionHeight: "formatToPlainString" };
+let closure_18 = { listActionRenderer: "AnalyticEvents", listActionHeight: "String" };
 let closure_19 = [];
 let obj = { wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } };
 let closure_20 = createStyles.createStyles(obj);

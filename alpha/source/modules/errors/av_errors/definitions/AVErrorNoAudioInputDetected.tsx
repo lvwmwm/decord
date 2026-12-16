@@ -1,14 +1,14 @@
-// Module ID: 21051
-// Function ID: 21052
+// Module ID: 21206
+// Function ID: 21207
 // Name: AVErrorNoAudioInputDetected
-// Dependencies: [5093, 2137, 5449, 1071, 5648, 21052, 2]
+// Dependencies: [5162, 2138, 5515, 1071, 5717, 21207, 2]
 
-// Module 21051 (AVErrorNoAudioInputDetected)
-import AVError from "AVError" /* 5648 */;
-import AVErrorContext from "AVErrorContext" /* 21052 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+// Module 21206 (AVErrorNoAudioInputDetected)
+import AVError from "AVError" /* 5717 */;
+import AVErrorContext from "AVErrorContext" /* 21207 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

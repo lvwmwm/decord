@@ -1,26 +1,26 @@
-// Module ID: 20776
-// Function ID: 20777
+// Module ID: 20905
+// Function ID: 20906
 // Name: GuildSettingsRolesStore
-// Dependencies: [5108, 20777, 5151, 5150, 9252, 20771, 1071, 20778, 13431, 6734, 1257, 1083, 5181, 1089, 5153, 12, 504, 572, 2]
+// Dependencies: [5175, 20906, 5218, 5217, 9329, 20900, 1071, 20907, 13512, 6804, 1258, 1083, 5247, 1089, 5220, 12, 504, 572, 2]
 
-// Module 20776 (GuildSettingsRolesStore)
+// Module 20905 (GuildSettingsRolesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import PlainRecord from "PlainRecord" /* 5108 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5151 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5153 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6734 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13431 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20771 */;
-import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20777 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import PlainRecord from "PlainRecord" /* 5175 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5218 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5220 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6804 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13512 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20900 */;
+import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20906 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 import Constants from "Constants" /* 1071 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20778 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20907 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -868,13 +868,13 @@ let obj2 = {
     let id;
     let role;
     let roles;
-    const f123543 = (item) => map1.get(item);
-    const f123544 = (item, index) => {
+    const f124118 = (item) => map1.get(item);
+    const f124119 = (item, index) => {
       if (!set1.has(index)) {
         found1.push(item);
       }
     };
-    const f123545 = (item, index) => {
+    const f124120 = (item, index) => {
       const obj = { position: length - 1 - index };
       const merged = Object.assign(item);
       return obj;
@@ -885,22 +885,22 @@ let obj2 = {
       return items;
     }));
     let result = map.set(role.id, role);
-    const mapped = roles.map(f123543);
-    const found = mapped.filter(id(1257).isNotNullish);
+    const mapped = roles.map(f124118);
+    const found = mapped.filter(id(1258).isNotNullish);
     set = new Set(roles);
-    const item = map.forEach(f123544);
-    items = found.map(f123545);
+    const item = map.forEach(f124119);
+    items = found.map(f124120);
     map1 = new Map(items2.map((id) => {
       items = [id.id, id];
       return items;
     }));
     const result1 = map1.set(role.id, role);
-    const mapped1 = roles.map(f123543);
-    const found1 = mapped1.filter(id(1257).isNotNullish);
+    const mapped1 = roles.map(f124118);
+    const found1 = mapped1.filter(id(1258).isNotNullish);
     const set1 = new Set(roles);
-    const item1 = map1.forEach(f123544);
+    const item1 = map1.forEach(f124119);
     const length = found1.length;
-    items2 = found1.map(f123545);
+    items2 = found1.map(f124120);
     id = undefined;
     if (user != null) {
       id = user.id;

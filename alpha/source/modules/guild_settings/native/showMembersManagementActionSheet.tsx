@@ -1,13 +1,13 @@
-// Module ID: 19068
-// Function ID: 19069
+// Module ID: 19170
+// Function ID: 19171
 // Name: showMembersManagementActionSheet
-// Dependencies: [1389, 1113, 5671, 19069, 2125, 7769, 19070, 7706, 2]
+// Dependencies: [1390, 1114, 5740, 19171, 2126, 7839, 19172, 7776, 2]
 // Exports: default, getMembersManagementActions
 
-// Module 19068 (showMembersManagementActionSheet)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 19170 (showMembersManagementActionSheet)
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_settings/native/showMembersManagementActionSheet.tsx");
@@ -21,34 +21,34 @@ export default function showMembersManagementActionSheet(guild) {
   guild = guild.guild;
   ({ canPrune, selectedRoleId: importDefault, onFilterRoleId: dependencyMap } = guild);
   let obj = {
-    label: intl.string(guild(1113).t.pEasFX),
+    label: intl.string(guild(1114).t.pEasFX),
     onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guild, selectedRoleId: importDefault, onFilterRoleId: dependencyMap };
-      obj.openLazy(asyncRequire(19069, dependencyMap.paths), "MembersFilter", obj2);
+      obj.openLazy(asyncRequire(19171, dependencyMap.paths), "MembersFilter", obj2);
     }
   };
-  intl = guild(1113).intl;
+  intl = guild(1114).intl;
   const items = [obj];
   if (canPrune == null) {
-    const tmpResult = guild(7769);
+    const tmpResult = guild(7839);
     canPrune = tmpResult.canPruneGuildMembers(guild, UserStore.getCurrentUser());
   }
   if (canPrune) {
     let obj2 = {
-      label: intl2.string(guild(1113).t["2mIlKQ"]),
+      label: intl2.string(guild(1114).t["2mIlKQ"]),
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guild };
-          obj.openLazy(asyncRequire(19070, dependencyMap.paths), "MembersPrune", obj2);
+          obj.openLazy(asyncRequire(19172, dependencyMap.paths), "MembersPrune", obj2);
         },
       isDestructive: true
     };
     const push = items.push;
-    intl2 = tmp(1113).intl;
+    intl2 = tmp(1114).intl;
     push(obj2);
   }
-  const tmpResult2 = guild(7706);
+  const tmpResult2 = guild(7776);
   const result = tmpResult2.showSimpleActionSheet({ key: "GuildSettingsMembersMore", options: items, hasIcons: false });
 };
 export function getMembersManagementActions(guild) {
@@ -60,31 +60,31 @@ export function getMembersManagementActions(guild) {
   guild = guild.guild;
   ({ canPrune, selectedRoleId: importDefault, onFilterRoleId: dependencyMap } = guild);
   let obj = {
-    label: intl.string(guild(1113).t.pEasFX),
+    label: intl.string(guild(1114).t.pEasFX),
     action() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guild, selectedRoleId: importDefault, onFilterRoleId: dependencyMap };
-      obj.openLazy(asyncRequire(19069, dependencyMap.paths), "MembersFilter", obj2);
+      obj.openLazy(asyncRequire(19171, dependencyMap.paths), "MembersFilter", obj2);
     }
   };
-  intl = guild(1113).intl;
+  intl = guild(1114).intl;
   const items = [obj];
   if (canPrune == null) {
-    const tmpResult = guild(7769);
+    const tmpResult = guild(7839);
     canPrune = tmpResult.canPruneGuildMembers(guild, UserStore.getCurrentUser());
   }
   if (canPrune) {
     let obj2 = {
-      label: intl2.string(guild(1113).t["2mIlKQ"]),
+      label: intl2.string(guild(1114).t["2mIlKQ"]),
       action() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guild };
-          obj.openLazy(asyncRequire(19070, dependencyMap.paths), "MembersPrune", obj2);
+          obj.openLazy(asyncRequire(19172, dependencyMap.paths), "MembersPrune", obj2);
         },
       variant: "destructive"
     };
     const push = items.push;
-    intl2 = tmp(1113).intl;
+    intl2 = tmp(1114).intl;
     push(obj2);
   }
   return items;

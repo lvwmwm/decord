@@ -1,16 +1,16 @@
-// Module ID: 16884
-// Function ID: 16885
+// Module ID: 16975
+// Function ID: 16976
 // Name: FamilyCenterSettingsNotice
-// Dependencies: [19, 8010, 21, 8346, 16748, 2881, 10301, 8396, 5952, 1113, 2]
+// Dependencies: [19, 8082, 21, 8418, 16839, 2889, 10378, 8469, 6021, 1114, 2]
 // Exports: default
 
-// Module 16884 (FamilyCenterSettingsNotice)
+// Module 16975 (FamilyCenterSettingsNotice)
 import Fragment from "Fragment" /* 21 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import Constants from "Constants" /* 8010 */;
-import LayerActionCreators from "LayerActionCreators" /* 8396 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10301 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16748 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import Constants from "Constants" /* 8082 */;
+import LayerActionCreators from "LayerActionCreators" /* 8469 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10378 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16839 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,10 +20,10 @@ const result = size.fileFinishedImporting("modules/user_settings/family_center/n
 
 export default function FamilyCenterSettingsParentalControlsNotice() {
   let activeLinkUserIds;
-  let obj = activeLinkUserIds(8346);
+  let obj = activeLinkUserIds(8418);
   activeLinkUserIds = obj.useActiveLinkUserIds();
   let tmp = SafetySettingsNoticeDefault;
-  return <tmp label={_modDef2881.i284fU} noticeType={SafetySettingsNoticeType.CONTENT_AND_SOCIAL_PARENTAL_CONTROLS_NOTICE} labelHook={function handleMessageParentClick() {
+  return <tmp label={_modDef2889.i284fU} noticeType={SafetySettingsNoticeType.CONTENT_AND_SOCIAL_PARENTAL_CONTROLS_NOTICE} labelHook={function handleMessageParentClick() {
     let length;
     const tmp = openLinkedUsersChannelDefault;
     tmp(activeLinkUserIds, LayerActionCreators.popLayer, () => {
@@ -31,7 +31,7 @@ export default function FamilyCenterSettingsParentalControlsNotice() {
       activeLinkUserIds(dependencyMap[8]);
       const intl = activeLinkUserIds(dependencyMap[9]).intl;
       const obj = { count: length.length };
-      return presentFailedToast(intl.formatToPlainString(_modDef2881.D1BwNC, obj));
+      return presentFailedToast(intl.formatToPlainString(_modDef2889.D1BwNC, obj));
     });
   }} count={activeLinkUserIds.length} />;
 };

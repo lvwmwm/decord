@@ -1,14 +1,14 @@
-// Module ID: 20572
-// Function ID: 20573
+// Module ID: 20697
+// Function ID: 20698
 // Name: UserOfferManager
-// Dependencies: [1389, 6057, 7620, 2114, 8630, 2]
+// Dependencies: [1390, 6127, 7690, 2115, 8705, 2]
 
-// Module 20572 (UserOfferManager)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8630 */;
-import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6057 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 20697 (UserOfferManager)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2115 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8705 */;
+import UserStore from "UserStore" /* 1390 */;
+import UserOfferStore from "UserOfferStore" /* 6127 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

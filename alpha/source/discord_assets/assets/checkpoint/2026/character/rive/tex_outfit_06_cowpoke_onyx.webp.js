@@ -1,8 +1,8 @@
-// Module ID: 12787
-// Function ID: 12788
+// Module ID: 12918
+// Function ID: 12919
 // Dependencies: [2]
 
-// Module 12787
+// Module 12918
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_06_cowpoke_onyx.webp.js");

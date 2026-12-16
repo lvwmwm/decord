@@ -1,22 +1,22 @@
-// Module ID: 14558
-// Function ID: 14559
+// Module ID: 14644
+// Function ID: 14645
 // Name: StageChannelCallList
-// Dependencies: [32, 19, 14559, 6077, 21, 1188, 14560, 6084, 5771, 6090, 38, 14567, 1113, 11978, 14568, 14581, 7443, 14438, 1500, 9966, 2]
+// Dependencies: [32, 19, 14645, 6147, 21, 1189, 14646, 6154, 5840, 6160, 38, 14653, 1114, 12108, 14654, 14667, 7513, 14522, 1501, 10043, 2]
 // Exports: default
 
-// Module 14558 (StageChannelCallList)
+// Module 14644 (StageChannelCallList)
 import _modDef38 from "module_38" /* 38 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
-import SpeakerTile from "SpeakerTile" /* 14560 */;
-import StageSectionHeaderDefault from "StageSectionHeader" /* 14567 */;
-import StageGridRowDefault from "StageGridRow" /* 14568 */;
-import AudienceGridRowDefault from "AudienceGridRow" /* 14581 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6147 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6154 */;
+import SpeakerTile from "SpeakerTile" /* 14646 */;
+import StageSectionHeaderDefault from "StageSectionHeader" /* 14653 */;
+import StageGridRowDefault from "StageGridRow" /* 14654 */;
+import AudienceGridRowDefault from "AudienceGridRow" /* 14667 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import StageChannelListStore from "StageChannelListStore" /* 14559 */;
+import StageChannelListStore from "StageChannelListStore" /* 14645 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -188,8 +188,8 @@ let closure_12 = react.memo(function StageChannelCallListRenderer(channel) {
         const tmp22 = importDefault;
         const tmp25 = require;
         if (first1) {
-          cutout = { users: mapped, max: 10, avatarSize: tmp25(1188).AvatarSizes.XSMALL_20, cutout };
-          const tmp22Result = tmp22(11978);
+          cutout = { users: mapped, max: 10, avatarSize: tmp25(1189).AvatarSizes.XSMALL_20, cutout };
+          const tmp22Result = tmp22(12108);
           tmp21Result = tmp21(tmp22Result, cutout);
         }
         tmp21Result2 = tmp21(tmp24, obj3);
@@ -314,10 +314,10 @@ export default function StageChannelCallList(channel) {
   channel = channel.channel;
   let width;
   let isScreenLandscape;
-  let obj = width(14438);
+  let obj = width(14522);
   const throttleDurationForChannel = obj.useThrottleDurationForChannel(channel.id);
-  width = isScreenLandscape(1500)().width;
-  const obj2 = width(9966);
+  width = isScreenLandscape(1501)().width;
+  const obj2 = width(10043);
   isScreenLandscape = obj2.useIsScreenLandscape();
   const items = [width, isScreenLandscape];
   const memo = react.useMemo(() => {
@@ -327,14 +327,14 @@ export default function StageChannelCallList(channel) {
     if (isScreenLandscape) {
       const _Math = Math;
       const _Math2 = Math;
-      num = Math.max(3, Math.floor(tmp / tmp2(14560).LANDSCAPE_MAX_TILE_WIDTH));
+      num = Math.max(3, Math.floor(tmp / tmp2(14646).LANDSCAPE_MAX_TILE_WIDTH));
     }
     const obj = {};
     obj[SPEAKER] = num;
     obj[StageChannelParticipants.StageChannelParticipantNamedIndex.AUDIENCE] = MAX_AUDIENCE_ROW_LIMIT;
     return obj;
   }, items);
-  const obj3 = width(14438);
+  const obj3 = width(14522);
   const tmp4 = _slicedToArray(obj3.useStageChannelParticipantsListThrottled(channel.id, memo, throttleDurationForChannel, true), 2);
   const obj4 = { channel, listSections: tmp4[0], rowsBySection: tmp4[1] };
   return closure_8(closure_12, obj4);

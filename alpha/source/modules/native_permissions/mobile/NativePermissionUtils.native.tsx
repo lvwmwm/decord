@@ -1,22 +1,22 @@
-// Module ID: 6595
-// Function ID: 6596
+// Module ID: 6665
+// Function ID: 6666
 // Name: mobile/NativePermissionUtils
-// Dependencies: [5, 19, 17, 6582, 21, 1381, 1631, 6596, 6592, 3, 6597, 6599, 2125, 5684, 1113, 2]
+// Dependencies: [5, 19, 17, 6652, 21, 1382, 1632, 6666, 6662, 3, 6667, 6669, 2126, 5753, 1114, 2]
 
-// Module 6595 (mobile/NativePermissionUtils)
+// Module 6665 (mobile/NativePermissionUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
-import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 6592 */;
-import react_nativeDefault from "react-native" /* 6597 */;
+import intl2 from "intl" /* 1114 */;
+import useAlertStore from "useAlertStore" /* 5753 */;
+import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 6662 */;
+import react_nativeDefault from "react-native" /* 6667 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
-import MetaQuestUtils_mod from "MetaQuestUtils" /* 1631 */;
-import react_native2_mod from "react-native" /* 6596 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6652 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
+import MetaQuestUtils_mod from "MetaQuestUtils" /* 1632 */;
+import react_native2_mod from "react-native" /* 6666 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,7 +53,7 @@ let requestPermissionLookup = function _combineStatuses() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {

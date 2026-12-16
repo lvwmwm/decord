@@ -1,11 +1,11 @@
-// Module ID: 16087
-// Function ID: 16088
+// Module ID: 16177
+// Function ID: 16178
 // Name: WindowsMediaFoundationGpuEncode
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getWmfGpuEncode
 
-// Module 16087 (WindowsMediaFoundationGpuEncode)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 16177 (WindowsMediaFoundationGpuEncode)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

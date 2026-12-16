@@ -1,26 +1,26 @@
-// Module ID: 13719
-// Function ID: 13720
+// Module ID: 13798
+// Function ID: 13799
 // Name: ContactSyncUtils
-// Dependencies: [5, 17, 7476, 13718, 13717, 1071, 1361, 5914, 1266, 572, 13720, 5068, 1244, 504, 1407, 2195, 5950, 5809, 2]
+// Dependencies: [5, 17, 7546, 13797, 13796, 1071, 1362, 5983, 1267, 572, 13799, 5138, 1245, 504, 1408, 2196, 6019, 5878, 2]
 // Exports: adminDeleteContactSync, bulkAddFriends, checkContactPermissions, getContacts, getImageForContactId, getOpenLearnMoreUrl, getStoredContacts, handleOpenLearnMoreLink, isContactSyncAvailable, isContactSyncEnabled, transitionToAddFriendsLandingPage, uploadContacts, useContactSyncAccount, useContactSyncEnabled, useContactSyncUserIsDiscoverable
 
-// Module 13719 (ContactSyncUtils)
+// Module 13798 (ContactSyncUtils)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import ContactSyncManager from "ContactSyncManager" /* 13720 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import ContactSyncManager from "ContactSyncManager" /* 13799 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13718 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13717 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13797 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13796 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = function _uploadContacts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ let obj = function _uploadContacts() {
             body = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "format", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

@@ -1,21 +1,21 @@
-// Module ID: 15921
-// Function ID: 15922
+// Module ID: 16011
+// Function ID: 16012
 // Name: useAddProfileWidget
-// Dependencies: [19, 502, 8791, 1071, 10444, 15001, 5953, 1113, 15003, 8906, 5671, 5415, 2]
+// Dependencies: [19, 502, 8866, 1071, 10521, 15088, 6022, 1114, 15090, 8981, 5740, 5481, 2]
 // Exports: default
 
-// Module 15921 (useAddProfileWidget)
+// Module 16011 (useAddProfileWidget)
 import Constants2 from "Constants" /* 1071 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
-import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10444 */;
-import WidgetUtils from "WidgetUtils" /* 15001 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 15003 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5481 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8981 */;
+import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10521 */;
+import WidgetUtils from "WidgetUtils" /* 15088 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 15090 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import Constants from "Constants" /* 8791 */;
+import Constants from "Constants" /* 8866 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -52,10 +52,10 @@ export default function useAddProfileWidget() {
         const obj3 = { text: formatToPlainString(PnKwcR, obj4), variant: "critical" };
         const open = ToastActionCreatorsDefault.open;
         ToastActionCreatorsDefault;
-        const intl = tmp(1113).intl;
+        const intl = tmp(1114).intl;
         formatToPlainString = intl.formatToPlainString;
         obj4 = { maxWidgets: UserWidgetLimits.USER_WIDGETS_MAX_LENGTH };
-        PnKwcR = tmp(1113).t.PnKwcR;
+        PnKwcR = tmp(1114).t.PnKwcR;
         open("WIDGET_LIMIT_REACHED", obj3);
       }
     }

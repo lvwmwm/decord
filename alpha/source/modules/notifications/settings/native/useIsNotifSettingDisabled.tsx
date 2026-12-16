@@ -1,14 +1,14 @@
-// Module ID: 18219
-// Function ID: 18220
+// Module ID: 18320
+// Function ID: 18321
 // Name: useIsNotifSettingDisabled
-// Dependencies: [18205, 18207, 18206, 504, 1113, 3279, 2]
+// Dependencies: [18306, 18308, 18307, 504, 1114, 3349, 2]
 // Exports: default
 
-// Module 18219 (useIsNotifSettingDisabled)
-import _modDef3279 from "module_3279" /* 3279 */;
-import DeclarativeSystemNotifPermissionHelpersDefault from "DeclarativeSystemNotifPermissionHelpers" /* 18206 */;
-import DeclarativeSystemNotifPermissionAnalytics from "DeclarativeSystemNotifPermissionAnalytics" /* 18207 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18205 */;
+// Module 18320 (useIsNotifSettingDisabled)
+import _modDef3349 from "module_3349" /* 3349 */;
+import DeclarativeSystemNotifPermissionHelpersDefault from "DeclarativeSystemNotifPermissionHelpers" /* 18307 */;
+import DeclarativeSystemNotifPermissionAnalytics from "DeclarativeSystemNotifPermissionAnalytics" /* 18308 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18306 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ export default function useIsNotifSettingDisabled(arg0) {
   let tmp7 = !tmp4;
   if (tmp7) {
     const obj2 = {
-      label: intl.string(_modDef3279.TVZ0Fm),
+      label: intl.string(_modDef3349.TVZ0Fm),
       onPress: function handleOpenSystem() {
           const obj = DeclarativeSystemNotifPermissionAnalytics;
           const result = obj.trackSystemNotifSettingsOpened(closure_0);
@@ -43,7 +43,7 @@ export default function useIsNotifSettingDisabled(arg0) {
           }
         }
     };
-    intl = tmp(1113).intl;
+    intl = tmp(1114).intl;
     tmp7 = obj2;
   }
   return tmp7;

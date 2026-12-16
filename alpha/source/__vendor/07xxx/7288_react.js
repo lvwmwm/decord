@@ -1,35 +1,24 @@
 // Module ID: 7288
 // Function ID: 7289
 // Name: react
-// Dependencies: [19]
-// Exports: getValidComponent, isComponentClass
+// Dependencies: [19, 7067]
+// Exports: useBottomSheetTimingConfigs
 
 // Module 7288 (react)
 import react from "react" /* 19 */;
+import GESTURE_SOURCE from "GESTURE_SOURCE" /* 7067 */;
 
+const useMemo = react.useMemo;
 
-export const isComponentClass = (fn) => {
-  let _BooleanResult = typeof fn === "function";
-  if (typeof fn === "function") {
-    const prototype = fn.prototype;
-    let isReactComponent;
-    const _Boolean = Boolean;
-    if (prototype != null) {
-      isReactComponent = prototype.isReactComponent;
-    }
-    _BooleanResult = _Boolean(isReactComponent);
-  }
-  return _BooleanResult;
-};
-export const getValidComponent = (icon) => {
-  let tmp = icon;
-  const obj = react;
-  if (!react.isValidElement(icon)) {
-    let element = null;
-    if (null != icon) {
-      element = obj.createElement(icon);
-    }
-    tmp = element;
-  }
-  return tmp;
+export const useBottomSheetTimingConfigs = (arg0) => {
+  const easing = arg0;
+  const items = [, , ];
+  ({ duration: arr[0], easing: arr[1], reduceMotion: arr[2] } = arg0);
+  return useMemo(() => {
+    let ANIMATION_DURATION;
+    const ANIMATION_EASING = easing.easing || GESTURE_SOURCE.ANIMATION_EASING;
+    const obj = { easing: ANIMATION_EASING, duration: ANIMATION_DURATION, reduceMotion: easing.reduceMotion };
+    ANIMATION_DURATION = tmp.duration || GESTURE_SOURCE.ANIMATION_DURATION;
+    return obj;
+  }, items);
 };

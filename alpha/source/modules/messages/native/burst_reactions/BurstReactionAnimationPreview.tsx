@@ -1,13 +1,13 @@
-// Module ID: 11573
-// Function ID: 11574
+// Module ID: 11649
+// Function ID: 11650
 // Name: BurstReactionAnimationPreview
-// Dependencies: [19, 21, 8458, 11574, 2]
+// Dependencies: [19, 21, 8533, 11650, 2]
 // Exports: default
 
-// Module 11573 (BurstReactionAnimationPreview)
+// Module 11649 (BurstReactionAnimationPreview)
 import Fragment from "Fragment" /* 21 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
-import BurstReactionAnimationDefault from "BurstReactionAnimation" /* 11574 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8533 */;
+import BurstReactionAnimationDefault from "BurstReactionAnimation" /* 11650 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

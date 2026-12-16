@@ -1,10 +1,10 @@
 // Module ID: 4382
 // Function ID: 4383
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 4382 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/conjure/intl", scales: [1], hash: "d20b91afe8e3f2969796c3d5a0828a92", name: "ConjureUntranslated.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zcGF0aWFsX2F1ZGlv", scales: [1], hash: "749ca31f41e0b9cdcdddd0d9e3f35440", name: "uk.messages.749ca31f41e0b9cdcdddd0d9e3f35440.compiled.messages", type: "jsona" });

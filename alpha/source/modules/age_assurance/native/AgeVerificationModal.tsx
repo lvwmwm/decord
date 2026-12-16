@@ -1,15 +1,15 @@
-// Module ID: 8069
-// Function ID: 8070
+// Module ID: 8141
+// Function ID: 8142
 // Name: AgeVerificationModal
-// Dependencies: [19, 21, 5950, 8056, 1113, 3603, 5244, 575, 5809, 7919, 7369, 2]
+// Dependencies: [19, 21, 6019, 8128, 1114, 3673, 5310, 575, 5878, 7991, 7439, 2]
 // Exports: default
 
-// Module 8069 (AgeVerificationModal)
+// Module 8141 (AgeVerificationModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5950 */;
+import LinkingDefault from "Linking" /* 6019 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 function isOwnDeepLinkUrl(url) {

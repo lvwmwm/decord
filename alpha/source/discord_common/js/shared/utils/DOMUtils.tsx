@@ -1,10 +1,10 @@
-// Module ID: 2162
-// Function ID: 2163
+// Module ID: 2163
+// Function ID: 2164
 // Name: DOMUtils
 // Dependencies: [2]
 // Exports: clickedOnVisibleImage, cssValueToNumber, eventOwnerDocument, getParentElementByAttribute, getParentElementByClassName, isElement, isInputLikeElement, removeNode
 
-// Module 2162 (DOMUtils)
+// Module 2163 (DOMUtils)
 import size from "module_2" /* 2 */;
 
 const re0 = /input/i;

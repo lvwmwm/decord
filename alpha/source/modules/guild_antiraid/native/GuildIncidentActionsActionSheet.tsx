@@ -1,20 +1,20 @@
-// Module ID: 12515
-// Function ID: 12516
+// Module ID: 12646
+// Function ID: 12647
 // Name: GuildIncidentActionsActionSheet
-// Dependencies: [19, 10924, 12516, 8540, 1071, 21, 5244, 7709, 7652, 1113, 7711, 563, 8539, 5671, 1188, 6857, 6948, 7712, 12517, 8104, 6092, 5776, 12518, 1258, 12519, 2]
+// Dependencies: [19, 11001, 12647, 8615, 1071, 21, 5310, 7779, 7722, 1114, 7781, 563, 8614, 5740, 1189, 6927, 7018, 7782, 12648, 8176, 6162, 5845, 12649, 1259, 12650, 2]
 
-// Module 12515 (GuildIncidentActionsActionSheet)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8539 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8540 */;
-import GuildAntiRaidActionCreators from "GuildAntiRaidActionCreators" /* 12518 */;
+// Module 12646 (GuildIncidentActionsActionSheet)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8614 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8615 */;
+import GuildAntiRaidActionCreators from "GuildAntiRaidActionCreators" /* 12649 */;
 import react from "react" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10924 */;
-import GuildIncidentsActionSheetStore from "GuildIncidentsActionSheetStore" /* 12516 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11001 */;
+import GuildIncidentsActionSheetStore from "GuildIncidentsActionSheetStore" /* 12647 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
@@ -30,17 +30,17 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp7;
-const GuildRaidLockdownFeedbackActionSheetDefault = tmp7(12519);
+const GuildRaidLockdownFeedbackActionSheetDefault = tmp7(12650);
 function DurationSelectionActionSheet(onClose) {
   let intl;
   let items;
   onClose = onClose.onClose;
   let obj = { children: items };
   const arr = getTimeframes();
-  const ActionSheet = onClose(7709).ActionSheet;
-  const obj2 = { title: intl.string(onClose(1113).t.vKYZzc) };
-  const BottomSheetTitleHeader = onClose(7652).BottomSheetTitleHeader;
-  intl = onClose(1113).intl;
+  const ActionSheet = onClose(7779).ActionSheet;
+  const obj2 = { title: intl.string(onClose(1114).t.vKYZzc) };
+  const BottomSheetTitleHeader = onClose(7722).BottomSheetTitleHeader;
+  intl = onClose(1114).intl;
   items = [closure_14(BottomSheetTitleHeader, obj2), ];
   const obj3 = {
     hasIcons: false,
@@ -55,7 +55,7 @@ function DurationSelectionActionSheet(onClose) {
       return closure_1_14(onClose(dependencyMap[10]).ActionSheetRow, obj, label.value);
     })
   };
-  const Group = onClose(7711).ActionSheetRow.Group;
+  const Group = onClose(7781).ActionSheetRow.Group;
   items[1] = closure_14(Group, obj3);
   return closure_15(ActionSheet, obj);
 }
@@ -250,7 +250,7 @@ class GuildIncidentActionsActionSheet {
         }
         if (!tmp12) {
           const obj6 = { content: gesture(GuildRaidLockdownFeedbackActionSheetDefault, obj7), key: "GuildRaidLockdownFeedbackActionSheet" };
-          const showActionSheet = tmp(5671).showActionSheet;
+          const showActionSheet = tmp(5740).showActionSheet;
           obj7 = { guildId: tmp3.id };
           ActionSheetActionCreators;
           showActionSheet(obj6);

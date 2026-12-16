@@ -1,11 +1,11 @@
-// Module ID: 15477
-// Function ID: 15478
+// Module ID: 15566
+// Function ID: 15567
 // Name: openActivityDMLauncher
-// Dependencies: [5, 1505, 14925, 12280, 7694, 8316, 7668, 8017, 5827, 1632, 2]
+// Dependencies: [5, 1506, 15012, 12409, 7764, 8388, 7738, 8089, 5896, 1633, 2]
 // Exports: default
 
-// Module 15477 (openActivityDMLauncher)
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
+// Module 15566 (openActivityDMLauncher)
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ let obj = function _openActivityDMLauncher() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ let obj = function _openActivityDMLauncher() {
               id = undefined;
               c3 = 1;
               linkChannelId = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -159,7 +159,7 @@ let obj = function _openActivityDMLauncher() {
               }
             }
             linkChannelId = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp30) {
           linkChannelId = 3;

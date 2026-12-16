@@ -1,23 +1,23 @@
-// Module ID: 7756
-// Function ID: 7757
+// Module ID: 7826
+// Function ID: 7827
 // Name: StorefrontUtils
-// Dependencies: [19, 2196, 1389, 7757, 1071, 1391, 12, 7758, 1361, 1407, 504, 7759, 6030, 2180, 7760, 2]
+// Dependencies: [19, 2197, 1390, 7827, 1071, 1392, 12, 7828, 1362, 1408, 504, 7829, 6099, 2181, 7830, 2]
 // Exports: getPromoCodeFromClaimResponse, isSlayerSkuAvailableOnThisPlatform, transformPriceSetAssignmentToStorefrontPurchaseType, transformStorefrontPricesServer, useFormatSKUPrice, useFormattedSKUPrice, useSKUOrbPrice
 
-// Module 7756 (StorefrontUtils)
+// Module 7826 (StorefrontUtils)
 import _modDef12 from "module_12" /* 12 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import PriceUtils from "PriceUtils" /* 6030 */;
-import StorefrontTypes from "StorefrontTypes" /* 7758 */;
-import SlayerStorefrontPriceUtils from "SlayerStorefrontPriceUtils" /* 7759 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7760 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import PriceUtils from "PriceUtils" /* 6099 */;
+import StorefrontTypes from "StorefrontTypes" /* 7828 */;
+import SlayerStorefrontPriceUtils from "SlayerStorefrontPriceUtils" /* 7829 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7830 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import UserStore from "UserStore" /* 1389 */;
-import SKUPricesStore from "SKUPricesStore" /* 7757 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import UserStore from "UserStore" /* 1390 */;
+import SKUPricesStore from "SKUPricesStore" /* 7827 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let unpackModuleId;
-const f94065 = () => locale.locale;
+const f94510 = () => locale.locale;
 function useSKUPrice(sku) {
   sku = sku.sku;
   let DEFAULT = sku.priceSetAssignmentPurchaseType;
@@ -96,7 +96,7 @@ function useSKUPrice(sku) {
         return { userPrice: found, pricesForPurchaseType: tmp12, purchaseType: SELF_PURCHASE, storeHasPrice: true };
       }
     }
-    return { userPrice: "isArray", pricesForPurchaseType: "backgroundColor", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores };
+    return { userPrice: "isArray", pricesForPurchaseType: "assign", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores };
   }, items1);
   userPrice = memo.userPrice;
   pricesForPurchaseType = memo.pricesForPurchaseType;
@@ -279,12 +279,12 @@ export function transformStorefrontPricesServer(storefront_pricing) {
       let obj = _modDef12;
       return obj.mapValues(arg0, (user_price) => {
         let obj2;
-        const f94057 = (currency) => ({ currency: currency.currency, amount: currency.amount });
+        const f94502 = (currency) => ({ currency: currency.currency, amount: currency.amount });
         let obj = {
-          userPrice: user_price.map(f94057),
+          userPrice: user_price.map(f94502),
           prices: obj2.mapValues(user_price.prices, (arg0) => {
             const obj = closure_1_1(closure_1_2[6]);
-            return obj.mapValues(arg0, (arr) => arr.map(f94057));
+            return obj.mapValues(arg0, (arr) => arr.map(f94502));
           })
         };
         user_price = user_price.user_price;
@@ -359,7 +359,7 @@ export function useFormattedSKUPrice(priceSetAssignmentPurchaseType) {
   _require = tmp2;
   const items = [LocaleStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f94065);
+  const stateFromStores = obj.useStateFromStores(items, f94510);
   const items1 = [tmp2, stateFromStores];
   return react.useMemo(() => formatSKUPrice(closure_0, stateFromStores), items1);
 }
@@ -368,7 +368,7 @@ export function useFormatSKUPrice(arg0) {
   _require = arg0;
   const items = [LocaleStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f94065);
+  const stateFromStores = obj.useStateFromStores(items, f94510);
   const items1 = [arg0, stateFromStores];
   return react.useMemo(() => formatSKUPrice(closure_0, stateFromStores), items1);
 }
@@ -439,7 +439,7 @@ export function useSKUOrbPrice(sku) {
         return { userPrice: found, pricesForPurchaseType: tmp12, purchaseType: SELF_PURCHASE, storeHasPrice: true };
       }
     }
-    return { userPrice: "isArray", pricesForPurchaseType: "backgroundColor", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores };
+    return { userPrice: "isArray", pricesForPurchaseType: "assign", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores };
   }, items1);
   let userPrice = memo.userPrice;
   storeHasPrice = memo.storeHasPrice;

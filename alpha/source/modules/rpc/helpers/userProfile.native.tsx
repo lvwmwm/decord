@@ -1,14 +1,14 @@
-// Module ID: 16465
-// Function ID: 16466
+// Module ID: 16554
+// Function ID: 16555
 // Name: userProfile
-// Dependencies: [5, 5672, 1389, 5813, 7862, 2]
+// Dependencies: [5, 5741, 1390, 5882, 7933, 2]
 // Exports: isAnyUserProfileOpen, openUserProfile
 
-// Module 16465 (userProfile)
-import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5813 */;
+// Module 16554 (userProfile)
+import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5882 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5672 */;
-import UserStore from "UserStore" /* 1389 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3, key;
@@ -42,7 +42,7 @@ export function openUserProfile(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c2;
@@ -93,7 +93,7 @@ export function openUserProfile(arg0) {
               return obj;
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
           if (null != authStore.getUser(closure_128_0)) {
             let tmp15;

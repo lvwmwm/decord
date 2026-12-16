@@ -1,21 +1,21 @@
-// Module ID: 10886
-// Function ID: 10887
+// Module ID: 10963
+// Function ID: 10964
 // Name: ConjureProjectIcon
-// Dependencies: [19, 17, 21, 5244, 575, 10887, 5958, 1416, 10889, 5753, 671, 10892, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 10964, 6027, 1417, 10966, 5822, 671, 10969, 2]
 // Exports: ConjureNewProjectIcon, default
 
-// Module 10886 (ConjureProjectIcon)
+// Module 10963 (ConjureProjectIcon)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import useToken from "useToken" /* 5753 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 10887 */;
-import MagicWandIcon2 from "MagicWandIcon" /* 10892 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import useToken from "useToken" /* 5822 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 10964 */;
+import MagicWandIcon2 from "MagicWandIcon" /* 10969 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const useConjureProjectIconDefault = useConjureProjectIcon;
@@ -26,7 +26,7 @@ let hasOwnProperty;
 let metroRequire;
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let closure_7 = { header: 20, list: 32, card: 40, dialog: 48 };
+let closure_7 = { header: 20, title: 24, list: 32, card: 40, dialog: 48 };
 let createStyles = createStyles_mod;
 let closure_8 = createStyles.createStyles((width, borderRadius, width2) => {
   let obj2;
@@ -63,7 +63,7 @@ export default function ConjureProjectIcon(project) {
     const obj5 = { applicationId: null, name: null, size: closure_7[project.size] };
     ({ application_id: obj2.applicationId, name: obj2.name } = project);
     tmp9 = hasOwnProperty;
-    tmp10 = hasOwnProperty(tmp2(10889), obj5);
+    tmp10 = hasOwnProperty(tmp2(10966), obj5);
   }
   items = [tmp10, ];
   const obj8 = { style: tmp5.border, pointerEvents: "none" };

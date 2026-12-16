@@ -1,22 +1,22 @@
-// Module ID: 14861
-// Function ID: 14862
+// Module ID: 14947
+// Function ID: 14948
 // Name: ShopNitroUpsellPromoSheet
-// Dependencies: [19, 1071, 21, 7667, 9995, 10095, 10034, 10076, 10808, 14862, 6092, 10079, 1113, 5776, 2]
+// Dependencies: [19, 1071, 21, 7737, 10072, 10172, 10111, 10153, 10885, 14948, 6162, 10156, 1114, 5845, 2]
 // Exports: default
 
-// Module 14861 (ShopNitroUpsellPromoSheet)
+// Module 14947 (ShopNitroUpsellPromoSheet)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ButtonGroup2 from "ButtonGroup" /* 6092 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9995 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10034 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10076 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10079 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10095 */;
-import PromoSheet2 from "PromoSheet" /* 10808 */;
-import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14862 */;
+import intl3 from "intl" /* 1114 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ButtonGroup2 from "ButtonGroup" /* 6162 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7737 */;
+import PremiumUpsellUtils from "PremiumUpsellUtils" /* 10072 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10111 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10153 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10156 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10172 */;
+import PromoSheet2 from "PromoSheet" /* 10885 */;
+import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14948 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

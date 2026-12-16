@@ -1,11 +1,11 @@
-// Module ID: 12130
-// Function ID: 12131
+// Module ID: 12259
+// Function ID: 12260
 // Name: useEmojisForReactionRow
-// Dependencies: [19, 1392, 11115, 1500, 5194, 2]
+// Dependencies: [19, 1393, 11192, 1501, 5260, 2]
 // Exports: useEmojisForReactionRow
 
-// Module 12130 (useEmojisForReactionRow)
-import EmojiConstants from "EmojiConstants" /* 1392 */;
+// Module 12259 (useEmojisForReactionRow)
+import EmojiConstants from "EmojiConstants" /* 1393 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

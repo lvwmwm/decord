@@ -1,23 +1,23 @@
-// Module ID: 13081
-// Function ID: 13082
+// Module ID: 13213
+// Function ID: 13214
 // Name: HeroMedia
-// Dependencies: [19, 5245, 1505, 21, 5244, 12243, 13045, 504, 7673, 13046, 8953, 1113, 2]
+// Dependencies: [19, 5311, 1506, 21, 5310, 12372, 13177, 504, 7743, 13178, 9029, 1114, 2]
 // Exports: default, useHeroMediaDimensions
 
-// Module 13081 (HeroMedia)
+// Module 13213 (HeroMedia)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7673 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12243 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13045 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7743 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12372 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13177 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import createStyles from "createStyles" /* 5244 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp6;
-const getPreviewVideoAssetUrlDefault = tmp6(13046);
+const getPreviewVideoAssetUrlDefault = tmp6(13178);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const jsx = Fragment.jsx;
 let closure_6 = createStyles.createStyles({ mediaBackground: { backgroundColor: "black" } });
@@ -79,10 +79,10 @@ export default function HeroMedia(arg0) {
         size.height = rounded;
         size.width = contentWidth2;
         size.poster = tmp7.url;
-        const intl = tmp2(1113).intl;
+        const intl = tmp2(1114).intl;
         const formatToPlainString = intl.formatToPlainString;
         let str3;
-        const prop2 = tmp2(1113).t["Af+EQD"];
+        const prop2 = tmp2(1114).t["Af+EQD"];
         if (getOrFetchApplication != null) {
           str3 = getOrFetchApplication.name;
         }

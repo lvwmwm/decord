@@ -1,24 +1,24 @@
-// Module ID: 11561
-// Function ID: 11562
+// Module ID: 11637
+// Function ID: 11638
 // Name: Coachmark
-// Dependencies: [109, 32, 19, 17, 1071, 21, 1659, 5244, 575, 10809, 8760, 5782, 5304, 10810, 5958, 5755, 5762, 5776, 1113, 6941, 9168, 8049, 1381, 2]
+// Dependencies: [109, 32, 19, 17, 1071, 21, 1660, 5310, 575, 10886, 8835, 5851, 5370, 10887, 6027, 5824, 5831, 5845, 1114, 7011, 9245, 8121, 1382, 2]
 // Exports: CoachmarkContainer
 
-// Module 11561 (Coachmark)
+// Module 11637 (Coachmark)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 5304 */;
-import react_native from "react-native" /* 5755 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import Graphic2 from "Graphic" /* 10809 */;
-import _mod10810 from "module_10810" /* 10810 */;
+import native from "native" /* 5370 */;
+import react_native from "react-native" /* 5824 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import Graphic2 from "Graphic" /* 10886 */;
+import _mod10887 from "module_10887" /* 10887 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1659 from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import module_1660 from "module_1660" /* 1660 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let Pressable;
@@ -127,7 +127,7 @@ class Coachmark {
           if (null == tmp.aspectRatio) {
             const obj3 = native;
             if (obj3.isAnimatedAsset(tmp)) {
-              const obj4 = _mod10810;
+              const obj4 = _mod10887;
               const animatedAssetAspectRatio = obj4.getAnimatedAssetAspectRatio(tmp.animation);
               const _Object = Object;
               const keys = Object.keys(closure_15);
@@ -305,7 +305,7 @@ let closure_3 = ["style"];
 ({ View: metroImportDefault, Pressable } = react_native2);
 const ThemeTypes = Constants.ThemeTypes;
 ({ jsx: c10, jsxs: unpackModuleId, Fragment: closure_12 } = Fragment);
-let closure_13 = module_1659.createAnimatedComponent(Pressable);
+let closure_13 = module_1660.createAnimatedComponent(Pressable);
 let createStyles = createStyles_mod;
 let obj = { container: { position: "absolute", alignItems: "center" }, shadow: obj2, body: obj3, textGap: { gap: 4 }, textOnlyPadding: obj4, bodyBgColor: obj5, gradient: obj6, bodyContainer: obj7, center: { alignItems: "center", justifyContent: "center" }, buttonSpacing: obj8, text: { maxWidth: 200, textAlign: "center" }, cursorContainer: { alignItems: "center", zIndex: 0 }, cursorHead: size, cursorSpine: size1, image: { height: 40, width: 40 }, bottomMargin: obj9, closeButton: rect };
 obj2 = {};

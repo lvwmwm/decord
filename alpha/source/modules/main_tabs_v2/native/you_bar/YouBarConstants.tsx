@@ -1,12 +1,12 @@
-// Module ID: 17244
-// Function ID: 17245
+// Module ID: 17332
+// Function ID: 17333
 // Name: YouBarConstants
-// Dependencies: [17, 575, 1188, 2]
+// Dependencies: [17, 575, 1189, 2]
 
-// Module 17244 (YouBarConstants)
+// Module 17332 (YouBarConstants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
+import native from "native" /* 1189 */;
 import size from "module_2" /* 2 */;
 
 const PixelRatio = react_native.PixelRatio;

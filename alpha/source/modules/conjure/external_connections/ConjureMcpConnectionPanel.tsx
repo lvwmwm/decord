@@ -1,10 +1,10 @@
-// Module ID: 19228
-// Function ID: 19229
+// Module ID: 19304
+// Function ID: 19305
 // Name: ConjureMcpConnectionPanel
-// Dependencies: [32, 5, 19, 19229, 2]
+// Dependencies: [32, 5, 19, 19305, 2]
 // Exports: useMcpConnectionPanel
 
-// Module 19228 (ConjureMcpConnectionPanel)
+// Module 19304 (ConjureMcpConnectionPanel)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -40,8 +40,8 @@ class McpConnectionPanel {
   getState() {
     return this.state;
   }
-  mint(dependencyMap) {
-    let closure_0 = dependencyMap;
+  mint(arg0) {
+    let closure_0 = arg0;
     const self = this;
     return (async (arg0, value) => {
       if (c4 === 2) {
@@ -54,7 +54,7 @@ class McpConnectionPanel {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c2;
@@ -96,7 +96,7 @@ class McpConnectionPanel {
             c2 = 0;
             if (closure_129_1.isStale(c1)) {
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               connection = null;
               const update2 = closure_129_1.update;
@@ -137,7 +137,7 @@ class McpConnectionPanel {
               closure_129_1.armTimer(connection);
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp48) {
           if (0 === c2) {
@@ -230,10 +230,10 @@ export function useMcpConnectionPanel(projectId) {
     }
   }, items);
   let obj = {
-    mint: react.useCallback((dependencyMap) => {
+    mint: react.useCallback((arg0) => {
       const current = ref.current;
       if (current != null) {
-        const mintResult = current.mint(dependencyMap);
+        const mintResult = current.mint(arg0);
         mintResult.catch(() => {
 
         });

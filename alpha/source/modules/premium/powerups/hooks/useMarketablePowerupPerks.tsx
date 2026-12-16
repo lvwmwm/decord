@@ -1,14 +1,14 @@
-// Module ID: 15232
-// Function ID: 15233
+// Module ID: 15321
+// Function ID: 15322
 // Name: useMarketablePowerupPerks
-// Dependencies: [19, 8525, 8526, 8445, 504, 13609, 2]
+// Dependencies: [19, 8600, 8601, 8520, 504, 13688, 2]
 // Exports: default
 
-// Module 15232 (useMarketablePowerupPerks)
-import Powerups from "Powerups" /* 8445 */;
+// Module 15321 (useMarketablePowerupPerks)
+import Powerups from "Powerups" /* 8520 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8600 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8601 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ export default function useMarketablePowerupPerks(arg0) {
     }
     return tmp2;
   });
-  let tmp2 = stateFromStores(13609)(arg0);
+  let tmp2 = stateFromStores(13688)(arg0);
   dependencyMap = tmp2;
   let items1 = [stateFromStores, tmp2];
   return react.useMemo(() => {

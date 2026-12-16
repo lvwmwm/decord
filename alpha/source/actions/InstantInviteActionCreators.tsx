@@ -1,48 +1,48 @@
-// Module ID: 7988
-// Function ID: 7989
+// Module ID: 8060
+// Function ID: 8061
 // Name: InstantInviteActionCreators
-// Dependencies: [109, 5, 5814, 5872, 5097, 502, 5093, 5174, 5156, 5115, 7989, 5860, 5176, 5186, 5276, 1389, 1071, 1096, 5100, 5819, 6077, 5874, 1407, 8002, 7764, 1111, 1099, 6074, 2125, 5602, 8003, 5472, 12025, 15148, 8316, 6784, 6685, 12299, 7465, 9283, 572, 15149, 5904, 15151, 6635, 1258, 1287, 5916, 1088, 5914, 1266, 5105, 5861, 6637, 5909, 7728, 5996, 13802, 5064, 15153, 15154, 11851, 5557, 5653, 15155, 15156, 1256, 15158, 2]
+// Dependencies: [109, 5, 5883, 5941, 5165, 502, 5162, 5241, 5223, 5174, 8061, 5929, 5242, 5252, 5342, 1390, 1071, 1096, 5168, 5888, 6147, 5943, 1408, 8074, 7834, 1112, 1100, 6144, 2126, 5671, 8075, 5541, 12154, 15237, 8388, 6854, 6755, 12428, 7535, 9360, 572, 15238, 5973, 15240, 6705, 1259, 1288, 5985, 1088, 5983, 1267, 5173, 5930, 6707, 5978, 7798, 6065, 13881, 5134, 15242, 15243, 11927, 5626, 5722, 15244, 15245, 1257, 15247, 2]
 // Exports: trackInviteEmbedActioned, trackInviteServerClicked, transitionToGuildFromEventInvite
 
-// Module 7988 (InstantInviteActionCreators)
+// Module 8060 (InstantInviteActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
-import router_utils from "router_utils" /* 1099 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import _modDef5557 from "module_5557" /* 5557 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5814 */;
-import Constants2 from "Constants" /* 5819 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
-import GuildScheduledEventStore2 from "GuildScheduledEventStore" /* 5872 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5909 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6637 */;
-import showNSFWGuildJoinGate2 from "showNSFWGuildJoinGate" /* 7728 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 8002 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11851 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13802 */;
-import generateDynamicLinkDefault from "generateDynamicLink" /* 15156 */;
-import ProtocolUtilsDefault from "ProtocolUtils" /* 15158 */;
+import router_utils from "router_utils" /* 1100 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import ChannelConstants from "ChannelConstants" /* 5168 */;
+import _modDef5626 from "module_5626" /* 5626 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5883 */;
+import Constants2 from "Constants" /* 5888 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5930 */;
+import GuildScheduledEventStore2 from "GuildScheduledEventStore" /* 5941 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5943 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5978 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6065 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6147 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6707 */;
+import showNSFWGuildJoinGate2 from "showNSFWGuildJoinGate" /* 7798 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 8074 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11927 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 13881 */;
+import generateDynamicLinkDefault from "generateDynamicLink" /* 15245 */;
+import ProtocolUtilsDefault from "ProtocolUtils" /* 15247 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import InstantInviteStore from "InstantInviteStore" /* 7989 */;
-import InviteStore from "InviteStore" /* 5860 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import InstantInviteStore from "InstantInviteStore" /* 8061 */;
+import InviteStore from "InviteStore" /* 5929 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -67,9 +67,9 @@ let map1;
 let tmp;
 let tmp21;
 let unpackModuleId;
-const errors_V6OrEarlierAPIErrorDefault = tmp21(5064);
-const resolveInviteDefault = tmp(15149);
-const f94662 = () => {
+const errors_V6OrEarlierAPIErrorDefault = tmp21(5134);
+const resolveInviteDefault = tmp(15238);
+const f95118 = () => {
   let c4;
   let guildScheduledEvent;
   let intent;
@@ -515,7 +515,7 @@ function generateAcceptInviteOptions(target_type) {
 function transitionToInviteChannelSync(arg0, arg1) {
   let closure_0 = arg0;
   const items = [];
-  const result = ChannelStore.addConditionalChangeListener(f94662);
+  const result = ChannelStore.addConditionalChangeListener(f95118);
 }
 let body = function _transitionToGuildFromEventInvite() {
   let obj = _asyncToGenerator(async (arg0, value) => {
@@ -531,7 +531,7 @@ let body = function _transitionToGuildFromEventInvite() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -567,7 +567,7 @@ let body = function _transitionToGuildFromEventInvite() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp11) {
         c1 = 3;
         throw tmp11;
@@ -604,7 +604,7 @@ body = {
   resolveInvite(code, arg1, arg2) {
     let closure_1;
     let closure_3;
-    const f94664 = () => {
+    const f95120 = () => {
       let nextPromise;
       const tmp = code;
       const tmp2 = closure_1;
@@ -612,7 +612,7 @@ body = {
       const tmp3 = closure_2;
       if (obj.isDispatching()) {
         const resolved = Promise.resolve();
-        nextPromise = resolved.then(f94664);
+        nextPromise = resolved.then(f95120);
       } else {
         let obj2 = { type: "INVITE_RESOLVE", code: tmp };
         const tmp4Result = DispatcherDefault;
@@ -653,7 +653,7 @@ body = {
     if (obj.isDispatching()) {
       const tmp5 = globalThis;
       let resolved = Promise.resolve();
-      return resolved.then(f94664);
+      return resolved.then(f95120);
     } else {
       let obj2 = { type: "INVITE_RESOLVE", code };
       const tmpResult = DispatcherDefault;
@@ -736,7 +736,7 @@ body = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -962,7 +962,7 @@ body = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -1034,7 +1034,7 @@ body = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp18) {
           let closure_2 = tmp18;
@@ -1058,11 +1058,11 @@ body = {
     let obj3;
     const code = invite.code;
     const channel = invite.channel;
-    const tmp = channel(5914);
+    const tmp = channel(5983);
     let obj = { url: closure_26.INVITE(code), oldFormErrors: true, trackedActionData: obj2, rejectWithError: obj3.rejectWithMigratedError() };
     const _delete = tmp.delete;
-    obj2 = { event: code(1266).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
-    obj3 = code(1287);
+    obj2 = { event: code(1267).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
+    obj3 = code(1288);
     const _deleteResult = _delete(obj);
     return _deleteResult.then(() => {
       const obj = DispatcherDefault;
@@ -1087,7 +1087,7 @@ body = {
     let self = this;
     const tmp = inviteKey;
     let tmp2 = dependencyMap;
-    let obj = inviteKey(5861);
+    let obj = inviteKey(5930);
     let result = obj.parseInviteCodeFromInviteKey(inviteKey);
     let c9 = result;
     const sessionId = AuthenticationStore.getSessionId();
@@ -1104,7 +1104,7 @@ body = {
       target_message_id = invite.target_message_id;
       tmp8 = id;
     } else {
-      const tmpResult = tmp(5861);
+      const tmpResult = tmp(5930);
       let result1 = tmpResult.parseExtraDataFromInviteKey(inviteKey);
       guildScheduledEventId = result1.guildScheduledEventId;
       ({ targetChannelId: target_channel_id, targetMessageId: target_message_id } = result1);
@@ -1125,12 +1125,12 @@ body = {
       let obj3 = { type: "INVITE_ACCEPT", code: inviteKey };
       const tmp13Result = DispatcherDefault;
       tmp13Result.dispatch(obj3);
-      const HTTP = tmp(1287).HTTP;
+      const HTTP = tmp(1288).HTTP;
       const request = { url: closure_26.INVITE(result), context: obj2, oldFormErrors: true, body: obj4, rejectWithError: tmpResult2.rejectWithMigratedError() };
       const post = HTTP.post;
       obj4 = { session_id: sessionId, invite_instance_id, received_installation_id: receivedInstallationIdForInviteCode };
       let tmp16 = target_message_id;
-      tmpResult2 = tmp(1287);
+      tmpResult2 = tmp(1288);
       const then = post(request).then;
       post(request);
       let closure_0 = target_message_id((code) => {
@@ -1147,7 +1147,7 @@ body = {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -1363,7 +1363,7 @@ body = {
           if (items === undefined) {
             items = [];
           }
-          let result = ChannelStore.addConditionalChangeListener(f94662);
+          let result = ChannelStore.addConditionalChangeListener(f95118);
         }
         if (null != importDefault) {
           tmp7(channel);
@@ -1396,7 +1396,7 @@ body = {
           }
           if (null != dMFromUserId) {
             let closure_2 = [];
-            const result = ChannelStore.addConditionalChangeListener(f94662);
+            const result = ChannelStore.addConditionalChangeListener(f95118);
           }
         }
       }
@@ -1408,7 +1408,7 @@ body = {
         hasItem = features.includes(constants3.HUB);
       }
       if (hasItem) {
-        const obj6 = obj(15153);
+        const obj6 = obj(15242);
         obj6.onOpenHubInvite(flags);
       }
     }
@@ -1416,18 +1416,18 @@ body = {
     if (num == null) {
       num = 0;
     }
-    const obj2 = dMFromUserId(1407);
-    let hasFlagResult = obj2.hasFlag(num, dMFromUserId(8002).GuildInviteFlags.IS_GUEST_INVITE);
+    const obj2 = dMFromUserId(1408);
+    let hasFlagResult = obj2.hasFlag(num, dMFromUserId(8074).GuildInviteFlags.IS_GUEST_INVITE);
     if (!hasFlagResult) {
-      const tmp6Result = dMFromUserId(1407);
-      hasFlagResult = tmp6Result.hasFlag(num, tmp6(8002).GuildInviteFlags.IS_APPLICATION_BYPASS);
+      const tmp6Result = dMFromUserId(1408);
+      hasFlagResult = tmp6Result.hasFlag(num, tmp6(8074).GuildInviteFlags.IS_APPLICATION_BYPASS);
     }
     if (null != guild) {
       if (!hasFlagResult) {
         if (flags.new_member) {
-          const tmp6Result3 = dMFromUserId(15154);
+          const tmp6Result3 = dMFromUserId(15243);
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const tmp6Result4 = dMFromUserId(15154);
+            const tmp6Result4 = dMFromUserId(15243);
             const result1 = tmp6Result4.openVerificationModalOrTransitionToApplication(guild.id);
           }
         }
@@ -1450,7 +1450,7 @@ body = {
       const id = channel.id;
       let closure_1 = tmp18;
       closure_2 = [];
-      const result2 = ChannelStore.addConditionalChangeListener(f94662);
+      const result2 = ChannelStore.addConditionalChangeListener(f95118);
     }
   },
   openNativeAppModal(inviteKey) {
@@ -1516,8 +1516,8 @@ body = {
     let obj2 = DispatcherDefault;
     const obj3 = { type: "INVITE_APP_OPENING", code };
     obj2.dispatch(obj3);
-    if (null != _modDef5557.ua) {
-      const str = _modDef5557.ua;
+    if (null != _modDef5626.ua) {
+      const str = _modDef5626.ua;
       const formatted = str.toLowerCase();
       if (formatted.indexOf("googlebot") > -1) {
         const obj6 = { type: "INVITE_APP_NOT_OPENED", code };
@@ -1525,13 +1525,13 @@ body = {
         tmp7Result.dispatch(obj6);
       }
     }
-    const os = tmp7(5557).os;
+    const os = tmp7(5626).os;
     let family;
     if (os != null) {
       family = os.family;
     }
     if ("Android" !== family) {
-      const os2 = tmp7(5557).os;
+      const os2 = tmp7(5626).os;
       let family1;
       if (os2 != null) {
         family1 = os2.family;
@@ -1578,7 +1578,7 @@ body = {
       const obj4 = require("DynamicLinkTemplates");
       inviteDynamicLinkTemplate = obj4.getDefaultDynamicLinkTemplate();
     }
-    const tmp18Result = tmp18(15156);
+    const tmp18Result = tmp18(15245);
     const attemptId = tmp18Result.generateAttemptId();
     inviteType = undefined;
     const tmp7Result5 = generateDynamicLinkDefault;
@@ -1607,7 +1607,7 @@ body = {
     const track = AnalyticsUtilsDefault.track;
     const DEEP_LINK_CLICKED = constants4.DEEP_LINK_CLICKED;
     AnalyticsUtilsDefault;
-    tmp18Result2 = tmp18(1256);
+    tmp18Result2 = tmp18(1257);
     track(DEEP_LINK_CLICKED, obj8);
   },
   setReceivedInstallationIdForInviteCode(result2, installationId) {

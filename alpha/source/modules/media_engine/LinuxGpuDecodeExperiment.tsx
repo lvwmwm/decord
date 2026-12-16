@@ -1,11 +1,11 @@
-// Module ID: 5576
-// Function ID: 5577
+// Module ID: 5645
+// Function ID: 5646
 // Name: LinuxGpuDecodeExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getLinuxGpuDecodeExperimentConfig
 
-// Module 5576 (LinuxGpuDecodeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 5645 (LinuxGpuDecodeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2026-09-linux-gpu-decode", defaultConfig: { mode: "all" }, variations: { 0: { mode: "all" }, 1: { mode: "disable_nvidia" }, 2: { mode: "disable_all" } } };

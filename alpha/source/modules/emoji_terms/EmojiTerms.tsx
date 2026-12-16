@@ -1,11 +1,11 @@
-// Module ID: 6124
-// Function ID: 6125
+// Module ID: 6194
+// Function ID: 6195
 // Name: EmojiTerms
-// Dependencies: [6125, 6126, 2]
+// Dependencies: [6195, 6196, 2]
 
-// Module 6124 (EmojiTerms)
-import LazyPromiseInitializerDefault from "LazyPromiseInitializer" /* 6125 */;
-import EmojiTermsImporter from "EmojiTermsImporter" /* 6126 */;
+// Module 6194 (EmojiTerms)
+import LazyPromiseInitializerDefault from "LazyPromiseInitializer" /* 6195 */;
+import EmojiTermsImporter from "EmojiTermsImporter" /* 6196 */;
 import size from "module_2" /* 2 */;
 
 function loadEmoji(arg0) {

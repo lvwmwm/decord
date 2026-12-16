@@ -1,9 +1,9 @@
-// Module ID: 20732
-// Function ID: 20733
+// Module ID: 20861
+// Function ID: 20862
 // Name: IntegrationExpireBehaviorTypes
 // Dependencies: [2]
 
-// Module 20732 (IntegrationExpireBehaviorTypes)
+// Module 20861 (IntegrationExpireBehaviorTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/IntegrationExpireBehaviorTypes.tsx");

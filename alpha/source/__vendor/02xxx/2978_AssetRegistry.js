@@ -1,10 +1,10 @@
 // Module ID: 2978
 // Function ID: 2979
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 2978 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/gifting", scales: [1], hash: "c38bed94cacb4a76640c47d499b60392", name: "GiftingBadge.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2dpZnRpbmc=", scales: [1], hash: "2d664473d089cc109da174bc71db14c4", name: "th.messages.2d664473d089cc109da174bc71db14c4.compiled.messages", type: "jsona" });

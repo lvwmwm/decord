@@ -1,14 +1,14 @@
-// Module ID: 19516
-// Function ID: 19517
+// Module ID: 19638
+// Function ID: 19639
 // Name: createConjureProjectFromPrompt
-// Dependencies: [5, 7863, 19517, 7814, 1113, 4381, 7822, 2]
+// Dependencies: [5, 7934, 19639, 7884, 1114, 4451, 7892, 2]
 // Exports: default, describeConjurePromptCreateFailure
 
-// Module 19516 (createConjureProjectFromPrompt)
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7822 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19517 */;
+// Module 19638 (createConjureProjectFromPrompt)
+import _modDef4451 from "module_4451" /* 4451 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7892 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19639 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -109,7 +109,7 @@ export default function createConjureProjectFromPrompt(arg0) {
         }
         obj3 = c4(closure_0, closure_130_0, importDefault);
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp19) {
         if (0 === c3) {
           c5 = 3;
@@ -127,8 +127,8 @@ export default function createConjureProjectFromPrompt(arg0) {
 export function describeConjurePromptCreateFailure(reason) {
   let stringResult;
   if (reason instanceof ConjurePromptUploadError) {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(_modDef4381["903H7m"]);
+    const intl = tmp(1114).intl;
+    stringResult = intl.string(_modDef4451["903H7m"]);
   } else {
     const tmpResult = ConjureCreateErrors;
     stringResult = tmpResult.getConjureCreateErrorMessage(reason);

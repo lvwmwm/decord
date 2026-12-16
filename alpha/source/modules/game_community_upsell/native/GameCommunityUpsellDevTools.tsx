@@ -1,17 +1,17 @@
-// Module ID: 17822
-// Function ID: 17823
+// Module ID: 17912
+// Function ID: 17913
 // Name: GameCommunityUpsellDevTools
-// Dependencies: [19, 17, 15697, 17823, 21, 5244, 575, 504, 17824, 15699, 15698, 6948, 6857, 13932, 6870, 2]
+// Dependencies: [19, 17, 15786, 17913, 21, 5310, 575, 504, 17914, 15788, 15787, 7018, 6927, 14013, 6940, 2]
 // Exports: default
 
-// Module 17822 (GameCommunityUpsellDevTools)
+// Module 17912 (GameCommunityUpsellDevTools)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15697 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17823 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15786 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17913 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

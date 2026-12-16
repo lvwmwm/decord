@@ -1,9 +1,9 @@
-// Module ID: 10861
-// Function ID: 10862
+// Module ID: 10938
+// Function ID: 10939
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 10861 (ConjureWebSocket)
+// Module 10938 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -219,9 +219,9 @@ class ConjureWebSocket {
       if (self.socket.readyState === WebSocket.OPEN) {
         let obj4;
         const socket = self.socket;
+        const obj2 = { type: "publish", destination_id };
         const send = socket.send;
         const _JSON = JSON;
-        const obj2 = { type: "publish", destination_id };
         const tmp = true === obj.appChannelsPrivate ? { app_channels_private: true } : {};
         const merged = Object.assign(tmp);
         if (null != obj.viewMounts) {
@@ -239,6 +239,7 @@ class ConjureWebSocket {
             const obj5 = { removed_app_channel_ids: obj.removedAppChannelIds };
           }
           const merged2 = Object.assign(obj8);
+          obj2.app_channel_renames = obj.appChannelRenames;
           if (null != obj.externalAppName) {
             obj7 = { external_app: obj.externalAppName };
             const obj6 = { external_app: obj.externalAppName };
