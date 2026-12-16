@@ -236,7 +236,7 @@ function StateProvider(children) {
     if (typeof createAnimatedValue === "function") {
       const self = this;
       const self2 = this;
-      const obj = { animatedScrollY: value, columnWrapperStyle: "Date", containerLayoutTriggers: map, contextNum: +closure_18, listeners: map1, mapViewabilityAmountCallbacks: map2, mapViewabilityAmountValues: map3, mapViewabilityCallbacks: map4, mapViewabilityConfigStates: map5, mapViewabilityValues: map6, pendingContainerIds: null, positionListeners: map7, scrollAxisGap: "Position", state: null, values: map8, viewRefs: map9 };
+      const obj = { animatedScrollY: value, columnWrapperStyle: "Date", containerLayoutTriggers: map, contextNum: +closure_18, listeners: map1, mapViewabilityAmountCallbacks: map2, mapViewabilityAmountValues: map3, mapViewabilityCallbacks: map4, mapViewabilityConfigStates: map5, mapViewabilityValues: map6, pendingContainerIds: "Variants and icons", positionListeners: map7, scrollAxisGap: null, state: "your_nitro_plan", values: map8, viewRefs: map9 };
       value = new Animated.Animated.Value(0);
       const _Map = Map;
       const self3 = this;
@@ -3843,7 +3843,7 @@ function startBootstrapInitialScrollSession(state, scroll) {
   if (null != bootstrap) {
     frameHandle = bootstrap.frameHandle;
   }
-  const obj = { frameHandle, mountFrameCount: num, passCount: 0, previousResolvedOffset: "Array", scroll: "formatToPlainString", seedContentOffset, targetIndexSeed: scroll.targetIndexSeed, visibleIndices: false };
+  const obj = { frameHandle, mountFrameCount: num, passCount: 0, previousResolvedOffset: "Array", scroll: "Array", seedContentOffset, targetIndexSeed: scroll.targetIndexSeed, visibleIndices: null };
   let mountFrameCount;
   if (null != bootstrap) {
     mountFrameCount = bootstrap.mountFrameCount;
@@ -6915,7 +6915,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                   num17 = bound;
                 } while (num15 < tmp14);
               }
-              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
               const length = data.length;
               let _Math4 = Math;
               const bound1 = Math.max(0, tmp141);
@@ -8541,7 +8541,7 @@ function flushItemSizeUpdates(state, needsRecalculate) {
                   num17 = bound;
                 } while (num15 < tmp14);
               }
-              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+              let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
               const length = data.length;
               let _Math4 = Math;
               const bound1 = Math.max(0, tmp141);
@@ -11049,7 +11049,7 @@ function doInitialAllocateContainers(context) {
                           num17 = bound;
                         } while (num15 < tmp14);
                       }
-                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                       const length = data.length;
                       let _Math4 = Math;
                       const bound1 = Math.max(0, tmp141);
@@ -12667,7 +12667,7 @@ function doInitialAllocateContainers(context) {
                         num17 = bound;
                       } while (num15 < tmp14);
                     }
-                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                    let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                     const length = data.length;
                     let _Math4 = Math;
                     const bound1 = Math.max(0, tmp141);
@@ -16363,7 +16363,7 @@ let items = [
                     num17 = bound;
                   } while (num15 < tmp14);
                 }
-                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                 const length = data.length;
                 let _Math4 = Math;
                 const bound1 = Math.max(0, tmp141);
@@ -17687,7 +17687,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
         const _Map = Map;
         let self = this;
         let self2 = this;
-        const obj17 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: map, containerItemMetadata: map1, contentInsetOverride: "fileBytes", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileBytes", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: data.length > 0, idCache: [], idsInView: [], indexByKey: map2, initialScroll: tmp58, initialScrollSession: tmp98, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: Date.now(), lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: Date.now(), minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1096876032, positions: [], props: {}, queuedCalculateItemsInView: 574685185, queuedFullDrawDistancePrewarm: 16777963, refScroller: { current: null }, scroll: -1338425088, scrollAdjustHandler: tmp101, scrollForNextCalculateItemsInView: 89210, scrollHistory: [], scrollLength: tmp88, scrollPending: -1073741476, scrollPrev: 21320038, scrollPrevTime: 29855488, scrollProcessingEnabled: 30329344, scrollTime: 30100480, sizes: map3, sizesKnown: map4, startBuffered: 30350592, startNoBuffer: 30404352, startReachedSnapshot: 29911296, stickyContainerPool: set1, stickyContainers: map5, timeoutAdaptiveRender: 30375680, timeouts: set2, totalSize: 30407168, viewabilityConfigCallbackPairs: 29759488 };
+        const obj17 = { averageSizes: {}, columnSpans: [], columns: [], containerItemGenerations: [], containerItemKeys: map, containerItemMetadata: map1, contentInsetOverride: "fileBytes", dataChangeEpoch: false, dataChangeNeedsScrollUpdate: false, didColumnsChange: false, didDataChange: false, didLoad: true, enableScrollForNextCalculateItemsInView: -1, endBuffered: -1, endNoBuffer: "fileBytes", endReachedSnapshot: 285736959, firstFullyOnScreenIndex: 7430402, hasHadNonEmptyData: data.length > 0, idCache: [], idsInView: [], indexByKey: map2, initialScroll: tmp58, initialScrollSession: tmp98, isEndReached: 113, isFirst: 39911680, isStartReached: 115, lastBatchingAction: Date.now(), lastLayout: 0, lastScrollDelta: 7409920, loadStartTime: Date.now(), minIndexSizeChanged: -142, nativeContentInset: -1, nativeMarginTop: 1627546111, pendingDataComparison: 28929, pendingNativeMVCPAdjust: 1365311488, positions: [], props: {}, queuedCalculateItemsInView: 7473377, queuedFullDrawDistancePrewarm: 0, refScroller: { current: null }, scroll: 285413665, scrollAdjustHandler: tmp101, scrollForNextCalculateItemsInView: 1602048, scrollHistory: [], scrollLength: tmp88, scrollPending: 104800, scrollPrev: 863105362, scrollPrevTime: 28932, scrollProcessingEnabled: 894631936, scrollTime: -414193911, sizes: map3, sizesKnown: map4, startBuffered: 127154, startNoBuffer: 6258, startReachedSnapshot: 6144, stickyContainerPool: set1, stickyContainers: map5, timeoutAdaptiveRender: 70480306, timeouts: set2, totalSize: 32551489, viewabilityConfigCallbackPairs: 1602048 };
         map = new Map();
         const _Map2 = Map;
         let self3 = this;
@@ -18848,7 +18848,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                       num17 = bound;
                     } while (num15 < tmp14);
                   }
-                  let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                  let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                   const length = data.length;
                   let _Math4 = Math;
                   const bound1 = Math.max(0, tmp141);
@@ -19656,7 +19656,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
       stylePaddingLeft: tmp37,
       stylePaddingRight: tmp38,
       stylePaddingTop: tmp35,
-      useWindowScroll: "mending_heart"
+      useWindowScroll: 1414594561
     };
     items3 = [getFixedItemSize];
     items4 = [getItemType];
@@ -21719,7 +21719,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                           num17 = bound;
                         } while (num15 < tmp14);
                       }
-                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                      let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                       const length = data.length;
                       let _Math4 = Math;
                       const bound1 = Math.max(0, tmp141);
@@ -23627,7 +23627,7 @@ let closure_141 = forwardRef(function LegendListInner2(recycleItems, ref) {
                     num17 = bound;
                   } while (num15 < tmp14);
                 }
-                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: true };
+                let obj2 = { endNoBuffer: null, firstFullyOnScreenIndex: "t", startNoBuffer: -1 };
                 const length = data.length;
                 let _Math4 = Math;
                 const bound1 = Math.max(0, tmp141);

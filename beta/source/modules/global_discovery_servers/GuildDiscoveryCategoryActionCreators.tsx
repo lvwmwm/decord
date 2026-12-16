@@ -261,7 +261,7 @@ obj = function _saveGuildMetadata() {
               about = undefined;
               is_published = 1;
               reasons_to_join = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === is_published) {
             if (arg0 === 1) {

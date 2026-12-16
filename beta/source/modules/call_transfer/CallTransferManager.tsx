@@ -220,7 +220,7 @@ class CallTransferManager extends AutomaticLifecycleManager {
               stream_key = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {

@@ -628,11 +628,11 @@ export function calculateLocaleOptions() {
     let obj;
     value = value.value;
     if ("en-US" === value) {
-      const obj2 = { id: value, value, label: intl.string(intl2.t.WKEPHR), image: "t" };
+      const obj2 = { id: value, value, label: intl.string(intl2.t.WKEPHR), image: "formatToPlainString" };
       intl = intl2.intl;
       obj = obj2;
     } else {
-      obj = { id: value, value, label: tmp, image: "t" };
+      obj = { id: value, value, label: tmp, image: "formatToPlainString" };
     }
     return obj;
   });

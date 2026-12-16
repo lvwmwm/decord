@@ -171,7 +171,7 @@ export function useAuthWebsocket(callback, arg1) {
                   heartbeat_interval = undefined;
                   c3 = 1;
                   c4 = 1;
-                  return { value: "formatToPlainString", done: null };
+                  return { value: "formatToPlainString", done: true };
                 }
               } else if (1 === tmp4) {
                 if (arg0 === 1) {

@@ -63,7 +63,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
               }
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             let obj5;

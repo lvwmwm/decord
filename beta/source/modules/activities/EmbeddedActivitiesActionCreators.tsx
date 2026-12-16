@@ -156,7 +156,7 @@ let obj = function _runPrimaryAppCommandOrJoinEmbeddedActivity() {
               PRIVATE_CHANNEL = undefined;
               c17 = 1;
               c18 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c17) {
             if (arg0 === 1) {
@@ -528,7 +528,7 @@ obj = function _maybeSendPrimaryAppCommand() {
               user = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -848,7 +848,7 @@ obj = function _joinEmbeddedActivity() {
             obj33 = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -1206,88 +1206,25 @@ obj = function _uploadImageAttachment() {
   return obj(...arguments);
 };
 obj = function _sendEmbeddedActivityInvite() {
-  obj = _asyncToGenerator(async (arg0, value) => {
+  obj = _asyncToGenerator(async (arg0) => {
     let c0;
     let c1;
     let c2;
     let c3;
     let c4;
+    let closure_1;
     let closure_0 = arg0;
-    if (c4 === 2) {
-      c4 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: "JSON" };
-      }
-    } else {
-      try {
-        let target_application_id;
-        let code;
-        c4 = 2;
-        if (0 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_2 = tmp4;
-            let closure_1 = tmp;
-            c0 = undefined;
-            c1 = undefined;
-            target_application_id = undefined;
-            ({ activityChannelId: c0, invitedChannelId: c1, applicationId: c2, location: c3, inviteAnalyticsMetadata: c4 } = closure_0);
-            code = undefined;
-            c3 = 1;
-            c4 = 1;
-            return { value: "formatToPlainString", done: null };
-          }
-        } else if (1 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            const obj5 = { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id };
-            const createInvite = closure_130_1(closure_130_2[55]).createInvite;
-            const tmp29 = closure_130_1(closure_130_2[55]);
-            c3 = 2;
-            c4 = 1;
-            const obj6 = { value: createInvite(c0, obj5, c3), done: false };
-            return obj6;
-          }
-        } else if (arg0 === 1) {
-          c4 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 3;
-          const obj7 = { value, done: true };
-          return obj7;
-        } else {
-          code = value;
-          if (null != closure_130_10.getChannel(c1)) {
-            obj = closure_130_1(closure_130_2[57]);
-            obj.sendInvite(c1, code.code, c3, c4);
-          }
-          c4 = 3;
-          return { value: "JSON", done: "JSON" };
-        }
-      } catch (tmp21) {
-        c4 = 3;
-        throw tmp21;
-      }
+    const obj5 = { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id };
+    const createInvite = closure_130_1(closure_130_2[55]).createInvite;
+    const tmp29 = closure_130_1(closure_130_2[55]);
+    const code = await createInvite(c0, obj5, c3);
+    if (null != closure_130_10.getChannel(c1)) {
+      obj = closure_130_1(closure_130_2[57]);
+      obj.sendInvite(c1, code.code, c3, c4);
     }
+    await "JSON";
+    ({ activityChannelId: c0, invitedChannelId: c1, applicationId: c2, location: c3, inviteAnalyticsMetadata: c4 } = closure_0);
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -1343,7 +1280,7 @@ obj = function _sendEmbeddedActivityInviteUser() {
             content = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {

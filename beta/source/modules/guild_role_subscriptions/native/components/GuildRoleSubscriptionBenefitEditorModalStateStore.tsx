@@ -10,7 +10,7 @@ import _slicedToArray from "_slicedToArray" /* 5159 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
-let closure_2 = Object.freeze({ name: "", emojiId: "body", emojiName: "get", description: "diversity", refId: "t" });
+let closure_2 = Object.freeze({ name: "", emojiId: "body", emojiName: "getChannel", description: "diversity", refId: "t" });
 let closure_3 = module_1260.createWithEqualityFn((arg0) => {
   let closure_0 = arg0;
   let obj = {

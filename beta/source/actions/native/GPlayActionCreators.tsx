@@ -42,35 +42,101 @@ const f99441 = async () => {
   let c5 = 0;
   let c6 = 0;
   let c4 = 0;
-  const iter = (async () => {
-    await "formatToPlainString";
-    const items = [];
-    HermesBuiltin.arraySpread(items, closure_0, 0);
-    await HermesBuiltin.apply(closure_130_0, items, undefined);
-    closure_2 = closure_3;
-    closure_1 = null != closure_2 && typeof closure_2 === "object";
-    const tmp10 = null != closure_2 && typeof closure_2 === "object";
-    const tmp14 = closure_1;
-    if (!tmp14) {
-      let tmp23;
-      const tmp20 = closure_1_53;
-      const tmp21 = closure_2;
-      if (null != closure_130_2) {
-        tmp23 = { source: tmp22 };
+  const iter = (async (arg0, value) => {
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp4 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        return { value, done: true };
+      } else {
+        return { value: "JSON", done: "JSON" };
       }
-      const obj7 = { tags: tmp23 };
-      tmp20(tmp21, obj7);
-      const tmp25 = closure_1;
-      if (tmp25) {
-        set.add(closure_2);
+    } else {
+      try {
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            return { value, done: true };
+          } else {
+            closure_2 = tmp;
+            closure_1 = undefined;
+            c5 = 1;
+            c6 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else if (1 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            return { value, done: true };
+          } else {
+            c4 = 1;
+            const items = [];
+            HermesBuiltin.arraySpread(items, closure_0, 0);
+            c5 = 3;
+            c6 = 1;
+            const obj5 = { value: HermesBuiltin.apply(closure_130_0, items, undefined), done: false };
+            return obj5;
+          }
+        } else if (2 === c5) {
+          c4 = 0;
+          closure_2 = closure_3;
+          closure_1 = null != closure_2 && typeof closure_2 === "object";
+          const tmp10 = null != closure_2 && typeof closure_2 === "object";
+          const tmp14 = closure_1;
+          if (!tmp14) {
+            let tmp23;
+            const tmp20 = closure_1_53;
+            const tmp21 = closure_2;
+            if (null != closure_130_2) {
+              tmp23 = { source: tmp22 };
+              const obj6 = { source: tmp22 };
+            }
+            const obj7 = { tags: tmp23 };
+            tmp20(tmp21, obj7);
+            const tmp25 = closure_1;
+            if (tmp25) {
+              set.add(closure_2);
+            }
+          }
+          const tmp32 = closure_130_1;
+          if (tmp32) {
+            throw closure_2;
+          } else {
+            c6 = 3;
+            return { value: "JSON", done: "JSON" };
+          }
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 0;
+          c6 = 3;
+          return { value, done: true };
+        } else {
+          c4 = 0;
+          c6 = 3;
+          return { value, done: true };
+        }
+      } catch (tmp44) {
+        closure_3 = tmp44;
+        if (0 === c4) {
+          c6 = 3;
+          throw tmp44;
+        } else {
+          c5 = 2;
+        }
       }
     }
-    const tmp32 = closure_130_1;
-    if (tmp32) {
-      throw closure_2;
-    }
-    await "JSON";
-    return value;
   })();
   iter.next();
   return iter;
@@ -180,7 +246,7 @@ let obj = function _fetchDesktopSubscriptionSkus() {
             user = undefined;
             c21 = 1;
             c22 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -1056,7 +1122,7 @@ _asyncToGenerator(async (arg0, value) => {
           value = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === c5) {
         if (arg0 === 1) {
@@ -1200,7 +1266,7 @@ _asyncToGenerator(async () => {
             value = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {

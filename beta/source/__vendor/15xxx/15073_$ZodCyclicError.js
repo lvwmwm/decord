@@ -602,7 +602,7 @@ let closure_18 = {
         if (tmp9) {
           let tmp12 = arg1[c9];
           if (!tmp12) {
-            let obj = { buckets: weakMap, backEdges: "t" };
+            let obj = { buckets: weakMap, backEdges: "isArray" };
             const _WeakMap = WeakMap;
             const self3 = this;
             self2 = this;

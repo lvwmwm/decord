@@ -4774,7 +4774,6 @@ export const $ZodFunction = NEVER.$constructor("$ZodFunction", (_zod, value) => 
       let self = this;
       const self2 = this;
       const error = new Error("implementAsync() must be called with a function");
-      const tmp3 = error;
       throw error;
     } else {
       const _Object = Object;
@@ -4786,110 +4785,74 @@ export const $ZodFunction = NEVER.$constructor("$ZodFunction", (_zod, value) => 
         let c5 = 0;
         let c6 = 0;
         const iter = (async (arg0, value) => {
-          if (c6 === 2) {
-            c6 = 3;
-            throw new TypeError("Generator functions may not be called on executing generators");
-          } else if (tmp3 === 3) {
+          let tmp11;
+          if (1 === c5) {
             if (arg0 === 1) {
+              c6 = 3;
               throw value;
             } else if (arg0 === 2) {
+              c6 = 3;
               return { value, done: true };
+            } else if (self._def.input) {
+              c5 = 2;
+              c6 = 1;
+              const obj5 = { value: _self(closure_2_2[8]).parseAsync(self._def.input, _self), done: false };
+              return obj5;
             } else {
-              return { value: "JSON", done: "JSON" };
+              tmp11 = _self;
+            }
+          } else if (2 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else {
+              tmp11 = value;
+              if (arg0 === 2) {
+                c6 = 3;
+                return { value, done: true };
+              }
             }
           } else {
-            try {
-              c6 = 2;
-              if (0 === c5) {
-                if (arg0 === 1) {
-                  c6 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c6 = 3;
-                  return { value, done: true };
-                } else {
-                  closure_4 = self;
-                  closure_3 = self;
-                  _self = closure_1;
-                  closure_1 = undefined;
-                  closure_2 = undefined;
-                  c5 = 1;
-                  c6 = 1;
-                  return { value: "formatToPlainString", done: null };
-                }
+            let tmp5;
+            if (3 === c5) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c6 = 3;
+                return { value, done: true };
               } else {
-                let tmp11;
-                if (1 === c5) {
-                  if (arg0 === 1) {
-                    c6 = 3;
-                    throw value;
-                  } else if (arg0 === 2) {
-                    c6 = 3;
-                    return { value, done: true };
-                  } else if (self._def.input) {
-                    c5 = 2;
-                    c6 = 1;
-                    const obj5 = { value: _self(closure_2_2[8]).parseAsync(self._def.input, _self), done: false };
-                    return obj5;
-                  } else {
-                    tmp11 = _self;
-                  }
-                } else if (2 === c5) {
-                  if (arg0 === 1) {
-                    c6 = 3;
-                    throw value;
-                  } else {
-                    tmp11 = value;
-                    if (arg0 === 2) {
-                      c6 = 3;
-                      return { value, done: true };
-                    }
-                  }
+                closure_2 = value;
+                if (self._def.output) {
+                  c5 = 4;
+                  c6 = 1;
+                  const obj8 = { value: _self(closure_2_2[8]).parseAsync(self._def.output, closure_2), done: false };
+                  return obj8;
                 } else {
-                  let tmp5;
-                  if (3 === c5) {
-                    if (arg0 === 1) {
-                      c6 = 3;
-                      throw value;
-                    } else if (arg0 === 2) {
-                      c6 = 3;
-                      return { value, done: true };
-                    } else {
-                      closure_2 = value;
-                      if (self._def.output) {
-                        c5 = 4;
-                        c6 = 1;
-                        const obj8 = { value: _self(closure_2_2[8]).parseAsync(self._def.output, closure_2), done: false };
-                        return obj8;
-                      } else {
-                        tmp5 = closure_2;
-                      }
-                    }
-                  } else if (arg0 === 1) {
-                    c6 = 3;
-                    throw value;
-                  } else {
-                    tmp5 = value;
-                    if (arg0 === 2) {
-                      c6 = 3;
-                      return { value, done: true };
-                    }
-                  }
-                  c6 = 3;
-                  return { value: tmp5, done: true };
+                  tmp5 = closure_2;
                 }
-                closure_1 = tmp11;
-                const _Reflect = Reflect;
-                c5 = 3;
-                c6 = 1;
-                const obj10 = { value: Reflect.apply(closure_131_0, closure_4, closure_1), done: false };
-                return obj10;
               }
-            } catch (tmp25) {
+            } else if (arg0 === 1) {
               c6 = 3;
-              throw tmp25;
+              throw value;
+            } else {
+              tmp5 = value;
+              if (arg0 === 2) {
+                c6 = 3;
+                return { value, done: true };
+              }
             }
+            c6 = 3;
+            return { value: tmp5, done: true };
           }
+          closure_1 = tmp11;
+          const _Reflect = Reflect;
+          await Reflect.apply(closure_131_0, closure_4, closure_1);
+          closure_4 = self;
+          closure_3 = self;
+          closure_2 = tmp;
+          _self = closure_1;
+          return "formatToPlainString";
         })();
         iter.next();
         return iter;

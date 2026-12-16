@@ -14,12 +14,14 @@ import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
-let application_id, body, closure_1, closure_2;
+let body;
 
 let metroImportDefault;
 let metroRequire;
 let obj = function _claimIncentivizedAccountLinkingReward() {
   obj = _asyncToGenerator(async (application_id) => {
+    let closure_1;
+    let closure_2;
     let c5 = 0;
     let c6 = 0;
     let c4 = 0;
@@ -28,101 +30,44 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
       let c1;
       let c2;
       let obj5;
-      if (c6 === 2) {
-        c6 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: "JSON" };
+      const HTTP = closure_130_0(closure_130_1[6]).HTTP;
+      const request = { url: closure_130_7.OAUTH2_ACCOUNT_LINKING_ACHIEVEMENT, body: obj5, rejectWithError: true };
+      obj5 = { application_id };
+      await HTTP.post(request);
+      if (2 === c5) {
+        c4 = 0;
+        let closure_4 = body;
+        if (c2 != null) {
+          tmp13(closure_4);
         }
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 0;
+        c6 = 3;
+        return { value, done: true };
       } else {
-        try {
-          c6 = 2;
-          if (0 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              closure_2 = tmp;
-              closure_1 = tmp4;
-              application_id = undefined;
-              c1 = undefined;
-              c2 = undefined;
-              ({ applicationId: c0, onSuccess: c1, onError: c2 } = closure_0);
-              body = undefined;
-              c5 = 1;
-              c6 = 1;
-              return { value: "formatToPlainString", done: null };
-            }
-          } else if (1 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              c4 = 1;
-              const HTTP = closure_130_0(closure_130_1[6]).HTTP;
-              const request = { url: closure_130_7.OAUTH2_ACCOUNT_LINKING_ACHIEVEMENT, body: obj5, rejectWithError: true };
-              c5 = 3;
-              c6 = 1;
-              obj5 = { application_id };
-              const obj6 = { value: HTTP.post(request), done: false };
-              return obj6;
-            }
-          } else {
-            if (2 === c5) {
-              c4 = 0;
-              let closure_4 = body;
-              if (c2 != null) {
-                tmp13(closure_4);
-              }
-            } else if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 0;
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              body = value;
-              body = body.body;
-              let status;
-              if (body != null) {
-                status = body.status;
-              }
-              if ("already_awarded" === status) {
-                c4 = 0;
-                c6 = 3;
-                return { value: "JSON", done: "JSON" };
-              } else {
-                if (c1 != null) {
-                  c1();
-                }
-                c4 = 0;
-              }
-            }
-            c6 = 3;
-            return { value: "JSON", done: "JSON" };
+        body = value;
+        body = body.body;
+        let status;
+        if (body != null) {
+          status = body.status;
+        }
+        if ("already_awarded" === status) {
+          c4 = 0;
+          c6 = 3;
+          return { value: "JSON", done: "JSON" };
+        } else {
+          if (c1 != null) {
+            c1();
           }
-        } catch (tmp24) {
-          body = tmp24;
-          if (0 === c4) {
-            c6 = 3;
-            throw tmp24;
-          } else {
-            c5 = 2;
-          }
+          c4 = 0;
         }
       }
+      await "JSON";
+      ({ applicationId: c0, onSuccess: c1, onError: c2 } = closure_0);
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

@@ -27,7 +27,7 @@ import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const ConjureProjectStore = ConjureProjectStore2;
-let _require, c5, c6, closure_1, closure_2, constants, constants2, dependencyMap, importDefault;
+let _require, c5, closure_2, constants, constants2, dependencyMap, importDefault;
 
 let closure_14;
 let closure_15;
@@ -40,6 +40,7 @@ let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePubli
 
 export default function useConjurePublishReview(id, arg1) {
   let appChannels;
+  let closure_1;
   let length;
   let result1;
   let result2;
@@ -58,160 +59,113 @@ export default function useConjurePublishReview(id, arg1) {
       let obj3;
       let skipInvalidName;
       let closure_0 = arg0;
-      if (c6 === 2) {
-        c6 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
+      if (1 === c5) {
         if (arg0 === 1) {
+          let c6 = 3;
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
+          c6 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
         } else {
-          return { value: "JSON", done: "JSON" };
-        }
-      } else {
-        let c4;
-        try {
-          c6 = 2;
-          if (0 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
-            } else {
-              closure_2 = tmp;
-              closure_1 = tmp4;
-              c0 = undefined;
-              skipInvalidName = undefined;
-              ({ publishing: c0, skipInvalidName } = closure_0);
-              if (skipInvalidName === undefined) {
-                skipInvalidName = false;
-              }
-              closure_2 = undefined;
-              c5 = 1;
-              c6 = 1;
-              return { value: "formatToPlainString", done: null };
+          const tmp75 = closure_130_5;
+          if (!tmp75) {
+            closure_2 = null == closure_130_9;
+            closure_130_6(true);
+            let c4 = 1;
+            let tmp36 = closure_130_7;
+            if (tmp36) {
+              const changed = closure_2 && closure_130_8 !== closure_130_0.name || closure_130_2.changed;
+              tmp36 = changed;
             }
-          } else {
-            if (1 === c5) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c6 = 3;
-                const obj5 = { value, done: true };
-                return obj5;
+            if (tmp36) {
+              let obj8;
+              const obj6 = {};
+              const updateProjectSettings = closure_0(closure_2[23]).updateProjectSettings;
+              const id = closure_130_0.id;
+              const tmp48 = closure_0(closure_2[23]);
+              const merged = Object.assign(closure_130_2.changes);
+              const tmp53 = closure_2;
+              if (tmp53) {
+                const obj7 = { name: closure_130_8 };
+                obj8 = obj7;
               } else {
-                const tmp75 = closure_130_5;
-                if (!tmp75) {
-                  closure_2 = null == closure_130_9;
-                  closure_130_6(true);
-                  c4 = 1;
-                  let tmp36 = closure_130_7;
-                  if (tmp36) {
-                    const changed = closure_2 && closure_130_8 !== closure_130_0.name || closure_130_2.changed;
-                    tmp36 = changed;
-                  }
-                  if (tmp36) {
-                    let obj8;
-                    const obj6 = {};
-                    const updateProjectSettings = closure_0(closure_2[23]).updateProjectSettings;
-                    const id = closure_130_0.id;
-                    const tmp48 = closure_0(closure_2[23]);
-                    const merged = Object.assign(closure_130_2.changes);
-                    const tmp53 = closure_2;
-                    if (tmp53) {
-                      const obj7 = { name: closure_130_8 };
-                      obj8 = obj7;
-                    } else {
-                      obj8 = {};
-                    }
-                    const merged1 = Object.assign(obj8);
-                    c5 = 4;
-                    c6 = 1;
-                    const obj9 = { value: updateProjectSettings(id, obj6), done: false };
-                    return obj9;
-                  }
-                }
-                c6 = 3;
-                return { value: false, done: true };
+                obj8 = {};
               }
-            } else if (2 === c5) {
-              c4 = 0;
-              closure_130_6(false);
-              throw closure_3;
-            } else {
-              if (3 === c5) {
-                if (arg0 === 1) {
-                  c6 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c4 = 0;
-                  closure_130_6(false);
-                  c6 = 3;
-                  const obj10 = { value, done: true };
-                  return obj10;
-                } else if (value) {
-                  const tmp8 = c0 && null != closure_130_12;
-                  if (tmp8) {
-                    c5 = 5;
-                    c6 = 1;
-                    const obj11 = { value: obj3.approveConjureBotPermissions(closure_130_0.id, closure_130_12), done: false };
-                    obj3 = closure_0(closure_2[23]);
-                    return obj11;
-                  }
-                } else {
-                  const _Error = Error;
-                  const self = this;
-                  const self2 = this;
-                  const error = new Error("Saving who can make a copy failed");
-                  throw error;
-                }
-              } else if (4 === c5) {
-                if (arg0 === 1) {
-                  c6 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c4 = 0;
-                  closure_130_6(false);
-                  c6 = 3;
-                  const obj12 = { value, done: true };
-                  return obj12;
-                }
-              } else if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 0;
-                closure_130_6(false);
-                c6 = 3;
-                obj = { value, done: true };
-                return obj;
-              }
-              c4 = 0;
-              closure_130_6(false);
-              c6 = 3;
-              return { value: true, done: true };
+              const merged1 = Object.assign(obj8);
+              c5 = 4;
+              c6 = 1;
+              const obj9 = { value: updateProjectSettings(id, obj6), done: false };
+              return obj9;
             }
-            c5 = 3;
-            c6 = 1;
-            const obj13 = { value: closure_130_3.save(), done: false };
-            return obj13;
           }
-        } catch (tmp60) {
-          closure_3 = tmp60;
-          if (0 === c4) {
-            c6 = 3;
-            throw tmp60;
-          } else {
-            c5 = 2;
-          }
+          c6 = 3;
+          return { value: false, done: true };
         }
+      } else if (2 === c5) {
+        c4 = 0;
+        closure_130_6(false);
+        throw closure_3;
+      } else {
+        if (3 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            closure_130_6(false);
+            c6 = 3;
+            const obj10 = { value, done: true };
+            return obj10;
+          } else if (value) {
+            const tmp8 = c0 && null != closure_130_12;
+            if (tmp8) {
+              c5 = 5;
+              c6 = 1;
+              const obj11 = { value: obj3.approveConjureBotPermissions(closure_130_0.id, closure_130_12), done: false };
+              obj3 = closure_0(closure_2[23]);
+              return obj11;
+            }
+          } else {
+            const _Error = Error;
+            const self = this;
+            const self2 = this;
+            const error = new Error("Saving who can make a copy failed");
+            throw error;
+          }
+        } else if (4 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            closure_130_6(false);
+            c6 = 3;
+            const obj12 = { value, done: true };
+            return obj12;
+          }
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 0;
+          closure_130_6(false);
+          c6 = 3;
+          obj = { value, done: true };
+          return obj;
+        }
+        c4 = 0;
+        closure_130_6(false);
+        c6 = 3;
+        return { value: true, done: true };
       }
+      await closure_130_3.save();
+      closure_2 = tmp;
+      ({ publishing: c0, skipInvalidName } = closure_0);
+      if (skipInvalidName === undefined) {
+        skipInvalidName = false;
+      }
+      return "formatToPlainString";
     });
     return obj(...arguments);
   };
@@ -225,7 +179,7 @@ export default function useConjurePublishReview(id, arg1) {
   const tmp6 = useConjurePreviewDevicePermissionsDefault(id.id);
   const tmp7 = useConjurePublishRemixDefault(id.id);
   let closure_3 = tmp7;
-  let obj2 = require("get initialized");
+  const obj2 = require("get initialized");
   let items = [result2];
   const items1 = [id.id];
   const stateFromStores = obj2.useStateFromStores(items, () => ConjurePublishStatusStore.getPublishStatus(user.id), items1);
@@ -366,7 +320,7 @@ export default function useConjurePublishReview(id, arg1) {
   const items14 = [UserStore];
   const tmp4Result18 = tmp4(504);
   const stateFromStores6 = tmp4Result18.useStateFromStores(items14, () => UserStore.getCurrentUser());
-  let obj4 = {
+  const obj4 = {
     projectId: id.id,
     reason: result2,
     personal: "user" === id.install_scope,
