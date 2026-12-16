@@ -2036,27 +2036,6 @@
         "width": 272,
         "height": 130
     },
-    "empty_server_settings_emoji_dark": {
-        "file": "app/images/native/empties/empty_server_settings_emoji_dark.png",
-        "hash": "ed03b4a3566d0ff2258e5577eb7c05bd",
-        "scales": [],
-        "width": 181,
-        "height": 141
-    },
-    "empty_server_settings_emoji_darker": {
-        "file": "app/design/components/Illustration/native/redesign/generated/images/empty_server_settings_emoji_darker.png",
-        "hash": "d170615f8db6e5f7f55a15bde87cb516",
-        "scales": [],
-        "width": 272,
-        "height": 212
-    },
-    "empty_server_settings_emoji_light": {
-        "file": "app/images/native/empties/empty_server_settings_emoji_light.png",
-        "hash": "c7648e89b902e67df37080bfc90491c5",
-        "scales": [],
-        "width": 181,
-        "height": 141
-    },
     "empty_voice_channel": {
         "file": "app/images/native/empties/empty_voice_channel.png",
         "hash": "13bbd5c08cf3fa23ae993ffb532d6b29",
@@ -2602,34 +2581,6 @@
         "scales": [],
         "width": 24,
         "height": 24
-    },
-    "gift_box": {
-        "file": "app/modules/premium/native/images/gift_box.png",
-        "hash": "0e299e547c88d8f8b86542a94226dd65",
-        "scales": [],
-        "width": 216,
-        "height": 115
-    },
-    "gift_cake": {
-        "file": "app/modules/premium/native/images/gift_cake.png",
-        "hash": "cbe7095973abd67a74216440abc91a5e",
-        "scales": [],
-        "width": 216,
-        "height": 115
-    },
-    "gift_chest": {
-        "file": "app/modules/premium/native/images/gift_chest.png",
-        "hash": "ac1499803e1bec4de2111f999f243fd1",
-        "scales": [],
-        "width": 216,
-        "height": 115
-    },
-    "gift_coffee": {
-        "file": "app/modules/premium/native/images/gift_coffee.png",
-        "hash": "4fd942f534447ecbec25c6f4fdae798f",
-        "scales": [],
-        "width": 216,
-        "height": 115
     },
     "GiftIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/GiftIcon.png",
@@ -5095,27 +5046,6 @@
         "width": 184,
         "height": 152
     },
-    "img_bans_empty_dark": {
-        "file": "app/images/native/empties/img_bans_empty_dark.png",
-        "hash": "a58504e7154ded917c4b5c349c82a3a7",
-        "scales": [],
-        "width": 250,
-        "height": 200
-    },
-    "img_bans_empty_darker": {
-        "file": "app/design/components/Illustration/native/redesign/generated/images/img_bans_empty_darker.png",
-        "hash": "13ff76500b381861f2432b0c193716ac",
-        "scales": [],
-        "width": 256,
-        "height": 212
-    },
-    "img_bans_empty_light": {
-        "file": "app/images/native/empties/img_bans_empty_light.png",
-        "hash": "3c95b7ec7d2eb4c8fde35f37e918dd98",
-        "scales": [],
-        "width": 250,
-        "height": 200
-    },
     "img_boost": {
         "file": "app/images/native/premium/plan_selection/img_boost.png",
         "hash": "efc48aacb0f78e1462efe2b15e5ef702",
@@ -6123,27 +6053,6 @@
         "scales": [],
         "width": 271,
         "height": 163
-    },
-    "img_top_pattern_dark": {
-        "file": "app/images/native/premium/backgrounds/img_top_pattern_dark.png",
-        "hash": "c7a19747ab5ad0f69954f725ac48a489",
-        "scales": [],
-        "width": 375,
-        "height": 301
-    },
-    "img_top_pattern_darker": {
-        "file": "app/design/components/Illustration/native/redesign/generated/images/img_top_pattern_darker.png",
-        "hash": "7326675c9312971f0f528c74fa69a335",
-        "scales": [],
-        "width": 375,
-        "height": 301
-    },
-    "img_top_pattern_light": {
-        "file": "app/images/native/premium/backgrounds/img_top_pattern_light.png",
-        "hash": "66755272db25a38d2c195d1bf5a25e70",
-        "scales": [],
-        "width": 375,
-        "height": 301
     },
     "img_transfer_arrow": {
         "file": "app/images/native/img_transfer_arrow.png",
@@ -8874,27 +8783,6 @@
         "scales": [],
         "width": 24,
         "height": 24
-    },
-    "webhook_empty_dark": {
-        "file": "app/images/native/empties/webhook_empty_dark.png",
-        "hash": "f94bdada98ce42ab7be865282d2b8eba",
-        "scales": [],
-        "width": 292,
-        "height": 182
-    },
-    "webhook_empty_darker": {
-        "file": "app/design/components/Illustration/native/redesign/generated/images/webhook_empty_darker.png",
-        "hash": "580ec4f595fa69a80ec70eff21ac3c71",
-        "scales": [],
-        "width": 292,
-        "height": 182
-    },
-    "webhook_empty_light": {
-        "file": "app/images/native/empties/webhook_empty_light.png",
-        "hash": "4eb5c147e02fe50003e9c4d31a0b00b8",
-        "scales": [],
-        "width": 292,
-        "height": 182
     },
     "WebhookIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/WebhookIcon.png",
